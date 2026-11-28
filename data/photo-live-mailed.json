@@ -3734,6 +3734,21 @@
      "mailed": "2026-11-28"
     }
    ]
+  },
+  "p_e2f183148d29eb8a853993d8": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "4304be35-9c78-4427-8866-8a5c69776b54",
+     "tree_id": "ayu_001",
+     "tree_name": "Buddha Head Fig, Wat Mahathat",
+     "city": "Ayutthaya",
+     "city_slug": "ayutthaya",
+     "display_name": null,
+     "live": "2026-11-28"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

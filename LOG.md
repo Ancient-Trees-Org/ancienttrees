@@ -10,6 +10,11 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 reader judge: the Buddha Head Fig in Ayutthaya has its first photograph
+
+- A reader's app photograph of ayu_001 (Buddha Head Fig, Wat Mahathat) is now the lead photograph of a tree that had none: the stone face in the roots against the temple's brick wall, daylight, a fig's aerial roots. Published through sightings_publish.py, month filed (November), pin was already confirmed; the reader is mailed. No further photographs came with it.
+- Nothing else waited: 0 open reports, 0 feedback, 0 unjudged tips. The 37 `lead` rows in data/leads/_sightings.json without a hold are all `mine` (Hidde's own test photographs), never auto-published, so left as they are.
+
 ## 2026-11-28 night run, second attempt: one enrichment pass, nothing closed
 
 - Claimed and ran the enrichment pass on amsterdam+barcelona+tokyo (4 trees, 8 gaps). A verify agent closed none: the poplar and zelkova season moments are only "nice", the Ciutadella locust has no source for a peak, and the Kuhonbutsu ginkgo's girth only appeared in search summaries (Setagaya museum 403, ecoloquia behind Cloudflare, tree-flower.jp TLS mismatch). The gaps are recorded as dead ends for 90 days and the claim is released.

@@ -55,10 +55,17 @@
       "curation_status": "flagged",
       "verify_notes": "Famous sandstone Buddha head held in the roots of a fig at Wat Mahathat. Register (2017, Ministry of Culture list, province Phra Nakhon Si Ayutthaya) records the tree as 'Pho' (bodhi, Ficus religiosa) with girth 9.60 m (a buttressed root mass around the head, not a single trunk), height 15 m, age 'not stated' (ไม่ระบุ), coordinates 14.356670,100.568247. SPECIES CONFLICT: the register and the on-site sign call it a bodhi; travel writers (Under the Banyan, Your Thai Guide) call it a banyan or strangler fig; iNaturalist identifications on the spot are split between Ficus benghalensis, Ficus rumphii and plain Ficus (none research grade), so species given as Ficus sp. and the page asks the reader. Pin: register point is about 10 m from a cluster of iNaturalist GPS fixes (3 to 5 m accuracy, 2025-02 to 2026-07) at 14.3567,100.5682, so confirmed. Alive: iNat observations 2026-03-19 and 2026-07-23; a search summary (Matichon, 2024, unfetched, Cloudflare) reports Forest Department help for a storm-damaged tree at the head in 2024, to be treated as a pointer only. AGE: none documented anywhere; one guide says the tree grew around the head over about 250 years but cites no source (not used). The head itself is dated variously from the 14th to 17th century; the popular account ties it to the 1767 sack of Ayutthaya (head fallen, roots grew round it); a Pattaya guide says a worker set the head in the roots around 1968 to 1970, which conflicts. One Thai news item calls the natural tree 'over 50 years' old (Thairath, unfetched). Do not state an age or the 1767 link as fact. Register only plus iNat sightings, so flagged. Wat Mahathat is part of the UNESCO World Heritage city (1991).",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ayu_001-buddha-head-fig-wat-mahathat.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1204,
+        "height": 1599,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_e2f183148d29eb8a853993d8",
+        "sighting_id": "4304be35-9c78-4427-8866-8a5c69776b54",
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The Buddha-head fig itself: the sandstone face held in the roots at the foot of the trunk, the brick ruin wall of Wat Mahathat behind, daylight, the whole lower tree fills the frame. Species seen: a fig: a mass of grey anastomosing aerial roots wrapping the trunk, heart-shaped pointed leaves of a bodhi-type Ficus in the canopy. Fits the description: the stone Buddha face held in the roots, exactly as the recognition line says, beside the laterite and brick walls of Wat Mahathat.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {

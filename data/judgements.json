@@ -1244,6 +1244,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4304be35-9c78-4427-8866-8a5c69776b54",
+   "seen": "2026-11-28",
+   "kind": "photo of a tree we map",
+   "tree": "Buddha Head Fig, Wat Mahathat",
+   "city": "Ayutthaya",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/4304be35-9c78-4427-8866-8a5c69776b54.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The Buddha-head fig itself, face in the roots against the Wat Mahathat brick wall, daylight; now the lead photograph of a tree that had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68",
    "seen": "2026-11-27",
    "kind": "a tree we do not map",
