@@ -10,6 +10,12 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 night run (window from 18:08 UTC): quiet window, nothing published
+
+- Rung 1: read the 10 new tree notes (Barcelona, Palermo, Copenhagen, Aachen); none on the closed list, all left and marked seen. The reader judge is current (backlog under 24 h).
+- Rung 2: health.py is red on two lines. The iOS failure at 13:59 UTC was a scheduled run that hit the 2-hour limit (2h02m); the push run from 17:56 UTC was still going. Two open app bugs found by people (a tree you added cannot be edited; Android add-tree place pin went to Amsterdam, no way to correct or delete) need an app screen and an Android build, which this Linux runner cannot do. They wait for a session. `vendor_photos.py` made 30 small copies of readers' photographs.
+- Lanes below: own research is paused, sourcing is paused while mail batches wait, recognise --stuck and pagegaps have nothing except the Arnold Arboretum park page (9 trees), and the "awaiting a writer" shelf is stale or held files. No trees written.
+
 ## 2026-11-28 session: Hidde's verdicts on the inspect page, seven readers' trees and photographs live
 
 - **Live on his word** (each answer filed with `judgement.py --feedback`): three new trees from readers, bcn_063 the Roped Black Locust of the Ciutadella, tro_009 the Low-Armed Pine near Ashbridges Bay, nol_009 the Burled Live Oak of the City Park Grove (the former Anseman Oak photo). All three were held `doubt_location`. They go live with approximate pins on the reader's coordinate. Page and access line say the pin marks the area and ask readers for the spot. Also four readers' photographs: the Agia Paraskevi plane (tsg_001, a man standing on a limb, now the lead), the second olivastro of Santu Baltolu (sar_002, its first photograph of its own), the Ilice di Carrinu on Etna (zaf_001, its first photograph; its pin was already confirmed) and the Piazza Marina ficus (pal_001, in the strip behind the lead).
