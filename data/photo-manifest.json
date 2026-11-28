@@ -964,6 +964,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_008-the-silk-tree-of-the-ciutadella.jpg": {
+   "base": "bcn_008-the-silk-tree-of-the-ciutadella",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/363138156/medium.jpeg": {
    "base": "bcn_009-the-ombu-of-placa-prim",
    "widths": [
@@ -982,6 +988,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_011-the-casuarina-of-the-cascada-3eff6d97.jpg": {
+   "base": "bcn_011-the-casuarina-of-the-cascada-3eff6d97",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bcn_011-the-casuarina-of-the-cascada-d692d0b9.jpg": {
    "base": "bcn_011-the-casuarina-of-the-cascada-d692d0b9",
    "widths": [
@@ -994,8 +1006,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_012-the-mexican-oak-of-the-ciutadella-3c2e6b81.jpg": {
+   "base": "bcn_012-the-mexican-oak-of-the-ciutadella-3c2e6b81",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2f/Roure_-_Ciutadella_4.JPG": {
    "base": "bcn_012-the-mexican-oak-of-the-ciutadella",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_013-the-osage-orange-of-the-ciutadella-ace9ab37.jpg": {
+   "base": "bcn_013-the-osage-orange-of-the-ciutadella-ace9ab37",
    "widths": [
     500
    ]
@@ -1048,8 +1072,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_036-the-london-plane-of-the-ciutadella-36abb76b.jpg": {
+   "base": "bcn_036-the-london-plane-of-the-ciutadella-36abb76b",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/600040819/medium.jpg": {
    "base": "bcn_036-the-london-plane-of-the-ciutadella",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_037-the-japanese-cheesewood-of-the-ciutadella.jpg": {
+   "base": "bcn_037-the-japanese-cheesewood-of-the-ciutadella",
    "widths": [
     500
    ]
@@ -1098,6 +1134,12 @@
   },
   "https://ancienttrees.app/photos/bcn_062-the-plane-of-carrer-de-cantabria-trunk.jpg": {
    "base": "bcn_062-the-plane-of-carrer-de-cantabria-trunk",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_063-roped-black-locust-of-the-ciutadella.jpg": {
+   "base": "bcn_063-roped-black-locust-of-the-ciutadella",
    "widths": [
     500
    ]
@@ -1254,6 +1296,30 @@
   },
   "https://ancienttrees.app/photos/bmr_001-benmore-redwood-avenue-4c161566.jpg": {
    "base": "bmr_001-benmore-redwood-avenue-4c161566",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bnt_001-fir-of-bentivoglio.jpg": {
+   "base": "bnt_001-fir-of-bentivoglio",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bnt_001-the-fir-of-bentivoglio-b19c636e-x1.jpg": {
+   "base": "bnt_001-the-fir-of-bentivoglio-b19c636e-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bnt_001-the-fir-of-bentivoglio-b19c636e-x2.jpg": {
+   "base": "bnt_001-the-fir-of-bentivoglio-b19c636e-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bnt_001-the-fir-of-bentivoglio-b19c636e-x3.jpg": {
+   "base": "bnt_001-the-fir-of-bentivoglio-b19c636e-x3",
    "widths": [
     500
    ]
@@ -5141,6 +5207,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gnv_012-the-cedar-of-lebanon-of-acquasanta.jpg": {
+   "base": "gnv_012-the-cedar-of-lebanon-of-acquasanta",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gent_Muinkpark_Japanse_notenboom_-_180834_-_onroerenderfgoed.jpg": {
    "base": "gnt_002-the-ginkgo-of-muinkpark",
    "widths": [
@@ -5519,6 +5591,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/26/%C3%81rbol_de_Gernika_-_panoramio_%282%29.jpg": {
    "base": "grk_001-gernikako-arbola-the-tree-of-gernika",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gdm_001-holm-oak-of-la-pietrara.jpg": {
+   "base": "gdm_001-holm-oak-of-la-pietrara",
    "widths": [
     500
    ]
@@ -9794,6 +9872,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nol_001-the-mcdonogh-oak-59225ae1.jpg": {
+   "base": "nol_001-the-mcdonogh-oak-59225ae1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nol_001-the-mcdonogh-oak.jpg": {
    "base": "nol_001-the-mcdonogh-oak",
    "widths": [
@@ -9806,8 +9890,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nol_001-the-mcdonogh-oak-guion.jpg": {
+   "base": "nol_001-the-mcdonogh-oak-guion",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nol_002-the-anseman-oak.jpg": {
    "base": "nol_002-the-anseman-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_002-the-anseman-oak-guion.jpg": {
+   "base": "nol_002-the-anseman-oak-guion",
    "widths": [
     500
    ]
@@ -9826,6 +9922,24 @@
   },
   "https://ancienttrees.app/photos/nol_005-the-suicide-oak.jpg": {
    "base": "nol_005-the-suicide-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_008-the-enrique-alferez-oak.jpg": {
+   "base": "nol_008-the-enrique-alferez-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_008-the-enrique-alferez-oak-trunk.jpg": {
+   "base": "nol_008-the-enrique-alferez-oak-trunk",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_009-burled-live-oak-of-the-city-park-grove.jpg": {
+   "base": "nol_009-burled-live-oak-of-the-city-park-grove",
    "widths": [
     500
    ]
@@ -9856,6 +9970,18 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/367236276/medium.jpeg": {
    "base": "nyc_011-the-great-elm-of-central-park-west",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nyc_013-the-elm-allee-of-literary-walk.jpg": {
+   "base": "nyc_013-the-elm-allee-of-literary-walk",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nyc_013-the-elm-allee-of-literary-walk-2027a083-x1.jpg": {
+   "base": "nyc_013-the-elm-allee-of-literary-walk-2027a083-x1",
    "widths": [
     500
    ]
@@ -10506,6 +10632,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/90/Fico_magnolioide%2C_Piazza_Marina%2C_Palermo.jpg": {
    "base": "pal_001-the-ficus-of-piazza-marina",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pal_001-the-ficus-of-piazza-marina-d1b53020.jpg": {
+   "base": "pal_001-the-ficus-of-piazza-marina-d1b53020",
    "widths": [
     500
    ]
@@ -11668,6 +11800,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6dfe189c.jpg": {
+   "base": "rom_001-the-ginkgo-of-villa-sciarra-6dfe189c",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roma_-_ginko_-_202109220753.jpg": {
    "base": "rom_001-the-ginkgo-of-villa-sciarra",
    "widths": [
@@ -11712,6 +11850,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fitolacca_arborea_%28Phytolacca_dioica%29%2C_scalinata_del_Campidoglio%2C_Roma_%281%29.jpg": {
    "base": "rom_010-the-fitolacca-of-the-capitoline",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_011-the-himalayan-cedar-of-the-german-institute.jpg": {
+   "base": "rom_011-the-himalayan-cedar-of-the-german-institute",
    "widths": [
     500
    ]
@@ -12212,6 +12356,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c0/L%27olivastro_%28Olea_europea_var._sylvatica%29_plurimillenario_di_Luras.JPG": {
    "base": "sar_001-s-ozzastru",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sar_002-the-second-olivastro-of-santu-baltolu.jpg": {
+   "base": "sar_002-the-second-olivastro-of-santu-baltolu",
    "widths": [
     500
    ]
@@ -13585,6 +13735,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tro_008-the-pine-of-ashbridges-bay-ce4c5494.jpg": {
+   "base": "tro_008-the-pine-of-ashbridges-bay-ce4c5494",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_008-pine-of-ashbridges-bay.jpg": {
+   "base": "tro_008-pine-of-ashbridges-bay",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_009-low-armed-pine-near-ashbridges-bay.jpg": {
+   "base": "tro_009-low-armed-pine-near-ashbridges-bay",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ttw_001-tortworth-chestnut.jpg": {
    "base": "ttw_001-tortworth-chestnut",
    "widths": [
@@ -13701,6 +13869,12 @@
   },
   "https://ancienttrees.app/photos/trs_001-trolleken-the-troll-oak-of-trollskogen-54dc7d2a.jpg": {
    "base": "trs_001-trolleken-the-troll-oak-of-trollskogen-54dc7d2a",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tsg_001-the-plane-of-agia-paraskevi-e3ee25ba.jpg": {
+   "base": "tsg_001-the-plane-of-agia-paraskevi-e3ee25ba",
    "widths": [
     500
    ]
@@ -15251,6 +15425,12 @@
   },
   "https://ancienttrees.app/photos/ybr_001-the-curtain-fig-tree-ff8f7eac-x1.jpg": {
    "base": "ybr_001-the-curtain-fig-tree-ff8f7eac-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/zaf_001-ilice-di-carrinu.jpg": {
+   "base": "zaf_001-ilice-di-carrinu",
    "widths": [
     500
    ]

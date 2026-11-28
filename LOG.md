@@ -10,6 +10,12 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 night run, second attempt: one enrichment pass, nothing closed
+
+- Claimed and ran the enrichment pass on amsterdam+barcelona+tokyo (4 trees, 8 gaps). A verify agent closed none: the poplar and zelkova season moments are only "nice", the Ciutadella locust has no source for a peak, and the Kuhonbutsu ginkgo's girth only appeared in search summaries (Setagaya museum 403, ecoloquia behind Cloudflare, tree-flower.jp TLS mismatch). The gaps are recorded as dead ends for 90 days and the claim is released.
+- Leads: 0 READY. The "awaiting a writer" shelf is stale files or duplicates of live trees under other ids; no write pass possible.
+- iOS: the 13:59 failure was BackKeepsPlaceWalk (Feed tile 197.0 vs 99.5 after back) and CountryStaysWalk, on a macOS runner; not reproducible here. The 17:56 push run decides whether they are flaky; a session should read it.
+
 ## 2026-11-28 night run (window from 18:08 UTC): quiet window, nothing published
 
 - Rung 1: read the 10 new tree notes (Barcelona, Palermo, Copenhagen, Aachen); none on the closed list, all left and marked seen. The reader judge is current (backlog under 24 h).
