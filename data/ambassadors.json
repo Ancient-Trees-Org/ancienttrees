@@ -2817,6 +2817,16 @@
         "The Holm Oak of La Pietrara"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2b760ccfef19d83856c999e0",
+      "place_slug": "barcelona",
+      "place_name": "Barcelona",
+      "date": "2026-11-28",
+      "trees": [
+        "The Roped Black Locust of the Ciutadella"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
