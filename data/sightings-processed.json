@@ -8384,12 +8384,6 @@
    "outcome": "published",
    "date": "2026-11-28"
   },
-  "e3ee25ba-a70a-417c-8f85-886b7f1e8f91": {
-   "outcome": "held",
-   "date": "2026-11-28",
-   "tree_id": "tsg_001",
-   "reason": "person: a man posing standing up on one of the great limbs fills the middle of the frame; the tree itself fits (a vast plane with horizontal limbs, patched grey and cream bark) but a photograph of somebody standing on the tree does not go on its page, as with extras left off for a person posing"
-  },
   "3d6a6a78-0674-4c6c-814c-6fa5bf2364a3": {
    "outcome": "added",
    "date": "2026-11-28",
@@ -8576,24 +8570,6 @@
    "tree_id": "rom_001",
    "reason": "duplicate: byte for byte the same file as 6dfe189c from the same reader, which goes up."
   },
-  "0087d142-8af3-447e-a6aa-d312ee0d8f7b": {
-   "outcome": "held",
-   "date": "2026-11-28",
-   "tree_id": "sar_002",
-   "reason": "wrong_tree: a huge wild olive with a cleft trunk and a low crown spreading many metres, somebody standing in the cleft for scale, daylight in leaf. Two of ours stand a few metres apart at Santu Baltolu (S'Ozzastru, 11.5 m round, and this second olivastro, 5.4 m), and the spread of the crown looks mo"
-  },
-  "d1b53020-ea20-47be-bc44-d11137edbc64": {
-   "outcome": "held",
-   "date": "2026-11-28",
-   "tree_id": "pal_001",
-   "reason": "doubt_photo: it is the Piazza Marina ficus (colonnade of aerial-root trunks, a person standing among them), but the file is 960x720 with no camera data at all and a heavy glow filter, unlike the app's own 1200x1600 photographs; we cannot tell who took it, so we ask the sender before it goes up."
-  },
-  "0e44b1c0-1978-4748-b067-eee5350e04c0": {
-   "outcome": "held",
-   "date": "2026-11-28",
-   "tree_id": "zaf_001",
-   "reason": "doubt_photo: a huge holm oak with long low arms over a wooded slope, a man photographing it, daylight in leaf; it fits the Ilice di Carrinu, but the file is a 1070x1070 square with no camera data at all, the shape of a social-media download, from the same account whose Palermo photo was held for the"
-  },
   "3d8fb79c-4dca-40f2-9bbb-6e78e2f2cbb6": {
    "outcome": "rejected",
    "date": "2026-11-28",
@@ -8633,6 +8609,54 @@
    "reason": "The McDonogh Oak in City Park in full summer leaf: the massive trunk with long fern-covered limbs resting on four wooden props, open lawn around it, daylight and colour. Sent from the tree's own page, camera-dated July 2016; a wide view of the whole tree that complements the existing lead. Species s",
    "lat": 29.98403,
    "lon": -90.09509,
+   "extras": 0,
+   "pin_checked": "2026-11-28"
+  },
+  "e3ee25ba-a70a-417c-8f85-886b7f1e8f91": {
+   "outcome": "added",
+   "date": "2026-11-28",
+   "tree_id": "tsg_001",
+   "city_slug": "tsagarada",
+   "file": "tsg_001-the-plane-of-agia-paraskevi-e3ee25ba.jpg",
+   "reason": "Hidde overruled our hold (2026-11-28: \"this one is very cool!\"): a man standing on one of the great horizontal limbs shows the size of the Agia Paraskevi plane, daylight, autumn leaf. Species seen: patched grey and cream plane bark, palmate plane leaves turning yellow. Fits the description: a vast p",
+   "lat": 39.386745,
+   "lon": 23.1745916667,
+   "extras": 0,
+   "pin_checked": "2026-11-28"
+  },
+  "0087d142-8af3-447e-a6aa-d312ee0d8f7b": {
+   "outcome": "published",
+   "date": "2026-11-28",
+   "tree_id": "sar_002",
+   "city_slug": "sardinia",
+   "file": "sar_002-the-second-olivastro-of-santu-baltolu.jpg",
+   "reason": "Hidde overruled our wrong_tree hold (2026-11-28: \"find out because should go live?\"). Compared with the Commons photograph of S'Ozzastru: that trunk is a vast pale fluted mass 11.5 m round, this one is a dark cleft trunk about as wide as two people, matching the second olivastro's 5.4 m. A wide low ",
+   "lat": 41.0071,
+   "lon": 9.255483,
+   "extras": 0,
+   "pin_checked": "2026-11-28"
+  },
+  "d1b53020-ea20-47be-bc44-d11137edbc64": {
+   "outcome": "added",
+   "date": "2026-11-28",
+   "tree_id": "pal_001",
+   "city_slug": "palermo",
+   "file": "pal_001-the-ficus-of-piazza-marina-d1b53020.jpg",
+   "reason": "Hidde overruled our doubt_photo hold (2026-11-28: \"epic put it live!\"). The Piazza Marina ficus, its colonnade of aerial-root trunks with a woman standing among them for scale. Behind the current lead, since the glow filter and weak light make it the weaker frame. Species seen: Moreton Bay fig: leat",
+   "lat": 38.117539,
+   "lon": 13.369553,
+   "extras": 0,
+   "pin_checked": "2026-11-28"
+  },
+  "0e44b1c0-1978-4748-b067-eee5350e04c0": {
+   "outcome": "published",
+   "date": "2026-11-28",
+   "tree_id": "zaf_001",
+   "city_slug": "zafferana-etnea",
+   "file": "zaf_001-ilice-di-carrinu.jpg",
+   "reason": "Hidde overruled our doubt_photo hold (2026-11-28: \"Epic find out where and put live!\"). A huge holm oak whose long low arms run level over a wooded slope, a photographer under them for scale, daylight in leaf. The tree's first photograph. Species seen: dark evergreen holm-oak leaves, dark furrowed b",
+   "lat": 37.71806,
+   "lon": 15.09498,
    "extras": 0,
    "pin_checked": "2026-11-28"
   }

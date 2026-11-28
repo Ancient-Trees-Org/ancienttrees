@@ -2,8 +2,8 @@
   "city": "New Orleans",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Six of these eight stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
-  "meta_description": "Eight remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
+  "intro": "Six of these nine stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
+  "meta_description": "Nine remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
   "question_meta": "New Orleans's oldest tree is the McDonogh Oak in City Park, reckoned at 700 to 800 years. Where it stands, and seven more worth the walk.",
   "question_answer": "The oldest tree in New Orleans is the McDonogh Oak, a southern live oak in the Old Grove of City Park, between City Park Avenue and Bayou Metairie. City Park puts it at 700 to 800 years and other accounts stretch to 900, which would make it older than the city by five centuries. The trunk is over eight metres round and the crown reaches about forty six metres across, wide enough that the longest branches now rest on wooden crutches. The Anseman Oak, a few hundred metres west in the same grove, is given the same range and by some accounts is the older of the two. Nobody has cored either, so the honest answer is that they are the two oldest and the order between them is not settled.",
   "question_context": "Ages here are estimates from City Park and from the Old-Growth Forest Network, which added this grove in 2018 as the first site in Louisiana. None comes from a core sample. Live oak is difficult to date because it grows fast when young, slows unpredictably and often hollows, so a range of two centuries is the honest width. Girths are firmer: the trunk figures come from measured surveys and from the Live Oak Society, which has registered live oaks since 1934 and now lists over ten thousand across fourteen states. Two hundred and forty nine of them stand in City Park, more registered live oaks than anywhere else on earth. That society is a garden club rather than a government body, so it is used here to find and cross-check trees rather than as a register in its own right. Where a pin is marked approximate it means the street or the grove is known and the trunk is not, which in a grove of hundreds of old oaks is worth saying plainly.",
@@ -456,6 +456,50 @@
         "note": "William Guion (2026-11-27): it stands in the Botanical Garden right next to the Pavilion of the Two Sisters, #13 on the 1999 walking tour. Pin on the Pavilion (OpenStreetMap way 325825754); the old pin was about 850 m north. Hand-placed from his account, so approximate."
       },
       "verify_notes": " 2026-11-28: pin moved to the Pavilion of the Two Sisters on William Guion's mail; his two photographs lead the page."
+    },
+    {
+      "id": "nol_009",
+      "name": "The Burled Live Oak of the City Park Grove",
+      "species": "Southern Live Oak (Quercus virginiana)",
+      "location": {
+        "address": "Old live oak grove, City Park, New Orleans (the pin marks where the reader stood)",
+        "latitude": 29.983274,
+        "longitude": -90.098953,
+        "neighbourhood": "City Park"
+      },
+      "story": "City Park holds one of the largest stands of old live oaks anywhere, dozens of them with names of their own, and a reader sent us this one from the heart of the grove. We do not yet know which of the named oaks it is, so for now it goes by what everyone notices first, its burls.\n\nThe trunk is enormous, and it is lumpy all the way up. Great rounded swellings the size of boulders crowd its foot, another bulges out at head height, and the bark between them is cut into small dark blocks. Above, the limbs leave the trunk almost level, each one furred with resurrection fern, a fern that curls up brown in dry weather and turns green again after rain, and hung with Spanish moss.\n\nIf you know this oak's name, or have measured it, tell us here and we will add it. Walk all the way round, the burls look different from every side.",
+      "how_to_recognise": "A colossal live oak trunk swollen with rounded burls the size of boulders at its foot and halfway up, its great limbs furred with resurrection fern and hung with Spanish moss, palmettos behind it.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/?mlat=29.98327&mlon=-90.09895#map=18/29.98327/-90.09895 (OpenStreetMap: the reader's coordinate falls in City Park, New Orleans, among its old live oaks)"
+      ],
+      "access": "Free, in New Orleans City Park, open daily.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's pin",
+        "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+        "date": "2026-11-28",
+        "note": "The coordinate the app sent with the photograph, without camera data; it marks the area, not the trunk (Hidde, 2026-11-28: \"find out what you need to put it live\")."
+      },
+      "found_by_reader": {
+        "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+        "date": "2026-11-28"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nol_009-burled-live-oak-of-the-city-park-grove.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1193,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_802261c7cf0cd9b255100c55",
+        "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-11-15); viewed and approved on 2026-11-28: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"find out what you need to put it live\", overruling our doubt_location hold. Sent by a reader through the app (sighting 91f2f869-b590-4465-8512-c49c7ca04a54). Photograph viewed: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented."
     }
   ]
 }

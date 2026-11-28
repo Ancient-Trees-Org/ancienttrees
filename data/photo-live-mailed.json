@@ -2604,7 +2604,35 @@
   },
   "p_b411fdc6cd3d1a6d15f76de6": {
    "last": "2026-11-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0087d142-8af3-447e-a6aa-d312ee0d8f7b",
+     "tree_id": "sar_002",
+     "tree_name": "The Second Olivastro of Santu Baltolu",
+     "city": "Sardinia",
+     "city_slug": "sardinia",
+     "display_name": null,
+     "live": "2026-11-28"
+    },
+    {
+     "sighting_id": "d1b53020-ea20-47be-bc44-d11137edbc64",
+     "tree_id": "pal_001",
+     "tree_name": "The Ficus of Piazza Marina",
+     "city": "Palermo",
+     "city_slug": "palermo",
+     "display_name": null,
+     "live": "2026-11-28"
+    },
+    {
+     "sighting_id": "0e44b1c0-1978-4748-b067-eee5350e04c0",
+     "tree_id": "zaf_001",
+     "tree_name": "Ilice di Carrinu",
+     "city": "Zafferana Etnea",
+     "city_slug": "zafferana-etnea",
+     "display_name": null,
+     "live": "2026-11-28"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "08d9dca8-6910-4532-9104-3882784466f6",
@@ -3690,6 +3718,21 @@
      "tree_name": "The McDonogh Oak",
      "city": "New Orleans",
      "city_slug": "new-orleans",
+     "display_name": null,
+     "live": "2026-11-28"
+    }
+   ],
+   "sent": []
+  },
+  "p_87d3239c7348e6afacd2bff7": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "e3ee25ba-a70a-417c-8f85-886b7f1e8f91",
+     "tree_id": "tsg_001",
+     "tree_name": "The Plane of Agia Paraskevi",
+     "city": "Tsagarada",
+     "city_slug": "tsagarada",
      "display_name": null,
      "live": "2026-11-28"
     }

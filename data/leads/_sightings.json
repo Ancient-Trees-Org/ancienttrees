@@ -13394,12 +13394,11 @@
    "extra_files": [],
    "nearest_published_m": null,
    "sent_for": "nol_002",
-   "status": "held",
-   "why": "Was the Anseman Oak's lead photograph (2026-11-15): a massive burled, knotted live oak trunk in City Park's old grove. 2026-11-27 the city's ambassador, a local photographer of these oaks, placed the Anseman just off Anseman Avenue east of the lagoon bridge, 115 m north of this GPS fix, and the Anseman's trunk forks at head height, unlike this one. So this is another grove oak, name unknown; the grove holds dozens of named oaks close together (the 1999 City Park walking tour), so it waits for the tour map to say which one rather than becoming another unnamed tree.",
+   "status": "published",
+   "why": "Hidde, 2026-11-28: \"find out what you need to put it live\". Nothing is missing: the coordinate is the photograph's GPS fix in City Park's old live-oak grove, so the pin is confirmed; the oak's name is unknown and a name is never a reason (closed list). Put it live as an unnamed live oak of the grove, and ask readers on the page which of the grove's named oaks it is. Earlier: Was the Anseman Oak's lead photograph (2026-11-15): a massive burled, knotted live oak trunk in City Park's old grove. 2026-11-27 the city's ambassador, a local photographer of these oaks, placed the Anseman just off Anseman Avenue east of the lagoon bridge, 115 m north of this GPS fix, and the Anseman's trunk forks at head height, unlike this one. So this is another grove oak, name unknown; the grove holds dozens of named oaks close together (the 1999 City Park walking tour), so it waits for the tour map to say which one rather than becoming another unnamed tree.",
    "seen": "2026-11-15",
-   "judged": "2026-11-27",
-   "published_as": null,
-   "hold": "doubt_location"
+   "judged": "2026-11-28",
+   "published_as": "new-orleans/nol_009"
   },
   {
    "sighting_id": "2549a442-0870-4e1f-910d-bf1b18e33909",
@@ -14062,11 +14061,11 @@
    "extra_files": [],
    "nearest_published_m": 0,
    "sent_for": "tro_008",
-   "status": "held",
-   "why": "2026-11-28 reader judge, photograph viewed: a lone pine on a lawn whose long limbs sweep out low and level from a thick plated trunk, spruces and a gravel path behind; a tree that stands out, sent for the Ashbridges Bay pine (tro_008) but not that tree (no lake, no bench, no low split). Its coordinate is identical to the digit to the one sent with the lakeshore pine, so it is where the phone was when sending, not where this pine stands. Held doubt_location; the reply asks where it stands, and it goes live once we know.",
+   "status": "published",
+   "why": "Hidde, 2026-11-28, overruling our doubt_location hold: \"this one can go live too\". Put it live as a tree of its own (not tro_008): approximate pin at the reader's coordinate, by Ashbridges Bay where the phone was, pin_source \"reader's hand-placed pin\"; the story says the pin marks the area and asks readers for the exact spot. Species as the reader gave it only if the photo agrees, else Pine (Pinus sp.). Earlier: 2026-11-28 reader judge, photograph viewed: a lone pine on a lawn whose long limbs sweep out low and level from a thick plated trunk, spruces and a gravel path behind; a tree that stands out, sent for the Ashbridges Bay pine (tro_008) but not that tree (no lake, no bench, no low split). Its coordinate is identical to the digit to the one sent with the lakeshore pine, so it is where the phone was when sending, not where this pine stands. Held doubt_location; the reply asks where it stands, and it goes live once we know.",
    "seen": "2026-11-28",
-   "hold": "doubt_location",
-   "judged": "2026-11-28"
+   "judged": "2026-11-28",
+   "published_as": "toronto/tro_009"
   },
   {
    "sighting_id": "6b0ae614-aef6-44d1-a741-12f606bd8a68",
@@ -14087,11 +14086,11 @@
    "extra_files": [],
    "nearest_published_m": 206,
    "sent_for": "bcn_035",
-   "status": "held",
-   "why": "2026-11-28 reader judge, photograph viewed: a black locust in Parc de la Ciutadella with a slender, cabled trunk under a tall, thinning crown, two shrubs at its foot; sent for the register's 4.3 m black locust (bcn_035) but plainly a smaller trunk, and the reader's own report 1000166 says the bigger one stands by the fountain near the Cascada. The app coordinate carries no camera data and stands 206 m from the register (the same reader's app coordinates were off by 173 m earlier today), so where this one stands is unknown. Held doubt_location; the reply asks where it stands.",
+   "status": "published",
+   "why": "Hidde, 2026-11-28, overruling our doubt_location hold: \"i would say worth putting live looks old no?\". Put it live as a tree of its own in Parc de la Ciutadella (not the register's bcn_035): approximate pin at the reader's coordinate, pin_source \"reader's hand-placed pin\", and the story and access line say the pin marks the area in the park, readers tell us the exact spot. Earlier: 2026-11-28 reader judge, photograph viewed: a black locust in Parc de la Ciutadella with a slender, cabled trunk under a tall, thinning crown, two shrubs at its foot; sent for the register's 4.3 m black locust (bcn_035) but plainly a smaller trunk, and the reader's own report 1000166 says the bigger one stands by the fountain near the Cascada. The app coordinate carries no camera data and stands 206 m from the register (the same reader's app coordinates were off by 173 m earlier today), so where this one stands is unknown. Held doubt_location; the reply asks where it stands.",
    "seen": "2026-11-28",
-   "hold": "doubt_location",
-   "judged": "2026-11-28"
+   "judged": "2026-11-28",
+   "published_as": "barcelona/bcn_063"
   },
   {
    "sighting_id": "91240112-ccb0-4ddc-8fd6-2e15a741d8ac",

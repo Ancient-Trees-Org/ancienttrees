@@ -407,6 +407,50 @@
           "note": "Photographed by a reader and sent to Ancient Trees (2026-11-28, through the app); viewed and approved on 2026-11-28: the whole lower tree beside the lakeshore path, a thick trunk splitting into several stems with orange peeling bark above, the lake and a bench behind, caution tape round the shore edge, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
+    },
+    {
+      "id": "tro_009",
+      "name": "The Low-Armed Pine near Ashbridges Bay",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "location": {
+        "address": "Near Ashbridges Bay Park, Toronto (the pin marks the area; the exact spot is not known yet)",
+        "latitude": 43.6589558453554,
+        "longitude": -79.3061309283337,
+        "neighbourhood": "The Beaches"
+      },
+      "story": "A reader sent us this pine from near Ashbridges Bay in Toronto, on the same walk as the bay's lakeshore pine, and it could hardly look more different. Where most pines climb straight up, this one has spread out. From a short, thick trunk of grey plated bark, two of its lowest limbs run out almost flat across the lawn, one to each side, like arms held wide, and the rest of the crown fans out above them in crooked branches that turn orange towards the tips.\n\nThat orange upper bark is the mark of a Scots pine, the reader's own name for it, a European tree planted widely in Ontario's parks. Left alone on open grass, a Scots pine grows wide and irregular like this rather than tall and narrow.\n\nWe know neither its age nor its girth, and our pin marks the area it was sent from rather than the tree. If you know where it stands, tell us.",
+      "how_to_recognise": "A lone pine on a lawn whose lowest limbs run out almost flat from a short plated trunk, one on each side like outstretched arms, with dark spruces and a gravel path behind it.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/?mlat=43.65896&mlon=-79.30613#map=17/43.65896/-79.30613 (OpenStreetMap: the reader's coordinate falls by Ashbridges Bay Park, Toronto)"
+      ],
+      "access": "On a public lawn near Ashbridges Bay. Our pin marks the area the reader sent it from, not the tree itself.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's pin",
+        "sighting_id": "5198b700-e6b6-4308-b222-68570b95c2ca",
+        "date": "2026-11-28",
+        "note": "The coordinate the app sent with the photograph, without camera data; it marks the area, not the trunk (Hidde, 2026-11-28: \"this one can go live too\")."
+      },
+      "found_by_reader": {
+        "sighting_id": "5198b700-e6b6-4308-b222-68570b95c2ca",
+        "date": "2026-11-28"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tro_009-low-armed-pine-near-ashbridges-bay.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a30725b92f30d3f70303155e",
+        "sighting_id": "5198b700-e6b6-4308-b222-68570b95c2ca",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-11-28); viewed and approved on 2026-11-28: a lone pine on a lawn, a short thick trunk of plated grey bark from which long limbs sweep out low and level, orange bark on the upper branches, spruces and a gravel path behind, a blue bin at the right, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"this one can go live too\", overruling our doubt_location hold. Sent by a reader through the app (sighting 5198b700-e6b6-4308-b222-68570b95c2ca). Photograph viewed: a lone pine on a lawn, a short thick trunk of plated grey bark from which long limbs sweep out low and level, orange bark on the upper branches, spruces and a gravel path behind, a blue bin at the right, overcast daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented."
     }
   ]
 }

@@ -90,14 +90,17 @@
       "access": "Same paid site as S'Ozzastru: 5 EUR guided visit, open 1 April to 2 November from 10:30.",
       "transport": "Same as S'Ozzastru, on the same visitor path a few metres from the main tree. A car is the realistic way, roughly 20 minutes from Luras or Tempio Pausania.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/L%27olivastro_%28Olea_europea_var._sylvatica%29_plurimillenario_di_Luras.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Robur.q, via Wikimedia Commons",
-        "status": "held",
-        "note": "fine olivastro but the title names the plurimillenario, likely S'Ozzastru rather than our second tree at the same site",
-        "width": 4608,
-        "height": 3456,
-        "taken_month": 1
+        "url": "https://ancienttrees.app/photos/sar_002-the-second-olivastro-of-santu-baltolu.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1024,
+        "height": 768,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+        "sighting_id": "0087d142-8af3-447e-a6aa-d312ee0d8f7b",
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: Hidde overruled our wrong_tree hold (2026-11-28: \"find out because should go live?\"). Compared with the Commons photograph of S'Ozzastru: that trunk is a vast pale fluted mass 11.5 m round, this one is a dark cleft trunk about as wide as two people, matching the second olivastro's 5.4 m. A wide low crown of long arms, a woman in the cleft and two dogs for scale, daylight in leaf. Its first photograph of its own. Species seen: narrow grey-green olive leaves, gnarled dark olive bark, low spreading arms. Fits the description: a trunk far slimmer than S'Ozzastru's, about 5 to 6 m round judged against the person standing in it, on the Santu Baltolu ground.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -105,7 +108,13 @@
       "height_m": 8.0,
       "verify_notes": "Height 8.0 m from the italy-masaf register, matched on our own pin (0 m away).",
       "paid_entry": true,
-      "how_to_recognise": "You can recognise it by a trunk 5.4 metres round, less than half the girth of its unmissable neighbour S'Ozzastru a few metres away. It stands on the same guided walk at Santu Baltolu di Carana."
+      "how_to_recognise": "You can recognise it by a trunk 5.4 metres round, less than half the girth of its unmissable neighbour S'Ozzastru a few metres away. It stands on the same guided walk at Santu Baltolu di Carana.",
+      "photo_replaced": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/L%27olivastro_%28Olea_europea_var._sylvatica%29_plurimillenario_di_Luras.JPG",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Robur.q, via Wikimedia Commons",
+        "status": "held"
+      }
     },
     {
       "id": "sar_003",

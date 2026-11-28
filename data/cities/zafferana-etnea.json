@@ -39,7 +39,7 @@
         "longitude": 15.09498,
         "neighbourhood": "Caselle, Zafferana Etnea, eastern slope of Mount Etna"
       },
-      "story": "In the winter of 1950, an arm of Etna's lava kept heading for this holm oak, and stopped about 100 metres short. Sicilian newspapers tracked its approach in reports from December 1950 into January 1951. The oak is still standing, at about 950 metres on the volcano's eastern slope.\n\nIt goes by two names: the Ilice di Carrinu, after Carlino, a former owner of the land, and the Ilice du Pantanu, after a marsh nearby that has since vanished. The Sicilian register measures the trunk at 4.9 metres round and the tree at 18 metres tall, and local writers call it the biggest holm oak on Etna. Etnanatura describes it as the last of a holm-oak forest that once linked the mountain's eastern and northern slopes. In 1982 the State Forestry Corps listed 22,000 Italian trees of interest and put this one among 150 of exceptional value.\n\nIts age, roughly 700 years, is an estimate given without a method, so anywhere between 500 and 800 is the honest reading.\n\nYou reach it on foot. The signed path starts 350 metres along via Spoto at Caselle, above Zafferana; via Scuto and the Milo side are the other ways in. Count on 3 to 4 km out and back through woodland, about 1 hour 40. One wooden gate has to be climbed over, and the last stretch, past a ruined shelter, is fainter. The Castagno dei Cento Cavalli at Sant'Alfio stands about 8 km to the north, by a different road.",
+      "story": "In the winter of 1950, an arm of Etna's lava kept heading for this holm oak, and stopped about 100 metres short. Sicilian newspapers tracked its approach in reports from December 1950 into January 1951. The oak is still standing, at about 950 metres on the volcano's eastern slope.\n\nIt goes by two names, the Ilice di Carrinu, after Carlino, a former owner of the land, and the Ilice du Pantanu, after a marsh nearby that has since vanished. The Sicilian register measures the trunk at 4.9 metres round and the tree at 18 metres tall, and local writers call it the biggest holm oak on Etna. Etnanatura describes it as the last of a holm-oak forest that once linked the mountain's eastern and northern slopes. In 1982 the State Forestry Corps listed 22,000 Italian trees of interest and put this one among 150 of exceptional value.\n\nIts age, roughly 700 years, is an estimate given without a method, so anywhere between 500 and 800 is the honest reading.\n\nYou reach it on foot. The signed path starts 350 metres along via Spoto at Caselle, above Zafferana; via Scuto and the Milo side are the other ways in. Count on 3 to 4 km out and back through woodland, about 1 hour 40. One wooden gate has to be climbed over, and the last stretch, past a ruined shelter, is fainter. The Castagno dei Cento Cavalli at Sant'Alfio stands about 8 km to the north, by a different road.",
       "verified_sources": [
         "https://www.regione.sicilia.it/system/files/2026-07/elenco_degli_alberi_monumentali_di_sicilia_aggiornato_al_17.07.2026.pdf",
         "https://www.etnanatura.it/paginasentiero.php?nome=Ilice_di_Carrinu&visu=0",
@@ -57,10 +57,17 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/zaf_001-ilice-di-carrinu.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1070,
+        "height": 1070,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+        "sighting_id": "0e44b1c0-1978-4748-b067-eee5350e04c0",
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: Hidde overruled our doubt_photo hold (2026-11-28: \"Epic find out where and put live!\"). A huge holm oak whose long low arms run level over a wooded slope, a photographer under them for scale, daylight in leaf. The tree's first photograph. Species seen: dark evergreen holm-oak leaves, dark furrowed bark, a dense evergreen crown. Fits the description: a thick trunk at the path's end with arms reaching tens of metres across, matching a crown about 30 metres wide.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     }
   ]

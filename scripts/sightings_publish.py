@@ -88,6 +88,7 @@ Needs SUPABASE_SERVICE_KEY to resolve the reader's address for step 5, and
 the OUTREACH_* credentials to send; absent either, the mail is printed.
 """
 import datetime
+import glob
 import json
 import os
 import re
@@ -328,9 +329,25 @@ def write_image(src, dest):
     return im.size
 
 
+def url_still_used(url, cities_dir=None):
+    """True when any tree still names this photograph (lead or strip).
+    Called after apply_to_city() wrote the replacement, so only OTHER uses
+    count: on 2026-11-28 the second olivastro (sar_002) took a reader's
+    photograph and its old lead, a Commons file S'Ozzastru (sar_001) shares,
+    lost its vendored copy from under sar_001."""
+    needle = json.dumps(url)[1:-1]
+    for path in glob.glob(os.path.join(cities_dir or os.path.join(ROOT, "data", "cities"), "*.json")):
+        with open(path, encoding="utf-8") as fh:
+            text = fh.read()
+        if url in text or needle in text:
+            return True
+    return False
+
+
 def drop_vendored(old_url):
-    """Delete our vendored copies of the photograph being replaced."""
-    if not old_url:
+    """Delete our vendored copies of the photograph being replaced, unless
+    another tree still shows it."""
+    if not old_url or url_still_used(old_url):
         return 0
     man = load(MANIFEST, {"photos": {}})
     rec = man.get("photos", {}).get(old_url)

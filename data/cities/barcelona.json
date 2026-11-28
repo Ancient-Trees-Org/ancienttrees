@@ -2791,6 +2791,50 @@
       },
       "curation_status": "ai_generated",
       "verify_notes": "2026-11-16: added from Ricard Llerins Bonet's mail of 2026-11-15 (four photographs: trunk and crown 22-02-2014, crown in leaf 29-06-2015, the sign 10-01-2015). He lives near it and writes that the tree has changed little. Register data/registers/barcelona-ail.json 99400454963: planted 1917, girth 3 m, height 18 m, crown 18 m, catalogued 1997. Pin is the register's coordinate, kept approximate until a GPS fix."
+    },
+    {
+      "id": "bcn_063",
+      "name": "The Roped Black Locust of the Ciutadella",
+      "species": "Black Locust (Robinia pseudoacacia)",
+      "location": {
+        "address": "Parc de la Ciutadella, Barcelona (the pin marks the area; the exact spot in the park is not known yet)",
+        "latitude": 41.3891416,
+        "longitude": 2.184482,
+        "neighbourhood": "Ciutat Vella"
+      },
+      "story": "A reader walking through Parc de la Ciutadella stopped at this black locust and sent it to us, and the trunk is why. Black locust bark furrows with age, but on this one the ridges have grown so deep and so long that the trunk looks plaited from thick grey ropes, twisting up from the ground to where it opens into a high, thin crown.\n\nBlack locusts come from the eastern United States and were planted across Europe's parks in the nineteenth century, when the Ciutadella itself was laid out on the ground of the old fortress. This one shares its patch with palms and other old trees, and two round shrubs stand at its foot like a pair of guards.\n\nIt is not the park's famous black locust, the register's giant near the Cascada fountain. We do not know its age or girth, and our pin marks the part of the park it was sent from rather than the tree. If you find it, tell us where it stands.",
+      "how_to_recognise": "A black locust whose whole trunk looks plaited from thick grey ropes, standing on bare earth between two round dark-leaved shrubs, a broad old trunk on the left and palms on the right.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/?mlat=41.38914&mlon=2.18448#map=18/41.38914/2.18448 (OpenStreetMap: the reader's coordinate falls inside Parc de la Ciutadella, Barcelona)"
+      ],
+      "access": "Free, in Parc de la Ciutadella, open daily. Our pin marks the area of the park the reader sent it from, not the tree itself.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's pin",
+        "sighting_id": "6b0ae614-aef6-44d1-a741-12f606bd8a68",
+        "date": "2026-11-28",
+        "note": "The coordinate the app sent with the photograph, without camera data; it marks the area, not the trunk (Hidde, 2026-11-28: \"i would say worth putting live looks old no?\")."
+      },
+      "found_by_reader": {
+        "sighting_id": "6b0ae614-aef6-44d1-a741-12f606bd8a68",
+        "date": "2026-11-28"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bcn_063-roped-black-locust-of-the-ciutadella.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2b760ccfef19d83856c999e0",
+        "sighting_id": "6b0ae614-aef6-44d1-a741-12f606bd8a68",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-11-28); viewed and approved on 2026-11-28: a black locust in Parc de la Ciutadella, its trunk a bundle of deep rope-like ridges under a tall open crown of yellowing pinnate leaves, two shrubs at its foot, palms and a gravel path behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"i would say worth putting live looks old no?\", overruling our doubt_location hold. Sent by a reader through the app (sighting 6b0ae614-aef6-44d1-a741-12f606bd8a68). Photograph viewed: a black locust in Parc de la Ciutadella, its trunk a bundle of deep rope-like ridges under a tall open crown of yellowing pinnate leaves, two shrubs at its foot, palms and a gravel path behind, daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented."
     }
   ],
   "oldest_tree_id": "bcn_001"

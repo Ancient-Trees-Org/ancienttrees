@@ -98,8 +98,11 @@
    },
    "verdict": "hold",
    "reason": "Not the Great Maple: a birch, 141 m from it. Turned into its own lead (other_tree) and judged there.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the great maple not special enough right",
+   "agreed": true,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:434147d1-e084-405b-b971-962a54c021e8",
@@ -248,8 +251,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: a slender birch of modest size with yellow autumn twigs beside a path in Assistens cemetery; an ordinary tree in an ordinary frame, no register entry nearby.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the great maple not special enough right",
+   "agreed": true,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:d406dd32-8c5f-442a-8a0a-1b718b18040b",
@@ -393,8 +399,11 @@
    },
    "verdict": "hold",
    "reason": "The plane fits (vast oriental plane, limbs thick as trunks, patched bark), but the frame is a man posing standing up on a great limb; a person posing on the tree stays off the page, as extras do. The tree keeps its night photographs.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "this one is very cool!",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:b19c636e-ecb0-4db0-8d3e-5487d853e570",
@@ -489,7 +498,10 @@
    "verdict": "hold",
    "reason": "Not the Palm House cycad: the photograph shows an outdoor broadleaf at the garden's street fence, so it went on as a tree of its own (lead below).",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:d3a8040f-e881-4c70-9c33-87a0b0cebc25",
@@ -510,7 +522,10 @@
    "verdict": "hold",
    "reason": "not_special: a mid-sized bare broadleaf with a leaning forked trunk at the Botanical Garden fence on Gothersgade, an ordinary garden tree in an ordinary frame.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:9f7e0b7a-0bd5-4ad3-b8b1-f5f1f641abc9",
@@ -764,8 +779,11 @@
    },
    "verdict": "lead",
    "reason": "Photograph viewed: a slimmer black locust, not the register's 4.3 m trunk it was sent for (the reader's own report says the big one is by the Cascada fountain); became lead:6b0ae614, judged there.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "i would say worth putting live looks old no?",
+   "agreed": true,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:8aefa773-8c44-403a-86e2-144dc686b154",
@@ -867,8 +885,11 @@
    },
    "verdict": "lead",
    "reason": "Photograph viewed: a different pine on a lawn with low sweeping limbs, not the lakeshore pine it was sent for; became lead:5198b700, judged there.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "this one can go live too",
+   "agreed": true,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:5198b700-e6b6-4308-b222-68570b95c2ca",
@@ -891,8 +912,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_location: a striking lone pine with low level limbs, but its coordinate is a copy of the one sent with the lakeshore pine, so where it stands is unknown; the standard mail asks where, and it goes live once we know.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "this one can go live too",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:6b0ae614-aef6-44d1-a741-12f606bd8a68",
@@ -912,8 +936,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_location: a mature black locust in the Ciutadella with a cabled trunk; the app coordinate has no camera data and this reader's were wrong earlier today, so where it stands is unknown. No submissions row, so no automatic mail; Hidde's draft reply to report 1000166 asks where.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "i would say worth putting live looks old no?",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:62de8b34-5421-46c5-85c4-d9672a2f081c",
@@ -1022,8 +1049,11 @@
    },
    "verdict": "hold",
    "reason": "wrong_tree: a huge wild olive at Santu Baltolu with somebody in its cleft; two of ours stand metres apart there (S'Ozzastru and the second olivastro) and the wide crown looks more like S'Ozzastru's. Sent from the reader's own collection, no row to mail.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "not sure which one this is but find out because should go live?",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "lead:91240112-ccb0-4ddc-8fd6-2e15a741d8ac",
@@ -1048,7 +1078,10 @@
    "verdict": "hold",
    "reason": "not_special: a beech in a beech wood beside a forest track near Bergamo, as big as the beeches around it, nothing in frame or setting that sets it apart; GPS fix is good, a word on what makes it special reopens it.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:d1b53020-ea20-47be-bc44-d11137edbc64",
@@ -1069,8 +1102,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the Piazza Marina ficus itself, but 960x720 with no camera data and a heavy filter, so we cannot tell who took it; kept in the reader's own collection only, so no submission row to ask through",
-   "hidde": null,
-   "agreed": null
+   "hidde": "epic put it live!",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:0e44b1c0-1978-4748-b067-eee5350e04c0",
@@ -1091,8 +1127,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: it fits the Ilice di Carrinu, but the file is a 1070x1070 square with no camera data, a social-media download shape; waits for the maker's yes",
-   "hidde": null,
-   "agreed": null
+   "hidde": "Epic find out where and put live!",
+   "agreed": false,
+   "shown": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "sight:3d8fb79c-4dca-40f2-9bbb-6e78e2f2cbb6",

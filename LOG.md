@@ -10,6 +10,16 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 session: Hidde's verdicts on the inspect page, seven readers' trees and photographs live
+
+- **Live on his word** (each answer filed with `judgement.py --feedback`): three new trees from readers, bcn_063 the Roped Black Locust of the Ciutadella, tro_009 the Low-Armed Pine near Ashbridges Bay, nol_009 the Burled Live Oak of the City Park Grove (the former Anseman Oak photo). All three were held `doubt_location`. They go live with approximate pins on the reader's coordinate. Page and access line say the pin marks the area and ask readers for the spot. Also four readers' photographs: the Agia Paraskevi plane (tsg_001, a man standing on a limb, now the lead), the second olivastro of Santu Baltolu (sar_002, its first photograph of its own), the Ilice di Carrinu on Etna (zaf_001, its first photograph; its pin was already confirmed) and the Piazza Marina ficus (pal_001, in the strip behind the lead).
+- **Olivastro, which one**: compared with the Commons photograph of S'Ozzastru (11.5 m round, a vast pale fluted trunk). The reader's trunk is dark, cleft and about as wide as two people, so it is the second olivastro (5.4 m).
+- **Ficus and Etna oak: copyright doubt stays on record.** Both came from one account as camera-less, filtered or square files, which is why the judge held them `doubt_photo`. Hidde put them live. If the maker turns out to be someone else, `sightings_publish.py --unstrip d1b53020` and a photo revert undo them.
+- **Agreed not special**: the Assistens birch sent for the Great Maple (Copenhagen).
+- **Bug fixed**: `sightings_publish.drop_vendored()` deleted the vendored copy of a replaced photograph that another tree still showed. sar_002 and sar_001 shared one Commons file, and S'Ozzastru lost its picture (restored before the commit). It now checks `url_still_used()` first. Test: scripts/test_drop_vendored_shared.py.
+- Smaller fixes: Zafferana's story colon reveal (the page is now indexed through the reader's photo); counts in the New Orleans intro and meta, the City Park and Ciutadella park titles, and the Spanish Barcelona copy; Spanish overlay for bcn_063.
+- The red Web Live light was a one-off: 12 visitor-feed photographs did not load from Supabase at 16:33 on 11-27. Re-measured live: 2314 photographs, all fine. photos-live.yml was re-run.
+
 ## 2026-11-28 session: a reader's photograph no longer changes a city's cover
 
 - Hidde saw city covers change when a reader's photograph arrived. Since 2026-10-23 a reader's photo becomes the tree's lead, and the city cover read that lead, so about forty cities (Amsterdam, Rome, Brighton, York, Washington DC, Zurich...) changed picture. In twelve more (Antwerp, Girona, Sydney, Catania, Auckland, Baarn...) the cover moved to a tree that had just got its first reader photo.
