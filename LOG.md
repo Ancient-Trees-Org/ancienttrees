@@ -10,6 +10,14 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 night window (20:09 UTC): rung 2 looked at, nothing shipped
+
+- Rung 1: one new tree note (Buddha Head Fig, Ayutthaya, a reader's photo date line), fine, marked seen. Reader judge is current, no backlog.
+- Rung 2: health.py is red on the iOS app and on open app BUG rows. iOS has failed twice running (13:59 and 17:56 UTC runs) on the same two UI walks: BackKeepsPlaceWalk.testBackFromATreeKeepsTheFeedWhereItWas (tile at 173.5, after Back 76.5) and CountryStaysWalk.testAPickedCountryStaysOnTheRow (list did not go back to the editor). Last green run was 00:20 UTC; the 11-27 commits 1e376665f and 2030fd6f8 touched the Feed's place on Back and did not settle it. I cannot build or run XCTest on this Linux runner, so I did not guess at Swift. This needs a session on a Mac.
+- Open BUG rows in data/code-audit.json are two reader-found Android items (add-a-tree place pin and editing, and the draft-on-the-account rule from 2026-11-26): feature-sized and not testable here.
+- Rungs 4 and 5 are paused (mail batches open, own research paused). Page gaps: only the Arnold Arboretum park page is missing, not worth a page under the strict cut.
+- For Hidde: iOS app red since the 13:59 run on BackKeepsPlaceWalk and CountryStaysWalk; needs a Mac session.
+
 ## 2026-11-28 reader judge: the Buddha Head Fig in Ayutthaya has its first photograph
 
 - A reader's app photograph of ayu_001 (Buddha Head Fig, Wat Mahathat) is now the lead photograph of a tree that had none: the stone face in the roots against the temple's brick wall, daylight, a fig's aerial roots. Published through sightings_publish.py, month filed (November), pin was already confirmed; the reader is mailed. No further photographs came with it.
