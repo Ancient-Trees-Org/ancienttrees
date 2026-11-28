@@ -143,6 +143,7 @@ object FeedParser {
                     }
                 }.orEmpty(),
                 seated = o.flag("seated") ?: false,
+                facePhoto = o.number("face_photo")?.toInt(),
             )
         }
         val (countries, c) = rows(root.optJSONArray("countries")) { o ->
@@ -162,11 +163,13 @@ object FeedParser {
             Country(o.need("name"), box)
         }
         val countryFaces = HashMap<String, String>()
+        val countryFacePhotos = HashMap<String, Int>()
         root.optJSONArray("countries")?.let { arr ->
             for (i in 0 until arr.length()) {
                 val o = arr.optJSONObject(i) ?: continue
                 val n = o.text("name") ?: continue
                 o.text("face")?.let { countryFaces[n] = it }
+                o.number("face_photo")?.toInt()?.let { countryFacePhotos[n] = it }
             }
         }
         val speciesFaces = HashMap<String, String>()
@@ -183,7 +186,7 @@ object FeedParser {
         }
         return Browse(
             root.getString("version"), collections, cities, a + b + c, countries, sci,
-            countryFaces = countryFaces, speciesFaces = speciesFaces, speciesIntros = intros,
+            countryFaces = countryFaces, countryFacePhotos = countryFacePhotos, speciesFaces = speciesFaces, speciesIntros = intros,
             favourites = root.strings("favourites"), islands = root.strings("islands"),
         )
     }

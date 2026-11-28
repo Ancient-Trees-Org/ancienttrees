@@ -205,6 +205,8 @@ data class Facet(
     /** Cities only: the people named as its ambassadors, and whether an unnamed one holds the seat. */
     val ambassadors: List<CityAmbassador> = emptyList(),
     val seated: Boolean = false,
+    /** Which of the face tree's photographs is the cover, its place in `photos`; null is the lead (Catalogue.swift cover). */
+    val facePhoto: Int? = null,
 )
 
 /** A country, and the mainland box its map opens on when its trees would frame an ocean. */
@@ -226,6 +228,7 @@ data class Browse(
     val scientific: Map<String, String> = emptyMap(),
     /** Faces per country and per species (browse.json countries / species `face`). */
     val countryFaces: Map<String, String> = emptyMap(),
+    val countryFacePhotos: Map<String, Int> = emptyMap(),
     val speciesFaces: Map<String, String> = emptyMap(),
     /** What each species is, the website's Contract F paragraph (browse.json species `intro`; Species.swift). */
     val speciesIntros: Map<String, String> = emptyMap(),
@@ -289,9 +292,18 @@ data class Catalogue(
     // CARD FACES (Catalogue.swift): the website's choice, travelling as a tree
     // id; an older snapshot without one falls back to the first photographed tree.
     fun faceOfCity(slug: String): Tree? =
-        cityFacets[slug]?.face?.let { byId[it] } ?: firstPhotographed(trees(slug))
+        cityFacets[slug]?.face?.let { byId[it] }?.let { cover(it, cityFacets[slug]?.facePhoto) }
+            ?: firstPhotographed(trees(slug))
     fun faceOfCountry(name: String): Tree? =
-        browse?.countryFaces?.get(name)?.let { byId[it] } ?: firstPhotographed(treesInCountry(name))
+        browse?.countryFaces?.get(name)?.let { byId[it] }?.let { cover(it, browse?.countryFacePhotos?.get(name)) }
+            ?: firstPhotographed(treesInCountry(name))
+    /** The face tree wearing the cover the website chose (browse.json face_photo), so a
+     * reader's new lead never changes a city's cover (Hidde, 2026-11-28; Catalogue.swift cover). */
+    private fun cover(t: Tree, at: Int?): Tree {
+        if (at == null || at <= 0 || at >= t.photos.size) return t
+        val pick = t.photos[at]
+        return t.copy(photo = pick, photos = listOf(pick) + t.photos.filterIndexed { i, _ -> i != at })
+    }
     fun faceOfSpecies(common: String): Tree? =
         browse?.speciesFaces?.get(common)?.let { byId[it] } ?: firstPhotographed(treesOfSpecies(common))
     private fun firstPhotographed(set: List<Tree>): Tree? = set.firstOrNull { it.photo != null }

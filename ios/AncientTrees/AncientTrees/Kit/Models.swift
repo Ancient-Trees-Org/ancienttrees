@@ -205,7 +205,9 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
     public var howToRecognise: String { recogniseRaw ?? "" }
     public let url: String
     public let precision: Precision
-    public let photo: Photo?
+    /// A var only so a city cover can show another of the tree's own
+    /// photographs (Catalogue.cover); nothing else writes it.
+    public var photo: Photo?
     /// Every photograph of this tree, lead first. The feed sends it only when
     /// there IS more than one, so the rule is `shots`, never this directly.
     ///
@@ -441,6 +443,11 @@ public struct BrowseFacet: Codable, Hashable, Sendable, Identifiable {
     /// the server (site/src/lib/images.ts) so the app shows the same picture the
     /// website shows and a hand-set pin reaches both.
     public let face: String?
+    /// Which of the face tree's photographs is the cover, as its place in that
+    /// tree's `shots` (lead first); absent means the lead. A reader's picture
+    /// becomes the tree's lead, and the city cover stays on the one it wore
+    /// before (Hidde, 2026-11-28; images.ts coverView). Cities and countries.
+    public var face_photo: Int? = nil
     /// A species' scientific name, the website's own (data/species). It has
     /// been in the feed since 2026-08-19 and nothing here decoded it; search
     /// and the species page read it since 2026-10-03. Species only.
@@ -546,6 +553,8 @@ public struct BrowseFacets: Sendable {
     }
 
     public func face(city slug: String) -> String? { cityBySlug[slug]?.face }
+    public func facePhoto(city slug: String) -> Int? { cityBySlug[slug]?.face_photo }
+    public func facePhoto(country name: String) -> Int? { countryByName[name]?.face_photo }
     public func aka(city slug: String) -> [String] { cityBySlug[slug]?.aka ?? [] }
     public func popularity(city slug: String) -> Int { cityBySlug[slug]?.popularity ?? 0 }
     public func ambassadors(city slug: String) -> [CityAmbassador] { cityBySlug[slug]?.ambassadors ?? [] }

@@ -128,12 +128,25 @@ public struct Catalogue: Sendable {
 
     /// The tree whose photograph fronts this city.
     public func face(city slug: String) -> Tree? {
-        facets.face(city: slug).flatMap { byId[$0] } ?? bestFace(trees(inCity: slug))
+        facets.face(city: slug).flatMap { byId[$0] }.map { cover($0, at: facets.facePhoto(city: slug)) }
+            ?? bestFace(trees(inCity: slug))
     }
 
     /// The tree whose photograph fronts this country.
     public func face(country name: String) -> Tree? {
-        facets.face(country: name).flatMap { byId[$0] } ?? bestFace(trees(inCountry: name))
+        facets.face(country: name).flatMap { byId[$0] }.map { cover($0, at: facets.facePhoto(country: name)) }
+            ?? bestFace(trees(inCountry: name))
+    }
+
+    /// The face tree wearing the photograph the website chose as the cover
+    /// (browse.json face_photo), so a reader's new lead never changes a city's
+    /// cover on the phone either (Hidde, 2026-11-28).
+    func cover(_ tree: Tree, at index: Int?) -> Tree {
+        guard let i = index, i > 0, let all = tree.photos, i < all.count else { return tree }
+        var t = tree
+        t.photo = all[i]
+        t.photos = [all[i]] + all.enumerated().filter { $0.offset != i }.map(\.element)
+        return t
     }
 
     /// The tree whose photograph fronts this species.

@@ -29,7 +29,7 @@
 // quietly disagree with the website's.
 import { getCollection } from "astro:content";
 import { cityIsInFeed, feedTreesOf, slugify, type CityEntry } from "../../lib/trees";
-import { cityFaceTree, countryFaceTree, speciesFaceTree, parkFaceTree, usablePhoto, faceTreesOf } from "../../lib/images";
+import { cityFaceTree, countryFaceTree, speciesFaceTree, parkFaceTree, usablePhoto, usablePhotos, faceTreesOf } from "../../lib/images";
 import { COUNTRY_MIN_CITIES, groupTreesBySpecies } from "../../lib/species";
 import { groupTreesByPark, parkGroupKey, parkTitle } from "../../lib/parks";
 import { FEED_LICENCE, feedVersion } from "../../lib/app-feed";
@@ -56,6 +56,14 @@ export async function GET() {
   const faceId = (t: { id?: string } | null): string | null =>
     t?.id && idToTree.has(t.id) ? t.id : null;
 
+  const facePhotoAt = (t: any): { face_photo?: number } => {
+    const orig = t?.id ? idToTree.get(t.id) : null;
+    const url = t ? usablePhoto(t)?.url : null;
+    if (!orig || !url) return {};
+    const at = usablePhotos(orig).findIndex((p) => p.url === url);
+    return at > 0 ? { face_photo: at } : {};
+  };
+
   // A city's names in other languages, so the app's search finds Sevilla as
   // well as Seville (Hidde, 2026-09-26: "ik kan seville niet als sevilla
   // vinden in de app"). The website's search has read these since 2026-08-18
@@ -76,6 +84,11 @@ export async function GET() {
     // The city page, the map sidebar, /cities, /countries and the app all show
     // this one picture now. hero_tree_id is how a person overrides it.
     face: faceId(cityFaceTree({ hero_tree_id: c.data.hero_tree_id, face_tree_id: (c.data as any).face_tree_id, trees: faceTreesOf(c) })),
+    // WHICH of that tree's photographs is the cover, as its place in the
+    // tree's `photos` list (lead first), sent only when it is not the lead.
+    // A reader's photograph becomes the tree's lead, and the city cover stays
+    // on the picture it wore before (Hidde, 2026-11-28; images.ts coverView).
+    ...facePhotoAt(cityFaceTree({ hero_tree_id: c.data.hero_tree_id, face_tree_id: (c.data as any).face_tree_id, trees: faceTreesOf(c) })),
     // The people named as this city's ambassadors, so the app's city page
     // prints the same row the website prints under the intro (2026-10-03).
     // Only those who consented to be named; the list is an ANSWER.
@@ -147,14 +160,17 @@ export async function GET() {
       .filter((x) => x.data.country === c.data.country)
       .sort((a, b) => feedTreesOf(b).length - feedTreesOf(a).length
         || a.data.city.localeCompare(b.data.city));
-    const face = faceId(countryFaceTree(c.data.face_tree_id,
-      inCountry.map((city) => ({ hero_tree_id: city.data.hero_tree_id, face_tree_id: (city.data as any).face_tree_id, trees: faceTreesOf(city) }))));
+    const faceTree = countryFaceTree(c.data.face_tree_id,
+      inCountry.map((city) => ({ hero_tree_id: city.data.hero_tree_id, face_tree_id: (city.data as any).face_tree_id, trees: faceTreesOf(city) })));
+    const face = faceId(faceTree);
+    const facePhoto = facePhotoAt(faceTree);
     return {
       slug: c.data.slug ?? c.id,
       name: c.data.country,
       intro: c.data.intro,
       count: trees.length,
       face,
+      ...facePhoto,
       // Where the country map opens, as [[west, south], [east, north]], when
       // its trees would frame an ocean (Martinique, Tenerife, Hawaii). An
       // answer rather than a rule, so the app opens on the same ground.

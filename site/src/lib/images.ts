@@ -712,9 +712,46 @@ export function faceTreesOf(city: CityEntryForFace) {
   return web.some((t) => Boolean(usablePhoto(t as any)?.url)) ? web : feedTreesOf(city);
 }
 
+/** A tree as a city's face sees it: its first photograph that is NOT a
+ * reader's, when it has one.
+ *
+ * A CITY'S COVER DOES NOT MOVE WHEN A READER SENDS A PHOTO (Hidde, 2026-11-28:
+ * "ik zie dat de thumbnails van steden veranderen als er een nieuwe foto van
+ * gebruiker komt doe dat niet blijf bij de uitgekozen thumbnail"). Since
+ * 2026-10-23 a reader's photograph becomes the tree's lead, which is right for
+ * the tree page and for Google, but the city cover read that lead too, so
+ * Amsterdam, Rome and some forty more changed face overnight, and a city whose
+ * photo-less tree got a reader's picture could swap its cover to that tree.
+ * So the cover is chosen from the photographs that were there before the
+ * readers': a reader's picture fronts a city only when the city has no other.
+ * `contributorOnly` marks a tree whose every photograph is a reader's. */
+function coverView<T extends TreeLike>(t: T): { tree: T; contributorOnly: boolean } {
+  const all = usablePhotos(t);
+  const own = all.find((p) => (p as { source?: string | null }).source !== "contributor");
+  if (!own) return { tree: t, contributorOnly: all.length > 0 };
+  if (own === all[0]) return { tree: t, contributorOnly: false };
+  return { tree: { ...t, photo: own, photos: all.filter((p) => p !== own) } as T, contributorOnly: false };
+}
+
 export function cityFaceTree<T extends TreeLike>(
   cityData: { hero_tree_id?: string | null; face_tree_id?: string | null; trees?: T[] },
 ): T | null {
+  const views = (cityData.trees ?? []).map((t) => coverView(t));
+  const own = views.filter((v) => !v.contributorOnly).map((v) => v.tree);
+  const hasOwn = own.some((t) => Boolean(usablePhoto(t)?.url));
+  return cityFaceFrom({ ...cityData, trees: hasOwn ? own : views.map((v) => v.tree) },
+    views.filter((v) => v.contributorOnly).map((v) => v.tree));
+}
+
+function cityFaceFrom<T extends TreeLike>(
+  cityData: { hero_tree_id?: string | null; face_tree_id?: string | null; trees?: T[] },
+  readersOnly: T[],
+): T | null {
+  // A cover a person chose holds even when its tree has only a reader's photo.
+  if (cityData.face_tree_id) {
+    const chosen = faceRank(readersOnly.find((t) => t.id === cityData.face_tree_id));
+    if (chosen) return chosen.tree;
+  }
   const trees = cityData.trees ?? [];
   // A COVER A PERSON CHOSE wins outright (Hidde picked city covers from an
   // overview on 2026-10-01, as he did for countries). hero_tree_id cannot
@@ -740,7 +777,8 @@ export function countryFaceTree<T extends TreeLike>(
 ): T | null {
   if (faceTreeId) {
     for (const c of rankedCities) {
-      const pinned = faceRank((c.trees ?? []).find((t) => t.id === faceTreeId));
+      const t = (c.trees ?? []).find((x) => x.id === faceTreeId);
+      const pinned = faceRank(t ? coverView(t).tree : undefined);
       if (pinned) return pinned.tree;
     }
   }

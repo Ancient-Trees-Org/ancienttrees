@@ -4160,6 +4160,32 @@ def check_map_parity_ledger():
     return problems
 
 
+def check_a_readers_photo_never_moves_a_city_cover():
+    """A city's cover stays on the picture it wore when a reader's photograph
+    arrives (Hidde, 2026-11-28: "doe dat niet blijf bij de uitgekozen
+    thumbnail"). A reader's photo becomes the tree's lead, so the cover is
+    chosen from the photographs that are not a reader's (coverView in
+    site/src/lib/images.ts), and the feed names which of the tree's
+    photographs it is (browse.json face_photo), read by both apps. This
+    refuses a change that drops one of those pieces.
+
+    Removing this needs Hidde."""
+    problems = []
+    need = [
+        ("site/src/lib/images.ts", "views = (cityData.trees ?? []).map((t) => coverView(t))"),
+        ("site/src/lib/images.ts", 'source !== "contributor"'),
+        ("site/src/pages/api/browse.json.ts", "face_photo"),
+        ("ios/AncientTrees/AncientTrees/Kit/Catalogue.swift", "cover($0, at: facets.facePhoto(city: slug))"),
+        ("android/app/src/main/java/app/ancienttrees/feed/Models.kt", "cover(it, cityFacets[slug]?.facePhoto)"),
+        ("android/app/src/main/java/app/ancienttrees/feed/FeedParser.kt", '"face_photo"'),
+    ]
+    for rel, text in need:
+        f = ROOT / rel
+        if not f.exists() or text not in f.read_text(encoding="utf-8"):
+            problems.append("%s no longer carries %r: a reader's photograph would move a city's cover" % (rel, text))
+    return problems
+
+
 def check_one_place_card():
     """The place card (a city, a species, a collection, a country, a park:
     photograph, name, one line) is one function, placeCardHtml() in
@@ -5217,6 +5243,7 @@ def main():
         check_map_parity_ledger,
         check_a_sql_file_names_real_columns,
         check_one_place_card,
+        check_a_readers_photo_never_moves_a_city_cover,
         check_one_place_head,
         check_readers_content_is_in_the_html,
     ]

@@ -10,6 +10,11 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 session: a reader's photograph no longer changes a city's cover
+
+- Hidde saw city covers change when a reader's photograph arrived. Since 2026-10-23 a reader's photo becomes the tree's lead, and the city cover read that lead, so about forty cities (Amsterdam, Rome, Brighton, York, Washington DC, Zurich...) changed picture. In twelve more (Antwerp, Girona, Sydney, Catania, Auckland, Baarn...) the cover moved to a tree that had just got its first reader photo.
+- Now the cover is chosen only from photographs that are not a reader's (`coverView` in site/src/lib/images.ts). A reader's photo fronts a city only when the city has no other. Tree pages keep the reader's photo as lead. The feed says which of the tree's photographs the cover is (`face_photo` in browse.json). iOS and Android read it from the next build. Until then the apps still show the tree's lead. qa `check_a_readers_photo_never_moves_a_city_cover()`.
+
 ## 2026-11-28 reader judge: a summer photograph now leads the McDonogh Oak page
 
 - The McDonogh Oak (nol_001), New Orleans: a reader sent a wide summer photograph from the tree's page. It shows the whole oak in full leaf, its long fern-covered limbs resting on the four wooden props on the open lawn of the Old Grove. It carries camera data dated July 2016, so it is not a screenshot. It went on as `add`: it now leads, it is filed under July, and the February photograph moved into the strip. The reader got the "it is on the page" mail through `--send`. The pin read hit an HTTPError again, which changed nothing (the row carried our own pin anyway).
