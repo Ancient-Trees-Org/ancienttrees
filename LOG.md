@@ -10,6 +10,12 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-28 night run, third attempt: New York enrichment, access closed on four trees
+
+- Ran the New York enrichment pass (20 trees). Four got a concrete access line from the site's own page: the Richmond Town catalpa (hours by season), the two Brooklyn Botanic Garden trees (adult ticket price and hours), the Riis Beeches (Maple Grove Cemetery gate hours). Preflight 0 problems. The other 16 gaps (pins, registers, measurements, seasons) stayed open and are dead ends for 90 days; the agent did not open the phenology files, so the six season gaps were not examined rather than judged empty.
+- nycgovparks.org Great Trees pages sit behind an AWS captcha for curl: treat as blocked for fetches.
+- Leads: 0 READY; own research paused. Claim released. iOS still red, still needs a Mac session.
+
 ## 2026-11-28 night window (20:09 UTC): rung 2 looked at, nothing shipped
 
 - Rung 1: one new tree note (Buddha Head Fig, Ayutthaya, a reader's photo date line), fine, marked seen. Reader judge is current, no backlog.
