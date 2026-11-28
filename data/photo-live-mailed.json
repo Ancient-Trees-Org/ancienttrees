@@ -3725,19 +3725,15 @@
    "sent": []
   },
   "p_87d3239c7348e6afacd2bff7": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-28",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "e3ee25ba-a70a-417c-8f85-886b7f1e8f91",
      "tree_id": "tsg_001",
-     "tree_name": "The Plane of Agia Paraskevi",
-     "city": "Tsagarada",
-     "city_slug": "tsagarada",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-28"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
