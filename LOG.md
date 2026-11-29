@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run (18:09 window): rung 2, one web bug row closed
+
+Rung 1: one reader photograph (bcn_041, Barcelona pepper tree) waits, but nothing is over 24h, so it stays with the reader judge. Rung 2: health shows 1 web and 3 app BUG rows open. Closed the web one (card ages "9550" beside "3,350"): the comma fix was already on main (9adaade2e), and I made the sentence-figure path of `ageShort` format with the comma too (site/src/lib/age-short.ts). Preflight 0 problems. The remaining app rows are Android or iOS screen work (edit a tree you added, the draft on the account, the empty species message under the tab bar). They need an emulator or Xcode, which this runner does not have, so I left them. No trees added this window: own research is paused and READY is 0.
+
 ## 2026-11-29 reader judge: the Willow Pond dawn redwood's plaque says 1951
 
 - **Product**: The same reader sent a second photograph of The Willow Pond Dawn Redwood (boston/bos_019): the cemetery's plaque on its trunk, reading "Dawn Redwood ... Planted 1951 ... China". It goes in the gallery behind their wide shot (`strip`), not in the lead spot. The story used to say nobody had published when the tree was planted. It now gives 1951 from the plaque, and the age is set to about 75 years (`age_basis` source). This photo was taken at the trunk, 8 m from the inventory pin, so the pin now uses that GPS fix and is confirmed. That replaces the pin I put back an hour earlier, which was the photo across the pond.
