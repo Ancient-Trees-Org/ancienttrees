@@ -4380,3 +4380,37 @@ Hidde: "met alle veranderingen twijfel ik over de opzet van discover en de volgo
 PostHog, 30 days to 2026-11-27, by the tab open at the moment: tree opens Map (start tab) 15,833 / Discover 3,192 (758 people of 1,726 who opened Discover) / My trees 1,193; saves per open Discover 7.6 percent against 3.1 on the start map, so Discover is where people scout and save for later. tree_opened carries no shelf, so no shelf can be ranked yet.
 
 Decided after his look at the mockup (drafts/design-2026-11-27-discover/): the season photo goes (Hidde: "its too complicated i think we should just get rid of it"; it only worked September to November in the north, never in the south, and drew trees from hundreds of kilometres in winter), no separate Near you (the endless tail is that), and New from visitors high but not first ("dont open with new from visitors because its too much like the feed"). Order: At their best now (nearest first, absent under three), Trending this month, New from visitors (See all is the Feed), cities with the ambassador row, Lists with an opinion (Records and Tree islands fold in), Want to visit full or empty (Hidde: "laat er lekker in crossreference is prima toch?", Netflix's My List), Tree countries, By species, More trees near you. Built the same day on iOS and Android (Hidde: "Ja, bouw het"): Home.swift `shelves`, Discover.kt `discoverContent`; the islands open a Tree islands list page (Route.Index.islands, IndexKind.ISLANDS).
+
+---
+
+## A row that loads from the server: a placeholder of its final shape, pulsing (2026-11-29, benchmarked on Airbnb, decided and built)
+
+Hidde, on build 9 of the Android app: "the way the discover loads its different
+rows looks clunky because they all pop in at different times", then "yes build
+placeholder but benchmark how". Discover's "Trending this month" and "New from
+visitors" each come from the server on their own and each pushed the page down
+when it arrived.
+
+**Reference: Airbnb's home on a phone** (airbnb.com at 375 px, read from its own
+stylesheet on 2026-11-29, their design system's `dls-shimmer`). While a row loads,
+its final layout already stands: the header as a bar, the tiles at their final size
+and corners, two text lines under each. Then the content takes their place and
+nothing moves.
+- Colour: flat `#EBEBEB` on white (`--palette-bg-loading`); over a photo 8% black,
+  on dark the text colour at 12%.
+- Motion: a pulse of the block's own colour, not a sweep. Full at 0%, 40% at 25%,
+  full again by 80% and held to 100%; 1.3 s a cycle, repeating.
+- A wave: each next block starts 100 ms later (`--dls-shimmer_delay`).
+- Reduce Motion: no pulse (Apple's own `.redacted(reason: .placeholder)` is static).
+
+Background reading agrees on the rest (NN/g "Skeleton screens"; uxdesign.cc "What
+you should know about skeleton screens"): a skeleton only helps when it matches what
+loads, and slow, low-contrast motion beats fast.
+
+**Ours**: Discover reserves Trending and New from visitors from the first frame with
+placeholders of their exact final shape (Trending: header bar, three rows of photo,
+number, two lines; Visitors: header bar, tiles at the tile size, title and person
+lines), in Airbnb's pulse and wave, our ground's equivalent of `#EBEBEB` and the 12%
+on dark. The content fades in (0.2 s) where the placeholder stood. A row whose answer
+comes back short of its minimum folds away; a row that has already loaded once in a
+session never shows the placeholder again. Both phones in the same change.

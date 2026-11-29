@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 session: Discover's server rows load in place, and the Android walk no longer waits forever
+
+- **Product:** on Discover, "Trending this month" and "New from visitors" no longer pop in and push the page down. While the server answers, each row stands in its final shape as light grey blocks that pulse gently, and the content fades in where it stood. iPhone and Android, in the same change. Benchmarked on Airbnb's own design system (flat grey, a 1.3 s pulse, each next block 100 ms later; CONVENTIONS.md "A row that loads from the server"). Checked on both: every row sits at the same height loading and loaded. Hidde asked for it on build 9 ("they all pop in at different times") and said "yes build placeholder but benchmark how". iPhone: Kit/Placeholder.swift and Home.swift. Android: ui/Placeholder.kt, Discover.kt and LoadingPulseTest. `-discoverloading` holds the loading state for screenshots.
+- **Tooling:** the build 9 chain sat 1 h 16 min on one `adb` call after the emulator stopped answering. scripts/android_walk.py now gives every adb call a limit. A screen that runs out of time checks the emulator; one that is dead is restarted with its own start command (through the `emulator` wrapper, since the bare qemu binary does not start) and walked once more.
+- **Stop hook:** an open reader tree is listed once per session, then only when Hidde names it (scripts/hooks/verdict_stop.py; he asked to stop seeing the Copenhagen cycad under every reply).
+- **Not done yet:** build 9's button walk is to be rerun on the restarted emulator, followed by the walks. Hidde's Google sign-in trouble on his own phone was his phone's dead Google account (BadAuthentication in Play Services), not the app: we already send `prompt=select_account`.
 ## 2026-11-29 session: one map script, step 1 of 6: one place head
 
 - The map's head (/explore, and a city's, country's or state's panel once you move the map yourself) now looks exactly like a city's: the world's tree count above it, "The ancient tree **map**" with the word in bold green, the same crumbs and share circle (Hidde: "de titel etc moet zo worden als de stadspagina"; he chose the words). In all eight languages.

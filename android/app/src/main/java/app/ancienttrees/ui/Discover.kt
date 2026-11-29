@@ -190,6 +190,8 @@ fun DiscoverScreen(
     myPlaces: List<String> = emptyList(),
     /** A page is pushed over Discover: Back from it may land on the search it came from. */
     covered: Boolean = false,
+    /** -discoverloading: the server rows stay placeholders, for the loading state's picture. */
+    holdLoading: Boolean = false,
 ) {
     val brand = Brand.colors
     val month = remember { Calendar.getInstance().get(Calendar.MONTH) + 1 }
@@ -199,10 +201,23 @@ fun DiscoverScreen(
         Shelves.build(catalogue, origin.lat, origin.lng, located, month)
     }
     var visitorRows by remember { mutableStateOf<List<NewFromVisitors.Row>>(emptyList()) }
-    LaunchedEffect(signedIn) { visitorRows = NewFromVisitors.load(token()) { NewFromVisitors.known(it) { id -> catalogue.tree(id) } } }
+    // Whether each server row has answered once: until then it stands as a
+    // placeholder of its final shape, never again after (CONVENTIONS.md "A row
+    // that loads from the server", 2026-11-29; Home.swift).
+    var visitorsLoaded by remember { mutableStateOf(false) }
+    LaunchedEffect(signedIn) {
+        if (holdLoading) return@LaunchedEffect
+        visitorRows = NewFromVisitors.load(token()) { NewFromVisitors.known(it) { id -> catalogue.tree(id) } }
+        visitorsLoaded = true
+    }
     // Trending this month, from the server (account/Trending.kt).
     var trending by remember { mutableStateOf<List<Tree>>(emptyList()) }
-    LaunchedEffect(catalogue.version) { trending = Trending.load(null) { catalogue.tree(it) } }
+    var trendingLoaded by remember { mutableStateOf(false) }
+    LaunchedEffect(catalogue.version) {
+        if (holdLoading) return@LaunchedEffect
+        trending = Trending.load(null) { catalogue.tree(it) }
+        trendingLoaded = true
+    }
     LaunchedEffect(openCollection) { openCollection?.let { act.openPage(DiscoverPage.Collection(it.second)) } }
     var searching by remember { mutableStateOf(false) }
     LaunchedEffect(searching) { act.searching(searching) }
@@ -290,6 +305,8 @@ fun DiscoverScreen(
                 discoverContent(
                     deck, catalogue, origin, located, signedIn, wantToVisit, visitorRows, email, token, act, myPlaces,
                     trending = trending,
+                    trendingLoaded = trendingLoaded,
+                    visitorsLoaded = visitorsLoaded,
                     open = act.openPage,
                     openVisitor = openVisitor,
                 )
@@ -429,6 +446,8 @@ private fun LazyListScope.discoverContent(
     act: DiscoverActions,
     myPlaces: List<String>,
     trending: List<Tree>,
+    trendingLoaded: Boolean,
+    visitorsLoaded: Boolean,
     open: (DiscoverPage) -> Unit,
     openVisitor: (NewFromVisitors.Row) -> Unit,
 ) {
@@ -448,17 +467,26 @@ private fun LazyListScope.discoverContent(
     }
 
     // TRENDING THIS MONTH after the first shelf, where Polarsteps puts it (2026-11-26).
-    if (trending.size >= 3) {
+    // Until the server answers, the row stands in its final shape and the
+    // content fades in where it stood (CONVENTIONS.md "A row that loads from
+    // the server", Home.swift).
+    if (trending.size >= 3 || !trendingLoaded) {
         block("discover-trending") {
-            Section(stringResource(R.string.discover_trending)) { TrendingShelf(trending) { TreeSource.mark("discover/trending"); act.openTree(it) } }
+            Section(stringResource(R.string.discover_trending)) {
+                androidx.compose.animation.Crossfade(trending.size >= 3, animationSpec = androidx.compose.animation.core.tween(200), label = "trending") { ready ->
+                    if (ready) TrendingShelf(trending) { TreeSource.mark("discover/trending"); act.openTree(it) } else TrendingLoading()
+                }
+            }
         }
     }
 
     // NEW FROM VISITORS (Hidde, 2026-11-06): one tile per tree, the person under it.
     val fresh = NewFromVisitors.tiles(visitorRows) { c.tree(it) }
-    if (fresh.size >= NewFromVisitors.MINIMUM) {
+    if (fresh.size >= NewFromVisitors.MINIMUM || !visitorsLoaded) {
         block("visitors") {
             Section(stringResource(R.string.discover_visitors), seeAll = { act.openFeed() }) {
+              androidx.compose.animation.Crossfade(fresh.size >= NewFromVisitors.MINIMUM, animationSpec = androidx.compose.animation.core.tween(200), label = "visitors") { ready ->
+               if (!ready) VisitorsLoading() else
                 Shelf(Modifier.trimBottom(VISITOR_LINE_ROOM)) {
                     items(fresh, key = { it.first.sightingId }) { (row, tree, shot) ->
                         Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
@@ -471,6 +499,7 @@ private fun LazyListScope.discoverContent(
                         }
                     }
                 }
+              }
             }
         }
     }
@@ -604,6 +633,43 @@ private fun TrendingShelf(trees: List<Tree>, onOpen: (Tree) -> Unit) {
         items(columns.size, key = { "trend-$it" }) { c ->
             Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.width(colWidth)) {
                 for ((i, t) in columns[c]) TrendRow(i + 1, t) { onOpen(t) }
+            }
+        }
+    }
+}
+
+/** Trending's final shape while the server answers: three rows of photo and two lines (Home.swift). */
+@Composable
+private fun TrendingLoading() {
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(horizontal = 16.dp).testTag("discover-trending-loading")) {
+        for (i in 0 until 3) {
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                LoadingBlock(60.dp, 60.dp, corner = 12.dp, index = i)
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    LoadingBlock(170.dp, 14.dp, index = i)
+                    LoadingBlock(90.dp, 12.dp, index = i)
+                }
+            }
+        }
+    }
+}
+
+/** New from visitors' final shape while the server answers: tiles, the name and the person line (Home.swift). */
+@Composable
+private fun VisitorsLoading() {
+    Shelf(Modifier.trimBottom(VISITOR_LINE_ROOM).testTag("discover-visitors-loading")) {
+        items(4) { i ->
+            Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                LoadingBlock(TILE_WIDTH, TILE_WIDTH * 4 / 3, corner = 12.dp, index = i)
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Box(Modifier.height(36.dp)) { LoadingBlock(96.dp, 12.dp, index = i) }
+                    Box(Modifier.width(TILE_WIDTH).heightIn(min = VISITOR_LINE_HEIGHT)) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
+                            LoadingBlock(16.dp, 16.dp, index = i, circle = true)
+                            LoadingBlock(64.dp, 10.dp, index = i)
+                        }
+                    }
+                }
             }
         }
     }

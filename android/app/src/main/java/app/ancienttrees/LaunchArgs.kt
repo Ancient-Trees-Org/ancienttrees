@@ -34,6 +34,8 @@ data class LaunchArgs(val args: List<String>, val testSession: String? = null) {
     /** -placepin and -speciespick: the opened tree's pin map and species chooser (TreeDetail.swift). */
     val placePin: Boolean get() = "-placepin" in args
     val speciesPick: Boolean get() = "-speciespick" in args
+    /** -discoverloading: Discover's server rows stay placeholders (Home.swift), for the loading state's picture. */
+    val discoverLoading: Boolean get() = "-discoverloading" in args
 
     /** -mine-demo: two of your own trees, drawn, nothing sent (Sightings.seedDemo). */
     val mineDemo: Boolean get() = "-mine-demo" in args

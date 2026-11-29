@@ -20,6 +20,13 @@ stuck launch). A screen whose launch Android never finished on the API 37
 emulator ("keyDispatchingTimedOut" while the app's main thread idled) is run
 once more and said as such; a second time it counts as a failure.
 
+NO ADB CALL WAITS FOREVER (2026-11-29: the build 9 chain sat 1 h 16 min on one
+`adb shell am force-stop` after the emulator itself stopped answering, and Hidde
+had asked for a chain that finishes without him). Every adb call has a limit
+(ADB_LIMIT); a screen that runs out of time checks the emulator, and one that no
+longer answers is restarted the way it was started (revive()) and the screen is
+walked once more.
+
 The debug build is installed over whatever is on the phone; a build signed with
 another key (a release build) is uninstalled first, as android_parity.py does.
 CI runs the same tests through gradle's connectedDebugAndroidTest (android.yml).
@@ -31,6 +38,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from emulator_lock import emulator  # noqa: E402
@@ -60,8 +68,50 @@ def test_session():
     return line if line.count("|") == 3 else ""
 
 
-def adb(*a, **kw):
-    return subprocess.run([ADB, *a], capture_output=True, text=True, **kw)
+ADB_LIMIT = 180         # seconds for any adb call that is not a walk itself
+BOOT_LIMIT = 420        # seconds a restarted emulator may take to boot
+
+
+def adb(*a, timeout=ADB_LIMIT, **kw):
+    return subprocess.run([ADB, *a], capture_output=True, text=True, timeout=timeout, **kw)
+
+
+def alive():
+    """The emulator answers a shell command within 15 seconds."""
+    try:
+        return adb("shell", "echo", "ok", timeout=15).stdout.strip() == "ok"
+    except subprocess.TimeoutExpired:
+        return False
+
+
+def revive():
+    """Restart a hung emulator with the command it was started with; True once it has booted."""
+    serial = os.environ.get("ANDROID_SERIAL", "")
+    if not serial.startswith("emulator-"):
+        return False
+    port = serial.split("-", 1)[1]
+    ps = subprocess.run(["ps", "-axo", "pid=,command="], capture_output=True, text=True).stdout
+    for line in ps.splitlines():
+        pid, _, cmd = line.strip().partition(" ")
+        if "qemu-system" in cmd and re.search(r"-port %s\b" % re.escape(port), cmd):
+            print(f"note: the emulator on {serial} stopped answering; restarting it")
+            os.kill(int(pid), 9)
+            time.sleep(5)
+            # Through the `emulator` wrapper with the same arguments: the qemu
+            # binary on its own does not start (2026-11-29).
+            argv = [str(SDK / "emulator" / "emulator")] + cmd.split()[1:]
+            subprocess.Popen(argv, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True, cwd=str(SDK / "emulator"))
+            end = time.time() + BOOT_LIMIT
+            while time.time() < end:
+                time.sleep(10)
+                try:
+                    if adb("shell", "getprop", "sys.boot_completed", timeout=10).stdout.strip() == "1":
+                        time.sleep(20)
+                        return True
+                except subprocess.TimeoutExpired:
+                    pass
+            return False
+    return False
 
 
 def install(apk):
@@ -91,13 +141,23 @@ class Out:
         self.stdout = stdout
 
 
+REVIVED = "the emulator stopped answering and was restarted"
+
+
 def instrument(cmd, timeout):
     try:
         return adb(*cmd, timeout=timeout).stdout
     except subprocess.TimeoutExpired as e:
-        adb("shell", "am", "force-stop", PACKAGE)
         out = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or "")
-        return out + f"\nINSTRUMENTATION_RESULT: shortMsg=no answer in {timeout} s\n"
+        if alive():
+            try:
+                adb("shell", "am", "force-stop", PACKAGE, timeout=30)
+            except subprocess.TimeoutExpired:
+                pass
+            return out + f"\nINSTRUMENTATION_RESULT: shortMsg=no answer in {timeout} s\n"
+        if revive():
+            return out + f"\nINSTRUMENTATION_RESULT: shortMsg={REVIVED}\n"
+        sys.exit(f"the emulator stopped answering and did not come back within {BOOT_LIMIT} s")
 
 
 def run_all(cmd, session, a):
@@ -118,8 +178,9 @@ def run_all(cmd, session, a):
         for t in ("everyButtonAnswersSignedOut", "everyButtonAnswersSignedIn"):
             one = head + ["-e", "screens", screen, "-e", "class", "app.ancienttrees.ButtonWalk#" + t, RUNNER]
             got = instrument(one, PER_SCREEN)
-            if "keyDispatchingTimedOut" in got:
-                print(f"note: ButtonWalk {screen} {t}: Android never finished the launch (emulator); once more")
+            if "keyDispatchingTimedOut" in got or REVIVED in got:
+                why = "the emulator was restarted" if REVIVED in got else "Android never finished the launch (emulator)"
+                print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 got = instrument(one, PER_SCREEN)
             out += got
     return Out(out)

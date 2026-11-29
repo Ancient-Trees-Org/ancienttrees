@@ -81,6 +81,11 @@ struct HomeView: View {
     @State private var visitorRowsFor: Bool?
     /// Discover's "Trending this month" shelf (Kit/Trending.swift).
     @State private var trending: [Tree] = []
+    /// Whether each server row has answered once this session: until then it
+    /// stands as a placeholder of its final shape (CONVENTIONS.md "A row that
+    /// loads from the server", 2026-11-29), never again after.
+    @State private var trendingLoaded = false
+    @State private var visitorsLoaded = false
     @State private var trendColumn: Int?
 
     struct Shelves {
@@ -370,11 +375,19 @@ struct HomeView: View {
         // Once per sign-in state, not every time Discover comes back into view:
         // a reload on Back changed the row under the reader (BackKeepsPlaceWalk).
         .task(id: account.isSignedIn) {
+            // -discoverloading holds both server rows as placeholders, for the
+            // sweep's picture of the loading state (simctl cannot catch it).
+            if ProcessInfo.processInfo.arguments.contains("-discoverloading") { return }
             if visitorRowsFor == account.isSignedIn, !visitorRows.isEmpty { return }
             visitorRowsFor = account.isSignedIn
-            visitorRows = await NewFromVisitors.load(token: await account.freshToken(), known: { NewFromVisitors.known($0) { catalogue.tree($0) } })
+            let rows = await NewFromVisitors.load(token: await account.freshToken(), known: { NewFromVisitors.known($0) { catalogue.tree($0) } })
+            withAnimation(Self.arrive) { visitorRows = rows; visitorsLoaded = true }
         }
-        .task(id: catalogue.version) { trending = await Trending.load(token: nil) { catalogue.tree($0) } }
+        .task(id: catalogue.version) {
+            if ProcessInfo.processInfo.arguments.contains("-discoverloading") { return }
+            let t = await Trending.load(token: nil) { catalogue.tree($0) }
+            withAnimation(Self.arrive) { trending = t; trendingLoaded = true }
+        }
     }
 
     // MARK: - Trending this month (Hidde, 2026-11-26: "bouw maar gewoon"; Polarsteps' Verkennen)
@@ -386,6 +399,8 @@ struct HomeView: View {
     // photograph, its rank, the tree's name in bold with its place under it
     // in grey, and the row's menu. A row opens the tree's page.
     private static let trendThumb: CGFloat = 60
+    /// Server content fades in where its placeholder stood.
+    private static let arrive = Animation.easeOut(duration: 0.2)
 
     @ViewBuilder private var trendingShelf: some View {
         if trending.count >= 3 {
@@ -422,6 +437,27 @@ struct HomeView: View {
                 .accessibilityIdentifier("discover-trending")
             }
             .id("discover-trending")
+            .transition(.opacity)
+        } else if !trendingLoaded {
+            // Its final shape while the server answers: three rows of photo
+            // and two lines, in the column the real rows take.
+            section("Trending this month") {
+                VStack(alignment: .leading, spacing: 12) {
+                    ForEach(0..<3, id: \.self) { i in
+                        HStack(spacing: 12) {
+                            LoadingBlock(width: Self.trendThumb, height: Self.trendThumb, corner: 12, index: i)
+                            VStack(alignment: .leading, spacing: 8) {
+                                LoadingBlock(width: 170, height: 14, index: i)
+                                LoadingBlock(width: 90, height: 12, index: i)
+                            }
+                            Spacer(minLength: 0)
+                        }
+                    }
+                }
+                .padding(.horizontal, 16)
+            }
+            .accessibilityIdentifier("discover-trending-loading")
+            .transition(.opacity)
         }
     }
 
@@ -879,6 +915,34 @@ struct HomeView: View {
                 }
                 .padding(.bottom, -Self.visitorLineRoom)
             }
+            .transition(.opacity)
+        } else if !visitorsLoaded {
+            // Its final shape while the server answers: tiles at their size,
+            // the name and the person line under each.
+            VStack(alignment: .leading, spacing: 12) {
+                ShelfHeader(title: "New from visitors", seeAll: { navigator.selectTab = FeedView.tag })
+                // The real row's own shelf, so the margins and the next tile's
+                // peek are the same; nothing to scroll yet.
+                shelf {
+                    ForEach(0..<4, id: \.self) { i in
+                        VStack(alignment: .leading, spacing: 7) {
+                            LoadingBlock(width: Self.tileWidth, height: Self.tileWidth * 4 / 3, corner: 12, index: i)
+                            VStack(alignment: .leading, spacing: 2) {
+                                LoadingBlock(width: 96, height: 12, index: i)
+                                    .frame(height: VisitorTitle.height, alignment: .topLeading)
+                                HStack(spacing: 6) {
+                                    LoadingBlock(width: 16, height: 16, index: i, circle: true)
+                                    LoadingBlock(width: 64, height: 10, index: i)
+                                }
+                            }
+                        }
+                    }
+                }
+                .scrollDisabled(true)
+                .padding(.bottom, -Self.visitorLineRoom)
+            }
+            .accessibilityIdentifier("discover-visitors-loading")
+            .transition(.opacity)
         }
 
         cityShelf

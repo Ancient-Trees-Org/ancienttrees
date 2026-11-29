@@ -1135,6 +1135,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 signInThen = { then -> signInReason = app.ancienttrees.ui.SignInReason.General; pendingAfterSignIn = then; asking = true }, openPerson = { routes.openPerson(it) }, myId = { account.fresh()?.userId }),
                         ) {
                         DiscoverScreen(
+                            holdLoading = launch.discoverLoading,
                             catalogue = cat,
                             origin = origin,
                             located = located,
