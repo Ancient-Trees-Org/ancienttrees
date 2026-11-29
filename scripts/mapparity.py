@@ -29,7 +29,7 @@ LEDGER = "data/map-parity.json"
 
 # What a website map draws and does: the pins, the dots, the card, the
 # filters, the map scripts themselves.
-WEB = re.compile(r"^site/src/lib/(tree-pins-js|map-card-js|map|city-map-script|tree-page-js|map-filters-js|map-spread)\.ts$"
+WEB = re.compile(r"^site/src/lib/(tree-pins-js|map-card-js|map|city-map-script|map-page-script|tree-page-js|map-filters-js|map-spread)\.ts$"
                  r"|^site/src/components/ExploreMap\.astro$")
 # The phones' maps.
 APP = re.compile(r"^ios/AncientTrees/AncientTrees/Screens/(TreeMap|MapTab|MapLayers|MapSheet)[A-Za-z]*\.swift$"

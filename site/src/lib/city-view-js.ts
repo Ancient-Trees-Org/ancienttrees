@@ -13,7 +13,8 @@
 // city's panel back. Nothing names a place from what happens to be in view
 // (CONVENTIONS.md, 2026-11-06): zooming into another city leaves the list.
 //
-// Text inside cityMapScript's body, after `var map`. It reads markers, HOME,
+// Text inside the one map page script's body (map-page-script.ts), after
+// `var map`. It reads markers, HOME, fitHome,
 // SPECIES, SPECIES_L, SP_IC, filtersOn, keepsTree, clearPin and mapCard from
 // that script and builds the list's own names from /api/map-view/<lang>.json,
 // fetched the first time you leave the city. The page's HTML does not change:
@@ -89,7 +90,7 @@ window.atMapPlace = function(kind, key) {
     toPlace();
     try { history.pushState(null, '', PLACE_PATH + _viewHash()); } catch (e) {}
   }
-  if (HOME) { map.fitBounds(HOME, { padding: 70, maxZoom: 13, duration: 900 }); }
+  fitHome(900);
   return true;
 };
 function _viewData(cb) {
@@ -237,7 +238,7 @@ window.addEventListener('popstate', function() {
     _viewUserMove = false; _viewZoomAt = 0;
     var v = /^#map=([0-9.]+)\\/(-?[0-9.]+)\\/(-?[0-9.]+)$/.exec(location.hash);
     if (v) { map.easeTo({ zoom: +v[1], center: [+v[3], +v[2]], duration: 800 }); }
-    else if (HOME) { map.fitBounds(HOME, { padding: 70, maxZoom: 13, duration: 800 }); }
+    else { fitHome(800); }
   } else if (location.pathname === VIEW_PATH && !VIEW) {
     toView(false);
   }

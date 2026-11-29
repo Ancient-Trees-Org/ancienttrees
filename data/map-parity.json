@@ -328,6 +328,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "a web panel head; the phones' map screen has none"
+    },
+    {
+      "what": "One map page script, step 2 (Hidde, 2026-11-29: \"dit is de hele reden dat ik naar 1 kaartscript wil\"): the country and state maps run the city map's script (map-page-script.ts mapPageScript) as place views; countryMapScript is gone. Every place now frames the same way (fitHome: above a phone's sheet, below the filter row, refit on resize until you move the map), and a #tree= link or a tree search opens on country and state maps too",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (mapPageScript, areaMapScript); city-map-script.ts cityMapScript is a thin place view; city-view-js.ts calls fitHome",
+      "ios": "the app has one map screen already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
     }
   ]
 }

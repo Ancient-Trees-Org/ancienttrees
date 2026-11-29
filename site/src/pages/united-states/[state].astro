@@ -5,6 +5,7 @@
 // trees we map there. What differs is the title and the first sentence, which
 // answer "oldest tree in [state]" directly, since that is how the queries
 // arrive ("oldest tree in ohio", "oldest tree in indiana").
+import { areaMapScript } from "../../lib/map-page-script";
 import { oneMapView } from "../../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../../lib/tree-count";
@@ -16,7 +17,7 @@ import { GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPag
 import { usablePhoto, cityFace, cityFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../../lib/schema";
 import { fitTitle } from "../../lib/title";
-import { mapHead, countryMapScript, pinPriority } from "../../lib/map";
+import { mapHead, pinPriority } from "../../lib/map";
 import { savesOf } from "../../lib/saves";
 import { speciesIconKey } from "../../lib/species-icons";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
@@ -174,7 +175,7 @@ const headExtra = mapHead() + ogImage + "\n" + ldScript(graph);
 // The filter row's species chip counts by the shared species index, as on
 // the country page.
 const { index: spIndex } = await mapSpecies();
-const mapScript = countryMapScript(
+const mapScript = areaMapScript(
   ranked.map((c) => ({
     slug: c.slug,
     city: c.name,
@@ -191,8 +192,7 @@ const mapScript = countryMapScript(
   // ONE MAP (lib/one-map.ts, Hidde 2026-11-27: "Ja, staatpagina's"): the
   // state page is the map opened on its state, the country page's skeleton;
   // drag or zoom it yourself and the panel is the map's trees in view.
-  { sheet: true,
-    oneMap: await oneMapView("en") }
+  await oneMapView("en")
 );
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra} footer={false}>

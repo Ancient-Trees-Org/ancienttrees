@@ -15,6 +15,7 @@
 
 - The map's head (/explore, and a city's, country's or state's panel once you move the map yourself) now looks exactly like a city's: the world's tree count above it, "The ancient tree **map**" with the word in bold green, the same crumbs and share circle (Hidde: "de titel etc moet zo worden als de stadspagina"; he chose the words). In all eight languages.
 - How: the title and crumbs are one function each (site/src/lib/place-head.ts), which PlaceHead.astro, Breadcrumbs.astro, /explore's country head and the one map's panel all use. Before, two browser scripts set the title as plain text. qa check_one_place_head() now refuses any script that sets a title's text by hand.
+- Step 2: country and state pages run the city map's script (site/src/lib/map-page-script.ts) as place views; countryMapScript is gone. Every place frames the same way now (above a phone's sheet, below the filter row), and a link to a tree or a tree search opens its card on country and state maps too.
 - Plan for the rest (Hidde: "dit is de hele reden dat ik naar 1 kaartscript wil", "zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel"): one map page script with views (place, world, tree, mine); next country and state, then /explore, the tree page's small map, profile and account, each its own deploy.
 
 ## 2026-11-29 night run, third attempt: London enrichment

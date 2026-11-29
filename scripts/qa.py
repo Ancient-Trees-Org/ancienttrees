@@ -3764,7 +3764,7 @@ def check_every_map_shows_pins_the_same_way():
     shell = lib / "tree-map-js.ts"
     if not shell.exists() or "function atTreeMap(" not in shell.read_text():
         problems.append("tree-map-js.ts no longer defines atTreeMap, the one map")
-    for f in (lib / "map.ts", lib / "city-map-script.ts"):
+    for f in (lib / "map.ts", lib / "city-map-script.ts", lib / "map-page-script.ts"):
         for part in re.split(r"\n(?=export )", f.read_text()):
             fm = re.match(r"export function (\w+)", part)
             if fm and fm.group(1) != "singlePinScript" and "new maplibregl.Map(" in part:
