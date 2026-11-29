@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run, retry window: third enrichment pass, two bug rows closed
+
+Shelf check: leads.py --ready is 0, and the awaiting-a-writer files are all duplicates of live trees or id collisions (hard rule 3), so nothing was written. Enrichment pass on Madrid, Austin, Houston, Sintra, Florence, New Orleans, Liverpool, Copenhagen (17 trees): two gaps closed. Capuchos plane (sin_006) now has the price and hours from the Parques de Sintra ticket page; the Speke Hall yews (lvp_003) carry their Ancient Yew Group record. Girths there are measured at 30 cm, so left out. 47 other gaps recorded as dead ends for 90 days. Rung 2: closed the bug rows for the duplicate congratulation mail (5e2386caa, test_tree_approved_race passes) and Android tabs keeping their state (456b08c5f, FlowWalk test). The other open BUG rows are Android UI or Hidde's call. Preflight 0 problems. No new trees.
+
 ## 2026-11-29 reader judge: an oak in Corigliano d'Otranto is live
 
 - **Product:** a new place, Corigliano d'Otranto (Salento, Italy), with one reader's tree: a broad evergreen oak whose square-cracked grey trunk rises out of a dry-stone wall in a walled garden (corigliano-d-otranto/cdo_001). The app named it "A tree near Vernole", which was only the app's guess. The reader placed the pin by hand on Via Moncenisio in Corigliano d'Otranto, 17 km from our Vernole oak. Pin approximate, species named only as Quercus sp. (it looks like a holm oak; the page asks readers). The access line says plainly that we have not confirmed whether the garden is open, and that the crown shows above the wall. The photograph's own month (November) is on it. There is no register entry within 5 km. One tree, so no place page.

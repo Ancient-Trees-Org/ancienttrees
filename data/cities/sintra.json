@@ -359,9 +359,10 @@
       },
       "verified_sources": [
         "https://visitsintra.travel/en/visit/monuments/capuchos-convent",
-        "https://slowtravelblog.com/convent-of-the-capuchos/"
+        "https://slowtravelblog.com/convent-of-the-capuchos/",
+        "https://bilheteira.parquesdesintra.pt/info/convento-dos-capuchos/1208/en"
       ],
-      "access": "Paid entry. The Convento dos Capuchos is a Parques de Sintra monument; opening times and prices at https://www.parquesdesintra.pt/en/plan-your-visit/opening-times-and-prices/.",
+      "access": "Paid entry, 11 euros for adults (9 for ages 6 to 17 and 65+). Open daily 9:00 to 17:30, last entry 17:00; the ticket office closes 12:00 to 13:00 but a ticket machine works.",
       "transport": "On the Sintra to Colares road in the Serra de Sintra, well outside the town centre; reached by bus or car.",
       "paid_entry": true,
       "location_precision": "approximate",
