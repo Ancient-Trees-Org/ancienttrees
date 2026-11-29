@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: the churchyard yew of Warlingham is live
+
+- **Product**: A reader's yew from the churchyard of All Saints', Warlingham in Surrey is live as The Churchyard Yew of Warlingham (warlingham/wrl_001). It is a new one-tree place, so it has no place page. The pin is the reader's GPS fix and is confirmed. The photo shows a broad dark crown over the headstones and is filed under November. The app called it "near Tandridge", but that was the app's guess at the place: the photo was taken about 8 km north of our Tandridge Yew, so it is a different tree. The Ancient Yew Group records two ancient male yews in this churchyard (673 cm and 513 cm), and the photo does not show which one this is. So no `girth_cm` is set, and the story names both and asks visitors which one it is. The reader's 2,400 years and six metres of girth are stated as theirs.
+- There were no open reports, note checks or extra photographs, and no reader words waiting to be quoted.
+
 ## 2026-11-29 reader judge: Parish Yew pin moved to the parish wall
 
 - **Product**: The Parish Yew, Leigh Woods (bristol/bri_013) moved 425 m south to the spot a reader placed by hand (report 1000169). Our old pin was approximate and sat about 500 m north of Valley Road. The National Trust's walk puts the yew on the parish wall just past the reserve office on Valley Road, and OpenStreetMap puts that road about 80 m south of the reader's spot. The pin stays approximate, with the source in `pin_source`. The reader got the standard pin thank-you.
