@@ -127,6 +127,17 @@ class ButtonWalk {
             "visitors" to listOf("-tab=1", "-open=visitors:all"),
         )
 
+        /**
+         * Signed in only, "<screen>|<tag>": controls the stand-in session cannot answer.
+         * The Feed sends a post's account id only to a real session (feed() in
+         * supabase/feed-live.sql), and the stand-in has none, so a name has no profile to
+         * open; SignedInRoundTrip opens one on the real test account (2026-11-29).
+         */
+        val quietSignedIn = mapOf(
+            "feed|feed-author" to "the stand-in session gets no account ids from feed()",
+            "feed|feed-tile-author" to "the stand-in session gets no account ids from feed()",
+        )
+
         /** Words that mean a machine must not tap it, even with the stand-in session. */
         val neverTap = listOf("delete", "sign out", "signout", "log out", "logout", "block", "remove", "unfollow")
 
@@ -305,6 +316,14 @@ class ButtonWalk {
         rule.mainClock.advanceTimeBy(500)
     }
 
+    private fun sh(cmd: String) = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(cmd).close()
+
+    private fun frame(name: String) {
+        sh("mkdir -p /data/local/tmp/walk")
+        sh("screencap -p /data/local/tmp/walk/" + (if (name == "before") "buttonwalk-before" else name) + ".png")
+        Thread.sleep(300)
+    }
+
     /** Every control whose centre is on screen, scrolling down a few times. */
     private fun targets(): List<Target> {
         val seen = LinkedHashSet<Target>()
@@ -321,6 +340,7 @@ class ButtonWalk {
         val list = targets().filter { t ->
             val k = (t.tag + " " + t.label).lowercase()
             neverTap.none { it in k } && quiet["$screen|${t.key}"] == null &&
+                !(name.endsWith("(signed in)") && quietSignedIn["$screen|${t.key}"] != null) &&
                 // WITH LOCATION ALLOWED the arrow only moves MapLibre's camera, which is
                 // not in the tree this walk reads (the iPhone's pins are); without it
                 // (CI's emulators) the arrow asks, and that is walked. 2026-11-27.
@@ -338,8 +358,16 @@ class ButtonWalk {
             val before = settled()
             val at = spot(t) ?: run { unreachable.add(t.key); null } ?: continue
             beat("$name: tap ${t.key}")
+            frame("before")
             tapAt(at)
-            if (settled() == before) dead.add(t.key)
+            if (settled() == before) {
+                dead.add(t.key)
+                // A DEAD BUTTON LEAVES ITS PICTURE (2026-11-28): the screen before and
+                // after the tap, so a dead tap on a stranger's emulator can be looked at.
+                val safe = (name + "-" + t.key).replace(Regex("[^A-Za-z0-9]+"), "_").take(60)
+                frame("dead-$safe-after")
+                sh("mv /data/local/tmp/walk/buttonwalk-before.png /data/local/tmp/walk/dead-$safe-before.png")
+            }
         }
         if (dead.isNotEmpty()) problems.add("$name: ${dead.size} button(s) changed nothing when tapped: ${dead.joinToString()}")
         // Found once and then not again is a flaky screen, not a dead button: said, not failed.

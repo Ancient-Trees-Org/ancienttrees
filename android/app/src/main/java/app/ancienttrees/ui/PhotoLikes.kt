@@ -112,6 +112,9 @@ object PhotoLikes {
         val was = state(id)
         val give = !was.mine
         states[id] = State(maxOf(0, was.count + if (give) 1 else -1), give)
+        // The tests' stand-in session (Account.useStandIn) carries no token: what the
+        // person does stays on screen and nothing is sent, as the save does (Saves.kt).
+        if (token.isEmpty()) return
         // ignore-duplicates: the table grants no UPDATE (PhotoLikes.swift).
         val r = if (give) {
             Supa.send("/rest/v1/photo_likes?on_conflict=user_id,photo_id", token = token,

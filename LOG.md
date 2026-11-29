@@ -55,6 +55,13 @@ Rung 1 held one reader photograph (wmg_001, Wilmington Yew), left to the reader 
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 session: the Feed's dead buttons on Android were the test's stand-in, not the app
+
+- ButtonWalk read the Feed's names, hearts and tiles as dead (19 signed in, 2 signed out). By hand, on build 8 and on the test account, every one answers (the Android session's check). The cause for the names: feed() sends a post's account id only to a real session, and ButtonWalk's stand-in (`-signed-in`) has none, so a name had no profile to open. ButtonWalk now leaves the Feed's names out signed in (`quietSignedIn`), and SignedInRoundTrip opens a profile from a Feed name on the real test account instead (`aNameInTheFeedOpensTheirProfile`).
+- App, small: signed in on a Feed read before the sign-in (no ids yet), a name now looks the person up at once instead of asking a signed-in person to sign in, which answered nothing (as the iPhone's openAuthor does). The heart under the stand-in keeps what was tapped and sends nothing, as the save does (it went back after a refused send). The tile's name line carries the tag `feed-tile-author`.
+- ButtonWalk saves the screen before and after every dead tap into out/android-walk/ (dead-*.png).
+- **Not settled:** signed out, a tile's save and once a tile read dead in ButtonWalk, and one walk stopped on a Compose test-runtime error ("recordModificationsOf and applyChanges concurrently"); a tile tap through the same steps in a separate probe opened the tree every time. Not run again here: the emulator went to the build 9 chain. CI's daily buttonwalk job still runs ButtonWalk as one Gradle call and timed out after 2.5 h on 11-28, so it gives no verdict until it runs one screen at a time.
+
 ## 2026-11-29 reader judge: two reader photographs of the Suffragette Oak in Glasgow
 - **Product:** a reader sent two winter photographs of the Suffragette Oak (gla_002). Both are on its page now. The full-tree shot on the slope is the lead photograph, and the one looking up past the "Scotland's Tree of the Year 2015" plaque is behind it in the gallery. The reader was mailed. Both verdicts are in data/judgements.json.
 - Nothing else waited: no open reports, note checks, feedback, unjudged tips or further photographs, and no notes to quote. The 37 unheld leads in _sightings.json are still our own account's (`mine`), so I left them. The pin read failed with an HTTPError, as before, which changed nothing. qa, preflight (0 problems) and i18ncheck are clean.

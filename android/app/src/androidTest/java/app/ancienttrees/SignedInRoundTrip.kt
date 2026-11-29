@@ -18,6 +18,7 @@ import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isSelected
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
@@ -99,5 +100,23 @@ class SignedInRoundTrip {
         Thread.sleep(2000)
         open()
         waitSaved(false)
+    }
+
+    /**
+     * A NAME IN THE FEED OPENS THAT PERSON (2026-11-29). The Feed sends a post's account
+     * id only to a real session, so ButtonWalk's stand-in cannot reach a profile from a
+     * name (ButtonWalk.quietSignedIn); this walks it on the test account. Reads only.
+     */
+    @Test fun aNameInTheFeedOpensTheirProfile() {
+        scenario?.close()
+        val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
+            putExtra("args", arrayOf("-no-cover", "-at=52.3731,4.8922", "-tab=4"))
+            putExtra("AT_TEST_SESSION", session)
+        }
+        scenario = ActivityScenario.launch(intent)
+        rule.waitUntilAtLeastOneExists(hasTestTag("feed-tile-author"), slow)
+        rule.waitForIdle()
+        rule.onAllNodes(hasTestTag("feed-tile-author")).onFirst().performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("person-profile"), slow)
     }
 }
