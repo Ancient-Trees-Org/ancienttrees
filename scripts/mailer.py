@@ -181,15 +181,27 @@ def _resend_route():
     return None
 
 
+# NO COPY IN SENT (Hidde, 2026-11-29, "Ja, bouw stap 1"): in the week after
+# the ban this copy was about 20 of the ~30 Google logins a day, each from a
+# GitHub server in the US with an app password, the pattern most like a bot,
+# and it bought only a thread view. What a script sent is in the send log
+# (data/outreach-sent.json), which outreach_inbox.py and sent_drafts.py read
+# for "answered"; the Sent folder holds what Hidde types himself. True brings
+# the copy back.
+KEEP_COPY = False
+
+
 def keep_copy(msg):
     """File a sent mail in Gmail's Sent folder, read with the same app password
     the inbox reader uses. Never raises: a missing copy costs a thread view,
-    not the send.
+    not the send. Off while KEEP_COPY is False.
 
     Through google_gate.mailbox() (2026-11-24): it logged in once for every
     mail, 367 times on 2026-11-20 from GitHub's servers, the pattern that came
     before Google disabled the Gmail. Now one connection serves the whole run,
     a refused login is never tried again, and a dropped one at most once."""
+    if not KEEP_COPY:
+        return
     user = os.environ.get("OUTREACH_SMTP_USER") or ""
     pw = os.environ.get("OUTREACH_SMTP_PASS")
     # The mailbox moved from Gmail to Workspace on 2026-11-23; both are Google IMAP.

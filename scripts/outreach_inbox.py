@@ -474,6 +474,24 @@ def main():
                         answered[to] = (t, decode(h.get("Subject")))
     except Exception as e:
         print(f"(sent folder not read: {e})")
+    # REPLIES A SCRIPT SENT ARE IN THE SEND LOG, NOT IN SENT (2026-11-29: the
+    # copy in Sent is off, mailer.KEEP_COPY, to save ~20 Google logins a day).
+    # A logged reply in the same thread, dated on or after their mail, counts.
+    # The log has days only, so a reply the same day as their mail counts too.
+    try:
+        log = json.load(open(os.path.join(ROOT, "data", "outreach-sent.json"), encoding="utf-8"))
+        for r in log.get("sent", []):
+            to = (r.get("to") or "").lower()
+            if to not in incoming or to in answered:
+                continue
+            subj = r.get("subject") or ""
+            is_reply = bool(r.get("in_reply_to")) or bool(
+                re.match(r"\s*(re|aw|antw|sv|r)\s*:", subj, re.I))
+            if (is_reply and strip_prefixes(subj) == in_subj.get(to)
+                    and (r.get("date") or "") >= f"{incoming[to]:%Y-%m-%d}"):
+                answered[to] = (incoming[to], subj + " (send log)")
+    except (OSError, ValueError) as e:
+        print(f"(send log not read: {e})")
     print(f"Of {len(incoming)} people who wrote to us, {len(answered)} already have "
           f"a reply from him, {len(incoming) - len(answered)} do not.\n")
     if answered:

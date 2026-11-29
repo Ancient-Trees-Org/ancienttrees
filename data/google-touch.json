@@ -4,8 +4,8 @@
   "touches": [
     {"script": "reader_mail_replies.py", "kind": "mailbox", "logins_per_day": 8,
      "where": "reader-judge.yml, once per three-hour slot (readers' replies, plus the incoming-mail alarm)"},
-    {"script": "mailer.py", "kind": "mailbox", "logins_per_day": 15,
-     "where": "keep_copy(): one login per run that sends mail through Resend, to file the copy in Sent"},
+    {"script": "mailer.py", "kind": "mailbox", "logins_per_day": 0,
+     "where": "keep_copy(), OFF since 2026-11-29 (KEEP_COPY = False, Hidde 'Ja, bouw stap 1'): was ~20 logins a day from GitHub's servers to file copies in Sent; the send log answers instead"},
     {"script": "signin_watch.py", "kind": "mailbox", "logins_per_day": 12,
      "where": "nightly.yml bounce check, only in a knock that has a sign-in mail to resend"},
     {"script": "sent_drafts.py", "kind": "mailbox", "logins_per_day": 1,

@@ -31,12 +31,34 @@ class FakeBox:
         pass
 
 
-class OneLogin(unittest.TestCase):
+class CopyOff(unittest.TestCase):
+    """2026-11-29: the copy in Sent is off (mailer.KEEP_COPY): no Google login at all."""
+
     def setUp(self):
         FakeBox.logins = 0
         google_gate.reset()
 
+    def test_no_login_when_off(self):
+        env = {"OUTREACH_SMTP_USER": "x@ancienttrees.app", "OUTREACH_SMTP_PASS": "p"}
+        with mock.patch.dict(os.environ, env), \
+             mock.patch.object(google_gate.imaplib, "IMAP4_SSL", FakeBox):
+            for _ in range(25):
+                mailer.keep_copy(EmailMessage())
+        self.assertFalse(mailer.KEEP_COPY)
+        self.assertEqual(FakeBox.logins, 0)
+
+
+class OneLogin(unittest.TestCase):
+    """With the copy switched back on, still one login per run."""
+
+    def setUp(self):
+        FakeBox.logins = 0
+        google_gate.reset()
+        self._on = mock.patch.object(mailer, "KEEP_COPY", True)
+        self._on.start()
+
     def tearDown(self):
+        self._on.stop()
         google_gate.reset()
 
     def test_many_mails_one_login(self):
