@@ -1277,8 +1277,9 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
    "summary": "iPhone: with no fix, the place step and PlacePin open on a 400 m street at the Dam-square guess; Android opens on a country (PinStart.kt): copy it. (Move the pin on your own tree or a draft moves it at once since 68e2e158b.)",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session"
+   "status": "fixed",
+   "found_by": "session",
+   "fixed_in": "68e2e158b, f6a3ea419"
   },
   {
    "id": "CA-2026-11-29-walk1-coldstart",
