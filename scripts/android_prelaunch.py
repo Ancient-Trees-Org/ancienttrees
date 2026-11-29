@@ -20,6 +20,9 @@ In order, stopping at nothing (each step reports; the summary says what failed):
 Needs a running emulator (ANDROID_SERIAL, default emulator-5554) and, for the
 signed-in round trip, SUPABASE_SERVICE_KEY (from ~/.ancienttrees-supabase.env).
 Never runs on a physical phone.
+
+--final runs steps 1 to 4 only: the last pass on the bundle that goes to Play, after
+ButtonWalk and spacing already ran on the same code.
 """
 import os
 import pathlib
@@ -84,9 +87,12 @@ if "--skip-walks" not in sys.argv:
     # The test run uninstalls the app; the Play apk goes on fresh for the finger walk.
     subprocess.run([str(SDK / "platform-tools" / "adb"), "-s", SERIAL, "uninstall", "app.ancienttrees.map"], capture_output=True)
     step("the Play apk opened by finger", [sys.executable, "scripts/android_release_walk.py"])
-    step("spacing against the iPhone", [sys.executable, "scripts/android_spacing.py"])
-    step("every button on every screen (ButtonWalk, one screen at a time)",
-         [sys.executable, "scripts/android_walk.py"], limit=6 * 3600)
+    # --final: the last pass on the bundle that goes to Play, once ButtonWalk and spacing
+    # have run on this build's code (2026-11-29: they take hours; CI measures spacing).
+    if "--final" not in sys.argv:
+        step("spacing against the iPhone", [sys.executable, "scripts/android_spacing.py"])
+        step("every button on every screen (ButtonWalk, one screen at a time)",
+             [sys.executable, "scripts/android_walk.py"], limit=6 * 3600)
 
 print("\n== summary")
 for name, ok, took in results:
