@@ -2846,6 +2846,16 @@
         "Tāne Mahuta",
         "Te Matua Ngahere"
       ]
+    },
+    {
+      "user_id": "p_050be16cf5546124be58a745",
+      "place_slug": "lancaster",
+      "place_name": "Lancaster",
+      "date": "2026-11-29",
+      "trees": [
+        "The Hollow Black Poplar by the Lune"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
