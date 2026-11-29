@@ -149,6 +149,46 @@
    "agreed": null
   },
   {
+   "id": "lead:58309740-8586-4c70-b1bf-c3166ce67f69",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "Downy Oak in Naples",
+   "city": null,
+   "species": "Downy Oak",
+   "photo": "p_bf153bcf4fc94c08df63eab0/58309740-8586-4C70-B1BF-C3166CE67F69.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 25 m away (italy-masaf, Roverella): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 40.879433,
+      "lng": 14.251558,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Roverella",
+      "species": "Quercus pubescens Willd.",
+      "girth_cm": 240.0,
+      "height_m": 15.0,
+      "distance_m": 25.1
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Downy Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as naples/nap_033. Photograph viewed: a broad downy oak alone on a Capodimonte lawn, round crown turning bronze, daylight. MASAF register oak (240 cm, 15 m) 25 m from the device fix, same species, so the register's coordinate and measurements.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",
@@ -32587,6 +32627,25 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:58309740-8586-4c70-b1bf-c3166ce67f69",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Downy Oak of Capodimonte",
+   "city": "Naples",
+   "species": "Downy Oak (Quercus pubescens)",
+   "photo": "out/sightings/58309740-8586-4c70-b1bf-c3166ce67f69.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of naples/nap_033, the reader's own tree: the whole downy oak on a Capodimonte lawn, crown turning bronze, daylight, colour.",
    "hidde": null,
    "agreed": null
   }

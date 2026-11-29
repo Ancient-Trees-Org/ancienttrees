@@ -5,7 +5,7 @@
   "intro": "Naples has more catalogued monumental trees than any other Italian city, and keeps them in two places worth a morning each. The Real Bosco di Capodimonte is a former Bourbon hunting estate the court spent two centuries filling with specimens from China, Mexico and Australia, and ten of these trees grow there. The second walk is the Real Orto Botanico, founded by decree in 1807, where seven more stand within 150 metres, including the widest trunk on the city's register. The rest are scattered.",
   "meta_description": "Naples's most remarkable trees, in two walks: the Bourbon estate at Capodimonte with its 220-year-old camphor, and the 1807 botanical garden on Via Foria.",
   "question_answer": "Naples's oldest documented tree is the Canforo del Giardino dei Principi, a camphor tree in the Real Bosco di Capodimonte planted in the early 1800s and roughly 220 years old, brought directly from China during the Bourbon era. It grows in the Garden of the Princes, a free section of the park in the north of the city.",
-  "question_meta": "Naples's oldest tree is a 220-year-old camphor at Capodimonte, brought from China by the Bourbons. Its story, and twenty-three more trees.",
+  "question_meta": "Naples's oldest tree is a 220-year-old camphor at Capodimonte, brought from China by the Bourbons. Its story, and twenty-five more trees.",
   "question_context": "Naples tops Italy's own official register of monumental trees, the national list created under a 2013 law, with more catalogued specimens than any other municipality in the country. Most of that count concentrates in one place, the Real Bosco di Capodimonte, the former Bourbon royal hunting estate whose Garden of the Princes and Royal Orchard the park's own museum has singled out as home to six specifically monumental trees. Among those, the camphor tree of the Garden of the Princes is the one most consistently dated, at roughly 220 years old, brought from China in the early 1800s and now one of the largest camphor trees anywhere in Europe. A second camphor in the nearby Royal Orchard and a Montezuma cypress share the same garden but only carry a broad 19th century estimate, undated precisely by any single source, a gap common to several other trees on this list. The park is free to enter in most sections.",
   "faq": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "q": "Why does Capodimonte have so many of Naples's oldest trees?",
-      "a": "Because the Bourbon kings spent roughly two centuries turning a royal hunting estate into a working botanical showcase, importing camphor from China, cypress from Mexico and eucalyptus from Australia. Ten of the twenty-five trees on this list, and more than half of Naples's officially catalogued monumental trees citywide, grow within its 134 hectares."
+      "a": "Because the Bourbon kings spent roughly two centuries turning a royal hunting estate into a working botanical showcase, importing camphor from China, cypress from Mexico and eucalyptus from Australia. Many of the twenty-six trees on this list, and more than half of Naples's officially catalogued monumental trees citywide, grow within its 134 hectares."
     },
     {
       "q": "What happened to the famous Pino di Posillipo?",
@@ -22,7 +22,7 @@
     },
     {
       "q": "Are Naples's remarkable trees free to see?",
-      "a": "All twenty-five are, standing in free public parks, squares and a state archive courtyard. What varies is the hours rather than the price. The Real Bosco di Capodimonte's outdoor gardens are free, though its museum and some restored sections keep separate hours. The Real Orto Botanico is also free and needs no booking, but it opens on weekdays only, until 14:00 on Monday, Wednesday and Friday and 16:00 on Tuesday and Thursday, so the seven trees there cannot be seen at a weekend."
+      "a": "All twenty-six are, standing in free public parks, squares and a state archive courtyard. What varies is the hours rather than the price. The Real Bosco di Capodimonte's outdoor gardens are free, though its museum and some restored sections keep separate hours. The Real Orto Botanico is also free and needs no booking, but it opens on weekdays only, until 14:00 on Monday, Wednesday and Friday and 16:00 on Tuesday and Thursday, so the seven trees there cannot be seen at a weekend."
     }
   ],
   "trees": [
@@ -1316,6 +1316,56 @@
         "note": "Photographed by a reader and sent through the app (2026-11-24); viewed and approved on 2026-11-24: the fused grey trunk of a Moreton Bay fig from its foot, aerial roots hanging between the stems, flat roots over bare earth, a long pale palace front and a garden lawn behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 10,
         "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "nap_033",
+      "name": "The Downy Oak of Capodimonte",
+      "species": "Downy Oak (Quercus pubescens)",
+      "girth_cm": 240,
+      "height_m": 15,
+      "location": {
+        "address": "Real Bosco di Capodimonte, Via Miano 2, 80131 Napoli",
+        "latitude": 40.879433,
+        "longitude": 14.251558,
+        "neighbourhood": "Capodimonte"
+      },
+      "story": "In a city whose old parks are full of trees brought from China, Mexico and Australia, this one was here first. The downy oak is a native of the hills around Naples, and a reader walking in the Real Bosco di Capodimonte in November photographed it standing alone on a lawn and sent it to us.\n\nItaly's national register of monumental trees lists it, a roverella in the Bosco with a trunk 2.4 metres round and a height of 15 metres. Those are modest figures beside the camphors and the eucalyptus elsewhere on the estate, but this tree's gift is its shape. With the lawn to itself it has grown as wide as it is tall, a short, dark trunk flaring at the foot under a dome of leaves so dense you see almost no branch. In the reader's photograph the crown is turning olive and bronze, as downy oaks do late in the year, holding their dry leaves well into winter.\n\nThere is a wooden bench beside the trunk and a gravel path in front. Sit there, then walk round to the open side of the lawn to take in the whole dome against the sky.",
+      "how_to_recognise": "A lone oak on an open lawn beside a gravel path, as wide as it is tall, its short dark trunk flaring at the foot under a dense round crown, a wooden bench beside it.",
+      "verified_sources": [
+        "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260 (Elenco degli alberi monumentali d'Italia, sheet 59/F839/NA/15: Roverella, Quercus pubescens, Real Bosco di Capodimonte, girth 240 cm, height 15 m)"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), sheet 59/F839/NA/15",
+        "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260"
+      },
+      "access": "Free. The Real Bosco di Capodimonte park is free to enter (the museum charges, the park does not); park hours run from 7:00 to between 17:00 and 19:00 depending on the season.",
+      "found_by_reader": {
+        "sighting_id": "58309740-8586-4c70-b1bf-c3166ce67f69",
+        "date": "2026-11-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate, matched by a reader GPS fix",
+        "sighting_id": "58309740-8586-4c70-b1bf-c3166ce67f69",
+        "date": "2026-11-29",
+        "note": "The reader's device fix (40.87925, 14.25139) stands 25 m from MASAF sheet 59/F839/NA/15, a downy oak; their photograph was taken from that distance across the lawn. Same species, so the pin is the register's coordinate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-29 reader judge: sent by a reader through the app (58309740-8586-4c70-b1bf-c3166ce67f69), named 'Downy Oak in Naples' (the app's name), species 'Downy Oak', no note, no age or girth. Photograph viewed: the whole oak on a park lawn, a short dark trunk flaring at its foot and a broad round crown of leaves turning olive and bronze, a gravel path and a passer-by in front, wooden bench beside the trunk, blue sky with cloud, daylight, colour. MASAF sheet 59/F839/NA/15 (Roverella, Quercus pubescens, 240 cm, 15 m) 25 m from the device fix, the same species: the tree is settled (BRIEF_READER_JUDGE.md). Girth and height from the register. Live under the closed list (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nap_033-downy-oak-of-capodimonte.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf153bcf4fc94c08df63eab0",
+        "sighting_id": "58309740-8586-4c70-b1bf-c3166ce67f69",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-11-29: the whole oak on a park lawn, a short dark trunk flaring at its foot and a broad round crown of leaves turning olive and bronze, a gravel path and a passer-by in front, wooden bench beside the trunk, blue sky with cloud, daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 reader judge: a downy oak in Capodimonte, Naples, live (nap_033)
+
+- A reader's app photograph of a broad downy oak alone on a lawn in the Real Bosco di Capodimonte, its crown turning bronze: live as naples/nap_033 with their photo as lead (November, the photo's own date). The national monumental register (MASAF 59/F839/NA/15, roverella, 240 cm, 15 m) stands 25 m from their GPS fix, same species, so the pin, girth and height are the register's.
+- Naples' count texts follow it (twenty-six) in English and the kept Italian overlay, with the tree's Italian entry. No further photographs were sent with it.
+- No open reports, note checks, feedback or tips.
+- qa source checks clean, preflight 0 problems, i18ncheck clean.
+
 ## 2026-11-29 reader judge: a weeping copper beech in Gavardo, near Lake Garda
 
 - **Live**: gavardo/gav_001, "The Copper Curtain of Soseto", a new one-tree place (Gavardo, Brescia; no page under two trees, the tree page carries it). A reader sent it through the app today as a copper beech: two close photographs of a weeping beech whose hanging branches make a curtain of copper leaves, the second from inside it. Weak frames, but the device GPS fix is at the tree (Hidde, 2026-11-18) and a weeping beech in full copper stands out in its setting. Pin confirmed, at Via della Fratta, Soseto. No register entry within 100 m, no encyclopaedia article within 300 m. Species is the reader's (the copper could be autumn on a green weeping beech; the story asks). Access says plainly we have not confirmed the ground is public. Photo month 11 from the file; the second photograph in the strip through `reader_extras.py`.

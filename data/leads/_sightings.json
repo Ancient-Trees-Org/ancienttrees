@@ -14184,6 +14184,51 @@
    "seen": "2026-11-29",
    "judged": "2026-11-29",
    "published_as": "gavardo/gav_001"
+  },
+  {
+   "sighting_id": "58309740-8586-4c70-b1bf-c3166ce67f69",
+   "user_id": "p_bf153bcf4fc94c08df63eab0",
+   "mine": false,
+   "name": "Downy Oak in Naples",
+   "unsure_among": null,
+   "species": "Downy Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.8792478981143,
+   "longitude": 14.2513867487824,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_bf153bcf4fc94c08df63eab0/58309740-8586-4C70-B1BF-C3166CE67F69.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 296,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 25 m away (italy-masaf, Roverella): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 40.879433,
+      "lng": 14.251558,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Roverella",
+      "species": "Quercus pubescens Willd.",
+      "girth_cm": 240.0,
+      "height_m": 15.0,
+      "distance_m": 25.1
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-11-29: the whole oak on a park lawn, a short dark trunk flaring at its foot and a broad round crown of leaves turning olive and bronze, a gravel path and a passer-by in front, wooden bench beside the trunk, blue sky with cloud, daylight, colour. MASAF register oak 25 m away, same species. Live as naples/nap_033 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-11-29",
+   "judged": "2026-11-29",
+   "published_as": "naples/nap_033"
   }
  ]
 }
