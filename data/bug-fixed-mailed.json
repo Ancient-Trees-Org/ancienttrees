@@ -12,6 +12,10 @@
   "1686": {
    "bug": "ESC-2026-11-25-a-reader-wrote-from-the-app-s-profile-fe",
    "coming": "2026-11-26"
+  },
+  "1813": {
+   "bug": "ESC-2026-11-28-android-adding-a-tree-the-reader-could-n",
+   "coming": "2026-11-29"
   }
  }
 }
