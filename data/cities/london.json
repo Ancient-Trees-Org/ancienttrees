@@ -1731,13 +1731,14 @@
         "https://chiswickhouseandgardens.org.uk/our-story/design-nature/cedars-of-lebanon/",
         "https://en.wikipedia.org/wiki/The_Beatles%27_cedar_tree",
         "https://www.chiswickw4.com/info/conchg159.htm",
-        "https://www.inaturalist.org/observations/135647107"
+        "https://www.inaturalist.org/observations/135647107",
+        "https://chiswickhouseandgardens.org.uk/"
       ],
       "official_register": {
         "name": "Chiswick House and Gardens Trust: Cedars of Lebanon",
         "url": "https://chiswickhouseandgardens.org.uk/our-story/design-nature/cedars-of-lebanon/"
       },
-      "access": "Chiswick House Gardens are open to visitors daily, dawn to dusk (check the Trust's site for hours and any charges); the ground beneath the Beatles' cedar is roped off.",
+      "access": "Free. Chiswick House Gardens are open every day, 7am to dusk; the ground beneath the Beatles' cedar is roped off.",
       "transport": "Chiswick station (South Western Railway), about 10 minutes' walk; Turnham Green (District line), about 20 minutes.",
       "location_precision": "confirmed",
       "recognise": "The great cedars frame the house's garden front; the one filmed by the Beatles in 1966 has a low, huge limb, and stands diagonally across from the statue garden where the 'Paperback Writer' scenes were shot.",
@@ -2824,7 +2825,8 @@
       "story": "\"Thought to have been on the site of a Victorian boy's school. Still fruits heavily every year,\" wrote the reader who sent us this black mulberry from the corner of Pine Tree Way in Lewisham, close to the station.\n\nThe street name is a joke the tree has outlived. Pine Tree Way belongs to the River Mill housing finished in 2007, which replaced a 1960s estate, which in turn was built over Victorian ground. Morus Londinium, the project mapping London's mulberries, found a boys' school of the 1860s on this spot and thinks the tree was planted in its playground, which would make it about 150 years old; the reader puts it at around 160. The project lists it as heritage and notable, about nine metres tall and 126 centimetres round.\n\nWhat the photograph shows is a mulberry that has had a hard and interesting life. Its short, crooked trunk, hung with ivy, splits into great snaking limbs, one of them bending out almost flat before turning up, and all of it now stands inside a low brick bed with the street sign planted in front. Each redevelopment built around it instead of through it.\n\nCome in late summer, when the fruit falls dark red on the paving.",
       "verified_sources": [
         "https://www.moruslondinium.org/map/pine-tree-way-lewisham/ (Morus Londinium, London Mulberries: black mulberry on Pine Tree Way, Lewisham, on the site of a school building on the 1894 OS map; street access; heritage and notable; height 9 m, girth 126 cm)",
-        "https://moruslondinium.org/research/not-a-pine-tree (Morus Londinium research note, 2016: the Elmira Street / Pine Tree Way mulberry, more than 50 years old, on the corner of Pine Tree Way in the River Mill development of 2007; a Victorian boys' school of the 1860s on the site, the tree probably planted in its playground, about 150 years old)"
+        "https://moruslondinium.org/research/not-a-pine-tree (Morus Londinium research note, 2016: the Elmira Street / Pine Tree Way mulberry, more than 50 years old, on the corner of Pine Tree Way in the River Mill development of 2007; a Victorian boys' school of the 1860s on the site, the tree probably planted in its playground, about 150 years old)",
+        "https://www.moruslondinium.org/map/pine-tree-way-lewisham/ (Morus Londinium survey, largest height 9 m)"
       ],
       "how_to_recognise": "On the corner of Pine Tree Way by its street sign: a low, crooked mulberry trunk hung with ivy, splitting into wide snaking limbs inside a raised brick bed in front of a yellow-brick block of flats.",
       "access": "Free. It stands on the street corner, open at all hours.",
@@ -2854,7 +2856,8 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "height_m": 9
     }
   ]
 }
