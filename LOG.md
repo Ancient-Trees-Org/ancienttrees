@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: the Willow Pond dawn redwood's plaque says 1951
+
+- **Product**: The same reader sent a second photograph of The Willow Pond Dawn Redwood (boston/bos_019): the cemetery's plaque on its trunk, reading "Dawn Redwood ... Planted 1951 ... China". It goes in the gallery behind their wide shot (`strip`), not in the lead spot. The story used to say nobody had published when the tree was planted. It now gives 1951 from the plaque, and the age is set to about 75 years (`age_basis` source). This photo was taken at the trunk, 8 m from the inventory pin, so the pin now uses that GPS fix and is confirmed. That replaces the pin I put back an hour earlier, which was the photo across the pond.
+- Nothing else was waiting: no reports, note checks, feedback, tips, extra photographs or late items. The 37 unheld leads are all from our own account (`mine`). The pin read gave an HTTPError again, with no effect. qa (source), preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-11-29 session: New from visitors no longer links to a page that is not built yet
 
 Hidde saw tiles leading to a 404. The cause: the reader judge wrote a tree into the feed seconds after its verdict, but the tree's page only came with the deploy, 20+ minutes later (bos_019, wrl_001 today; two cancelled deploys made it longer). Now `feed_publish.py` writes a row only once its link opens on the live site (`page_is_live`, only a 404/410 waits), and tell-readers.yml runs it after every deploy so the waiting rows go up then. Test in scripts/test_feed_publish.py. Commit c7ca7a594.

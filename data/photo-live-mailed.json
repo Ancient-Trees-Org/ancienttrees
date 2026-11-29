@@ -3712,6 +3712,15 @@
      "city_slug": "boston",
      "display_name": null,
      "live": "2026-11-29"
+    },
+    {
+     "sighting_id": "cd496438-d44a-48b9-9e11-bb4c037f1057",
+     "tree_id": "bos_019",
+     "tree_name": "The Willow Pond Dawn Redwood",
+     "city": "Boston",
+     "city_slug": "boston",
+     "display_name": null,
+     "live": "2026-11-29"
     }
    ],
    "sent": []

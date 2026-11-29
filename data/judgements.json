@@ -588,6 +588,28 @@
    "agreed": null
   },
   {
+   "id": "sight:cd496438-d44a-48b9-9e11-bb4c037f1057",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Pond Dawn Redwood",
+   "city": "Boston",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "photo": "out/sightings/cd496438-d44a-48b9-9e11-bb4c037f1057.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dawn Redwood (Metasequoia glyptostroboides)"
+   },
+   "verdict": "publish",
+   "reason": "The tree's own plaque on the trunk of the Willow Pond dawn redwood, 8 m from our pin; into the gallery behind the reader's wide shot. Its 'Planted 1951' answers the story's open question, so the story and age now say so, and the pin is confirmed on this fix at the trunk.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

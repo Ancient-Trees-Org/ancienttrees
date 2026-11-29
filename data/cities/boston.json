@@ -1503,13 +1503,16 @@
       "id": "bos_019",
       "name": "The Willow Pond Dawn Redwood",
       "species": "Dawn Redwood (Metasequoia glyptostroboides)",
-      "age_estimate": "not documented",
+      "age_estimate": "about 75 years (planted 1951, by the plaque on its trunk)",
+      "age_min": 75,
+      "age_max": 75,
+      "age_basis": "source",
       "girth_cm": 395,
       "height_m": 28.3,
       "location": {
         "address": "Mount Auburn Cemetery, 580 Mount Auburn St, Cambridge, MA (Willow Pond and Azalea, section 42-F)",
-        "latitude": 42.368586,
-        "longitude": -71.146797,
+        "latitude": 42.368661,
+        "longitude": -71.146806,
         "neighbourhood": "Mount Auburn Cemetery, Cambridge/Watertown"
       },
       "verified_sources": [
@@ -1523,12 +1526,18 @@
       },
       "access": "Mount Auburn Cemetery is open to the public daily, free; gates open about 8 am, closing time varies by season (about 5 pm in winter, 7 pm in summer); check mountauburn.org for current hours. Stay on paths and avenues, no off-path walking over lots.",
       "transport": "MBTA bus 71 or 73 to the cemetery gate on Mount Auburn Street; about 15 to 25 min from Harvard Square.",
-      "location_precision": "approximate",
-      "pin_source": "Mount Auburn Cemetery plant inventory GIS (Flora Mount Auburn, tree-level mapped position, ArcGIS layer 'Trees', checked 2026-09-11). A reader's photograph of 2026-11-29 (sighting fbd22ea4) shows the tree from across Willow Pond, the camera stood 57 m off on the far bank, so the inventory pin stays (BRIEF_READER_JUDGE.md: the photo plainly shows it was taken from far off).",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "cd496438-d44a-48b9-9e11-bb4c037f1057",
+        "moved_m": 8,
+        "date": "2026-11-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by the soft feathery needles, which turn reddish brown and drop in autumn, unlike the evergreens around it. It stands beside Willow Pond near Azalea Path, about 25 metres from the tall Himalayan pine.",
-      "verify_notes": "Cemetery inventory: DBH 49.5 in (=157 in circumference), 93 ft, checked alive 2026-09-24, year recorded 1950. DCR Legacy list: Mount Auburn dawn redwood 156 in circumference, 90 ft, 2022-02-08 (listed city Cambridge). Match within 1 percent in girth and 3 percent in height; there are bigger redwoods on Rosebay Avenue (55.5 in DBH) not in the register, so this one is the register tree by size, flagged as inference. Dawn redwood was only described from China in 1941-44, so this is a very early American planting if the 1950 year is a planting date (inventory field not labelled planting; do not state). PINS: the coordinate is the cemetery's own mapped tree position (inventory section F9, avenue pair 'Willow Pond\\Azalea'); not verified against a visible crown. Last inventory check 2026-09-11, measured 2026-09-24, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied.",
-      "story": "The dawn redwood on the Massachusetts big-tree list is not even the largest dawn redwood in Mount Auburn. The state measured one here in February 2022 at 156 inches round and 90 feet tall, and the cemetery's own plant inventory has a tree beside Willow Pond that matches it within one percent on girth and three on height. Over on Rosebay Avenue, though, the inventory has dawn redwoods bigger still, at 55.5 inches across against this one's 49.5, and none of them is on the state list.\n\nSo the champion is a champion of the register rather than of the ground, which says more about who got measured than about the trees. The pairing with this pond-side trunk rests on its size, since the state names only the cemetery.\n\nIt is a big tree all the same, about 3.95 metres round and 28 metres tall by the inventory's September 2026 figures. Dawn redwood is a deciduous conifer. It loses its soft needles every autumn, after they turn a reddish brown, which sets it apart from the pines and spruces around it for half the year.\n\nNobody has published when it was planted, which matters for a species science only described from living trees in the 1940s. An early date would make it one of the first in the country. If you know the story, tell us. About 25 metres away, by Sedum Path, stands the cemetery's tall Himalayan pine.",
+      "verify_notes": "Cemetery inventory: DBH 49.5 in (=157 in circumference), 93 ft, checked alive 2026-09-24, year recorded 1950. DCR Legacy list: Mount Auburn dawn redwood 156 in circumference, 90 ft, 2022-02-08 (listed city Cambridge). Match within 1 percent in girth and 3 percent in height; there are bigger redwoods on Rosebay Avenue (55.5 in DBH) not in the register, so this one is the register tree by size, flagged as inference. Dawn redwood was only described from China in 1941-44, so this is a very early American planting if the 1950 year is a planting date (inventory field not labelled planting; do not state). PINS: the coordinate is the cemetery's own mapped tree position (inventory section F9, avenue pair 'Willow Pond\\Azalea'); not verified against a visible crown. Last inventory check 2026-09-11, measured 2026-09-24, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied. PLANTING: a reader's photograph of 2026-11-29 (sighting cd496438, taken at the trunk 8 m from the inventory pin) shows the cemetery's plaque on this tree: 'Metasequoia glyptostroboides, Dawn Redwood ... Planted 1951 ... China', a memorial dedication, and a copper accession tag; the story now states 1951 from the plaque (inventory year 1950 is near it).",
+      "story": "The dawn redwood on the Massachusetts big-tree list is not even the largest dawn redwood in Mount Auburn. The state measured one here in February 2022 at 156 inches round and 90 feet tall, and the cemetery's own plant inventory has a tree beside Willow Pond that matches it within one percent on girth and three on height. Over on Rosebay Avenue, though, the inventory has dawn redwoods bigger still, at 55.5 inches across against this one's 49.5, and none of them is on the state list.\n\nSo the champion is a champion of the register rather than of the ground, which says more about who got measured than about the trees. The pairing with this pond-side trunk rests on its size, since the state names only the cemetery.\n\nIt is a big tree all the same, about 3.95 metres round and 28 metres tall by the inventory's September 2026 figures. Dawn redwood is a deciduous conifer. It loses its soft needles every autumn, after they turn a reddish brown, which sets it apart from the pines and spruces around it for half the year.\n\nA plaque on its trunk gives the year it went in, 1951, and names China, where the species comes from. That matters for a tree science only described from living specimens in the 1940s, so this one was planted within a decade of the West meeting it. About 25 metres away, by Sedum Path, stands the cemetery's tall Himalayan pine.",
       "photo": {
         "url": "https://ancienttrees.app/photos/bos_019-the-willow-pond-dawn-redwood.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1541,7 +1550,22 @@
         "contributor_user_id": "p_08293df73d646dc2b1163407",
         "sighting_id": "fbd22ea4-4570-46a8-a4ce-51adcbd45d45",
         "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: Tall conical conifer in rust-brown autumn needles on the bank of a pond, cemetery monuments behind; the tree has no photograph yet. Species seen: deciduous conifer, feathery needles turned russet, fluted reddish trunk, conical crown. Fits the description: a big dawn redwood at the edge of Willow Pond in Mount Auburn, a taller bare conifer beside it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bos_019-the-willow-pond-dawn-redwood-cd496438.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_08293df73d646dc2b1163407",
+          "sighting_id": "cd496438-d44a-48b9-9e11-bb4c037f1057",
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The tree's own plaque on its trunk, taken at the tree 8 m from our pin: 'Metasequoia glyptostroboides, Dawn Redwood, Planted 1951, China', with the cemetery's copper accession tag below. A sign close-up belongs in the gallery behind the reader's wide shot, not as the lead. Species seen: shaggy, fibrous reddish-brown bark of a large conifer trunk; the plaque names Metasequoia glyptostroboides, dawn redwood. Fits the description: a broad trunk with the cemetery's labelled plaque, photographed 8 m from the inventory position by Willow Pond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "bos_020",
