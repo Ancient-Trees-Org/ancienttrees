@@ -136,7 +136,15 @@ struct TabBar: View {
         var off: Double, greyPill: Bool, item: CGFloat
     }
     static let style = Style(glyph: 22, gap: 2, label: 10, weightOn: .bold, weightOff: .semibold,
-                             off: 0.9, greyPill: true, item: 46)
+                             off: 0.9, greyPill: true, item: 50)
+    /// The bar's own inset around the items: 4, so the pill fills 86% of the
+    /// bar's height as Polarsteps' does (Hidde, 2026-11-27: "iets groter en
+    /// breder"; measured on drafts/design-2026-11-26-feed/tabbar-vs-polarsteps.png:
+    /// their pill 86% of the bar's height and 28% of its width, ours was 81% and 26%).
+    /// 4 + 50 + 4 keeps the bar 58 tall, as 6 + 46 + 6 was.
+    static let barInset: CGFloat = 4
+    /// How far the pill reaches past its slot on each side (was 4).
+    static let pillReach: CGFloat = 7
 
     /// An item's glyph: the SF Symbol at 21 points, or the asset drawn at the
     /// same visual size (Material's 24 grid, 26 points across like Android's 26 dp).
@@ -203,7 +211,7 @@ struct TabBar: View {
                                 // reaches 4 into the bar's own padding each side.
                                 Capsule()
                                     .fill(Self.style.greyPill ? Brand.ink.opacity(0.09) : Brand.ground.opacity(0.92))
-                                    .padding(.horizontal, -4)
+                                    .padding(.horizontal, -Self.pillReach)
                                     .shadow(color: .black.opacity(0.06), radius: 3, y: 1)
                                     .matchedGeometryEffect(id: "tab-pill", in: pill)
                             }
@@ -216,7 +224,7 @@ struct TabBar: View {
                     .accessibilityAddTraits(i == selected ? [.isSelected, .isButton] : .isButton)
                 }
             }
-            .padding(6)
+            .padding(Self.barInset)
             // A GREY BAR, not a white one. `.regularMaterial` alone renders
             // nearly white over a pale map, so the pill behind the selected
             // item had nothing to stand out against; the reference bar is
