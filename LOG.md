@@ -20,6 +20,12 @@ Rung 1: one reader photograph (bcn_041, Barcelona pepper tree) waits, but nothin
 - **Product**: The same reader sent a second photograph of The Willow Pond Dawn Redwood (boston/bos_019): the cemetery's plaque on its trunk, reading "Dawn Redwood ... Planted 1951 ... China". It goes in the gallery behind their wide shot (`strip`), not in the lead spot. The story used to say nobody had published when the tree was planted. It now gives 1951 from the plaque, and the age is set to about 75 years (`age_basis` source). This photo was taken at the trunk, 8 m from the inventory pin, so the pin now uses that GPS fix and is confirmed. That replaces the pin I put back an hour earlier, which was the photo across the pond.
 - Nothing else was waiting: no reports, note checks, feedback, tips, extra photographs or late items. The 37 unheld leads are all from our own account (`mine`). The pin read gave an HTTPError again, with no effect. qa (source), preflight (0 problems) and i18ncheck are clean.
 
+## 2026-11-29 session: a younger holm oak in Jephson Gardens, from the Leamington ambassador
+
+- **Product**: The Holm Oak in Jephson Gardens (leamington-spa/lsp_006) is live with the ambassador's photograph, taken this afternoon: a broad evergreen dome on several stems. Pin approximate, a few steps from the stump of the felled 1848 holm oak towards the Parade gate (the council's record puts a much younger holm oak there; the story says we cannot yet tell if this is it). The 1848 oak lead moved to blocked: their other photo shows it as a cut stump with shoots.
+- **Rule** (Hidde: "quite obvious we can use her photos right?"): photos sent in answer to our own ask for photos are the yes; in CLAUDE.md's photo rules.
+- Mails sent on his word: Joanna (the oak is on the map), Dave (sorry, we lost the photos on our side, please send again; feedback 1864 closed `handled`).
+
 ## 2026-11-29 session: inbox read, John thanked, a silent photo drop found
 
 - **Bug found by a reader**: the website's add-a-tree form sends a tree without its photo, and tells nobody, when a picked photo cannot be read or uploaded. The Scarborough reader believed he sent photos with his beech and chestnut; nothing is in the rows, the app, his storage folder or his mails. Recorded as ESC-2026-11-29-contribute-form-drops-a-photo-without-a- (site/src/pages/contribute.astro, `sendPhoto` and the `atDownsize` staging), with its reader line; open, rung 2.

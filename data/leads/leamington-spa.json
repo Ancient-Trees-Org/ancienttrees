@@ -4,12 +4,6 @@
  "note": "Jephson Gardens deepen pass 2026-11-22. Source: Warwick District Council tree directory + 2024 tree-walk leaflet.",
  "leads": [
   {
-   "name": "Holm oak, last of the 1848 Ceremony of Oaks (Jephson Gardens)",
-   "lat": 52.2875,
-   "lng": -1.5325,
-   "why": "Council record (directory_record/17416) calls it the last of the oaks planted at the 1848 Ceremony of Oaks; says a much younger holm oak stands next to it nearer the main gate. Not shown to be a different tree from the lakeside holm oak felled 2025-07-15, so it may be gone. Needs a visit or a dated photo of a standing 1848 holm oak. Leaflet mark 92 points (west half) are 52.2870-52.2876, -1.5321 to -1.5327, unidentified."
-  },
-  {
    "name": "Silver pendant lime (Tilia tomentosa Petiolaris), by the lake path",
    "lat": 52.28767,
    "lng": -1.5331,
@@ -34,6 +28,12 @@
   }
  ],
  "blocked": [
+  {
+   "name": "Holm oak, last of the 1848 Ceremony of Oaks (Jephson Gardens)",
+   "lat": 52.2875,
+   "lng": -1.5325,
+   "reason": "Cut down: the Leamington ambassador went to look on 2026-11-29 and sent a photo of a large cut stump with benches round it by the lake and holm oak shoots at its foot, the same tree as the lakeside holm oak felled 2025-07-15 (blocked below). A stump never ships. Its younger neighbour is live as lsp_006."
+  },
   {
    "name": "Lakeside holm oak, UK Tree of the Year 2023 shortlist (Jephson Gardens)",
    "reason": "Felled by Warwick District Council on 2025-07-15 (basal decay, did not recover from pollarding; seating retained, replacement to be planted nearby), council news 1334 and Warwickshire World. Girth 5 m and about 175 years were its figures. Dead, never ship.",

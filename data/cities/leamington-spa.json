@@ -256,6 +256,51 @@
         "date": "2026-11-29",
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
+    },
+    {
+      "id": "lsp_006",
+      "name": "The Holm Oak in Jephson Gardens",
+      "species": "Holm Oak (Quercus ilex)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Jephson Gardens, Newbold Terrace / The Parade, Royal Leamington Spa (near the lake, a few steps from the stump of the felled 1848 holm oak)",
+        "latitude": 52.2876,
+        "longitude": -1.5322,
+        "neighbourhood": "Sydenham"
+      },
+      "story": "Our Leamington ambassador went looking in November 2026 for the holm oak the council calls the last of the oaks planted at Jephson Gardens' Ceremony of Oaks in 1848, each one for a local or national figure. What stands there now is a broad stump by the lake with a ring of benches round it, and fresh evergreen shoots coming up from its foot. A few steps away the ambassador photographed this one, not as old in their words, but very much alive.\n\nIt is a holm oak, Quercus ilex, the evergreen oak of the Mediterranean. In the photograph several stems climb from one short trunk into a wide dome of dark leaves, a crown that stays green right through a Midlands winter.\n\nThe council's record of the 1848 oak mentions a much younger holm oak next to it, nearer the main gate, that usually carries acorns in autumn. Whether this is that tree we cannot yet say. If you know, tell us.\n\nWe have no measurement or planting date for it, so the page leaves those empty.",
+      "how_to_recognise": "A broad dome of dark evergreen leaves on several stems from one short trunk, beside a path near the lake, a few steps from the cut stump of the old holm oak with its ring of benches.",
+      "verified_sources": [
+        "Royal Leamington Spa ambassador, mail and photograph to Ancient Trees, 2026-11-29",
+        "https://www.warwickdc.gov.uk/directory_record/17416/holm_oak",
+        "https://www.warwickdc.gov.uk/directory/31/trees_in_jephson_gardens"
+      ],
+      "access": "Free, in Jephson Gardens, a public park run by the council; entrances on Newbold Terrace and The Parade.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lsp_006-the-holm-oak-in-jephson-gardens.jpg",
+        "license": "Provided by a reader by mail, with permission",
+        "attribution": null,
+        "status": "approved",
+        "width": 1500,
+        "height": 1600,
+        "taken_month": 11,
+        "note": "Sent by mail by our Royal Leamington Spa ambassador on 2026-11-29 (taken that afternoon, Pixel 8a, no location in the file), in answer to our ask for photos. Looked at before approval: the whole tree in late afternoon sun, a broad dark evergreen dome on several stems from one short trunk, park path and benches around it. Not an open licence: ask before reuse elsewhere. No name printed (their public profile shows only a generated name).",
+        "permission": {
+          "words": "Photos of them would be amazing, whenever you're there. (our mail, 2026-11-22) / There is another holm oak nearby but it's not as old, I'm also attaching a photo. (her reply, 2026-11-29)",
+          "date": "2026-11-29",
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+        }
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "ambassador's account by mail",
+        "date": "2026-11-29",
+        "note": "The mailed photo carries no location. The ambassador says it stands near the felled 1848 holm oak, whose stump by the lake (data/leads/leamington-spa.json, blocked, 52.2878,-1.5318) is in their other photo; the council puts the younger holm oak next to the old one, nearer the main gate (The Parade). Pin placed a few metres from the stump towards the Parade gate; approximate."
+      },
+      "verify_notes": "2026-11-29: the Leamington ambassador's mail answering our question about the 1848 holm oak: \"the huge Holm oak had been cut down, but it's still alive\" (photo: cut stump with seats round it, holm oak shoots at its foot, lake behind) and \"There is another holm oak nearby but it's not as old\" (photo of this tree). Council record 17416 (read 2026-11-29): the 1848 oak is the last of the Ceremony of Oaks; \"The much younger holm oak, next to this one but nearer the main gate usually has acorns in the autumn\". Not shown to be this tree; the story says so."
     }
   ]
 }
