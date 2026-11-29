@@ -10,6 +10,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-11-29 night run: red iOS light read, nothing changed in the product
+
+Rung 2 (health.py exit 1: iOS app red, open app BUG rows). The red iOS runs of 11-28 (13:59Z and 17:56Z) failed on the same two walks, BackKeepsPlaceWalk and CountryStaysWalk, while the run before them (00:20Z) passed on identical iOS source, and the run now on main (22:40Z) has its test and look jobs green (floor job still running at the time of writing). So I read it as the live feed and server profile the walks depend on, not a code regression, and changed no code. If the 22:40Z run ends red, the same two walks are the place to look (Feed tile position after Back, the country row after the list). The three open app BUG rows are Android work (a tree's pin set on the map when adding, editing a tree after adding, the draft kept on the account); they need an Android build and a server table, neither possible on this runner, so they wait for a session. Own research is paused, sourcing is paused while mail batches wait, the reader backlog is clear, so no tree work was available. For Hidde: nothing new.
+
 ## 2026-11-28 night run, third attempt: New York enrichment, access closed on four trees
 
 - Ran the New York enrichment pass (20 trees). Four got a concrete access line from the site's own page: the Richmond Town catalpa (hours by season), the two Brooklyn Botanic Garden trees (adult ticket price and hours), the Riis Beeches (Maple Grove Cemetery gate hours). Preflight 0 problems. The other 16 gaps (pins, registers, measurements, seasons) stayed open and are dead ends for 90 days; the agent did not open the phenology files, so the six season gaps were not examined rather than judged empty.
