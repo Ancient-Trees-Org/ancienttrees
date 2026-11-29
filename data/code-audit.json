@@ -1414,7 +1414,8 @@
    "first_seen": "2026-11-29",
    "status": "open",
    "found_by": "reader",
-   "reader_line": "When a photo you add on the website can't be sent, the form now tells you, so a photo no longer goes missing without a word"
+   "reader_line": "When a photo you add on the website can't be sent, the form now tells you, so a photo no longer goes missing without a word",
+   "test": "check_the_contribute_form_never_drops_a_photo_silently"
   },
   {
    "id": "ESC-2026-11-29-removing-a-tree-from-collected-did-not-s",

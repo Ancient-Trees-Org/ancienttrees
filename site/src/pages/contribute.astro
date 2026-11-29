@@ -308,14 +308,20 @@ const headExtra = ldScript(graph);
       if (!files.length) return;
       pname.textContent = 'Reading them...';
       var left = files.length;
+      var unread = 0;
       files.forEach(function(pf) {
         (window.atPhotoDate || function(x, cb) { cb(null); })(pf, function(taken) {
           window.atDownsize(pf, 1600, function(blob) {
             if (blob && staged.photos.length < MAX_PHOTOS) {
               staged.photos.push(blob); staged.names.push(pf.name);
               staged.months.push(taken ? parseInt(taken.slice(5, 7), 10) : null);
+            } else if (!blob) { unread++; }
+            if (--left === 0) {
+              pfile.value = ''; show();
+              if (unread) {
+                pname.textContent = (pname.textContent ? pname.textContent + '. ' : '') + 'A photo could not be read, try another.';
+              }
             }
-            if (--left === 0) { pfile.value = ''; show(); }
           });
         });
       });
@@ -413,6 +419,15 @@ const headExtra = ldScript(graph);
       });
     }
     sendAll(0, function() {
+      // A photo that did not go up is never dropped without a word (bug of
+      // 2026-11-29, a Scarborough reader): the first press stops and says so,
+      // pressing again sends the words without it.
+      if (paths.length < staged.photos.length && !window.__sgSendWithout) {
+        window.__sgSendWithout = true;
+        inFlight = false; btn.disabled = false; btn.textContent = 'Send it in';
+        note.textContent = 'A photo could not be sent. Press send again to send without it, or try once more in a moment.';
+        return;
+      }
       if (paths.length) body.photo = paths[0];
       if (paths.length > 1) body.extra_photos = paths.slice(1);
       if (sentMonths[0]) body.photo_month = sentMonths[0];
