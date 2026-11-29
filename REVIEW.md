@@ -18,6 +18,24 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29
+
+Web half: the last 24 hours were data-only commits (New York enrichment access lines, the Buddha Head Fig reader photograph at Ayutthaya, mail logs, run health); no code or page templates changed. The four WARNs of 2026-11-28 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
+
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (thirteenth review; public copy never narrates process). Also in api/trees.json and the miami.gpx and key-west.gpx files.
+- WARN site/dist/explore.html "Each pin opens a tree with its age, its species, why it is worth the walk..." (twenty-third review).
+- WARN site/dist/contribute.html "verified against independent sources" (thirty-fourth review; false since 2026-10-12).
+- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (fourteenth review; hard rule 2). Also in api/browse.json.
+
+App half (iPhone SE: profile, refused, review-ask, search, signin-email, signin): looked at all six.
+
+- NOTE APP signin-email.png is pixel-identical to signin.png (the three-button sheet, no email field), so the screen named "signin-email" is not being reached by the sweep; a session to check the sweep step, since the email form goes unseen.
+- NOTE APP profile.png (Settings): "Ancient Trees Plus" sits under the HELP heading beside Send feedback and Rate the app; a paid offer under Help reads as support, not an offer. A session to judge the grouping.
+- NOTE APP signin.png: titled "Sign in to keep this one" over a bare map with no tree in view, so "this one" has no referent in the sweep state; fine if it only opens from a tree, a session to confirm.
+- NOTE APP search.png: the system "Speed up your typing" keyboard tip covers the lower half, a simulator artefact, not the app's.
+
+---
+
 ## 2026-11-28
 
 Web half: the last 24 hours were reader-judge work (Katikati ambassador, a spring photograph in the Waldmüllerpark Wingnuts' gallery, the Brockwell Oak lead), digests and run logs. vienna.html and london.html hold no em dashes; the Vienna reader photo carries its "Provided by a reader" licence and no name. The four WARNs of 2026-11-27 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
