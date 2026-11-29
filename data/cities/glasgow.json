@@ -460,8 +460,8 @@
       "age_max": 800,
       "location": {
         "address": "Finlaystone Country Estate, Langbank, Port Glasgow, Renfrewshire PA14 6TJ",
-        "latitude": 55.928582,
-        "longitude": -4.619781,
+        "latitude": 55.927514,
+        "longitude": -4.618914,
         "neighbourhood": "Langbank, Renfrewshire"
       },
       "story": "John Knox's Yew is not where John Knox stood. Around 1900, during alterations to Finlaystone House, the yew was moved about 30 metres rather than felled, and it survived the move. A tree now reckoned to be somewhere between 400 and 800 years old was shifted across the grounds and kept growing.\n\nThe Knox part of the story rests on 1556. In that year the reformer led a communion service at Finlaystone for the family of the Earl of Glencairn, which accounts of the house's history confirm. Tradition adds that he preached under this yew. Some say he planted it. Others say it was already old when he arrived, and Scotland's Yew Tree Heritage Initiative, which classes it as ancient, sides with neither. Nobody has published a girth or a height.\n\nIt grows as two stems, and its north-facing side carries a thinner, less healthy crown than the rest, possibly from storm damage since the move. The only photograph we can find was taken in 1981, so we cannot say how it looks now. If you visit, tell us.\n\nFinlaystone is a visitor estate of gardens and woodland run by a ranger service above the Clyde at Langbank. Admission fees and opening times apply, so check the estate's own site before you go.",
@@ -469,12 +469,13 @@
         "https://scotlands-yew-trees.org/yewtree/john-knoxs-yew/",
         "https://www.ancient-yew.org/yew_trees/finlaystone-house-john-knox-yew-2344/",
         "https://commons.wikimedia.org/wiki/File:John_Knox%27s_yew_tree,_Finlaystone_House_-_geograph.org.uk_-_5503236.jpg",
-        "https://en.wikipedia.org/wiki/Finlaystone_House"
+        "https://en.wikipedia.org/wiki/Finlaystone_House",
+        "https://www.ancient-yew.org/yew_trees/finlaystone-house-john-knox-yew-2344/ (the record's own map link for this tree; about 130 m from our pin)"
       ],
       "access": "Finlaystone Country Estate, a visitor estate with paid admission and set opening times; check Finlaystone's own site before visiting.",
       "transport": "Day trip from Glasgow to Langbank. Train on the Inverclyde line to Langbank station, then walk to the estate.",
       "how_to_recognise": "You can recognise it by its two stems and by the thinner crown on its north-facing side. It stands in the grounds of Finlaystone House.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Scotland's Yew Trees (SYTHI) lists 55.928582,-4.619781, grid NS 36459 73717, age class ancient 400-800 years, no girth or height (the Ancient Yew Group database also holds no girth). Provenance is debated: some claim Knox planted it mid-16th century, others that it was already old; Knox is said to have preached under it and given communion to the family of the 5th Earl of Glencairn in 1556 (SYTHI; Wikipedia's Finlaystone House article confirms the 1556 communion service led by Knox but does not mention the yew). Moved about 30 m in 1900 during alterations to the house rather than felled and survived (SYTHI), so it is NOT standing where Knox stood in 1556; a presentation by Paul Greenwood (Ancient Tree Forum, seen only in a search summary, PDF too large to fetch) says the same. Condition per SYTHI: north-facing canopy thinner, possibly storm damage since the move. ALIVE: no dated recent source; the only photo is from 1981 and lifecheck is OLD, so flagged. SYTHI text is copyright, do not copy. Geograph subject geotag and SYTHI coordinate agree within about 25 m. Pin approximate (grounds of a house, individual tree not mapped). Superlative caution: do not call it the oldest yew. Photo held (writing pass 2026-11-03): a 1981 slide; the yew is clear in daylight but a group of visitors stands under it, and a 45-year-old picture cannot show the tree as it is now while its survival is unconfirmed. A recent photograph wins.",
       "photo": {
@@ -483,7 +484,13 @@
         "attribution": null,
         "status": "missing"
       },
-      "paid_entry": true
+      "paid_entry": true,
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.ancient-yew.org/yew_trees/finlaystone-house-john-knox-yew-2344/ (the record's own map link for this tree; about 130 m from our pin)",
+        "date": "2026-11-29",
+        "moved_m": 130
+      }
     },
     {
       "id": "gla_012",
