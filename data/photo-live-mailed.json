@@ -3700,6 +3700,21 @@
      "mailed": "2026-11-29"
     }
    ]
+  },
+  "p_08293df73d646dc2b1163407": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "fbd22ea4-4570-46a8-a4ce-51adcbd45d45",
+     "tree_id": "bos_019",
+     "tree_name": "The Willow Pond Dawn Redwood",
+     "city": "Boston",
+     "city_slug": "boston",
+     "display_name": null,
+     "live": "2026-11-29"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

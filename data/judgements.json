@@ -566,6 +566,28 @@
    "agreed": null
   },
   {
+   "id": "sight:fbd22ea4-4570-46a8-a4ce-51adcbd45d45",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Pond Dawn Redwood",
+   "city": "Boston",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "photo": "out/sightings/fbd22ea4-4570-46a8-a4ce-51adcbd45d45.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 57,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dawn Redwood (Metasequoia glyptostroboides)"
+   },
+   "verdict": "publish",
+   "reason": "Dawn redwood in russet autumn needles on the bank of Willow Pond, Mount Auburn; species and setting fit, first photograph of bos_019. Taken from across the pond, so the cemetery's mapped pin stays.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

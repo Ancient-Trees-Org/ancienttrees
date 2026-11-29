@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: first photograph of the Willow Pond dawn redwood
+
+- **Product**: A reader's photograph is now the lead image of The Willow Pond Dawn Redwood (boston/bos_019, Mount Auburn Cemetery), which had no photograph before. It shows the tree in russet autumn needles on the bank of Willow Pond and is filed under November. The photo was taken from across the pond, so the camera's position (57 m off, on the far bank) is not the tree's. `sightings_publish.py` had moved the pin there automatically; I put back the cemetery's own inventory pin (approximate) and wrote down why in `pin_source`, following the brief's rule for a photo plainly taken from far off. The reader gets the usual "it is on the page" mail.
+- There were no open reports, note checks, feedback rows, tips, extra photographs or waiting leads, and nothing a reader sent has waited over 24 hours.
+
 ## 2026-11-29 reader judge: the churchyard yew of Warlingham is live
 
 - **Product**: A reader's yew from the churchyard of All Saints', Warlingham in Surrey is live as The Churchyard Yew of Warlingham (warlingham/wrl_001). It is a new one-tree place, so it has no place page. The pin is the reader's GPS fix and is confirmed. The photo shows a broad dark crown over the headstones and is filed under November. The app called it "near Tandridge", but that was the app's guess at the place: the photo was taken about 8 km north of our Tandridge Yew, so it is a different tree. The Ancient Yew Group records two ancient male yews in this churchyard (673 cm and 513 cm), and the photo does not show which one this is. So no `girth_cm` is set, and the story names both and asks visitors which one it is. The reader's 2,400 years and six metres of girth are stated as theirs.
