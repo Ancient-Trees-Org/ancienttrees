@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: the Warlingham yew reader is our ambassador, and the page names their tree
+
+- **Product**: The reader who sent The Churchyard Yew of Warlingham (warlingham/wrl_001) replied by mail (feedback 1889). They are glad to be ambassador for Warlingham, so the badge is granted. They say their tree is the older yew, the one with the hollow trunk, and that the other yew, nearer the road, stood behind them. So it is the Ancient Yew Group's tree south-east of the church, and the page now says so. `girth_cm` is 673 from that record (1999, at the ground). The recognition line describes the hollow, splitting trunk. They also say the 2,400 years is not their own figure but The Conservation Foundation's 1998 dating, and they attached a photo of it. The story, intro, place texts and FAQ now give the figure that way, as they report it. The attached photo is only in the mailbox and this run has not seen it.
+- The standard "Looking after Warlingham" mail did not go out, because this runner has no mail credentials. No workflow runs `--welcome-missing`, so a session with mail credentials should run `python3 scripts/ambassador.py --welcome-missing --send`, or simply send the draft below, which welcomes them.
+- Nothing else was waiting: no photographs, reports, note checks, tips or further frames. The 37 unheld leads are our own (`mine`) or the retired Nara trees. qa (source), preflight (0 problems) and i18ncheck are clean.
+- **For Hidde:** they ask whether they can add more photos tomorrow. A suggested answer (yes, with the app's camera button or the web form, and a photo of the road yew is welcome) is in drafts/reply-reader-1889-2026-11-29.md. The row is closed `needs_hidde`.
+
 ## 2026-11-29 night run: rung 2, the failed deploy fixed
 
 The deploy was red on the Leamington holm oak (lsp_006). Its photograph carried GPS in its EXIF, and the feed refused it because the photo had no `source`. I stripped the EXIF and set `source: "mail"`. Preflight is clean and the fix is pushed. I could not run qa.py here because there is no site build in the runner, so deploy.yml is the check. Still open: 1 web and 2 app BUG rows in data/code-audit.json, not touched yet.
