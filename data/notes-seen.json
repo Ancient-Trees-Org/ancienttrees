@@ -127,5 +127,21 @@
    "why": "a test line, no words about the tree (spam)",
    "on": "2026-11-17"
   }
+ ],
+ "moved": [
+  {
+   "code": "p_2d57f02847d77aa9cc40c5a1",
+   "from": "thm_001",
+   "to": "var_001",
+   "why": "the note describes the Varese cedar of Lebanon, not the Bavarian oak",
+   "on": "2026-11-29"
+  },
+  {
+   "code": "p_43296b4149990a775a24a4a6",
+   "from": "mex_006",
+   "to": "mex_011",
+   "why": "the note describes El Sargento (died 1969), not the living San Fernando tree",
+   "on": "2026-11-29"
+  }
  ]
 }

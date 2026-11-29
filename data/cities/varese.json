@@ -44,7 +44,7 @@
       "verified_sources": [
         "Italy's register of monumental trees (Alberi monumentali d'Italia, MASAF), entry 'Cedro del Libano', Cedrus libani, height 34 m, 36 m from the reader's photograph"
       ],
-      "story": "Italy keeps a national register of its monumental trees, and Varese, the garden city at the foot of the Alps between Lake Maggiore and Lake Como, has several. A reader sent us this one, and the register lists a Lebanon cedar here, 34 metres tall.\n\nThe photograph shows a tree that has outgrown its garden. Several trunks rise together from the lawn and carry a dark, tiered crown so broad that it fills the frame from side to side, the layered branches stepping out in the flat shelves that make a cedar of Lebanon recognisable from far away. At its foot a low fence keeps people off the roots, and in front of it the garden has set out benches, information boards and a white bench painted with a red heart, all facing the tree as if it were a stage.\n\nCedars of Lebanon came to Italy's gardens from the mountains of the eastern Mediterranean, and in the parks of Lombardy's villas some of the first plantings have grown into giants like this one. We do not know when this one was planted; the boards in front of it may say, and if they do, tell us here.\n\nSit on the heart bench and look up.",
+      "story": "Italy keeps a national register of its monumental trees, and Varese, the garden city at the foot of the Alps between Lake Maggiore and Lake Como, has several. A reader sent us this one, and the register lists a Lebanon cedar here, 34 metres tall.\n\nThe photograph shows a tree that has outgrown its garden. Several trunks rise together from the lawn and carry a dark, tiered crown so broad that it fills the frame from side to side, the layered branches stepping out in the flat shelves that make a cedar of Lebanon recognisable from far away. At its foot a low fence keeps people off the roots, and in front of it the garden has set out benches, information boards and a white bench painted with a red heart, all facing the tree as if it were a stage.\n\nCedars of Lebanon came to Italy's gardens from the mountains of the eastern Mediterranean, and in the parks of Lombardy's villas some of the first plantings have grown into giants like this one. A reader tells us this one was planted in 1859, which would make it about 167 years old; the register gives no date.\n\nSit on the heart bench and look up.",
       "found_by_reader": {
         "sighting_id": "ecbeb1a2-03b5-4ec4-b19c-4772926d63eb",
         "date": "2026-11-23"
@@ -58,7 +58,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-23 reader judge: sent by a reader (ecbeb1a2-03b5-4ec4-b19c-4772926d63eb, through the app). Photograph viewed: a vast cedar of Lebanon on a lawn, its dark tiered crown far wider than the garden fence around its foot, benches and information boards in front, blue sky, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree near Como', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-23 reader judge: sent by a reader (ecbeb1a2-03b5-4ec4-b19c-4772926d63eb, through the app). Photograph viewed: a vast cedar of Lebanon on a lawn, its dark tiered crown far wider than the garden fence around its foot, benches and information boards in front, blue sky, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree near Como', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs. 2026-11-29: a reader's tree note written under St. Wolfgang's Oak (thm_001) describes this cedar ('a cedar of Lebanon, in Varese', planted 1859); moved here (tree_notes.py --move) and the date added as theirs.",
       "photo": {
         "url": "https://ancienttrees.app/photos/var_001-great-cedar-of-varese.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -113,7 +113,11 @@
           "sighting_id": "23ce27a5-b254-49a5-8753-5efb5a8e8e7d",
           "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The Great Cedar of Varese from across the lawn, whole crown in frame; a further view beside the lead from the same reader. Species seen: cedar: dark blue-green tiered sprays on several trunks, broad flat-topped crown. Fits the description: several trunks inside a low fence, information boards and the white bench with a red heart in front on the lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "age_estimate": "about 167 years (planted in 1859, by a reader's account)",
+      "age_min": 167,
+      "age_max": 167,
+      "age_basis": "source"
     },
     {
       "id": "var_002",

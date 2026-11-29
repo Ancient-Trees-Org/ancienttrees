@@ -11,6 +11,9 @@ read them afterwards. This is that reader.
   python3 scripts/tree_notes.py --hide <code> <tree_id> "<why>"
                                                  take one down (hidden=true; the person
                                                  still sees and can edit their own)
+  python3 scripts/tree_notes.py --move <code> <from_tree> <to_tree> "<why>"
+                                                 a note written under the wrong tree goes
+                                                 under the one it is about (2026-11-29)
   python3 scripts/tree_notes.py --show <code> <tree_id>
                                                  put it back
   python3 scripts/tree_notes.py --count          one line for the digest
@@ -166,6 +169,35 @@ def set_hidden(code, tree_id, hidden, why=""):
     return 0
 
 
+def move(code, from_tree, to_tree, why=""):
+    """Put a note under the tree it is about (Hidde, 2026-11-29: "kunnen we
+    die verplaatsen naar de juiste?", the Varese cedar written under a
+    Bavarian oak). Refused when the writer already has a note on the target,
+    since a person keeps one note per tree."""
+    uid = people.uid(code)
+    if not uid:
+        print(f"tree notes: no account behind code {code}")
+        return 1
+    if to_tree not in tree_names():
+        print(f"tree notes: no published tree {to_tree}")
+        return 1
+    there = supa(f"/rest/v1/tree_notes?select=tree_id&user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(to_tree)}")
+    if there:
+        print(f"tree notes: {code} already has a note on {to_tree}; nothing moved")
+        return 1
+    q = f"/rest/v1/tree_notes?user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(from_tree)}"
+    if not supa(q.replace("tree_notes?", "tree_notes?select=tree_id&")):
+        print(f"tree notes: {code} has no note on {from_tree}")
+        return 1
+    supa(q, "PATCH", {"tree_id": to_tree})
+    doc = load_seen()
+    doc.setdefault("moved", []).append({"code": code, "from": from_tree, "to": to_tree,
+                                        "why": why[:200], "on": datetime.date.today().isoformat()})
+    save_seen(doc)
+    print(f"tree notes: {code}'s note moved from {from_tree} to {to_tree}")
+    return 0
+
+
 def count():
     r = rows()
     live = [x for x in r if not x.get("hidden")]
@@ -215,6 +247,9 @@ def main():
     if "--show" in a:
         i = a.index("--show")
         return set_hidden(a[i + 1], a[i + 2], False)
+    if "--move" in a:
+        i = a.index("--move")
+        return move(a[i + 1], a[i + 2], a[i + 3], a[i + 4] if len(a) > i + 4 else "")
     if "--count" in a:
         return count()
     if "--noted" in a:

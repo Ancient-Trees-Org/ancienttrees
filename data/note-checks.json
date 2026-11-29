@@ -77,8 +77,8 @@
    "updated_at": "2026-11-23T10:55:57+00:00",
    "flagged": "2026-11-29T09:21:52",
    "status": "closed",
-   "outcome": "holds",
-   "what": "The note describes the Varese cedar we already map; it belongs there, not to this oak. Not on the hide list, so it stays; asked Hidde whether such notes may be hidden.",
+   "outcome": "fixed",
+   "what": "Note moved to the Varese cedar it describes (var_001), whose page now gives the reader's 1859.",
    "closed": "2026-11-29"
   },
   "p_60ec57a96e4f27d4f6d47a15|shf_002": {
@@ -142,8 +142,8 @@
    "updated_at": "2026-11-17T02:36:17+00:00",
    "flagged": "2026-11-29T09:21:52",
    "status": "closed",
-   "outcome": "holds",
-   "what": "The note is about El Sargento in Chapultepec; the story already says so and that this tree is alive (2025 register).",
+   "outcome": "fixed",
+   "what": "Note moved to El Sargento (mex_011), the dead ahuehuete it describes.",
    "closed": "2026-11-29"
   },
   "p_dc0896ccc090a0d74571d474|stb_010": {
@@ -222,6 +222,19 @@
    "status": "closed",
    "outcome": "fixed",
    "what": "The register's own figures disagree; the story says so and gives the reader's doubt (2026-11-16).",
+   "closed": "2026-11-29"
+  },
+  "p_43296b4149990a775a24a4a6|mex_011": {
+   "tree_id": "mex_011",
+   "city": "mexico-city",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-11-17T02:36:17+00:00",
+   "flagged": "2026-11-29T12:50:03",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "El Sargento's page already says it died in 1969; the note agrees.",
    "closed": "2026-11-29"
   }
  }

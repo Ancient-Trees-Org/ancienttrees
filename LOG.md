@@ -72,11 +72,14 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - No open reports, note checks, feedback or tips. Every other waiting lead in _sightings.json is our own (`mine`), never auto-published.
 - qa source checks clean, preflight 0 problems, i18ncheck clean.
 
+## 2026-11-29 session: notes written under the wrong tree now move to the right one
+
+- On Hidde's word ("kunnen we die verplaatsen naar de juiste?") `tree_notes.py --move <code> <from> <to> "why"` moves a note under the tree it describes, refused when the writer already has a note there. Moved two: the Varese cedar note from St. Wolfgang's Oak to the Great Cedar of Varese (var_001, whose page now gives the reader's planting year, 1859), and the "died in 1969" note from the living San Fernando ahuehuete to El Sargento (mex_011). The rule is in BRIEF_READER_JUDGE.md "Notes that doubt a tree", so the reader judge does this itself from now on.
+
 ## 2026-11-29 session: a note that doubts a tree now starts an investigation
 
 - **New**: `scripts/note_checks.py` reads every reader's note for doubt (wrong trunk, wrong place, dead, another species, a wrong fact, "not special") in seven languages. A doubting note wakes the reader judge (reader_poll.py), which handles it like a report (BRIEF_READER_JUDGE.md "Notes that doubt a tree"); open over 24 hours rings in reader_backlog.py and so health.py. Ledger data/note-checks.json (codes and our summary only). Tests: scripts/test_note_checks.py. "Not special" alone never removes a tree: two signals, or one plus a photo of a small tree, and it is scored again.
 - **First sweep, 117 notes, 17 doubting, all closed**: 9 had already been handled by earlier runs (Blaise pins, Tree of Life, Deusto, Gülhane, the two Ciutadella trunks). New fixes: Amsterdam's Entrepothof poplar now gives both datings, the city's 1930 and the 1880s a reader found in the national register (English and Dutch). Setúbal's pepper keeps its name (the ICNF register says Schinus molle) and its pin (the reader's GPS is 13 m off), and the address now also names the Parque Infantil 1.º de Maio. The Finsbury Circus pagoda tree gets a recognition line. Bishops Knoll: the reader's grid reference lands 12 m from our pin.
-- **For Hidde**: the note on St. Wolfgang's Oak describes the Varese cedar. It is not on the closed hide list, so it stays.
 
 ## 2026-11-29 session: the black poplar by the Lune live; "near <place>" names no longer hold a reader's tree
 
