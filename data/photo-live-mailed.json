@@ -3576,7 +3576,17 @@
   },
   "p_2b760ccfef19d83856c999e0": {
    "last": "2026-11-29",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0cc2df25-f0dc-4cdc-9ab3-926cde77988d",
+     "tree_id": "bcn_041",
+     "tree_name": "The Pepper Tree of Carrer Joaquim Blume",
+     "city": "Barcelona",
+     "city_slug": "barcelona",
+     "display_name": null,
+     "live": "2026-11-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "3d6a6a78-0674-4c6c-814c-6fa5bf2364a3",

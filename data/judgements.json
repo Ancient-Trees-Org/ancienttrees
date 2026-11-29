@@ -610,6 +610,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0cc2df25-f0dc-4cdc-9ab3-926cde77988d",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Pepper Tree of Carrer Joaquim Blume",
+   "city": "Barcelona",
+   "species": "Longleaf Pepper Tree (Schinus longifolia)",
+   "photo": "out/sightings/0cc2df25-f0dc-4cdc-9ab3-926cde77988d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 24,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Longleaf Pepper Tree (Schinus longifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Pepper tree leaning over the Joaquim Blume walkway with the city's register plaque at its foot, 24 m from our pin; species and setting match; the tree's first photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

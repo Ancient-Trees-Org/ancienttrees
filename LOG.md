@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: Barcelona's Joaquim Blume pepper tree gets its first photograph
+
+A reader's app photograph of The Pepper Tree of Carrer Joaquim Blume (bcn_041) is the tree's lead photograph now. Before, the page had none. The photo shows the leaning trunk and weeping crown over the walkway at the foot of Montjuïc, with the city's register plaque at its foot. It was taken 24 m from our confirmed register pin, so the pin stays, and the photo is filed under November. The reader was mailed through sightings_publish. The photo has no further frames, and no reports, note checks, feedback or tips are open. The 37 leads in _sightings.json still marked `lead` are all our own account's test photographs (`mine: true`), never reader work, so they were left alone. Preflight shows 0 problems; qa and i18ncheck are clean.
+
 ## 2026-11-29 night run (18:09 window): rung 2, one web bug row closed
 
 Rung 1: one reader photograph (bcn_041, Barcelona pepper tree) waits, but nothing is over 24h, so it stays with the reader judge. Rung 2: health shows 1 web and 3 app BUG rows open. Closed the web one (card ages "9550" beside "3,350"): the comma fix was already on main (9adaade2e), and I made the sentence-figure path of `ageShort` format with the comma too (site/src/lib/age-short.ts). Preflight 0 problems. The remaining app rows are Android or iOS screen work (edit a tree you added, the draft on the account, the empty species message under the tab bar). They need an emulator or Xcode, which this runner does not have, so I left them. No trees added this window: own research is paused and READY is 0.
