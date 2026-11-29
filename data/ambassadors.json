@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-11-28T03:42Z",
+  "synced": "2026-11-29T00:28Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -518,6 +518,15 @@
       "public": true,
       "since": "2026-11-28",
       "display_name": "Philip S.",
+      "profile_public": true
+    },
+    {
+      "user_id": "f36e772a-72c9-427b-b3fe-8896208135da",
+      "place_slug": "waipoua-forest",
+      "place_name": "Waipoua Forest",
+      "public": true,
+      "since": "2026-11-29",
+      "display_name": "Madeleine W.",
       "profile_public": true
     },
     {
@@ -2827,6 +2836,16 @@
         "The Roped Black Locust of the Ciutadella"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_5a515e0f132d13f33cc32d58",
+      "place_slug": "waipoua-forest",
+      "place_name": "Waipoua Forest",
+      "date": "2026-11-29",
+      "trees": [
+        "Tāne Mahuta",
+        "Te Matua Ngahere"
+      ]
     }
   ],
   "requested": [
@@ -4663,6 +4682,14 @@
         "kti_001"
       ],
       "since": "2026-11-28",
+      "mailed": []
+    },
+    "waipoua-forest": {
+      "trees": [
+        "wai_001",
+        "wai_002"
+      ],
+      "since": "2026-11-29",
       "mailed": []
     }
   }
