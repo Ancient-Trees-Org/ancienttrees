@@ -1843,6 +1843,10 @@
       "Gyrmen",
       "Gŭrmen"
     ],
+    "gavardo": [
+      "Gavardum",
+      "Gaàrt"
+    ],
     "gdansk": [
       "Danzig",
       "Danzica",
@@ -2859,6 +2863,15 @@
     ],
     "lampang": [
       "Lampangas"
+    ],
+    "lancaster": [
+      "City of Lancaster",
+      "Cité de Lancastre",
+      "Città di Lancaster",
+      "Cidade de Lancaster",
+      "Lancaster Şehri",
+      "Lankastera",
+      "Dinas Caerhirfryn"
     ],
     "langwarrin": [
       "Langwarrin Flora and Fauna reserve"
@@ -6192,6 +6205,7 @@
     "fulufjallet": "Fulufjället National Park",
     "galenbeck": "Galenbeck",
     "garmen": "Garmen",
+    "gavardo": "Gavardo",
     "gdansk": "Gdańsk",
     "geashill": "Geashill",
     "geelong": "Geelong",
@@ -6384,6 +6398,7 @@
     "lafayette-louisiana": "Lafayette, Louisiana",
     "lake-waikaremoana": "Lake Waikaremoana",
     "lampang": "Lampang",
+    "lancaster": "City of Lancaster",
     "lanercost": "Lanercost",
     "langwarrin": "Langwarrin",
     "lansing": "Lansing, Michigan",
