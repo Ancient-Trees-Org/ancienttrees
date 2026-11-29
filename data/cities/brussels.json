@@ -1657,6 +1657,14 @@
         "sighting_id": "e4cfea4f-5e7b-4793-a06a-3e1a631f76bf",
         "taken_month": 11,
         "note": "Photographed by a reader and sent to Ancient Trees (through the app); viewed and approved on 2026-11-24: a broad tree whose two trunks fork low, alone on an open lawn, its whole crown gold with autumn leaves shaped like a tulip tree's, a path and woods behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "October to November: the whole crown turns clear yellow",
+        "kind": "colour"
       }
     }
   ],

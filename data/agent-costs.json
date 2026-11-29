@@ -1,6 +1,9 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-11-29": [
+      {"date": "2026-11-29", "kind": "verify", "target": "enrich: edinburgh+brussels+dublin+brisbane+paris+malaga+vienna", "tokens": 94000, "trees": 0, "note": "enrichment of 10 trees: 6 improved (2 register links, 1 register id, 2 best_time, 1 source); Edinburgh, Dublin, Malaga unchanged; vie_062 pin refused for lack of a source URL"}
+    ],
     "2026-11-28": [
       {"date": "2026-11-28", "kind": "write", "target": "page intros: 8 species", "tokens": 95000, "trees": 0, "note": "page gaps: species intros American Beech, Apple, Aleppo Oak, Yellow Buckeye, Willow (Salix sp.), Torrey Pine, Til / Stinkwood, Scarlet Oak; Arnold Arboretum skipped again (a second intro would split one arboretum into two pages; needs the bos_030-038 addresses unified with the existing intro's key); Prefargier false gap fixed in pagegaps.py (parks keyed on the city file slug, not slugify of 'Latena'); no trees; estimate"},
       {"date": "2026-11-28", "kind": "write", "target": "page intros: 9 species", "tokens": 70000, "trees": 0, "note": "page gaps, second batch: species intros Portuguese Oak, Oriental Cork Oak, Northern Catalpa, Mulberry (Morus sp.), Lemon-scented Gum, Japanese Umbrella Pine, Hoop Pine, Green Ash, Great Basin Bristlecone Pine, each from its own three live trees; Arnold Arboretum skipped (address mismatch, Hidde's call); no trees; estimate"}

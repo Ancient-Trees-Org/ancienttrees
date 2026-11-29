@@ -2618,7 +2618,10 @@
       "how_to_recognise": "Just inside the garden railings by a gate opposite the Pharmacie Cuvier: a tall oak on a single straight dark trunk, a small label at its foot behind a low hooped railing, its wide crown reaching out over the gate.",
       "access": "Free, in the Jardin des Plantes, open daily; it stands just inside the railings by the gate.",
       "story": "A reader sent us this bur oak from just inside the railings of the Jardin des Plantes, by a gate opposite the Pharmacie Cuvier, and gave it 215 years.\n\nBur oak, Quercus macrocarpa, is a tree of the North American prairies and river valleys, named for the shaggy, fringed cups of its acorns, among the largest of any oak on that continent. Here it stands in the old royal garden of medicinal plants that became the national natural history museum, a long way from home.\n\nThe reader photographed it in November, bare, which is when its shape shows best. A single dark, straight trunk rises past the garden wall before breaking into a wide fan of heavy limbs that reach out over the shrubs and across the gate towards the street. A small label stands in the fallen leaves at its foot, behind a low hooped railing, and the tall stone apartment buildings of the Latin Quarter fill the view behind it.\n\nThe garden's own green label on its trunk, photographed by a reader, names it an Arbre historique and says it was planted in 1811, which fits the reader's 215 years. We do not know its girth yet; if you have measured it, tell us here.\n\nCome back in summer for the big lobed leaves, and in autumn look on the path for acorns in their fringed cups.",
-      "verified_sources": [],
+      "verified_sources": [
+        "https://www.internationaloaksociety.org/content/ordinary-very-special-quercus-macrocarpa-paris",
+        "https://www.jardindesplantesdeparis.fr/fr/les-arbres-remarquables-du-jardin-des-plantes"
+      ],
       "found_by_reader": {
         "sighting_id": "1da9fe2d-d3b4-4ee8-9e85-287491efb629",
         "date": "2026-11-22"
@@ -2676,7 +2679,11 @@
         }
       ],
       "age_min": 215,
-      "age_max": 215
+      "age_max": 215,
+      "official_register": {
+        "name": "Arbres remarquables du Jardin des Plantes (Museum national d'Histoire naturelle)",
+        "url": "https://www.jardindesplantesdeparis.fr/fr/les-arbres-remarquables-du-jardin-des-plantes"
+      }
     },
     {
       "id": "par_077",
@@ -2695,7 +2702,8 @@
       "access": "Free, Jardin des Plantes open daily.",
       "story": "A reader who has been sending us the old trees of the Jardin des Plantes one by one added this plane and gave it about 241 years. Then they photographed the label at its foot, and the garden agrees with them. The museum's Arbres historiques et remarquables plate says it was planted under Buffon in 1785.\n\nThat puts it in the last years of the King's garden of medicinal plants, when the naturalist Buffon had run it for almost half a century. He died in 1788, the Revolution turned the garden into the national natural history museum in 1793, and this tree has grown up with the museum ever since. Elsewhere in the garden stands the oriental plane Buffon planted the same year; this one is the common hybrid plane, Platanus x hispanica, as the label names it.\n\nThe label points at something you can see. Erosion has worn down the slopes of the labyrinth hill beside it and laid its roots bare across the ground. The museum uses the tree to make a point about roots, mostly hidden and often reckoned to match the crown in volume.\n\nThen look up. A single column of cream, olive and grey flaking bark climbs a long way before it opens into limbs, with ivy wrapping its lower few metres.",
       "verified_sources": [
-        "Muséum national d'Histoire naturelle, 'Arbres historiques & remarquables' label at the foot of the tree ('Cet arbre a été planté sous Buffon en 1785', Platanus x hispanica), photographed by a reader 2026-11-02 (sighting f06ad221)"
+        "Muséum national d'Histoire naturelle, 'Arbres historiques & remarquables' label at the foot of the tree ('Cet arbre a été planté sous Buffon en 1785', Platanus x hispanica), photographed by a reader 2026-11-02 (sighting f06ad221)",
+        "https://www.jardindesplantesdeparis.fr/fr/les-arbres-remarquables-du-jardin-des-plantes"
       ],
       "age_basis": "source",
       "found_by_reader": {
@@ -2739,7 +2747,11 @@
           "sighting_id": "f06ad221-ad18-496b-b15a-50f61b06504c",
           "note": "Photographed by a reader and sent through the app (2026-11-02); a viewing pass approved it on 2026-11-23: The tree's own MNHN label at its foot (Platane commun, Platanus x hispanica, planted under Buffon in 1785), beside an ivy-covered plane trunk and bared roots; belongs behind the lead in the gallery. Species seen: label names Platanus x hispanica; ivy on a plane trunk, plane leaves on the ground. Fits the description: ivy on the lower trunk, roots bared on a slope, matching the recognition line and the reader's own tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Arbres remarquables du Jardin des Plantes (Museum national d'Histoire naturelle)",
+        "url": "https://www.jardindesplantesdeparis.fr/fr/les-arbres-remarquables-du-jardin-des-plantes"
+      }
     }
   ]
 }
