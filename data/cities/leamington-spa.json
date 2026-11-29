@@ -281,6 +281,7 @@
       "photo": {
         "url": "https://ancienttrees.app/photos/lsp_006-the-holm-oak-in-jephson-gardens.jpg",
         "license": "Provided by a reader by mail, with permission",
+        "source": "mail",
         "attribution": null,
         "status": "approved",
         "width": 1500,
