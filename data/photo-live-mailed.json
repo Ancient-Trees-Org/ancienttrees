@@ -3691,19 +3691,15 @@
    ]
   },
   "p_c571dc455621f9521a0fc1f6": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",
      "tree_id": "lsp_005",
-     "tree_name": "The Sweet Gum on the Aviary Path",
-     "city": "Royal Leamington Spa",
-     "city_slug": "leamington-spa",
-     "display_name": null,
-     "live": "2026-11-29"
+     "mailed": "2026-11-29"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
