@@ -43,7 +43,10 @@ export function ageShort(tree: any, U?: Pick<UIStrings, "ageYears">, lang = "en"
   let t = lang === "en" ? String(tree?.age_estimate ?? "").trim() : "";
   for (const h of HEDGES) if (t.toLowerCase().startsWith(h)) { t = t.slice(h.length); break; }
   const said = t.match(/^(\d[\d,]*)(?:\s*(?:-|to)\s*(\d[\d,]*))?\s+years?\b/i);
-  if (said) return years(said[2] ? `${said[1]}-${said[2]}` : said[1]);
+  if (said) {
+    const fig = (s: string) => num(Number(s.replace(/,/g, "")));
+    return years(said[2] ? `${fig(said[1])}-${fig(said[2])}` : fig(said[1]));
+  }
 
   // 2. The bounds. A narrow band is one figure with a tilde, because "126-136
   //    years" is precision nobody needs on a card; a wide one stays a range.

@@ -1339,8 +1339,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/Discover.kt",
    "summary": "Android: ages in one list format differently (\"9550 years\" beside \"3,350 years\"); the Oldest pill on Discover wraps to two lines. The words come from the feed (the trees' own age text), so the fix is in the data or the feed and reaches iOS and the web too, not an Android formatter.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "9adaade2e",
+   "no_test_reason": "card text in the feed; ageShort now formats both the sentence figure and the bounds with thousands commas; the Oldest pill wrap is Android layout, walked by hand"
   },
   {
    "id": "CA-2026-11-29-walk1-species-empty",
