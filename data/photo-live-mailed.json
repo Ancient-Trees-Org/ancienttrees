@@ -987,117 +987,8 @@
    ]
   },
   "p_46eb99793fa60c6d1e5a07ed": {
-   "last": "2026-11-22",
-   "pending": [
-    {
-     "sighting_id": "28ac3881-d738-4fee-9fec-165b598b965c",
-     "tree_id": "emm_001",
-     "tree_name": "The Lime of the Noordeind",
-     "city": "Emmen",
-     "city_slug": "emmen",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "ad808749-88be-4c22-b04e-ebaaabd7a349",
-     "tree_id": "emm_006",
-     "tree_name": "The Plane of the Bonifatius Park",
-     "city": "Emmen",
-     "city_slug": "emmen",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "778ba740-bace-47fe-aed6-681f156c7250",
-     "tree_id": "zwo_013",
-     "tree_name": "The Plane by Restaurant Urbana",
-     "city": "Zwolle",
-     "city_slug": "zwolle",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "ab9898e3-e14b-4cbb-bec8-f96bb08b3fd1",
-     "tree_id": "emm_005",
-     "tree_name": "The Copper Beech of Nieuw-Schoonebeek",
-     "city": "Emmen",
-     "city_slug": "emmen",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "b4225b8f-1324-4d9f-9a9d-22c9a4f9a84e",
-     "tree_id": "emm_003",
-     "tree_name": "The Oak at the Long Grave",
-     "city": "Emmen",
-     "city_slug": "emmen",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "733793ad-e3d2-4afa-b298-a16f1a78f92e",
-     "tree_id": "zwo_016",
-     "tree_name": "Huis de Paddestoel's Swamp Cypress",
-     "city": "Zwolle",
-     "city_slug": "zwolle",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "3b40b69a-230c-4654-9929-f4df9ecdd2a0",
-     "tree_id": "zwo_020",
-     "tree_name": "The Weeping Beech of Park Boschwijk",
-     "city": "Zwolle",
-     "city_slug": "zwolle",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "dd50d6ca-cbed-40f2-85e5-d670600373c4",
-     "tree_id": "zwo_002",
-     "tree_name": "The Beech of the Boschwijk Avenue",
-     "city": "Zwolle",
-     "city_slug": "zwolle",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "184fee5d-424a-4239-b26a-b79c26050b45",
-     "tree_id": "emm_002",
-     "tree_name": "The Oak in Hunebed D42",
-     "city": "Emmen",
-     "city_slug": "emmen",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "785f6913-8b07-4594-9e0d-1c57cc4f06b2",
-     "tree_id": "hil_002",
-     "tree_name": "The Coronation Lime of the Spanderslaan",
-     "city": "Hilversum",
-     "city_slug": "hilversum",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "78125c07-12d8-4584-b593-2f8a781df27f",
-     "tree_id": "hil_004",
-     "tree_name": "The Bernhard Chestnut of the Hilvertsweg",
-     "city": "Hilversum",
-     "city_slug": "hilversum",
-     "display_name": null,
-     "live": "2026-11-22"
-    },
-    {
-     "sighting_id": "67f3e7c3-7574-4994-8482-b69990619ef0",
-     "tree_id": "hil_005",
-     "tree_name": "The Juliana Lime of the Hilvertsweg",
-     "city": "Hilversum",
-     "city_slug": "hilversum",
-     "display_name": null,
-     "live": "2026-11-22"
-    }
-   ],
+   "last": "2026-11-29",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "eb13d715-dd45-415b-aeb6-2a986565e5fb",
@@ -1108,6 +999,66 @@
      "sighting_id": "c82eb35c-e51c-40af-9225-927ebed2f0cb",
      "tree_id": "emm_008",
      "mailed": "2026-11-22"
+    },
+    {
+     "sighting_id": "28ac3881-d738-4fee-9fec-165b598b965c",
+     "tree_id": "emm_001",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "ad808749-88be-4c22-b04e-ebaaabd7a349",
+     "tree_id": "emm_006",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "778ba740-bace-47fe-aed6-681f156c7250",
+     "tree_id": "zwo_013",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "ab9898e3-e14b-4cbb-bec8-f96bb08b3fd1",
+     "tree_id": "emm_005",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "b4225b8f-1324-4d9f-9a9d-22c9a4f9a84e",
+     "tree_id": "emm_003",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "733793ad-e3d2-4afa-b298-a16f1a78f92e",
+     "tree_id": "zwo_016",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "3b40b69a-230c-4654-9929-f4df9ecdd2a0",
+     "tree_id": "zwo_020",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "dd50d6ca-cbed-40f2-85e5-d670600373c4",
+     "tree_id": "zwo_002",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "184fee5d-424a-4239-b26a-b79c26050b45",
+     "tree_id": "emm_002",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "785f6913-8b07-4594-9e0d-1c57cc4f06b2",
+     "tree_id": "hil_002",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "78125c07-12d8-4584-b593-2f8a781df27f",
+     "tree_id": "hil_004",
+     "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "67f3e7c3-7574-4994-8482-b69990619ef0",
+     "tree_id": "hil_005",
+     "mailed": "2026-11-29"
     }
    ]
   },
@@ -3567,121 +3518,77 @@
    ]
   },
   "p_2448241466ccb6b6bfbed516": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "434147d1-e084-405b-b971-962a54c021e8",
      "tree_id": "cop_007",
-     "tree_name": "The Weeping Beech of Assistens",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_c9d7d7122bebe14afd5b82d4": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a98996f1-c889-43c5-b633-7f204e01cd5a",
      "tree_id": "cop_052",
-     "tree_name": "The Oak on Its Roots in Birkerød",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "660fa3e1-e915-4133-a6e3-6b258ca08faa",
      "tree_id": "cop_014",
-     "tree_name": "Skovfogedegen",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_2b760ccfef19d83856c999e0": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3d6a6a78-0674-4c6c-814c-6fa5bf2364a3",
      "tree_id": "bcn_010",
-     "tree_name": "The Palms of Casa de la Misericordia",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "05b74ec7-da04-49e0-9331-5154e3f564a1",
      "tree_id": "bcn_039",
-     "tree_name": "The Oriental Plane of Placa de la Universitat",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "9f7e0b7a-0bd5-4ad3-b8b1-f5f1f641abc9",
      "tree_id": "bcn_008",
-     "tree_name": "The Silk Tree of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "01e5144b-547f-43c7-96f2-618233ad2a7d",
      "tree_id": "bcn_037",
-     "tree_name": "The Japanese Cheesewood of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "ace9ab37-d149-40a2-87de-47f8f2961d57",
      "tree_id": "bcn_013",
-     "tree_name": "The Osage Orange of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "36abb76b-2773-4d02-a533-06c8ffeb285c",
      "tree_id": "bcn_036",
-     "tree_name": "The London Plane of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "3c2e6b81-6fa3-40ce-8447-744d9d00e6b0",
      "tree_id": "bcn_012",
-     "tree_name": "The Mexican Oak of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     },
     {
      "sighting_id": "3eff6d97-f1ab-4b92-9cea-f2d3064fe273",
      "tree_id": "bcn_011",
-     "tree_name": "The Casuarina of the Cascada",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_a30725b92f30d3f70303155e": {
    "last": null,
@@ -3710,19 +3617,15 @@
    ]
   },
   "p_1b7ebd595a940fcea8093cb0": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "59225ae1-8a68-4129-946a-a4b1cea4603c",
      "tree_id": "nol_001",
-     "tree_name": "The McDonogh Oak",
-     "city": "New Orleans",
-     "city_slug": "new-orleans",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_87d3239c7348e6afacd2bff7": {
    "last": "2026-11-28",
