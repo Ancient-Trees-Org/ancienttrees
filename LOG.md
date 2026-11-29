@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: Parish Yew pin moved to the parish wall
+
+- **Product**: The Parish Yew, Leigh Woods (bristol/bri_013) moved 425 m south to the spot a reader placed by hand (report 1000169). Our old pin was approximate and sat about 500 m north of Valley Road. The National Trust's walk puts the yew on the parish wall just past the reserve office on Valley Road, and OpenStreetMap puts that road about 80 m south of the reader's spot. The pin stays approximate, with the source in `pin_source`. The reader got the standard pin thank-you.
+- No photographs, trees, note checks, feedback or tips were waiting. The 37 `lead` rows in data/leads/_sightings.json all come from our own account, so this run left them alone. Nothing a reader sent has waited over 24 hours.
+
 ## 2026-11-29 reader judge: first photograph of the Leamington sweet gum
 
 - **Product**: The Sweet Gum on the Aviary Path (leamington-spa/lsp_005) has its first photograph, a reader's from the app. It shows a tall forked tree on the path with benches and late red leaves at the tips of its crown. The pin moved 25 m to the reader's GPS fix and is now confirmed. The photo is filed under November.

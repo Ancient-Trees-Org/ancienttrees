@@ -532,8 +532,8 @@
       "girth_cm": 460,
       "location": {
         "address": "Parish wall, Leigh Woods National Nature Reserve, near the National Trust reserve office, Valley Road, Bristol BS8 3PL",
-        "latitude": 51.45988,
-        "longitude": -2.64205,
+        "latitude": 51.456063,
+        "longitude": -2.641567,
         "neighbourhood": "Leigh Woods"
       },
       "verified_sources": [
@@ -547,6 +547,7 @@
       "access": "Free. Leigh Woods is open woodland run by the National Trust; the veteran tree walk (1 mile, 30 to 45 minutes, easy) starts at the North Road entrance, grid ref ST555730; roadside parking on North Road.",
       "transport": "Bus 357, 358 or 359 along the A369, nearest stop about 100 m from North Road, then about 10 minutes on foot to the tree. Clifton Down station 2.6 km.",
       "location_precision": "approximate",
+      "pin_source": "reader report 1000169, hand-placed pin; fits the National Trust walk directions (parish wall just past the reserve office on Valley Road, which OSM puts about 80 m south)",
       "location_site": {
         "name": "Parish wall by the NT reserve office, Leigh Woods",
         "radius_m": 50
