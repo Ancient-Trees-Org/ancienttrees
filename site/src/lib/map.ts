@@ -3,9 +3,6 @@
 // MapLibre from a CDN, matching the current site exactly rather than going
 // through the bundled npm package (see site-config.ts's note on MAPLIBRE_JS).
 import {MAPLIBRE_JS, MAPLIBRE_CSS, MAP_STYLE, MAP_CREDIT} from "./site-config";
-import { mapCardJs } from "./map-card-js";
-import { treePinsJs } from "./tree-pins-js";
-import { treeMapJs } from "./tree-map-js";
 
 /** MapLibre, loaded without blocking the page.
  *
@@ -408,125 +405,8 @@ export interface ExploreCityRow {
 // world view since 2026-11-29: map-page-script.ts with world-js.ts.
 
 /** "the Netherlands" in a sentence, "The Netherlands" at its start. */
-/** YOUR OWN MAP, on your own profile.
- *
- * Hidde, 2026-09-02, having put the Polarsteps profile beside ours: "kun je
- * het helemaal gelijk trekken met polarsteps - dat je dus ook een persoonlijke
- * kaart naast je account krijgt met jouw bomen - zoals op de app account
- * pagina." Polarsteps gives half the profile to a world map of where you have
- * been; our own app puts the map above the profile sheet with your trees
- * pinned on it. Both make the same point, which is that a collection is a
- * shape rather than a list.
- *
- * It is the SAME map as everywhere else: the same style, the same wrapper, the
- * same .split skeleton the city and explore pages share, because the one thing
- * this project has learned twice about maps is that a second implementation
- * drifts (CLAUDE.md, one layout for map pages).
- *
- * What differs is where the pins come from. Every other map bakes its features
- * at build time; this one cannot, because whose trees they are is only known
- * once somebody signs in. So it starts empty and profile-js hands it the
- * features through atSetMyTrees() once the account has answered. An empty map
- * is the honest first frame: it is what a collection with nothing in it looks
- * like.
- */
-export function myTreesMapScript(): string {
-  return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}
-// An empty collection opens on the whole world, as Polarsteps' empty map
-// does, not on Europe: an Australian with no trees yet saw an empty Europe
-// (Hidde, 2026-11-01). The trees, once there, frame themselves (paint()).
-if (!atCanMap()) return;
-var pending = null;
-var pins = null;
-// THE ONE MAP (tree-map-js.ts), with the one tree pin: the species drawn on
-// it, the tick in the corner on a tree you collected, the bookmark on one you
-// saved (it had its own filled-versus-hollow circles until 2026-11-20, Hidde:
-// "ik wil gewoon 1 goede"). A pin or a dot shows the tree's card, and the card
-// is the tile's own when the grid has it, so your photograph of the tree
-// comes with it. A tree only you have may have no page at all: sharing is
-// what gives it one, so its card carries the name and place and opens nothing.
-var T = atTreeMap({
-  bounds: [[-165, -50], [180, 70]], padding: 0, maxZoom: 3,
-  source: 'mine',
-  iconOf: function(p) { return p.ic || 'broadleaf'; },
-  seen: function(p) { return p.got === 1 || Boolean(window.atHasVisited && window.atHasVisited(p.id)); },
-  cardFor: function(p) {
-    // The grid's own card for this tree, in the lane you are looking at first.
-    var id = String(p.id || '').replace(/[^A-Za-z0-9_-]/g, '');
-    var q = id.indexOf('own-') === 0
-      ? '.saved-list [data-pin-id="' + id + '"], .saved-list [data-id="' + id.slice(4) + '"]'
-      : '.saved-list [data-tree-id="' + id + '"]';
-    var all = Array.prototype.slice.call(document.querySelectorAll(q));
-    var shown = all.filter(function(el) { return el.offsetParent !== null; });
-    var el = (shown[0] || all[0]);
-    if (!el) { return null; }
-    var card = el.closest('.tree-card') || el;
-    var a = card.querySelector('a[href]');
-    return { el: card, href: a ? a.href : (p.url || null) };
-  },
-  // Pointing at a tile lights its pin (Airbnb's list).
-  listIdOf: function(el) {
-    if (!el.closest('.saved-list')) { return null; }
-    if (el.hasAttribute('data-pin-id')) { return el.getAttribute('data-pin-id'); }
-    if (el.hasAttribute('data-tree-id')) { return el.getAttribute('data-tree-id'); }
-    var own = el.getAttribute('data-id');
-    return own ? 'own-' + own : null;
-  },
-  ready: function(p) {
-    pins = p;
-    if (pending) { pending = null; paint(true); }
-  }
-});
-var map = T.map;
-
-// THE MAP FOLLOWS THE TAB (Hidde, 2026-11-20: "als je op de Collected-pagina
-// zit, zie je de Collected-bomen op je kaart, en als je op de Want to Visit
-// bent, zie je de Want to Visit"): Collected draws the trees you collected and
-// the ones you added; Want to visit draws the trees you saved. AllTrails'
-// lists do the same: the map shows what the list shows. The app's profile map
-// follows its lane too (data/map-parity.json).
-var ALL_MINE = [];
-var firstPaint = true;
-function laneNow() {
-  var w = document.getElementById('lane-saved');
-  return w && w.classList.contains('on') ? 'saved' : 'mine';
-}
-function shownNow() {
-  var l = laneNow();
-  return ALL_MINE.filter(function(f) { return l === 'saved' ? f.properties.saved === 1 : f.properties.got === 1; });
-}
-document.addEventListener('click', function(e) {
-  if (!e.target.closest || !e.target.closest('#lane-mine, #lane-saved')) { return; }
-  // After the page's own handler has switched the tab. The map keeps its
-  // frame: it is made once, when your trees first arrive, never again on a
-  // lane change, as in both apps (Hidde, 2026-11-17: the map jumping from Asia
-  // to Norway was the thing to stop).
-  setTimeout(function() { if (pins) { paint(false); } }, 0);
-});
-
-function paint(frame) {
-  var features = shownNow();
-  pins.setData(features);
-  // Back from a tree page, the place kept in the address wins, once.
-  var keep = firstPaint && T.fromAddress;
-  firstPaint = false;
-  if (!frame || !features.length || keep) { return; }
-  // Frame the whole collection. One tree gets a city-level zoom rather than
-  // a bounding box of nothing.
-  var b = new maplibregl.LngLatBounds();
-  features.forEach(function(f) { b.extend(f.geometry.coordinates); });
-  if (features.length === 1) { map.easeTo({ center: features[0].geometry.coordinates, zoom: 12 }); }
-  else { map.fitBounds(b, { padding: 70, maxZoom: 12, duration: 700 }); }
-}
-
-// Called by profile-js once the account has said which trees are yours. It
-// may arrive before or after the style loads, so both orders work.
-window.atSetMyTrees = function(features) {
-  ALL_MINE = features || [];
-  if (pins) { paint(true); } else { pending = true; }
-};
-`);
-}
+// The profile and account map (myTreesMapScript) is the one map's "mine"
+// view since 2026-11-29: map-page-script.ts.
 
 export function countryName(intro: { country: string; article?: string }, capital = false): string {
   const art = intro.article;

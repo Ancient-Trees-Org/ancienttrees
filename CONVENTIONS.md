@@ -4349,6 +4349,8 @@ What they share: one map, whose address follows the view without a reload, and w
 
 **Amended 2026-11-27** (Hidde, finding Google Maps' cross on Tokyo odd and zooming out doing nothing: "ja maak gewoon airbnb na"): Airbnb's rule, not Google Maps' panel. The first drag or zoom by hand on a city page turns its panel into the trees in view and the address into /explore#map=...; no cross. Back brings the city's panel back.
 
+**Amended 2026-11-29** (Hidde: "dit is de hele reden dat ik naar 1 kaartscript wil", "zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel het zijn andere views op hetzelfde script"): one map, views as data. Every map is made by atTreeMap (tree-map-js.ts). City, country, state and /explore run one page script (map-page-script.ts: place and world views), the profile map is its mine view, and the tree page's small map is the same map embedded. The head is one function (place-head.ts), so the map's own head is a place head: "The ancient tree **map**", the world's tree count above it. Back after a drag flies the map home. qa check_one_map_script() and check_one_place_head() hold it.
+
 ## Trending this month (2026-11-26, from Hidde's Polarsteps screenshot; built on iOS and Android)
 
 **Polarsteps' Verkennen tab** (Hidde's screenshot, 2026-11-26): "Trending deze maand" right after the first shelf, a numbered list three rows deep that pages sideways a column at a time, the next column peeking in at the right edge. A row is a rounded square photograph (about 60 points), a big rank number, the place in bold with its country under it in grey, and an ellipsis menu at the right.

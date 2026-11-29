@@ -25,6 +25,9 @@ export function treeMapJs(): string {
   return `
 // o: { container, center/zoom or bounds+padding, embedded (no scroll zoom, no
 //      locate, no address: a map inside a page rather than the page),
+//      controls (false: no zoom buttons, the tree page's small map),
+//      card (false: no tapped-tree card, the tap is the page's open()),
+//      scrollZoom (overrides embedded's),
 //      source, iconOf, seen, open(p, c) (return true when the page handled
 //      the tap), cardFor(p), listIdOf(el), ready(pins, card) }
 // The opening frame: a box to fit, or a centre and a zoom.
@@ -39,12 +42,12 @@ function atTreeMap(o) {
   if (!atCanMap()) { return null; }
   var opts = { container: o.container || 'map' };
   var map = new maplibregl.Map(atMapFrame(o, { container: o.container || 'map', style: '${MAP_STYLE}', ${ONE_WORLD},
-    scrollZoom: !o.embedded, attributionControl: false }));
+    scrollZoom: o.scrollZoom !== undefined ? o.scrollZoom : !o.embedded, attributionControl: false }));
   // The page's own map, which a city swapped in without a page load hands
   // over to and removes (soft-nav-js.ts).
   if (!o.embedded) { window.atMainMap = map; }
   map.addControl(new maplibregl.AttributionControl({compact: true, customAttribution: ${JSON.stringify(MAP_CREDIT)}}), 'top-left');
-  map.addControl(new maplibregl.NavigationControl());
+  if (o.controls !== false) { map.addControl(new maplibregl.NavigationControl()); }
   var geo = null;
   if (!o.embedded) {
     // Location is asked HERE, in map context, never on the homepage.
@@ -88,8 +91,12 @@ function atTreeMap(o) {
         if (card) { card(p, c); }
       }
     });
-    card = atTreePinCard(map, pins, o.cardFor || null);
-    atPinsFollowList(pins, card, o.listIdOf || null);
+    // A map with no card of its own (card: false, the tree page's small map,
+    // whose tap opens the tree's city map) leaves the card catalogue unasked.
+    if (o.card !== false) {
+      card = atTreePinCard(map, pins, o.cardFor || null);
+      atPinsFollowList(pins, card, o.listIdOf || null);
+    }
     if (o.ready) { o.ready(pins, card); }
   }
   ${droppedPinJs()}

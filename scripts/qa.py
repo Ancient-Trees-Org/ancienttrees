@@ -4253,6 +4253,42 @@ def check_one_place_head():
     return problems
 
 
+def check_one_map_script():
+    """Every web map is a view of one map (Hidde, 2026-11-29: "dit is de hele
+    reden dat ik naar 1 kaartscript wil", "zelfs voor de kleine kaart op de
+    detail pagina en de kaart op je profiel het zijn andere views op hetzelfde
+    script"). Five page scripts had grown on the shared core, each with its own
+    head, frame, list and search, and every fix had to be made two or three
+    times (the wheel zoom, the translated search, the map's head).
+
+    So: a MapLibre map is made in one place, atTreeMap (tree-map-js.ts), apart
+    from the old single-pin map of the question pages (map.ts singlePinScript,
+    switched off); and atTreeMap is called only by the views in
+    map-page-script.ts (place, world, mine) and the tree page's small map
+    (tree-page-js.ts). A new map is a view there, never a script of its own.
+
+    Removing this needs Hidde."""
+    problems = []
+    lib = ROOT / "site" / "src" / "lib"
+    src_root = ROOT / "site" / "src"
+    makers = {lib / "tree-map-js.ts"}
+    callers = {lib / "tree-map-js.ts", lib / "map-page-script.ts", lib / "tree-page-js.ts"}
+    for f in sorted(list(src_root.rglob("*.ts")) + list(src_root.rglob("*.astro"))):
+        text = f.read_text(encoding="utf-8")
+        if "new maplibregl.Map(" in text and f not in makers:
+            for part in re.split(r"\n(?=export )", text):
+                fm = re.match(r"export function (\w+)", part)
+                if "new maplibregl.Map(" in part and not (f == lib / "map.ts" and fm and fm.group(1) == "singlePinScript"):
+                    problems.append("%s builds a MapLibre map of its own; use atTreeMap (tree-map-js.ts)"
+                                    % f.relative_to(ROOT))
+                    break
+        code = re.sub(r"(?m)^\s*(//|\*|/\*).*$", "", text)
+        if re.search(r"\batTreeMap\(", code) and f not in callers:
+            problems.append("%s makes a map outside the one map page script; add a view to map-page-script.ts"
+                            % f.relative_to(ROOT))
+    return problems
+
+
 def check_the_noindex_split_holds():
     """Pages Google alone is asked not to list carry the googlebot tag and only
     that; everything else on the noindex list carries the generic robots tag;
@@ -5277,6 +5313,7 @@ def main():
         check_one_place_card,
         check_a_readers_photo_never_moves_a_city_cover,
         check_one_place_head,
+        check_one_map_script,
         check_readers_content_is_in_the_html,
     ]
     if args.source_only:

@@ -346,6 +346,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "One map page script, steps 4 and 5 (Hidde, 2026-11-29: \"zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel\"): the tree page's small map and its \"show us where it is\" map are atTreeMap embedded (no zoom buttons on the inset, no card); the profile and account map is map-page-script.ts's mine view; qa check_one_map_script() refuses a MapLibre map or an atTreeMap call anywhere else",
+      "since": "2026-11-29",
+      "web": "tree-page-js.ts (atTreeMap embedded, controls false, card false), tree-map-js.ts (controls, card, scrollZoom options), map-page-script.ts myTreesMapScript, qa check_one_map_script",
+      "ios": "the app's tree screen inset and profile map are its one TreeMap already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
     }
   ]
 }

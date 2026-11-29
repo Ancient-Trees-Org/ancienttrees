@@ -24,9 +24,11 @@
 import { MAP_STYLE, MAP_CREDIT, SUPABASE_URL, SUPABASE_KEY } from "./site-config";
 import { mapScript, PILES_JS, ONE_WORLD } from "./map";
 import { treePinsJs } from "./tree-pins-js";
+import { treeMapJs } from "./tree-map-js";
+import { mapCardJs } from "./map-card-js";
 
 export function treePageScript(lat: number, lng: number, id = ""): string {
-  return mapScript(`${PILES_JS}${treePinsJs()}
+  return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}
 var LAT = ${lat}, LNG = ${lng}, TREE_ID = ${JSON.stringify(id)};
 var mapEl = document.getElementById('map');
 var hero = document.querySelector('.td-hero');
@@ -63,11 +65,25 @@ function place() {
 }
 if (mapEl) {
   place();
-  map = new maplibregl.Map({
-    container: mapEl, style: '${MAP_STYLE}', center: [LNG, LAT], zoom: noPhoto ? 16 : 15,
-    scrollZoom: false, ${ONE_WORLD}, attributionControl: false
+  // THE ONE MAP (tree-map-js.ts atTreeMap), the tree view (2026-11-29, Hidde:
+  // "zelfs voor de kleine kaart op de detail pagina ... het zijn andere views
+  // op hetzelfde script"): a map inside the page (embedded: no scroll zoom,
+  // no locate, no address), no zoom buttons on a 72px inset, the trees around
+  // this one as every map draws them, and a tap on one opens it on its
+  // city's map.
+  var tappedTree = false;
+  var T = atTreeMap({
+    container: mapEl, center: [LNG, LAT], zoom: noPhoto ? 16 : 15, embedded: true, controls: false, card: false,
+    source: 'around',
+    iconOf: function (p) { return (p.sp !== undefined && p.sp !== null && p.sp >= 0 && AROUND_IC[p.sp]) || 'broadleaf'; },
+    open: function (p) {
+      tappedTree = true;
+      location.href = '/' + p.cs + '#tree=' + encodeURIComponent(p.id);
+      return true;
+    },
+    ready: function (p) { aroundPins = p; if (AROUND) { p.setData(AROUND); } }
   });
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: ${JSON.stringify(MAP_CREDIT)} }), 'top-left');
+  map = T.map;
   var dot = document.createElement('div');
   dot.className = 'pin pin-dot';
   new maplibregl.Marker({ element: dot }).setLngLat([LNG, LAT]).addTo(map);
@@ -80,31 +96,21 @@ if (mapEl) {
   // map; a click anywhere else on the side map opens the full map on this
   // tree, as Google Maps' place preview does. A drag is not a click, so the
   // side map still pans.
-  map.on('load', function () {
-    Promise.all([
-      fetch('/api/pins.json').then(function (r) { return r.json(); }),
-      fetch('/api/map-species.json').then(function (r) { return r.json(); }).catch(function () { return null; })
-    ]).then(function (got) {
-      var rows = got[0], ic = (got[1] && got[1].icons) || [];
-      var feats = [];
-      rows.forEach(function (r) {
-        if (r[0] === TREE_ID) { return; }
-        feats.push({type: 'Feature', geometry: {type: 'Point', coordinates: [r[1], r[2]]},
-                    properties: {id: r[0], cs: r[3], pr: r[4], sp: r[5], paid: r[6], mn: r[7]}});
-      });
-      if (map.getSource('around')) { return; }
-      var around = atTreePins(map, {
-        source: 'around',
-        iconOf: function (p) { return (p.sp !== undefined && p.sp !== null && p.sp >= 0 && ic[p.sp]) || 'broadleaf'; },
-        open: function (p) {
-          tappedTree = true;
-          location.href = '/' + p.cs + '#tree=' + encodeURIComponent(p.id);
-        }
-      });
-      around.setData(feats);
-    }).catch(function () {});
-  });
-  var tappedTree = false;
+  var AROUND = null, AROUND_IC = [], aroundPins = null;
+  Promise.all([
+    fetch('/api/pins.json').then(function (r) { return r.json(); }),
+    fetch('/api/map-species.json').then(function (r) { return r.json(); }).catch(function () { return null; })
+  ]).then(function (got) {
+    var rows = got[0];
+    AROUND_IC = (got[1] && got[1].icons) || [];
+    AROUND = [];
+    rows.forEach(function (r) {
+      if (r[0] === TREE_ID) { return; }
+      AROUND.push({type: 'Feature', geometry: {type: 'Point', coordinates: [r[1], r[2]]},
+                   properties: {id: r[0], cs: r[3], pr: r[4], sp: r[5], paid: r[6], mn: r[7]}});
+    });
+    if (aroundPins) { aroundPins.setData(AROUND); }
+  }).catch(function () {});
   var fullMap = document.querySelector('.td-side-expand');
   map.on('click', function () {
     setTimeout(function () {
@@ -217,10 +223,9 @@ if (pinDlg) {
     pinDlg.showModal();
     if (acct) acct.hidden = !!session();
     if (!pinMap) {
-      pinMap = new maplibregl.Map({
-        container: pinDlg.querySelector('.pin-map'), style: '${MAP_STYLE}',
-        center: [LNG, LAT], zoom: 17, ${ONE_WORLD}, attributionControl: false
-      });
+      // The one map again (atTreeMap), as a place to drag under a fixed pin.
+      pinMap = atTreeMap({ container: pinDlg.querySelector('.pin-map'), center: [LNG, LAT], zoom: 17,
+                           embedded: true, scrollZoom: true, card: false, source: 'pin-move' }).map;
       pinMap.on('move', paintMoved);
       pinMap.on('load', function () { pinMap.resize(); });
     } else {
