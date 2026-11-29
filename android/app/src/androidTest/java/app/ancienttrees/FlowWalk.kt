@@ -358,6 +358,15 @@ class FlowWalk {
         },
     )
 
+    // PEOPLE YOU MAY KNOW (FeedPeople.swift; Hidde 2026-11-29 missed it on Android):
+    // Following with nobody followed opens on the row, a card follows and goes.
+    @Test fun peopleYouMayKnow() = walk("people-you-may-know", listOf("-tab=4", "-people-demo") + signedIn,
+        Step("following") { tap("feed-filter-following") },
+        Step("the-row") { waitFor("feed-people"); waitFor("feed-person") },
+        Step("follow") { tap("feed-person-follow") },
+        Step("not-now") { tap("feed-person-dismiss") },
+    )
+
     // The lane picker, reported dead three times on the iPhone before it was pinned.
     @Test fun myTreesLanes() = walk("my-trees-lanes", listOf("-tab=2") + signedIn,
         Step("raise-the-sheet") { drag(0.55f, 0.16f) },
