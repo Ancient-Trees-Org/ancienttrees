@@ -64,7 +64,9 @@ def run(kind, tos, behaviour, env=ENV, resend_left=None, google=True):
     Fake.behaviour = behaviour
     with mock.patch.object(smtplib, "SMTP", Fake), mock.patch.dict(os.environ, env, clear=False), \
          mock.patch.object(mailer, "keep_copy", lambda m: None), \
-         mock.patch.object(mailer, "last_sent", lambda a: None):
+         mock.patch.object(mailer, "last_sent", lambda a: None), \
+         mock.patch.object(mailer, "recent_mail", lambda: []), \
+         mock.patch.object(mailer, "note_sent", lambda to, subject: None):
         if not env:
             for k in ENV:
                 os.environ.pop(k, None)

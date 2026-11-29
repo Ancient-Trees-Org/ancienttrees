@@ -208,7 +208,9 @@ def what_we_did(sid, tree_name=None):
         off = [(int(n), v) for n, v in rec.items() if v.get("verdict") == "left_out"]
         about = f" of {tree_name}" if tree_name else ""
         if not off:
-            lines.append(f"All {total} of your photographs{about} are on the page.")
+            # "All 2 of your photographs" read wrong (Philip's mail, 2026-11-28)
+            both = "Both" if total == 2 else f"All {total}"
+            lines.append(f"{both} of your photographs{about} are on the page.")
         else:
             groups = {}
             for n, v in sorted(off):
@@ -255,7 +257,10 @@ def mail_for(name, tree, city_name, page, gave=None, seat=False, web=False, did=
         # website sender who works from a desktop was told to use the app).
         ask = ("Is there another tree near you that belongs on the map? You can add it "
                + ("on the website" if web else "in the app") + " the same way.")
-    subject = "Your tree is on Ancient Trees"
+    # The tree in the subject (Hidde, 2026-11-29): with one subject for every
+    # reader, Gmail folded all the copies in his Sent into one reader's thread,
+    # and it looked as if Philip had been sent twelve mails.
+    subject = f"Your tree is on Ancient Trees: {tree['name']}"
     body = (
         f"Hi {name or 'there'},\n\n"
         f"Congratulations: {tree['name']} in {city_name}, the tree you added, has been "
@@ -284,7 +289,7 @@ def bundle_for(name, items, did=None):
     that still has a seat."""
     lines = "\n".join(f"{t['name']} in {c}:\n{p}" for _, _, t, c, _, p in items)
     count = "both trees" if len(items) == 2 else f"the {len(items)} trees"
-    subject = "Your trees are on Ancient Trees"
+    subject = f"Your trees are on Ancient Trees: {items[0][2]['name']} and more"
     body = (
         f"Hi {name or 'there'},\n\n"
         f"Congratulations: {count} you added have been approved and are now "
@@ -358,7 +363,7 @@ def congratulated_elsewhere(sent_log, addr, sids, today):
     sids = {s.lower() for s in sids}
     hit = None
     for e in sent_log:
-        if e.get("subject") not in CONGRATULATIONS:
+        if not str(e.get("subject") or "").startswith(CONGRATULATIONS):
             continue
         if str(e.get("sighting_id") or "").lower() in sids:
             return "sid"

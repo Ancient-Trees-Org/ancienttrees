@@ -49,6 +49,74 @@ class RecentlyMailed(Exception):
     pass
 
 
+class SentByAnotherRun(RecentlyMailed):
+    pass
+
+
+# ONE MAIL, NOT TWO, WHEN TWO RUNS OVERLAP (Hidde, 2026-11-29: "hoe zorgen we
+# dat we niet meer dubbel mailen"). Between 2026-11-15 and 11-28 eleven readers
+# got the same "Your tree is on Ancient Trees" twice, three got "Fixed, thanks
+# to you" twice, and seven ambassador mails went twice: the knock, the reader
+# judge and tell-readers.yml each read who was mailed from files in their own
+# checkout, which learn of another run's mail only when that run commits.
+# So every send also reads, right before it goes, a small list of the last two
+# days' mails kept in the private store, and writes its own line there the
+# moment it has gone. The same address with the same subject on that list is
+# refused; a reply in a thread (In-Reply-To) is not, its subject repeats on
+# purpose. The list unreadable: the mail goes, as before, and says so.
+RECENT_STORE = "data/outreach-recent-mail.json"
+RECENT_HOURS = 36
+
+
+def _store():
+    import sys as _sys
+    here = os.path.dirname(os.path.abspath(__file__))
+    if here not in _sys.path:
+        _sys.path.insert(0, here)
+    import private_store
+    return private_store
+
+
+def recent_mail():
+    """The last RECENT_HOURS of sends from every run, read fresh; None when unreadable."""
+    try:
+        got = _store().remote([RECENT_STORE]).get(RECENT_STORE)
+        return json.loads(got).get("sent", []) if got else []
+    except BaseException as e:  # private_store exits without a key
+        print(f"mailer: recent-mail list not read ({type(e).__name__}); sending without it")
+        return None
+
+
+def sent_elsewhere(recent, to, subject, now=None):
+    """The entry on `recent` that already carries this address and subject, or None."""
+    now = now or time.time()
+    to, subject = (to or "").strip().lower(), (subject or "").strip()
+    for e in recent or []:
+        if (e.get("to") == to and (e.get("subject") or "").strip() == subject
+                and now - float(e.get("at") or 0) < RECENT_HOURS * 3600):
+            return e
+    return None
+
+
+def note_sent(to, subject):
+    """Add this send to the shared list at once, so a run starting a minute later sees it."""
+    try:
+        store = _store()
+        got = store.remote([RECENT_STORE]).get(RECENT_STORE)
+        sent = json.loads(got).get("sent", []) if got else []
+        now = time.time()
+        sent = [e for e in sent if now - float(e.get("at") or 0) < 48 * 3600]
+        sent.append({"to": (to or "").strip().lower(), "subject": (subject or "").strip(),
+                     "at": now, "run": os.environ.get("GITHUB_RUN_ID") or "local"})
+        body = json.dumps({"_note": "mailer.py: sends of the last two days, every run; see RECENT_STORE",
+                           "sent": sent}, ensure_ascii=False, indent=1)
+        store.req("/rest/v1/private_files?on_conflict=path", "POST",
+                  [{"path": RECENT_STORE, "content": body}],
+                  prefer="resolution=merge-duplicates,return=minimal")
+    except BaseException as e:
+        print(f"mailer: could not note the send on the shared list ({type(e).__name__})")
+
+
 def last_sent(addr, days=RECENT_DAYS):
     """The latest logged mail to this address within `days`, or None. A missing
     log answers None: the routes that send pull it first (nightly.yml)."""
@@ -229,6 +297,14 @@ class _Server:
                     f"{to} already had a mail on {prior.get('date')} "
                     f"({prior.get('batch') or prior.get('outlet') or '?'}: {(prior.get('subject') or '')[:60]}); "
                     f"{RECENT_DAYS}-day rest across every route")
+        repeat_ok = bool(msg["X-Repeat-Ok"])  # a batch's "repeat_ok": a deliberate resend
+        if repeat_ok:
+            del msg["X-Repeat-Ok"]
+        if not msg["In-Reply-To"] and not repeat_ok:
+            twin = sent_elsewhere(recent_mail(), to, msg["Subject"])
+            if twin:
+                raise SentByAnotherRun(
+                    f"{to} already got '{msg['Subject']}' from run {twin.get('run')}; not sent twice")
         if not msg["Date"]:
             msg["Date"] = formatdate(localtime=True)
         if not msg["Message-ID"]:
@@ -252,6 +328,7 @@ class _Server:
                 continue
             try:
                 self._send(name, msg)
+                note_sent(to, msg["Subject"])
                 if unsigned_resend and self._resend_left is not None:
                     self._resend_left -= 1
                 return name

@@ -353,8 +353,13 @@ def main():
         # A ROUTE THAT IS FULL STOPS THE BATCH (2026-11-20): Gmail's daily
         # limit mid-batch used to crash the run, or spill the rest onto Resend's
         # sign-in reserve. Now this mail and the rest wait for another day.
+        if m.get("repeat_ok"):
+            msg["X-Repeat-Ok"] = "1"
         try:
             route = server.send_message(msg, recent_ok=recent_ok or None)
+        except mailer.SentByAnotherRun as e:
+            print(f"  SKIP  {to}: {e}")
+            continue
         except (mailer.ReserveKept, smtplib.SMTPResponseException,
                 smtplib.SMTPServerDisconnected) as e:
             routes_full = f"{type(e).__name__}: {str(e)[:100]}"

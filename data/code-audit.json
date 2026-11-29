@@ -1384,6 +1384,17 @@
    "found_by": "hidde",
    "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt aTabKeepsItsFilter",
    "fixed_in": "456b08c5f"
+  },
+  {
+   "id": "ESC-2026-11-29-automatic-mails-congratulation-bug-fixed",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/mailer.py",
+   "summary": "Automatic mails (congratulation, bug fixed, ambassador) went twice when two runs overlapped: 11 readers, 3 fixed-mails, 7 ambassador mails, 2026-11-15 to 11-28",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/test_mail_twice.py"
   }
  ]
 }
