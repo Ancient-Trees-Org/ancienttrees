@@ -1392,9 +1392,10 @@
    "file": "scripts/mailer.py",
    "summary": "Automatic mails (congratulation, bug fixed, ambassador) went twice when two runs overlapped: 11 readers, 3 fixed-mails, 7 ambassador mails, 2026-11-15 to 11-28",
    "first_seen": "2026-11-29",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/test_mail_twice.py"
+   "test": "scripts/test_mail_twice.py",
+   "fixed_in": "f499f1ca2"
   }
  ]
 }
