@@ -31,6 +31,9 @@ export function firstAgeClause(raw: string): string {
 
 export function ageShort(tree: any, U?: Pick<UIStrings, "ageYears">, lang = "en"): string | null {
   const years = (n: string) => (U ? U.ageYears(n) : `${n} years`);
+  // Thousands carry their comma, as the sentences do: "9,550" beside "3,350",
+  // never "9550" (Android walk 1, 2026-11-29).
+  const num = (n: number) => (n >= 1000 ? n.toLocaleString("en-US") : String(n));
   const lo = Number(tree?.age_min) || 0;
   const hi = Number(tree?.age_max) || 0;
 
@@ -45,9 +48,9 @@ export function ageShort(tree: any, U?: Pick<UIStrings, "ageYears">, lang = "en"
   // 2. The bounds. A narrow band is one figure with a tilde, because "126-136
   //    years" is precision nobody needs on a card; a wide one stays a range.
   if (lo > 0) {
-    if (!(hi > lo)) return years(String(lo));
-    if (hi - lo <= Math.max(20, lo * 0.15)) return years(`~${Math.round((lo + hi) / 20) * 10}`);
-    return years(`${lo}-${hi}`);
+    if (!(hi > lo)) return years(num(lo));
+    if (hi - lo <= Math.max(20, lo * 0.15)) return years(`~${num(Math.round((lo + hi) / 20) * 10)}`);
+    return years(`${num(lo)}-${num(hi)}`);
   }
 
   // 3. No number anywhere: the sentence's first clause, if it says something.
