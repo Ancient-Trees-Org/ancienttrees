@@ -9,10 +9,26 @@
 // Text inside a map script: needs maplibregl and atSheetTop (sheet-js.ts) when
 // there is a sheet. The trees' places come from /api/pins.json
 // ([id, lng, lat, city slug, ...]), the file every map already fetches.
-export function flyToCityJs(): string {
+//
+// In another language (Hidde, 2026-11-29: "1 en 2 en 3 klinken goed") a city
+// goes to its page in that language where one is built, and flies and swaps
+// as in English; a city with no page in that language is its English page,
+// which loads as an ordinary link (no flight: the swap keeps the page's own
+// language chrome, so it never crosses languages).
+import { translatedCities } from "./i18n";
+
+export function flyToCityJs(lang = "en"): string {
+  const has: Record<string, 1> = {};
+  if (lang !== "en") { for (const s of translatedCities(lang)) { has[s] = 1; } }
   return `
+var _FLY_LANG = ${JSON.stringify(lang)};
+var _FLY_HAS = ${JSON.stringify(has)};
+function atFlyToCityPage(slug) {
+  return _FLY_LANG !== 'en' && _FLY_HAS[slug] ? '/' + _FLY_LANG + '/' + slug : '/' + slug;
+}
 function atFlyToCity(map, slug) {
-  var page = '/' + slug;
+  var page = atFlyToCityPage(slug);
+  if (_FLY_LANG !== 'en' && !_FLY_HAS[slug]) { location.href = page; return; }
   // The city's page is fetched while the map flies, and swapped in where it
   // lands, without a page load (soft-nav-js.ts, Hidde 2026-11-27: "ok bouw
   // optie 2"); a browser without that loads the page as before.

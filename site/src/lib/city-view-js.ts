@@ -70,14 +70,14 @@ if (_sheetBody) {
   _sheetBody.insertBefore(_viewBody, _sheetBody.firstChild);
 }
 ${viewListJs(EXPLORE_LIST_MAX)}
-${flyToCityJs()}
+${flyToCityJs(lang)}
 // A city picked in the search (search-form.ts go()): another city is flown to
 // and opened there (fly-to-city-js.ts); this city brings its own panel back
 // and frames its trees, with Back returning to the list. A country still
 // opens /explore on it.
 window.atMapPlace = function(kind, key) {
   if (kind !== 'city') { return false; }
-  if ('/' + key !== PLACE_PATH) { atFlyToCity(map, key); return true; }
+  if (atFlyToCityPage(key) !== PLACE_PATH) { atFlyToCity(map, key); return true; }
   if (VIEW) {
     toPlace();
     try { history.pushState(null, '', PLACE_PATH + _viewHash()); } catch (e) {}
@@ -155,11 +155,19 @@ function _viewHash() {
   var c = map.getCenter();
   return '#map=' + map.getZoom().toFixed(2) + '/' + c.lat.toFixed(5) + '/' + c.lng.toFixed(5);
 }
+// Where the city's panel last stood, before your own move: the address
+// follows the map on every move (tree-map-js.ts), so by the time you leave,
+// the city's entry already says where you dragged to. Leaving puts it back,
+// and Back flies the map home to it, as Airbnb's Back does.
+var _placeHash = /^#map=/.test(location.hash) ? location.hash : '';
 function toView(push) {
   if (VIEW) { return; }
   _viewData(function() {
     if (VIEW) { return; }
     VIEW = true;
+    if (push) {
+      try { history.replaceState(history.state, '', PLACE_PATH + location.search + _placeHash); } catch (e) {}
+    }
     if (mapCard && mapCard.isOpen && mapCard.isOpen()) { mapCard.close(); }
     clearPin();
     _viewHide(true);
@@ -206,6 +214,7 @@ map.on('movestart', function() { if (Date.now() - _viewZoomAt < 2000) { _viewUse
 map.on('moveend', function() {
   var user = _viewUserMove;
   _viewUserMove = false;
+  if (!VIEW && !user) { _placeHash = _viewHash(); }
   if (VIEW || !user) { return; }
   _viewZoomAt = 0;
   toView(true);
@@ -214,9 +223,10 @@ map.on('moveend', function() {
 window.addEventListener('popstate', function() {
   if (location.pathname === PLACE_PATH && VIEW) {
     toPlace();
+    _viewUserMove = false; _viewZoomAt = 0;
     var v = /^#map=([0-9.]+)\\/(-?[0-9.]+)\\/(-?[0-9.]+)$/.exec(location.hash);
-    if (v) { map.jumpTo({ zoom: +v[1], center: [+v[3], +v[2]] }); }
-    else if (HOME) { map.fitBounds(HOME, { padding: 70, maxZoom: 13 }); }
+    if (v) { map.easeTo({ zoom: +v[1], center: [+v[3], +v[2]], duration: 800 }); }
+    else if (HOME) { map.fitBounds(HOME, { padding: 70, maxZoom: 13, duration: 800 }); }
   } else if (location.pathname === VIEW_PATH && !VIEW) {
     toView(false);
   }

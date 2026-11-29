@@ -910,7 +910,7 @@ function initTreeLayers(p) {
 }
 
 ${viewListJs(EXPLORE_LIST_MAX)}
-${flyToCityJs()}
+${flyToCityJs(lang)}
 // THE SEARCH HOLDS UNTIL YOU MOVE THE MAP (Airbnb's map, Hidde 2026-11-06:
 // "alleen degene in frankrijk tellen tot kruisje of scrollen"): a drag or a
 // zoom by the visitor, or typing in or clearing the field, ends it, and the

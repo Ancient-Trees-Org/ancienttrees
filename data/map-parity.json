@@ -293,6 +293,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "the website catching up with the phones"
+    },
+    {
+      "what": "One map, Back and languages (Hidde, 2026-11-29: \"1 en 2 en 3 klinken goed\"): Back after leaving a place's panel by a drag or zoom flies the map home to where the place's panel stood; on a translated page a city picked in the search goes to its page in that language where one is built (flown to and swapped in place), else to its English page by an ordinary load",
+      "since": "2026-11-29",
+      "web": "city-view-js.ts (_placeHash, popstate easeTo), fly-to-city-js.ts (flyToCityJs(lang), atFlyToCityPage)",
+      "ios": "the app's map has no browser Back and one language per phone; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "browser history and per-language URLs exist only on the web"
     }
   ]
 }
