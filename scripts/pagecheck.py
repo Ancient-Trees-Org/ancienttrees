@@ -61,6 +61,9 @@ PAGES = [
     ("/contribute", "contribute"),
     ("/visitors", "New from visitors, See all"),
     ("/nl/amsterdam", "translated city page"),
+    # The one map's mine view (mapPageScript({kind: "mine"})): it draws
+    # signed out too, an empty world, so a fault in it shows here.
+    ("/account", "your trees, the mine map"),
 ]
 WIDTHS = [(1280, 800, "desktop"), (390, 844, "phone")]
 
@@ -351,7 +354,80 @@ def walk(browser, base, path, embedded, size):
             pass
 
 
+# THE TREE VIEW of the one map (map-page-script.ts mapPageScript({kind:
+# "tree"}), Hidde, 2026-11-29: "zelfs voor de kleine kaart op de detail
+# pagina ... het zijn andere views op hetzelfde script"): the small map in a
+# tree page's side card draws the trees around it as every map does, carries
+# no buttons of its own, and a tap on a neighbour opens it on its city's map.
+# The Wertheimpark wingnut has four trees inside that small frame.
+TREE_VIEW_WALK = ("/amsterdam/wertheimpark-wingnut", "/amsterdam#tree=")
+
+
+def walk_tree_view(browser, base):
+    path, opens = TREE_VIEW_WALK
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    page = ctx.new_page()
+    bad = []
+    try:
+        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+        if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
+            return None
+        try:
+            page.wait_for_function(
+                "() => document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree').length >= 2",
+                timeout=25000)
+        except Exception:
+            return ["the small map drew no trees around this one within 25 seconds"]
+        # The side card sits below the fold on a laptop: a click off screen
+        # lands nowhere.
+        page.evaluate("() => document.querySelector('.td-side-map').scrollIntoView({block: 'center'})")
+        time.sleep(1.5)
+        s = page.evaluate("""() => {
+          const box = document.querySelector('.td-side-map').getBoundingClientRect();
+          const pins = Array.from(document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree')).map(m => {
+            const b = m.getBoundingClientRect();
+            return {x: b.left + b.width / 2, y: b.top + b.height / 2, pos: getComputedStyle(m).position};
+          });
+          return {box: {l: box.left, t: box.top, r: box.right, b: box.bottom}, pins: pins,
+                  buttons: document.querySelectorAll('.td-side-map .maplibregl-ctrl-zoom-in, .td-side-map .maplibregl-ctrl-geolocate').length};
+        }""")
+        if s["buttons"]:
+            bad.append("the small map carries %d map button(s); it has none" % s["buttons"])
+        if any(p["pos"] != "absolute" for p in s["pins"]):
+            bad.append("a pin on the small map is not position:absolute")
+        b = s["box"]
+        inside = [p for p in s["pins"] if b["l"] + 12 < p["x"] < b["r"] - 12 and b["t"] + 12 < p["y"] < b["b"] - 12]
+        if not inside:
+            bad.append("no neighbour pin stands inside the small map to tap")
+            return bad
+        page.mouse.click(inside[0]["x"], inside[0]["y"])
+        try:
+            page.wait_for_url(lambda u: opens in u, timeout=10000)
+        except Exception:
+            bad.append("a tap on a neighbour did not open it on its city's map (%s)" % page.url[:120])
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 def run_walk(browser, pw, base, failures):
+    what = walk_tree_view(browser, base)
+    if what is None:
+        print("  skip  tree view walk: no WebGL on this machine")
+    elif what:
+        again = walk_tree_view(browser, base)
+        for one in again or []:
+            failures.append((TREE_VIEW_WALK[0], "tree page's small map", "desktop", one))
+            print("  FAIL  tree view %-30s %s" % (TREE_VIEW_WALK[0], one))
+        if not again:
+            print("  ok    tree view %s" % TREE_VIEW_WALK[0])
+    else:
+        print("  ok    tree view %s" % TREE_VIEW_WALK[0])
     for path, label, embedded in MAP_WALK:
         for size in WALK_WIDTHS:
             what = walk(browser, base, path, embedded, size)

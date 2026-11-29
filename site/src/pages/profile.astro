@@ -23,7 +23,7 @@ import { BASE_URL } from "../lib/schema";
 import { SUPABASE_URL, SUPABASE_KEY } from "../lib/site-config";
 import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 import { mapHead } from "../lib/map";
-import { myTreesMapScript } from "../lib/map-page-script";
+import { mapPageScript } from "../lib/map-page-script";
 import { icon } from "../lib/icons";
 import { SHEET_JS } from "../lib/sheet-js";
 import { EARLY_ADOPTER_UNTIL } from "../lib/early-adopter";
@@ -147,7 +147,7 @@ const t = ui("en");
   button.profile-avatar { border: 0; padding: 0; cursor: zoom-in; }
   button.profile-avatar:focus-visible { outline: 3px solid var(--moss); outline-offset: 2px; }
 </style>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + myTreesMapScript() + SHEET_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + SHEET_JS + `
 <script>
 (function() {
   var C = window.atCollection;

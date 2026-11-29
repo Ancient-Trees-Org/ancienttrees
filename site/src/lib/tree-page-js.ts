@@ -22,13 +22,11 @@
 // maplibregl-canvas is there at every width.
 
 import { MAP_STYLE, MAP_CREDIT, SUPABASE_URL, SUPABASE_KEY } from "./site-config";
-import { mapScript, PILES_JS, ONE_WORLD } from "./map";
-import { treePinsJs } from "./tree-pins-js";
-import { treeMapJs } from "./tree-map-js";
-import { mapCardJs } from "./map-card-js";
 
-export function treePageScript(lat: number, lng: number, id = ""): string {
-  return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}
+// THE TREE VIEW of the one map page script (map-page-script.ts
+// mapPageScript({kind: "tree"})), which ships the core this body runs on.
+export function treeViewJs(lat: number, lng: number, id = ""): string {
+  return `
 var LAT = ${lat}, LNG = ${lng}, TREE_ID = ${JSON.stringify(id)};
 var mapEl = document.getElementById('map');
 var hero = document.querySelector('.td-hero');
@@ -272,5 +270,5 @@ if (pinDlg) {
     });
   }
 }
-`);
+`;
 }

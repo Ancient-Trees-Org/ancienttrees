@@ -19,7 +19,7 @@ import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema
 import { metaForTree, girthLabel } from "../lib/tree-copy";
 import { firstAgeClause } from "../lib/age-short";
 import { mapHead } from "../lib/map";
-import { treePageScript } from "../lib/tree-page-js";
+import { mapPageScript } from "../lib/map-page-script";
 import { DOWNSIZE_JS } from "../lib/image-downsize-js";
 import TreeDetail from "./TreeDetail.astro";
 import { TREE_NOTES_JS } from "../lib/tree-notes-js";
@@ -112,7 +112,7 @@ const headExtra = mapHead() + ogImage + (fallback ? "" : "\n" + hreflangForCity(
 // SIGNIN_JS left this list on 2026-09-18: the sheet and its script are Base's
 // now, on every page, so there is no list to forget it from.
 // VISITED_SYNC_JS came back with the seal (2026-10-10): the collect sheet.
-const scripts = treePageScript(loc.latitude!, loc.longitude!, tree.id)
+const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longitude!, id: tree.id })
   + WORTHIT_JS + SHARE_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + DOWNSIZE_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS;
 const nearbyCards = nearby.map((t) => ({
   id: t.id,

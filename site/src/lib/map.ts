@@ -404,9 +404,11 @@ export interface ExploreCityRow {
 // The /explore world map (exploreMapScript) is the one map page script's
 // world view since 2026-11-29: map-page-script.ts with world-js.ts.
 
+// The profile and account map is the one map's "mine" view and the tree
+// page's small map its "tree" view since 2026-11-29: mapPageScript({kind}) in
+// map-page-script.ts.
+
 /** "the Netherlands" in a sentence, "The Netherlands" at its start. */
-// The profile and account map (myTreesMapScript) is the one map's "mine"
-// view since 2026-11-29: map-page-script.ts.
 
 export function countryName(intro: { country: string; article?: string }, capital = false): string {
   const art = intro.article;

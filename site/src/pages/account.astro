@@ -35,7 +35,7 @@ import ProfileEditor from "../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../lib/profile-editor-js";
 import { DOWNSIZE_JS } from "../lib/image-downsize-js";
 import { mapHead } from "../lib/map";
-import { myTreesMapScript } from "../lib/map-page-script";
+import { mapPageScript } from "../lib/map-page-script";
 import { SHEET_JS } from "../lib/sheet-js";
 import { PEOPLE_JS } from "../lib/people-js";
 import { icon } from "../lib/icons";
@@ -264,7 +264,7 @@ const canonical = `${BASE_URL}/account`;
     <div id="map" class="map"></div>
   </div>
 </div>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + myTreesMapScript() + COUNTRY_JS + DOWNSIZE_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + `
 <script>
 // YOUR PHOTO, NAME AND FLAG open Edit profile (components/ProfileEditor.astro),
 // and a save there repaints them here without a reload.

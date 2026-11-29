@@ -26,6 +26,7 @@ import { treeCardJs } from "./tree-card";
 import { placeCardJs } from "./browse-card";
 import { cityViewJs, type CityViewWords } from "./city-view-js";
 import { worldJs } from "./world-js";
+import { treeViewJs } from "./tree-page-js";
 
 /** One of the place's own trees. */
 export interface PlaceMarker {
@@ -46,6 +47,7 @@ export interface PlaceMarker {
 }
 
 export interface PlaceMapView {
+  kind?: "place" | "world";
   lang: string;
   markers: PlaceMarker[];
   /** Where the map stands before it frames: [lat, lng], and its zoom. */
@@ -68,7 +70,19 @@ export interface PlaceMapView {
   inline?: unknown;
 }
 
-export function mapPageScript(v: PlaceMapView): string {
+/** The tree page's small map: the trees around one tree. */
+export interface TreeMapView { kind: "tree"; lat: number; lng: number; id: string }
+/** Your own trees, on the profile and the account. */
+export interface MineMapView { kind: "mine" }
+export type MapView = PlaceMapView | TreeMapView | MineMapView;
+
+export function mapPageScript(v: MapView): string {
+  // The tree and mine views run on the same core (the one map, pin and
+  // card); their bodies live beside it (tree-page-js.ts, mineViewJs).
+  if (v.kind === "tree" || v.kind === "mine") {
+    return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}` +
+      (v.kind === "tree" ? treeViewJs(v.lat, v.lng, v.id) : mineViewJs()));
+  }
   const markers = v.markers;
   const data = JSON.stringify(markers);
   const route = v.route ?? null;
@@ -671,10 +685,10 @@ export function areaMapScript(cities: CountryMapCity[],
  * is the honest first frame: it is what a collection with nothing in it looks
  * like.
  */
-// THE MINE VIEW (2026-11-29, one map page script): your own trees on the one
-// map, the profile's and the account's. Moved here from map.ts unchanged.
-export function myTreesMapScript(): string {
-  return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}
+// THE MINE VIEW (2026-11-29, mapPageScript({kind: "mine"})): your own trees
+// on the one map, the profile's and the account's.
+function mineViewJs(): string {
+  return `
 // An empty collection opens on the whole world, as Polarsteps' empty map
 // does, not on Europe: an Australian with no trees yet saw an empty Europe
 // (Hidde, 2026-11-01). The trees, once there, frame themselves (paint()).
@@ -768,5 +782,5 @@ window.atSetMyTrees = function(features) {
   ALL_MINE = features || [];
   if (pins) { paint(true); } else { pending = true; }
 };
-`);
+`;
 }

@@ -73,6 +73,13 @@ Rung 1: reader backlog clear; read 3 new tree notes (Wilmington Yew, Varese ceda
 - **Android test wave 7** (Hidde: "Yes, the 19", then "Yes, send"): the 19 Gmail waitlist sign-ups since 11-27 that had never been invited. All went on Play's Android testers list first (987 to 1,006, saved), then got wave 5's text through Resend. Batch drafts/batches/android-test-invite-newapp-wave7-2026-11-29.json (private).
 - **Stop hook:** an open reader tree is listed once per session, then only when Hidde names it (scripts/hooks/verdict_stop.py; he asked to stop seeing the Copenhagen cycad under every reply).
 - **Not done yet:** build 9's button walk is to be rerun on the restarted emulator, followed by the walks. Hidde's Google sign-in trouble on his own phone was his phone's dead Google account (BadAuthentication in Play Services), not the app: we already send `prompt=select_account`.
+## 2026-11-29 session: one map script, finished
+
+- Every map on the website now runs one script, `mapPageScript` (site/src/lib/map-page-script.ts). A page says only which view it is: a place (city, translated city, country, state), the world (/explore), a tree (the small map on a tree page) or yours (profile and account). Before this step, the tree page and profile maps used the same core but each had a script of its own around it; qa check_one_map_script() now refuses any map script that is not mapPageScript.
+- The map's head now counts the trees the map draws (its pins). It used to count only the trees with a page, which was fewer than you could see.
+- The deploy check now also walks the tree page's small map. It must draw the trees around this one, carry no map buttons, and a tap on a neighbour must open it on the city's map (pagecheck.py walk_tree_view, the Wertheimpark wingnut). It also runs /account, the mine map. The mine map with real trees is not walked, since the check has no signed-in account.
+- The health line "deploy keeps failing on its schedule" was a cancelled run, superseded by newer pushes, not a failure.
+
 ## 2026-11-29 session: one map script, step 1 of 6: one place head
 
 - The map's head (/explore, and a city's, country's or state's panel once you move the map yourself) now looks exactly like a city's: the world's tree count above it, "The ancient tree **map**" with the word in bold green, the same crumbs and share circle (Hidde: "de titel etc moet zo worden als de stadspagina"; he chose the words). In all eight languages.

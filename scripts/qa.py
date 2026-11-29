@@ -4263,9 +4263,12 @@ def check_one_map_script():
 
     So: a MapLibre map is made in one place, atTreeMap (tree-map-js.ts), apart
     from the old single-pin map of the question pages (map.ts singlePinScript,
-    switched off); and atTreeMap is called only by the views in
-    map-page-script.ts (place, world, mine) and the tree page's small map
-    (tree-page-js.ts). A new map is a view there, never a script of its own.
+    switched off); atTreeMap is called only by the views of map-page-script.ts
+    (place, world, mine) and the tree view's body (tree-page-js.ts); and a map
+    page script is wrapped (mapScript) only by mapPageScript, so every page's
+    map goes through it as a view: mapPageScript({kind: "tree"}) on a tree
+    page, {kind: "mine"} on the profile and account. A new map is a view
+    there, never a script of its own.
 
     Removing this needs Hidde."""
     problems = []
@@ -4275,6 +4278,10 @@ def check_one_map_script():
     callers = {lib / "tree-map-js.ts", lib / "map-page-script.ts", lib / "tree-page-js.ts"}
     for f in sorted(list(src_root.rglob("*.ts")) + list(src_root.rglob("*.astro"))):
         text = f.read_text(encoding="utf-8")
+        nc = re.sub(r"(?m)^\s*(//|\*|/\*).*$", "", text)
+        if f not in (lib / "map-page-script.ts", lib / "map.ts") and re.search(r"\bmapScript\(", nc):
+            problems.append("%s wraps a map script of its own; make it a view of mapPageScript (map-page-script.ts)"
+                            % f.relative_to(ROOT))
         if "new maplibregl.Map(" in text and f not in makers:
             for part in re.split(r"\n(?=export )", text):
                 fm = re.match(r"export function (\w+)", part)

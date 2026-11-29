@@ -17,7 +17,7 @@
 // yourself) is a place head too: "The ancient tree <em>map</em>" (Hidde chose
 // it, 2026-11-29), the world's tree count above it, as a city has its country.
 import { ui } from "./i18n";
-import { totalTrees } from "./tree-count";
+import { viewListData } from "./view-list-data";
 import { chrome } from "./ui-strings";
 
 /** The title's inner markup: `lead` holds "{c}" where `name` goes, in bold
@@ -74,10 +74,11 @@ var atPlaceCrumbs = ${plain(placeCrumbsHtml, "placeCrumbsHtml")};
 const LOCALE: Record<string, string> = { en: "en-US", es: "es-ES", it: "it-IT", nl: "nl-NL", de: "de-DE", pt: "pt-PT", fr: "fr-FR", ja: "ja-JP" };
 
 /** The map's own head in a language: its title's lead and bold word, and the
- * line above it (the world's trees, counted at build, never typed). */
+ * line above it (the trees the map draws, counted at build, never typed: the
+ * pins, not only the trees with a page, so the number matches what you see). */
 export async function worldHead(lang: string): Promise<{ lead: string; word: string; eyebrow: string }> {
   const U = ui(lang);
-  const n = await totalTrees();
+  const n = (await viewListData(lang)).features.length;
   const eyebrow = U.homeTreesCount(n).replace(String(n), n.toLocaleString(LOCALE[lang] ?? "en-US"));
   return { lead: U.exploreHeadLead, word: U.exploreHeadWord, eyebrow };
 }

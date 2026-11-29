@@ -364,6 +364,15 @@
       "android": "ui/PinStart.kt opening(); CollectSheet place step, DraftTree and OwnTree PlacePin startAt (PinStartOpeningTest)",
       "status": "one-sided",
       "why": "a phone-only screen; the website has no map to place a pin on"
+    },
+    {
+      "what": "One map page script, step 6 (Hidde, 2026-11-29: \"maak af\"): the tree page's small map and the profile and account map are views of mapPageScript itself ({kind: \"tree\"}, {kind: \"mine\"}), so every web map goes through one script; the map's head counts the trees the map draws (its pins), not only those with a page; the deploy check walks the tree view (pins around it, no buttons, a tap opens the city map on the tree) and runs /account",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (MapView: place, world, tree, mine; mineViewJs), tree-page-js.ts treeViewJs, place-head.ts worldHead counts viewListData features, pagecheck.py walk_tree_view and /account, qa check_one_map_script refuses mapScript() outside mapPageScript",
+      "ios": "the app's map is one TreeMap already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
     }
   ]
 }

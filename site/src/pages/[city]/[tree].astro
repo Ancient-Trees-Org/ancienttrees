@@ -24,7 +24,7 @@ import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
 import { VISITED_SYNC_JS } from "../../lib/visited-sync-js";
 import { seasonBlock } from "../../lib/phenology";
 import { mapHead } from "../../lib/map";
-import { treePageScript } from "../../lib/tree-page-js";
+import { mapPageScript } from "../../lib/map-page-script";
 import TreeDetail from "../../components/TreeDetail.astro";
 import { hreflangForCity, ui } from "../../lib/i18n";
 import { placeHasPage, exploreAt } from "../../lib/place-page";
@@ -265,7 +265,7 @@ const hb = hreflangForCity(cslug, "tree", tslug);
 const hreflangBlock = hb ? "\n" + hb : "";
 const headExtra = mapHead() + ogImage + hreflangBlock + "\n" + ldScript(graph);
 // VISITED_SYNC_JS came back with the seal (2026-10-10): the collect sheet.
-const scripts = treePageScript(loc.latitude!, loc.longitude!, tree.id) + WORTHIT_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + SHARE_JS
+const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longitude!, id: tree.id }) + WORTHIT_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + SHARE_JS
   + DOWNSIZE_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS;
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra}>
