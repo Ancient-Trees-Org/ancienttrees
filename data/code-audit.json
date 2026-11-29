@@ -1412,10 +1412,11 @@
    "file": "site/src/pages/contribute.astro",
    "summary": "Contribute form drops a photo without a word: if a picked photo cannot be read or its upload fails, the tree is sent without it and the sender is told nothing (Scarborough reader, submissions 1654/1655, believed photos were sent; none in rows, app or storage)",
    "first_seen": "2026-11-29",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "reader_line": "When a photo you add on the website can't be sent, the form now tells you, so a photo no longer goes missing without a word",
-   "test": "check_the_contribute_form_never_drops_a_photo_silently"
+   "test": "check_the_contribute_form_never_drops_a_photo_silently",
+   "fixed_in": "bf683b0a1"
   },
   {
    "id": "ESC-2026-11-29-removing-a-tree-from-collected-did-not-s",
