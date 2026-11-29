@@ -2906,6 +2906,16 @@
         "The Walled-Garden Oak of Corigliano d'Otranto"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ba6a3a3f5026fe44e85bb4d5",
+      "place_slug": "warlingham",
+      "place_name": "Warlingham",
+      "date": "2026-11-29",
+      "trees": [
+        "The Churchyard Yew of Warlingham"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
