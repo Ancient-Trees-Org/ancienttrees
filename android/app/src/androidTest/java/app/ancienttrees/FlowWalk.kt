@@ -367,6 +367,25 @@ class FlowWalk {
         Step("not-now") { tap("feed-person-dismiss") },
     )
 
+    // WANT TO VISIT FRAMES ITS TREES, EACH WITH THE BOOKMARK (build 45 pass 3, the
+    // iPhone beside Android): opened on the lane and after a switch. Judged by frame.
+    @Test fun wantToVisitFramesItsTrees() = walk("want-frames-its-trees",
+        listOf("-tab=2", "-lane=want", "-signed-in", "-collected=ams_001,ams_002", "-saved=brn_001,brn_006,brn_004"),
+        Step("opened-on-want") { Thread.sleep(2_500) },
+        Step("collected") { tap("Collected"); Thread.sleep(2_500) },
+        Step("want-again") { tap("Want to visit"); Thread.sleep(2_500) },
+    )
+
+    // BUILD 45 PASS 3's small differences, for the frames: the Feed's tiles (byline
+    // right under the name) and its edge-to-edge switch line; Discover's Trending
+    // peek and a place line with a distance. Judged by frame beside the iPhone.
+    @Test fun passThreeFrames() = walk("pass-three", listOf("-tab=4", "-AppleLocale=en_NL"),
+        Step("feed-grid") { waitFor("feed-tile-title"); Thread.sleep(2_000) },
+        Step("discover") { tap("Discover"); Thread.sleep(3_000) },
+        Step("discover-down") { drag(0.8f, 0.35f); Thread.sleep(1_500) },
+        Step("discover-further") { drag(0.8f, 0.35f); Thread.sleep(1_500) },
+    )
+
     // The lane picker, reported dead three times on the iPhone before it was pinned.
     @Test fun myTreesLanes() = walk("my-trees-lanes", listOf("-tab=2") + signedIn,
         Step("raise-the-sheet") { drag(0.55f, 0.16f) },

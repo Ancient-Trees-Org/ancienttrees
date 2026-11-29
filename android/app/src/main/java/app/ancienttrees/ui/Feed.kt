@@ -290,7 +290,9 @@ fun FeedScreen(
                     })) { FilterChip(label, null, filter == f) { choose(f) } }
                 }
             }
-            LayoutTabs(grid) { g ->
+            // Edge to edge, as FeedView's layoutToggle (.padding(.horizontal, -edge);
+            // build 45 pass 3: the hairline and underline stopped at the margins).
+            LayoutTabs(grid, Modifier.fullBleed()) { g ->
                 grid = g
                 app.ancienttrees.account.Measure.event("feed_layout", mapOf("layout" to if (g) "grid" else "big"))
             }
@@ -545,9 +547,9 @@ private fun FeedPill(text: String, modifier: Modifier = Modifier) {
 
 /** Zoomed out or one by one: Instagram's profile tabs (FeedView.layoutToggle), full width, a line under the chosen half. */
 @Composable
-private fun LayoutTabs(grid: Boolean, choose: (Boolean) -> Unit) {
+private fun LayoutTabs(grid: Boolean, modifier: Modifier = Modifier, choose: (Boolean) -> Unit) {
     val brand = Brand.colors
-    Box(Modifier.fillMaxWidth().padding(horizontal = 0.dp)) {
+    Box(modifier.fillMaxWidth()) {
         Row(Modifier.fillMaxWidth()) {
             listOf(true, false).forEach { g ->
                 val on = grid == g
@@ -605,7 +607,9 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
         }
         Text(p.treeName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink,
             maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.clickable { open() }.testTag("feed-tile-title"))
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp),
+        // TOP, not centre (FeedView.tile; build 45 pass 3): the line sits right under
+        // the name and the heart's 44 of tap room hangs below it, as on the iPhone.
+        Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(5.dp),
             modifier = Modifier.fillMaxWidth().then(if (p.authorName != null) Modifier.clickable(onClick = onAuthor).testTag("feed-tile-author") else Modifier)) {
             VisitorFace(name, p.authorAvatar, size = 18)
             // The name takes what it needs, the time keeps its room, the heart
@@ -616,7 +620,7 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
                 SentAgo.short(p.publishedAt)?.let { Text("· $it", fontSize = 13.sp, color = brand.inkSoft.copy(alpha = 0.75f), maxLines = 1, softWrap = false) }
             }
             // The heart, the person's photograph (only one published on a tree of ours).
-            p.likeId?.let { PhotoHeart(it, size = 21.dp) }
+            p.likeId?.let { PhotoHeart(it, size = 21.dp, line = 18.dp) }
         }
     }
 }

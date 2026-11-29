@@ -17,4 +17,18 @@ object PinTap {
     /** Once the card is up: outside the strip between the controls and the card. */
     fun hidden(x: Float, y: Float, width: Float, height: Float, top: Float, bottom: Float, air: Float): Boolean =
         x < air || x > width - air || y < top + air || y > height - bottom - air
+
+    /**
+     * How far the map must slide so the pin stands just inside the open strip
+     * (iOS TreeMap.shift, build 45 pass 3: a pin one point inside the card's strip
+     * swung the whole map to the middle; Apple Maps nudges it). Zero when it is
+     * already clear. The strip runs from top + air to height - bottom - air.
+     */
+    fun shift(x: Float, y: Float, width: Float, height: Float, top: Float, bottom: Float, air: Float): Pair<Float, Float> {
+        val minX = air
+        val maxX = maxOf(minX, width - air)
+        val minY = top + air
+        val maxY = maxOf(minY, height - bottom - air)
+        return (x - x.coerceIn(minX, maxX)) to (y - y.coerceIn(minY, maxY))
+    }
 }

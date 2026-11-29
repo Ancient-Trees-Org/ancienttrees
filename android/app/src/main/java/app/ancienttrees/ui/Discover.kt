@@ -621,8 +621,12 @@ private fun TrendingShelf(trees: List<Tree>, onOpen: (Tree) -> Unit) {
     val columns = trees.withIndex().chunked(3)
     val state = rememberLazyListState()
     val conf = androidx.compose.ui.platform.LocalConfiguration.current
-    // One column is the screen less the margin and the next column's peek.
-    val colWidth = (conf.screenWidthDp - 16 - 16 - 44).dp
+    // One column is the screen less the margin and the next column's peek. The
+    // iPhone's containerRelativeFrame measures the scroll view less its 16+16
+    // content margins and then takes 16+16+44 off again, so its column is the
+    // screen less 108; with 76 here only ~11% of the next column showed and no
+    // rank (build 45 pass 3).
+    val colWidth = (conf.screenWidthDp - 16 - 16 - 16 - 16 - 44).dp
     LazyRow(
         state = state,
         contentPadding = PaddingValues(horizontal = 16.dp),
@@ -755,7 +759,10 @@ private fun tagFor(t: Tree, origin: Here, located: Boolean): String {
     if (!located) return t.city
     val d = Geo.km(origin.lat, origin.lng, t.lat, t.lng)
     if (d > 30) return t.city
-    return "${t.city} · " + Units.label(d)
+    // A no-break space before the dot, so a line that must wrap breaks after it and
+    // the dot stays with the place, as on the iPhone (build 45 pass 3: the second
+    // line began "· 8.8 km"). The distance itself never splits from its unit.
+    return "${t.city} · " + Units.label(d).replace(' ', ' ')
 }
 
 @Composable

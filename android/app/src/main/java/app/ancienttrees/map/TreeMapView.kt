@@ -414,8 +414,16 @@ fun TreeMapView(
         val at = map.projection.toScreenLocation(LatLng(sel.lat, sel.lng))
         val air = 40f * mapView.resources.displayMetrics.density
         val zoomsIn = zoom > map.cameraPosition.zoom + 0.01
-        if (!zoomsIn && !PinTap.needsMove(at.x, at.y, mapView.width.toFloat(), mapView.height.toFloat(),
-                holder.padTop.toFloat(), air)) return@LaunchedEffect
+        val w = mapView.width.toFloat()
+        val h = mapView.height.toFloat()
+        if (!zoomsIn && !PinTap.needsMove(at.x, at.y, w, h, holder.padTop.toFloat(), air)) return@LaunchedEffect
+        // ON SCREEN BUT WHERE THE CARD WILL RISE OR UNDER THE FIELD: slid just far
+        // enough to stand clear, not to the middle (iOS TreeMap.nudge, build 45 pass 3).
+        val onScreen = at.x in 0f..w && at.y in 0f..h
+        if (!zoomsIn && onScreen) {
+            nudge(map, PinTap.shift(at.x, at.y, w, h, holder.padTop.toFloat(), h * 0.45f, air))
+            return@LaunchedEffect
+        }
         val redo: (MapLibreMap) -> Unit = {
             it.animateCamera(CameraUpdateFactory.newLatLngZoom(LatLng(sel.lat, sel.lng), zoom), 300)
         }
@@ -447,7 +455,12 @@ fun TreeMapView(
                 val at = map.projection.toScreenLocation(LatLng(sel.lat, sel.lng))
                 val air = 40f * mapView.resources.displayMetrics.density
                 if (PinTap.hidden(at.x, at.y, mapView.width.toFloat(), h, topPx.toFloat(), bottomCover, air)) {
-                    map.animateCamera(CameraUpdateFactory.newLatLng(LatLng(sel.lat, sel.lng)), 300)
+                    val w = mapView.width.toFloat()
+                    if (at.x in 0f..w && at.y in 0f..h) {
+                        nudge(map, PinTap.shift(at.x, at.y, w, h, topPx.toFloat(), bottomCover, air))
+                    } else {
+                        map.animateCamera(CameraUpdateFactory.newLatLng(LatLng(sel.lat, sel.lng)), 300)
+                    }
                 }
             }
         }
@@ -516,6 +529,15 @@ private fun fit(map: MapLibreMap, box: ViewBox, h: MapHolder, animate: Boolean) 
     val pos = map.getCameraForLatLngBounds(bounds, intArrayOf(0, h.padTop.toInt(), 0, h.padBottom.toInt())) ?: return
     val update = CameraUpdateFactory.newCameraPosition(pos)
     if (animate) map.animateCamera(update, 600) else map.moveCamera(update)
+}
+
+/** Slide the map by a screen shift, keeping its zoom (iOS TreeMap.nudge). */
+private fun nudge(map: MapLibreMap, d: Pair<Float, Float>) {
+    if (d.first == 0f && d.second == 0f) return
+    val target = map.cameraPosition.target ?: return
+    val p = map.projection.toScreenLocation(target)
+    val next = map.projection.fromScreenLocation(android.graphics.PointF(p.x + d.first, p.y + d.second))
+    map.animateCamera(CameraUpdateFactory.newLatLng(next), 300)
 }
 
 /** Three shots at most, never after a finger (TreeMap.shouldAim). */

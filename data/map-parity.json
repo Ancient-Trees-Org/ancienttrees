@@ -282,9 +282,8 @@
       "since": "2026-11-27",
       "web": "nothing to change: the website's card opens beside its pin and the map does not move (map-card-js.ts)",
       "ios": "TreeMap.swift: settle() keeps the coordinate under the inset's middle when the inset changes for a chosen or released tree; pinNeedsMove/pinHidden decide when it is brought in (TreeMapPinTapTests); a tap ends an earlier flight (lastMove), so the first tap after launch or a pan holds still too (build 45 walk 1); a pin on screen but in the card's strip slides only as far as it must (TreeMap.nudge, build 45 pass 3)",
-      "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest); a tap ends an earlier flight (holder.lastMove), as on iOS",
-      "status": "open",
-      "owed": "android: slide a pin in the card's strip only as far as it must (iOS TreeMap.nudge/shift), not to the middle"
+      "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest); a tap ends an earlier flight (holder.lastMove), as on iOS; a pin on screen but in the card's strip slides only as far as it must (PinTap.shift and nudge(), PinTapTest, build 45 pass 3)",
+      "status": "done"
     },
     {
       "what": "One map on US state pages (Hidde, 2026-11-27: \"Ja, staatpagina's\"): the state page takes the country page's skeleton (sheet over or beside a full map, filter row), draws the neighbours' trees, and a drag or zoom of your own turns the panel into the map's trees in view",

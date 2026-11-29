@@ -24,6 +24,7 @@ import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
@@ -185,7 +186,20 @@ private fun Modifier.wrapHeart(scale: Float, alpha: Float): Modifier {
 }
 
 @Composable
-fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.ui.unit.Dp = 15.dp) {
+fun PhotoHeart(
+    photoId: String,
+    onDark: Boolean = false,
+    size: androidx.compose.ui.unit.Dp = 15.dp,
+    /**
+     * The height of the line it sits on, when the 44 of tap room should hang BELOW
+     * that line instead of centring on it (Feed tiles; iOS FeedView.tile, the heart
+     * framed to the 18 of the face: build 45 pass 3, Android's byline stood 13 lower).
+     */
+    line: androidx.compose.ui.unit.Dp? = null,
+) {
+    val hang = if (line != null) Alignment.TopCenter else Alignment.Center
+    val hangStart = if (line != null) Alignment.TopStart else Alignment.CenterStart
+    val lineMod = if (line != null) Modifier.height(line) else Modifier
     val marks = LocalTreeMarks.current
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
@@ -196,9 +210,9 @@ fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.
         s.mine -> if (onDark) Color.White else brand.moss
         else -> if (onDark) Color.White.copy(alpha = 0.85f) else brand.inkSoft
     }
-    Row(verticalAlignment = Alignment.CenterVertically) {
+    Row(verticalAlignment = if (line != null) Alignment.Top else Alignment.CenterVertically) {
         Box(
-            contentAlignment = Alignment.Center,
+            contentAlignment = hang,
             modifier = Modifier
                 .widthIn(min = 26.dp)
                 .heightIn(min = 44.dp)
@@ -216,11 +230,13 @@ fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.
                 .semantics { contentDescription = if (s.mine) "You liked this photo" else "Like this photo" }
                 .testTag("photo-like"),
         ) {
-            Icon(if (s.mine) Sym.HeartFill else Sym.Heart, null, tint = tint, modifier = Modifier.size(size))
+            Box(lineMod, contentAlignment = Alignment.Center) {
+                Icon(if (s.mine) Sym.HeartFill else Sym.Heart, null, tint = tint, modifier = Modifier.size(size))
+            }
         }
         if (s.count > 0) {
             Box(
-                contentAlignment = Alignment.CenterStart,
+                contentAlignment = hangStart,
                 modifier = Modifier
                     .widthIn(min = 22.dp)
                     .heightIn(min = 44.dp)
@@ -230,7 +246,9 @@ fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.
                     .semantics { contentDescription = if (s.count == 1) "1 heart. See who gave a heart" else "${s.count} hearts. See who gave a heart" }
                     .testTag("photo-like-count"),
             ) {
-                Text("${s.count}", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = tint)
+                Box(lineMod, contentAlignment = Alignment.CenterStart) {
+                    Text("${s.count}", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = tint)
+                }
             }
         }
     }

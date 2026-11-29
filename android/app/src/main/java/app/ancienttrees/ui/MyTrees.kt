@@ -249,7 +249,12 @@ private fun MyTreesInner(
     // WHERE MOST OF YOUR TREES ARE, when they cannot all be in one view (Hidde, 2026-11-17:
     // a collection from Spain to Japan opened on empty Central Asia, the world's floor
     // zoom showing about 100 degrees across). MapFrame.densest, the iPhone's too.
-    val points = app.ancienttrees.map.MapFrame.densest(visited.map { it.lat to it.lng } + ownTrees.map { it.lat to it.lng })
+    // The lane the tab opens on decides (build 45 pass 3: opened on Want to visit,
+    // the map framed the collected trees, or none, and showed the saved ones off screen).
+    val points = app.ancienttrees.map.MapFrame.densest(
+        if (initialLane == TreesLane.WANT) wishlist.map { it.lat to it.lng }
+        else visited.map { it.lat to it.lng } + ownTrees.map { it.lat to it.lng },
+    )
     val centre = if (points.isEmpty()) origin else Here(points.map { it.first }.average(), points.map { it.second }.average())
     val span = if (!shows || points.isEmpty()) 3000.0 else {
         val m = maxOf(
@@ -304,6 +309,10 @@ private fun MyTreesInner(
             // Want to visit the trees you saved.
             trees = if (lane == TreesLane.WANT) wishlist else visited,
             mine = if (lane == TreesLane.WANT) emptyList() else ownTrees,
+            // The tick and the bookmark on their pins, as Collect.swift's coverMap
+            // (saved.collectedIds, .favouriteIds; build 45 pass 3: no corner here).
+            collected = remember(visited) { visited.map { it.id }.toSet() },
+            favourites = remember(wishlist) { wishlist.map { it.id }.toSet() },
             minePhoto = { path -> mine.photoBytes(path) },
             onMine = { id -> ownTrees.firstOrNull { it.id == id }?.let { selected = it.asTree() } },
             selected = selected,
