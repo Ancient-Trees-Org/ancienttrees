@@ -302,6 +302,23 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "browser history and per-language URLs exist only on the web"
+    },
+    {
+      "what": "The map's dark style follows the app's own Appearance setting, not only the phone's (walk 1 on Android build 8: Settings > Dark mode > Dark left the map light)",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website has no Appearance setting of its own; its map follows the page's colour scheme",
+      "ios": "TreeMap.swift MapWithControls: registerForTraitChanges on userInterfaceStyle, which the app's Appearance overrides, swaps the style URL",
+      "android": "TreeMapView.kt: reads Brand.dark (Theme.kt LocalDark, Settings' Appearance over the phone) and swaps the style when it changes (applyStyle); MapInset thumbnails follow it too",
+      "status": "done"
+    },
+    {
+      "what": "The pin map for your own tree moves it on your account, and opens on a country when its start is only the no-fix guess (ESC-2026-11-28, a reader in Ferrara)",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website adds no trees with a pin map of its own",
+      "ios": "owed: PlacePin only sends a correction, and the place step opens on 400 m at the Dam-square guess (CA-2026-11-29-ios-own-pin)",
+      "android": "PlacePin onPlaced, PinStart.span, MyTrees.update(at =) (2026-11-29)",
+      "status": "open",
+      "owed": "ios: copy PinStart and the own-tree Move the pin from Android (CA-2026-11-29-ios-own-pin)"
     }
   ]
 }
