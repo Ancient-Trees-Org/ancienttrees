@@ -1,5 +1,52 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-29",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "0cc2df25-f0dc-4cdc-9ab3-926cde77988d",
+   "user_id": "p_2b760ccfef19d83856c999e0",
+   "tree_id": "bcn_041",
+   "city_slug": "barcelona",
+   "city": "Barcelona",
+   "tree_name": "The Pepper Tree of Carrer Joaquim Blume",
+   "match": "app",
+   "distance_m": 24,
+   "mine": false,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Longleaf Pepper Tree (Schinus longifolia)",
+   "recognise": "You can recognise it by being small for this list, eight metres tall on a 1.6 metre trunk with a crown about as wide as it is high. It stands on Carrer de Joaquim Blume at the foot of Montjuic.",
+   "tree_girth_cm": 160,
+   "tree_height_m": 8,
+   "story": "Nobody quite agrees what this tree is. The city register files it as Schinus longifolia, an Argentine and Uruguayan species. The mappers at OpenStreetMap have it down as Schinus polygama, the Chilean huingan, and the Catalan name the register itself uses for the tree, huingan, belongs to that second one. The two are close relatives in the cashew family, both small, tough, drought-hardy South American trees, and separating them takes a look at the leaves and the thorns rather than a look at the label. So the species stays an open question here. The date does not. It was planted in 1916, which makes it older than most of the street around it and one of the oldest trees in Poble-sec, and the ci",
+   "name": "The Pepper Tree of Carrer Joaquim Blume",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-11-29",
+   "photo_path": "p_2b760ccfef19d83856c999e0/0CC2DF25-F0DC-4CDC-9AB3-926CDE77988D.jpg",
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 41.3721508,
+   "longitude": 2.155613,
+   "file": "out/sightings/0cc2df25-f0dc-4cdc-9ab3-926cde77988d.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 90.9,
+    "contrast": 49.1,
+    "colour": 0.19,
+    "blown": 0.01,
+    "dark": 0.0,
+    "subject": 89.9,
+    "subject_colour": 0.19
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
