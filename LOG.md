@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run, third attempt: London enrichment
+
+- **Product:** the Syon Park mulberries (lon_038) now carry the ticket price and opening days of the gardens and a height; the Ruislip St Martin Yew (lon_040) and the Master Oak (lon_051) carry their registers' own records. No tree was added: own research is paused and nothing is READY (the only unpublished verified tree is one in Taiwan).
+- Not closed: Syon pin and girth (the survey point is site-level), Master Oak pin (a 10 m grid reference, 7 m from ours, refused by the apply without a URL), Master Oak season (oak's only striking moment is acorns). Girths from the registers were measured below 1.30 m and left out.
+- Open code-audit rows are app work (iOS PlacePin, Android draft on the account, Android species-empty sheet) that cannot be built or tested on this runner; left for a session with a Mac.
+
 ## 2026-11-29 reader judge: a second reader's photo leads the Glasgow red conifer
 
 **The Red Conifer by the Pond (gla_012, Glasgow)**: a second reader's photograph of the bald cypress, fox-red over the pond with its reflection and the tenements behind, is now the lead; the first reader's frosty photo stays in the strip. The reader was mailed today for another photo, so this one waits in their weekly bundle. The Wilmington Yew photo in the same queue had already gone live through the night run's second attempt; this run dropped its duplicate of that work. No reports, note checks, feedback or strangers' leads were open (the 37 waiting leads in _sightings.json are our own account's). Preflight 0 problems, qa source clean.

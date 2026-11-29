@@ -1843,9 +1843,11 @@
       },
       "verified_sources": [
         "https://www.moruslondinium.org/map/syon-park",
-        "https://www.treeregister.org/files/resources/england-london-2017.pdf"
+        "https://www.treeregister.org/files/resources/england-london-2017.pdf",
+        "https://www.syonpark.co.uk/visit/opening-times",
+        "https://www.moruslondinium.org/map/syon-park (largest height of the six mulberries recorded at the site)"
       ],
-      "access": "Paid entry. Syon Park's grounds and gardens are ticketed; the orchard lies south-east of the house and the lone old mulberry stands in a fenced enclosure in the water meadow. Check syonpark.co.uk for opening days.",
+      "access": "Paid entry: Syon gardens and Great Conservatory tickets are GBP 7.00 online, GBP 8.00 on the door (adults), open Sundays, Mondays and Tuesdays in season, 10.30am to 3.30pm, last entry 2.30pm. The orchard lies south-east of the house and the lone old mulberry stands in a fenced enclosure in the water meadow.",
       "transport": "Syon Lane station (National Rail), about 15 to 20 minutes' walk to the park gate.",
       "location_precision": "approximate",
       "recognise": "Ancient, multi-stemmed mulberries in an orchard south-east of the house; the trunks have layered into rings with the central bole almost gone. One solitary old mulberry stands alone in an enclosure in the water meadow that the house's long gallery looks over, leaning and propped.",
@@ -1867,7 +1869,12 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "official_register": {
+        "name": "Morus Londinium mulberry survey (The Conservation Foundation)",
+        "url": "https://www.moruslondinium.org/map/syon-park"
+      },
+      "height_m": 8
     },
     {
       "id": "lon_039",
@@ -1954,6 +1961,10 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "official_register": {
+        "name": "Ancient Yew Group yew database, no. 4295",
+        "url": "https://www.ancient-yew.org/yew_tree_database/ruislip"
       }
     },
     {
@@ -2560,7 +2571,7 @@
       "location_precision": "approximate",
       "girth_cm": 728,
       "official_register": {
-        "name": "Ancient Tree Inventory (Woodland Trust)",
+        "name": "Ancient Tree Inventory (Woodland Trust), no. 12849",
         "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=12849"
       },
       "pin_source": {
