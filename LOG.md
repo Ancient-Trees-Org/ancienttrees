@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 reader judge: a weeping copper beech in Gavardo, near Lake Garda
+
+- **Live**: gavardo/gav_001, "The Copper Curtain of Soseto", a new one-tree place (Gavardo, Brescia; no page under two trees, the tree page carries it). A reader sent it through the app today as a copper beech: two close photographs of a weeping beech whose hanging branches make a curtain of copper leaves, the second from inside it. Weak frames, but the device GPS fix is at the tree (Hidde, 2026-11-18) and a weeping beech in full copper stands out in its setting. Pin confirmed, at Via della Fratta, Soseto. No register entry within 100 m, no encyclopaedia article within 300 m. Species is the reader's (the copper could be autumn on a green weeping beech; the story asks). Access says plainly we have not confirmed the ground is public. Photo month 11 from the file; the second photograph in the strip through `reader_extras.py`.
+- No open reports, note checks, feedback or tips.
+- qa source checks clean, preflight 0 problems, i18ncheck clean.
+
 ## 2026-11-29 reader judge: a new tree in Catania, the many-armed dracaena of the Orto Botanico
 
 - **Live**: catania/cat_005, "The Many-Armed Dracaena of the Orto Botanico". A reader sent the photograph through the app (2026-11-24) as the registered dragon tree cat_004, but it shows another tree of the same garden 34 m away: dozens of slender twisting limbs under drooping leaf tufts, not D. draco's stiff rosettes and staircase setting. Verdict `other_tree`, then published as a new tree under the closed list. Species at genus, "Dracaena (Dracaena sp.)", the page asks readers for the garden's label. Pin approximate (the coordinate's origin is not recorded, so not counted as a fix). Paid entry, same access line as cat_004.

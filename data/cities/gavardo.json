@@ -1,0 +1,85 @@
+{
+  "city": "Gavardo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Gavardo is a small town in the province of Brescia, where the Chiese river leaves the Valle Sabbia a few kilometres west of Lake Garda. In Soseto, one of its hamlets, a reader found a weeping copper beech whose branches hang to the ground in a curtain of copper leaves, and sent it to us in late November. We know nothing yet of its age or size, and would like to.",
+  "meta_description": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a reader: where it grows and what we know about it.",
+  "hero_tree_id": "gav_001",
+  "oldest_tree_id": "gav_001",
+  "trees": [
+    {
+      "id": "gav_001",
+      "name": "The Copper Curtain of Soseto",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "location": {
+        "address": "Near Via della Fratta, Soseto, Gavardo, Brescia",
+        "latitude": 45.6150964957486,
+        "longitude": 10.4193092445795,
+        "neighbourhood": "Soseto"
+      },
+      "story": "A reader walking near Via della Fratta in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia, stopped in front of this tree in late November and sent it to us as a copper beech.\n\nWhat the photograph shows is less a tree than a wall. Its branches do not reach out, they hang: thin grey whips falling straight down from the crown in their hundreds, so close together that they make a curtain, and every one of them is still thick with leaves gone copper and rust in the autumn sun. Only in a few gaps can you make out the dark trunk standing inside. That hanging habit belongs to the weeping forms of the European beech, a tree gardeners have planted for its shape since the nineteenth century, and a weeping copper beech is the darkest and most dramatic of them.\n\nWe know nothing yet of its age, its size or who planted it. If you know this tree, tell us here and we will add what you know.\n\nGo in autumn, when the curtain turns copper, and look for the gap where you can step close to the trunk.",
+      "how_to_recognise": "A beech whose branches hang straight down to the ground all round it like a curtain, copper-leaved in autumn, the trunk hidden inside.",
+      "verified_sources": [],
+      "access": "The reader photographed it from close by, near Via della Fratta. We have not confirmed whether the ground it stands on is public; look from the lane if it is fenced.",
+      "found_by_reader": {
+        "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
+        "date": "2026-11-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
+        "moved_m": 0,
+        "date": "2026-11-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-29 reader judge: sent by a reader through the app (57e17314-5f84-45db-b4f7-88fbe5db4b51), named 'Copper Beech', no note, no age or girth; device location at Via della Fratta, Soseto, Gavardo (OSM reverse lookup). No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Photographs viewed: a weeping beech seen from just outside its crown: a curtain of thin hanging branches covered in copper leaves from top to bottom, a darker trunk glimpsed inside, low sun, colour; the second frame is from inside the curtain, stems and copper leaves against blue sky. Live under the closed list (Hidde, 2026-11-17; a weak frame with a GPS fix at the tree goes live, 2026-11-18). Weeping habit read from the photograph; the copper colour could be autumn on a green weeping beech, so the species is the reader's and readers are asked.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gav_001-copper-curtain-of-soseto.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_6d63e2df258d330b5847019b",
+        "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-11-29: a weeping beech seen from just outside its crown: a curtain of thin hanging branches covered in copper leaves from top to bottom, a darker trunk glimpsed inside, low sun, colour; the second frame is from inside the curtain, stems and copper leaves against blue sky. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gav_001-the-copper-curtain-of-soseto-57e17314-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_6d63e2df258d330b5847019b",
+          "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a reader: where it grows and what we know about it.",
+  "question_answer": "The Copper Curtain of Soseto grows near Via della Fratta in Soseto, a hamlet of Gavardo in the province of Brescia. We have not confirmed whether the ground it stands on is public.",
+  "question_context": "A reader walking in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia west of Lake Garda, sent us this tree in late November as a copper beech. Their photograph shows a weeping beech: thin grey branches hanging straight down from the crown in their hundreds, so close together that they form a curtain, every one still thick with leaves turned copper and rust in the autumn sun, the dark trunk only glimpsed inside. Weeping forms of the European beech have been planted for their shape since the nineteenth century, and the copper-leaved kind is the darkest of them. We have no age, girth or height for this tree, and no record of who planted it. The reader photographed it from close by, near Via della Fratta; we have not confirmed whether the ground is public, so look from the lane if it is fenced. Autumn, when the curtain turns copper, is the time to go.",
+  "faq": [
+    {
+      "q": "Where is the copper beech in Gavardo?",
+      "a": "Near Via della Fratta in Soseto, a hamlet of Gavardo in the province of Brescia, a few kilometres west of Lake Garda."
+    },
+    {
+      "q": "Can I visit The Copper Curtain of Soseto?",
+      "a": "A reader photographed it from close by. We have not confirmed whether the ground it stands on is public, so look from the lane if it is fenced."
+    },
+    {
+      "q": "When is the copper beech in Soseto at its best?",
+      "a": "In autumn, when its hanging curtain of leaves turns copper and rust, as in the reader's photograph from late November."
+    }
+  ]
+}

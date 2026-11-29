@@ -83,6 +83,72 @@
    "agreed": null
   },
   {
+   "id": "lead:57e17314-5f84-45db-b4f7-88fbe5db4b51",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "Copper Beech",
+   "city": null,
+   "species": "Copper Beech",
+   "photo": "p_6d63e2df258d330b5847019b/57E17314-5F84-45DB-B4F7-88FBE5DB4B51.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Copper Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as gavardo/gav_001: a weeping beech whose hanging branches make a curtain of copper leaves, photographed close with a device GPS fix at Via della Fratta, Soseto, Gavardo; a weak frame with a fix at the tree goes live, and a weeping beech blazing copper stands out in its setting. Species is the reader's; access says we have not confirmed the ground is public.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:57e17314-5f84-45db-b4f7-88fbe5db4b51",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Copper Curtain of Soseto",
+   "city": "Gavardo",
+   "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+   "photo": "out/sightings/57e17314-5f84-45db-b4f7-88fbe5db4b51.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of gavardo/gav_001, the reader's own tree: the hanging copper curtain of a weeping beech, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:57e17314-5f84-45db-b4f7-88fbe5db4b51-extra-1",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Copper Curtain of Soseto",
+   "city": "Gavardo",
+   "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+   "photo": "out/sightings/57e17314-5f84-45db-b4f7-88fbe5db4b51-extra-1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: the same weeping beech from inside its curtain, stems and copper leaves against blue sky; in the strip of gav_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

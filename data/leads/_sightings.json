@@ -14149,6 +14149,41 @@
    "seen": "2026-11-29",
    "judged": "2026-11-29",
    "published_as": "catania/cat_005"
+  },
+  {
+   "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
+   "user_id": "p_6d63e2df258d330b5847019b",
+   "mine": false,
+   "name": "Copper Beech",
+   "unsure_among": null,
+   "species": "Copper Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.6150964957486,
+   "longitude": 10.4193092445795,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_6d63e2df258d330b5847019b/57E17314-5F84-45DB-B4F7-88FBE5DB4B51.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/57e17314-5f84-45db-b4f7-88fbe5db4b51-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-11-29: a weeping beech seen from just outside its crown: a curtain of thin hanging branches covered in copper leaves from top to bottom, a darker trunk glimpsed inside, low sun, colour; the second frame is from inside the curtain, stems and copper leaves against blue sky. Live as gavardo/gav_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-11-29",
+   "judged": "2026-11-29",
+   "published_as": "gavardo/gav_001"
   }
  ]
 }
