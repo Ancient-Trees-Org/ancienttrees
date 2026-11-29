@@ -169,7 +169,17 @@
   },
   "p_f7e53d17b9a7a7c4a1afc72f": {
    "last": "2026-11-29",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
+     "tree_id": "gla_012",
+     "tree_name": "The Red Conifer by the Pond",
+     "city": "Glasgow",
+     "city_slug": "glasgow",
+     "display_name": null,
+     "live": "2026-11-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c62d8c77-f078-478f-babf-1c12d2426ef4",

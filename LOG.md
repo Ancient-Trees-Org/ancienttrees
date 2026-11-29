@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: a second reader's photo leads the Glasgow red conifer
+
+**The Red Conifer by the Pond (gla_012, Glasgow)**: a second reader's photograph of the bald cypress, fox-red over the pond with its reflection and the tenements behind, is now the lead; the first reader's frosty photo stays in the strip. The reader was mailed today for another photo, so this one waits in their weekly bundle. The Wilmington Yew photo in the same queue had already gone live through the night run's second attempt; this run dropped its duplicate of that work. No reports, note checks, feedback or strangers' leads were open (the 37 waiting leads in _sightings.json are our own account's). Preflight 0 problems, qa source clean.
+
 ## 2026-11-29 night run, second attempt (same window)
 
 - **Product:** a reader's photograph of the Wilmington Yew (wmg_001) is now its lead, with the tree's own sign in the gallery; the pin moved 24 m to their GPS fix and is confirmed (the first attempt had left it waiting). Card ages on the website and in the feed print "9,550 years", not "9550" (data half of CA-2026-11-29-walk1-age-format; the Oldest pill wrapping is Android's, row stays open).

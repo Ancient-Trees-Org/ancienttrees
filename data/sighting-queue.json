@@ -1,52 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-29",
- "queue": [
-  {
-   "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
-   "user_id": "p_f7e53d17b9a7a7c4a1afc72f",
-   "tree_id": "gla_012",
-   "city_slug": "glasgow",
-   "city": "Glasgow",
-   "tree_name": "The Red Conifer by the Pond",
-   "match": "app",
-   "distance_m": 14,
-   "mine": false,
-   "current_photo": "approved",
-   "current_source": "contributor",
-   "tree_species": "Bald Cypress (Taxodium distichum)",
-   "recognise": "A tall, narrow conifer of soft, feathery foliage at the edge of a reedy pond, fox-red in autumn and bare in winter, sandstone tenements behind the black railings beyond it.",
-   "tree_girth_cm": null,
-   "tree_height_m": null,
-   "story": "Every November, for a couple of weeks, this tree at the edge of a pond in Glasgow's West End turns the colour of a fox, and a reader stopped on a frosty morning to send it to us.\n\nIt is a conifer that drops its needles. Through spring and summer it is a soft green column of feathery sprays; in autumn the whole tree goes orange and rust, and the reader caught it with low sun on the top half and ice skinning the pond in front. \"The change of the colour during autumn and the image of the tree in the water pond closed by,\" they wrote, and the reflection is in the picture, a dark red smear across the ice. Behind it rise the bay windows of four-storey sandstone tenements.\n\nThe reader knows it as a",
-   "name": "The Red Conifer by the Pond",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-11-29",
-   "photo_path": "p_f7e53d17b9a7a7c4a1afc72f/3B16D0C8-0179-4677-A81D-66E7D6868FD0.jpg",
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 55.8785249854794,
-   "longitude": -4.28892188437033,
-   "file": "out/sightings/3b16d0c8-0179-4677-a81d-66e7d6868fd0.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 134.0,
-    "contrast": 49.9,
-    "colour": 0.23,
-    "blown": 0.01,
-    "dark": 0.0,
-    "subject": 133.3,
-    "subject_colour": 0.23
-   },
-   "vouched": null,
-   "rank": 1,
-   "worth": "the tree already has one: ship this only if it is better"
-  }
- ]
+ "queue": []
 }
