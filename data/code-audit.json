@@ -1360,6 +1360,17 @@
    "found_by": "session (walk 1, build 8)",
    "fixed_in": "d27e3a1c5",
    "no_test_reason": "a screen state on the emulator (timing, theme, back stack, a cut line); walked again on build 9 by hand and in walk 1's repeat"
+  },
+  {
+   "id": "ESC-2026-11-29-two-runs-sent-the-same-reader-the-same-t",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/tree_approved.py",
+   "summary": "Two runs sent the same reader the same tree congratulation, nine minutes apart (Bentivoglio, 2026-11-28)",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/test_tree_approved_race.py"
   }
  ]
 }

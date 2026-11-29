@@ -340,6 +340,44 @@ def mark_tip_published(sid, tree, page, really):
     return True
 
 
+CONGRATULATIONS = ("Your tree is on Ancient Trees", "Your trees are on Ancient Trees")
+
+
+def congratulated_elsewhere(sent_log, addr, sids, today):
+    """"sid" when the send log already holds a congratulation for one of
+    `sids` (that tree is done), "today" when `addr` had a congratulation today
+    for another tree (it waits for tomorrow, the one-a-day rule), else None.
+
+    2026-11-28: Genziana got the Bentivoglio congratulation twice, 14:55 and
+    15:04 UTC. The knock and tell-readers.yml each ran this script from a
+    checkout made before the other committed data/tree-approved-mailed.json,
+    so neither saw the other's mail. The send log in the private store is
+    pushed right after every send, so reading it fresh just before sending
+    closes that window (Hidde, 2026-11-29: "somethign went affly wrong here")."""
+    addr = (addr or "").lower()
+    sids = {s.lower() for s in sids}
+    hit = None
+    for e in sent_log:
+        if e.get("subject") not in CONGRATULATIONS:
+            continue
+        if str(e.get("sighting_id") or "").lower() in sids:
+            return "sid"
+        if (e.get("to") or "").lower() == addr and e.get("date") == today:
+            hit = "today"
+    return hit
+
+
+def fresh_send_log():
+    """The send log as the private store holds it now, or None when unreadable."""
+    try:
+        import private_store
+        got = private_store.remote(["data/outreach-sent.json"]).get("data/outreach-sent.json")
+        return json.loads(got).get("sent", []) if got else None
+    except BaseException as e:  # private_store exits without a key
+        print(f"tree_approved: send log not read fresh ({e.__class__.__name__}), nothing sent this knock")
+        return None
+
+
 def main(argv):
     really = "--send" in argv
     mailed = load(MAILED, {"mailed": {}})
@@ -380,10 +418,22 @@ def main(argv):
             print(f"  {tree['id']}: this reader was congratulated today already, tomorrow's knock")
             continue
         ready.setdefault(uid, []).append((sid, uid, tree, city_name, city_slug, page))
+    sent_log = fresh_send_log() if (ready and really) else []
+    if sent_log is None:
+        ready = {}
     for uid, items in ready.items():
         addr = address_of(people.uid(uid))
         if not addr:
             print(f"  {items[0][2]['id']}: no address for the account (no service key, or the account is gone)")
+            continue
+        other = congratulated_elsewhere(sent_log, addr, [it[0] for it in items], today)
+        if other == "sid":
+            print(f"  {items[0][2]['id']}: another run congratulated this reader for it already, marked done")
+            for sid, _, tree, _, _, _ in items:
+                done[sid] = {"tree_id": tree["id"], "date": today}
+            continue
+        if other == "today":
+            print(f"  {items[0][2]['id']}: another run congratulated this reader today, tomorrow's knock")
             continue
         name = display_name(people.uid(uid))
         seat_at = next((it for it in items if seat_open(uid, it[4])), None)
