@@ -649,7 +649,8 @@ struct TreeDetail: View {
         .fullScreenCover(isPresented: $placing) {
             // Full screen, because the job is to find one trunk on a map and a
             // sheet would give it half a phone to do it in.
-            PlacePin(tree: tree, catalogue: catalogue)
+            PlacePin(tree: tree, catalogue: catalogue,
+                     onPlaced: live.map { m in { c in sightings.update(m.id, at: (c.latitude, c.longitude)) } })
                 .environment(account)
         }
         .sheet(item: $editing) { editor($0) }

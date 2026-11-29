@@ -114,4 +114,19 @@ struct SyncOnlyChangedTests {
         #expect(again.all.count == 1)
         #expect(!Sightings.needsPush(again.all[0]), "a relaunch made every tree look changed")
     }
+
+    /// MOVE THE PIN on your own tree (2026-11-29, a reader in Ferrara could not
+    /// correct theirs): the pin moves at once and the move reaches the account.
+    @Test func movingYourOwnPinMovesTheTreeAndIsSent() {
+        let dir = folder(); defer { try? FileManager.default.removeItem(at: dir) }
+        let s = Sightings(folder: dir)
+        let fig = one(in: s)
+        s.markSynced(fig.id, sent: fig)
+        let hook = Sightings.syncOne
+        Sightings.syncOne = nil
+        defer { Sightings.syncOne = hook }
+        s.update(fig.id, at: (44.8381, 11.6198))
+        #expect(s.all[0].lat == 44.8381 && s.all[0].lng == 11.6198, "the pin did not move")
+        #expect(Sightings.needsPush(s.all[0]), "the moved pin never reached the account")
+    }
 }

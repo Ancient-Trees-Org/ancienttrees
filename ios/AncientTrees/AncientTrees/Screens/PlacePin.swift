@@ -27,6 +27,10 @@ import MapKit
 struct PlacePin: View {
     let tree: Tree
     let catalogue: Catalogue
+    /// YOUR OWN TREE (a draft, or one you added): the pin is yours, so the
+    /// button moves it at once instead of sending us a correction (2026-11-29,
+    /// a reader in Ferrara could not correct theirs; Android's PlacePin onPlaced).
+    var onPlaced: ((CLLocationCoordinate2D) -> Void)? = nil
 
     @Environment(Account.self) private var account
     @Environment(\.dismiss) private var dismiss
@@ -99,11 +103,14 @@ struct PlacePin: View {
                 } else {
                     Text("Drag the map until the pin sits on the tree.")
                         .font(.subheadline).foregroundStyle(Brand.ink)
-                    Text(movedMetres < 5
-                         ? "Zoom in as far as you like. You can send once you have moved the pin."
-                         : "That is \(movedMetres) m from where we have it.")
+                    Text(onPlaced != nil
+                         ? (movedMetres < 5 ? "Zoom in as far as you like, then move the map to your tree."
+                                            : "That is \(movedMetres) m from where the pin was.")
+                         : (movedMetres < 5 ? "Zoom in as far as you like. You can send once you have moved the pin."
+                                            : "That is \(movedMetres) m from where we have it."))
                         .font(.caption).foregroundStyle(Brand.inkSoft)
                     Button {
+                        if let onPlaced { onPlaced(here); dismiss(); return }
                         guard account.isSignedIn else { signingIn = true; return }
                         send()
                     } label: {
@@ -123,7 +130,7 @@ struct PlacePin: View {
                         Text("That did not go through. Try again in a moment.")
                             .font(.caption).foregroundStyle(.red)
                     }
-                    if !account.isSignedIn {
+                    if !account.isSignedIn && onPlaced == nil {
                         Text("You need an account to send this, so we can tell you what your correction changed.")
                             .font(.caption2).foregroundStyle(Brand.inkSoft)
                     }

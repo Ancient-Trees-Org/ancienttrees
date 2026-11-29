@@ -733,9 +733,13 @@ final class Sightings {
     /// page that renders ours renders it.
     func update(_ id: UUID, name: String? = nil, species: String? = nil,
                 age: String? = nil, girthCm: Int? = nil,
-                note: String? = nil, status: Status? = nil) {
+                note: String? = nil, status: Status? = nil,
+                at: (lat: Double, lng: Double)? = nil) {
         guard let i = all.firstIndex(where: { $0.id == id }) else { return }
         if let status { all[i].status = status }
+        // MOVED BY ITS OWNER (PlacePin, 2026-11-29; Android's MyTrees.update
+        // at=): your tree, so the pin moves at once, never a correction to us.
+        if let at { all[i].lat = at.lat; all[i].lng = at.lng }
         if let name, !name.isEmpty { all[i].name = name }
         if let species {
             // A name WE made up follows the species when it changes: "A tree
