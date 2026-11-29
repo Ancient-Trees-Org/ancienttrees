@@ -22,7 +22,12 @@ Idempotent; uploads only what the table does not have yet.
     python3 scripts/feed_publish.py --dry     what it would write
     python3 scripts/feed_publish.py           write (needs SUPABASE_SERVICE_KEY)
 
-Run by reader-judge.yml right after the judge's commit, and by the knock.
+A row is written only once its tree's page opens on the live site
+(page_is_live), so no tile leads to a 404; tell-readers.yml runs this after
+every deploy, which puts up what waited.
+
+Run by reader-judge.yml right after the judge's commit, by tell-readers.yml
+after each deploy, and by the knock.
 """
 import argparse
 import datetime
@@ -74,6 +79,38 @@ def note_day(photo):
     sighting, so this only orders tips and old rows."""
     days = __import__("re").findall(r"20\d\d-\d\d-\d\d", photo.get("note") or "")
     return max(days) if days else None
+
+
+SITE = "https://ancienttrees.app"
+_LIVE = {}
+
+
+def page_is_live(url, fetch=None):
+    """True unless the live site answers 404 for this link.
+
+    A ROW WAITS FOR ITS PAGE (Hidde, 2026-11-29: the row "still shows trees
+    that aren't done yet and then lead to a 404"). The judge's commit writes
+    the row in seconds, but the tree's page comes with the deploy, twenty
+    minutes or more later, longer when a deploy is cancelled for a newer one.
+    So a row is written only once its link opens; tell-readers.yml runs this
+    again after every deploy and the row goes up then. Only a 404 or 410
+    waits: a slow or unreachable site never holds the feed back. A
+    `#tree=` link is its place page."""
+    path = (url or "").split("#", 1)[0] or "/"
+    if path in _LIVE:
+        return _LIVE[path]
+    if fetch is None:
+        def fetch(p):
+            req = urllib.request.Request(SITE + p, headers={"User-Agent": "ancienttrees-feed-check"})
+            try:
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    return r.status
+            except urllib.error.HTTPError as e:
+                return e.code
+            except Exception:
+                return None
+    _LIVE[path] = fetch(path) not in (404, 410)
+    return _LIVE[path]
 
 
 def at_noon(day):
@@ -185,7 +222,7 @@ def _req(path, key, method="GET", body=None, headers=None, raw=None):
 def existing(key):
     out, start = {}, 0
     while True:
-        page = _req(f"/rest/v1/feed?select=key,photo_url,hidden,published_at&order=key&offset={start}&limit=1000", key)
+        page = _req(f"/rest/v1/feed?select=key,photo_url,hidden,published_at,url&order=key&offset={start}&limit=1000", key)
         for r in page or []:
             out[r["key"]] = r
         if not page or len(page) < 1000:
@@ -231,10 +268,15 @@ def main():
         print(f"feed table unreadable ({e.code}); is supabase/feed.sql pasted? nothing written")
         return 0
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
-    new, failed = [], 0
+    new, failed, waiting = [], 0, []
     for k, r in rows.items():
         old = have.get(k)
         if old and old.get("photo_url") and not old.get("hidden"):
+            # The link follows the tree (an app-only tree that got its page,
+            # a renamed one), once the new link opens.
+            if old.get("url") != r["url"] and page_is_live(r["url"]):
+                _req(f"/rest/v1/feed?key=eq.{urllib.parse.quote(k)}", key, method="PATCH",
+                     body={"url": r["url"]}, headers={"Prefer": "return=minimal"})
             # A row stamped today for want of a day (the first fill,
             # 2026-11-26) takes its own day once one is known.
             day = r.get("_day")
@@ -242,6 +284,9 @@ def main():
                     and not r.get("sighting_id"):
                 _req(f"/rest/v1/feed?key=eq.{urllib.parse.quote(k)}", key, method="PATCH",
                      body={"published_at": at_noon(day)}, headers={"Prefer": "return=minimal"})
+            continue
+        if not page_is_live(r["url"]):
+            waiting.append(k)
             continue
         src = local_file(r["_photo"].get("url"))
         if not src:
@@ -294,7 +339,8 @@ def main():
     for k in gone:
         _req(f"/rest/v1/feed?key=eq.{urllib.parse.quote(k)}", key, method="PATCH",
              body={"hidden": True}, headers={"Prefer": "return=minimal"})
-    print(f"feed: {len(new)} written, {len(gone)} hidden, {failed} without a picture")
+    print(f"feed: {len(new)} written, {len(gone)} hidden, {failed} without a picture, "
+          f"{len(waiting)} waiting for their page ({', '.join(waiting[:5])})")
     return 0
 
 

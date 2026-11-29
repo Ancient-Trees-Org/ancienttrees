@@ -58,6 +58,9 @@ jobs:
           python3 scripts/sightings_link.py || true
           pip install --quiet pillow || true
           python3 scripts/shared_thumbs.py || true
+          # A feed row waits until its tree's page opens (no tile to a 404,
+          # Hidde 2026-11-29); this deploy brought the pages, so up they go.
+          python3 scripts/feed_publish.py || true
           # No pull, no send: an empty send log would make every address look
           # new and break the week's rest (private_store.py, mailer.py).
           python3 scripts/private_store.py pull

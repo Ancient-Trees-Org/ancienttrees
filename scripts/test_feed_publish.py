@@ -62,6 +62,23 @@ def test_a_commons_photo_is_not_a_readers():
     assert fp.collect(city(t), mine=set(), ok={}) == {}
 
 
+def test_a_row_waits_until_its_page_opens():
+    # 2026-11-29: tiles in New from visitors led to a 404 for the twenty
+    # minutes between the judge's commit and the deploy.
+    fp._LIVE.clear()
+    asked = []
+
+    def site(path):
+        asked.append(path)
+        return {"/boston/willow-pond-dawn-redwood": 404, "/boston": 200}.get(path)
+    assert not fp.page_is_live("/boston/willow-pond-dawn-redwood", site)
+    assert fp.page_is_live("/boston#tree=bos_017", site)
+    # An unreachable site never holds the feed back.
+    assert fp.page_is_live("/somewhere/else", site)
+    assert asked == ["/boston/willow-pond-dawn-redwood", "/boston", "/somewhere/else"]
+    fp._LIVE.clear()
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
