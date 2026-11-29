@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run, second retry window: nothing writable, Chicago closed as dead ends
+
+No product change. No claims standing, leads.py --ready 0, reader_words 0 (4 mail sentences wait for the senders' yes). The pending write files are stale or duplicates of live trees. Chicago enrichment: the sycamore, coffeetree and bur oak have no striking phenology moment, so their 7 gaps are recorded as dead ends (`enrich.py --done chicago`). Cyprus is next in `enrich.py --next` (8 unphotographed trees, outside the focus countries); briefed but not dispatched.
+
 ## 2026-11-29 night run, retry window: third enrichment pass, two bug rows closed
 
 Shelf check: leads.py --ready is 0, and the awaiting-a-writer files are all duplicates of live trees or id collisions (hard rule 3), so nothing was written. Enrichment pass on Madrid, Austin, Houston, Sintra, Florence, New Orleans, Liverpool, Copenhagen (17 trees): two gaps closed. Capuchos plane (sin_006) now has the price and hours from the Parques de Sintra ticket page; the Speke Hall yews (lvp_003) carry their Ancient Yew Group record. Girths there are measured at 30 cm, so left out. 47 other gaps recorded as dead ends for 90 days. Rung 2: closed the bug rows for the duplicate congratulation mail (5e2386caa, test_tree_approved_race passes) and Android tabs keeping their state (456b08c5f, FlowWalk test). The other open BUG rows are Android UI or Hidde's call. Preflight 0 problems. No new trees.
