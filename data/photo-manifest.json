@@ -695,6 +695,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ayu_001-buddha-head-fig-wat-mahathat.jpg": {
+   "base": "ayu_001-buddha-head-fig-wat-mahathat",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/azo_001-giant-australian-rubber-tree-of-jardim-antonio-borges.jpg": {
    "base": "azo_001-giant-australian-rubber-tree-of-jardim-antonio-borges",
    "widths": [
@@ -2688,6 +2694,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/12/Pino_del_Queensland_4.jpg": {
    "base": "cat_003-the-smaller-bunya-pine-of-villa-bellini",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cat_005-many-armed-dracaena-of-the-orto-botanico.jpg": {
+   "base": "cat_005-many-armed-dracaena-of-the-orto-botanico",
    "widths": [
     500
    ]
@@ -5039,6 +5051,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gav_001-copper-curtain-of-soseto.jpg": {
+   "base": "gav_001-copper-curtain-of-soseto",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gav_001-the-copper-curtain-of-soseto-57e17314-x1.jpg": {
+   "base": "gav_001-the-copper-curtain-of-soseto-57e17314-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0f/1095_i_1096._wierzby_kupa%C5%82y_gdansk.jpg": {
    "base": "gda_001-the-willow-of-kupaly-subislawa",
    "widths": [
@@ -5277,8 +5301,26 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-161785ff.jpg": {
+   "base": "gla_002-the-suffragette-oak-161785ff",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotlands_Tree_of_the_Year_2015_%28geograph_6057313%29.jpg": {
    "base": "gla_002-the-suffragette-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-b12fba60.jpg": {
+   "base": "gla_002-the-suffragette-oak-b12fba60",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-a8424973.jpg": {
+   "base": "gla_005-the-argyle-street-ash-a8424973",
    "widths": [
     500
    ]
@@ -5301,6 +5343,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-a063f4c0.jpg": {
+   "base": "gla_005-the-argyle-street-ash-a063f4c0",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_Wallace_Yew_%28geograph_7720934%29.jpg": {
    "base": "gla_006-the-wallace-yew",
    "widths": [
@@ -5315,6 +5363,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5a/Covenanters%27_Oak_-_geograph.org.uk_-_1849231.jpg": {
    "base": "gla_009-the-covenanters-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gla_012-the-red-conifer-by-the-pond-3b16d0c8.jpg": {
+   "base": "gla_012-the-red-conifer-by-the-pond-3b16d0c8",
    "widths": [
     500
    ]
@@ -7031,6 +7085,24 @@
   },
   "https://ancienttrees.app/photos/wkm_001-the-giant-rata-of-the-ngamoko-track-24fdccb3-x2.jpg": {
    "base": "wkm_001-the-giant-rata-of-the-ngamoko-track-24fdccb3-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lan_001-hollow-black-poplar-by-the-lune.jpg": {
+   "base": "lan_001-hollow-black-poplar-by-the-lune",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lan_001-the-hollow-black-poplar-by-the-lune-36e8a880-x1.jpg": {
+   "base": "lan_001-the-hollow-black-poplar-by-the-lune-36e8a880-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lan_001-the-hollow-black-poplar-by-the-lune-36e8a880-x2.jpg": {
+   "base": "lan_001-the-hollow-black-poplar-by-the-lune-36e8a880-x2",
    "widths": [
     500
    ]
@@ -9782,6 +9854,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nap_033-downy-oak-of-capodimonte.jpg": {
+   "base": "nap_033-downy-oak-of-capodimonte",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/ca/Naratsuhiko-Jinja-Kusu.jpg": {
    "base": "nra_001-the-giant-camphor-of-naratsuhiko-shrine",
    "widths": [
@@ -11772,6 +11850,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/Koks_Kan%C4%81lmalas_apst%C4%81d%C4%ABjumos.jpg": {
    "base": "rig_005-the-kan-lmalas-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rpl_001-broad-oak-of-ripley-park.jpg": {
+   "base": "rpl_001-broad-oak-of-ripley-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rpl_002-sweeping-horse-chestnut-of-ripley-park.jpg": {
+   "base": "rpl_002-sweeping-horse-chestnut-of-ripley-park",
    "widths": [
     500
    ]
@@ -15125,6 +15215,18 @@
   },
   "https://ancienttrees.app/photos/wtn_004-the-meetinghouse-oak-of-willistown.jpg": {
    "base": "wtn_004-the-meetinghouse-oak-of-willistown",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wmg_001-wilmington-yew.jpg": {
+   "base": "wmg_001-wilmington-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wmg_001-wilmington-yew-c7fe4024-x1.jpg": {
+   "base": "wmg_001-wilmington-yew-c7fe4024-x1",
    "widths": [
     500
    ]
