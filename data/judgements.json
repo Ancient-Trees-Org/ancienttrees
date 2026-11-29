@@ -450,6 +450,50 @@
    "agreed": null
   },
   {
+   "id": "lead:0b57cd9d-b62e-412c-a904-4032f0d63652",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree near Vernole",
+   "city": null,
+   "species": null,
+   "photo": "p_355a6e66ff3bcc3ee146e2df/0B57CD9D-B62E-412C-A904-4032F0D63652.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad square-cracked evergreen oak trunk rising from a dry-stone wall, long crooked limbs under a wide crown, walled garden with tables, daylight, colour. Somewhat special. The app's name 'near Vernole' was its guess; the hand-placed pin is in Corigliano d'Otranto, so live as corigliano-d-otranto/cdo_001, pin approximate, species Quercus sp., access line says the garden is unconfirmed and the crown shows above the wall.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0b57cd9d-b62e-412c-a904-4032f0d63652",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Walled-Garden Oak of Corigliano d'Otranto",
+   "city": "Corigliano d'Otranto",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/0b57cd9d-b62e-412c-a904-4032f0d63652.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of corigliano-d-otranto/cdo_001, the reader's own tree: looking up the broad square-cracked oak trunk from a dry-stone wall into its wide evergreen crown, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

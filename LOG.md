@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: an oak in Corigliano d'Otranto is live
+
+- **Product:** a new place, Corigliano d'Otranto (Salento, Italy), with one reader's tree: a broad evergreen oak whose square-cracked grey trunk rises out of a dry-stone wall in a walled garden (corigliano-d-otranto/cdo_001). The app named it "A tree near Vernole", which was only the app's guess. The reader placed the pin by hand on Via Moncenisio in Corigliano d'Otranto, 17 km from our Vernole oak. Pin approximate, species named only as Quercus sp. (it looks like a holm oak; the page asks readers). The access line says plainly that we have not confirmed whether the garden is open, and that the crown shows above the wall. The photograph's own month (November) is on it. There is no register entry within 5 km. One tree, so no place page.
+- Nothing else waited: 0 reports, 0 note checks, 0 feedback, 0 tips, no further photographs, no readers' notes waiting to be quoted. Preflight 0 problems, qa source-only clean, i18ncheck clean.
+
 ## 2026-11-29 session: Discover's server rows load in place, and the Android walk no longer waits forever
 
 - **Product:** on Discover, "Trending this month" and "New from visitors" no longer pop in and push the page down. While the server answers, each row stands in its final shape as light grey blocks that pulse gently, and the content fades in where it stood. iPhone and Android, in the same change. Benchmarked on Airbnb's own design system (flat grey, a 1.3 s pulse, each next block 100 ms later; CONVENTIONS.md "A row that loads from the server"). Checked on both: every row sits at the same height loading and loaded. Hidde asked for it on build 9 ("they all pop in at different times") and said "yes build placeholder but benchmark how". iPhone: Kit/Placeholder.swift and Home.swift. Android: ui/Placeholder.kt, Discover.kt and LoadingPulseTest. `-discoverloading` holds the loading state for screenshots.

@@ -14295,6 +14295,39 @@
    "seen": "2026-11-29",
    "judged": "2026-11-29",
    "published_as": "ripley/rpl_001"
+  },
+  {
+   "sighting_id": "0b57cd9d-b62e-412c-a904-4032f0d63652",
+   "user_id": "p_355a6e66ff3bcc3ee146e2df",
+   "mine": false,
+   "name": "A tree near Vernole",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.1607392826741,
+   "longitude": 18.2550079405054,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_355a6e66ff3bcc3ee146e2df/0B57CD9D-B62E-412C-A904-4032F0D63652.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-11-29: looking up a broad, deeply checkered grey oak trunk that splits into long crooked limbs under a wide evergreen crown, a dry-stone wall at its foot, wooden tables and a lamp post in a walled garden behind, overcast daylight, colour. Live as corigliano-d-otranto/cdo_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-11-29",
+   "judged": "2026-11-29",
+   "published_as": "corigliano-d-otranto/cdo_001"
   }
  ]
 }
