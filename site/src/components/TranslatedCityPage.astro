@@ -9,6 +9,7 @@
 // Everything factual still comes from the canonical English city file. This
 // component renders it; data/i18n/<lang>/<slug>.json supplies only text, and
 // ui(lang) supplies the chrome labels with English fallback per key.
+import { oneMapView } from "../lib/place-head";
 import TreeCard from "./TreeCard.astro";
 import { highlightsOf } from "../lib/highlights";
 import { splitForPage } from "../lib/day-trips";
@@ -52,8 +53,7 @@ const cslug = city.id;
 // yourself and the panel is the map's trees in view, its address that
 // language's /explore (Hidde, 2026-11-27: "Ja, vertaalde ook").
 const oneMap = oneMapOn(cslug, lang)
-  ? { explorePath: `/${lang}/explore`, words: { title: U.exploreHeading, note: U.exploreNote,
-      map: chrome(lang).map, docTitle: U.exploreTitle } }
+  ? await oneMapView(lang)
   : undefined;
 const withWalks = hasWalksPage(city);
 /** Where this city's tree and question pages live. A translated city has them

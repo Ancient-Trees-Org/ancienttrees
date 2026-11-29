@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 session: one map script, step 1 of 6: one place head
+
+- The map's head (/explore, and a city's, country's or state's panel once you move the map yourself) now looks exactly like a city's: the world's tree count above it, "The ancient tree **map**" with the word in bold green, the same crumbs and share circle (Hidde: "de titel etc moet zo worden als de stadspagina"; he chose the words). In all eight languages.
+- How: the title and crumbs are one function each (site/src/lib/place-head.ts), which PlaceHead.astro, Breadcrumbs.astro, /explore's country head and the one map's panel all use. Before, two browser scripts set the title as plain text. qa check_one_place_head() now refuses any script that sets a title's text by hand.
+- Plan for the rest (Hidde: "dit is de hele reden dat ik naar 1 kaartscript wil", "zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel"): one map page script with views (place, world, tree, mine); next country and state, then /explore, the tree page's small map, profile and account, each its own deploy.
+
 ## 2026-11-29 night run, third attempt: London enrichment
 
 - **Product:** the Syon Park mulberries (lon_038) now carry the ticket price and opening days of the gardens and a height; the Ruislip St Martin Yew (lon_040) and the Master Oak (lon_051) carry their registers' own records. No tree was added: own research is paused and nothing is READY (the only unpublished verified tree is one in Taiwan).

@@ -21,6 +21,7 @@
 import { viewListJs } from "./view-list-js";
 import { EXPLORE_LIST_MAX } from "./map";
 import { flyToCityJs } from "./fly-to-city-js";
+import { placeHeadJs } from "./place-head";
 
 export interface CityViewWords {
   /** The map's own title ("The ancient tree map"). */
@@ -31,6 +32,11 @@ export interface CityViewWords {
   map: string;
   /** The document title /explore has. */
   docTitle: string;
+  /** The map's own head, as /explore shows it (place-head.ts worldHead): the
+   *  title with "{c}" for its bold word, the word, and the line above. */
+  lead: string;
+  word: string;
+  eyebrow: string;
 }
 
 export function cityViewJs(lang: string, explorePath: string, words: CityViewWords): string {
@@ -71,6 +77,7 @@ if (_sheetBody) {
 }
 ${viewListJs(EXPLORE_LIST_MAX)}
 ${flyToCityJs(lang)}
+${placeHeadJs()}
 // A city picked in the search (search-form.ts go()): another city is flown to
 // and opened there (fly-to-city-js.ts); this city brings its own panel back
 // and frames its trees, with Back returning to the list. A country still
@@ -124,8 +131,11 @@ function _viewHide(on) {
     _viewBody.hidden = true;
   }
 }
-// The head (PlaceHead.astro) says the map's title while the list shows, and
-// the city's again when it goes.
+// The head (PlaceHead.astro) is the map's own while the list shows, exactly
+// as /explore shows it: the world's trees above, "The ancient tree <em>map</em>"
+// written by the same function (atPlaceTitle, place-head.ts), Home › Map; and
+// the city's again when it goes (Hidde, 2026-11-29: "de titel etc moet zo
+// worden als de stadspagina").
 function _viewHead(on) {
   var head = _sheet ? _sheet.querySelector('.place-head') : null;
   if (!head) { return; }
@@ -134,19 +144,20 @@ function _viewHead(on) {
   if (on) {
     if (!_headSaved) {
       _headSaved = { h1: h1 ? h1.innerHTML : '', nav: nav ? nav.innerHTML : '', eb: eb ? eb.hidden : true,
+        ebText: eb ? eb.textContent : '',
         url: share ? share.getAttribute('data-share-url') : '', title: share ? share.getAttribute('data-share-title') : '',
         doc: document.title };
     }
-    if (h1) { h1.textContent = VIEW_WORDS.title; }
+    if (h1) { h1.innerHTML = atPlaceTitle(VIEW_WORDS.lead, VIEW_WORDS.word); }
     var first = nav ? nav.querySelector('a') : null;
-    if (nav && first) { nav.innerHTML = first.outerHTML + ' › <span>' + _esc(VIEW_WORDS.map) + '</span>'; }
-    if (eb) { eb.hidden = true; }
+    if (nav && first) { nav.innerHTML = atPlaceCrumbs([[first.textContent, first.getAttribute('href')], [VIEW_WORDS.map, null]]); }
+    if (eb) { eb.textContent = VIEW_WORDS.eyebrow; eb.hidden = !VIEW_WORDS.eyebrow; }
     if (share) { share.setAttribute('data-share-url', location.origin + VIEW_PATH); share.setAttribute('data-share-title', VIEW_WORDS.title); }
     document.title = VIEW_WORDS.docTitle;
   } else if (_headSaved) {
     if (h1) { h1.innerHTML = _headSaved.h1; }
     if (nav) { nav.innerHTML = _headSaved.nav; }
-    if (eb) { eb.hidden = _headSaved.eb; }
+    if (eb) { eb.textContent = _headSaved.ebText; eb.hidden = _headSaved.eb; }
     if (share) { share.setAttribute('data-share-url', _headSaved.url); share.setAttribute('data-share-title', _headSaved.title); }
     document.title = _headSaved.doc;
   }

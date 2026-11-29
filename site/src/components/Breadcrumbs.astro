@@ -4,6 +4,9 @@
 // canonical, e.g. BASE_URL + "/parks"), simplifying away the %%ROOTPATH%%
 // relative-depth math the Python version needed.
 import { BASE_URL, dedupeCrumbs } from "../lib/schema";
+// The markup is placeCrumbsHtml() (lib/place-head.ts), the same function the
+// map scripts write their crumbs with (2026-11-29).
+import { placeCrumbsHtml } from "../lib/place-head";
 
 export interface Props {
   items: [name: string, url: string | null][];
@@ -15,11 +18,4 @@ function toPath(url: string): string {
   return url.startsWith(BASE_URL) ? url.slice(BASE_URL.length) : url;
 }
 ---
-<nav class="crumbs">
-  {items.map(([name, url], i) => (
-    <Fragment>
-      {i > 0 && " › "}
-      {url ? <a href={toPath(url)}>{name}</a> : <span>{name}</span>}
-    </Fragment>
-  ))}
-</nav>
+<nav class="crumbs" set:html={placeCrumbsHtml(items.map(([name, url]) => [name, url ? toPath(url) : null] as [string, string | null]))}></nav>

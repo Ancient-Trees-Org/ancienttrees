@@ -13,6 +13,7 @@ import { treeCardJs } from "./tree-card";
 import { placeCardJs } from "./browse-card";
 import { viewListJs, viewListWords } from "./view-list-js";
 import { flyToCityJs } from "./fly-to-city-js";
+import { placeHeadJs } from "./place-head";
 import { cityViewJs, type CityViewWords } from "./city-view-js";
 
 /** MapLibre, loaded without blocking the page.
@@ -594,7 +595,7 @@ export function exploreMapScript(features: ExploreTreeFeature[], cities: Explore
   const speciesLatinJson = JSON.stringify(speciesLatin);
   return (
     mapScript(
-    `${PILES_JS}${mapCardJs(lang)}${treePinsJs()}${treeMapJs()}${treeCardJs()}${placeCardJs()}${mapFiltersJs()}
+    `${PILES_JS}${mapCardJs(lang)}${treePinsJs()}${treeMapJs()}${treeCardJs()}${placeCardJs()}${mapFiltersJs()}${placeHeadJs()}
 var DATA = ${geojson};
 var CITIES = ${citiesJson};
 // The empty map's ask (Hidde, 2026-10-25), in the page's language.
@@ -725,31 +726,47 @@ window.addEventListener('hashchange', _placeFromHash);
 // ("Ancient Trees in <em>Zurich</em>"): a searched country while the search
 // holds, the map's own title again when it ends (Hidde, 2026-11-22).
 function _headFor(name) {
-  var h = document.getElementById('ex-h1');
-  if (!h) { return; }
+  var h1 = document.getElementById('ex-h1');
+  if (!h1) { return; }
   var crumbs = document.getElementById('ex-crumbs');
+  var eb = document.getElementById('ex-eyebrow');
   var intro = document.getElementById('ex-intro');
   var lede = intro && intro.querySelector('.lede');
-  var share = h.parentNode.querySelector('.share-btn');
+  var share = h1.parentNode.querySelector('.share-btn');
+  // The world's head as the server wrote it (PlaceHead.astro with the map's
+  // own title, place-head.ts worldHead), kept to come back to.
   if (_headFor.world === undefined) {
-    _headFor.world = { crumbs: crumbs ? crumbs.innerHTML : '', lede: lede ? lede.textContent : '',
-      url: share ? share.getAttribute('data-share-url') : '', title: share ? share.getAttribute('data-share-title') : '' };
+    _headFor.world = { title: h1.innerHTML, eb: eb ? eb.textContent : '', crumbs: crumbs ? crumbs.innerHTML : '',
+      lede: lede ? lede.textContent : '',
+      url: share ? share.getAttribute('data-share-url') : '', share: share ? share.getAttribute('data-share-title') : '' };
   }
   var W = _headFor.world;
   if (!name) {
-    h.textContent = h.getAttribute('data-world') || '';
+    h1.innerHTML = W.title;
+    if (eb) { eb.textContent = W.eb; eb.hidden = !W.eb; }
     if (crumbs) { crumbs.innerHTML = W.crumbs; }
     if (lede) { lede.textContent = W.lede; intro.classList.add('is-open'); }
-    if (share) { share.setAttribute('data-share-url', W.url); share.setAttribute('data-share-title', W.title); }
+    if (share) { share.setAttribute('data-share-url', W.url); share.setAttribute('data-share-title', W.share); }
     return;
   }
-  var parts = String(WORDS.headIn).split('{c}');
-  h.innerHTML = (parts[0] ? '<span class="h1-lead">' + _esc(parts[0]) + '</span>' : '') +
-    '<em>' + _esc(name) + '</em>' + (parts[1] ? '<span class="h1-lead">' + _esc(parts[1]) + '</span>' : '');
+  // A country: the country page's own head, written by the same function
+  // (atPlaceTitle, place-head.ts), its trees counted above it as the world's
+  // are, in the same words.
+  h1.innerHTML = atPlaceTitle(String(WORDS.headIn), name);
+  if (eb) {
+    var n = 0, cs = {};
+    CITIES.forEach(function(c) { if (c.country === name) { cs[c.url] = 1; } });
+    DATA.features.forEach(function(f) { if (cs[f.properties.cs]) { n++; } });
+    var tpl = W.eb.replace(/\d[\d.,\u00a0\u202f ]*\d|\d/, '{n}');
+    var num = n;
+    try { num = n.toLocaleString(document.documentElement.lang || 'en'); } catch (e) {}
+    eb.textContent = tpl.indexOf('{n}') < 0 ? '' : tpl.replace('{n}', num);
+    eb.hidden = !n || !eb.textContent;
+  }
   // Home, then the country: the city page's crumbs one step up.
   var nav = crumbs && crumbs.querySelector('nav');
   var first = nav && nav.querySelector('a');
-  if (nav && first) { nav.innerHTML = first.outerHTML + ' \u203a <span>' + _esc(name) + '</span>'; }
+  if (nav && first) { nav.innerHTML = atPlaceCrumbs([[first.textContent, first.getAttribute('href')], [name, null]]); }
   // The country page's own intro where there is one, clamped with Read more.
   if (lede) {
     if (INTROS[name]) { lede.textContent = INTROS[name]; intro.classList.remove('is-open'); }

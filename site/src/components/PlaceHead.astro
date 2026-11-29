@@ -9,9 +9,10 @@
 // sheet splits the two (sheet-grab and sheet-body), so they are two files.
 //
 // /explore retitles the same elements in the browser when a country is
-// searched (map.ts _headFor): the crumb, the title's three pieces, the share
-// link and the intro text, inside this markup; it never writes a head of its
-// own. qa's check_one_place_head() refuses a page that hand-
+// searched (map.ts _headFor), and the one map when you move off a place
+// (city-view-js.ts _viewHead): the crumb, the title through atPlaceTitle (the
+// same placeTitleHtml), the line above, the share link and the intro text,
+// inside this markup; neither writes a head of its own. qa's check_one_place_head() refuses a page that hand-
 // writes the head again.
 // Convention: none, because this is no new interaction: it is the city
 // page's existing head (crumbs, title, share) moved into one file.
@@ -19,6 +20,7 @@ import Breadcrumbs from "./Breadcrumbs.astro";
 import PlaceRow from "./PlaceRow.astro";
 import ShareButton from "./ShareButton.astro";
 import { icon } from "../lib/icons";
+import { placeTitleHtml } from "../lib/place-head";
 
 interface Props {
   crumbs: [string, string | null][];
@@ -35,16 +37,17 @@ interface Props {
   live?: boolean;
 }
 const { crumbs, eyebrow, lead, name, share, placeRow, live } = Astro.props as Props;
-const [before, after] = name ? (lead.includes("{c}") ? lead.split("{c}") : [lead, ""]) : [lead, ""];
+// The title's markup is placeTitleHtml() (lib/place-head.ts), the same
+// function every map script retitles the head with, so it reads the same
+// wherever it was written (Hidde, 2026-11-29).
+const titleLead = name && !lead.includes("{c}") ? lead + "{c}" : lead;
 ---
 <div class="panel-head place-head">
   {live ? <div id="ex-crumbs"><Breadcrumbs items={crumbs} /></div> : <Breadcrumbs items={crumbs} />}
   {placeRow && <PlaceRow shareLabel={placeRow.share} copiedLabel={placeRow.copied} closeLabel={placeRow.close} />}
   {(eyebrow || live) && <p class="eyebrow" id={live ? "ex-eyebrow" : undefined} hidden={!eyebrow}>{eyebrow}</p>}
   <div class="page-head">
-    <h1 id={live ? "ex-h1" : undefined} data-world={live ? lead : undefined}>{name
-      ? <Fragment>{before && <span class="h1-lead">{before}</span>}<em>{name}</em>{after && <span class="h1-lead">{after}</span>}</Fragment>
-      : before}</h1>
+    <h1 id={live ? "ex-h1" : undefined} set:html={placeTitleHtml(titleLead, name)}></h1>
     {(share || live) && <ShareButton url={share?.url ?? ""} title={share?.title ?? ""} label={share?.label} copied={share?.copied} />}
   </div>
   <slot />

@@ -319,6 +319,15 @@
       "android": "PlacePin onPlaced, PinStart.span, MyTrees.update(at =) (2026-11-29)",
       "status": "open",
       "owed": "ios: copy PinStart and the own-tree Move the pin from Android (CA-2026-11-29-ios-own-pin)"
+    },
+    {
+      "what": "One place head on every web map (Hidde, 2026-11-29: \"de titel etc moet zo worden als de stadspagina\"): the map's own head (/explore, and a place's panel once you move the map) is a place head, \"The ancient tree <em>map</em>\" with the world's tree count above, written by the one function placeTitleHtml (place-head.ts) that PlaceHead.astro and every map script use",
+      "since": "2026-11-29",
+      "web": "place-head.ts (placeTitleHtml, placeCrumbsHtml, placeHeadJs, worldHead, oneMapView); map.ts _headFor and city-view-js.ts _viewHead retitle through atPlaceTitle",
+      "ios": "the app's map has no panel head of this kind; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "a web panel head; the phones' map screen has none"
     }
   ]
 }

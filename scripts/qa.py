@@ -4227,13 +4227,25 @@ def check_one_place_head():
     intro = src / "components" / "PlaceIntro.astro"
     if not head.exists() or not intro.exists():
         return ["site/src/components/PlaceHead.astro or PlaceIntro.astro is gone, the one place head"]
-    filler = src / "lib" / "map.ts"
+    # Since 2026-11-29 the title is one function, placeTitleHtml() in
+    # place-head.ts, which PlaceHead.astro renders with and every map script
+    # retitles with (atPlaceTitle): the map's head had drifted to plain text
+    # because two browser scripts set h1.textContent (Hidde: "ik heb meerdere
+    # keren gezegd dat ik dit qua design niet mooi vind"). So h1-lead lives in
+    # place-head.ts alone, and no script sets a title's text or markup except
+    # through atPlaceTitle or by putting back what it saved.
+    filler = src / "lib" / "place-head.ts"
+    sets_title = re.compile(r"\bh1\.(textContent|innerHTML)\s*=(?!=)")
+    restores = re.compile(r"=\s*(atPlaceTitle\(|_headSaved\.|W\.title)")
     for f in sorted(list(src.rglob("*.ts")) + list(src.rglob("*.astro"))):
         if f in (head, intro):
             continue
         for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             if "h1-lead" in line and f != filler:
-                problems.append("%s:%d writes a place title by hand; use PlaceHead.astro"
+                problems.append("%s:%d writes a place title by hand; use placeTitleHtml (place-head.ts)"
+                                % (f.relative_to(ROOT), i))
+            if sets_title.search(line) and not restores.search(line):
+                problems.append("%s:%d sets a title's text by hand; use atPlaceTitle (place-head.ts)"
                                 % (f.relative_to(ROOT), i))
             if re.search(r"""class=["'][^"']*\bcity-intro\b""", line):
                 problems.append("%s:%d writes a place intro by hand; use PlaceIntro.astro"

@@ -546,6 +546,9 @@ export interface UIStrings {
   exploreTitle: string;
   exploreDescription: string;
   exploreHeading: string;
+  /** The map's own head (place-head.ts worldHead): the title with "{c}" where its bold word goes, the city head's look (Hidde, 2026-11-29). Same words as exploreHeading. */
+  exploreHeadLead: string;
+  exploreHeadWord: string;
   /** The floating pill on /explore's phone sheet at full height that drops the list back to the map (Airbnb's "Map"; the app's back-to-map pill, build 42). */
   mapPill: string;
   exploreNote: string;
@@ -974,6 +977,8 @@ const EN: UIStrings = {
   exploreTitle: "Ancient Tree Map: every remarkable old tree, one map",
   exploreDescription: "The interactive map of every verified ancient tree on the site, each pin a tree worth standing in front of.",
   exploreHeading: "The ancient tree map",
+  exploreHeadLead: "The ancient tree {c}",
+  exploreHeadWord: "map",
   mapPill: "Map",
   exploreNote: "Every pin is a tree worth the walk. Find one near you, or somewhere you are going.",
   exploreWhatH: "What is on this map",
@@ -1183,6 +1188,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Mapa de árboles históricos del mundo",
     exploreDescription: "El mapa interactivo de todos los árboles históricos verificados del sitio, cada marcador un árbol ante el que merece la pena plantarse.",
     exploreHeading: "El mapa de árboles históricos",
+    exploreHeadLead: "El {c} de árboles históricos",
+    exploreHeadWord: "mapa",
     mapPill: "Mapa",
     exploreNote: "Cada marcador es un árbol que merece el paseo. Encuentra uno cerca de ti, o donde vayas a ir.",
     exploreWhatH: "Qué hay en este mapa",
@@ -1573,6 +1580,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Mappa degli alberi monumentali del mondo",
     exploreDescription: "La mappa interattiva di tutti gli alberi monumentali verificati del sito, ogni segnaposto un albero davanti a cui vale la pena fermarsi.",
     exploreHeading: "La mappa degli alberi monumentali",
+    exploreHeadLead: "La {c} degli alberi monumentali",
+    exploreHeadWord: "mappa",
     mapPill: "Mappa",
     exploreNote: "Ogni segnaposto è un albero che vale la camminata. Trovane uno vicino a te, o dove stai andando.",
     exploreWhatH: "Che cosa c'è su questa mappa",
@@ -1963,6 +1972,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Kaart met monumentale bomen wereldwijd",
     exploreDescription: "De interactieve kaart van alle geverifieerde monumentale bomen op de site, elke speld een boom om voor te gaan staan.",
     exploreHeading: "De kaart met monumentale bomen",
+    exploreHeadLead: "De {c} met monumentale bomen",
+    exploreHeadWord: "kaart",
     mapPill: "Kaart",
     exploreNote: "Elke speld is een boom die de wandeling waard is. Zoek er een bij jou in de buurt, of op de plek waar je heen gaat.",
     exploreWhatH: "Wat er op deze kaart staat",
@@ -2353,6 +2364,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Karte alter Bäume weltweit",
     exploreDescription: "Die interaktive Karte aller geprüften alten Bäume auf dieser Seite, jede Markierung ein Baum, vor dem es sich zu stehen lohnt.",
     exploreHeading: "Die Karte der alten Bäume",
+    exploreHeadLead: "Die {c} der alten Bäume",
+    exploreHeadWord: "Karte",
     mapPill: "Karte",
     exploreNote: "Jede Markierung ist ein Baum, der den Weg lohnt. Finden Sie einen in Ihrer Nähe, oder dort, wo Sie hinfahren.",
     exploreWhatH: "Was auf dieser Karte steht",
@@ -2743,6 +2756,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Mapa de árvores antigas de todo o mundo",
     exploreDescription: "O mapa interativo de todas as árvores antigas verificadas do site, cada marcador uma árvore diante da qual vale a pena estar.",
     exploreHeading: "O mapa das árvores antigas",
+    exploreHeadLead: "O {c} das árvores antigas",
+    exploreHeadWord: "mapa",
     mapPill: "Mapa",
     exploreNote: "Cada marcador é uma árvore que vale a caminhada. Encontre uma perto de si, ou no sítio para onde vai.",
     exploreWhatH: "O que está neste mapa",
@@ -3133,6 +3148,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "Carte des arbres remarquables du monde",
     exploreDescription: "La carte interactive de tous les arbres remarquables vérifiés du site, chaque point un arbre devant lequel il vaut la peine de s'arrêter.",
     exploreHeading: "La carte des arbres remarquables",
+    exploreHeadLead: "La {c} des arbres remarquables",
+    exploreHeadWord: "carte",
     mapPill: "Carte",
     exploreNote: "Chaque point est un arbre qui vaut le déplacement. Trouvez-en un près de vous, ou là où vous allez.",
     exploreWhatH: "Ce qu'il y a sur cette carte",
@@ -3523,6 +3540,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     exploreTitle: "古木の地図：見に行く価値のある木を一枚の地図に",
     exploreDescription: "裏づけを取った古木と名木をすべて載せた地図です。ピンの一つひとつが、足を運んで見上げる価値のある木です。",
     exploreHeading: "古木の地図",
+    exploreHeadLead: "古木の{c}",
+    exploreHeadWord: "地図",
     mapPill: "地図",
     exploreNote: "どのピンも、歩いて見に行く価値のある木です。近くの一本も、これから行く街の一本も探せます。",
     exploreWhatH: "この地図に載っているもの",

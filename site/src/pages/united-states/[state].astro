@@ -5,6 +5,7 @@
 // trees we map there. What differs is the title and the first sentence, which
 // answer "oldest tree in [state]" directly, since that is how the queries
 // arrive ("oldest tree in ohio", "oldest tree in indiana").
+import { oneMapView } from "../../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../../lib/tree-count";
 import Base from "../../layouts/Base.astro";
@@ -191,8 +192,7 @@ const mapScript = countryMapScript(
   // state page is the map opened on its state, the country page's skeleton;
   // drag or zoom it yourself and the panel is the map's trees in view.
   { sheet: true,
-    oneMap: { explorePath: "/explore", words: { title: ui("en").exploreHeading, note: ui("en").exploreNote,
-              map: chrome("en").map, docTitle: ui("en").exploreTitle } } }
+    oneMap: await oneMapView("en") }
 );
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra} footer={false}>

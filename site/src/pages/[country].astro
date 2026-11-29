@@ -2,6 +2,7 @@
 // Contract G — Country page. Ported from build_country_page(), build_site.py:4104-4241.
 // Single-segment file route (NOT [country]/index.astro): emits {country}.html
 // directly, same reasoning as the city route. See ARCHITECTURE.md.
+import { oneMapView } from "../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../lib/tree-count";
 import { ageShort } from "../lib/age-short";
@@ -300,8 +301,7 @@ const mapScript = countryMapScript(
     // ONE MAP (lib/one-map.ts): drag or zoom it yourself and the panel is
     // the map's trees in view, the address /explore#map=... (Hidde,
     // 2026-11-27: "Eerst landpagina's").
-    oneMap: { explorePath: "/explore", words: { title: ui("en").exploreHeading, note: ui("en").exploreNote,
-              map: chrome("en").map, docTitle: ui("en").exploreTitle } } }
+    oneMap: await oneMapView("en") }
 );
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra} footer={false}>

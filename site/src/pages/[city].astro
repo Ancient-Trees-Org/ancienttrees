@@ -3,6 +3,7 @@
 // Single-segment file route (see ARCHITECTURE.md's routing note): emits
 // {city}.html directly, matching the current site and avoiding Astro's
 // directory-format default.
+import { oneMapView } from "../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { checkCountPromises } from "../lib/count-promises";
 import Base from "../layouts/Base.astro";
@@ -103,8 +104,7 @@ const cslug = city.id;
 // ONE MAP (lib/one-map.ts): this page is the map opened on its city; drag or
 // zoom it yourself and the panel is the map's trees in view.
 const oneMap = oneMapOn(cslug, "en")
-  ? { explorePath: "/explore", words: { title: ui("en").exploreHeading, note: ui("en").exploreNote,
-      map: chrome("en").map, docTitle: ui("en").exploreTitle } }
+  ? await oneMapView("en")
   : undefined;
 const trees = renderableTrees(city);
 const withWalks = hasWalksPage(city);
