@@ -56,13 +56,13 @@
         "longitude": -0.482793,
         "neighbourhood": "East Ayton"
       },
-      "story": "A reader sent us this chestnut with a claim we would love to see settled: it is believed locally to be the second oldest chestnut in the country. We have found nothing in print that says so, so it stands here as their account, along with their measure of the trunk, about 4.2 metres round.\n\nThey sent it with Raincliffe Woods in mind, and the spot they gave us is on Seavegate in East Ayton, the village at the southern end of Raincliffe and Forge Valley Woods, a few kilometres west of Scarborough. The pin is that spot. We do not yet know whether the tree stands by the road, in a churchyard or in a garden seen from the street, or whether it is a sweet chestnut or a horse chestnut, which the reader's word alone does not tell us.\n\nA chestnut 4.2 metres round would be a big tree anywhere, and worth a look if you are walking out of the woods into the village. If you know which tree this is, how old it is, or have a photograph of it, tell us and we will put it on the page.",
-      "how_to_recognise": "A chestnut about 4.2 metres round, by the reader's measure, at their spot on Seavegate in East Ayton.",
+      "story": "A reader sent us this chestnut with a claim we would love to see settled: it is believed locally to be the second oldest chestnut in the country. We have found nothing in print that says so, so it stands here as their account, along with their measure of the trunk, about 4.2 metres round.\n\nThey sent it with Raincliffe Woods in mind, and the spot they gave us is on Seavegate in East Ayton, the village at the southern end of Raincliffe and Forge Valley Woods, a few kilometres west of Scarborough. The pin is that spot. The reader tells us the tree stands in the woodland that runs alongside Seavegate, fairly close to the road. We do not yet know whether it is a sweet chestnut or a horse chestnut, which their word alone does not tell us.\n\nA chestnut 4.2 metres round would be a big tree anywhere, and worth a look if you are walking out of the woods into the village. If you know which tree this is, how old it is, or have a photograph of it, tell us and we will put it on the page.",
+      "how_to_recognise": "A chestnut about 4.2 metres round, by the reader's measure, in the woodland beside Seavegate in East Ayton, fairly close to the road.",
       "verified_sources": [
         "A reader's account (submission 1655, 2026-11-25): believed to be the second oldest chestnut in the country, girth about 420 cm by their measure, spot ///subsets.roaming.commit",
         "https://www.openstreetmap.org/way/6249528 (Seavegate, East Ayton: the road at the reader's spot)"
       ],
-      "access": "Seavegate is a public village road in East Ayton; whether the tree stands on public ground is not yet known.",
+      "access": "In woodland beside Seavegate, a public village road in East Ayton, fairly close to the road by the reader's account; whether the woodland itself is open to walkers is not yet known.",
       "found_by_reader": {
         "tip": "submission 1655",
         "date": "2026-11-25"
@@ -75,7 +75,7 @@
         "note": "the reader's own what3words square ///subsets.roaming.commit (a 3 m square they chose by hand), resolved on what3words.com 2026-11-25; hand-placed, so approximate"
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1655) and their what3words spot by mail (2026-11-25, subject 'chestnut'), on Hidde's yes. The tip says Raincliffe Woods, the spot is on Seavegate in East Ayton, 3 km south; the page says so and asks. 'Second oldest' is theirs, unsourced (a quick search found nothing). A 2025 planning application mentions a sweet chestnut in St John the Baptist churchyard, East Ayton, near here; nothing ties it to this tip, so it is not named. Sweet or horse chestnut unknown.",
+      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1655) and their what3words spot by mail (2026-11-25, subject 'chestnut'), on Hidde's yes. The tip says Raincliffe Woods, the spot is on Seavegate in East Ayton, 3 km south; the page says so and asks. 'Second oldest' is theirs, unsourced (a quick search found nothing). A 2025 planning application mentions a sweet chestnut in St John the Baptist churchyard, East Ayton, near here; nothing ties it to this tip, so it is not named. Sweet or horse chestnut unknown. 2026-11-29 reader judge: the reader's mail reply (feedback 1864) says it stands in woodland alongside Seavegate, fairly close to the road; story, access and recognition line say so. They also asked why the photos they sent are not used: no photo reached submissions 1654/1655 or this runner, so likely attached to a mail; left for a session with the mailbox (drafts/reply-reader-1864-2026-11-29.md).",
       "photo": {
         "url": null,
         "license": null,

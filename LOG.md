@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: Scarborough chestnut placed in its woodland
+
+- **Product**: the East Ayton Chestnut (scarborough/sca_002) now says it stands in the woodland beside Seavegate, close to the road. That comes from the reader's mail reply (feedback 1864) and is in the story, access line and recognition line. The pin stays the reader's own approximate spot.
+- **For Hidde:** the same reader asks why the photos he sent are not used. No photo came with submissions 1654/1655 and none is on the runner, so they were probably attached to a mail. A suggested reply asking him to send them again is in drafts/reply-reader-1864-2026-11-29.md. The row is closed `needs_hidde`.
+- Nothing else waited: no queued photos, no reports, no note checks, no unjudged tips. The 37 `lead` rows without a hold in _sightings.json are all from Hidde's own account (`mine`), which is never auto-published.
+
 ## 2026-11-29 night run, second retry window: nothing writable, Chicago closed as dead ends
 
 No product change. No claims standing, leads.py --ready 0, reader_words 0 (4 mail sentences wait for the senders' yes). The pending write files are stale or duplicates of live trees. Chicago enrichment: the sycamore, coffeetree and bur oak have no striking phenology moment, so their 7 gaps are recorded as dead ends (`enrich.py --done chicago`). Cyprus is next in `enrich.py --next` (8 unphotographed trees, outside the focus countries); briefed but not dispatched.
