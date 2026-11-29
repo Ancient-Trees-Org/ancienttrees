@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-29",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "c7fe4024-7589-4dfc-8f9c-9d6819632aad",
+   "user_id": "p_024b11425331f117ca847e10",
+   "tree_id": "wmg_001",
+   "city_slug": "wilmington-east-sussex",
+   "city": "Wilmington",
+   "tree_name": "Wilmington Yew",
+   "match": "app",
+   "distance_m": 24,
+   "mine": false,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "European Yew (Taxus baccata)",
+   "recognise": "You can recognise it by the two big hollow trunks leaning in opposite directions from one massive base, held by props and chains. It stands north of the church of St Mary and St Peter.",
+   "tree_girth_cm": 915,
+   "tree_height_m": null,
+   "story": "In 1850 a villager aged 85 said this yew had not changed in the 75 years they had known it. The Sussex Archaeological Collections printed the remark that year and called the tree one of the greatest antiquities of the place.\n\nIt looks like two trees and is counted as one. Two hollow, fluted trunks, each about 16 feet round in 1999, slant apart in opposite directions from a single massive base. A 1997 Sussex tree book described them as the healed halves of a single stem, and the common base is why the Ancient Yew Group's survey gives one figure for the pair, 9.15 metres. A dictionary of 1848 had it at six yards round at two feet up.\n\nThe halves no longer manage alone. Props and chains hold th",
+   "name": "Wilmington Yew",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-11-29",
+   "photo_path": "p_024b11425331f117ca847e10/C7FE4024-7589-4DFC-8F9C-9D6819632AAD.jpg",
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/c7fe4024-7589-4dfc-8f9c-9d6819632aad-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "latitude": 50.81757,
+   "longitude": 0.19082,
+   "file": "out/sightings/c7fe4024-7589-4dfc-8f9c-9d6819632aad.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 71.0,
+    "contrast": 37.0,
+    "colour": 0.21,
+    "blown": 0.0,
+    "dark": 0.04,
+    "subject": 71.0,
+    "subject_colour": 0.21
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
