@@ -25,6 +25,7 @@ import { mapFiltersJs } from "./map-filters-js";
 import { treeCardJs } from "./tree-card";
 import { placeCardJs } from "./browse-card";
 import { cityViewJs, type CityViewWords } from "./city-view-js";
+import { worldJs } from "./world-js";
 
 /** One of the place's own trees. */
 export interface PlaceMarker {
@@ -61,6 +62,10 @@ export interface PlaceMapView {
   walks?: Walk[];
   route?: Walk | null;
   oneMap?: { explorePath: string; words: CityViewWords };
+  /** The world view (/explore): no own trees, the list from the start, its
+   *  data (map-view-body.ts) written into the page. */
+  world?: boolean;
+  inline?: unknown;
 }
 
 export function mapPageScript(v: PlaceMapView): string {
@@ -92,6 +97,10 @@ export function mapPageScript(v: PlaceMapView): string {
 
   return mapScript(`${PILES_JS}${mapCardJs(v.lang)}${treePinsJs()}${treeMapJs()}${mapFiltersJs()}${v.oneMap ? treeCardJs() + placeCardJs() : ""}
 var markers = ${data};
+// THE WORLD VIEW (/explore, world-js.ts): no place of its own, every tree a
+// neighbour, the list's data written into the page.
+var WORLD = ${v.world ? "true" : "false"};
+var _VIEW_INLINE = ${v.world && v.inline ? JSON.stringify(v.inline) : "null"};
 // THE FILTER ROW (lib/map-filters-js.ts), the explore map's, wired here before
 // the map for the reason given there (Hidde, 2026-11-01: "put the filters also
 // on city map"). A tree the filter leaves out loses its pin, its dot and its
@@ -123,6 +132,9 @@ function homeFeatures() {
 }
 function allFeatures() {
   var near = filtersOn() ? NEARBY.filter(function(f) { return keepsTree(f.properties); }) : NEARBY;
+  // While a searched place holds (world-js.ts), only its trees (Hidde,
+  // 2026-11-06, Airbnb's map).
+  if (typeof FOCUS !== 'undefined' && FOCUS && typeof _inFocus === 'function') { near = near.filter(_inFocus); }
   return homeFeatures().concat(near);
 }
 function applyCityFilters() {
@@ -135,8 +147,11 @@ function applyCityFilters() {
     if (card) { card.style.display = keep ? '' : 'none'; }
   });
   if (_inView()) { _viewFilter(); renderPanel(); }
+  // The world view counts every tree the filter keeps; a place its own.
+  var all = allFeatures();
+  if (WORLD) { n = all.length; }
   if (!pins) { atFilterCount(n); return; }
-  pins.setData(allFeatures());
+  pins.setData(all);
   if (pins.selected() === null && typeof mapCard !== 'undefined' && mapCard && mapCard.isOpen()) { mapCard.close(); }
   atFilterCount(n);
 }
@@ -202,6 +217,13 @@ function initPins(p, c) {
   pins = p;
   openTreeCard = c;
   mapCard = c;
+  // The world view's pins are every tree, from the page's own data: no
+  // fetch, so they stand at once, as /explore's always did.
+  if (WORLD && DATA) {
+    NEARBY = DATA.features;
+    applyCityFilters();
+    return;
+  }
   pins.setData(allFeatures());
   Promise.all([
     fetch('/api/pins.json').then(function(r) { return r.json(); }),
@@ -600,6 +622,7 @@ window.atMapPlace = function(kind, key) {
 };
 // "Where am I" is the one map's locate button now (atTreeMap), the same
 // on every map; the city page's own button went on 2026-11-20.
+${v.world ? worldJs() : ""}
 `);
 }
 

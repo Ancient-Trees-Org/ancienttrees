@@ -337,6 +337,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "One map page script, step 3 (Hidde, 2026-11-29): /explore is the one map's world view (map-page-script.ts with world-js.ts); exploreMapScript is gone. Its list, pins, filters, search and leave logic are the place maps' own; what only the world view does (timezone start, #near, #@town, #country, a searched country holding the map, the register layer) is one module",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (world: true, inline map-view body), world-js.ts, city-view-js.ts (WORLD, _viewApply), map-view-body.ts shared with /api/map-view",
+      "ios": "the app's map is one screen already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
     }
   ]
 }

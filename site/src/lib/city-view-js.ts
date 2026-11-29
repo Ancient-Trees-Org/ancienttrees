@@ -43,8 +43,11 @@ export interface CityViewWords {
 export function cityViewJs(lang: string, explorePath: string, words: CityViewWords): string {
   return `
 // ---- ONE MAP (city-view-js.ts) ----
+// The world view (/explore, world-js.ts) has no place: its panel is the
+// trees in view from the start, its list already in the page (#ex-panel),
+// its data written into the page (_VIEW_INLINE) instead of fetched.
 var VIEW = false;
-var PLACE_PATH = location.pathname;
+var PLACE_PATH = WORLD ? null : location.pathname;
 var VIEW_PATH = ${JSON.stringify(explorePath)};
 var VIEW_WORDS = ${JSON.stringify(words)};
 var DATA = null, SHOWN = [], FOCUS = null, PLACE = null, PLACES = {}, COUNTRIES = {}, INTROS = {};
@@ -54,7 +57,7 @@ var _sheetBody = _sheet ? _sheet.querySelector('.sheet-body') : null;
 var _viewBody = null, _hiddenByView = [], _headSaved = null, _viewAsked = false, _viewWaiting = [];
 // The list's place, hidden until you leave the city: the map's one line in
 // the city intro's own block (PlaceIntro.astro), then the list.
-if (_sheetBody) {
+if (_sheetBody && !WORLD) {
   _viewBody = document.createElement('div');
   _viewBody.id = 'view-body';
   _viewBody.hidden = true;
@@ -76,6 +79,8 @@ if (_sheetBody) {
   _viewBody.appendChild(_ep);
   _sheetBody.insertBefore(_viewBody, _sheetBody.firstChild);
 }
+// The world view's list draws from the page's own data at once.
+if (WORLD && _VIEW_INLINE) { _viewApply(_VIEW_INLINE); VIEW = true; }
 ${viewListJs(EXPLORE_LIST_MAX)}
 ${flyToCityJs(lang)}
 ${placeHeadJs()}
@@ -93,26 +98,32 @@ window.atMapPlace = function(kind, key) {
   fitHome(900);
   return true;
 };
+// What the list knows (/api/map-view/<lang>.json, map-view-body.ts).
+function _viewApply(j) {
+  DATA = { type: 'FeatureCollection', features: j.features || [] };
+  PLACES = j.places || {}; COUNTRIES = j.countries || {}; INTROS = j.intros || {};
+  SP_ICONS = j.icons || {}; WORDS = j.words; EMPTY = j.empty; CHEVRON = j.chevron || ''; BOX_IC = j.boxIc || {};
+  if (!SPECIES) { SPECIES = j.species || []; SPECIES_L = j.speciesLatin || []; }
+  if (!SP_IC) { SP_IC = j.speciesIcon || null; }
+  _viewFilter();
+}
 function _viewData(cb) {
   if (DATA) { cb(); return; }
   _viewWaiting.push(cb);
   if (_viewAsked) { return; }
   _viewAsked = true;
   fetch('/api/map-view/${lang}.json').then(function(r) { return r.json(); }).then(function(j) {
-    DATA = { type: 'FeatureCollection', features: j.features || [] };
-    PLACES = j.places || {}; COUNTRIES = j.countries || {}; INTROS = j.intros || {};
-    SP_ICONS = j.icons || {}; WORDS = j.words; EMPTY = j.empty; CHEVRON = j.chevron || ''; BOX_IC = j.boxIc || {};
-    if (!SPECIES) { SPECIES = j.species || []; SPECIES_L = j.speciesLatin || []; }
-    if (!SP_IC) { SP_IC = j.speciesIcon || null; }
-    _viewFilter();
+    _viewApply(j);
     var w = _viewWaiting; _viewWaiting = [];
     w.forEach(function(f) { f(); });
   }).catch(function() { _viewAsked = false; _viewWaiting = []; });
 }
-// The filter row keeps the same trees in the list as on the map.
+// The filter row keeps the same trees in the list as on the map, and while a
+// searched place holds (world-js.ts), only that place's.
 function _viewFilter() {
   if (!DATA) { return; }
   SHOWN = filtersOn() ? DATA.features.filter(function(f) { return keepsTree(f.properties); }) : DATA.features;
+  if (FOCUS && typeof _inFocus === 'function') { SHOWN = SHOWN.filter(_inFocus); }
 }
 // Every child of the sheet's body steps aside for the list, the city's foot
 // too (its "Know one in Tokyo we missed?" and Plus row are the city's).

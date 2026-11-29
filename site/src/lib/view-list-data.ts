@@ -39,7 +39,15 @@ export interface ViewListData {
   listData: ExploreListData;
 }
 
-export async function viewListData(lang: string): Promise<ViewListData> {
+// Built once per language and kept: /explore and /api/map-view both read it
+// (map-view-body.ts), and a build makes each of them in eight languages.
+const _built = new Map<string, Promise<ViewListData>>();
+export function viewListData(lang: string) {
+  let v = _built.get(lang);
+  if (!v) { v = buildViewListData(lang); _built.set(lang, v); }
+  return v;
+}
+async function buildViewListData(lang: string): Promise<ViewListData> {
   const U = ui(lang);
   const cityHref = cityHrefFor(lang);
   const cityLabel = cityLabelFor(lang);

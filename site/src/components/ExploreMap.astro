@@ -20,7 +20,9 @@ import { speciesCommon, COUNTRY_MIN_CITIES } from "../lib/species";
 import { mapSpecies } from "../lib/map-species";
 import MapFilters from "./MapFilters.astro";
 import { cityFace, cityFaceSrcset, usablePhoto } from "../lib/images";
-import { mapHead, exploreMapScript } from "../lib/map";
+import { mapHead } from "../lib/map";
+import { mapPageScript } from "../lib/map-page-script";
+import { mapViewBody } from "../lib/map-view-body";
 import { viewListData } from "../lib/view-list-data";
 import { savesOf } from "../lib/saves";
 import { haversineKm } from "../lib/walks";
@@ -30,7 +32,7 @@ import { icon } from "../lib/icons";
 import { placeHasAmbassador } from "../lib/ambassadors";
 import PlusAsk from "./PlusAsk.astro";
 import PlaceHead from "./PlaceHead.astro";
-import { worldHead } from "../lib/place-head";
+import { worldHead, oneMapView } from "../lib/place-head";
 import { chrome } from "../lib/ui-strings";
 import PlaceIntro from "./PlaceIntro.astro";
 import { byCityListOrderEntry } from "../lib/city-order";
@@ -66,7 +68,7 @@ const allCities = byCityListOrderEntry((await getCollection("cities")).filter(ci
 
 // The trees, places and species the list under the map knows, built once
 // for /explore and the city map's /api/map-view (lib/view-list-data.ts).
-const { features, cityRows, speciesList, speciesLatinHtml, listData } = await viewListData(lang);
+const { cityRows } = await viewListData(lang);
 
 // Islands, added 2026-08-17 with Tenerife, the first one (Hidde: "lijkt me ook
 // wel leuk om een eiland sectie in explore te hebben"). They are ordinary
@@ -140,7 +142,11 @@ const exploreVariants: Record<string, string> = { en: "/explore" };
 for (const l of translatedLanguages()) exploreVariants[l] = `/${l}/explore`;
 
 const searchFormHtml = searchForm("explore", "ex-q", "ex-search");
-const mapScript = exploreMapScript(features, cityRows, speciesList, lang, speciesLatinHtml, listData);
+// THE ONE MAP'S WORLD VIEW (map-page-script.ts, 2026-11-29: "dit is de hele
+// reden dat ik naar 1 kaartscript wil"): the same script as every place's
+// map, with no place of its own; the list's data written into the page.
+const mapScript = mapPageScript({ lang, markers: [], center: [48, 8], zoom: 3.4, home: null, maxZoom: 13,
+  world: true, inline: await mapViewBody(lang), oneMap: await oneMapView(lang) });
 const scripts = mapScript + searchWidgetJs(lang);
 ---
 <Base title={title} description={description} canonical={canonical} lang={lang} headExtra={mapHead() + hreflangSet("/explore", exploreVariants)} footer={false}>
