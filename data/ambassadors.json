@@ -2886,6 +2886,16 @@
         "The Downy Oak of Capodimonte"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_064cc750d7e96fa90046487e",
+      "place_slug": "ripley",
+      "place_name": "Ripley",
+      "date": "2026-11-29",
+      "trees": [
+        "The Broad Oak of Ripley Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
