@@ -212,15 +212,28 @@
       "curation_status": "flagged",
       "id": "gla_005",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Argyle-street-ash-tree-glasgow-tree-of-the-year.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Talesfromthecanopy, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-a8424973.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4000,
-        "height": 2250,
-        "taken_month": 9
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+        "sighting_id": "a8424973-104b-4dda-ad4d-68ca02b1c18d",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The whole ash from across Argyle Street: a single tall dark trunk inside the railings of the front strip, its bare crown rising above the four-storey sandstone tenement, blue sky, daylight, colour. A reader's own photograph leads. Species seen: bare winter ash: grey furrowed trunk, stout upswept twigs, open rounded crown. Fits the description: the only tree on the street, standing in the railed front garden strip of a sandstone tenement and rising well above its roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Argyle-street-ash-tree-glasgow-tree-of-the-year.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Talesfromthecanopy, via Wikimedia Commons",
+          "status": "approved",
+          "width": 4000,
+          "height": 2250,
+          "taken_month": 9
+        },
         {
           "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-c62d8c77.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -248,6 +261,19 @@
           "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",
           "note": "Photographed by a reader and sent through the app (2026-11-22); in the strip since 2026-11-22, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "live_first_on": "2026-11-22"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-a063f4c0.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+          "sighting_id": "a063f4c0-39c0-4b04-80aa-600e70c15e91",
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The same ash from further along Argyle Street, the long tenement terrace running away behind it and the tree the only one on the street, daylight, colour. Goes in the strip behind the reader's closer frame. Species seen: bare winter ash: tall single trunk, open crown of upswept twigs. Fits the description: the lone tree in the railed strip outside the tenement, rising above the roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },

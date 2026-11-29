@@ -189,6 +189,125 @@
    "agreed": null
   },
   {
+   "id": "sight:58309740-8586-4c70-b1bf-c3166ce67f69",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Downy Oak of Capodimonte",
+   "city": "Naples",
+   "species": "Downy Oak (Quercus pubescens)",
+   "photo": "out/sightings/58309740-8586-4c70-b1bf-c3166ce67f69.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of naples/nap_033, the reader's own tree: the whole downy oak on a Capodimonte lawn, crown turning bronze, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a063f4c0-39c0-4b04-80aa-600e70c15e91",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Argyle Street Ash",
+   "city": "Glasgow",
+   "species": "European Ash (Fraxinus excelsior)",
+   "photo": "out/sightings/a063f4c0-39c0-4b04-80aa-600e70c15e91.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 51,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Ash (Fraxinus excelsior)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: the same ash from further along Argyle Street, the lone tree before the terrace, daylight, colour. In gla_005's strip behind the closer frame.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a8424973-104b-4dda-ad4d-68ca02b1c18d",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Argyle Street Ash",
+   "city": "Glasgow",
+   "species": "European Ash (Fraxinus excelsior)",
+   "photo": "out/sightings/a8424973-104b-4dda-ad4d-68ca02b1c18d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 32,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Ash (Fraxinus excelsior)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: the whole Argyle Street ash rising above the tenement, the tree the page describes, daylight, colour. Added as gla_005's lead photograph (reader's own).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b3855abd-4792-4f15-a8cd-6e9a1e79c8c7",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "Horse Chestnut near Ripon",
+   "city": null,
+   "species": "Horse Chestnut",
+   "photo": "p_064cc750d7e96fa90046487e/B3855ABD-4792-4F15-A8CD-6E9A1E79C8C7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: a big bare horse chestnut on the park lawn, flared trunk, low sweeping limbs, ring of fallen leaves, daylight, colour; GPS fix in Ripley Castle's deer park (grounds open daily). Live as ripley/rpl_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f92556cd-ab68-420f-bf34-71771748a469",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak near Ripon",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_064cc750d7e96fa90046487e/F92556CD-AB68-420F-BF34-71771748A469.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: a broad parkland oak in copper autumn leaf on open pasture, massive flared trunk, daylight, colour; GPS fix in Ripley Castle's deer park (grounds open daily). Live as ripley/rpl_001; the app's 'near Ripon' was its guess.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",
@@ -32631,21 +32750,40 @@
    "agreed": null
   },
   {
-   "id": "sight:58309740-8586-4c70-b1bf-c3166ce67f69",
+   "id": "sight:f92556cd-ab68-420f-bf34-71771748a469",
    "seen": "2026-11-29",
    "kind": "photo of a tree we map",
-   "tree": "The Downy Oak of Capodimonte",
-   "city": "Naples",
-   "species": "Downy Oak (Quercus pubescens)",
-   "photo": "out/sightings/58309740-8586-4c70-b1bf-c3166ce67f69.jpg",
+   "tree": "The Broad Oak of Ripley Park",
+   "city": "Ripley",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/f92556cd-ab68-420f-bf34-71771748a469.jpg",
    "reader_note": "",
    "reader_girth_cm": null,
    "match": "app",
-   "distance_m": 25,
+   "distance_m": 0,
    "current_photo": null,
    "measure": null,
    "verdict": "publish",
-   "reason": "Lead photograph of naples/nap_033, the reader's own tree: the whole downy oak on a Capodimonte lawn, crown turning bronze, daylight, colour.",
+   "reason": "Lead photograph of ripley/rpl_001, the reader's own tree: the whole oak in copper leaf on Ripley Castle's park pasture, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b3855abd-4792-4f15-a8cd-6e9a1e79c8c7",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Sweeping Horse Chestnut of Ripley Park",
+   "city": "Ripley",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/b3855abd-4792-4f15-a8cd-6e9a1e79c8c7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of ripley/rpl_002, the reader's own tree: the whole bare horse chestnut on the park lawn, ring of fallen leaves, daylight, colour.",
    "hidde": null,
    "agreed": null
   }

@@ -8688,7 +8688,40 @@
   "58309740-8586-4c70-b1bf-c3166ce67f69": {
    "outcome": "published",
    "date": "2026-11-29",
-   "tree_id": "nap_033"
+   "tree_id": "nap_033",
+   "pin_checked": "2026-11-29"
+  },
+  "b3855abd-4792-4f15-a8cd-6e9a1e79c8c7": {
+   "outcome": "published",
+   "date": "2026-11-29"
+  },
+  "f92556cd-ab68-420f-bf34-71771748a469": {
+   "outcome": "published",
+   "date": "2026-11-29"
+  },
+  "a8424973-104b-4dda-ad4d-68ca02b1c18d": {
+   "outcome": "added",
+   "date": "2026-11-29",
+   "tree_id": "gla_005",
+   "city_slug": "glasgow",
+   "file": "gla_005-the-argyle-street-ash-a8424973.jpg",
+   "reason": "The whole ash from across Argyle Street: a single tall dark trunk inside the railings of the front strip, its bare crown rising above the four-storey sandstone tenement, blue sky, daylight, colour. A reader's own photograph leads. Species seen: bare winter ash: grey furrowed trunk, stout upswept twi",
+   "lat": 55.8656865361219,
+   "lon": -4.2870633458259,
+   "extras": 0,
+   "pin_checked": "2026-11-29"
+  },
+  "a063f4c0-39c0-4b04-80aa-600e70c15e91": {
+   "outcome": "added",
+   "date": "2026-11-29",
+   "tree_id": "gla_005",
+   "city_slug": "glasgow",
+   "file": "gla_005-the-argyle-street-ash-a063f4c0.jpg",
+   "reason": "The same ash from further along Argyle Street, the long tenement terrace running away behind it and the tree the only one on the street, daylight, colour. Goes in the strip behind the reader's closer frame. Species seen: bare winter ash: tall single trunk, open crown of upswept twigs. Fits the descr",
+   "lat": 55.8656060109522,
+   "lon": -4.28677111690963,
+   "extras": 0,
+   "pin_checked": "2026-11-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

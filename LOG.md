@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 reader judge: two parkland trees at Ripley Castle live, and the Argyle Street Ash gets a reader's photograph
+
+- New place Ripley (North Yorkshire), from the reader who sent the three Bingley trees: a broad oak in copper leaf (ripley/rpl_001) and a big horse chestnut with sweeping low limbs (rpl_002), both in Ripley Castle's deer park. The app named them "near Ripon" (its guess, 8 km off); their GPS fixes are in the park. Their photos lead (November, the photos' own date), their 150 to 250 years stated as theirs. Access from the castle's own page: grounds open daily 10 to 4, usually paid, no dogs in the deer park; sources for the park from Parks and Gardens UK. Two trees, so no Google page; city_names.py found no Wikipedia match for "Ripley" (a disambiguation page).
+- Glasgow gla_005, the Argyle Street Ash: two reader photographs of the whole ash rising above the tenement. The closer one leads (`add`), the other sits in the strip.
+- No open reports, note checks, feedback, tips or further photographs.
+- qa source checks clean, preflight 0 problems, i18ncheck clean.
+
 ## 2026-11-29 reader judge: a downy oak in Capodimonte, Naples, live (nap_033)
 
 - A reader's app photograph of a broad downy oak alone on a lawn in the Real Bosco di Capodimonte, its crown turning bronze: live as naples/nap_033 with their photo as lead (November, the photo's own date). The national monumental register (MASAF 59/F839/NA/15, roverella, 240 cm, 15 m) stands 25 m from their GPS fix, same species, so the pin, girth and height are the register's.
