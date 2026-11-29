@@ -281,8 +281,8 @@
       "what": "A tapped pin stays where the finger put it (Hidde, 2026-11-27: \"dan verspringt de hele kaart\"): the card rising or falling no longer slides the map; only a pin the card would cover is brought up",
       "since": "2026-11-27",
       "web": "nothing to change: the website's card opens beside its pin and the map does not move (map-card-js.ts)",
-      "ios": "TreeMap.swift: settle() keeps the coordinate under the inset's middle when the inset changes for a chosen or released tree; pinNeedsMove/pinHidden decide when it is brought in (TreeMapPinTapTests)",
-      "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest)",
+      "ios": "TreeMap.swift: settle() keeps the coordinate under the inset's middle when the inset changes for a chosen or released tree; pinNeedsMove/pinHidden decide when it is brought in (TreeMapPinTapTests); a tap ends an earlier flight (lastMove), so the first tap after launch or a pan holds still too (build 45 walk 1)",
+      "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest); a tap ends an earlier flight (holder.lastMove), as on iOS",
       "status": "done"
     },
     {
