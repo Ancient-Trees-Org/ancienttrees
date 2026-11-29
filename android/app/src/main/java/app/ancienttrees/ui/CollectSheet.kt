@@ -566,7 +566,11 @@ fun CollectSheet(
                     onLibrary = { openLibrary() },
                 )
                 Stage.Place -> PlaceStep(
-                    start = placing ?: origin,
+                    start = (placing ?: origin).let { p ->
+                        val o = PinStart.opening(p.lat, p.lng, located || start.droppedAt != null,
+                            PinStart.codes(), catalogue)
+                        Here(o.lat, o.lng)
+                    },
                     follow = follow,
                     trees = trees,
                     onMove = { placing = it },
@@ -578,7 +582,10 @@ fun CollectSheet(
                     // No fix and nowhere dropped: the start is the Dam-square guess, so the
                     // map opens on a country (Google Maps' unknown-place scale), not a street
                     // in Amsterdam a reader in Italy cannot pan away from.
-                    spanMetres = PinStart.span((placing ?: origin).lat, (placing ?: origin).lng, known = located || start.droppedAt != null),
+                    spanMetres = (placing ?: origin).let { p ->
+                        PinStart.opening(p.lat, p.lng, located || start.droppedAt != null,
+                            PinStart.codes(), catalogue).metres
+                    },
                     onConfirm = {
                         val c = placing
                         val image = shot

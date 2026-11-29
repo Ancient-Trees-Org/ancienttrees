@@ -75,6 +75,8 @@ fun PlacePin(
     onPlaced: ((lat: Double, lng: Double) -> Unit)? = null,
     /** How wide the map opens: a street for a known spot, a country when the spot is a guess. */
     spanMetres: Double = 300.0,
+    /** Where the map opens when that is not the tree's own spot (a guessed spot opens on your country). */
+    startAt: Here? = null,
 ) = PlainText {
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
@@ -106,7 +108,7 @@ fun PlacePin(
 
     Box(Modifier.fillMaxSize().background(brand.ground).testTag("place-pin")) {
         PinPicker(
-            start = Here(tree.lat, tree.lng),
+            start = startAt ?: Here(tree.lat, tree.lng),
             trees = listOf(tree),
             spanMetres = spanMetres,
             onMove = { here = it },

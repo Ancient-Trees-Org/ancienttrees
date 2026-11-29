@@ -372,7 +372,8 @@ fun DraftTree(
             onNeedsSignIn = { },
             onDismiss = { placing = false },
             // Still on Dam square, the app's no-fix default: open on a country, not a street.
-            spanMetres = if (PinStart.isGuess(draft.lat, draft.lng)) PinStart.COUNTRY_METRES else 300.0,
+            spanMetres = PinStart.opening(draft.lat, draft.lng, false, PinStart.codes(), catalogue).let { if (it.metres == PinStart.STREET_METRES) 300.0 else it.metres },
+            startAt = PinStart.opening(draft.lat, draft.lng, false, PinStart.codes(), catalogue).let { app.ancienttrees.feed.Here(it.lat, it.lng) },
             onPlaced = { lat, lng ->
                 // The name followed the old place ("A tree in Amsterdam"): it follows
                 // the new one too, unless the reader typed a name of their own.

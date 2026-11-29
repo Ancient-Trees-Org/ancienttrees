@@ -368,7 +368,8 @@ private fun OwnTreeInner(
             signedIn = true,
             onNeedsSignIn = { },
             onDismiss = { placing = false },
-            spanMetres = if (PinStart.isGuess(s.lat, s.lng)) PinStart.COUNTRY_METRES else 300.0,
+            spanMetres = PinStart.opening(s.lat, s.lng, false, PinStart.codes(), catalogue).let { if (it.metres == PinStart.STREET_METRES) 300.0 else it.metres },
+            startAt = PinStart.opening(s.lat, s.lng, false, PinStart.codes(), catalogue).let { app.ancienttrees.feed.Here(it.lat, it.lng) },
             onPlaced = { lat, lng ->
                 placing = false
                 kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.update(s.id, at = lat to lng) }

@@ -269,6 +269,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val signedIn = account.state is SignIn.SignedIn
     // SIGN-IN AND PROFILE (ProfilePages.kt): settings, people, a person, the editor.
     val profiles = remember { app.ancienttrees.account.Profiles(launch.args) }
+    // The profile's country, so a pin map with no fix opens on it (ui/PinStart, 2026-11-29).
+    LaunchedEffect(profiles.myCountry) { app.ancienttrees.ui.PinStart.profileCountry = profiles.myCountry }
     val moderation = remember { app.ancienttrees.ui.Moderation() }
     val routes = remember { app.ancienttrees.ui.ProfileRoutes(launch.args, nav) }
     routes.me = { account.session?.userId }

@@ -355,6 +355,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "With no location fix a pin map (where does it stand, move the pin) opens on your country, not a street at Dam square: the profile's country, then the phone's region, else Western Europe (Hidde, 2026-11-29: \"Yes, build it\")",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website has no pin picker; the contribute form takes words and a photo's own location",
+      "ios": "Kit/PinStart.swift opening(); CollectSheet.opening() for the place step and PlacePin for your own tree (PinStartTests)",
+      "android": "ui/PinStart.kt opening(); CollectSheet place step, DraftTree and OwnTree PlacePin startAt (PinStartOpeningTest)",
+      "status": "one-sided",
+      "why": "a phone-only screen; the website has no map to place a pin on"
     }
   ]
 }

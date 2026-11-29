@@ -33,6 +33,7 @@ struct PlacePin: View {
     var onPlaced: ((CLLocationCoordinate2D) -> Void)? = nil
 
     @Environment(Account.self) private var account
+    @Environment(Profiles.self) private var profiles
     @Environment(\.dismiss) private var dismiss
     /// Where the crosshair is. PinPicker owns the map and writes this; the
     /// crosshair itself moved there on 2026-08-28 so the collect flow could
@@ -57,8 +58,14 @@ struct PlacePin: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                PinPicker(start: .init(latitude: tree.lat, longitude: tree.lng),
+                // A tree of yours saved with no fix sits on the Dam-square
+                // guess: open on your country instead (PinStart).
+                let open = onPlaced == nil ? (lat: tree.lat, lng: tree.lng, metres: 400.0)
+                    : CollectSheet.opening(origin: (tree.lat, tree.lng), catalogue: catalogue,
+                                           codes: [profiles.myCountry, Locale.current.region?.identifier])
+                PinPicker(start: .init(latitude: open.lat, longitude: open.lng),
                           trees: [tree],
+                          spanMeters: open.metres == 400 ? 300 : open.metres,
                           coordinate: Binding(get: { here }, set: { pin = $0 }))
                 bar
             }

@@ -88,6 +88,7 @@ struct CollectSheet: View {
     @Environment(ReviewPrompt.self) private var reviewPrompt
     @Environment(Navigator.self) private var navigator
     @Environment(MyVotes.self) private var votes
+    @Environment(Profiles.self) private var profiles
     @Environment(\.dismiss) private var dismiss
     /// The note offered under the thumb on the payoff (2026-10-25).
     @State private var notes = TreeNotes()
@@ -858,6 +859,20 @@ struct CollectSheet: View {
         Task { _ = await Submission.send(d, from: page, token: await account.freshToken()) }
     }
 
+    /// Where the place step's map opens (PinStart): the street where you are,
+    /// or with no fix your country, worked out once per catalogue and country.
+    private static var openingCache: (key: String, value: (lat: Double, lng: Double, metres: Double))?
+    static func opening(origin: (lat: Double, lng: Double), catalogue: Catalogue, codes: [String?])
+        -> (lat: Double, lng: Double, metres: Double) {
+        guard PinStart.isGuess(origin.lat, origin.lng) else { return (origin.lat, origin.lng, 400) }
+        let key = "\(catalogue.version)|\(codes.map { $0 ?? "-" }.joined(separator: ","))"
+        if let c = openingCache, c.key == key { return c.value }
+        let value = PinStart.opening(lat: origin.lat, lng: origin.lng, known: false, codes: codes,
+                                     trees: catalogue.trees.map { ($0.lat, $0.lng, $0.country) })
+        openingCache = (key, value)
+        return value
+    }
+
     // MARK: - The photograph does not say where it was taken
 
     /// Not a failure and not an error state. Most photographs that reach a
@@ -888,13 +903,18 @@ struct CollectSheet: View {
             .padding(.bottom, 12)
 
             ZStack(alignment: .bottom) {
-                PinPicker(start: placing ?? .init(latitude: origin.lat, longitude: origin.lng),
+                // The start as it stands (the Dam-square guess when the phone had
+                // no fix): a guess opens on the country, anything else on its street.
+                let open = Self.opening(origin: (placing?.latitude ?? origin.lat, placing?.longitude ?? origin.lng),
+                                        catalogue: catalogue,
+                                        codes: [profiles.myCountry, Locale.current.region?.identifier])
+                PinPicker(start: .init(latitude: open.lat, longitude: open.lng),
                           trees: Self.nearby(origin: (placing?.latitude ?? origin.lat,
                                                       placing?.longitude ?? origin.lng),
                                              trees: catalogue.trees),
-                          spanMeters: 400,
-                          coordinate: Binding(get: { placing ?? .init(latitude: origin.lat,
-                                                                     longitude: origin.lng) },
+                          spanMeters: open.metres,
+                          coordinate: Binding(get: { placing ?? .init(latitude: open.lat,
+                                                                     longitude: open.lng) },
                                               set: { placing = $0 }))
 
                 Button {

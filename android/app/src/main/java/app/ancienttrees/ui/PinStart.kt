@@ -21,4 +21,73 @@ object PinStart {
     /** The span for a pin map starting at lat/lng; `known` when a fix or a dropped pin backs it. */
     fun span(lat: Double, lng: Double, known: Boolean): Double =
         if (known || !isGuess(lat, lng)) STREET_METRES else COUNTRY_METRES
+
+    /** Where the system's English name differs from ours. */
+    private val ALIASES = mapOf("Czechia" to "Czech Republic", "Türkiye" to "Turkey", "Turkiye" to "Turkey",
+        "United States of America" to "United States")
+
+    /** The English name of a region code, spelled the way our countries are. */
+    fun countryName(code: String?): String? {
+        if (code == null || code.length != 2) return null
+        val name = java.util.Locale("", code.uppercase()).getDisplayCountry(java.util.Locale.ENGLISH)
+        if (name.isBlank() || name.equals(code, ignoreCase = true)) return null
+        return ALIASES[name] ?: name
+    }
+
+    /** One place a pin map opens: its middle and how wide. */
+    data class Opening(val lat: Double, val lng: Double, val metres: Double)
+
+    /**
+     * WITH NO FIX, YOUR COUNTRY (Hidde, 2026-11-29: "Yes, build it"; iOS Kit/PinStart.swift):
+     * a known spot opens on its street; the Dam-square guess opens on the first country
+     * in [codes] we map trees in (the profile's flag, then the phone's region), else on
+     * Western Europe as before.
+     */
+    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, trees: List<Triple<Double, Double, String>>): Opening {
+        if (known || !isGuess(lat, lng)) return Opening(lat, lng, STREET_METRES)
+        for (code in codes) {
+            val name = countryName(code) ?: continue
+            val here = trees.filter { it.third == name }.map { it.first to it.second }
+            box(here)?.let { return it }
+        }
+        return Opening(lat, lng, COUNTRY_METRES)
+    }
+
+    /** The trees' middle and a span that shows them, leaving out what lies 1,500 km off the median. */
+    fun box(points: List<Pair<Double, Double>>): Opening? {
+        if (points.isEmpty()) return null
+        val mLat = points.map { it.first }.sorted()[points.size / 2]
+        val mLng = points.map { it.second }.sorted()[points.size / 2]
+        val main = points.filter { Geo.km(it.first, it.second, mLat, mLng) <= 1_500 }
+        if (main.isEmpty()) return null
+        val loLat = main.minOf { it.first }; val hiLat = main.maxOf { it.first }
+        val loLng = main.minOf { it.second }; val hiLng = main.maxOf { it.second }
+        val midLat = (loLat + hiLat) / 2
+        val tall = (hiLat - loLat) * 111_000
+        val wide = (hiLng - loLng) * 111_000 * Math.cos(Math.toRadians(midLat))
+        return Opening(midLat, (loLng + hiLng) / 2, maxOf(tall, wide).times(1.3).coerceIn(50_000.0, 2_500_000.0))
+    }
+
+    /** Cached per catalogue and countries: the catalogue holds thousands of trees. */
+    private var cache: Pair<String, Opening>? = null
+    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, catalogue: app.ancienttrees.feed.Catalogue): Opening {
+        if (known || !isGuess(lat, lng)) return Opening(lat, lng, STREET_METRES)
+        val key = "${catalogue.version}|${codes.joinToString(",")}"
+        cache?.takeIf { it.first == key }?.let { return it.second }
+        val o = opening(lat, lng, false, codes, catalogue.trees.map { Triple(it.lat, it.lng, it.country) })
+        cache = key to o
+        return o
+    }
+
+    /**
+     * The country on the signed-in profile, held in memory from the account (MainActivity
+     * sets it from Profiles.myCountry); never written to the device.
+     */
+    var profileCountry: String? = null
+
+    /** Which countries to try, in order: the profile's, then the phone's region. */
+    fun codes(): List<String?> = listOf(profileCountry, phoneRegion())
+
+    /** The phone's region setting, no permission needed (Locale's country). */
+    fun phoneRegion(): String? = java.util.Locale.getDefault().country.takeIf { it.length == 2 }
 }

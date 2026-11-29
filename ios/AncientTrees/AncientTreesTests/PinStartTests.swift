@@ -1,0 +1,43 @@
+// With no location fix a pin map opens on your country, not a street at Dam
+// square (a reader in Ferrara, 2026-11-28; Hidde 2026-11-29). The Android twin
+// is android/app/src/test/java/app/ancienttrees/ui/PinStartTest.kt.
+import Testing
+@testable import AncientTrees
+
+@MainActor
+struct PinStartTests {
+    private let trees: [(lat: Double, lng: Double, country: String)] = [
+        (45.46, 9.19, "Italy"), (41.90, 12.50, "Italy"), (44.84, 11.62, "Italy"),
+        (52.37, 4.89, "Netherlands"), (51.51, -0.13, "United Kingdom"),
+    ]
+
+    @Test func aKnownSpotOpensOnTheStreet() {
+        let o = PinStart.opening(lat: 44.84, lng: 11.62, known: true, codes: ["IT"], trees: trees)
+        #expect(o.lat == 44.84 && o.metres == PinStart.streetMetres)
+    }
+
+    @Test func noFixOpensOnTheProfilesCountry() {
+        let o = PinStart.opening(lat: PinStart.guess.lat, lng: PinStart.guess.lng, known: false,
+                                 codes: ["IT", "NL"], trees: trees)
+        #expect(o.lat > 41 && o.lat < 46 && o.lng > 9 && o.lng < 13, "did not open over Italy")
+        #expect(o.metres > 100_000)
+    }
+
+    @Test func theRegionStandsInWhenTheProfileHasNoCountry() {
+        let o = PinStart.opening(lat: PinStart.guess.lat, lng: PinStart.guess.lng, known: false,
+                                 codes: [nil, "GB"], trees: trees)
+        #expect(abs(o.lat - 51.51) < 0.5)
+    }
+
+    @Test func aCountryWeDoNotMapFallsBackToEurope() {
+        let o = PinStart.opening(lat: PinStart.guess.lat, lng: PinStart.guess.lng, known: false,
+                                 codes: ["NO"], trees: trees)
+        #expect(o.metres == PinStart.europeMetres)
+    }
+
+    @Test func theSystemsNamesMatchOurs() {
+        #expect(PinStart.countryName(code: "CZ") == "Czech Republic")
+        #expect(PinStart.countryName(code: "US") == "United States")
+        #expect(PinStart.countryName(code: "GB") == "United Kingdom")
+    }
+}

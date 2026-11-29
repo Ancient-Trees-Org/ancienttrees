@@ -1,0 +1,40 @@
+package app.ancienttrees.ui
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/** The Android twin of PinStartTests (iOS): with no fix a pin map opens on your country. */
+class PinStartOpeningTest {
+    private val trees = listOf(
+        Triple(45.46, 9.19, "Italy"), Triple(41.90, 12.50, "Italy"), Triple(44.84, 11.62, "Italy"),
+        Triple(52.37, 4.89, "Netherlands"), Triple(51.51, -0.13, "United Kingdom"),
+    )
+    private val g = PinStart.GUESS_LAT to PinStart.GUESS_LNG
+
+    @Test fun aKnownSpotOpensOnTheStreet() {
+        val o = PinStart.opening(44.84, 11.62, true, listOf("IT"), trees)
+        assertEquals(PinStart.STREET_METRES, o.metres, 0.0)
+    }
+
+    @Test fun noFixOpensOnTheProfilesCountry() {
+        val o = PinStart.opening(g.first, g.second, false, listOf("IT", "NL"), trees)
+        assertTrue("did not open over Italy", o.lat in 41.0..46.0 && o.lng in 9.0..13.0)
+    }
+
+    @Test fun theRegionStandsInWhenTheProfileHasNoCountry() {
+        val o = PinStart.opening(g.first, g.second, false, listOf(null, "GB"), trees)
+        assertEquals(51.51, o.lat, 0.5)
+    }
+
+    @Test fun aCountryWeDoNotMapFallsBackToEurope() {
+        val o = PinStart.opening(g.first, g.second, false, listOf("NO"), trees)
+        assertEquals(PinStart.COUNTRY_METRES, o.metres, 0.0)
+    }
+
+    @Test fun theSystemsNamesMatchOurs() {
+        assertEquals("Czech Republic", PinStart.countryName("CZ"))
+        assertEquals("United States", PinStart.countryName("US"))
+        assertEquals("United Kingdom", PinStart.countryName("GB"))
+    }
+}
