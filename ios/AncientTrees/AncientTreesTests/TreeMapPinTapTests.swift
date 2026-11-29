@@ -28,4 +28,14 @@ final class TreeMapPinTapTests: XCTestCase {
         XCTAssertTrue(TreeMap.pinHidden(CGPoint(x: 200, y: 600), in: phone, top: 150, bottom: 380))
         XCTAssertTrue(TreeMap.pinHidden(CGPoint(x: 200, y: 160), in: phone, top: 150, bottom: 380))
     }
+
+    /// A pin just inside the card's strip moves only as far as it must
+    /// (build 45 pass 3: it swung the whole map to centre it).
+    func testAPinNearTheEdgeMovesOnlyAsFarAsItMust() {
+        let open = TreeMap.openRect(phone, top: 150, bottom: 380)
+        let d = TreeMap.shift(CGPoint(x: 200, y: open.maxY + 1), into: open)
+        XCTAssertEqual(d.dx, 0)
+        XCTAssertEqual(d.dy, 1, accuracy: 0.001)
+        XCTAssertEqual(TreeMap.shift(CGPoint(x: 200, y: 300), into: open), CGVector(dx: 0, dy: 0))
+    }
 }

@@ -50,6 +50,7 @@ struct HomeView: View {
     @Environment(Nudge.self) private var nudge
     @Environment(Saved.self) private var saved
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @Environment(Units.self) private var units
     @State private var searching = false
     /// BACK FROM A RESULT IS THE RESULTS (release walk, 2026-11-25: Back from
     /// a tree found by search landed on Discover and the query was gone). The
@@ -624,7 +625,11 @@ struct HomeView: View {
         guard location.known else { return t.city }
         let d = t.distanceKm(from: origin.lat, origin.lng)
         guard d <= 30 else { return t.city }
-        return "\(t.city) · " + (d < 10 ? String(format: "%.1f km", d) : "\(Int(d.rounded())) km")
+        // The app's one distance format (Units.short): "400 m", and miles
+        // where the person chose them (build 45 pass 3: this line alone said
+        // "0.4 km" and ignored the setting).
+        return "\(t.city) · " + (d < 10 ? units.short(km: d)
+                : units.unit == .metric ? "\(Int(d.rounded())) km" : "\(Int((d * 0.621371).rounded())) mi")
     }
 
     private static let visitorLineRoom: CGFloat = 28

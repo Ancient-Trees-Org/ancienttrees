@@ -391,9 +391,15 @@ struct TreeMap: UIViewRepresentable {
             let zoom = max(map.zoomLevel, Self.zoom(forMeters: 20_000))
             let coord = CLLocationCoordinate2D(latitude: sel.lat, longitude: sel.lng)
             let at = map.convert(coord, toPointTo: map)
-            if zoom > map.zoomLevel + 0.01
-                || Self.pinNeedsMove(at, in: map.bounds.size, topCover: map.contentInset.top) {
+            if zoom > map.zoomLevel + 0.01 || !map.bounds.contains(at) {
                 map.setCenter(coord, zoomLevel: zoom, animated: true)
+            } else if Self.pinNeedsMove(at, in: map.bounds.size, topCover: map.contentInset.top) {
+                // ON SCREEN BUT WHERE THE CARD WILL RISE OR UNDER THE FIELD:
+                // moved just far enough to stand clear, not to the middle
+                // (build 45 pass 3: a pin 1 point inside the card's strip
+                // swung the whole map; Apple Maps nudges it).
+                Self.nudge(map, pin: at, into: Self.openRect(map.bounds.size, top: map.contentInset.top,
+                                                             bottom: map.bounds.height * 0.45))
             }
         } else if selected == nil, context.coordinator.centred != nil {
             // A tree was just let go: say once what is in view now, which
@@ -420,6 +426,31 @@ struct TreeMap: UIViewRepresentable {
                              width: max(0, size.width - 2 * air),
                              height: max(0, size.height * 0.55 - topCover - air))
         return !visible.contains(point)
+    }
+
+    /// The strip a pin must stand in to be seen: clear of the controls on top,
+    /// of the card below, 40 points of air.
+    nonisolated static func openRect(_ size: CGSize, top: CGFloat, bottom: CGFloat) -> CGRect {
+        let air: CGFloat = 40
+        return CGRect(x: air, y: top + air, width: max(0, size.width - 2 * air),
+                      height: max(0, size.height - top - bottom - 2 * air))
+    }
+
+    /// How far the map must slide to bring `point` just inside `rect`: zero
+    /// when it is already there. Pure, for the test.
+    nonisolated static func shift(_ point: CGPoint, into rect: CGRect) -> CGVector {
+        let x = min(max(point.x, rect.minX), rect.maxX)
+        let y = min(max(point.y, rect.minY), rect.maxY)
+        return CGVector(dx: point.x - x, dy: point.y - y)
+    }
+
+    /// Slide the map by `shift`, animated, keeping its zoom.
+    @MainActor static func nudge(_ map: MLNMapView, pin: CGPoint, into rect: CGRect) {
+        let d = shift(pin, into: rect)
+        guard d.dx != 0 || d.dy != 0 else { return }
+        let middle = map.convert(map.centerCoordinate, toPointTo: map)
+        let target = map.convert(CGPoint(x: middle.x + d.dx, y: middle.y + d.dy), toCoordinateFrom: map)
+        map.setCenter(target, zoomLevel: map.zoomLevel, animated: true)
     }
 
     /// The same question once the card is up and its height is known: is the
@@ -1053,8 +1084,10 @@ struct TreeMap: UIViewRepresentable {
                     if let sel = parent.selected {
                         let c = CLLocationCoordinate2D(latitude: sel.lat, longitude: sel.lng)
                         let at = map.convert(c, toPointTo: map)
-                        if TreeMap.pinHidden(at, in: map.bounds.size, top: topCover, bottom: bottom) {
+                        if !map.bounds.contains(at) {
                             map.setCenter(c, zoomLevel: map.zoomLevel, animated: true)
+                        } else if TreeMap.pinHidden(at, in: map.bounds.size, top: topCover, bottom: bottom) {
+                            TreeMap.nudge(map, pin: at, into: TreeMap.openRect(map.bounds.size, top: topCover, bottom: bottom))
                         }
                     }
                 }
