@@ -342,6 +342,22 @@ class FlowWalk {
         Step("back") { back() },
     )
 
+    // A TAB KEEPS ITS STATE WHILE YOU ARE AWAY (Hidde on build 9, 2026-11-29: Feed,
+    // Near you, another tab, back, and it said Everyone; Pages.kt BackOnlyWhen).
+    @Test fun aTabKeepsItsFilter() = walk("a-tab-keeps-its-filter", listOf("-tab=4", "-at=52.3731,4.8922"),
+        Step("near-you") { tap("feed-filter-near") },
+        Step("to-discover") { tap("Discover") },
+        Step("back-to-feed") {
+            tap("Feed")
+            val kept = rule.onAllNodes(
+                androidx.compose.ui.test.hasAnyAncestor(hasTestTag("feed-filter-near")) and androidx.compose.ui.test.isSelected(),
+            ).fetchSemanticsNodes().isNotEmpty() || rule.onAllNodes(
+                hasTestTag("feed-filter-near") and androidx.compose.ui.test.isSelected(),
+            ).fetchSemanticsNodes().isNotEmpty()
+            assertTrue("back on the Feed tab, Near you is no longer chosen", kept)
+        },
+    )
+
     // The lane picker, reported dead three times on the iPhone before it was pinned.
     @Test fun myTreesLanes() = walk("my-trees-lanes", listOf("-tab=2") + signedIn,
         Step("raise-the-sheet") { drag(0.55f, 0.16f) },

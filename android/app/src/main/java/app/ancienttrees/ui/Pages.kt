@@ -107,7 +107,17 @@ fun Modifier.placedIf(placed: Boolean): Modifier = layout { m, c ->
     layout(p.width, p.height) { if (placed) p.place(0, 0) }
 }
 
-/** A back dispatcher no gesture reaches, for a tab that is off screen. */
+/**
+ * A back dispatcher no gesture reaches, for a tab that is off screen.
+ *
+ * ONE CALL SITE FOR BOTH STATES (Hidde on build 9, 2026-11-29: Feed > Near you,
+ * another tab, back to Feed, and it said Everyone again). This was
+ * `if (active) content() else CompositionLocalProvider(...) { content() }`: two
+ * places in the tree, so every tab switch threw the tab away and built it anew,
+ * its filter, scroll and remembered state with it. A tab keeps its state while
+ * you are away (Apple's tab bars, Material's navigation bar, the iPhone app):
+ * only the dispatcher it is given changes now.
+ */
 @Composable
 fun BackOnlyWhen(active: Boolean, content: @Composable () -> Unit) {
     val lifecycle = LocalLifecycleOwner.current
@@ -116,8 +126,8 @@ fun BackOnlyWhen(active: Boolean, content: @Composable () -> Unit) {
             override val onBackPressedDispatcher = OnBackPressedDispatcher()
         }
     }
-    if (active) content()
-    else CompositionLocalProvider(LocalOnBackPressedDispatcherOwner provides deaf, content = content)
+    val outer = LocalOnBackPressedDispatcherOwner.current
+    CompositionLocalProvider(LocalOnBackPressedDispatcherOwner provides (if (active) outer ?: deaf else deaf), content = content)
 }
 
 private class Shown(val entry: Entry, start: Float) {

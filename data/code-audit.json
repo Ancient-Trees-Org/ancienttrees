@@ -1371,6 +1371,17 @@
    "status": "open",
    "found_by": "hidde",
    "test": "scripts/test_tree_approved_race.py"
+  },
+  {
+   "id": "ESC-2026-11-29-android-switching-tabs-threw-the-tab-awa",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Pages.kt",
+   "summary": "Android: switching tabs threw the tab away, so Feed's Near you came back as Everyone and Discover's scroll and every remembered state reset (BackOnlyWhen had two call sites)",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt aTabKeepsItsFilter"
   }
  ]
 }
