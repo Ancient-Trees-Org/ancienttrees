@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: two empty mail replies from the Scarborough reader
+
+Nothing for the product changed this run. No photographs, waiting leads, reports, note checks or tips were open. The 37 `status: lead` rows in _sightings.json without a hold are our own photos (`mine`) or the Nara trees retired for lack of a source, so none of them is a reader waiting. The Scarborough reader sent two mail replies with no text (feedback 1883, 1884) on the evening he was asked to send his photos again. Any photos attached are only in the inbox, because reader_mail_replies.py files the text and skips attachments. I did not open the mailbox a second time (google_gate).
+- **For Hidde:** look for photos attached to his two replies in the inbox. They answer our own ask, so they can go on the Raincliffe Woods Beech (sca_001) and the East Ayton Chestnut (sca_002). Both rows are closed `needs_hidde`.
+
 ## 2026-11-29 reader judge: a Leamington photo sent for the Japanese oak shows a pine, held until we know where it stands
 
 A reader's app photograph sent for The Japanese Oak in Jephson Gardens (lsp_003) shows another tree: a tall pine at the foot of steps beside a brick gateway and a white building. You can tell from the long needles in tufts, the plated bark and the orange upper trunk. So it is not our glossy-leaved evergreen oak, and the oak still has no photograph. Under the one-route rule the verdict was `other_tree`, which makes it a lead of its own. The pine looks worth a page. But the file carries no GPS, and the lead's coordinate is just our oak's leaflet pin, so the lead is held `doubt_location`. `hold_reply.py` could not ask the reader where it stands: the photo was sent for one of our trees, so there is no submissions row and no mail went. If the reader adds the pine as a tree of its own, or a session asks them, it can go live at their spot. No reports, note checks, feedback or tips are open. Preflight shows 0 problems; qa and i18ncheck are clean.
