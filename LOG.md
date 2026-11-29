@@ -15,6 +15,13 @@
 
 A reader's app photograph sent for The Japanese Oak in Jephson Gardens (lsp_003) shows another tree: a tall pine at the foot of steps beside a brick gateway and a white building. You can tell from the long needles in tufts, the plated bark and the orange upper trunk. So it is not our glossy-leaved evergreen oak, and the oak still has no photograph. Under the one-route rule the verdict was `other_tree`, which makes it a lead of its own. The pine looks worth a page. But the file carries no GPS, and the lead's coordinate is just our oak's leaflet pin, so the lead is held `doubt_location`. `hold_reply.py` could not ask the reader where it stands: the photo was sent for one of our trees, so there is no submissions row and no mail went. If the reader adds the pine as a tree of its own, or a session asks them, it can go live at their spot. No reports, note checks, feedback or tips are open. Preflight shows 0 problems; qa and i18ncheck are clean.
 
+## 2026-11-29 session: Android build 9 live; Open in app links on Android
+
+- Android build 9 passed Google's review and is available to the closed test (74 active testers); 9 is in data/android-releases.json, so readers whose Android bug it fixes get their "it's out" mail.
+- Play warned one deep link could fail: open.ancienttrees.app (the site's Open in app button) listed only the old app (app.ancienttrees.android). Its assetlinks.json, in Ancient-Trees-Org/ancienttrees-open, now matches ancienttrees.app's and names app.ancienttrees.map with the Play signing key; checked live. That repo is outside this one, so a change to site/public/.well-known/assetlinks.json has to be copied there by hand.
+- brief.py no longer calls a cancelled scheduled deploy "failing": the one queue for main cancels an older waiting run by design.
+- FlowWalk peopleYouMayKnow: the Android Feed's People you may know row shows, follows and goes (it was already built; Hidde had missed it).
+
 ## 2026-11-29 reader judge: Barcelona's Joaquim Blume pepper tree gets its first photograph
 
 A reader's app photograph of The Pepper Tree of Carrer Joaquim Blume (bcn_041) is the tree's lead photograph now. Before, the page had none. The photo shows the leaning trunk and weeping crown over the walkway at the foot of Montjuïc, with the city's register plaque at its foot. It was taken 24 m from our confirmed register pin, so the pin stays, and the photo is filed under November. The reader was mailed through sightings_publish. The photo has no further frames, and no reports, note checks, feedback or tips are open. The 37 leads in _sightings.json still marked `lead` are all our own account's test photographs (`mine: true`), never reader work, so they were left alone. Preflight shows 0 problems; qa and i18ncheck are clean.
