@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run, second attempt (same window)
+
+- **Product:** a reader's photograph of the Wilmington Yew (wmg_001) is now its lead, with the tree's own sign in the gallery; the pin moved 24 m to their GPS fix and is confirmed (the first attempt had left it waiting). Card ages on the website and in the feed print "9,550 years", not "9550" (data half of CA-2026-11-29-walk1-age-format; the Oldest pill wrapping is Android's, row stays open).
+- Nothing else to do: no READY leads, no claims standing, own research paused. Remaining BUG rows need an app build on a Mac.
+
 ## 2026-11-29 night run (window from 12:29 UTC)
 
 Rung 1 held one reader photograph (wmg_001, Wilmington Yew), left to the reader judge, which ran minutes earlier. Rung 2: health shows only open BUG rows that need an app build and a device (edit an added tree, Android species-empty line, ages format, iPhone Move the pin); none fixable from this runner. Rung 5 enrichment: one pass over Edinburgh, Brussels, Dublin, Brisbane, Paris, Malaga and Vienna, 10 trees; 6 improved: Brisbane fig (Queensland Heritage Register place record), Paris bur oak and plane (the Museum's remarkable-trees page), best_time for the Brussels tulip tree (autumn) and the Prater oak (acorns), plus a source. Edinburgh elm, Dublin cedar and Malaga ombu stayed open (nothing found; Overpass and Wikidata unreachable, mnhn.fr returned 403). Paris oak: the Museum page puts it near the Porte Monge, our pin and the Oak Society put it at the Cuvier gate; a writer should note the mismatch. Vienna poplar pin refused for want of a source URL. Preflight 0 problems. Second pass, London (60 open gaps): 2 trees improved (Chiswick cedars access line from the house's own page, Pine Tree Way mulberry height); the agent stopped early and 52 gaps are recorded as 90-day dead ends, so London's remaining gaps are low yield.
