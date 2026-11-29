@@ -500,6 +500,51 @@
         "note": "Photographed by a reader and sent through the app (2026-11-15); viewed and approved on 2026-11-28: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
       "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"find out what you need to put it live\", overruling our doubt_location hold. Sent by a reader through the app (sighting 91f2f869-b590-4465-8512-c49c7ca04a54). Photograph viewed: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented."
+    },
+    {
+      "id": "nol_010",
+      "name": "The Long-Limbed Oak of the Old Grove",
+      "species": "Southern Live Oak (Quercus virginiana)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Old Grove, City Park, between City Park Avenue and the Bayou Metairie lagoon, between the McDonogh Oak and the Anseman Oak",
+        "latitude": 29.98415,
+        "longitude": -90.0967,
+        "neighbourhood": "City Park"
+      },
+      "story": "Its lowest limbs leave the trunk almost sideways and run out across the lawn in long arcs, dipping until their tips nearly touch the ground several metres away. Our New Orleans ambassador, who has spent years photographing City Park's oaks, made this infrared picture in August 2014 and filed it as oak number six of the Old Grove.\n\nThe Old Grove is the strip of high ground between City Park Avenue and the lagoon that was once Bayou Metairie. City Park's own walking tour says the park's oldest and largest live oaks grow there, and names the McDonogh Oak, the Anseman Oak and the Suicide Oak as remnants of the ancient forest that stood beside the bayou long before New Orleans was founded. This oak has no name on that tour, and we have no girth or age for it.\n\nIt is a southern live oak, evergreen and hung with Spanish moss like its neighbours. Walk the grove between the McDonogh and Anseman oaks and look for the tree whose limbs reach out to rest on the grass. If you know its name or its number, tell us.",
+      "how_to_recognise": "In City Park's Old Grove: a mossy live oak whose lowest limbs leave the trunk almost sideways and arc out over the lawn until their tips nearly touch the grass.",
+      "verified_sources": [
+        "William Guion (100 Oaks project, New Orleans ambassador), mail and photograph to Ancient Trees, 2026-11-27",
+        "https://neworleanscitypark.org/venues/mcdonogh-oak/ (City Park: the Old Grove of live oaks along Bayou Metairie)",
+        "City Park, 'City Park's Historic Live Oak Trees: A Visitor's Walking Tour' (Friends of City Park, 1999; scan sent by the city's ambassador)"
+      ],
+      "access": "Free. Public city park, open daily.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nol_010-the-long-limbed-oak-of-the-old-grove.jpg",
+        "license": "Provided by William Guion with permission, credit required",
+        "attribution": "William Guion",
+        "attribution_url": "https://100oaks.wordpress.com/",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 8,
+        "note": "Sent by mail by William Guion, photographer of City Park's oaks and our New Orleans ambassador, on 2026-11-27 with the words \"Here are a couple of images to add to your City Park post\"; his file name calls it \"City Park Old grove oak #6\" (taken 2014-08-31, Nikon Coolpix P310, infrared). Looked at before approval: the whole oak, a thick leaning trunk with long mossy limbs arcing low over the lawn, black and white. Not an open licence: ask him before reuse elsewhere.",
+        "permission": {
+          "words": "Here are a couple of images to add to your City Park post",
+          "date": "2026-11-27"
+        }
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "ambassador's photograph caption",
+        "date": "2026-11-29",
+        "note": "His caption places it in City Park's Old Grove; no location in the file and no tree number on the 1999 tour (his '#6' is his own numbering, not shown to be the tour's #6, the Don Jose Llulla Oak). Pin in the middle of the grove between the McDonogh Oak (nol_001) and the Anseman Oak (nol_002); the grove is about 300 m long, so approximate."
+      },
+      "verify_notes": "2026-11-29: added from William Guion's photograph and caption (mail of 2026-11-27). Unnamed on the 1999 walking tour; no girth or age. Ask him or a reader for the exact spot."
     }
   ]
 }
