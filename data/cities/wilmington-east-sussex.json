@@ -35,8 +35,8 @@
       "girth_cm": 915,
       "location": {
         "address": "St Mary and St Peter's Church, Wilmington, East Sussex",
-        "latitude": 50.817397,
-        "longitude": 0.190608,
+        "latitude": 50.81757,
+        "longitude": 0.19082,
         "neighbourhood": "Wilmington"
       },
       "location_site": {
@@ -55,14 +55,42 @@
       "access": "Free. It stands in the public churchyard of St Mary and St Peter, Wilmington, in the care of the parish church. No ticket or gate fee.",
       "transport": "Berwick station, on the line between Lewes and Eastbourne, is about 3 km to the north-west in a straight line. Check Traveline for buses.",
       "how_to_recognise": "You can recognise it by the two big hollow trunks leaning in opposite directions from one massive base, held by props and chains. It stands north of the church of St Mary and St Peter.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/wmg_001-wilmington-yew.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_024b11425331f117ca847e10",
+        "sighting_id": "c7fe4024-7589-4dfc-8f9c-9d6819632aad",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: Churchyard yew held by wooden props, its own sign (The Wilmington Yew) in the second photo, 24 m from our pin, daylight and colour. Species seen: yew: fluted reddish trunks, dark flat needles. Fits the description: two big trunks slanting apart from one massive base, held by props, among gravestones.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c7fe4024-7589-4dfc-8f9c-9d6819632aad",
+        "moved_m": 24,
+        "date": "2026-11-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wmg_001-wilmington-yew-c7fe4024-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_024b11425331f117ca847e10",
+          "sighting_id": "c7fe4024-7589-4dfc-8f9c-9d6819632aad-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
