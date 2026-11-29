@@ -19,4 +19,18 @@ assert v.decide({"stop_hook_active": True}, SHOWN, MSGS, [ROW], "") is None
 # Nothing open, or a session that never showed him the trees: quiet.
 assert v.decide({}, SHOWN, MSGS, [], "") is None
 assert v.decide({}, "other work", MSGS, [ROW], "") is None
-print("verdict_stop: 5 cases ok")
+# Listed once this session: a later message about something else stays quiet ...
+ASKED = {"last": "u2", "asked": ["lead:tip-1"]}
+MORE = MSGS + [("u3", "is build 9 klaar?")]
+assert v.decide({}, SHOWN, MORE, [ROW], ASKED) is None
+# ... but a message naming its city or its name holds the turn again.
+assert v.decide({}, SHOWN, MSGS + [("u3", "die plane mag live")], [ROW], ASKED)
+CPH = {"id": "sight:c", "tree": "The Ancient Cycad of the Palm House", "city": "Copenhagen", "verdict": "hold", "shown": ["2026-11-27"]}
+assert v.decide({}, SHOWN, MORE, [CPH], {"last": "u2", "asked": ["sight:c"]}) is None
+assert v.decide({}, SHOWN, MSGS + [("u3", "copenhagen cycad is prima")], [CPH], {"last": "u2", "asked": ["sight:c"]})
+assert v.decide({}, SHOWN, MSGS + [("u3", "the house is done")], [CPH], {"last": "u2", "asked": ["sight:c"]}) is None
+# A newly shown tree is listed even when another was asked already.
+assert v.decide({}, SHOWN, MORE, [ROW, CPH], ASKED)
+# An old plain-uuid marker still works.
+assert v.decide({}, SHOWN, MSGS, [ROW], "u2") is None
+print("verdict_stop: 12 cases ok")

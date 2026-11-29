@@ -12,10 +12,17 @@ the list: file what he said with judgement.py --feedback, or carry on when
 he said nothing about them. Silence is never filed as agreement.
 
 Once per message of his (the marker in out/tmp/), never twice in a row
-(`stop_hook_active`), and silent when anything goes wrong."""
+(`stop_hook_active`), and silent when anything goes wrong.
+
+ONCE PER TREE, THEN ONLY WHEN HE NAMES IT (Hidde, 2026-11-29: "can you stop
+mentioning this in every conversation", after the Copenhagen cycad was named
+under every reply of an Android session): a tree is listed the first time it
+is open in a session; after that the turn is held again only when his new
+message names its city or a word of its name, or a newly shown tree is open."""
 import datetime
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -55,14 +62,38 @@ def pending(today=None):
     return out
 
 
+def names_it(text, j):
+    """His message names the tree: its city, or a word of five letters or more of its name."""
+    low = text.lower()
+    words = [j.get("city") or ""] + re.findall(r"[^\W\d_]{5,}", j.get("tree") or "")
+    common = {"ancient", "great", "giant", "tree", "trees", "house", "garden", "church", "park"}
+    return any(w and w.lower() not in common and re.search(r"\b%s\b" % re.escape(w.lower()), low) for w in words)
+
+
+def read_marker(raw):
+    """{"last": uuid of his message last handled, "asked": ids already listed}; an old plain marker is a uuid."""
+    try:
+        m = json.loads(raw)
+        if isinstance(m, dict):
+            return {"last": m.get("last", ""), "asked": list(m.get("asked") or [])}
+    except ValueError:
+        pass
+    return {"last": raw or "", "asked": []}
+
+
 def decide(event, transcript_text, msgs, rows, marker):
-    """The reason to hold the turn, or None."""
+    """The reason to hold the turn, or None. marker is read_marker()'s dict."""
+    if isinstance(marker, str):
+        marker = read_marker(marker)
     if event.get("stop_hook_active") or not rows or not msgs:
         return None
     if "inspect_readers.py" not in transcript_text and "show_digest.py" not in transcript_text:
         return None
-    last = msgs[-1][0]
-    if marker == last:
+    last, said = msgs[-1]
+    if marker["last"] == last:
+        return None
+    rows = [j for j in rows if j.get("id") not in marker["asked"] or names_it(said, j)]
+    if not rows:
         return None
     lines = ["%s  %s (%s), our verdict %s" % (j.get("id"), j.get("tree"), j.get("city") or "?", j.get("verdict"))
              for j in rows]
@@ -83,12 +114,13 @@ def main():
         msgs = human_messages(path)
         rows = pending()
         mpath = os.path.join(ROOT, "out/tmp", "verdict-stop-%s.txt" % (event.get("session_id") or "x"))
-        marker = open(mpath).read().strip() if os.path.exists(mpath) else ""
+        marker = read_marker(open(mpath).read().strip() if os.path.exists(mpath) else "")
         reason = decide(event, text, msgs, rows, marker)
         if not reason:
             return
         os.makedirs(os.path.dirname(mpath), exist_ok=True)
-        open(mpath, "w").write(msgs[-1][0])
+        asked = sorted(set(marker["asked"]) | {j.get("id") for j in rows})
+        open(mpath, "w").write(json.dumps({"last": msgs[-1][0], "asked": asked}))
         print(json.dumps({"decision": "block", "reason": reason}))
     except Exception:
         return
