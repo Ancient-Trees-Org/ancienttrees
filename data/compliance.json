@@ -81,10 +81,12 @@
       "id": "hans-photos-app-only-yes",
       "owner": "hidde",
       "first_seen": "2026-11-17",
-      "status": "open",
+      "status": "declined",
       "summary": "Hans Hofele's Eschersheimer Linde photographs (data/cities/frankfurt.json) are recorded as agreed by phone for 'the app', but the tree has a web page, so the photo is also published on the website and credited there.",
       "law": "Copyright: a licence by permission covers only the use the maker agreed to",
-      "fix": "Mail Hans once to confirm the website use too (and record his words in the photo's permission), or keep the photo to the app until he says yes."
+      "fix": "Mail Hans once to confirm the website use too (and record his words in the photo's permission), or keep the photo to the app until he says yes.",
+      "declined_on": "2026-11-29",
+      "why": "Hidde, 2026-11-29: \"vrij voor de app is ook voor web doe niet zo moeilijk en onthou\". A yes for the app covers the website too."
     },
     {
       "id": "privacy-date-stale",
