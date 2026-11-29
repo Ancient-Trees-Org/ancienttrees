@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 night run: rung 2, the failed deploy fixed
+
+The deploy was red on the Leamington holm oak (lsp_006). Its photograph carried GPS in its EXIF, and the feed refused it because the photo had no `source`. I stripped the EXIF and set `source: "mail"`. Preflight is clean and the fix is pushed. I could not run qa.py here because there is no site build in the runner, so deploy.yml is the check. Still open: 1 web and 2 app BUG rows in data/code-audit.json, not touched yet.
+
 ## 2026-11-29 reader judge: an Ottawa sugar maple sent as a poster, held until the sender's own photos come
 
 Nothing for the product changed this run. One reader tree was waiting: tip 1885, the "Bruce Pit Giant", a sugar maple in Bruce Pit (NCC Greenbelt), Ottawa. What came through is not a photograph. It is a designed poster with a title, quick facts (age 220 to 280, girth 381 cm), a timeline, a map giving 45.322434, -75.798856, and a recommendation to the NCC. Its layout and text read as AI-made, and its tree pictures may be too. No register entry and no article stands nearby. I held it as `doubt_photo` and put the poster's coordinate on the lead. Neither standard mail fits: the doubt_photo text says "screenshot", and the bad_frame text asks for facts the poster already claims. So no automatic mail went out. No reports or note checks were open. The other `status: lead` rows without a hold are still our own (`mine`) photos.
