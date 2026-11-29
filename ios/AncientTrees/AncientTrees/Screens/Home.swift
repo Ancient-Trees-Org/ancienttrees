@@ -49,6 +49,7 @@ struct HomeView: View {
     @Environment(Account.self) private var account
     @Environment(Nudge.self) private var nudge
     @Environment(Saved.self) private var saved
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var searching = false
     /// BACK FROM A RESULT IS THE RESULTS (release walk, 2026-11-25: Back from
     /// a tree found by search landed on Discover and the query was gone). The
@@ -477,11 +478,16 @@ struct HomeView: View {
                         .monospacedDigit()
                         .fixedSize()
                     VStack(alignment: .leading, spacing: 2) {
+                        // One line at the usual size; at large text the
+                        // name may take three and the place two rather than
+                        // a single cut word (build 45 walk 2: "The Totte...").
                         Text(t.name)
                             .font(.brand(16, .bold, relativeTo: .headline))
-                            .foregroundStyle(Brand.ink).lineLimit(1)
+                            .foregroundStyle(Brand.ink)
+                            .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
                         Text(t.city)
-                            .font(.subheadline).foregroundStyle(Brand.inkSoft).lineLimit(1)
+                            .font(.subheadline).foregroundStyle(Brand.inkSoft)
+                            .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)
                     }
                     .layoutPriority(1)
                     Spacer(minLength: 0)

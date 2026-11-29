@@ -251,15 +251,7 @@ struct ProfileView: View {
                         ForEach(DistanceUnit.allCases) { u in Text(u.label).tag(u) }
                     }
                 } label: {
-                    HStack(spacing: 12) {
-                        Image(systemName: "ruler").frame(width: 20).foregroundStyle(Brand.moss)
-                        Text("Distances").font(.callout).foregroundStyle(Brand.ink)
-                        Spacer()
-                        Text(units.unit.label).font(.callout).foregroundStyle(Brand.inkSoft)
-                        Image(systemName: "chevron.up.chevron.down")
-                            .font(.caption2).foregroundStyle(Brand.inkSoft)
-                    }
-                    .padding(.horizontal, 16).frame(height: 48)
+                    PrefRow(symbol: "ruler", title: "Distances", value: units.unit.label)
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -275,15 +267,7 @@ struct ProfileView: View {
                         ForEach(AppTheme.allCases) { t in Text(t.label).tag(t) }
                     }
                 } label: {
-                    HStack(spacing: 12) {
-                        Image(systemName: "circle.lefthalf.filled").frame(width: 20).foregroundStyle(Brand.moss)
-                        Text("Dark mode").font(.callout).foregroundStyle(Brand.ink)
-                        Spacer()
-                        Text(appearance.theme.label).font(.callout).foregroundStyle(Brand.inkSoft)
-                        Image(systemName: "chevron.up.chevron.down")
-                            .font(.caption2).foregroundStyle(Brand.inkSoft)
-                    }
-                    .padding(.horizontal, 16).frame(height: 48)
+                    PrefRow(symbol: "circle.lefthalf.filled", title: "Dark mode", value: appearance.theme.label)
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -312,17 +296,8 @@ struct ProfileView: View {
                         }
                     }
                 } label: {
-                    HStack(spacing: 12) {
-                        Image(systemName: "arrow.turn.up.right")
-                            .frame(width: 20).foregroundStyle(Brand.moss)
-                        Text("Directions").font(.callout).foregroundStyle(Brand.ink)
-                        Spacer()
-                        Text(Directions.MapsApp(rawValue: directionsApp)?.label ?? "Ask each time")
-                            .font(.callout).foregroundStyle(Brand.inkSoft)
-                        Image(systemName: "chevron.up.chevron.down")
-                            .font(.caption2).foregroundStyle(Brand.inkSoft)
-                    }
-                    .padding(.horizontal, 16).frame(height: 48)
+                    PrefRow(symbol: "arrow.turn.up.right", title: "Directions",
+                            value: Directions.MapsApp(rawValue: directionsApp)?.label ?? "Ask each time")
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -864,5 +839,36 @@ struct ProfileView: View {
             if let session { await Account.revoke(session) }
             signingOut = false
         }
+    }
+}
+
+/// A settings row that opens a menu: symbol, title, the chosen value and the
+/// up-down chevron. At the accessibility text sizes the value moves under the
+/// title instead of both being cut (build 45 walk 2: "Distanc... Kilomete...";
+/// Apple's Settings does the same).
+private struct PrefRow: View {
+    let symbol: String
+    let title: String
+    let value: String
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol).frame(width: 20).foregroundStyle(Brand.moss)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 12) {
+                    Text(title).font(.callout).foregroundStyle(Brand.ink).fixedSize()
+                    Spacer(minLength: 8)
+                    Text(value).font(.callout).foregroundStyle(Brand.inkSoft).fixedSize()
+                }
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.callout).foregroundStyle(Brand.ink)
+                    Text(value).font(.callout).foregroundStyle(Brand.inkSoft)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            Image(systemName: "chevron.up.chevron.down")
+                .font(.caption2).foregroundStyle(Brand.inkSoft)
+        }
+        .padding(.horizontal, 16).padding(.vertical, 6).frame(minHeight: 48)
     }
 }

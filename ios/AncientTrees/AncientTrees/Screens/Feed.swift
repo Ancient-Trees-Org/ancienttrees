@@ -236,12 +236,20 @@ struct FeedView: View {
                 .accessibilityIdentifier("feed-find-people")
                 .alignmentGuide(.firstTextBaseline) { d in d[VerticalAlignment.center] + 12 }
             }
-            HStack(spacing: 8) {
-                ForEach(FeedPosts.Filter.allCases, id: \.self) { f in
-                    FilterChip(label: f.label, icon: nil, on: filter == f) { choose(f) }
-                        .accessibilityIdentifier("feed-filter-\(f.rawValue)")
+            // A ROW THAT SCROLLS, never a cut word (build 45 walk 2: at large
+            // text the three chips read "Everyo...", "Followi...", "Near y...").
+            // The Map's chips scroll the same way; each chip keeps its full word.
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(FeedPosts.Filter.allCases, id: \.self) { f in
+                        FilterChip(label: f.label, icon: nil, on: filter == f) { choose(f) }
+                            .fixedSize()
+                            .accessibilityIdentifier("feed-filter-\(f.rawValue)")
+                    }
                 }
+                .padding(.horizontal, Self.edge)
             }
+            .padding(.horizontal, -Self.edge)
             layoutToggle
                 .padding(.horizontal, -Self.edge)
         }
