@@ -892,13 +892,16 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
             Row(Modifier.heightIn(min = 44.dp).weight(1f, fill = false), verticalAlignment = Alignment.CenterVertically) {
                 if (district != null) {
                     Text(
-                        "$district, ",
+                        district,
                         fontSize = 15.sp,
                         color = brand.inkSoft,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f, fill = false),
                     )
+                    // The comma outside the cut (walk 1 on build 8): a long district lost it
+                    // with its tail and ran into the city, "Ayutthaya Historic…Ayutthaya".
+                    Text(", ", fontSize = 15.sp, color = brand.inkSoft, maxLines = 1)
                 }
                 Text(
                     tree.city,

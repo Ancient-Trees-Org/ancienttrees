@@ -166,7 +166,7 @@ fun VisitorPhotosPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> 
             state = grid,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 80.dp),
-            modifier = Modifier.fillMaxSize().semantics { contentDescription = "visitor-photos" },
+            modifier = Modifier.fillMaxSize().testTag("visitor-photos"),
         ) {
             item(key = "intro", span = StaggeredGridItemSpan.FullLine) {
                 Text(
@@ -185,7 +185,7 @@ fun VisitorPhotosPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> 
                             .clip(VP_SHAPE)
                             .background(brand.surfaceMuted)
                             .doubleTapHeart(it.row.sightingId.lowercase()) { act.openTree(it.tree) }
-                            .semantics { contentDescription = "visitor-tile" }
+                            .testTag("visitor-tile")
                             // The iPhone's identifier as a resource id too, so the spacing run pairs
                             // tiles by kind, not by the day's tree names (2026-11-26).
                             .testTag("visitor-tile"),

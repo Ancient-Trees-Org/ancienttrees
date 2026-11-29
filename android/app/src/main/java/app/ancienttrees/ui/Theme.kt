@@ -86,9 +86,16 @@ private val Type = androidx.compose.material3.Typography().run {
 /** The iPhone's Brand palette (BrandColors.kt, generated from Style.swift). */
 val LocalBrand = staticCompositionLocalOf { LightBrand }
 
+/** The app's own dark or light, Settings' Appearance over the phone's (walk 1, 2026-11-29). */
+val LocalDark = staticCompositionLocalOf { false }
+
 object Brand {
     val colors: BrandColors
         @Composable get() = LocalBrand.current
+
+    /** Dark as the app shows it: the map's style follows this, never the phone alone. */
+    val dark: Boolean
+        @Composable get() = LocalDark.current
 }
 
 @Composable
@@ -111,7 +118,7 @@ fun AncientTreesTheme(content: @Composable () -> Unit) {
             }
         }
     }
-    CompositionLocalProvider(LocalBrand provides if (dark) DarkBrand else LightBrand) {
+    CompositionLocalProvider(LocalBrand provides if (dark) DarkBrand else LightBrand, LocalDark provides dark) {
         MaterialTheme(colorScheme = if (dark) Dark else Light, typography = Type, content = content)
     }
 }

@@ -276,7 +276,7 @@ fun DiscoverScreen(
     }
 
     var refreshing by remember { mutableStateOf(false) }
-    Box(Modifier.fillMaxSize().background(brand.ground).semantics { contentDescription = "explore-home" }) {
+    Box(Modifier.fillMaxSize().background(brand.ground).testTag("explore-home")) {
         PullToRefreshBox(
             isRefreshing = refreshing,
             onRefresh = { scope.launch { refreshing = true; refresh(); refreshing = false } },
@@ -390,7 +390,7 @@ private fun SearchField(onClick: () -> Unit) {
             .clip(CircleShape)
             .clickable(onClick = onClick)
             .padding(horizontal = 16.dp)
-            .semantics { contentDescription = "explore-search" },
+            .testTag("explore-search"),
     ) {
         Icon(Sym.SearchSemibold, null, tint = brand.ink, modifier = Modifier.size(22.dp))
         Text(
@@ -462,7 +462,7 @@ private fun LazyListScope.discoverContent(
                 Shelf(Modifier.trimBottom(VISITOR_LINE_ROOM)) {
                     items(fresh, key = { it.first.sightingId }) { (row, tree, shot) ->
                         Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
-                            Tile(tree, tree.city, Modifier.width(TILE_WIDTH).semantics { contentDescription = "visitor-tile" }, shot = shot, saveable = true) { TreeSource.mark("discover/visitors"); act.openTree(tree) }
+                            Tile(tree, tree.city, Modifier.width(TILE_WIDTH).testTag("visitor-tile"), shot = shot, saveable = true) { TreeSource.mark("discover/visitors"); act.openTree(tree) }
                             // The tree's name, then who and when (Home.swift, 2026-11-20).
                             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                                 VisitorTitle(tree.name, TILE_WIDTH, Modifier.height(36.dp).clickable { TreeSource.mark("discover/visitors"); act.openTree(tree) })
@@ -572,7 +572,7 @@ private fun LazyListScope.discoverContent(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 modifier = Modifier.padding(horizontal = 16.dp).padding(top = if (i == 0) 12.dp else 6.dp),
             ) {
-                for (t in rows[i]) Tile(t, tag(t), Modifier.weight(1f).semantics { contentDescription = "tree-card" }, saveable = true) { TreeSource.mark("discover/more-near-you"); act.openTree(t) }
+                for (t in rows[i]) Tile(t, tag(t), Modifier.weight(1f).testTag("tree-card"), saveable = true) { TreeSource.mark("discover/more-near-you"); act.openTree(t) }
                 repeat(3 - rows[i].size) { Spacer(Modifier.weight(1f)) }
             }
         }
@@ -599,7 +599,7 @@ private fun TrendingShelf(trees: List<Tree>, onOpen: (Tree) -> Unit) {
         contentPadding = PaddingValues(horizontal = 16.dp),
         horizontalArrangement = Arrangement.spacedBy(16.dp),
         flingBehavior = rememberSnapFlingBehavior(state, SnapPosition.Start),
-        modifier = Modifier.semantics { contentDescription = "discover-trending" },
+        modifier = Modifier.testTag("discover-trending"),
     ) {
         items(columns.size, key = { "trend-$it" }) { c ->
             Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.width(colWidth)) {
@@ -777,7 +777,7 @@ private fun TileShelf(trees: List<Tree>, tag: (Tree) -> String, onOpen: (Tree) -
     val brand = Brand.colors
     Shelf {
         items(trees, key = { it.id }) { t ->
-            Tile(t, tag(t), Modifier.width(TILE_WIDTH).semantics { contentDescription = "tree-card" }, saveable = true) { onOpen(t) }
+            Tile(t, tag(t), Modifier.width(TILE_WIDTH).testTag("tree-card"), saveable = true) { onOpen(t) }
         }
         // Grey bookmark tiles finishing a short row, not tappable (Hidde, 2026-10-12, 2026-10-13).
         items(ghosts) {
@@ -904,7 +904,7 @@ internal fun VisitorLine(r: NewFromVisitors.Row, width: Dp, openVisitor: (NewFro
     if (real != null) {
         m = m.clickable(interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current) {
             openVisitor(r)
-        }.semantics { contentDescription = "visitor-name" }.testTag("visitor-name")
+        }.testTag("visitor-name")
     }
     // The heart at the line's end, beside the name and never inside its tap
     // (VisitorPhotos.swift VisitorLine, 2026-11-20).
@@ -998,7 +998,7 @@ private fun WantToVisitFull(mine: List<Tree>, tag: (Tree) -> String, act: Discov
 @Composable
 private fun WantToVisitEmpty(signedIn: Boolean, act: DiscoverActions) {
     val brand = Brand.colors
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.semantics { contentDescription = "discover-favourites-empty" }) {
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.testTag("discover-favourites-empty")) {
         ShelfHeader(stringResource(R.string.want_to_visit))
         Shelf {
             items(3) { i ->
@@ -1020,7 +1020,7 @@ private fun WantToVisitEmpty(signedIn: Boolean, act: DiscoverActions) {
             SecondaryButton(
                 stringResource(R.string.sign_in),
                 null,
-                Modifier.padding(horizontal = 16.dp).semantics { contentDescription = "discover-want-signin" },
+                Modifier.padding(horizontal = 16.dp).testTag("discover-want-signin"),
             ) { act.signIn(null) }
         }
     }
@@ -1120,7 +1120,7 @@ private fun AmbassadorWantedRow(
             .fillMaxWidth()
             .heightIn(min = 44.dp)
             .clickable(enabled = !(asked || sending), onClick = ::tap)
-            .semantics { contentDescription = "ambassador-wanted" },
+            .testTag("ambassador-wanted"),
     ) {
         Box(Modifier.size(32.dp), contentAlignment = Alignment.Center) {
             val moss = brand.moss

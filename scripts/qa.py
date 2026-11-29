@@ -4631,6 +4631,25 @@ def check_android_sets_inter_and_material_symbols():
     return android_parity.check_type_and_icons()
 
 
+def check_android_speaks_words_not_test_names():
+    """TalkBack reads a contentDescription aloud, so it is never a test name.
+
+    Walk 1 on Android build 8 (2026-11-29) heard "activity-bell", "photo-like",
+    "tree-card" and "visitor-tile": sixteen controls carried their test name as
+    their spoken label. A test name goes in testTag (UI Automator still finds it
+    as a resource-id through testTagsAsResourceId); the label is the iPhone's
+    accessibilityLabel, in words. Refuses a kebab-case contentDescription in the
+    app's source. Removing this needs Hidde."""
+    pat = re.compile(r'contentDescription\s*=\s*"([a-z]+(?:-[a-z0-9]+)+)"')
+    bad = []
+    for p in sorted((ROOT / "android" / "app" / "src" / "main" / "java").rglob("*.kt")):
+        for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            for m in pat.finditer(line):
+                bad.append("%s:%d: contentDescription \"%s\" is a test name; put it in testTag and speak words" % (
+                    p.relative_to(ROOT), i, m.group(1)))
+    return bad
+
+
 def check_icons_are_drawn():
     """The ratchet check from 2026-09-12: no emoji standing in for an icon.
 
@@ -5228,6 +5247,7 @@ def main():
         check_every_gate_asks_the_server,
         check_icons_are_drawn,
         check_android_sets_inter_and_material_symbols,
+        check_android_speaks_words_not_test_names,
         check_css_braces_balance,
         check_hidden_means_hidden,
         check_an_organisation_beside_a_name_was_asked_for,

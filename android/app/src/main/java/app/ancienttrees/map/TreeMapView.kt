@@ -17,7 +17,6 @@ import android.graphics.Matrix
 import android.graphics.Paint
 import android.graphics.PointF
 import android.graphics.RectF
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.runtime.Composable
@@ -100,6 +99,8 @@ private class MapHolder {
     var lastMove: Pair<(MapLibreMap) -> Unit, Long>? = null
     /** The tree the camera last went to. */
     var centred: String? = null
+    /** Which style is on the map: dark or light, so a theme change swaps it once. */
+    var styleDark: Boolean? = null
     /** When a chosen tree was let go: its card falls, and the map holds still meanwhile. */
     var releasedAt = 0L
 
@@ -188,7 +189,9 @@ fun TreeMapView(
     val latestUserMove by rememberUpdatedState(onUserMove)
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
-    val dark = isSystemInDarkTheme()
+    // THE APP'S DARK, not the phone's (walk 1 on build 8): Settings > Dark mode > Dark
+    // left this map light under a dark app, white status icons on a light map.
+    val dark = app.ancienttrees.ui.Brand.dark
     val latestSelect by rememberUpdatedState(onSelect)
     val byId = remember(trees) { trees.associateBy { it.id } }
     val latestById by rememberUpdatedState(byId)
@@ -198,6 +201,27 @@ fun TreeMapView(
     val latestOnMine by rememberUpdatedState(onMine)
     val latestLongPress by rememberUpdatedState(onLongPress)
     val latestTapEmpty by rememberUpdatedState(onTapEmpty)
+
+    // Everything a style needs before the map counts as ready, for the first style and
+    // for the one a theme change brings (the layers live in the style, so they go with it).
+    fun applyStyle(map: MapLibreMap, darkStyle: Boolean) {
+        holder.styleDark = darkStyle
+        map.setStyle(styleFromDisk(context, if (darkStyle) STYLE_DARK else STYLE_LIGHT)) { style ->
+            // One image per shape, about fifteen, never one per species.
+            // Eight per shape: every mix of ticket, saved and collected.
+            for (shape in SpeciesIcons.icons.keys) for (t in listOf(false, true))
+                for (f in listOf(false, true)) for (c in listOf(false, true))
+                    style.addImage(iconName(shape, t, f, c), pinBitmap(context, shape, ticket = t, fav = f, seen = c))
+            for (n in 2..STACK_ICONS) style.addImage(stackName(n), stackBitmap(context, n))
+            style.addImage(DOT_ICON, dotBitmap(context, PinRules.DOT_RADIUS, PinRules.DOT_RING))
+            style.addImage(MINI_ICON, dotBitmap(context, PinRules.MINI_RADIUS, 1f))
+            installLayers(style)
+            style.addImage(MINE_ICON, minePinBitmap(context))
+            installMine(style)
+            holder.style = style
+            ready = map to style
+        }
+    }
 
     val mapView = remember {
         MapLibre.getInstance(context)
@@ -219,21 +243,7 @@ fun TreeMapView(
                 // NO ROTATION (Hidde, 2026-08-25): every label is a name to read.
                 map.uiSettings.isRotateGesturesEnabled = false
                 map.uiSettings.isCompassEnabled = false
-                map.setStyle(styleFromDisk(context, if (dark) STYLE_DARK else STYLE_LIGHT)) { style ->
-                    // One image per shape, about fifteen, never one per species.
-                    // Eight per shape: every mix of ticket, saved and collected.
-                    for (shape in SpeciesIcons.icons.keys) for (t in listOf(false, true))
-                        for (f in listOf(false, true)) for (c in listOf(false, true))
-                            style.addImage(iconName(shape, t, f, c), pinBitmap(context, shape, ticket = t, fav = f, seen = c))
-                    for (n in 2..STACK_ICONS) style.addImage(stackName(n), stackBitmap(context, n))
-                    style.addImage(DOT_ICON, dotBitmap(context, PinRules.DOT_RADIUS, PinRules.DOT_RING))
-                    style.addImage(MINI_ICON, dotBitmap(context, PinRules.MINI_RADIUS, 1f))
-                    installLayers(style)
-                    style.addImage(MINE_ICON, minePinBitmap(context))
-                    installMine(style)
-                    holder.style = style
-                    ready = map to style
-                }
+                applyStyle(map, dark)
                 // NOT while a tree is selected: the sheet rising would report a
                 // region every frame and rebuild the list under a card (2026-10-20).
                 map.addOnCameraIdleListener { if (latestSelected == null) latestView(viewBox(map)) }
@@ -355,6 +365,13 @@ fun TreeMapView(
         holder.collected = collected
         holder.favourites = favourites
         holder.redraw()
+    }
+
+    // THE THEME CHANGED WHILE THE MAP WAS UP: the other style, its layers with it; every
+    // effect keyed on `ready` then fills the new style as it filled the first.
+    LaunchedEffect(ready?.first, dark) {
+        val map = ready?.first ?: return@LaunchedEffect
+        if (holder.styleDark != null && holder.styleDark != dark) applyStyle(map, dark)
     }
 
     LaunchedEffect(ready, selected?.id) {

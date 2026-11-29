@@ -209,7 +209,8 @@ fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.
                         if (then != null) then { PhotoLikes.giveAfterSignIn(photoId, marks.token) } else marks.signIn()
                     }
                 }
-                .semantics { contentDescription = "photo-like" }
+                // Spoken as the iPhone says it (PhotoLikes.swift), never the test name.
+                .semantics { contentDescription = if (s.mine) "You liked this photo" else "Like this photo" }
                 .testTag("photo-like"),
         ) {
             Icon(if (s.mine) Sym.HeartFill else Sym.Heart, null, tint = tint, modifier = Modifier.size(size))
@@ -223,7 +224,8 @@ fun PhotoHeart(photoId: String, onDark: Boolean = false, size: androidx.compose.
                     .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, role = Role.Button) {
                         if (marks.signedIn) likers = true else marks.signIn()
                     }
-                    .semantics { contentDescription = "photo-like-count" },
+                    .semantics { contentDescription = if (s.count == 1) "1 heart. See who gave a heart" else "${s.count} hearts. See who gave a heart" }
+                    .testTag("photo-like-count"),
             ) {
                 Text("${s.count}", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = tint)
             }

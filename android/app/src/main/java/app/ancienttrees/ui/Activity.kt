@@ -111,7 +111,9 @@ object ActivityStore {
 @Composable
 fun ActivityBell(token: suspend () -> String?, open: () -> Unit) {
     LaunchedEffect(Unit) { ActivityStore.load(token(), 5) }
-    HeaderDisc(Sym.Bell, "activity-bell", dot = ActivityStore.fresh, onClick = open)
+    // Spoken as the iPhone says it (Activity.swift), never the test name.
+    HeaderDisc(Sym.Bell, "activity-bell", dot = ActivityStore.fresh,
+        label = if (ActivityStore.fresh) "Activity, new" else "Activity", onClick = open)
 }
 
 /**
@@ -219,13 +221,13 @@ private fun FollowRow(r: ActivityStore.Row, act: DiscoverActions) {
             .fillMaxWidth()
             .background(if (r.isNew) brand.moss.copy(alpha = 0.08f) else Color.Transparent)
             .padding(horizontal = 16.dp, vertical = 6.dp)
-            .semantics { contentDescription = "activity-row" },
+            .testTag("activity-row"),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Row(
             Modifier.weight(1f).clickable { r.userId?.let { act.openPerson(it) } }.padding(vertical = 4.dp)
-                .semantics { contentDescription = "activity-follow-open" },
+                .testTag("activity-follow-open"),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
@@ -272,7 +274,7 @@ private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: Discove
             .background(if (r.isNew) brand.moss.copy(alpha = 0.08f) else Color.Transparent)
             .clickable { tree?.let { act.openTree(it) } }
             .padding(horizontal = 16.dp, vertical = 10.dp)
-            .semantics { contentDescription = "activity-row" },
+            .testTag("activity-row"),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {

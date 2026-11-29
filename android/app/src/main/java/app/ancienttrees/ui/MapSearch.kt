@@ -205,7 +205,7 @@ fun MapSearch(
             .background(brand.ground)
             .statusBarsPadding()
             .imePadding()
-            .semantics { contentDescription = "map-search" },
+            .testTag("map-search"),
     ) {
         // The field: a back arrow, the words, a clear button once there is text.
         Row(

@@ -13,7 +13,6 @@ import android.util.LruCache
 import kotlinx.coroutines.sync.withPermit
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.border
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
@@ -122,7 +121,7 @@ private suspend fun render(
 fun MapInset(lat: Double, lng: Double, side: Dp? = 72.dp, height: Dp = 72.dp, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val density = LocalDensity.current.density
-    val dark = isSystemInDarkTheme()
+    val dark = Brand.dark
     val brand = Brand.colors
     val moss = (if (dark) brand.moss else brand.canopy).toArgb()
     BoxWithConstraints(if (side != null) modifier.size(side) else modifier) {

@@ -161,6 +161,8 @@ class MainActivity : ComponentActivity() {
 
 /** Dam square: where the map opens with no fix, as on the iPhone. */
 private val DAM_SQUARE = Here(52.3731, 4.8922)
+/** How long the loading screen waits, once the cover has gone, before it says it is slow. */
+private const val SLOW_START_MS = 6000L
 
 private fun share(context: Context, t: Tree, from: String = "map_card", message: String? = null) {
     if (t.url.isEmpty()) return
@@ -234,7 +236,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // back left the app).
     var cameFrom by remember { mutableStateOf<Int?>(null) }
     fun goOnMap(hit: SearchHit) {
-        cameFrom = if (nav.tab != 0 && nav.stack.isNotEmpty()) nav.tab else null
+        // From a tab's own root too (walk 1 on build 8: a city from Discover, then Back
+        // twice left the app instead of coming home to Discover).
+        cameFrom = if (nav.tab != 0) nav.tab else null
         nav.clear(0)
         nav.tab = 0
         go = System.nanoTime() to hit
@@ -1411,7 +1415,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             }
         } else if (catalogue == null) {
             var slowStart by remember { mutableStateOf(false) }
-            LaunchedEffect(Unit) { kotlinx.coroutines.delay(6000); slowStart = true }
+            // SIX SECONDS ON THIS SCREEN, not since launch (walk 1 on build 8, 2026-11-29):
+            // counted from the start, the cover's 2.4 s used them up and every cold
+            // start showed "This is taking longer than it should" the moment it left.
+            LaunchedEffect(showingCover) {
+                if (!showingCover) { kotlinx.coroutines.delay(SLOW_START_MS); slowStart = true }
+            }
             androidx.compose.foundation.layout.Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(14.dp, Alignment.CenterVertically),
