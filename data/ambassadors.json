@@ -2896,6 +2896,16 @@
         "The Broad Oak of Ripley Park"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_355a6e66ff3bcc3ee146e2df",
+      "place_slug": "corigliano-d-otranto",
+      "place_name": "Corigliano d'Otranto",
+      "date": "2026-11-29",
+      "trees": [
+        "The Walled-Garden Oak of Corigliano d'Otranto"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
