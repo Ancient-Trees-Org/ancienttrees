@@ -26,6 +26,8 @@ struct FeedPeopleRow: View {
     @State private var gone: Set<String> = []
     @State private var followed: Set<String> = []
     @State private var loadedFor: String?
+    /// The fetch has answered, with people or without.
+    @State private var settled = false
 
     private static let cardWidth: CGFloat = 132
 
@@ -55,9 +57,38 @@ struct FeedPeopleRow: View {
                 .padding(.horizontal, -16)
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("feed-people")
+            } else if waiting {
+                // ITS PLACE KEPT WHILE IT LOADS (Hidde, 2026-11-29: "sometimes my
+                // position on the page suddenly changes ... the friend suggestion
+                // component loading"). The row fetched when it scrolled into view
+                // and grew from nothing to its full height, pushing the Feed
+                // under the finger. Now it stands at its final size from the first
+                // frame, its cards as pulsing blocks (LoadingBlock, Airbnb's way;
+                // CONVENTIONS.md "A row that loads from the server").
+                VStack(alignment: .leading, spacing: 12) {
+                    ShelfHeader(title: "People you may know")
+                    HStack(spacing: 12) {
+                        ForEach(0..<3, id: \.self) { i in
+                            card(DemoPeople.suggestions[0]).hidden()
+                                .overlay { LoadingBlock(height: nil, corner: 20, index: i) }
+                        }
+                    }
+                    .padding(.horizontal, 16)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .clipped()
+                }
+                .padding(.horizontal, -16)
+                .accessibilityHidden(true)
+                .accessibilityIdentifier("feed-people-loading")
             }
         }
         .task(id: account.session?.userId) { await load() }
+    }
+
+    /// Signed in, nothing to show yet and nothing fetched: keep the row's place.
+    private var waiting: Bool {
+        guard let me = account.session?.userId else { return false }
+        return !settled && Self.ahead[me] == nil
     }
 
     private func card(_ s: SuggestedPerson) -> some View {
@@ -148,10 +179,11 @@ struct FeedPeopleRow: View {
     private func load() async {
         guard let me = account.session?.userId else { people = []; return }
         // Not again on Back: the row would change under the reader.
-        if loadedFor == me, !people.isEmpty { return }
+        if loadedFor == me, !people.isEmpty { settled = true; return }
         loadedFor = me
         await Self.warm(me: me, following: following, profiles: profiles, token: await account.freshToken())
         people = (Self.ahead[me] ?? []).filter { !moderation.hides($0.profile.user_id) }
+        settled = true
     }
 
     private func toggle(_ id: String) async {

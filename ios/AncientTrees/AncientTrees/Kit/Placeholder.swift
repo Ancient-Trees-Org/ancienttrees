@@ -13,7 +13,8 @@ import SwiftUI
 /// loading photo are one grey. Android: ui/Placeholder.kt.
 struct LoadingBlock: View {
     var width: CGFloat? = nil
-    var height: CGFloat
+    /// nil: the height it is given, for a block laid over a measured shape.
+    var height: CGFloat?
     var corner: CGFloat = 6
     /// Its place in the wave: block n starts n x 100 ms later.
     var index: Int = 0

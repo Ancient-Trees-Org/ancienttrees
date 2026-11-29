@@ -89,7 +89,12 @@ struct CollectedTile: View {
                 .foregroundStyle(Brand.inkSoft)
                 .multilineTextAlignment(.center)
                 .lineLimit(4)
-                .padding(8)
+                .minimumScaleFactor(0.8)
+                // Clear of the bookmark top right and the city tag below
+                // (walk 2, build 45: the bookmark sat on the name's first word).
+                .padding(.horizontal, 8)
+                .padding(.top, 44)
+                .padding(.bottom, 34)
         }
     }
 

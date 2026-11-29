@@ -648,6 +648,9 @@ object FeedPeopleAhead {
  * sideways, a round face, the name, one line why, Follow, an X; See all is Find people.
  * Signed in only. A card taken away is gone for this opening only (hard rule 11).
  */
+/** A card's height at the normal text size: 14 + 60 + 8 + two lines and a name + 6 + 44 + 6. */
+private val PEOPLE_CARD_HEIGHT = 192.dp
+
 @Composable
 private fun FeedPeopleRow(host: FeedHost, following: Set<String>) {
     val brand = Brand.colors
@@ -657,9 +660,26 @@ private fun FeedPeopleRow(host: FeedHost, following: Set<String>) {
     var people by remember { mutableStateOf(FeedPeopleAhead.people ?: emptyList()) }
     var gone by remember { mutableStateOf(emptySet<String>()) }
     var followed by remember { mutableStateOf(emptySet<String>()) }
-    LaunchedEffect(following) { people = FeedPeopleAhead.warm(host, following) }
+    // The fetch has answered, with people or without (FeedPeople.swift `settled`).
+    var settled by remember { mutableStateOf(FeedPeopleAhead.people != null) }
+    LaunchedEffect(following) { people = FeedPeopleAhead.warm(host, following); settled = true }
     val shown = people.filter { it.first.userId !in gone }
-    if (shown.isEmpty()) return
+    if (shown.isEmpty()) {
+        // ITS PLACE KEPT WHILE IT LOADS (Hidde, 2026-11-29: "sometimes my position on the
+        // page suddenly changes ... the friend suggestion component loading"): the row grew
+        // from nothing to its full height when it scrolled into view and pushed the Feed
+        // under the finger. Now it stands at its final size, its cards pulsing
+        // (LoadingBlock, the iPhone's FeedPeople.swift).
+        if (!settled) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.testTag("feed-people-loading")) {
+                Box(Modifier.fullBleed()) { ShelfHeader(stringResource(R.string.feed_people_title)) { } }
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fullBleed().padding(horizontal = 16.dp)) {
+                    repeat(3) { i -> LoadingBlock(132.dp, PEOPLE_CARD_HEIGHT, corner = 20.dp, index = i) }
+                }
+            }
+        }
+        return
+    }
     Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.testTag("feed-people")) {
         Box(Modifier.fullBleed()) { ShelfHeader(stringResource(R.string.feed_people_title)) { host.findPeople() } }
         androidx.compose.foundation.lazy.LazyRow(
@@ -669,7 +689,7 @@ private fun FeedPeopleRow(host: FeedHost, following: Set<String>) {
         ) {
             items(shown, key = { it.first.userId }) { (prof, reason) ->
                 val on = prof.userId in followed
-                Box(Modifier.width(132.dp).clip(RoundedCornerShape(20.dp)).background(brand.surfaceMuted)) {
+                Box(Modifier.width(132.dp).heightIn(min = PEOPLE_CARD_HEIGHT).clip(RoundedCornerShape(20.dp)).background(brand.surfaceMuted)) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(6.dp),

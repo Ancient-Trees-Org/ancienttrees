@@ -813,7 +813,7 @@ private fun OursPicture(t: Tree, ownShot: OwnSighting?, mine: MyTrees) {
 @Composable
 private fun Named(name: String) {
     val brand = Brand.colors
-    Box(Modifier.fillMaxSize().background(brand.surfaceMuted).padding(8.dp), contentAlignment = Alignment.Center) {
+    Box(Modifier.fillMaxSize().background(brand.surfaceMuted).padding(start = 8.dp, end = 8.dp, top = 44.dp, bottom = 34.dp), contentAlignment = Alignment.Center) {
         Text(
             name,
             fontFamily = BrandFace,
