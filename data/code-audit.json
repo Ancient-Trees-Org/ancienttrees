@@ -700,8 +700,11 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/Collect.swift",
    "summary": "A tree you added cannot be edited afterwards (place, name, details): the reader of the Tortworth chestnut found no way to correct it (feedback 1488)",
    "first_seen": "2026-11-25",
-   "status": "open",
-   "found_by": "reader"
+   "status": "fixed",
+   "found_by": "reader",
+   "reader_line": "a tree you added can now be changed afterwards in the app: its name, species, age, girth and where its pin stands",
+   "test": "SyncOnlyChangedTests.movingYourOwnPinMovesTheTreeAndIsSent (iOS) + android PinStartTest/PinTapTest; name, species, age and girth were already editable from the tree's menu",
+   "fixed_in": "68e2e158b"
   },
   {
    "id": "ESC-2026-11-25-map-loses-every-pin-after-a-light-or-dar",
