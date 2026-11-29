@@ -1287,8 +1287,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
    "summary": "Android: the \"This is taking longer than it should\" line shows at every cold start, because its 6-second timer starts while the welcome cover is still up (MainActivity.kt ~1401); map at 15-17 s on the emulator debug build.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "d27e3a1c5",
+   "no_test_reason": "a screen state on the emulator (timing, theme, back stack, a cut line); walked again on build 9 by hand and in walk 1's repeat"
   },
   {
    "id": "CA-2026-11-29-walk1-darkmap",
@@ -1297,8 +1299,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/map/TreeMapView.kt",
    "summary": "Android: Settings > Dark mode > Dark turns the app dark but the map stays light (TreeMapView reads isSystemInDarkTheme(), style set once); the status bar icons go white on the light map.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "d27e3a1c5",
+   "no_test_reason": "a screen state on the emulator (timing, theme, back stack, a cut line); walked again on build 9 by hand and in walk 1's repeat"
   },
   {
    "id": "CA-2026-11-29-walk1-talkback-tags",
@@ -1307,8 +1311,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/Activity.kt",
    "summary": "Android: TalkBack reads test tags as labels: \"activity-bell\", \"photo-like\", \"tree-card\", \"visitor-tile\" (Activity.kt:114, PhotoLikes.kt:212, Discover.kt:465/575/780, VisitorPhotos.kt:188).",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "d27e3a1c5",
+   "test": "scripts/qa.py check_android_speaks_words_not_test_names"
   },
   {
    "id": "CA-2026-11-29-walk1-place-line",
@@ -1317,8 +1323,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/TreeDetail.kt",
    "summary": "Android: a long site name cut off on the tree page runs into the city (\"Ayutthaya Historic...Ayutthaya\"), the comma lost; the photographer name is cut with room to spare.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "d27e3a1c5",
+   "no_test_reason": "a screen state on the emulator (timing, theme, back stack, a cut line); walked again on build 9 by hand and in walk 1's repeat"
   },
   {
    "id": "CA-2026-11-29-walk1-age-format",
@@ -1347,8 +1355,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
    "summary": "Android: a city opened from Discover, then system Back twice: the first clears the city, the second leaves the app; never back to Discover.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "d27e3a1c5",
+   "no_test_reason": "a screen state on the emulator (timing, theme, back stack, a cut line); walked again on build 9 by hand and in walk 1's repeat"
   }
  ]
 }
