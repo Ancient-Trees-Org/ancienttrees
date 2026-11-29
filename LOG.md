@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 second retry window: nothing shipped
+
+No product change. Rechecked: no claims, 0 READY leads, the "awaiting a writer" pile is stale or duplicate research files (the one live entry, a Taiwan tree, is a near-duplicate under the six-candidate minimum), `enrich.py --next` offers only fukuoka+ottawa+sydney, 18 gaps, and passes on other cities closed nothing. Own research stays paused. Health is red only on the two Android BUG rows: the draft-on-account one needs a new table (Hidde's yes), and the species-empty message sits at peek height under the tab bar, a visible layout change I cannot render here. For Hidde: yes or no on the draft-on-account table.
+
 ## 2026-11-29 retry window: nothing shipped
 
 No product change. No stale claims, 0 READY leads. The "awaiting a writer" pile is stale research files: the id-collision warnings in `passcheck --pending` (e.g. bri_013) are the same tree already live under the same id. The one truly unpublished entry is a single Taiwan tree, under the six-candidate minimum. Own research is paused. The two open APP BUG rows are as in the entry below (his yes, or a visual check).
