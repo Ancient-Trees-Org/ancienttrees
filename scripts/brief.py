@@ -174,7 +174,14 @@ def broken_gates(out):
         # that answered both questions with "fine". Nobody noticed the nightly
         # review had simply stopped happening. So ask separately about the runs
         # the job starts BY ITSELF, which are the ones nobody is watching.
-        timed = [r for r in runs if r.get("event") == "schedule"][:3]
+        # A cancelled scheduled run is not a dead one: the deploy keeps one
+        # waiting run of main and GitHub cancels the older waiting run when a
+        # newer one queues (cancel-in-progress false, "one queue for main"),
+        # so on a busy evening its cron run is replaced before it starts. On
+        # 2026-11-29 one such run, cancelled after 71 seconds with no job,
+        # rang "keeps failing ON ITS SCHEDULE" at session start. Only a run
+        # that ran and did not pass counts.
+        timed = [r for r in runs if r.get("event") == "schedule" and r.get("conclusion") != "cancelled"][:3]
         if timed and all(r["conclusion"] != "success" for r in timed):
             asleep.append((name, len(timed), timed[0].get("createdAt", "")[:10]))
 
