@@ -571,7 +571,14 @@ fun CollectSheet(
                     trees = trees,
                     onMove = { placing = it },
                     // Never asked is not refused: the first tap asks (RecentreButton.recentre).
-                    onLocate = { if (located) true else { host.askLocation(); false } },
+                    // ALLOWED BUT NO FIX YET (ESC-2026-11-28, a reader in Ferrara with
+                    // location on): the arrow asked again for a permission already given,
+                    // so nothing moved; with permission the map's own locator goes to you.
+                    onLocate = { if (located || locationAllowed(context)) true else { host.askLocation(); false } },
+                    // No fix and nowhere dropped: the start is the Dam-square guess, so the
+                    // map opens on a country (Google Maps' unknown-place scale), not a street
+                    // in Amsterdam a reader in Italy cannot pan away from.
+                    spanMetres = PinStart.span((placing ?: origin).lat, (placing ?: origin).lng, known = located || start.droppedAt != null),
                     onConfirm = {
                         val c = placing
                         val image = shot
@@ -773,6 +780,11 @@ private fun CloseRow(onClose: () -> Unit) {
 
 // MARK: - Where does it stand
 
+/** Location allowed on this phone, a fix or not. */
+internal fun locationAllowed(context: android.content.Context): Boolean =
+    context.checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED ||
+        context.checkSelfPermission(android.Manifest.permission.ACCESS_COARSE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED
+
 @Composable
 private fun PlaceStep(
     start: Here,
@@ -784,6 +796,8 @@ private fun PlaceStep(
     onLocate: () -> Boolean,
     onConfirm: () -> Unit,
     onClose: () -> Unit,
+    /** A street around a spot we know; a country when the start is only the Dam-square guess. */
+    spanMetres: Double = 400.0,
 ) {
     val brand = Brand.colors
     var recentre by remember { mutableIntStateOf(0) }
@@ -797,7 +811,7 @@ private fun PlaceStep(
             PinPicker(
                 start = start,
                 trees = CollectRules.nearby(start.lat, start.lng, trees),
-                spanMetres = 400.0,
+                spanMetres = spanMetres,
                 onMove = onMove,
                 modifier = Modifier.fillMaxSize(),
                 recentre = recentre + follow,

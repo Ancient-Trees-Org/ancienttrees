@@ -1489,9 +1489,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             }
         }
         draft?.let { d ->
-            if (cat != null) {
+            if (cat != null) androidx.compose.runtime.key(d.id) {
                 app.ancienttrees.ui.DraftTree(
-                    draft = d,
+                    initial = d,
                     catalogue = cat,
                     onSave = { saved, city ->
                         draft = null

@@ -200,9 +200,13 @@ class MyTrees(private val account: Account) {
         age: String? = null,
         girthCm: Int? = null,
         note: String? = null,
+        /** Moved by its owner on the map (PlacePin, ESC-2026-11-28): both or neither. */
+        at: Pair<Double, Double>? = null,
     ): Boolean {
         val was = byId(id) ?: return false
         val now = was.copy(
+            lat = at?.first ?: was.lat,
+            lng = at?.second ?: was.lng,
             name = name ?: was.name,
             species = species ?: was.species,
             age = age ?: was.age,
@@ -219,6 +223,7 @@ class MyTrees(private val account: Account) {
         if (age != null) body.put("age", age)
         if (girthCm != null) body.put("girth_cm", if (girthCm > 0) girthCm else JSONObject.NULL)
         if (note != null) body.put("note", note)
+        if (at != null) body.put("lat", at.first).put("lng", at.second)
         val ok = Supa.send(
             "/rest/v1/sightings?user_id=eq.${s.userId}&id=eq.${enc(was.id)}",
             method = "PATCH",

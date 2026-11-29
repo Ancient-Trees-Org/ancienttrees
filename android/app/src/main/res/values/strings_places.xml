@@ -16,6 +16,8 @@
     <string name="pp_drag">Drag the map until the pin sits on the tree.</string>
     <string name="pp_zoom">Zoom in as far as you like. You can send once you have moved the pin.</string>
     <string name="pp_far">That is %1$d m from where we have it.</string>
+    <string name="pp_zoom_own">Zoom in as far as you like, then move the map to your tree.</string>
+    <string name="pp_far_own">That is %1$d m from where the pin was.</string>
     <string name="pp_send">The tree is here</string>
     <string name="pp_sending">Sending</string>
     <string name="pp_sent">We will check it and move the pin.</string>

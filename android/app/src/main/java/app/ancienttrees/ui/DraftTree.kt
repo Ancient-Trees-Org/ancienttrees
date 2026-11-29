@@ -114,7 +114,7 @@ fun girthCm(text: String): Int? =
  */
 @Composable
 fun DraftTree(
-    draft: Collector.Draft,
+    initial: Collector.Draft,
     catalogue: Catalogue,
     onSave: (Collector.Draft, String?) -> Unit,
     onDiscard: () -> Unit,
@@ -127,6 +127,11 @@ fun DraftTree(
     val brand = Brand.colors
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    // THE DRAFT'S OWN PLACE CAN MOVE (ESC-2026-11-28, a reader in Ferrara): with no
+    // fix the draft opened at Dam square, and "Move the pin" sent us a correction
+    // while the draft kept Amsterdam, so Save put the tree there. Moving the pin on
+    // a draft now moves the draft, as Airbnb's location step does.
+    var draft by remember { mutableStateOf(initial) }
     var name by remember { mutableStateOf(draft.name) }
     var named by remember { mutableStateOf(false) }
     var age by remember { mutableStateOf("") }
@@ -366,6 +371,19 @@ fun DraftTree(
             signedIn = true,
             onNeedsSignIn = { },
             onDismiss = { placing = false },
+            // Still on Dam square, the app's no-fix default: open on a country, not a street.
+            spanMetres = if (PinStart.isGuess(draft.lat, draft.lng)) PinStart.COUNTRY_METRES else 300.0,
+            onPlaced = { lat, lng ->
+                // The name followed the old place ("A tree in Amsterdam"): it follows
+                // the new one too, unless the reader typed a name of their own.
+                if (!named) {
+                    name = minePlace(catalogue, lat, lng)
+                        ?.let { context.getString(R.string.cf_a_tree_at, context.getString(R.string.cf_in_city, it.first)) }
+                        ?: context.getString(R.string.cf_unnamed)
+                }
+                draft = draft.copy(lat = lat, lng = lng, fixNote = "placed on the map by the reader", place = null)
+                placing = false
+            },
         )
     }
     // MERGE WITH ANOTHER TREE (TreeDetail.merge): the photographs go to that tree

@@ -6,8 +6,8 @@
 // in the bar: Share this tree. The pieces it shares with our trees' page come
 // from TreeDetail.kt (FactColumn, FactValue, Hairline, BigButton).
 //
-// Not here yet, each its own screen in data/android-parity.json: "Move the pin"
-// (place-pin) and "Merge with another tree" (MergeChooser).
+// Not here yet, its own screen in data/android-parity.json:
+// "Merge with another tree" (MergeChooser). "Move the pin" came 2026-11-29.
 
 package app.ancienttrees.ui
 
@@ -140,6 +140,7 @@ private fun OwnTreeInner(
     var editing by remember { mutableStateOf<EditableField?>(null) }
     var choosingSpecies by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf(false) }
+    var placing by remember { mutableStateOf(false) }
     var preparing by remember { mutableStateOf(false) }
     var shareFailed by remember { mutableStateOf(false) }
     val place = remember(s.lat, s.lng, catalogue) { minePlace(catalogue, s.lat, s.lng) }
@@ -253,6 +254,7 @@ private fun OwnTreeInner(
             onBack = onBack,
             onEdit = { editing = it },
             onSpecies = { choosingSpecies = true },
+            onMovePin = { placing = true },
             onRemove = { removing = true },
         )
 
@@ -347,11 +349,30 @@ private fun OwnTreeInner(
             buttons = listOf(
                 SheetButton(stringResource(R.string.ot_remove), SheetKind.DESTRUCTIVE) {
                     removing = false
-                    scope.launch { mine.remove(s.id) }
+                    // NOT THE PAGE'S SCOPE (ESC-2026-11-28): onBack() leaves the page at
+                    // once, which cancelled the removal between deleting the photographs
+                    // and deleting the row, so the tree came back on the next load.
+                    kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.remove(s.id) }
                     onBack()
                 },
                 SheetButton(stringResource(R.string.ot_keep), SheetKind.SECONDARY) { removing = false },
             ),
+        )
+    }
+    // MOVE THE PIN (TreeDetail.swift's mine-menu, PlacePin): your tree, so the pin
+    // moves on your account at once (ESC-2026-11-28: a reader could not correct it).
+    if (placing) {
+        PlacePin(
+            tree = tree,
+            account = null,
+            signedIn = true,
+            onNeedsSignIn = { },
+            onDismiss = { placing = false },
+            spanMetres = if (PinStart.isGuess(s.lat, s.lng)) PinStart.COUNTRY_METRES else 300.0,
+            onPlaced = { lat, lng ->
+                placing = false
+                kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.update(s.id, at = lat to lng) }
+            },
         )
     }
     // NEWS IS THE SNACKBAR: a failed share says so and leaves.
@@ -560,7 +581,7 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
 /** Back, and the ellipsis menu: the fields you can fill, then Remove, last and marked. */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEdit: (EditableField) -> Unit, onSpecies: () -> Unit, onRemove: () -> Unit) {
+private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEdit: (EditableField) -> Unit, onSpecies: () -> Unit, onMovePin: () -> Unit, onRemove: () -> Unit) {
     val brand = Brand.colors
     var menu by remember { mutableStateOf(false) }
     Row(
@@ -602,6 +623,7 @@ private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: ()
                 item(R.string.ot_change_species, Sym.Leaf) { onSpecies() }
                 item(R.string.ot_change_age, Sym.CalendarMonth) { onEdit(EditableField.AGE) }
                 item(R.string.ot_change_girth, Sym.Straighten) { onEdit(EditableField.GIRTH) }
+                item(R.string.ot_move_pin, Sym.PinDrop) { onMovePin() }
                 HorizontalDivider(color = brand.hairline)
                 item(R.string.ot_remove_tree, Sym.Delete, danger = true) { onRemove() }
             }

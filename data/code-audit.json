@@ -1267,6 +1267,86 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "when you add a tree in the Android app, you can now put its pin on the map where it stands, and move it afterwards"
+  },
+  {
+   "id": "CA-2026-11-29-ios-own-pin",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
+   "summary": "iPhone: Move the pin on your own tree or a draft only sends us a correction; a draft keeps its old spot (Dam square with no fix), so Save puts the tree there. The place step and PlacePin open on a 400 m street at the Dam-square guess. Android fixed 2026-11-29 (PinStart.kt, PlacePin onPlaced, MyTrees.update at): copy it.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-coldstart",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
+   "summary": "Android: the \"This is taking longer than it should\" line shows at every cold start, because its 6-second timer starts while the welcome cover is still up (MainActivity.kt ~1401); map at 15-17 s on the emulator debug build.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-darkmap",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/map/TreeMapView.kt",
+   "summary": "Android: Settings > Dark mode > Dark turns the app dark but the map stays light (TreeMapView reads isSystemInDarkTheme(), style set once); the status bar icons go white on the light map.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-talkback-tags",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Activity.kt",
+   "summary": "Android: TalkBack reads test tags as labels: \"activity-bell\", \"photo-like\", \"tree-card\", \"visitor-tile\" (Activity.kt:114, PhotoLikes.kt:212, Discover.kt:465/575/780, VisitorPhotos.kt:188).",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-place-line",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/TreeDetail.kt",
+   "summary": "Android: a long site name cut off on the tree page runs into the city (\"Ayutthaya Historic...Ayutthaya\"), the comma lost; the photographer name is cut with room to spare.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-age-format",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Discover.kt",
+   "summary": "Android: ages in one list format differently (\"9550 years\" beside \"3,350 years\"); the Oldest pill on Discover wraps to two lines.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-species-empty",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/MapTab.kt",
+   "summary": "Android: species filter with nothing within 50 km: \"No tree of ours within fifty kilometres.\" sits under the tab bar at peek height.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
+  },
+  {
+   "id": "CA-2026-11-29-walk1-back-city",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
+   "summary": "Android: a city opened from Discover, then system Back twice: the first clears the city, the second leaves the app; never back to Discover.",
+   "first_seen": "2026-11-29",
+   "status": "open",
+   "found_by": "session (walk 1, build 8)"
   }
  ]
 }

@@ -64,10 +64,17 @@ import java.util.Locale
 @Composable
 fun PlacePin(
     tree: Tree,
-    account: Account,
+    account: Account?,
     signedIn: Boolean,
     onNeedsSignIn: (then: () -> Unit) -> Unit,
     onDismiss: () -> Unit,
+    /**
+     * YOUR OWN TREE (a draft, or one you added): the pin is yours, so the button
+     * moves it at once instead of sending us a correction (ESC-2026-11-28).
+     */
+    onPlaced: ((lat: Double, lng: Double) -> Unit)? = null,
+    /** How wide the map opens: a street for a known spot, a country when the spot is a guess. */
+    spanMetres: Double = 300.0,
 ) = PlainText {
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
@@ -91,7 +98,7 @@ fun PlacePin(
             val hint = String.format(Locale.ROOT, "%.6f, %.6f", here.lat, here.lng)
             val why = "Moved the pin on the map, $movedMetres m from the published position. Our pin was " +
                 (if (tree.precision == Precision.CONFIRMED) "marked confirmed" else "marked approximate") + "."
-            val ok = Submission.correction(tree.city, tree.name, hint, why, tree.url, account.fresh()?.accessToken)
+            val ok = Submission.correction(tree.city, tree.name, hint, why, tree.url, account?.fresh()?.accessToken)
             sending = false
             if (ok) sent = true else failed = true
         }
@@ -101,7 +108,7 @@ fun PlacePin(
         PinPicker(
             start = Here(tree.lat, tree.lng),
             trees = listOf(tree),
-            spanMetres = 300.0,
+            spanMetres = spanMetres,
             onMove = { here = it },
             recentre = recentre,
             modifier = Modifier.fillMaxSize(),
@@ -158,7 +165,12 @@ fun PlacePin(
             } else {
                 Text(stringResource(R.string.pp_drag), fontSize = 15.sp, color = brand.ink)
                 Text(
-                    if (movedMetres < 5) stringResource(R.string.pp_zoom) else stringResource(R.string.pp_far, movedMetres),
+                    when {
+                        onPlaced != null && movedMetres < 5 -> stringResource(R.string.pp_zoom_own)
+                        onPlaced != null -> stringResource(R.string.pp_far_own, movedMetres)
+                        movedMetres < 5 -> stringResource(R.string.pp_zoom)
+                        else -> stringResource(R.string.pp_far, movedMetres)
+                    },
                     fontSize = 12.sp,
                     color = brand.inkSoft,
                 )
@@ -172,7 +184,11 @@ fun PlacePin(
                         .background(brand.moss.copy(alpha = if (enabled) 1f else 0.5f), RoundedCornerShape(50)) // disabled: half (iPhone A3B593 over white)
                         .clickable(enabled = enabled, role = Role.Button) {
                             // Signed out: the sign-in sheet, and nothing is sent until they press again.
-                            if (!signedIn) onNeedsSignIn { } else send()
+                            when {
+                                onPlaced != null -> onPlaced(here.lat, here.lng)
+                                !signedIn -> onNeedsSignIn { }
+                                else -> send()
+                            }
                         }
                         .testTag("place-pin-send"),
                 ) {
@@ -189,7 +205,7 @@ fun PlacePin(
                     )
                 }
                 if (failed) Text(stringResource(R.string.pp_failed), fontSize = 12.sp, color = Color.Red)
-                if (!signedIn) Text(stringResource(R.string.pp_account), fontSize = 11.sp, color = brand.inkSoft)
+                if (!signedIn && onPlaced == null) Text(stringResource(R.string.pp_account), fontSize = 11.sp, color = brand.inkSoft)
             }
         }
     }

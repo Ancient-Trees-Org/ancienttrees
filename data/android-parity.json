@@ -757,7 +757,7 @@
   "own-tree": {
     "status": "parity",
     "differences": [
-      "Move the pin and Merge with another tree are not in its menu yet. Both screens are ported now (PlacePin.kt, MergeChooser.kt) and sit in the draft's menu; own-tree still needs the account passed in and the server fold (Sightings.fold: tree_id and name on the sighting).",
+      "Merge with another tree is not in its menu yet (MergeChooser.kt sits in the draft's menu; own-tree still needs the server fold, Sightings.fold: tree_id and name on the sighting). Move the pin is in it since 2026-11-29 and, unlike the iPhone, moves your own tree at once on the account instead of sending us a correction (ESC-2026-11-28; the iPhone owes the same, data/code-audit.json).",
       "Naming the species uses the map's species picker, not SpeciesChooser (species-pick, not ported).",
       "The hero keeps a 3:4 portrait shape for every photograph; the iPhone takes the photograph's own shape."
     ],
