@@ -10,7 +10,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.withFrameMillis
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
@@ -35,8 +34,12 @@ fun LoadingBlock(width: Dp, height: Dp, modifier: Modifier = Modifier, corner: D
     val still = remember {
         Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
     }
+    // An INFINITE animation's frame clock, not withFrameMillis: tests (ButtonWalk,
+    // FlowWalk) wait for the app to be idle, and only this kind of endless loop is
+    // left out of that wait (InfiniteAnimationPolicy). With the plain clock Discover
+    // never went idle while a row was loading (2026-11-29).
     val ms by produceState(0L, still) {
-        if (!still) while (true) withFrameMillis { value = it }
+        if (!still) while (true) androidx.compose.animation.core.withInfiniteAnimationFrameMillis { value = it }
     }
     Box(
         modifier

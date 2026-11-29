@@ -84,6 +84,22 @@ def alive():
         return False
 
 
+def clear_stale_locks(cmd):
+    """A killed emulator leaves its AVD's lock files, and the next start then stops with
+    "A snapshot operation ... is pending" (2026-11-29). Remove them once it is dead."""
+    m = re.search(r"-avd (\S+)", cmd)
+    if not m:
+        return
+    ini = pathlib.Path.home() / ".android" / "avd" / (m.group(1) + ".ini")
+    folder = None
+    if ini.exists():
+        for line in ini.read_text().splitlines():
+            if line.startswith("path="):
+                folder = pathlib.Path(line[5:].strip())
+    for f in (folder.glob("*.lock*") if folder and folder.exists() else []):
+        f.unlink(missing_ok=True)
+
+
 def revive():
     """Restart a hung emulator with the command it was started with; True once it has booted."""
     serial = os.environ.get("ANDROID_SERIAL", "")
@@ -97,6 +113,7 @@ def revive():
             print(f"note: the emulator on {serial} stopped answering; restarting it")
             os.kill(int(pid), 9)
             time.sleep(5)
+            clear_stale_locks(cmd)
             # Through the `emulator` wrapper with the same arguments: the qemu
             # binary on its own does not start (2026-11-29).
             argv = [str(SDK / "emulator" / "emulator")] + cmd.split()[1:]
@@ -144,6 +161,26 @@ class Out:
 REVIVED = "the emulator stopped answering and was restarted"
 
 
+def never_focused(got):
+    """The same API 37 emulator fault ButtonWalk.kt describes, reported as an ANR kill
+    instead of keyDispatchingTimedOut (2026-11-29, Discover three times): the app ended
+    and the system log says the window waited 60 s for focus. Its main thread was idle
+    in nativePollOnce, so it is the emulator's, and the screen is walked once more."""
+    if "Process crashed" not in got and "INSTRUMENTATION_RESULT: shortMsg" not in got:
+        return False
+    try:
+        log = adb("logcat", "-d", "-t", "400", timeout=60).stdout
+    except subprocess.TimeoutExpired:
+        return False
+    hit = "for FocusEvent(hasFocus=true)" in log and "ANR in Window" in log
+    if hit:
+        try:
+            adb("logcat", "-c", timeout=30)
+        except subprocess.TimeoutExpired:
+            pass
+    return hit
+
+
 def instrument(cmd, timeout):
     try:
         return adb(*cmd, timeout=timeout).stdout
@@ -162,24 +199,30 @@ def instrument(cmd, timeout):
 
 def run_all(cmd, session, a):
     """Every asked walk; ButtonWalk screen by screen, each with its own limit."""
-    whole_button = not a.screens and (not a.only or "ButtonWalk" in a.only)
-    if not whole_button:
+    whole_button = not a.only or "ButtonWalk" in a.only
+    # --screens with ButtonWalk alone walks those screens the same way, each with its
+    # own limit and the emulator's retry (2026-11-29).
+    only_screens = [x for x in (a.screens or "").split(",") if x]
+    if not whole_button or (only_screens and [o for o in a.only if o != "ButtonWalk"]):
         return Out(instrument(cmd, 3600))
     head = ["shell", "am", "instrument", "-w", "-r"]
     if session:
         head += ["-e", "AT_SESSION", "'" + session + "'"]
     out = ""
     others = [o for o in a.only if o != "ButtonWalk"]
-    if not a.only:
+    if not a.only and not only_screens:
         out += instrument(head + ["-e", "notClass", "app.ancienttrees.ButtonWalk", RUNNER], OTHERS)
     elif others:
         out += instrument(head + ["-e", "class", ",".join("app.ancienttrees." + o for o in others), RUNNER], OTHERS)
-    for screen in button_screens():
+    for screen in (only_screens or button_screens()):
         for t in ("everyButtonAnswersSignedOut", "everyButtonAnswersSignedIn"):
             one = head + ["-e", "screens", screen, "-e", "class", "app.ancienttrees.ButtonWalk#" + t, RUNNER]
             got = instrument(one, PER_SCREEN)
-            if "keyDispatchingTimedOut" in got or REVIVED in got:
-                why = "the emulator was restarted" if REVIVED in got else "Android never finished the launch (emulator)"
+            focus = never_focused(got)
+            if "keyDispatchingTimedOut" in got or REVIVED in got or focus:
+                why = ("the emulator was restarted" if REVIVED in got else
+                       "Android never gave the window focus (emulator, app idle)" if focus else
+                       "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 got = instrument(one, PER_SCREEN)
             out += got
