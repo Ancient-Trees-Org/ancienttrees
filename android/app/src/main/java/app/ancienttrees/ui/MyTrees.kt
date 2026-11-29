@@ -730,8 +730,14 @@ private fun LaneContent(
                 // THE SAME GRID as Collected (Hidde, 2026-10-09).
                 val tiles: List<@Composable () -> Unit> = list.map { t ->
                     @Composable {
-                        CollectedTile(t.city, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.name }) {
-                            OursPicture(t, shots[t.id], mine)
+                        Box {
+                            CollectedTile(t.city, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.name }) {
+                                OursPicture(t, shots[t.id], mine)
+                            }
+                            // THE FILLED BOOKMARK, top right as on every card (Hidde, 2026-11-29:
+                            // "Ja, bouw optie 1"; iOS Collect.swift): one tap takes the tree off
+                            // the list, as AllTrails' filled save and Airbnb's heart do.
+                            Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(t, onPhoto = true) }
                         }
                     }
                 }

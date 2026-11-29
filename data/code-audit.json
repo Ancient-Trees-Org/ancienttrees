@@ -339,8 +339,10 @@
    "summary": "A tree cannot be taken off Want to visit from the list: the tiles carry the share disc where every other list card carries the bookmark, so removing means opening the tree first. A reader who collected Tane Mahuta could not find it (submission 756, 2026-11-15).",
    "fix": "Either the filled bookmark back on the tile (top right, as on every card; Airbnb wishlists, AllTrails) with share beside it, or an overflow menu with Remove and Share (Google Maps lists). Web and Android the same. CONVENTIONS.md 'Taking a tree off Want to visit from the list itself'.",
    "first_seen": "2026-11-15",
-   "status": "open",
-   "note": "Hidde, 2026-11-15: \"bewaar deze vraag op de backlog voor n later moment\". His call which of the two; not a run's."
+   "status": "fixed",
+   "note": "Hidde, 2026-11-15: \"bewaar deze vraag op de backlog voor n later moment\". His call which of the two; not a run's.",
+   "decided": "Hidde, 2026-11-29: \"Ja, bouw optie 1\" (iOS and Android); the filled bookmark top right, no share disc (removed 2026-11-03)",
+   "test": "AncientTreesUITests/WantRemoveWalk"
   },
   {
    "id": "ESC-2026-11-15-a-reader-s-lead-photo-showed-an-older-ph",

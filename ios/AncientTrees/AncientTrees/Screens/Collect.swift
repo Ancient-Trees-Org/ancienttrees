@@ -753,6 +753,14 @@ struct CollectView: View {
                         SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: wantShots[t.id]).clipShape(Self.tileShape) }
                             .accessibilityIdentifier("tree-card")
                             .accessibilityLabel(t.name)
+                            // THE FILLED BOOKMARK, top right as on every card
+                            // (Hidde, 2026-11-29: "Ja, bouw optie 1"; AllTrails'
+                            // filled save and Airbnb's heart take a card off a
+                            // saved list in one tap; CONVENTIONS.md "Taking a
+                            // tree off Want to visit from the list itself"). A
+                            // reader could not take Tane Mahuta off the list
+                            // without opening it first (submission 756).
+                            .overlay(alignment: .topTrailing) { SaveHeart(tree: t, look: .onPhoto).padding(6) }
                             // NO SHARE DISC ON THE TILE (Hidde, 2026-11-03:
                             // "a bit intrusive ... lets get rid of them",
                             // undoing his 2026-10-30 pick). Airbnb's and
