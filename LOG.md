@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 session: New from visitors no longer links to a page that is not built yet
+
+Hidde saw tiles leading to a 404. The cause: the reader judge wrote a tree into the feed seconds after its verdict, but the tree's page only came with the deploy, 20+ minutes later (bos_019, wrl_001 today; two cancelled deploys made it longer). Now `feed_publish.py` writes a row only once its link opens on the live site (`page_is_live`, only a 404/410 waits), and tell-readers.yml runs it after every deploy so the waiting rows go up then. Test in scripts/test_feed_publish.py. Commit c7ca7a594.
+
 ## 2026-11-29 reader judge: first photograph of the Willow Pond dawn redwood
 
 - **Product**: A reader's photograph is now the lead image of The Willow Pond Dawn Redwood (boston/bos_019, Mount Auburn Cemetery), which had no photograph before. It shows the tree in russet autumn needles on the bank of Willow Pond and is filed under November. The photo was taken from across the pond, so the camera's position (57 m off, on the far bank) is not the tree's. `sightings_publish.py` had moved the pin there automatically; I put back the cemetery's own inventory pin (approximate) and wrote down why in `pin_source`, following the brief's rule for a photo plainly taken from far off. The reader gets the usual "it is on the page" mail.
