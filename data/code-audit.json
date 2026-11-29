@@ -1368,9 +1368,10 @@
    "file": "scripts/tree_approved.py",
    "summary": "Two runs sent the same reader the same tree congratulation, nine minutes apart (Bentivoglio, 2026-11-28)",
    "first_seen": "2026-11-29",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/test_tree_approved_race.py"
+   "test": "scripts/test_tree_approved_race.py",
+   "fixed_in": "5e2386caa"
   },
   {
    "id": "ESC-2026-11-29-android-switching-tabs-threw-the-tab-awa",
