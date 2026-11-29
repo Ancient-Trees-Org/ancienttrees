@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 22:26 UTC night run (short window)
+
+Nothing changed in the product. Rung 1: no reader backlog. Rung 2: two open APP rows in data/code-audit.json, both Android: the draft-on-account row (needs a server table for unsent trees, a new personal-data table, so Hidde's yes) and the species-empty message sitting under the tab bar (visible layout, needs an emulator to check, not done). Web error orange: one `disabledUntilTimestamp` TypeError, one type, under the threshold. Rung 5: the enrichment pass on New Orleans, Cyprus and Venice (10 trees) closed nothing (no per-tree register record or measurement found; the Cyprus ministry PDF timed out), so its 18 gaps are recorded as dead ends for 90 days. For Hidde: the draft-on-account design for Android needs your yes on a new table.
+
 ## 2026-11-29 reader judge: the Warlingham yew reader is our ambassador, and the page names their tree
 
 - **Product**: The reader who sent The Churchyard Yew of Warlingham (warlingham/wrl_001) replied by mail (feedback 1889). They are glad to be ambassador for Warlingham, so the badge is granted. They say their tree is the older yew, the one with the hollow trunk, and that the other yew, nearer the road, stood behind them. So it is the Ancient Yew Group's tree south-east of the church, and the page now says so. `girth_cm` is 673 from that record (1999, at the ground). The recognition line describes the hollow, splitting trunk. They also say the 2,400 years is not their own figure but The Conservation Foundation's 1998 dating, and they attached a photo of it. The story, intro, place texts and FAQ now give the figure that way, as they report it. The attached photo is only in the mailbox and this run has not seen it.
