@@ -342,7 +342,7 @@
    "status": "fixed",
    "note": "Hidde, 2026-11-15: \"bewaar deze vraag op de backlog voor n later moment\". His call which of the two; not a run's.",
    "decided": "Hidde, 2026-11-29: \"Ja, bouw optie 1\" (iOS and Android); the filled bookmark top right, no share disc (removed 2026-11-03)",
-   "test": "AncientTreesUITests/WantRemoveWalk"
+   "test": "AncientTreesUITests/WantRemoveWalk", "fixed_in": "338323a9b"
   },
   {
    "id": "ESC-2026-11-15-a-reader-s-lead-photo-showed-an-older-ph",
