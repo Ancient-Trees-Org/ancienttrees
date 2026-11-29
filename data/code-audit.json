@@ -1264,9 +1264,11 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/Contribute.kt",
    "summary": "Android: adding a tree, the reader could not set the tree's place on the map although location was on (the pin went to Amsterdam), and could not correct the place or delete and re-add the tree afterwards",
    "first_seen": "2026-11-28",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
-   "reader_line": "when you add a tree in the Android app, you can now put its pin on the map where it stands, and move it afterwards"
+   "reader_line": "when you add a tree in the Android app, you can now put its pin on the map where it stands, and move it afterwards",
+   "test": "android/app/src/test/java/app/ancienttrees/ui/PinStartTest.kt",
+   "fixed_in": "f0f8e0c02"
   },
   {
    "id": "CA-2026-11-29-ios-own-pin",
