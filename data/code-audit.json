@@ -342,7 +342,8 @@
    "status": "fixed",
    "note": "Hidde, 2026-11-15: \"bewaar deze vraag op de backlog voor n later moment\". His call which of the two; not a run's.",
    "decided": "Hidde, 2026-11-29: \"Ja, bouw optie 1\" (iOS and Android); the filled bookmark top right, no share disc (removed 2026-11-03)",
-   "test": "AncientTreesUITests/WantRemoveWalk", "fixed_in": "338323a9b"
+   "test": "AncientTreesUITests/WantRemoveWalk",
+   "fixed_in": "338323a9b"
   },
   {
    "id": "ESC-2026-11-15-a-reader-s-lead-photo-showed-an-older-ph",
@@ -1414,6 +1415,30 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "When a photo you add on the website can't be sent, the form now tells you, so a photo no longer goes missing without a word"
+  },
+  {
+   "id": "ESC-2026-11-29-removing-a-tree-from-collected-did-not-s",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "Removing a tree from Collected did not stick: a sync that read the account before the deletion put it back a minute later (build 45 walk 1)",
+   "first_seen": "2026-11-29",
+   "status": "fixed",
+   "found_by": "review",
+   "test": "AncientTreesTests/RemovedStaysRemoved",
+   "fixed_in": "698afe2df"
+  },
+  {
+   "id": "ESC-2026-11-29-a-pin-tapped-right-after-launch-or-right",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "A pin tapped right after launch or right after a pan still moved the map (an earlier flight stayed deliberate for 4 s)",
+   "first_seen": "2026-11-29",
+   "status": "fixed",
+   "found_by": "review",
+   "no_test_reason": "walked in the simulator: the first tap after launch and a tap within 2 s of a pan hold still; the timing needs a live MapLibre view, which unit tests do not have",
+   "fixed_in": "698afe2df"
   }
  ]
 }
