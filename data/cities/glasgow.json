@@ -92,13 +92,17 @@
       "access": "Free, open access, Kelvingrove Park (open daily)",
       "transport": "Kelvinhall or Kelvinbridge subway station, short walk through the park",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotlands_Tree_of_the_Year_2015_%28geograph_6057313%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Thomas Nugent, via Geograph/Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-161785ff.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 768,
-        "height": 1024,
-        "taken_month": 1
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+        "sighting_id": "161785ff-5053-43ea-ab48-c322827f19b2",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: the whole Suffragette Oak in winter outline on the slope beside the path, its plaque post at the trunk, daylight and colour Species seen: tall single oak trunk with fissured dark bark, bare oak crown with a few last brown leaves. Fits the description: the oak on the Kelvingrove slope below the sandstone terrace, the Scotland's Tree of the Year plaque post beside its trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Planting date (20 April 1918), organisers, 1995 plaque, 2015 Tree of the Year win and 2017 Storm Ophelia damage independently confirmed across Wikipedia, BBC News and the Institute of Chartered Foresters. Coordinates from Wikipedia's article-specific geotag, consistent with the Geograph photo's caption placing the tree near Glasgow University in Kelvingrove Park.",
@@ -111,7 +115,31 @@
         ],
         "label": "late October, when the Suffragette Oak turns russet and yellow in Kelvingrove Park",
         "kind": "autumn colour"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotlands_Tree_of_the_Year_2015_%28geograph_6057313%29.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "Thomas Nugent, via Geograph/Wikimedia Commons",
+          "status": "approved",
+          "width": 768,
+          "height": 1024,
+          "taken_month": 1
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-b12fba60.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+          "sighting_id": "b12fba60-dc21-4955-a825-1a348df83dfa",
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: looking up the same trunk past its Scotland's Tree of the Year 2015 plaque, a good recognition shot behind the lead Species seen: fissured oak bark, bare oak crown with a few brown leaves. Fits the description: the plaque reading Scotland's Tree of the Year 2015 on its post at the trunk, the terrace behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "gla_003",

@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 reader judge: two reader photographs of the Suffragette Oak in Glasgow
+- **Product:** a reader sent two winter photographs of the Suffragette Oak (gla_002). Both are on its page now. The full-tree shot on the slope is the lead photograph, and the one looking up past the "Scotland's Tree of the Year 2015" plaque is behind it in the gallery. The reader was mailed. Both verdicts are in data/judgements.json.
+- Nothing else waited: no open reports, note checks, feedback, unjudged tips or further photographs, and no notes to quote. The 37 unheld leads in _sightings.json are still our own account's (`mine`), so I left them. The pin read failed with an HTTPError, as before, which changed nothing. qa, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-11-29 reader judge: two parkland trees at Ripley Castle live, and the Argyle Street Ash gets a reader's photograph
 
 - New place Ripley (North Yorkshire), from the reader who sent the three Bingley trees: a broad oak in copper leaf (ripley/rpl_001) and a big horse chestnut with sweeping low limbs (rpl_002), both in Ripley Castle's deer park. The app named them "near Ripon" (its guess, 8 km off); their GPS fixes are in the park. Their photos lead (November, the photos' own date), their 150 to 250 years stated as theirs. Access from the castle's own page: grounds open daily 10 to 4, usually paid, no dogs in the deer park; sources for the park from Parks and Gardens UK. Two trees, so no Google page; city_names.py found no Wikipedia match for "Ripley" (a disambiguation page).

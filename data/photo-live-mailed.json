@@ -187,6 +187,24 @@
      "city_slug": "glasgow",
      "display_name": null,
      "live": "2026-11-29"
+    },
+    {
+     "sighting_id": "161785ff-5053-43ea-ab48-c322827f19b2",
+     "tree_id": "gla_002",
+     "tree_name": "The Suffragette Oak",
+     "city": "Glasgow",
+     "city_slug": "glasgow",
+     "display_name": null,
+     "live": "2026-11-29"
+    },
+    {
+     "sighting_id": "b12fba60-dc21-4955-a825-1a348df83dfa",
+     "tree_id": "gla_002",
+     "tree_name": "The Suffragette Oak",
+     "city": "Glasgow",
+     "city_slug": "glasgow",
+     "display_name": null,
+     "live": "2026-11-29"
     }
    ],
    "sent": [
