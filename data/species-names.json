@@ -2883,6 +2883,38 @@
    "latin": "Prunus sp., 'nido-zakura'"
   },
   {
+   "common": "Chestnut",
+   "latin": "Castanea sp.",
+   "names": {
+    "en": [
+     "chestnut genus",
+     "chestnuts"
+    ],
+    "nl": [
+     "Kastanje",
+     "kastanjeboom"
+    ],
+    "de": [
+     "Kastanien"
+    ],
+    "es": [
+     "Castaño",
+     "Madera de castano"
+    ],
+    "it": [
+     "Castagni",
+     "Castagno",
+     "Castagno giapponese"
+    ],
+    "fr": [
+     "Chataignier"
+    ],
+    "ja": [
+     "クリ属"
+    ]
+   }
+  },
+  {
    "common": "Chestnut Oak",
    "latin": "Quercus montana",
    "names": {
@@ -5777,6 +5809,38 @@
     "ja": [
      "イチジク属",
      "フィカス属"
+    ]
+   }
+  },
+  {
+   "common": "Fir",
+   "latin": "Abies sp.",
+   "names": {
+    "nl": [
+     "Zilverspar",
+     "zilverden"
+    ],
+    "de": [
+     "Tannen"
+    ],
+    "es": [
+     "abetal",
+     "abeto",
+     "abetos"
+    ],
+    "it": [
+     "abete",
+     "abeti"
+    ],
+    "fr": [
+     "sapin",
+     "sapins"
+    ],
+    "pt": [
+     "Abeto"
+    ],
+    "ja": [
+     "モミ属"
     ]
    }
   },

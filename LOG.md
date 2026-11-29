@@ -1,5 +1,14 @@
 # LOG
 
+
+**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
+
+- [2026-11](archive/LOG-2026-11.md)
+- [2026-10](archive/LOG-2026-10.md)
+- [2026-09](archive/LOG-2026-09.md)
+- [2026-08](archive/LOG-2026-08.md)
+- [2026-07](archive/LOG-2026-07.md)
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -10,6 +19,8 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+<!-- archive-index -->
 ## 2026-11-29 night run, later attempt: New York enrichment, access closed on the two NYBG trees
 
 - Ran the New York enrichment pass again (13 trees). The White Ash and the Sycamore at the New York Botanical Garden now carry concrete access (hours, All-Garden Pass prices, the resident and Wednesday options) from nybg.org/visit/admission. The other 11 gaps (Woodlawn, Wave Hill and Cypress Hills pins and measurements) stayed open and are dead ends for 90 days; nycgovparks.org still answers 405. Preflight 0 problems, claim released.
@@ -211,7 +222,6 @@ No claims standing. `leads.py --ready` is 0. `enrich.py --next` and `recognise.p
 Rung 1: the reader judge is current (backlog empty). I read the four new tree notes (Barcelona plane and palms, Birkerød oak, Aachen linden), found none that meets the hide list, and marked them seen. Rung 2: health.py exits 1 on two open app BUG rows. One is the edit-after-add bug (ESC-2026-11-25). The other is the Android draft bug (ESC-2026-11-26), which needs a draft row on the account. Both need a new server table or screen, and the draft one also needs a SQL paste from Hidde. A night run can't test either, so neither is fixed. Web errors are orange only (`getLayer` on 2 pages, a one-off SyntaxError), below the red threshold. Own research is paused and the shelf has 0 ready to write. Nothing was committed apart from this entry.
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-<!-- archive-index -->
 ## 2026-11-28 reader judge: the Oriental Plane of Placa de la Universitat has its first photograph
 
 - **Barcelona, The Oriental Plane of Placa de la Universitat** (bcn_039, sighting 05b74ec7, the same reader as the palms): a daylight shot of the whole tree in autumn leaf, in front of the university building. The council's sign at its foot reads Platanus orientalis. The tree had no photograph, and now this one leads. The reader gets the "it's on the page" mail. It is filed under November, from the photograph's own date. The pin stays: it is the register's coordinate and already confirmed, and the reader stood about 40 m back. The publish step's pin read hit an HTTPError, which changed nothing here.
@@ -1070,217 +1080,4 @@ Left waiting: lead 3c544597 (Amsterdam, near the Last Elm of Stationsplein) has 
 - **Tips 1673 and 1675**: these are app tree rows in Goll Woods whose sightings no longer exist in Supabase. There is no photograph and there are no words, so both are held with that reason. They stand 90 to 150 m from the two Goll Woods oaks that went live yesterday.
 - No reader photographs waiting. The open leads in _sightings.json are all our own (`mine`) photos, never auto-published. The newest, 3c544597 (Amsterdam, Stationsplein), has no photo on disk.
 - No tree notes, and no readers' words waiting to be quoted.
-
-## 2026-11-25 reader judge: seven readers' trees live, six new places
-
-**Live** (every photograph viewed; all under the closed list, none held):
-- Casargo, Valsassina: the Great Beech (cgo_001), a huge many-limbed beech on the track to Chiarino; the reader's 600 years and 930 cm girth stated as theirs. Hand-placed pin, approximate.
-- Goll Woods State Nature Preserve, Ohio (new place, two trees): a tall chinkapin oak beside the ODNR sign (gol_001, the reader's 450 cm girth) and a pale-barked white oak 300 m away (gol_002). GPS fixes, confirmed.
-- Cape Neddick, Maine: a broad roadside oak, "Very old and very big!" (cpn_001). Approximate.
-- Cat Tien National Park, Vietnam: a giant buttressed tung, Tetrameles nudiflora, the reader's "Thunder Lizard" (ctn_001). Approximate. Their long note reads as pasted chatbot text, so it is not quoted (reader_words --done); its 400 years and wartime account are on the page as theirs.
-- Stanton upon Hine Heath, Shropshire: an oak whose limb loops back into its own trunk (sth_001), the reader's words quoted. Approximate. Access says plainly we have not confirmed the wood is open to all.
-- Thredbo, Kosciuszko National Park: a healthy snow gum among granite boulders (thr_001), the reader's words on snow gum dieback quoted. Approximate.
-
-**Waiting:** tips 1673 and 1675, two more Goll Woods trees from the same reader with GPS fixes, came with no sighting and no photograph on this machine. Left for the next run rather than judged blind.
-
-**Feedback 1686** ("Not able to add trees", app profile form, platform unknown, the account has never sent anything): recorded as an open app bug (ESC-2026-11-25-a-reader-wrote-from-the-app-s-profile-fe) with the line the reader gets once it is fixed. It needs a signed-in reproduction of Add a tree on both apps; rung-2 work.
-
-No open reports on our trees. preflight 0 problems, qa source clean, i18ncheck clean.
-
-## 2026-11-25 session: readers' trees waited five hours; the judge now runs on its own
-
-**What happened.** The repo moved to Ancient-Trees-Org at 13:50 without the Claude GitHub app, so the reader judge's agent died in 16 seconds on every run while the run said success. The intake still wrote readers' trees and photos into the data unjudged, and preflight then refused every deploy from 15:55 to 19:00 (nine red). On top, GitHub delivered the judge's 15-minute cron about once an hour and not at all from 18:26 to 21:46 CET, and the poll looked back only 25 minutes, so what readers sent in the gaps was never seen. The Supabase trigger has not fired since 13:31.
-
-**Fixed.** Hidde installed the app on the organisation; a hand-started judge published Big Belly Oak, Brudenell Oak, the Kingley Vale yews and the Ames sycamore. QA then caught "we will add it with your name" in the Brudenell story; cut. Deploy green, all four pages 200. Now:
-- reader-judge.yml ends red when the agent step fails, and its poll looks back to the last green run (25 minutes to a day) instead of a fixed 25 minutes.
-- knock.yml and uptime.yml each run `scripts/judge_knock.sh`: no judge run for 20 minutes and none in flight dispatches one with poll=yes (a dispatch is never dropped; the poll still decides whether an agent starts).
-- health.py watches reader-judge.yml: red, or no run for two hours, rings.
-
-For Hidde: the Supabase trigger (the instant path) is still dead after the move; the watchdogs cover it at roughly 20-minute pace.
-
-## 2026-11-25 session: the test chain before iPhone build 42 (Hidde: "Ja, start hem")
-
-- **Fixed in the app, from the release walk** (iPhone 16 Pro Max iOS 18.6, SE at XXL text, test account; walk notes in out/tmp/walk-ios.md):
-  - The map lost every pin after a light/dark switch until a pan. A style reload cleared the drawn keys but not the drawn array, so nothing was set again. `TreeMap.DrawnTrees.forget()` clears all of it; test MapStyleReloadTests, red with the old forget. Looked at: pins stay through light, dark, light.
-  - iOS 18: the navigation bar was see-through once content scrolled under it (the clock and Back over the tree page's facts, Find people, Settings), since 2026-08-20. Below iOS 26 the scrolled bar now takes the system material and the tree page keeps a clear bar only over its photo (`HeroBarBackground`). iOS 26 unchanged. Looked at scrolled and at rest.
-  - The tree page credit read "Photo:  · Provided by a reader..." for a reader's photograph: the feed's empty credit_line now means no credit, as on the website. Test CreditLineTests.
-  - My trees at large text: "0 followers" wrapped and sat over the name; the counts stay on one line. "1 followers" is "1 follower" (My trees, a person's profile).
-- **Data**: the Pekingtuin oak's story said 5.52 m around; the national register (2024) and the facts box say 5.9 m. Story follows the register.
-- **Machines**: appsweep 160 screens, the ones looked at clean. Android: unit tests and Play build ok, the Play apk by finger ok; the instrumented run on the minified build hung past its 30 minutes on this Mac (CI's own walk is green, its spacing job red since 11-25 08:30).
-- **Owed by Android before its next release**: "1 follower" in the singular (mt_followers and the profile's followers string, eight languages, as a plurals resource); the spacing run's 71 differences (tab bar Discover position, sheet grabber, contribute and feedback sheet tops; out/parity/spacing.json); the instrumented run on the minified build that hung locally.
-- **Not fixed, nits from the walk** (should-fix list for a later build): the country list in Edit profile has no search and opens at the top; "A visitor" for your own heart on a private account; Want to visit keeps the card of a tree the filter hides; the review sheet came twice in minutes; searching "oak" misses Pedunculate Oak; offline nothing says so.
-
-## 2026-11-25 session: a reader who reports a bug now hears when it is fixed
-
-- **New mail** (Hidde: "Ja, bouw hem"): `scripts/bug_fixed_mail.py` tells a reader whose feedback was closed as a bug that it is fixed, once the fix reaches them: the live site's commit for web, the App Store build for iPhone, an Android build. One standard line in our words (`reader_line` on the bug row, Dutch when they wrote Dutch), never theirs. Runs in tell-readers.yml after each deploy and in the knock. Tests: scripts/test_bug_fixed_mail.py.
-- `escaped.py --reader-line` / `--reader-line-nl`; `--fixed` now refuses a reader's bug without a reader line.
-- First in line: #1491 (the country that would not stay), waiting for iPhone build 42 in the App Store. #1488 (Tortworth under Westonbirt) waits for its fix.
-
-## 2026-11-25 reader judge: Big Belly Oak, Brudenell Oak, Kingley Vale yews and an Ames sycamore live
-
-- **Live, new trees from readers** (photographs viewed, the pin is where each reader stood):
-  - savernake-forest/svk_001 is the Big Belly Oak: the hollow, steel-banded oak by the A346, with its name sign in the photo. About 1,000 years old per Wikipedia; the reader says 1,100.
-  - savernake-forest/svk_002 is the Brudenell Oak: a moss-green oak among golden beeches, with its name sign. The reader puts it at 410 years.
-  - kingley-vale/kgv_001 is the ancient yews of Kingley Vale. The photo shows a fluted trunk inside a lattice of limbs, and the reader's note is quoted.
-  - ames/amw_001 is a white-limbed American sycamore on a roadside bank in Ames, Iowa. The reader sent the same photo twice; both copies are marked as this tree. Ames is added to data/us-states.json.
-  - All three places are new. Each has an intro, question texts and three FAQs.
-- **Into the strips:** the Giant Tree (hum_001), the Tall Tree (hum_002) and the Great Cedar of Varese (var_001). The live-first step had already put them there. A second, identical Tall Tree photo was rejected as a duplicate.
-- **Pin:** hum_001's approximate pin was 695 m off. It moved to the reader's GPS fix, taken at the trunk with the park's "Giant Tree, Champion Coast Redwood" sign. It is now confirmed.
-- **Report 1000149** (St. Wolfgang's Oak, thm_001) was the "wrong location" chip alone: no words and no coordinate. The confirmed pin stays and the reader got the standard pin thank-you.
-- **Mail replies 1667 and 1668**: the Raincliffe Woods tipster sent two what3words spots, without saying which is the beech and which the chestnut. Both spots are on the leads in data/leads/scarborough.json, not converted (no what3words key here). There is still no photograph or source, so both stay leads.
-- **Still waiting:** sighting 3c544597 (Amsterdam, our own account) has no photo on disk. The older `mine` leads have no files on this runner either.
-- qa (source) and preflight (0 problems) are clean; i18ncheck is clean.
-
-## 2026-11-25 session: inbox, two interviews tomorrow
-
-- **Sent** on Hidde's "verstuur alle mails hierboven", through Resend in their threads: Mattia Sartori (Il Dolomiti) Google Meet is fine, Thu 26 Nov 14:00; Lucas Barquero (Inspiring News, Spain) interview proposed Thu 26 Nov 15:00 on Google Meet; Marianne (Android tester, 70+, cannot get out much) the trees of the world from home, mistakes welcome.
-- **Sent later the same evening**: Pete (his Play address was already on the "Android testers" list, checked in Play Console through Hidde's Chrome); Joey (Willistown, his White Oak mail of 11-23, which the inbox script had marked answered because an automatic mail about another of his trees went to him later); Stefano (Milan, tested fine: which Milan tree do we miss?); an Android tester whose link did not work (on the list; sign in to Play with that Gmail).
-- **Fixed**: scripts/outreach_inbox.py counts a sent mail as an answer only when it is a reply on the same subject (Joey's case). Dave's two Raincliffe Woods what3words spots resolved and put on the right leads (the reader judge had them unassigned); still leads without a photograph.
-- **CTV (Devika)**: our 11-24 mail asking her to resend the interview time to hidde@ is sent; no answer in the ancienttrees.app mailbox yet. A short follow-up in her thread on Monday if nothing comes.
-- **Rules from Hidde**: calls we propose are Google Meet, never Zoom (mailcheck ZOOM PROPOSED); a tester who cannot get out much gets the trees of the world from home (drafts/HIS_VOICE.md).
-- **No reply needed**: Waste Magazine has the article and asks for a reminder if no link within a few days (around 2026-11-30). The ancienttrees.app mailbox starts 2026-11-23; older threads (Joey and the rest) live in the old Gmail, which no script reads now.
-
-## 2026-11-25 - Night run 2026-11-25 13:00 UTC ended without saying anything
-
-Written by the workflow's Run health step, not by the run. 1.7 minutes of its 120 minute window (wall clock: cancelled before it could report its own duration), ended clean (cut off at the cap, no result record). 2 commit(s), none of them a published tree.
-
-This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
-
-What it cannot tell you is WHY the run stopped: no attempt left closing words on disk. If this shape repeats, the two things worth suspecting are the usage window and the refused commands.
-
-## 2026-11-25 session: two holds overruled by Hidde, Bella di Ceciliano live, the Piazza Bra cedar under its lights
-
-- **Live**: arezzo/arz_001 Bella di Ceciliano, a reader's downy oak outside Arezzo, on the register's coordinate, girth (570 cm) and height (24 m), Albero monumentale d'Italia 01/A390/AR/09; the reader's photograph leads, their 400 years stated as theirs. One tree, so no place page.
-- **Gallery**: the reader's night photograph of the cedar of Piazza Bra under its Christmas lights, into verona/ver_001's strip behind the Commons lead.
-- **Lesson** (Hidde: "is most likely a cedar", "Ja, zet ze live"): a photo sent for our tree from its square whose shape fits is that tree; a cropped screenshot is doubt_photo only when it is plainly someone else's; a register entry within about 50 m settles the tree. Written into BRIEF_READER_JUDGE.md.
-- **Live** (Hidde, later: "Ja, zet live"): verona/ver_012, the reader's second Piazza Bra photo, a gold broadleaf behind the two flagpoles, species unknown and asked; pin on the gardens, approximate. Verona's counts in English and Italian now say eleven in the city; the Italian overlay has the tree.
-
-## 2026-11-25 reader judge: first photograph of the Geneva Place du Cirque plane, a new lead for the George Green chestnuts
-
-- **Live:** the first photograph of the Place du Cirque Plane (geneva/gen_006). It shows the one big plane on its island in the middle of the crossing, in autumn leaf. Its pin moved 13 m to the reader's GPS fix and is now confirmed.
-- **Live:** two photographs of the George Green Sweet Chestnuts (london/lon_043), from one reader. The group shot of three chestnuts in autumn gold is now the lead photograph, the single crown went into the strip, and the old lead moved to the strip as well. The pin moved 69 m to the group shot's GPS fix and is now confirmed. The trees fill that frame, so it was not taken from far off.
-- **Report 1000148** (Cambridge, the Milton Mulberry cam_002): a reader moved our approximate pin 5 m. I took their spot, it stays `approximate`, recorded `pin_source`, and sent the standard pin thank-you.
-- **Still waiting:** sighting 3c544597 (Amsterdam, our own account) still has no photo on disk. The older Japan and Baarn leads (`mine` and September ones) have no files on this runner either, so none of them were judged.
-- No feedback, tips or readers' words were waiting. qa (source), preflight and i18ncheck are clean.
-
-## 2026-11-25 reader judge: a reader's photograph now leads the Battersea strawberry tree
-
-- **Live:** a reader's photograph of the Battersea Park Hybrid Strawberry Tree (london/lon_025). It shows the red peeling limbs twisting up into the evergreen crown, in daylight, taken 3 m from our pin. It is now the lead photograph and the old one has moved into the strip. Verdict sight:84640469 is `publish`, and the reader's "it is live" mail goes after the deploy.
-- **Still waiting:** sighting 3c544597 (Amsterdam). It comes from our own account (`mine`) and its photo is still not on disk, so it was not judged.
-- No open reports, tips, feedback or readers' words were waiting. qa (source), preflight and i18ncheck are clean.
-
-## 2026-11-25 session: US round 3 ready, on hold
-
-- drafts/batches/press-us-local-round3.json (private, `on_hold`): 8 more US addresses on the approved text ("Recently" for "Earlier this month"): Charleston City Paper, South Carolina Wildlife, Big Island Now, Delaware County Daily Times, Audubon magazine, Friends of the Parks Chicago, Chicagology, Bronx.com. mailcheck clean, every address on the organisation's own page. Waits for Hidde after the answers to rounds 1 and 2 (about 12-02). That empties the useful US pool; a round 4 means new searching.
-
-## 2026-11-25 reader judge: two Scarborough tips asked where they stand
-
-- **Nothing went live this run.** A reader sent two trees in Raincliffe Woods near Scarborough as words only, with no photograph: a beech about 400 cm round, and a chestnut about 420 cm round that they say is believed to be the second oldest in the country. Raincliffe Woods is a large wood and neither tip names a spot. A quick search found no register entry or source for either tree, so there is no honest pin yet. Both are now leads in data/leads/scarborough.json. The reader gets the standard "where exactly does it stand?" mail (`hold_reply.py ... no_location`), which goes at the next knock. Verdicts tip:1654 and tip:1655 are `lead`.
-- **Still waiting:** sighting 3c544597 (Amsterdam) is our own account's (`mine`) and its photo is still not on disk, so it was not judged.
-- No open reports, no feedback waiting, no readers' words waiting.
-
-## 2026-11-25 reader judge: a first photograph for Hajduk's Mulberry in Split
-
-- **Live: split/spl_001, The Hajdukova Murva**, which had no photograph, now has a reader's photo as its lead. It shows the old mulberry in the Stari plac courtyard: one thick leaning trunk in a ring of fallen leaves, the crown turning yellow, and the club terraces behind. Species and setting match. It is filed in November. The pin did not move, because the coordinate the reader's app sent was our own pin, not a GPS fix. The reader was mailed.
-- **Left for the next run, still:** sighting 3c544597 (Amsterdam). Its photograph is still not on disk, so it was not judged. The other waiting leads are our own account's photographs (`mine`), which a run never publishes.
-- No open reports, no feedback waiting, no readers' words waiting.
-
-## 2026-11-25 reader judge: a lichen-hung larch above La Salle, Aosta Valley
-
-- **Live: la-salle/lsa_001, The Bearded Larch of the Col du Bard Path** (new one-tree place La Salle, Italy). A reader sent it through the app with four photographs, of which two frames were different. They show a broad, leaning old larch beside a mountain path, its limbs hung with beard lichen. The location comes from the photograph's GPS, so the pin is confirmed. One frame is the lead photo and one goes in the strip, both filed in August from the photo's own date. The reader's age (under 500 years) and girth (about 4 m) are stated as theirs. Their note mentions "the monumental Larch/Chavraz", which I could not tie to this trunk, so the page claims no name. Submission 1653 is a second send of the same spot a minute later, with no photo or words, so it gets the same verdict.
-- **Left for the next run:** sighting 3c544597 (Amsterdam, 52.3972,4.8739). Its photograph is not on disk, so it was not judged.
-- No open reports, no feedback waiting, no readers' words waiting.
-
-## 2026-11-25 session: Android test invitation for the new Play app goes out
-
-- **Google approved build 6** on 11-24, and the closed test "Alpha" is active. The opt-in link https://play.google.com/apps/testing/app.ancienttrees.map works: Hidde joined with his Workspace address, which was added to the "Android testers" list (now 773).
-- **The invitation** (drafts/android-test-invite-new-app-2026-11-25.md; batch drafts/batches/android-test-invite-newapp-2026-11-25.json; Hidde: "verstuur maar eerst de eerste 100") goes to the wave 3 addresses that never had an Android invite: 88 never mailed, and 11 who had only other mail (marked with resend_reason). 677 of wave 3 already got the old-app invite on 11-20; they are skipped, as are the old Play list's 171, per Hidde. One address waits for its week's rest.
-- **Route: Resend only, no Google contact at all.** out/tmp/send_resend_only.py runs the batch without Workspace credentials, so mailer.keep_copy() files no copy in Sent. 25 went at once, all via `resend`. The brake is blind (no RESEND_READ_KEY), so it allows 25 per run; the other 74 follow in three runs half an hour apart (out/tmp/newapp_rest.py).
-- **Afternoon**: the second run sent 25, the third held on the outreach day cap of 100. On Hidde's "is het nog wel de moeite meer uitnodigingen te sturen zodat we die snel halen" (the 14 days only start at 12 opted-in testers), the cap is lifted for this batch and the last 50 of the first 100 go today in two runs (out/tmp/newapp_rest2.py). A tester asked for the invite on his other Gmail, his Play account: added to "Android testers" (now 774), and he got a reply through Resend (batch reply-pete-android-tester-2026-11-25). PostHog: build 6 on 8 phones, 3 of them new testers within an hour of the first mails; the old app ran on 164 phones in 30 days.
-- **Evening: 12 testers reached, the 14 days run from 2026-11-25** (production access can be asked around 2026-12-09 if 12 stay opted in). On Hidde's "prima doe maar" to 300 more: the 678 left in the batch had all had the old-app invite, so the guard skipped them (old lane left alone). Wave 4 instead: 176 never-invited Gmail sign-ups (all app-download modal) added to "Android testers" (now 950; Hidde clicked the last save), batch drafts/batches/android-test-invite-newapp-wave4-2026-11-25.json with one new line ("If you use a different Google account in Play, just reply with that address and we'll add it."), 174 sending in Resend runs of 25 (out/tmp/wave4_send.py). PostHog: build 6 on 14 phones. Waitlist split: 2,305 unique; Gmail 1,149 old-app invite only (about 1,000 never used it), 879 non-Gmail never invited: the two pools left, Hidde's call.
-- **Stopped by Hidde** ("stop dit hele initiatief"): the re-invite "The Android test has moved" to Gmail sign-ups who only had the old-app invite. 25 had gone (Resend) when he stopped it; the sender is killed and both batch files (android-test-reinvite-newapp-2026-11-25.json, the -b part of 300) carry `"status": "stopped_by_hidde"`, so no run sends them. Never restart it without his word. Wave 4 goes on.
-- **Wave 4 done** (18:00): 174 of 176 sent through Resend in seven runs of 25; the other 2 wait for the seven-day rest (ends 11-26 and 11-29). Nobody with an old-app invite was mailed.
-- **Wave 5** (Hidde: "zullen we die 108 niet gewoon mailen"): the 6 Gmail sign-ups of 11-25 got the invite through Resend; 5 are on "Android testers" (now 955). Play refused the sixth address (not a Google account), and with it in the field the whole save failed with only "Je wijzigingen kunnen niet worden opgeslagen": take the flagged row out and save again. That invite went before the list was checked; next time save and verify the count first, then mail.
-- **Next, after Hidde's word**: the waitlist has 2,292 unique addresses, and 1,149 of them already had an Android invite. 168 Gmail addresses were never invited (out/play/wave4.csv); they first need adding to the Play list (out/play/newapp-list.csv = wave 3 + wave 4 + Hidde, one CSV upload). The 874 non-Gmail addresses can only join through a Google Group as tester list.
-
-## 2026-11-25 session: inbox read, Il Dolomiti interview proposed
-
-- Mattia Sartori (Il Dolomiti, L'altramontagna) asked for an interview. Sent on Hidde's "Verstuur" (Resend, in his thread): a video call proposed for Thursday 26 November at 14:00 CET. His answer will land in hidde@ancienttrees.app.
-- Waste Magazine received the article and will publish "as soon as possible"; they asked to be reminded if no link has come in a few days. A session on or after 2026-11-30 checks wastemagazine.es and, if nothing is up, drafts a one-line reminder.
-- No reply needed: Jakob's yes (Girona, handled by the reader judge), Alessandro's emoji, the Spokesman-Review and East Hampton Star auto-replies, a Notifier sales mail in spam, DMARC reports.
-
-## 2026-11-25 session: a web error that sat orange as two, fixed
-
-- **Fixed**: the card of a tapped pin on a phone-width city map threw "el is null" (Venice, Milan, Pisa, Vancouver; Chrome and Safari) when painting saves closed it again before it was measured. Live with the next deploy.
-- **The gap behind it**: web_errors.py counted Chrome's and Safari's wording of that one fault as two orange types, and one wording was seen once the week before, so it never counted as new and never turned red, and no run picked it up. Now one fault is one type in every browser's words, and a known type firing more in a day than in the whole week before, on 3+ pages, is red too. Tests in scripts/test_web_errors.py.
-- **For the runs:** health.py shows this error RED until its reports leave the 24-hour window (about 2026-11-26 08:00 UTC). The fix is on main, so do not fix it again. The iOS red at 08:29 was no macOS runner (capacity); a rerun is dispatched.
-- The other two orange ones stay orange: a WebGL gap in Firefox 91 (maplibre's getExtension) and a one-off "Error: Na" from an old build.
-- **Play Console is done** (Hidde, 2026-11-25): trader declaration, ID and phone are finished; the Play line under "Waiting for you" is closed.
-- Reader 1433 (Tsagarada, the snowy night photo): the reply already went on 2026-11-24 10:01 UTC (submissions.replied_at). The "For Hidde" line was stale; nothing waits.
-- Feedback 1603 (Girona, what the ambassador role involves) was answered on 11-24 and Jakob is ambassador; the ledger row said `needs_hidde` still and is now `handled`.
-
-## 2026-11-25 session: 50 US local papers mailed
-
-- Round 1 (25) went out overnight through Resend; round 2 (25) sent this morning on Hidde's word. 50 US local desks in about 40 places now have the Guardian mail with a tree of their own city. Read the answers in data/mail-yield.json (press) around 12-08.
-- The mail brake ran blind: without `RESEND_READ_KEY` it cannot read bounces or complaints, so it only caps a run at 25. A read-only Resend key in the mail env and the repo secrets would let it stop on bounces.
-
-## 2026-11-25 session: Suggested people keeps loading as you scroll
-
-- Built on Hidde's yes ("Ja, bouw het"): under the ambassadors and the photographers of your places, Find people goes on with the public profiles who photographed the most trees anywhere, 20 at a time as you scroll, until the last one (297 public photographers today). Web on the next deploy, apps in their next build.
-- **For Hidde: paste supabase/suggested-more.sql into the Supabase SQL editor.** The Management API token in ~/.ancienttrees-supabase.env is refused since 2026-11-25 ("Invalid access token"), so it could not be run from here. Until it is pasted the list simply stops where it stopped before.
-- Checked: iOS unit test SuggestedPeopleTests.testMoreAppendsNewPeopleOnly; Android compiles; the web script parses. Not seen loading real pages, because the function is not on the server yet.
-
-## 2026-11-25 reader judge: Bologna redwood photo live
-
-- A reader's photograph of The Sequoia of the Giardini Margherita (bologna/bol_002) is on the page: the whole coast redwood from base to crown above autumn trees, 20 m from our pin, species and description match. Added as `add`, so it leads and the old photo moves to the strip; filed under November. The reader's mail went through sightings_publish --send. The pin catch-up could not read coordinates (HTTPError); our pin was left as it was.
-- Left waiting: sighting 3c544597 (Amsterdam, sent from one of our own accounts as `mine`, "not sure which tree" near ams_032). Its photograph is not on disk, so it was not judged blind. It is our own photo and never auto-publishes anyway.
-- No open reports, no unjudged feedback or tips, no reader words waiting to be quoted.
-
-## 2026-11-25 night run (third attempt): nothing to ship
-
-No claims standing. Same three READY leads (york, guimaraes, leamington-spa), already handed back by the write pass, so not redispatched. prepare.py's "awaiting a writer" pile is stale files or duplicates of live trees (passcheck --pending). Own research is paused. Reader photo tor_003 is the reader judge's. Nothing changed in the product.
-
-## 2026-11-25 night run (second retry): nothing to ship
-
-No claims standing. READY leads (york, guimaraes, leamington-spa) are the ones the earlier write pass already handed back. The rest of the "awaiting a writer" pile is stale or duplicates of live trees (passcheck --pending flags them; several would overwrite live ids). Own research is paused, so no verify pass. Two reader photographs wait for the reader judge (tor_003; 3c544597 is not on disk, so not judged blind). Nothing changed in the product.
-
-## 2026-11-25 night run (retry, 5 min): nothing to ship
-
-- Claims: none standing. READY leads: 3 (York, Guimarães, Leamington Spa), the same ones the earlier write pass handed back as unpublishable; not redispatched. Own research is paused, so no verify pass. enrich --next, recognise --stuck and reader_words: nothing to do. pagegaps shows only species and park pages, which the strict cut keeps out of Google, so left. health: green except 2 new web error types (maplibre `getExtension is not a function`), orange, not yet 3 pages. Nothing published.
-
-## 2026-11-25 reader judge: the Turin ginkgo now leads in its November gold
-
-- **Turin, The Ginkgo of the Giardini Cavour (tor_003):** a reader sent two photographs dated 2026-11-16. One looks up the straight trunk into the tiered limbs and the other shows the whole crown yellow on the lawn. Both match the species and the recognition line. The trunk shot is now the lead photograph (filed under November by its own date) and the old lead moves into the strip. The knock had already put it in the strip live-first. This run promoted it to lead, and the rebase kept that. The "it is on the page" mail is queued in data/photo-live-mailed.json for the next flush. The pin catch-up still could not read coordinates (HTTPError).
-- Left alone again: lead 3c544597 (Amsterdam) and the older `mine` leads. They are our own account's photographs and their files are not on disk.
-- No open reports, no feedback without a verdict, no tips, no reader words to quote. qa source, preflight (0 problems) and i18ncheck are clean.
-
-## 2026-11-25 night run (07:00 window): Android photo viewer crash fixed, no trees
-
-- **Rung 2, app crash:** Android build 5 crashed on one tester's phone (IndexOutOfBoundsException in PhotoViewer, Index 3 for length 3, plus two paired "no trace" exits) right after recording a sighting on Madison msn_001. The viewer's page index and the cross-fade's old page outlived a shrinking photo list; both reads in PhotoViewer.kt now clamp. No unit test (composable state, no seam); recorded in data/crash-fixes.json, health.py is green on crashes. For Hidde: next Android build carries fix for PhotoViewer IndexOutOfBounds.
-- **Write pass:** the four READY leads (two Leamington Spa, York, Guimarães) came back unwritten: no source or reason to visit, a five-species row, and a cypress that sits in Paços de Ferreira with no life or access check. Nothing published. Own research is paused, so no verify pass.
-- **Left alone on purpose:** the Turin ginkgo photo (tor_003) and one unplaced Amsterdam sighting belong to the reader judge. Web error "t.getExtension is not a function" in maplibre stays orange, not rung-2 sized.
-
-## 2026-11-25 reader judge: the Madison tupelo now leads in its autumn red
-
-- **Madison, The Carolyn Black Tupelo (msn_001):** the reader who sent yesterday's winter silhouette sent the whole tree in full maroon autumn colour, in daylight, at the Visitor Center as the recognition line describes. It is now the lead photograph and the winter shot moves into the strip. The file has no date, so the photo is filed under autumn (November) by its colour. Their second upload was the same photograph again, so it was rejected as a duplicate. Pin untouched: their coordinate is our own pin. The pin catch-up could not read coordinates (HTTPError), as in the last run.
-- Left alone: lead 3c544597 (Amsterdam) and the old `mine` leads. They are our own account's photographs and their files are not on disk.
-- No open reports, no feedback without a verdict, no tips to judge, no reader words to quote. qa source, preflight (0 problems) and i18ncheck are clean.
-
-## 2026-11-25 reader judge: a reader's photograph now leads the Hamarikyu pine
-
-- **Tokyo, The Three Hundred Year Pine (tok_006):** a reader's photograph from the app, taken today. It shows the black pine itself: the wide, low, layered crown on its log props behind the bamboo fence, in daylight. Added as the lead photograph, and the old one moves into the strip. Filed in November from the photograph's own date. Sender mailed by sightings_publish. Its pin catch-up could not read coordinates (HTTPError); the tree's pin was untouched.
-- **Left for the next run:** the Amsterdam lead 3c544597 ("not sure which tree", near the Stationsplein elm). Its photograph is not on disk and it is marked `mine`, so it was not judged blind.
-- No open reports, no feedback without a verdict, no tips to judge, no reader words waiting for a page.
-
-## 2026-11-25 night window 00:51: checked, shipped nothing
-
-- Rung 1: three new tree notes read, none on the closed list, marked seen. No reader backlog over 24h. The one unmapped reader photo (3c544597, Amsterdam) belongs to the reader judge.
-- Rung 2: the only red was the iOS app, and both failed runs (45469395864, 45465810275) never got a macOS runner (GitHub capacity), so no test ran. Answered in health.py. Web errors orange: a maplibre `getExtension` TypeError and an "Error: Na", one page each, under the red threshold.
-- Rungs 5 to 9: own research paused; 4 READY leads and 1 Taiwan entry sit under the six-candidate floor; no photo-less city has queued candidates; recognise has nothing stuck; the only page gaps are noindexed species pages (36) and 2 parks, left alone under the trim. No tree work available.
-- 7-day visits line from prepare.py: not printed this run.
-
-## 2026-11-25 session: the repo moved to the Ancient-Trees-Org organisation
-
-- **Moved**: ancienttrees and ancienttrees-open now live under github.com/Ancient-Trees-Org (Hidde created the org; `scripts/move_to_org.py` rewrote the 7 files). The 25 secrets, Pages (ancienttrees.app, open.ancienttrees.app, both answer 200) and the github-pages environment came along. The Mac's remote points to the org. A deploy (run 45617756403) and a reader-judge run (45617763984) were dispatched on the moved repo as the test.
-- **Still Hidde's**: a new fine-grained token for the Supabase trigger with the org as resource owner (the old one only reaches the personal account's repos; until then the 15-minute poll picks readers up), then paste supabase/reader-judge-trigger.sql again; the second person is invited as org Owner by mail (2026-11-25, accepted not yet seen). www needs nothing: it still answers 301 to ancienttrees.app after the move. Steps in .github/ORG_MOVE.md.
 

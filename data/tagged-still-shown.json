@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-11-27",
- "tagged_pages_shown": 1020,
- "impressions": 4363,
- "clicks": 83,
+ "google_data_through": "2026-11-28",
+ "tagged_pages_shown": 1018,
+ "impressions": 4348,
+ "clicks": 82,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -192,6 +192,24 @@
    "last_day": "2026-11-20"
   },
   {
+   "path": "/seoul/banghak-dong-ginkgo",
+   "impressions": 15,
+   "clicks": 1,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-06",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-22",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-28"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-11-28"
+  },
+  {
    "path": "/it/rome",
    "impressions": 14,
    "clicks": 1,
@@ -205,23 +223,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/seoul/banghak-dong-ginkgo",
-   "impressions": 14,
-   "clicks": 1,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-06",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-22",
-    "2026-11-24",
-    "2026-11-25"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-25"
   },
   {
    "path": "/singapore/tembusu-of-lawn-e",
@@ -514,17 +515,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/copenhagen/skovfogedegen",
-   "impressions": 4,
-   "clicks": 1,
-   "days": [
-    "2026-11-03",
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-08"
   },
   {
    "path": "/es/barcelona/wild-olive-of-park-guell",
@@ -2445,20 +2435,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/genoa",
-   "impressions": 8,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-15"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-15"
-  },
-  {
    "path": "/gliniak/wszebora",
    "impressions": 8,
    "clicks": 0,
@@ -3201,21 +3177,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/rome/ginkgo-of-villa-sciarra",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-08",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-21"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-21"
   },
   {
    "path": "/sao-paulo/figueira-das-lagrimas-fig-tree-of-tears",
@@ -5333,6 +5294,18 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/muxika/urkietako-artea-encina-de-urkieta",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-11-27",
+    "2026-11-28"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-11-28"
+  },
+  {
    "path": "/new-york/red-horse-chestnut-of-van-cortlandt-house",
    "impressions": 3,
    "clicks": 0,
@@ -7162,17 +7135,6 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/muxika/urkietako-artea-encina-de-urkieta",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-08",
-    "2026-11-27"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-27"
   },
   {
    "path": "/naples/camphor-of-the-garden-of-the-princes",
@@ -9851,6 +9813,16 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/lisbon/ombu-of-largo-do-limoeiro",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-11-28"
+   ],
+   "first_day": "2026-11-28",
+   "last_day": "2026-11-28"
   },
   {
    "path": "/lisbon/paineira-of-jardim-alfredo-keil",
