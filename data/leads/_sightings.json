@@ -14124,6 +14124,31 @@
    "seen": "2026-11-28",
    "hold": "not_special",
    "judged": "2026-11-28"
+  },
+  {
+   "sighting_id": "1417b4ae-feee-4402-8984-f77598040819",
+   "user_id": "p_2522295d744f136f6da2420b",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 37.51575,
+   "longitude": 15.0839166666667,
+   "near": "Catania",
+   "photo": "p_2522295d744f136f6da2420b/1417B4AE-FEEE-4402-8984-F77598040819.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 34,
+   "sent_for": "cat_004",
+   "status": "published",
+   "why": "Photograph viewed 2026-11-29: the whole tree in a planted bed beside a gravel path: a short flared trunk splitting into dozens of slender twisting limbs, each ending in a drooping tuft of long narrow leaves, a garden label at its foot and a visitor on a bench to the right; daylight, colour. Live as catania/cat_005 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-11-29",
+   "judged": "2026-11-29",
+   "published_as": "catania/cat_005"
   }
  ]
 }

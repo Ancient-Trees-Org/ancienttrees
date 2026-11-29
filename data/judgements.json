@@ -18,6 +18,71 @@
    "agreed": null
   },
   {
+   "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree a reader added",
+   "tree": "The Hollow Black Poplar by the Lune",
+   "city": "Lancaster",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/photos/36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "new tree",
+   "distance_m": null,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed 2026-11-29: a big leaning, deeply furrowed black poplar with a round hollow, beside a path on a raised bank, a person and a bicycle at its foot for scale, daylight. Lead photograph of lancaster/lan_001, live on Hidde's word (lead:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1417b4ae-feee-4402-8984-f77598040819",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Dragon Tree of the Orto Botanico",
+   "city": "Catania",
+   "species": "Dragon Tree (Dracaena draco)",
+   "photo": "out/sightings/1417b4ae-feee-4402-8984-f77598040819.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree (Dracaena draco)"
+   },
+   "verdict": "publish",
+   "reason": "Sent for the Catania dragon tree (cat_004) but shows another Dracaena of the same garden; the photograph is now the lead photo of the new tree catania/cat_005.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:1417b4ae-feee-4402-8984-f77598040819",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Catania",
+   "species": null,
+   "photo": "p_2522295d744f136f6da2420b/1417B4AE-FEEE-4402-8984-F77598040819.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big many-armed Dracaena in a planted bed of the Orto Botanico, dozens of sinuous limbs under drooping leaf tufts, a visitor small beside it. Not our D. draco (sent for cat_004, other_tree). Somebody would stop for it: live as catania/cat_005, approximate pin, species at genus with the garden label asked for.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",
@@ -32456,28 +32521,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
-   "seen": "2026-11-29",
-   "kind": "photo of a tree a reader added",
-   "tree": "The Hollow Black Poplar by the Lune",
-   "city": "Lancaster",
-   "species": "Black Poplar (Populus nigra)",
-   "photo": "out/photos/36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a.jpg",
-   "reader_note": "",
-   "reader_girth_cm": null,
-   "match": "new tree",
-   "distance_m": null,
-   "current_photo": "none",
-   "measure": {
-    "score": null,
-    "note": "nothing measurable about Black Poplar"
-   },
-   "verdict": "publish",
-   "reason": "Photograph viewed 2026-11-29: a big leaning, deeply furrowed black poplar with a round hollow, beside a path on a raised bank, a person and a bicycle at its foot for scale, daylight. Lead photograph of lancaster/lan_001, live on Hidde's word (lead:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a).",
    "hidde": null,
    "agreed": null
   }

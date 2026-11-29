@@ -21,6 +21,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 reader judge: a new tree in Catania, the many-armed dracaena of the Orto Botanico
+
+- **Live**: catania/cat_005, "The Many-Armed Dracaena of the Orto Botanico". A reader sent the photograph through the app (2026-11-24) as the registered dragon tree cat_004, but it shows another tree of the same garden 34 m away: dozens of slender twisting limbs under drooping leaf tufts, not D. draco's stiff rosettes and staircase setting. Verdict `other_tree`, then published as a new tree under the closed list. Species at genus, "Dracaena (Dracaena sp.)", the page asks readers for the garden's label. Pin approximate (the coordinate's origin is not recorded, so not counted as a fix). Paid entry, same access line as cat_004.
+- Catania now has five trees: intro, question texts and FAQ counts updated in English and in the kept Italian overlay, with the new tree's Italian entry.
+- Lancaster's black poplar (lan_001): the reader's two further trunk photographs published through `reader_extras.py`.
+- No open reports, note checks, feedback or tips. Every other waiting lead in _sightings.json is our own (`mine`), never auto-published.
+- qa source checks clean, preflight 0 problems, i18ncheck clean.
+
 ## 2026-11-29 session: a note that doubts a tree now starts an investigation
 
 - **New**: `scripts/note_checks.py` reads every reader's note for doubt (wrong trunk, wrong place, dead, another species, a wrong fact, "not special") in seven languages. A doubting note wakes the reader judge (reader_poll.py), which handles it like a report (BRIEF_READER_JUDGE.md "Notes that doubt a tree"); open over 24 hours rings in reader_backlog.py and so health.py. Ledger data/note-checks.json (codes and our summary only). Tests: scripts/test_note_checks.py. "Not special" alone never removes a tree: two signals, or one plus a photo of a small tree, and it is scored again.

@@ -2,11 +2,11 @@
   "city": "Catania",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Catania's four monumental trees sit within a few minutes of each other on Via Etnea. Villa Bellini, the city's main public garden, holds a fig with a trunk fourteen metres round and a pair of individually registered bunya pines from Australia, all three free to see any day of the year. A short walk further up Via Etnea, a dragon tree from the Canary Islands stands behind the ticket desk of the university's botanical garden, sharing its staircase with a second, unregistered dragon tree.",
+  "intro": "Catania's five big trees sit within a few minutes of each other on Via Etnea. Villa Bellini, the city's main public garden, holds a fig with a trunk fourteen metres round and a pair of individually registered bunya pines from Australia, all three free to see any day of the year. A short walk further up Via Etnea, a dragon tree from the Canary Islands stands behind the ticket desk of the university's botanical garden, and a reader found a many-armed dracaena a few dozen metres from it.",
   "meta_description": "Catania's monumental trees: a giant fig in Villa Bellini, twin Australian bunya pines, and a Canary Islands dragon tree on Via Etnea.",
-  "question_meta": "Catania's oldest dated tree is the Moreton Bay fig of Villa Bellini, said to have been planted around 1860. Where it stands, plus three more.",
-  "question_answer": "Catania's oldest tree with a claimed planting date is the Moreton Bay fig in Villa Bellini, which one source dates to 1860 and a second, independent registry puts nearer 146 years old; neither figure has been withdrawn, so this page states both rather than picking one. The other three trees here carry no age at all: two bunya pines in the same garden and a dragon tree in the university's botanical garden have never been dated by any source, which is normal for their species and stated plainly rather than guessed.",
-  "question_context": "Every tree on this page comes from Italy's national register of monumental trees, cross-checked against the independent Italian tree registry RAMI and, where it exists, local coverage. The national register gives girth and a surveyed position and rarely an age, which is why three of these four entries carry none, and its height figures for both bunya pines do not match RAMI's own measurements, a discrepancy each tree's own story states rather than silently resolves. Three of the four stand in Villa Bellini, Catania's main public garden, free and open daily; the fourth, a dragon tree, stands a few minutes further up Via Etnea inside the university's botanical garden, which charges a small entry fee and closes on Sundays, stated honestly in that tree's own access line. One further register candidate was checked and left off: a second large fig at Villa San Saverio, on the grounds of a university residential college with a controlled reception desk and no evidence of public access, kept as a lead rather than published.",
+  "question_meta": "Catania's oldest dated tree is the Moreton Bay fig of Villa Bellini, said to have been planted around 1860. Where it stands, plus four more.",
+  "question_answer": "Catania's oldest tree with a claimed planting date is the Moreton Bay fig in Villa Bellini, which one source dates to 1860 and a second, independent registry puts nearer 146 years old; neither figure has been withdrawn, so this page states both rather than picking one. The other four trees here carry no age at all: two bunya pines in the same garden and two dracaenas in the university's botanical garden have never been dated by any source, which is normal for their species and stated plainly rather than guessed.",
+  "question_context": "Four trees on this page come from Italy's national register of monumental trees, cross-checked against the independent Italian tree registry RAMI and, where it exists, local coverage; the fifth, a dracaena in the botanical garden, was found and photographed by a reader. The national register gives girth and a surveyed position and rarely an age, which is why three of those four entries carry none, and its height figures for both bunya pines do not match RAMI's own measurements, a discrepancy each tree's own story states rather than silently resolves. Three stand in Villa Bellini, Catania's main public garden, free and open daily; the other two, the registered dragon tree and the reader's dracaena, stand a few minutes further up Via Etnea inside the university's botanical garden, which charges a small entry fee and closes on Sundays, stated honestly in each tree's own access line. One further register candidate was checked and left off: a second large fig at Villa San Saverio, on the grounds of a university residential college with a controlled reception desk and no evidence of public access, kept as a lead rather than published.",
   "faq": [
     {
       "q": "What is the oldest tree in Catania?",
@@ -14,11 +14,11 @@
     },
     {
       "q": "Are Catania's monumental trees free to visit?",
-      "a": "Three of the four are. Villa Bellini, home to the fig and both bunya pines, is a free public park open daily. The dragon tree stands inside the university's botanical garden, which charges a small entry fee and closes on Sundays."
+      "a": "Three of the five are. Villa Bellini, home to the fig and both bunya pines, is a free public park open daily. The dragon tree and the many-armed dracaena stand inside the university's botanical garden, which charges a small entry fee and closes on Sundays."
     },
     {
       "q": "Can I see them all in one walk?",
-      "a": "Yes. All four stand within about a kilometre of each other on or just off Via Etnea, roughly a fifteen to twenty minute walk end to end from Catania Centrale station."
+      "a": "Yes. All five stand within about a kilometre of each other on or just off Via Etnea, roughly a fifteen to twenty minute walk end to end from Catania Centrale station."
     },
     {
       "q": "What is the biggest tree in Catania?",
@@ -195,6 +195,49 @@
       "paid_entry": true,
       "girth_cm": 200,
       "how_to_recognise": "You can recognise it by its pale grey trunk forking into a flat crown of stiff blue-green rosettes, flanking the botanical garden's marble staircase. It stands beside an identical dragon tree on the opposite side of the steps."
+    },
+    {
+      "id": "cat_005",
+      "name": "The Many-Armed Dracaena of the Orto Botanico",
+      "species": "Dracaena (Dracaena sp.)",
+      "location": {
+        "address": "Orto Botanico di Catania, Via Etnea 397, Catania",
+        "latitude": 37.51575,
+        "longitude": 15.0839166666667,
+        "neighbourhood": "Via Etnea"
+      },
+      "story": "A reader walking through Catania's botanical garden stopped at this tree and sent us its photograph, and it is easy to see why. It stands in a planted bed a few dozen metres from the garden's registered dragon tree, and it is a very different shape of tree.\n\nWhere the dragon tree by the staircase forks into a few thick arms under stiff upright rosettes, this one keeps on dividing. From a short, flared trunk rising out of the bed, dozens of slender grey-brown limbs twist and curve upwards and outwards, each ending in a loose tuft of long, narrow leaves that hang down like mops. Together they make a domed crown far wider than the trunk is tall, and the light comes through it in pieces. In the reader's photograph a visitor sitting on a bench beside the path looks small underneath it.\n\nIt is a dracaena, we think, but not the Canary Islands dragon tree, since the drooping leaves point to another species of the genus. The garden's own label stands in the bed at its foot. If you read it, tell us what it says, and if you know when it was planted, we would like to hear that too.\n\nWalk round the bed to the bench side and look up through the limbs.",
+      "verified_sources": [
+        "https://www.ortobotanicocatania.it/ (the University of Catania's botanical garden, Via Etnea 397, where the reader photographed it)"
+      ],
+      "access": "Paid entry to the Orto Botanico (University of Catania botanical garden): EUR3 full price, EUR2 reduced. Open Mon-Fri 9:00-19:00 (last entry 18:00), Sat 9:00-14:00 (last entry 13:00), closed Sundays and public holidays.",
+      "paid_entry": true,
+      "how_to_recognise": "In a planted bed beside a gravel path: a short flared trunk splitting into dozens of slender, twisting limbs, each ending in a drooping mop of long narrow leaves, with a garden label at its foot.",
+      "found_by_reader": {
+        "sighting_id": "1417b4ae-feee-4402-8984-f77598040819",
+        "date": "2026-11-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "1417b4ae-feee-4402-8984-f77598040819",
+        "date": "2026-11-29",
+        "note": "The coordinate the app sent with the photograph; how it was taken is not recorded, so not counted as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-29 reader judge: sent by a reader through the app on 2026-11-24 as a photograph of cat_004 (the registered Dracaena draco by the staircase); it shows another tree of the same garden, 34 m from cat_004's pin (verdict other_tree). Photograph viewed: the whole tree in a planted bed beside a gravel path: a short flared trunk splitting into dozens of slender twisting limbs, each ending in a drooping tuft of long narrow leaves, a garden label at its foot and a visitor on a bench to the right; daylight, colour. Species left at genus: slender sinuous limbs and pendulous narrow leaves do not fit D. draco; the page asks readers for the garden label. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cat_005-many-armed-dracaena-of-the-orto-botanico.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2522295d744f136f6da2420b",
+        "sighting_id": "1417b4ae-feee-4402-8984-f77598040819",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-29: the whole tree in a planted bed beside a gravel path: a short flared trunk splitting into dozens of slender twisting limbs, each ending in a drooping tuft of long narrow leaves, a garden label at its foot and a visitor on a bench to the right; daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }
