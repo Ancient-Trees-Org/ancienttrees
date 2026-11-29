@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 retry window: nothing shipped
+
+No product change. No stale claims, 0 READY leads. The "awaiting a writer" pile is stale research files: the id-collision warnings in `passcheck --pending` (e.g. bri_013) are the same tree already live under the same id. The one truly unpublished entry is a single Taiwan tree, under the six-candidate minimum. Own research is paused. The two open APP BUG rows are as in the entry below (his yes, or a visual check).
+
 ## 2026-11-29 22:26 UTC night run (short window)
 
 Nothing changed in the product. Rung 1: no reader backlog. Rung 2: two open APP rows in data/code-audit.json, both Android: the draft-on-account row (needs a server table for unsent trees, a new personal-data table, so Hidde's yes) and the species-empty message sitting under the tab bar (visible layout, needs an emulator to check, not done). Web error orange: one `disabledUntilTimestamp` TypeError, one type, under the threshold. Rung 5: the enrichment pass on New Orleans, Cyprus and Venice (10 trees) closed nothing (no per-tree register record or measurement found; the Cyprus ministry PDF timed out), so its 18 gaps are recorded as dead ends for 90 days. For Hidde: the draft-on-account design for Android needs your yes on a new table.
