@@ -221,11 +221,11 @@
       "age_max": null,
       "location": {
         "address": "Jephson Gardens, Newbold Terrace / The Parade, Royal Leamington Spa (path from the Aviary towards Willes Road)",
-        "latitude": 52.28881,
-        "longitude": -1.52929,
+        "latitude": 52.288951,
+        "longitude": -1.529003,
         "neighbourhood": "Sydenham"
       },
-      "story": "The council says the largest sweet gum in Warwickshire grows on the path from the Aviary towards Willes Road in Jephson Gardens. Several big sweet gums stand in the gardens; this is the stretch to look along.\n\nLiquidambar styraciflua comes from the south-east of the United States. Its star-shaped leaves have five to seven pointed lobes and are easy to take for a maple's, until you notice they grow one at a time along the shoot instead of in pairs. The name comes from its resinous sap, which people in the American South once chewed like gum, according to the council's record.\n\nAutumn is its season. The gardens' tree walk leaflet names the sweet gum and the sugar maple for the deep reds of autumn here, set against the oranges of the swamp cypresses and the yellows of the black walnut and the Caucasian wingnut. In winter the bare branches keep their spiky round seed balls.\n\nWe have no measurement of the trunk yet and no planting date, so the county title is the council's word rather than ours. The leaflet's map marks two sweet gums close together on this path, and we cannot yet tell from it which is the big one, so the pin sits between them.",
+      "story": "The council says the largest sweet gum in Warwickshire grows on the path from the Aviary towards Willes Road in Jephson Gardens. Several big sweet gums stand in the gardens; this is the stretch to look along.\n\nLiquidambar styraciflua comes from the south-east of the United States. Its star-shaped leaves have five to seven pointed lobes and are easy to take for a maple's, until you notice they grow one at a time along the shoot instead of in pairs. The name comes from its resinous sap, which people in the American South once chewed like gum, according to the council's record.\n\nAutumn is its season. The gardens' tree walk leaflet names the sweet gum and the sugar maple for the deep reds of autumn here, set against the oranges of the swamp cypresses and the yellows of the black walnut and the Caucasian wingnut. In winter the bare branches keep their spiky round seed balls.\n\nWe have no measurement of the trunk yet and no planting date, so the county title is the council's word rather than ours. The leaflet's map marks two sweet gums close together on this path, and we cannot yet tell from it which is the big one. The photograph here is a reader's, of the one they stood under.",
       "how_to_recognise": "On the path from the Aviary towards Willes Road, about 65 metres east of the Aviary: a broad tree with star-shaped leaves, deep red in autumn, spiky seed balls in winter.",
       "verified_sources": [
         "https://www.warwickdc.gov.uk/directory_record/17423/sweet_gum",
@@ -235,17 +235,26 @@
       "access": "Free, in Jephson Gardens, a public park run by the council; entrances on Newbold Terrace and The Parade.",
       "verify_notes": "Council record: several larger sweet gums in Jephson Gardens; the largest in Warwickshire is \"along the path from the Aviary towards Willes Road\" (superlative is the council's own, no measurement given; no Tree Register or champion listing found, TROBI not searched directly). Leaflet number 66 appears at several points; two marks about 7 m apart lie roughly 65 m east of the Aviary on that path (52.2888, -1.5293); I cannot tell from the map which is the largest, so the pin is the pair midpoint and the entry is one point. A third mark near 52.2893, -1.5288 is also on the east side. Leaflet says Sweet Gum and Sugar Maple give the deep reds of autumn colour in the gardens (best_time candidate: autumn colour, October to early November). No girth, height, age. Alive: listed 2024; flagged. Pin read off the numbered species map in the 2024 tree-walk leaflet (Royal Leamington Spa Town Council, Leamington in Bloom, Warwick District Council), calibrated against OSM/Commons positions of the Hitchman Fountain, Willes Obelisk, Jephson Memorial, Davis Clock Tower and Aviary (residual 3 to 8 m); expect 10 to 20 m error. Approximate, not a GPS fix. 2026-11-22: pointed to these council records by a reader, the Leamington ambassador.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lsp_005-the-sweet-gum-on-the-aviary-path.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_c571dc455621f9521a0fc1f6",
+        "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: the tall forked tree beside the path with benches in Jephson Gardens, late red leaves still at the tips of its crown; sent for this tree from 25 m Species seen: upright crown with small deep-red leaves lingering at the shoot tips in late November, furrowed grey trunk: fits sweet gum. Fits the description: a broad, tall tree standing on a park path with benches, deep red leaves in autumn, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "council tree walk leaflet map",
-        "date": "2026-11-22",
-        "note": "Read off the numbered species map in the 2024 Jephson Gardens tree walk leaflet, calibrated against five landmarks; about 10 to 20 m."
+        "kind": "reader GPS fix",
+        "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",
+        "moved_m": 25,
+        "date": "2026-11-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     }
   ]

@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: first photograph of the Leamington sweet gum
+
+- **Product**: The Sweet Gum on the Aviary Path (leamington-spa/lsp_005) has its first photograph, a reader's from the app. It shows a tall forked tree on the path with benches and late red leaves at the tips of its crown. The pin moved 25 m to the reader's GPS fix and is now confirmed. The photo is filed under November.
+- No open reports, note checks, feedback or tips. No extra photographs to sheet. The 37 leads still marked `lead` in data/leads/_sightings.json all come from our own accounts (`mine`, data/our-accounts.json), so this run left them alone.
+
 ## 2026-11-29 reader judge: Scarborough chestnut placed in its woodland
 
 - **Product**: the East Ayton Chestnut (scarborough/sca_002) now says it stands in the woodland beside Seavegate, close to the road. That comes from the reader's mail reply (feedback 1864) and is in the story, access line and recognition line. The pin stays the reader's own approximate spot.
