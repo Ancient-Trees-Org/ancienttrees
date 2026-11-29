@@ -1,0 +1,228 @@
+{
+ "_note": "Readers' notes that doubt one of our trees, each an investigation (scripts/note_checks.py, Hidde 2026-11-29). Codes and our own summary, never the reader's words.",
+ "checks": {
+  "p_2b760ccfef19d83856c999e0|bcn_035": {
+   "tree_id": "bcn_035",
+   "city": "barcelona",
+   "kinds": [
+    "wrong_tree",
+    "not_special"
+   ],
+   "updated_at": "2026-11-28T14:30:57.988364+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Pin moved 29 m towards the Cascada on the same reader's report; their slimmer photo held as another trunk. One not-special signal, and it was about the other trunk: holds.",
+   "closed": "2026-11-29"
+  },
+  "p_2b760ccfef19d83856c999e0|bcn_013": {
+   "tree_id": "bcn_013",
+   "city": "barcelona",
+   "kinds": [
+    "not_special"
+   ],
+   "updated_at": "2026-11-28T13:57:21.195238+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "One not-special signal, the note itself says worth a look in the park; no other signal on the tree.",
+   "closed": "2026-11-29"
+  },
+  "p_2b760ccfef19d83856c999e0|bcn_037": {
+   "tree_id": "bcn_037",
+   "city": "barcelona",
+   "kinds": [
+    "wrong_tree",
+    "not_special"
+   ],
+   "updated_at": "2026-11-28T13:38:16.869498+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Pin is the register's and a reader photographed the roped tree there; the bandstand wording came off and the story names the lookalike by the bandstand. One not-special signal: holds.",
+   "closed": "2026-11-29"
+  },
+  "p_2b760ccfef19d83856c999e0|bcn_010": {
+   "tree_id": "bcn_010",
+   "city": "barcelona",
+   "kinds": [
+    "not_special"
+   ],
+   "updated_at": "2026-11-28T11:33:51.127692+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "One not-special signal; the note confirms the place by the railings.",
+   "closed": "2026-11-29"
+  },
+  "p_86871a29a30bc55c14deb2b6|ams_041": {
+   "tree_id": "ams_041",
+   "city": "amsterdam",
+   "kinds": [
+    "fact"
+   ],
+   "updated_at": "2026-11-24T19:29:24.033+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Story and age in English and Dutch now give both datings: the city's 1930 and the 1880s the reader found in the national register, as theirs.",
+   "closed": "2026-11-29"
+  },
+  "p_2d57f02847d77aa9cc40c5a1|thm_001": {
+   "tree_id": "thm_001",
+   "city": "thalmassing",
+   "kinds": [
+    "species"
+   ],
+   "updated_at": "2026-11-23T10:55:57+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "The note describes the Varese cedar we already map; it belongs there, not to this oak. Not on the hide list, so it stays; asked Hidde whether such notes may be hidden.",
+   "closed": "2026-11-29"
+  },
+  "p_60ec57a96e4f27d4f6d47a15|shf_002": {
+   "tree_id": "shf_002",
+   "city": "sheffield",
+   "kinds": [
+    "not_special"
+   ],
+   "updated_at": "2026-11-22T11:40:16+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "The story already rests on the felling campaign, not on size; one signal.",
+   "closed": "2026-11-29"
+  },
+  "p_7b2115b8e39fa3b6538f86e3|bri_015": {
+   "tree_id": "bri_015",
+   "city": "bristol",
+   "kinds": [
+    "wrong_place"
+   ],
+   "updated_at": "2026-11-21T15:02:29+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Their grid reference lands 12 m from our pin and the railings match; 'pine' is a slip for the cypress.",
+   "closed": "2026-11-29"
+  },
+  "p_714876059090ad3b784afcfe|stb_010": {
+   "tree_id": "stb_010",
+   "city": "setubal",
+   "kinds": [
+    "species"
+   ],
+   "updated_at": "2026-11-18T07:45:25+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "ICNF register KNJ1/529 names Schinus molle and the photograph shows the weeping habit: Peruvian pepper stays.",
+   "closed": "2026-11-29"
+  },
+  "p_ab278ce80265f029bed5a17a|lon_021": {
+   "tree_id": "lon_021",
+   "city": "london",
+   "kinds": [
+    "wrong_tree"
+   ],
+   "updated_at": "2026-11-17T11:08:13+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Recognition line added (the only pagoda tree in the gardens, cream flower in August, not the planes); pin still approximate.",
+   "closed": "2026-11-29"
+  },
+  "p_43296b4149990a775a24a4a6|mex_006": {
+   "tree_id": "mex_006",
+   "city": "mexico-city",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-11-17T02:36:17+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "The note is about El Sargento in Chapultepec; the story already says so and that this tree is alive (2025 register).",
+   "closed": "2026-11-29"
+  },
+  "p_dc0896ccc090a0d74571d474|stb_010": {
+   "tree_id": "stb_010",
+   "city": "setubal",
+   "kinds": [
+    "wrong_place"
+   ],
+   "updated_at": "2026-11-16T15:07:59+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their photograph's GPS is 13 m from our pin, so the pin stays; the address now names the Parque Infantil 1.º de Maio too.",
+   "closed": "2026-11-29"
+  },
+  "p_7b2115b8e39fa3b6538f86e3|bri_003": {
+   "tree_id": "bri_003",
+   "city": "bristol",
+   "kinds": [
+    "wrong_place"
+   ],
+   "updated_at": "2026-11-16T14:39:15+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Pin moved to the Bristol Tree Forum grid reference on 2026-11-16.",
+   "closed": "2026-11-29"
+  },
+  "p_7b2115b8e39fa3b6538f86e3|bri_017": {
+   "tree_id": "bri_017",
+   "city": "bristol",
+   "kinds": [
+    "wrong_place"
+   ],
+   "updated_at": "2026-11-16T14:12:59+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Pin moved to the Bristol Tree Forum grid reference on 2026-11-16.",
+   "closed": "2026-11-29"
+  },
+  "p_1eb12dc79856c2f3c36b83bd|oly_003": {
+   "tree_id": "oly_003",
+   "city": "olympic-national-park",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-11-16T13:17:55+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No account after July 2025 confirms a fall; the story states the report as unconfirmed and the tree leaves on a second account or a photo.",
+   "closed": "2026-11-29"
+  },
+  "p_c35c044ba2fb9ea5470abeae|bil_002": {
+   "tree_id": "bil_002",
+   "city": "bilbao",
+   "kinds": [
+    "fact"
+   ],
+   "updated_at": "2026-11-16T11:06:57+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Reader's 2 m diameter on the page beside the website's 3 m; the derived girth removed (2026-11-16).",
+   "closed": "2026-11-29"
+  },
+  "p_53b5a350aca5fce36f859ffc|ist_013": {
+   "tree_id": "ist_013",
+   "city": "istanbul",
+   "kinds": [
+    "fact"
+   ],
+   "updated_at": "2026-11-14T08:53:34+00:00",
+   "flagged": "2026-11-29T09:21:52",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "The register's own figures disagree; the story says so and gives the reader's doubt (2026-11-16).",
+   "closed": "2026-11-29"
+  }
+ }
+}

@@ -1249,9 +1249,9 @@
       "id": "ams_041",
       "name": "The Canadian Poplar of Entrepothof",
       "species": "Canadian Poplar (Populus x canadensis)",
-      "age_estimate": "about 96 years, planted 1930",
+      "age_estimate": "about 96 years by the city's planting date of 1930, or about 140 by the 1880s dating a reader found in the national register",
       "age_min": 96,
-      "age_max": 96,
+      "age_max": 146,
       "age_basis": "source",
       "location": {
         "address": "Waterside path by Entrepothof, 1019 DJ Amsterdam",
@@ -1259,7 +1259,7 @@
         "longitude": 4.93561666666667,
         "neighbourhood": "Oostelijk Havengebied, Amsterdam-Oost"
       },
-      "story": "In 1930 the city planted a Canadian poplar here, beside the water in Amsterdam's old eastern harbour district. The quays have since been rebuilt as housing, apartment blocks now stand all around it, and the poplar is still here. A reader sent us its photograph from the path along the water.\n\nThe city's own register of special trees lists it with a trunk 585 centimetres round and a crown fifteen to twenty metres across, and marks it as one of its champion trees. The reader gives it 96 years, which agrees with the register's planting date.\n\nCanadian poplars are hybrids of the European and the American black poplar. The Netherlands planted them widely along roads, dikes and canals because they grow fast and give shade and timber quickly, and a poplar planted for that is rarely left to grow old in a city.\n\nIn the reader's November photograph the tree is bare, and that shows what its age has done. Several heavy stems climb from one base on a green bank and lean out over the path, then split into a wide net of grey branches that reaches higher than the balconies beside it. Ivy climbs the foot of the trunk.\n\nWalk the path along the water past it, then turn and look back up from the steps in the bank.",
+      "story": "Amsterdam's tree map says the city planted this Canadian poplar in 1930, beside the water in the old eastern harbour district. A reader points out that the national register of monumental trees dates it to between 1880 and 1890, so it may be older than the harbour basins around it. The quays have since been rebuilt as housing, apartment blocks now stand all around it, and the poplar is still here. Its photograph came from another reader, on the path along the water.\n\nThe city's own register of special trees lists it with a trunk 585 centimetres round and a crown fifteen to twenty metres across, and marks it as one of its champion trees. The reader who photographed it gives it 96 years, as the city does.\n\nCanadian poplars are hybrids of the European and the American black poplar. The Netherlands planted them widely along roads, dikes and canals because they grow fast and give shade and timber quickly, and a poplar planted for that is rarely left to grow old in a city.\n\nIn the reader's November photograph the tree is bare, and that shows what its age has done. Several heavy stems climb from one base on a green bank and lean out over the path, then split into a wide net of grey branches that reaches higher than the balconies beside it.\n\nWalk the path along the water past it, then turn and look back up from the steps in the bank.",
       "verified_sources": [
         "https://maps.amsterdam.nl/bomen_bijzonder/ (Bijzondere Bomen, Gemeente Amsterdam, no. 486309: Canadese populier, plantjaar 1930, stamomtrek 585 cm, kroondiameter 15 - 20 m, kampioenboom, owner Gemeente; 25 m from the reader's photograph)"
       ],
@@ -1298,7 +1298,7 @@
         "sighting_id": "ca3121a2-a7d7-4193-91d8-1aa8d9838b9f",
         "date": "2026-11-24"
       },
-      "verify_notes": "2026-11-24 reader judge: sent by a reader through the app. Photograph viewed: the whole bare poplar in November, several heavy grey stems leaning from one base on a green bank with steps, beside a brick waterside path between apartment blocks, daylight, colour. The reader's own figures: name 'Canadian Poplar in Amsterdam', species 'Canadian Poplar', age '96 years', note 'Age and height'. Register no. 486309 (city of Amsterdam, special trees) gives planting year 1930, girth 585 cm and the champion flag; the reader's age agrees. Published under the closed list (Hidde, 2026-11-17)."
+      "verify_notes": "2026-11-24 reader judge: sent by a reader through the app. Photograph viewed: the whole bare poplar in November, several heavy grey stems leaning from one base on a green bank with steps, beside a brick waterside path between apartment blocks, daylight, colour. The reader's own figures: name 'Canadian Poplar in Amsterdam', species 'Canadian Poplar', age '96 years', note 'Age and height'. Register no. 486309 (city of Amsterdam, special trees) gives planting year 1930, girth 585 cm and the champion flag; the reader's age agrees. Published under the closed list (Hidde, 2026-11-17). 2026-11-29 note check: a reader's tree note says the Landelijk Register Monumentale Bomen dates the tree 1880 to 1890, against the city's 1930; both now on the page, the national dating as the reader's word."
     }
   ],
   "oldest_tree_id": "ams_001",

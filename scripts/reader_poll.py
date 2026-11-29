@@ -76,6 +76,13 @@ def main():
         # follow-up words came (Hidde, 2026-11-17: like the readers' trees).
         n += len(get("/rest/v1/tree_reports?select=id&outcome=is.null"
                      "&or=(created_at.gte.%s,detail_at.gte.%s)" % (since, since), key))
+        # A note that doubts one of our trees (wrong trunk, wrong place, dead,
+        # a fact) is investigated like a report (Hidde, 2026-11-29: "een mooie
+        # trigger om automatisch onderzoek te starten"; scripts/note_checks.py).
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import note_checks
+        notes = get("/rest/v1/tree_notes?select=body&hidden=eq.false&updated_at=gte." + since, key)
+        n += len([r for r in notes if note_checks.kinds(r.get("body"))])
     except Exception as e:  # noqa: BLE001
         # Any doubt starts the run (claude_gate.py's rule): a quiet failure
         # here would leave readers waiting for the knock again.

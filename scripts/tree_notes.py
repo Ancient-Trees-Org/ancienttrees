@@ -118,6 +118,14 @@ def new():
     for k, r in fresh:
         name, city = names.get(r["tree_id"], (r["tree_id"], "?"))
         flag = " HIDDEN" if r.get("hidden") else ""
+        try:
+            import note_checks
+            doubt = note_checks.kinds(r.get("body"))
+            if doubt:
+                # Investigated by the reader judge (note_checks.py --open).
+                flag += "  DOUBTS THE TREE: " + ",".join(doubt)
+        except Exception:  # noqa: BLE001
+            pass
         print(f"\n  {k}  {r['updated_at'][:10]}  {name} ({city}){flag}")
         print("    " + (r["body"] or "").replace("\n", "\n    "))
     return 0

@@ -436,7 +436,7 @@
       "age_min": 90,
       "age_max": 115,
       "location": {
-        "address": "Jardim de Palhais, Sao Sebastiao, 2900 Setubal",
+        "address": "Jardim de Palhais (signed as the Parque Infantil 1.º de Maio, a visitor tells us), Sao Sebastiao, 2900 Setubal",
         "latitude": 38.5249,
         "longitude": -8.8858,
         "neighbourhood": "Sao Sebastiao"
@@ -480,7 +480,7 @@
         "url": null
       },
       "height_m": 13.5,
-      "verify_notes": "Register number and height from Arvoredo de Interesse Público (ICNF) no. KNJ1/529 (data/registers/portugal-icnf.json), matched on our pin at 0 m (register_match.py, 2026-10-12)."
+      "verify_notes": "Register number and height from Arvoredo de Interesse Público (ICNF) no. KNJ1/529 (data/registers/portugal-icnf.json), matched on our pin at 0 m (register_match.py, 2026-10-12). 2026-11-29 note checks: a reader asked whether it is a Peruvian or a Brazilian pepper; the ICNF register (KNJ1/529) names Schinus molle and the photograph shows the weeping habit, so the name stays. Another reader says the garden is the Parque Infantil 1.º de Maio; their photograph's GPS stands 13 m from our pin, so the pin stays and the address names both."
     }
   ]
 }

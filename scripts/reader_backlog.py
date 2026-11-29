@@ -12,7 +12,9 @@ Counted, each only when older than MAX_HOURS:
     tips without a photograph);
   - readers' leads still `lead` without a hold (scripts/fetch_waiting_photos.py);
   - reports in tree_reports with no outcome;
-  - feedback with no ledger row (scripts/feedback.py).
+  - feedback with no ledger row (scripts/feedback.py);
+  - readers' notes that doubt a tree, still open in data/note-checks.json
+    (scripts/note_checks.py, Hidde 2026-11-29).
 Items that wait on purpose are not counted: a `needs_hidde` or `doubt` row is
 already in front of him.
 
@@ -47,6 +49,13 @@ def late():
                 out.append("reader lead waiting: %s (seen %s)" % ((l.get("sighting_id") or "?")[:12], l.get("seen")))
     except Exception as e:  # noqa: BLE001
         out.append("leads unreadable (%s)" % str(e)[:60])
+    try:
+        import note_checks
+        for k, v in note_checks.late(MAX_HOURS):
+            out.append("note doubting a tree, not investigated: %s (%s, flagged %s)"
+                       % (v["tree_id"], ",".join(v["kinds"]), v["flagged"][:10]))
+    except Exception as e:  # noqa: BLE001
+        out.append("note checks unreadable (%s)" % str(e)[:60])
     key = os.environ.get("SUPABASE_SERVICE_KEY")
     if not key:
         try:

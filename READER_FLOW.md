@@ -52,7 +52,7 @@ First drawn 2026-11-17; kept on Hidde's word 2026-11-19 ("Zou je die er ook bij 
 | A new tree | app, website | reader judge | Live, or held with a reason from the closed list; the matching mail (see the mail table above) | A real doubt (can it be seen from the street?) |
 | Words typed with a tree | app, website | reader judge | Their note under the tree, with their profile name | Never |
 | Photo of a tree we have | app, website | live directly, then the reader judge | In the photo strip at once; the judge picks the lead photo and moves an approximate pin to its GPS | Never |
-| A note on a tree | app, website | live directly, then the night run | Public at once; only abuse or another person's name is hidden | Never |
+| A note on a tree | app, website | live directly, then the night run; a note that doubts the tree goes to the reader judge (note_checks.py, 2026-11-29) | Public at once; only abuse or another person's name is hidden; a doubt (wrong trunk, place, dead, species, fact, not special) is investigated like a report | Never |
 | Report: dead, wrong pin, which tree, duplicate | app, website | reader judge | Checked and fixed; a report without their own words gets the standard thank-you | Their own words need a reply, or the judge cannot close it |
 | Worth-it vote | app, website | live directly | Counted on the tree | Never |
 | Ambassador request | app, website | reader judge, digest | Mail with the questions and the badge, automatically; the digest names who was added | Never (a daily line, no action) |
