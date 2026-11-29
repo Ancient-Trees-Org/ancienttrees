@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: an Ottawa sugar maple sent as a poster, held until the sender's own photos come
+
+Nothing for the product changed this run. One reader tree was waiting: tip 1885, the "Bruce Pit Giant", a sugar maple in Bruce Pit (NCC Greenbelt), Ottawa. What came through is not a photograph. It is a designed poster with a title, quick facts (age 220 to 280, girth 381 cm), a timeline, a map giving 45.322434, -75.798856, and a recommendation to the NCC. Its layout and text read as AI-made, and its tree pictures may be too. No register entry and no article stands nearby. I held it as `doubt_photo` and put the poster's coordinate on the lead. Neither standard mail fits: the doubt_photo text says "screenshot", and the bad_frame text asks for facts the poster already claims. So no automatic mail went out. No reports or note checks were open. The other `status: lead` rows without a hold are still our own (`mine`) photos.
+- **For Hidde:** drafts/reply-reader-1885-2026-11-29.md asks the sender whether they took the pictures and, if so, for the original photos. If they send them, the tree goes live at their spot.
+
 ## 2026-11-29 reader judge: two empty mail replies from the Scarborough reader
 
 Nothing for the product changed this run. No photographs, waiting leads, reports, note checks or tips were open. The 37 `status: lead` rows in _sightings.json without a hold are our own photos (`mine`) or the Nara trees retired for lack of a source, so none of them is a reader waiting. The Scarborough reader sent two mail replies with no text (feedback 1883, 1884) on the evening he was asked to send his photos again. Any photos attached are only in the inbox, because reader_mail_replies.py files the text and skips attachments. I did not open the mailbox a second time (google_gate).

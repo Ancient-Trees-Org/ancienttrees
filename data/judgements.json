@@ -678,6 +678,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-1885",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "Sugar Maple",
+   "city": "Ottawa",
+   "species": null,
+   "photo": "p_3414892e94497caafccee2fa/652dfa1e-c0a0-4529-bf88-11a94c6aaf17.jpg",
+   "reader_note": "This tree is a powerful symbol of resilience, history, and the heritage of Canada's National Capital Region.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: the image is a designed poster (title, quick facts, timeline, map, a recommendation to the NCC) that reads as AI-made, not a camera photograph, so we cannot tell who took its tree pictures. Poster gives 45.322434, -75.798856 in Bruce Pit and a 381 cm girth; no register or article nearby. Draft for Hidde asks the sender for the original photos; with them it goes live at that spot.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

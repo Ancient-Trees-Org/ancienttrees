@@ -14386,6 +14386,35 @@
    "seen": "2026-11-29",
    "hold": "doubt_location",
    "judged": "2026-11-29"
+  },
+  {
+   "sighting_id": "tip-1885",
+   "user_id": "p_3414892e94497caafccee2fa",
+   "mine": false,
+   "name": "Sugar Maple",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "This tree is a powerful symbol of resilience, history, and the heritage of Canada's National Capital Region.",
+   "latitude": 45.322434,
+   "longitude": -75.798856,
+   "location_kind": "placed",
+   "near": "Ottawa",
+   "taken_month": null,
+   "photo": "p_3414892e94497caafccee2fa/652dfa1e-c0a0-4529-bf88-11a94c6aaf17.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "held",
+   "why": "2026-11-29, looked at: not a photograph but a designed poster ('The Bruce Pit Giant') with a title, quick facts (age 220-280, circumference 381 cm, height 'to be confirmed'), a timeline, a location map giving 45.322434, -75.798856 in Bruce Pit (NCC Greenbelt), Ottawa, and a recommendation to the NCC. Layout and text read as AI-made and its tree pictures may be too; we cannot tell who made them. No register entry within 100 m, no article within 300 m. Held until the sender's own photographs (drafts/reply-reader-1885-2026-11-29.md asks for the originals); with them it goes live at that coordinate, approximate, their girth stated as theirs, the poster's age and timeline left off.",
+   "seen": "2026-11-29",
+   "hold": "doubt_photo",
+   "judged": "2026-11-29"
   }
  ]
 }
