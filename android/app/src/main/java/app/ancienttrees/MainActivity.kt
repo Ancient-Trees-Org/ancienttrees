@@ -189,10 +189,17 @@ private fun rememberFix(on: Boolean): Here? {
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
         if (!on || lm == null) return@DisposableEffect onDispose { }
         val listener = LocationListener { l -> fix = Here(l.latitude, l.longitude) }
-        val providers = listOf(LocationManager.NETWORK_PROVIDER, LocationManager.GPS_PROVIDER).filter {
-            runCatching { lm.isProviderEnabled(it) }.getOrDefault(false)
+        // FUSED TOO, where the phone has it (Android 12+): with network location
+        // off and GPS slow indoors, the two old providers alone left a phone
+        // with location on and no fix, and the add flow opened on Dam square
+        // (report 2026-11-28). The passive provider's last fix counts as a start.
+        val wanted = buildList {
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) add(LocationManager.FUSED_PROVIDER)
+            add(LocationManager.NETWORK_PROVIDER)
+            add(LocationManager.GPS_PROVIDER)
         }
-        providers.mapNotNull { runCatching { lm.getLastKnownLocation(it) }.getOrNull() }
+        val providers = wanted.filter { runCatching { lm.isProviderEnabled(it) }.getOrDefault(false) }
+        (providers + LocationManager.PASSIVE_PROVIDER).mapNotNull { runCatching { lm.getLastKnownLocation(it) }.getOrNull() }
             .maxByOrNull { it.time }
             ?.let { fix = Here(it.latitude, it.longitude) }
         for (p in providers) {
@@ -502,6 +509,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     var granted by remember { mutableStateOf(locationGranted(context)) }
     var refused by remember { mutableStateOf(false) }
     var askedAt by remember { mutableLongStateOf(0L) }
+    // Asked from a button (the add flow's locate arrow): an answer Android gave
+    // without showing anything, after an earlier "Don't allow", opens the way to
+    // Settings instead of a button that does nothing (report 2026-11-28).
+    var askedFromButton by remember { mutableStateOf(false) }
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { result ->
         // The answer to the system's question, the moment it is given (ContentView's
         // locationManagerDidChangeAuthorization). Only an answer a person gave: after
@@ -516,6 +527,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         val activity = context as? Activity
         refused = !granted && activity != null &&
             !ActivityCompat.shouldShowRequestPermissionRationale(activity, Manifest.permission.ACCESS_FINE_LOCATION)
+        if (askedFromButton && !granted && !shown) recovering = true
+        askedFromButton = false
     }
     fun askLocation() {
         askedAt = System.currentTimeMillis()
@@ -1453,7 +1466,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         votes = votes,
                         counts = counts,
                         needsSignIn = { then -> pendingAfterSignIn = then; asking = true },
-                        askLocation = { if (!refused) askLocation() },
+                        askLocation = { if (refused) recovering = true else { askedFromButton = true; askLocation() } },
                         send = { job -> scope.launch { if (!job()) collectFailed = true else myTrees.load(force = true) } },
                         ticked = { id ->
                             // A new tick is a tree seen, the strongest kind; the ask waits two

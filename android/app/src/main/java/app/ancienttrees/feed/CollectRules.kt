@@ -12,6 +12,15 @@ import kotlin.math.atan2
 import kotlin.math.cos
 
 object CollectRules {
+    /**
+     * Whether the place step, opened before the phone had a fix (it then shows
+     * Dam square), moves to the person now: only while it is the step on
+     * screen, only once, and only when it was opened blind (a dropped pin or a
+     * known fix is never overruled). Report 2026-11-28, "the pin went to Amsterdam".
+     */
+    fun followFix(onPlaceStep: Boolean, openedBlind: Boolean, located: Boolean): Boolean =
+        onPlaceStep && openedBlind && located
+
     /** Where a coordinate came from (CollectSheet.Fix), written into the record. */
     enum class Fix(val note: String) {
         DEVICE("GPS, standing at the tree"),

@@ -204,6 +204,14 @@ fun CollectSheet(
     var fix by remember { mutableStateOf(Fix.DEVICE) }
     var taken by remember { mutableStateOf<Date?>(null) }
     var placing by remember { mutableStateOf<Here?>(null) }
+    // THE PIN WAITS FOR THE FIX (report 2026-11-28: "the pin went to Amsterdam"
+    // with location on). A camera shot can come back before the phone has a fix,
+    // above all when Android ended the app behind the camera, and then the place
+    // step opened on Dam square. Opened blind, it moves to you the moment the
+    // fix arrives (CollectRules.followFix), as Google Maps' "Add a missing
+    // place" opens on the blue dot.
+    var placedBlind by remember { mutableStateOf(false) }
+    var follow by remember { mutableIntStateOf(0) }
     var shot by remember { mutableStateOf<ByteArray?>(null) }
     var extras by remember { mutableStateOf<List<ByteArray>>(emptyList()) }
     // The month of each of extras, and whether the photo came off the library: a
@@ -219,6 +227,14 @@ fun CollectSheet(
     var pinReported by remember { mutableStateOf(false) }
     var reading by remember { mutableStateOf(false) }
     val known = start.knownTree?.let { catalogue.byId[it] }
+
+    LaunchedEffect(located, stage, origin) {
+        if (CollectRules.followFix(stage is Stage.Place, placedBlind, located)) {
+            placing = origin
+            placedBlind = false
+            follow++
+        }
+    }
 
     val here = at ?: origin
     val nothingNear = CollectRules.nearby(here.lat, here.lng, trees).isEmpty()
@@ -325,6 +341,7 @@ fun CollectSheet(
                 } else {
                     shot = image
                     placing = start.droppedAt ?: origin
+                    placedBlind = start.droppedAt == null && !located
                     stage = Stage.Place
                 }
             }
@@ -349,6 +366,7 @@ fun CollectSheet(
             settle(first, Here(lat, lng), r.fix)
         } else {
             placing = start.droppedAt ?: origin
+            placedBlind = start.droppedAt == null && !located
             stage = Stage.Place
         }
     }
@@ -462,7 +480,7 @@ fun CollectSheet(
             }
             launch.describe -> { at = origin; shot = null; startDraft(force = true) }
             launch.identify -> { at = origin; shot = stand; stage = Stage.Identify }
-            launch.place -> { placing = origin; stage = Stage.Place }
+            launch.place -> { placing = origin; placedBlind = !located; stage = Stage.Place }
             start.shotIn != null -> resolve(start.shotIn)
             start.pickedIn != null -> Collector.downsized(start.pickedIn.raw)?.let { picked(it, start.pickedIn, start.pickedMore, start.pickedMoreMonths) }
         }
@@ -549,6 +567,7 @@ fun CollectSheet(
                 )
                 Stage.Place -> PlaceStep(
                     start = placing ?: origin,
+                    follow = follow,
                     trees = trees,
                     onMove = { placing = it },
                     // Never asked is not refused: the first tap asks (RecentreButton.recentre).
@@ -757,6 +776,8 @@ private fun CloseRow(onClose: () -> Unit) {
 @Composable
 private fun PlaceStep(
     start: Here,
+    /** Raised when the map should go to [start] by itself (the fix arrived). */
+    follow: Int,
     trees: List<Tree>,
     onMove: (Here) -> Unit,
     /** True when the map may go to the person; false when it asked instead. */
@@ -779,7 +800,7 @@ private fun PlaceStep(
                 spanMetres = 400.0,
                 onMove = onMove,
                 modifier = Modifier.fillMaxSize(),
-                recentre = recentre,
+                recentre = recentre + follow,
             )
             // THE LOCATE ARROW, as every TreeMap on the iPhone carries it
             // (TreeMap.showsRecentre): trailing 12, and above the confirm button

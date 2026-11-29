@@ -81,4 +81,12 @@ class CollectRulesTest {
         assertFalse(CollectRules.isFar(lat, lng, m300))
         assertTrue(CollectRules.isFar(lat, lng, km1))
     }
+
+    // Report 2026-11-28: location on, the place step opened on Amsterdam.
+    @org.junit.Test fun aPlaceStepOpenedBeforeTheFixMovesToThePersonWhenItArrives() {
+        org.junit.Assert.assertTrue(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = true))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = false))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = false, located = true))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = false, openedBlind = true, located = true))
+    }
 }
