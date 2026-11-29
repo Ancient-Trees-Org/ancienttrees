@@ -692,7 +692,10 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
             }
             // THE NUMBER IN THE NAME'S OWN TYPE (Hidde, 2026-11-26: "de getallen
             // zijn belachelijk groot").
-            Text("$rank", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
+            // Equal-width digits, so every title starts on one line (the iPhone's
+            // .monospacedDigit(); Hidde on build 9, 2026-11-29: "not aligned").
+            Text("$rank", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
+                style = androidx.compose.ui.text.TextStyle(fontFeatureSettings = "tnum"))
             Column(verticalArrangement = Arrangement.spacedBy(2.dp), modifier = Modifier.weight(1f)) {
                 Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)
