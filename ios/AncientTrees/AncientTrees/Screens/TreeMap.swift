@@ -372,6 +372,11 @@ struct TreeMap: UIViewRepresentable {
         // point of staying on the map rather than opening a page.
         if let sel = selected, context.coordinator.centred != sel.id {
             context.coordinator.centred = sel.id
+            // A TAP ON A PIN ENDS AN EARLIER FLIGHT (build 45 walk 1: the first
+            // tap after launch still slid the map). The opening move or a search
+            // was still "deliberate" for four seconds, so the card's inset re-flew
+            // it instead of holding the map still.
+            context.coordinator.lastMove = nil
             // Centred at the zoom it already had, never zoomed in: Apple Maps
             // leaves the neighbours on screen so the next pin is one tap away
             // (recorded 2026-10-18). Only a map zoomed out past the city is

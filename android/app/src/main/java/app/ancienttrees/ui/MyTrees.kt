@@ -180,6 +180,11 @@ private fun MyTreesInner(
     val byTree = remember(catalogue) { catalogue.trees.associateBy { it.id } }
     val visited = if (shows) saves.collectedAt.entries.sortedByDescending { it.value }.mapNotNull { byTree[it.key] } else emptyList()
     val wishlist = if (shows) saves.heartedAt.entries.sortedByDescending { it.value }.mapNotNull { byTree[it.key] } else emptyList()
+    // The last tree of the chosen country taken off: back to All (iOS Collect.swift, build 45 walk 1).
+    LaunchedEffect(wishlist.map { it.id }, lane) {
+        val c = country
+        if (lane == TreesLane.WANT && c != null && wishlist.none { it.country == c }) country = null
+    }
 
     // nearestTree: the tree of ours a find of yours is placed by, worked out ONCE per find.
     // With how far off it stands, null when it is ours by id (CollectRules.placeLabel).

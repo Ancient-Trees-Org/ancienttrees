@@ -784,6 +784,11 @@ struct CollectView: View {
         .id(lane)
         // A country chosen on one lane means nothing on the other.
         .onChange(of: lane) { country = nil }
+        // The last tree of the chosen country taken off: back to All, not an
+        // empty lane while others remain (build 45 walk 1).
+        .onChange(of: wishlist.map(\.id)) {
+            if lane == .want, let c = country, !wishlist.contains(where: { $0.country == c }) { country = nil }
+        }
     }
 
     /// WANT TO VISIT, EMPTY: Discover's own empty row (the Discover design,

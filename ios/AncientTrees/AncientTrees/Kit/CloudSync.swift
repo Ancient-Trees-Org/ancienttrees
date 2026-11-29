@@ -56,6 +56,8 @@ public enum CloudSync {
         var pulled = 0
         for row in remoteSaves {
             guard let id = row["tree_id"] as? String else { continue }
+            // Taken off since launch: a read older than the deletion (Saved.unsaved).
+            if saved.unsaved.contains(id) { continue }
             if saved.entries[id] == nil { pulled += 1 }
             // Adopted even when this phone already holds the tree, because the
             // heart is the fact the row carries: somebody who hearts a tree on
@@ -70,6 +72,7 @@ public enum CloudSync {
         }
         for row in remoteVisited {
             guard let id = row["tree_id"] as? String else { continue }
+            if saved.unvisited.contains(id) { continue }
             let when = date(row["visited_at"]) ?? Date()
             if saved.entries[id]?.visitedAt == nil {
                 // favourite stays nil: a visit says nothing about the heart,

@@ -233,6 +233,7 @@ public final class Saved {
                                 favourite: true)
         }
         persist()
+        note(id)
         // ON only. Taking a heart off again is a correction, not a verb.
         if entries[id]?.favourite == true { Measure.event("tree_saved", ["tree": id]) }
         onMutate?(id, entries[id])
@@ -252,6 +253,7 @@ public final class Saved {
         entries[id] = Entry(treeId: id, visitedAt: date,
                             savedAt: existing?.savedAt ?? date, favourite: existing?.favourite ?? false)
         persist()
+        note(id)
         onMutate?(id, entries[id])
     }
 
@@ -276,6 +278,7 @@ public final class Saved {
                                 savedAt: existing?.savedAt ?? Date(), favourite: false)
         }
         persist()
+        note(id)
         if entries[id]?.visitedAt != nil { Measure.event("tree_visited", ["tree": id]) }
         onMutate?(id, entries[id])
     }
@@ -292,6 +295,20 @@ public final class Saved {
     /// deletes a row from the account, and this is not a deletion: the
     /// collection lives in the account and comes straight back on the next
     /// sign-in. Emptying a phone must never empty a person's account.
+    /// TAKEN OFF IN THIS RUN OF THE APP (build 45 walk 1, 2026-11-29: a tree
+    /// removed from Collected was collected again a minute later). A sync that
+    /// read the account just before the deletion reached it put the row back,
+    /// here and then on the server. What a person took off since launch is
+    /// remembered in memory only (never on the device, hard rule 11) and a
+    /// merge never brings it back; doing it again clears the mark.
+    public private(set) var unvisited: Set<String> = []
+    public private(set) var unsaved: Set<String> = []
+
+    private func note(_ id: String) {
+        if entries[id]?.visitedAt == nil { unvisited.insert(id) } else { unvisited.remove(id) }
+        if entries[id]?.favourite == true { unsaved.remove(id) } else { unsaved.insert(id) }
+    }
+
     public func forgetLocally() {
         entries = [:]
         persist()

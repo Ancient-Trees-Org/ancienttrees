@@ -401,6 +401,9 @@ fun TreeMapView(
             return@LaunchedEffect
         }
         holder.centred = sel.id
+        // A tap on a pin ends an earlier flight (iOS TreeMap, build 45 walk 1): the opening
+        // move or a search stayed "deliberate" for four seconds and the card's padding re-flew it.
+        holder.lastMove = null
         // Centred at the zoom it already had, never zoomed in (Apple Maps leaves
         // the neighbours on screen); only a map zoomed out past a city comes in.
         val zoom = maxOf(map.cameraPosition.zoom, zoomFor(20_000.0))
