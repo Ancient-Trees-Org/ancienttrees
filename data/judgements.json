@@ -516,6 +516,56 @@
    "agreed": null
   },
   {
+   "id": "lead:d73478fa-e39a-4757-8a48-45ec7674aa24",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "European Yew near Tandridge",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_ba6a3a3f5026fe44e85bb4d5/D73478FA-E39A-4757-8A48-45EC7674AA24.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big churchyard yew at All Saints', Warlingham, one of two ancient yews the Ancient Yew Group records there; live as warlingham/wrl_001 on the reader's GPS fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d73478fa-e39a-4757-8a48-45ec7674aa24",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Churchyard Yew of Warlingham",
+   "city": "Warlingham",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/d73478fa-e39a-4757-8a48-45ec7674aa24.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the churchyard yew at All Saints', Warlingham, its broad crown over the headstones in daylight and colour; lead photograph of warlingham/wrl_001, the tree this reader added.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

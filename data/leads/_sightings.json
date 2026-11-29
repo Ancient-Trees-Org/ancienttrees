@@ -14328,6 +14328,39 @@
    "seen": "2026-11-29",
    "judged": "2026-11-29",
    "published_as": "corigliano-d-otranto/cdo_001"
+  },
+  {
+   "sighting_id": "d73478fa-e39a-4757-8a48-45ec7674aa24",
+   "user_id": "p_ba6a3a3f5026fe44e85bb4d5",
+   "mine": false,
+   "name": "European Yew near Tandridge",
+   "unsure_among": null,
+   "species": "European Yew",
+   "age": "2400",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.3135166666667,
+   "longitude": -0.0560721666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_ba6a3a3f5026fe44e85bb4d5/D73478FA-E39A-4757-8A48-45EC7674AA24.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-11-29: a broad dark yew crown above old headstones and a gravel path, a red upright stem climbing through it, a holly at its foot, a crow overhead, late-afternoon daylight, colour. Taken at All Saints', Warlingham, where the Ancient Yew Group records two ancient yews. Live as warlingham/wrl_001 under the closed list.",
+   "seen": "2026-11-29",
+   "judged": "2026-11-29",
+   "published_as": "warlingham/wrl_001"
   }
  ]
 }

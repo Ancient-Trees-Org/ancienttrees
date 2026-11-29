@@ -1,0 +1,87 @@
+{
+  "city": "Warlingham",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Warlingham is a village on the North Downs at the southern edge of London, south of Croydon. Its parish church, All Saints', dates from the thirteenth century, and the Ancient Yew Group records two old male yews in its churchyard, one a hollow shell splitting in two, the other a tall column by the road. A reader sent us a photograph of one of them and puts it at 2,400 years old.",
+  "meta_description": "The old yews of All Saints' churchyard in Warlingham, Surrey: what the Ancient Yew Group records, a reader's photograph and how to find them.",
+  "question_meta": "Warlingham's oldest trees are the two ancient yews of All Saints' churchyard; a reader puts one at 2,400 years, an estimate and not a date.",
+  "question_answer": "Warlingham's oldest mapped tree is The Churchyard Yew of Warlingham, a European Yew (Taxus baccata) in the churchyard of All Saints' church. A reader puts it at about 2,400 years old; the Ancient Yew Group classes the churchyard's two yews as ancient without giving a date.",
+  "question_context": "All Saints' in Warlingham is a thirteenth-century church on the North Downs south of Croydon, and the Ancient Yew Group records two large male yews in its churchyard, both classed as ancient. The earliest mention it gives for them is an 1865 handbook for travellers in Surrey. The bigger grows south-east of the church: a hollow shell measured at 673 centimetres round at the ground in 1999, with a separate stem rising inside it and wires holding its branches in. In 2013 a second survey found it fragmenting and slowly splitting into two halves. The smaller stands close to the road west of the church, a solid, columnar trunk of 513 centimetres with one tall straight main branch. A reader photographed one of the two in November 2026 and puts it at about 2,400 years old with a girth of some six metres; those figures are theirs. Yews are notoriously hard to date, because a hollow trunk has lost the rings that would tell. The churchyard is free to walk in daylight.",
+  "hero_tree_id": "wrl_001",
+  "oldest_tree_id": "wrl_001",
+  "faq": [
+    {
+      "q": "How old are the Warlingham yews?",
+      "a": "Nobody has dated them. The Ancient Yew Group classes both as ancient, and a reader puts the one they photographed at about 2,400 years."
+    },
+    {
+      "q": "How big are they?",
+      "a": "The larger, south-east of the church, measured 673 centimetres round at the ground in 1999. The smaller, west of the church by the road, measured 513 centimetres just above the ground."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Yes. They stand in the parish churchyard of All Saints', free to walk in daylight."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wrl_001",
+      "name": "The Churchyard Yew of Warlingham",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 2,400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "All Saints' Church, Ward Lane, Warlingham, Surrey",
+        "latitude": 51.3135166666667,
+        "longitude": -0.0560721666666667,
+        "neighbourhood": "Warlingham"
+      },
+      "story": "A reader sent us this yew from the churchyard of All Saints' in Warlingham, a thirteenth-century church on the edge of the North Downs south of Croydon. They put the tree at 2,400 years old and its trunk at about six metres round. Those figures are theirs; nobody has dated it.\n\nWhat the record does say is that this churchyard holds two old yews, not one. The Ancient Yew Group lists both as ancient and both as male, and the earliest mention it gives for them is an 1865 handbook for travellers in Surrey. The bigger grows south-east of the church, a hollow shell 673 centimetres round at the ground, with a separate stem rising inside it and wires holding its branches in; a visit in 2013 found it slowly splitting into two halves. The smaller stands close to the road west of the church, a solid, columnar trunk of 513 centimetres with one tall straight main branch.\n\nThe reader's photograph shows a broad dark crown over the headstones, a red upright stem climbing through it and a holly growing at its foot. Which of the two it is, we would like a visitor to tell us.\n\nWalk all the way round the church to see both, and look into the hollow of the bigger one.",
+      "how_to_recognise": "In All Saints' churchyard: a broad dark yew crown over the old headstones beside the gravel path, a red upright stem climbing through it and a holly bush at its foot.",
+      "verified_sources": [
+        "https://www.ancient-yew.org/yew_tree_database/warlingham/ (Ancient Yew Group: All Saints, Warlingham, a 13th-century church; two large male yews, both ancient)",
+        "https://www.ancient-yew.org/yew_trees/warlingham-827/ (the larger, south-east of the church: a hollow shell, 673 cm at the ground; fragmenting, 2013)",
+        "https://www.ancient-yew.org/yew_trees/warlingham-826/ (the smaller, by the road west of the church: columnar, 513 cm at 15 cm)"
+      ],
+      "official_register": {
+        "name": "Ancient Yew Group database (Tim Hills 1999, Peter Norton 2013)",
+        "url": "https://www.ancient-yew.org/yew_tree_database/warlingham/"
+      },
+      "access": "Free. A parish churchyard, open in daylight.",
+      "location_site": {
+        "name": "All Saints' churchyard, Warlingham",
+        "radius_m": 40
+      },
+      "found_by_reader": {
+        "sighting_id": "d73478fa-e39a-4757-8a48-45ec7674aa24",
+        "date": "2026-11-29"
+      },
+      "verify_notes": "2026-11-29 reader judge: sent by a reader through the app (sighting d73478fa-e39a-4757-8a48-45ec7674aa24), named 'European Yew near Tandridge' (the app's guess of a place), species 'European Yew', age '2400', girth 600 cm, no note. Photograph viewed: a broad dark yew crown above old headstones and a gravel path, a red upright stem climbing through it, a holly at its foot, a crow overhead, late-afternoon daylight, colour. The photo's location falls on All Saints' church, Warlingham (OpenStreetMap), about 8 km north of our Tandridge Yew, so not that tree. The Ancient Yew Group records two ancient male yews here (ids 826, 827); the photograph does not settle which, so no girth_cm is set and the story asks. Age and the six-metre girth are the reader's. Published under the closed list (Hidde, 2026-11-17).",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d73478fa-e39a-4757-8a48-45ec7674aa24",
+        "moved_m": 0,
+        "date": "2026-11-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wrl_001-churchyard-yew-of-warlingham.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ba6a3a3f5026fe44e85bb4d5",
+        "sighting_id": "d73478fa-e39a-4757-8a48-45ec7674aa24",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); viewed and approved by the reader judge on 2026-11-29: a broad dark yew crown above old headstones and a gravel path, a red upright stem climbing through it, a holly at its foot, a crow overhead, late-afternoon daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}
