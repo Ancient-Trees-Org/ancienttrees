@@ -13368,11 +13368,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
+   "status": "published",
    "why": "Photograph viewed 2026-11-27: a big, deeply furrowed black poplar with a hollow high on its trunk, beside a dirt path on a raised bank through bare winter woodland, a cyclist standing at its foot for scale, overcast daylight, colour. Special enough to go live. Held only because the reader names it 'near Ulverston' while the pin they placed by hand is on New Quay Road, Aldcliffe, Lancaster (by the Lune estuary path), 25 km away across Morecambe Bay; the standard doubt_location mail asks where it stands (submission 1753). Their answer puts it live the same run.",
    "seen": "2026-11-27",
-   "hold": "doubt_location",
-   "judged": "2026-11-27"
+   "judged": "2026-11-29",
+   "published_as": "lancaster/lan_001"
   },
   {
    "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",

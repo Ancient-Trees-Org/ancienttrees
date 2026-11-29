@@ -182,6 +182,15 @@ def unsure_sightings():
     return out
 
 
+def app_named(name):
+    """True for a name like "Black Poplar near Ulverston": app builds before
+    2026-11-22 named an unnamed tree after the nearest place we map, up to
+    30 km off (placePhrase in ios Kit/Sightings.swift). That place is the
+    app's guess, never the reader's word, so it never casts doubt on the pin
+    (Hidde, 2026-11-29)."""
+    return " near " in (name or "")
+
+
 def metres(a_lat, a_lng, b_lat, b_lng):
     r = 6371000.0
     p1, p2 = math.radians(a_lat), math.radians(b_lat)
@@ -613,7 +622,11 @@ def judge():
     for l in leads:
         lat, lng = l.get("latitude"), l.get("longitude")
         mine_tag = " [ours]" if l.get("mine") or ours.is_ours(l.get("user_id")) else ""
-        print(f"  {str(l.get('sighting_id'))[:8]}{mine_tag}  {(l.get('name') or 'unnamed')[:44]}")
+        guess = " (app's guess)" if app_named(l.get("name")) else ""
+        print(f"  {str(l.get('sighting_id'))[:8]}{mine_tag}  {(l.get('name') or 'unnamed')[:44]}{guess}")
+        if guess:
+            print("      the 'near <place>' is the app's guess from the nearest place we map, "
+                  "not the reader's word: the pin decides where it stands (BRIEF_READER_JUDGE.md)")
         if (l.get("note") or "").strip():
             print(f"      they wrote: {l['note'].strip()[:90]}")
         if l.get("girth_hugs"):

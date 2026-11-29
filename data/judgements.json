@@ -500,7 +500,8 @@
    "hidde": null,
    "agreed": null,
    "shown": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   },
   {
@@ -524,7 +525,8 @@
    "hidde": null,
    "agreed": null,
    "shown": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   },
   {
@@ -1077,10 +1079,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: a beech in a beech wood beside a forest track near Bergamo, as big as the beeches around it, nothing in frame or setting that sets it apart; GPS fix is good, a word on what makes it special reopens it.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "bergamo beuk mee eens - mooie boom voor zn eigen collectie",
+   "agreed": true,
    "shown": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   },
   {
@@ -1883,10 +1886,11 @@
    },
    "verdict": "hold",
    "reason": "Viewed: a big furrowed black poplar with a hollow high on the trunk beside a path on a raised bank, a cyclist at its foot for scale. Special enough, but the reader names it near Ulverston while their hand-placed pin is on New Quay Road, Lancaster, 25 km across Morecambe Bay: held doubt_location, the standard mail asks where it stands.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "de zwarte poppulier ziet er wel bijzonder uit kunnen we daar niet een nieuwe boom van maken en kan dat niet automatisch?",
+   "agreed": false,
    "shown": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   },
   {
@@ -32452,6 +32456,28 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree a reader added",
+   "tree": "The Hollow Black Poplar by the Lune",
+   "city": "Lancaster",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/photos/36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "new tree",
+   "distance_m": null,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed 2026-11-29: a big leaning, deeply furrowed black poplar with a round hollow, beside a path on a raised bank, a person and a bicycle at its foot for scale, daylight. Lead photograph of lancaster/lan_001, live on Hidde's word (lead:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a).",
    "hidde": null,
    "agreed": null
   }

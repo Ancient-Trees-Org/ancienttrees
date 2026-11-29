@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-29 session: the black poplar by the Lune live; "near <place>" names no longer hold a reader's tree
+
+- Hidde on the inspect page: the Bergamo beech hold agreed ("mooie boom voor zn eigen collectie"); the black poplar held `doubt_location` overruled ("ziet er wel bijzonder uit"). It is live as lancaster/lan_001, The Hollow Black Poplar by the Lune, a new one-tree place (no place page until a second tree), pin approximate where the reader placed it by hand.
+- Why it was held: its name "Black Poplar near Ulverston" was written by an older app build (before 2026-11-22 it named an unnamed tree after the nearest place we map, up to 30 km off), and the judge read it as the reader's word against their pin. BRIEF_READER_JUDGE.md now says such a name is the app's guess and never a doubt; `sightings_inbox.py` marks it `(app's guess)` (`app_named()`, scripts/test_app_named.py). No other held tree had this reason.
+- Checked for Hidde: no reader send for ~18 hours is quiet, not broken (PostHog shows no send attempts and no failures overnight; saves and new accounts keep arriving).
+- Still red in health.py: incoming mail (newest INBOX message 11-26, though the login works and MX is Google's) and three open app bugs.
+
 ## 2026-11-29 night run, later attempt: New York enrichment, access closed on the two NYBG trees
 
 - Ran the New York enrichment pass again (13 trees). The White Ash and the Sycamore at the New York Botanical Garden now carry concrete access (hours, All-Garden Pass prices, the resident and Wednesday options) from nybg.org/visit/admission. The other 11 gaps (Woodlawn, Wave Hill and Cypress Hills pins and measurements) stayed open and are dead ends for 90 days; nycgovparks.org still answers 405. Preflight 0 problems, claim released.
