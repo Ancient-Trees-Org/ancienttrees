@@ -240,6 +240,9 @@ fun FeedScreen(
     fun openAuthor(p: FeedPosts.Post, prev: FeedPosts.Post?) {
         val id = p.authorId
         if (id != null && host.signedIn()) { host.openPerson(id); return }
+        // Signed in on a page read before the sign-in (no ids yet): look the person up
+        // now; asking a signed-in person to sign in would answer nothing.
+        if (host.signedIn()) { scope.launch { FeedPosts.author(p, prev, host.token())?.let(host.openPerson) }; return }
         host.signIn {
             scope.launch { FeedPosts.author(p, prev, host.token())?.let(host.openPerson) }
         }
@@ -603,7 +606,7 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
         Text(p.treeName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink,
             maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.clickable { open() }.testTag("feed-tile-title"))
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp),
-            modifier = Modifier.fillMaxWidth().then(if (p.authorName != null) Modifier.clickable(onClick = onAuthor) else Modifier)) {
+            modifier = Modifier.fillMaxWidth().then(if (p.authorName != null) Modifier.clickable(onClick = onAuthor).testTag("feed-tile-author") else Modifier)) {
             VisitorFace(name, p.authorAvatar, size = 18)
             // The name takes what it needs, the time keeps its room, the heart
             // stays at the end (FeedView.tile): a long name gives way first.
