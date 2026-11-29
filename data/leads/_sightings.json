@@ -14361,6 +14361,31 @@
    "seen": "2026-11-29",
    "judged": "2026-11-29",
    "published_as": "warlingham/wrl_001"
+  },
+  {
+   "sighting_id": "d6e6a8cb-447d-41e9-968b-02f3551ad765",
+   "user_id": "p_c571dc455621f9521a0fc1f6",
+   "mine": false,
+   "name": "",
+   "species": "Pine (Pinus sp.)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.28794,
+   "longitude": -1.53082,
+   "near": "Royal Leamington Spa",
+   "photo": "p_c571dc455621f9521a0fc1f6/D6E6A8CB-447D-41E9-968B-02F3551AD765.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 0,
+   "sent_for": "lsp_003",
+   "status": "held",
+   "why": "Sent for lsp_003 (Japanese evergreen oak) but the photograph shows a tall pine, somewhat special, at the foot of steps by a brick gateway and a white building, apparently in or beside Jephson Gardens. No GPS in the file and the coordinate is our oak's leaflet pin, so where the pine stands is not known; worth a page once placed. No submissions row, so hold_reply.py could not ask.",
+   "seen": "2026-11-29",
+   "hold": "doubt_location",
+   "judged": "2026-11-29"
   }
  ]
 }

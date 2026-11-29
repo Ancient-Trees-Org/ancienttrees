@@ -632,6 +632,52 @@
    "agreed": null
   },
   {
+   "id": "sight:d6e6a8cb-447d-41e9-968b-02f3551ad765",
+   "seen": "2026-11-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Japanese Oak in Jephson Gardens",
+   "city": "Royal Leamington Spa",
+   "species": "Japanese Evergreen Oak (Quercus acuta)",
+   "photo": "out/sightings/d6e6a8cb-447d-41e9-968b-02f3551ad765.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Evergreen Oak (Quercus acuta)"
+   },
+   "verdict": "hold",
+   "reason": "Sent for the Japanese oak lsp_003, but it shows a tall pine by a brick gateway and steps; not this tree, so it became a lead of its own (other_tree)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d6e6a8cb-447d-41e9-968b-02f3551ad765",
+   "seen": "2026-11-29",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Royal Leamington Spa",
+   "species": "Pine (Pinus sp.)",
+   "photo": "p_c571dc455621f9521a0fc1f6/D6E6A8CB-447D-41E9-968B-02F3551AD765.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pine (Pinus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a tall pine worth a page, but no GPS in the file and its coordinate is our oak's pin, so where it stands is unknown; no submissions row to ask through",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",
    "seen": "2026-11-28",
    "kind": "photo of a tree we map",

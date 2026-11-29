@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-29 reader judge: a Leamington photo sent for the Japanese oak shows a pine, held until we know where it stands
+
+A reader's app photograph sent for The Japanese Oak in Jephson Gardens (lsp_003) shows another tree: a tall pine at the foot of steps beside a brick gateway and a white building. You can tell from the long needles in tufts, the plated bark and the orange upper trunk. So it is not our glossy-leaved evergreen oak, and the oak still has no photograph. Under the one-route rule the verdict was `other_tree`, which makes it a lead of its own. The pine looks worth a page. But the file carries no GPS, and the lead's coordinate is just our oak's leaflet pin, so the lead is held `doubt_location`. `hold_reply.py` could not ask the reader where it stands: the photo was sent for one of our trees, so there is no submissions row and no mail went. If the reader adds the pine as a tree of its own, or a session asks them, it can go live at their spot. No reports, note checks, feedback or tips are open. Preflight shows 0 problems; qa and i18ncheck are clean.
+
 ## 2026-11-29 reader judge: Barcelona's Joaquim Blume pepper tree gets its first photograph
 
 A reader's app photograph of The Pepper Tree of Carrer Joaquim Blume (bcn_041) is the tree's lead photograph now. Before, the page had none. The photo shows the leaning trunk and weeping crown over the walkway at the foot of Montjuïc, with the city's register plaque at its foot. It was taken 24 m from our confirmed register pin, so the pin stays, and the photo is filed under November. The reader was mailed through sightings_publish. The photo has no further frames, and no reports, note checks, feedback or tips are open. The 37 leads in _sightings.json still marked `lead` are all our own account's test photographs (`mine: true`), never reader work, so they were left alone. Preflight shows 0 problems; qa and i18ncheck are clean.
