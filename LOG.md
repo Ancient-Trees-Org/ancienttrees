@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 retry window: enrichment pass Bad Homburg, Bamberg, Châtenay-Malabry
+
+No new trees (own research paused, READY list empty). Finished the standing enrich claim: Bamberg's Vollandseiche got its Naturdenkmal register name and girth 7.50 m, height 23 m (2016, monumentale-eichen.de, Wikipedia list); the two Châtenay-Malabry trees got the Arbre remarquable de France register ids (ANG-0001 cedar, ANG-0004 tulip tree) and heights from the label; the tulip tree got an autumn-colour best_time. bhg_007 had no sources, left open. Claim released, preflight clean. Not re-checked: the failed deploy the session brief named (the Scarborough hero fix 2f85b463e addressed it).
+
 ## 2026-11-30 retry window: the failed deploy fixed
 
 The Build and deploy had failed on a QA line: the Scarborough city hero (the beech, 240px as the reader mailed it) was soft while the chestnut's 1600px photo sat in the same city. The hero is now the chestnut (sca_002), pushed; the beech keeps its reader photographs. I could not run the full QA here because there is no site build, so CI is the proof. Nothing else was shipped. READY leads: 0. No claims stood. The pending shelf is nearly all stale files. Own research is paused and the next enrichment target is off the roster. The two Android BUG rows still wait: the draft on the account needs a server table and Hidde's yes, and the empty-species text needs an emulator.

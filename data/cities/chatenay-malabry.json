@@ -105,7 +105,8 @@
       "how_to_recognise": "A single straight grey trunk on the open lawn carrying wide flat shelves of blue-green needles, the top of the crown cut off flat, with the department's dark label set on a cut log near its foot.",
       "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups; open in daytime.",
       "verified_sources": [
-        "Hauts-de-Seine department, label at the foot of the tree in the Domaine départemental de la Vallée-aux-Loups: 'Cèdre du Liban, Cedrus libani', 24 m in 2026, planted probably around 1750, the oldest tree of the park, about 270 years, lost 5 m of its crown in the storm Lothar in 1999, label Arbre remarquable de France in 2026; photographed by a reader 2026-11-23 (sighting b19ea802)"
+        "Hauts-de-Seine department, label at the foot of the tree in the Domaine départemental de la Vallée-aux-Loups: 'Cèdre du Liban, Cedrus libani', 24 m in 2026, planted probably around 1750, the oldest tree of the park, about 270 years, lost 5 m of its crown in the storm Lothar in 1999, label Arbre remarquable de France in 2026; photographed by a reader 2026-11-23 (sighting b19ea802)",
+        "https://maisondechateaubriand.hauts-de-seine.fr/arboretum.html"
       ],
       "story": "This cedar of Lebanon is the oldest tree in the arboretum of the Vallée-aux-Loups, planted probably around 1750. The department's label at its foot counts it among the first cedars of Lebanon planted in France on record, and a reader photographed both the tree and the label and sent them to us.\n\nWhen it went into the ground the species was new to French gardens, brought from the mountains of Lebanon, Turkey and Syria. The label gives it about 270 years and 24 metres of height.\n\nIt has not come through untouched. \"This tree lost 5 meters of its crown during the storm Lothar in 1999,\" the reader wrote, and the label says the same. The great gale of December 1999 took the top five metres. Look at the photograph and you would hardly know. The cedar has kept the flat, tiered shape of its kind, broad shelves of blue-green needles spreading from a straight grey trunk, and the label credits that shape for hiding the loss.\n\nIn 2026 it was given the title Arbre remarquable de France. The weeping cedar that made this arboretum famous stands a short walk away.\n\nStand well back on the lawn and look at the top of the crown, where the storm broke it.",
       "age_basis": "source",
@@ -151,7 +152,11 @@
           "taken_month": 10,
           "taken_month_basis": "the photograph's own date"
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Arbre remarquable de France (A.R.B.R.E.S.), no. ANG-0001",
+        "url": null
+      }
     },
     {
       "id": "cma_003",
@@ -170,7 +175,8 @@
       "how_to_recognise": "A tulip tree whose trunk swells out at the foot into a broad mossy mound, the bark above it lumpy and the limbs crooked, between rhododendrons in front of an iron railing.",
       "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups; open in daytime.",
       "verified_sources": [
-        "Hauts-de-Seine department, label at the foot of the tree in the Domaine départemental de la Vallée-aux-Loups: 'Tulipier de Virginie, Liriodendron tulipifera', 21 m in 2026, planted probably 1890, trunk base 'en pied d'éléphant', origin unknown, label Arbre remarquable de France in 2026; photographed by a reader 2026-11-23 (sighting a79615a3)"
+        "Hauts-de-Seine department, label at the foot of the tree in the Domaine départemental de la Vallée-aux-Loups: 'Tulipier de Virginie, Liriodendron tulipifera', 21 m in 2026, planted probably 1890, trunk base 'en pied d'éléphant', origin unknown, label Arbre remarquable de France in 2026; photographed by a reader 2026-11-23 (sighting a79615a3)",
+        "https://maisondechateaubriand.hauts-de-seine.fr/arboretum.html"
       ],
       "story": "Tulip trees usually grow tall and straight, and this one does not, which is why the department of Hauts-de-Seine has put a label at its foot. A reader sent us the tree and the label from the arboretum of the Vallée-aux-Loups in Châtenay-Malabry.\n\nThe label calls its silhouette singular. The base of the trunk spreads into what it calls an elephant's foot, a broad mossy mound in the reader's photograph. Above it the bark is swollen and lumpy and the limbs wander off at crooked angles, nothing like the slender, upright habit of the species. Nobody knows why. The label offers four answers and settles on none of them. It may be an old variety since lost, a rare mutation, a gardener's trial, or the tree's response to some disease long ago.\n\nWhat it is, at least, is clear. Liriodendron tulipifera comes from the south and east of the United States and is a cousin of the magnolias, known by leaves that look cut off square at the tip and by flowers shaped like tulips. This one was probably planted in 1890, about 135 years ago by the reader's reckoning too, and stood 21 metres tall in 2026, the year it was named an Arbre remarquable de France.\n\nCome in October, as the reader did, when the leaves turn yellow.",
       "age_basis": "source",
@@ -216,7 +222,19 @@
           "taken_month": 10,
           "taken_month_basis": "the photograph's own date"
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Arbre remarquable de France (A.R.B.R.E.S.), no. ANG-0004",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "clear yellow autumn colour",
+        "kind": "colour"
+      }
     }
   ]
 }
