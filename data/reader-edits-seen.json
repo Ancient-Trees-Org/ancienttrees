@@ -417,6 +417,22 @@
     "species": null
    }
   },
+  "1468cedd-7185-4735-9134-de8780782b10": {
+   "seen_at": "2026-11-30T15:41:39",
+   "tree": "udrycze-koniec/udr_001",
+   "values": {
+    "age": "180 years",
+    "girth_cm": 500,
+    "lat": 50.79663,
+    "lng": 23.27792,
+    "months": [
+     8
+    ],
+    "name": "Small-leaved Lime near Krasnystaw",
+    "note": null,
+    "species": "Small-leaved Lime"
+   }
+  },
   "15a3b6f1-3dd9-4ac2-bec5-bbd1c47d7613": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_001",
