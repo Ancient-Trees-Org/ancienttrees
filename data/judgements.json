@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a561474f-57f2-4ca1-a22a-bee974198578",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Caucasian Oak in Jephson Gardens",
+   "city": "Royal Leamington Spa",
+   "species": "Caucasian Oak (Quercus macranthera)",
+   "photo": "out/sightings/a561474f-57f2-4ca1-a22a-bee974198578.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Oak (Quercus macranthera)"
+   },
+   "verdict": "publish",
+   "reason": "On the page as the lead photograph: the tall bare oak with the Jephson glasshouse behind, fits the recognition line; the tree had no photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

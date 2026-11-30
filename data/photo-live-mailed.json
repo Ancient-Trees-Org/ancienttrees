@@ -3648,7 +3648,17 @@
   },
   "p_c571dc455621f9521a0fc1f6": {
    "last": "2026-11-29",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "a561474f-57f2-4ca1-a22a-bee974198578",
+     "tree_id": "lsp_004",
+     "tree_name": "The Caucasian Oak in Jephson Gardens",
+     "city": "Royal Leamington Spa",
+     "city_slug": "leamington-spa",
+     "display_name": null,
+     "live": "2026-11-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",

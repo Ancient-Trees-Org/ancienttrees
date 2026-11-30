@@ -189,7 +189,7 @@
         "longitude": -1.53192,
         "neighbourhood": "Sydenham"
       },
-      "story": "The council's record calls this Caucasian oak a large, rare tree, and notes that neighbouring trees, though quite old themselves, are still small beside it.\n\nQuercus macranthera, also called the Persian oak, comes from the Caucasus and the mountains south of the Caspian Sea. Its leaves are big and deeply lobed, larger than those of the English oak, and its young shoots are soft with hairs.\n\nJephson Gardens was laid out in the 1830s and 1840s on the bank of the River Leam and now holds more than 140 species of tree, with at least fourteen hybrids, according to the council's tree walk leaflet. The leaflet says some of the trees are the finest examples in Warwickshire and have national significance. It does not say which, and it gives no age, girth or height for this oak, so we leave those empty for now.\n\nWhat a visitor can see is height. Find it from the path by the glasshouse, as the council suggests: a single tall oak with large leaves, standing clear above the smaller trees around it, a short walk north of the glass walls.",
+      "story": "The council's record calls this Caucasian oak a large, rare tree, and notes that neighbouring trees, though quite old themselves, are still small beside it.\n\nQuercus macranthera, also called the Persian oak, comes from the Caucasus and the mountains south of the Caspian Sea. Its leaves are big and deeply lobed, larger than those of the English oak, and its young shoots are soft with hairs.\n\nJephson Gardens was laid out in the 1830s and 1840s on the bank of the River Leam and now holds more than 140 species of tree, with at least fourteen hybrids, according to the council's tree walk leaflet. The leaflet says some of the trees are the finest examples in Warwickshire and have national significance. It does not say which, and it gives no age, girth or height for this oak, so we leave those empty for now.\n\nWhat a visitor can see is height. The council suggests finding it from the path by the glasshouse. It is the single tall oak with large leaves, standing clear above the smaller trees around it, a short walk north of the glass walls.",
       "how_to_recognise": "From the path by the glasshouse, a short walk north of it: the tall single-stemmed oak with large lobed leaves, standing above the smaller trees around it.",
       "verified_sources": [
         "https://www.warwickdc.gov.uk/directory_record/17407/caucasian_oak",
@@ -199,10 +199,17 @@
       "access": "Free, in Jephson Gardens, a public park run by the council; entrances on Newbold Terrace and The Parade.",
       "verify_notes": "Council record: Quercus macranthera (Persian Oak), from the Caucasus; \"a large, rare tree\", notable for its height, with neighbouring trees still small though quite old; best seen from the path by the glasshouse. Leaflet number 93, one specimen on the map, about 25 m north of the Glasshouse (Commons/geograph place the Glasshouse at about 52.28788, -1.53200), consistent with the council wording. No girth, height or age in any source; age empty. Alive: listed in council directory and 2024 leaflet; no dated photo found; flagged. Pin read off the numbered species map in the 2024 tree-walk leaflet (Royal Leamington Spa Town Council, Leamington in Bloom, Warwick District Council), calibrated against OSM/Commons positions of the Hitchman Fountain, Willes Obelisk, Jephson Memorial, Davis Clock Tower and Aviary (residual 3 to 8 m); expect 10 to 20 m error. Approximate, not a GPS fix. Recognition: from the glasshouse path, the tall single-stemmed oak with large leaves standing above smaller trees. 2026-11-22: pointed to these council records by a reader, the Leamington ambassador.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lsp_004-the-caucasian-oak-in-jephson-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_c571dc455621f9521a0fc1f6",
+        "sighting_id": "a561474f-57f2-4ca1-a22a-bee974198578",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: Sent for this tree from its spot in Jephson Gardens: a tall single-stemmed oak, bare in late November, the glasshouse behind it as the recognition line says. Daylight, colour, the whole tree in frame. The tree had no photograph. Species seen: oak form: one straight furrowed trunk with a flared base, upswept limbs, broad brown oak leaves on the grass; bare, so no leaf to read. Fits the description: the tall single-stemmed tree standing above the yews and smaller trees, the Jephson glasshouse just behind on the right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

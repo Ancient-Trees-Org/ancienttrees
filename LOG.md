@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: first photograph of the Leamington Caucasian oak
+
+Product: The Caucasian Oak in Jephson Gardens (leamington-spa/lsp_004) has its first photograph. It came from a reader's app on 2026-11-29: the tall, bare, single-stemmed oak in late-afternoon light, with the glasshouse behind it, which matches the recognition line. It went up as the lead photograph through sightings_publish.py, filed under November, and the reader was mailed. The pin did not move, because the app's coordinate was our own pin and not a GPS fix. The photograph makes the page reader content and so indexable. That brought it under the colon-reveal check, so I rewrote one sentence of the story ("as the council suggests: a single tall oak") as two plain sentences. The page has no translations.
+
+Nothing else was waiting: no reports, no note checks, no feedback without a verdict, no new tree notes, and no unjudged tips. The photo had no further pictures to add.
+
 ## 2026-11-30 reader judge: one report, the Vilnius cork trees stay
 
 Product: no change. No readers' photographs or trees were waiting (sightings inbox 0, no unjudged tips, no feedback without a verdict, no open note checks, backlog empty). The 37 `lead` rows in _sightings.json are our own account's (`mine`) or Nara trees retired earlier for lack of a source, so they are not reader work.
