@@ -11,6 +11,16 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night window, second attempt (about 18:15 UTC), nothing shipped
+
+Nothing changed in the product. No claims stood, `leads.py --ready` shows 0, and every `*-verified.json` on the shelf is either already published or sits within 50 m of a live tree under a different id (or claims a live id). Those need a by-hand duplicate check, not a write pass, and I did not start one. Own research is paused, so there was nothing to dispatch.
+
+- **iOS app red**: the 16:43 schedule run never got a macOS runner ("job was not acquired", capacity). It is not a code fault, and a fresh dispatch was already queued at 18:10.
+- **Build and deploy**: the 17:53 dispatch succeeded and a newer deploy was building at the time of this entry.
+- **Postbox and live sign-in checks** are past 26 h. I tried to dispatch both, but this token gets HTTP 403, so the knock or a session has to do it.
+- **Open BUG rows in data/code-audit.json** are both Android (a tree being added lost when Android ends the app, and the species-filter empty state under the tab bar). Both need an Android worktree and a test, so I left them for a session that has one.
+- **Web errors ORANGE**: one new `disabledUntilTimestamp` TypeError. It looks like a browser extension, and I have not checked it.
+
 ## 2026-11-30 night window (18:04 UTC), nothing shipped
 
 Nothing changed in the product. Own research is paused and prepare.py shows 0 READY leads, so there was no write pass. Reader backlog is clear.
