@@ -21,6 +21,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: Edit tree, one screen for a tree you added (iPhone and Android; web proposed)
+
+**What changed in the product.** Hidde, after readers asked to change what they sent (feedback 1488, 1092, 1813, 1889, 1151): "Ja, bouw het" on one Edit tree screen, designed beside iNaturalist, Polarsteps and AllTrails (drafts/design-2026-11-30-edit-tree/, contract SPEC.md there, convention in CONVENTIONS.md "Editing what you contributed after you sent it").
+- iPhone and Android: the ⋯ menu on a tree you added is now Edit tree (and Merge on the iPhone while not approved). One screen: photos with their month (tap one to change the month, delete a further one), the map with Move the pin, name, species, age, girth, your text, Remove this tree at the foot. Cancel asks before throwing changes away. Screens/EditTree.swift, ui/EditTree.kt, strings in eight languages on Android.
+- A tree already on the map: your change now reaches us. scripts/reader_edits.py compares every approved reader sighting with what we last took in (302 watched), the reader judge takes edits in (BRIEF_READER_JUDGE.md "Edits to a reader's own tree"), and the owner sees "Your changes are pending" until then (the feed carries sid and seen on readers' trees).
+- Not built: "Use as the main photo" (it needs the lead photo swapped on the account) and the website's form (a session is proposed for it).
+
+**Checked.** iPhone: built, Edit tree opened in the simulator, a name typed and saved shows on the page; EditTreeTests pass. Android: compiled, EditTreePendingTest. Server: test_reader_edits.py (7).
+
 ## 2026-11-30 session: people in the big search, web, iPhone and Android
 
 - Hidde asked whether finding profiles belongs in the one search field, then "Ja, bouw het". Under the trees and places the search now shows at most two people, Spotify's sections kept quiet: from three letters, only where a word of the name begins, public profiles only, never yourself, signed in only (names are signed-in only). The apps also get a People lane beside Places, Species and Trees (signed in only). A tap opens the profile; a person is never a recent search. Find people is unchanged.
