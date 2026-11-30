@@ -66,6 +66,38 @@
         "taken_month": 9
       },
       "how_to_recognise": "You can recognise it as one of the two giant cedars that flank the torii at the entrance to Noike Park, with a bamboo grove beside it."
+    },
+    {
+      "id": "tkt_002",
+      "name": "The Tree of Tenman Shrine, Katakase",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "location": {
+        "address": "Tenman Shrine, Katakase, Taketa, Oita, beside National Route 502",
+        "latitude": 32.9691183725466,
+        "longitude": 131.407956964929,
+        "neighbourhood": "Katakase"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-23",
+      "verified_sources": [
+        "On-site visit 2026-09-23: the tree photographed on the shrine ground; the torii's plaque reads 天満神社 (Tenman Shrine)",
+        "https://en.wikipedia.org/wiki/Tenjin_(kami) (Tenman shrines are dedicated to Sugawara no Michizane, god of learning)"
+      ],
+      "verify_notes": "Torii plaque read from our photograph 2026-11-30: '天満神社'. No sign about the tree. Species from the photograph only (dense glossy evergreen crown, furrowed bark): camphor likely, not settled; the page asks. No register entry within 100 m (corroborate.py, 2026-09-23).",
+      "access": "Free; open shrine ground on a hilltop beside National Route 502",
+      "curation_status": "flagged",
+      "story": "On a grassy hilltop beside National Route 502 in Katakase, on the edge of Taketa, a small Tenman shrine keeps one big tree. A white stone torii carries the shrine's name, 天満神社, and a few steps beyond it the trunk rises from a spread of roots, wrapped at chest height in a rice-straw rope hung with white paper streamers. That rope, a shimenawa, is how a shrine marks a tree it holds sacred.\n\nJust above the rope the trunk divides into several stout, furrowed stems that hold up a dense, glossy evergreen crown, and behind it the ground falls away to a view of cedar-covered hills. Two benches stand in its shade.\n\nBy its leaves and bark it looks like a camphor, but no record we found names or measures it, so its species and its age are open questions. If you know this tree, tell us what it is and how long it has stood here.\n\nTenman shrines are dedicated to Sugawara no Michizane, the ninth-century scholar and poet revered across Japan as the god of learning.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tkt_002-tenman-shrine-katakase.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "how_to_recognise": "A white stone torii marked 天満神社, and just past it the one big tree with a straw rope and paper streamers round its trunk."
     }
   ]
 }

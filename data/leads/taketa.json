@@ -20,7 +20,9 @@
         "longitude": 131.40796,
         "neighbourhood": "Oka Castle ruins (Oka-jo), Taketa, Oita, roughly 290m from #111"
       },
-      "reason": "Reader submission via the app's Collect flow (submissions row id 112, 2026-09-17), GPS only, no name/species/girth/photo. Same situation as #111 immediately above: no register entry nearby, no documented ancient tree at Oka Castle beyond its planted cherry and maple. Kept as a lead rather than published. See CURATION.md 2026-09-17."
+      "reason": "Reader submission via the app's Collect flow (submissions row id 112, 2026-09-17), GPS only, no name/species/girth/photo. Same situation as #111 immediately above: no register entry nearby, no documented ancient tree at Oka Castle beyond its planted cherry and maple. Kept as a lead rather than published. See CURATION.md 2026-09-17. PUBLISHED 2026-11-30 as taketa/tkt_002, the Tenman Shrine tree (the torii reads 天満神社): same spot.",
+      "status": "published",
+      "published_as": "taketa/tkt_002"
     }
   ],
   "blocked": []

@@ -317,10 +317,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-11: a large tree behind a clipped hedge next to a building with a 立入禁止 (no entry) sign posted at the property line. Likely restricted access under hard rule 10; check what the sign actually restricts (the tree itself, or just the building) before pursuing further. Not corroborated by any register within 100m. SIGN READ 2026-11-30: '関係者以外立入禁止 / Authorized Personnel Only' stands at a bamboo rail beside the gravel path; it closes the ground behind the rail, not the view. The tree (a big multi-stemmed zelkova, by its leaves) is seen from the path inside the Nijo Castle grounds, so not_public does not apply.",
+   "status": "published",
+   "why": "Live 2026-11-30 on Hidde's yes as kyoto/kyo_022: the zelkova inside Nijo Castle, seen from the path; the staff-only sign closes the ground behind the rail.",
    "seen": "2026-09-11",
-   "unlinked": true
+   "unlinked": true,
+   "published_as": "kyoto/kyo_022",
+   "judged": "2026-11-30"
   },
   {
    "sighting_id": "84ebae36-c683-4d39-86ac-a7db33d70910",
@@ -429,10 +431,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: a large tree standing alone on shrine ground 330m from acd2ee12 (same day, Taketa, Oita), beside a stone torii, lantern and a small offering marker, next to National Route 502. Reads as a shrine's sacred tree (shide/rope visible low on the trunk) but the shrine has no name in OSM (mapped only as an unnamed place_of_worship node) and corroborate.py finds no register entry within 100m and no encyclopaedia article. Checked Taketa's known designated tree (城原八幡社's sugi avenue, a city natural monument since 1974) and it sits 7km away, a different site. Needs the shrine's name before it can be researched further. SIGN READ 2026-11-30: the torii plaque reads '天満神社' (Tenman Shrine), the name the lead was waiting for; no sign about the tree itself. Species still unsettled from the photo (dense glossy evergreen crown, a camphor is likely).",
+   "status": "published",
+   "why": "Live 2026-11-30 on Hidde's yes as taketa/tkt_002: the Tenman Shrine (天満神社 on the torii) tree, species asked on the page.",
    "seen": "2026-09-22",
-   "unlinked": true
+   "unlinked": true,
+   "published_as": "taketa/tkt_002",
+   "judged": "2026-11-30"
   },
   {
    "sighting_id": "8230d205-81b7-498a-b1ca-c70bfc009b95",

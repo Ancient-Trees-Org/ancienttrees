@@ -970,6 +970,40 @@
         "taken_month_basis": "the photograph's own date"
       },
       "how_to_recognise": "A grey trunk thick with rounded burls, broken limbs at the top, and a small white Kyoto City sign headed 知恩院のムクロジ at its foot."
+    },
+    {
+      "id": "kyo_022",
+      "name": "The Zelkova of Nijo Castle",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "location": {
+        "address": "Nijo Castle, 541 Nijojocho, Nakagyo-ku, Kyoto",
+        "latitude": 35.0145202735765,
+        "longitude": 135.750931939237,
+        "neighbourhood": "Nakagyo-ku"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-11",
+      "verified_sources": [
+        "On-site visit 2026-09-11: the tree photographed from the gravel path inside Nijo Castle",
+        "https://whc.unesco.org/en/list/688 (Historic Monuments of Ancient Kyoto, Nijo Castle among them)",
+        "https://nijo-jocastle.city.kyoto.lg.jp/ (Nijo Castle, built from 1603 for Tokugawa Ieyasu; admission charged)"
+      ],
+      "verify_notes": "Sign read from our photograph 2026-11-30: '関係者以外立入禁止 / Authorized Personnel Only' on a post at the bamboo rail; it closes the ground behind the rail, the tree is seen whole from the path. Species from the photograph (small saw-edged leaves reddening in September, mossy multi-stemmed trunk).",
+      "access": "Paid entry to Nijo Castle; seen from the gravel path inside the grounds, the ground behind the rail is staff only",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "story": "Most visitors to Nijo Castle walk past this tree on their way to the palace. Just inside the grounds, behind a clipped hedge beside low white-walled buildings, a saw-leaf zelkova splits close to the ground into several great stems that climb into a crown far wider than the roofs beneath it. Its trunk is green with moss, and a clump of strap-leaved fern has taken root in the fork.\n\nNo record we found names or measures it, so its age is an open question. If you know more about it, tell us.\n\nA small sign beside it says staff only, but that closes the ground behind the bamboo rail, not the view: you see the whole tree from the gravel path.\n\nZelkova, keyaki in Japanese, is the timber Japan has long prized for temple building, and in autumn its small saw-edged leaves turn copper and red, already starting when this photograph was taken in September. Nijo was built for the shogun Tokugawa Ieyasu from 1603 and is part of UNESCO's Historic Monuments of Ancient Kyoto.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kyo_022-nijo-castle-zelkova.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "how_to_recognise": "A mossy zelkova splitting low into many stems behind a clipped hedge, a fern in its fork and a black staff-only sign at the rail."
     }
   ],
   "oldest_tree_id": "kyo_007",

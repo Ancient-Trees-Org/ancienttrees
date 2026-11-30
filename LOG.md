@@ -15,7 +15,8 @@
 
 - **Rule** (Hidde: "Gebruik jij de informatie die op die bordjes in je tekst? Want dat lijkt me wel verstandig"): every plaque, board or marker in a reader's photograph is read, in any language, copied into `verify_notes`, named in `verified_sources`, and its age, girth, height and history used "by the plaque" (BRIEF_READER_JUDGE.md "Putting it live", CLAUDE.md "Reader input"). A spot check of nine readers' sign trees (Isparta, Madison, Tortworth, Mainau, Split, Castlemaine, Bremen, Langwarrin, Divonne) found the judge already did this; it was practice, not a rule.
 - **Live: kyo_021, the Soapberry of Chion-in, Kyoto**, from a September own photo whose Kyoto City sign nobody had read: a city natural monument since 1983-06-01, 20 m, planted on an early Edo earthwork (city list and text). The older Kyoto lead "submission 99" at the same spot closed onto it.
-- Sweep of leads with unread signs: the Taketa cedar lead was already tkt_001 (closed); the Taketa shrine's torii reads 天満神社 (Tenman Shrine), the name that lead waited for, species still unsettled; the Kyoto "no entry" sign at Nijo Castle closes the ground behind a rail, not the view of the zelkova. Both stay leads with the readings in `why`.
+- Sweep of leads with unread signs: the Taketa cedar lead was already tkt_001 (closed); the Taketa shrine's torii reads 天満神社 (Tenman Shrine), the name that lead waited for, species still unsettled; the Kyoto "no entry" sign at Nijo Castle closes the ground behind a rail, not the view of the zelkova.
+- **Live on his "Ja, zet ze live"**: tkt_002, the tree of Tenman Shrine in Katakase, Taketa (looks like a camphor; species and age asked on the page), and kyo_022, the Zelkova of Nijo Castle (paid entry, seen from the path). Both from our own September photographs, GPS pins; the older leads "submission 100" (Kyoto) and "#112" (Taketa) closed onto them.
 
 ## 2026-11-30 reader judge: nothing waiting, one mail reply filed
 
