@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 retry window (night run)
+
+Product: four Boston trees now carry a best_time (bos_019 dawn redwood autumn colour, bos_016 cedar cones, bos_046 beech colour, bos_022 red oak colour), from the species' striking phenology. 20 other Boston gaps (pins with no evidence, seasons below "striking") recorded as dead ends for 90 days. Nothing else: no claims standing, READY leads 0, awaiting-writer files are stale or duplicates of live ids, reader backlog empty, reader words none. Own research stays paused, so no new trees.
+
 ## 2026-11-30 retry window: nothing shipped
 
 No product change. No claims, 0 READY leads, own research paused. iOS app red: one UI test, CountryStaysWalk (testAPickedCountryStaysOnTheRow), in the scheduled run at e5149859f after 1h38m; the same app code passed on the two pushes before it, so it looks like a slow-simulator flake. I could not re-dispatch ios.yml (403 from this token) and cannot run Xcode here; the next push run will say. The two Android BUG rows are unchanged. Web error "disabledUntilTimestamp" still unlooked-at.
