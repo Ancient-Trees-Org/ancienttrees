@@ -1105,9 +1105,9 @@ struct MapTab: View {
             // card, which was 35 and 24 (measured in the simulator; the list
             // itself starts flush under this strip).
             // At the bar the count sits lower under the handle and nearer the
-            // foot, Airbnb's lip measured: handle 18 from the top, the words
-            // 49, the lip 96 (2026-11-30).
-            .padding(.top, sheetHeight == .bar ? 10 : 0)
+            // foot, Airbnb's lip measured on Hidde's phone: the handle's middle 18
+            // from the lip's top, the words' middle 49, the lip 96 (2026-11-30).
+            .padding(.top, sheetHeight == .bar ? 16 : 0)
             .padding(.bottom, sheetHeight == .bar ? 2 : 11)
             .accessibilityIdentifier("map-count")
             // AT FULL HEIGHT THE STRIP GOES, words and room alike (Hidde,

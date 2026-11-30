@@ -174,7 +174,7 @@ fun MapSheet(
             SheetHeight.BAR -> with(density) {
                 // Airbnb's lip (BottomSheet.swift; Hidde, 2026-11-30): on a results
                 // sheet the grip row is 24 at the bar and the count sits right under it.
-                if (headerHeight > 0) (if (results) 24.dp.toPx() + headerHeight + 2.dp.toPx() else 44.dp.toPx() + headerHeight + 6.dp.toPx()) + homeLift else SheetStops.BAR.toPx() + homeLift
+                if (headerHeight > 0) (if (results) 24.dp.toPx() + headerHeight - 7.dp.toPx() else 44.dp.toPx() + headerHeight + 6.dp.toPx()) + homeLift else SheetStops.BAR.toPx() + homeLift
             }
             SheetHeight.PEEK -> with(density) { SheetStops.PEEK.toPx() } + homeLift
             // The fitted card counts from the floating bar's depth, which is measured
@@ -360,7 +360,8 @@ fun MapSheet(
             ) {
                 Box(
                     Modifier
-                        .padding(top = 10.dp)
+                        // Airbnb's lip (BottomSheet.swift): the handle's middle 18 below the top at the bar.
+                        .padding(top = if (results && state.height == SheetHeight.BAR) 16.dp else 10.dp)
                         .size(width = 40.dp, height = 5.dp)
                         .graphicsLayer { alpha = 1f - progress }
                         .background(brand.ink.copy(alpha = 0.18f), RoundedCornerShape(50)),

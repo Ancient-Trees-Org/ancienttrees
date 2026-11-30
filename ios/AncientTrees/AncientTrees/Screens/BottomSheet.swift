@@ -491,7 +491,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                 // the handle, the count right under it, the map everywhere else
                 // (Hidde, 2026-11-30: "dan moet ook juist die 6 trees kleiner en
                 // verder weg toch? we maakte hier airbnb na"). Was 44 + header + 6.
-                if s == .bar, headerHeight > 0 { return (results ? 24 : 44) + headerHeight + (results ? 2 : 6) }
+                if s == .bar, headerHeight > 0 { return (results ? 24 : 44) + headerHeight + (results ? -7 : 6) }
                 if s == .card, cardFits, contentHeight > 0 {
                     return min(fitted, SheetHeight.half.points(in: visible))
                 }
@@ -540,7 +540,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                     Capsule()
                         .fill(.tertiary)
                         .frame(width: 40, height: 5)
-                        .padding(.top, 10).padding(.bottom, 12)
+                        // Airbnb's lip, measured on Hidde's phone (2026-11-30): the
+                        // handle's middle 18 below the lip's top at the bar.
+                        .padding(.top, gripRow == 24 ? 16 : 10).padding(.bottom, 12)
                         .frame(maxWidth: .infinity)
                         .opacity(1 - progress)
                     // Polarsteps' way back from the page: a chevron-down in a

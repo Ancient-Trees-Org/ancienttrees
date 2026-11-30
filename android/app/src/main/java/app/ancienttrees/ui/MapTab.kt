@@ -788,7 +788,7 @@ private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false) {
         modifier = Modifier
             .fillMaxWidth()
             .testTag("map-count")
-            .padding(top = if (atBar) 10.dp else 0.dp)
+            .padding(top = if (atBar) 16.dp else 0.dp)
             .layout { m, c ->
                 val p = m.measure(c)
                 val height = (p.height * (1f - fold)).toInt()
