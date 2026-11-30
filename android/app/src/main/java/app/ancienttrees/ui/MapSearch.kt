@@ -117,6 +117,8 @@ data class SearchAccount(
     val myId: suspend () -> String? = { null },
     /** Somebody's profile, pushed (routes.openPerson). */
     val openPerson: (String) -> Unit = {},
+    /** `-peopledemo`: two made-up people named after what was typed, so the rows can be looked at without signing in. */
+    val peopleDemo: Boolean = false,
 )
 
 val LocalSearchAccount = compositionLocalOf { SearchAccount() }
@@ -200,6 +202,15 @@ fun MapSearch(
     var peopleFor by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(query, who.signedIn) {
         val q = query.trim()
+        if (who.peopleDemo) {
+            val name = q.replaceFirstChar { it.uppercase() }
+            people = if (q.length >= 3) listOf(
+                app.ancienttrees.account.Profiles.Profile("demo-1", "$name K.", null),
+                app.ancienttrees.account.Profiles.Profile("demo-2", "$name van D.", null),
+            ) else emptyList()
+            peopleFor = query
+            return@LaunchedEffect
+        }
         if (q.length < 3 || !who.signedIn) {
             people = emptyList(); peopleFor = null
             if (lane == Lane.PEOPLE && !who.signedIn) lane = Lane.TOP
@@ -283,7 +294,7 @@ fun MapSearch(
                 modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(bottom = 6.dp),
             ) {
                 // People only for a signed-in reader: names are signed-in only.
-                for (l in Lane.entries.filter { who.signedIn || it != Lane.PEOPLE }) {
+                for (l in Lane.entries.filter { who.signedIn || who.peopleDemo || it != Lane.PEOPLE }) {
                     val on = lane == l
                     Box(Modifier.height(44.dp).clickable { lane = l }, contentAlignment = Alignment.Center) {
                         Text(

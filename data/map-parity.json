@@ -6,7 +6,7 @@
       "since": "2026-11-30",
       "web": "search-form.ts peopleAsk/peopleHtml: three letters, word start, two rows under People, signed in only, a link to /profile; the map stays as it was",
       "ios": "MapSearch.swift peopleShown and personRow, plus a People lane; MapTab.take pushes .person and leaves the map as it was",
-      "android": "MapSearch.kt PersonResultRow and Lane.PEOPLE; MapTab.take opens the person and leaves the map as it was",
+      "android": "MapSearch.kt PersonResultRow and Lane.PEOPLE; MapTab.take opens the person and leaves the map as it was; -peopledemo as on the iPhone (screenshots side by side 2026-11-30, drafts/design-2026-11-30-search-people)",
       "status": "done",
       "owed": ""
     },
