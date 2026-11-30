@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, second attempt (05:20 UTC): nothing to ship
+
+- No product change. No claims stood, `leads.py --ready` held 0, and `passcheck.py --pending` lists only stale or duplicate research files (cardiff, croatia, cyprus, granada and others fold into trees already live). Own research is paused, so there was nothing to verify. `reader_words.py` has 0 notes waiting; 4 mail sentences wait for the sender's yes.
+- ios.yml run 46358469155 (the CountryStaysWalk fix) was still running. Both open APP rows still need Hidde (new server table) or a look at Android's layout.
+- Web errors ORANGE: one new type, a `disabledUntilTimestamp` TypeError in a promise. Not looked into this attempt.
+
 ## 2026-11-30 night run (05:09 UTC): Leigh Woods yew photograph, iOS test race
 
 - **Product:** the Parish Yew in Leigh Woods (Bristol) has its first photograph, from a reader (bri_013). Looked at the pixels: a fluted, hollow yew trunk in daylight with red flaking bark, matching the recorded species. Its pin moved 60 m to the reader's GPS fix and is now confirmed. Preflight 0 problems. Reader mailed.
