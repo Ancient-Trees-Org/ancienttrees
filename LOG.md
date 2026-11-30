@@ -42,6 +42,7 @@ Second pass, Stuttgart (4 trees, 9 gaps): found no official register record for 
 
 - **Mail sent** on his "send the other": reply_text on submission 1889 to the Warlingham ambassador (drafts/reply-reader-1889-2026-11-29.md): the page names the hollow yew and the 1998 dating; yes to more photos. Ledger closed.
 - Inbox: the only other person owed a word is the Bella di Ceciliano reader (1710). Her "I took it myself" put the photo back on 11-26, but nobody told her; sent on his "ja" (drafts/reply-reader-1710-2026-11-30.md).
+- **Product:** Scarborough's two reader trees have photographs: Dave's resent photos (mail, 11-29) lead the Raincliffe beech and the East Ayton chestnut, and the Forge Valley board in his photo is now the chestnut's source ("thought to be the second largest chestnut in the UK"), story rewritten from it. Reply sent on his "Ja, verstuur" (drafts/reply-dave-raincliffe-2026-11-30.md), asking for a bigger copy of the beech photos (they came at 240 x 320).
 - Ambassador welcomes: all 62 badge holders with an account have an ambassador mail in data/outreach-sent.json (welcome, request answer, invitation or a personal reply); the six October mail ambassadors were mailed by hand. Glasgow and Rome are one person, one mail. Checked by address, not by the records in ambassadors.json (out/tmp/amb_welcome_audit.py).
 
 ## 2026-11-30 session: readers' trees stopped reaching the judge, fixed at the root
