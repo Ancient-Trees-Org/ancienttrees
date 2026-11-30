@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, second attempt: still nothing to ship
+
+Checked claims (none), `leads.py --ready` (one row, a reader's Krasnystaw lime that the reader judge owns), `passcheck.py --pending` (only stale or duplicate files, nothing writable) and `health.py`. It shows the same two open Android BUG rows and one orange web error, none safe for a run: one needs an emulator look, one needs a server table and Hidde's yes. Own research is paused, so no verify dispatch. Nothing changed in the product.
+
 ## 2026-11-30 night run (window from 15:09 UTC): nothing new on the map, a quiet window
 
 No tree was added today, because the shelf holds nothing unpublished.
