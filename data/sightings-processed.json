@@ -8939,6 +8939,98 @@
    "lon": -71.1474427,
    "extras": 0,
    "pin_checked": "2026-11-30"
+  },
+  "4b676396-10f3-421a-b7e2-ff3138c7de2f": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "5e4cd77c-c4a1-429f-8504-11e89b2364ca": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "9e21de48-28a6-4542-afeb-c6ecebf82388": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "f8813380-f188-4db3-aac6-b936ffdd426b": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "4df67ec7-5ffb-47d3-926f-227298bf2629": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "c5a401e5-de41-4982-9114-587fffb14ffb": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "94210788-0477-4f73-85b6-d3cc0f417d9f": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "f40ed7cf-13d6-4480-8959-a3675ead45a8": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "6d933c25-008f-462c-9585-724e482542ad": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "b859fb14-b1a6-4e57-9e40-1641eb16df11": {
+   "outcome": "published",
+   "date": "2026-11-30"
+  },
+  "000f8f83-4de3-44fd-8004-e8a985cbcf29": {
+   "outcome": "published",
+   "date": "2026-11-30",
+   "tree_id": "sct_001",
+   "city_slug": "scottsdale",
+   "file": "sct_001-winfield-scott-s-olive-trees.jpg",
+   "reason": "A planted median of old olives with twisted, fluted dark trunks under silver-green crowns, a road all round it and a 25 speed sign: Scott's olives on Second Street near Drinkwater, in low evening sun, colour. The tree's first photograph. Species seen: olive: narrow silver-grey leaves, gnarled twisti",
+   "lat": 33.4912549255657,
+   "lon": -111.922556730001,
+   "extras": 0,
+   "pin_checked": "2026-11-30"
+  },
+  "0a1cbaa1-f317-48af-8fc8-ee1b9ee36ffa": {
+   "outcome": "published",
+   "date": "2026-11-30",
+   "tree_id": "cnx_001",
+   "city_slug": "chiang-mai",
+   "file": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang.jpg",
+   "reason": "The enormous pale buttressed trunk of the yang na from its roots up to the first green of the crown, the temple under scaffolding beside it; the reader stands at the foot for scale (Hidde 2026-11-28 on a person posing on the Tsagarada plane: 'this one is very cool!'). Daylight, colour; the tree's fi",
+   "lat": 18.78667,
+   "lon": 98.98618,
+   "extras": 1,
+   "pin_checked": "2026-11-30"
+  },
+  "f26aeeeb-0827-490a-9584-44680a40ee97": {
+   "outcome": "added",
+   "date": "2026-11-30",
+   "tree_id": "cop_046",
+   "city_slug": "copenhagen",
+   "file": "cop_046-the-plane-tree-of-gr-br-dre-torv-f26aeeeb.jpg",
+   "reason": "The whole plane at night in the middle of the cobbled square of Gråbrødre Torv, last leaves on the crown, the lit café fronts round it. Plainly this tree (Hidde 2026-11-25: night or lights are no reason to doubt a tree in its own square). Species seen: plane: broad domed crown of a big deciduous tre",
+   "lat": 55.6800383333333,
+   "lon": 12.576225,
+   "extras": 0,
+   "pin_checked": "2026-11-30"
+  },
+  "cc8730bf-239a-4ece-b246-2119a33b0050": {
+   "outcome": "rejected",
+   "date": "2026-11-30",
+   "tree_id": "cop_046",
+   "reason": "duplicate: the same frame as f26aeeeb, sent twice by the same reader"
+  },
+  "a5eed60a-38eb-4dde-8002-a8cebbf3eec2": {
+   "outcome": "held",
+   "date": "2026-11-30",
+   "tree_id": "ams_001",
+   "reason": "Not the Heimanseik: a green calabash-like fruit hanging from the trunk of a small tropical tree inside a greenhouse, under a glass roof, among purple-leaved house plants (Artis's tropical house, 162 m from the oak)."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

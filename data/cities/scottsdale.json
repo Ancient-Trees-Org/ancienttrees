@@ -34,8 +34,8 @@
       "age_basis": "source",
       "location": {
         "address": "Second Street at Drinkwater Boulevard, Old Town Scottsdale (in front of Scottsdale Civic Center / Town offices)",
-        "latitude": 33.49117,
-        "longitude": -111.92193,
+        "latitude": 33.491255,
+        "longitude": -111.922557,
         "neighbourhood": "Old Town, Scottsdale"
       },
       "location_site": {
@@ -52,13 +52,27 @@
       ],
       "access": "Free, on public street medians in the Civic Center area; walkable at any time.",
       "transport": "Scottsdale, about 30 to 45 minutes from downtown Phoenix by Valley Metro bus (verify route), then Old Town trolley/walk; nearest stop Civic Center / Drinkwater area.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/sct_001-winfield-scott-s-olive-trees.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_f51c5139f36243f679f92fbe",
+        "sighting_id": "000f8f83-4de3-44fd-8004-e8a985cbcf29",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: A planted median of old olives with twisted, fluted dark trunks under silver-green crowns, a road all round it and a 25 speed sign: Scott's olives on Second Street near Drinkwater, in low evening sun, colour. The tree's first photograph. Species seen: olive: narrow silver-grey leaves, gnarled twisting dark trunks. Fits the description: a row of old, gnarled olives in a street median beside the Civic Center area, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "000f8f83-4de3-44fd-8004-e8a985cbcf29",
+        "moved_m": 59,
+        "date": "2026-11-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     }
   ]

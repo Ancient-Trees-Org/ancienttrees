@@ -2,14 +2,18 @@
   "city": "Florianópolis",
   "country": "Brazil",
   "status": "needs_curation",
-  "intro": "Florianópolis is the capital of Santa Catarina in southern Brazil, a city spread over an island and a strip of the mainland facing it across a narrow bay. A reader sent us two of its trees: a massive twisted tree with plaques on its trunk on the waterfront of Ribeirão da Ilha, the old fishing village in the island's southwest, and a fig hung with aerial roots in Coqueiros, on the mainland side.",
-  "meta_description": "Two trees in Florianópolis sent by a reader: a plaqued waterfront giant at Ribeirão da Ilha and a fig hung with aerial roots in Coqueiros.",
+  "intro": "Florianópolis is the capital of Santa Catarina in southern Brazil, a city spread over an island and a strip of the mainland facing it across a narrow bay. Readers have sent us four of its trees: the great fig of Praça XV de Novembro in the old centre, a massive twisted tree with plaques on its trunk on the waterfront of Ribeirão da Ilha, a fig hung with aerial roots in Coqueiros, and a fan palm rising above the forest on the Horto trail.",
+  "meta_description": "Four trees in Florianópolis sent by readers: the great fig of Praça XV, a plaqued waterfront giant at Ribeirão da Ilha, a fig in Coqueiros and a fan palm.",
   "hero_tree_id": "fln_001",
   "oldest_tree_id": "fln_001",
-  "question_meta": "Two old trees in Florianópolis, Brazil, sent by a reader: a twisted giant on the shore of Ribeirão da Ilha and a fig of hanging roots in Coqueiros.",
-  "question_answer": "The Plaque Tree on the Shore of Ribeirão da Ilha stands on a small paved point over the bay in the old fishing village of Ribeirão da Ilha, in the southwest of Santa Catarina Island. It is free to visit at any hour.",
-  "question_context": "A reader sent us both of the Florianópolis trees on our map from their own walks, with a photograph of each. The first stands on the waterfront of Ribeirão da Ilha, a village settled by families from the Azores in the eighteenth century, whose painted houses and oyster farms still line the bay south of the city centre. Its trunk is dark, massive and twisted, two plaques are fixed to it, and its limbs run out almost level over the water beside a bench where people come to watch the sun go down behind the mainland hills. Its broad leaves look like those of a tropical almond, but we have not confirmed the species, and we do not yet know what the plaques say. The second is a fig in Coqueiros, on the mainland side of the bay, a knot of mossy stems under a dense crown from which curtains of thin aerial roots hang to the ground. We have no ages or measurements for either tree. If you know them, or can read the plaques, tell us on the tree's page and we will add what you send, with your words if you want them used.",
+  "question_meta": "Old trees in Florianópolis, Brazil, sent by readers: the fig of Praça XV, a twisted giant at Ribeirão da Ilha and a fig of hanging roots in Coqueiros.",
+  "question_answer": "The best-known tree in Florianópolis is the fig of Praça XV de Novembro, the main square of the old centre, free to see at any hour; a reader puts it at about 155 years old. The Plaque Tree on the Shore of Ribeirão da Ilha stands on a small paved point over the bay in the southwest of the island.",
+  "question_context": "Another reader sent us the fig of Praça XV de Novembro, the city's main square, photographed at night under its Christmas lights. It has a short trunk of enormous girth inside an iron railing and limbs reaching over the whole square, and they put it at about 155 years old. A first reader sent us two trees from their own walks. One stands on the waterfront of Ribeirão da Ilha, a village settled by families from the Azores in the eighteenth century. Its trunk is dark, massive and twisted, two plaques are fixed to it, and its limbs run out almost level over the water beside a bench where people watch the sun go down. We have not confirmed its species or what the plaques say. The other is a fig in Coqueiros, on the mainland side of the bay, a knot of mossy stems under a dense crown hung with curtains of thin aerial roots. A fan palm on the Horto trail completes the four. We have no measurements for these trees; if you know them, tell us on the tree's page.",
   "faq": [
+    {
+      "q": "Where is the big fig in Florianópolis?",
+      "a": "In Praça XV de Novembro, the main square of the old centre, inside a low iron railing. It is free to see at any hour, and at Christmas its limbs are hung with lights."
+    },
     {
       "q": "Where is the tree with plaques in Ribeirão da Ilha?",
       "a": "On a small paved point on the waterfront at Rua Paulo Pedro Heidenreich, in the village of Ribeirão da Ilha, in the southwest of Santa Catarina Island. It is free to visit at any hour."
@@ -233,6 +237,50 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "fln_004",
+      "name": "The Fig of Praça XV",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "about 155 years, by a reader's estimate",
+      "location": {
+        "address": "Praça XV de Novembro, Centro, Florianópolis",
+        "latitude": -27.5976627506052,
+        "longitude": -48.5498670491117,
+        "neighbourhood": "Centro"
+      },
+      "how_to_recognise": "The vast fig in the middle of Praça XV de Novembro: a short massive trunk inside a low iron railing, a stone plaque among the rocks at its foot, limbs spreading over the whole square.",
+      "access": "Free, in the city's main public square, open at all hours.",
+      "story": "A reader sent us this tree from Praça XV de Novembro, the main square of old Florianópolis, and gave it the name the city knows it by, the figueira da Praça XV, the fig of the square.\n\nTheir photograph was taken at night in late November, when the tree is dressed for Christmas. Thousands of small white lights are wound along its limbs, orange lanterns and paper stars hang from the branches, and the square glows around it. Under all that the tree itself is plain to see, a short trunk of enormous girth inside a low iron railing, rocks and a stone plaque at its foot, and limbs as thick as trunks reaching out level in every direction until the crown covers much of the square, thin aerial roots hanging down from it in the dark.\n\nThe reader puts it at about 155 years old. That is their figure; we have not yet found a record of when it was planted, or which fig it is, and we would like a reader who knows the square to tell us.\n\nCome back by day as well, and walk the railing all the way round to see how far the limbs reach.",
+      "verified_sources": [],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "5e4cd77c-c4a1-429f-8504-11e89b2364ca",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5e4cd77c-c4a1-429f-8504-11e89b2364ca",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (5e4cd77c-c4a1-429f-8504-11e89b2364ca, 2026-11-30, through the app). Photographs viewed: the great fig at night under strings of Christmas lights and orange lanterns, its thick trunk and wide limbs inside an iron railing, a stone plaque at its foot, the lit square around it, colour. Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Figueira da praça XV', species 'Fig', age '155', note ''. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fln_004-fig-of-pra-a-xv.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_02edf756ac8c1a596232f1a1",
+        "sighting_id": "5e4cd77c-c4a1-429f-8504-11e89b2364ca",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: the great fig at night under strings of Christmas lights and orange lanterns, its thick trunk and wide limbs inside an iron railing, a stone plaque at its foot, the lit square around it, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

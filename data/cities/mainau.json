@@ -1,0 +1,412 @@
+{
+  "city": "Mainau",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Mainau is the flower island in Lake Constance, off Konstanz. Grand Duke Friedrich I of Baden bought it in 1853 and planted it with trees from around the world, and many of them are labelled with the year they went in. A reader walking the island in late November sent us six: three giant sequoias from 1864 and 1875, an Atlas cedar of 1864, the lime planted in 1862 for the birth of the Grand Duke's daughter Victoria, and the island's first ginkgo, set beside the castle church in 1872.",
+  "meta_description": "Six old trees on Mainau island in Lake Constance: giant sequoias from 1864, an Atlas cedar, the Victoria lime of 1862 and the first ginkgo of 1872.",
+  "hero_tree_id": "mnu_002",
+  "oldest_tree_id": "mnu_005",
+  "trees": [
+    {
+      "id": "mnu_001",
+      "name": "The Giant Sequoia by the Cedar",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 162 years (planted 1864, by the garden's label on its trunk)",
+      "age_min": 162,
+      "age_max": 162,
+      "location": {
+        "address": "Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.7052763415816,
+        "longitude": 9.1971529527892,
+        "neighbourhood": "Arboretum"
+      },
+      "how_to_recognise": "A sequoia whose trunk flares out hugely at the base and is streaked green with moss, a white label reading Bergmammutbaum, Pflanzjahr 1864 at head height, beside a gravel path under a big blue-grey cedar.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Bergmammutbaum, Sequoiadendron giganteum, Familie Taxodiaceae, USA Kalifornien, Pflanzjahr 1864"
+      ],
+      "story": "Grand Duke Friedrich I of Baden bought the island of Mainau in Lake Constance in 1853 and began planting trees from across the world on it. A reader walking the island in late November sent us six of them, and this giant sequoia is one of the oldest, planted in 1864 by the label on its trunk.\n\nGiant sequoias had only been seen by Europeans a few years before, in the mountains of California, and their seed was the new marvel of every grand garden. A century and a half later this one has done what sequoias do. The reader's first photograph looks straight up the trunk, and it fills the frame: red-brown, deeply ribbed, streaked with green moss, flaring out at the foot like a great cone and narrowing far overhead into a crown of upturned branches. The small white garden label at head height gives the scale.\n\nA second picture shows it from the gravel path, a column rising beside a blue-grey cedar, with more conifers behind. We have no girth or height for it yet; if you measure it, tell us here.\n\nStand at the foot and put your palm on the bark, which is soft and fibrous, nothing like a pine's.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "f40ed7cf-13d6-4480-8959-a3675ead45a8",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "f40ed7cf-13d6-4480-8959-a3675ead45a8",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (f40ed7cf-13d6-4480-8959-a3675ead45a8, 2026-11-30, through the app). Photographs viewed: looking straight up the huge, moss-streaked red-brown trunk of a giant sequoia to its crown, the garden label on the trunk, overcast daylight, colour; further frames show the label (Bergmammutbaum, Pflanzjahr 1864) and the whole tree beside a gravel path. Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Giant Sequoia', species 'Giant Sequoia', age '164', note ''. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_001-giant-sequoia-by-the-cedar.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "f40ed7cf-13d6-4480-8959-a3675ead45a8",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: looking straight up the huge, moss-streaked red-brown trunk of a giant sequoia to its crown, the garden label on the trunk, overcast daylight, colour; further frames show the label (Bergmammutbaum, Pflanzjahr 1864) and the whole tree beside a gravel path. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "f40ed7cf-13d6-4480-8959-a3675ead45a8-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "f40ed7cf-13d6-4480-8959-a3675ead45a8-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mnu_002",
+      "name": "The Giant Sequoia on the Avenue",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 162 years (planted 1864, by the garden's label on its trunk)",
+      "age_min": 162,
+      "age_max": 162,
+      "location": {
+        "address": "Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.7055763134203,
+        "longitude": 9.19752364478529,
+        "neighbourhood": "Arboretum"
+      },
+      "how_to_recognise": "A sequoia with a straight rust-red trunk and a dark-green spire of a crown, standing right at the edge of a paved path lined with old broadleaf trees, a white label reading Mammutbaum, Pflanzjahr 1864 on its bark.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Mammutbaum, Sequoiadendron giganteum, Pflanzjahr 1864"
+      ],
+      "story": "Of the six trees a reader sent us from Mainau, the flower island in Lake Constance, this giant sequoia is the one a visitor meets almost on the path. It stands at the edge of a paved walk lined with old broadleaf trees, and the label on its trunk says it was planted in 1864, eleven years after Grand Duke Friedrich I of Baden bought the island and began to fill it with trees.\n\nThe reader's photograph was taken in late November, which shows the sequoia at its best by contrast. Everything around it is bare, the limes and maples along the avenue reduced to grey branches with a few last yellow leaves, while the sequoia stands in full dark green, a dense spire of foliage rising well above them. Its trunk is straight and rust red, broad at the foot where fallen needles cover the ground, and the soft bark is deeply furrowed.\n\nMainau has more of these Californian giants, planted in the same years, and the reader sent us two others. We have no height or girth for this one yet; if you know them, tell us here.\n\nCome in winter, when the avenue is bare and the sequoia is the only green thing on it.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "f8813380-f188-4db3-aac6-b936ffdd426b",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "f8813380-f188-4db3-aac6-b936ffdd426b",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (f8813380-f188-4db3-aac6-b936ffdd426b, 2026-11-30, through the app). Photographs viewed: a tall giant sequoia with a straight red trunk and a dense dark-green spire of a crown beside a paved path lined with bare trees, overcast daylight, colour; the further frame is its label (Mammutbaum, Pflanzjahr 1864). Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Giant Sequoia', species 'Giant Sequoia', age '162', note ''. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_002-giant-sequoia-on-the-avenue.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "f8813380-f188-4db3-aac6-b936ffdd426b",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: a tall giant sequoia with a straight red trunk and a dense dark-green spire of a crown beside a paved path lined with bare trees, overcast daylight, colour; the further frame is its label (Mammutbaum, Pflanzjahr 1864). Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_002-the-giant-sequoia-on-the-avenue-f8813380-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "f8813380-f188-4db3-aac6-b936ffdd426b-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mnu_003",
+      "name": "The Younger Giant Sequoia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 151 years (planted 1875, by the garden's label on its trunk)",
+      "age_min": 151,
+      "age_max": 151,
+      "location": {
+        "address": "Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.7056906889489,
+        "longitude": 9.19728553114608,
+        "neighbourhood": "Arboretum"
+      },
+      "how_to_recognise": "A sequoia with a tall conical crown standing where a gravel path bends, its foot inside a low rope; the white label on its purple-red bark reads Mammutbaum, Pflanzjahr 1875.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Mammutbaum, Sequoiadendron giganteum, Familie Taxodiaceae, Heimat Kalifornien, Pflanzjahr 1875"
+      ],
+      "story": "The reader who sent us this giant sequoia from Mainau photographed its label first, and the label tells the story: Mammutbaum, Sequoiadendron giganteum, home California, planted 1875. That makes it the youngest of the island's sequoias they sent, a decade behind the two planted in 1864, and still a hundred and fifty years old.\n\nUp close the bark is the thing. It is thick, soft and fibrous, purple-red and grey, split into long ridges and flattened plates, and in the reader's picture it fills the frame so completely that the small white label is the only clue to how wide the trunk is. Their second photograph steps back to the path and shows a classic sequoia cone of dark, upturned branches rising far above the broadleaf trees around it, a low rope round its foot to keep visitors off the roots.\n\nMainau's trees were planted by Grand Duke Friedrich I of Baden and his family after 1853, and the island is now known for its gardens as much as for its arboretum. We have no height or girth for this tree yet; tell us here if you measure it.\n\nFind the label, then step back to the path to see the whole spire.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "4df67ec7-5ffb-47d3-926f-227298bf2629",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "4df67ec7-5ffb-47d3-926f-227298bf2629",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (4df67ec7-5ffb-47d3-926f-227298bf2629, 2026-11-30, through the app). Photographs viewed: the furrowed purple-red bark of a giant sequoia with the garden's label (Mammutbaum, Sequoiadendron giganteum, Pflanzjahr 1875), overcast daylight, colour; the further frame shows the whole tree, a tall conical crown over a gravel path. Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Giant Sequoia', species 'Giant Sequoia', age '151', note ''. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_003-younger-giant-sequoia.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "4df67ec7-5ffb-47d3-926f-227298bf2629",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: the furrowed purple-red bark of a giant sequoia with the garden's label (Mammutbaum, Sequoiadendron giganteum, Pflanzjahr 1875), overcast daylight, colour; the further frame shows the whole tree, a tall conical crown over a gravel path. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_003-the-younger-giant-sequoia-4df67ec7-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "4df67ec7-5ffb-47d3-926f-227298bf2629-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mnu_004",
+      "name": "The Atlas Cedar of Mainau",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "age_estimate": "about 162 years (planted 1864, by the garden's label on its trunk)",
+      "age_min": 162,
+      "age_max": 162,
+      "location": {
+        "address": "Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.7051062287881,
+        "longitude": 9.19787177549017,
+        "neighbourhood": "Arboretum"
+      },
+      "how_to_recognise": "A tall cedar with blue-green tiered sprays and a long straight trunk beside a curving path across the lawn, its label on the plated bark reading Atlas-Zeder, Pflanzjahr 1864.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Atlas-Zeder, Cedrus atlantica, Familie Pinaceae, Heimat Marokko, Algerien, Pflanzjahr 1864"
+      ],
+      "story": "This cedar came to Mainau from the Atlas Mountains of Morocco and Algeria, and the label on its trunk says it was planted in 1864, the same year as two of the island's giant sequoias. A reader sent it to us from a walk round the island in late November.\n\nIn their photograph it rises from the lawn beside a curving path, the tallest of a group of cedars, its long trunk climbing almost bare to where the branches begin and then carrying the crown in loose, layered tiers of blue-green needles. The Atlas cedar is the bluer cousin of the cedar of Lebanon, and here, under a grey sky, the colour shows. The bark close to the label is thick, grey and broken into scaly plates edged with lichen. A big wire star stood on the lawn in front of it when the reader passed, part of the island's winter lights.\n\nGrand Duke Friedrich I of Baden began planting Mainau with trees from around the world after he bought the island in 1853. We have no girth or height for this one; if you know them, tell us here.\n\nWalk the path round the lawn to see the cedars from every side.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "c5a401e5-de41-4982-9114-587fffb14ffb",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "c5a401e5-de41-4982-9114-587fffb14ffb",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (c5a401e5-de41-4982-9114-587fffb14ffb, 2026-11-30, through the app). Photographs viewed: a tall Atlas cedar with blue-green tiered foliage rising from a lawn beside a path, a large wire star sculpture in front, other cedars around, overcast daylight, colour; the further frame is its label (Atlas-Zeder, Pflanzjahr 1864). Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Atlas Cedar', species 'Atlas Cedar', age '162', note ''. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_004-atlas-cedar-of-mainau.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "c5a401e5-de41-4982-9114-587fffb14ffb",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: a tall Atlas cedar with blue-green tiered foliage rising from a lawn beside a path, a large wire star sculpture in front, other cedars around, overcast daylight, colour; the further frame is its label (Atlas-Zeder, Pflanzjahr 1864). Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_004-the-atlas-cedar-of-mainau-c5a401e5-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "c5a401e5-de41-4982-9114-587fffb14ffb-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mnu_005",
+      "name": "The Victoria Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 164 years (planted 1862, by the plaque on its trunk)",
+      "age_min": 164,
+      "age_max": 164,
+      "location": {
+        "address": "Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.70363645405,
+        "longitude": 9.1997496034268,
+        "neighbourhood": "Palace terrace"
+      },
+      "how_to_recognise": "A big lime standing alone at the edge of a paved terrace, a black shield-shaped plaque reading Viktoria-Linde on its trunk, a bronze sculpture of a man and a woman on a bench in front of it.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Plaque on the trunk, photographed by the reader on 2026-11-30: Viktoria-Linde, planted in 1862 by Grand Duke Friedrich of Baden for the birth of his daughter Victoria, later Queen of Sweden"
+      ],
+      "story": "\"Planted by Grand Duke Friedrich I in 1862 to mark the birth of his daughter Viktoria,\" wrote the reader who sent us this lime from Mainau. \"A solitary specimen with a beautiful crown in the Mainau Gardens, which are well worth a visit.\"\n\nThe black plaque on its trunk says the same. The Grand Duke of Baden planted this lime in 1862 for the birth of his daughter Victoria, who later became Queen of Sweden. Her family's line still runs Mainau today, which gives the tree a particular place on the island.\n\nIn the reader's November photograph it stands bare over a paved terrace, a single trunk dividing into a crown of many long limbs that spread wide and high against a pale sky. In front of it, a bronze man and woman sit on a bench, turned to each other as if in conversation. A second picture is close to the trunk, broad and grey and patched with moss, the plaque fixed in the middle and the white tubes of the island's Christmas lights strapped around it.\n\nCome in early summer, when a large-leaved lime flowers and the terrace smells of honey, or in winter to see the shape of its crown.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (79b43f0c-4ee3-4174-8f8f-dd20e37c9e41, 2026-11-30, through the app). Photographs viewed: a big bare lime with a wide, many-limbed crown above a paved terrace, a bronze sculpture of two figures on a bench in front, overcast daylight, colour; the further frame is the trunk with its black plaque (Viktoria-Linde, 1862) behind Christmas light tubes. Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Victoria Lime Tree', species 'Large-leaved Lime', age '164', note 'Planted by Grand Duke Friedrich I in 1862 to mark the birth of his daughter Viktoria. A solitary specimen with a beautiful crown in the Mainau Gardens, which are well worth a visit.'. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_005-victoria-lime.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: a big bare lime with a wide, many-limbed crown above a paved terrace, a bronze sculpture of two figures on a bench in front, overcast daylight, colour; the further frame is the trunk with its black plaque (Viktoria-Linde, 1862) behind Christmas light tubes. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_005-the-victoria-lime-79b43f0c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mnu_006",
+      "name": "The Ginkgo by the Castle Church",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 154 years (planted 1872, by the garden's information board)",
+      "age_min": 154,
+      "age_max": 154,
+      "location": {
+        "address": "Beside the Schlosskirche, Insel Mainau, Konstanz, Baden-Württemberg",
+        "latitude": 47.7045353238291,
+        "longitude": 9.19942303144344,
+        "neighbourhood": "Castle church"
+      },
+      "how_to_recognise": "The tall ginkgo right beside the pink and cream baroque castle church with its onion-domed tower, an ornate iron-framed information board in front of it.",
+      "access": "Inside the gardens of Mainau island, which charge an entry ticket and are open all year; reached on foot over the footbridge from Konstanz-Litzelstetten or by boat.",
+      "verified_sources": [
+        "Information board of Mainau's gardens beside the tree, photographed by the reader on 2026-11-30: Grand Duke Friedrich I of Baden had the first ginkgo on Mainau planted right next to the castle church in 1872"
+      ],
+      "story": "Mainau's first ginkgo was planted right next to the castle church in 1872, and it is still there. The reader who sent it to us also photographed the board beside it, which asks a question in three languages: \"Could it be for this reason that Grand Duke Friedrich I of Baden had the first ginkgo planted right next to the Mainau castle church?\" The reason it means is the ginkgo's long history as a temple tree in East Asia, before it reached Europe from Japan in the eighteenth century.\n\nWhatever the Grand Duke had in mind, the pairing works. In the reader's late-November photograph the ginkgo has just dropped its leaves, and it stands bare and tall beside the pink and cream baroque church, its branches climbing in tiers around a single straight trunk, while the lawn beneath it lies covered in a carpet of gold. Behind it rise the dark crowns of the island's cedars.\n\nA ginkgo turns butter yellow and then sheds its leaves within days, so the moment is short. We have no height or girth for this one yet; tell us here if you know them.\n\nCome in November, and look at the lawn as well as the tree.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "94210788-0477-4f73-85b6-d3cc0f417d9f",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "94210788-0477-4f73-85b6-d3cc0f417d9f",
+        "date": "2026-11-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader (94210788-0477-4f73-85b6-d3cc0f417d9f, 2026-11-30, through the app). Photographs viewed: a tall bare ginkgo standing on a carpet of fallen golden leaves beside the pink and cream baroque church with its onion-domed tower, blue sky, colour; the further frame is the garden's information board in three languages. Live under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginkgo', species 'Ginkgo', age '154', note 'The sign reads: Owing to its popularity as a temple tree, it spread throughout East Asia in this millennium and was brought to Europe from Japan in 1727. Could it be that Grand Duke Friedrich I of Baden, drawing on this association, had the first ginkgo tree planted right next to the castle church o'. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnu_006-ginkgo-by-the-castle-church.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "94210788-0477-4f73-85b6-d3cc0f417d9f",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: a tall bare ginkgo standing on a carpet of fallen golden leaves beside the pink and cream baroque church with its onion-domed tower, blue sky, colour; the further frame is the garden's information board in three languages. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mnu_006-the-ginkgo-by-the-castle-church-94210788-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "94210788-0477-4f73-85b6-d3cc0f417d9f-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "Mainau's old trees: three giant sequoias, an Atlas cedar, the Victoria lime of 1862 and the ginkgo by the castle church, sent by a reader.",
+  "question_answer": "The oldest of these six trees on Mainau is the Victoria lime, planted in 1862 by Grand Duke Friedrich I of Baden for the birth of his daughter Victoria, beside a paved terrace. Two giant sequoias and an Atlas cedar followed in 1864. All are inside the island's gardens, which charge an entry ticket.",
+  "question_context": "Mainau is a small island in Lake Constance, joined to Konstanz by a footbridge, and it has been a garden for more than a century and a half. Grand Duke Friedrich I of Baden bought it in 1853 and began planting an arboretum of trees from around the world, at a time when giant sequoias from California and cedars from the Atlas Mountains were the newest marvels of European gardens. Many of the trees carry labels with the year they were planted, and a reader who walked the island in late November sent us six of them with photographs of their labels. Two giant sequoias and an Atlas cedar were planted in 1864, and a third sequoia in 1875. The lime on the terrace was planted in 1862 for the birth of the Grand Duke's daughter Victoria, later Queen of Sweden, as its plaque says. The ginkgo beside the baroque castle church was the island's first, planted in 1872. The gardens charge an entry ticket and are open all year; in November the ginkgo drops a carpet of gold and the sequoias stand dark green among bare trees.",
+  "faq": [
+    {
+      "q": "What is the oldest tree on Mainau?",
+      "a": "Of the trees on our map, the Victoria lime, planted in 1862 by Grand Duke Friedrich I of Baden for the birth of his daughter Victoria, later Queen of Sweden. Two giant sequoias and an Atlas cedar followed in 1864."
+    },
+    {
+      "q": "Do you need a ticket to see the trees on Mainau?",
+      "a": "Yes. The trees stand inside the island's gardens, which charge an entry ticket and are open all year."
+    },
+    {
+      "q": "When is the best time to see Mainau's trees?",
+      "a": "November for the ginkgo by the castle church, when it drops a carpet of golden leaves; early summer for the flowering lime; any season for the giant sequoias."
+    }
+  ]
+}

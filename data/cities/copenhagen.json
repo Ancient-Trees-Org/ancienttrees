@@ -2231,20 +2231,35 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "http://www.dendron.dk/dtr/photos/2023/Platan_Gr%C3%A5b%C3%B8dre_HEL_20131218_MG_3497.JPG",
-        "license": "Used with permission from Hans Erik Lund, Dansk Dendrologisk Forening; credit required",
-        "attribution": "Hans Erik Lund",
-        "status": "found_needs_check",
-        "note": "Viewed 2026-10-01; tree shown matches species and setting in the register entry. Credit '(c) Hans Erik Lund' by his written permission 2026-09-20.",
-        "width": 2737,
-        "height": 2257
+        "url": "https://ancienttrees.app/photos/cop_046-the-plane-tree-of-gr-br-dre-torv-f26aeeeb.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_2448241466ccb6b6bfbed516",
+        "sighting_id": "f26aeeeb-0827-490a-9584-44680a40ee97",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The whole plane at night in the middle of the cobbled square of Gråbrødre Torv, last leaves on the crown, the lit café fronts round it. Plainly this tree (Hidde 2026-11-25: night or lights are no reason to doubt a tree in its own square). Species seen: plane: broad domed crown of a big deciduous tree, last palmate leaves, thick single trunk. Fits the description: the big plane alone in the open square of Gråbrødre Torv with the old houses round it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "story": "This plane tree was already famous enough in 1995 to go into a book called Berømte danske træer, famous Danish trees. Its author, Qvistorff, measured the trunk at 3.90 metres round. When the Danish Tree Register taped it again in December 2013 it had reached 4.19 metres, which is what eighteen more years of steady growth on a healthy plane looks like.\n\nIt stands in the open public square of Gråbrødre Torv, Greyfriars Square, in the old Latin Quarter, about seven minutes' walk from Nørreport and close to Strøget. The tree is 21 metres tall, recorded as living and healthy, and rated remarkable at regional level rather than merely municipal. The register keeps two entries for it, an older one carrying the 1995 figures and a newer one with the 2013 measurement, and they describe the same trunk.\n\nThat makes it a tree you can watch grow on paper. Most old trees are measured once, if ever. This one has a reading from a book of famous trees and a second from a dendrologist with a tape eighteen years later, and the difference between them is thirty centimetres of trunk added in a square in the middle of the city.\n\nNobody has recorded when it was planted, and the square's own long history is not a date for the tree. If you know when this plane went in, tell us.",
       "how_to_recognise": "You can recognise it by where it stands: it is the big plane in the open square of Gråbrødre Torv, a trunk 4.19 metres round carrying a crown 21 metres tall.",
       "official_register": {
         "name": "Dansk Trærregister (Dendrologisk Forening)",
         "url": "https://www.dendron.dk/dtr/detaljer.asp?Individual_id=1912"
-      }
+      },
+      "photos": [
+        {
+          "url": "http://www.dendron.dk/dtr/photos/2023/Platan_Gr%C3%A5b%C3%B8dre_HEL_20131218_MG_3497.JPG",
+          "license": "Used with permission from Hans Erik Lund, Dansk Dendrologisk Forening; credit required",
+          "attribution": "Hans Erik Lund",
+          "status": "found_needs_check",
+          "note": "Viewed 2026-10-01; tree shown matches species and setting in the register entry. Credit '(c) Hans Erik Lund' by his written permission 2026-09-20.",
+          "width": 2737,
+          "height": 2257
+        }
+      ]
     },
     {
       "id": "cop_047",

@@ -134,6 +134,16 @@
    },
    "tree": "tokyo/tok_003"
   },
+  "0a1cbaa1-f317-48af-8fc8-ee1b9ee36ffa": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-0a1cbaa1-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "chiang-mai/cnx_001"
+  },
   "0a67c35e-13cb-4e2c-a88b-230cd2b15034": {
    "extras": {
     "1": {
@@ -974,6 +984,16 @@
    },
    "tree": "wellfleet/wfl_001"
   },
+  "4b676396-10f3-421a-b7e2-ff3138c7de2f": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mcg_001-the-halfway-tree-4b676396-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mcgregor/mcg_001"
+  },
   "4be001d1-ee21-48f8-81df-67bf1bb02d41": {
    "extras": {
     "1": {
@@ -998,6 +1018,16 @@
     }
    },
    "tree": "lisbon/lis_039"
+  },
+  "4df67ec7-5ffb-47d3-926f-227298bf2629": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_003-the-younger-giant-sequoia-4df67ec7-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_003"
   },
   "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8": {
    "extras": {
@@ -1483,6 +1513,16 @@
    },
    "tree": "ardkinglas/akw_001"
   },
+  "6d933c25-008f-462c-9585-724e482542ad": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "var_008-the-great-cedar-of-villa-augusta-6d933c25-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "varese/var_008"
+  },
   "6f2cee0c-369d-4da5-a2e3-6e08f138a29f": {
    "extras": {
     "1": {
@@ -1573,6 +1613,16 @@
     }
    },
    "tree": "fukutsu/fkt_001"
+  },
+  "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_005-the-victoria-lime-79b43f0c-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_005"
   },
   "7a13092f-31be-4a43-8aa7-0f12693c611a": {
    "extras": {
@@ -1848,6 +1898,16 @@
     }
    },
    "tree": "ashbrittle/asb_001"
+  },
+  "94210788-0477-4f73-85b6-d3cc0f417d9f": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_006-the-ginkgo-by-the-castle-church-94210788-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_006"
   },
   "94be5b76-fd13-46b8-965d-0486dd325d63": {
    "extras": {
@@ -2780,6 +2840,16 @@
    },
    "tree": "sequoia-national-park/seq_003"
   },
+  "c5a401e5-de41-4982-9114-587fffb14ffb": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_004-the-atlas-cedar-of-mainau-c5a401e5-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_004"
+  },
   "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f": {
    "extras": {
     "1": {
@@ -3370,6 +3440,21 @@
    },
    "tree": "lumbini/lmb_001"
   },
+  "f40ed7cf-13d6-4480-8959-a3675ead45a8": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-11-30",
+     "file": "mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_001"
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "extras": {
     "1": {
@@ -3409,6 +3494,16 @@
     }
    },
    "tree": "castle-howard/cah_001"
+  },
+  "f8813380-f188-4db3-aac6-b936ffdd426b": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "mnu_002-the-giant-sequoia-on-the-avenue-f8813380-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "mainau/mnu_002"
   },
   "f91bd966-db25-4276-91ce-9fb1c5806347": {
    "extras": {

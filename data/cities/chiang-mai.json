@@ -57,11 +57,32 @@
       "curation_status": "ai_generated",
       "verify_notes": "One of the huge yang na trees at the shrine of the Inthakin city pillar (Sao Inthakin), planted in King Kawila's time (reign 1782 to 1813) when Chiang Mai was resettled, as a tree paired to the pillar, 'tree that marks the city' (ต้นไม้หมายเมือง). Register (2017, Ministry of Culture): 'Yang Na Rom Mongkhon', age 200 years, girth 6 m (registered figure, not re-measured), height 30 m, coordinate 18.786917,98.986528. Age conflict: register 200; Chiang Mai News 17 Apr 2026 says 226 years; a 2006 tree-contest blog says about 210. All consistent with 200 to 230, none from a ring count. Alive and its state: a large branch snapped on 16 Apr 2026 around 18:00 (Pa Pi Day, the Lanna new year) near the shrine of the giant Kumphan, hit a high-voltage pole and a parked van; no storm at the time, per the temple's own security staff (Chiang Mai News). Arborists (Royal Forest Department tree-care team) treated it, and a 2021 'Save Yang Na, care for Inthakin' rescue project for the same tree had already been run after specialists found it at risk (search summaries of mgronline 2021 and Chiang Mai News 2026-04, only the latter fetched). The abbot said the break was not an omen (Komchadluek, summary). The tree is rooted in a ritual: the annual Inthakin festival (Khan Dok) in May. Pin: register point is about 60 m from an iNat GPS fix (3 m) on a Dipterocarpus at 18.78667,98.98618 and an OSM 'Landmark tree' node at 18.78654,98.98606 (historic=memorial), which agree within about 20 m, so the individual tree is placed there; the register point is the loose one. Possibly a second yang na stands nearby (a Thai summary says 'the paired yang na of the pillar'), so check which crown in the photo. Wat Chedi Luang itself dates to the 14th century. Two sources agree, alive in 2026.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 901,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_80583c3de24a553631a6ba66",
+        "sighting_id": "0a1cbaa1-f317-48af-8fc8-ee1b9ee36ffa",
+        "note": "Photographed by a reader and sent through the app (2026-11-30); a viewing pass approved it on 2026-11-30: The enormous pale buttressed trunk of the yang na from its roots up to the first green of the crown, the temple under scaffolding beside it; the reader stands at the foot for scale (Hidde 2026-11-28 on a person posing on the Tsagarada plane: 'this one is very cool!'). Daylight, colour; the tree's first photograph. Species seen: dipterocarp: very tall smooth pale grey columnar trunk, wide flaring buttress roots, crown far above. Fits the description: a giant trunk about 6 metres round in the temple courtyard beside the shrine buildings, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-0a1cbaa1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 901,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_80583c3de24a553631a6ba66",
+          "sighting_id": "0a1cbaa1-f317-48af-8fc8-ee1b9ee36ffa-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "cnx_002",
