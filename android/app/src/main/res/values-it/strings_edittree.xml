@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Elimina foto</string>
     <string name="et_pending">Le tue modifiche sono in attesa</string>
     <string name="et_pending_body">Compaiono sulla pagina dell\'albero una volta approvate.</string>
+    <string name="et_suggest">Suggerisci una modifica</string>
+    <string name="et_send">Invia</string>
+    <string name="et_suggest_thanks">Grazie, daremo un\'occhiata.</string>
+    <string name="et_suggest_pending">Il tuo suggerimento è in attesa</string>
+    <string name="et_suggest_pending_body">Compare sulla pagina dell\'albero una volta approvato.</string>
+    <string name="et_failed">Non è andato a buon fine. Riprova tra poco.</string>
+    <string name="et_ours_name_prompt">Come si chiama?</string>
 </resources>

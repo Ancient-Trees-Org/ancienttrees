@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Supprimer la photo</string>
     <string name="et_pending">Vos modifications sont en attente</string>
     <string name="et_pending_body">Elles apparaissent sur la page de l\'arbre une fois approuvées.</string>
+    <string name="et_suggest">Suggérer une modification</string>
+    <string name="et_send">Envoyer</string>
+    <string name="et_suggest_thanks">Merci, nous allons regarder.</string>
+    <string name="et_suggest_pending">Votre suggestion est en attente</string>
+    <string name="et_suggest_pending_body">Elle apparaît sur la page de l\'arbre une fois approuvée.</string>
+    <string name="et_failed">Cela n\'a pas fonctionné. Réessayez dans un instant.</string>
+    <string name="et_ours_name_prompt">Comment s\'appelle-t-il ?</string>
 </resources>

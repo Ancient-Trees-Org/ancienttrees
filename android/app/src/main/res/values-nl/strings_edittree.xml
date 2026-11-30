@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Foto verwijderen</string>
     <string name="et_pending">Je wijzigingen worden bekeken</string>
     <string name="et_pending_body">Ze staan op de pagina van de boom zodra ze zijn goedgekeurd.</string>
+    <string name="et_suggest">Wijziging voorstellen</string>
+    <string name="et_send">Versturen</string>
+    <string name="et_suggest_thanks">Dank je, we kijken ernaar.</string>
+    <string name="et_suggest_pending">Je voorstel wordt bekeken</string>
+    <string name="et_suggest_pending_body">Het staat op de pagina van de boom zodra het is goedgekeurd.</string>
+    <string name="et_failed">Dat is niet gelukt. Probeer het zo nog eens.</string>
+    <string name="et_ours_name_prompt">Hoe heet hij?</string>
 </resources>

@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Apagar foto</string>
     <string name="et_pending">As tuas alterações estão pendentes</string>
     <string name="et_pending_body">Aparecem na página da árvore quando forem aprovadas.</string>
+    <string name="et_suggest">Sugerir uma alteração</string>
+    <string name="et_send">Enviar</string>
+    <string name="et_suggest_thanks">Obrigado, vamos ver.</string>
+    <string name="et_suggest_pending">A tua sugestão está pendente</string>
+    <string name="et_suggest_pending_body">Aparece na página da árvore quando for aprovada.</string>
+    <string name="et_failed">Não foi possível enviar. Tenta de novo daqui a pouco.</string>
+    <string name="et_ours_name_prompt">Como se chama?</string>
 </resources>

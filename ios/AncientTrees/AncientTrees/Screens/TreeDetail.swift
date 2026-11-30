@@ -38,6 +38,11 @@ struct TreeDetail: View {
     @Environment(Nudge.self) private var nudge
     @Environment(ReviewPrompt.self) private var reviewPrompt
     @State private var reporting = false
+    /// Suggest an edit (Screens/EditTree.swift SuggestEdit), and whether this
+    /// reader has a suggestion on this tree the judge has not closed yet.
+    @State private var suggesting = false
+    @State private var suggestSignIn = false
+    @State private var suggestionPending = false
     /// What the menu item they chose says, seeded into the report.
     @State private var reportOpening: String?
     @State private var placing = false
@@ -243,6 +248,7 @@ struct TreeDetail: View {
                     // somebody opening this page an hour later has no way to
                     // ask what happened to their tree.
                     if mine != nil && !isDraft { mineStatus }
+                    if mine == nil && suggestionPending { suggestionCard }
                     // ONE BLOCK, because it answers one question: what a
                     // person needs to know before setting off (2026-09-04,
                     // after Hidde walked eight drawings of it). Two columns
@@ -493,6 +499,15 @@ struct TreeDetail: View {
                 // the heaviest of all of them.
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
+                        // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
+                        // komoot's and AllTrails' word for changing a place
+                        // somebody else made, checked before it shows.
+                        Button {
+                            if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
+                        } label: {
+                            Label("Suggest an edit", systemImage: "pencil")
+                        }
+                        .accessibilityIdentifier("ours-menu-suggest")
                         Button { report("Something here is wrong:") } label: {
                             Label("Something is wrong here", systemImage: "exclamationmark.bubble")
                         }
@@ -636,6 +651,9 @@ struct TreeDetail: View {
                     .secondary("Keep it") { removing = false },
                 ])
         }
+        // Suggest an edit's screen, sign-in and Pending check, hung on a background
+        // view so the page's own modifier chain stays short enough to type-check.
+        .background { suggestHost }
         .sheet(isPresented: $reporting) {
             ContributeView(about: tree, opening: reportOpening)
         }
@@ -2073,6 +2091,52 @@ struct TreeDetail: View {
                 .accessibilityElement(children: .combine)
             }
         }
+    }
+
+    /// Suggest an edit (Screens/EditTree.swift SuggestEdit), its sign-in, and
+    /// your own open suggestion on this tree read from your reports
+    /// (tree_reports, RLS: only yours). Signed out there is none to show.
+    private var suggestHost: some View {
+        Color.clear
+            .fullScreenCover(isPresented: $suggesting) {
+                SuggestEdit(tree: tree, catalogue: catalogue, nearbySpecies: nearbySpecies) {
+                    suggestionPending = true
+                    navigator.snack = .init(text: "Thanks, we will take a look.", symbol: "checkmark.circle")
+                }
+                .environment(account)
+            }
+            .sheet(isPresented: $suggestSignIn, onDismiss: { if account.isSignedIn { suggesting = true } }) {
+                SignInSheet(reason: .feedback)
+            }
+            .task(id: account.isSignedIn) {
+                guard mine == nil, account.isSignedIn, let token = await account.freshToken() else {
+                    suggestionPending = false
+                    return
+                }
+                suggestionPending = await MyVotes.openSuggestion(tree: tree.id, token: token) ?? suggestionPending
+            }
+    }
+
+    /// You suggested an edit to this tree and the reader judge has not closed
+    /// it: the same yellow card as a pending change on a tree of your own.
+    private var suggestionCard: some View {
+        HStack(alignment: .top, spacing: 8) {
+            Image(systemName: "clock").foregroundStyle(Brand.goldInk)
+            VStack(alignment: .leading, spacing: 3) {
+                Text("Your suggestion is pending")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Brand.ink)
+                Text("It shows on the tree's page once approved.")
+                    .font(.footnote).foregroundStyle(Brand.inkSoft)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Brand.gold.opacity(0.14), in: .rect(cornerRadius: 10))
+        .accessibilityIdentifier("suggestion-pending")
+        .accessibilityElement(children: .combine)
     }
 
     /// The tree your sighting became, found by the sighting id the feed

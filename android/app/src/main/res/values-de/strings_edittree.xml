@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Foto löschen</string>
     <string name="et_pending">Deine Änderungen werden geprüft</string>
     <string name="et_pending_body">Sie erscheinen auf der Seite des Baums, sobald sie freigegeben sind.</string>
+    <string name="et_suggest">Änderung vorschlagen</string>
+    <string name="et_send">Senden</string>
+    <string name="et_suggest_thanks">Danke, wir sehen es uns an.</string>
+    <string name="et_suggest_pending">Dein Vorschlag wird geprüft</string>
+    <string name="et_suggest_pending_body">Er erscheint auf der Seite des Baums, sobald er freigegeben ist.</string>
+    <string name="et_failed">Das hat nicht geklappt. Versuch es gleich noch einmal.</string>
+    <string name="et_ours_name_prompt">Wie heißt er?</string>
 </resources>

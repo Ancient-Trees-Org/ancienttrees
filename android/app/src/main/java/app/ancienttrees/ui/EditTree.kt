@@ -394,3 +394,169 @@ private fun EditPhotoSheet(s: OwnSighting, mine: MyTrees, extra: Int?, onClose: 
         )
     }
 }
+
+/**
+ * SuggestEdit (EditTree.swift): on one of our trees, the same screen as Edit tree with
+ * Send, the place and the facts only, filled with what the tree has now. Send is one
+ * tree_reports row, reason "suggested edit", a line per changed field (SPEC.md).
+ */
+fun suggestLines(tree: app.ancienttrees.feed.Tree, name: String, species: String, age: String,
+                 girth: String, lat: Double, lng: Double): List<String> {
+    fun show(s: String?) = s?.trim().orEmpty().ifEmpty { "(none)" }
+    val out = mutableListOf<String>()
+    val n = OwnSighting.oneLine(name)
+    if (n != tree.name && n.isNotEmpty()) out += "name: ${tree.name} -> $n"
+    if (species.trim() != tree.species.trim()) out += "species: ${show(tree.species)} -> ${show(species)}"
+    if (age.trim() != tree.age.orEmpty().trim()) out += "age: ${show(tree.age)} -> ${show(age)}"
+    val was = tree.girthCm?.let { metres(it) }.orEmpty()
+    if (girth.trim() != was) out += "girth_cm: ${tree.girthCm?.toString() ?: "(none)"} -> ${girthCm(girth)?.toString() ?: show(girth)}"
+    if (kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001) {
+        out += String.format(Locale.US, "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng)
+    }
+    return out
+}
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+fun SuggestEdit(
+    tree: app.ancienttrees.feed.Tree,
+    account: app.ancienttrees.account.Account,
+    catalogue: Catalogue?,
+    onClose: () -> Unit,
+    onSent: () -> Unit,
+) {
+    val brand = Brand.colors
+    val scope = rememberCoroutineScope()
+    val girthText = tree.girthCm?.let { metres(it) }.orEmpty()
+    var name by remember { mutableStateOf(tree.name) }
+    var species by remember { mutableStateOf(tree.species) }
+    var age by remember { mutableStateOf(tree.age.orEmpty()) }
+    var girth by remember { mutableStateOf(girthText) }
+    var lat by remember { mutableStateOf(tree.lat) }
+    var lng by remember { mutableStateOf(tree.lng) }
+    var choosingSpecies by remember { mutableStateOf(false) }
+    var placing by remember { mutableStateOf(false) }
+    var discarding by remember { mutableStateOf(false) }
+    var sending by remember { mutableStateOf(false) }
+    var failed by remember { mutableStateOf(false) }
+    val changes = suggestLines(tree, name, species, age, girth, lat, lng)
+
+    fun cancel() { if (changes.isEmpty()) onClose() else discarding = true }
+    fun send() {
+        if (changes.isEmpty()) { onClose(); return }
+        if (sending) return
+        sending = true
+        failed = false
+        scope.launch {
+            val s = account.fresh()
+            val body = org.json.JSONObject()
+                .put("tree_id", tree.id).put("tree", "${tree.id} (${tree.name})")
+                .put("reason", "suggested edit").put("detail", changes.joinToString("\n"))
+                .put("city", tree.city).put("page", "app:suggest-edit")
+            if (kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001) body.put("lat", lat).put("lng", lng)
+            val ok = s != null && app.ancienttrees.account.Supa.send(
+                "/rest/v1/tree_reports", token = s.accessToken, body = body.toString(), prefer = "return=minimal",
+            ).ok
+            sending = false
+            if (ok) { onClose(); onSent() } else failed = true
+        }
+    }
+
+    AppSheet(onDismissRequest = { cancel() }, containerColor = brand.ground, dragHandle = null, floating = false, modifier = Modifier.statusBarsPadding()) {
+        Column(Modifier.fillMaxWidth().fillMaxHeight().imePadding().testTag("suggest-edit")) {
+            SheetNavBar(
+                full = true,
+                leading = stringResource(R.string.cancel) to { cancel() },
+                title = stringResource(R.string.et_suggest),
+                trailing = stringResource(R.string.et_send) to { send() },
+                trailingEnabled = !sending,
+                leadingTag = "suggest-cancel",
+                trailingTag = "suggest-send",
+            )
+            Column(
+                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 40.dp).navigationBarsPadding(),
+                verticalArrangement = Arrangement.spacedBy(26.dp),
+            ) {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Heading(stringResource(R.string.et_where))
+                    MapInset(lat, lng, side = null, height = 150.dp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(tree.city, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                        Row(
+                            Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { placing = true }.testTag("suggest-move-pin"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Icon(Sym.PinDrop, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+                            Text(stringResource(R.string.ot_move_pin), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+                        }
+                    }
+                }
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                    Heading(stringResource(R.string.et_about))
+                    FormField(name, { name = it }, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("suggest-name"),
+                        placeholder = stringResource(R.string.et_ours_name_prompt))
+                    FormField(
+                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else species.substringBefore("(").trim(),
+                        {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("suggest-species"),
+                        trailingIcon = Sym.ChevronRight, onClick = { if (catalogue != null) choosingSpecies = true },
+                    )
+                    FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().testTag("suggest-age"),
+                        placeholder = stringResource(R.string.et_age_prompt))
+                    FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("suggest-girth"),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        placeholder = stringResource(R.string.et_girth_prompt))
+                    if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
+                }
+            }
+        }
+    }
+    if (choosingSpecies && catalogue != null) {
+        SpeciesChooser(
+            catalogue = catalogue,
+            nearby = remember(lat, lng) {
+                catalogue.trees.filter { Geo.km(lat, lng, it.lat, it.lng) < 3 && it.commonName.isNotEmpty() }.map { it.commonName }.distinct()
+            },
+            current = species.substringBefore("(").trim(),
+            onPick = { picked ->
+                val latin = if ('(' in picked) null else catalogue.scientificName(picked)
+                species = if (latin != null) "$picked ($latin)" else picked
+            },
+            onClose = { choosingSpecies = false },
+        )
+    }
+    if (placing) {
+        PlacePin(
+            tree = tree,
+            account = null,
+            signedIn = true,
+            onNeedsSignIn = { },
+            onDismiss = { placing = false },
+            spanMetres = 300.0,
+            startAt = app.ancienttrees.feed.Here(lat, lng),
+            onPlaced = { la, ln ->
+                placing = false
+                lat = la
+                lng = ln
+            },
+        )
+    }
+    if (discarding) {
+        BrandSheet(
+            title = stringResource(R.string.et_discard_title),
+            onDismiss = { discarding = false },
+            buttons = listOf(
+                SheetButton(stringResource(R.string.et_discard), SheetKind.DESTRUCTIVE) { discarding = false; onClose() },
+                SheetButton(stringResource(R.string.et_keep_editing), SheetKind.SECONDARY) { discarding = false },
+            ),
+        )
+    }
+}
+
+/** Whether this account has a Suggest an edit on this tree the reader judge has not closed. */
+suspend fun openSuggestion(treeId: String, token: String): Boolean = runCatching {
+    app.ancienttrees.account.Supa.rows(
+        "/rest/v1/tree_reports?select=id&reason=eq.suggested%20edit&outcome=is.null&tree_id=eq.${java.net.URLEncoder.encode(treeId, "UTF-8")}&limit=1",
+        token,
+    ).isNotEmpty()
+}.getOrDefault(false)

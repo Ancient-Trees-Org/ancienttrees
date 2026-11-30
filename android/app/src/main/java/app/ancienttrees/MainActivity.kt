@@ -898,6 +898,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     scope.launch { myTrees.remove(id) }
                     snack = app.ancienttrees.ui.Snack(context.getString(R.string.photo_deleted), icon = Sym.Delete)
                 },
+                catalogue = catalogue,
+                onSuggested = { snack = app.ancienttrees.ui.Snack(context.getString(R.string.et_suggest_thanks), icon = Sym.CheckCircleFill) },
                 collectedAt = saves.collectedAt[tree.id],
                 // REMOVED AT ONCE, WITH UNDO (TreeDetail.uncollectWithUndo): the
                 // photographs stay, Undo puts the tick back on its first day.

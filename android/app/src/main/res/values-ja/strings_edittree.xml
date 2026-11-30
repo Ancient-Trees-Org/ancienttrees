@@ -27,4 +27,11 @@
     <string name="et_delete_photo">写真を削除</string>
     <string name="et_pending">変更は確認待ちです</string>
     <string name="et_pending_body">承認されると木のページに表示されます。</string>
+    <string name="et_suggest">編集を提案</string>
+    <string name="et_send">送信</string>
+    <string name="et_suggest_thanks">ありがとうございます。確認します。</string>
+    <string name="et_suggest_pending">提案は確認待ちです</string>
+    <string name="et_suggest_pending_body">承認されると木のページに表示されます。</string>
+    <string name="et_failed">送信できませんでした。少ししてからもう一度お試しください。</string>
+    <string name="et_ours_name_prompt">名前は何ですか?</string>
 </resources>

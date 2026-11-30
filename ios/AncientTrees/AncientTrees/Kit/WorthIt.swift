@@ -163,7 +163,20 @@ final class MyVotes {
 
     /// Reasons that are not an answer to "Something's wrong": a moved pin, a
     /// far collect, a merge, a typed correction. They live in tree_reports too.
-    static let notAChip: Set<String> = ["pin moved", "collected far", "merged", "correction"]
+    static let notAChip: Set<String> = ["pin moved", "collected far", "merged", "correction", "suggested edit"]
+
+    /// Whether this account has a Suggest an edit on this tree the reader judge
+    /// has not closed (SPEC.md, 2026-11-30); nil when the table cannot answer.
+    static func openSuggestion(tree: String, token: String) async -> Bool? {
+        let id = tree.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? tree
+        let r = Supa.request("/rest/v1/tree_reports?select=id&reason=eq.suggested%20edit&outcome=is.null&tree_id=eq.\(id)&limit=1",
+                             method: "GET", token: token)
+        guard let (data, response) = try? await Net.data(for: r),
+              (response as? HTTPURLResponse)?.statusCode == 200,
+              let rows = try? JSONSerialization.jsonObject(with: data) as? [[String: Any]]
+        else { return nil }
+        return !rows.isEmpty
+    }
 
     /// This account's reports from tree_reports, per tree the newest one's
     /// reason and whether its follow-up was written; nil when the table

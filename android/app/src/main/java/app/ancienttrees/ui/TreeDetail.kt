@@ -156,6 +156,10 @@ class TreePageActions(
     val onShareOwn: ((String) -> Unit)? = null,
     /** Delete one of your photographs of this tree (the viewer's trash); the tick stays. */
     val onDeleteOwn: ((String) -> Unit)? = null,
+    /** The catalogue, for Suggest an edit's species chooser (EditTree.kt SuggestEdit). */
+    val catalogue: app.ancienttrees.feed.Catalogue? = null,
+    /** A suggestion went: the snackbar's thanks. */
+    val onSuggested: (() -> Unit)? = null,
 )
 
 /** Your photograph as a Photo for the full-screen viewer: the public shared copy. */
@@ -283,6 +287,13 @@ private fun TreeDetailInner(
     var viewerAt by remember(tree.id) { mutableStateOf(if (openPhotoAtStart && tree.photo != null) 0 else -1) }
     var ownViewerAt by remember(tree.id) { mutableStateOf(-1) }
     var reportOpening by remember(tree.id) { mutableStateOf<String?>(null) }
+    // Suggest an edit (EditTree.kt), and whether this reader has one open on this tree.
+    var suggesting by remember(tree.id) { mutableStateOf(false) }
+    var suggestionPending by remember(tree.id) { mutableStateOf(false) }
+    LaunchedEffect(tree.id, signedIn) {
+        val token = if (signedIn) account.fresh()?.accessToken else null
+        suggestionPending = token != null && openSuggestion(tree.id, token)
+    }
     // `-collectsheet` opens it at once, for the sweep (TreeDetail.swift).
     var choosingCollect by remember(tree.id) { mutableStateOf(openCollectAtStart) }
     val pager = rememberPagerState { tree.shots.size + 1 }
@@ -398,6 +409,7 @@ private fun TreeDetailInner(
                         }
                     }
                     Header(tree, votes, counts, signedIn, account, actions)
+                    if (suggestionPending) SuggestionPending()
                     FactsBlock(tree, actions, onPlace = {
                         // THE MAP, not a form (Hidde, 2026-08-25).
                         actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }
@@ -448,6 +460,7 @@ private fun TreeDetailInner(
             onBack = actions.onBack,
             onShare = actions.onShare,
             onReport = { reportOpening = it },
+            onSuggest = { if (signedIn) suggesting = true else actions.onNeedsSignIn { suggesting = true } },
         )
 
         ActionBar(
@@ -475,6 +488,18 @@ private fun TreeDetailInner(
             ownViewerAt,
             onDelete = actions.onDeleteOwn?.let { del -> { i: Int -> shots.getOrNull(i)?.let { del(it.id) } } },
         ) { ownViewerAt = -1 }
+    }
+    if (suggesting) {
+        SuggestEdit(
+            tree = tree,
+            account = account,
+            catalogue = actions.catalogue,
+            onClose = { suggesting = false },
+            onSent = {
+                suggestionPending = true
+                actions.onSuggested?.invoke()
+            },
+        )
     }
     reportOpening?.let { opening ->
         ContributeSheet(
@@ -797,7 +822,7 @@ private fun AddPhotoPill(enabled: Boolean, onClick: () -> Unit) {
  */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, onReport: (String) -> Unit) {
+private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, onReport: (String) -> Unit, onSuggest: () -> Unit) {
     val brand = Brand.colors
     val glass = brand.ground.copy(alpha = 0.92f)
     var menu by remember { mutableStateOf(false) }
@@ -847,6 +872,16 @@ private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, o
                     Icon(Sym.FeedbackSemibold, null, tint = brand.moss, modifier = Modifier.size(22.dp))
                 }
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
+                    // SUGGEST AN EDIT, first (TreeDetail.swift ours-menu-suggest, Hidde 2026-11-30).
+                    DropdownMenuItem(
+                        text = { MenuText(stringResource(R.string.et_suggest), brand.ink) },
+                        leadingIcon = { Icon(Sym.Edit, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
+                        onClick = {
+                            menu = false
+                            onSuggest()
+                        },
+                        modifier = Modifier.testTag("ours-menu-suggest"),
+                    )
                     val items = listOf(
                         Triple(R.string.menu_wrong, R.string.opening_wrong, Sym.Feedback),
                         Triple(R.string.menu_pin, R.string.opening_pin, Sym.LocationOff),
@@ -866,6 +901,22 @@ private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, o
                     }
                 }
             }
+        }
+    }
+}
+
+/** TreeDetail.swift suggestionCard: your suggestion on this tree, not yet looked at. */
+@Composable
+private fun SuggestionPending() {
+    val brand = Brand.colors
+    Row(
+        Modifier.fillMaxWidth().background(brand.gold.copy(alpha = 0.14f), androidx.compose.foundation.shape.RoundedCornerShape(10.dp)).padding(12.dp).testTag("suggestion-pending"),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(Sym.History, null, tint = brand.goldInk, modifier = Modifier.size(20.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(stringResource(R.string.et_suggest_pending), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.et_suggest_pending_body), fontSize = 13.sp, color = brand.inkSoft)
         }
     }
 }

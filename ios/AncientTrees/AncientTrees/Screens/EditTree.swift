@@ -375,6 +375,248 @@ struct EditTree: View {
     }
 }
 
+/// SUGGEST AN EDIT, on one of our trees (Hidde, 2026-11-30: "bij een boom die niet
+/// is toegevoegd, is het 'suggest an edit', en bij de andere is het 'edit tree'.
+/// Alleen, bij beide staat 'pending'"). Google Maps', komoot's and AllTrails' word
+/// and shape: the same screen as Edit tree with Send, the place and the facts
+/// only, filled with what the tree has now. Send is one `tree_reports` row with
+/// reason "suggested edit" and a line per changed field (SPEC.md); the reader
+/// judge decides, and until then the tree's page says the suggestion is pending.
+struct SuggestEdit: View {
+    let tree: Tree
+    let catalogue: Catalogue
+    let nearbySpecies: [String]
+    /// Sent: the page shows its Pending card and the snackbar.
+    let onSent: () -> Void
+
+    @Environment(Account.self) private var account
+    @Environment(\.dismiss) private var dismiss
+
+    @State private var name = ""
+    @State private var species = ""
+    @State private var age = ""
+    @State private var girth = ""
+    @State private var lat = 0.0
+    @State private var lng = 0.0
+    @State private var loaded = false
+    @State private var choosingSpecies = false
+    @State private var placing = false
+    @State private var confirmingDiscard = false
+    @State private var sending = false
+    @State private var failed = false
+
+    private var girthText: String { tree.girthCm.map(Sightings.metres) ?? "" }
+    private var moved: Bool { abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 }
+
+    /// One line per field that changed, old and new: what the judge reads.
+    nonisolated static func lines(tree: Tree, name: String, species: String, age: String,
+                                  girth: String, lat: Double, lng: Double) -> [String] {
+        func show(_ s: String?) -> String {
+            let t = s?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            return t.isEmpty ? "(none)" : t
+        }
+        var out: [String] = []
+        let n = Sightings.oneLine(name)
+        if n != tree.name, !n.isEmpty { out.append("name: \(tree.name) -> \(n)") }
+        if species.trimmingCharacters(in: .whitespaces) != tree.species.trimmingCharacters(in: .whitespaces) {
+            out.append("species: \(show(tree.species)) -> \(show(species))")
+        }
+        if age.trimmingCharacters(in: .whitespaces) != (tree.age ?? "").trimmingCharacters(in: .whitespaces) {
+            out.append("age: \(show(tree.age)) -> \(show(age))")
+        }
+        let was = tree.girthCm.map(Sightings.metres) ?? ""
+        if girth.trimmingCharacters(in: .whitespaces) != was {
+            let cm = Sightings.girthCm(parsing: girth)
+            out.append("girth_cm: \(tree.girthCm.map(String.init) ?? "(none)") -> \(cm.map(String.init) ?? show(girth))")
+        }
+        if abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 {
+            out.append(String(format: "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng))
+        }
+        return out
+    }
+
+    private var changes: [String] {
+        Self.lines(tree: tree, name: name, species: species, age: age, girth: girth, lat: lat, lng: lng)
+    }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 26) {
+                    VStack(alignment: .leading, spacing: 10) {
+                        editHeading("Where it stands")
+                        editMap(lat: lat, lng: lng)
+                        HStack {
+                            Text(tree.city).font(.subheadline).foregroundStyle(Brand.ink)
+                            Spacer()
+                            Button { placing = true } label: {
+                                Label("Move the pin", systemImage: "mappin.and.ellipse")
+                                    .font(.subheadline.weight(.semibold))
+                                    .foregroundStyle(Brand.moss)
+                                    .frame(minHeight: 44)
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityIdentifier("suggest-move-pin")
+                        }
+                    }
+                    VStack(alignment: .leading, spacing: 10) {
+                        editHeading("About the tree")
+                        VStack(spacing: 0) {
+                            editField("Name") {
+                                TextField("What is it called?", text: $name)
+                                    .accessibilityIdentifier("suggest-name")
+                            }
+                            Divider().overlay(Brand.hairline)
+                            Button { choosingSpecies = true } label: {
+                                editField("Species") {
+                                    HStack {
+                                        Text(species.isEmpty ? "Not sure yet" : Tree.commonName(of: species))
+                                            .foregroundStyle(species.isEmpty ? Brand.inkSoft : Brand.ink)
+                                        Spacer()
+                                        Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
+                                            .foregroundStyle(Brand.inkSoft)
+                                    }
+                                }
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityIdentifier("suggest-species")
+                            Divider().overlay(Brand.hairline)
+                            editField("Age, roughly") {
+                                TextField("How old is it?", text: $age)
+                                    .accessibilityIdentifier("suggest-age")
+                            }
+                            Divider().overlay(Brand.hairline)
+                            editField("Girth at chest height") {
+                                TextField("In metres. One hug is about 1.5 m.", text: $girth)
+                                    .keyboardType(.decimalPad)
+                                    .accessibilityIdentifier("suggest-girth")
+                            }
+                        }
+                        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline))
+                        if failed {
+                            Text("That did not go through. Try again in a moment.")
+                                .font(.footnote).foregroundStyle(Brand.dangerText)
+                        }
+                    }
+                }
+                .padding(.horizontal, 20)
+                .padding(.top, 20)
+                .padding(.bottom, 40)
+            }
+            .scrollDismissesKeyboard(.interactively)
+            .background(Brand.ground)
+            .navigationTitle("Suggest an edit")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Cancel") { if changes.isEmpty { dismiss() } else { confirmingDiscard = true } }
+                        .accessibilityIdentifier("suggest-cancel")
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { send() } label: { Text("Send").bold() }
+                        .disabled(sending)
+                        .accessibilityIdentifier("suggest-send")
+                }
+            }
+        }
+        .tint(Brand.moss)
+        .interactiveDismissDisabled(!changes.isEmpty)
+        .onAppear {
+            guard !loaded else { return }
+            loaded = true
+            name = tree.name
+            species = tree.species
+            age = tree.age ?? ""
+            girth = girthText
+            lat = tree.lat
+            lng = tree.lng
+        }
+        .sheet(isPresented: $choosingSpecies) {
+            SpeciesChooser(catalogue: catalogue, nearby: nearbySpecies,
+                           current: Tree.commonName(of: species)) { picked in species = picked }
+        }
+        .fullScreenCover(isPresented: $placing) {
+            PlacePin(tree: tree, catalogue: catalogue,
+                     onPlaced: { c in lat = c.latitude; lng = c.longitude })
+                .environment(account)
+        }
+        .sheet(isPresented: $confirmingDiscard) {
+            BrandSheet(title: "Discard your changes?",
+                       buttons: [
+                        .destructive("Discard", id: "suggest-discard") {
+                            confirmingDiscard = false
+                            dismiss()
+                        },
+                        .secondary("Keep editing") { confirmingDiscard = false },
+                       ])
+        }
+    }
+
+    private func send() {
+        let lines = changes
+        guard !lines.isEmpty else { dismiss(); return }
+        sending = true
+        failed = false
+        Task {
+            var row: [String: Any] = [
+                "tree_id": tree.id,
+                "tree": "\(tree.id) (\(tree.name))",
+                "reason": "suggested edit",
+                "detail": lines.joined(separator: "\n"),
+                "city": tree.city,
+                "page": "app:suggest-edit",
+            ]
+            if moved { row["lat"] = lat; row["lng"] = lng }
+            let ok: Bool
+            if let token = await account.freshToken() {
+                let r = Supa.request("/rest/v1/tree_reports", token: token, body: row, prefer: "return=minimal")
+                let status = (try? await Net.data(for: r)).flatMap { ($0.1 as? HTTPURLResponse)?.statusCode }
+                ok = status.map { (200..<300).contains($0) } ?? false
+            } else {
+                ok = false
+            }
+            sending = false
+            if ok {
+                dismiss()
+                onSent()
+            } else {
+                failed = true
+            }
+        }
+    }
+}
+
+// The shared parts of Edit tree and Suggest an edit, so the two screens cannot
+// drift apart.
+func editHeading(_ text: String) -> some View {
+    Text(text).font(.brand(20, .bold)).foregroundStyle(Brand.ink)
+}
+
+func editField<V: View>(_ label: String, @ViewBuilder _ content: () -> V) -> some View {
+    VStack(alignment: .leading, spacing: 2) {
+        Text(label).font(.footnote).foregroundStyle(Brand.inkSoft)
+        content().font(.body).foregroundStyle(Brand.ink)
+    }
+    .frame(maxWidth: .infinity, alignment: .leading)
+    .padding(.horizontal, 15)
+    .padding(.vertical, 11)
+    .contentShape(.rect)
+}
+
+func editMap(lat: Double, lng: Double) -> some View {
+    let c = CLLocationCoordinate2D(latitude: lat, longitude: lng)
+    return Map(position: .constant(.region(MKCoordinateRegion(center: c, latitudinalMeters: 600, longitudinalMeters: 600))),
+               interactionModes: []) {
+        Marker("", coordinate: c).tint(Brand.moss)
+    }
+    .mapStyle(.standard(pointsOfInterest: .excludingAll))
+    .id("\(lat),\(lng)")
+    .frame(height: 150)
+    .clipShape(.rect(cornerRadius: 16))
+    .allowsHitTesting(false)
+    .accessibilityHidden(true)
+}
+
 /// One photograph of a tree you added, from Edit tree: large, the month it was
 /// taken (which files it under a season on the tree's page), and Delete for a
 /// further photograph. The lead photograph is the tree, so it has no Delete.

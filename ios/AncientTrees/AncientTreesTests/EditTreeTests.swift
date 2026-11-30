@@ -65,6 +65,27 @@ final class EditTreeTests: XCTestCase {
         XCTAssertEqual(t.seen?.lat, 1)
     }
 
+    /// Suggest an edit sends one line per changed field, old and new, and
+    /// nothing for a field left as it was (SPEC.md).
+    func testASuggestionNamesOnlyWhatChanged() throws {
+        let json = """
+        {"id":"tor_001","name":"Tortworth Chestnut","species":"Sweet Chestnut (Castanea sativa)","age":null,
+         "age_min":null,"age_max":null,"lat":51.6385,"lng":-2.4521,
+         "city":"Tortworth","city_slug":"tortworth","country":"UK","neighbourhood":null,
+         "access":"","transport":null,"precision":"confirmed","best_time":null,
+         "peak":null,"story":"","how_to_recognise":null,"url":"","photo":null,"girth_cm":1100}
+        """
+        let t = try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
+        XCTAssertEqual(SuggestEdit.lines(tree: t, name: t.name, species: t.species, age: "",
+                                         girth: "11", lat: t.lat, lng: t.lng), [])
+        let l = SuggestEdit.lines(tree: t, name: "The Tortworth Chestnut", species: t.species, age: "about 600",
+                                  girth: "11.5", lat: 51.6391, lng: -2.4521)
+        XCTAssertEqual(l, ["name: Tortworth Chestnut -> The Tortworth Chestnut",
+                           "age: (none) -> about 600",
+                           "girth_cm: 1100 -> 1150",
+                           "pin: 51.63850,-2.45210 -> 51.63910,-2.45210"])
+    }
+
     func testMonthNames() {
         XCTAssertEqual(EditTree.monthName(10), "Oct")
         XCTAssertEqual(EditTree.monthName(13), "")

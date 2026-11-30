@@ -27,4 +27,11 @@
     <string name="et_delete_photo">Delete photo</string>
     <string name="et_pending">Your changes are pending</string>
     <string name="et_pending_body">They show on the tree\'s page once approved.</string>
+    <string name="et_suggest">Suggest an edit</string>
+    <string name="et_send">Send</string>
+    <string name="et_suggest_thanks">Thanks, we will take a look.</string>
+    <string name="et_suggest_pending">Your suggestion is pending</string>
+    <string name="et_suggest_pending_body">It shows on the tree\'s page once approved.</string>
+    <string name="et_failed">That did not go through. Try again in a moment.</string>
+    <string name="et_ours_name_prompt">What is it called?</string>
 </resources>
