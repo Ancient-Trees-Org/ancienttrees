@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: the Stuyvesant Square elm gets its first photographs, a reader's
+
+- **New York, The English Elm of Stuyvesant Square (nyc_121)**: a reader's photograph is now its lead. It shows the whole tall elm in April leaf from its foot, taken 6 m from our pin. Three more of their shots (trunk, crown, bark) are in its strip. The photo is filed under April, from its own date. The tree was app-only, so the photograph gives it its web page. New York's meta, question_meta and free-entry FAQ now count 31 trees. The reader got the "on the page" mail.
+- **Baarn**: an app photo sent as "not sure which tree" (Town Hall Plane, Pekingtuin oak, Cantonspark tulip tree) shows no tree, only an indoor shot that was probably sent by mistake. Held `wrong_subject`, so no mail. The app's matching report 1000172 is closed `holds`.
+- Nothing else was waiting: no note checks, reader edits, feedback or new tips, and reader_words had nothing to quote.
+
 ## 2026-11-30 reader judge: one mail reply, nothing else waiting
 
 - **Goll Woods (Ohio)**: the reader who added the Chinkapin Oak said no to the ambassador P.S. because they live too far away. They were only invited and never had the badge, so there was nothing to revoke. Closed `handled` (feedback 1947). No mail went out.

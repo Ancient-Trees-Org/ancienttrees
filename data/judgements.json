@@ -1350,6 +1350,53 @@
    "agreed": null
   },
   {
+   "id": "sight:5bf6384c-898b-4cdf-bf2e-21142b33b78f",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The English Elm of Stuyvesant Square",
+   "city": "New York",
+   "species": "English Elm (Ulmus procera)",
+   "photo": "out/sightings/5bf6384c-898b-4cdf-bf2e-21142b33b78f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about English Elm (Ulmus procera)"
+   },
+   "verdict": "publish",
+   "reason": "the elm's first photograph: the whole tree in spring leaf from its foot, 6 m from our pin; three further shots (trunk, crown, bark) in its strip",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:af6e0585-3276-4821-89a8-5331c55fb9c9",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_00f2a515812040bc3825969e/AF6E0585-3276-4821-89A8-5331C55FB9C9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "wrong_subject: the photograph shows no tree, an indoor shot likely sent by mistake",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

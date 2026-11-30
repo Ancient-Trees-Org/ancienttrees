@@ -1222,6 +1222,26 @@
    },
    "tree": "ragusa/rgs_001"
   },
+  "5bf6384c-898b-4cdf-bf2e-21142b33b78f": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-11-30",
+     "file": "nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-11-30",
+     "file": "nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "new-york/nyc_121"
+  },
   "5c0b2a94-6258-4c62-a700-27e3c9f08fa7": {
    "extras": {
     "1": {

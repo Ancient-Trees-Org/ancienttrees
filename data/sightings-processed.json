@@ -9066,6 +9066,22 @@
    "lon": -82.46383,
    "extras": 2,
    "pin_checked": "2026-11-30"
+  },
+  "af6e0585-3276-4821-89a8-5331c55fb9c9": {
+   "outcome": "held",
+   "date": "2026-11-30"
+  },
+  "5bf6384c-898b-4cdf-bf2e-21142b33b78f": {
+   "outcome": "published",
+   "date": "2026-11-30",
+   "tree_id": "nyc_121",
+   "city_slug": "new-york",
+   "file": "nyc_121-the-english-elm-of-stuyvesant-square.jpg",
+   "reason": "A tall, slim-trunked elm in fresh spring leaf inside the railed lawn of a Manhattan square, photographed from its foot; the reader's fix is 6 m from our pin. Daylight and colour, the whole tree in frame. The tree had no photograph. Species seen: elm: small toothed leaves just opening, deeply ridged ",
+   "lat": 40.734195,
+   "lon": -73.9843666666667,
+   "extras": 3,
+   "pin_checked": "2026-11-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -15000,6 +15000,39 @@
    "seen": "2026-11-30",
    "hold": "not_special",
    "judged": "2026-11-30"
+  },
+  {
+   "sighting_id": "af6e0585-3276-4821-89a8-5331c55fb9c9",
+   "user_id": "p_00f2a515812040bc3825969e",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Town Hall Plane (brn_008); The American Oak of the Pekingtuin (brn_005); The Tulip Tree of Cantonspark (brn_007)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.2139656722246,
+   "longitude": 5.29697978769806,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_00f2a515812040bc3825969e/AF6E0585-3276-4821-89A8-5331C55FB9C9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 515,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "the photograph shows no tree (an indoor shot, likely sent by mistake); nothing to place or judge",
+   "seen": "2026-11-30",
+   "hold": "wrong_subject",
+   "judged": "2026-11-30"
   }
  ]
 }
