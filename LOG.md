@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: a second photograph of the Đardin ginkgo in Split
+
+Product: a reader's photo of The Ginkgo of Đardin (spl_002, Split) is now on the page. It looks up both dark stems into the full gold crown, and the tree is plainly the same twin-stemmed ginkgo as the lead photo. It sits in the strip behind the lead (verdict `strip`), because the current lead shows the whole tree better. Its camera GPS was 21 m from our hand-placed pin, so the pin moved there and is now `confirmed`. The reader's live-photo mail is handled by sightings_publish (data/photo-live-mailed.json). No reports, note checks, reader edits, feedback, tips or extra photos were waiting. The 33 leads with no hold are still our own photos, marked `mine`.
+
 ## 2026-11-30 reader judge: one report closed, nothing else waiting
 
 Product: no change. Report 1000173 ("collected far", Baarn, The Town Hall Plane) was the collect that came with sighting af6e0585. I looked at the photo again: it is an indoor shot with no tree in it, and the last run had already held it `wrong_subject`. The report is closed `holds` and our confirmed pin stays. No mail went out, because the report has no words of the reader's own and is not a pin or dead report. Also empty: the sighting queue, the waiting leads (the only rows with no hold are 33 of our own photos, marked `mine`), note checks, reader edits, feedback, unjudged tips and reader words.

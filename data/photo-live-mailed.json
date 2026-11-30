@@ -3787,6 +3787,21 @@
      "mailed": "2026-11-30"
     }
    ]
+  },
+  "p_85267135e45f537db1b81d0c": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "ee66ec81-9425-436e-be0f-9939bf8f715b",
+     "tree_id": "spl_002",
+     "tree_name": "The Ginkgo of Đardin",
+     "city": "Split",
+     "city_slug": "split",
+     "display_name": null,
+     "live": "2026-11-30"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

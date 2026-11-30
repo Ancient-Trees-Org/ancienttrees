@@ -1397,6 +1397,28 @@
    "agreed": null
   },
   {
+   "id": "sight:ee66ec81-9425-436e-be0f-9939bf8f715b",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of Đardin",
+   "city": "Split",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/ee66ec81-9425-436e-be0f-9939bf8f715b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "The Ginkgo of Đardin in Split, looked at: the twin dark stems under a full gold crown from below, same tree as the lead, 21 m from our pin. Into the strip behind the existing whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
