@@ -1367,8 +1367,8 @@
       "height_m": 31.7,
       "location": {
         "address": "Mount Auburn Cemetery, 580 Mount Auburn St, Cambridge, MA (Moss Path Area, section 56-C)",
-        "latitude": 42.370972,
-        "longitude": -71.144459,
+        "latitude": 42.370806,
+        "longitude": -71.144391,
         "neighbourhood": "Mount Auburn Cemetery, Cambridge/Watertown"
       },
       "verified_sources": [
@@ -1383,17 +1383,30 @@
       },
       "access": "Mount Auburn Cemetery is open to the public daily, free; gates open about 8 am, closing time varies by season (about 5 pm in winter, 7 pm in summer); check mountauburn.org for current hours. Stay on paths and avenues, no off-path walking over lots.",
       "transport": "MBTA bus 71 or 73 to the cemetery gate on Mount Auburn Street; about 15 to 25 min from Harvard Square.",
-      "location_precision": "approximate",
-      "pin_source": "Mount Auburn Cemetery plant inventory GIS (Flora Mount Auburn, tree-level mapped position, ArcGIS layer 'Trees', checked 2025-05-14); crown not confirmed on aerial imagery",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
+        "moved_m": 19,
+        "date": "2026-11-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by its height, about 32 metres, and a trunk 4.07 metres round, recorded as older than the cemetery. It stands by Moss Path; the other big scarlet oak is at Mimosa and Heliotrope paths.",
       "verify_notes": "Cemetery inventory: DBH 51 in (=406 cm girth), 104 ft, checked alive 2025-05-14, received-year 1831 with provenance code W (wild), i.e. recorded as pre-dating the cemetery's 1831 founding. Independent: iNaturalist observation 402151836 (2026-09-20, 42.37095,-71.14459, research grade) by a visitor says 'largest I've ever seen of this species... known to pre-date 1831 and is therefore wild, not a planting' and that cemetery staff reviewed the ID. DCR Legacy list has a Mount Auburn scarlet oak state champion at 153 in, 88 ft (2022-08-03); inventory has another scarlet oak at Mimosa/Heliotrope DBH 49.75 in, 95 ft, so which one is the DCR tree is not settled: state only that the register lists a champion scarlet oak in the cemetery. PINS: the coordinate is the cemetery's own mapped tree position (inventory section K12, avenue pair 'Moss Path Area'); not verified against a visible crown. Last inventory check 2025-05-14, measured 2026-04-28, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied.",
       "story": "This scarlet oak is older than the cemetery around it. When Mount Auburn opened in 1831, it was already growing here, and the cemetery's plant inventory still files it that way, as received in 1831 and of wild origin. Every lot, monument and avenue in this corner was laid out around a tree nobody planted.\n\nHow much older than 1831 it is, nobody knows. The record only says it was here first, which makes it at least 195 years old and possibly a good deal more. A visitor who logged it on iNaturalist in September 2026 described it the same way, as pre-dating the cemetery and therefore wild, and noted that cemetery staff had checked the identification.\n\nThe inventory puts the trunk at 51 inches across, about 4.07 metres round, and the height at 104 feet, close to 32 metres. Massachusetts lists a champion scarlet oak somewhere in Mount Auburn, measured in 2022 at 153 inches round and 88 feet tall. Whether that is this tree is not settled. A second big scarlet oak, by Mimosa and Heliotrope paths, is nearly the same size, and the state record names only the cemetery.\n\nWhat is settled is that this one was standing before the first burial here, and that it has watched the whole of Mount Auburn grow up around it. It stands by Moss Path.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bos_015-the-moss-path-scarlet-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_08293df73d646dc2b1163407",
+        "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: Tall single oak in a cemetery in clear daylight, 19 m from our pin, fills the frame. Species seen: Tall oak, bare in late November, deeply ridged dark trunk, open spreading crown; consistent with a scarlet oak. Fits the description: Very tall straight-trunked tree beside a cemetery path with gravestones and steps, matching the recorded 32 m height and cemetery setting.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {

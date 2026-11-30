@@ -168,6 +168,25 @@
    "agreed": null
   },
   {
+   "id": "sight:cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Moss Path Scarlet Oak",
+   "city": "Boston",
+   "species": "Scarlet Oak (Quercus coccinea)",
+   "photo": "out/sightings/cef391c4-2eb7-41de-9bcc-d1a8dfdc191f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 19,
+   "current_photo": "none",
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Looked at the photo: tall oak in daylight beside a cemetery path, 19 m from our pin, fits the 32 m scarlet oak at Mount Auburn; GPS confirmed the pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

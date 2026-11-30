@@ -1,52 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-30",
- "queue": [
-  {
-   "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
-   "user_id": "p_08293df73d646dc2b1163407",
-   "tree_id": "bos_015",
-   "city_slug": "boston",
-   "city": "Boston",
-   "tree_name": "The Moss Path Scarlet Oak",
-   "match": "app",
-   "distance_m": 19,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Scarlet Oak (Quercus coccinea)",
-   "recognise": "You can recognise it by its height, about 32 metres, and a trunk 4.07 metres round, recorded as older than the cemetery. It stands by Moss Path; the other big scarlet oak is at Mimosa and Heliotrope paths.",
-   "tree_girth_cm": 407,
-   "tree_height_m": 31.7,
-   "story": "This scarlet oak is older than the cemetery around it. When Mount Auburn opened in 1831, it was already growing here, and the cemetery's plant inventory still files it that way, as received in 1831 and of wild origin. Every lot, monument and avenue in this corner was laid out around a tree nobody planted.\n\nHow much older than 1831 it is, nobody knows. The record only says it was here first, which makes it at least 195 years old and possibly a good deal more. A visitor who logged it on iNaturalist in September 2026 described it the same way, as pre-dating the cemetery and therefore wild, and noted that cemetery staff had checked the identification.\n\nThe inventory puts the trunk at 51 inches a",
-   "name": "The Moss Path Scarlet Oak",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-11-29",
-   "photo_path": "p_08293df73d646dc2b1163407/CEF391C4-2EB7-41DE-9BCC-D1A8DFDC191F.jpg",
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 42.37080604,
-   "longitude": -71.14439099,
-   "file": "out/sightings/cef391c4-2eb7-41de-9bcc-d1a8dfdc191f.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 115.0,
-    "contrast": 43.9,
-    "colour": 0.39,
-    "blown": 0.0,
-    "dark": 0.0,
-    "subject": 115.0,
-    "subject_colour": 0.39
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }

@@ -3710,6 +3710,15 @@
      "city_slug": "boston",
      "display_name": null,
      "live": "2026-11-30"
+    },
+    {
+     "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
+     "tree_id": "bos_015",
+     "tree_name": "The Moss Path Scarlet Oak",
+     "city": "Boston",
+     "city_slug": "boston",
+     "display_name": null,
+     "live": "2026-11-30"
     }
    ],
    "sent": [
