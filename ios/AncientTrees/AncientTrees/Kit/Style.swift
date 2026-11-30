@@ -52,6 +52,12 @@ public enum Brand {
     /// A quieter surface, for a row inside a card. Neutral grey, not cream,
     /// same ruling as the ground.
     public static let surfaceMuted = Color(light: 0xF2F2F2, dark: 0x30352D)
+    /// A control floating on the MAP (the back-to-me button). Apple's HIG:
+    /// in the dark a thing in front is LIGHTER than what is behind it, and
+    /// ground is darker than the night map, so ground made a black hole there
+    /// (2026-11-26). #2C2C2E is Apple's own raised grey, the grey of Apple
+    /// Maps' buttons at night.
+    public static let raised = Color(light: 0xFFFFFF, dark: 0x2C2C2E)
     /// The website's --cream-dark: the quiet pill on the sign-in sheet
     /// (More options, Continue with email) and the close cross's disc.
     public static let creamDark = Color(light: 0xECEAE3, dark: 0x30352D)

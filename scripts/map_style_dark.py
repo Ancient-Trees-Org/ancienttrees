@@ -35,10 +35,17 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIGHT = ROOT / "site" / "public" / "assets" / "map-style.json"
 DARK = ROOT / "site" / "public" / "assets" / "map-style-dark.json"
 
-# The map is the BASE layer in Apple's sense: everything else in the app sits on
-# top of it, so it is the darkest surface in the product, one step under
-# Brand.ground. Sheets and cards are the elevated ones.
-BASE = "#0D0F0C"
+# NEUTRAL SLATE, NOT OLIVE BLACK (Hidde, 2026-11-30: "Voorstel live zetten").
+# Until then the base was #0D0F0C, near black with the app's green in it, and
+# every road and canal was a darker olive on top: a tester called the app at
+# night "really ugly, everything very dark", and the pins sank into it. Every
+# drawn map we compared darkens to grey or blue-grey with lighter roads and
+# colour only where it means something: Google's night land #242F3E, Strava's
+# #2A323D, Gaia GPS #3C413D, Apple Maps neutral grey. This sits between Google
+# and Strava, neutral so the green of a park (and of our pins) is the only green.
+# The things floating on the map are lighter still (Brand.raised for the
+# back-to-me button), which is Apple's rule for depth in the dark.
+BASE = "#222528"
 
 COLOURS = {
     # ground, and every label halo, which is Google's night rule: a halo the
@@ -47,33 +54,33 @@ COLOURS = {
     "#F7F6F1": BASE,
     # Water DARKER than the land and bluer, so it recedes at night. Google's
     # night style does the same: land #242f3e, water #17263c.
-    "#D6E2E6": "#101A20",
-    "#C4D5DB": "#16242C",
+    "#D6E2E6": "#121E2B",
+    "#C4D5DB": "#182A3B",
     # Green stays green, because green is what this product is looking for. A
     # wood is slightly more prominent than a park in the light style and stays
     # slightly more prominent here, which in dark means slightly lighter.
-    "#E4EDD6": "#1A2214",
-    "#D8E5C6": "#1F2A17",
+    "#E4EDD6": "#1F3022",
+    "#D8E5C6": "#233727",
     # Ice and glacier: neutral, barely above the ground.
-    "#F2F4F5": "#16191A",
+    "#F2F4F5": "#2A2E31",
     # Built ground. Residential is a shade above the base, buildings a shade
     # above that, which is the light style's own order read the other way up.
-    "#EFEDE5": "#131610",
-    "rgb(242,243,240)": "#131610",
-    "#EDEBE3": "#171A13",
+    "#EFEDE5": "#25282B",
+    "rgb(242,243,240)": "#25282B",
+    "#EDEBE3": "#2C3034",
     # The road network is the one thing that must read at a glance, so the
     # carriageway is clearly lighter than the land and the casing sits between
     # the two as an edge rather than as an outline.
-    "#E9E7DF": "#2C3326",
-    "#E2DFD5": "#1A1E15",
-    "#DEDBD1": "#232A1D",
-    "#C9C6BC": "#3E4536",
+    "#E9E7DF": "#3B4046",
+    "#E2DFD5": "#2D3237",
+    "#DEDBD1": "#353A40",
+    "#C9C6BC": "#5A6168",
     # Labels. The two big ones are Brand.ink and Brand.inkSoft, so a place name
     # on the map is the same white as a place name on a card.
     "#26301E": "#E6EADD",
     "#5C6350": "#A2AA97",
-    "#8A8B80": "#8E9583",
-    "#8FA8B0": "#6E8B95",
+    "#8A8B80": "#8E959C",
+    "#8FA8B0": "#6F8EA2",
 }
 
 

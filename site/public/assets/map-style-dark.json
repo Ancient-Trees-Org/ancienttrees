@@ -4,7 +4,7 @@
   {
    "id": "background",
    "paint": {
-    "background-color": "#0D0F0C"
+    "background-color": "#222528"
    },
    "type": "background"
   },
@@ -23,7 +23,7 @@
    ],
    "id": "park",
    "paint": {
-    "fill-color": "#1A2214",
+    "fill-color": "#1F3022",
     "fill-opacity": 0.85
    },
    "source": "openmaptiles",
@@ -57,7 +57,7 @@
    "id": "water",
    "paint": {
     "fill-antialias": true,
-    "fill-color": "#101A20",
+    "fill-color": "#121E2B",
     "fill-opacity": 1.0
    },
    "source": "openmaptiles",
@@ -91,7 +91,7 @@
    "id": "landcover_ice_shelf",
    "maxzoom": 8,
    "paint": {
-    "fill-color": "#16191A",
+    "fill-color": "#2A2E31",
     "fill-opacity": 0.8
    },
    "source": "openmaptiles",
@@ -125,7 +125,7 @@
    "id": "landcover_glacier",
    "maxzoom": 8,
    "paint": {
-    "fill-color": "#16191A",
+    "fill-color": "#2A2E31",
     "fill-opacity": 0.8
    },
    "source": "openmaptiles",
@@ -159,7 +159,7 @@
    "id": "landuse_residential",
    "maxzoom": 16,
    "paint": {
-    "fill-color": "#131610",
+    "fill-color": "#25282B",
     "fill-opacity": 0.6
    },
    "source": "openmaptiles",
@@ -193,7 +193,7 @@
    "id": "landcover_wood",
    "minzoom": 10,
    "paint": {
-    "fill-color": "#1F2A17",
+    "fill-color": "#233727",
     "fill-opacity": 0.75
    },
    "source": "openmaptiles",
@@ -215,7 +215,7 @@
    ],
    "id": "waterway",
    "paint": {
-    "line-color": "#16242C"
+    "line-color": "#182A3B"
    },
    "source": "openmaptiles",
    "source-layer": "waterway",
@@ -226,7 +226,7 @@
    "minzoom": 12,
    "paint": {
     "fill-antialias": true,
-    "fill-color": "#171A13",
+    "fill-color": "#2C3034",
     "fill-opacity": 0.7
    },
    "source": "openmaptiles",
@@ -275,7 +275,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-opacity": 1,
     "line-width": [
      "interpolate",
@@ -340,7 +340,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": [
      "interpolate",
      [
@@ -382,7 +382,7 @@
    },
    "minzoom": 12,
    "paint": {
-    "line-color": "#131610",
+    "line-color": "#25282B",
     "line-opacity": 1,
     "line-width": [
      "interpolate",
@@ -423,7 +423,7 @@
    },
    "minzoom": 11,
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-opacity": 1,
     "line-width": [
      "interpolate",
@@ -476,7 +476,7 @@
    "id": "aeroway-area",
    "minzoom": 4,
    "paint": {
-    "fill-color": "#131610",
+    "fill-color": "#25282B",
     "fill-opacity": 0.7
    },
    "source": "openmaptiles",
@@ -518,7 +518,7 @@
    },
    "minzoom": 11,
    "paint": {
-    "line-color": "#131610",
+    "line-color": "#25282B",
     "line-opacity": 1,
     "line-width": [
      "interpolate",
@@ -566,7 +566,7 @@
    "id": "road_area_pier",
    "paint": {
     "fill-antialias": true,
-    "fill-color": "#131610"
+    "fill-color": "#25282B"
    },
    "source": "openmaptiles",
    "source-layer": "transportation",
@@ -606,7 +606,7 @@
     "line-join": "round"
    },
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-width": [
      "interpolate",
      [
@@ -656,7 +656,7 @@
     "line-join": "round"
    },
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-opacity": 0.9,
     "line-width": [
      "interpolate",
@@ -714,7 +714,7 @@
    },
    "minzoom": 8,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-opacity": 0.9,
     "line-width": [
      "interpolate",
@@ -773,7 +773,7 @@
    },
    "minzoom": 11,
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-dasharray": [
      12,
      0
@@ -835,7 +835,7 @@
    },
    "minzoom": 11,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": [
      "interpolate",
      [
@@ -893,7 +893,7 @@
    },
    "maxzoom": 11,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": 1.4
    },
    "source": "openmaptiles",
@@ -947,7 +947,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-dasharray": [
      2,
      0
@@ -1021,7 +1021,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": [
      "interpolate",
      [
@@ -1074,7 +1074,7 @@
    },
    "maxzoom": 6,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": [
      "interpolate",
      [
@@ -1139,7 +1139,7 @@
    },
    "minzoom": 16,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-width": 2.4
    },
    "source": "openmaptiles",
@@ -1191,7 +1191,7 @@
    },
    "minzoom": 16,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-dasharray": [
      3,
      3
@@ -1239,7 +1239,7 @@
    },
    "minzoom": 16,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-width": 2.4
    },
    "source": "openmaptiles",
@@ -1280,7 +1280,7 @@
    },
    "minzoom": 16,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-dasharray": [
      3,
      3
@@ -1331,7 +1331,7 @@
    },
    "minzoom": 13,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-width": [
      "interpolate",
      [
@@ -1391,7 +1391,7 @@
    },
    "minzoom": 13,
    "paint": {
-    "line-color": "#232A1D",
+    "line-color": "#353A40",
     "line-dasharray": [
      3,
      3
@@ -1457,7 +1457,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#1A1E15",
+    "line-color": "#2D3237",
     "line-dasharray": [
      2,
      0
@@ -1526,7 +1526,7 @@
    },
    "minzoom": 6,
    "paint": {
-    "line-color": "#2C3326",
+    "line-color": "#3B4046",
     "line-width": [
      "interpolate",
      [
@@ -1594,7 +1594,7 @@
    "id": "boundary_3",
    "minzoom": 8,
    "paint": {
-    "line-color": "#3E4536",
+    "line-color": "#5A6168",
     "line-dasharray": [
      1,
      1
@@ -1659,7 +1659,7 @@
     "line-join": "round"
    },
    "paint": {
-    "line-color": "#3E4536",
+    "line-color": "#5A6168",
     "line-opacity": [
      "interpolate",
      [
@@ -1715,7 +1715,7 @@
    ],
    "id": "boundary_disputed",
    "paint": {
-    "line-color": "#3E4536",
+    "line-color": "#5A6168",
     "line-dasharray": [
      1,
      2
@@ -1796,8 +1796,8 @@
    },
    "minzoom": 10,
    "paint": {
-    "text-color": "#6E8B95",
-    "text-halo-color": "#0D0F0C",
+    "text-color": "#6F8EA2",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -1869,8 +1869,8 @@
     ]
    },
    "paint": {
-    "text-color": "#6E8B95",
-    "text-halo-color": "#0D0F0C",
+    "text-color": "#6F8EA2",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -1932,8 +1932,8 @@
     "text-size": 14
    },
    "paint": {
-    "text-color": "#6E8B95",
-    "text-halo-color": "#0D0F0C",
+    "text-color": "#6F8EA2",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2002,8 +2002,8 @@
    },
    "minzoom": 15.5,
    "paint": {
-    "text-color": "#8E9583",
-    "text-halo-color": "#0D0F0C",
+    "text-color": "#8E959C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2093,9 +2093,9 @@
    },
    "minzoom": 15,
    "paint": {
-    "text-color": "#8E9583",
+    "text-color": "#8E959C",
     "text-halo-blur": 0.5,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2171,9 +2171,9 @@
    },
    "minzoom": 12.2,
    "paint": {
-    "text-color": "#8E9583",
+    "text-color": "#8E959C",
     "text-halo-blur": 0.5,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2237,9 +2237,9 @@
    },
    "minzoom": 11,
    "paint": {
-    "text-color": "#8E9583",
+    "text-color": "#8E959C",
     "text-halo-blur": 0.5,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2318,9 +2318,9 @@
    },
    "minzoom": 8,
    "paint": {
-    "text-color": "#8E9583",
+    "text-color": "#8E959C",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2404,7 +2404,7 @@
    "paint": {
     "text-color": "#A2AA97",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2488,7 +2488,7 @@
    "paint": {
     "text-color": "#A2AA97",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2561,7 +2561,7 @@
    "paint": {
     "text-color": "#A2AA97",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2662,7 +2662,7 @@
    "paint": {
     "text-color": "#E6EADD",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2763,7 +2763,7 @@
    "paint": {
     "text-color": "#E6EADD",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2845,7 +2845,7 @@
    "paint": {
     "text-color": "#E6EADD",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -2926,7 +2926,7 @@
    "paint": {
     "text-color": "#E6EADD",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",
@@ -3007,7 +3007,7 @@
    "paint": {
     "text-color": "#E6EADD",
     "text-halo-blur": 1,
-    "text-halo-color": "#0D0F0C",
+    "text-halo-color": "#222528",
     "text-halo-width": 1.4
    },
    "source": "openmaptiles",

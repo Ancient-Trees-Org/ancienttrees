@@ -2398,7 +2398,9 @@ final class RecentreButton: UIButton {
         self.map = map
         self.onRefused = onRefused
         super.init(frame: .zero)
-        backgroundColor = UIColor.systemBackground.withAlphaComponent(0.92)
+        // Brand.raised, not systemBackground (2026-11-26): at night that is
+        // pure black, a black hole on the map. See Brand.raised.
+        backgroundColor = UIColor(Brand.raised).withAlphaComponent(0.92)
         layer.cornerRadius = 10
         layer.shadowColor = UIColor.black.cgColor
         layer.shadowOpacity = 0.15

@@ -2288,6 +2288,38 @@ Read 2026-09-03:
 - https://tiles.openfreemap.org/styles/dark
 - https://developer.apple.com/design/human-interface-guidelines/dark-mode
 
+**2026-11-30: the night map was too dark, and green in the wrong place.** A
+tester (Hidde's brother) on 2026-11-26: "really ugly, everything very dark".
+The map was the cause: land `#0D0F0C`, near black with our green in it, and
+roads and canals a darker olive on top, so streets, water and the dark-green
+pins sank into one muddy field. Measured against apps that draw their own map
+in the dark (2026-11-29/30):
+
+| App | Night land | What else |
+|---|---|---|
+| Google Maps | `#242F3E` blue-grey | roads `#38414E` lighter, water `#17263C` darker |
+| Strava (dark mode since 2024) | `#2A323D` blue-grey | green areas `#2B4045`, roads `#3D4353`; orange is the only loud colour |
+| Gaia GPS (Dark Mode Maps) | `#3C413D` mid grey | light labels and lines |
+| Apple Maps | neutral grey | thicker, lighter roads in dark (iOS 15); HIG: low contrast lets controls vanish into the map |
+| AllTrails | none seen | website stays light with the phone on dark; app not seen |
+| Polarsteps | satellite | the same imagery by day and night, photo pins in a white ring |
+
+Nobody draws near-black with a colour cast. What changed, Hidde's yes 2026-11-30
+("Voorstel live zetten"): land `#222528` neutral slate, roads `#3B4046`, water
+`#121E2B`/`#182A3B` (blue, darker than land), parks `#1F3022`/`#233727` (the only
+green), buildings `#2C3034`; scripts/map_style_dark.py holds every value. And the
+back-to-me button wore `systemBackground`, pure black at night, a hole in the
+map: it now wears `Brand.raised` (`#2C2C2E` at night, Apple's raised grey, the
+grey of Apple Maps' own buttons), on iPhone and Android alike. Screens before and
+after: drafts/design-2026-11-26-dark-v2/.
+
+Read 2026-11-29/30:
+- https://9to5google.com/2024/06/26/strava-dark-mode-android-ios/
+- https://blog.gaiagps.com/navigate-with-dark-mode/
+- https://justinobeirne.com/ios-15-beta3-cartography-changes
+- https://apps.apple.com/us/app/polarsteps/id947925763
+- https://www.alltrails.com/explore (with prefers-color-scheme dark)
+
 ## Light, dark or the phone's setting (2026-11-26)
 
 A tester: "The night (dark) mode is very dark, and there's no way to turn it off." The apps only followed the phone. **Android's own dark-theme guidance** (developer.android.com, Dark theme) asks every app for an in-app choice of exactly three: Light, Dark, System default, with System as the default. **Google Maps** keeps the same three in its settings (Dark mode: on, off, same as device). Apple's Display & Brightness offers Light, Dark and Automatic for the whole phone and leaves the per-app row to the app.

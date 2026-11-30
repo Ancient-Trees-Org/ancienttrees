@@ -1035,7 +1035,7 @@ internal fun RecentreButton(onClick: () -> Unit, modifier: Modifier = Modifier) 
             .clip(RoundedCornerShape(10.dp))
             .clickable(role = Role.Button, onClick = onClick)
             // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-            .background(brand.ground.copy(alpha = 0.92f), RoundedCornerShape(10.dp))
+            .background(brand.raised.copy(alpha = 0.92f), RoundedCornerShape(10.dp))
             .semantics { contentDescription = "Back to my location" },
     ) {
         Icon(Sym.NearMeFill, null, tint = brand.moss, modifier = Modifier.size(22.dp))
