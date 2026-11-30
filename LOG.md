@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 00:29 UTC night run: no new trees, reader queue clear
+
+Rung 1: no reader backlog; five tree notes read (Bristol, Boston x2, Barcelona x2), none hidden, marked seen. Rung 2: two open APP BUG rows in data/code-audit.json left (Android sheet empty-text layout needs a device to verify; the draft-on-account row is a design job). Enrichment pass fukuoka+ottawa+sydney (8 trees) closed nothing; 18 gaps recorded as dead ends for 90 days. Own research is paused, nothing to write. Web errors orange: one new type, "disabledUntilTimestamp" promise rejection, looks third-party; not yet looked into.
+
 ## 2026-11-29 second retry window: nothing shipped
 
 No product change. Rechecked: no claims, 0 READY leads, the "awaiting a writer" pile is stale or duplicate research files (the one live entry, a Taiwan tree, is a near-duplicate under the six-candidate minimum), `enrich.py --next` offers only fukuoka+ottawa+sydney, 18 gaps, and passes on other cities closed nothing. Own research stays paused. Health is red only on the two Android BUG rows: the draft-on-account one needs a new table (Hidde's yes), and the species-empty message sits at peek height under the tab bar, a visible layout change I cannot render here. For Hidde: yes or no on the draft-on-account table.
