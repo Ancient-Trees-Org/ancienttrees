@@ -113,7 +113,9 @@ PANELS = [
     ("2-tree", "Read what makes it\nworth the walk"),
     ("5-my-trees", "Collect the trees\nyou have stood in front of"),
     ("4-discover", "See which trees are\nat their best this month"),
-    ("3-city", "See every old tree\nin a city"),
+    # 1.0.5 (Hidde, 2026-11-30: "replace this one with the new feed"): the
+    # Feed, real readers' photographs under made-up names (-demo-names).
+    ("3-city", "See the old trees\nothers just found"),
     ("6-add", "Add a tree\nnobody has mapped yet"),
 ]
 

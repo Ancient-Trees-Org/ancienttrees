@@ -117,6 +117,23 @@ public enum FeedPosts {
         }
         guard (200..<300).contains(http.statusCode),
               let rows = try? JSONDecoder().decode([Post].self, from: data) else { return nil }
+        #if DEBUG
+        // THE STORE SCREENSHOTS' NAMES (-demo-names, 2026-11-30): the real
+        // posts with made-up names and no faces, because a real person's name
+        // has no place in an advert (Hidde, 2026-10-14: "dont show a real
+        // name"), the same rule as appstore_shots.py's "-as=Alex".
+        if ProcessInfo.processInfo.arguments.contains("-demo-names") {
+            let names = ["Sam K.", "Lena V.", "Marco R.", "Aiko T.", "Jonas B.", "Clara M.",
+                         "Tom H.", "Inês F.", "Noah D.", "Eva L.", "Luca P.", "Mia S."]
+            return rows.enumerated().map { i, p in
+                Post(key: p.key, kind: p.kind, tree_id: p.tree_id, tree_name: p.tree_name,
+                     place: p.place, url: p.url, latitude: p.latitude, longitude: p.longitude,
+                     photo_url: p.photo_url, photo_w: p.photo_w, photo_h: p.photo_h,
+                     published_at: p.published_at, author_name: names[i % names.count],
+                     author_avatar: nil, author_id: nil, checked: p.checked)
+            }
+        }
+        #endif
         return rows
     }
 

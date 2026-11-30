@@ -53,7 +53,19 @@ enum NewFromVisitors {
         // photograph once): tiles() picks what this feed can show, and a feed
         // that arrives later shows the newer ones without asking again.
         var seen = Set<UUID>()
-        return rows.filter { seen.insert($0.sighting_id).inserted }
+        let kept = rows.filter { seen.insert($0.sighting_id).inserted }
+        #if DEBUG
+        // The store screenshots' made-up names (-demo-names, FeedPosts.page).
+        if ProcessInfo.processInfo.arguments.contains("-demo-names") {
+            let names = ["Lena V.", "Sam K.", "Aiko T.", "Marco R.", "Clara M.", "Jonas B.",
+                         "Eva L.", "Tom H.", "Inês F.", "Noah D.", "Mia S.", "Luca P."]
+            return kept.enumerated().map { i, r in
+                Row(sighting_id: r.sighting_id, tree_id: r.tree_id, published_at: r.published_at,
+                    author_name: names[i % names.count], author_avatar: nil, author_id: nil)
+            }
+        }
+        #endif
+        return kept
     }
 
     /// THE SEE ALL PAGE'S PAGES (Hidde, 2026-11-18: "bouw in nieuw gesprek

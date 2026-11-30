@@ -28,6 +28,15 @@ enum PhotoAuthors {
               let rows = try? JSONDecoder().decode([Row].self, from: data) else { return [:] }
         var out: [String: Row] = [:]
         for row in rows where row.author_name != nil { out[row.photo_id] = row }
+        #if DEBUG
+        // The store screenshots' made-up names (-demo-names, FeedPosts.page).
+        if ProcessInfo.processInfo.arguments.contains("-demo-names") {
+            for (k, r) in out {
+                out[k] = Row(photo_id: r.photo_id, author_name: "Sam K.", author_avatar: nil,
+                             author_id: nil, published_at: r.published_at)
+            }
+        }
+        #endif
         return out
     }
 }

@@ -375,10 +375,22 @@ final class Sightings {
                 lat = a; lng = b
             }
         }
-        for (i, name) in ["The oak on my street", "The lime by the water"].enumerated() {
+        // -mine-photo=hero-1: a bundled photograph and filled-in facts on the
+        // first tree, for the App Store panel of a tree you added (2026-11-30,
+        // Hidde: screens "gevuld met dummy personen en bomen zijn beter").
+        let photoArg = args.first(where: { $0.hasPrefix("-mine-photo=") })?.dropFirst(12)
+        let real = photoArg.flatMap { Bundle.main.url(forResource: String($0), withExtension: "jpg") }
+            .flatMap { UIImage(contentsOfFile: $0.path) }
+        for (i, name) in [real == nil ? "The oak on my street" : "The camphor by the shrine",
+                          "The lime by the water"].enumerated() {
             let made = record(treeId: nil, name: name,
+                              note: i == 0 && real != nil
+                                ? "Its roots run across the whole path. You walk over them to reach the shrine." : "",
                               lat: lat + 0.004 * Double(i + 1), lng: lng + 0.006 * Double(i + 1),
-                              image: Self.stand_in(i))
+                              image: i == 0 ? (real ?? Self.stand_in(i)) : Self.stand_in(i))
+            if i == 0, real != nil {
+                update(made.id, species: "Camphor Tree", age: "about 800 years", girthCm: 1200)
+            }
             // A FIXED id, so -open=mine: can address one. A tree of yours was
             // the last screen in this app no launch argument could open, which
             // is the definition this file already uses for a screen that ships
