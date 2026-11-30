@@ -711,7 +711,11 @@ struct ContentView: View {
         .overlay(alignment: .bottom) {
             // The map tab's root only: another tab's root has nothing floating.
             SnackBar(lift: path(tab).wrappedValue.isEmpty
-                     ? ((tab == 0 ? rootSnackLift : nil) ?? 92)
+                     // 8 above the floating tab bar, whose top stands 45 above
+                     // the safe area (measured 2026-11-30; 92 was from before
+                     // the wider bar and left the line 48 up, Hidde: "seems
+                     // placed weird"). Material 3: just above the navigation.
+                     ? ((tab == 0 ? rootSnackLift : nil) ?? 53)
                      : (snackLift ?? 0) + 12)
         }
         .overlay(alignment: .top) { nearbyBannerOverlay }

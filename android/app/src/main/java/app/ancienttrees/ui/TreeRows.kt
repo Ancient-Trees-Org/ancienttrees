@@ -167,9 +167,18 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
             .semantics { contentDescription = label },
     ) {
         if (onPhoto) {
-            // 15 semibold in a 0.38 black disc, padded 9 (SaveHeart .onPhoto): 20 dp, a 35 disc.
-            Box(Modifier.size(35.dp).background(Color.Black.copy(alpha = 0.38f), CircleShape), contentAlignment = Alignment.Center) {
-                Icon(if (on) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold, null, tint = Color.White, modifier = Modifier.size(20.dp))
+            // ONE LOOK ON EVERY SURFACE (Hidde, 2026-11-30: "the round circle behind it
+            // is a good idea we just need to make it consistent"): the website's
+            // .heart-card, a white 32 dp disc with a soft shadow and a 16 dp ink bookmark,
+            // in the top right of the 44 dp target so with the callers' 6 it stands 8
+            // from the corner (SaveHeart .onPhoto; data/save-on-photo.json; qa).
+            Box(Modifier.fillMaxSize().padding(top = 2.dp, end = 2.dp), contentAlignment = Alignment.TopEnd) {
+                Box(
+                    Modifier.size(32.dp).shadow(2.dp, CircleShape).background(Color.White, CircleShape),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(if (on) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold, null, tint = if (on) Color(0xFF4A6B2A) else Color(0xFF26301E), modifier = Modifier.size(16.dp))
+                }
             }
         } else {
             Icon(
@@ -267,7 +276,7 @@ fun HighlightCard(tree: Tree, onOpen: () -> Unit) {
         Box(Modifier.size(220.dp, 150.dp).clip(RoundedCornerShape(12.dp)).background(leafTile())) {
             // Over the leaf tile, which is its placeholder (TreeRow.swift:106).
             tree.photo?.let { RemoteImage(it.card, null, Modifier.fillMaxSize(), placeholder = false) }
-            Box(Modifier.align(Alignment.TopEnd).padding(2.dp)) { SaveMark(tree, onPhoto = true) }
+            Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(tree, onPhoto = true) }
             if (tree.id in marks.collected) Box(Modifier.align(Alignment.TopStart).padding(8.dp)) { SeenTag() }
         }
         // .lineLimit(2, reservesSpace: true): two lines held, the name wrapped at

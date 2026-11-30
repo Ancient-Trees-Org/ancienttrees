@@ -293,7 +293,7 @@ html:not([data-signed-in="1"]) .nav-drop-menu .nav-yours { display: none; }
 .map-pop .tree-card .tree-card-top .heart-card { margin-top: 0; }
 .map-pop .tree-card-nophoto .tree-name { padding-top: 4px; }
 .map-pop .map-pop-close svg { width: 16px; height: 16px; }
-.map-pop .heart-card svg { width: 18px; height: 18px; }
+.map-pop .heart-card svg { width: 16px; height: 16px; }
 /* On a phone the card is Airbnb's mobile one (2026-10-24): the map's width
    less 16 a side, low over the map, the photograph cropped to keep the map
    above it in view. The script sets left and top, and lifts the map's own
@@ -335,7 +335,7 @@ html:not([data-signed-in="1"]) .nav-drop-menu .nav-yours { display: none; }
    right, as Airbnb, AllTrails and the app's TreeCard draw it. 36px to see,
    44px to hit. Without a photograph it sits at the end of the name row. */
 .tree-card-link .heart-card { position: absolute; z-index: 2; }
-.heart-card { width: 36px; height: 36px; padding: 0; justify-content: center;
+.heart-card { width: 32px; height: 32px; padding: 0; justify-content: center;
   border: none; border-radius: 50%; background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); color: var(--ink); }
 /* Two classes, so the pill's rules later in this file (.heart-btn: 12px side
@@ -343,9 +343,10 @@ html:not([data-signed-in="1"]) .nav-drop-menu .nav-yours { display: none; }
    longer shrink the bookmark in the round button (Hidde, 2026-11-05:
    "het bookmark icoon in het rondje is wel heel klein"). */
 .heart-btn.heart-card { padding: 0; }
-.heart-btn.heart-card .heart { width: 20px; height: 20px; flex: none; }
+.heart-btn.heart-card .heart { width: 16px; height: 16px; flex: none; }
 .heart-card::after { left: 50%; right: auto; width: 44px; transform: translate(-50%, -50%); }
-.tree-card-photo .heart-card { top: 10px; right: 10px; }
+/* One look with the apps (data/save-on-photo.json, qa): 32 white disc, 16 glyph, 8 in. */
+.tree-card-photo .heart-card { top: 8px; right: 8px; }
 .tree-card-top .heart-card { position: relative; order: 3; margin-left: auto; align-self: center;
   flex-shrink: 0; background: var(--cream); box-shadow: none; }
 .heart-card[aria-pressed="true"] { color: var(--moss); }

@@ -1,0 +1,11 @@
+{
+  "_note": "THE SAVE BUTTON ON A PHOTOGRAPH, ONE LOOK ON EVERY SURFACE (Hidde, 2026-11-30: 'the round circle behind it is a good idea we just need to make it consistent', then 'doe je het gelijk overal consistent en sla je ergens op dat we dit soort knoppen platform breed consistent houden?'). The numbers every platform draws: iOS SaveHeart .onPhoto (ios/AncientTrees/AncientTrees/Screens/SaveHeart.swift), Android SaveMark(onPhoto = true) (android/app/src/main/java/app/ancienttrees/ui/TreeRows.kt), website .heart-card (site/public/assets/style.css). qa check_the_save_on_a_photo_is_one_look() reads this file and each surface, and refuses a push where one differs. Change a number here and on all three in the same change. The map card's pop-up on the website keeps its own 16 from the corner, beside the close button it pairs with.",
+  "disc": 32,
+  "glyph": 16,
+  "inset": 8,
+  "tap": 44,
+  "background": "#FFFFFF",
+  "ink": "#26301E",
+  "saved": "#4A6B2A",
+  "shadow": "0 1 4 0.18"
+}

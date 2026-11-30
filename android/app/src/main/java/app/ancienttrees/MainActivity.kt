@@ -1399,7 +1399,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 nav.top is app.ancienttrees.ui.Page.TreePage -> androidx.compose.ui.unit.Dp(96f)
                 // Where the Map pill stood (RootSnackLift).
                 nav.tab == 0 && nav.stack.isEmpty() && mapStop == app.ancienttrees.ui.SheetHeight.FULL -> androidx.compose.ui.unit.Dp(70f)
-                else -> androidx.compose.ui.unit.Dp(92f)
+                // 8 above the bottom bar, whose top stands 54 above the system bar
+                // (measured 2026-11-30; 92 left the line floating 38 up, Hidde: "seems
+                // placed weird"). Material 3: just above the navigation.
+                else -> androidx.compose.ui.unit.Dp(62f)
             },
             viewLabel = androidx.compose.ui.res.stringResource(R.string.snack_view),
             undoLabel = androidx.compose.ui.res.stringResource(R.string.snack_undo),

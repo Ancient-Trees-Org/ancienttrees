@@ -80,16 +80,39 @@ struct SaveHeart: View {
     @ViewBuilder private var glyph: some View {
         switch look {
         case .onPhoto:
+            // AIRBNB'S CARD HEART, measured on airbnb.com at 375 wide
+            // (2026-11-30, Hidde: "the bookmark icons on the thumbs seem to
+            // not be placed the right way in the top corner"): a 24 pt glyph,
+            // no circle, a dark see-through fill under a white outline, in
+            // the corner on the same line as the card's label. Ours was a
+            // 15 pt glyph in a 38% black circle that vanished on dark and
+            // green photographs, so the glyph seemed to float 20 pt in.
+            // ONE SHAPE, ONE SHADOW: a shadow on a ZStack falls per layer, so
+            // the outline threw a grey shadow inside the white fill (Hidde,
+            // on the first mockup: "wtf is happening with the internal
+            // shadow"). Saved is the filled glyph alone; unsaved is the dark
+            // fill under the outline, flattened before the shadow.
+            // THE WEBSITE'S CIRCLE, ONE LOOK ON EVERY SURFACE (Hidde, after
+            // the no-circle mockup: "the round circle behind it is a good idea
+            // we just need to make it consistent"): measured on the live
+            // .heart-card, a white 32-point disc with a soft shadow, a 16-point
+            // ink bookmark, 8 from the photograph's top and right. White in
+            // dark mode too, because it sits on a photograph, not the page.
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
                 .font(.system(size: 15, weight: .semibold))
-                .foregroundStyle(.white)
-                .padding(9)
-                .background(.black.opacity(0.38), in: .circle)
-                // The CIRCLE stays 35 points because a bigger one would sit on
-                // the photograph; the TAP TARGET is 44, which is Apple's
-                // minimum and was being missed by nine points on every card in
-                // the app. Measured by scripts/appfit.py, not noticed by eye.
-                .frame(width: 44, height: 44)
+                // Ink empty, moss filled once saved, as the website's
+                // .heart-card[aria-pressed="true"] (data/save-on-photo.json).
+                .foregroundStyle(isSaved
+                                 ? Color(red: 0x4A / 255, green: 0x6B / 255, blue: 0x2A / 255)
+                                 : Color(red: 0x26 / 255, green: 0x30 / 255, blue: 0x1E / 255))
+                .frame(width: 32, height: 32)
+                .background(.white, in: .circle)
+                .shadow(color: .black.opacity(0.18), radius: 2, y: 1)
+                // In the TOP RIGHT of Apple's 44-point tap target
+                // (scripts/appfit.py), 2 in, so with the callers' 6 the disc
+                // stands 8 from the corner, as on the website.
+                .padding([.top, .trailing], 2)
+                .frame(width: 44, height: 44, alignment: .topTrailing)
                 .contentShape(.rect)
         case .plain:
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")

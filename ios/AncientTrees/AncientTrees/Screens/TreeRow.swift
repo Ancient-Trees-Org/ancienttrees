@@ -106,7 +106,7 @@ struct HighlightCard: View {
                     TreePhoto(url: tree.photo?.card) { leafTile }
                 }
                 .clipShape(.rect(cornerRadius: 12))
-                .overlay(alignment: .topTrailing) { SaveHeart(tree: tree, look: .onPhoto).padding(2) }
+                .overlay(alignment: .topTrailing) { SaveHeart(tree: tree, look: .onPhoto).padding(6) }
                 .overlay(alignment: .topLeading) {
                     if saved.isVisited(tree.id) { SeenTag().padding(8) }
                 }

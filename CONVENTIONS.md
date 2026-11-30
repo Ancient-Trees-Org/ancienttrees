@@ -3320,6 +3320,8 @@ aria-label.
 
 ## A tree in a list: the whole card is the link, the heart sits on the photo (2026-10-04)
 
+**One look on every surface (2026-11-30).** Hidde, on the app's dark see-through disc that vanished on dark photographs: "the bookmark icons on the thumbs seem to not be placed the right way in the top corner", then, after a no-circle mockup modelled on Airbnb's heart, "the round circle behind it is a good idea we just need to make it consistent". The website's white circle became the one look: a white 32 disc with a soft shadow, a 16 ink bookmark, moss and filled once saved, 8 from the photograph's top and right, a 44 tap target on the phones. The numbers are in data/save-on-photo.json and qa `check_the_save_on_a_photo_is_one_look()` reads iOS, Android and the website against them. Airbnb itself draws its heart without a circle (measured on airbnb.com at 375 wide: a 24 glyph 16 from the corner); we keep the circle because our tiles include photo-less grey ones and pale skies, where a bare white glyph disappears.
+
 **Where the heart goes (Hidde, 2026-11-20: "is het normaal om die bookmark
 door het hele platform te zetten ... hoe doet airbnb het", then "ja trek die
 ook gelijk, web en app").** Airbnb puts the heart on every card that is a

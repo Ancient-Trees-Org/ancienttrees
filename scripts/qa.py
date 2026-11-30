@@ -4120,6 +4120,66 @@ def check_one_save_button():
     return problems
 
 
+def check_the_save_on_a_photo_is_one_look():
+    """The save button on a photograph looks the same on the iPhone, Android
+    and the website: the numbers in data/save-on-photo.json (a white disc,
+    the glyph, the inset from the corner, ink empty and moss once saved).
+    Until 2026-11-30 the apps drew a dark see-through 35-point disc that
+    vanished on dark photographs while the website drew a white 36 one, and
+    some tiles sat 2 from the corner, others 6 or 10 (Hidde: "doe je het
+    gelijk overal consistent en sla je ergens op dat we dit soort knoppen
+    platform breed consistent houden?"). This reads each surface's own code
+    for the spec's numbers and refuses a push where one drifts.
+
+    Removing this needs Hidde."""
+    spec_file = ROOT / "data" / "save-on-photo.json"
+    if not spec_file.exists():
+        return ["data/save-on-photo.json is missing: the one look of the save button on a photograph"]
+    spec = json.loads(spec_file.read_text())
+    disc, glyph, inset = spec["disc"], spec["glyph"], spec["inset"]
+    ink, saved = spec["ink"].lstrip("#").upper(), spec["saved"].lstrip("#").upper()
+    problems = []
+    ios = (ROOT / "ios/AncientTrees/AncientTrees/Screens/SaveHeart.swift").read_text()
+    on_photo = ios.split("case .onPhoto:")[-1].split("case .plain:")[0]
+    if "frame(width: %d, height: %d)" % (disc, disc) not in on_photo:
+        problems.append("SaveHeart.swift .onPhoto: the disc is not %d points" % disc)
+    if ".background(.white, in: .circle)" not in on_photo:
+        problems.append("SaveHeart.swift .onPhoto: the disc is not white")
+    # The callers' 6 plus the 2 inside the 44-point target make the inset.
+    if ".padding([.top, .trailing], %d)" % (inset - 6) not in on_photo:
+        problems.append("SaveHeart.swift .onPhoto: the disc is not %d from the corner" % inset)
+    for hexv in (ink, saved):
+        if "0x%s / 255" % hexv[:2] not in on_photo or "0x%s / 255" % hexv[4:] not in on_photo:
+            problems.append("SaveHeart.swift .onPhoto: colour #%s is not drawn" % hexv)
+    for f in (ROOT / "ios/AncientTrees/AncientTrees/Screens").glob("*.swift"):
+        for i, line in enumerate(f.read_text().splitlines(), 1):
+            if "look: .onPhoto)" in line and ".padding(6)" not in line:
+                problems.append("%s:%d puts the save button on a photograph without the callers' 6"
+                                % (f.relative_to(ROOT), i))
+    andr = ROOT / "android/app/src/main/java/app/ancienttrees/ui"
+    rows = (andr / "TreeRows.kt").read_text()
+    mark = rows.split("fun SaveMark(")[1].split("\n}\n")[0]
+    for need, what in (("Modifier.size(%d.dp)" % disc, "a %d dp disc" % disc),
+                       ("background(Color.White, CircleShape)", "a white disc"),
+                       ("Modifier.size(%d.dp)" % glyph, "a %d dp glyph" % glyph),
+                       ("padding(top = %d.dp, end = %d.dp)" % (inset - 6, inset - 6), "%d from the corner" % inset),
+                       ("0xFF%s" % ink, "ink #%s" % ink), ("0xFF%s" % saved, "moss #%s once saved" % saved)):
+        if need not in mark:
+            problems.append("TreeRows.kt SaveMark(onPhoto): not %s" % what)
+    for f in andr.glob("*.kt"):
+        for i, line in enumerate(f.read_text().splitlines(), 1):
+            if "onPhoto = true)" in line and "padding(6.dp)" not in line:
+                problems.append("%s:%d puts the save button on a photograph without the callers' 6"
+                                % (f.relative_to(ROOT), i))
+    css = (ROOT / "site/public/assets/style.css").read_text()
+    for need, what in ((".heart-card { width: %dpx; height: %dpx;" % (disc, disc), "a %d px disc" % disc),
+                       (".heart-btn.heart-card .heart { width: %dpx; height: %dpx;" % (glyph, glyph), "a %d px glyph" % glyph),
+                       (".tree-card-photo .heart-card { top: %dpx; right: %dpx; }" % (inset, inset), "%d from the corner" % inset)):
+        if need not in css:
+            problems.append("style.css .heart-card: not %s" % what)
+    return problems
+
+
 def check_one_tree_card():
     """The tree card is one function, treeCardHtml() in site/src/lib/tree-card.ts:
     TreeCard.astro renders through it and every script that draws a tree's
@@ -5346,6 +5406,7 @@ def main():
         check_a_map_is_only_built_when_it_can_be,
         check_one_tree_card_on_every_map,
         check_one_save_button,
+        check_the_save_on_a_photo_is_one_look,
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,
