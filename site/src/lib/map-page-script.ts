@@ -27,6 +27,7 @@ import { placeCardJs } from "./browse-card";
 import { cityViewJs, type CityViewWords } from "./city-view-js";
 import { worldJs } from "./world-js";
 import { treeViewJs } from "./tree-page-js";
+import type { AroundRow } from "./pins-around";
 
 /** One of the place's own trees. */
 export interface PlaceMarker {
@@ -71,7 +72,8 @@ export interface PlaceMapView {
 }
 
 /** The tree page's small map: the trees around one tree. */
-export interface TreeMapView { kind: "tree"; lat: number; lng: number; id: string }
+/** around: the trees around it, from pinsAround() (pins-around.ts). */
+export interface TreeMapView { kind: "tree"; lat: number; lng: number; id: string; around: AroundRow[] }
 /** Your own trees, on the profile and the account. */
 export interface MineMapView { kind: "mine" }
 export type MapView = PlaceMapView | TreeMapView | MineMapView;
@@ -81,7 +83,7 @@ export function mapPageScript(v: MapView): string {
   // card); their bodies live beside it (tree-page-js.ts, mineViewJs).
   if (v.kind === "tree" || v.kind === "mine") {
     return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}` +
-      (v.kind === "tree" ? treeViewJs(v.lat, v.lng, v.id) : mineViewJs()));
+      (v.kind === "tree" ? treeViewJs(v.lat, v.lng, v.id, v.around) : mineViewJs()));
   }
   const markers = v.markers;
   const data = JSON.stringify(markers);

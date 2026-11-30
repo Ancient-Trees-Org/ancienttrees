@@ -22,12 +22,18 @@
 // maplibregl-canvas is there at every width.
 
 import { MAP_STYLE, MAP_CREDIT, SUPABASE_URL, SUPABASE_KEY } from "./site-config";
+import type { AroundRow } from "./pins-around";
 
 // THE TREE VIEW of the one map page script (map-page-script.ts
 // mapPageScript({kind: "tree"})), which ships the core this body runs on.
-export function treeViewJs(lat: number, lng: number, id = ""): string {
+export function treeViewJs(lat: number, lng: number, id = "", around: AroundRow[] = []): string {
   return `
 var LAT = ${lat}, LNG = ${lng}, TREE_ID = ${JSON.stringify(id)};
+// The trees around this one, written in at build (pins-around.ts).
+var AROUND = ${JSON.stringify(around)}.map(function (r) {
+  return {type: 'Feature', geometry: {type: 'Point', coordinates: [r[1], r[2]]},
+          properties: {id: r[0], cs: r[3], pr: r[4], ic: r[5], paid: r[6], mn: r[7]}};
+});
 var mapEl = document.getElementById('map');
 var hero = document.querySelector('.td-hero');
 var insetHost = document.querySelector('.td-inset');
@@ -73,13 +79,13 @@ if (mapEl) {
   var T = atTreeMap({
     container: mapEl, center: [LNG, LAT], zoom: noPhoto ? 16 : 15, embedded: true, controls: false, card: false,
     source: 'around',
-    iconOf: function (p) { return (p.sp !== undefined && p.sp !== null && p.sp >= 0 && AROUND_IC[p.sp]) || 'broadleaf'; },
+    iconOf: function (p) { return p.ic || 'broadleaf'; },
     open: function (p) {
       tappedTree = true;
       location.href = '/' + p.cs + '#tree=' + encodeURIComponent(p.id);
       return true;
     },
-    ready: function (p) { aroundPins = p; if (AROUND) { p.setData(AROUND); } }
+    ready: function (p) { p.setData(AROUND); }
   });
   map = T.map;
   var dot = document.createElement('div');
@@ -89,26 +95,12 @@ if (mapEl) {
   // THE MAP AROUND IT (Hidde, 2026-11-01: "should be showing a view of the
   // actual map which you can then click"). The small map was one dot on a
   // street plan; it now draws the trees around this one as every map draws
-  // them (the one tree pin, tree-pins-js.ts, since 2026-11-20), from the rows
-  // the city map reads (/api/pins.json). A tap on one opens it on its city's
-  // map; a click anywhere else on the side map opens the full map on this
-  // tree, as Google Maps' place preview does. A drag is not a click, so the
-  // side map still pans.
-  var AROUND = null, AROUND_IC = [], aroundPins = null;
-  Promise.all([
-    fetch('/api/pins.json').then(function (r) { return r.json(); }),
-    fetch('/api/map-species.json').then(function (r) { return r.json(); }).catch(function () { return null; })
-  ]).then(function (got) {
-    var rows = got[0];
-    AROUND_IC = (got[1] && got[1].icons) || [];
-    AROUND = [];
-    rows.forEach(function (r) {
-      if (r[0] === TREE_ID) { return; }
-      AROUND.push({type: 'Feature', geometry: {type: 'Point', coordinates: [r[1], r[2]]},
-                   properties: {id: r[0], cs: r[3], pr: r[4], sp: r[5], paid: r[6], mn: r[7]}});
-    });
-    if (aroundPins) { aroundPins.setData(AROUND); }
-  }).catch(function () {});
+  // them (the one tree pin, tree-pins-js.ts, since 2026-11-20). Since
+  // 2026-11-30 the page carries its own neighbours (AROUND, pins-around.ts)
+  // instead of fetching every pin on the map. A tap on one opens it on its
+  // city's map; a click anywhere else on the side map opens the full map on
+  // this tree, as Google Maps' place preview does. A drag is not a click, so
+  // the side map still pans.
   var fullMap = document.querySelector('.td-side-expand');
   map.on('click', function () {
     setTimeout(function () {

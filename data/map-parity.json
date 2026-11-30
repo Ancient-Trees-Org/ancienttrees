@@ -373,6 +373,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "The tree page's small map carries the trees around it in the page (within 3 km, at most 120, written at build) instead of fetching every pin on the map (/api/pins.json about 80 KB over the wire plus the species file) to draw three or four",
+      "since": "2026-11-30",
+      "web": "site/src/lib/pins-around.ts pinsAround(); tree-page-js.ts treeViewJs(around); [city]/[tree].astro and TranslatedTreePage.astro pass it",
+      "ios": "the app's tree screen reads its trees from the feed it already holds; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "a web page weight fix; the apps hold the feed already"
     }
   ]
 }
