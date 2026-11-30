@@ -997,6 +997,14 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "October to November: the leaves turn copper and russet",
+        "kind": "colour"
       }
     },
     {
@@ -1423,6 +1431,15 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "best_time": {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "label": "September to November: upright barrel cones sit on the branches like eggs",
+        "kind": "fruit"
       }
     },
     {
@@ -1565,7 +1582,15 @@
           "sighting_id": "cd496438-d44a-48b9-9e11-bb4c037f1057",
           "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The tree's own plaque on its trunk, taken at the tree 8 m from our pin: 'Metasequoia glyptostroboides, Dawn Redwood, Planted 1951, China', with the cemetery's copper accession tag below. A sign close-up belongs in the gallery behind the reader's wide shot, not as the lead. Species seen: shaggy, fibrous reddish-brown bark of a large conifer trunk; the plaque names Metasequoia glyptostroboides, dawn redwood. Fits the description: a broad trunk with the cemetery's labelled plaque, photographed 8 m from the inventory position by Willow Pond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "October to November: the bright green needles turn a foxy reddish brown, then fall",
+        "kind": "colour"
+      }
     },
     {
       "id": "bos_020",
@@ -1676,6 +1701,14 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "October to November: autumn colour",
+        "kind": "colour"
       }
     },
     {
