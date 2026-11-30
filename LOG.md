@@ -27,7 +27,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - supabase/search-public-people.sql: `search_public_people(q, n)`, a name and a picture of public profiles. Until it is pasted all three read the profiles table with public=true, which stops once profiles-lockdown.sql is pasted.
 - Android's Discover search had no search account at all (signed out to its own search, so no recent searches either); it gets the map's now.
 - Looked at: the iPhone results for "Robin" with `-peopledemo` (two made-up names, the simulator cannot sign in), names aligned with the tree names. The website rows were shown to Hidde as a mock on the live page; the signed-in path itself is unseen on the web (the browser pane is signed out), its script parses and pagecheck runs it before the deploy.
-- FOR HIDDE: paste supabase/search-public-people.sql (Supabase, SQL editor, Run), before profiles-lockdown.sql.
+- search-public-people.sql pasted (checked 2026-11-30: the server answers "permission denied" to a signed-out call, so the function is there and only signed-in readers may use it). Nothing waits for Hidde here.
 
 ## 2026-11-30 session: people are looked up, never listed
 
