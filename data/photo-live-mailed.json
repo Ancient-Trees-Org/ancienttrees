@@ -3778,19 +3778,15 @@
    ]
   },
   "p_cf6da535e398a2e75a957235": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
      "tree_id": "nyc_121",
-     "tree_name": "The English Elm of Stuyvesant Square",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-11-30"
+     "mailed": "2026-11-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
