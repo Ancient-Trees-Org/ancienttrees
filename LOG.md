@@ -15,7 +15,8 @@
 
 - No product change. No claims stood, `leads.py --ready` held 0, and `passcheck.py --pending` lists only stale or duplicate research files (cardiff, croatia, cyprus, granada and others fold into trees already live). Own research is paused, so there was nothing to verify. `reader_words.py` has 0 notes waiting; 4 mail sentences wait for the sender's yes.
 - ios.yml run 46358469155 (the CountryStaysWalk fix) was still running. Both open APP rows still need Hidde (new server table) or a look at Android's layout.
-- Web errors ORANGE: one new type, a `disabledUntilTimestamp` TypeError in a promise. Not looked into this attempt.
+- Web errors ORANGE: one new type, a `disabledUntilTimestamp` TypeError in a promise. Looked at on the third attempt: 1 report on 1 page, below the red bar (3+ pages or 5+ reports), and the property is not in our source (looks like a browser or extension internal). Left to see if it repeats.
+- Third attempt (same window): same finding, shelf empty, nothing shipped. The failing iOS run was already answered by fb858dba5; its rerun was in progress.
 
 ## 2026-11-30 night run (05:09 UTC): Leigh Woods yew photograph, iOS test race
 
