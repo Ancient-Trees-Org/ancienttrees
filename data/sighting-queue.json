@@ -1,5 +1,52 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-30",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "920ac8bc-3e37-4657-a7fd-2dcc94111a96",
+   "user_id": "p_7b2115b8e39fa3b6538f86e3",
+   "tree_id": "bri_013",
+   "city_slug": "bristol",
+   "city": "Bristol",
+   "tree_name": "The Parish Yew, Leigh Woods",
+   "match": "app",
+   "distance_m": 60,
+   "mine": false,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "European Yew (Taxus baccata)",
+   "recognise": "You can recognise it by the trunk bulging around the stones of the old parish wall, with stretches of wall removed either side and woodchip over the roots. It stands beside the surfaced path near the reserve office.",
+   "tree_girth_cm": 460,
+   "tree_height_m": null,
+   "story": "This yew is slowly eating a wall. It grows in a gap in the old stone parish boundary that runs through Leigh Woods, and its trunk has bulged out around the stones and swallowed part of them. The National Trust, which looks after the woods, eventually stopped arguing with it. It took away short stretches of wall on either side to give the tree room, and laid woodchip around its roots.\n\nThe Trust puts it at approximately 500 years old and calls it one of the oldest trees in Leigh Woods. That is the Trust's estimate rather than a ring count. The Ancient Yew Group, which keeps a database of Britain's old yews, measured the trunk at 4.6 metres round in 2004 and classes it as ancient, without offe",
+   "name": "The Parish Yew, Leigh Woods",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-11-29",
+   "photo_path": "p_7b2115b8e39fa3b6538f86e3/920AC8BC-3E37-4657-A7FD-2DCC94111A96.jpg",
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 51.4565966666667,
+   "longitude": -2.641495,
+   "file": "out/sightings/920ac8bc-3e37-4657-a7fd-2dcc94111a96.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 76.9,
+    "contrast": 39.0,
+    "colour": 0.35,
+    "blown": 0.0,
+    "dark": 0.01,
+    "subject": 76.9,
+    "subject_colour": 0.35
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
