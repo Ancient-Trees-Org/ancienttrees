@@ -180,6 +180,10 @@ jobs:
         run: python3 -m pip install --quiet playwright==1.60.0
 
       - name: Do the pages run in Chrome
+        # The key signs the test account in (test_session.py) for the walk of
+        # your own map with trees on it (pagecheck.py walk_mine).
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python3 scripts/pagecheck.py
 
       - name: Upload site artifact

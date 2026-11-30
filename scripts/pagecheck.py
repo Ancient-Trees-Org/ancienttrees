@@ -415,7 +415,95 @@ def walk_tree_view(browser, base):
             pass
 
 
+# THE MINE VIEW with trees on it (mapPageScript({kind: "mine"}), 2026-11-30):
+# signed out, /account only shows an empty world. With SUPABASE_SERVICE_KEY the
+# walk signs the test account in (test_session.py, ours, private, left out of
+# every count), collects one tree and saves another for the length of the
+# walk, and checks that your map draws the collected tree on Collected and the
+# saved one on Want to visit (Hidde, 2026-11-20: "de kaart volgt de tab").
+# Both rows are deleted again whatever happens.
+MINE_WALK = {"collected": ("ams_004", "Wertheimpark"), "saved": ("lon_053", "Greenwich Park")}
+
+
+def _rest(method, path, key, token, body=None):
+    import json
+    import urllib.request
+    from inbox import SUPA
+    req = urllib.request.Request(SUPA + path, method=method,
+                                 data=json.dumps(body).encode() if body is not None else None)
+    req.add_header("apikey", key)
+    req.add_header("Authorization", "Bearer " + token)
+    req.add_header("Content-Type", "application/json")
+    req.add_header("Prefer", "resolution=merge-duplicates,return=minimal")
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.status
+
+
+def walk_mine(browser, base):
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if not key:
+        return None
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import json
+    import test_session
+    try:
+        access, refresh, _uid, expires = test_session.sign_in(key)
+    except SystemExit as e:
+        return ["the test account could not sign in (%s)" % e]
+    got, saved = MINE_WALK["collected"], MINE_WALK["saved"]
+    bad = []
+    ctx = None
+    try:
+        _rest("POST", "/rest/v1/visited?on_conflict=user_id,tree_id", key, access, [{"tree_id": got[0]}])
+        _rest("POST", "/rest/v1/saves?on_conflict=user_id,tree_id", key, access, [{"tree_id": saved[0]}])
+        ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+        stored = json.dumps({"access_token": access, "refresh_token": refresh,
+                             "expires_at": int(time.time()) + expires})
+        ctx.add_init_script("try { localStorage.setItem('ancienttrees_session', %s); } catch (e) {}" % json.dumps(stored))
+        page = ctx.new_page()
+        page.goto(base + "/account", wait_until="domcontentloaded", timeout=LOAD_MS)
+        if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
+            return None
+        names = "() => Array.from(document.querySelectorAll('.maplibregl-marker.pin-tree')).map(m => m.getAttribute('aria-label') || '').join(' | ')"
+        try:
+            page.wait_for_function("(w) => Array.from(document.querySelectorAll('.maplibregl-marker.pin-tree')).some(m => (m.getAttribute('aria-label') || '').indexOf(w) !== -1)",
+                                   arg=got[1], timeout=25000)
+        except Exception:
+            return ["your map did not draw the tree you collected on Collected (pins: %s)" % page.evaluate(names)[:160]]
+        if saved[1] in page.evaluate(names):
+            bad.append("your map draws a tree you only saved on Collected")
+        page.click("#lane-saved")
+        try:
+            page.wait_for_function("(w) => Array.from(document.querySelectorAll('.maplibregl-marker.pin-tree')).some(m => (m.getAttribute('aria-label') || '').indexOf(w) !== -1)",
+                                   arg=saved[1], timeout=10000)
+        except Exception:
+            bad.append("your map did not draw the tree you saved on Want to visit (pins: %s)" % page.evaluate(names)[:160])
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        if ctx:
+            try:
+                ctx.close()
+            except Exception:
+                pass
+        for table, tid in (("visited", got[0]), ("saves", saved[0])):
+            try:
+                _rest("DELETE", "/rest/v1/%s?tree_id=eq.%s" % (table, tid), key, access)
+            except Exception:
+                pass
+
+
 def run_walk(browser, pw, base, failures):
+    what = walk_mine(browser, base)
+    if what is None:
+        print("  skip  your map walk: no SUPABASE_SERVICE_KEY or no WebGL")
+    elif what:
+        for one in what:
+            failures.append(("/account", "your own map", "desktop", one))
+            print("  FAIL  your map /account %s" % one)
+    else:
+        print("  ok    your map /account, Collected and Want to visit")
     what = walk_tree_view(browser, base)
     if what is None:
         print("  skip  tree view walk: no WebGL on this machine")

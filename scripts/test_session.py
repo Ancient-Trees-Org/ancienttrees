@@ -67,10 +67,22 @@ def find_user(key):
     return None
 
 
-def main():
-    key = os.environ.get("SUPABASE_SERVICE_KEY")
-    if not key:
-        sys.exit("SUPABASE_SERVICE_KEY is not set: no test session")
+def sign_in(key):
+    """The test account signed in: (access token, refresh token, user id, expires in).
+    Raises SystemExit when it cannot be done. Also used by pagecheck.py's
+    walk of your own map (2026-11-30)."""
+    uid, password = _ready(key)
+    # Private, so the test account is never suggested or listed as a person.
+    call("PATCH", "/rest/v1/profiles?id=eq." + uid, key, {"public": False})
+    st, d = call("POST", "/auth/v1/token?grant_type=password", key,
+                 {"email": EMAIL, "password": password})
+    if st != 200 or not isinstance(d, dict) or "access_token" not in d:
+        sys.exit("could not sign the test account in: %s" % st)
+    return d["access_token"], d["refresh_token"], uid, int(d.get("expires_in") or 3600)
+
+
+def _ready(key):
+    """The account exists, with a fresh random password: (user id, password)."""
     password = secrets.token_urlsafe(24)
     uid = find_user(key)
     if uid is None:
@@ -78,27 +90,26 @@ def main():
                      {"email": EMAIL, "password": password, "email_confirm": True})
         if st not in (200, 201):
             sys.exit("could not create the test account: %s %s" % (st, d))
-        uid = d["id"]
-    else:
-        st, d = call("PUT", "/auth/v1/admin/users/" + uid, key, {"password": password})
-        if st != 200:
-            sys.exit("could not reset the test password: %s %s" % (st, d))
+        return d["id"], password
+    st, d = call("PUT", "/auth/v1/admin/users/" + uid, key, {"password": password})
+    if st != 200:
+        sys.exit("could not reset the test password: %s %s" % (st, d))
+    return uid, password
 
-    if "--ours" in sys.argv:
-        import people
-        print(json.dumps({"sha1": hashlib.sha1(uid.encode()).hexdigest(),
-                          "who": "apptest, the app's UI-test account (scripts/test_session.py)",
-                          "ref": people.ref(uid, key)}))
+
+def main():
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if not key:
+        sys.exit("SUPABASE_SERVICE_KEY is not set: no test session")
+    if "--ours" not in sys.argv:
+        access, refresh, uid, _ = sign_in(key)
+        print("%s|%s|%s|%s" % (access, refresh, uid, EMAIL))
         return
-
-    # Private, so the test account is never suggested or listed as a person.
-    call("PATCH", "/rest/v1/profiles?id=eq." + uid, key, {"public": False})
-
-    st, d = call("POST", "/auth/v1/token?grant_type=password", key,
-                 {"email": EMAIL, "password": password})
-    if st != 200 or not isinstance(d, dict) or "access_token" not in d:
-        sys.exit("could not sign the test account in: %s" % st)
-    print("%s|%s|%s|%s" % (d["access_token"], d["refresh_token"], uid, EMAIL))
+    uid, _ = _ready(key)
+    import people
+    print(json.dumps({"sha1": hashlib.sha1(uid.encode()).hexdigest(),
+                      "who": "apptest, the app's UI-test account (scripts/test_session.py)",
+                      "ref": people.ref(uid, key)}))
 
 
 if __name__ == "__main__":
