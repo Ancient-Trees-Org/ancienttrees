@@ -18,6 +18,10 @@ final class CountryStaysWalk: XCTestCase {
 
         let row = app.buttons["profile-country"].firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 30), "the editor shows no Country row")
+        // The row is there before the profile's country has filled it in (run
+        // 46320726974: the same code passed at 20:20 and failed at 22:58), so
+        // wait for the saved country instead of reading the label once.
+        for _ in 0..<40 where !Self.says(row, "Netherlands") { usleep(500_000) }
         XCTAssertTrue(Self.says(row, "Netherlands"), "the row does not start on the saved country")
         row.tapWhenSettled()
 
