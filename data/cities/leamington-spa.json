@@ -308,7 +308,10 @@
         "date": "2026-11-29",
         "note": "The mailed photo carries no location. The ambassador says it stands near the felled 1848 holm oak, whose stump by the lake (data/leads/leamington-spa.json, blocked, 52.2878,-1.5318) is in their other photo; the council puts the younger holm oak next to the old one, nearer the main gate (The Parade). Pin placed a few metres from the stump towards the Parade gate; approximate."
       },
-      "verify_notes": "2026-11-29: the Leamington ambassador's mail answering our question about the 1848 holm oak: \"the huge Holm oak had been cut down, but it's still alive\" (photo: cut stump with seats round it, holm oak shoots at its foot, lake behind) and \"There is another holm oak nearby but it's not as old\" (photo of this tree). Council record 17416 (read 2026-11-29): the 1848 oak is the last of the Ceremony of Oaks; \"The much younger holm oak, next to this one but nearer the main gate usually has acorns in the autumn\". Not shown to be this tree; the story says so."
+      "verify_notes": "2026-11-29: the Leamington ambassador's mail answering our question about the 1848 holm oak: \"the huge Holm oak had been cut down, but it's still alive\" (photo: cut stump with seats round it, holm oak shoots at its foot, lake behind) and \"There is another holm oak nearby but it's not as old\" (photo of this tree). Council record 17416 (read 2026-11-29): the 1848 oak is the last of the Ceremony of Oaks; \"The much younger holm oak, next to this one but nearer the main gate usually has acorns in the autumn\". Not shown to be this tree; the story says so.",
+      "found_by_reader": {
+        "tip": "mail, 2026-11-29"
+      }
     }
   ]
 }

@@ -2,9 +2,9 @@
   "city": "New Orleans",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Six of these nine stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
-  "meta_description": "Nine remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
-  "question_meta": "New Orleans's oldest tree is the McDonogh Oak in City Park, reckoned at 700 to 800 years. Where it stands, and seven more worth the walk.",
+  "intro": "Eight of these ten stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
+  "meta_description": "Ten remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
+  "question_meta": "New Orleans's oldest tree is the McDonogh Oak in City Park, reckoned at 700 to 800 years. Where it stands, and nine more worth the walk.",
   "question_answer": "The oldest tree in New Orleans is the McDonogh Oak, a southern live oak in the Old Grove of City Park, between City Park Avenue and Bayou Metairie. City Park puts it at 700 to 800 years and other accounts stretch to 900, which would make it older than the city by five centuries. The trunk is over eight metres round and the crown reaches about forty six metres across, wide enough that the longest branches now rest on wooden crutches. The Anseman Oak, a few hundred metres west in the same grove, is given the same range and by some accounts is the older of the two. Nobody has cored either, so the honest answer is that they are the two oldest and the order between them is not settled.",
   "question_context": "Ages here are estimates from City Park and from the Old-Growth Forest Network, which added this grove in 2018 as the first site in Louisiana. None comes from a core sample. Live oak is difficult to date because it grows fast when young, slows unpredictably and often hollows, so a range of two centuries is the honest width. Girths are firmer: the trunk figures come from measured surveys and from the Live Oak Society, which has registered live oaks since 1934 and now lists over ten thousand across fourteen states. Two hundred and forty nine of them stand in City Park, more registered live oaks than anywhere else on earth. That society is a garden club rather than a government body, so it is used here to find and cross-check trees rather than as a register in its own right. Where a pin is marked approximate it means the street or the grove is known and the trunk is not, which in a grove of hundreds of old oaks is worth saying plainly.",
   "hero_tree_id": "nol_001",
@@ -544,7 +544,10 @@
         "date": "2026-11-29",
         "note": "His caption places it in City Park's Old Grove; no location in the file and no tree number on the 1999 tour (his '#6' is his own numbering, not shown to be the tour's #6, the Don Jose Llulla Oak). Pin in the middle of the grove between the McDonogh Oak (nol_001) and the Anseman Oak (nol_002); the grove is about 300 m long, so approximate."
       },
-      "verify_notes": "2026-11-29: added from William Guion's photograph and caption (mail of 2026-11-27). Unnamed on the 1999 walking tour; no girth or age. Ask him or a reader for the exact spot."
+      "verify_notes": "2026-11-29: added from William Guion's photograph and caption (mail of 2026-11-27). Unnamed on the 1999 walking tour; no girth or age. Ask him or a reader for the exact spot.",
+      "found_by_reader": {
+        "tip": "mail, 2026-11-27"
+      }
     }
   ]
 }
