@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 day window, second attempt: nothing shipped
+
+Nothing was published. No claims stood, READY leads were 0, and the verified files in data/research are stale or collide with live ids or pins. Own research is paused and reader_words.py has nothing to quote. The two open app BUG rows were left open. ESC-2026-11-26 (Android draft) needs a server row per unsent tree, which is a new personal-data table, so it needs Hidde's yes. CA-2026-11-29-walk1-species-empty (empty-species text under the tab bar at peek height) needs an Android render to fix, and this runner cannot render one. health.py also shows one orange web error, a `disabledUntilTimestamp` TypeError.
+
 ## 2026-11-30 session: Android test wave 8 sent; build 9 and build 6 read
 
 - **Android test wave 8** (Hidde: "Show me the mail", "about 2 weeks", "you paste the tester", "Yes, send"): the 23 Gmail waitlist sign-ups since wave 7 went on Play's Android testers list first (1,006 to 1,029, saved, his Chrome), then got wave 5's text with "public version in about two weeks" through Resend only (mail brake blind, under 25). Batch drafts/batches/android-test-invite-newapp-wave8-2026-11-30.json (private). 900 non-Gmail waitlist addresses still uninvited, his call.
