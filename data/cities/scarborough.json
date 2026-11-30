@@ -17,7 +17,7 @@
         "longitude": -0.473462,
         "neighbourhood": "Raincliffe Woods"
       },
-      "story": "A reader who knows Raincliffe Woods sent us this beech as one of the biggest, oldest and most beautiful trees in the wood. Its trunk is about four metres round by their own measure, and they gave us the spot where it stands, by Low Road at the foot of the wooded slope, a few kilometres west of Scarborough.\n\nRaincliffe Woods covers about 160 hectares of hillside. It is listed as planted ancient woodland: ground that has been woodland for centuries, though much of it was later replanted, a good deal of it with conifers. The Woodland Trust and the Raincliffe Community Woodland Enterprise are now turning it back into broadleaf woodland, taking out larch and other trees that do not belong. Together with Forge Valley Woods next to it, it is a Site of Special Scientific Interest and a National Nature Reserve.\n\nNobody has published an age for this beech, and we have no photograph of it yet. The pin is the reader's own spot, so look for the biggest grey trunk near it. If you know the tree, its age, or have a photograph, tell us.",
+      "story": "A reader who knows Raincliffe Woods sent us this beech as one of the biggest, oldest and most beautiful trees in the wood. Its trunk is about four metres round by their own measure, and they gave us the spot where it stands, by Low Road at the foot of the wooded slope, a few kilometres west of Scarborough.\n\nRaincliffe Woods covers about 160 hectares of hillside. It is listed as planted ancient woodland: ground that has been woodland for centuries, though much of it was later replanted, a good deal of it with conifers. The Woodland Trust and the Raincliffe Community Woodland Enterprise are now turning it back into broadleaf woodland, taking out larch and other trees that do not belong. Together with Forge Valley Woods next to it, it is a Site of Special Scientific Interest and a National Nature Reserve.\n\nNobody has published an age for this beech. The reader's photographs, taken in mid-November, show it tall among the wood, a straight grey trunk forking into a wide crown of yellow and copper leaves. The pin is the reader's own spot, so look for the biggest grey trunk near it. If you know the tree or its age, tell us.",
       "how_to_recognise": "A beech about four metres round, by the reader's measure, near Low Road at the foot of the wooded slope; look for the biggest grey trunk by the pin.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Raincliffe_Woods (161.9 hectares, planted ancient woodland, with Forge Valley Woods a Site of Special Scientific Interest)",
@@ -38,13 +38,42 @@
         "note": "the reader's own what3words square ///fallback.snoring.duet (a 3 m square they chose by hand), resolved on what3words.com 2026-11-25; hand-placed, so approximate"
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1654) and their what3words spot by mail (2026-11-25, subject 'beech'), on Hidde's yes to the reply saying it is on the map. No photograph, no source for the tree itself; the woods are sourced. OSM puts the spot on Low Road. Genus only, girth theirs.",
+      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1654) and their what3words spot by mail (2026-11-25, subject 'beech'), on Hidde's yes to the reply saying it is on the map. No photograph, no source for the tree itself; the woods are sourced. OSM puts the spot on Low Road. Genus only, girth theirs. 2026-11-30 session: the reader's two photographs (resent by mail 2026-11-29 after the first ones were lost) put on the page; small files as mailed.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/sca_001-the-raincliffe-woods-beech.jpg",
+        "license": "Provided by a reader by mail, with permission",
+        "source": "mail",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 240,
+        "height": 320,
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date, 2026-11-15",
+        "note": "Sent by mail by the reader who tipped this beech, 2026-11-29, in answer to our ask to resend the photos we lost (taken 2026-11-15, no location in the file). Looked at before approval: a tall beech in autumn colour, a straight grey trunk forking into a wide crown, red leaf litter around it, daylight, colour. Small file (240 x 320) as mailed; a larger copy asked for. Not an open licence: ask before reuse elsewhere. No name printed.",
+        "permission": {
+          "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / Sure thing, this is the beech (his reply, 2026-11-29)",
+          "date": "2026-11-29",
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sca_001-the-raincliffe-woods-beech-wider.jpg",
+          "license": "Provided by a reader by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 320,
+          "height": 240,
+          "taken_month": 11,
+          "note": "The same reader's second photograph of the beech, 2026-11-29: the tree further back among the wood, a bench beside the path. Not an open licence.",
+          "permission": {
+            "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / Sure thing, this is the beech (his reply, 2026-11-29)",
+            "date": "2026-11-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+          }
+        }
+      ]
     },
     {
       "id": "sca_002",
@@ -56,11 +85,12 @@
         "longitude": -0.482793,
         "neighbourhood": "East Ayton"
       },
-      "story": "A reader sent us this chestnut with a claim we would love to see settled: it is believed locally to be the second oldest chestnut in the country. We have found nothing in print that says so, so it stands here as their account, along with their measure of the trunk, about 4.2 metres round.\n\nThey sent it with Raincliffe Woods in mind, and the spot they gave us is on Seavegate in East Ayton, the village at the southern end of Raincliffe and Forge Valley Woods, a few kilometres west of Scarborough. The pin is that spot. The reader tells us the tree stands in the woodland that runs alongside Seavegate, fairly close to the road. We do not yet know whether it is a sweet chestnut or a horse chestnut, which their word alone does not tell us.\n\nA chestnut 4.2 metres round would be a big tree anywhere, and worth a look if you are walking out of the woods into the village. If you know which tree this is, how old it is, or have a photograph of it, tell us and we will put it on the page.",
-      "how_to_recognise": "A chestnut about 4.2 metres round, by the reader's measure, in the woodland beside Seavegate in East Ayton, fairly close to the road.",
+      "story": "An interpretation board in Forge Valley names the chestnut near the foot of the valley as the finest single tree in the woods, \"thought to be the second largest chestnut in the UK\". A reader who knows the woods sent it to us as believed locally to be one of the oldest chestnuts in the country, and measured its trunk at about 4.2 metres round.\n\nIt stands in the woodland just west of Seavegate, the road that runs down Forge Valley into East Ayton, fairly close to the road. The board's own map marks it south of the lower car park and north of Cray Wood. The reader's photograph, taken in mid-November, shows it bare above a floor of fallen leaves, two great stems rising from one short trunk and spreading into a wide crown among the slimmer trees around it.\n\nForge Valley Woods and Raincliffe Woods together form a National Nature Reserve and a Site of Special Scientific Interest, a few kilometres west of Scarborough. Nobody has published an age for the chestnut, and we do not yet know which tree the board counts as the largest. If you know how old it is, tell us.",
+      "how_to_recognise": "A chestnut about 4.2 metres round, by the reader's measure, in the woodland just west of Seavegate below the lower car park: two great stems rising from one short trunk.",
       "verified_sources": [
         "A reader's account (submission 1655, 2026-11-25): believed to be the second oldest chestnut in the country, girth about 420 cm by their measure, spot ///subsets.roaming.commit",
-        "https://www.openstreetmap.org/way/6249528 (Seavegate, East Ayton: the road at the reader's spot)"
+        "https://www.openstreetmap.org/way/6249528 (Seavegate, East Ayton: the road at the reader's spot)",
+        "Interpretation board in Forge Valley Woods, photographed by the reader 2026-11-15 and mailed 2026-11-29: 'Though there are several notable veteran oak and beech trees near the top of Raincliffe Wood, the finest single tree is the chestnut near the foot of Forge Valley, thought to be the second largest chestnut in the UK.' Its map marks 'veteran chestnut' just west of Seavegate, south of the lower car park and north of Cray Wood."
       ],
       "access": "In woodland beside Seavegate, a public village road in East Ayton, fairly close to the road by the reader's account; whether the woodland itself is open to walkers is not yet known.",
       "found_by_reader": {
@@ -75,12 +105,23 @@
         "note": "the reader's own what3words square ///subsets.roaming.commit (a 3 m square they chose by hand), resolved on what3words.com 2026-11-25; hand-placed, so approximate"
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1655) and their what3words spot by mail (2026-11-25, subject 'chestnut'), on Hidde's yes. The tip says Raincliffe Woods, the spot is on Seavegate in East Ayton, 3 km south; the page says so and asks. 'Second oldest' is theirs, unsourced (a quick search found nothing). A 2025 planning application mentions a sweet chestnut in St John the Baptist churchyard, East Ayton, near here; nothing ties it to this tip, so it is not named. Sweet or horse chestnut unknown. 2026-11-29 reader judge: the reader's mail reply (feedback 1864) says it stands in woodland alongside Seavegate, fairly close to the road; story, access and recognition line say so. They also asked why the photos they sent are not used: no photo reached submissions 1654/1655 or this runner, so likely attached to a mail; left for a session with the mailbox (drafts/reply-reader-1864-2026-11-29.md).",
+      "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1655) and their what3words spot by mail (2026-11-25, subject 'chestnut'), on Hidde's yes. The tip says Raincliffe Woods, the spot is on Seavegate in East Ayton, 3 km south; the page says so and asks. 'Second oldest' is theirs, unsourced (a quick search found nothing). A 2025 planning application mentions a sweet chestnut in St John the Baptist churchyard, East Ayton, near here; nothing ties it to this tip, so it is not named. Sweet or horse chestnut unknown. 2026-11-29 reader judge: the reader's mail reply (feedback 1864) says it stands in woodland alongside Seavegate, fairly close to the road; story, access and recognition line say so. They also asked why the photos they sent are not used: no photo reached submissions 1654/1655 or this runner, so likely attached to a mail; left for a session with the mailbox (drafts/reply-reader-1864-2026-11-29.md). 2026-11-30 session: the reader's photograph of the tree and two photographs of the Forge Valley interpretation board (resent by mail 2026-11-29) read; the board's text and map are now a source (sign rule, Hidde 2026-11-30); story rewritten from it, the old 'nothing in print' line removed.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/sca_002-the-east-ayton-chestnut.jpg",
+        "license": "Provided by a reader by mail, with permission",
+        "source": "mail",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date, 2026-11-15",
+        "note": "Sent by mail by the reader who tipped this chestnut, 2026-11-29, in answer to our ask to resend the photos we lost (taken 2026-11-15, no location in the file). Looked at before approval: the whole tree bare in November, two great stems rising from one short trunk into a wide crown, a floor of fallen leaves, a car on the road behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name printed.",
+        "permission": {
+          "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / this is the chestnut (his reply, 2026-11-29)",
+          "date": "2026-11-29",
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+        }
       }
     }
   ],

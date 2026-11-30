@@ -446,14 +446,14 @@
    "what": "Photos never reached us (none in rows, app, storage or mails); replied 2026-11-29 with a sorry and asked him to send them again. Silent photo drop recorded as ESC-2026-11-29-contribute-form-drops-a-photo-without-a-."
   },
   "1883": {
-   "date": "2026-11-29",
-   "status": "needs_hidde",
-   "what": "Mail reply with no text, sent right after we asked for the Scarborough photos again; any photos attached sit in the inbox, the filing script keeps text only"
+   "date": "2026-11-30",
+   "status": "handled",
+   "what": "Resent beech photos put on sca_001 (2026-11-30)"
   },
   "1884": {
-   "date": "2026-11-29",
-   "status": "needs_hidde",
-   "what": "Second mail reply with no text from the same reader, probably more photos attached; look in the inbox, then the photos can go on sca_001/sca_002"
+   "date": "2026-11-30",
+   "status": "handled",
+   "what": "Resent chestnut photo on sca_002; the Forge Valley board read as a source and the story rewritten from it (2026-11-30)"
   },
   "1889": {
    "date": "2026-11-30",
