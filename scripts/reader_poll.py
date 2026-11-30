@@ -83,6 +83,11 @@ def main():
         import note_checks
         notes = get("/rest/v1/tree_notes?select=body&hidden=eq.false&updated_at=gte." + since, key)
         n += len([r for r in notes if note_checks.kinds(r.get("body"))])
+        # A reader who edits a tree they added after it went live (Hidde,
+        # 2026-11-30, Edit tree): any change to an approved sighting wakes the
+        # run; its work step counts the real edits (scripts/reader_edits.py)
+        # and starts no agent when our own scripts only touched the row.
+        n += len(get("/rest/v1/sightings?select=id&status=eq.published&updated_at=gte." + since, key))
     except Exception as e:  # noqa: BLE001
         # Any doubt starts the run (claude_gate.py's rule): a quiet failure
         # here would leave readers waiting for the knock again.

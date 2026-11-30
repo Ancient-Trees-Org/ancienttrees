@@ -73,6 +73,18 @@ A reader's note under one of our trees that doubts it is investigated like a rep
 
 Close each with `python3 scripts/note_checks.py --close <code|tree_id> fixed|holds|retired|asked "what you did"` (our own words, never theirs). A note has no reply route, so nothing is mailed. A check open over 24 hours is late in reader_backlog.py.
 
+## Edits to a reader's own tree
+
+A reader can change a tree they added after it went live (Hidde, 2026-11-30, "Ja, bouw het" on Edit tree; drafts/design-2026-11-30-edit-tree/SPEC.md). `python3 scripts/reader_edits.py --scan` lists each one as the tree, the sighting id and every field that changed, old to new (their text only as "changed": read it in the sightings row). Their app says "Your changes are pending" until you take it in, so do it the same run:
+
+- **name, species, age, girth**: their tree, their word. Put it on the tree in data/cities/ (the species as "Common (Latin)" in our canonical name, hard rule 9; an age as "by a reader's estimate", girth as `girth_cm`), in every language the page exists in, and fix any sentence of the story it makes false.
+- **pin**: within 300 m it moves (`pin_source` "moved by the reader who added it"); further off, look at their photographs first: the photograph's own GPS wins unless it plainly was taken from far off, and a move you cannot make sense of is a `doubt_location` hold with a reply asking where it stands.
+- **their text**: `python3 scripts/reader_text_notes.py --follow <sighting id>` puts the new words in their own note on the tree, and a story sentence quoting the old words is rewritten.
+- **a photograph's month**: the photo's `taken_month` on the tree follows it.
+- Only a fact that is plainly wrong (a 4,000-year-old London plane) waits, as `doubt_info`, with a reply. Nothing else on the closed list applies to an edit.
+
+Then `python3 scripts/reader_edits.py --done <sighting id>`, which clears their Pending once the deploy is out. An edit not taken in after 24 hours is late in reader_backlog.py. No mail: the page changing is the answer.
+
 ## Tips without a photograph
 
 `python3 scripts/judgement.py --scan` also stubs every tree or place a reader sent as words alone (`tip:<submission id>`, kind "a tip without a photograph"); `--unjudged` lists every stub still without a verdict. Read the tip in full (`python3 scripts/inbox.py` or the submissions row), then: a tree we already map gets `publish` with the tree named (nothing to add, or their words as a note); a tree a source confirms (two sources, or one register plus a life check, per CLAUDE.md "Verify") and that can be placed honestly ships as a reader-found tree (`found_by_reader.tip`, their words quoted, no photograph needed, a recognition line instead); otherwise it is recorded as a lead in data/leads/<place>.json with what is missing, verdict `lead`, and, when one fact would settle it (where exactly, is it public), a reply asking for it (`tree_reports.py`-style reply_text on the submission, or a draft when their own words call for one). Write every verdict with `python3 scripts/judgement.py --verdict tip:<id> publish|lead|hold "why"`.

@@ -1,0 +1,302 @@
+<meta charset="utf-8">
+<title>Edit tree</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0&display=swap">
+<style>
+/* Layout: rows read left to right: what competitors do, what we have, then one Edit tree screen on iPhone, Android and the website. App screens keep the app's light look in both themes. */
+:root {
+  --bg: #F7F6F1; --fg: #1F2A18; --soft: #5E6656; --line: #DEDCD2; --card: #FFFFFF; --moss: #4A6B2A;
+  --display: 'Gabarito', system-ui, sans-serif;
+  --text: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Roboto', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #161A13; --fg: #ECEEE6; --soft: #A6AD9C; --line: #343A2D; --card: #1F241B; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #161A13; --fg: #ECEEE6; --soft: #A6AD9C; --line: #343A2D; --card: #1F241B; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--text); line-height: 1.5; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 72px; }
+.wrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 48px; }
+h1 { font-family: var(--display); font-size: 36px; line-height: 1.1; margin: 0; }
+h2 { font-family: var(--display); font-size: 22px; margin: 0; text-wrap: balance; }
+.lead { max-width: 70ch; color: var(--soft); margin: 8px 0 0; }
+section { display: grid; gap: 18px; }
+.screens { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+figure { margin: 0; display: grid; gap: 10px; width: 300px; max-width: 100%; align-content: start; }
+figure.wide { width: 660px; }
+figcaption { font-size: 13px; color: var(--soft); min-width: 0; }
+figcaption b { color: var(--fg); display: block; font-size: 14px; }
+.tag { display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--soft); margin-bottom: 4px; }
+.tag.new { background: var(--moss); border-color: var(--moss); color: #fff; }
+.tag.ref { border-color: #8A6A1F; color: #8A6A1F; }
+.frame { width: 300px; border-radius: 34px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0,0,0,.12); position: relative; background: #fff; max-width: 100%; }
+.frame.h652 { height: 652px; }
+.frame.tall { height: 1150px; }
+.frame > img { width: 100%; display: block; }
+.refimg { width: 300px; max-width: 100%; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); display: block; background: #fff; }
+.dev { width: 402px; height: 1542px; transform: scale(.7463); transform-origin: 0 0; position: absolute; inset: 0 auto auto 0; background: #fff; color: #23301F; font-family: var(--text); overflow: hidden; }
+.h652 .dev { height: 874px; }
+.ms { font-family: 'Material Symbols Rounded'; font-weight: normal; font-style: normal; line-height: 1; display: inline-block; font-size: 22px; font-variation-settings: 'FILL' 0, 'wght' 400; vertical-align: middle; }
+/* iOS sheet chrome */
+.sb { height: 54px; }
+.nav { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 52px; padding: 0 16px; border-bottom: 1px solid #ECEAE2; }
+.nav .l { color: #4A6B2A; font-size: 17px; }
+.nav .t { font-weight: 600; font-size: 17px; }
+.nav .r { color: #4A6B2A; font-size: 17px; font-weight: 700; justify-self: end; }
+.nav.android { grid-template-columns: auto 1fr auto; gap: 18px; height: 64px; }
+.nav.android .t { font-family: var(--display); font-size: 22px; font-weight: 600; }
+.nav.android .l { color: #23301F; }
+.form { padding: 20px 20px 0; display: grid; gap: 26px; }
+.sec { display: grid; gap: 10px; }
+.sh { font-family: var(--display); font-weight: 700; font-size: 20px; margin: 0; }
+.photos { display: flex; gap: 10px; }
+.ph { display: grid; gap: 4px; justify-items: center; font-size: 12px; color: #5E6656; }
+.ph img, .ph .add { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; }
+.ph .add { border: 1.5px solid #C9C7BE; display: grid; place-items: center; color: #4A6B2A; }
+.ph .add .ms { font-size: 34px; }
+.map { width: 100%; height: 150px; border-radius: 16px; object-fit: cover; object-position: 60% 50%; display: block; }
+.where { display: flex; justify-content: space-between; align-items: center; font-size: 15px; }
+.where span.s { color: #5E6656; font-size: 13px; display: block; }
+.link { color: #4A6B2A; font-weight: 600; font-size: 15px; display: inline-flex; gap: 4px; align-items: center; }
+.group { border: 1px solid #E4E2DA; border-radius: 16px; overflow: hidden; }
+.f { padding: 11px 15px; display: grid; gap: 2px; border-top: 1px solid #ECEAE2; }
+.f:first-child { border-top: 0; }
+.f small { font-size: 13px; color: #6B7263; }
+.f .v { font-size: 17px; display: flex; justify-content: space-between; align-items: center; }
+.f .v .ms { color: #9A9D92; font-size: 20px; }
+.f.area .v { font-size: 16px; line-height: 1.4; display: block; min-height: 92px; }
+.hint { font-size: 13px; color: #6B7263; margin: -2px 2px 0; }
+.danger { color: #D93025; font-size: 17px; text-align: center; padding: 14px; border: 1px solid #E4E2DA; border-radius: 16px; }
+/* Android field style: same parts, Material outlined fields */
+.and .group { border: 0; display: grid; gap: 14px; overflow: visible; }
+.and .f { border: 1px solid #9A9D92; border-radius: 6px; position: relative; padding: 14px 14px 12px; }
+.and .f small { position: absolute; top: -9px; left: 10px; background: #fff; padding: 0 4px; font-size: 12px; }
+.and .danger { border: 0; }
+/* page screens */
+.hero { width: 402px; height: 330px; display: block; object-fit: cover; object-position: top; }
+.circle { position: absolute; top: 62px; width: 44px; height: 44px; border-radius: 22px; background: rgba(214,226,204,.9); color: #23301F; display: grid; place-items: center; }
+.menu { position: absolute; top: 62px; right: 20px; width: 250px; background: rgba(214,226,204,.97); border-radius: 22px; padding: 6px 0; box-shadow: 0 12px 30px rgba(0,0,0,.25); }
+.menu div { display: flex; align-items: center; gap: 14px; padding: 13px 18px; font-size: 17px; color: #1F2A18; }
+.menu .ms { color: #4A6B2A; width: 22px; }
+.body { padding: 20px 20px 0; display: grid; gap: 14px; }
+.ttl { font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; margin: 0; }
+.place { font-size: 17px; text-decoration: underline; text-underline-offset: 3px; }
+.status { display: flex; gap: 8px; padding: 12px; border-radius: 10px; background: rgba(74,107,42,.12); align-items: flex-start; }
+.status .ms { color: #4A6B2A; font-size: 20px; }
+.status b { display: block; font-size: 15px; }
+.status span.s { font-size: 13px; color: #5E6656; }
+.status.pending { background: #F2EFE4; }
+.status.pending .ms { color: #8A6A1F; }
+.dim { position: absolute; inset: 0; background: rgba(0,0,0,.38); }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 28px 28px 0 0; padding: 10px 20px 34px; display: grid; gap: 12px; }
+.grip { width: 36px; height: 5px; border-radius: 3px; background: #D6D4CC; margin: 0 auto 8px; }
+.sheet .big { width: 100%; height: 300px; object-fit: cover; border-radius: 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; padding: 12px 2px; border-bottom: 1px solid #ECEAE2; font-size: 17px; }
+.row .s { color: #5E6656; font-size: 15px; }
+.row.red { color: #D93025; border: 0; }
+/* web dialog */
+.webframe { width: 660px; max-width: 100%; aspect-ratio: 1280 / 860; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0,0,0,.12); position: relative; background: #F7F6F1; }
+.web { width: 1280px; height: 860px; transform: scale(.5156); transform-origin: 0 0; position: absolute; inset: 0; background: #F7F6F1; font-family: var(--text); color: #23301F; }
+.web .page { position: absolute; inset: 0; padding: 40px 80px; display: grid; grid-template-columns: 420px 1fr; gap: 40px; filter: saturate(.9); }
+.web .page img { width: 420px; height: 560px; object-fit: cover; border-radius: 12px; }
+.web .dialog { position: absolute; left: 50%; top: 40px; transform: translateX(-50%); width: 600px; height: 780px; background: #fff; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,.3); overflow: hidden; }
+.web .dialog .form { padding-bottom: 30px; }
+.web .dim { background: rgba(0,0,0,.45); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; min-width: 0; }
+.note h3 { margin: 0 0 6px; font-size: 15px; }
+.note p, .note li { margin: 0; font-size: 14px; color: var(--soft); }
+.note ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); }
+td:first-child { font-weight: 600; white-space: nowrap; }
+a { color: var(--moss); }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Edit tree</h1>
+    <p class="lead">Ontwerp, nog niet gebouwd. Eén knop "Edit tree" opent één scherm waarin je alles van je eigen boom aanpast: foto's, plek, naam, soort, leeftijd, omtrek en je tekst. Weghalen staat onderaan in hetzelfde scherm. Zo doen iNaturalist, Polarsteps en AllTrails het ook. Dit is hetzelfde scherm op iPhone, Android en de website.</p>
+  </header>
+
+  <section>
+    <h2>Hoe de anderen het doen</h2>
+    <div class="screens">
+      <figure>
+        <img class="refimg" src="ref/inat-2.png" alt="iNaturalist: potlood rechtsboven op je eigen waarneming">
+        <figcaption><span class="tag ref">iNaturalist</span><b>Eén potlood rechtsboven</b>Op je eigen waarneming opent het potlood het scherm "Edit Observation". Uit hun eigen helppagina.</figcaption>
+      </figure>
+      <figure>
+        <img class="refimg" src="ref/inat-3.jpg" alt="iNaturalist: foto's, plek en datum in het bewerkscherm">
+        <img class="refimg" src="ref/inat-4.jpg" alt="iNaturalist: de soort in het bewerkscherm">
+        <img class="refimg" src="ref/inat-5.jpg" alt="iNaturalist: overige gegevens en notities">
+        <figcaption><span class="tag ref">iNaturalist</span><b>Alles op één scherm, in drie blokken</b>Bewijs (foto's met een + vakje, plek, datum), dan de soort, dan de rest met je notities. Onderaan staat Verwijderen.</figcaption>
+      </figure>
+      <figure>
+        <div class="tablewrap"><table>
+          <thead><tr><th>App</th><th>Waar het zit</th></tr></thead>
+          <tbody>
+            <tr><td>Polarsteps</td><td>"Edit step" onderaan of in ⋯. Eén scherm: plek (potlood op de kaart), datum, foto's (slepen om te ordenen), tekst. "Delete step" helemaal onderaan.</td></tr>
+            <tr><td>AllTrails</td><td>⋯ naast de titel, dan "Edit activity" (iOS) of "Edit" (Android). Eén scherm met titel, type, beschrijving en privacy.</td></tr>
+            <tr><td>Strava</td><td>Een snel blad (titel, tekst, foto's), met "Advanced Edit" voor het volledige scherm. Opslaan met "Done".</td></tr>
+            <tr><td>Google Maps</td><td>"Suggest an edit", dan één formulier met alle gegevens van de plek. Daarna Pending.</td></tr>
+          </tbody>
+        </table></div>
+        <figcaption>Uit hun helppagina's van vandaag: <a href="https://support.polarsteps.com/hc/en-us/sections/23758636139538-Create-your-trip">Polarsteps</a>, <a href="https://support.alltrails.com/hc/en-us/articles/360049045311-How-to-change-the-activity-type-of-an-activity">AllTrails</a>, <a href="https://support.strava.com/hc/en-us/articles/30536414943757-Activity-Quick-Edit">Strava</a>, <a href="https://support.google.com/maps/answer/7084895">Google Maps</a>. Van deze apps heb ik geen eigen schermafbeeldingen.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Nu en straks: het ⋯-menu</h2>
+    <div class="screens">
+      <figure>
+        <div class="frame h652"><img src="today-menu-small.png" alt="De app nu: zeven regels in het menu"></div>
+        <figcaption><span class="tag">Nu, iPhone</span><b>Zeven regels, elk een eigen blad</b>Elk veld een eigen menuregel. Wie drie dingen wil aanpassen, opent het menu drie keer.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame h652"><div class="dev">
+          <img class="hero" src="hero.png" alt="">
+          <div class="menu">
+            <div><span class="ms">edit</span>Edit tree</div>
+            <div><span class="ms">call_merge</span>Merge with another tree</div>
+          </div>
+          <div class="body">
+            <p class="ttl">The oak on my street</p>
+            <span class="place">Amsterdam-Oost</span>
+            <div class="group" style="display:grid;grid-template-columns:1fr 1fr">
+              <div class="f"><small>Age</small><div class="v">About 250 years</div></div>
+              <div class="f" style="border-top:0;border-left:1px solid #ECEAE2"><small>Girth</small><div class="v">4.2 m</div></div>
+              <div class="f" style="grid-column:1/-1"><small>Species</small><div class="v">Pedunculate Oak</div></div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;padding:12px 20px 34px;border-top:1px solid #ECEAE2;background:#fff"><div style="height:50px;border-radius:25px;background:#4A6B2A;color:#fff;font-weight:600;font-size:17px;display:flex;align-items:center;justify-content:center;gap:8px"><span class="ms">ios_share</span>Share this tree</div></div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>Twee regels: Edit tree en Merge</b>Weghalen verhuist naar onderaan het bewerkscherm, zoals bij Polarsteps en iNaturalist. Merge blijft hier, want dat is geen veld maar een keuze tussen twee bomen. Op Android is het dezelfde lijst achter ⋮.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Het bewerkscherm</h2>
+    <div class="screens">
+      <figure>
+        <div class="frame tall"><div class="dev" id="ios"></div></div>
+        <figcaption><span class="tag new">iPhone</span><b>Cancel, Edit tree, Save</b>Zoals Contacten en elk bewerkblad van Apple: Cancel links, Save rechts, bold. Het blad schuift van onder over de pagina.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame tall"><div class="dev and" id="android"></div></div>
+        <figcaption><span class="tag new">Android</span><b>Zelfde scherm, Android-kop</b>Het kruisje links en Save rechts is Androids vorm van een bewerkscherm. Velden met een omlijning en het label erin. Verder exact hetzelfde als de iPhone (de lijn van Airbnb).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Een foto aantikken in het bewerkscherm</h2>
+    <div class="screens">
+      <figure>
+        <div class="frame h652"><div class="dev">
+          <div class="sb"></div>
+          <div id="ios-top"></div>
+          <div class="dim"></div>
+          <div class="sheet">
+            <div class="grip"></div>
+            <img class="big" src="photo.png" alt="">
+            <div class="row"><span>Taken in</span><span class="s">October 2025 · Autumn <span class="ms" style="font-size:18px">chevron_right</span></span></div>
+            <div class="row"><span>Use as the main photo</span><span class="ms" style="color:#9A9D92;font-size:20px">check</span></div>
+            <div class="row red"><span>Delete photo</span></div>
+          </div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>Maand, hoofdfoto, weghalen</b>Tik op een foto en je ziet hem groot, met de maand (die bepaalt het seizoen op de pagina, de vraag van #1092) en Delete. Weghalen werkt zoals nu: uit je bomen, en op de pagina alleen als er een persoon op staat.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame h652"><div class="dev">
+          <img class="hero" src="hero.png" alt="">
+          <div class="body">
+            <p class="ttl">The oak on my street</p>
+            <span class="place">Amsterdam-Oost</span>
+            <div class="status"><span class="ms">verified</span><div><b>Approved</b><span class="s">On the map for everyone.</span></div></div>
+            <div class="status pending"><span class="ms">schedule</span><div><b>Your changes are pending</b><span class="s">Age and girth. They show on the tree's page once approved.</span></div></div>
+          </div>
+        </div></div>
+        <figcaption><span class="tag new">Na Save, boom al live</span><b>Pending, zoals Google Maps</b>Je eigen tekst en foto's staan er meteen. Naam, soort, leeftijd, omtrek en de pin van een boom die al op de kaart staat, gaan eerst langs de reader judge (een kwartier).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>De website</h2>
+    <div class="screens">
+      <figure class="wide">
+        <div class="webframe"><div class="web">
+          <div class="page"><img src="photo.png" alt=""><div><p class="ttl" style="font-size:40px">The oak on my street</p></div></div>
+          <div class="dim"></div>
+          <div class="dialog" id="web"></div>
+        </div></div>
+        <figcaption><span class="tag new">Website, desktop</span><b>Hetzelfde formulier als venster</b>Op een computer staat het in het midden, 600 breed, via ons ene Sheet-onderdeel. Op een telefoon vult het het scherm, net als in de app. Een boom die je zelf toevoegde krijgt op de website hetzelfde ⋯ met Edit tree.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Wat het oplost, en de regels erachter</h2>
+    <div class="cols">
+      <div class="note"><h3>Wat lezers vroegen</h3><ul>
+        <li>#1488: Tortworth stond onder Westonbirt, "no way to edit it"</li>
+        <li>#1092: beschrijving en seizoen aanpassen</li>
+        <li>#1813 (Android): pin niet te zetten, niet te verwijderen of te verbeteren</li>
+        <li>#1889 en #1151: later een foto toevoegen</li>
+        <li>#1419, #1445, #1446, melding 1000130: foto's met mensen</li>
+        <li>Melding 1000138: leeftijd "1"</li>
+      </ul></div>
+      <div class="note"><h3>Meteen live</h3><ul>
+        <li>Je tekst over de boom</li>
+        <li>Foto's toevoegen en hun maand</li>
+        <li>Weghalen van je eigen foto (met mensen: ook van de pagina)</li>
+        <li>Alles, zolang de boom nog niet op de kaart staat</li>
+      </ul></div>
+      <div class="note"><h3>Pending, binnen een kwartier</h3><ul>
+        <li>Naam, soort, leeftijd, omtrek van een boom op de kaart</li>
+        <li>De pin (een GPS-meting binnen 300 m gaat vanzelf)</li>
+        <li>De plaats onder de naam komt voortaan van de pin, niet van onze dichtstbijzijnde boom</li>
+      </ul></div>
+      <div class="note"><h3>Eén scherm, drie plekken</h3><ul>
+        <li>iPhone, Android en web tonen hetzelfde formulier</li>
+        <li>Alles staat op het account, niets op het toestel</li>
+        <li>Wie niet ingelogd is, ziet geen ⋯; de knop gaat in de signed-out-check</li>
+        <li>De zeven losse bladen van nu verdwijnen</li>
+      </ul></div>
+    </div>
+  </section>
+</div>
+
+<script>
+function form(kind) {
+  var ios = kind === 'ios', and = kind === 'android', web = kind === 'web';
+  var nav = and
+    ? '<div class="nav android"><span class="l"><span class="ms">close</span></span><span class="t">Edit tree</span><span class="r">Save</span></div>'
+    : '<div class="nav"><span class="l">Cancel</span><span class="t">Edit tree</span><span class="r">Save</span></div>';
+  var chev = '<span class="ms">chevron_right</span>';
+  return (web ? '' : '<div class="sb"></div>') + nav +
+  '<div class="form">' +
+    '<div class="sec"><p class="sh">Photos</p><div class="photos">' +
+      '<div class="ph"><div class="add"><span class="ms">add</span></div>Add</div>' +
+      '<div class="ph"><img src="photo.png" alt="">Oct 2025</div>' +
+      '<div class="ph"><img src="photo.png" alt="" style="object-position:50% 90%">Mar 2026</div>' +
+    '</div></div>' +
+    '<div class="sec"><p class="sh">Where it stands</p><img class="map" src="map.png" alt="">' +
+      '<div class="where"><div>Amsterdam-Oost<span class="s">From your photo’s GPS</span></div><span class="link"><span class="ms" style="font-size:18px">edit_location_alt</span>Move the pin</span></div></div>' +
+    '<div class="sec"><p class="sh">About the tree</p><div class="group">' +
+      '<div class="f"><small>Name</small><div class="v">The oak on my street</div></div>' +
+      '<div class="f"><small>Species</small><div class="v">Pedunculate Oak ' + chev + '</div></div>' +
+      '<div class="f"><small>Age, roughly</small><div class="v">About 250 years</div></div>' +
+      '<div class="f"><small>Girth at chest height</small><div class="v">4.2 m</div></div>' +
+      '<div class="f area"><small>What makes it special</small><div class="v">The widest oak on our street. Every spring the starlings nest in the hollow on the north side.</div></div>' +
+    '</div><p class="hint">Your words show on the tree’s page with your profile name.</p></div>' +
+    '<div class="danger">Remove this tree</div>' +
+  '</div>';
+}
+document.getElementById('ios').innerHTML = form('ios');
+document.getElementById('android').innerHTML = form('android');
+document.getElementById('web').innerHTML = form('web');
+document.getElementById('ios-top').innerHTML = form('ios').replace('<div class="sb"></div>', '');
+</script>

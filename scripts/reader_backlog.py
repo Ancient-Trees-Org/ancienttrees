@@ -56,6 +56,13 @@ def late():
                        % (v["tree_id"], ",".join(v["kinds"]), v["flagged"][:10]))
     except Exception as e:  # noqa: BLE001
         out.append("note checks unreadable (%s)" % str(e)[:60])
+    try:
+        import reader_edits
+        for k, v in reader_edits.late(MAX_HOURS):
+            out.append("reader's edit to their own tree, not taken in: %s (since %s)"
+                       % (v["tree"], v["edit_since"][:10]))
+    except Exception as e:  # noqa: BLE001
+        out.append("reader edits unreadable (%s)" % str(e)[:60])
     key = os.environ.get("SUPABASE_SERVICE_KEY")
     if not key:
         try:

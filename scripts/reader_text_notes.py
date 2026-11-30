@@ -121,10 +121,30 @@ def candidates():
     return [(t, u, b) for t, u, b in found if not ours.is_ours(u)]
 
 
+def follow(sid):
+    """The reader edited what they wrote about a tree they added (Edit tree,
+    Hidde 2026-11-30): their note on that tree follows, since the field they
+    typed in says it shows on the tree's page. Only their own note on the tree
+    their sighting became; empty text leaves the note as it is."""
+    tree_id = next((t for t, s, _ in reader_trees() if s and s.lower() == sid.lower()), None)
+    rows = supa(f"/rest/v1/sightings?id=eq.{sid}&select=user_id,note") or []
+    if not tree_id or not rows or not (rows[0].get("note") or "").strip():
+        print("reader_text_notes: nothing to follow for %s" % sid)
+        return 0
+    uid, body = rows[0]["user_id"], rows[0]["note"].strip()[:1000]
+    supa("/rest/v1/tree_notes?on_conflict=user_id,tree_id", "POST",
+         {"user_id": uid, "tree_id": tree_id, "body": body},
+         prefer="resolution=merge-duplicates,return=minimal")
+    print("reader_text_notes: note on %s follows the reader's edit" % tree_id)
+    return 0
+
+
 def main(argv):
     if not KEY:
         print("reader_text_notes: no SUPABASE_SERVICE_KEY, nothing done")
         return 0
+    if argv[:1] == ["--follow"] and len(argv) > 1:
+        return follow(argv[1])
     write = "--write" in argv
     try:
         rec = json.load(open(RECORD, encoding="utf-8"))

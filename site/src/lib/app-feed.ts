@@ -27,6 +27,7 @@ import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
 import { usablePhoto, usablePhotos, thumbUrl, cardUrl, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
 import { savesOf } from "./saves";
+import { readerSeen } from "./reader-edits";
 import { BASE_URL } from "./schema";
 import { latinRanges } from "./latin";
 import { highlightRanks } from "./highlights";
@@ -104,6 +105,9 @@ export interface FeedTree {
   /** Readers' Want to go saves, counts only (lib/saves.ts). The app's pin
    * order where two pins collide (TreeMap.swift pinPriority). */
   saves: number;
+  /** A tree a reader added: its sighting id and what we last took in (Edit tree). */
+  sid?: string;
+  seen?: import("./reader-edits").Seen;
   /** Set only on a tree that is a day trip from its city (lib/day-trips.ts). */
   day_trip?: DayTrip;
   url: string;
@@ -207,6 +211,11 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
           return Number.isFinite(g) && g > 0 ? Math.round(g) : null;
         })(),
         saves: savesOf(t.id),
+        // A TREE A READER ADDED carries the sighting it came from and the
+        // reader's values we last took in (lib/reader-edits.ts), so their
+        // phone can say "Your changes are pending" after Edit tree (Hidde,
+        // 2026-11-30). Absent on every other tree.
+        ...((r) => (r ? { sid: r.sid, seen: r.seen } : {}))(readerSeen(t.id)),
         // An app-only tree has no page yet: its link is the city map with
         // this tree's card open (city-map-script.ts reads #tree=<id>), so a
         // share from the app lands somewhere true. The page's own url the

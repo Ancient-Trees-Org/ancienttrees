@@ -1,0 +1,4849 @@
+{
+ "_note": "Per sighting id, the tree a reader's own sighting became and the values we last took in from it (scripts/reader_edits.py, Hidde 2026-11-30). The app feed carries them as `seen`; a difference is an edit waiting for the reader judge. The note is a hash only.",
+ "seen": {
+  "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tilaran/tlr_001",
+   "values": {
+    "age": "300 to 400 years old",
+    "girth_cm": 2000,
+    "lat": 10.564546,
+    "lng": -85.008107,
+    "months": [
+     11
+    ],
+    "name": "Kapok",
+    "note": "9b1be154bc1adaa2",
+    "species": "Kapok"
+   }
+  },
+  "017ca42d-d76d-4780-b798-67c72e4e0dca": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "goll-woods/gol_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.553662,
+    "lng": -84.35907,
+    "months": [
+     11
+    ],
+    "name": "White Oak",
+    "note": null,
+    "species": "White Oak"
+   }
+  },
+  "023bf7b4-8706-4819-ba17-6bc7fb6dc744": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "curacao/cuw_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.105888,
+    "lng": -68.891581,
+    "months": [
+     11
+    ],
+    "name": "A tree near Curaçao",
+    "note": null,
+    "species": null
+   }
+  },
+  "0269d848-f4e2-40db-9157-8f6f951a34c6": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "sagole/sgl_001",
+   "values": {
+    "age": "1200",
+    "girth_cm": 3400,
+    "lat": -22.488173,
+    "lng": 30.6305,
+    "months": [
+     11
+    ],
+    "name": "Baobab",
+    "note": null,
+    "species": "Baobab"
+   }
+  },
+  "0305569a-654f-4bb4-9818-a071e602650b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bangor-maine/bnm_001",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": 44.866117,
+    "lng": -68.728988,
+    "months": [
+     11
+    ],
+    "name": "Eastern White Pine",
+    "note": "4c233d1161eeb487",
+    "species": "Eastern White Pine"
+   }
+  },
+  "03075f0d-fbc2-4688-a90c-d8b21b484634": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "zakynthos/zak_001",
+   "values": {
+    "age": "2000",
+    "girth_cm": null,
+    "lat": 37.801413,
+    "lng": 20.684197,
+    "months": [
+     10
+    ],
+    "name": "Olive",
+    "note": null,
+    "species": "Olive"
+   }
+  },
+  "04cf3b8e-6eef-4ed2-a40a-d4443f49dd23": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "langwarrin/lwr_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -38.157469,
+    "lng": 145.179167,
+    "months": [
+     11
+    ],
+    "name": "Macedonian Oak",
+    "note": "9f7217482d997827",
+    "species": "Macedonian Oak (Quercus trojana)"
+   }
+  },
+  "04fd1169-96a7-42e1-9679-3f639c82dc35": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "shanghai/sha_001",
+   "values": {
+    "age": "160",
+    "girth_cm": 1500,
+    "lat": 31.225047,
+    "lng": 121.41095,
+    "months": [
+     11
+    ],
+    "name": "Oriental Plane",
+    "note": null,
+    "species": "Oriental Plane"
+   }
+  },
+  "05617476-9451-4e3b-964a-30cd0a06e17f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.963125,
+    "lng": -72.191341,
+    "months": [
+     11
+    ],
+    "name": "Zelkova",
+    "note": "1af851907331c0ed",
+    "species": "Saw-leaf Zelkova"
+   }
+  },
+  "094a2107-6343-4ef6-bf83-c771cebc64b3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mangaluru/mlr_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.843266,
+    "lng": 74.855392,
+    "months": [
+     11
+    ],
+    "name": "A tree in Mangaluru",
+    "note": null,
+    "species": null
+   }
+  },
+  "09bc8573-e772-4d62-bfc1-7b4647f4d2ad": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castle-howard/cah_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.120464,
+    "lng": -0.913003,
+    "months": [
+     11
+    ],
+    "name": "A tree near York",
+    "note": null,
+    "species": null
+   }
+  },
+  "0a0cbd5b-d255-4748-a4f8-13cad39a04d7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "market-bosworth/mbw_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.62588,
+    "lng": -1.397325,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "0ab146f5-656c-4403-9974-beb4b3475704": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_056",
+   "values": {
+    "age": "130",
+    "girth_cm": 250,
+    "lat": 55.841658,
+    "lng": 12.41573,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak in Copenhagen",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "0adac3f1-3c3f-4da8-bb6e-a88bc759ac68": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ormond-beach/obc_001",
+   "values": {
+    "age": "600",
+    "girth_cm": 32,
+    "lat": 29.388222,
+    "lng": -81.131006,
+    "months": [
+     5
+    ],
+    "name": "Fairchild Oak",
+    "note": "bc8be512993aacb8",
+    "species": "Southern Live Oak"
+   }
+  },
+  "0b0d29fa-bc94-48a7-8014-4d103452c16d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "maidstone/mdb_001",
+   "values": {
+    "age": "250",
+    "girth_cm": 700,
+    "lat": 51.270867,
+    "lng": 0.537438,
+    "months": [
+     10
+    ],
+    "name": "London Plane",
+    "note": "1b2a09bc916e2376",
+    "species": "London Plane"
+   }
+  },
+  "0b57cd9d-b62e-412c-a904-4032f0d63652": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "corigliano-d-otranto/cdo_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.160739,
+    "lng": 18.255008,
+    "months": [
+     11
+    ],
+    "name": "A tree near Vernole",
+    "note": null,
+    "species": null
+   }
+  },
+  "0b7fae72-a8fb-4712-be01-c4957f2cc664": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "wallingford/wfd_001",
+   "values": {
+    "age": "150 - 180 years old",
+    "girth_cm": null,
+    "lat": 51.59962,
+    "lng": -1.128511,
+    "months": [
+     11
+    ],
+    "name": "Horse Chestnut near Oxford",
+    "note": "c3b3234d61da9155",
+    "species": "Horse Chestnut"
+   }
+  },
+  "0ba26d05-e4e9-4a8d-90aa-dc21290bf57e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "toblach/tbl_001",
+   "values": {
+    "age": "70-100",
+    "girth_cm": 170,
+    "lat": 46.695427,
+    "lng": 12.215741,
+    "months": [
+     11
+    ],
+    "name": "European Larch",
+    "note": "cf0ccdfbc97e9a71",
+    "species": "European Larch"
+   }
+  },
+  "0bf2f2d8-020e-4258-a925-8b90c6d45d8f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "hatley/hat_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.135775,
+    "lng": -0.132636,
+    "months": [
+     11
+    ],
+    "name": "English Elm near Cambridge",
+    "note": "9571a5f3e4358e51",
+    "species": "English Elm"
+   }
+  },
+  "0d0eb3f0-bfe3-4863-8bdf-d594e43512b8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mangaluru/mlr_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.843127,
+    "lng": 74.852436,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "0ddad207-52ba-4a72-8f76-64b3a09f2721": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kununurra/knx_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -15.805212,
+    "lng": 128.741775,
+    "months": [
+     11
+    ],
+    "name": "Boab",
+    "note": "9c74dadc3b03ac7d",
+    "species": "Boab"
+   }
+  },
+  "1215c9ad-3b03-438c-a3c4-74f631633f9a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cannock-chase/cnk_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.771545,
+    "lng": -2.041367,
+    "months": [
+     4
+    ],
+    "name": "Tree of Skulls",
+    "note": null,
+    "species": "Birch"
+   }
+  },
+  "12a88725-88e2-4a96-85f6-0966bb59db6b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "sydney/syd_008",
+   "values": {
+    "age": "150",
+    "girth_cm": 750,
+    "lat": -33.876016,
+    "lng": 151.230977,
+    "months": [
+     11
+    ],
+    "name": "Moreton Bay Fig in Sydney",
+    "note": "8441c2b61679b74e",
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "1306c000-ed52-40f3-ad73-c6f414c5dbff": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "norwich/nwc_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.631921,
+    "lng": 1.301949,
+    "months": [
+     11
+    ],
+    "name": "Cedar of Lebanon near Hethersett",
+    "note": "108b5777d0fb2216",
+    "species": "Cedar of Lebanon"
+   }
+  },
+  "13cfb80c-819a-4875-a382-2d95f3156bd8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "atlanta/atl_012",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 33.772505,
+    "lng": -84.305305,
+    "months": [
+     11
+    ],
+    "name": "Adair Park Ginko",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
+  "1417b4ae-feee-4402-8984-f77598040819": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "catania/cat_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.51575,
+    "lng": 15.083917,
+    "months": [
+     11
+    ],
+    "name": "The Dragon Tree of the Orto Botanico",
+    "note": null,
+    "species": null
+   }
+  },
+  "15a3b6f1-3dd9-4ac2-bec5-bbd1c47d7613": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-tene/prf_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.003838,
+    "lng": 7.012022,
+    "months": [
+     11
+    ],
+    "name": "A tree near Fribourg",
+    "note": "235877796f57e667",
+    "species": null
+   }
+  },
+  "15c9c8eb-0f24-4f63-8b09-9f54138fbcfc": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "murs/mur_001",
+   "values": {
+    "age": "600 to 1000 years old",
+    "girth_cm": 600,
+    "lat": 43.9507,
+    "lng": 5.239948,
+    "months": [
+     11
+    ],
+    "name": "Downy Oak",
+    "note": null,
+    "species": "Downy Oak"
+   }
+  },
+  "16c8b4f6-e3cc-4085-8f5e-a32092225659": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.779287,
+    "lng": 8.82097,
+    "months": [
+     11
+    ],
+    "name": "Blue Weeping Atlas Cedar in Varese",
+    "note": "1bf645b23366ed4a",
+    "species": "Blue Weeping Atlas Cedar"
+   }
+  },
+  "1776f5e7-9154-4a89-90ce-b69c6ad32464": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "westerham/wsh_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.244758,
+    "lng": 0.08217,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia near Crowhurst",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
+  "1a16eaec-2a91-4864-8c72-35d0dd2d5d8c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "key-west/kyw_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 24.557522,
+    "lng": -81.797783,
+    "months": [
+     6
+    ],
+    "name": "Another Key West Kapok",
+    "note": null,
+    "species": "Kapok"
+   }
+  },
+  "1c528293-5004-4f58-9db6-1d635195b42a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tarragona/tgn_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.143623,
+    "lng": 1.36499,
+    "months": [
+     11
+    ],
+    "name": "A tree in Tarragona",
+    "note": null,
+    "species": null
+   }
+  },
+  "1d409917-a8ff-4792-9a65-551e607a6d18": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "serenbe/srb_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 33.513603,
+    "lng": -84.74478,
+    "months": [
+     2
+    ],
+    "name": "Grandmother Beech at Serenbe",
+    "note": null,
+    "species": "Beech (Fagus sp.)"
+   }
+  },
+  "1da9fe2d-d3b4-4ee8-9e85-287491efb629": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "paris/par_076",
+   "values": {
+    "age": "215 years old",
+    "girth_cm": null,
+    "lat": 48.843895,
+    "lng": 2.355288,
+    "months": [
+     11
+    ],
+    "name": "Bur Oak in Paris",
+    "note": null,
+    "species": "Bur Oak"
+   }
+  },
+  "1ff6cc31-6be5-40d3-90e8-62b0a221bd07": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "nairobi/nbo_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -1.240883,
+    "lng": 36.794617,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "2186bb95-6054-4154-b6d9-c75cb1fca187": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-tene/prf_002",
+   "values": {
+    "age": null,
+    "girth_cm": 705,
+    "lat": 47.004081,
+    "lng": 7.010439,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia in La Tène",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
+  "224b5518-e50e-4c58-a616-a79cddc0db23": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "algiers/alg_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 36.746058,
+    "lng": 3.077064,
+    "months": [
+     3
+    ],
+    "name": "The Tarzan Tree",
+    "note": null,
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "24c1e280-6404-4056-af86-c3ac625d6e16": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_053",
+   "values": {
+    "age": "360",
+    "girth_cm": null,
+    "lat": 51.479767,
+    "lng": 0.004564,
+    "months": [
+     11
+    ],
+    "name": "Sweet Chestnut in London: a Woodland Trust top three tree of the year 2023",
+    "note": "a763028f330438be",
+    "species": "Sweet Chestnut"
+   }
+  },
+  "24fdccb3-a454-4556-8169-2bad2fb36abd": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lake-waikaremoana/wkm_001",
+   "values": {
+    "age": "800 to 1000 years",
+    "girth_cm": 1300,
+    "lat": -38.76043,
+    "lng": 177.153961,
+    "months": [
+     11
+    ],
+    "name": "Northern Rata : Metrosideros Robusta",
+    "note": null,
+    "species": "Northern Rata : Metrosideros Robusta"
+   }
+  },
+  "2549a442-0870-4e1f-910d-bf1b18e33909": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.78025,
+    "lng": 8.821337,
+    "months": [
+     11
+    ],
+    "name": "Blue Atlas Cedar in Varese",
+    "note": "1bf645b23366ed4a",
+    "species": "Blue Atlas Cedar"
+   }
+  },
+  "25826c1e-c83a-4936-86d6-63dbf8a7bc81": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castleboro/cbo_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.479625,
+    "lng": -6.71678,
+    "months": [
+     2
+    ],
+    "name": "Irish Yew near Inistioge",
+    "note": null,
+    "species": "Irish Yew"
+   }
+  },
+  "272eea9f-3ebd-4f3a-927c-ccd96b21ab9d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "delhi/dlh_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 28.595872,
+    "lng": 77.24633,
+    "months": [
+     11
+    ],
+    "name": "Indian Banyan",
+    "note": null,
+    "species": "Indian Banyan"
+   }
+  },
+  "2733129b-fa14-4fe4-9f30-7ba889ca94c3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "moss-vale/mvv_001",
+   "values": {
+    "age": "120",
+    "girth_cm": 300,
+    "lat": -34.548742,
+    "lng": 150.371933,
+    "months": [
+     4
+    ],
+    "name": "Canary Pine",
+    "note": "3ec4ec3b5006dca8",
+    "species": "Canary Pine"
+   }
+  },
+  "27e529b6-7e49-4fd7-853e-6acc23a947e9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "oakville/okv_001",
+   "values": {
+    "age": "300+ years",
+    "girth_cm": null,
+    "lat": 43.411267,
+    "lng": -79.772432,
+    "months": [
+     11
+    ],
+    "name": "The Old Oak in Bronte Provincial Park",
+    "note": "280ccd2fda87a94b",
+    "species": "Oak"
+   }
+  },
+  "281ca01f-f9a1-494b-89b1-416875b0be42": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "guidonia-montecelio/gdm_001",
+   "values": {
+    "age": "1935",
+    "girth_cm": null,
+    "lat": 42.000495,
+    "lng": 12.727951,
+    "months": [
+     11
+    ],
+    "name": "Holm Oak near Rome",
+    "note": null,
+    "species": "Holm Oak"
+   }
+  },
+  "2aa7147b-3a7b-49eb-8b8a-da81f726eda1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tangier/tng_001",
+   "values": {
+    "age": "~120-140 years",
+    "girth_cm": null,
+    "lat": 35.785122,
+    "lng": -5.813362,
+    "months": [
+     10
+    ],
+    "name": "Moreton Bay Fig",
+    "note": "220054cb02f4e098",
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "2af51c4d-954d-4ebf-ac1f-82dcd5ef4a7f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kvam/kvm_001",
+   "values": {
+    "age": "Above 1000",
+    "girth_cm": null,
+    "lat": 60.368023,
+    "lng": 6.18613,
+    "months": [
+     9
+    ],
+    "name": "Oak",
+    "note": null,
+    "species": "Oak"
+   }
+  },
+  "2b13f306-caea-438e-906d-a1ceae4d9891": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.963125,
+    "lng": -72.191341,
+    "months": [
+     11
+    ],
+    "name": "Sourwood",
+    "note": null,
+    "species": "Sourwood"
+   }
+  },
+  "2b60934b-b1d3-4799-9020-d3189d754166": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "savernake-forest/svk_002",
+   "values": {
+    "age": "410",
+    "girth_cm": null,
+    "lat": 51.396557,
+    "lng": -1.694473,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "2beaef82-d143-42ab-96f8-0da147aa5ffa": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "shanghai/sha_002",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 31.207433,
+    "lng": 121.42128,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo in Shanghai",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
+  "2bef0f92-bd67-4694-8cee-c97b5f4d3c6a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cairo/cai_001",
+   "values": {
+    "age": "150",
+    "girth_cm": null,
+    "lat": 30.0466,
+    "lng": 31.2253,
+    "months": [
+     6
+    ],
+    "name": "the Zamalek Banyan",
+    "note": "ac158c20b2baf0fe",
+    "species": "Indian Banyan"
+   }
+  },
+  "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "madison/msn_006",
+   "values": {
+    "age": "250+",
+    "girth_cm": 400,
+    "lat": 43.062744,
+    "lng": -89.413001,
+    "months": [
+     11,
+     11,
+     11,
+     11
+    ],
+    "name": "White Oak in Madison",
+    "note": "4a3f6e2b7e1b3ad7",
+    "species": "White Oak"
+   }
+  },
+  "2cb06822-0a38-4545-8080-3567dc38c04f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cape-neddick/cpn_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.186039,
+    "lng": -70.60826,
+    "months": [
+     11
+    ],
+    "name": "Oak",
+    "note": "971eff7768922154",
+    "species": "Oak"
+   }
+  },
+  "2cbeafcc-400d-4069-a050-cee475026121": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "verona/ver_011",
+   "values": {
+    "age": "120 / 130 years",
+    "girth_cm": 320,
+    "lat": 45.378903,
+    "lng": 11.012784,
+    "months": [
+     5
+    ],
+    "name": "White Mulberry near Verona",
+    "note": "02402ed864df850b",
+    "species": "White Mulberry"
+   }
+  },
+  "2d01c8dc-05b6-421a-b6aa-6e113740a1cf": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dartington/dtg_001",
+   "values": {
+    "age": "Ancient",
+    "girth_cm": 800,
+    "lat": 50.451664,
+    "lng": -3.69483,
+    "months": [
+     11
+    ],
+    "name": "Taxus baccata near Dartmoor",
+    "note": null,
+    "species": "Taxus baccata (European yew)"
+   }
+  },
+  "2dbab77d-6bcf-46e9-aa36-00369790ac15": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "barmstedt/bms_001",
+   "values": {
+    "age": "600-650 years",
+    "girth_cm": 750,
+    "lat": 53.784392,
+    "lng": 9.758229,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak near Hamburg",
+    "note": "e5458707f9b6711b",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "2ec0418a-ac10-4c61-9daf-a287193ae994": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "woodside/wdd_001",
+   "values": {
+    "age": "> 1800 years",
+    "girth_cm": null,
+    "lat": 37.413006,
+    "lng": -122.318238,
+    "months": [
+     10
+    ],
+    "name": "Methuselah Tree (Coast Redwood)",
+    "note": "27d741aec31574e5",
+    "species": "Coast Redwood"
+   }
+  },
+  "2f5cf480-f2c6-4497-809b-5f41110d0860": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "venice/ven_012",
+   "values": {
+    "age": "200-309",
+    "girth_cm": 500,
+    "lat": 45.436242,
+    "lng": 12.376683,
+    "months": [
+     11
+    ],
+    "name": "Common Hackberry in Venice",
+    "note": null,
+    "species": "Common Hackberry"
+   }
+  },
+  "313c857a-ab44-4040-8562-8d940acc213e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "fukuoka/fuk_019",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 33.628118,
+    "lng": 130.192125,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo in Fukuoka",
+    "note": "b368913cff6da5b1",
+    "species": "Ginkgo"
+   }
+  },
+  "32b40a81-9200-47fd-b160-edb577c30e79": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "pemberton/pem_004",
+   "values": {
+    "age": null,
+    "girth_cm": 500,
+    "lat": -34.436133,
+    "lng": 115.86348,
+    "months": [
+     8
+    ],
+    "name": "Karri near Pemberton",
+    "note": null,
+    "species": "Karri"
+   }
+  },
+  "340d13e5-d031-448e-9595-daff201bbb9e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "brisbane/bne_022",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.462467,
+    "lng": 153.009706,
+    "months": [
+     8
+    ],
+    "name": "Moreton Bay Fig in Brisbane",
+    "note": null,
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "34c8442d-a040-44ec-8182-989d8d9f1fc5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "grenada/grn_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.1532,
+    "lng": -61.65988,
+    "months": [
+     3
+    ],
+    "name": "A tree I found",
+    "note": "9c31578510b5373d",
+    "species": null
+   }
+  },
+  "35263410-988c-419f-9141-f49826a2f81c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tranekaer/tnk_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.00117,
+    "lng": 10.863506,
+    "months": [
+     11
+    ],
+    "name": "A tree near Taasinge",
+    "note": null,
+    "species": null
+   }
+  },
+  "3580ef91-02e7-45a1-bd3d-c8b5673e1a72": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "geashill/gsh_001",
+   "values": {
+    "age": "1859",
+    "girth_cm": 559,
+    "lat": 53.234811,
+    "lng": -7.320688,
+    "months": [
+     11
+    ],
+    "name": "Giant sequoia in the heart of Geashill",
+    "note": "88b015ed5617c566",
+    "species": "Giant sequoia (Sequiadendron giganteum)"
+   }
+  },
+  "36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lancaster/lan_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.046415,
+    "lng": -2.835103,
+    "months": [
+     11
+    ],
+    "name": "Black Poplar near Ulverston",
+    "note": null,
+    "species": "Black Poplar"
+   }
+  },
+  "3d93957a-f9bc-4e6a-945d-80943ef691f1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "trate/trt_001",
+   "values": {
+    "age": "500 years",
+    "girth_cm": 780,
+    "lat": 46.705499,
+    "lng": 15.786466,
+    "months": [
+     11
+    ],
+    "name": "Linden",
+    "note": null,
+    "species": "Linden"
+   }
+  },
+  "3dbc8af8-6abf-47d4-92d0-b7bcdd41c443": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_054",
+   "values": {
+    "age": "100",
+    "girth_cm": 250,
+    "lat": 55.843863,
+    "lng": 12.415845,
+    "months": [
+     11
+    ],
+    "name": "Copper Beech in Copenhagen",
+    "note": null,
+    "species": "Copper Beech"
+   }
+  },
+  "3dfeef4f-6a2a-474a-abaa-b0594c741084": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-lande-patry/llp_001",
+   "values": {
+    "age": "1000",
+    "girth_cm": null,
+    "lat": 48.76268,
+    "lng": -0.598013,
+    "months": [
+     6
+    ],
+    "name": "European Yew near Estry",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
+  "3f396716-2499-4084-8bc0-84c39d527979": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "melbourne/mel_021",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.789599,
+    "lng": 144.972401,
+    "months": [
+     11
+    ],
+    "name": "The Moreton Bay Fig of Curtain Square",
+    "note": null,
+    "species": null
+   }
+  },
+  "3fb92f89-3fec-4c52-bf64-9d8dfdcc08cf": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "norfolk-island/nfk_001",
+   "values": {
+    "age": "150 years",
+    "girth_cm": null,
+    "lat": -29.034105,
+    "lng": 167.928437,
+    "months": [
+     6
+    ],
+    "name": "White Fig and Banyan Fig",
+    "note": "2f49651eb11ffc54",
+    "species": "White Fig and Banyan Fig"
+   }
+  },
+  "40b57e0b-fc77-4f71-affd-50f82641ab10": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bristol/bri_023",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.473585,
+    "lng": -2.645159,
+    "months": [
+     11
+    ],
+    "name": "The Monterey Cypress at Bishops Knoll",
+    "note": null,
+    "species": null
+   }
+  },
+  "412d732a-a569-428b-a51e-cd7bb7f82119": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "katikati/kti_001",
+   "values": {
+    "age": "600",
+    "girth_cm": 850,
+    "lat": -37.504687,
+    "lng": 175.929656,
+    "months": [
+     11,
+     11
+    ],
+    "name": "Kauri",
+    "note": "2317bace7fb024b7",
+    "species": "Kauri"
+   }
+  },
+  "42f66634-36d7-46df-8a02-739114680321": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tokyo/tok_024",
+   "values": {
+    "age": null,
+    "girth_cm": 680,
+    "lat": 35.66979,
+    "lng": 139.479079,
+    "months": [
+     11
+    ],
+    "name": "Japanese Elm at ŌKunitama Jinjya, Fuchu",
+    "note": "7bfa3974efcbad05",
+    "species": "Japanese Elm"
+   }
+  },
+  "43dd1d12-dd99-4de0-a421-99d36e7d6496": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "squamish/sqm_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 49.671105,
+    "lng": -123.160592,
+    "months": [
+     11
+    ],
+    "name": "Western Red Cedar",
+    "note": "72ffc0ecc212a2dc",
+    "species": "Western Red Cedar"
+   }
+  },
+  "441ff6ca-2691-46b5-95f6-2273991de5b3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "willistown/wtn_003",
+   "values": {
+    "age": "225",
+    "girth_cm": 435,
+    "lat": 40.017135,
+    "lng": -75.480193,
+    "months": [
+     8
+    ],
+    "name": "White Oak on Grubb Road",
+    "note": "3e5deca9f814d6ef",
+    "species": "White Oak"
+   }
+  },
+  "4504258b-6e45-4eac-8a8f-f4d3fdfc951a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tortworth/ttw_001",
+   "values": {
+    "age": "900 years",
+    "girth_cm": null,
+    "lat": 51.636908,
+    "lng": -2.428576,
+    "months": [
+     5
+    ],
+    "name": "The Tortworth Chestnut",
+    "note": "798e26b933be3846",
+    "species": "Sweet Chestnut"
+   }
+  },
+  "45248b7c-02b4-4b01-bf83-0dd8b4c6fdd5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "edinburgh/edi_022",
+   "values": {
+    "age": null,
+    "girth_cm": 400,
+    "lat": 55.941063,
+    "lng": -3.25102,
+    "months": [
+     7
+    ],
+    "name": "Wheatley Elm in Edinburgh",
+    "note": "3aad4d0d394b02cd",
+    "species": "Wheatley Elm"
+   }
+  },
+  "45ea816d-259f-4437-ac86-d3499f0269a4": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "adelaide/ads_001",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": -34.89688,
+    "lng": 138.692672,
+    "months": [
+     10
+    ],
+    "name": "River Red Gum",
+    "note": null,
+    "species": "River Red Gum"
+   }
+  },
+  "460c96b9-89e2-41ac-a829-ec911be11ef7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "north-berwick/nbw_001",
+   "values": {
+    "age": "320",
+    "girth_cm": null,
+    "lat": 56.050647,
+    "lng": -2.707047,
+    "months": [
+     7
+    ],
+    "name": "A tree near Edinburgh",
+    "note": "0a5c0bde70d23659",
+    "species": null
+   }
+  },
+  "471cdeb1-6853-43a4-85a6-f926e83b532c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cusop/cus_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.066935,
+    "lng": -3.109971,
+    "months": [
+     11
+    ],
+    "name": "European Yew near Llanfihangel-nant-Melan",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
+  "47730065-758c-46dc-b4ba-e0e3e353c368": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mbissel/mbs_001",
+   "values": {
+    "age": "580-850",
+    "girth_cm": 33,
+    "lat": 14.174057,
+    "lng": -16.778675,
+    "months": [
+     2
+    ],
+    "name": "Baobab",
+    "note": "8aac6bce782de4af",
+    "species": "Baobab"
+   }
+  },
+  "4887a7bf-c121-4574-a1f0-8944f1ac00b7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "te-araroa/tar_001",
+   "values": {
+    "age": "600",
+    "girth_cm": null,
+    "lat": -37.632538,
+    "lng": 178.367172,
+    "months": [
+     1
+    ],
+    "name": "Pohutukawa",
+    "note": "ad5aec68298573cd",
+    "species": "Pohutukawa"
+   }
+  },
+  "48b2515d-e2ed-48aa-93b6-638df9ccf956": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ngahinapouri/ngh_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.897884,
+    "lng": 175.204008,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "48dc4e46-0f57-4c74-96b8-ecbbaa5ddb1d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "wellfleet/wfl_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.913235,
+    "lng": -69.973436,
+    "months": [
+     11
+    ],
+    "name": "Atlantic White Cedar",
+    "note": null,
+    "species": "Atlantic White Cedar"
+   }
+  },
+  "4912edd4-5e1a-4800-ab16-dc5cb9f63202": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "turin/tor_012",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 45.072057,
+    "lng": 7.687409,
+    "months": [
+     11
+    ],
+    "name": "European Beech in Turin",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
+  "4a800dc5-825c-4742-831f-61059aa5201c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "zierenberg/zbg_001",
+   "values": {
+    "age": "183 roughly",
+    "girth_cm": 500,
+    "lat": 51.371497,
+    "lng": 9.336449,
+    "months": [
+     11
+    ],
+    "name": "European Beech near Niedenstein",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
+  "4b1e4321-165c-4742-b645-6ec065f3094c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "carmarthen/cmt_001",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": 51.85855,
+    "lng": -4.3274,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo",
+    "note": "510734acd5bb1634",
+    "species": "Ginkgo"
+   }
+  },
+  "4b1f47c4-2a3e-4c72-9898-c592a9665a06": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_057",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.690689,
+    "lng": 12.553972,
+    "months": [
+     11
+    ],
+    "name": "The Handkerchief Tree of Assistens",
+    "note": null,
+    "species": null
+   }
+  },
+  "4b492b05-4ce4-46ec-8151-2c49e234334f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "coeur-dalene/coe_002",
+   "values": {
+    "age": null,
+    "girth_cm": 122,
+    "lat": 47.675021,
+    "lng": -116.791452,
+    "months": [
+     11
+    ],
+    "name": "American Beech",
+    "note": null,
+    "species": "American Beech"
+   }
+  },
+  "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lisbon/lis_039",
+   "values": {
+    "age": "96",
+    "girth_cm": null,
+    "lat": 38.707724,
+    "lng": -9.182545,
+    "months": [
+     11
+    ],
+    "name": "Portuguese Oak in Lisbon",
+    "note": null,
+    "species": "Portuguese Oak"
+   }
+  },
+  "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castlemaine/cmn_002",
+   "values": {
+    "age": "150 years",
+    "girth_cm": null,
+    "lat": -37.050995,
+    "lng": 144.217025,
+    "months": [
+     11
+    ],
+    "name": "Stone Pine",
+    "note": "24b6af09026c4242",
+    "species": "Stone Pine"
+   }
+  },
+  "4ea907d1-6637-4070-aa8a-9a9d66a71f91": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "milton-keynes/mkn_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.058379,
+    "lng": -0.760613,
+    "months": [
+     11
+    ],
+    "name": "Apple in Milton Keynes",
+    "note": "b5ae6324ed96fb9a",
+    "species": "Apple"
+   }
+  },
+  "4fe1cb00-e56f-42e1-8c89-ec11bc883f73": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "daintree/dtr_001",
+   "values": {
+    "age": "600 years",
+    "girth_cm": null,
+    "lat": -16.237738,
+    "lng": 145.42778,
+    "months": [
+     11
+    ],
+    "name": "Strangler Fig",
+    "note": "ca6f40913500bac5",
+    "species": "Strangler Fig"
+   }
+  },
+  "5198b700-e6b6-4308-b222-68570b95c2ca": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "toronto/tro_009",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.658956,
+    "lng": -79.306131,
+    "months": [
+     11
+    ],
+    "name": "Scots Pine in Toronto",
+    "note": null,
+    "species": "Scots Pine"
+   }
+  },
+  "51d98942-7dba-4d70-9ddd-17263958dd5d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tuatapere/tua_001",
+   "values": {
+    "age": "1000",
+    "girth_cm": 831,
+    "lat": -45.866812,
+    "lng": 167.633422,
+    "months": [
+     2
+    ],
+    "name": "Podocarpus hallii",
+    "note": null,
+    "species": "Podocarpus hallii"
+   }
+  },
+  "553f2448-0e51-4ae4-9f09-7553dc660819": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "florianopolis/fln_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.612091,
+    "lng": -48.577936,
+    "months": [
+     5
+    ],
+    "name": "Fig",
+    "note": "921b681270458f4c",
+    "species": "Fig"
+   }
+  },
+  "55890f31-4eaa-43a5-93a5-9f8d0e298ad5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "khao-yai/kya_001",
+   "values": {
+    "age": "500",
+    "girth_cm": 3000,
+    "lat": 14.464622,
+    "lng": 101.363725,
+    "months": [
+     11
+    ],
+    "name": "Fig",
+    "note": "25b9dbaca123b606",
+    "species": "Fig"
+   }
+  },
+  "5784282e-f1a8-4516-ab2e-cce4d2f0f3be": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "essaouira/ess_001",
+   "values": {
+    "age": "250 years",
+    "girth_cm": 1000,
+    "lat": 31.511787,
+    "lng": -9.7667,
+    "months": [
+     11
+    ],
+    "name": "Phytolacca dioica",
+    "note": "85702e7e821eedef",
+    "species": "Phytolacca dioica"
+   }
+  },
+  "57e17314-5f84-45db-b4f7-88fbe5db4b51": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "gavardo/gav_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.615096,
+    "lng": 10.419309,
+    "months": [
+     11
+    ],
+    "name": "Copper Beech",
+    "note": null,
+    "species": "Copper Beech"
+   }
+  },
+  "58309740-8586-4c70-b1bf-c3166ce67f69": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "naples/nap_033",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.879248,
+    "lng": 14.251387,
+    "months": [
+     11
+    ],
+    "name": "Downy Oak in Naples",
+    "note": null,
+    "species": "Downy Oak"
+   }
+  },
+  "59a9bf8f-4d59-4c58-b206-3ecc2a7f7ea8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tewkesbury/tew_001",
+   "values": {
+    "age": "250 years estimate",
+    "girth_cm": 700,
+    "lat": 51.990728,
+    "lng": -2.159586,
+    "months": [
+     11
+    ],
+    "name": "European Beech near Castlemorton",
+    "note": "9984311b4f134e82",
+    "species": "European Beech"
+   }
+  },
+  "59e87943-2f6c-4f17-b6c3-7a40b354062e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "xalapa/xal_001",
+   "values": {
+    "age": "150 years",
+    "girth_cm": 650,
+    "lat": 19.578433,
+    "lng": -96.923087,
+    "months": [
+     11
+    ],
+    "name": "Mexican Sycamore",
+    "note": null,
+    "species": "Mexican Sycamore"
+   }
+  },
+  "5e81af24-c36d-4b03-a6ed-92b1030ccca3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_054",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.4034,
+    "lng": -0.186025,
+    "months": [
+     11
+    ],
+    "name": "Black Mulberry in London",
+    "note": "a76c3a5b67751b60",
+    "species": "Black Mulberry"
+   }
+  },
+  "5ebfb2e9-b400-49f6-9383-68ed78f7a7a9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cairns/cns_001",
+   "values": {
+    "age": "35 years",
+    "girth_cm": 754,
+    "lat": -16.9574,
+    "lng": 145.738001,
+    "months": [
+     11
+    ],
+    "name": "Weeping Fig",
+    "note": "6d2438cdc77e259f",
+    "species": "Weeping Fig"
+   }
+  },
+  "5ecc87a6-c5d8-4c48-8755-934bdc698220": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_056",
+   "values": {
+    "age": "160",
+    "girth_cm": null,
+    "lat": 51.462599,
+    "lng": -0.015698,
+    "months": [
+     11
+    ],
+    "name": "Black Mulberry in London",
+    "note": "c5d03a1fc5671af1",
+    "species": "Black Mulberry"
+   }
+  },
+  "60878254-21f7-4e0d-8d06-91700db3e06a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "orroroo/orr_001",
+   "values": {
+    "age": "+500 years",
+    "girth_cm": 1089,
+    "lat": -32.727745,
+    "lng": 138.607987,
+    "months": [
+     4
+    ],
+    "name": "River Red Gum",
+    "note": null,
+    "species": "River Red Gum"
+   }
+  },
+  "60daa5db-07e5-48d7-be3d-04c5684d70a7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "nagasaki/ngs_001",
+   "values": {
+    "age": "500-600 Years",
+    "girth_cm": 658,
+    "lat": 32.767478,
+    "lng": 129.867753,
+    "months": [
+     2
+    ],
+    "name": "A-bomb Camphor Tree “Ōkusu”",
+    "note": "d505be842aafd2cf",
+    "species": "Camphor Tree"
+   }
+  },
+  "612dba2e-2227-4ca5-87fd-41f581f70f79": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "esrum/esr_001",
+   "values": {
+    "age": "600",
+    "girth_cm": null,
+    "lat": 56.046286,
+    "lng": 12.37162,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak near Copenhagen",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "61bfdbeb-40d4-4654-b2f6-377c44997bf5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "pemberton/pem_003",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": -34.508983,
+    "lng": 115.880387,
+    "months": [
+     8
+    ],
+    "name": "Karri near Pemberton",
+    "note": "680e72da037bb605",
+    "species": "Karri"
+   }
+  },
+  "62a9482b-a105-4572-b6ca-15df5c73924d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "earlysville/ely_001",
+   "values": {
+    "age": "450",
+    "girth_cm": null,
+    "lat": 38.12465,
+    "lng": -78.460489,
+    "months": [
+     11
+    ],
+    "name": "Earlysville Oak",
+    "note": null,
+    "species": "White Oak"
+   }
+  },
+  "6315b918-2200-4671-8eab-e0771a6065a5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bad-homburg/bhg_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.250532,
+    "lng": 8.564955,
+    "months": [
+     11,
+     11
+    ],
+    "name": "A tree in Bad Homburg",
+    "note": "6427b58cd45a45be",
+    "species": null
+   }
+  },
+  "636ce3a4-b14c-444f-99b2-39e18202be6c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "st-peter-port/stp_001",
+   "values": {
+    "age": "400 years",
+    "girth_cm": null,
+    "lat": 49.460872,
+    "lng": -2.537317,
+    "months": [
+     11
+    ],
+    "name": "Oak",
+    "note": null,
+    "species": "Oak"
+   }
+  },
+  "64e94530-a55e-4174-b649-85eda345db92": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "humboldt-redwoods-state-park/hum_002",
+   "values": {
+    "age": null,
+    "girth_cm": 1280,
+    "lat": 40.35135,
+    "lng": -123.992288,
+    "months": [
+     11
+    ],
+    "name": "Rockefeller - Tall Tree",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
+  "657dd07e-f174-4cd5-8b89-cb0a88cd8eaa": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "middle-brother-national-park/mbr_001",
+   "values": {
+    "age": "300",
+    "girth_cm": 1100,
+    "lat": -31.688087,
+    "lng": 152.682297,
+    "months": [
+     9
+    ],
+    "name": "Blackbutt",
+    "note": null,
+    "species": "Blackbutt"
+   }
+  },
+  "65e2af45-3f00-48f9-9926-93dea3e166ab": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mcminnville/mcm_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 35.69823,
+    "lng": -85.742578,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "665082d2-815b-4630-883a-5f619725cdb9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "melbourne/mel_017",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.832805,
+    "lng": 144.982058,
+    "months": [
+     11
+    ],
+    "name": "Tristaniopsis laurina in Melbourne",
+    "note": "01249cfc9a5e3185",
+    "species": "Tristaniopsis laurina"
+   }
+  },
+  "68515bbd-0bdc-475a-bb16-5e8e324db9c9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "jelasnica/jls_001",
+   "values": {
+    "age": "300 years",
+    "girth_cm": 200,
+    "lat": 43.27848,
+    "lng": 22.078914,
+    "months": [
+     10
+    ],
+    "name": "Pedunculate Oak",
+    "note": "b7119c0fc9df8797",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "685b7bb6-a189-4c1e-a74e-701215bb89c7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "trephina-gorge/tgg_001",
+   "values": {
+    "age": "300",
+    "girth_cm": 443,
+    "lat": -23.529733,
+    "lng": 134.37158,
+    "months": [
+     9
+    ],
+    "name": "Corymbia aparrerinja “Ghost Gum”",
+    "note": "5adccf3e18e73acb",
+    "species": "Corymbia aparrerinja “Ghost Gum”"
+   }
+  },
+  "69be172d-cd73-4193-a6b9-d12df857d756": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "key-west/kyw_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 24.556333,
+    "lng": -81.790742,
+    "months": [
+     6
+    ],
+    "name": "Even More Key West Kapoks",
+    "note": null,
+    "species": "Kapok"
+   }
+  },
+  "69cf3021-612b-4af4-a051-e91406fac8ca": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "willistown/wtn_002",
+   "values": {
+    "age": "300+",
+    "girth_cm": 510,
+    "lat": 40.032435,
+    "lng": -75.494339,
+    "months": [
+     11
+    ],
+    "name": "White Oak in Willistown",
+    "note": "1a7d5971b20ed725",
+    "species": "White Oak"
+   }
+  },
+  "6a9217d8-8466-480f-9831-3b3255721cce": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "horn-bremen/hrn_002",
+   "values": {
+    "age": "350",
+    "girth_cm": 600,
+    "lat": 53.091177,
+    "lng": 8.863618,
+    "months": [
+     11
+    ],
+    "name": "Stiel-Eiche im Focke Museum Park",
+    "note": "343839b44c89d76e",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "6ace68f9-6ca3-470c-9511-7e55975fb2f0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "brecon/brk_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.951012,
+    "lng": -3.392669,
+    "months": [
+     7
+    ],
+    "name": "Cedar of Lebanon near Defynnog",
+    "note": "e58f10ae15f41558",
+    "species": "Cedar of Lebanon"
+   }
+  },
+  "6ae2d9b6-0162-4005-9aac-c047d60cd052": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "islamorada/isl_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 24.91128,
+    "lng": -80.64263,
+    "months": [
+     6
+    ],
+    "name": "Banyan Tree",
+    "note": null,
+    "species": "Indian Banyan"
+   }
+  },
+  "6b0ae614-aef6-44d1-a741-12f606bd8a68": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "barcelona/bcn_063",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.389142,
+    "lng": 2.184482,
+    "months": [
+     11
+    ],
+    "name": "The Black Locust of the Ciutadella",
+    "note": null,
+    "species": null
+   }
+  },
+  "6bb3d492-ea79-4b08-8f63-a66610632b47": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dujiangyan/djy_001",
+   "values": {
+    "age": "1300 years old",
+    "girth_cm": null,
+    "lat": 30.99692,
+    "lng": 103.614406,
+    "months": [
+     11
+    ],
+    "name": "Zhang Song Ginkgo Tree are 张松银杏",
+    "note": "47a8ff6d1eac4c1d",
+    "species": "Ginkgo"
+   }
+  },
+  "6eccacce-ef19-4567-ba8e-a5d8248f36ba": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.799263,
+    "lng": 8.849138,
+    "months": [
+     11
+    ],
+    "name": "Cedar in Varese",
+    "note": "7de16b04bcd0afa0",
+    "species": "Cedar"
+   }
+  },
+  "6fb2ee82-0df9-4f02-8885-66f4d018275b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.96327,
+    "lng": -72.191027,
+    "months": [
+     11
+    ],
+    "name": "Sahara Cypress",
+    "note": null,
+    "species": "Sawara Cypress (Chamaecyparis pisifera)"
+   }
+  },
+  "72bb031f-c5bd-4bc8-977e-4420760280c5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "split/spl_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.5085,
+    "lng": 16.4259,
+    "months": [
+     11
+    ],
+    "name": "The Cypress of Kolombatović",
+    "note": null,
+    "species": null
+   }
+  },
+  "745e0fd4-abaf-413b-a870-67eb466731e0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "formigine/frm_001",
+   "values": {
+    "age": "135-150",
+    "girth_cm": 457,
+    "lat": 44.572023,
+    "lng": 10.849777,
+    "months": [
+     12
+    ],
+    "name": "The Golden Ginkos",
+    "note": "77a353f592e67f6a",
+    "species": "Ginkgo"
+   }
+  },
+  "7547cfa4-55b8-4f9e-acab-06372df4a337": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "linton-herefordshire/lnt_001",
+   "values": {
+    "age": "1500",
+    "girth_cm": 950,
+    "lat": 51.925495,
+    "lng": -2.495248,
+    "months": [
+     11
+    ],
+    "name": "The Linton Yew",
+    "note": "e0c45565f8a34b71",
+    "species": "European Yew"
+   }
+  },
+  "792fd983-0f7d-4818-9112-8fbdf8e8c409": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "fukutsu/fkt_001",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": 33.779825,
+    "lng": 130.486087,
+    "months": [
+     2
+    ],
+    "name": "The “Married Couple Cherry Trees” at Miyajidake Shrine",
+    "note": "5e344662431f0682",
+    "species": "Cerasus x kanzakura ‘Ō-kanzakura’"
+   }
+  },
+  "7bf536d3-50d1-49f7-8ded-90a84364ac92": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "apollo-bay/apb_001",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": -38.760173,
+    "lng": 143.554294,
+    "months": [
+     11
+    ],
+    "name": "Myrtle Beech near Weeaproinah",
+    "note": null,
+    "species": "Myrtle Beech"
+   }
+  },
+  "7c8a8735-4486-4b48-a5ea-5ac657f58122": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_052",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.843055,
+    "lng": 12.406945,
+    "months": [
+     4
+    ],
+    "name": "A tree near Copenhagen",
+    "note": null,
+    "species": null
+   }
+  },
+  "7f0038ba-2d3c-4bf4-a206-135905bff0f3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "chiang-mai/cnx_003",
+   "values": {
+    "age": "100",
+    "girth_cm": null,
+    "lat": 18.820628,
+    "lng": 98.954375,
+    "months": [
+     8
+    ],
+    "name": "Bodhi Tree near Chiang Mai",
+    "note": null,
+    "species": "Bodhi Tree"
+   }
+  },
+  "7ff97b69-76b5-4905-80c2-7c7e901c31c0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "crowhurst/crh_001",
+   "values": {
+    "age": "4000",
+    "girth_cm": 1030,
+    "lat": 50.883395,
+    "lng": 0.496318,
+    "months": [
+     5
+    ],
+    "name": "European Yew near Wilmington",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
+  "803eb2f3-6367-4d67-befe-146a0b5d262d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "leamington-spa/lsp_002",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": 52.286803,
+    "lng": -1.548334,
+    "months": [
+     11,
+     11
+    ],
+    "name": "Costal Redwood in Royal Leamington Spa",
+    "note": "ef70535013fcafaf",
+    "species": "Costal Redwood (Sequoiadendron sempervirens)"
+   }
+  },
+  "8088d133-b9fe-4ab2-9f16-9c673c126535": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "palm-beach/pbh_001",
+   "values": {
+    "age": "190",
+    "girth_cm": 900,
+    "lat": 26.712817,
+    "lng": -80.043205,
+    "months": [
+     4
+    ],
+    "name": "Palm Beach Kapok",
+    "note": null,
+    "species": "Kapok"
+   }
+  },
+  "81bfa129-ea0e-4f2a-82cd-4625248520d2": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "florianopolis/fln_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.598169,
+    "lng": -48.510454,
+    "months": [
+     11
+    ],
+    "name": "Palmeira leque near Florianópolis",
+    "note": "f00c5d2e3c2b5c78",
+    "species": "Palmeira leque"
+   }
+  },
+  "8350d39b-7429-41c8-b1e6-18f499d6df51": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "yellowstone/yel_001",
+   "values": {
+    "age": "50 million years old",
+    "girth_cm": null,
+    "lat": 44.916262,
+    "lng": -110.439422,
+    "months": [
+     9
+    ],
+    "name": "The Petrified Tree",
+    "note": null,
+    "species": "Redwood"
+   }
+  },
+  "83bb9866-51c0-4012-b95f-a83ec51ea108": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "serenbe/srb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 33.518178,
+    "lng": -84.724755,
+    "months": [
+     2
+    ],
+    "name": "Grandfather Pine at Serenbe",
+    "note": null,
+    "species": "Loblolly Pine"
+   }
+  },
+  "83d58764-b0b1-44a2-800a-74f016802b7e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "leamington-spa/lsp_001",
+   "values": {
+    "age": null,
+    "girth_cm": 375,
+    "lat": 52.286628,
+    "lng": -1.550042,
+    "months": [
+     11,
+     11
+    ],
+    "name": "Oak near Stratford-upon-Avon",
+    "note": "197e9f22c31102fa",
+    "species": "Oak"
+   }
+  },
+  "84541e96-06d1-42e2-bec6-1c2cd9dfb5d7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "horn-bremen/hrn_003",
+   "values": {
+    "age": "160",
+    "girth_cm": 730,
+    "lat": 53.091472,
+    "lng": 8.859979,
+    "months": [
+     11
+    ],
+    "name": "Riesenmammutbaum Riesenberger Friedhof",
+    "note": "bc896de5f39a0cd5",
+    "species": "Giant Sequoia"
+   }
+  },
+  "84d248dd-6fa9-4dd5-acd3-1a33ec1a319d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "florianopolis/fln_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.717297,
+    "lng": -48.56387,
+    "months": [
+     7
+    ],
+    "name": "A árvore que fala",
+    "note": null,
+    "species": null
+   }
+  },
+  "853a4b12-0595-4189-8e63-1771c3b8caab": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bengaluru/ben_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.999878,
+    "lng": 77.593963,
+    "months": [
+     12
+    ],
+    "name": "Rain tree , National Gallery of Modern Art",
+    "note": null,
+    "species": null
+   }
+  },
+  "861d7cdb-6e15-4015-8e3c-e2b0607ca814": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "casargo/cgo_001",
+   "values": {
+    "age": "around 600 years",
+    "girth_cm": 930,
+    "lat": 46.034521,
+    "lng": 9.44268,
+    "months": [
+     9,
+     9,
+     9
+    ],
+    "name": "European Beech",
+    "note": null,
+    "species": "European Beech (Fagus sylvatica)"
+   }
+  },
+  "86a25f84-ea89-44ef-bc1c-08815d28a3a4": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.798705,
+    "lng": 8.848975,
+    "months": [
+     11
+    ],
+    "name": "Cedar of Lebanon in Varese",
+    "note": "ba0a83db2d68d0e9",
+    "species": "Cedar of Lebanon"
+   }
+  },
+  "88830390-1b3a-4acb-81c0-8e97b27028ed": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "thredbo/thr_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -36.505726,
+    "lng": 148.286632,
+    "months": [
+     11
+    ],
+    "name": "Snow Gum",
+    "note": "990c5a2ceca6ead1",
+    "species": "Snow Gum (Eucalyptus pauciflora)"
+   }
+  },
+  "892f8835-dd62-4bdf-8707-7a87cd59bfde": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "glasgow/gla_012",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.878455,
+    "lng": -4.288742,
+    "months": [
+     11
+    ],
+    "name": "European Larch in Glasgow",
+    "note": "ca141e35569cca65",
+    "species": "European Larch"
+   }
+  },
+  "8ae07f75-f6ba-4055-a274-fb7f03b4f380": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ames/amw_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 42.023103,
+    "lng": -93.633408,
+    "months": [
+     1
+    ],
+    "name": "American Sycamore",
+    "note": null,
+    "species": "American Sycamore"
+   }
+  },
+  "8aefa773-8c44-403a-86e2-144dc686b154": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "toronto/tro_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.658956,
+    "lng": -79.306131,
+    "months": [
+     11
+    ],
+    "name": "The Dawn Redwood of Kew Gardens",
+    "note": null,
+    "species": null
+   }
+  },
+  "8bea95ca-5896-4a4e-a003-bfd05305ef05": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "naples/nap_032",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.917562,
+    "lng": 14.044976,
+    "months": [
+     10
+    ],
+    "name": "Ficus macrophylla near Naples",
+    "note": null,
+    "species": "Ficus macrophylla (Villa di)"
+   }
+  },
+  "91f2f869-b590-4465-8512-c49c7ca04a54": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "new-orleans/nol_009",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 29.983274,
+    "lng": -90.098953,
+    "months": [
+     11
+    ],
+    "name": "The Anseman Oak",
+    "note": null,
+    "species": null
+   }
+  },
+  "92fac7a0-332e-4b6b-8d54-463b3e592c17": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castlemorton/ctm_001",
+   "values": {
+    "age": "250",
+    "girth_cm": 300,
+    "lat": 52.052547,
+    "lng": -2.319175,
+    "months": [
+     8
+    ],
+    "name": "Populus nigra subsp. Betulifolia near Linton, Herefordshire",
+    "note": null,
+    "species": "Populus nigra subsp. Betulifolia"
+   }
+  },
+  "94be5b76-fd13-46b8-965d-0486dd325d63": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "aihole/aih_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 16.024144,
+    "lng": 75.870545,
+    "months": [
+     12
+    ],
+    "name": "Galaganantha temple tree",
+    "note": null,
+    "species": "Indian Banyan"
+   }
+  },
+  "95787cb8-c8c0-479f-896c-364441d93e93": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ilha-grande/ilg_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -23.139,
+    "lng": -44.154953,
+    "months": [
+     12
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "9620278d-6885-4b27-b86b-e5211e651a36": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lightning-ridge/lri_001",
+   "values": {
+    "age": "500 years?",
+    "girth_cm": 750,
+    "lat": -29.473653,
+    "lng": 147.978608,
+    "months": [
+     11
+    ],
+    "name": "Coolibah",
+    "note": null,
+    "species": "Coolibah"
+   }
+  },
+  "968c829e-effd-4454-8b9c-271da4d79854": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "new-forest/nwf_002",
+   "values": {
+    "age": "176 years old",
+    "girth_cm": null,
+    "lat": 50.843697,
+    "lng": -1.621313,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoias at Tall Trees Trail Walk",
+    "note": "c28e028084d5d50c",
+    "species": "Giant Sequoia"
+   }
+  },
+  "96e2b8d1-62d5-4891-9c1b-44273b4474de": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kingley-vale/kgv_001",
+   "values": {
+    "age": "500-2000",
+    "girth_cm": 450,
+    "lat": 50.889114,
+    "lng": -0.832747,
+    "months": [
+     3
+    ],
+    "name": "Kingley Vale Ancient Yew Woodland",
+    "note": "07865c3ee179928a",
+    "species": "European Yew"
+   }
+  },
+  "97153cbf-443d-4b42-9801-7463164ed709": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "howrah/how_001",
+   "values": {
+    "age": "275",
+    "girth_cm": null,
+    "lat": 22.572525,
+    "lng": 88.309172,
+    "months": [
+     10
+    ],
+    "name": "The Great Indian Banyan Tree",
+    "note": null,
+    "species": "Indian Banyan"
+   }
+  },
+  "993d2833-d88b-43cc-a6e2-804c1e2c6921": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "melbourne/mel_018",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.831496,
+    "lng": 144.980384,
+    "months": [
+     11
+    ],
+    "name": "Giant Ficus Tree, Bali Botanic Garden",
+    "note": null,
+    "species": null
+   }
+  },
+  "995a659b-6ca9-45f1-9873-2a9d8caa9d30": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ottawa/ott_022",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.409978,
+    "lng": -75.682708,
+    "months": [
+     9
+    ],
+    "name": "Crack Willow in Ottawa",
+    "note": null,
+    "species": "Crack Willow"
+   }
+  },
+  "9b10ae23-bba4-4af8-a9ae-95b93aba9209": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lisbon/lis_037",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.720742,
+    "lng": -9.140976,
+    "months": [
+     10
+    ],
+    "name": "Dragon Tree in Lisbon",
+    "note": "cfcc14d487ddae2e",
+    "species": "Dragon Tree"
+   }
+  },
+  "9c8d024b-96ba-4a22-abea-504a5d5e4a34": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kumamoto/kmm_001",
+   "values": {
+    "age": "Approx 400 years",
+    "girth_cm": null,
+    "lat": 32.805072,
+    "lng": 130.705168,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo near Ueki",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
+  "9e9c5f14-9e15-4617-905b-61d19e0ee349": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kisantu/kis_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -5.138817,
+    "lng": 15.074028,
+    "months": [
+     7
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "manaccan/mnc_002",
+   "values": {
+    "age": "200 to 400",
+    "girth_cm": null,
+    "lat": 50.083083,
+    "lng": -5.127264,
+    "months": [
+     11
+    ],
+    "name": "Common Fig",
+    "note": "05532a12afebd81a",
+    "species": "Common Fig"
+   }
+  },
+  "a29ed9d7-1555-4579-ad0a-759824034cf3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cassano-dadda/cda_001",
+   "values": {
+    "age": "400",
+    "girth_cm": null,
+    "lat": 45.525696,
+    "lng": 9.524027,
+    "months": [
+     11
+    ],
+    "name": "Black Mulberry near Milan",
+    "note": null,
+    "species": "Black Mulberry"
+   }
+  },
+  "a2c6c73e-e6b4-4f5f-9c99-da16d8c74875": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kamakura/kmk_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 35.312558,
+    "lng": 139.533767,
+    "months": [
+     5
+    ],
+    "name": "The Tabunoki of the Goryo Shrine at Sakanoshita",
+    "note": null,
+    "species": null
+   }
+  },
+  "a3ea97ce-6e19-436c-99be-618dc3c48771": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "san-diego/sdg_015",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 32.731063,
+    "lng": -117.158928,
+    "months": [
+     9
+    ],
+    "name": "A tree in San Diego",
+    "note": null,
+    "species": null
+   }
+  },
+  "a48cae8c-f582-4ca2-b055-05c4020fca0c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "estavayer-le-lac/esl_001",
+   "values": {
+    "age": "480 years",
+    "girth_cm": null,
+    "lat": 46.85062,
+    "lng": 6.846272,
+    "months": [
+     9
+    ],
+    "name": "Large-leaved Lime near La Tène",
+    "note": "e413e989f76c570e",
+    "species": "Large-leaved Lime"
+   }
+  },
+  "a51429ec-837e-4506-bd3b-c369efa44428": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "yakushima/yak_003",
+   "values": {
+    "age": "2600 years",
+    "girth_cm": 650,
+    "lat": 30.305692,
+    "lng": 130.568297,
+    "months": [
+     4
+    ],
+    "name": "Japanese Cedar near Yakushima",
+    "note": "2174753e14f46821",
+    "species": "Japanese Cedar"
+   }
+  },
+  "a57aae3b-b4f6-4cb6-ba60-eb4c2c5deb6c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "siliqua/slq_001",
+   "values": {
+    "age": "1000 years",
+    "girth_cm": 1000,
+    "lat": 39.254757,
+    "lng": 8.760549,
+    "months": [
+     8
+    ],
+    "name": "Olive",
+    "note": "2fb844511c17db48",
+    "species": "Olive"
+   }
+  },
+  "a64c6a5a-db8d-4168-b1e0-43f3b8caf6a2": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "washington-dc/wdc_043",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 39.199462,
+    "lng": -77.317271,
+    "months": [
+     11
+    ],
+    "name": "White Oak near Washington DC",
+    "note": null,
+    "species": "White Oak"
+   }
+  },
+  "a6d28625-b0fb-469f-8653-84ff735dad85": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-tene/prf_003",
+   "values": {
+    "age": null,
+    "girth_cm": 250,
+    "lat": 47.006844,
+    "lng": 7.008968,
+    "months": [
+     11
+    ],
+    "name": "Métaséquoia in La Tène",
+    "note": null,
+    "species": "Métaséquoia"
+   }
+  },
+  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bowthorpe/bow_001",
+   "values": {
+    "age": "1000-1300",
+    "girth_cm": 1330,
+    "lat": 52.727308,
+    "lng": -0.424423,
+    "months": [
+     9
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "a79615a3-47bc-4c00-a0bf-8bad7b370bfb": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "chatenay-malabry/cma_003",
+   "values": {
+    "age": "135 years estimated",
+    "girth_cm": null,
+    "lat": 48.770493,
+    "lng": 2.270087,
+    "months": [
+     10
+    ],
+    "name": "Tulip Tree in Chatenay-Malabry",
+    "note": null,
+    "species": "Tulip Tree"
+   }
+  },
+  "a9f9eb8d-f3c2-4146-94a2-afe4fe32917c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bialowieza/bwz_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.705708,
+    "lng": 23.823572,
+    "months": [
+     10
+    ],
+    "name": "A tree near Przybudki",
+    "note": null,
+    "species": null
+   }
+  },
+  "aac60386-7889-4a79-831d-3b506278d45b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "adelaide/ads_002",
+   "values": {
+    "age": "300-500 years",
+    "girth_cm": 1040,
+    "lat": -34.912493,
+    "lng": 138.682988,
+    "months": [
+     11
+    ],
+    "name": "River Red Gum",
+    "note": "6873a4a7e30bad4a",
+    "species": "River Red Gum"
+   }
+  },
+  "aba8f604-0c2b-4ae7-adab-a5e40bc28f57": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "melbourne/mel_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.830533,
+    "lng": 144.977047,
+    "months": [
+     11
+    ],
+    "name": "Mandela'S Coral Tree in Melbourne",
+    "note": "6ea69ee6e29f63f5",
+    "species": "Mandela'S Coral Tree (Erythrina afra)"
+   }
+  },
+  "abe80a15-cbfe-42c9-9b7c-93736d2539e3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.79863,
+    "lng": 8.851388,
+    "months": [
+     11
+    ],
+    "name": "European Beech in Varese",
+    "note": "47354e3c12150472",
+    "species": "European Beech"
+   }
+  },
+  "ad8664d1-e182-4244-9fa2-a6f3ab7cca1e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "fulltofta/flt_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.881037,
+    "lng": 13.613572,
+    "months": [
+     11
+    ],
+    "name": "A tree near Torna Hällestad",
+    "note": null,
+    "species": null
+   }
+  },
+  "ade84360-ee78-453e-b6f1-36db50f6bc90": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kandy/kdy_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 7.295533,
+    "lng": 80.630875,
+    "months": [
+     11
+    ],
+    "name": "A tree in Kandy",
+    "note": null,
+    "species": null
+   }
+  },
+  "ae132f45-019f-4e63-9723-98dd6e815807": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "chattahoochee-national-forest/gnp_001",
+   "values": {
+    "age": "300-500 years old",
+    "girth_cm": 550,
+    "lat": 34.828475,
+    "lng": -84.565422,
+    "months": [
+     8
+    ],
+    "name": "The Gennet Poplar (Tulip Tree)",
+    "note": "89a7c77237c0ce83",
+    "species": "Tulip Tree"
+   }
+  },
+  "af63c929-b2a5-443b-a829-bc13a86ada8e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_051",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.847283,
+    "lng": 12.412278,
+    "months": [
+     11
+    ],
+    "name": "A tree near Copenhagen",
+    "note": null,
+    "species": null
+   }
+  },
+  "b03e2273-a3db-4f93-8887-cb08af847978": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "coeur-dalene/coe_001",
+   "values": {
+    "age": null,
+    "girth_cm": 432,
+    "lat": 47.675021,
+    "lng": -116.790909,
+    "months": [
+     11
+    ],
+    "name": "American Chestnut",
+    "note": null,
+    "species": "American Chestnut"
+   }
+  },
+  "b0e1710a-8883-4f30-8d9e-a080d25e8d21": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cat-tien-national-park/ctn_001",
+   "values": {
+    "age": "400",
+    "girth_cm": null,
+    "lat": 11.439722,
+    "lng": 107.417268,
+    "months": [
+     11
+    ],
+    "name": "The Thunder Lizard - Cat Tien National Park, Vietnam",
+    "note": "5c17ce7d123f0db3",
+    "species": "Thunder Lizard"
+   }
+  },
+  "b11a2e87-fbcc-400b-b029-966b64e2e894": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "verona/ver_012",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.443847,
+    "lng": 10.997122,
+    "months": [
+     11
+    ],
+    "name": "The Cedar of Piazza Bra",
+    "note": null,
+    "species": null
+   }
+  },
+  "b19c636e-ecb0-4db0-8d3e-5487d853e570": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bentivoglio/bnt_001",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 52.373101,
+    "lng": 4.8922,
+    "months": [
+     11,
+     11,
+     11,
+     11
+    ],
+    "name": "Silver Fir in Amsterdam",
+    "note": "29bc09fb3dbb71a0",
+    "species": "Silver Fir"
+   }
+  },
+  "b19ea802-78de-410b-9b8d-2367eb9b8e59": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "chatenay-malabry/cma_002",
+   "values": {
+    "age": "275",
+    "girth_cm": null,
+    "lat": 48.771032,
+    "lng": 2.269595,
+    "months": [
+     10
+    ],
+    "name": "Cedar of Lebanon in Chatenay-Malabry",
+    "note": "881af05d3f59cbb6",
+    "species": "Cedar of Lebanon"
+   }
+  },
+  "b1cbd78e-14ec-4393-91a7-20141b439bd9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "oslo/osl_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 59.918872,
+    "lng": 10.756288,
+    "months": [
+     11
+    ],
+    "name": "Weeping willow hybrid in Oslo",
+    "note": "fb463335385621ca",
+    "species": "Weeping willow hybrid"
+   }
+  },
+  "b236b30f-6f5b-4a10-8cd2-11a7524b5403": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_053",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.846837,
+    "lng": 12.424117,
+    "months": [
+     4
+    ],
+    "name": "A tree in Copenhagen",
+    "note": null,
+    "species": null
+   }
+  },
+  "b25a6096-d8f0-4528-a3fb-fa6f6c61fd61": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "geetbets/gtb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.91423,
+    "lng": 5.121844,
+    "months": [
+     11
+    ],
+    "name": "Sweet Chestnut near Westerlo",
+    "note": null,
+    "species": "Sweet Chestnut"
+   }
+  },
+  "b27e5e37-779c-4373-872e-6da86d1c3024": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "manaccan/mnc_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.08439,
+    "lng": -5.110608,
+    "months": [
+     11
+    ],
+    "name": "Monterey Cypress",
+    "note": "25cf546cd91a9b9c",
+    "species": "Monterey Cypress"
+   }
+  },
+  "b2b14047-08e5-447f-a435-3a4f137809b0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "elleholm/elh_001",
+   "values": {
+    "age": "300",
+    "girth_cm": 785,
+    "lat": 56.160014,
+    "lng": 14.741562,
+    "months": [
+     5
+    ],
+    "name": "Elleholmseken (The Oak of Elleholm)",
+    "note": "ada905b6481683f0",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "b3855abd-4792-4f15-a8cd-6e9a1e79c8c7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ripley/rpl_002",
+   "values": {
+    "age": "150-250",
+    "girth_cm": null,
+    "lat": 54.042151,
+    "lng": -1.56967,
+    "months": [
+     11
+    ],
+    "name": "The Sweeping Horse Chestnut of Ripley Park",
+    "note": null,
+    "species": "Horse Chestnut"
+   }
+  },
+  "b3d97fd9-33cf-40bc-a557-1c8dccbfec24": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "new-forest/nwf_001",
+   "values": {
+    "age": "500-600 years old",
+    "girth_cm": 740,
+    "lat": 50.857383,
+    "lng": -1.62493,
+    "months": [
+     11
+    ],
+    "name": "The Knightwood Oak - A tree near Mottisfont",
+    "note": "ae543223a94ffbef",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "b40ceb87-e4e0-4441-8c93-32d663a7cc50": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "girona/gir_008",
+   "values": {
+    "age": null,
+    "girth_cm": 350,
+    "lat": 41.979597,
+    "lng": 2.823331,
+    "months": [
+     11
+    ],
+    "name": "London Plane near Girona",
+    "note": "f6e92f167623a40d",
+    "species": "London Plane"
+   }
+  },
+  "b41e05ce-7f7e-4aeb-a19e-e1c252662378": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "meares-island/mrs_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 49.158082,
+    "lng": -125.870595,
+    "months": [
+     11
+    ],
+    "name": "Big tree trail at Cathedral Grove",
+    "note": "37b3501f3ce85fcf",
+    "species": null
+   }
+  },
+  "b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "cambridge/cam_011",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.171955,
+    "lng": 0.113728,
+    "months": [
+     11
+    ],
+    "name": "The Great Oriental Plane of Emmanuel College",
+    "note": null,
+    "species": "Oriental Plane"
+   }
+  },
+  "b451d1e8-4b8b-4bb0-9680-01874b41c26b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "buenos-aires/bai_005",
+   "values": {
+    "age": "250/300",
+    "girth_cm": 1200,
+    "lat": -34.595581,
+    "lng": -58.376512,
+    "months": [
+     11
+    ],
+    "name": "Ficus macrophylla in Buenos Aires",
+    "note": "555a7199a6c316fd",
+    "species": "Ficus macrophylla (Villa di)"
+   }
+  },
+  "b465300f-f064-4c38-9fb9-d3fe2e44e2b9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "raesfeld/rsf_001",
+   "values": {
+    "age": "1000",
+    "girth_cm": 1245,
+    "lat": 51.745545,
+    "lng": 6.862275,
+    "months": [
+     10
+    ],
+    "name": "Pedunculate Oak near Winterswijk",
+    "note": "f69982120dcbca1b",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "b57c3977-d5d3-4a97-a199-76433a04d573": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "peterborough/pbo_001",
+   "values": {
+    "age": "150",
+    "girth_cm": 589,
+    "lat": 52.551195,
+    "lng": -0.281537,
+    "months": [
+     8
+    ],
+    "name": "Giant Sequoia near Bowthorpe",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
+  "b59c4873-fd0a-4a92-a0d0-08074938e8f5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dublin/dub_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 53.37235,
+    "lng": -6.270737,
+    "months": [
+     5
+    ],
+    "name": "The Glasnevin Hybrid Strawberry Tree",
+    "note": null,
+    "species": null
+   }
+  },
+  "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lincoln-nebraska/lne_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.705242,
+    "lng": -96.689238,
+    "months": [
+     7
+    ],
+    "name": "American Elm",
+    "note": null,
+    "species": "American Elm"
+   }
+  },
+  "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "adelaide/ads_003",
+   "values": {
+    "age": "200+",
+    "girth_cm": 800,
+    "lat": -34.963817,
+    "lng": 138.58839,
+    "months": [
+     11
+    ],
+    "name": "River Red Gum near Adelaide",
+    "note": null,
+    "species": "River Red Gum"
+   }
+  },
+  "b894c217-92b1-4bdd-9353-6e36ef8f210f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "yakushima/yak_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 30.255955,
+    "lng": 130.432603,
+    "months": [
+     4
+    ],
+    "name": "Indian Banyan near Yakushima",
+    "note": null,
+    "species": "Indian Banyan"
+   }
+  },
+  "b92312a8-2d7f-43f8-90ee-5a1d2021bf87": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "gwytherin/gwy_001",
+   "values": {
+    "age": "2,000+ years",
+    "girth_cm": null,
+    "lat": 53.138442,
+    "lng": -3.68123,
+    "months": [
+     11
+    ],
+    "name": "Gwytherin yew trees",
+    "note": "c1fccc9a5f42bea8",
+    "species": "European Yew"
+   }
+  },
+  "ba5e165e-4669-4825-b637-62b75c608652": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "savernake-forest/svk_001",
+   "values": {
+    "age": "1100",
+    "girth_cm": 1118,
+    "lat": 51.390635,
+    "lng": -1.694866,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "bc20d71a-11ea-4180-ad6f-78ec11b24d6b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_050",
+   "values": {
+    "age": "450 years +",
+    "girth_cm": null,
+    "lat": 51.600917,
+    "lng": -0.072792,
+    "months": [
+     11
+    ],
+    "name": "Sessile Oak near London",
+    "note": "7489c586863076a3",
+    "species": "Sessile Oak"
+   }
+  },
+  "bcee6d6b-18ff-46d5-ad1d-d93c603a4d75": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tarragona/tgn_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.136963,
+    "lng": 1.362758,
+    "months": [
+     11
+    ],
+    "name": "A tree in Tarragona",
+    "note": null,
+    "species": null
+   }
+  },
+  "bd23a801-fe07-44a3-9822-9812b6a5e9ff": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lodsworth/ldw_001",
+   "values": {
+    "age": null,
+    "girth_cm": 1100,
+    "lat": 50.995842,
+    "lng": -0.700366,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak in Stedham",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "bd71c73b-e90b-4f73-80b5-881761c55479": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bristol/bri_025",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.493133,
+    "lng": -2.543053,
+    "months": [
+     10
+    ],
+    "name": "Oak in Bristol",
+    "note": null,
+    "species": "Oak"
+   }
+  },
+  "bddb92b5-0efd-43eb-b661-c7592a388e25": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "hervey-bay/hbq_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -25.296877,
+    "lng": 152.904127,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "be5a23fb-6bae-44ee-9726-aa1cf1d76cc5": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-salle/lsa_001",
+   "values": {
+    "age": "<500 years old",
+    "girth_cm": 400,
+    "lat": 45.751158,
+    "lng": 7.109561,
+    "months": [
+     8
+    ],
+    "name": "European Larch (larix decidua) in Challancin, Col de Bard / Court de Bard, La Salle (AO).",
+    "note": "d45fab25c304fc36",
+    "species": "European Larch"
+   }
+  },
+  "bee85803-fdec-48c4-84bb-e5b061af1994": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "york/yor_007",
+   "values": {
+    "age": "150-190 years",
+    "girth_cm": null,
+    "lat": 53.96317,
+    "lng": -1.081668,
+    "months": [
+     11
+    ],
+    "name": "The Minster Beech",
+    "note": "3bebdb8299ae0140",
+    "species": "European Beech"
+   }
+  },
+  "bee9e113-6234-4bac-b308-d14ef4e3fa45": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mumbai/mum_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 19.03665,
+    "lng": 72.838897,
+    "months": [
+     9
+    ],
+    "name": "A tree I found",
+    "note": "c0ae4710441f4e27",
+    "species": null
+   }
+  },
+  "bf30b7a2-fe72-4e2f-beeb-7757e1e9174b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-tene/prf_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.004847,
+    "lng": 7.009933,
+    "months": [
+     11
+    ],
+    "name": "A tree in La Tène",
+    "note": "597c9c286e0f7bde",
+    "species": null
+   }
+  },
+  "bf8d0df1-b2d1-4e04-90e8-a2b7fb8fe61f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lisbon/lis_038",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.722678,
+    "lng": -9.139639,
+    "months": [
+     10
+    ],
+    "name": "The Weeping Fig of Campo Santana",
+    "note": null,
+    "species": null
+   }
+  },
+  "c006895e-2256-4094-bca9-6d940476cd21": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "palma-de-mallorca/plm_006",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 39.568008,
+    "lng": 2.644487,
+    "months": [
+     10
+    ],
+    "name": "The Lagunària de la Llotja",
+    "note": null,
+    "species": null
+   }
+  },
+  "c1046494-aeff-40b3-81da-d0f3fc7ac3e4": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "chiang-mai/cnx_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 18.793137,
+    "lng": 98.966295,
+    "months": [
+     10
+    ],
+    "name": "Yang Na of the City Pillar, Wat Chedi Luang",
+    "note": null,
+    "species": null
+   }
+  },
+  "c3bc464b-c6e2-4ef3-8e24-471e4e4e92c1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "hethersett/hth_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.587762,
+    "lng": 1.15615,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "c428c962-fcbf-4bb1-b6c9-47a9e267f2e0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "alstonville/aln_001",
+   "values": {
+    "age": "500-1000 years",
+    "girth_cm": 1500,
+    "lat": -28.903746,
+    "lng": 153.410835,
+    "months": [
+     11
+    ],
+    "name": "Moreton Bay Fig",
+    "note": null,
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "c476f81b-3871-4273-9e0a-f4f21ae2b5e1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "doveridge/dvr_001",
+   "values": {
+    "age": "1400",
+    "girth_cm": null,
+    "lat": 52.90422,
+    "lng": -1.831522,
+    "months": [
+     10
+    ],
+    "name": "The Old Yew Tree, St Cuthberts",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
+  "c4a19bef-1b0d-4c9e-970d-325bd64cf821": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "livorno/lio_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.536656,
+    "lng": 10.31531,
+    "months": [
+     11
+    ],
+    "name": "A tree near Pisa",
+    "note": null,
+    "species": null
+   }
+  },
+  "c4a7a901-5433-4336-8cd7-e4317741aa2e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "quito/uio_001",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": -0.195357,
+    "lng": -78.48501,
+    "months": [
+     11
+    ],
+    "name": "Monterey Pine",
+    "note": null,
+    "species": "Monterey Pine"
+   }
+  },
+  "c4b5f1b1-ce96-469b-805d-cf75390b7917": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "valley-forge/vfg_001",
+   "values": {
+    "age": "260-285",
+    "girth_cm": 650,
+    "lat": 40.110225,
+    "lng": -75.457703,
+    "months": [
+     8
+    ],
+    "name": "American Sycamore at Pawling Farm in Valley Forge National Park",
+    "note": "9987521fc224defe",
+    "species": "American Sycamore"
+   }
+  },
+  "c4c911de-781d-4234-998d-c5c657a9c223": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kantharpura/knt_001",
+   "values": {
+    "age": "400-700 Years",
+    "girth_cm": null,
+    "lat": 23.301303,
+    "lng": 72.837555,
+    "months": [
+     9
+    ],
+    "name": "Indian Banyan",
+    "note": "939f1e0d97bd605f",
+    "species": "Indian Banyan"
+   }
+  },
+  "c50bb407-3ade-4813-b8d8-9c3a9256b713": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tsagarada/tsg_001",
+   "values": {
+    "age": "1000",
+    "girth_cm": 1500,
+    "lat": 39.386745,
+    "lng": 23.174592,
+    "months": [
+     11
+    ],
+    "name": "Oriental Plane in Tsagarada, Greece",
+    "note": "a104d90b8adcf177",
+    "species": "Oriental Plane"
+   }
+  },
+  "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_055",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.479317,
+    "lng": -0.006989,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo in London",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
+  "c60f88d1-bc14-496a-aba8-7b90d7286907": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_050",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.828608,
+    "lng": 12.496763,
+    "months": [
+     12
+    ],
+    "name": "Oak near Copenhagen",
+    "note": "f5a9a855dfe8f3c0",
+    "species": "Oak"
+   }
+  },
+  "c7dca666-5183-4987-b585-0f10639b5cb3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "la-tene/prf_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.0056,
+    "lng": 7.009269,
+    "months": [
+     11
+    ],
+    "name": "Large-leaved Lime in La Tène",
+    "note": null,
+    "species": "Large-leaved Lime"
+   }
+  },
+  "ca3121a2-a7d7-4193-91d8-1aa8d9838b9f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "amsterdam/ams_041",
+   "values": {
+    "age": "96 years",
+    "girth_cm": null,
+    "lat": 52.369233,
+    "lng": 4.935617,
+    "months": [
+     11
+    ],
+    "name": "Canadian Poplar in Amsterdam",
+    "note": "32ff153b3a034f47",
+    "species": "Canadian Poplar"
+   }
+  },
+  "ca6ba683-9ff8-4de1-adf3-d8f2055e898d": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "willistown/wtn_004",
+   "values": {
+    "age": "150+",
+    "girth_cm": 400,
+    "lat": 39.988453,
+    "lng": -75.481146,
+    "months": [
+     11
+    ],
+    "name": "Northern Pin Oak at Willistown Friends - Quaker Meetinghouse",
+    "note": "27470184fd642876",
+    "species": "Northern Pin Oak"
+   }
+  },
+  "cc4293ff-8120-4c19-a667-25947845b4ff": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bingley/bgy_002",
+   "values": {
+    "age": "100-150",
+    "girth_cm": null,
+    "lat": 53.845671,
+    "lng": -1.867429,
+    "months": [
+     11
+    ],
+    "name": "Forked European Beech near St Ives, Bingley",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
+  "ce8ed8fd-2125-4c9a-ae9a-9cc6b2ad0995": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "heidelberg/hei_010",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 49.393725,
+    "lng": 8.764405,
+    "months": [
+     11
+    ],
+    "name": "Oak in Heidelberg",
+    "note": null,
+    "species": "Oak"
+   }
+  },
+  "cf563122-313c-4d9c-9098-bf01cbb35a5a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kyoto/kyo_020",
+   "values": {
+    "age": "90 years",
+    "girth_cm": null,
+    "lat": 35.025763,
+    "lng": 135.780884,
+    "months": [
+     11
+    ],
+    "name": "Kyoto University‘s “Kusunoki” - Camphor Tree",
+    "note": "5f913a305823ec72",
+    "species": "Camphor Tree"
+   }
+  },
+  "cfd86b34-8abd-47e1-b301-a3501dfa4a31": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "london/lon_052",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.563569,
+    "lng": -0.172129,
+    "months": [
+     11
+    ],
+    "name": "European Beech in London",
+    "note": "da2e6fdffe0254d9",
+    "species": "European Beech"
+   }
+  },
+  "d291140e-1665-4036-a4cb-e826d8ff6328": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "saulkrasti/slk_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 57.23373,
+    "lng": 24.39278,
+    "months": [
+     8
+    ],
+    "name": "A tree near Sēja",
+    "note": null,
+    "species": null
+   }
+  },
+  "d2b837b4-3747-420b-82ca-eb1fe69bd65c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.963432,
+    "lng": -72.190931,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "d406dd32-8c5f-442a-8a0a-1b718b18040b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "copenhagen/cop_055",
+   "values": {
+    "age": "150",
+    "girth_cm": 400,
+    "lat": 55.8419,
+    "lng": 12.415553,
+    "months": [
+     11
+    ],
+    "name": "Lime in Copenhagen",
+    "note": null,
+    "species": "Lime"
+   }
+  },
+  "d419093c-142b-4fb7-9a9d-962863c404a1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "divonne-les-bains/dvn_001",
+   "values": {
+    "age": "About 400 years old",
+    "girth_cm": 625,
+    "lat": 46.354609,
+    "lng": 6.121061,
+    "months": [
+     11
+    ],
+    "name": "Giant Chestnut near Geneva",
+    "note": "887416afcb7e18d5",
+    "species": "Giant Chestnut"
+   }
+  },
+  "d4f02aa3-8e55-4f95-833a-ee47c9394ba0": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "san-diego/sdg_014",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 32.850553,
+    "lng": -117.273278,
+    "months": [
+     9
+    ],
+    "name": "A tree near San Diego",
+    "note": null,
+    "species": null
+   }
+  },
+  "d6e19c81-357b-4bb8-a5a1-c3c3af4931f8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "delhi/dlh_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 28.597963,
+    "lng": 77.244362,
+    "months": [
+     11
+    ],
+    "name": "Bodhi Tree",
+    "note": "6cb34f1ef739b86a",
+    "species": "Bodhi Tree"
+   }
+  },
+  "d73478fa-e39a-4757-8a48-45ec7674aa24": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "warlingham/wrl_001",
+   "values": {
+    "age": "2400",
+    "girth_cm": 600,
+    "lat": 51.313517,
+    "lng": -0.056072,
+    "months": [
+     11
+    ],
+    "name": "European Yew near Tandridge",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
+  "d8edd734-1e64-45cb-afe4-47a85a4d804a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "colchester/cls_001",
+   "values": {
+    "age": "300",
+    "girth_cm": 600,
+    "lat": 51.879513,
+    "lng": 0.949017,
+    "months": [
+     8
+    ],
+    "name": "Pedunculate Oak near Mistley",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "d97cc4c1-c95a-4ff8-b540-a3c20a542182": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "weeaproinah/wee_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -38.643984,
+    "lng": 143.500791,
+    "months": [
+     11
+    ],
+    "name": "Nothofagus cunninghamii",
+    "note": "17a6873ef41aed96",
+    "species": "Nothofagus cunninghamii"
+   }
+  },
+  "d9c08351-03d1-4b51-a6ec-972f08d308e8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "paris/par_034",
+   "values": {
+    "age": "186",
+    "girth_cm": 450,
+    "lat": 48.822873,
+    "lng": 2.336264,
+    "months": [
+     10
+    ],
+    "name": "London Plane in Paris",
+    "note": "e6c9006ece307fb5",
+    "species": "London Plane"
+   }
+  },
+  "da72a5be-2e9a-402c-a662-4a7aeb496549": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "stanton-upon-hine-heath/sth_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.804737,
+    "lng": -2.608166,
+    "months": [
+     11
+    ],
+    "name": "A tree near Overton-on-Dee",
+    "note": "d1b6700708314d75",
+    "species": null
+   }
+  },
+  "dac0493f-948b-4aec-a3fb-10fd3bd90692": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "philadelphia/phl_023",
+   "values": {
+    "age": "73",
+    "girth_cm": null,
+    "lat": 40.086659,
+    "lng": -75.221781,
+    "months": [
+     11
+    ],
+    "name": "Sawtooth Oak in Philadelphia",
+    "note": null,
+    "species": "Sawtooth Oak"
+   }
+  },
+  "dadb2ea4-792f-460d-b66d-d46f064f0a8a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "los-angeles/lax_033",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 34.138686,
+    "lng": -118.159819,
+    "months": [
+     11
+    ],
+    "name": "Moreton Bay Fig in Los Angeles",
+    "note": null,
+    "species": "Moreton Bay Fig"
+   }
+  },
+  "dbd699ab-cf16-49cf-a847-8159da83dbac": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "alum-creek/acw_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.238488,
+    "lng": -82.960482,
+    "months": [
+     2
+    ],
+    "name": "Eastern Cottonwood",
+    "note": "61d8405320661fcd",
+    "species": "Eastern Cottonwood"
+   }
+  },
+  "dd9b94e4-2439-4129-9b72-3c8c1796dc1b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "fontainebleau/fon_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 48.401297,
+    "lng": 2.697383,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
+  "de314993-8df5-496c-897d-b262d6f0d3cd": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castlemaine/cmn_001",
+   "values": {
+    "age": "163 years old",
+    "girth_cm": null,
+    "lat": -37.050244,
+    "lng": 144.217087,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak",
+    "note": "f40c57c3e0cb3bae",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "de83aef2-d85e-4d38-b4ef-73e6365d2557": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "darwin/drw_001",
+   "values": {
+    "age": "145+",
+    "girth_cm": 940,
+    "lat": -12.46028,
+    "lng": 130.841325,
+    "months": [
+     11
+    ],
+    "name": "Boab",
+    "note": "80c0e819f223701b",
+    "species": "Boab"
+   }
+  },
+  "decf2f9f-db6f-4555-8c46-b940b0550979": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "providence/pvd_001",
+   "values": {
+    "age": "240 years old",
+    "girth_cm": 450,
+    "lat": 41.785516,
+    "lng": -71.416362,
+    "months": [
+     9
+    ],
+    "name": "Betsey Williams Sycamore",
+    "note": "e2a1a90b14df0fbf",
+    "species": "American Sycamore"
+   }
+  },
+  "df10cd8a-f0f4-4911-a37f-b5b4e85b7425": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tilaran/tlr_002",
+   "values": {
+    "age": "300-400 years old",
+    "girth_cm": 1500,
+    "lat": 10.52263,
+    "lng": -84.966295,
+    "months": [
+     12
+    ],
+    "name": "Kapok",
+    "note": "b4e2167b497f3d40",
+    "species": "Kapok"
+   }
+  },
+  "e0402f44-1b12-431a-9901-7974f79ccb2f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "gilgandra/gil_001",
+   "values": {
+    "age": "130",
+    "girth_cm": 300,
+    "lat": -31.710561,
+    "lng": 148.669758,
+    "months": [
+     11
+    ],
+    "name": "Grape",
+    "note": "a6715ad99510bca5",
+    "species": "Grape"
+   }
+  },
+  "e1144bea-fd53-4cc6-a71f-d523c763f64f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "fertoujlak/fuj_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.693445,
+    "lng": 16.842378,
+    "months": [
+     9
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "e229a150-5543-4042-992c-6f98125afa85": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "zapotitlan-salinas/zps_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 18.330181,
+    "lng": -97.457254,
+    "months": [
+     12
+    ],
+    "name": "Ponytail Palm / Elephant's Foot",
+    "note": null,
+    "species": "Ponytail Palm / Elephant's Foot"
+   }
+  },
+  "e2a41777-04a8-4864-aad1-99a9a84bb622": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "tokyo/tok_023",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 35.607927,
+    "lng": 139.660714,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo at Kuhombutsu Temple 九品仏浄真寺",
+    "note": "3047aecd040b1732",
+    "species": "Ginkgo"
+   }
+  },
+  "e4c07e02-2e9d-4391-8581-47e61bab1fc6": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bingley/bgy_001",
+   "values": {
+    "age": "180-250",
+    "girth_cm": null,
+    "lat": 53.847145,
+    "lng": -1.868196,
+    "months": [
+     11
+    ],
+    "name": "European Beech in St Ives Estate, Bingley",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
+  "e4cabea6-fb02-470f-b13c-7851eb3553bc": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "francistown/frt_001",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": -21.079946,
+    "lng": 27.46217,
+    "months": [
+     11
+    ],
+    "name": "Senegalia Galpinii",
+    "note": null,
+    "species": "Senegalia Galpinii"
+   }
+  },
+  "e4cfea4f-5e7b-4793-a06a-3e1a631f76bf": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "brussels/bru_036",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.811132,
+    "lng": 4.377591,
+    "months": [
+     11
+    ],
+    "name": "The Great Beech of the Solbosch Woods",
+    "note": null,
+    "species": null
+   }
+  },
+  "e4e4d964-c61c-484f-9994-cfd5fe96d5e6": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mumbai/mum_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 19.000933,
+    "lng": 72.843338,
+    "months": [
+     9
+    ],
+    "name": "Rain Tree",
+    "note": "414fc918dcd584b6",
+    "species": "Rain Tree"
+   }
+  },
+  "e53755b2-3f8d-4db4-84e8-fc0ffb918481": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "washington-dc/wdc_044",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.911385,
+    "lng": -76.956032,
+    "months": [
+     11
+    ],
+    "name": "A tree in Washington DC",
+    "note": null,
+    "species": null
+   }
+  },
+  "e604000d-20cf-4082-885d-3e34c988c961": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "arezzo/arz_001",
+   "values": {
+    "age": "400 anni",
+    "girth_cm": null,
+    "lat": 43.496594,
+    "lng": 11.862199,
+    "months": [
+     11
+    ],
+    "name": "Bella di Ceciliano - Roverella",
+    "note": "2e9cc4c9bb6b58a6",
+    "species": "Roverella"
+   }
+  },
+  "e65d75dd-6d74-40dc-8840-a803969430e2": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "geelong/glg_001",
+   "values": {
+    "age": "167 years",
+    "girth_cm": null,
+    "lat": -38.150447,
+    "lng": 144.37877,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo",
+    "note": "60771576702feb37",
+    "species": "Ginkgo"
+   }
+  },
+  "e6963b72-7820-4989-bd78-f36b52607eba": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "savannah/sav_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 32.019808,
+    "lng": -80.846205,
+    "months": [
+     4
+    ],
+    "name": "Fort Screven Bakery Oak",
+    "note": null,
+    "species": "Southern Live Oak"
+   }
+  },
+  "e6cdb912-6896-4dbb-b9c2-47113b0aa590": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "goll-woods/gol_001",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": 41.550821,
+    "lng": -84.35938,
+    "months": [
+     11
+    ],
+    "name": "Chinkapin Oak",
+    "note": null,
+    "species": "Chinkapin Oak"
+   }
+  },
+  "e731e63c-5e9a-4490-ba4c-b47f30aa22e3": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lytham/lyt_001",
+   "values": {
+    "age": "About 300-400yrs",
+    "girth_cm": 700,
+    "lat": 53.743942,
+    "lng": -2.974033,
+    "months": [
+     7
+    ],
+    "name": "Sweet Chestnut",
+    "note": null,
+    "species": "Sweet Chestnut"
+   }
+  },
+  "e88184b7-ffe2-4a39-ae1e-657eda36d746": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dorking/dkg_001",
+   "values": {
+    "age": "500",
+    "girth_cm": 700,
+    "lat": 51.237406,
+    "lng": -0.304265,
+    "months": [
+     11
+    ],
+    "name": "'Walking' Sweet Chestnut stand (Betchworth Park Golf Club)",
+    "note": "ef915e4d41048c74",
+    "species": "Sweet Chestnut"
+   }
+  },
+  "ecbeb1a2-03b5-4ec4-b19c-4772926d63eb": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "varese/var_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.81545,
+    "lng": 8.822658,
+    "months": [
+     11
+    ],
+    "name": "A tree near Como",
+    "note": null,
+    "species": null
+   }
+  },
+  "ed0a19ed-93e1-42e9-8a50-fcaa0420bda1": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "wantisden/wnt_001",
+   "values": {
+    "age": "400-800 years old",
+    "girth_cm": null,
+    "lat": 52.104397,
+    "lng": 1.44383,
+    "months": [
+     7
+    ],
+    "name": "Pedunculate Oak",
+    "note": "96eb3195f9374249",
+    "species": "Pedunculate Oak"
+   }
+  },
+  "ed5bd210-4a52-4fe2-90a8-f121559ef711": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "humboldt-redwoods-state-park/hum_001",
+   "values": {
+    "age": null,
+    "girth_cm": 1615,
+    "lat": 40.349667,
+    "lng": -123.991667,
+    "months": [
+     8
+    ],
+    "name": "Giant Tree",
+    "note": "f8f6b48bd5427894",
+    "species": "Coast Redwood"
+   }
+  },
+  "ed90210d-8ed3-4c85-8af7-f75f6f34ff15": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "freiburg/frb_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.954303,
+    "lng": 7.806728,
+    "months": [
+     10
+    ],
+    "name": "European Beech in Freiburg",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
+  "edc354c1-8f72-43fc-99b8-3b1921a03b2e": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "york/yor_008",
+   "values": {
+    "age": null,
+    "girth_cm": 325,
+    "lat": 53.96312,
+    "lng": -1.081726,
+    "months": [
+     11
+    ],
+    "name": "Minster London Plane",
+    "note": "216c311e3642a95b",
+    "species": "London Plane"
+   }
+  },
+  "f01add8b-dd50-44f7-aafa-ca85190b2fff": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "athens/ath_013",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.974206,
+    "lng": 23.738141,
+    "months": [
+     11
+    ],
+    "name": "Ombu in Athens",
+    "note": null,
+    "species": "Ombu"
+   }
+  },
+  "f0ac690d-989a-4400-a70a-cee219b24988": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bristol/bri_026",
+   "values": {
+    "age": "130 years",
+    "girth_cm": null,
+    "lat": 51.473055,
+    "lng": -2.628347,
+    "months": [
+     11
+    ],
+    "name": "Copper Beech in Bristol",
+    "note": "b5bf4955555253fd",
+    "species": "Copper Beech"
+   }
+  },
+  "f1118a64-24a1-4de4-95b9-8641a4ddbe43": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bengaluru/ben_002",
+   "values": {
+    "age": "60",
+    "girth_cm": 500,
+    "lat": 13.000756,
+    "lng": 77.624145,
+    "months": [
+     12
+    ],
+    "name": "Raintree in Bengaluru",
+    "note": null,
+    "species": "Raintree (Samanea sp.)"
+   }
+  },
+  "f1faa5f9-5750-4863-8920-2ce31bf5d01a": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "torna-hallestad/thl_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.686,
+    "lng": 13.395772,
+    "months": [
+     6
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "f22530ff-c15b-4e83-8afe-2320d295db24": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bagnolo-san-vito/bsv_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.085319,
+    "lng": 10.87412,
+    "months": [
+     5
+    ],
+    "name": "Weeping Willow",
+    "note": null,
+    "species": "Weeping Willow"
+   }
+  },
+  "f249d2ac-4e34-4bdf-9919-626a212de102": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "lumbini/lmb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 27.469225,
+    "lng": 83.275795,
+    "months": [
+     5
+    ],
+    "name": "Bodhi Tree at Buddha’s Birthplace",
+    "note": "0d745b0a48adaa25",
+    "species": "Bodhi Tree"
+   }
+  },
+  "f2fc1760-9eaf-40e7-84c3-c0b294e94b16": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.963341,
+    "lng": -72.191141,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo",
+    "note": null,
+    "species": null
+   }
+  },
+  "f36e78e1-93f1-4ca3-a6b4-85ddb9fe1830": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bingley/bgy_003",
+   "values": {
+    "age": "150-200",
+    "girth_cm": null,
+    "lat": 53.845876,
+    "lng": -1.864596,
+    "months": [
+     11
+    ],
+    "name": "Atlas Cedar in St Ives, Bingley",
+    "note": null,
+    "species": "Atlas Cedar"
+   }
+  },
+  "f3f121f2-3ffa-4cc5-8a06-d06dff70f739": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "otsu/ots_001",
+   "values": {
+    "age": "400 Years",
+    "girth_cm": 390,
+    "lat": 35.110028,
+    "lng": 135.92122,
+    "months": [
+     10
+    ],
+    "name": "Japanese Black Pine at Ukimi-dō (Mangetsu-ji), Lake Biwa",
+    "note": "67bcabe9038a90ef",
+    "species": "Japanese Black Pine"
+   }
+  },
+  "f466425f-5733-43bf-ad8b-9a44fe96682b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "livorno/lio_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.5368,
+    "lng": 10.315283,
+    "months": [
+     11
+    ],
+    "name": "A tree near Pisa",
+    "note": null,
+    "species": null
+   }
+  },
+  "f7766292-5fa0-4270-967c-f350519f351c": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ancient-bristlecone-pine-forest/abp_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.381175,
+    "lng": -118.172128,
+    "months": [
+     8
+    ],
+    "name": "Bristlecone pine near Ancient Bristlecone Pine Forest",
+    "note": null,
+    "species": "Bristlecone pine"
+   }
+  },
+  "f7d1128b-0fa1-443a-84eb-6d78c0625404": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "castle-howard/cah_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.120422,
+    "lng": -0.912067,
+    "months": [
+     11
+    ],
+    "name": "Pedunculate Oak near York",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "f871f444-7053-4566-bc71-c225c095152f": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "bristol/bri_024",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.489942,
+    "lng": -2.554872,
+    "months": [
+     11
+    ],
+    "name": "Oak in Bristol",
+    "note": null,
+    "species": "Oak"
+   }
+  },
+  "f8c010fc-a646-477e-b1f8-dc71c5562eec": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "kanker/knk_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 20.313535,
+    "lng": 81.364525,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "f8d4d7f9-5ca6-429d-8016-d34ff35182f8": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "madeira/mdr_012",
+   "values": {
+    "age": "Planted 1837",
+    "girth_cm": null,
+    "lat": 32.653209,
+    "lng": -16.871949,
+    "months": [
+     11
+    ],
+    "name": "Stone Pine in Madeira",
+    "note": "48b74aa9ceb60d58",
+    "species": "Stone Pine"
+   }
+  },
+  "f91bd966-db25-4276-91ce-9fb1c5806347": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "big-bear-lake/bbl_001",
+   "values": {
+    "age": "440+",
+    "girth_cm": 1100,
+    "lat": 34.227022,
+    "lng": -117.07366,
+    "months": [
+     6
+    ],
+    "name": "The Champion Lodgepole Pine",
+    "note": "25505143cc6f485a",
+    "species": "Lodgepole Pine"
+   }
+  },
+  "f92556cd-ab68-420f-bf34-71771748a469": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "ripley/rpl_001",
+   "values": {
+    "age": "150-250",
+    "girth_cm": null,
+    "lat": 54.044134,
+    "lng": -1.570724,
+    "months": [
+     11
+    ],
+    "name": "The Broad Oak of Ripley Park",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
+  "f973faab-f5c6-4c6e-a229-cafab41e9cdb": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "east-hampton/ehp_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.963691,
+    "lng": -72.191879,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "f976cbc6-e809-4da0-98ac-5367e26dc9be": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mirano/mir_001",
+   "values": {
+    "age": "155",
+    "girth_cm": 378,
+    "lat": 45.495467,
+    "lng": 12.111558,
+    "months": [
+     10
+    ],
+    "name": "Magnolia di Villa Belvedere",
+    "note": null,
+    "species": "Southern Magnolia"
+   }
+  },
+  "fa0eca37-16b1-434f-b012-6bfe32a4ed4b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "oxford/oxf_008",
+   "values": {
+    "age": "Planted 1801",
+    "girth_cm": null,
+    "lat": 51.752712,
+    "lng": -1.246577,
+    "months": [
+     11
+    ],
+    "name": "Plane in Oxford",
+    "note": null,
+    "species": "Plane"
+   }
+  },
+  "fb383f1e-0383-4579-9603-21cca3aedd94": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "mexico-city/mex_011",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 19.419413,
+    "lng": -99.18087,
+    "months": [
+     11
+    ],
+    "name": "Ahuehuete del Jardin de San Fernando",
+    "note": null,
+    "species": null
+   }
+  },
+  "fbdff0d4-6a3b-4bdc-9e85-3a5af160d7df": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "willistown/wtn_001",
+   "values": {
+    "age": null,
+    "girth_cm": 650,
+    "lat": 40.014084,
+    "lng": -75.475519,
+    "months": [
+     11
+    ],
+    "name": "American Sycamore near Media",
+    "note": "a7385ab184b1d811",
+    "species": "American Sycamore"
+   }
+  },
+  "fd353c48-ea8b-4530-aeef-6b57609b37c7": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "madrid/mad_019",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.41082,
+    "lng": -3.686903,
+    "months": [
+     11
+    ],
+    "name": "Eucalyptus in Madrid",
+    "note": "9fe468df01596127",
+    "species": "Eucalyptus"
+   }
+  },
+  "fda250f8-3d69-4814-98fe-d2aa828e3ac9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dunkeld/dnk_010",
+   "values": {
+    "age": "400",
+    "girth_cm": 660,
+    "lat": 56.441881,
+    "lng": -3.395724,
+    "months": [
+     11
+    ],
+    "name": "The King of the Forest",
+    "note": "f4b93ef859f9fa49",
+    "species": "Scots Pine"
+   }
+  },
+  "fe8fc7e4-9e16-48b5-96c0-e8c2af7a020b": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "toronto/tro_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.667049,
+    "lng": -79.297226,
+    "months": [
+     10
+    ],
+    "name": "Dawn Redwood in Toronto",
+    "note": null,
+    "species": "Dawn Redwood"
+   }
+  },
+  "ff8f7eac-05bb-4474-a1bf-b44629a370cd": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "yungaburra/ybr_001",
+   "values": {
+    "age": "500",
+    "girth_cm": null,
+    "lat": -17.286372,
+    "lng": 145.573988,
+    "months": [
+     7
+    ],
+    "name": "Curtain Fig",
+    "note": null,
+    "species": "Cunningham's Fig / White Fig"
+   }
+  },
+  "ffa15eb0-3701-46b0-9f53-84281b66b9c9": {
+   "seen_at": "2026-11-30T09:56:21",
+   "tree": "dunkeld/dnk_009",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 56.423235,
+    "lng": -3.43347,
+    "months": [
+     10
+    ],
+    "name": "Sitka Spruce in Dunkeld",
+    "note": null,
+    "species": "Sitka Spruce"
+   }
+  }
+ }
+}

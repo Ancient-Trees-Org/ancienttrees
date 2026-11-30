@@ -4420,3 +4420,19 @@ lines), in Airbnb's pulse and wave, our ground's equivalent of `#EBEBEB` and the
 on dark. The content fades in (0.2 s) where the placeholder stood. A row whose answer
 comes back short of its minimum folds away; a row that has already loaded once in a
 session never shows the placeholder again. Both phones in the same change.
+
+
+## Editing what you contributed after you sent it (2026-11-25 and 11-30, looked up)
+
+Hidde, after feedback 1488 (the Tortworth chestnut listed under Westonbirt, "no way to edit it"), then on 11-30: one "Edit tree" instead of a line per field under the dots.
+
+| Product | Where it opens | The screen | Live at once or reviewed |
+|---|---|---|---|
+| iNaturalist | a pencil top right on your own observation | one Edit Observation screen: Evidence (photos with a + tile, location, date), Identification, Other data with notes; delete at the foot | at once (help.inaturalist.org 151000197239, screenshots read 11-30) |
+| Polarsteps | "Edit step" at the foot of a step, or the dots top right | one screen: location (pencil on the map), date, photos (drag to order), text; "Delete step" at the foot | at once (support.polarsteps.com, Create your trip) |
+| AllTrails | the dots beside the title, "Edit activity" (iOS) or "Edit" (Android) | one screen of fields | at once for your own activity; trail facts only through "Suggest edit", reviewed (support.alltrails.com 360049045311, 360018930672) |
+| Strava | a Quick Edit sheet after upload, "Advanced Edit" for the full screen | title, description, tags, photos, privacy; "Done" saves | at once (support.strava.com 30536414943757) |
+| komoot | the creator edits a Highlight's name and details "at any time" and deletes their own photos; the location cannot be edited, only "Suggest an edit" | | the creator's at once, a suggestion reviewed (support.komoot.com 10364710659994) |
+| Google Maps | "Suggest an edit", one form with every field of a place | | Pending, Accepted, Not accepted; no recall (support.google.com/maps 7055486) |
+
+What they share: one entry ("Edit ..."), one screen with every field, Save or Done to close it, delete at the foot of that screen. What is only yours is live at once; facts other people rely on go through a review. Proposal of 11-30: drafts/design-2026-11-30-edit-tree/ (claude.ai/artifact/BaF7zJN57mHrmxySewDmBg); undecided by Hidde as of this date.

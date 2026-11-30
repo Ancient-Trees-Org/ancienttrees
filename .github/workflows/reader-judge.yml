@@ -185,17 +185,20 @@ jobs:
           # Readers' notes that doubt one of our trees open a check for the
           # judge (scripts/note_checks.py, Hidde 2026-11-29).
           python3 scripts/note_checks.py --scan || true
+          # A reader who changed a tree they added after it went live: the
+          # edit waits for the judge (scripts/reader_edits.py, Hidde 2026-11-30).
+          python3 scripts/reader_edits.py --scan || true
           # A reader's GPS fix moves an approximate pin of ours (move_pin,
           # 2026-10-05) in the same minutes, not at the next knock (Hidde,
           # 2026-11-17: "pin move by reader ook toevoegen aan de reader judge").
           # Arithmetic, no agent: committed here so it lands even when nothing
           # else waits.
           python3 scripts/sightings_publish.py --pins || true
-          if ! git diff --quiet -- data/cities data/note-checks.json || [ -n "$(git status --porcelain -- data/note-checks.json)" ]; then
+          if ! git diff --quiet -- data/cities data/note-checks.json data/reader-edits-seen.json || [ -n "$(git status --porcelain -- data/note-checks.json data/reader-edits-seen.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/cities data/note-checks.json
-            git commit -q -m "reader judge: pins moved to readers' GPS fixes, doubting notes opened"
+            git add data/cities data/note-checks.json data/reader-edits-seen.json
+            git commit -q -m "reader judge: pins moved to readers' GPS fixes, doubting notes and readers' edits opened"
             git pull -q --rebase --autostash origin main && git push -q || true
           fi
 
@@ -240,8 +243,9 @@ jobs:
           feedback=$(python3 scripts/feedback.py --count 2>/dev/null || echo 0)
           unjudged=$(python3 scripts/judgement.py --count 2>/dev/null || echo 0)
           notes=$(python3 scripts/note_checks.py --count 2>/dev/null || echo 0)
-          echo "leads=$leads queue=$queue reports=$reports feedback=$feedback unjudged=$unjudged notes=$notes"
-          if [ "$leads" != "0" ] || [ "$queue" != "0" ] || [ "$reports" != "0" ] || [ "$feedback" != "0" ] || [ "$unjudged" != "0" ] || [ "$notes" != "0" ]; then
+          edits=$(python3 scripts/reader_edits.py --count 2>/dev/null || echo 0)
+          echo "leads=$leads queue=$queue reports=$reports feedback=$feedback unjudged=$unjudged notes=$notes edits=$edits"
+          if [ "$leads" != "0" ] || [ "$queue" != "0" ] || [ "$reports" != "0" ] || [ "$feedback" != "0" ] || [ "$unjudged" != "0" ] || [ "$notes" != "0" ] || [ "$edits" != "0" ]; then
             # Never stopped for minutes (Hidde, 2026-11-17: "ik heb liever niet
             # dat die stopt"); scripts/judge_budget.py counts them for the digest.
             echo "go=yes" >> "$GITHUB_OUTPUT"
@@ -263,8 +267,9 @@ jobs:
           prompt: |
             Read BRIEF_READER_JUDGE.md in the repository root and do what it
             says, for every reader's tree and photograph waiting for a verdict,
-            every open report on one of our trees and every open note check
-            (python3 scripts/note_checks.py --open).
+            every open report on one of our trees, every open note check
+            (python3 scripts/note_checks.py --open) and every edit a reader
+            made to their own live tree (python3 scripts/reader_edits.py --scan).
             The intake already ran: the photographs are in out/sightings/.
 
             Shell style: one command per Bash call. No heredocs, no pipes into
