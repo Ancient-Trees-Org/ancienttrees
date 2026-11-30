@@ -1363,18 +1363,8 @@
    ]
   },
   "p_7b2115b8e39fa3b6538f86e3": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "920ac8bc-3e37-4657-a7fd-2dcc94111a96",
-     "tree_id": "bri_013",
-     "tree_name": "The Parish Yew, Leigh Woods",
-     "city": "Bristol",
-     "city_slug": "bristol",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "1b2096fe-4e2d-41f0-9517-b288ef04b372",
@@ -1400,6 +1390,11 @@
      "sighting_id": "f6be5d35-0554-45c6-96c4-34f7af316709",
      "tree_id": "bri_015",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "920ac8bc-3e37-4657-a7fd-2dcc94111a96",
+     "tree_id": "bri_013",
+     "mailed": "2026-11-30"
     }
    ]
   },
