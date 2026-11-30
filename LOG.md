@@ -11,6 +11,14 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: one report, the Vilnius cork trees stay
+
+Product: no change. No readers' photographs or trees were waiting (sightings inbox 0, no unjudged tips, no feedback without a verdict, no open note checks, backlog empty). The 37 `lead` rows in _sightings.json are our own account's (`mine`) or Nara trees retired earlier for lack of a source, so they are not reader work.
+
+Report 1000170 (Vilnius, vln_010, the Amur cork trees and Crimean linden in Bernardinai Garden) said: "This tree is gone." It is a single report with no photograph, and a search found no news or council notice of a felling. The page names three trees, so "gone" may mean one of them. Two earlier photographs sent for this tree (2026-11-19) were taken 1.9 km away. Under the brief's rule for no evidence either way, the tree stays and the report is closed `holds`. The reader typed their own words, so no standard mail went out.
+
+For Hidde: drafts/reply-reader-1000170-2026-11-30.md asks the reader which tree is gone and for a photograph of the spot.
+
 ## 2026-11-30 retry window (night run)
 
 Product: four Boston trees now carry a best_time (bos_019 dawn redwood autumn colour, bos_016 cedar cones, bos_046 beech colour, bos_022 red oak colour), from the species' striking phenology. 20 other Boston gaps (pins with no evidence, seasons below "striking") recorded as dead ends for 90 days. Nothing else: no claims standing, READY leads 0, awaiting-writer files are stale or duplicates of live ids, reader backlog empty, reader words none. Own research stays paused, so no new trees.
