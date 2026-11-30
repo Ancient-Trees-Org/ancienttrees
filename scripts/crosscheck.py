@@ -76,7 +76,11 @@ def coding_keys(src, struct):
     under its own name, which is why the bare `case a, b, c` form counts too.
     """
     start = src.index("struct %s" % struct)
-    head = src.index("enum CodingKeys", start)
+    # The struct's own enum sits one level in (4 spaces). A struct nested inside
+    # it carries its own at 8, and finding that one first read the wrong list
+    # and flagged every field as web-only (2026-11-30, OwnSighting in Tree).
+    head = src.find("\n    enum CodingKeys", start)
+    head = head + 1 if head != -1 else src.index("enum CodingKeys", start)
     end = src.index("}", head)
     out = set()
     for line in src[head:end].splitlines():
