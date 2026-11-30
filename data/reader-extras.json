@@ -869,6 +869,26 @@
    },
    "tree": "katikati/kti_001"
   },
+  "4142348c-ea47-46d2-9852-4b0142794ea7": {
+   "extras": {
+    "1": {
+     "date": "2026-11-30",
+     "file": "nyc_074-the-willow-oak-of-steinway-street-4142348c-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-11-30",
+     "file": "nyc_074-the-willow-oak-of-steinway-street-4142348c-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-11-30",
+     "file": "nyc_074-the-willow-oak-of-steinway-street-4142348c-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "new-york/nyc_074"
+  },
   "417749a0-3387-4bd0-853a-ce00cd4dad90": {
    "extras": {
     "1": {
