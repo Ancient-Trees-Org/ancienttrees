@@ -4285,10 +4285,18 @@
         "bne_019",
         "bne_020",
         "bne_021",
-        "bne_022"
+        "bne_022",
+        "bne_023"
       ],
       "since": "2026-11-19",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-11-30",
+          "trees": [
+            "bne_023"
+          ]
+        }
+      ]
     },
     "inistioge": {
       "trees": [
