@@ -241,7 +241,9 @@ export const PEOPLE_JS = `
         step('list');
         el('people-h').textContent = el('people-h').getAttribute('data-' + m);
         var search = m === 'search';
-        el('people-search').hidden = !search;
+        // THE FIELD ON YOUR TWO LISTS TOO (Hidde, 2026-11-30; People.swift
+        // `searchable`): it searches everybody, the list back when emptied.
+        el('people-search').hidden = false;
         el('people-share').hidden = !search;
         el('people-q').value = '';
         paint([]);
@@ -259,7 +261,7 @@ export const PEOPLE_JS = `
     var e = el('people-empty');
     var typed = el('people-q').value.trim();
     if (!text && mode === 'search' && !typed) { e.hidden = true; return; }
-    e.textContent = text || e.getAttribute('data-' + (mode === 'search' ? 'none' : mode));
+    e.textContent = text || e.getAttribute('data-' + (mode === 'search' || typed ? 'none' : mode));
     e.hidden = false;
   }
 
@@ -269,11 +271,13 @@ export const PEOPLE_JS = `
       : '/rest/v1/follows?select=followee&follower=eq.' + me + '&limit=200';
     rows(path).then(function(r) {
       var ids = r.map(function(x) { return x.follower || x.followee; });
-      if (!ids.length) { empty(); return; }
+      if (!ids.length) { if (!el('people-q').value.trim()) empty(); return; }
       byIds(ids)
         .then(function(ps) {
           var byId = {};
           ps.forEach(function(p) { byId[p.user_id] = p; });
+          // Typed into the field meanwhile: the search answers, not the list.
+          if (el('people-q').value.trim()) return;
           // Somebody who follows you before choosing a name is still there.
           paint(ids.map(function(id) { return byId[id] || { user_id: id, display_name: '' }; }));
         });
@@ -286,7 +290,11 @@ export const PEOPLE_JS = `
     var q = this.value.trim();
     paintSuggestions();
     timer = setTimeout(function() {
-      if (q.length < 2) { paint([]); empty(); return; }
+      if (q.length < 2) {
+        // On a list, an empty field brings the list back.
+        if (mode !== 'search' && !q) { paint([]); el('people-empty').hidden = true; list(mode); return; }
+        paint([]); empty(); return;
+      }
       door('search_people', { q: q, n: 25 },
            '/rest/v1/profiles?select=user_id,display_name,avatar_url&display_name=ilike.*'
            + encodeURIComponent(q) + '*&limit=25')
