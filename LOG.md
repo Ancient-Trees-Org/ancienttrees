@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night window, fourth attempt, nothing shipped
+
+Nothing changed in the product. No claims standing, 0 READY leads, own research paused. `passcheck.py --pending` lists only stale files, duplicates of live trees under other ids, and id collisions with live trees (Bristol, Cardiff, Cyprus, Croatia, Troodos). The one real file is Taiwan, with 1 tree against a floor of 4 for a new city, outside the focus countries. `reader_words.py` has 0 notes waiting. Merging any of the collision files as they stand would overwrite live trees, so I left them alone.
+
 ## 2026-11-30 night window, third attempt (about 18:25 UTC), nothing shipped
 
 Nothing changed in the product. Same state as the attempt before: no claims, 0 READY leads, own research paused. I ran every depth lane and each came back empty: `reader_words.py` (0 notes; 4 mail sentences wait for the sender's yes), `enrich.py --next` (nothing anywhere), `recognise.py --stuck` (nothing).
