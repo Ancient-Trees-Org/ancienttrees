@@ -145,7 +145,7 @@ export const WORTHIT_JS = `
   // that SQL is pasted the table answers 404 and the reports are read out of
   // submissions the old way, below. A moved pin is a row there too, but not
   // an answer to "Something's wrong", so it is left out here.
-  var NOT_A_CHIP = { 'pin moved': 1, 'collected far': 1, 'merged': 1, 'correction': 1 };
+  var NOT_A_CHIP = { 'pin moved': 1, 'collected far': 1, 'merged': 1, 'correction': 1, 'suggested edit': 1 };
   function loadReports(tree, s) {
     return fetch('${SUPABASE_URL}/rest/v1/tree_reports?select=reason,detail&order=created_at.desc'
                  + '&tree_id=eq.' + encodeURIComponent(tree),

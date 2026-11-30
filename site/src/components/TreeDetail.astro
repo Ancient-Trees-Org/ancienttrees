@@ -41,6 +41,8 @@ import WorthIt from "./WorthIt.astro";
 import SaveHeart from "./SaveHeart.astro";
 import ShareButton from "./ShareButton.astro";
 import Sheet from "./Sheet.astro";
+import EditTreeSheet from "./EditTreeSheet.astro";
+import { readerSeen } from "../lib/reader-edits";
 import { latinHtml } from "../lib/latin";
 import { imgSrcset, photoDims } from "../lib/images";
 import { locationIsApproximate } from "../lib/tree-copy";
@@ -94,6 +96,8 @@ interface Props {
 }
 const p = Astro.props as Props;
 const U = ui(p.lang);
+// Edit tree for its owner, Suggest an edit for everybody else (EditTreeSheet.astro).
+const etSeen = readerSeen(p.tree.id);
 const tree = p.tree;
 const loc = tree.location;
 const notesHere = builtNotes(tree.id);
@@ -219,6 +223,14 @@ const leadSeason = seasonal ? seasonOfMonth(photo?.taken_month, loc.latitude!, c
           <div class="td-tools">
             <ShareButton url={p.canonical} title={p.name} label={U.share} copied={U.shareCopied} />
             <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="flag" lang={p.lang} />
+            {etSeen && (
+              <div class="et-owner" hidden>
+                <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
+                <div class="et-menu" role="menu" hidden>
+                  <button type="button" role="menuitem" class="et-menu-edit" data-sid={etSeen.sid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button>
+                </div>
+              </div>
+            )}
           </div>
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <button type="button" class="td-inset-hit" aria-label={U.showOnMap}></button>
@@ -245,6 +257,14 @@ const leadSeason = seasonal ? seasonOfMonth(photo?.taken_month, loc.latitude!, c
           <div class="td-tools">
             <ShareButton url={p.canonical} title={p.name} label={U.share} copied={U.shareCopied} />
             <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="flag" lang={p.lang} />
+            {etSeen && (
+              <div class="et-owner" hidden>
+                <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
+                <div class="et-menu" role="menu" hidden>
+                  <button type="button" role="menuitem" class="et-menu-edit" data-sid={etSeen.sid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button>
+                </div>
+              </div>
+            )}
           </div>
           <div class="td-hero-ask">
             <div class="td-hero-ask-t"><b>{U.noPhotoYet}</b><span>{U.noPhotoAsk}</span></div>
@@ -283,6 +303,16 @@ const leadSeason = seasonal ? seasonOfMonth(photo?.taken_month, loc.latitude!, c
           <span class="tree-place-dot" aria-hidden="true">·</span>
           <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="vote" lang={p.lang} />
         </div>
+        {/* PENDING (SPEC.md): yours while your own row differs from what we
+            last took in; your suggestion while the judge has not closed it.
+            Hidden until the account answers (edit-tree-js.ts). */}
+        <div class="et-pending et-pending-own" hidden><b>{U.etPendingOwn}</b><span>{U.etPendingOwnSub}</span></div>
+        <div class="et-pending et-pending-suggest" hidden><b>{U.etPendingSuggest}</b><span>{U.etPendingSuggestSub}</span></div>
+        <div hidden data-et-tree data-tree={tree.id} data-name={p.name} data-city={p.cityName}
+          data-species={p.species || ""} data-age={(tree as any).age_estimate || ""}
+          data-girth={(tree as any).girth_cm || ""} data-lat={loc.latitude} data-lng={loc.longitude}
+          data-place={loc.address || ""} data-sid={etSeen?.sid || ""}
+          data-seen={etSeen ? JSON.stringify(etSeen.seen) : ""}></div>
         <div class="tree-block">
           <div class="tb-cols">
             <div class="tb-col tb-age"><span>{p.ageLabel}</span><b>{p.ageValue}</b></div>
@@ -625,6 +655,8 @@ const leadSeason = seasonal ? seasonOfMonth(photo?.taken_month, loc.latitude!, c
       <button type="button" class="sheet-b sheet-b--secondary" value="google">{U.googleMaps}</button>
     </div>
   </Sheet>
+
+  <EditTreeSheet lang={p.lang} />
 
   {isApprox && (
     <dialog class="pin-dlg" aria-label={U.pinTitle}

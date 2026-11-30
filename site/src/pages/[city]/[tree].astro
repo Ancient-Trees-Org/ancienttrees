@@ -15,6 +15,7 @@ import { ageToken, metaForTree, girthLabel } from "../../lib/tree-copy";
 import { firstAgeClause } from "../../lib/age-short";
 import { SHARE_JS } from "../../lib/share-js";
 import { WORTHIT_JS } from "../../lib/worthit-js";
+import { EDIT_TREE_JS } from "../../lib/edit-tree-js";
 import { DOWNSIZE_JS } from "../../lib/image-downsize-js";
 import { ADD_PHOTO_JS } from "../../lib/add-photo-js";
 import { TREE_NOTES_JS } from "../../lib/tree-notes-js";
@@ -267,7 +268,7 @@ const hreflangBlock = hb ? "\n" + hb : "";
 const headExtra = mapHead() + ogImage + hreflangBlock + "\n" + ldScript(graph);
 // VISITED_SYNC_JS came back with the seal (2026-10-10): the collect sheet.
 const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longitude!, id: tree.id, around: await pinsAround(loc.latitude!, loc.longitude!, tree.id) }) + WORTHIT_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + SHARE_JS
-  + DOWNSIZE_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS;
+  + DOWNSIZE_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS + EDIT_TREE_JS;
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra}>
   <TreeDetail

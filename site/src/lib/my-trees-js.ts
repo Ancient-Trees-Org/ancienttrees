@@ -45,6 +45,17 @@
 // A linked row whose tree we no longer map keeps a card of its own, because
 // the alternative is a photograph that silently disappears.
 import { SUPABASE_URL, SUPABASE_KEY } from "./site-config";
+import { icon } from "./icons";
+import { ui } from "./i18n";
+
+// EDIT TREE on your own card (Hidde, 2026-11-30; EditTreeSheet.astro): the
+// same ⋯ with one line as the app's tree page, opening the one edit form.
+const U = ui("en");
+const ET_MORE = '<div class="et-owner mine-more">'
+  + `<button type="button" class="et-more" aria-haspopup="menu" aria-expanded="false" aria-label="${U.etMore}" title="${U.etMore}">${icon("dots-three", "bold")}</button>`
+  + '<div class="et-menu" role="menu" hidden>'
+  + `<button type="button" role="menuitem" class="et-menu-edit" data-sid="{sid}">${icon("pencil-simple", "bold")}${U.etEdit}</button>`
+  + '</div></div>';
 
 export const MY_TREES_JS = `
 
@@ -81,6 +92,7 @@ export const MY_TREES_JS = `
     return sp || 'A tree you photographed';
   }
 
+  var ET_MORE = ${JSON.stringify(ET_MORE)};
   function card(row) {
     var meta = [row.species, when(row.taken_at)].filter(Boolean).join(' \\u00b7 ');
     // Yours until it makes the map, and nothing said in between (Hidde,
@@ -89,7 +101,8 @@ export const MY_TREES_JS = `
     return '<article class="tree-card tree-card-nonum mine-card" data-id="' + esc(row.id) + '">'
       + '<div class="tree-card-photo mine-photo"' + (row.photo ? '' : ' hidden') + '>'
         + '<img alt="' + esc(titleOf(row)) + '" loading="lazy"></div>'
-      + '<div class="tree-card-top"><h3 class="tree-name">' + esc(titleOf(row)) + '</h3></div>'
+      + '<div class="tree-card-top"><h3 class="tree-name">' + esc(titleOf(row)) + '</h3>'
+        + ET_MORE.replace('{sid}', esc(row.id)) + '</div>'
       + (meta ? '<p class="tree-meta">' + esc(meta) + '</p>' : '')
       + '<p class="mine-state"><span class="mine-dot"></span>' + esc(label) + '</p>'
       + '</article>';

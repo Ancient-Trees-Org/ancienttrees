@@ -4283,3 +4283,94 @@ a.city-box-row { text-decoration: none; }
    as a tree row. After the phone bar's column rows, so it wins there too. */
 .ats-drop .ats-row.ats-person { display: flex; flex-direction: row; align-items: center; gap: 10px; }
 .ats-drop .ats-row .ats-av { display: flex; width: 32px; height: 32px; font-size: 13px; }
+
+/* EDIT TREE AND SUGGEST AN EDIT (EditTreeSheet.astro, 2026-11-30): the one
+   sheet, 600 wide and centred on a computer, the whole screen on a phone, with
+   Cancel and Save in its head as Screens/EditTree.swift draws them. Numbers
+   from the app: headings 20 bold, sections 26 apart, photo tiles 92 with 14
+   corners, the field group one card with hairlines, the map 150 tall. */
+dialog.at-sheet.et-sheet { width: min(600px, calc(100vw - 2rem)); height: min(780px, calc(100dvh - 2rem));
+  max-height: none; padding: 0; text-align: left; overflow: hidden; background: var(--surface); }
+dialog.et-sheet[open] { display: flex; flex-direction: column; }
+dialog.et-sheet .at-sheet-x, dialog.et-sheet .at-sheet-grab { display: none; }
+.et-form { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.et-head { flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  min-height: 52px; padding: 0 12px; background: #fff; border-bottom: 1px solid var(--cream-dark); }
+.et-head button { font: inherit; font-size: 16px; background: none; border: 0; color: var(--moss); min-height: 44px; padding: 0 8px; cursor: pointer; }
+.et-cancel { justify-self: start; }
+.et-save { justify-self: end; font-weight: 700 !important; }
+.et-save:disabled { opacity: 0.45; cursor: default; }
+.et-title { margin: 0; font-size: 17px; font-weight: 700; color: var(--ink); }
+.et-body { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 20px 40px; display: flex; flex-direction: column; gap: 26px; }
+.et-sec[hidden], .et-body [data-own][hidden] { display: none; }
+.et-sec { display: flex; flex-direction: column; gap: 10px; }
+.et-h { margin: 0; font-size: 20px; font-weight: 700; color: var(--ink); }
+.et-strip { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 2px; }
+.et-tile { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 92px;
+  background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.et-tile[hidden] { display: none; }
+.et-tile-box { width: 92px; height: 92px; border-radius: 14px; overflow: hidden; display: flex; align-items: center;
+  justify-content: center; background: #fff; }
+.et-tile-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.et-add .et-tile-box { border: 1.5px solid var(--cream-dark); color: var(--moss); }
+.et-add .et-tile-box svg { width: 26px; height: 26px; }
+.et-tile-cap { font-size: 12px; color: var(--ink-mid); min-height: 1em; }
+.et-map { height: 150px; border-radius: 16px; overflow: hidden; background: #EEF0E8; pointer-events: none; }
+.et-map[hidden] { display: none; }
+.et-place-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.et-place { font-size: 15px; color: var(--ink); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.et-move { display: inline-flex; align-items: center; gap: 6px; flex: none; font: inherit; font-size: 15px; font-weight: 600;
+  color: var(--moss); background: none; border: 0; min-height: 44px; padding: 0; cursor: pointer; }
+.et-move svg { width: 17px; height: 17px; }
+.et-fields { background: #fff; border: 1px solid var(--cream-dark); border-radius: 16px; overflow: hidden; }
+.et-field { display: flex; flex-direction: column; gap: 2px; padding: 11px 15px; margin: 0; }
+.et-field[hidden] { display: none; }
+.et-field + .et-field { border-top: 1px solid var(--cream-dark); }
+.et-field > span { font-size: 13px; color: var(--ink-mid); }
+.et-field input, .et-field textarea { font: inherit; font-size: 16px; color: var(--ink); border: 0; padding: 0; margin: 0;
+  background: none; outline: none; width: 100%; resize: vertical; }
+.et-field input::placeholder, .et-field textarea::placeholder { color: var(--ink-light); }
+.et-hint { margin: 0; padding: 0 2px; font-size: 13px; color: var(--ink-mid); }
+.et-status { margin: 0; font-size: 14px; color: #B22222; }
+.et-status[hidden] { display: none; }
+.et-remove { width: 100%; min-height: 50px; border-radius: 16px; border: 1px solid var(--cream-dark); background: #fff;
+  font: inherit; font-size: 16px; color: #B22222; cursor: pointer; }
+.et-remove[hidden] { display: none; }
+@media (max-width: 600px) {
+  dialog.at-sheet.et-sheet { width: 100vw; height: 100dvh; max-width: none; border-radius: 0; margin: 0; }
+}
+/* The photo sheet: the photograph large, Taken in, Delete photo. */
+dialog.at-sheet.et-photo { text-align: left; }
+@media (min-width: 601px) { dialog.at-sheet.et-photo { width: min(28rem, calc(100vw - 2rem)); } }
+.et-photo-img img { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: 16px; }
+.et-photo-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; margin-top: 12px;
+  border-bottom: 1px solid var(--cream-dark); font-size: 16px; }
+.et-month { font: inherit; font-size: 16px; color: var(--moss); border: 0; background: none; cursor: pointer; }
+.et-photo-del { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 0; border: 0; background: none;
+  text-align: left; font: inherit; font-size: 16px; color: #B22222; cursor: pointer; }
+.et-photo-del[hidden] { display: none; }
+/* The ⋯ beside share and report on the tree page, and on your own cards. */
+.et-owner { position: relative; }
+.et-owner[hidden] { display: none; }
+.et-more svg.ic { width: 21px; height: 21px; color: var(--moss); }
+.et-menu { position: absolute; right: 0; top: 52px; z-index: 30; min-width: 12rem; background: #fff; border-radius: 14px;
+  padding: 6px; box-shadow: 0 8px 28px rgba(26,32,18,0.18); }
+.et-menu[hidden] { display: none; }
+.et-menu button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 10px;
+  border: 0; background: none; border-radius: 10px; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; text-align: left; }
+.et-menu button:hover { background: var(--surface); }
+.et-menu svg { width: 18px; height: 18px; color: var(--moss); }
+.mine-card .tree-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.mine-more .et-more { width: 36px; height: 36px; flex: none; border: 0; border-radius: 50%; background: none; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; }
+.mine-more .et-more:hover { background: var(--surface); }
+.mine-more .et-menu { top: 40px; }
+/* Suggest an edit, the first line of the report menu. */
+.worthit-flag .et-suggest { display: flex; align-items: center; min-height: 40px; padding: 0.3rem 0.65rem; margin-bottom: 0.2rem;
+  border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--moss-light); color: var(--ink);
+  font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: left; }
+/* Pending, the app's yellow status card. */
+.et-pending { display: flex; flex-direction: column; gap: 2px; margin: 0.6rem 0; padding: 12px 14px; border-radius: 14px;
+  background: rgba(217,161,63,0.16); color: var(--ink); font-size: 14px; }
+.et-pending b { font-size: 15px; }
+.et-pending[hidden] { display: none; }

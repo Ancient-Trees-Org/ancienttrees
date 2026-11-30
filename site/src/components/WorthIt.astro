@@ -135,6 +135,10 @@ const thumbs = icon("thumbs-up", "bold", "thumb th-off") + icon("thumbs-up", "fi
   {showReport && (
     <Fragment>
       <div class="worthit-why" hidden>
+        {/* SUGGEST AN EDIT first (Hidde, 2026-11-30: "Oké, bouw dit"; the
+            Google Maps, komoot and AllTrails word). Not a report chip: it
+            opens the edit form (EditTreeSheet.astro, edit-tree-js.ts). */}
+        {isFlag && <button type="button" class="et-suggest">{U.etSuggest}</button>}
         <span class="worthit-q">{U.worthWhatsWrong}</span>
         {/* data-reason stays ENGLISH in every language on purpose: it is the
             value written to the submissions table, where Step 0b reads it and

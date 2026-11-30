@@ -533,7 +533,7 @@ var f = document.getElementById('f'), out = [], i = 0;
 // .seen-btn left the list that day: SeenButton.astro is included by no page.
 // It came back on 2026-10-10 as the tree page's seal, which opens the collect
 // sheet signed in and the sign-in sheet signed out.
-var SEL = ['.save-btn', '.seen-btn', '.worthit-btn', '.ambassador-apply', '.mf[data-f="fav"]', '.mf[data-f="mine"]'];
+var SEL = ['.save-btn', '.seen-btn', '.worthit-btn', '.ambassador-apply', '.mf[data-f="fav"]', '.mf[data-f="mine"]', '.et-suggest'];
 function next() {
   if (i >= pages.length) { document.getElementById('r').textContent = 'RESULT ' + JSON.stringify(out); return; }
   f.src = pages[i++];

@@ -106,5 +106,13 @@ function atTreeMap(o) {
   return { map: map, geo: geo, fromAddress: fromAddress,
            pins: function() { return pins; }, card: function() { return card; } };
 }
+// THE EDIT TREE FORM'S TWO MAPS (edit-tree-js.ts, 2026-11-30): the small one
+// that shows where the pin stands, and Move the pin's, dragged under a fixed
+// pin. Made here, by the one map, and handed out of this page's map closure.
+window.atEditMap = function(box, center, zoom, still) {
+  var t = atTreeMap({ container: box, center: center, zoom: zoom, embedded: true, card: false,
+                      controls: !still, scrollZoom: !still, source: still ? 'et-mini' : 'et-pin' });
+  return t ? t.map : null;
+};
 `;
 }

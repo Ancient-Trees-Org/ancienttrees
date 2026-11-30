@@ -34,6 +34,8 @@ import Sheet from "../components/Sheet.astro";
 import ProfileEditor from "../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../lib/profile-editor-js";
 import { DOWNSIZE_JS } from "../lib/image-downsize-js";
+import { EDIT_TREE_JS } from "../lib/edit-tree-js";
+import EditTreeSheet from "../components/EditTreeSheet.astro";
 import { mapHead } from "../lib/map";
 import { mapPageScript } from "../lib/map-page-script";
 import { SHEET_JS } from "../lib/sheet-js";
@@ -158,6 +160,7 @@ const canonical = `${BASE_URL}/account`;
       the account remembers it (user_metadata.early_adopter_seen), so a second
       device does not show it again. The app's sheet is EarlyAdopterSheet in
       AmbassadorBadge.swift, with the same words. */}
+  <EditTreeSheet lang="en" />
   <Sheet lang="en" class="early-dialog" id="early-dialog" aria-labelledby="early-title">
     <span class="at-sheet-tile at-sheet-tile--gold"><Fragment set:html={icon("sparkle", "bold")} /></span>
     <h3 class="at-sheet-h" id="early-title">You're an early adopter</h3>
@@ -264,7 +267,7 @@ const canonical = `${BASE_URL}/account`;
     <div id="map" class="map"></div>
   </div>
 </div>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + EDIT_TREE_JS + `
 <script>
 // YOUR PHOTO, NAME AND FLAG open Edit profile (components/ProfileEditor.astro),
 // and a save there repaints them here without a reload.

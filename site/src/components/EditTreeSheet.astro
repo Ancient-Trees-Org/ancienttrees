@@ -1,0 +1,120 @@
+---
+// EDIT TREE AND SUGGEST AN EDIT, on the website (Hidde, 2026-11-30: "Ja, bouw
+// het" on drafts/design-2026-11-30-edit-tree/, then "Oké, bouw dit" on Suggest
+// an edit; the contract is SPEC.md there). One form, two uses:
+//
+//   own      a tree you added yourself (a sightings row with no tree_id):
+//            Photos, Where it stands, About the tree, Remove this tree. Save
+//            writes your own row (RLS: own row only), the same row the apps
+//            write, so the next phone sync takes it in (updated_at newer).
+//   suggest  one of our trees: Where it stands and About the tree only,
+//            filled with what the page says now. Send inserts one tree_reports
+//            row, reason "suggested edit", one "field: old -> new" line per
+//            change, which the reader judge reads like a correction.
+//
+// The convention (CONVENTIONS.md "Editing what you contributed after you sent
+// it"): iNaturalist's Edit Observation, Polarsteps' Edit step and Google Maps'
+// Suggest an edit are one screen with Cancel and Save in its head. The iPhone
+// (Screens/EditTree.swift) is the reference for the words and their order.
+//
+// THE ONE SHEET (sheetcheck): the form, the photo sheet and the confirmations
+// are Sheet.astro; Move the pin is the full-screen pin dialog the tree page
+// already has (.pin-dlg), a map dragged under a fixed pin. Nothing is kept in
+// the browser (hard rule 11): what you type lives in the form until Save.
+import Sheet from "./Sheet.astro";
+import { ui } from "../lib/i18n";
+import { icon } from "../lib/icons";
+
+interface Props { lang?: string }
+const { lang = "en" } = Astro.props as Props;
+const U = ui(lang);
+const months = Array.from({ length: 12 }, (_, i) => i + 1);
+---
+<Sheet lang={lang} class="et-sheet" id="et-sheet" aria-labelledby="et-title"
+  data-edit={U.etEdit} data-suggest={U.etSuggest} data-save={U.etSave} data-send={U.etSend}
+  data-yourpin={U.etYourPin} data-thanks={U.etThanks} data-failed={U.etFailed}
+  data-remove-title={U.etRemoveTitle("{n}")}>
+  <form class="et-form" novalidate>
+    <header class="et-head">
+      <button type="button" class="et-cancel">{U.cancel}</button>
+      <h3 class="et-title" id="et-title">{U.etEdit}</h3>
+      <button type="submit" class="et-save">{U.etSave}</button>
+    </header>
+    <div class="et-body">
+      <section class="et-sec" data-own>
+        <h4 class="et-h">{U.etPhotos}</h4>
+        <div class="et-strip">
+          <label class="et-tile et-add">
+            <span class="et-tile-box"><Fragment set:html={icon("plus", "bold")} /></span>
+            <span class="et-tile-cap">{U.etAdd}</span>
+            <input type="file" accept="image/*" class="et-file" hidden />
+          </label>
+        </div>
+      </section>
+      <section class="et-sec">
+        <h4 class="et-h">{U.etWhere}</h4>
+        <div class="et-map" aria-hidden="true"></div>
+        <div class="et-place-row">
+          <span class="et-place">{U.etYourPin}</span>
+          <button type="button" class="et-move"><Fragment set:html={icon("map-pin", "bold")} />{U.etMovePin}</button>
+        </div>
+      </section>
+      <section class="et-sec">
+        <h4 class="et-h">{U.etAbout}</h4>
+        <div class="et-fields">
+          <label class="et-field"><span>{U.etName}</span>
+            <input type="text" class="et-name" maxlength="120" placeholder={U.etNamePh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.etSpecies}</span>
+            <input type="text" class="et-species" maxlength="120" placeholder={U.etSpeciesPh} list="et-species-list" autocomplete="off" /></label>
+          <label class="et-field"><span>{U.etAge}</span>
+            <input type="text" class="et-age" maxlength="60" placeholder={U.etAgePh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.etGirth}</span>
+            <input type="text" class="et-girth" inputmode="decimal" placeholder={U.etGirthPh} autocomplete="off" /></label>
+          <label class="et-field" data-own><span>{U.etNote}</span>
+            <textarea class="et-note" rows="4" maxlength="2000" placeholder={U.etNotePh}></textarea></label>
+        </div>
+        <p class="et-hint" data-own>{U.etNoteHint}</p>
+        <datalist id="et-species-list"></datalist>
+      </section>
+      <p class="et-status" role="status" hidden></p>
+      <button type="button" class="et-remove" data-own>{U.etRemove}</button>
+    </div>
+  </form>
+</Sheet>
+
+<Sheet lang={lang} class="et-photo" id="et-photo" aria-label={U.etPhotos}>
+  <div class="et-photo-img"><img alt="" /></div>
+  <label class="et-photo-row"><span>{U.etTakenIn}</span>
+    <select class="et-month">
+      {months.map((m) => <option value={m}>{m}</option>)}
+    </select>
+  </label>
+  <button type="button" class="et-photo-del">{U.etDeletePhoto}</button>
+</Sheet>
+
+<Sheet lang={lang} class="et-confirm" id="et-confirm" aria-labelledby="et-confirm-h">
+  <h3 class="at-sheet-h" id="et-confirm-h"></h3>
+  <p class="at-sheet-p" id="et-confirm-p" hidden></p>
+  <div class="at-sheet-btns">
+    <button type="button" class="sheet-b sheet-b--red" id="et-confirm-yes"></button>
+    <button type="button" class="sheet-b sheet-b--quiet" id="et-confirm-no"></button>
+  </div>
+</Sheet>
+<template id="et-words"
+  data-discard-title={U.etDiscardTitle} data-discard={U.etDiscard} data-keep-editing={U.etKeepEditing}
+  data-remove-body={U.etRemoveBody} data-remove-yes={U.etRemoveYes} data-keep-it={U.etKeepIt}
+  data-photo-title={U.photoDeleteTitle} data-photo-body={U.etPhotoDeleteBody}
+  data-photo-yes={U.etDeletePhoto} data-cancel={U.cancel}></template>
+
+<dialog class="pin-dlg et-pin" id="et-pin" aria-label={U.etMovePin}>
+  <div class="pin-head">
+    <button type="button" class="pin-cancel et-pin-cancel">{U.cancel}</button>
+    <b>{U.etMovePin}</b>
+  </div>
+  <div class="pin-map et-pin-map"></div>
+  <span class="pin-target" aria-hidden="true"></span>
+  <div class="pin-card">
+    <p class="pin-help">{U.etPinHint}</p>
+    <button type="button" class="pin-send et-pin-done">{U.etPinDone}</button>
+  </div>
+</dialog>
