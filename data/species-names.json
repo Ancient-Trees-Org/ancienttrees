@@ -4809,6 +4809,46 @@
    "latin": "Acer pubipalmatum"
   },
   {
+   "common": "Dracaena",
+   "latin": "Dracaena sp.",
+   "names": {
+    "en": [
+     "Dragon trees"
+    ],
+    "nl": [
+     "Drakenboom"
+    ],
+    "de": [
+     "Drachenbaum",
+     "Drachenbäume"
+    ],
+    "es": [
+     "Dracena",
+     "Drakaina",
+     "Nemampsis",
+     "Pleomele"
+    ],
+    "it": [
+     "Dracena"
+    ],
+    "fr": [
+     "Dracéna"
+    ],
+    "pt": [
+     "Dracena",
+     "Dracena listrada",
+     "Dracena-listrada",
+     "Nativo peregun"
+    ],
+    "ja": [
+     "ドラゴンツリー",
+     "ドラセナ",
+     "ドラセナ属",
+     "リュウケツジュ属"
+    ]
+   }
+  },
+  {
    "common": "Dragon Tree",
    "latin": "Dracaena draco",
    "names": {
