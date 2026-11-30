@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (05:09 UTC): Leigh Woods yew photograph, iOS test race
+
+- **Product:** the Parish Yew in Leigh Woods (Bristol) has its first photograph, from a reader (bri_013). Looked at the pixels: a fluted, hollow yew trunk in daylight with red flaking bark, matching the recorded species. Its pin moved 60 m to the reader's GPS fix and is now confirmed. Preflight 0 problems. Reader mailed.
+- **iOS app failed (scheduled run 46320726974):** `CountryStaysWalk` failed on the same code that passed at 20:20 UTC the evening before, so it is a race. The Country row exists before the saved country fills it in. The test now waits for "Netherlands" before reading the row. Not verified on CI yet, so the next ios.yml run says whether it holds. The second assertion ("the list did not go back to the editor") may be a separate flake if it recurs.
+- **Left open on purpose:** two APP rows in data/code-audit.json. The Android draft-on-the-account row needs a new server table, which is Hidde's yes (hard rule 1). The Android "No tree within fifty kilometres" row sits under the tab bar at peek height; that is a layout change I could not look at, so I did not guess.
+- **Own research is paused and no READY leads exist**, so there were no trees to write or verify. Held no claims. Helper note: `judgement.py --scan` makes no stub once `sightings_publish.py` has taken the sighting out of the queue, so preflight failed until I added the `sight:` stub by hand (out/tmp/stub_bri013.py). Running `--scan` before publishing avoids it.
+
 ## 2026-11-30 reader judge: first photograph of the Mount Auburn zelkova
 
 Product: The Anemone Path Zelkova (boston/bos_018) has its first photograph. A reader sent it from the app: the broad vase-shaped crown in late russet leaf, with the Anemone Path sign standing in front of the trunk. It is now the lead photograph, filed under November. The reader's fix was 5 m from our pin, so the pin moved there and is now confirmed. The "on the page" mail went through sightings_publish.py --send, and the verdict is in judgements.json. The pin read gave an HTTPError again, with no effect.
