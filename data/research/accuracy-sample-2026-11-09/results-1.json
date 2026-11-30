@@ -1,0 +1,141 @@
+[
+{"city_slug":"girona","id":"gir_006","name":"The Strawberry Tree of Can Genoer",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"Listed as Arboc de Can Genoer, AM 2000, condition Normal, in the Generalitat monumental tree list (ca.wikipedia list built from it)."},
+  "species":{"verdict":"ok","evidence":"Arbutus unedo per the register list."},
+  "location":{"verdict":"ok","evidence":"Wikipedia list gives lat 41.89900 lon 2.98791, 'Prop de Can Genoer, a la dreta del cami', Cruilles; exact match."},
+  "age":{"verdict":"n/a","evidence":"No age given; register gives none."},
+  "measurements":{"verdict":"ok","evidence":"Register dimensions 8.5 x 2.38 x 8.2 (height, perimeter, crown); matches 8.5 m and 238 cm."},
+  "access":{"verdict":"ok","evidence":"Register says by the track on the right near Can Genoer; 'free' not explicitly sourced but consistent."}},
+ "story_claims_checked":9,"story_claims_supported":6,
+ "story_problems":[
+  {"claim":"8.5 m / 2.38 m is about as large as the species is known to get","verdict":"unverifiable","evidence_url":"","evidence_note":"No source for species maxima; other Catalan arbocs are around 7.8 m by 4.1 m, so plausible."},
+  {"claim":"unedo read as unum edo, fruit edible but not very good","verdict":"unverifiable","evidence_url":"","evidence_note":"Common etymology, general knowledge, hedged ('usually read')."},
+  {"claim":"'same thing has happened here as at Torrent'","verdict":"unverifiable","evidence_url":"","evidence_note":"Refers to another entry."}],
+ "worst":"none","notes":"Gencat detail page text truncated in fetch; verified via the Wikipedia list which reproduces the register fields."},
+
+{"city_slug":"belfast","id":"bfs_008","name":"Botanic Gardens Oriental Plane",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"Friends of Belfast Botanic Gardens page for Platanus orientalis describes it, tagged no. 88."},
+  "species":{"verdict":"ok","evidence":"fobbg.co.uk page is for Platanus orientalis."},
+  "location":{"verdict":"ok","evidence":"FoBBG gives 54 34.959N, 5 56.078W = 54.58265, -5.93463; exact match."},
+  "age":{"verdict":"ok","evidence":"No age claimed; FoBBG says it is older than the City Hospital tree only."},
+  "measurements":{"verdict":"n/a","evidence":"None given, none published."},
+  "access":{"verdict":"ok","evidence":"Public council park; hours explicitly not checked."}},
+ "story_claims_checked":9,"story_claims_supported":8,
+ "story_problems":[
+  {"claim":"Botanic station is a few minutes away","verdict":"unverifiable","evidence_url":"","evidence_note":"Not checked; plausible."}],
+ "worst":"none","notes":"Entry is candid about single source. Kos seedling tree planted 1960s and 2017 Tree of the Year supported by QUB alumni page/street tree blog."},
+
+{"city_slug":"st-georgen-im-attergau","id":"aut_002","name":"Linde im Gries (the Tausendjahrige Linde)",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"baumkunde.de register lists it as vital, updated 23.10.2024; tourism sites list it as an attraction."},
+  "species":{"verdict":"unverifiable","evidence":"Linde; Tilia platyphyllos not confirmed in sources read."},
+  "location":{"verdict":"ok","evidence":"Atterwiki describes small park on Attergaustrasse near Hotel Goldenes Schiff and Ager bridge. Baumkunde coordinates (47 56.129N, 13 28.957E = 47.9355, 13.4826) are roughly 200 m from the entry's, probably register imprecision; confirmed pin is slightly firm."},
+  "age":{"verdict":"ok","evidence":"Atterwiki: supposedly planted 1114; entry presents it as legend; 700-1000 range hedged."},
+  "measurements":{"verdict":"conflict_not_disclosed","evidence":"Atterwiki: girth about 10 m, height about 16 m, heavily cut back. A tourism page cited in search says about 30 m high. Entry uses 16 m without noting the conflict.","url":"https://attersee-attergau.salzkammergut.at/en/oesterreich-poi/detail/401951/1000-years-old-lime-tree.html"},
+  "access":{"verdict":"ok","evidence":"Tourism page: accessible year-round, viewable from outside."}},
+ "story_claims_checked":9,"story_claims_supported":8,
+ "story_problems":[
+  {"claim":"A dendrology register still listed it as vital in October 2024","verdict":"overstated","evidence_url":"https://www.baumkunde.de/baumregister/1709-1000jaehrige_linde_im_griesin_sankt_georgen_attersee/","evidence_note":"Page says 'zuletzt aktualisiert 23.10.2024' for the register entry, not a dated inspection; minor."},
+  {"claim":"Hedged 'Upper Austria struck it from its register'","verdict":"unverifiable","evidence_url":"https://www.atterwiki.at/index.php?title=Tausendj%C3%A4hrige_Linde","evidence_note":"Atterwiki says Land OOe 'geloescht' it as Naturdenkmal; tourism pages still say protected. Entry follows the wiki."}],
+ "worst":"minor","notes":"1912 patching and 1947 fire supported by atterwiki. Height 16 vs 30 m disagreement between sources."},
+
+{"city_slug":"lucca","id":"luc_013","name":"The Balearic Box of the Orto Botanico",
+ "fields":{
+  "exists_alive":{"verdict":"unverifiable","evidence":"Garden's collection pages list monumental codes 26, 27, 28, 34 but none showed code 36 or a Buxus balearica; garden is known to have held the species since after 1850 (Italian botanical heritage site)."},
+  "species":{"verdict":"unverifiable","evidence":"Buxus balearica is documented in the garden, but the specific monumental entry could not be found."},
+  "location":{"verdict":"ok","evidence":"Orto Botanico di Lucca, Via del Giardino Botanico 14 is correct; tree position inside not checkable."},
+  "age":{"verdict":"unverifiable","evidence":"Planting around 1880 from garden account, not found; entry states it was not re-checked."},
+  "measurements":{"verdict":"unverifiable","evidence":"88 cm girth, 7 m not found online; plausible for the species."},
+  "access":{"verdict":"ok","evidence":"ortobotanicodilucca.it/visita: 6 euro full, 4 reduced, free under 8; daily 10:30-17:00 until 1 Nov then Fri-Sun 11:00-16:00 to 31 Dec; matches."}},
+ "story_claims_checked":8,"story_claims_supported":3,
+ "story_problems":[
+  {"claim":"Italy's monumental register designates it (36/E715/LU/09)","verdict":"unverifiable","evidence_url":"https://ortobotanicodilucca.it/en/collections/page/2/","evidence_note":"Neighbouring codes exist in the garden (26,27,28,34); code 36 not found online."},
+  {"claim":"A short walk from the bald cypresses at the pond","verdict":"unverifiable","evidence_url":"","evidence_note":"No source."},
+  {"claim":"Elsewhere in Italy the species stays a shrub","verdict":"unverifiable","evidence_url":"","evidence_note":"General statement; species is usually listed as shrub or small tree to about 3 m."}],
+ "worst":"minor","notes":"Mostly unverifiable rather than contradicted; the page itself hedges the planting date."},
+
+{"city_slug":"dordrecht","id":"dor_005","name":"The Plane at Sorghvliet",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"LRMB register no. 1680268, status Monumentaal, 'nog altijd vitaal', last observation 2025."},
+  "species":{"verdict":"ok","evidence":"Register: Gewone plataan, Platanus x hispanica (= x acerifolia)."},
+  "location":{"verdict":"ok","evidence":"Register coordinates 51.794872, 4.685549 match exactly; 'bij huis Sorghvliet, Landgoed Dordwijk'."},
+  "age":{"verdict":"conflict_not_disclosed","evidence":"Register plantjaar 1840-1850, but its own text says a photo from 1880 shows it as a thin young tree, which fits a later planting. Entry gives 1840-1850 only.","url":"https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680268&outFields=*&f=json"},
+  "measurements":{"verdict":"ok","evidence":"Register stamomtrek 690 cm, hoogte 24 m."},
+  "access":{"verdict":"ok","evidence":"Register: bezoekbaar ja, private owner; other sources say Dordwijk is private with limited access/guided tours. Entry says check before going."}},
+ "story_claims_checked":8,"story_claims_supported":6,
+ "story_problems":[
+  {"claim":"Planes chosen for fast growth, flaking pale bark visible across grass in any season","verdict":"unverifiable","evidence_url":"","evidence_note":"General horticultural reasoning, not from register."},
+  {"claim":"Placed in a view as a chosen specimen","verdict":"unverifiable","evidence_url":"","evidence_note":"Register says 'beeldbepalende boom in de weide' and solitary planting; consistent."}],
+ "worst":"minor","notes":"Estate founding c.1635, castle farm and mid-19th century English park redesign (Zocher) are in the register text. Register notes two swings hang in the tree, not mentioned."},
+
+{"city_slug":"priekule","id":"pri_001","name":"Sperberiai Oak",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"lt.wikipedia article: state-protected oak in Vingio park, Priekule."},
+  "species":{"verdict":"ok","evidence":"Register says only 'azuolas'; entry flags species as unknown (genus level)."},
+  "location":{"verdict":"ok","evidence":"Wikipedia: on a slope beside main path, about 120 m NE of the entrance gate; matches. Coordinates not independently checked."},
+  "age":{"verdict":"n/a","evidence":"Not documented, stated so."},
+  "measurements":{"verdict":"ok","evidence":"Wikipedia: 32.5 m height, girth 5.03 m at 1.3 m."},
+  "access":{"verdict":"ok","evidence":"Public park."}},
+ "story_claims_checked":9,"story_claims_supported":7,
+ "story_problems":[
+  {"claim":"Four other trees carry the same order, all within a walk","verdict":"unverifiable","evidence_url":"https://ve.lt/naujienos/lietuva/vakaru-lietuva/priekules-seniunijoje-rasti-5-gamtos-paveldo-objektai-1574961","evidence_note":"Press (Aug 2017) reports five objects (fir, two beeches, two oaks); the shared order for all five not confirmed."},
+  {"claim":"Survey in 2017 turned up five objects nobody had on the books","verdict":"ok","evidence_url":"https://ve.lt/naujienos/lietuva/vakaru-lietuva/priekules-seniunijoje-rasti-5-gamtos-paveldo-objektai-1574961","evidence_note":"Article dated 22 Aug 2017 reports five found objects."}],
+ "worst":"none","notes":"Order D1-300 of 16 April 2018 confirmed by Wikipedia. Press article calls the name a proposal; Wikipedia gives it as established."},
+
+{"city_slug":"okinawa","id":"nah_004","name":"The Banyan of Takara Park",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"Okinawa Famous Trees 100, no. 093, certified FY2019, owned by Naha City."},
+  "species":{"verdict":"ok","evidence":"Gajumaru = Ficus microcarpa."},
+  "location":{"verdict":"unverifiable","evidence":"Takara 1-chome, Naha confirmed; coordinates not checked."},
+  "age":{"verdict":"ok","evidence":"Prefecture page: about 150 years; 120-180 is the entry's own band."},
+  "measurements":{"verdict":"ok","evidence":"8.9 m height, 3.9 m girth per prefecture page."},
+  "access":{"verdict":"ok","evidence":"Public park owned by city."}},
+ "story_claims_checked":10,"story_claims_supported":8,
+ "story_problems":[
+  {"claim":"Children climb it","verdict":"overstated","evidence_url":"https://www.midorihana-okinawa.jp/?page_id=1166","evidence_note":"Source says local children play around/under it, not climb."},
+  {"claim":"It was already a mature tree when dug up and carried","verdict":"unverifiable","evidence_url":"","evidence_note":"Inference from age 150 and a pre-war move; not stated by the source."}],
+ "worst":"minor","notes":"Transplant from Uebaru by villagers, multiple stems, conical crown and few aerial roots all match the prefecture text."},
+
+{"city_slug":"giessen","id":"gie_001","name":"Adam und Eva",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"Baumkunde register: vital; monumentale-eichen measured 2020; Wikipedia Naturdenkmal list."},
+  "species":{"verdict":"ok","evidence":"Traubeneiche (sessile oak) in all sources."},
+  "location":{"verdict":"ok","evidence":"Wikipedia 50.6307N 8.7037E; monumentale-eichen 50.630493, 8.704280 (about 30 m apart)."},
+  "age":{"verdict":"ok","evidence":"Wikipedia 'ca. 300 Jahre'; baumkunde about 330; monumentale-eichen about 300."},
+  "measurements":{"verdict":"ok","evidence":"595 cm and 33 m are the 2020 figures for the larger oak; the story discloses the city's lower figures (420/520, 25/30)."},
+  "access":{"verdict":"ok","evidence":"Public forest."}},
+ "story_claims_checked":8,"story_claims_supported":7,
+ "story_problems":[
+  {"claim":"Other veteran trees of the city are in other districts several km away","verdict":"unverifiable","evidence_url":"","evidence_note":"Not checked."}],
+ "worst":"none","notes":"Entry handles the measurement conflict well. Over 10 m clear trunk and Froehlich 1990 (Wege zu alten Baeumen) supported."},
+
+{"city_slug":"amersfoort","id":"ame_003","name":"The Copper Beech of the Xaverius Church",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"LRMB no. 1678833, status Monumentaal, last observed 2024."},
+  "species":{"verdict":"ok","evidence":"Register: Bruine beuk, Fagus sylvatica 'Atropunicea'."},
+  "location":{"verdict":"ok","evidence":"Register coordinates 52.158719, 5.387364 exact; church at 't Zand 31."},
+  "age":{"verdict":"ok","evidence":"Register plantjaar 1830-1840; church built 1881-83."},
+  "measurements":{"verdict":"ok","evidence":"Register stamomtrek 385, hoogte 28."},
+  "access":{"verdict":"ok","evidence":"Register: bezoekbaar ja, church garden; 'reachable in daylight' mildly assumed."}},
+ "story_claims_checked":8,"story_claims_supported":7,
+ "story_problems":[
+  {"claim":"In October the purple turns to copper and it is the best week to come","verdict":"unverifiable","evidence_url":"","evidence_note":"Beech autumn colour is general; 'best week' is not sourced."}],
+ "worst":"none","notes":"Register notes a 1994 sulphur polypore infection and crown pruning in 2001, not mentioned on the page. Reasonably-good-condition statement is in the register."},
+
+{"city_slug":"seattle","id":"sea_028","name":"The Newport Way Giant Sequoia",
+ "fields":{
+  "exists_alive":{"verdict":"ok","evidence":"SDOT record TRE-1065177: status INSVC, verified Aug 2023, HERITAGE=Y, comment BIC."},
+  "species":{"verdict":"ok","evidence":"Sequoiadendron giganteum."},
+  "location":{"verdict":"ok","evidence":"SDOT address 1116 Newport Way, coords 47.61190, -122.28420 match; precision labelled approximate honestly."},
+  "age":{"verdict":"n/a","evidence":"Not documented; the record's planted date looks like a placeholder, which the entry ignores."},
+  "measurements":{"verdict":"ok","evidence":"DIAM 100 in = 798 cm girth; height 148 ft = 45 m."},
+  "access":{"verdict":"ok","evidence":"Private frontage; entry says view from street. Ownership PRIV per record."}},
+ "story_claims_checked":9,"story_claims_supported":6,
+ "story_problems":[
+  {"claim":"Crown about 63 feet wide","verdict":"overstated","evidence_url":"https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Trees_CDL/FeatureServer/0/query?where=UNITID%3D%27TRE-1065177%27&outFields=*&f=json","evidence_note":"Record comment reads 'Crown spread 63?', with a question mark, so it is uncertain."},
+  {"claim":"Seward Park Big Tree is about 150 ft and the city's oldest tree","verdict":"unverifiable","evidence_url":"","evidence_note":"Not checked against a source."},
+  {"claim":"Heritage tulip tree in Leschi Park about 1.2 km south","verdict":"unverifiable","evidence_url":"","evidence_note":"Not checked."}],
+ "worst":"minor","notes":"Hedged BIC reading, no age guess, and the private-ground caveat are handled well."}
+]

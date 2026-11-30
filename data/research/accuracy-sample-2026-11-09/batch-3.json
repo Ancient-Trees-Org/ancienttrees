@@ -1,0 +1,294 @@
+[
+ {
+  "id": "pct_002",
+  "name": "Bicentennial Tree (Cortez Street oak)",
+  "species": "Arizona White Oak (Quercus arizonica)",
+  "age_estimate": "roughly 300 to 350 years",
+  "age_min": 300,
+  "age_max": 360,
+  "age_basis": "source",
+  "location": {
+   "address": "233 S Cortez St (east side, between S Goodwin St and W Carleton St), Prescott, AZ 86303",
+   "latitude": 34.53898,
+   "longitude": -112.4688,
+   "neighbourhood": "Downtown Prescott (former City Hall block)"
+  },
+  "location_precision": "confirmed",
+  "access": "Free: stands on the public pavement edge of S Cortez Street next to the former City Hall site, currently behind protective fencing/netting during redevelopment (view from the street).",
+  "story": "In 1976, as the United States turned 200, arborists recognised this oak as older than the country. A marker at its foot says the International Society of Arboriculture and the National Arborist Association honoured it that year as a tree that was alive in the time of the American Revolution. A brass plate added to the marker puts it at an estimated 340 years old.\n\nThat 1976 figure would make it nearly 390 today. Later press coverage gives 300, or more than 350. None of these is a ring count, so we give a range of roughly 300 to 360 years and keep it broad. Any of them makes it one of the oldest trees you can stand beside in downtown Prescott.\n\nIt is an Arizona white oak, a slow-growing native, and it has stood on this stretch of Cortez Street since long before there was a street, a town or a territory. The state's register of Arizona's magnificent trees lists an Arizona white oak in Prescott as a witness and heritage tree, which the local paper connects to this one. Locals call it the Bicentennial Tree, the Centennial Tree or the Revolutionary Tree.\n\nThe old City Hall block beside it is being redeveloped, and the oak stands behind protective fencing, so for now you look at it from the pavement.",
+  "verified_sources": [
+   "https://www.hmdb.org/m.asp?m=18861",
+   "https://www.dcourier.com/news/developer-city-outline-measures-to-protect-historic-centennial-tree-during-old-city-hall-demolition/article_405028de-ae1a-47de-843d-8a200007dd68.html",
+   "https://www.dcourier.com/news/bicentennial-tree-is-alive-not-out-of-the-woods-yet/article_b8380e59-1c38-4846-9507-f51efd0bf365.html"
+  ],
+  "official_register": {
+   "name": "Arizona's Magnificent Trees (Witness/Heritage Tree AZ0020 'Arizona White Oak', nominated by City of Prescott, 2011; the register row has no address, so the match to this tree rests on the Courier calling it the centennial witness tree)",
+   "url": "https://dffm.az.gov/node/1029"
+  },
+  "how_to_recognise": "You can recognise it by the 1976 marker at its foot with a brass plate reading 'Arizona White Oak estimated 340 years old'. It stands on Cortez Street beside the old City Hall block.",
+  "city": "Prescott",
+  "country": "United States",
+  "city_slug": "prescott"
+ },
+ {
+  "id": "prc_001",
+  "name": "The Oak of Prince Ulrich (Oldřichův dub)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "disputed, 300 to 1,000 years",
+  "age_min": 300,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 760,
+  "height_m": 31,
+  "location": {
+   "address": "Oldřichova 49, 439 07 Peruc, Ústí nad Labem Region, Czechia (Dolní Poohří area)",
+   "latitude": 50.344814,
+   "longitude": 13.961542,
+   "neighbourhood": "Peruc"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, a legally protected 'památný strom' (memorial tree) beside a stream at the edge of the village, with a bench for visitors; kudyznudy.cz (the Czech national tourism board's own site) treats it as an established, freely visitable destination with no restrictions mentioned.",
+  "story": "The village of Peruc may be named after a load of washing. The Chronicle of Dalimil tells how Prince Oldřich, a Přemyslid ruler of Bohemia, came upon a young woman named Božena doing laundry by the stream here around 1002, fell for her and married her. Their son became Duke Břetislav I, and \"perouc prádlo\", washing the linen, is the village's favourite explanation of its own name. Tradition puts the meeting beneath this oak.\n\nWhether this is that oak is the open question. It is usually given as roughly a thousand years old, which would make it the tree from the chronicle. Some foresters and experts think otherwise: that the original oak died long ago and the legend passed to a younger successor. Nobody has settled it, so the honest range runs from about 300 years to a thousand.\n\nWhat is not in dispute is the size. It is a pedunculate oak 31 metres tall with a trunk 7.6 metres round, and it came through two fires, in 1993 and 1995. It is a protected memorial tree, stands by the stream at the edge of the village with a bench for visitors, and a forest kindergarten now shares its corner of Peruc.\n\nIn 2025 it was voted the Czech Republic's Tree of the Year, and in 2026 it placed seventh in Europe. Whichever tree the prince stood under, this is the one the village has chosen to remember him by.",
+  "verified_sources": [
+   "https://www.treeoftheyear.org/previous-years/2026/oak-of-prince-ulrich",
+   "https://www.kudyznudy.cz/aktivity/oldrichuv-dub-v-peruci",
+   "https://www.ceskestavby.cz/clanky/stromem-roku-je-po-roce-opet-dub-pry-pod-nim-knize-oldrich-potkal-bozenu-35270.html",
+   "https://cs.wikipedia.org/wiki/Old%C5%99ich%C5%AFv_dub"
+  ],
+  "official_register": {
+   "name": "Registr památných stromů AOPK ČR (protected since 1 October 1989), no. 101865",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by its height, 31 metres, over a trunk 7.6 metres round, with a visitors' bench beside it. It stands by the stream at the edge of Peruc, at Oldřichova 49, near the forest kindergarten.",
+  "city": "Peruc",
+  "country": "Czech Republic",
+  "city_slug": "peruc"
+ },
+ {
+  "id": "hir_010",
+  "name": "The Wife Camphor of Shinjo-no-miya Shrine",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 540,
+  "location": {
+   "address": "Shinjo-no-miya Shrine (新庄之宮神社), Oomiya, Nishi-ku, Hiroshima",
+   "latitude": 34.4205855,
+   "longitude": 132.4575372,
+   "neighbourhood": "Oomiya, Nishi-ku"
+  },
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Shinjo-no-miya Shrine",
+   "radius_m": 40.0
+  },
+  "access": "Shinto shrine grounds (公表不可の理由 blank on the register); open to the public in daylight per the public-religious-ground reading of hard rule 10. No admission fee.",
+  "story": "Every published account of these two camphors calls them a matched pair, both around 30 metres tall. The people who came with a tape found something else.\n\nSurveying the trees one by one in 2000, the national giant-tree register put the husband at 35 metres and this tree, Onna-gusu, the wife, at 23. The girths run the same way: 5.4 metres here against 6.4 next door. The prefecture's encyclopedia of Hiroshima publishes 5.5 metres for this trunk, close enough to be the same measurement in a different hand, but the heights have never been reconciled and both sets of figures stand.\n\nNone of that makes it a small tree. The same survey recorded its health as good, and a 5.4 metre trunk holds its own beside anything else in the grove. The two camphors and the grove around them are a designated natural monument, prefectural by the encyclopedia's account and municipal by the code on the national register.\n\nThe ground it stands on carries a formal record of its own. The shrine's main hall is 2.9 kilometres from the hypocentre and appears on Hiroshima's official list of hibaku kenzobutsu, the buildings left standing after the atomic bomb.\n\nThe age of this camphor has never been established and the register leaves the field blank. If somebody has a planting date, or a shrine record that gives one, we would like to hear it.",
+  "verified_sources": [
+   "https://kyoju.biodic.go.jp/?_action=gtsearchdetail&report_id=69342&branch_number=1",
+   "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%84%E4%B9%8B%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+   "http://www.hiroshima-bunka.jp/modules/newdb/detail.php?id=889",
+   "https://kyoju.biodic.go.jp/?_action=gtsearchdetail&report_id=69342&branch_number=1 (same shrine facility as report 69341)"
+  ],
+  "how_to_recognise": "You can recognise it as the smaller of the two camphors, 5.4 metres round and 23 metres tall where the husband is 6.4 and 35. It stands beside him at Shinjo-no-miya Shrine, and is called Onna-gusu, the wife.",
+  "city": "Hiroshima",
+  "country": "Japan",
+  "city_slug": "hiroshima"
+ },
+ {
+  "id": "poz_005",
+  "name": "The Abakanowicz Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 190 years",
+  "age_min": 170,
+  "age_max": 210,
+  "location": {
+   "address": "Dziedziniec Rozany (Rose Courtyard), Centrum Kultury Zamek, ul. Sw. Marcin 80/82, Poznan",
+   "latitude": 52.4086667757581,
+   "longitude": 16.919472199997738,
+   "neighbourhood": "Centrum Kultury Zamek grounds, central Poznan"
+  },
+  "location_precision": "confirmed",
+  "access": "Free; the Zamek cultural centre's halls, corridors and courtyards are open daily 9:00-22:00, though the Rose Courtyard's exact availability can depend on the centre's own programming",
+  "story": "This plane was already about seventy years old when the Kaiser's builders turned up next door. Poznan puts its age at roughly 190 years and its trunk at 411 centimetres round, the figures published when the council made it a natural monument on 16 April 2024. Wilhelm II's residence, the vast castle now running as the Zamek cultural centre, went up between 1905 and 1910, on ground where this tree was already mature. It stands in the Dziedziniec Rozany, the Rose Courtyard, tucked between the castle and the Arsenal building, which is not where anyone expects to find the oldest and thickest tree on a city's list. The name it carries is Magdalena Abakanowicz's, the sculptor who was for decades a professor in Poznan and whose crowd of headless iron figures stands in the park across the river. The courtyard is part of a building open daily from nine in the morning until ten at night, though the Zamek's own programme occasionally takes the space, so this is the one tree here you might have to come back for. Poland's national register confirms the species and the spot; the age and the girth are the city's own.",
+  "verified_sources": [
+   "GDOS CRFOP register: http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3064011.10842",
+   "https://www.poznan.pl/mim/info/news/4,227226.html"
+  ],
+  "how_to_recognise": "You can recognise it by its thick trunk, 411 centimetres round. It stands in the Dziedziniec Rozany, the Rose Courtyard, between the Zamek castle and the Arsenal building.",
+  "city": "Poznan",
+  "country": "Poland",
+  "city_slug": "poznan"
+ },
+ {
+  "id": "buc_001",
+  "name": "The Dudul din Batiștei (White Mulberry of Batiștei)",
+  "species": "White Mulberry (Morus alba)",
+  "age_estimate": "200-300+ years",
+  "age_min": 200,
+  "age_max": 320,
+  "location": {
+   "address": "Batiștei Church courtyard, Strada Batiștei, Sector 2, Bucharest",
+   "latitude": 44.439031,
+   "longitude": 26.104653,
+   "neighbourhood": "Batiștei"
+  },
+  "location_precision": "approximate",
+  "access": "Free, public church courtyard, viewable during normal visiting hours",
+  "story": "According to a story carved onto a plaque in its own church porch, a boy named Manciu once told Prince Constantin Brâncoveanu that the mulberry tree he had just been scolded for climbing would outlive the prince himself. It did, by a very wide margin. Brâncoveanu was executed by the Ottomans in 1714, and the white mulberry in the courtyard of Batiștei Church is still standing, now generally reckoned Bucharest's oldest living tree, though estimates for exactly how old split between a documented 200-plus years and a traditional claim, tied to the Brâncoveanu legend, of over 300. Either figure makes it older than the church building around it in its current form, and older than the surrounding streets, which grew up around the tree rather than the other way round, back when this stretch of the city was a mahala, a merchants' and craftsmen's quarter where local children apparently used the tree as a climbing frame long before anyone thought to protect it. It carries official status as an arbore ocrotit, a protected tree, one of a small number in the capital with that designation and a documented legend to go with it rather than just a girth measurement.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Dudul_alb_de_pe_strada_Bati%C8%99tei_(Bucure%C8%99ti)",
+   "https://hotnews.ro/dudul-din-batistei-cel-mai-batran-copac-din-bucuresti-are-peste-300-de-ani-si-propria-i-legenda-1842500"
+  ],
+  "how_to_recognise": "You can recognise it as the old mulberry in the courtyard of Batistei Church, its story carved on a plaque in the church porch a few steps away.",
+  "city": "Bucharest",
+  "country": "Romania",
+  "city_slug": "bucharest"
+ },
+ {
+  "id": "got_003",
+  "name": "Granseken (the Delsjovagen boundary oak)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "at least 500 years",
+  "age_min": 500,
+  "age_max": 700,
+  "girth_cm": 600,
+  "location": {
+   "address": "Delsjovagen, near Skarsgatan, Orgryte, Goteborg",
+   "latitude": 57.6975,
+   "longitude": 12.0095,
+   "neighbourhood": "Orgryte"
+  },
+  "location_precision": "approximate",
+  "access": "Free, standing beside Delsjovagen, viewable and reachable from the public road/verge",
+  "story": "A crash barrier was growing into the trunk of Gothenburg's largest oak. That was one of the complaints the citizens' network Tradplan Goteborg raised about this tree: a guardrail pressing on the bark, a branch taken off carelessly enough to leave fungal decay showing, and a heavy callus where the oak was trying to close the wound. They campaigned for it to be protected. On 14 October 2025 the city declared it a naturminne, a nature monument, one of four boundary oaks in Orgryte given that status the same day.\n\nIt measures over six metres round at chest height and is at least 500 years old, which makes it the largest oak in the city. A 1951 depiction of it called it the thousand-year oak. That figure is local affection rather than a measurement, and nobody has stood behind it since.\n\nGransek means boundary oak. This one marked the line between farms such as Garda and Stora Torp until the 1800s, and it was already old when it was handed that job. Delsjovagen came later and now runs past its feet, which is where the barrier comes in. How much live crown it carries today nobody has published; the protection order is the most recent word on it.",
+  "verified_sources": [
+   "http://www.tradplangoteborg.se/radda_granseken/",
+   "https://vartgoteborg.se/p/fyra-gransekar-skyddas-i-orgryte/",
+   "https://www.mynewsdesk.com/se/goteborgsstad/pressreleases/goeteborgs-graensekar-har-blivit-naturminnen-3409448",
+   "https://www5.goteborg.se/prod/fastighetskontoret/etjanst/planobygg.nsf/vyFiler/B%C3%B6%20-%20Naturminnesf%C3%B6rklaring%20av%20en%20gr%C3%A4nsek%20p%C3%A5%20fastigheten%20B%C3%B6%20750%3A797-Omr%C3%A5desbest%C3%A4mmelser%20-%20laga%20kraft-Bilaga%201/$File/Bilaga%201.pdf"
+  ],
+  "official_register": {
+   "name": "Naturminne (Goteborgs Stad, miljobalken 7 kap. 10 §)",
+   "url": "https://www5.goteborg.se/prod/fastighetskontoret/etjanst/planobygg.nsf/vyFiler/B%C3%B6%20-%20Naturminnesf%C3%B6rklaring%20av%20en%20gr%C3%A4nsek%20p%C3%A5%20fastigheten%20B%C3%B6%20750%3A797-Omr%C3%A5desbest%C3%A4mmelser%20-%20laga%20kraft-Bilaga%201/$File/Bilaga%201.pdf"
+  },
+  "how_to_recognise": "The enormous oak at the edge of Delsjovagen near the Skarsgatan end, far bigger than anything around it, with the road barrier running close past its trunk.",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "city_slug": "gothenburg"
+ },
+ {
+  "id": "gla_007",
+  "name": "The Cadzow Oaks",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "roughly 500 years or more",
+  "age_min": 500,
+  "age_max": 700,
+  "location": {
+   "address": "Cadzow oak pasture, Chatelherault Country Park, Ferniegair, Hamilton ML3 7UE",
+   "latitude": 55.75797,
+   "longitude": -4.01912,
+   "neighbourhood": "Chatelherault, Hamilton"
+  },
+  "location_precision": "approximate",
+  "access": "Free. Chatelherault Country Park is open all year. The oaks stand in grazed pasture by the park paths near Cadzow Castle.",
+  "story": "One of the oaks in this pasture has been dated to around 1440. Historic Environment Scotland, which lists the Chatelherault landscape in its inventory of designed landscapes, describes the Cadzow oaks as pollards so old they are difficult to date at all, and that one date is the firm point in the fog. Parks and Gardens UK repeats it. Most of the others are simply called ancient, and local captions say over 500 years.\n\nThey are what remains of the Hamilton High Parks, the medieval hunting forest of Cadzow on the slopes near Cadzow Castle. The oaks are the reason the ground is a Site of Special Scientific Interest. They were pollarded, cut back at head height so they regrew above the reach of grazing animals, and they still stand singly in grazed pasture, which is about as close as Scotland gets to seeing a medieval park the way it was used. Not all of them made it. Historic Environment Scotland records trees lost to intensive farming in the 20th century.\n\nWhich oak they are is less settled than you would think. One description of the site calls them pedunculate oaks, another sessile, so we list them as oak and would like to hear from anyone who has looked at the acorn stalks.\n\nChatelherault Country Park is free and open all year. The oaks were still being recorded by naturalists in September 2026.",
+  "verified_sources": [
+   "https://portal.historicenvironment.scot/designation/GDL00101",
+   "https://parksandgardens.org/places/chatelherault",
+   "https://commons.wikimedia.org/wiki/File:Cadzow_Oak_-_geograph.org.uk_-_990318.jpg",
+   "https://www.inaturalist.org/observations/397777902"
+  ],
+  "official_register": {
+   "name": "Historic Environment Scotland, Inventory of Gardens and Designed Landscapes: Chatelherault (Hamilton High Parks SSSI oaks)",
+   "url": "https://portal.historicenvironment.scot/designation/GDL00101"
+  },
+  "how_to_recognise": "You can recognise them as the old pollarded oaks standing singly in open grazed pasture, not in the woodland. They stand on the slope near Cadzow Castle and its earthworks in Chatelherault Country Park.",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "city_slug": "glasgow"
+ },
+ {
+  "id": "kyo_005",
+  "name": "The Weeping Cherry of Gion",
+  "species": "Weeping Higan Cherry (Prunus subhirtella)",
+  "age_estimate": "75-90 years (second-generation tree; sources disagree on the exact figure)",
+  "age_min": 75,
+  "age_max": 92,
+  "location": {
+   "address": "Maruyama Park, Higashiyama-ku, Kyoto 605-0071",
+   "latitude": 35.003931,
+   "longitude": 135.780788,
+   "neighbourhood": "Gion, Higashiyama-ku"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, public park",
+  "story": "The tree everyone photographs at Maruyama Park is not the tree that made the spot famous. The original weeping cherry, a single white higan variety with a trunk 4 metres around, stood here for more than 200 years and earned natural monument status in 1938, only to die in 1947 in the difficult years after the war. Sano Toemon XV, a cherry tree keeper from a family that has tended Kyoto's most important specimens for generations, had collected seeds from the dying original in 1928 and grew a successor, which he donated and planted on the same spot in 1949. That second tree is the one visitors see today, floodlit most nights during bloom season into a canopy of pale pink against the dark, one of the most photographed single trees in Japan. Sources differ on exactly how old to call it, some counting from the 1949 planting and others from the 1928 seed collection, a small discrepancy left honest here rather than resolved into a false precision. Either way, the tree standing in Maruyama Park today has been growing for the better part of a century, not the two hundred years its predecessor reached.",
+  "verified_sources": [
+   "https://media.mk-group.co.jp/entry/sakura-maruyama/",
+   "http://www.watarigraphic.com/sakura/maruyama.php"
+  ],
+  "how_to_recognise": "You can recognise it by its cascading pale pink canopy, floodlit most nights in bloom season. It stands at the centre of Maruyama Park.",
+  "city": "Kyoto",
+  "country": "Japan",
+  "city_slug": "kyoto"
+ },
+ {
+  "id": "flo_004",
+  "name": "The Farnia of the Ippodromo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "over 100 years",
+  "age_min": 100,
+  "age_max": 200,
+  "location": {
+   "address": "Ippodromo delle Mulina, Parco delle Cascine, 50144 Firenze",
+   "latitude": 43.789366,
+   "longitude": 11.20751,
+   "neighbourhood": "Parco delle Cascine"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, public park",
+  "story": "The tallest tree in Florence's largest park stands where racehorses used to run. This pedunculate oak, rising 29 metres above the western meadows of the Parco delle Cascine, grows on the site of the old Ippodromo delle Mulina, a trotting racecourse that operated from 1891 until Florence's city council reclaimed the disused land in recent years. The oak predates the racecourse by generations. It is one of only six trees the City of Florence has formally recognised as monumental in its own right, a status granted well before the municipality's recent push to catalogue dozens more candidates across the Cascine and its historic villas, a list that has grown from a dozen entries in 2020 to 29 by 2026. Its trunk measures close to four and a half metres around, wide enough that arborists estimate its age at well over a century without ever finding a planting record to confirm it. What is certain is its size: nothing else standing in the Cascine's 130 hectares, a park with its own dark history (Nazi occupying forces used it for a mass execution in July 1944, still marked today by a memorial stone), comes close to this oak's height. It grows at the park's western edge, past the horse chestnuts and the poplars, far from the joggers and market stalls nearer the city, exactly where a tree left alone for a century tends to end up.",
+  "verified_sources": [
+   "https://ilregistrodeglialberi.it/6507-farnia-firenze-fi-toscana",
+   "https://www.nove.firenze.it/alberi-monumentali-il-comune-di-firenze-candida-19-esemplari.htm",
+   "https://www.lanazione.it/firenze/cronaca/ippodromo-mulina-cascine-comune-kr9rj4o1"
+  ],
+  "how_to_recognise": "You can recognise it by its height, 29 metres, the tallest tree in the park, with a trunk close to 4.5 metres round. It stands at the western edge of the Parco delle Cascine.",
+  "city": "Florence",
+  "country": "Italy",
+  "city_slug": "florence"
+ },
+ {
+  "id": "zaa_005",
+  "name": "The Horse Chestnut of the Kerkbuurt",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "roughly 100 years, from a registered planting date around 1930",
+  "age_min": 96,
+  "age_max": 106,
+  "girth_cm": 337,
+  "height_m": 18,
+  "location": {
+   "address": "Kerkbuurt 48 Westzaan",
+   "latitude": 52.464452,
+   "longitude": 4.772063,
+   "neighbourhood": "Westzaan"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, public planting, always open.",
+  "story": "A fungus at the foot of a tree is the last thing to appear, not the first. By the time brackets are showing at the base, the organism has usually been working through the roots and the butt of the trunk for years, and what you can see is only its fruit.\n\nThat is roughly the story the register tells here. After a century of standing quietly in the green strip of the Kerkbuurt, this horse chestnut has gone downhill sharply in the last few years, and the inspectors think the heavy fungal growth at its base is the likely reason. They are careful about it: possibly, they write, not certainly.\n\nThey put the planting at around 1925, which makes the timing tidy to the point of being irritating. It is faltering at almost exactly a hundred. A horse chestnut does not read as an ancient tree at that age, but a hundred years is a long working life for one standing in a village verge.\n\nWestzaan is a ribbon village strung along a single old road, and the Kerkbuurt is its church quarter. Nothing in the register says this tree is coming down, but one in that condition is worth going to see sooner rather than later. It still flowers white in May and it still drops conkers in autumn.\n\nThe national register is the only source that describes it, so if you know its history, tell us.",
+  "verified_sources": [
+   "https://www.monumentalebomen.nl/",
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1693432&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1693432",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by heavy fungal brackets at the base and a crown that has thinned sharply in recent years. It stands in the green strip of the Kerkbuurt, Westzaan.",
+  "city": "Zaanstad",
+  "country": "Netherlands",
+  "city_slug": "zaanstad"
+ }
+]

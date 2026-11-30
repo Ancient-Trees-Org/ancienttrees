@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo public line</title>
+<style>
+  :root { --ink:#1f2a1c; --soft:#5d6657; --bg:#faf8f3; --line:#e4e0d6; --moss:#4a6b2a; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:40px 0 8px; }
+  p.lead { color:var(--soft); margin:0 0 8px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  figure { margin:0; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px; }
+  figcaption { font-weight:600; margin-bottom:8px; }
+  figcaption span { display:block; font-weight:400; color:var(--soft); font-size:14px; }
+  img { width:100%; height:auto; border-radius:8px; display:block; }
+  .crop img { object-fit:cover; object-position:bottom; aspect-ratio:1206/1150; }
+  table { border-collapse:collapse; width:100%; margin-top:8px; font-size:15px; }
+  td, th { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); }
+  th { color:var(--soft); font-weight:600; }
+  ins { text-decoration:none; background:#e6efd9; }
+  @media (max-width:640px) { .pair { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Saying a photo becomes public</h1>
+<p class="lead">The sheet behind the middle + button opens before every upload, on iPhone and Android alike, so it is the one place everyone passes. Google Maps does the same when you post: one short line, "Posting publicly".</p>
+
+<table>
+<tr><th>Where</th><th>Now</th><th>Proposed</th></tr>
+<tr><td>App, Add a tree</td><td>Photograph a tree you are standing in front of and add it to your collection.</td><td>Photograph a tree and add it to your collection. <ins>Everyone can see your photo on its page.</ins></td></tr>
+<tr><td>App, Add a photo (on a tree's page)</td><td>Your photograph goes on this tree's page.</td><td><ins>Everyone can see your photo on this tree's page.</ins></td></tr>
+<tr><td>Web, add-a-tree form, photo field</td><td>Optional, up to four, and they have to be your own. A photo of the sign helps…</td><td>Optional, up to four, and they have to be your own. <ins>Everyone can see them on the tree's page.</ins> A photo of the sign helps…</td></tr>
+</table>
+
+<h2>iPhone</h2>
+<div class="pair crop">
+  <figure><figcaption>Now</figcaption><img src="ios-intro-now.png" alt="iPhone add sheet today"></figure>
+  <figure><figcaption>Proposed</figcaption><img src="ios-intro-new.png" alt="iPhone add sheet with the new line"></figure>
+</div>
+
+<h2>Android</h2>
+<div class="pair crop">
+  <figure><figcaption>Now</figcaption><img src="android-intro-now.png" alt="Android add sheet today"></figure>
+  <figure><figcaption>Proposed</figcaption><img src="android-intro-new.png" alt="Android add sheet with the new line"></figure>
+</div>
+
+<h2>Website, 375 px</h2>
+<div class="pair">
+  <figure><figcaption>Now</figcaption><img src="web-form-now.jpg" alt="Web form today"></figure>
+  <figure><figcaption>Proposed<span>Rendered on the live page with the text swapped in.</span></figcaption><img src="web-form-new.jpg" alt="Web form with the new hint"></figure>
+</div>
+</main>
+</body>
+</html>

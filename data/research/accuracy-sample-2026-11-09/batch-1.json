@@ -1,0 +1,299 @@
+[
+ {
+  "id": "gir_006",
+  "name": "The Strawberry Tree of Can Genoer",
+  "species": "Strawberry Tree (Arbutus unedo)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 238,
+  "height_m": 8.5,
+  "location": {
+   "address": "Near Can Genoer, on the right of the track, Cruilles, Monells i Sant Sadurni de l'Heura 17116, Girona",
+   "latitude": 41.899,
+   "longitude": 2.98791,
+   "neighbourhood": "Cruilles"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, on the right of a public track near Can Genoer",
+  "story": "The same thing has happened here as at Torrent, to a different shrub. Arbutus unedo is a coastal Mediterranean plant that most people meet as scrub two or three metres high, and this one is 8.5 metres tall on a trunk 2.38 metres round, which is about as large as the species is known to get. It stands beside the track near Can Genoer, in the hill country of the Baix Emporda, and Catalonia declared it a monumental tree in 2000. The strawberry tree does something almost no other European tree does: it carries flowers and ripe fruit at the same time, in late autumn, so from October to December the crown has white bells hanging on it alongside round red fruit from the previous year's flowering. The fruit is edible and not very good, which is what the species name says outright, since unedo is usually read as a contraction of unum edo, I eat one. The bark is the other thing to look at, a smooth cinnamon red that peels in strips. The register lists its condition as normal and gives no age.",
+  "verified_sources": [
+   "https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/arbres-monumentals/am_arbres_monumentals_fitxes/baix-emporda-4/",
+   "https://ca.wikipedia.org/wiki/Llista_d'arbres_monumentals_de_Catalunya"
+  ],
+  "how_to_recognise": "You can recognise it by its smooth, cinnamon-red bark peeling in strips, and in autumn by white flowers and red fruit together. It stands on the track near Can Genoer.",
+  "city": "Girona",
+  "country": "Spain",
+  "city_slug": "girona"
+ },
+ {
+  "id": "bfs_008",
+  "name": "Botanic Gardens Oriental Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "derived",
+  "location": {
+   "address": "Belfast Botanic Gardens, College Park, Belfast BT7 1LP",
+   "latitude": 54.58265,
+   "longitude": -5.93463,
+   "neighbourhood": "Queen's Quarter"
+  },
+  "location_precision": "confirmed",
+  "access": "Free. Belfast Botanic Gardens is a public council park (opening hours not checked).",
+  "story": "The trunk of this plane is covered in burrs, and it is older than Belfast's famous plane. The Friends of Belfast Botanic Gardens, the only source we have for it, say so plainly. The famous one is the tree at the City Hospital grown from seed of the Plane Tree of Kos in the late 1960s, the one Northern Ireland voted Tree of the Year in 2017. This one, a short walk away in the Botanic Gardens, came first and gets a fraction of the attention.\n\nThe burrs are the reason to come. Numerous knobbly swellings crowd the trunk, and the Friends compare the tree to a similarly burred oriental plane at Trinity College Dublin, which is about as much pedigree as anyone has written down. Above them the branches spread wide.\n\nNo age, girth or height has been published, and we would rather say that than guess. The gardens were founded in 1828, but nothing ties this tree to that year, so we will not date it from it. If you know when it went in, or have a tape measure and five minutes, tell us.\n\nIt is a single-source tree, which is why it carries a flag. The pin is the Friends' own published position for the tagged trunk, so it should be close. The gardens are a free council park, a few minutes from Botanic station.",
+  "verified_sources": [
+   "https://fobbg.co.uk/welcome/plant-collections/trees/platanus-orientalis/"
+  ],
+  "how_to_recognise": "You can recognise it by the trunk crowded with knobbly burrs and the wide-spreading branches above them. It stands in Belfast Botanic Gardens and carries black maintenance tag no. 88.",
+  "city": "Belfast",
+  "country": "United Kingdom",
+  "city_slug": "belfast"
+ },
+ {
+  "id": "aut_002",
+  "name": "Linde im Gries (the Tausendjahrige Linde)",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "local tradition dates planting to 1114, roughly 900 years",
+  "age_min": 700,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 1000,
+  "height_m": 16,
+  "location": {
+   "address": "A small public park on Attergaustrasse beside the Durre Ager riverbank, near the site of the former Hotel Goldenes Schiff and the Ager bridge, Gries, St. Georgen im Attergau",
+   "latitude": 47.936844,
+   "longitude": 13.484372,
+   "neighbourhood": "Gries, St. Georgen im Attergau, Upper Austria"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, standing in a small public park on Attergaustrasse beside the river; open at all times, no ticket.",
+  "story": "Ten metres round is the number that gets repeated about this lime, and it undersells the legend behind it: local tradition dates the planting to 1114, which would make the tree close to nine hundred years old.\n\nThat date is a story handed down rather than a document, and the village's own heritage wiki hedges it the same way, saying only that the lime \"is said to have been planted\" that year. What is measured rather than told is the girth, a full ten metres around a trunk grown into something closer to a small building than a plant, and it is on that trunk, not the legend, that this became the best-known tree in the Attergau, known locally as the Tausendjahrige Linde, the thousand-year lime.\n\nIt has earned its keep. Until the 16th century, disputes in the village were settled in its shade as a Gerichtslinde, a court linden. A storm in 1911 nearly finished it, and it was patched back together the following year, then again in 1947 after fire damage inside the trunk. Upper Austria eventually struck it from its register of protected natural monuments, a piece of paperwork rather than a verdict, and a dendrology register still listed it as vital in October 2024.\n\nIt stands in a small riverside park on the Attergaustrasse, beside an information pavilion put up in 2006, close enough to the Durre Ager that you can hear the water while looking up at it.",
+  "verified_sources": [
+   "https://www.atterwiki.at/index.php?title=Tausendj%C3%A4hrige_Linde",
+   "https://www.baumkunde.de/baumregister/1709-1000jaehrige_linde_im_griesin_sankt_georgen_attersee/",
+   "https://www.atterwiki.at/index.php?title=Tausendj%C3%A4hrige_Linde (Stammumfang 10 m, height about 16 m, heavily cut back for safety)"
+  ],
+  "how_to_recognise": "You can recognise it by its trunk, a full ten metres round, easily the widest tree in the village, standing beside an information pavilion in the small riverside park on Attergaustrasse.",
+  "city": "St. Georgen im Attergau",
+  "country": "Austria",
+  "city_slug": "st-georgen-im-attergau"
+ },
+ {
+  "id": "luc_013",
+  "name": "The Balearic Box of the Orto Botanico",
+  "species": "Balearic Box (Buxus balearica)",
+  "age_estimate": "about 145 years, planted around 1880",
+  "age_min": 135,
+  "age_max": 155,
+  "girth_cm": 88,
+  "height_m": 7,
+  "location": {
+   "address": "Orto Botanico di Lucca, Via del Giardino Botanico 14, 55100 Lucca",
+   "latitude": 43.84142,
+   "longitude": 10.51112,
+   "neighbourhood": "Centro Storico"
+  },
+  "location_precision": "confirmed",
+  "access": "Paid entry to the Orto Botanico di Lucca: 6 euro full price, 4 euro reduced, free for children under 8. Open daily 10:30 to 17:00 in October and Friday to Sunday 11:00 to 16:00 from 1 November to 31 December (2026); last entry 30 minutes before closing, and it can close early in bad weather.",
+  "story": "Box is usually a hedge plant, clipped into shapes barely taller than a person. This one is seven metres tall, a Balearic box growing to the size of an actual tree, which the species rarely does anywhere it is not native. Its natural range is the Balearic Islands and a sliver of the southwest Mediterranean coast; everywhere else it stays a shrub, including, almost everywhere, in this garden's own country.\n\nThe Orto Botanico's own account, not independently re-checked this pass, puts the planting at around 1880, which would make it roughly a century and a half old, modest in girth (88 cm) but old for how slowly box grows. Italy's monumental tree register designates it in its own right, a second signal beyond the measurements that this is not just an old hedge left to run wild.\n\nIt stands inside the garden's paid grounds, a short walk from the bald cypresses at the pond. If you know its planting date for certain, tell us.",
+  "verified_sources": [
+   "Italian national register of monumental trees (MASAF/RAMI), Comune di Lucca entry 36/E715/LU/09",
+   "https://ortobotanicodilucca.it/visita/"
+  ],
+  "official_register": {
+   "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 36/E715/LU/09",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it as a box grown into a full seven metre tree rather than clipped hedging, rare anywhere outside its native Balearic Islands. It stands in the Orto Botanico di Lucca.",
+  "city": "Lucca",
+  "country": "Italy",
+  "city_slug": "lucca"
+ },
+ {
+  "id": "dor_005",
+  "name": "The Plane at Sorghvliet",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 175 to 185 years, from the register's planting band of 1840 to 1850",
+  "age_min": 176,
+  "age_max": 186,
+  "girth_cm": 690,
+  "height_m": 24,
+  "location": {
+   "address": "By the house Sorghvliet, Landgoed Dordwijk, south of Dordrecht",
+   "latitude": 51.79487,
+   "longitude": 4.68555,
+   "neighbourhood": "Dordwijk"
+  },
+  "location_precision": "confirmed",
+  "access": "Private estate south of Dordrecht, recorded as visitable in the national register. Check before setting out.",
+  "story": "The estate was laid out around 1635 and was then called the Torensteedje. At the entrance there is still a castle farm, part of which dates from that founding period, which is close to four hundred years of the same buildings being used for the same purpose.\n\nThe plane is nothing like that old. Banded 1840 to 1850, it belongs to the second half of the estate's life, when Dordwijk was being reworked the way most Dutch country places were in the nineteenth century: the formal geometry of the seventeenth century replaced with lawns, clumps and winding approaches, and single specimen trees planted where they would be seen from the house.\n\nThat is what this tree is. Not part of an avenue and not part of a wood, but a chosen thing placed in a view, near the house called Sorghvliet.\n\nPlanes were the fashionable choice for exactly that role: fast, huge, and with bark that keeps a pale flaking pattern all year, which makes one visible from a long way off across grass in any season.\n\nThe register records the estate as visitable, but it is private ground south of the city, so it is worth checking access before you go.",
+  "verified_sources": [
+   "https://www.monumentalebomen.nl/",
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680268&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1680268",
+   "url": null
+  },
+  "how_to_recognise": "A single large plane standing clear on grass near the house, with flaking pale bark.",
+  "city": "Dordrecht",
+  "country": "Netherlands",
+  "city_slug": "dordrecht"
+ },
+ {
+  "id": "pri_001",
+  "name": "Šperberiai Oak",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "not documented",
+  "girth_cm": 503,
+  "location": {
+   "address": "Vingio parkas (Vingis Park), Priekulė, about 120 m northeast of the park's main entrance gate, near the Minija riverbank",
+   "latitude": 55.555108,
+   "longitude": 21.324779,
+   "neighbourhood": "Priekulė, Klaipėda district"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, in a public park (Vingio parkas), beside the main path near the entrance",
+  "story": "Oaks in this part of Europe usually spread rather than climb. This one is 32.5 metres tall, a height you would expect from a spruce, over a trunk 5.03 metres round. It takes its name from the Šperberiai family, who owned the Priekulė manor and the ground it grows on.\n\nOfficial recognition came late. A survey of the Priekulė district in 2017 turned up five natural heritage objects nobody had on the books, and on 16 April 2018 the environment minister's order No. D1-300 protected this oak among them. Four other trees on this list carry that same order, all of them within a walk of this one, in a town of a few thousand people.\n\nIt stands on a slope in Vingis Park, roughly 120 metres in from the main gate, sixty metres from the Minija. When the river comes up the ground around the trunk floods, and the park keeps the spot cleared and maintained.\n\nTwo things nobody has written down. There is no age on record, and the register says only ąžuolas, oak, without naming the species. Pedunculate oak is the overwhelming default in Lithuania and that is our assumption rather than a fact on file. If you know this tree, or you can tell a pedunculate from a sessile oak at a glance, tell us and we will correct the page.",
+  "verified_sources": [
+   "https://lt.wikipedia.org/wiki/%C5%A0perberi%C5%B3_%C4%85%C5%BEuolas",
+   "https://ve.lt/naujienos/lietuva/vakaru-lietuva/priekules-seniunijoje-rasti-5-gamtos-paveldo-objektai-1574961",
+   "lithuania-stvk-gpo.json, no. 0310505010283"
+  ],
+  "official_register": {
+   "name": "Saugomų teritorijų valstybės kadastras (STVK), no. 0310505010283",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by its unusual height for an oak, 32.5 metres, more like a spruce than a spreading oak. It stands on a slope in Vingio parkas, about 120 metres from the main gate.",
+  "city": "Priekulė",
+  "country": "Lithuania",
+  "city_slug": "priekule"
+ },
+ {
+  "id": "nah_004",
+  "name": "The Banyan of Takara Park",
+  "species": "Indian Laurel Fig (Ficus microcarpa)",
+  "age_estimate": "about 150 years",
+  "age_min": 120,
+  "age_max": 180,
+  "girth_cm": 390,
+  "height_m": 8.9,
+  "location": {
+   "address": "Takara 1-chome, Takara Park, Naha 901-0155",
+   "latitude": 26.1864992,
+   "longitude": 127.660603,
+   "neighbourhood": "Takara"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, in a public park",
+  "story": "The whole village turned out to carry this tree to where it now stands. Before the war it grew at the Uebaru settlement, and it was moved to the Takara utaki, the sacred site now inside Takara Park, by the people of Takara working together; the account the prefecture keeps says it took everyone. It sits in the forecourt of the prayer place, 8.9 metres tall with a trunk 3.9 metres round that divides from the base into several stems and opens into a rounded, almost conical crown. It has unusually few of the hanging aerial roots that gajumaru are known for, which makes it look less like the archetype and more like an ordinary spreading tree. The prefecture puts it at about 150 years, which means it was already a mature tree when it was dug up and carried. It is a children's playground now, in the plainest sense: this is where the local children climb. The park is public and Naha city owns the tree.",
+  "verified_sources": [
+   "https://www.midorihana-okinawa.jp/?page_id=1166",
+   "https://www.midorihana-okinawa.jp/"
+  ],
+  "official_register": {
+   "name": "おきなわの名木百選 (Okinawa Prefecture Famous Trees, 100 selections), no. 93",
+   "url": "https://www.midorihana-okinawa.jp/?page_id=1166"
+  },
+  "how_to_recognise": "You can recognise it by its several stems dividing from the base into a rounded crown, with few of the hanging roots gajumaru usually have. It stands in the forecourt of the Takara utaki, inside Takara Park.",
+  "city": "Okinawa",
+  "country": "Japan",
+  "city_slug": "okinawa"
+ },
+ {
+  "id": "gie_001",
+  "name": "Adam und Eva",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "roughly 300-330 years",
+  "age_min": 300,
+  "age_max": 330,
+  "girth_cm": 595,
+  "height_m": 33,
+  "location": {
+   "address": "Badenburger Wald, Wieseck, Gießen",
+   "latitude": 50.630715,
+   "longitude": 8.703859,
+   "neighbourhood": "Wieseck"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, public forest (Badenburger Wald); no access restriction found.",
+  "story": "They count as one monument and there are two of them. Adam und Eva are a pair of sessile oaks in the Badenburger Wald on the Wieseck side of Giessen, registered together as a single Naturdenkmal, and the larger of the pair runs more than ten metres of unbranched trunk before it lets the first limb out. Straight oak of that length is rare, and from directly underneath it reads as a column rather than a tree.\n\nThe measurements depend on who took them and when. The city's Naturdenkmal register puts the two at roughly 4.20 and 5.20 metres round, 25 and 30 metres tall. Figures published in 2020 by monumentale-eichen and baumkunde give 4.42 and 5.95 metres, with 33 metres for the taller. Neither set is a mistake, so the range rather than any single number is the honest answer.\n\nThe pair are estimated at 300 to 330 years old, from their structure and growth rather than from any planting record, and they were documented by Hans Joachim Froehlich in his 1990 survey of Germany's historic trees.\n\nThe forest is public and free to walk. It sits on the northeastern edge of Giessen, and the city's other veteran trees are in other districts several kilometres away, so this one is a trip of its own rather than a stop on a walk.",
+  "verified_sources": [
+   "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Gie%C3%9Fen",
+   "https://www.monumentale-eichen.de/hessen/3-kategorie/wieseck",
+   "https://www.baumkunde.de/baumregister/1737-adam_und_eva_bei_wieseck/",
+   "https://web.archive.org/web/20160124143510/https://www.giessen.de/index.phtml?La=1&object=tx%7C640.180.1&sub=0"
+  ],
+  "official_register": {
+   "name": "Naturdenkmale der Stadt Gießen (Hessisches Naturschutzgesetz), city list, archived 2016",
+   "url": "https://web.archive.org/web/20160124143510/https://www.giessen.de/index.phtml?La=1&object=tx%7C640.180.1&sub=0"
+  },
+  "how_to_recognise": "You can recognise it by its two trunks, the taller running more than ten metres straight up before the first branch, like a column. They stand in the Badenburger Wald, in Wieseck.",
+  "city": "Giessen",
+  "country": "Germany",
+  "city_slug": "giessen"
+ },
+ {
+  "id": "ame_003",
+  "name": "The Copper Beech of the Xaverius Church",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "age_estimate": "roughly 185 to 195 years, from the register's planting band of 1830 to 1840",
+  "age_min": 186,
+  "age_max": 196,
+  "girth_cm": 385,
+  "height_m": 28,
+  "location": {
+   "address": "By the St Franciscus Xavierius church, 't Zand 31",
+   "latitude": 52.15872,
+   "longitude": 5.38736,
+   "neighbourhood": "'t Zand"
+  },
+  "location_precision": "confirmed",
+  "access": "Free. Stands in the church grounds on 't Zand, reachable in daylight.",
+  "story": "The church went up between 1881 and 1883. The beech was already about fifty years old when the first stone was laid.\n\nThat is worth pausing on, because the natural assumption at any church with a big tree beside it is that somebody planted the tree to go with the building. Here the register is explicit that the order runs the other way: banded 1830 to 1840, the beech predates the church by half a century, and whoever chose this plot chose a plot with a mature beech on it.\n\nThe register also gives it a health note, which is the sort of thing worth passing on. It calls the tree reasonably good for its age and for its position in an urban area, which is faint praise and honest. City copper beeches have a hard time of it: shallow feeding roots under paving, salt, and no leaf litter left to rot back into the soil.\n\nCopper beech is not a species. It is a purple-leaved mutation of the common beech that turns up occasionally in the wild and is then propagated by grafting, so almost every one you meet was chosen by somebody.\n\nIn October the purple burns through to copper, and it is the best week to come.",
+  "verified_sources": [
+   "https://www.monumentalebomen.nl/",
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678833&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1678833",
+   "url": null
+  },
+  "how_to_recognise": "The large dark purple-leaved beech beside the church.",
+  "city": "Amersfoort",
+  "country": "Netherlands",
+  "city_slug": "amersfoort"
+ },
+ {
+  "id": "sea_028",
+  "name": "The Newport Way Giant Sequoia",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 798,
+  "height_m": 45,
+  "location": {
+   "address": "1116 Newport Way, Seattle",
+   "latitude": 47.611902,
+   "longitude": -122.284201,
+   "neighbourhood": "Madrona"
+  },
+  "location_precision": "approximate",
+  "access": "Free to see from the public street or sidewalk; the tree stands on private frontage at 1116 Newport Way, so view from the pavement and do not enter the property.",
+  "story": "Seward Park's Big Tree, the old-growth Douglas fir counted as the city's oldest, is around 150 feet tall. This giant sequoia in Madrona is 148, and it grows on the frontage of a house.\n\nThe figures come from Seattle's tree inventory, which lists it as a Heritage Tree at 1116 Newport Way, with a trunk 100 inches across, about 26 feet round, and a crown about 63 feet wide. The city last checked it in August 2023 and recorded it in service.\n\nThe record carries a three-letter comment, BIC. Seattle classes some of its Heritage Trees as Best in City, and that is the likeliest reading, but the register does not spell it out, so take it as probable rather than certain.\n\nGiant sequoias grow wild only in a narrow band of California's Sierra Nevada, so somebody planted this one. Nobody has written down who or when. A tree of this height invites a guess at its age, and we would rather leave the line empty than fill it with one.\n\nThe inventory is the only source we have, and it supplies the pin, which has not been checked against the crown; go by the address. The ground is private, so look from the street.\n\nThe nearest other tree on this page is the Heritage tulip tree in Leschi Park, about 1.2 kilometres to the south. If you know this sequoia's story, tell us.",
+  "verified_sources": [
+   "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Trees_CDL/FeatureServer/0/query?where=UNITID%3D%27TRE-1065177%27&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "City of Seattle Heritage Tree register (SDOT tree inventory, HERITAGE=Y, owner private frontage)",
+   "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Trees_CDL/FeatureServer/0/query?where=UNITID%3D%27TRE-1065177%27&outFields=*&f=json"
+  },
+  "how_to_recognise": "You can recognise it by its height, about 148 feet, on a giant sequoia with a trunk some 26 feet round. It stands on the private frontage of 1116 Newport Way in Madrona; look from the street.",
+  "city": "Seattle",
+  "country": "United States",
+  "city_slug": "seattle"
+ }
+]

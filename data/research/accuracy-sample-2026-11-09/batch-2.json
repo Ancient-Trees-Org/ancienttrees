@@ -1,0 +1,308 @@
+[
+ {
+  "id": "cbt_003",
+  "name": "Cathedral Precincts Baobab Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 150 to 200 years",
+  "age_min": 140,
+  "age_max": 210,
+  "age_basis": "source",
+  "location": {
+   "address": "Canterbury Cathedral precincts, near the Memorial Garden and Son of Man statue, Canterbury CT1 2EH",
+   "latitude": 51.2791,
+   "longitude": 1.0836,
+   "neighbourhood": "Cathedral Quarter"
+  },
+  "location_precision": "approximate",
+  "access": "Paid entry: the precincts and cathedral are ticketed (canterbury-cathedral.org); the cathedral's grounds page places the plane just outside the Memorial Garden. Check current ticket terms.",
+  "story": "The plaque on this plane names a date and a nurseryman, and the evidence behind it may be a website. It says the tree is an Oriental plane, supplied in the 1820s by William Masters, a Canterbury nurseryman who lived from 1796 to 1874. The Cathedral Archive credits Masters with planting it, according to KentOnline. But a member of the city's archaeological society has said the plaque's wording rests on text from the society's own website rather than on any archive record.\n\nSo the 1820s date is a claim, not a fact. KentOnline puts the baobab planes at more than 150 years old and one tree blog suggests the middle of the 19th century. The species is contested too. The plaque says Oriental; the Natural History Museum's identification service, consulted in 2014, concluded that Canterbury's swollen planes are a clone of the London Plane carrying a viral infection.\n\nWhatever its name, the trunk explains the nickname, swollen and bulging like a baobab's. It stands in the cathedral precincts just outside the Memorial Garden, near the Son of Man statue, one of seven such planes scattered across the city. The precincts are ticketed, so check the cathedral's current terms before you go. It is about twelve minutes on foot from either station.",
+  "verified_sources": [
+   "https://www.canterbury-archaeology.org.uk/trees-via-street-scenes",
+   "https://www.kentonline.co.uk/canterbury/news/secrets-behind-ancient-baobabs-210788/",
+   "http://elmparadise.blogspot.com/2017/05/the-baobab-planes-of-canterbury.html"
+  ],
+  "how_to_recognise": "You can recognise it by the plaque naming it an Oriental plane and by the swollen, bulging trunk. It stands just outside the Memorial Garden in the cathedral precincts, near the Son of Man statue.",
+  "city": "Canterbury",
+  "country": "United Kingdom",
+  "city_slug": "canterbury"
+ },
+ {
+  "id": "hee_006",
+  "name": "The Plane of Terworm",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 230 to 280 years, from the register's planting band of 1750-1800",
+  "age_min": 226,
+  "age_max": 276,
+  "girth_cm": 553,
+  "height_m": 27,
+  "location": {
+   "address": "Heerlen, Terworm/Eikendermolenweg",
+   "latitude": 50.886257,
+   "longitude": 5.956162
+  },
+  "location_precision": "confirmed",
+  "access": "Free, roadside tree on public land, always visible.",
+  "story": "Everyone in Heerlen calls this tree the Eik van Terworm, the Oak of Terworm, and it is not an oak. It is a plane, and the name has stuck regardless, attached to a tree the register bands to 1750-1800 and local sources call the oldest in the city at around 280 years.\n\nThe register's own note gives a specific occasion: probably planted in 1749, to mark the birth of the heir to Terworm, the estate whose grounds still surround the castle a short walk away. An information board at the tree repeats the story. Planting a tree for a birth was ordinary practice on estates like this one, meant to grow alongside the child it marked and to outlast them both, which this one has done by nearly two hundred years already.\n\nIt stands alone at a junction near the Eikendermolenweg, the kind of solitary position that let it build the wide, low crown a plane develops when nothing crowds it. Locals treat it as a boundary marker between what were once separate estates, though nobody has confirmed that was the original intent rather than a story that grew up around an old tree at a crossroads, the way stories do.\n\nGo looking for an oak and you will walk straight past it.",
+  "verified_sources": [
+   "https://www.monumentalebomen.nl/",
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1677500&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1677500",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by being a plane despite its local name, the Oak of Terworm, its wide low crown standing alone at a junction. It stands near the Eikendermolenweg.",
+  "city": "Heerlen",
+  "country": "Netherlands",
+  "city_slug": "heerlen"
+ },
+ {
+  "id": "sua_001",
+  "name": "The New Place Mulberry",
+  "species": "Black Mulberry (Morus nigra)",
+  "age_estimate": "roughly 270 years",
+  "age_min": 250,
+  "age_max": 300,
+  "age_basis": "source",
+  "location": {
+   "address": "Great Garden, Shakespeare's New Place, Chapel Street, Stratford-upon-Avon CV37 6EP",
+   "latitude": 52.1892,
+   "longitude": -1.7076,
+   "neighbourhood": "Old Town"
+  },
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Great Garden, New Place",
+   "radius_m": 50
+  },
+  "access": "Paid entry to Shakespeare's New Place (Shakespeare Birthplace Trust); the tree stands in the Great Garden. Check shakespeare.org.uk for current hours and prices.",
+  "story": "Shakespeare's own mulberry was cut down in 1756, and this one may be its child. The Shakespeare Birthplace Trust, which looks after the site of his last home at New Place, believes the black mulberry in the Great Garden grew from a cutting of the tree the poet is said to have planted, felled that year by the Reverend Francis Gastrell. Both halves of that sentence are tradition. The Trust says believed, and so do we.\n\nThe Trust puts the tree at around 270 years old, which fits a cutting taken soon after the felling. Its blog called it, in 2013, a venerable and massive tree still bearing fruit, and it still earns its keep. The Trust harvests the mulberries for a New Place Mulberry Gin Liqueur.\n\nThe felled tree did not disappear either. Its wood became souvenirs, among them a chair dated 1862 that is said to have been made from it. One tradition ended up as furniture, the other is still growing in the garden where it began.\n\nA second, younger mulberry shares the garden, planted by the actor Dame Peggy Ashcroft in 1969. It split in 2013. New Place is ticketed and about ten minutes on foot from Stratford-upon-Avon station.",
+  "verified_sources": [
+   "https://www.shakespeare.org.uk/explore-shakespeare/blogs/gardens-shakespeares-new-place-july/",
+   "https://theshakespeareblog.com/2013/08/shakespeares-mulberries/",
+   "https://stratfordobserver.co.uk/?p=49732"
+  ],
+  "how_to_recognise": "You can recognise it as the larger, older of the two mulberries in the Great Garden, a massive trunk that still bears fruit. The younger one nearby was planted by Dame Peggy Ashcroft in 1969.",
+  "city": "Stratford-upon-Avon",
+  "country": "United Kingdom",
+  "city_slug": "stratford-upon-avon"
+ },
+ {
+  "id": "hbi_001",
+  "name": "The Kalakaua Park Banyan",
+  "species": "Indian Banyan (Ficus benghalensis)",
+  "age_estimate": "about 144 years",
+  "age_min": 143,
+  "age_max": 145,
+  "girth_cm": 1860,
+  "location": {
+   "address": "Kalakaua Park, west end, Hilo",
+   "latitude": 19.73,
+   "longitude": -155.09,
+   "neighbourhood": "Downtown Hilo"
+  },
+  "location_precision": "approximate",
+  "access": "Free, public park, open daily",
+  "story": "Two men are credited with planting this banyan and they cannot both be right. Wikipedia and a Hilo guide both say Sheriff Luther Severance put it in at the west end of Kalakaua Park in 1882, which makes it about 144 years old. A newspaper account from 1964 credits King Kalakaua himself. Neither source settles it and this page does not pick.\n\nWhat is not in dispute is the size. The exceptional-tree register puts 18.6 metres around it, and that figure is not a trunk: Ficus benghalensis drops aerial roots that thicken into props, and the measurement runs around the whole buttressed mass. Standing under one is less like meeting a tree than walking into a room with a ceiling.\n\nIt had a twin. When Waianuenue Avenue was widened, Sheriff George Williams had the other original moved about five miles up to Kaumana, which in 1882 terms is a remarkable thing to attempt and in any terms is a remarkable thing to survive.\n\nHawaii protects individual trees by law, under Act 105 of 1975, and the designation attaches to the specimen rather than to the ground it stands on. This one is in the middle of downtown Hilo with a lawn under it and two more protected trees in the same small park.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Kalakaua_Park",
+   "https://www.mycityhunt.com/cities/hilo-us-12326/poi/kalakaua-park-45112"
+  ],
+  "how_to_recognise": "The huge banyan at the west end of Kalakaua Park, with aerial roots come down as props. Impossible to miss and impossible to mistake for the park's other two protected trees.",
+  "city": "Hilo",
+  "country": "United States",
+  "city_slug": "hilo"
+ },
+ {
+  "id": "omi_003",
+  "name": "Ochi-no-Mikoto's Hand-Planted Camphor",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "roughly 2,600 years (temple tradition, not a measured date)",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1100,
+  "height_m": 15,
+  "location": {
+   "address": "Approach path (sando) of Oyamazumi Shrine, Miyaura, Omishima, Imabari, Ehime Prefecture, Japan",
+   "latitude": 34.248056,
+   "longitude": 133.005306,
+   "neighbourhood": "Omishima Island (Shimanami Kaido)"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, within Oyamazumi Shrine grounds, open daily (same access as omi_001/omi_002).",
+  "story": "A third camphor stands in the same shrine grounds, and it is the one visitors meet first. Ochi-no-Mikoto's Hand-Planted Camphor stands directly facing the sando, the approach path into Oyamazumi Shrine, with a trunk eleven metres round at breast height and a crown reaching fifteen metres over the path.\n\nTemple tradition names Ochi-no-mikoto, a legendary ancestor of the later Ochi clan, as the one who planted it, sometime before the reign of Emperor Jinmu. That is a founding legend, not a documented planting date, and the site treats it that way. The age given, roughly 2,600 years, comes with the story attached rather than a growth-ring count.\n\nWhat is measured is the girth. Japan's Ministry of Environment giant-tree survey for the Chugoku-Shikoku region puts it at eleven metres, among the thickest camphors recorded anywhere in the country. Together with Ikiki no Gomon and 35 further camphors across the grounds, it belongs to the Oyamazumi-jinja Camphor Grove, designated a National Natural Monument in 1951 as Japan's oldest primeval camphor stand.\n\nFree to see, open daily, and the easiest of the shrine's three trees to find, it stands on the path everyone already walks, facing the gate.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/ochinomikoto-kusu.htm",
+   "https://commons.wikimedia.org/wiki/Category:Grand_camphor_tree_planted_by_Ochi_no_Mikoto",
+   "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE",
+   "https://online.bunka.go.jp/heritages/detail/217559"
+  ],
+  "official_register": {
+   "name": "国指定天然記念物 大山祇神社のクスノキ群 (Agency for Cultural Affairs, designated 9 June 1951)",
+   "url": "https://online.bunka.go.jp/heritages/detail/217559"
+  },
+  "how_to_recognise": "You can recognise it by its 11-metre trunk standing directly facing the shrine's approach path, its crown spreading 15 metres over it. It stands on the sando at Oyamazumi Shrine.",
+  "city": "Omishima",
+  "country": "Japan",
+  "city_slug": "omishima"
+ },
+ {
+  "id": "flo_023",
+  "name": "The Cypress of the Boboli Gardens",
+  "species": "Mediterranean Cypress (Cupressus sempervirens)",
+  "age_estimate": "roughly 375 years",
+  "age_min": 350,
+  "age_max": 400,
+  "girth_cm": 357,
+  "height_m": 28.0,
+  "location": {
+   "address": "Giardino di Boboli, Piazza de' Pitti 1, Florence",
+   "latitude": 43.764639,
+   "longitude": 11.251056,
+   "neighbourhood": "Boboli Gardens (Oltrarno)"
+  },
+  "location_precision": "confirmed",
+  "access": "Paid entry (Boboli Gardens ticket, part of the Pitti Palace / Uffizi Galleries complex). Open Monday to Sunday from 8:15; closing 16:30 in January, February, November and December, 17:30 in March and October on standard time, 18:30 from late March to September on daylight saving time, 19:10 in June, July and August. Closed the first and last Monday of each month and 25 December; last admission an hour before closing. Closed during weather alerts.",
+  "story": "Boboli's most famous cypresses are the double row lining the Viottolone, the avenue that runs straight down the hill from the amphitheatre. This one stands apart from that avenue, its own listed specimen in Italy's monumental tree register, closer to the Pitti Palace end of the garden than to the avenue's cypress ranks.\n\nAt 357 centimetres round and up to 30 metres tall, it is unremarkable in a garden that specialises in exactly this species and exactly this kind of size. What sets it apart is the paperwork: the Tuscan tree register calculates its age at roughly 375 years from what it calls a registered birth year, a documentary basis this page has not been able to independently verify, so take the figure as a considered estimate rather than a fact carved in stone. If it holds, the tree predates the Boboli that most visitors recognise, laid out under later Medici dukes through the seventeenth century, though nothing ties this specific trunk to any one phase of that construction.\n\nThe Boboli Gardens began in 1549 as the Medici's private garden and only opened to the public in 1766. Entry now runs on the same combined ticket as the Uffizi and Pitti Palace, so this cypress is one of the easier stops on the whole Florence page to actually reach: a short walk from the Ponte Vecchio, inside a garden that gets crowded with or without a 375-year-old tree to look for.",
+  "verified_sources": [
+   "https://ilregistrodeglialberi.it/6501-cipresso-comune-firenze-fi-toscana",
+   "data/registers/italy-masaf.json sheet 61/D612/FI/09",
+   "https://www.uffizi.it/en/boboli-garden"
+  ],
+  "official_register": {
+   "name": "Albero monumentale d'Italia (MASAF), no. 61/D612/FI/09",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by standing apart from the famous double row of cypresses on the Viottolone, its own separate listed specimen. It stands nearer the Pitti Palace end of the Boboli Gardens.",
+  "city": "Florence",
+  "country": "Italy",
+  "city_slug": "florence"
+ },
+ {
+  "id": "mil_022",
+  "name": "The Plane of Viale Vittorio Veneto 3",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 570,
+  "height_m": 36,
+  "location": {
+   "address": "Viale Vittorio Veneto 3, Milano",
+   "latitude": 45.475,
+   "longitude": 9.204167,
+   "neighbourhood": "Porta Venezia / Bastioni"
+  },
+  "location_precision": "approximate",
+  "access": "Free, street tree on the public boulevard (Bastioni) near Porta Venezia.",
+  "story": "A story went round Milan in 2018 that the big plane on Viale Vittorio Veneto, growing in the old tram-line median near Porta Venezia, had dried out and been cut down. It probably wasn't this one. That felled tree measured about three metres round; this one, still standing at the same address, measures 5.70 metres, nearly double, too large a gap to be the same trunk misremembered. The register lists this plane as one of the largest in the city by girth, 36 metres tall.\n\nViale Vittorio Veneto runs along the Bastioni, the boulevard laid over Milan's old Spanish city walls after they came down, three hundred metres from the plane trees and monuments of the Giardini Indro Montanelli. No source beyond the register names this specific tree, so its age and any history particular to it stay unrecorded.\n\nIt grows as a street tree on the public boulevard, free to see at any hour, no gate and no ticket. If you know anything about its planting, or about the tree that really was felled here in 2018, tell us.",
+  "verified_sources": [
+   "Italian national register of monumental trees (MASAF), Milano, Viale Vittorio Veneto 3"
+  ],
+  "official_register": {
+   "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 26/F205/MI/03",
+   "url": null
+  },
+  "how_to_recognise": "In the old tram-line median outside number 3 near Porta Venezia, 5.70 metres round, which is nearly double the tree that was felled on this stretch in 2018.",
+  "city": "Milan",
+  "country": "Italy",
+  "city_slug": "milan"
+ },
+ {
+  "id": "mad_013",
+  "name": "The Hackberry of the Plaza de Murillo",
+  "species": "Mediterranean Hackberry (Celtis australis)",
+  "age_estimate": "about 140 years",
+  "age_min": 130,
+  "age_max": 150,
+  "girth_cm": 390,
+  "height_m": 25,
+  "location": {
+   "address": "Plaza de Murillo, at the corner of the Museo del Prado, 28014 Madrid",
+   "latitude": 40.4128287,
+   "longitude": -3.6924632,
+   "neighbourhood": "Paseo del Prado"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, public square",
+  "story": "The Plaza de Murillo, the small formal square between the Prado's south door and the gate of the Royal Botanic Garden, holds four catalogued conifers and one broadleaf that outgrew every one of them. This hackberry stands 25 metres tall, close to the recorded ceiling for the species, and is about 140 years old, which puts its planting in the decade the square took its present shape. Celtis australis is the almez, a southern European tree with a smooth grey trunk that looks poured rather than grown, and fruit the size of a pea that turns from orange to near black. Spanish villages once coppiced it for the handles of hayforks, because the young wood bends a long way before it snaps, and whole valleys in Aragon lived off that trade. It is also, unglamorously, one of the toughest street trees in existence, indifferent to drought, wind and exhaust, which is exactly why a specimen this size is still standing on an island of pavement in central Madrid. Look for its flowers in April and you will not find them; they are green and smaller than a grain of rice. Stand under it in July, when the stone outside the Prado is at forty degrees, and the reason the square was planted this way needs no explaining.",
+  "verified_sources": [
+   "https://www.bocm.es/boletin/CM_Orden_BOCM/2015/02/04/BOCM-20150204-8.PDF",
+   "https://www.telemadrid.es/noticias/madrid/Un-paseo-bajo-la-sombra-de-los-15-Arboles-Singulares-de-Retiro-Recoletos-y-El-Prado-0-2696430333--20240811103355.html",
+   "http://jardin-mundani.blogspot.com/2016/04/las-cuatro-coniferas-monumentales-de-la.html",
+   "https://paisajedelaluz.es/arbol.html?id=B (Paisaje de la Luz entry B, Celtis australis, Paseo del Prado: height 25 m, trunk perimeter 3.90 m)",
+   "https://paisajedelaluz.es/arbol.html?id=B"
+  ],
+  "official_register": {
+   "name": "Paisaje de la Luz (Ayuntamiento de Madrid), catalogue of the trees of the Paseo del Prado and Retiro",
+   "url": "https://paisajedelaluz.es/arbol.html?id=B"
+  },
+  "how_to_recognise": "You can recognise it as the one broadleaf among the square's four catalogued conifers, 25 metres tall on a smooth grey trunk. It stands in the Plaza de Murillo, at the corner of the Museo del Prado.",
+  "city": "Madrid",
+  "country": "Spain",
+  "city_slug": "madrid"
+ },
+ {
+  "id": "flo_024",
+  "name": "The Pine of Via del Pino",
+  "species": "Stone Pine (Pinus pinea)",
+  "age_estimate": "",
+  "girth_cm": 437,
+  "height_m": 29.0,
+  "location": {
+   "address": "Via del Pino, Coverciano, 50135 Firenze",
+   "latitude": 43.779417,
+   "longitude": 11.295528,
+   "neighbourhood": "Coverciano"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, stands on the public sidewalk of a residential street",
+  "story": "This stone pine did not move onto a street named after it. The street took its name from the tree, and Via del Pino in the Florentine suburb of Coverciano has pointed at this one trunk for longer than anyone recorded. It stands squeezed onto the pavement between apartment buildings and small shops, its trunk swollen to more than four metres round and its crown rising almost thirty metres above the rooftops, the kind of scale that makes an ordinary residential street feel briefly like a piazza.\n\nNobody has dated it. Stone pines grow at wildly different rates depending on how they are pruned and crowded, and no comparable local tree offered a growth curve to estimate from, so the honest answer is that it has simply outlasted the memory of whoever planted it. Two published surveys of Tuscany's veteran trees, Patriarchi vegetali and Toscana cento alberi da salvare, both singled it out, and Italy's own forestry ministry lists it on the national monumental tree register under its street address alone, because the tree and the address are the same fact.\n\nIt has watched Coverciano grow up around it rather than the other way round. Shops opened beside it, buildings rose to its shoulders, buses started stopping two minutes from its base, and it kept standing on the sidewalk it was there for first.",
+  "verified_sources": [
+   "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260",
+   "https://www.perunaltracitta.org/homepage/2024/06/03/il-gigante-buono-il-pino-del-via-del-pino/",
+   "https://www.facebook.com/ilregistrodeglialberi/posts/il-pino-di-via-del-pino-a-firenze-la-pianta-ha-caratterizzato-la-toponomastica-d/1006725054940313/"
+  ],
+  "official_register": {
+   "name": "Albero monumentale d'Italia (MASAF), no. 27/D612/FI/09",
+   "url": null
+  },
+  "how_to_recognise": "You can recognise it by its size on an ordinary residential street: a trunk 4.37 metres round and a crown reaching almost 30 metres, standing on the pavement of Via del Pino, the street it gave its name to.",
+  "city": "Florence",
+  "country": "Italy",
+  "city_slug": "florence"
+ },
+ {
+  "id": "oda_001",
+  "name": "The Choukouzan Weeping Cherry",
+  "species": "Weeping Cherry (Prunus itosakura, weeping form)",
+  "age_estimate": "roughly 350 years",
+  "age_min": 300,
+  "age_max": 370,
+  "girth_cm": 466,
+  "height_m": 13,
+  "location": {
+   "address": "Iryuda 303, Odawara, Kanagawa Prefecture, Japan",
+   "latitude": 35.243806,
+   "longitude": 139.115361,
+   "neighbourhood": "Iryuda"
+  },
+  "location_precision": "confirmed",
+  "access": "Free, on a public walking course through the former Shotaiji temple grounds (the temple's main halls were lost to fire in the 1850s and again in 1915); no gate or entry fee.",
+  "story": "Only the cherry tree remembers the temple that used to stand here. Shotaiji, the Inaba clan's family temple, burned in the 1850s and again in 1915, and today its site is 360 stone steps, eight Inaba graves, and this weeping cherry, now the whole reason anyone climbs the hill.\n\nOdawara named it a city Natural Monument in 1957, and Kanagawa Prefecture put it on a list of its hundred most famous trees in 1984. A 2007 survey measured it at 12.7 metres tall with a trunk 4.66 metres round at chest height, widening to 8 metres at the base. Its planting date is not documented, but Japanese Wikipedia notes a presumption that it went in around 1669, when the temple relocated here, which would put it at roughly 350 years old; other sources simply call it 300 years or more.\n\nThe tree struggled through the late twentieth century. Concerns over its vigour in the 1980s and 90s led Sumitomo Forestry to begin cloning it in 2003, and by 2009 the cloning had succeeded; genetic copies now grow both at the temple and in a nearby children's park, a hedge against the original ever being lost.\n\nNone of that dims the spring rush. Late March into early April, the cherry draws crowds queuing from Iriuda Station, a twenty minute climb below, for a tree that has outlasted the buildings around it twice over.",
+  "verified_sources": [
+   "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%88%88%E5%B1%B1%E3%81%AE%E3%82%B7%E3%83%80%E3%83%AC%E3%82%B6%E3%82%AF%E3%83%A9",
+   "https://www.city.odawara.kanagawa.jp/kanko/Flower/sidaresakura.html",
+   "https://www.kanagawa-kankou.or.jp/spot/232",
+   "https://sp.jorudan.co.jp/hanami/spot_164.html"
+  ],
+  "official_register": {
+   "name": "Odawara City Designated Natural Monument (小田原市指定天然記念物)",
+   "url": "https://www.city.odawara.kanagawa.jp/kanko/Flower/sidaresakura.html"
+  },
+  "how_to_recognise": "You can recognise it by its weeping canopy and trunk widening from 4.66 metres to 8 at the base. It stands atop the 360 stone steps on the former Shotaiji temple site.",
+  "city": "Odawara",
+  "country": "Japan",
+  "city_slug": "odawara"
+ }
+]

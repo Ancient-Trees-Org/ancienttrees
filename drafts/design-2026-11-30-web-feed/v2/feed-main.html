@@ -1,0 +1,19 @@
+<main class="vp-page fd-page">
+  <h1>Feed</h1>
+  <p class="answer-first">Trees people added and photographs they took, newest first.</p>
+  <div class="fd-chips" role="group" aria-label="Whose posts">
+    <button type="button" class="mf is-on" data-chip="everyone" aria-pressed="true"><span class="mf-pill">Everyone</span></button>
+    <button type="button" class="mf" data-chip="following" aria-pressed="false"><span class="mf-pill">Following</span></button>
+    <button type="button" class="mf" data-chip="near" aria-pressed="false"><span class="mf-pill">{{icon:bold/map-pin-bold:mf-ic mf-ic-solid}}Near you</span></button>
+  </div>
+  <div class="lane-picker fd-lanes" role="tablist" aria-label="How to show the posts">
+    <button type="button" class="lane on" role="tab" aria-selected="true" data-view="grid">Grid</button>
+    <button type="button" class="lane" role="tab" aria-selected="false" data-view="one">One by one</button>
+  </div>
+  <p class="fd-note" id="fd-note" hidden></p>
+  <div class="fd-body">
+    <div class="fd-list" id="fd-list"></div>
+    <aside class="fd-rail" id="fd-rail" aria-label="People"></aside>
+  </div>
+  <div class="vp-more" id="fd-more"><span class="vp-spin" role="status" aria-label="Loading"></span></div>
+</main>

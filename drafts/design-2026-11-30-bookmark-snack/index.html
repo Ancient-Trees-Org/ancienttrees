@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Bookmark corner and snackbar height</title>
+<style>
+body{font:15px/1.45 -apple-system,system-ui,sans-serif;margin:24px;color:#1f2a1d;background:#f4f3ee}
+h1{font-size:22px;margin:0 0 4px}
+p{max-width:760px;margin:6px 0 16px}
+.row{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+figure{margin:0;background:#fff;border-radius:14px;padding:10px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+figure img{width:300px;display:block;border-radius:8px}
+figcaption{font-weight:600;margin:8px 2px 2px}
+figcaption span{display:block;font-weight:400;color:#5c6657;font-size:13px}
+table{border-collapse:collapse;margin:18px 0;background:#fff}
+td,th{border:1px solid #ddd;padding:6px 10px;text-align:left;font-size:14px}
+</style></head><body>
+<h1>Bookmark on the tiles, and where the message sits</h1>
+<p>Reference measured on airbnb.com at phone width. The two iPhone shots are the same Discover screen, the same tap (taking a tree off Want to visit), before and after.</p>
+<div class="row">
+<figure><img src="ref-airbnb-cards.jpg"><figcaption>Airbnb<span>Heart 24 pt, no circle, dark see-through fill under a white outline, 16 pt from the top and right, on one line with the label.</span></figcaption></figure>
+<figure><img src="now.png"><figcaption>Ours now (build 46)<span>15 pt glyph in a 38% black circle that disappears on dark and green photos; the glyph seems to float 20 pt in. The message stands 48 pt above the tab bar.</span></figcaption></figure>
+<figure><img src="after.png"><figcaption>Proposal<span>21 pt bookmark, no circle, dark fill under a white outline with a soft shadow, about 12 pt from the corner. The message 8 pt above the tab bar.</span></figcaption></figure>
+</div>
+<table>
+<tr><th></th><th>Airbnb</th><th>Now</th><th>Proposal</th></tr>
+<tr><td>Glyph</td><td>24 pt, outline + dark fill</td><td>15 pt in a 33 pt circle</td><td>21 pt, outline + dark fill</td></tr>
+<tr><td>Glyph from top and right</td><td>16 pt</td><td>about 20 pt</td><td>about 12 pt</td></tr>
+<tr><td>Tap target</td><td>32 pt</td><td>44 pt</td><td>44 pt (Apple's minimum)</td></tr>
+<tr><td>Message above the tab bar</td><td>(Material 3: just above the navigation)</td><td>48 pt</td><td>8 pt</td></tr>
+</table>
+<p>One weak spot in the proposal: on a grey tile without a photo the white outline is pale (the Copper Beech tile). Airbnb never has a card without a photo; there it could take our dark green outline instead.</p>
+</body></html>

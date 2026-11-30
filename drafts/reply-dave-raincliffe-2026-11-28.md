@@ -7,9 +7,9 @@ Hi Dave,
 
 Thanks for both spots, that helps a lot! The beech and the chestnut are on the map now:
 https://ancienttrees.app/scarborough/raincliffe-woods-beech
-https://ancienttrees.app/scarborough/raincliffe-woods-chestnut
+https://ancienttrees.app/scarborough/east-ayton-chestnut
 
-If you're ever passing by, a photo of either would be lovely.
+Your spot for the chestnut is on Seavegate in East Ayton rather than in the woods. Is that where it stands?
 
 Thanks again,
 Ancient Trees

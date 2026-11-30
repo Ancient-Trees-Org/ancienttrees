@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First find: eindontwerp</title>
+<style>
+:root{--ink:#26301E;--soft:#5C6350;--moss:#4A6B2A;--onMoss:#fff;--surface:#fff;--muted:#F2F2F2;--bg:#F7F7F4}
+.dark{--ink:#ECEFE4;--soft:#A7AE9E;--moss:#96B863;--onMoss:#10160A;--surface:#252922;--muted:#30352D;--bg:#1A1D18}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#26301E;background:#ECECE6;padding:28px}
+h1{font-size:26px;margin:0 0 6px}
+.lead{max-width:760px;color:#5C6350;margin:0 0 22px}
+.row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.phone{width:340px;background:var(--bg);color:var(--ink);border-radius:22px;padding:14px 0 16px;border:1px solid rgba(0,0,0,.08)}
+.lbl{font-size:10.5px;color:var(--soft);padding:12px 14px 7px;text-transform:uppercase;letter-spacing:.06em}
+.lbl:first-child{padding-top:0}
+.zoom{height:110px;margin:0 14px;border-radius:12px;background:center 30%/cover;display:grid;place-items:center}
+.zoom .pill{font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px}
+.tile{position:relative;aspect-ratio:3/4;background:var(--muted) center/cover}
+.tile .tl{position:absolute;top:6px;left:6px}.tile .bl{position:absolute;bottom:6px;left:6px}
+.city{font:600 10px/1.2 system-ui;color:#4A6B2A;background:var(--surface);padding:3px 6px;border-radius:8px}
+.dark .city{color:#96B863}
+.card{margin:0 14px;background:var(--surface);border-radius:14px;overflow:hidden}
+.card .bd{padding:12px 14px;display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.card .t{font:700 16px/1.25 system-ui}.card .s{font-size:12px;color:var(--soft)}
+.note{margin:0 14px;background:rgba(74,107,42,.12);border-radius:10px;padding:12px;display:flex;gap:8px;align-items:flex-start}
+.dark .note{background:rgba(150,184,99,.12)}
+.note .t{font:600 15px/1.3 system-ui}.note .s{font-size:13px;color:var(--soft);margin-top:3px}
+.note .ic{font-size:17px;flex:none;line-height:1;padding-top:1px}
+
+.pill{font:600 10px/1.2 -apple-system,system-ui;display:inline-flex;align-items:center;gap:.3em;padding:.3em .7em .3em .5em;border-radius:99px;white-space:nowrap;color:var(--onMoss);background:var(--moss)}
+.pill.big{font-size:11px;padding:.36em .8em .36em .6em}
+.seal{position:relative;display:inline-grid;width:1.1em;height:1.1em;flex:none;animation:glint 3.6s ease-in-out infinite}
+.seal::before{content:"";position:absolute;inset:22%;border-radius:50%;background:#fff}
+.seal svg{position:relative;width:100%;height:100%;color:#D9A13F}
+@keyframes glint{0%,55%,100%{transform:scale(1) rotate(0);filter:none}70%{transform:scale(1.2) rotate(12deg);filter:drop-shadow(0 0 .25em rgba(255,220,130,.95))}}
+@media (prefers-reduced-motion:reduce){.seal{animation:none}}
+.spec{max-width:760px;background:#fff;border-radius:14px;padding:14px 20px;margin-top:24px;font-size:14px}
+.spec td{padding:4px 10px 4px 0;vertical-align:top}
+</style></head><body>
+<h1>First find, eindontwerp</h1>
+<p class="lead">Het huidige groene pilletje met witte letters. Het zegel is goud (#D9A13F, de goudkleur die de app al heeft) met een wit vinkje erin, en glinstert elke ~3,6 seconden even. Wie "beweging beperken" aan heeft, ziet het stil.</p>
+<div class="row" id="row"></div>
+<div class="spec"><b>Tekst</b>
+<table>
+<tr><td>Tag</td><td><b>First find</b> (was "Approved")</td></tr>
+<tr><td>Melding op je boom</td><td><b>First find</b><br>You put this tree on the map, so everybody can find it.<br><span style="color:#5C6350">was: "We checked your tree and added it to Ancient Trees, so everybody can find it."</span></td></tr>
+<tr><td>Nederlands (Android)</td><td>Eerste vondst · Je hebt deze boom op de kaart gezet, zodat iedereen hem kan vinden.</td></tr>
+<tr><td>Andere talen</td><td>Erstfund · Première trouvaille · Primer hallazgo · Prima scoperta · Primeiro achado · 初発見</td></tr>
+</table>
+Waar: de tegel in je verzameling en op andermans profiel, het kaartje van je eigen boom, de melding op de boompagina. iPhone, Android en web.</div>
+
+<template id="sealsvg"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.760.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg></template>
+<script>
+const S=`<span class="seal">${document.getElementById('sealsvg').innerHTML}</span>`;
+const pill=(big)=>`<span class="pill${big?' big':''}">${S}<span>First find</span></span>`;
+const P=['ldw_001-queen-elizabeth-oak-500.jpg','muc_006-the-fern-leaved-beech-500.jpg','dkh_001-the-dark-hedges-500.jpg'];
+const C=['London','Munich','Ballymoney'];
+const phone=dark=>`<div class="phone${dark?' dark':''}">
+<div class="lbl">${dark?'Donker':'Licht'}: dichtbij</div><div class="zoom" style="background-image:url(${P[dark?0:2]})">${pill()}</div>
+<div class="lbl">Je verzameling, ware grootte</div><div class="grid">${P.map((p,i)=>`<div class="tile" style="background-image:url(${p})">${i!==1?`<div class="tl">${pill()}</div>`:''}<div class="bl"><span class="city">${C[i]}</span></div></div>`).join('')}</div>
+<div class="lbl">Kaartje van je eigen boom</div><div class="card"><div class="bd"><div><div class="t">The oak by the chapel</div><div class="s">Pedunculate Oak</div></div>${pill(true)}</div></div>
+<div class="lbl">Melding op de boompagina</div><div class="note"><span class="ic">${S}</span><div><div class="t">First find</div><div class="s">You put this tree on the map, so everybody can find it.</div></div></div>
+</div>`;
+document.getElementById('row').innerHTML=phone(false)+phone(true);
+</script>
+</body></html>

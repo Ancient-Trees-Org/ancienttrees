@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed op het web, voorstel v2 (2026-11-30)</title>
+<style>
+@font-face { font-family: Gabarito; src: url(/site/public/assets/gabarito-latin.woff2) format("woff2"); font-weight: 400 900; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Gabarito, system-ui, sans-serif; color: #26301e; background: #e9e6dd; }
+.doc { max-width: 1320px; margin: 0 auto; padding: 40px 24px 80px; }
+h1 { font-size: 32px; font-weight: 800; letter-spacing: -.02em; margin: 0 0 8px; }
+h2 { font-size: 22px; font-weight: 800; margin: 56px 0 6px; }
+p, li { font-size: 15.5px; line-height: 1.55; color: #5c6350; max-width: 900px; }
+p b, li b { color: #26301e; }
+.lede { font-size: 17px; }
+.row { display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-start; margin-top: 16px; }
+.shot { display: flex; flex-direction: column; gap: 8px; }
+.label { font-size: 13px; font-weight: 700; color: #5c6350; display: flex; justify-content: space-between; gap: 12px; }
+.label a { color: #4a6b2a; }
+.desk { width: 1280px; height: 860px; border: 0; background: #fff; transform: scale(.75); transform-origin: 0 0; }
+.desk-wrap { width: 960px; height: 645px; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,.1); background: #fff; }
+.phone { width: 375px; height: 760px; border: 0; background: #fff; border-radius: 22px; box-shadow: 0 8px 30px rgba(0,0,0,.1); }
+.refs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 16px; }
+.ref { background: #fff; border-radius: 14px; overflow: hidden; }
+.ref img { width: 100%; display: block; border-bottom: 1px solid #eceae3; }
+.ref div { padding: 12px 16px 14px; font-size: 14px; line-height: 1.45; color: #5c6350; }
+.ref b { color: #26301e; display: block; }
+table { border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; font-size: 14px; margin-top: 16px; width: 100%; max-width: 1100px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #eceae3; vertical-align: top; }
+th { background: #f7f6f1; }
+tr:last-child td { border-bottom: 0; }
+.mem { color: #8a6a1c; font-weight: 700; font-size: 12px; }
+.seen { color: #4a6b2a; font-weight: 700; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="doc">
+<h1>De Feed op het web, voorstel v2</h1>
+<p class="lede">Dit keer niet nagetekend: elk venster hieronder is de <b>live site</b> (haar eigen header, stylesheet, kaartchips, tabbladen, bewaarknop en inlogvel) met de Feed erin, gevuld met de <b>echte posts van vandaag</b> uit dezelfde feed die /visitors leest. Klik erin: de chips, de twee weergaven, bewaren en het hartje doen wat ze straks doen. Er staat niets live; analytics en foutmeldingen zijn uit deze kopie gehaald.</p>
+
+<h2>1. Desktop, 1280</h2>
+<div class="row">
+  <div class="shot"><div class="label"><span>Uitgelogd · raster</span><a href="feed.html" target="_blank">open groot</a></div><div class="desk-wrap"><iframe class="desk" src="feed.html"></iframe></div></div>
+  <div class="shot"><div class="label"><span>Ingelogd · één voor één, rechts mensen</span><a href="feed.html?in=1&view=one" target="_blank">open groot</a></div><div class="desk-wrap"><iframe class="desk" src="feed.html?in=1&view=one"></iframe></div></div>
+  <div class="shot"><div class="label"><span>Ingelogd · raster, mensen na twee rijen</span><a href="feed.html?in=1&at=strip" target="_blank">open groot</a></div><div class="desk-wrap"><iframe class="desk" src="feed.html?in=1&at=strip"></iframe></div></div>
+  <div class="shot"><div class="label"><span>Uitgelogd · één voor één, rechts de vraag om in te loggen</span><a href="feed.html?view=one" target="_blank">open groot</a></div><div class="desk-wrap"><iframe class="desk" src="feed.html?view=one"></iframe></div></div>
+  <div class="shot"><div class="label"><span>Uitgelogd · Following aangetikt: het bestaande inlogvel</span><a href="feed.html?gate=1" target="_blank">open groot</a></div><div class="desk-wrap"><iframe class="desk" src="feed.html?gate=1"></iframe></div></div>
+</div>
+
+<h2>2. Telefoon, 375</h2>
+<div class="row">
+  <div class="shot"><div class="label"><span>Uitgelogd · raster</span></div><iframe class="phone" src="feed.html"></iframe></div>
+  <div class="shot"><div class="label"><span>Ingelogd · één voor één</span></div><iframe class="phone" src="feed.html?in=1&view=one"></iframe></div>
+  <div class="shot"><div class="label"><span>Ingelogd · mensen na zes posts</span></div><iframe class="phone" src="feed.html?in=1&at=strip"></iframe></div>
+  <div class="shot"><div class="label"><span>Ingelogd · het menu</span></div><iframe class="phone" src="feed.html?in=1&menu=1"></iframe></div>
+  <div class="shot"><div class="label"><span>Uitgelogd · Following aangetikt</span></div><iframe class="phone" src="feed.html?gate=1"></iframe></div>
+</div>
+
+<h2>3. Wat er is veranderd sinds v1</h2>
+<ul>
+  <li><b>Alles uit bestaande onderdelen.</b> Chips zijn de kaartchips (.mf, 34 hoog), Grid / One by one zijn de tabbladen van het profiel (.lane-picker), de tegel is de /visitors-tegel, Follow is de knop van het profiel, het inlogvel is het echte.</li>
+  <li><b>Feed in de header</b> heeft dezelfde 36-pil als Map; de pagina waarop je bent houdt de zachte vulling die Map nu alleen bij hover heeft. Op de telefoon staat Feed onder Map in het menu, met het Feed-icoon van de app.</li>
+  <li><b>"New on the map"</b> heeft dezelfde vorm als het plaatslabel, linksboven, in mosgroen.</li>
+  <li><b>Eén voor één</b>: kolom van 600, links uitgelijnd met de titel (zoals /visitors), met rechts een rail van 300 vanaf 1100 breed. Onder 1100 komt de mensen-strook tussen de posts, zoals in de app.</li>
+  <li><b>Near you</b> vraagt de browser pas bij aantikken om je locatie en filtert dan echt op 100 km.</li>
+</ul>
+
+<h2>4. Meldingen en profiel: wat er nu staat en wat anderen doen</h2>
+<p>Ik heb dat niet bewust bedacht; het voorstel laat zien wat de site <b>nu al</b> doet. Op desktop staan de bel en je gezicht los naast elkaar (sinds 22-11). Op de telefoon is er geen ruimte in de balk, dus zitten My trees en Activity onder "Yours" in het menu en krijgt de menuknop een stip als er iets nieuws is (zie het telefoonmenu hierboven). Dat is dus al "samen in het menu", alleen op de telefoon.</p>
+<table>
+  <tr><th></th><th>Meldingen</th><th>Profiel</th><th>Bron</th></tr>
+  <tr><td>Ancient Trees nu</td><td>Bel met dropdown (desktop); Activity-rij in het menu en een stip op ☰ (telefoon)</td><td>Gezicht rechts (desktop); My trees in het menu (telefoon)</td><td><span class="seen">bekeken</span> deze build</td></tr>
+  <tr><td>Instagram web</td><td>"Notifications" als eigen item in de linkerbalk</td><td>"Profile" als eigen item, onderaan</td><td><span class="mem">uit geheugen</span></td></tr>
+  <tr><td>Strava web</td><td>Bel naast je gezicht rechtsboven</td><td>Gezicht met dropdown</td><td><span class="mem">uit geheugen</span></td></tr>
+  <tr><td>Pinterest, YouTube, GitHub</td><td>Bel naast je gezicht</td><td>Gezicht rechts</td><td><span class="mem">uit geheugen</span></td></tr>
+  <tr><td>Facebook mobiel web</td><td>Teller op de menuknop</td><td>In het menu</td><td><span class="mem">uit geheugen</span></td></tr>
+</table>
+<p>Ingelogd kon ik deze sites niet bekijken (geen accounts in deze browser), dus alles behalve onze eigen site komt uit mijn geheugen. Wat ze gemeen hebben: op desktop staan bel en gezicht los, maar naast elkaar in de hoek. Op de telefoon gaat de melding mee in het menu. Dat is wat wij nu ook hebben, dus het voorstel verandert hier niets.</p>
+
+<h2>5. Referenties</h2>
+<div class="refs">
+  <div class="ref"><img src="../ref/instagram-explore-signed-out.jpg" alt=""><div><b>Instagram, uitgelogd</b>Openbaar, onderwerp-chips onder de titel, inloggen pas bij volgen.</div></div>
+  <div class="ref"><img src="../ref/pinterest-ideas-signed-out.jpg" alt=""><div><b>Pinterest, uitgelogd</b>"Explore" als woord in de header, chips eronder, masonry.</div></div>
+  <div class="ref"><img src="../ref/app-feed-built.png" alt=""><div><b>Onze app-Feed</b>Chips, twee weergaven, werkwoord bij de naam, badge, mensen tussen de posts.</div></div>
+  <div class="ref"><img src="../ref/ours-visitors-1280.jpg" alt=""><div><b>/visitors nu</b>De tegel waar het raster op voortbouwt.</div></div>
+</div>
+</div>
+</body>
+</html>

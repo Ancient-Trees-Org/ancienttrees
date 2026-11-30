@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One map: three moments</title>
+<style>
+  body { margin: 0; background: #F6F4EE; color: #2B2B24; font: 15px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 32px 28px 60px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: #6B6B60; margin: 0 0 32px; max-width: 60rem; }
+  section { margin: 0 0 48px; }
+  h2 { font-size: 19px; margin: 0 0 4px; }
+  .why { color: #6B6B60; margin: 0 0 14px; max-width: 60rem; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .row.two { grid-template-columns: repeat(2, 1fr); }
+  figure { margin: 0; }
+  img { width: 100%; display: block; border-radius: 10px; border: 1px solid #E3E0D6; }
+  .addr { display: inline-block; margin: 10px 0 4px; font: 12.5px ui-monospace, Menlo, monospace; background: #fff; border: 1px solid #E3E0D6; border-radius: 999px; padding: 3px 10px; }
+  figcaption { font-size: 14px; }
+  figcaption b { display: block; }
+  .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #4A6B2A; }
+  .tag.now { color: #8A6414; }
+</style>
+</head>
+<body>
+<main>
+  <h1>One map, three moments</h1>
+  <p class="sub">Screenshots of the live site, with the one new control (the cross) added in the browser. Every screen is the same map; only the panel on the left and the address change, never the page. The HTML Google reads for /tokyo stays as it is.</p>
+
+  <section>
+    <h2>1. Zooming out from Tokyo</h2>
+    <p class="why">Google Maps' way: a place's panel stays while you look around, and closes with its cross. Airbnb's address: it follows the view without a page load.</p>
+    <div class="row">
+      <figure><img src="1a-tokyo.jpg" alt=""><span class="addr">/tokyo</span>
+        <figcaption><span class="tag">new</span><b>Tokyo, as today, plus a cross</b>The cross sits beside share, the same circle. It closes Tokyo's panel, not the map.</figcaption></figure>
+      <figure><img src="1b-tokyo-zoomed-out.jpg" alt=""><span class="addr">/tokyo</span>
+        <figcaption><span class="tag">new</span><b>Zoomed out: Tokyo's panel stays</b>Every tree around Tokyo is on the map already, as today. Today zooming further turns this panel into a list of cities.</figcaption></figure>
+      <figure><img src="1c-closed-map-area.jpg" alt=""><span class="addr">/explore#map=7.3/35.73/139.78</span>
+        <figcaption><span class="tag">new</span><b>After the cross, or once Tokyo is off the map</b>The map's own panel: the trees in view. Same map, same spot, no reload. Back brings Tokyo's panel back.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Searching a city on the map</h2>
+    <p class="why">Today a city picked here loads its page (one Zurich, 2026-11-22). With one map the map flies there and the panel becomes the city's; the result is the same Tokyo, without the page load.</p>
+    <div class="row two">
+      <figure><img src="2a-search-tokyo.jpg" alt=""><span class="addr">/explore</span>
+        <figcaption><span class="tag now">as today</span><b>Typing Tokyo</b>The search field in the bar, its Places row.</figcaption></figure>
+      <figure><img src="1a-tokyo.jpg" alt=""><span class="addr">/tokyo</span>
+        <figcaption><span class="tag">new</span><b>The map flies to Tokyo, the panel is Tokyo's</b>The address becomes /tokyo. Exactly the page Google sends people to, reached without leaving the map. The search keeps "Tokyo" until its cross (Airbnb, 2026-11-06).</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. From the feed to the map</h2>
+    <p class="why">A feed tile opens the tree's page, on web and app. The split is one step further: the tree page's "Map" in the bar opens /explore (the world), its expand button opens the town's map. With one map both open the same map, at this tree, with its card.</p>
+    <div class="row">
+      <figure><img src="3a-feed.jpg" alt=""><span class="addr">/visitors</span>
+        <figcaption><span class="tag now">as today</span><b>New from visitors</b>A tap on the araucaria.</figcaption></figure>
+      <figure><img src="3b-tree-page.jpg" alt=""><span class="addr">/madeira/tall-araucaria-of-palheiro-gardens</span>
+        <figcaption><span class="tag now">as today</span><b>Its tree page</b>Today: "Map" in the bar goes to the world, the map's expand button to Madeira. Two different maps.</figcaption></figure>
+      <figure><img src="3c-map-at-tree.jpg" alt=""><span class="addr">/madeira#tree=mdr_013</span>
+        <figcaption><span class="tag">new</span><b>Both lead here: the one map at the tree, card open</b>Madeira's panel beside it, because the tree stands in Madeira. Today the link chooses the pin but leaves the card shut; it opens at once.</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

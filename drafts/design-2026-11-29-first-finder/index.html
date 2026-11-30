@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First finder: drie ontwerpen</title>
+<style>
+:root{--ink:#26301E;--soft:#5C6350;--moss:#4A6B2A;--surface:#fff;--muted:#F2F2F2;--bg:#F7F7F4;--gold:#D9A13F;--goldInk:#8F6210;--hair:#E6E6E6}
+.dark{--ink:#ECEFE4;--soft:#A7AE9E;--moss:#96B863;--surface:#252922;--muted:#30352D;--bg:#1A1D18;--gold:#E0B463;--goldInk:#E0B463;--hair:#434939}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:#26301E;background:#ECECE6;padding:28px}
+h1{font-size:26px;margin:0 0 6px}
+.lead{max-width:760px;color:#5C6350;margin:0 0 28px}
+.bench{background:#fff;border-radius:14px;padding:18px 20px;max-width:980px;margin-bottom:28px}
+.bench table{border-collapse:collapse;width:100%;font-size:13.5px}
+.bench td,.bench th{text-align:left;padding:7px 8px;border-top:1px solid #E6E6E6;vertical-align:top}
+.bench th{border-top:0;color:#5C6350;font-weight:600}
+.row{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:36px}
+.design{flex:1 1 300px;max-width:330px}
+.design h2{font-size:18px;margin:0 0 2px}
+.design p.why{font-size:13px;color:#5C6350;margin:0 0 12px;min-height:58px}
+.phone{background:var(--bg);color:var(--ink);border-radius:22px;padding:14px 0 16px;width:330px;border:1px solid rgba(0,0,0,.08)}
+.phone + .phone{margin-top:14px}
+.lbl{font-size:11px;color:var(--soft);padding:0 14px 8px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px}
+.tile{position:relative;aspect-ratio:3/4;background:var(--muted) center/cover no-repeat;overflow:hidden}
+.tile .tl{position:absolute;top:6px;left:6px}
+.tile .bl{position:absolute;bottom:6px;left:6px}
+.city{font:600 10px/1.2 -apple-system,system-ui;color:var(--moss);background:var(--surface);padding:3px 6px;border-radius:8px;display:inline-block}
+.card{margin:14px 14px 0;background:var(--surface);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.card .ph{height:120px;background:center/cover}
+.card .bd{padding:12px 14px;display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.card .t{font:700 16px/1.25 -apple-system,system-ui}
+.card .s{font-size:12px;color:var(--soft)}
+svg.i{width:11px;height:11px;flex:none}
+.pill{display:inline-flex;align-items:center;gap:3px;font:600 10px/1.2 -apple-system,system-ui;white-space:nowrap;position:relative;overflow:hidden;isolation:isolate}
+.pill.big{font-size:11px;gap:4px;padding:4px 9px 4px 7px !important}
+.pill.big svg.i{width:13px;height:13px}
+
+/* Today, for comparison */
+.approved{color:#fff;background:var(--moss);padding:3px 7px 3px 5px;border-radius:99px}
+.dark .approved{color:#10160A}
+
+/* A: Gold seal, the Approved pill turned gold, light sweeps across */
+.a{color:#3B2A05;padding:3px 7px 3px 5px;border-radius:99px;
+  background:linear-gradient(135deg,#F6D98A 0%,#E2AE4A 45%,#C98E2A 70%,#F1CC74 100%);
+  box-shadow:0 0 0 .5px rgba(120,80,10,.35) inset,0 0 10px 1px rgba(233,178,70,.55);
+  animation:aglow 3.2s ease-in-out infinite}
+.a::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.85) 48%,transparent 62%);
+  transform:translateX(-120%);animation:sweep 3.2s ease-in-out infinite}
+.a > *{position:relative}
+@keyframes sweep{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@keyframes aglow{0%,100%{box-shadow:0 0 0 .5px rgba(120,80,10,.35) inset,0 0 8px 0 rgba(233,178,70,.45)}50%{box-shadow:0 0 0 .5px rgba(120,80,10,.35) inset,0 0 14px 2px rgba(240,190,80,.75)}}
+
+/* B: Dark pill, gold rim and gold letters, the sparkle twinkles (Strava's laurel on dark) */
+.b{color:#F3CF7A;padding:3px 7px 3px 5px;border-radius:99px;background:#1F2416;
+  border:1px solid transparent;
+  background:linear-gradient(#1F2416,#1F2416) padding-box,linear-gradient(120deg,#FBE3A0,#C8891F,#F6D27A,#B9801C) border-box;
+  box-shadow:0 0 9px rgba(232,176,64,.5);animation:bglow 2.6s ease-in-out infinite}
+.b svg.i{animation:twinkle 2.6s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes twinkle{0%,100%{transform:scale(1) rotate(0);opacity:.9}45%{transform:scale(1.25) rotate(18deg);opacity:1;filter:drop-shadow(0 0 3px #FFE7A3)}60%{transform:scale(1) rotate(0)}}
+@keyframes bglow{0%,100%{box-shadow:0 0 6px rgba(232,176,64,.35)}50%{box-shadow:0 0 13px rgba(240,190,80,.7)}}
+
+/* C: White tag (TagPill family) with gold letters and a gold medallion that glints */
+.c{color:var(--goldInk);background:var(--surface);padding:2px 7px 2px 2px;border-radius:99px;gap:4px;
+  box-shadow:0 0 0 1px rgba(217,161,63,.55),0 0 10px rgba(233,178,70,.45)}
+.c .med{width:15px;height:15px;border-radius:50%;display:grid;place-items:center;color:#4A3306;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 35% 30%,#FFF1C4 0%,#EDC165 40%,#C68A26 100%)}
+.c .med::after{content:"";position:absolute;inset:-40%;
+  background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,255,255,.9) 78%,transparent 86% 100%);
+  animation:spin 3s linear infinite}
+.c .med svg{width:9px;height:9px;position:relative;z-index:1}
+.c.big .med{width:18px;height:18px}.c.big .med svg{width:11px;height:11px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.zoom{height:120px;margin:0 14px;border-radius:12px;background:center 30%/cover;display:grid;place-items:center}
+.zoom .z{transform:scale(3)}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none !important}}
+.notes{max-width:980px;background:#fff;border-radius:14px;padding:16px 20px;font-size:14px}
+.notes li{margin:4px 0}
+</style></head><body>
+
+<h1>First finder: drie ontwerpen</h1>
+<p class="lead">De tag op een boom die een lezer zelf vond en toevoegde, en die wij op de kaart zetten. Hij vervangt "Approved". Alle drie bewegen licht (gloed plus één beweging per paar seconden) en staan stil voor wie "beweging beperken" aan heeft. Per ontwerp licht boven, donker eronder.</p>
+
+<div class="bench">
+<b>Benchmark</b>
+<table>
+<tr><th>App</th><th>Wat "eerste" krijgt</th><th>Wat we meenemen</th></tr>
+<tr><td>Geocaching</td><td>"FTF" (First to Find), de bekendste term voor precies dit; door de community gemaakt, geen officieel teken, losse profielbadges in brons tot diamant</td><td>De woorden: "first finder" is de begrijpelijke vorm van FTF</td></tr>
+<tr><td>Strava</td><td>KOM: gouden kroon. Local Legend: gouden lauwerkrans, bewust een ander teken dan de kroon</td><td>Goud betekent "de hoogste", klein en naast de naam; een eigen teken per soort eer</td></tr>
+<tr><td>Google Maps Local Guides</td><td>Extra punten voor "first to add a place"; Trailblazer-badges (Novice, Expert, Master)</td><td>Het is dezelfde daad als bij ons: een plek die nog niet bestond</td></tr>
+<tr><td>Apple Fitness, Duolingo (uit eigen kennis, niet nagezocht vandaag)</td><td>Metalen glans die over een badge veegt; Duolingo's Legendary is goud met een lichtstreep</td><td>De lichtveeg als de gangbare "licht animatie" voor een gouden teken</td></tr>
+<tr><td>Ons eigen Approved (nu)</td><td>Moss capsule, witte seal-check, 10 pt semibold, 3 bij 7 padding</td><td>Maat en plek blijven gelijk, zodat hij naast de stad-tag blijft passen</td></tr>
+</table>
+</div>
+
+<div class="row" id="light"></div>
+<div class="row dark-row" id="dark"></div>
+
+<div class="notes">
+<b>Om te wegen</b>
+<ul>
+<li>Goud is in de app nu <i>gereserveerd voor het seizoensteken</i> (Style.swift) en de Early adopter-tag is ook goud. First finder wordt dan de derde gouden; dat kan, maar dan betekent goud "bijzonder", niet meer alleen "nu op z'n mooist".</li>
+<li>Iconen komen uit Phosphor (al in het project): seal-check, sparkle, leaf. Geen eigen tekening.</li>
+<li>Op het web en Android gaat het met dezelfde CSS-achtige middelen; in SwiftUI is de gloed een shadow en de veeg een masker met een gradient die schuift.</li>
+</ul>
+</div>
+
+<template id="seal"><svg class="i" viewBox="0 0 256 256" fill="currentColor"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg></template>
+<template id="sparkle"><svg class="i" viewBox="0 0 256 256" fill="currentColor"><path d="M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z"/></svg></template>
+<template id="leaf"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49A101.72,101.72,0,0,0,46.7,175.2a4,4,0,0,0,6.61,1.43l85-86.3a8,8,0,0,1,11.32,11.32L56.74,195.94,42.55,210.13a8.2,8.2,0,0,0-.6,11.1,8,8,0,0,0,11.71.43l16.79-16.79c14.14,6.84,28.41,10.57,42.56,11.07q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07Z"/></svg></template>
+
+<script>
+const T=id=>document.getElementById(id).innerHTML;
+const pills={
+  now:(big)=>`<span class="pill approved${big?' big':''}">${T('seal')}<span>Approved</span></span>`,
+  A:(big)=>`<span class="pill a${big?' big':''}">${T('seal')}<span>First finder</span></span>`,
+  B:(big)=>`<span class="pill b${big?' big':''}">${T('sparkle')}<span>First finder</span></span>`,
+  C:(big)=>`<span class="pill c${big?' big':''}"><span class="med">${T('leaf')}</span><span>First finder</span></span>`,
+};
+const designs=[
+  ['A','Gouden zegel','Het Approved-capsule in goud, zelfde maat en zegel. Een lichtstreep veegt er elke paar seconden over, de gloed ademt mee (Apple Fitness, Duolingo).'],
+  ['B','Donker met gouden rand','Donkere pil met gouden rand en letters, de sparkle twinkelt. Leest als een onderscheiding, zoals Strava\'s gouden lauwer; springt het meest uit op lichte foto\'s.'],
+  ['C','Witte tag met medaille','Familie van de witte stad-tag, gouden letters en een klein gouden muntje met ons blad, waar een glinstering omheen draait (Geocaching FTF-munt). Het rustigst.'],
+];
+const photos=['ldw_001-queen-elizabeth-oak-500.jpg','muc_006-the-fern-leaved-beech-500.jpg','dkh_001-the-dark-hedges-500.jpg'];
+const cities=['London','Munich','Ballymoney'];
+function phone(k,dark){
+  const tiles=photos.map((p,i)=>`<div class="tile" style="background-image:url(${p})">${i!==1?`<div class="tl">${pills[k]()}</div>`:''}<div class="bl"><span class="city">${cities[i]}</span></div></div>`).join('');
+  const zoom=`<div class="zoom" style="background-image:url(${photos[2]})"><div class="z">${pills[k]()}</div></div>`;
+  return `<div class="phone${dark?' dark':''}"><div class="lbl">${dark?'Donker':'Licht'}: uitvergroot (3x) op een foto</div>${zoom}<div class="lbl" style="padding-top:12px">Profielraster, ware grootte</div><div class="grid">${tiles}</div>
+  <div class="card"><div class="ph" style="background-image:url(${photos[0]})"></div><div class="bd"><div><div class="t">The oak by the chapel</div><div class="s">Pedunculate Oak</div></div>${pills[k](true)}</div></div></div>`;
+}
+const L=document.getElementById('light');
+L.innerHTML=designs.map(([k,n,w])=>`<div class="design"><h2>${k}. ${n}</h2><p class="why">${w}</p>${phone(k,false)}${phone(k,true)}</div>`).join('')
+ +`<div class="design"><h2>Nu</h2><p class="why">Ter vergelijking: het huidige Approved.</p>${phone('now',false)}${phone('now',true)}</div>`;
+document.getElementById('dark').remove();
+</script>
+</body></html>

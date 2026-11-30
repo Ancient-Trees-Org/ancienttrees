@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clear the place</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+:root { --moss:#4A6B2A; --ink:#26301E; --soft:#5C6350; --page:#EEF0EA; --map:#EDEBE4; --road:#FFFFFF; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--page); color:var(--ink); font-family:Figtree,sans-serif; }
+main { padding:28px 16px 60px; max-width:1100px; margin:0 auto; }
+h1 { font-size:24px; margin:0 0 6px; } p.why { color:var(--soft); max-width:720px; line-height:1.5; margin:0 0 22px; }
+.row { display:flex; gap:28px; flex-wrap:wrap; }
+figure { margin:0; }
+figcaption { font-size:13px; color:var(--soft); margin-top:10px; max-width:300px; line-height:1.4; } figcaption b { color:var(--ink); }
+.tag { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:3px 8px; border-radius:99px; margin-bottom:8px; }
+.now { background:#fff; color:var(--soft); border:1px solid #E4E6E0; } .new { background:var(--moss); color:#fff; }
+.phone { width:300px; height:620px; border-radius:40px; border:8px solid #1d1f1b; position:relative; overflow:hidden;
+  background: repeating-linear-gradient(28deg, var(--map) 0 38px, var(--road) 38px 42px), var(--map); }
+.search { position:absolute; top:52px; left:14px; right:14px; height:46px; background:#fff; border-radius:23px;
+  box-shadow:0 2px 10px rgba(0,0,0,.12); display:flex; align-items:center; gap:10px; padding:0 16px; font-size:15px; }
+.search i { font-size:19px; } .search .ph-text { color:#8A8F80; } .search .sp { flex:1; }
+.x { width:24px; height:24px; border-radius:50%; background:#E6E8E1; display:flex; align-items:center; justify-content:center; }
+.x i { font-size:13px; color:var(--soft); }
+.pin { position:absolute; width:26px; height:26px; border-radius:50%; background:#2F4A22; border:3px solid #fff; box-shadow:0 1px 4px rgba(0,0,0,.25); }
+.sheet { position:absolute; left:0; right:0; bottom:0; height:200px; background:#F5F5F3; border-radius:22px 22px 0 0; padding:12px 18px; }
+.grab { width:40px; height:5px; border-radius:3px; background:#D6D8D0; margin:0 auto 14px; }
+.sheet h3 { margin:0; font-size:21px; } .sheet .sub { color:var(--soft); font-size:14px; margin-top:2px; }
+.count { text-align:center; font-weight:700; color:var(--soft); font-size:15px; }
+</style></head><body><main>
+<h1>Leaving a place you searched</h1>
+<p class="why">Google Maps and Apple Maps do it the same way: once you pick a place, its name stays in the search field with a grey cross at the end. The cross takes the name out and the map goes back to the trees around you. Tapping the field itself opens search again, so you can type a different place.</p>
+<div class="row">
+  <figure><span class="tag now">Now</span>
+    <div class="phone">
+      <div class="search"><i class="ph ph-magnifying-glass"></i><span class="ph-text">Search a place, a tree or a species</span></div>
+      <span class="pin" style="top:210px;left:90px"></span><span class="pin" style="top:260px;left:170px"></span><span class="pin" style="top:330px;left:120px"></span>
+      <div class="sheet"><div class="grab"></div><h3>Barcelona</h3><div class="sub">Spain · 58 trees</div></div>
+    </div>
+    <figcaption>The field is empty again, so nothing says you are "in" Barcelona, and the only way out is to pan away.</figcaption></figure>
+  <figure><span class="tag new">Proposal</span>
+    <div class="phone">
+      <div class="search"><i class="ph ph-magnifying-glass"></i><span>Barcelona</span><span class="sp"></span><span class="x"><i class="ph-bold ph-x"></i></span></div>
+      <span class="pin" style="top:210px;left:90px"></span><span class="pin" style="top:260px;left:170px"></span><span class="pin" style="top:330px;left:120px"></span>
+      <div class="sheet"><div class="grab"></div><h3>Barcelona</h3><div class="sub">Spain · 58 trees</div></div>
+    </div>
+    <figcaption><b>The name stays in the field</b>, with the cross at the end.</figcaption></figure>
+  <figure><span class="tag new">After the cross</span>
+    <div class="phone">
+      <div class="search"><i class="ph ph-magnifying-glass"></i><span class="ph-text">Search a place, a tree or a species</span></div>
+      <span class="pin" style="top:230px;left:60px"></span><span class="pin" style="top:300px;left:200px"></span>
+      <div class="sheet"><div class="grab"></div><div class="count">22 trees</div></div>
+    </div>
+    <figcaption><b>Back where you were</b>: your own area (or the last map view when location is off), the normal tree list.</figcaption></figure>
+</div></main></body></html>

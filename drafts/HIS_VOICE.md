@@ -554,3 +554,11 @@ Lucas offered Zoom for his interview; my draft took it up. Hidde: **"propose goo
 ## 2026-11-26: a tester with a practice of their own is asked about the app (Sara, Forestamente, Turin)
 
 A forest bathing guide replied to the Android invite, glad to test. My draft pointed her at the Turin list and asked whether her favourite tree was missing. He rewrote it: **"From your experience with forest bathing I'm also curious how you look at the app and if there are features you think we should add in the future."** and closed "Thanks for the support!". So when a tester brings a practice of their own (guide, teacher, photographer), the ask draws on that practice and is about the product and its future features, not a tree or the city list; no page link needed.
+
+## 2026-11-30: asking someone to resend a mail we lost (Menno, ClosertoLandscape)
+
+My draft hid the cause in "mijn oude mailbox is eruit geklapt" and added a compliment and a way out. He cut it to three lines and named the cause plainly: the unexpected crowd blocked the address. One sorry-shaped sentence with the real reason, the ask, out.
+
+## 2026-11-30: a press follow-up leads with people, not trees (Ursula, Bristol24/7)
+
+My follow-up opened with Bristol growing from 12 to 26 trees. His verdict: **"maybe not start about the amount of trees but just the amount of users and trees uploaded?"** To a journalist, the news is the people: how many joined and how many trees and photos they added themselves. The tree count is our inventory; lead with the users and their uploads, then the local example.

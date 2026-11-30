@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings designs</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+  :root { --moss:#4A6B2A; --ink:#26301E; --inkSoft:#5C6350; --card:#FFFFFF; --ground:#F5F5F3;
+          --hair:#E4E6E0; --page:#EEF0EA; --danger:#B3261E; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--page); color:var(--ink); font-family:Figtree,-apple-system,sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:36px 16px 80px; }
+  h1 { font-size:28px; margin:0 0 28px; }
+  section { margin:0 0 60px; }
+  h2 { font-size:21px; margin:0 0 6px; }
+  .why { color:var(--inkSoft); margin:0 0 20px; max-width:780px; line-height:1.5; font-size:15px; }
+  .row { display:flex; gap:28px; flex-wrap:wrap; align-items:flex-start; }
+  figcaption { font-size:13px; color:var(--inkSoft); margin-top:10px; max-width:330px; line-height:1.4; }
+  figcaption b { color:var(--ink); }
+  .tag { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+         padding:3px 8px; border-radius:99px; margin-bottom:8px; }
+  .now { background:#fff; color:var(--inkSoft); border:1px solid var(--hair); }
+  .new { background:var(--moss); color:#fff; }
+  .phone { width:330px; border-radius:40px; border:8px solid #1d1f1b; background:var(--ground);
+           padding:54px 16px 24px; min-height:420px; }
+  .phone.white { background:#F2F2F7; }
+  .bar { display:flex; justify-content:space-between; align-items:center; font-size:16px; margin:-10px 0 18px; }
+  .bar b { font-weight:700; } .bar span { color:var(--moss); }
+  .eyebrow { font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--inkSoft); margin:0 0 8px; }
+  .card { background:var(--card); border-radius:14px; overflow:hidden; margin-bottom:18px; }
+  .r { display:flex; align-items:center; gap:12px; padding:0 16px; min-height:48px; font-size:15.5px; }
+  .r + .r { border-top:1px solid var(--hair); }
+  .r.ind + .r.ind { border-top:none; background-image:linear-gradient(var(--hair),var(--hair));
+                    background-size:calc(100% - 48px) 1px; background-position:48px 0; background-repeat:no-repeat; }
+  figure { margin:0; max-width:100%; }
+  .phone { max-width:100%; }
+  .r i.ic { color:var(--moss); font-size:19px; width:20px; text-align:center; }
+  .r .sp { flex:1; }
+  .r .ch { color:#9AA08F; font-size:13px; }
+  .r .two { display:flex; flex-direction:column; padding:10px 0; }
+  .r .two small { color:var(--inkSoft); font-size:13px; margin-top:2px; }
+  .foot { font-size:13px; color:var(--inkSoft); margin:-10px 0 18px; }
+  .danger { color:var(--danger); } .soft { color:var(--inkSoft); }
+  .hdr { font-size:13px; color:#6D6D72; margin:0 0 6px 16px; }
+  .hdr.up { text-transform:uppercase; font-size:12.5px; }
+  .ios { background:#fff; border-radius:12px; margin-bottom:22px; overflow:hidden; }
+  .ios .r { min-height:46px; }
+  .avatar { width:64px; height:64px; border-radius:50%; background:#E3E8DA; display:flex; align-items:center; justify-content:center; color:#8FA37A; font-size:26px; }
+  .avatar.big { width:96px; height:96px; font-size:40px; margin:6px auto 10px; }
+  .link { color:#2F6FDB; }
+  .center { text-align:center; }
+  .val { color:#8A8A8E; }
+</style>
+</head>
+<body>
+<main>
+<h1>Three Settings designs</h1>
+
+<section>
+  <h2>1. The rating line inside the Rate the app row</h2>
+  <p class="why">Apple's own Settings and AllTrails put a reason under the row title as its subtitle, not as a footnote under the card. The row gets a little taller and the footnote goes.</p>
+  <div class="row">
+    <figure>
+      <span class="tag now">Now</span>
+      <div class="phone">
+        <p class="eyebrow">Help</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-chat-circle ic"></i>Send feedback<span class="sp"></span><i class="ph ph-caret-right ch"></i></div>
+          <div class="r ind"><i class="ph ph-star ic"></i>Rate the app<span class="sp"></span><i class="ph ph-arrow-up-right ch"></i></div>
+        </div>
+        <p class="foot" style="margin-top:-10px">A good rating helps others find Ancient Trees.</p>
+        <p class="eyebrow">About</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-lock ic"></i>Privacy<span class="sp"></span><i class="ph ph-arrow-up-right ch"></i></div>
+        </div>
+      </div>
+    </figure>
+    <figure>
+      <span class="tag new">Proposal</span>
+      <div class="phone">
+        <p class="eyebrow">Help</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-chat-circle ic"></i>Send feedback<span class="sp"></span><i class="ph ph-caret-right ch"></i></div>
+          <div class="r ind"><i class="ph ph-star ic"></i><span class="two">Rate the app<small>A good rating helps others find Ancient Trees.</small></span><span class="sp"></span><i class="ph ph-arrow-up-right ch"></i></div>
+        </div>
+        <p class="eyebrow">About</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-lock ic"></i>Privacy<span class="sp"></span><i class="ph ph-arrow-up-right ch"></i></div>
+        </div>
+      </div>
+      <figcaption><b>The line moves into the row</b>, the same footnote size, and the gap under the card goes back to the normal 18.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>2. Edit profile without the three headings</h2>
+  <p class="why">The headings look odd because each one heads a single row: three headings over three rows, and the picture row with the photo beside a link. Instagram, AllTrails, Strava and Apple's own contact card all do the same: the photo large and centred with "Change photo" under it, then one card where each row names itself (Name, Country) with the value beside it. No headings needed.</p>
+  <div class="row">
+    <figure>
+      <span class="tag now">Now</span>
+      <div class="phone white">
+        <div class="bar"><span>Cancel</span><b>Your profile</b><span>Save</span></div>
+        <p class="hdr">Your picture</p>
+        <div class="ios"><div class="r" style="min-height:80px"><div class="avatar"><i class="ph-fill ph-user"></i></div><span class="link">Change photo</span></div></div>
+        <p class="hdr">Your name</p>
+        <div class="ios"><div class="r">Hidde B.</div></div>
+        <p class="hdr">Your country</p>
+        <div class="ios"><div class="r">Country<span class="sp"></span><span class="val">🇳🇱 Netherlands</span><i class="ph ph-caret-right ch"></i></div></div>
+      </div>
+    </figure>
+    <figure>
+      <span class="tag new">Proposal</span>
+      <div class="phone white">
+        <div class="bar"><span>Cancel</span><b>Your profile</b><span>Save</span></div>
+        <div class="avatar big"><i class="ph-fill ph-user"></i></div>
+        <p class="center" style="margin:0 0 22px"><span class="link">Change photo</span></p>
+        <div class="ios">
+          <div class="r">Name<span class="sp"></span><span>Hidde B.</span></div>
+          <div class="r">Country<span class="sp"></span><span class="val">🇳🇱 Netherlands</span><i class="ph ph-caret-right ch"></i></div>
+        </div>
+      </div>
+      <figcaption><b>One card, two rows</b>. The name stays a field you type in on the right, as in Apple's contact card. The photo is what people see first on your profile, so it leads here too.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>3. Sign out and Delete account under one heading</h2>
+  <p class="why">The arrow is the iOS rule: a chevron means "opens a screen", no chevron means "does it here". Sign out asks and then acts, so it has none. Delete account opens the screen that explains, so it has one. That stays. What changes: one Account heading, both in one card, and Delete account in grey instead of red. The red comes on the screen it opens, where the real Delete button is. Apple's Apple Account screen and Instagram's settings do it this way.</p>
+  <div class="row">
+    <figure>
+      <span class="tag now">Now</span>
+      <div class="phone">
+        <p class="eyebrow">About</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-file-text ic"></i>Sources<span class="sp"></span><i class="ph ph-caret-right ch"></i></div>
+        </div>
+        <div class="card"><div class="r">Sign out</div></div>
+        <div class="card"><div class="r danger">Delete account<span class="sp"></span><i class="ph ph-caret-right ch"></i></div></div>
+        <p class="foot center" style="margin-top:4px;font-size:11px">Version 1.0 (37)</p>
+      </div>
+    </figure>
+    <figure>
+      <span class="tag new">Proposal</span>
+      <div class="phone">
+        <p class="eyebrow">About</p>
+        <div class="card">
+          <div class="r ind"><i class="ph ph-file-text ic"></i>Sources<span class="sp"></span><i class="ph ph-caret-right ch"></i></div>
+        </div>
+        <p class="eyebrow">Account</p>
+        <div class="card">
+          <div class="r">Sign out</div>
+          <div class="r soft">Delete account<span class="sp"></span><i class="ph ph-caret-right ch"></i></div>
+        </div>
+        <p class="foot center" style="margin-top:4px;font-size:11px">Version 1.0 (37)</p>
+      </div>
+      <figcaption><b>One card under Account</b>. Delete account still sits last and still needs a second, deliberate step, so nothing about how safe it is changes.</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+</body>
+</html>

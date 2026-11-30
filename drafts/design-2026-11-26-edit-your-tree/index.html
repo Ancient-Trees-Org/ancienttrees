@@ -1,0 +1,207 @@
+<title>Je eigen boom bewerken</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0&display=swap">
+<style>
+/* Layout: the page reads left to right per row, today's app first, then the proposal, at phone scale; the app screens keep the app's own light look in both themes. */
+:root {
+  --bg: #F7F6F1; --fg: #1F2A18; --soft: #5E6656; --line: #DEDCD2; --card: #FFFFFF;
+  --moss: #4A6B2A; --moss-tint: rgba(74,107,42,.12); --danger: #D93025;
+  --display: 'Gabarito', system-ui, sans-serif;
+  --text: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #161A13; --fg: #ECEEE6; --soft: #A6AD9C; --line: #343A2D; --card: #1F241B; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #161A13; --fg: #ECEEE6; --soft: #A6AD9C; --line: #343A2D; --card: #1F241B; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--text); line-height: 1.5; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 64px; }
+.wrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 40px; }
+h1 { font-family: var(--display); font-size: 34px; line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--display); font-size: 22px; margin: 0; text-wrap: balance; }
+.lead { max-width: 68ch; color: var(--soft); margin: 8px 0 0; }
+.row { display: grid; gap: 20px; }
+.screens { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+figure { margin: 0; display: grid; gap: 10px; width: 300px; max-width: 100%; }
+figcaption { font-size: 13px; color: var(--soft); min-width: 0; }
+figcaption b { color: var(--fg); display: block; font-size: 14px; }
+.tag { display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--soft); margin-bottom: 4px; }
+.tag.new { background: var(--moss); border-color: var(--moss); color: #fff; }
+.frame { width: 300px; height: 652px; border-radius: 34px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0,0,0,.12); position: relative; background: #fff; max-width: 100%; }
+.frame > img { width: 100%; display: block; }
+/* app screens drawn at 402 x 874 points, scaled to the 300 frame */
+.dev { width: 402px; height: 874px; transform: scale(.7463); transform-origin: 0 0; position: absolute; inset: 0; background: #fff; color: #23301F; font-family: var(--text); overflow: hidden; }
+.ms { font-family: 'Material Symbols Rounded'; font-weight: normal; font-style: normal; line-height: 1; display: inline-block; font-size: 22px; font-variation-settings: 'FILL' 0, 'wght' 400; }
+.hero { width: 402px; height: 330px; display: block; object-fit: cover; object-position: top; }
+.body { padding: 20px 20px 0; display: grid; gap: 14px; }
+.ttl { font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; margin: 0; }
+.place { font-size: 17px; text-decoration: underline; text-underline-offset: 3px; }
+.status { display: flex; gap: 8px; padding: 12px; border-radius: 10px; background: rgba(74,107,42,.12); align-items: flex-start; }
+.status .ms { color: #4A6B2A; font-size: 20px; }
+.status b { display: block; font-size: 15px; }
+.status span.s { font-size: 13px; color: #5E6656; }
+.status.pending { background: #F2EFE4; }
+.status.pending .ms { color: #8A6A1F; }
+.facts { border: 1px solid #E4E2DA; border-radius: 16px; padding: 12px 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 0; }
+.facts div { padding-right: 10px; }
+.facts .wide { grid-column: 1 / -1; border-top: 1px solid #E4E2DA; padding-top: 10px; }
+.facts small { display: block; font-size: 14px; color: #6B7263; }
+.facts strong { font-size: 17px; font-weight: 600; }
+.pill { font-size: 11px; font-weight: 600; color: #8A6A1F; background: #F2EFE4; border-radius: 99px; padding: 2px 7px; margin-left: 6px; vertical-align: 2px; }
+.bar { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 34px; border-top: 1px solid #ECEAE2; background: #fff; }
+.btn { height: 50px; border-radius: 25px; background: #4A6B2A; color: #fff; font-weight: 600; font-size: 17px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+/* photo viewer */
+.viewer { background: #000; }
+.viewer .photo { position: absolute; top: 190px; left: 0; width: 402px; height: 494px; object-fit: cover; }
+.circle { position: absolute; top: 62px; width: 44px; height: 44px; border-radius: 22px; background: rgba(0,0,0,.45); color: #fff; display: grid; place-items: center; }
+.circle .ms { font-size: 20px; }
+.date { position: absolute; left: 20px; bottom: 44px; color: rgba(255,255,255,.85); font-size: 14px; }
+.menu { position: absolute; top: 116px; left: 20px; width: 250px; background: rgba(245,245,242,.96); border-radius: 22px; padding: 6px 0; box-shadow: 0 12px 30px rgba(0,0,0,.35); }
+.menu div { display: flex; align-items: center; gap: 14px; padding: 12px 18px; font-size: 17px; color: #1F2A18; }
+.menu .ms { color: #4A6B2A; width: 22px; }
+.menu hr { border: 0; border-top: 1px solid #DAD8D0; margin: 4px 18px; }
+.menu .red, .menu .red .ms { color: #D93025; }
+/* sheet */
+.dim { position: absolute; inset: 0; background: rgba(0,0,0,.38); }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 28px 28px 0 0; padding: 10px 20px 34px; display: grid; gap: 12px; }
+.grip { width: 36px; height: 5px; border-radius: 3px; background: #D6D4CC; margin: 0 auto 8px; }
+.tile { width: 52px; height: 52px; border-radius: 14px; background: rgba(74,107,42,.12); color: #4A6B2A; display: grid; place-items: center; }
+.tile .ms { font-size: 28px; }
+.tile.red { background: rgba(217,48,37,.1); color: #D93025; }
+.sh-t { font-family: var(--display); font-weight: 700; font-size: 26px; line-height: 1.15; margin: 4px 0 0; }
+.sh-p { font-size: 16px; color: #5E6656; margin: 0 0 8px; }
+.months { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px; }
+.months span { height: 40px; border-radius: 20px; border: 1px solid #DEDCD2; display: grid; place-items: center; font-size: 15px; }
+.months .on { background: #4A6B2A; border-color: #4A6B2A; color: #fff; font-weight: 600; }
+.season { font-size: 14px; color: #5E6656; margin: -2px 0 6px; }
+.b2 { height: 50px; border-radius: 25px; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 600; }
+.b2.primary { background: #4A6B2A; color: #fff; }
+.b2.redfill { background: #D93025; color: #fff; }
+.b2.redline { border: 1.5px solid #D93025; color: #D93025; }
+.b2.plain { background: #F1F0EA; color: #23301F; }
+/* notes */
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; min-width: 0; }
+.note h3 { margin: 0 0 6px; font-size: 15px; }
+.note p, .note li { margin: 0; font-size: 14px; color: var(--soft); }
+.note ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.note a { color: var(--moss); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.tablewrap { overflow-x: auto; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); }
+td:first-child { font-weight: 600; white-space: nowrap; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Je eigen boom bewerken</h1>
+    <p class="lead">Ontwerp, nog niet gebouwd. Links staat de app zoals hij nu is (schermafbeelding uit de simulator, 26 november). Daarnaast staan vier schermen die het voorstel laten zien. Ze gebruiken alleen onderdelen die de app al heeft: het ⋯-menu, het groene statusvak, het feitenvak en het onderblad (BrandSheet). Dezelfde schermen komen op Android en op de website.</p>
+  </header>
+
+  <section class="row">
+    <h2>1. Een boom die al live staat: je verandert iets</h2>
+    <div class="screens">
+      <figure>
+        <div class="frame"><img src="today-menu-small.png" alt="De app nu: het menu op je eigen boom"></div>
+        <figcaption><span class="tag">Nu</span><b>Het menu bestaat al</b>Naam, soort, leeftijd, omtrek, pin, samenvoegen, weghalen. Maar staat de boom al live, dan komt een wijziging nergens: alleen jij ziet hem.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><div class="dev">
+          <img class="hero" src="hero.png" alt="">
+          <div class="body">
+            <p class="ttl">The Tortworth Chestnut</p>
+            <span class="place">Tortworth</span>
+            <div class="status"><span class="ms">verified</span><div><b>Approved</b><span class="s">On the map for everyone.</span></div></div>
+            <div class="status pending"><span class="ms">schedule</span><div><b>Your change is pending</b><span class="s">Age: about 1,000 years. It shows on the tree's page once it is approved.</span></div></div>
+            <div class="facts">
+              <div><small>Age</small><strong>about 1,000</strong><span class="pill">Pending</span></div>
+              <div><small>Girth</small><strong>11.1 m</strong></div>
+              <div class="wide"><small>Species</small><strong>Sweet Chestnut</strong></div>
+            </div>
+          </div>
+          <div class="bar"><div class="btn"><span class="ms" style="font-size:22px">ios_share</span>Share this tree</div></div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>Hetzelfde menu, en dan "Pending"</b>De wijziging gaat naar de reader judge. Tot die heeft gekeken staat er "Pending", het woord dat Google Maps gebruikt. De plaats onder de naam is nu de echte plaats (Tortworth), niet de dichtstbijzijnde boom van ons (Westonbirt).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>2. Je eigen foto: de maand (en dus het seizoen) en weghalen</h2>
+    <div class="screens">
+      <figure>
+        <div class="frame"><div class="dev viewer">
+          <img class="photo" src="hero.png" alt="">
+          <div class="circle" style="left:20px"><span class="ms">more_horiz</span></div>
+          <div class="circle" style="right:20px"><span class="ms">ios_share</span></div>
+          <div class="menu">
+            <div><span class="ms">calendar_month</span>Change the month</div>
+            <hr>
+            <div class="red"><span class="ms">delete</span>Delete photo</div>
+          </div>
+          <div class="date">Your photo · October 2025</div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>⋯ in plaats van alleen de prullenbak</b>Nu staat er linksboven alleen een prullenbak. Google Maps zet bij je eigen foto een "More"-knop met de acties erin. Onderin staat de maand, zoals Google Maps die bij elke foto zet ("Photo · Oct 2024").</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><div class="dev viewer">
+          <img class="photo" src="hero.png" alt="">
+          <div class="dim"></div>
+          <div class="sheet">
+            <div class="grip"></div>
+            <div class="tile"><span class="ms">calendar_month</span></div>
+            <p class="sh-t">When was it taken?</p>
+            <p class="sh-p">This sets its season on the tree's page.</p>
+            <div class="months">
+              <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span>
+              <span>May</span><span>Jun</span><span>Jul</span><span>Aug</span>
+              <span>Sep</span><span class="on">Oct</span><span>Nov</span><span>Dec</span>
+            </div>
+            <p class="season">Autumn</p>
+            <div class="b2 primary">Save</div>
+            <div class="b2 plain">Cancel</div>
+          </div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>De maand kiezen</b>Het seizoen komt al uit de maand waarin de foto is genomen. Wie de maand verandert, verplaatst de foto naar een ander seizoen (vraag van #1092). Het is je eigen foto, dus dit staat er meteen.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><div class="dev viewer">
+          <img class="photo" src="hero.png" alt="">
+          <div class="dim"></div>
+          <div class="sheet">
+            <div class="grip"></div>
+            <div class="tile red"><span class="ms">delete</span></div>
+            <p class="sh-t">Delete this photo?</p>
+            <p class="sh-p">It leaves your trees. It stays on the tree's page, unless a person is in it.</p>
+            <div class="b2 redfill">Delete photo</div>
+            <div class="b2 redline">Delete, it shows a person</div>
+            <div class="b2 plain">Cancel</div>
+          </div>
+        </div></div>
+        <figcaption><span class="tag new">Voorstel</span><b>Eén knop erbij voor foto's met mensen</b>Het blad bestaat al. Nieuw is de tweede knop: die haalt de foto ook van de pagina af, want dat mag volgens jouw eigen regel als er een herkenbaar persoon op staat. Daarna kijkt de judge. Dit is precies wat drie lezers per mail vroegen.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>Hoe anderen het doen</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>App</th><th>Wat je zelf aanpast</th><th>Meteen of na controle</th></tr></thead>
+      <tbody>
+        <tr><td>komoot</td><td>Wie een Highlight maakte, past de naam en de details "at any time" aan en haalt zijn eigen foto weg. De plek zelf kan niet worden aangepast; daarvoor is er "Suggest an edit".</td><td>Je eigen wijzigingen meteen, een voorstel wordt gecontroleerd (<a href="https://support.komoot.com/hc/articles/10364710659994">helppagina</a>, vandaag gelezen)</td></tr>
+        <tr><td>Google Maps</td><td>Je eigen review en foto's. Gegevens van een plek, ook een plek die je zelf toevoegde, alleen als voorgestelde wijziging.</td><td>Een voorgestelde wijziging staat op Pending, Accepted of Not accepted; terugtrekken kan niet (<a href="https://support.google.com/maps/answer/7055486">helppagina</a>, vandaag gelezen)</td></tr>
+        <tr><td>iNaturalist</td><td>Alles aan je eigen waarneming: soort, plek, datum, beschrijving, foto's.</td><td>Meteen (<a href="https://help.inaturalist.org/en/support/solutions/articles/151000197239">helppagina</a>)</td></tr>
+        <tr><td>AllTrails</td><td>Gegevens van een route alleen via "Suggest edit".</td><td>Na controle (<a href="https://support.alltrails.com/hc/en-us/articles/360018930672">helppagina</a>)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="lead">Dit zijn de teksten van hun helppagina's, geen schermafbeeldingen van de apps zelf: die apps heb ik hier niet op een toestel. Wat ze delen: wat alleen van jou is, past je meteen aan. Gegevens die iedereen op de kaart ziet, gaan eerst langs een controle. Het voorstel volgt komoot het dichtst.</p>
+  </section>
+
+  <section class="row">
+    <h2>Wat er verder onder zit</h2>
+    <div class="cols">
+      <div class="note"><h3>Meteen live</h3><ul><li>Je notitie en je beschrijving</li><li>De maand van je eigen foto</li><li>Een foto achteraf toevoegen</li><li>Een foto weghalen (met mensen erop: ook van de pagina)</li></ul></div>
+      <div class="note"><h3>Eerst langs de judge, binnen ongeveer 15 minuten</h3><ul><li>Naam, soort, leeftijd en omtrek van een boom die al live staat</li><li>De pin verplaatsen; met een GPS-meting binnen 300 m gaat het vanzelf, zoals nu</li><li>Zolang de boom nog niet live staat, blijft alles meteen, zoals nu</li></ul></div>
+      <div class="note"><h3>Overal hetzelfde</h3><ul><li>Android krijgt het hele iOS-menu (pin verplaatsen en samenvoegen ontbreken nu)</li><li>Op de website hetzelfde ⋯-menu op de pagina van een boom die je zelf toevoegde</li><li>De server bepaalt wie mag bewerken; de knop wordt aan de signed-out-check toegevoegd</li></ul></div>
+      <div class="note"><h3>Wat het oplost</h3><ul><li>#1488 Tortworth onder Westonbirt</li><li>#1092 beschrijving en seizoen</li><li>#1151 foto van het bordje toevoegen</li><li>#1419, #1445, #1446 en melding 1000130: foto's met mensen</li><li>Melding 1000138: leeftijd "1"</li></ul></div>
+    </div>
+  </section>
+</div>
