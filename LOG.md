@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: a second Cowdray Park oak live, three own photos closed as duplicates
+
+New on the map: **The Fenced Oak of Cowdray Park** (midhurst/mdh_001). It is a broad old oak alone inside a split-rail fence east of the Cowdray ruins, sent from the app with a GPS fix. The same reader sent the hollow Queen Elizabeth Oak on 11-26, and this one stands 1.9 km south-west of it with a whole trunk, so it is a different tree. It goes under Midhurst, the town at the pin (the "in Lodsworth" was the app's guess). That makes Midhurst a new one-tree place: the tree gets its page but the place has none. The species is left as Quercus sp. because the reader says sessile and the bare November crown cannot settle it. Their 400 years and 15 m girth are on the page as their figures, and the girth looks high. The small notice on the fence is too blurred to read, even cropped. Their upward trunk shot is in the gallery (reader_extras). No hold, so no mail; the congratulation goes the usual way.
+
+Three queued photos (kyo_021, kyo_022, tkt_002) were our own account's, pixel-identical to the lead photos already on those pages: `reject` as duplicates. No reports, note checks, reader edits, open feedback or unquoted reader words. qa source, preflight and i18ncheck clean.
+
 ## 2026-11-30 retry window: enrichment pass Bad Homburg, Bamberg, Châtenay-Malabry
 
 No new trees (own research paused, READY list empty). Finished the standing enrich claim: Bamberg's Vollandseiche got its Naturdenkmal register name and girth 7.50 m, height 23 m (2016, monumentale-eichen.de, Wikipedia list); the two Châtenay-Malabry trees got the Arbre remarquable de France register ids (ANG-0001 cedar, ANG-0004 tulip tree) and heights from the label; the tulip tree got an autumn-colour best_time. bhg_007 had no sources, left open. Claim released, preflight clean. Not re-checked: the failed deploy the session brief named (the Scarborough hero fix 2f85b463e addressed it).
