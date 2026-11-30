@@ -21,6 +21,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: people in the big search, web, iPhone and Android
+
+- Hidde asked whether finding profiles belongs in the one search field, then "Ja, bouw het". Under the trees and places the search now shows at most two people, Spotify's sections kept quiet: from three letters, only where a word of the name begins, public profiles only, never yourself, signed in only (names are signed-in only). The apps also get a People lane beside Places, Species and Trees (signed in only). A tap opens the profile; a person is never a recent search. Find people is unchanged.
+- supabase/search-public-people.sql: `search_public_people(q, n)`, a name and a picture of public profiles. Until it is pasted all three read the profiles table with public=true, which stops once profiles-lockdown.sql is pasted.
+- Android's Discover search had no search account at all (signed out to its own search, so no recent searches either); it gets the map's now.
+- Looked at: the iPhone results for "Robin" with `-peopledemo` (two made-up names, the simulator cannot sign in), names aligned with the tree names. The website rows were shown to Hidde as a mock on the live page; the signed-in path itself is unseen on the web (the browser pane is signed out), its script parses and pagecheck runs it before the deploy.
+- FOR HIDDE: paste supabase/search-public-people.sql (Supabase, SQL editor, Run), before profiles-lockdown.sql.
+
 ## 2026-11-30 session: people are looked up, never listed
 
 - Hidde asked whether scrolling Find people shows every account. The Suggested row does not (public profiles with published tree photos only, signed in; it stays). But the profiles table and the follow graph were readable in full by any signed-in account: every account, private ones too, with country (also when "Don't show" was chosen), signup day and activity time.

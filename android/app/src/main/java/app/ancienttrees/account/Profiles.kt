@@ -282,6 +282,17 @@ class Profiles(private val args: List<String> = emptyList()) {
         return get("profiles?select=user_id,display_name,avatar_url&display_name=ilike.*$e*&limit=25", token)?.map(::profile).orEmpty()
     }
 
+    /** Public profiles for the big search (2026-11-30, MapSearch): three letters, where a
+     *  word of the name begins, never yourself. search_public_people
+     *  (supabase/search-public-people.sql); the table read with public=true until pasted. */
+    suspend fun searchPublic(query: String, token: String?): List<Profile> {
+        val q = query.trim()
+        if (q.length < 3) return emptyList()
+        rpc("search_public_people", JSONObject().put("q", q).put("n", 25), token)?.let { return it.map(::profile) }
+        val e = URLEncoder.encode(q, "UTF-8").replace("+", "%20")
+        return get("profiles?select=user_id,display_name,avatar_url&public=is.true&display_name=ilike.*$e*&limit=25", token)?.map(::profile).orEmpty()
+    }
+
     suspend fun byIds(ids: List<String>, token: String?): List<Profile> {
         if (ids.isEmpty()) return emptyList()
         rpc("profiles_by_ids", JSONObject().put("ids", JSONArray(ids.take(200))), token)?.let { return it.map(::profile) }

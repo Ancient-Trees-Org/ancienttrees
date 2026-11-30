@@ -38,9 +38,17 @@ struct MapSearch: View {
     /// What this person picked lately, read from the account each time the
     /// screen opens (Kit/RecentSearches.swift). Signed out it stays empty.
     @State private var recent = RecentSearches()
+    @Environment(Profiles.self) private var profiles
+    /// PEOPLE IN THE ONE SEARCH (Hidde, 2026-11-30: "Ja, bouw het";
+    /// CONVENTIONS.md "People in the one search field"): from three letters,
+    /// where a word of the name begins, signed in only. Two on Top results
+    /// under everything of ours, all of them under People. `peopleFor` is the
+    /// query they answer, so an old answer never shows under a newer query.
+    @State private var people: [Profiles.Profile] = []
+    @State private var peopleFor: String?
 
     enum Lane: String, CaseIterable, Identifiable {
-        case top, places, species, trees
+        case top, places, species, trees, people
         var id: String { rawValue }
         var label: String {
             switch self {
@@ -48,8 +56,26 @@ struct MapSearch: View {
             case .places: "Places"
             case .species: "Species"
             case .trees: "Trees"
+            case .people: "People"
             }
         }
+    }
+
+    /// The chips this reader gets: People only when signed in, since names
+    /// are for signed-in readers.
+    private var lanesShown: [Lane] {
+        account.isSignedIn || Self.peopleDemo ? Lane.allCases : Lane.allCases.filter { $0 != .people }
+    }
+    private static let peopleDemo = ProcessInfo.processInfo.arguments.contains("-peopledemo")
+
+    /// The people for what is typed now: word-start, never yourself, two on
+    /// Top results.
+    private var peopleShown: [Profiles.Profile] {
+        guard peopleFor == query else { return [] }
+        let q = Self.fold(query.trimmingCharacters(in: .whitespaces))
+        let me = account.session?.userId
+        let hits = people.filter { $0.user_id != me && Self.startsAWord(Self.fold($0.display_name), q) }
+        return lane == .people ? hits : Array(hits.prefix(2))
     }
 
     enum Hit {
@@ -59,6 +85,8 @@ struct MapSearch: View {
         case tree(Tree)
         /// A real town with none of our trees (2026-10-25).
         case place(name: String, lat: Double, lng: Double)
+        /// Somebody's profile, by account id (2026-11-30).
+        case person(String)
     }
 
     var body: some View {
@@ -106,6 +134,32 @@ struct MapSearch: View {
             guard !Task.isCancelled else { return }
             realPlaces = found
             answered = query
+        }
+        // People, a beat after the last keystroke, signed in only.
+        .task(id: "\(query)|\(account.isSignedIn)") {
+            let q = query.trimmingCharacters(in: .whitespaces)
+            // `-peopledemo` (debug): two made-up people named after what was
+            // typed, so the rows can be looked at on a simulator, which cannot
+            // sign in.
+            if Self.peopleDemo {
+                people = q.count >= 3 ? [
+                    .init(user_id: "demo-1", display_name: q.capitalized + " K.", avatar_url: nil, units: nil),
+                    .init(user_id: "demo-2", display_name: q.capitalized + " van D.", avatar_url: nil, units: nil),
+                ] : []
+                peopleFor = query
+                return
+            }
+            guard q.count >= 3, account.isSignedIn else {
+                people = []; peopleFor = nil
+                if lane == .people && !account.isSignedIn { lane = .top }
+                return
+            }
+            try? await Task.sleep(for: .milliseconds(300))
+            guard !Task.isCancelled else { return }
+            let found = await profiles.searchPublic(q, token: await account.freshToken())
+            guard !Task.isCancelled else { return }
+            people = found
+            peopleFor = query
         }
     }
 
@@ -191,7 +245,7 @@ struct MapSearch: View {
     private var lanes: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
-                ForEach(Lane.allCases) { l in
+                ForEach(lanesShown) { l in
                     let on = lane == l
                     Button { withAnimation(.snappy) { lane = l } } label: {
                         Text(l.label)
@@ -250,9 +304,11 @@ struct MapSearch: View {
         let showPlaces = lane == .top || lane == .places
         let showSpecies = lane == .top || lane == .species
         let showTrees = lane == .top || lane == .trees
+        let who = (lane == .top || lane == .people) ? peopleShown : []
         let empty = (!showPlaces || r.places.isEmpty)
             && (!showSpecies || r.species.isEmpty)
             && (!showTrees || r.trees.isEmpty)
+            && who.isEmpty
 
         // NOTHING OF OURS, BUT A REAL TOWN (Hidde, 2026-10-25): the ask to
         // add the first tree, the towns themselves, and the nearest tree we
@@ -262,7 +318,7 @@ struct MapSearch: View {
         let town = asksForPlaces ? cardTown : nil
         if let town {
             notMappedYet(town)
-        } else if ours && asksForPlaces && answered == query {
+        } else if ours && asksForPlaces && answered == query && who.isEmpty {
             // The 16 every row on this screen starts at.
             Text("Nothing matches “\(query)”. Check the spelling, or try a town nearby.")
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
@@ -292,6 +348,43 @@ struct MapSearch: View {
                     .accessibilityIdentifier("search-result-tree")
             }
         }
+        // Below everything of ours, as Spotify puts people under the music.
+        if !who.isEmpty {
+            if lane == .top { head("People") }
+            ForEach(who, id: \.user_id) { p in
+                personRow(p)
+            }
+        }
+    }
+
+    /// row()'s numbers, with the round picture of Find people where the icon
+    /// stands: 28 wide and 10 after it, so the name starts where every other
+    /// row's name does (16 + 24 + 14).
+    private func personRow(_ p: Profiles.Profile) -> some View {
+        Button { pick(.person(p.user_id)) } label: {
+            HStack(spacing: 10) {
+                ZStack {
+                    Circle().fill(Brand.moss.opacity(0.12))
+                    if let url = p.avatar_url, let u = URL(string: url) {
+                        TreePhoto(url: u) { Color.clear }
+                            .clipShape(.circle)
+                    } else if let first = p.display_name.first {
+                        Text(String(first).uppercased())
+                            .font(.brand(12, .black, relativeTo: .caption))
+                            .foregroundStyle(Brand.moss)
+                    }
+                }
+                .frame(width: 28, height: 28)
+                highlighted(p.display_name)
+                    .font(.brand(16, .regular)).foregroundStyle(Brand.ink)
+                    .lineLimit(1)
+                Spacer(minLength: 8)
+            }
+            .padding(.horizontal, 16).frame(minHeight: 56)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("search-result-person")
     }
 
     /// The grey card for the town, Apple's towns (that one first), and the
@@ -431,6 +524,10 @@ struct MapSearch: View {
         case .place(let name, let lat, let lng):
             return .init(kind: "place", ref: String(format: "%.4f,%.4f", lat, lng), label: name,
                          sub: "Show on the map")
+        // A person is not a search the account remembers: recent_searches
+        // holds places, species and trees, the same rows the website reads.
+        case .person:
+            return nil
         }
     }
 

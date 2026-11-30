@@ -1059,6 +1059,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             token = { account.fresh()?.accessToken },
                             recentDemo = "-recentdemo" in launch.args,
                             addTree = { openCollect() },
+                            searchPeople = { q -> profiles.searchPublic(q, account.fresh()?.accessToken) },
+                            myId = { account.fresh()?.userId },
+                            openPerson = { routes.openPerson(it) },
                         ),
                         app.ancienttrees.ui.LocalPlaceHost provides app.ancienttrees.ui.PlaceHost(
                             signedIn = signedIn,
@@ -1135,6 +1138,17 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                 signedIn = signedIn, token = { account.fresh()?.accessToken },
                                 signIn = { signInReason = app.ancienttrees.ui.SignInReason.General; asking = true },
                 signInThen = { then -> signInReason = app.ancienttrees.ui.SignInReason.General; pendingAfterSignIn = then; asking = true }, openPerson = { routes.openPerson(it) }, myId = { account.fresh()?.userId }),
+                            // Discover's search is the map's search (Home.swift): the same
+                            // account, so recent searches and people answer here too.
+                            app.ancienttrees.ui.LocalSearchAccount provides app.ancienttrees.ui.SearchAccount(
+                                signedIn = signedIn,
+                                token = { account.fresh()?.accessToken },
+                                recentDemo = "-recentdemo" in launch.args,
+                                addTree = { openCollect() },
+                                searchPeople = { q -> profiles.searchPublic(q, account.fresh()?.accessToken) },
+                                myId = { account.fresh()?.userId },
+                                openPerson = { routes.openPerson(it) },
+                            ),
                         ) {
                         DiscoverScreen(
                             holdLoading = launch.discoverLoading,

@@ -671,6 +671,8 @@ export interface UIStrings {
   searchNoMatch: string;
   searchRecent: string;
   searchClearAll: string;
+  /** The head over people in the search dropdown (2026-11-30). */
+  searchPeople: string;
   searchClear: string;
   searchRemoveRecent: string;
   notesEmptyAsk: string;
@@ -1068,6 +1070,7 @@ const EN: UIStrings = {
   searchNoMatch: "Nothing matches “{q}”. Check the spelling, or try a town nearby.",
   searchRecent: "Recent",
   searchClearAll: "Clear all",
+  searchPeople: "People",
   searchClear: "Clear search",
   searchRemoveRecent: "Remove {name} from recent",
   notesEmptyAsk: "Did you visit the tree? Leave a note for the next visitor.",
@@ -1151,6 +1154,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Nada coincide con «{q}». Revisa la ortografía o prueba con un pueblo cercano.",
     searchRecent: "Recientes",
     searchClearAll: "Borrar todo",
+    searchPeople: "Personas",
     searchClear: "Borrar búsqueda",
     searchRemoveRecent: "Quitar {name} de recientes",
     notesEmptyAsk: "¿Has visitado el árbol? Deja una nota para el próximo visitante.",
@@ -1543,6 +1547,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Nessun risultato per «{q}». Controlla l'ortografia o prova un paese vicino.",
     searchRecent: "Recenti",
     searchClearAll: "Cancella tutto",
+    searchPeople: "Persone",
     searchClear: "Cancella ricerca",
     searchRemoveRecent: "Rimuovi {name} dai recenti",
     notesEmptyAsk: "Hai visitato l'albero? Lascia una nota per il prossimo visitatore.",
@@ -1935,6 +1940,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Niets gevonden voor ‘{q}’. Controleer de spelling, of probeer een plaats in de buurt.",
     searchRecent: "Recent",
     searchClearAll: "Alles wissen",
+    searchPeople: "Mensen",
     searchClear: "Zoekopdracht wissen",
     searchRemoveRecent: "{name} uit recent verwijderen",
     notesEmptyAsk: "Ben je bij de boom geweest? Laat een notitie achter voor de volgende bezoeker.",
@@ -2327,6 +2333,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Keine Treffer für „{q}“. Prüfen Sie die Schreibweise oder versuchen Sie einen Ort in der Nähe.",
     searchRecent: "Zuletzt gesucht",
     searchClearAll: "Alle löschen",
+    searchPeople: "Personen",
     searchClear: "Suche löschen",
     searchRemoveRecent: "{name} aus dem Verlauf entfernen",
     notesEmptyAsk: "Warst du am Baum? Hinterlass eine Notiz für den nächsten Besucher.",
@@ -2719,6 +2726,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Nada corresponde a «{q}». Verifique a ortografia ou tente uma localidade próxima.",
     searchRecent: "Recentes",
     searchClearAll: "Limpar tudo",
+    searchPeople: "Pessoas",
     searchClear: "Limpar pesquisa",
     searchRemoveRecent: "Remover {name} dos recentes",
     notesEmptyAsk: "Visitou a árvore? Deixe uma nota para o próximo visitante.",
@@ -3111,6 +3119,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "Aucun résultat pour « {q} ». Vérifiez l’orthographe ou essayez une ville voisine.",
     searchRecent: "Récents",
     searchClearAll: "Tout effacer",
+    searchPeople: "Personnes",
     searchClear: "Effacer la recherche",
     searchRemoveRecent: "Retirer {name} des récents",
     notesEmptyAsk: "Vous avez vu l'arbre ? Laissez une note au prochain visiteur.",
@@ -3503,6 +3512,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     searchNoMatch: "「{q}」に一致するものはありません。綴りを確認するか、近くの町で試してください。",
     searchRecent: "最近の検索",
     searchClearAll: "すべて消去",
+    searchPeople: "ユーザー",
     searchClear: "検索をクリア",
     searchRemoveRecent: "{name}を履歴から削除",
     notesEmptyAsk: "この木を訪れましたか？次に訪れる人にメモを残しましょう。",

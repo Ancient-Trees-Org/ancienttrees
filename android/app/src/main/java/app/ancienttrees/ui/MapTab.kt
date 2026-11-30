@@ -139,6 +139,8 @@ sealed class SearchHit {
     data class OneTree(val tree: Tree) : SearchHit()
     /** A real town with none of our trees (EmptyPlace, 2026-10-25). */
     data class Place(val name: String, val lat: Double, val lng: Double) : SearchHit()
+    /** Somebody's profile, by account id (2026-11-30, MapSearch.Hit.person). */
+    data class Person(val userId: String) : SearchHit()
 }
 
 private data class Listed(val tree: Tree, val km: Double)
@@ -338,8 +340,11 @@ fun MapTab(
         region = b
     }
 
+    val searchWho = LocalSearchAccount.current
     // What a search result does to the map: one function (MapTab.take).
     fun take(hit: SearchHit) {
+        // Somebody's profile is pushed over the map and leaves the map as it was.
+        if (hit is SearchHit.Person) { searchWho.openPerson(hit.userId); return }
         focusPlace = when (hit) {
             is SearchHit.City -> FocusPlace.City(hit.slug)
             is SearchHit.Country -> FocusPlace.Country(hit.name)
@@ -396,6 +401,7 @@ fun MapTab(
                 filters = MapFilters()
                 fly(hit.lat, hit.lng, EmptyPlace.SPAN_METRES)
             }
+            is SearchHit.Person -> Unit   // handled at the top
         }
     }
 

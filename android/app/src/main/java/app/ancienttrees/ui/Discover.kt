@@ -349,6 +349,7 @@ fun DiscoverScreen(
     }
 
 
+    val searchWho = LocalSearchAccount.current
     if (searching) {
         MapSearch(
             catalogue = catalogue,
@@ -362,6 +363,8 @@ fun DiscoverScreen(
                     is SearchHit.City, is SearchHit.Country, is SearchHit.Place -> act.openPlace(hit)
                     is SearchHit.Species -> { resumeQuery = lastQuery; act.openSpecies(hit.name) }
                     is SearchHit.OneTree -> { resumeQuery = lastQuery; TreeSource.mark("search"); act.openTree(hit.tree) }
+                    // Somebody's profile, pushed; Back returns to the results.
+                    is SearchHit.Person -> { resumeQuery = lastQuery; searchWho.openPerson(hit.userId) }
                 }
             },
             onBack = { searching = false; resumed = false },

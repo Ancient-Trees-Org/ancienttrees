@@ -31,7 +31,7 @@ export function searchWidgetJs(lang = "en"): string {
     nearest: U.nearestTree, kmFrom: U.kmFrom, none: U.searchNoMatch,
     explore: lang === "en" ? "/explore" : `/${lang}/explore`,
     recent: U.searchRecent, clearAll: U.searchClearAll, removeRecent: U.searchRemoveRecent,
-    clear: U.searchClear,
+    clear: U.searchClear, people: U.searchPeople,
   };
   return `
 <script>
@@ -128,6 +128,62 @@ export function searchWidgetJs(lang = "en"): string {
   // What a row is, for recent searches: its kind and the key both surfaces
   // share (city slug, country name, species name, tree id, "lat,lng").
   function rk(kind, key) { return ' data-rk="' + kind + '" data-rv="' + escA(key) + '"'; }
+  // PEOPLE IN THE ONE SEARCH (Hidde, 2026-11-30: "Ja, bouw het"; CONVENTIONS.md
+  // "People in the one search field"). Spotify's sections in one list, kept
+  // quiet the way trees are: from three letters, only where a word of the
+  // name begins, at most two, below everything of ours, and only for a
+  // signed-in reader (names are signed-in only), public profiles only. Through
+  // the server's door (search_public_people, supabase/search-public-people.sql),
+  // the table read with public=true as fallback until that file is pasted.
+  // Find people keeps the full list. The app's MapSearch draws the same rows.
+  var PP = { q: null, rows: [], t: null };
+  REC.paint.push(function() {
+    if (document.activeElement !== input || !input.value.trim()) return;
+    PP.q = null; show();
+  });
+  function peopleAsk(q) {
+    if (PP.q === q) return;
+    clearTimeout(PP.t);
+    PP.q = q; PP.rows = [];
+    if (q.length < 3) return;
+    recLoad();
+    var s = recSession();
+    if (!s) return;
+    var raw = input.value.trim();
+    PP.t = setTimeout(function() {
+      var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' };
+      var table = function() {
+        return fetch(SB + '/rest/v1/profiles?select=user_id,display_name,avatar_url&public=is.true&display_name=ilike.*' +
+                     encodeURIComponent(raw) + '*&limit=25', { headers: h })
+          .then(function(r) { return r.ok ? r.json() : []; });
+      };
+      fetch(SB + '/rest/v1/rpc/search_public_people', { method: 'POST', headers: h, body: JSON.stringify({ q: raw, n: 6 }) })
+        .then(function(r) { return r.ok ? r.json() : table(); }, table)
+        .then(function(a) {
+          if (PP.q !== q || !Array.isArray(a)) return;
+          // Never yourself: the account id is the token's own subject.
+          var me = null;
+          try { me = JSON.parse(atob(s.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).sub; } catch (e) {}
+          PP.rows = a.filter(function(p) {
+            var n = norm(p.display_name || '');
+            return p.user_id !== me && (n.indexOf(q) === 0 || n.indexOf(' ' + q) !== -1);
+          }).slice(0, 2);
+          if (PP.rows.length && document.activeElement === input && norm(input.value.trim()) === q) show();
+        })
+        .catch(function() {});
+    }, 250);
+  }
+  function peopleHtml() {
+    if (!PP.rows.length) return '';
+    return '<div class="ats-head">' + escT(STR.people) + '</div>' + PP.rows.map(function(p) {
+      var name = String(p.display_name || '');
+      var av = p.avatar_url
+        ? '<span class="people-av ats-av" style="background-image:url(' + escA(String(p.avatar_url).replace(/[()'"]/g, '')) + ')"></span>'
+        : '<span class="people-av ats-av">' + escT(name.charAt(0).toUpperCase()) + '</span>';
+      return '<a class="ats-row ats-person" href="/profile?u=' + encodeURIComponent(p.user_id) + '">' + av +
+             '<b>' + escT(name) + '</b></a>';
+    }).join('');
+  }
   function load() {
     if (IDX || loading) return;
     loading = true;
@@ -371,8 +427,9 @@ export function searchWidgetJs(lang = "en"): string {
 
   function show() {
     var q = norm(input.value.trim());
-    if (!q) { showEmpty(); return; }
+    if (!q) { PP.q = null; PP.rows = []; showEmpty(); return; }
     load();
+    peopleAsk(q);
     if (!IDX) return;
     var res = results(q);
     active = -1;
@@ -394,14 +451,19 @@ export function searchWidgetJs(lang = "en"): string {
     }
     if (!html) {
       if (!res.length) {
+        // Somebody's name and nothing of ours: the people alone, no "no match".
+        if (PP.rows.length) html = '';
         // Two letters match half the world's towns; wait for a third.
-        if (q.length < 3 || !PL) { drop.hidden = true; rows = []; return; }
-        lastEmpty = {kind: 'none', q: q};
-        html = '<div class="ats-empty">' + escT(fill(STR.none, {q: input.value.trim()})) + '</div>';
+        else if (q.length < 3 || !PL) { drop.hidden = true; rows = []; return; }
+        else {
+          lastEmpty = {kind: 'none', q: q};
+          html = '<div class="ats-empty">' + escT(fill(STR.none, {q: input.value.trim()})) + '</div>';
+        }
       } else {
         html = listHtml(res, null);
       }
     }
+    html += peopleHtml();
     drop.innerHTML = html;
     drop.hidden = false;
     rows = Array.prototype.slice.call(drop.querySelectorAll('.ats-row'));

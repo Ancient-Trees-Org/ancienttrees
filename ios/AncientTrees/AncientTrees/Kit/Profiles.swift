@@ -472,6 +472,26 @@ public final class Profiles {
         return (try? JSONDecoder().decode([Profile].self, from: data)) ?? []
     }
 
+    /// Public profiles for the big search (2026-11-30, MapSearch): three
+    /// letters, where a word of the name begins, never yourself. Through
+    /// search_public_people (supabase/search-public-people.sql); the table
+    /// read with public=true until that file is pasted.
+    public func searchPublic(_ query: String, token: String?) async -> [Profile] {
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard q.count >= 3 else { return [] }
+        struct Body: Encodable { let q: String; let n: Int }
+        if let data = try? await send(request("rpc/search_public_people", "POST", token: token,
+                                              body: try? JSONEncoder().encode(Body(q: q, n: 25)))),
+           let rows = try? JSONDecoder().decode([Profile].self, from: data) {
+            return rows
+        }
+        let escaped = q.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? q
+        guard let data = try? await send(request(
+            "profiles?select=user_id,display_name,avatar_url&public=is.true&display_name=ilike.*\(escaped)*&limit=25",
+            "GET", token: token)) else { return [] }
+        return (try? JSONDecoder().decode([Profile].self, from: data)) ?? []
+    }
+
     /// Names and pictures for a set of ids. The blocked list keeps ids and
     /// nothing else, and a screen that lists ids is a screen nobody can use.
     public func byIds(_ ids: [String], token: String?) async -> [Profile] {

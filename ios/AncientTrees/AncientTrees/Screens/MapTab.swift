@@ -866,6 +866,9 @@ struct MapTab: View {
     /// handed over from Discover's (Navigator.searchOnMap): one function, so
     /// the two can never land on different screens again.
     private func take(_ hit: MapSearch.Hit) {
+                // Somebody's profile (2026-11-30) is pushed over the map and
+                // leaves the map as it was: no header, sheet or pick changes.
+                if case .person(let id) = hit { navigator.push = .person(id); return }
                 // The place header follows a city or a country; anything else
                 // clears it.
                 switch hit {
@@ -946,6 +949,8 @@ struct MapTab: View {
                     selected = t
                 case .place(let name, let lat, let lng):
                     showPlace(PlaceOnMap(name: name, lat: lat, lng: lng))
+                case .person:
+                    break   // handled at the top
                 }
     }
 

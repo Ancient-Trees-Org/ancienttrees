@@ -4269,3 +4269,8 @@ a.city-box-row { text-decoration: none; }
 @keyframes dbl-burst { 0% { transform: scale(.4); opacity: 0; } 20% { transform: scale(1.1); opacity: 1; } 35% { transform: scale(1); } 75% { opacity: 1; } 100% { transform: scale(1); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .dbl-burst { animation: none; opacity: 0; } }
 
+/* People in the one search (2026-11-30): a person row is a search row with
+   the round picture of Find people in front, smaller, so it stands as tall
+   as a tree row. After the phone bar's column rows, so it wins there too. */
+.ats-drop .ats-row.ats-person { display: flex; flex-direction: row; align-items: center; gap: 10px; }
+.ats-drop .ats-row .ats-av { display: flex; width: 32px; height: 32px; font-size: 13px; }

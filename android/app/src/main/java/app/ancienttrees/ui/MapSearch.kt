@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -83,7 +84,7 @@ import app.ancienttrees.feed.SpeciesSearch
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.filterSpecies
 
-private enum class Lane(val label: String) { TOP("Top results"), PLACES("Places"), SPECIES("Species"), TREES("Trees") }
+private enum class Lane(val label: String) { TOP("Top results"), PLACES("Places"), SPECIES("Species"), TREES("Trees"), PEOPLE("People") }
 
 private data class CityRow(val slug: String, val name: String, val country: String, val count: Int, val lat: Double, val lng: Double)
 private data class CountryRow(val name: String, val count: Int, val cities: Int)
@@ -110,6 +111,12 @@ data class SearchAccount(
     val recentDemo: Boolean = false,
     /** The empty card's Add a tree: the camera flow (navigator.collectNearby). */
     val addTree: () -> Unit = {},
+    /** People by name (Profiles.search), signed in only (2026-11-30). */
+    val searchPeople: suspend (String) -> List<app.ancienttrees.account.Profiles.Profile> = { emptyList() },
+    /** This account's id, so you are never in your own results. */
+    val myId: suspend () -> String? = { null },
+    /** Somebody's profile, pushed (routes.openPerson). */
+    val openPerson: (String) -> Unit = {},
 )
 
 val LocalSearchAccount = compositionLocalOf { SearchAccount() }
@@ -185,6 +192,28 @@ fun MapSearch(
         realPlaces = found
         answered = query
     }
+    // PEOPLE IN THE ONE SEARCH (Hidde, 2026-11-30; MapSearch.swift): from three
+    // letters, where a word of the name begins, signed in only; two on Top
+    // results under everything of ours, all of them under People. peopleFor is
+    // the query they answer, so an old answer never shows under a newer one.
+    var people by remember { mutableStateOf<List<app.ancienttrees.account.Profiles.Profile>>(emptyList()) }
+    var peopleFor by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(query, who.signedIn) {
+        val q = query.trim()
+        if (q.length < 3 || !who.signedIn) {
+            people = emptyList(); peopleFor = null
+            if (lane == Lane.PEOPLE && !who.signedIn) lane = Lane.TOP
+            return@LaunchedEffect
+        }
+        delay(300)
+        val me = who.myId()
+        val f = fold(q)
+        people = who.searchPeople(q).filter { p ->
+            val n = fold(p.displayName)
+            p.userId != me && (n.startsWith(f) || n.contains(" $f"))
+        }
+        peopleFor = query
+    }
     /** Every pick: recorded on the account (signed in only), then handed on. The
      *  upsert outlives this screen, as the iPhone's own Task does. */
     @OptIn(kotlinx.coroutines.DelicateCoroutinesApi::class)
@@ -253,7 +282,8 @@ fun MapSearch(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                 modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(bottom = 6.dp),
             ) {
-                for (l in Lane.entries) {
+                // People only for a signed-in reader: names are signed-in only.
+                for (l in Lane.entries.filter { who.signedIn || it != Lane.PEOPLE }) {
                     val on = lane == l
                     Box(Modifier.height(44.dp).clickable { lane = l }, contentAlignment = Alignment.Center) {
                         Text(
@@ -332,7 +362,9 @@ fun MapSearch(
                 val showSpecies = lane == Lane.TOP || lane == Lane.SPECIES
                 val showTrees = lane == Lane.TOP || lane == Lane.TREES
                 val ours = r.places.isEmpty() && r.species.isEmpty() && r.trees.isEmpty()
-                val empty = (!showPlaces || r.places.isEmpty()) && (!showSpecies || r.species.isEmpty()) && (!showTrees || r.trees.isEmpty())
+                val found = if (peopleFor == query) people else emptyList()
+                val whoRows = when (lane) { Lane.PEOPLE -> found; Lane.TOP -> found.take(2); else -> emptyList() }
+                val empty = (!showPlaces || r.places.isEmpty()) && (!showSpecies || r.species.isEmpty()) && (!showTrees || r.trees.isEmpty()) && whoRows.isEmpty()
                 // NOTHING OF OURS, BUT A REAL TOWN (Hidde, 2026-10-25): the ask to add
                 // the first tree, the towns, and the nearest tree we hold.
                 val town = if (showPlaces) cardTown(catalogue, index, r, query, answered, realPlaces) else null
@@ -361,7 +393,7 @@ fun MapSearch(
                             }
                         }
                     }
-                } else if (ours && showPlaces && answered == query) {
+                } else if (ours && showPlaces && answered == query && whoRows.isEmpty()) {
                     item { Note("Nothing matches “$query”. Check the spelling, or try a town nearby.") }
                 } else if (ours && showPlaces && query.trim().length >= 2) {
                     // Asking the geocoder for towns: a spinner at once, never an empty
@@ -389,6 +421,11 @@ fun MapSearch(
                 if (showTrees && r.trees.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head("Trees") }
                     for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                }
+                // Below everything of ours, as Spotify puts people under the music.
+                if (whoRows.isNotEmpty()) {
+                    if (lane == Lane.TOP) item { Head("People") }
+                    for (p in whoRows) item(key = "person-" + p.userId) { PersonResultRow(p, query) { pick(SearchHit.Person(p.userId)) } }
                 }
             }
             item { Spacer(Modifier.height(24.dp)) }
@@ -471,6 +508,27 @@ private fun ResultRow(name: String, sub: String, icon: ImageVector, query: Strin
     )
 }
 
+/** A person (2026-11-30): PlainResultRow's numbers with Find people's round face where
+ *  the icon stands, 28 wide and 8 after it, so the name starts where every other row's does. */
+@Composable
+private fun PersonResultRow(p: app.ancienttrees.account.Profiles.Profile, query: String, onClick: () -> Unit) {
+    val brand = Brand.colors
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .heightIn(min = 56.dp)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp)
+            .testTag("search-result-person"),
+    ) {
+        Avatar(p.avatarUrl, p.displayName, size = 28, initialSize = 12)
+        Text(highlighted(p.displayName, query), fontFamily = BrandFace, fontSize = 16.sp, color = brand.ink,
+             maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+    }
+}
+
 /** A species: its name, then how it was found, the Latin in italics, and the count. */
 @Composable
 private fun SpeciesResultRow(c: Catalogue, name: String, hit: SpeciesHit, query: String, onClick: () -> Unit) {
@@ -543,6 +601,8 @@ private fun entryFor(c: Catalogue, idx: SearchIndex, hit: SearchHit): RecentSear
     is SearchHit.Place -> RecentSearches.Entry(
         "place", String.format(java.util.Locale.US, "%.4f,%.4f", hit.lat, hit.lng), hit.name, "Show on the map",
     )
+    // A person is not a search the account remembers (recent_searches holds places, species and trees).
+    is SearchHit.Person -> null
 }
 
 private class RecentRow(val entry: RecentSearches.Entry, val name: String, val sub: String, val hit: SearchHit)
