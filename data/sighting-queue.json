@@ -1,52 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-11-30",
- "queue": [
-  {
-   "sighting_id": "d1f950fc-6048-4d52-bc5d-2e77acfb8f42",
-   "user_id": "p_08293df73d646dc2b1163407",
-   "tree_id": "bos_017",
-   "city_slug": "boston",
-   "city": "Boston",
-   "tree_name": "The Pilgrim Path Nikko Fir",
-   "match": "app",
-   "distance_m": 31,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Nikko Fir (Abies homolepis)",
-   "recognise": "You can recognise it as a big evergreen fir, about 23 metres tall and 3.07 metres round, the only Nikko fir among the cemetery's large trees. It stands between Pilgrim Path and Spruce Avenue.",
-   "tree_girth_cm": 307,
-   "tree_height_m": 23.5,
-   "story": "Nikko fir grows wild in central Japan, and the biggest one Massachusetts has on record grows between two cemetery paths in Cambridge. The state recorded its champion in Mount Auburn in 2022 at 119.5 inches round and 75.5 feet tall, and the cemetery's own plant inventory has exactly one Nikko fir that fits.\n\nThat one stands between Pilgrim Path and Spruce Avenue. The inventory, last checked in October 2025, gives it a trunk 38.5 inches across, about 3.07 metres round, and a height of 77 feet, a shade over 23 metres. The two sets of figures agree within two percent. The state does not name the spot, so the pairing rests on species and size, which is as strong as this kind of match gets without",
-   "name": "The Pilgrim Path Nikko Fir",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-11-29",
-   "photo_path": "p_08293df73d646dc2b1163407/D1F950FC-6048-4D52-BC5D-2E77ACFB8F42.jpg",
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 42.37120744,
-   "longitude": -71.1474427,
-   "file": "out/sightings/d1f950fc-6048-4d52-bc5d-2e77acfb8f42.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 106.3,
-    "contrast": 43.3,
-    "colour": 0.31,
-    "blown": 0.0,
-    "dark": 0.0,
-    "subject": 106.3,
-    "subject_colour": 0.31
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }
