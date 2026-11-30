@@ -273,6 +273,11 @@ belongs in Helpful Details or nowhere.
 - NO: "Before a new app can go public, Google asks for a test round: a group of people uses it for 14 days."
 - YES: "We want to test it with a small group first."
 
+**a first mail to press: no stacked facts or quoting their source back, one proof link, short** (added 2026-11-30)
+
+- NO: "Er staan nu zo'n 570 Nederlandse bomen op, waarvan een paar hier om de hoek in Baarn en Hilversum, en mensen vullen de kaart zelf aan met foto's en bomen die ze vinden."
+- YES: "De Guardian schreef er laatst over. <link> Korter is beter."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**
