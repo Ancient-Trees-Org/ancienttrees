@@ -1,0 +1,89 @@
+{
+  "city": "Midhurst",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Midhurst is a market town in West Sussex, inside the South Downs National Park, on the River Rother beside the ruins of Cowdray House. East of the ruins the parkland of Cowdray Park opens out, and on its grass, inside a split-rail fence, stands a broad old oak that a reader photographed in November 2026 and sent to us. The park's best-known tree, the hollow Queen Elizabeth Oak, stands about two kilometres to the north-east, near Lodsworth.",
+  "meta_description": "A broad old oak in Cowdray Park by Midhurst, West Sussex, sent by a reader: where it stands, what we know, and the Queen Elizabeth Oak nearby.",
+  "question_meta": "The broad old oak in Cowdray Park by Midhurst, West Sussex: about 400 years old by a reader's estimate, where it stands and how to find it.",
+  "question_answer": "Midhurst's oldest mapped tree is an oak on open parkland in Cowdray Park, east of the Cowdray ruins, which a reader puts at about 400 years old. No record we have found dates it.",
+  "question_context": "The oak stands on open grass in Cowdray Park, the estate parkland that runs east from the ruins of Cowdray House at Midhurst, inside the South Downs National Park. A split-rail wooden fence rings it, with a small notice on one rail. A reader photographed it in late November 2026, when the crown was nearly bare: a short, massive trunk that breaks low into great twisting limbs and spreads into a dome wider than the tree is tall. Their second photograph looks up the trunk, its grey bark in deep ridges, to an old broken stub in the fork. The reader records it as a sessile oak of about 400 years and 15 metres round; those figures are theirs, and we have not seen a measurement or a record that dates it. Cowdray Park's best-known tree, the hollow Queen Elizabeth Oak, which Wikipedia puts at 800 to 1,000 years, stands about two kilometres to the north-east near Lodsworth, so the two make a walk across the park. Keep to the public paths through the estate.",
+  "faq": [
+    {
+      "q": "How old is the oak in Cowdray Park by Midhurst?",
+      "a": "About 400 years by the estimate of the reader who sent it. We have found no record that dates it."
+    },
+    {
+      "q": "Where exactly does it stand?",
+      "a": "On open parkland in Cowdray Park, east of the Cowdray ruins at Midhurst, alone inside a split-rail wooden fence."
+    },
+    {
+      "q": "Is the Queen Elizabeth Oak nearby?",
+      "a": "Yes, about two kilometres to the north-east, near Lodsworth: a hollow sessile oak of 800 to 1,000 years by Wikipedia's estimate."
+    }
+  ],
+  "hero_tree_id": "mdh_001",
+  "oldest_tree_id": "mdh_001",
+  "trees": [
+    {
+      "id": "mdh_001",
+      "name": "The Fenced Oak of Cowdray Park",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Cowdray Park, east of the Cowdray ruins, Midhurst, West Sussex",
+        "latitude": 50.9879538916801,
+        "longitude": -0.723863036998286,
+        "neighbourhood": "Cowdray Park"
+      },
+      "story": "Cowdray Park, east of Midhurst, is known for one oak, the hollow Queen Elizabeth Oak, which this reader sent us a few days before. Then they crossed the park and stopped at this one.\n\nIt stands alone on open grass inside a ring of split-rail fence, and in the reader's photograph of late November it is nearly bare, the last brown leaves still caught in the crown. Where its famous neighbour has split open into a shell, this trunk is whole. A short, massive bole flares into the grass, then breaks low into great twisting limbs that spread into a dome wider than the tree is tall. A second photograph looks straight up the bark, which runs in deep grey ridges, to a broken stub and pale bare wood high in the fork where a limb once came away.\n\nThe reader records it as a sessile oak, about 400 years old and 15 metres round. Those are their figures, not a measurement we have seen, and a girth like that would make it bigger than the Queen Elizabeth Oak, so a second tape would be welcome. A small notice hangs on the fence, too small in the photograph to read. If you pass it, tell us what it says.\n\nWalk the fence round to the far side to see how far the lowest limbs reach.",
+      "how_to_recognise": "Alone on open parkland inside a round split-rail fence with a small white notice on one rail: a short, massive oak trunk breaking low into great twisting limbs under a broad dome of a crown.",
+      "verified_sources": [],
+      "access": "On open parkland in Cowdray Park, east of the Cowdray ruins at Midhurst. The reader photographed it from the grass outside the wooden fence that rings it. We have not confirmed which public footpath passes closest; keep to the estate's paths.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "efa223bb-5d9b-4ba1-a60b-d46503c642d8",
+        "moved_m": 0,
+        "date": "2026-11-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "efa223bb-5d9b-4ba1-a60b-d46503c642d8",
+        "date": "2026-11-30"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 reader judge: sent by a reader through the app (sighting efa223bb-5d9b-4ba1-a60b-d46503c642d8) as 'Sessile Oak in Lodsworth', species 'Sessile Oak', age '400 years', girth 1500 cm, no note. Photographs viewed: the whole oak alone on parkland under a grey November sky, nearly bare with its last brown leaves, a short massive trunk breaking low into twisting limbs under a broad dome of a crown, a split-rail fence round it with a small white notice too small to read, daylight, colour; a further photograph looks up the deeply ridged grey trunk to a broken stub in the fork. The same reader sent the Queen Elizabeth Oak (lodsworth/ldw_001) on 2026-11-26; this is a different tree 1.9 km south-west of it, with a whole trunk where that one is a hollow shell. No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Species left as Quercus sp.: the reader says sessile, the nearly bare November crown cannot settle it, and the same reader entered the Queen Elizabeth Oak as pedunculate. The reader's girth of 1500 cm looks high for the trunk in the photograph; it stays in the story as theirs, never in girth_cm. The notice on the fence is too small in the photograph to read (cropped and enlarged, still illegible). Placed under Midhurst, the town at the pin, not Lodsworth (the app's guess in the name). Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mdh_001-fenced-oak-of-cowdray-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_7843d961eb317db3681c9004",
+        "sighting_id": "efa223bb-5d9b-4ba1-a60b-d46503c642d8",
+        "note": "Photographed by a reader and sent through the app (2026-11-30); viewed and approved on 2026-11-30: the whole oak alone on parkland under a grey November sky, nearly bare with its last brown leaves, a short massive trunk breaking low into twisting limbs under a broad dome of a crown, a split-rail fence round it with a small white notice too small to read, daylight, colour; a further photograph looks up the deeply ridged grey trunk to a broken stub in the fork. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mdh_001-the-fenced-oak-of-cowdray-park-efa223bb-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_7843d961eb317db3681c9004",
+          "sighting_id": "efa223bb-5d9b-4ba1-a60b-d46503c642d8-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

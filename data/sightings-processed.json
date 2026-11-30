@@ -9019,6 +9019,29 @@
    "date": "2026-11-30",
    "tree_id": "ams_001",
    "reason": "Not the Heimanseik: a green calabash-like fruit hanging from the trunk of a small tropical tree inside a greenhouse, under a glass roof, among purple-leaved house plants (Artis's tropical house, 162 m from the oak)."
+  },
+  "efa223bb-5d9b-4ba1-a60b-d46503c642d8": {
+   "outcome": "published",
+   "date": "2026-11-30",
+   "published_as": "midhurst/mdh_001"
+  },
+  "a90d9031-8708-45ed-a717-7ce1678173a2": {
+   "outcome": "rejected",
+   "date": "2026-11-30",
+   "tree_id": "kyo_021",
+   "reason": "duplicate: our own photograph (mine), pixel-identical to the lead photo kyo_021-chion-in-soapberry.jpg already on the page"
+  },
+  "c8842af2-e25c-403a-a0a0-8f3b4e6b37a5": {
+   "outcome": "rejected",
+   "date": "2026-11-30",
+   "tree_id": "kyo_022",
+   "reason": "duplicate: our own photograph (mine), pixel-identical to the lead photo kyo_022-nijo-castle-zelkova.jpg already on the page"
+  },
+  "5d23ad5d-ee3b-449e-91bf-12956befbb8c": {
+   "outcome": "rejected",
+   "date": "2026-11-30",
+   "tree_id": "tkt_002",
+   "reason": "duplicate: our own photograph (mine), pixel-identical to the lead photo tkt_002-tenman-shrine-katakase.jpg already on the page"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
