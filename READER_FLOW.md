@@ -59,8 +59,9 @@ First drawn 2026-11-17; kept on Hidde's word 2026-11-19 ("Zou je die er ook bij 
 | Feedback and ideas | app, website | reader judge, digest | Handled and recorded when it needs no mail (bug fixed, tip made a lead, idea already on the backlog) | A reply is needed (draft ready), or the decision is his |
 | Plus question | app, website | digest; typed answers also the reader judge (since 2026-11-27) | Counts plus their words under the Plus table; a typed answer is judged like feedback: a bug becomes a bug row, a wish goes to PRODUCT_TODO.md "Ideas from readers". Anonymous, so never a reply | Daily, to read |
 | App Store review | App Store | digest | Shown, not answered | Daily, to read |
+| Tester feedback or a review on Google Play | Play Console, mailed to info@ (alerts on since 2026-11-30) | reader judge | Filed as a feedback row (`page` play-console); a bug becomes a bug row, a wish goes to the ideas list; never answered from a run | A reply, typed in Play Console |
 | Android waitlist | website | digest | Counted; asked for the closed test later | Never |
-| A reply to one of our reader mails | mail | reader judge (since 2026-11-18) | Filed as a feedback row; a held tree re-opened or an age or story put on the page | Anything that is not one of those |
+| A reply to one of our reader mails (since 2026-11-30 also the fixed-mails, the ambassador mails and the Android test invitations) | mail | reader judge (since 2026-11-18) | Filed as a feedback row; a held tree re-opened or an age or story put on the page | Anything that is not one of those |
 | Other mail to Ancient Trees | his inbox | session | Read and answered only when he asks | Always his |
 | Reddit, public tips | threads | session | His; a session helps when he asks | Always his |
 

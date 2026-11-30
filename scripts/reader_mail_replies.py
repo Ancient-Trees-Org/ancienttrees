@@ -13,7 +13,10 @@ mailbox, same credentials):
 - only a message whose sender got a reader mail from us (data/outreach-sent.json,
   outlet "contributor" or "reader (app)", pulled with private_store.py), and
   whose subject, without Re:/Fwd:, is one of our reader-mail subjects below;
-- only the last DAYS days.
+- only the last DAYS days;
+- since 2026-11-30 also replies to the fixed-mails, the ambassador mails and
+  the Android test invitations (NEW_SUBJECTS), and Google Play Console's mail
+  about tester feedback or a store review (play_alert, page "play-console").
 
 What it writes: one submissions row per reply, kind "feedback", page
 "mail-reply:<id of the reader's newest answered row>", their words in `why`
@@ -51,11 +54,28 @@ SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 SENT = os.path.join(ROOT, "data", "outreach-sent.json")
 SEEN = os.path.join(ROOT, "data", "mail-replies-seen.json")
 DAYS = 21
-READER_OUTLETS = ("contributor", "reader (app)")
+READER_OUTLETS = ("contributor", "reader (app)", "reader (resent)", "ambassador editor mail",
+                  "ambassador invitation", "ambassador heads-up")
+READER_OUTLET_PREFIXES = ("waitlist, Android",)
 # Every mail we send a reader, by the start of its subject (lower case).
 SUBJECTS = ("about what you sent us", "your tree is on ancient trees",
             "your trees are on ancient trees", "your photo is on the page of",
             "your photos are on the trees' pages")
+# Added 2026-11-30 (Hidde, "Yes, add them", after a sweep found replies to
+# these landing in the inbox with nothing reading them: a reader answering
+# "Fixed, thanks to you" with "it still does not work" was lost). Only mail
+# that arrives from NEW_SINCE on, so replies sessions already answered by hand
+# are not filed a second time.
+NEW_SUBJECTS = ("fixed, thanks to you", "opgelost, dankzij jou", "the fix is in the app now",
+                "de oplossing staat nu in de app", "looking after ", "new on the ",
+                "help us test the android app", "the android test has moved")
+NEW_SUBJECT_RE = re.compile(r"^your .{1,60} trees$")   # the ambassador invitation, "Your Lisbon trees"
+NEW_SINCE = datetime.datetime(2026, 11, 30, tzinfo=datetime.timezone.utc)
+# Google Play Console's mail about a tester's private feedback or a store
+# review (alerts on since 2026-11-30). Matched loosely, because no such mail
+# had arrived yet to copy the exact subject from: a Google sender with "play"
+# in it, and a subject about feedback or a review, in English or Dutch.
+PLAY_SUBJECT = re.compile(r"feedback|review|recensie|beoordeling", re.I)
 QUOTE_START = re.compile(
     r"^(on .{4,200} wrote:|op .{4,200} schreef.*:|am .{4,200} schrieb.*:|le .{4,200} a écrit\s*:|"
     r"el .{4,200} escribió:|em .{4,200} escreveu:|il .{4,200} ha scritto:|"
@@ -104,12 +124,38 @@ def readers_mailed():
         log = json.load(open(SENT, encoding="utf-8")).get("sent", [])
     except (OSError, ValueError):
         return None
-    return {(e.get("to") or "").strip().lower() for e in log if e.get("outlet") in READER_OUTLETS and e.get("to")}
+    return {(e.get("to") or "").strip().lower() for e in log if e.get("to") and (
+        e.get("outlet") in READER_OUTLETS or str(e.get("outlet") or "").startswith(READER_OUTLET_PREFIXES))}
 
 
-def ours(subject):
+def ours(subject, when=None):
+    """True for a reply to one of our reader mails. The subjects added on
+    2026-11-30 count only for mail that arrived from NEW_SINCE on."""
     s = strip_prefixes(subject or "")
-    return s.startswith(SUBJECTS)
+    if s.startswith(SUBJECTS):
+        return True
+    if when is not None and when < NEW_SINCE:
+        return False
+    return s.startswith(NEW_SUBJECTS) or bool(NEW_SUBJECT_RE.match(s))
+
+
+def play_alert(sender, display, subject, when):
+    """A Play Console mail about tester feedback or a review, since alerts went on."""
+    if when is not None and when < NEW_SINCE:
+        return False
+    if not sender.endswith("google.com"):
+        return False
+    if "play" not in sender and "play" not in (display or "").lower():
+        return False
+    return bool(PLAY_SUBJECT.search(subject or ""))
+
+
+def arrived(head):
+    try:
+        d = email.utils.parsedate_to_datetime(head.get("Date", ""))
+        return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
+    except Exception:
+        return None
 
 
 def account_ids(key):
@@ -159,20 +205,27 @@ def main(argv):
     # forwarding and some land in Spam (Old Knobbley, a "Your tree is on
     # Ancient Trees" reply), where this reader never looked.
     for mid in folder_ids(imap, since):
-        _, hdr = imap.fetch(mid, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT MESSAGE-ID)])")
+        _, hdr = imap.fetch(mid, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT MESSAGE-ID DATE)])")
         head = email.message_from_bytes(hdr[0][1])
-        sender = (email.utils.parseaddr(decode(head.get("From", "")))[1] or "").lower()
-        if sender not in mailed:
-            continue                      # never opened: not a reader we mailed
+        display, sender = email.utils.parseaddr(decode(head.get("From", "")))
+        sender = (sender or "").lower()
         subject = decode(head.get("Subject", ""))
-        if not ours(subject):
-            continue                      # their other mail stays Hidde's
+        when = arrived(head)
+        play = play_alert(sender, display, subject, when)
+        if not play:
+            if sender not in mailed:
+                continue                  # never opened: not a reader we mailed
+            if not ours(subject, when):
+                continue                  # their other mail stays Hidde's
         msgid = (head.get("Message-ID") or "").strip() or (sender + subject)
         if h(msgid) in seen:
             continue
         _, raw = imap.fetch(mid, "(BODY.PEEK[])")
         msg = email.message_from_bytes(raw[0][1])
-        found.append((h(msgid), sender, subject, their_words(body_of(msg, limit=8000))))
+        # Google's mail carries the tester's words inside its own text, so it
+        # is kept whole (cut at 4000), never trimmed at a quote line.
+        words = body_of(msg, limit=8000)[:4000].strip() if play else their_words(body_of(msg, limit=8000))
+        found.append((h(msgid), "play" if play else sender, subject, words))
     imap.logout()
     if count:
         print(len(found))
@@ -184,6 +237,14 @@ def main(argv):
     for hid, sender, subject, words in found:
         print("REPLY  %s  %r  (%d chars)" % (hid, subject[:70], len(words)))
         if not write:
+            continue
+        if sender == "play":
+            # No reply channel: the tester or reviewer is answered in Play
+            # Console, which is Hidde's (BRIEF_READER_JUDGE.md "Mail replies").
+            supa("/rest/v1/submissions", key, "POST",
+                 {"kind": "feedback", "why": words or "(an empty alert)", "page": "play-console",
+                  "tree": "", "city": ""})
+            seen.add(hid)
             continue
         uid = by_mail.get(sender)
         orig = None

@@ -35,6 +35,13 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Digest:** a third north star tile, trees with a photograph of their own (809 of 5,197 that day, +121 in the week; 1,059 stock only, 3,329 none). Hidde: "i think this is a key metric for google".
 - **Open:** the Leamington pine (lead d6e6a8cb) is worth its own page per Hidde, but has no GPS and no known spot; the Leamington ambassador sent it. She was mailed 2026-11-29, so the question waits for her next mail (Hidde: "Ja, bewaar hem"): our next reply in her thread "Looking after Royal Leamington Spa" asks where the pine stands (`ask_next` on the lead).
 
+## 2026-11-30 session: no more reader mail that nothing reads
+
+- A sweep of every way readers reach us (Hidde: "are there no other bugs or feedback reported by users gone lost to us?"): feedback ledger 110 rows, all judged, all 5 bugs fixed; no open reports; nothing over 24 hours. The gaps were around it: replies to "Fixed, thanks to you", "The fix is in the app now", the ambassador mails and the Android test invitations were never filed, and Google Play's tester feedback had never been looked at (two messages, both praise).
+- reader_mail_replies.py now files those replies too (mail arriving from today, so threads already answered by hand are not filed again), and Google Play's mail about tester feedback or a review as a `play-console` feedback row. BRIEF_READER_JUDGE.md says what to do with each; READER_FLOW.md updated. Test: scripts/test_reader_mail_subjects.py. The Play match is loose because no alert has arrived yet to copy its subject from: check the first one is filed.
+- Play Console email alerts turned on for tester feedback and every review (Hidde's word). Warlingham's ambassador welcome mail sent; Lake Waikaremoana and Katikati recorded as welcomed by their personal replies of 28 Nov.
+- Still unread by anything: a stranger's first mail to info@ that is not a reply to us (info@montagneaperte.it on the Assisi yew, 29 Nov), and Instagram, which Hidde watches himself.
+
 ## 2026-11-30 session: reader reply drafts that already went no longer show as waiting
 
 A session offered Hidde reply-reader-1813 (Genziana, Bentivoglio fir) to send, a day after her reply had gone in her own thread under another batch name: the draft named no address, so sent_drafts.py said "no address to check" and the brief listed it as unsent. sent_drafts.py now looks up the reader's address (in memory only) and counts a mail in their thread after the draft as the answer; automatic mails do not count. 13 reader drafts that read "no address to check" now read sent; the rest read "0 of 1" instead of unknown. Test: scripts/test_sent_drafts_reader.py. The 1813 draft is CLOSED.
