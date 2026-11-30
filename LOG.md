@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (second attempt, short)
+
+- Nothing shipped. Claims: none standing. READY leads: 0. Every verified-but-unpublished research file is either stale, a duplicate within 50 m of a live tree, or claims an id that belongs to a different live tree, so none is safe to write. enrich.py and recognise.py: nothing to do. reader_words: nothing waiting (4 mail sentences wait for the sender's yes).
+- health.py is red on iOS (the 22:35 ios.yml run on the heart-count fix was still building) and on 2 open APP BUG rows, both Android: the draft on the account needs a server table (new personal-data table, needs Hidde's yes), and the species empty-state under the tab bar is a visible layout change that cannot be checked here. Left open.
+
 ## 2026-11-30 night run (22:29 window)
 
 - **iOS app fix (rung 2, unverified here):** the scheduled ios.yml run failed on appfit: the heart's count button (`photo-like-count`, Kit/PhotoLikes.swift) ended 6 points past the right edge on Feed and Visitors, both phones. Trailing padding of its 44-point tap area changed from -22 to -16, so it ends on the screen edge. This runner has no Xcode, so the next ios.yml run is the proof. Side effect: in rows anchored to the trailing edge the heart and count sit about 6 points further left.
