@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (window from 15:09 UTC): nothing new on the map, a quiet window
+
+No tree was added today, because the shelf holds nothing unpublished.
+- Rung 1: two new tree notes read (the Naples Moreton Bay fig, the Chiang Mai Yang Na). Neither is on the closed hide list, so both stay, marked seen. Reader backlog is empty. The one unjudged reader photograph (the Small-leaved Lime near Krasnystaw, 1468cedd) belongs to the reader judge, which had run minutes earlier, so I left it.
+- Rung 2: health shows two open Android BUG rows only. The "under the tab bar at peek height" row (MapTab.kt, the empty-species line) needs an emulator look to verify, so I did not guess at a layout fix. The draft-on-the-account row needs a new server table, which needs Hidde's yes (hard list 1). The web error "disabledUntilTimestamp" is orange, one type, and reads like browser internals.
+- Rungs 4 to 9: outreach batches still wait and sourcing is paused; own research is paused. Every "verified, awaiting a writer" file is stale (already published), apart from duplicate and id-clash warnings in wolverhampton, washington-dc and alpujarras-rediam that I did not touch. enrich.py, recognise.py --stuck and reader_words.py have nothing to do. pagegaps lists the Arnold Arboretum, but its park file exists (it reads 6 trees, the city holds 9), and parks are cut from Google anyway.
+
 ## 2026-11-30 reader judge: the New Orleans ambassador's two corrections
 
 - **New Orleans**: our ambassador (Bill) wrote that "The Burled Live Oak of the City Park Grove" (nol_009) is a close-up of the Anseman Oak and that its pin was out of place. His own Anseman photograph shows the same burl at head height and the same knotted foot, and nol_009's coordinate was the app's area-only point with no camera data. So nol_009 is retired as a duplicate (its URL redirects to the city page) and its reader photograph is now in the Anseman Oak's gallery (nol_002). The reader had sent it for the Anseman Oak in the first place.
