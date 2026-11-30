@@ -14892,6 +14892,39 @@
    "seen": "2026-11-30",
    "judged": "2026-11-30",
    "published_as": "midhurst/mdh_001"
+  },
+  {
+   "sighting_id": "1468cedd-7185-4735-9134-de8780782b10",
+   "user_id": "p_f0ee460d680557ce72ebfa79",
+   "mine": false,
+   "name": "Small-leaved Lime near Krasnystaw",
+   "unsure_among": null,
+   "species": "Small-leaved Lime",
+   "age": "180 years",
+   "girth_cm": 500,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.79663,
+   "longitude": 23.27792,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 8,
+   "photo": "p_f0ee460d680557ce72ebfa79/1468CEDD-7185-4735-9134-DE8780782B10.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/1468cedd-7185-4735-9134-de8780782b10-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-11-30"
   }
  ]
 }
