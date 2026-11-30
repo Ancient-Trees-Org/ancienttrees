@@ -868,7 +868,8 @@
       },
       "story": "\"Listed on the national trust register,\" wrote the reader who sent us this tree from the Royal Botanic Gardens in Melbourne, \"our own Harry Potter whomping willow.\" The label standing at its foot backs the first part. It names the tree a cockscomb coral-tree, Erythrina crista-galli, and says it is listed on the National Trust Register of Significant Trees of Victoria.\n\nThe Whomping Willow comparison is easy to see. The trunk is short and thick, with bark folded into deep ridges, and from it a handful of heavy limbs twist out and up in knuckled elbows. Each limb ends in a swollen knob, and out of every knob springs a flush of fresh leaves, as if the whole tree had been cut back hard many times and kept starting again. That is how coral trees age. Pruned or broken, they sprout from the wound, and over the years the wounds become the shape of the tree.\n\nIn summer this species carries spikes of red flowers, the cockscombs of its name. We do not know how old this one is or how it came to be listed. If you know the gardens' own account of it, tell us here.\n\nFind it on the lawn, then stand back far enough to see every limb at once.",
       "verified_sources": [
-        "Garden label at the foot of the tree (photographed by a reader, 2026-11): Erythrina crista-galli, Cockscomb Coral-tree, listed on the National Trust Register of Significant Trees of Victoria"
+        "Garden label at the foot of the tree (photographed by a reader, 2026-11): Erythrina crista-galli, Cockscomb Coral-tree, listed on the National Trust Register of Significant Trees of Victoria",
+        "https://trusttrees.org.au/tree/VIC/Melbourne/Royal_Botanic_Gardens_Birdwood_Avenue_36"
       ],
       "access": "Free, in the Royal Botanic Gardens; open daily.",
       "how_to_recognise": "On a lawn edge among strap-leaved plants: a short, deeply ridged trunk with heavy knuckled limbs, each ending in a knob that carries a tuft of leaves, a black garden label at its foot.",
@@ -913,7 +914,12 @@
           "sighting_id": "aba8f604-0c2b-4ae7-adab-a5e40bc28f57-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria) Register of Significant Trees",
+        "url": "https://trusttrees.org.au/tree/VIC/Melbourne/Royal_Botanic_Gardens_Birdwood_Avenue_36"
+      },
+      "height_m": 7
     },
     {
       "id": "mel_021",

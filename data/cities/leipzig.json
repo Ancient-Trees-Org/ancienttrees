@@ -1216,22 +1216,23 @@
       "height_m": 24,
       "location": {
         "address": "Leinestrasse, beside the allotment colony 'An der grossen Eiche' (fence no. 35), 04279 Leipzig",
-        "latitude": 51.2867,
-        "longitude": 12.40633,
+        "latitude": 51.286717,
+        "longitude": 12.406311,
         "neighbourhood": "Doesen"
       },
       "verified_sources": [
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig (ND 101, Grosse Eiche Leinestrasse, Wikidata Q117662243)",
         "https://geodienste.leipzig.de/l3/OpenData/wfs (layer OpenData:Baeume, baumnummer N78221: Stiel-Eiche, girth 530 cm, height 24 m, planting-year class 1686)",
         "https://commons.wikimedia.org/wiki/File:MKBler_-_1377_-_Gro%C3%9Fe_Eiche_Leinestra%C3%9Fe.jpg (CC BY-SA 4.0, photographed 2019-12-28)",
-        "https://commons.wikimedia.org/wiki/File:D%C3%B6sen_Eiche.jpg (CC BY-SA 3.0, Martin Geisler, 2009: 'over 300 years old')"
+        "https://commons.wikimedia.org/wiki/File:D%C3%B6sen_Eiche.jpg (CC BY-SA 3.0, Martin Geisler, 2009: 'over 300 years old')",
+        "https://geodienste.leipzig.de/l3/OpenData/wfs City of Leipzig tree cadastre (geodienste.leipzig.de WFS, layer OpenData:Baeume, baumnummer N78221, Stiel-Eiche, girth 530 cm, height 24 m), coordinate fetched 2026-11-30, about 10 m from our pin"
       ],
       "official_register": {
         "name": "Leipzig Naturdenkmal ND 101 (city Baumkataster N78221)",
         "url": "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig"
       },
       "access": "Free; the oak stands on the pavement of Leinestrasse at the fence of the allotment colony, seen from the public street. Do not enter the allotment gardens.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "The allotment gardens behind this oak are named after it, which tells you who was here first. The colony on Leinestrasse is called An der grossen Eiche, at the great oak, and the oak still stands on the pavement outside its fence.\n\nIt is also one of Leipzig's oldest protections. Natural monument number 101 is one of just six trees the city held as monuments before 1992, designations carried over from the law of the GDR. About 140 more have followed since, but this oak was on the short list first.\n\nThe city's tree cadastre gives the trunk 5.30 metres round and the tree 24 metres tall. The monument list says 28 metres, so two city records disagree by four metres, and we give you both.\n\nIts age is looser still. A photographer who captioned it in 2009 called it over 300 years old. The cadastre files it under a planting-year class of 1686, but that is a class it assigns to old trees in bulk, not a record of anyone planting this one. Somewhere between 300 and 400 years is as close as the sources go, and if you know more, tell us.\n\nIt was photographed standing in December 2019, a broad crown on a massively furrowed trunk. View it from the street. The gardens behind the fence are private plots, so stay on the pavement, which is where the oak is anyway.",
       "how_to_recognise": "You can recognise it by the trunk, 5.30 metres round, standing on the pavement itself. It is at the fence of the allotment colony An der grossen Eiche on Leinestrasse, by fence number 35.",
@@ -1240,6 +1241,12 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://geodienste.leipzig.de/l3/OpenData/wfs City of Leipzig tree cadastre (geodienste.leipzig.de WFS, layer OpenData:Baeume, baumnummer N78221, Stiel-Eiche, girth 530 cm, height 24 m), coordinate fetched 2026-11-30, about 10 m from our pin",
+        "date": "2026-11-30",
+        "moved_m": 2
       }
     },
     {
@@ -1254,15 +1261,16 @@
       "height_m": 14,
       "location": {
         "address": "Papiermühlstrasse at the corner of Oststrasse, Leipzig",
-        "latitude": 51.32272,
-        "longitude": 12.42119,
+        "latitude": 51.322716,
+        "longitude": 12.421186,
         "neighbourhood": "Stötteritz"
       },
       "story": "This street-corner chestnut in Stötteritz sits close to the top tenth of the 260 horse chestnuts we hold a measured girth for, anywhere. Leipzig's tree cadastre puts its trunk at 3.54 metres round and 1.13 metres through.\n\nIt is not a tall tree. The same record gives it 14 metres of height under a crown 12 metres wide, so it reads as broad and low rather than soaring. Leipzig protects it as natural monument number 34, under council resolution 601/96, together with a ring of 17 metres of ground around the trunk. It stands on a patch of public green where Papiermühlstrasse meets Oststrasse.\n\nNobody has published when it was planted. The cadastre files it under the planting year 1876, a figure the city gives to a whole class of trees rather than a record of this one, so read it as roughly 150 years and no tighter.\n\nHorse chestnuts are not native here. They came to central Europe from the Balkans in the sixteenth century and were planted for shade and show, and this one should do what the species is known for: upright white candles of flowers in May, shiny brown conkers in the autumn.\n\nThe latest word on it is the city's own tree register, which on 16 November 2026 still listed it as standing. If you pass the corner, tell us how it looks, and if you know who planted it, tell us that too.",
       "how_to_recognise": "You can recognise it by the trunk, 3.54 metres round, under a crown about 12 metres wide and only 14 metres tall. It stands on the green at the corner of Papiermühlstrasse and Oststrasse.",
       "verified_sources": [
         "https://geodienste.leipzig.de/l3/OpenData/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&typeNames=OpenData:Baeume&outputFormat=application/json&CQL_FILTER=baumnummer%3D%27N79444%27",
-        "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig"
+        "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig",
+        "https://geodienste.leipzig.de/l3/OpenData/wfs City of Leipzig tree cadastre (geodienste.leipzig.de WFS, layer OpenData:Baeume, baumnummer N79444, Rosskastanie, girth 354 cm, height 14 m), coordinate fetched 2026-11-30, about 10 m from our pin"
       ],
       "official_register": {
         "name": "Stadt Leipzig Baumkataster (open data WFS), Naturdenkmal ND 34, tree N79444",
@@ -1276,13 +1284,19 @@
         "kind": "flowers",
         "label": "May, when the crown carries the upright white flower candles of a horse chestnut"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://geodienste.leipzig.de/l3/OpenData/wfs City of Leipzig tree cadastre (geodienste.leipzig.de WFS, layer OpenData:Baeume, baumnummer N79444, Rosskastanie, girth 354 cm, height 14 m), coordinate fetched 2026-11-30, about 10 m from our pin",
+        "date": "2026-11-30",
+        "moved_m": 1
       }
     }
   ]
