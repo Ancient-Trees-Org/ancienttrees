@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: one report closed, nothing else waiting
+
+Product: no change. Report 1000173 ("collected far", Baarn, The Town Hall Plane) was the collect that came with sighting af6e0585. I looked at the photo again: it is an indoor shot with no tree in it, and the last run had already held it `wrong_subject`. The report is closed `holds` and our confirmed pin stays. No mail went out, because the report has no words of the reader's own and is not a pin or dead report. Also empty: the sighting queue, the waiting leads (the only rows with no hold are 33 of our own photos, marked `mine`), note checks, reader edits, feedback, unjudged tips and reader words.
+
 ## 2026-11-30 third retry window: same finding, nothing shipped
 
 Product: no change. Pulled, no claims, `leads.py --ready` 0, prepare.py names only paused own research, health.py red only on the 2 open APP bug rows (Android draft on the account needs a server design and Hidde's yes for a table; the species-empty line at peek height in MapTab.kt:584 needs a device to verify). Nothing claimed.
@@ -18,6 +22,11 @@ Product: no change. Pulled, no claims, `leads.py --ready` 0, prepare.py names on
 ## 2026-11-30 second retry window: same finding, nothing shipped
 
 Product: no change. Re-checked after the 7-minute stop: no claims, `leads.py --ready` 0, `prepare.py --status` has no workable verify or write (own research paused), `reader_words.py` 0 waiting, health.py red only on the 2 open APP bug rows (Android draft on the account needs a server design and Hidde's yes for a table; the species-empty message at peek height is a visual fix needing a device). Nothing was claimed, so nothing is locked.
+=======
+## 2026-11-30 reader judge: one report closed, nothing else waiting
+
+Product: no change. Report 1000173 ("collected far", Baarn, The Town Hall Plane) was the collect that came with sighting af6e0585. I looked at the photo again: it is an indoor shot with no tree in it, and the last run had already held it `wrong_subject`. The report is closed `holds` and our confirmed pin stays. No mail went out, because the report has no words of the reader's own and is not a pin or dead report. Also empty: the sighting queue, the waiting leads (the only rows with no hold are 33 of our own photos, marked `mine`), note checks, reader edits, feedback, unjudged tips and reader words.
+>>>>>>> ed84d2112 (Reader judge: Baarn collect-far report closed (indoor photo, already held); nothing else waiting)
 
 ## 2026-11-30 night run, retry window: nothing buildable, nothing shipped
 
