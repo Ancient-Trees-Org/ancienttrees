@@ -1926,6 +1926,22 @@
     "species": "Tristaniopsis laurina"
    }
   },
+  "666ad0d1-6c04-4c05-ae11-9bb93c93fcda": {
+   "seen_at": "2026-11-30T16:18:56",
+   "tree": "lummen/lum_001",
+   "values": {
+    "age": "1000",
+    "girth_cm": 671,
+    "lat": 50.992192,
+    "lng": 5.162325,
+    "months": [
+     11
+    ],
+    "name": "The Old Summer Oak in Lummen",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "68515bbd-0bdc-475a-bb16-5e8e324db9c9": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "jelasnica/jls_001",
