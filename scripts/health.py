@@ -826,6 +826,17 @@ def main():
                   f"{len(app_crashes.open_crashes(rows))} not looked into")
             if line:
                 problems.append("The app crashed on readers' phones: " + line)
+        # The share per build, read every knock during a phased release
+        # (app_crashes.exit_rates; Hidde 2026-11-30, "goed crashes meten").
+        rates = app_crashes.exit_rates()
+        if rates is not None:
+            rline = app_crashes.rate_line(rates)
+            top = rates[0] if rates else None
+            print(f"  {'iPhone exit rate':20s} {'RED' if rline else 'ok':10s} "
+                  + (f"build {top['build']}: {top['exited']} of {top['phones']} phones in "
+                     f"{app_crashes.RATE_DAYS} days" if top else "no store build with an exit count yet"))
+            if rline:
+                problems.append("Too many iPhones ended the app on screen: " + rline)
     except Exception as e:
         unknown.append(f"app crashes in PostHog ({e.__class__.__name__})")
 

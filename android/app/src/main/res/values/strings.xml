@@ -189,6 +189,7 @@
     <string name="note_add">Add note</string>
     <string name="note_save">Save note</string>
     <string name="note_delete">Delete note</string>
+    <string name="note_deleted">Note deleted</string>
     <string name="note_failed">That did not go through. Try again in a moment.</string>
     <string name="note_placeholder">What should they know? Where to stand, when to come, what you noticed.</string>
     <string name="note_examples">For example: “Best seen from the north side around four, when the sun comes through.” Or: “There was a church on this square until 1755.”</string>

@@ -3372,15 +3372,22 @@ def _ph_project(key):
     return None, "; ".join(tried)
 
 
-def _posthog(query, key, project):
+def _posthog(query, key, project, fresh=False):
     """One HogQL query against our own PostHog project on their EU cloud.
 
     No SDK and no client library, for the same reason Measure.swift ships
     none: this is one HTTP POST of a JSON object, and a dependency that only
     ever formats a URL is a dependency that can break the digest.
+
+    `fresh` asks PostHog to compute the answer now. Without it PostHog hands
+    back its cached answer to the same query text, so the crash reader, which
+    asks the same question every knock, did not see a crash sent minutes
+    after its last read (found 2026-11-30 with the first iPhone proof crash).
     """
     url = "%s/api/projects/%s/query/" % (PH_BASE, project)
     body = {"query": {"kind": "HogQLQuery", "query": query}}
+    if fresh:
+        body["refresh"] = "force_blocking"
     # One retry, because the observed failure is a read timeout rather than a
     # refusal: on 2026-09-17 a single slow query took the whole app table with
     # it. PostHog's EU cloud is occasionally slow and always answers the second

@@ -300,6 +300,12 @@ def main():
     heroes = len([f for f in os.listdir(app) if f.startswith("hero-")]) if os.path.isdir(app) else 0
     print(f"  archived. {heroes} hero photographs in the bundle"
           + (" <- ZERO, the splash and the Discover band will be blank" if not heroes else ""))
+    # Its symbol map, so a crash on this build names its line in CI from the
+    # first day of the phased release (build 46 had none, 2026-11-30).
+    import crash_symbols
+    crash_symbols._archives = None
+    mapped = [crash_symbols.build_map(u, d, b) for b, u, d in crash_symbols.missing()]
+    print(f"  symbol map: {'made, commit data/crash-symbols/' if mapped else 'already there'}")
 
     print(f"""
 Build {build} is in your Organizer, from {head}.

@@ -37,6 +37,12 @@ enum AppTheme: String, CaseIterable, Identifiable {
 final class Appearance {
     private static let key = "appearance"
 
+    /// The choice as it stands on this launch, readable before the root
+    /// exists (the map's first style, MapStyle.startStyle).
+    nonisolated static var stored: AppTheme {
+        UserDefaults.standard.string(forKey: "appearance").flatMap(AppTheme.init(rawValue:)) ?? .system
+    }
+
     /// Told the account when it changes, set once by the root, so this file
     /// keeps knowing nothing about the network.
     static var sync: ((AppTheme) -> Void)?
@@ -60,6 +66,21 @@ final class Appearance {
         Self.sync = nil
         theme = t
         Self.sync = keep
+    }
+
+    /// The stored choice on every window, before anything else draws: the
+    /// root's first appearance (AncientTreesApp). Without it the app's own
+    /// loading screen followed the phone, light for a second on a light phone
+    /// with the app set to Dark, until apply() ran in a later task (seen in
+    /// the cold-start screenshots, 2026-11-30). The launch screen before it
+    /// is the system's and can only follow the phone.
+    static func applyStored() {
+        let style = stored.style
+        for scene in UIApplication.shared.connectedScenes {
+            for window in (scene as? UIWindowScene)?.windows ?? [] {
+                window.overrideUserInterfaceStyle = style
+            }
+        }
     }
 
     /// Every window, so sheets, the map and UIKit's own controls change at

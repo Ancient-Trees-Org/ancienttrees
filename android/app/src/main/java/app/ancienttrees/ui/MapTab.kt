@@ -865,12 +865,14 @@ internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Uni
                 fontSize = 20.sp,
                 lineHeight = 24.sp,
                 color = brand.ink,
-                maxLines = 2,
+                // Three and two lines, the iPhone's TreePlaceSheet since 2026-11-30: at the
+                // largest text the name and species were cut between the two circles.
+                maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.Center,
             )
             if (meta.isNotEmpty()) {
-                Text(meta, fontSize = 15.sp, color = brand.inkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(meta, fontSize = 15.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
             }
         }
         PlaceCircle(Sym.Close, "Close", onClose)

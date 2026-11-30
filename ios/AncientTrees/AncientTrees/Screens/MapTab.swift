@@ -1528,6 +1528,11 @@ struct MapTab: View {
         // .contain keeps each chip its own element with its own identifier.
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map-filters-shelf")
+        // At the largest text one chip took the screen's width and covered
+        // the map (2026-11-30). Controls over a map stop growing at
+        // accessibility1, as Apple Maps' own chips do and as My trees' stat
+        // row does (Collect.swift).
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
     }
 
     private var topSpecies: [String] {

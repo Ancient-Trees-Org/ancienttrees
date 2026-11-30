@@ -54,6 +54,50 @@ def run():
         for field in ("properties.$app_build", "properties.$os", "properties.$app_version"):
             assert field in seen["sql"], "load() no longer reads " + field
 
+        # Our own proof crash (an install that sent debug events) is cut,
+        # unless --all asks for our testing.
+        app_crashes._q = lambda sql: seen.__setitem__("ours", sql) or []
+        app_crashes.load(days=1, all_installs=False)
+        assert "properties.install_id" in seen["ours"], "our own $exception is not cut"
+
+        # An iPhone frame from PostHog's crash handler has only addresses; its
+        # line comes from our symbol map of that build (build 46's here).
+        import gzip
+        import json
+        uuid = "E0825B1E-20FB-347F-949A-12D85EC7A05D"
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data",
+                            "crash-symbols", uuid + ".json.gz")
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            m = json.load(f)
+        off, idx = next(r for r in m["rows"] if ".swift:" in m["strings"][r[1]])
+        want = m["strings"][idx].split(" < ")[0]
+        base = 0x104C38000
+        exc = json.dumps([{"type": "EXC_BAD_ACCESS", "stacktrace": {"frames": [
+            {"instruction_addr": "0x%016x" % (base + off), "image_addr": "0x%016x" % base,
+             "module": "AncientTrees", "in_app": True, "platform": "apple"}]}}])
+        imgs = json.dumps([{"type": "macho", "code_file": "AncientTrees", "debug_id": uuid,
+                            "image_addr": "0x%016x" % base}])
+        line = app_crashes._exception_line(exc, imgs)
+        assert line == "EXC_BAD_ACCESS @ " + want, line
+        # Without a map for the build it still says where, as an offset.
+        imgs2 = json.dumps([{"debug_id": "00000000-0000-0000-0000-000000000000",
+                             "image_addr": "0x%016x" % base}])
+        assert app_crashes._exception_line(exc, imgs2) == "EXC_BAD_ACCESS @ AncientTrees+0x%x" % off
+
+        # The rate per build: red only with enough phones and over the line.
+        app_crashes._q = lambda sql: [["46", 400, 12], ["45", 10, 3], [None, 5, 0]]
+        rates = app_crashes.exit_rates()
+        assert [r["build"] for r in rates] == ["46", "45"], rates
+        rl = app_crashes.rate_line(rates)
+        assert rl and "build 46" in rl and "build 45" not in rl, rl
+        app_crashes._q = lambda sql: [["46", 400, 4]]
+        assert app_crashes.rate_line(app_crashes.exit_rates()) is None
+
+        # Every read asks PostHog for a fresh answer, never its cache of the
+        # same query (2026-11-30: the proof crash stayed invisible to it).
+        import inspect
+        assert "fresh=True" in inspect.getsource(orig_q), "app_crashes reads PostHog's cache"
+
         # An Android memory kill in the background is still not ours.
         mem = rows_of([row("dddddddd4", 1, os_name="Android 16", reason="memory")])
         assert mem == [], mem

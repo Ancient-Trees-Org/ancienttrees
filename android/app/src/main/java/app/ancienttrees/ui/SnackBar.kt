@@ -2,7 +2,7 @@
 // SnackBar (Screens/SaveHeart.swift) and Navigator.Snack (Hidde, 2026-10-10: "when
 // pressing the bookmark sign a confirmation ... this tree was added to want to
 // visit list would be nice"). Airbnb's "Saved to ...", Material's acknowledgement:
-// one line, non-modal, gone by itself after four seconds, at most one action.
+// one line, non-modal, gone by itself (four seconds, ten with an action), at most one action.
 // Removing something you can get back is done at once and offers Undo.
 
 package app.ancienttrees.ui
@@ -56,6 +56,11 @@ data class Snack(
     val id: Long = System.nanoTime(),
 )
 
+/** How long a snack stays before the accessibility stretch: 10 s with an action, 4 s without. */
+fun snackMillis(s: Snack): Long = snackMillis(hasAction = s.onUndo != null || s.onView != null)
+
+fun snackMillis(hasAction: Boolean): Long = if (hasAction) 10_000L else 4_000L
+
 /** Any screen posts a snack through this; the app root draws it. */
 val LocalSnack = compositionLocalOf<(Snack) -> Unit> { {} }
 
@@ -67,9 +72,20 @@ val SignedInIcon: ImageVector = Sym.CheckCircleFill
 @Composable
 fun SnackBar(snack: Snack?, lift: Dp, viewLabel: String, undoLabel: String, dismiss: () -> Unit, modifier: Modifier = Modifier) {
     val brand = Brand.colors
+    val a11y = androidx.compose.ui.platform.LocalAccessibilityManager.current
     LaunchedEffect(snack?.id) {
         if (snack == null) return@LaunchedEffect
-        delay(4000)
+        // Four seconds for news, ten with Undo or View (2026-11-30, the iPhone's
+        // Navigator.Snack.seconds): Material's long snackbar for an action, so the
+        // button can be reached. Android's accessibility manager stretches it for
+        // a person who asked for more time (TalkBack: until answered), as
+        // Compose's own SnackbarHost does.
+        val ms = snackMillis(snack)
+        val wait = a11y?.calculateRecommendedTimeoutMillis(
+            ms, containsIcons = true, containsText = true,
+            containsControls = snack.onUndo != null || snack.onView != null) ?: ms
+        if (wait == Long.MAX_VALUE) return@LaunchedEffect
+        delay(wait)
         dismiss()
     }
     // The last one stays drawn while it leaves, so the exit is seen (it vanished).

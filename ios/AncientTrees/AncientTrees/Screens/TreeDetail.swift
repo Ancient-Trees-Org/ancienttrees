@@ -2523,14 +2523,29 @@ struct TreeDetail: View {
         }
     }
 
+    /// Deleted at once, with Undo in the bar (2026-11-30, build 46 round):
+    /// the app's rule for removing what can be put back (Navigator.Snack.Undo;
+    /// Apple's alert guidance, Material's confirmation guidance). Undo writes
+    /// the same words back.
     private func deleteNote() {
         guard !noteSaving else { return }
+        let body = notes.mine?.body ?? ""
+        let treeId = tree.id
         noteSaving = true
         Task {
             guard let token = await account.freshToken() else { noteSaving = false; return }
-            let ok = await notes.delete(tree: tree.id, token: token)
+            let ok = await notes.delete(tree: treeId, token: token)
             noteSaving = false
-            if ok { writingNote = false } else { noteFailed = true }
+            if ok {
+                writingNote = false
+                guard !body.isEmpty else { return }
+                navigator.snack = .init(text: "Note deleted", symbol: "trash", undoAction: { [notes, account] in
+                    Task {
+                        guard let t = await account.freshToken() else { return }
+                        _ = await notes.save(tree: treeId, body: body, token: t)
+                    }
+                })
+            } else { noteFailed = true }
         }
     }
 

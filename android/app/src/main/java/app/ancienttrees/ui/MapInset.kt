@@ -105,7 +105,8 @@ private suspend fun render(
     val cy = out.height / 2f
     val r = 5 * density
     val p = Paint(Paint.ANTI_ALIAS_FLAG)
-    p.color = if (dark) 0xFF0D0F0C.toInt() else android.graphics.Color.WHITE
+    // The dark map's own ground, slate since 2026-11-30 (scripts/map_style_dark.py).
+    p.color = if (dark) 0xFF222528.toInt() else android.graphics.Color.WHITE
     c.drawCircle(cx, cy, r + 2 * density, p)
     p.color = moss
     c.drawCircle(cx, cy, r, p)

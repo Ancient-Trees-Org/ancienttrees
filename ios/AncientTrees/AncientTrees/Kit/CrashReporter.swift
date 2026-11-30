@@ -41,5 +41,28 @@ enum CrashReporter {
         config.personProfiles = .never
         PostHogSDK.shared.setup(config)
         PostHogSDK.shared.register(["install_id": Measure.install])
+        #if DEBUG
+        CrashProbe.fireIfAsked()
+        #endif
     }
 }
+
+#if DEBUG
+/// THE PROOF CRASH (RELEASE_CHECKLIST.md "Every build": a crash must name its
+/// line, proven before release; never done on the iPhone until 2026-11-30).
+/// Debug builds only, and only with `-crash-now`: three seconds after launch
+/// the app crashes in our own code; the next launch sends it, and
+/// `python3 scripts/app_crashes.py --all --days 1` must show it with its build
+/// and its frame. A simulator measures with `-measure`. Never in a store build.
+enum CrashProbe {
+    static func fireIfAsked() {
+        guard ProcessInfo.processInfo.arguments.contains("-crash-now") else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { fire() }
+    }
+
+    @inline(never) static func fire() {
+        let none: [Int] = []
+        _ = none[none.count + 1]
+    }
+}
+#endif

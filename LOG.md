@@ -15,6 +15,26 @@
 
 In the Feed's list view each post now ends with a thin line across the full width: 20, the line, 20. Before, posts stood 28 apart with nothing between them, and since the save moved onto the photo a post ended on its grey story text, so the next person's name read as part of the post above (Hidde: "no visible separation"). The line is Threads', X's and Strava's; a grey band (Strava light, Facebook, LinkedIn) was option C and too heavy beside our rounded photos (design drafts/design-2026-11-30-feed-separation/, his "Yes, build B"). The top-left pill on a tree somebody added is now First find, the same tag those trees wear in a collection and on a profile, at the place pill's size; "New on the map" is gone (it marked exactly the same trees). iPhone and Android in one change, both looked at on a simulator and an emulator. Reaches people with the next app builds (not in build 46).
 
+## 2026-11-30 session: build 46's small leftovers fixed, and crash measuring that names the line and the rate
+
+Hidde: "laten we ook de kleine dingen oppaken en goed crashes meten toch". The analysis is drafts/ios-46-analysis-2026-11-30.md.
+
+**What changed in the app (next build, iPhone and Android; build 46 does not carry it):**
+- Undo stays 10 seconds instead of 4 (Material's long bar for an action); with VoiceOver on, until answered; Android lets the accessibility manager stretch it. News still goes after 4. SnackTimingTests, SnackTimingTest.
+- Deleting your own note goes at once with "Note deleted" and Undo, which writes the same words back (both phones, eight languages on Android).
+- The tree page's corner map follows dark mode: it read the trait inside a background task, which was not the screen's. It also redraws when light and dark change.
+- Edit tree and Suggest an edit show our own map (slate at night) instead of Apple's purple one, as Android already did.
+- The light flash at a cold start: the map picked its style before the window knew the app's Appearance, loaded the light map and swapped to dark. It now starts from the stored choice (else the phone's), wears the map's own ground while the style loads, and follows the window once on screen.
+- The dot ring on the small maps uses the slate ground, not the old near-black.
+- At the largest text the map card's name and species wrap instead of "The Leidsebo..." (iPhone and Android), and the map's filter chips stop growing at accessibility1 (one chip had taken the screen's width). My trees' header already read whole. Looked at in the simulator at AX5.
+
+**Crash measuring:**
+- `app_crashes.py` reads an iPhone crash from PostHog's own handler: its build ($app_build), and its line from our own symbol map through $debug_images, so no dSYM upload to PostHog is needed; our own proof crashes are cut unless `--all`.
+- `app_crashes.py --rate`: per iPhone App Store build, the share of phones that ended the app on screen in two days; health.py rings red at 2% with 50+ phones (the phased-release pause signal). Build 41 has no exit count; 46 is the first.
+- `crash_symbols.py` maps the newest archive too, and `release.py` makes the map right after archiving (build 46 had none until today).
+- A debug-only proof crash (`-crash-now`, CrashProbe) and the steps in RELEASE_CHECKLIST.md "Every build".
+- **The proof crash, run on the simulator: half of it works.** ExitWatch's "ended on screen" reached PostHog and `app_crashes.py` (build 46, after one more fix: it read PostHog's cached answer to the same query, so a new crash stayed invisible; it now asks for a fresh one). PostHog's own crash report never came: the project setting "Exception autocapture" is off (remote config `autocaptureExceptions: false`), so the SDK never installs its crash handler. That is why no iPhone build ever sent one, and likely why Android build 3's handler "delivered none". The privacy page already says crash reports go to PostHog. **For Hidde:** turn on exception autocapture in PostHog (project 261516, Settings, Error tracking); no new build needed, the app reads it at launch. Then the proof crash is run again.
+
 ## 2026-11-30 iOS build 46 (1.0.5) archived and on Hidde's phone, after a short round on what is new since 45
 
 Build 46 carries Edit tree, Suggest an edit, First find, people in search, people looked up never listed, and the slate night map, on top of build 45's three-pass fixes. Archived from 4e5af118e (ios.yml green on 8dc0d5c2f; nothing iOS since), installed on his phone. The round, on the new parts only: signed in as the test account, Edit tree saved an age that reached the sightings row, and Suggest an edit sent one tree_reports row with only the changed field ("girth_cm: (none) -> 350"), then "Your suggestion is pending" (both cleaned up after); First find on a tile; people search finds public profiles from four letters; Edit tree on the iPhone SE at accessibility-large reads whole; 307 unit tests green.

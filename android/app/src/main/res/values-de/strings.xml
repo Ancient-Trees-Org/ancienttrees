@@ -188,6 +188,7 @@
     <string name="note_add">Notiz hinzufügen</string>
     <string name="note_save">Notiz speichern</string>
     <string name="note_delete">Notiz löschen</string>
+    <string name="note_deleted">Notiz gelöscht</string>
     <string name="note_failed">Das hat nicht geklappt. Versuch es gleich noch einmal.</string>
     <string name="note_placeholder">Was sollten sie wissen? Wo man stehen sollte, wann man kommen sollte, was dir aufgefallen ist.</string>
     <string name="note_examples">Zum Beispiel: „Am schönsten von der Nordseite gegen vier, wenn die Sonne durchkommt.“ Oder: „Auf diesem Platz stand bis 1755 eine Kirche.“</string>

@@ -169,12 +169,14 @@ struct SnackBar: View {
                     .foregroundStyle(Brand.ink)
                     .lineLimit(2)
                 Spacer(minLength: 8)
-                if let u = s.undo {
+                if s.offersUndo {
                     Button("Undo") {
                         navigator.snack = nil
-                        switch u {
+                        if let act = s.undoAction { act(); return }
+                        switch s.undo {
                         case .recollect(let id, let date): saved.restoreVisited(id, at: date)
                         case .resave(let id): if !saved.isSaved(id) { saved.toggleSaved(id) }
+                        case nil: break
                         }
                     }
                     .font(.subheadline.weight(.semibold))
@@ -205,7 +207,8 @@ struct SnackBar: View {
             .accessibilityElement(children: .contain)
             .accessibilityIdentifier("snack")
             .task(id: s.id) {
-                try? await Task.sleep(for: .seconds(4))
+                guard let secs = s.seconds(voiceOver: UIAccessibility.isVoiceOverRunning) else { return }
+                try? await Task.sleep(for: .seconds(secs))
                 if navigator.snack?.id == s.id {
                     withAnimation(.easeIn(duration: 0.2)) { navigator.snack = nil }
                 }

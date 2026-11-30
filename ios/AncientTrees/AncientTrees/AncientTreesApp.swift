@@ -105,6 +105,8 @@ struct AncientTreesApp: App {
                 // them and the app read as half-finished. Found by the first
                 // screenshot sweep on 2026-08-20, on the first screenshot.
                 .tint(Brand.moss)
+                // Light or dark as the app is set, from the first frame (Kit/Appearance.swift).
+                .onAppear { Appearance.applyStored() }
                 .task { AncientTreesApp.configureAppearance() }
         }
     }

@@ -188,6 +188,7 @@
     <string name="note_add">Añadir nota</string>
     <string name="note_save">Guardar nota</string>
     <string name="note_delete">Borrar nota</string>
+    <string name="note_deleted">Nota borrada</string>
     <string name="note_failed">No se pudo enviar. Inténtalo de nuevo en un momento.</string>
     <string name="note_placeholder">¿Qué deberían saber? Dónde ponerse, cuándo venir, qué te llamó la atención.</string>
     <string name="note_examples">Por ejemplo: «Se ve mejor desde el lado norte hacia las cuatro, cuando entra el sol.» O: «Hubo una iglesia en esta plaza hasta 1755.»</string>

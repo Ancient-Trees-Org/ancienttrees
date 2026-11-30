@@ -1275,6 +1275,7 @@ final class MapWithControls: UIView {
         super.init(frame: .zero)
         map.frame = bounds
         map.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        map.backgroundColor = MapStyle.ground(for: MapStyle.startStyle)
         addSubview(map)
         // Follow the phone into dark mode while the map is on screen, which is
         // what happens at sunset with Appearance set to Automatic. Setting
@@ -1283,9 +1284,23 @@ final class MapWithControls: UIView {
         // reload branch there, without which the trees would come back as an
         // empty map.
         registerForTraitChanges([UITraitUserInterfaceStyle.self]) { (view: MapWithControls, _) in
-            let wanted = MapStyle.url(for: view.traitCollection.userInterfaceStyle)
-            if view.map.styleURL != wanted { view.map.styleURL = wanted }
+            view.followTheWindow()
         }
+    }
+
+    /// Once on screen the window's own look decides, in case the start guess
+    /// was wrong (a phone that changed while the app was closed).
+    override func didMoveToWindow() {
+        super.didMoveToWindow()
+        if window != nil { followTheWindow() }
+    }
+
+    private func followTheWindow() {
+        let style = traitCollection.userInterfaceStyle
+        guard style != .unspecified else { return }
+        map.backgroundColor = MapStyle.ground(for: style)
+        let wanted = MapStyle.url(for: style)
+        if map.styleURL != wanted { map.styleURL = wanted }
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
@@ -1324,8 +1339,26 @@ enum MapStyle {
         style == .dark ? dark : light
     }
 
-    /// The one for the appearance in force right now.
-    static var url: URL { url(for: UITraitCollection.current.userInterfaceStyle) }
+    /// The one the first frame should wear. NOT UITraitCollection.current:
+    /// at a cold start the map is made before the window carries the app's
+    /// Appearance (Appearance.apply runs in a task), so that read said light,
+    /// the light map loaded, and a moment later the dark one replaced it: the
+    /// light flash at launch in the build 46 round (2026-11-30). The app's own
+    /// choice first, else the phone's.
+    @MainActor static var startStyle: UIUserInterfaceStyle {
+        switch Appearance.stored {
+        case .dark: return .dark
+        case .light: return .light
+        case .system: return UIScreen.main.traitCollection.userInterfaceStyle
+        }
+    }
+    @MainActor static var url: URL { url(for: startStyle) }
+
+    /// The map's own ground (the style's background layer), shown while the
+    /// style loads so an empty map is never white on a dark screen.
+    static func ground(for style: UIUserInterfaceStyle) -> UIColor {
+        style == .dark ? UIColor(hex: 0x222528) : UIColor(hex: 0xF7F6F1)
+    }
 }
 
 /// Everything the map draws, in one place: the sources, the layers and the

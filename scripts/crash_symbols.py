@@ -154,9 +154,21 @@ def store_build_numbers():
         return set()
 
 
+def wanted_builds():
+    """Store builds, plus the newest archive on this Mac: the one about to
+    go out. Build 46 had no map on its release day (2026-11-30), because a
+    build only counted once App Store Connect called it on sale, so its first
+    days in the phased release would have named no line in CI."""
+    want = set(store_build_numbers())
+    nums = [int(a[0]) for a in archives() if a[0].isdigit()]
+    if nums:
+        want.add(str(max(nums)))
+    return want
+
+
 def missing():
-    """[(build, uuid, dwarf)] for store-build archives with no map yet."""
-    want, seen, out = store_build_numbers(), set(), []
+    """[(build, uuid, dwarf)] for wanted archives with no map yet."""
+    want, seen, out = wanted_builds(), set(), []
     for a in archives():
         if a[0] in want and a[1] not in seen and not os.path.exists(_path(a[1])):
             seen.add(a[1])

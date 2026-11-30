@@ -62,6 +62,10 @@ enum MapThumb {
 
     static func cached(_ key: String) -> UIImage? { cache.object(forKey: key as NSString) }
 
+    static func key(_ lat: Double, _ lng: Double, _ size: CGSize, _ dark: Bool) -> String {
+        "\(lat),\(lng),\(Int(size.width)),\(Int(size.height)),\(dark ? "d" : "l")"
+    }
+
     /// How much of the rendered image is the snapshotter's own attribution bar.
     private static let attributionStrip: CGFloat = 24
 
@@ -69,14 +73,17 @@ enum MapThumb {
     /// which is why nothing here doubles anything: the MapKit version used to,
     /// because its size meant something different.
     static func snapshot(lat: Double, lng: Double, size: CGSize,
-                         meters: CLLocationDistance = 500) async -> UIImage? {
+                         meters: CLLocationDistance = 500, dark: Bool) async -> UIImage? {
         // THE APPEARANCE IS PART OF THE KEY. Without it the first thumbnail
         // rendered wins for the rest of the launch, so a phone that goes dark at
         // sunset keeps a cream stamp in the corner of every dark tree page, and
         // one that starts dark keeps a dark one all morning.
-        let dark = UITraitCollection.current.userInterfaceStyle == .dark
-        let key = "\(lat),\(lng),\(Int(size.width)),\(Int(size.height)),\(dark ? "d" : "l")"
-        if let hit = cached(key) { return hit }
+        // `dark` comes from the view's own colorScheme (2026-11-30): this used
+        // to read UITraitCollection.current, which inside an async task is not
+        // the screen's trait, so the corner map stayed light on a dark page
+        // (build 46 round), and never followed the app's own Appearance row.
+        let cacheKey = Self.key(lat, lng, size, dark)
+        if let hit = cached(cacheKey) { return hit }
 
         let centre = CLLocationCoordinate2D(latitude: lat, longitude: lng)
         let camera = MLNMapCamera(lookingAtCenter: centre, altitude: 0, pitch: 0, heading: 0)
@@ -120,17 +127,17 @@ enum MapThumb {
             // ring: the ring exists to separate the dot from the map under it,
             // and a white ring on a near-black map is a bright speck rather
             // than a separator.
-            // 0x0D0F0C is the dark map's own ground, from
-            // scripts/map_style_dark.py. It is the one colour here that belongs
-            // to the map rather than to the palette.
-            ctx.cgContext.setFillColor(dark ? UIColor(hex: 0x0D0F0C).cgColor
+            // 0x222528 is the dark map's own ground (slate since 2026-11-30),
+            // from scripts/map_style_dark.py. It is the one colour here that
+            // belongs to the map rather than to the palette.
+            ctx.cgContext.setFillColor(dark ? UIColor(hex: 0x222528).cgColor
                                             : UIColor.white.cgColor)
             ctx.cgContext.fillEllipse(in: CGRect(x: c.x - r - 2, y: c.y - r - 2,
                                                  width: (r + 2) * 2, height: (r + 2) * 2))
             ctx.cgContext.setFillColor(UIColor(dark ? Brand.moss : Brand.canopy).cgColor)
             ctx.cgContext.fillEllipse(in: CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2))
         }
-        cache.setObject(out, forKey: key as NSString)
+        cache.setObject(out, forKey: cacheKey as NSString)
         return out
     }
 }
@@ -142,8 +149,12 @@ struct MapInset: View {
     /// tree page uses as its way to the map.
     var side: CGFloat? = 72
     var height: CGFloat = 72
+    /// The strip's corners: square on the tree page's edge-to-edge strip,
+    /// rounded where it sits as a card (Edit tree's "Where it stands").
+    var stripCorner: CGFloat = 0
 
     @State private var image: UIImage?
+    @Environment(\.colorScheme) private var scheme
 
     var body: some View {
         Group {
@@ -157,22 +168,27 @@ struct MapInset: View {
         }
         .frame(width: side, height: side ?? height)
         .frame(maxWidth: side == nil ? .infinity : nil)
-        .clipShape(.rect(cornerRadius: side == nil ? 0 : 10))
+        .clipShape(.rect(cornerRadius: side == nil ? stripCorner : 10))
         .overlay {
             if image != nil, side != nil {
                 RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(0.9), lineWidth: 2)
             }
         }
         .shadow(color: .black.opacity(side == nil ? 0 : 0.18), radius: 4, y: 2)
-        .task {
-            // A card that scrolls past in half a second should never have cost
-            // a map render. Anything still on screen after this is worth one.
-            try? await Task.sleep(for: .milliseconds(400))
-            if Task.isCancelled { return }
+        // Again when light and dark change, or the pin moves (Edit tree).
+        .task(id: "\(lat),\(lng),\(scheme == .dark)") {
+            let dark = scheme == .dark
             let w = side ?? UIScreen.main.bounds.width - 40
-            image = await MapThumb.snapshot(lat: lat, lng: lng,
-                                            size: CGSize(width: w, height: side ?? height),
-                                            meters: side == nil ? 700 : 500)
+            let size = CGSize(width: w, height: side ?? height)
+            // A card that scrolls past in half a second should never have cost
+            // a map render. Anything still on screen after this is worth one;
+            // a render already made for this look is shown at once.
+            if image == nil || MapThumb.cached(MapThumb.key(lat, lng, size, dark)) == nil {
+                try? await Task.sleep(for: .milliseconds(400))
+            }
+            if Task.isCancelled { return }
+            image = await MapThumb.snapshot(lat: lat, lng: lng, size: size,
+                                            meters: side == nil ? 700 : 500, dark: dark)
         }
         .accessibilityHidden(true)      // the card already says where the tree is
     }

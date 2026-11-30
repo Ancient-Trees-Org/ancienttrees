@@ -219,6 +219,24 @@ note (ExitWatch.install, `trace`); the next iPhone build (42) is the first with
 PostHog's crash handler (Kit/CrashReporter.swift) and gets the same proof, plus
 its dSYMs uploaded so the line reads as a file and line. No report, no release.
 
+iPhone, since 2026-11-30 (the proof had never been run there): a Debug build
+with `-measure -crash-now` on the simulator (or `-crash-now` on a device)
+crashes three seconds after launch in CrashProbe.fire; open it again with
+`-measure`, and within a minute `python3 scripts/app_crashes.py --all --days 1`
+must show the `$exception` with its build number and its frame. This needs PostHog's
+project setting "Exception autocapture" on (the SDK reads it at launch and
+installs no crash handler without it; it was off until at least 2026-11-30).
+No dSYM goes
+to PostHog: app_crashes.py reads the line from our own symbol map
+(data/crash-symbols/, made by `release.py` for every new archive).
+
+**During the phased release, read the rate per build** (2026-11-30):
+`python3 scripts/app_crashes.py --rate` lists, per App Store build, how many
+of the phones that opened it ended it on screen in two days; health.py turns
+it red at 2% with 50 or more phones. Red while the release is rolling out:
+pause it in App Store Connect (the version page, Phased Release, Pause) and
+read `app_crashes.py --open` and `crashes.py` before anything else.
+
 **Red stops it first.** `release.py` refuses to archive while the newest
 finished `ios.yml` run on main is not green; only Hidde passes
 `--despite-red "<why>"`.

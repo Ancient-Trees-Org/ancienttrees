@@ -1453,6 +1453,61 @@
    "found_by": "hidde",
    "test": "scripts/test_read_all.py",
    "fixed_in": "dae7cc657"
+  },
+  {
+   "id": "ESC-2026-11-30-undo-after-removing-a-save-or-a-tick-sta",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/SaveHeart.swift",
+   "summary": "Undo after removing a save or a tick stayed 4 seconds, too short to reach (build 46 round)",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "test",
+   "test": "AncientTreesTests/SnackTimingTests + android SnackTimingTest"
+  },
+  {
+   "id": "ESC-2026-11-30-deleting-your-own-note-had-no-undo-the-o",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
+   "summary": "Deleting your own note had no Undo, the one removal with no way back (build 46 round)",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "test",
+   "test": "AncientTreesTests/SnackTimingTests/aDeletedNoteOffersUndoForTenSeconds (the bar); the delete-then-snack wiring is read in code, TreeDetail.deleteNote on both phones"
+  },
+  {
+   "id": "ESC-2026-11-30-the-tree-page-s-corner-map-stayed-light-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/MapInset.swift",
+   "summary": "The tree page's corner map stayed light in dark mode: the snapshot read UITraitCollection.current inside an async task (build 46 round)",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "test",
+   "test": "A rendered map colour, which no unit or UI test reads (they read the view tree, not pixels); checked on the simulator in dark mode by screenshot, 2026-11-30"
+  },
+  {
+   "id": "ESC-2026-11-30-light-flash-at-a-cold-start-in-dark-mode",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift",
+   "summary": "Light flash at a cold start in dark mode: the map loaded the light style before the window carried the app's Appearance (build 46 round)",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "test",
+   "test": "A flash of a few frames at launch, which no test can see (UI tests read the view tree after launch); checked by screenshots on the simulator in dark mode, 2026-11-30"
+  },
+  {
+   "id": "ESC-2026-11-30-edit-tree-and-suggest-an-edit-drew-apple",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/EditTree.swift",
+   "summary": "Edit tree and Suggest an edit drew Apple's own map (purple at night) instead of ours (build 46 round)",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "test",
+   "test": "Which map tiles a picture shows is pixels, not the view tree; checked by screenshot on the simulator in dark mode, 2026-11-30"
   }
  ]
 }

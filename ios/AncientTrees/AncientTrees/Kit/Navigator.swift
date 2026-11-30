@@ -61,11 +61,28 @@ public final class Navigator {
         /// (Apple's alert guidance; Material's confirmation guidance).
         public enum Undo: Equatable { case recollect(String, Date), resave(String) }
         public let undo: Undo?
+        /// Undo for something only the screen that removed it can put back
+        /// (a deleted note: the note store lives on the tree page). Shown as
+        /// the same Undo button (2026-11-30, build 46 round: deleting a note
+        /// was the one removal with no way back).
+        public let undoAction: (@MainActor () -> Void)?
         public init(text: String, viewWantToVisit: Bool = false, symbol: String = "bookmark.fill",
-                    undo: Undo? = nil) {
+                    undo: Undo? = nil, undoAction: (@MainActor () -> Void)? = nil) {
             self.text = text; self.viewWantToVisit = viewWantToVisit; self.symbol = symbol
-            self.undo = undo
+            self.undo = undo; self.undoAction = undoAction
         }
+        public var offersUndo: Bool { undo != nil || undoAction != nil }
+        /// How long it stays (2026-11-30): four seconds for news, ten when it
+        /// carries Undo or View, Material's "long" snackbar for one with an
+        /// action (Compose SnackbarDuration.Long, 10 s), so the button can be
+        /// reached in time. With VoiceOver on it stays until it is answered
+        /// or replaced, as Material asks for an action under a screen reader.
+        public func seconds(voiceOver: Bool) -> Double? {
+            let acts = offersUndo || viewWantToVisit
+            if acts && voiceOver { return nil }
+            return acts ? 10 : 4
+        }
+        public static func == (a: Snack, b: Snack) -> Bool { a.id == b.id }
     }
     public var snack: Snack?
 

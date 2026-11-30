@@ -160,6 +160,8 @@ class TreePageActions(
     val catalogue: app.ancienttrees.feed.Catalogue? = null,
     /** A suggestion went: the snackbar's thanks. */
     val onSuggested: (() -> Unit)? = null,
+    /** Your note was deleted: "Note deleted" with Undo, which runs [undo] (TreeDetail.deleteNote). */
+    val onNoteDeleted: ((undo: () -> Unit) -> Unit)? = null,
 )
 
 /** Your photograph as a Photo for the full-screen viewer: the public shared copy. */
@@ -1448,11 +1450,20 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
                         SheetButton(stringResource(R.string.note_delete), SheetKind.DESTRUCTIVE_QUIET) {
                             if (saving) return@SheetButton
                             saving = true
+                            // Deleted at once, with Undo (the iPhone's deleteNote, 2026-11-30).
+                            val body = notes.mine?.body.orEmpty()
                             scope.launch {
                                 val token = account.fresh()?.accessToken
                                 val ok = token != null && notes.delete(tree.id, token)
                                 saving = false
-                                if (ok) writing = false else failed = true
+                                if (ok) {
+                                    writing = false
+                                    if (body.isNotBlank()) actions.onNoteDeleted?.invoke {
+                                        scope.launch {
+                                            account.fresh()?.accessToken?.let { t -> notes.save(tree.id, body, t) }
+                                        }
+                                    }
+                                } else failed = true
                             }
                         },
                     )

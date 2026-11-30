@@ -72,3 +72,25 @@ Nee, niet kant-en-klaar. Er is geen "crash-free sessions" per build. De bouwsten
 | 3 | **Eén regel per build tijdens de uitrol**: van de telefoons die 46 openden, hoeveel vielen uit op scherm, en waarom (Apple's tellingen). In health.py rood boven een drempel, bv. 2% van de telefoons | ~1 tot 2 uur. Een nieuwe regel in de digest vraagt jouw ja; in health.py niet | Een echt crashpercentage per build, dag voor dag, zodat je de gefaseerde release op tijd kunt pauzeren |
 
 **Antwoord 2:** bijna. De vangnetten zijn er (MetricKit, ExitWatch, PostHog) en ze rinkelen tot iemand antwoordt. Twee gaten waren er echt: de symboolkaart van 46 ontbrak (nu gemaakt) en de PostHog-route las het buildnummer van een iPhone-crash niet (nu gerepareerd). Wat ontbreekt: een bewezen proefcrash op de iPhone en een crashpercentage per build.
+
+## Opgepakt op 30 november (na dit rapport)
+
+Alles hieronder zit in de volgende build, niet in 46.
+
+| Punt | Nu |
+|---|---|
+| Undo 4 s | 10 s met Undo of View; met VoiceOver blijft hij staan tot je antwoordt (iPhone en Android, met tests) |
+| Notitie wissen zonder Undo | "Note deleted" met Undo, zet dezelfde woorden terug (beide telefoons) |
+| Hoekkaartje licht in donkere modus | Volgt nu licht/donker; bekeken in de simulator |
+| Minikaart Edit tree paars | Onze eigen kaart, zoals Android al had |
+| Lichte flits bij koude start | Kaart en laadscherm starten in de stand van de app; alleen het opstartscherm van iOS zelf volgt nog de telefoon (kan geen app veranderen) |
+| Kaartje en filterknoppen bij heel grote tekst | Naam en soort lopen terug in plaats van afgekapt; filterknoppen groeien tot een grens. Kop van My trees leest al heel |
+
+| Crashmeten | Nu |
+|---|---|
+| iPhone-crash via PostHog | Leest buildnummer en coderegel (via onze eigen symboolkaart) |
+| Crashpercentage per build | `app_crashes.py --rate`; health.py rood bij 2% met 50+ telefoons |
+| Symboolkaart | Ook voor de nieuwste build, automatisch na archiveren |
+| Proefcrash iPhone | `-crash-now` in debug-builds; stappen in RELEASE_CHECKLIST.md |
+
+**Proefcrash gedraaid (simulator):** de melding "app viel uit terwijl open" komt aan en het script leest hem, met buildnummer. De echte crashmelding van PostHog komt niet: in PostHog staat "Exception autocapture" uit, dus de app zet zijn crashvanger nooit aan. Dat geldt voor elke build tot nu. Aanzetten in PostHog (project 261516, Settings, Error tracking) lost het op zonder nieuwe build.

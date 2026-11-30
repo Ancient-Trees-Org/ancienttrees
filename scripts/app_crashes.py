@@ -60,6 +60,14 @@ IOS_EXIT_PHONES = 2
 # last 48 hours (2026-11-24, the leak crashes.py had too); health.py loads
 # this many days.
 UNANSWERED_DAYS = 14
+# Our own testing, for PostHog's crash handler: its $exception events carry
+# the SDK's own anonymous id, so the first-seen and debug-build cuts in
+# daily_digest._ph_ours never see them. CrashReporter.swift registers
+# Measure's install id beside every crash, and an install that ever sent a
+# debug event is ours (2026-11-30, before the first iPhone proof crash, which
+# would otherwise ring as a stranger's).
+OURS_SDK = """AND NOT (event = '$exception' AND toString(properties.install_id) IN (
+            SELECT DISTINCT distinct_id FROM events WHERE properties.build = 'debug'))"""
 
 
 def _q(sql):
@@ -69,7 +77,8 @@ def _q(sql):
     project, _ = dd._ph_project(key)
     if not project:
         return None
-    return dd._posthog(sql, key, project)
+    # Always a fresh answer: a crash must not wait out PostHog's cache.
+    return dd._posthog(sql, key, project, fresh=True)
 
 
 def platform(os_name):
@@ -101,16 +110,20 @@ def load(days=14, all_installs=False):
                coalesce(toString(properties.build_number), toString(properties.$app_build)),
                coalesce(toString(properties.app_version), toString(properties.$app_version)),
                toString(properties.$exception_list),
-               properties.ended_build, properties.last
+               properties.ended_build, properties.last,
+               toString(properties.$debug_images)
         FROM events
         WHERE event IN ('app_exit_abnormal', 'app_crash_note', '$exception')
               AND NOT startsWith(distinct_id, 'crash-probe')
-              AND timestamp >= now() - INTERVAL %d DAY %s
-        ORDER BY timestamp DESC""" % (int(days), ("AND " + ours) if ours else ""))
+              AND timestamp >= now() - INTERVAL %d DAY %s %s
+        ORDER BY timestamp DESC""" % (int(days), ("AND " + ours) if ours else "",
+                                      "" if all_installs else OURS_SDK))
     if rows is None:
         return None
     out = []
-    for t, inst, ev, reason, on_screen, trace, detail, os_name, build, version, exc, ended, last in rows:
+    for raw in rows:
+        t, inst, ev, reason, on_screen, trace, detail, os_name, build, version, exc, ended, last = raw[:13]
+        images = raw[13] if len(raw) > 13 else None
         if ev == "app_exit_abnormal" and not reason and platform(os_name) == "ios":
             # THE IPHONE'S EXIT REPORT HAS NO REASON (ExitWatch.swift: iOS
             # cannot say whether it was a crash, the memory killer, the
@@ -128,7 +141,7 @@ def load(days=14, all_installs=False):
             reason = "crash"
         else:
             reason = "exception"
-            trace = trace or _exception_line(exc)
+            trace = trace or _exception_line(exc, images)
         r = {"at": str(t), "install": str(inst)[:8], "event": ev, "reason": reason,
              "on_screen": on_screen or "?", "trace": trace or "", "detail": detail or "",
              "os": os_name or "?", "platform": platform(os_name), "build": str(build or "?"),
@@ -140,7 +153,36 @@ def load(days=14, all_installs=False):
     return out
 
 
-def _exception_line(raw):
+def _hex(v):
+    try:
+        return int(str(v), 16)
+    except (TypeError, ValueError):
+        return None
+
+
+def _frame_line(f, images):
+    """One frame as text. An Android frame carries its line; an iPhone frame
+    from PostHog's crash handler carries only addresses (no dSYM is uploaded
+    to PostHog), so its line is read from our own symbol map of that build
+    (crash_symbols.py, data/crash-symbols/<uuid>), found through the binary
+    image the frame sits in ($debug_images: debug_id is the uuid, image_addr
+    where it was loaded). 2026-11-30: before this an iPhone crash read as
+    "None:None" and could name no line."""
+    if f.get("lineno") is not None:
+        return "%s.%s:%s" % (str(f.get("module", "")).split(".")[-1], f.get("function"), f.get("lineno"))
+    addr, base = _hex(f.get("instruction_addr")), _hex(f.get("image_addr"))
+    if addr is not None and base is not None:
+        img = next((i for i in images if _hex(i.get("image_addr")) == base), None)
+        if img and img.get("debug_id"):
+            import crash_symbols
+            hit = crash_symbols.lookup(str(img["debug_id"]), addr - base)
+            if hit:
+                return hit.split(" < ")[0]
+        return "%s+0x%x" % (f.get("module") or f.get("package") or "?", addr - base)
+    return "%s.%s" % (f.get("module") or "?", f.get("function") or "?")
+
+
+def _exception_line(raw, images_raw=None):
     """PostHog's $exception_list as the same one line the crash note uses."""
     try:
         lst = json.loads(raw or "[]")
@@ -148,11 +190,14 @@ def _exception_line(raw):
         return ""
     if not lst:
         return ""
+    try:
+        images = json.loads(images_raw or "[]") or []
+    except ValueError:
+        images = []
     types = " < ".join(e.get("type", "?") for e in lst)
     frames = (lst[0].get("stacktrace") or {}).get("frames") or []
     ours = [f for f in reversed(frames) if f.get("in_app")][:5]
-    lines = " | ".join("%s.%s:%s" % (str(f.get("module", "")).split(".")[-1], f.get("function"), f.get("lineno"))
-                       for f in ours)
+    lines = " | ".join(_frame_line(f, images) for f in ours)
     return types + (" @ " + lines if lines else "")
 
 
@@ -218,6 +263,60 @@ def health_line(rows):
             "fix it with a test, record it in data/crash-fixes.json (CLAUDE.md rung 2)")
 
 
+# THE RATE PER BUILD (Hidde, 2026-11-30: "goed crashes meten"). A phased
+# release hands a build to 1%, 2%, 5% ... of phones over seven days and can be
+# paused; that only helps if somebody reads, per build, how many of the phones
+# that opened it ended on screen. ExitWatch counts every iPhone (a crash, the
+# memory killer, the watchdog, or a flat battery), so this is the share of
+# phones, never of sessions, and the alarm sits well above the battery noise.
+RATE_DAYS = 2
+RATE_MIN_PHONES = 50     # below this a percentage is one person
+RATE_RED = 0.02          # 2% of the phones that opened a build
+
+
+def exit_rates(days=RATE_DAYS):
+    """[{build, phones, exited, rate}] per iPhone App Store build, newest
+    build first, or None without a key. Our own testing is cut."""
+    ours = dd._ph_ours()[0]
+    rows = _q("""
+        SELECT b, uniqIf(distinct_id, event = 'app_open') AS phones,
+               uniqIf(distinct_id, event = 'app_exit_abnormal') AS exited
+        FROM (
+            SELECT distinct_id, event,
+                   if(event = 'app_exit_abnormal',
+                      coalesce(toString(properties.ended_build), toString(properties.build_number)),
+                      toString(properties.build_number)) AS b
+            FROM events
+            WHERE event IN ('app_open', 'app_exit_abnormal')
+                  AND properties.build = 'appstore'
+                  AND startsWith(toString(properties.os), 'iOS')
+                  AND timestamp >= now() - INTERVAL %d DAY %s)
+        GROUP BY b""" % (int(days), ("AND " + ours) if ours else ""))
+    if rows is None:
+        return None
+    out = []
+    for b, phones, exited in rows:
+        if not b or not str(b).isdigit():
+            continue
+        phones, exited = int(phones or 0), int(exited or 0)
+        out.append({"build": str(b), "phones": phones, "exited": exited,
+                    "rate": (exited / phones) if phones else 0.0})
+    out.sort(key=lambda r: -int(r["build"]))
+    return out
+
+
+def rate_line(rates):
+    """What health.py says about the rates, or None when every build with
+    enough phones stays under RATE_RED."""
+    bad = [r for r in rates or [] if r["phones"] >= RATE_MIN_PHONES and r["rate"] >= RATE_RED]
+    if not bad:
+        return None
+    return ("; ".join("iPhone build %s: %d of %d phones ended on screen (%.1f%%)" % (
+        r["build"], r["exited"], r["phones"], 100 * r["rate"]) for r in bad)
+        + ". During a phased release, pause it in App Store Connect first, then read "
+          "python3 scripts/app_crashes.py --open and scripts/crashes.py")
+
+
 def before(install, at, n=8):
     """What that phone did in the ten minutes before the crash."""
     rows = _q("""
@@ -236,7 +335,21 @@ def main():
     ap.add_argument("--days", type=int, default=14)
     ap.add_argument("--open", action="store_true", help="only crashes nobody answered")
     ap.add_argument("--all", action="store_true", help="keep our own testing in")
+    ap.add_argument("--rate", action="store_true",
+                    help="per iPhone App Store build: phones that ended on screen, last %d days" % RATE_DAYS)
     a = ap.parse_args()
+    if a.rate:
+        rates = exit_rates(a.days if a.days != 14 else RATE_DAYS)
+        if rates is None:
+            print("No PostHog key (see scripts/posthog.py).")
+            return 1
+        print("| Build | Phones that opened it | Ended on screen | Share |")
+        print("|---|---:|---:|---:|")
+        for r in rates:
+            print("| %s | %d | %d | %.1f%% |" % (r["build"], r["phones"], r["exited"], 100 * r["rate"]))
+        print("\nRed at %.0f%% with %d+ phones. Build 41 and older have no exit count (ExitWatch came with 42)."
+              % (100 * RATE_RED, RATE_MIN_PHONES))
+        return 0
     rows = load(a.days, a.all)
     if rows is None:
         print("No PostHog key (see scripts/posthog.py).")

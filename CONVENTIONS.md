@@ -4482,3 +4482,9 @@ Hidde, after feedback 1488 (the Tortworth chestnut listed under Westonbirt, "no 
 | Google Maps | "Suggest an edit", one form with every field of a place | | Pending, Accepted, Not accepted; no recall (support.google.com/maps 7055486) |
 
 What they share: one entry ("Edit ..."), one screen with every field, Save or Done to close it, delete at the foot of that screen. What is only yours is live at once; facts other people rely on go through a review. Proposal of 11-30: drafts/design-2026-11-30-edit-tree/ (claude.ai/artifact/BaF7zJN57mHrmxySewDmBg); undecided by Hidde as of this date.
+
+## How long the bar at the bottom stays, and Undo after deleting a note (2026-11-30, from memory, not re-read)
+
+**Material (snackbars, and Compose's own SnackbarDuration):** short is 4 seconds, long 10, and one that carries an action should stay long enough to reach it; under a screen reader an action stays until it is answered (Compose: Indefinite when TalkBack is on, Android's AccessibilityManager stretches the time for a person who asked for more). **Gmail** keeps "Undo" after a delete for about 5 to 10 seconds. Apple has no snackbar; its guidance prefers acting at once with a way back over an alert first.
+
+**Ours, iPhone and Android:** news goes after 4 seconds; a bar with Undo or View stays 10; with VoiceOver on (iPhone) an action stays until answered, on Android the accessibility manager decides (Navigator.Snack.seconds, SnackBar.kt snackMillis; SnackTimingTests, SnackTimingTest). Deleting your own note was the one removal with no way back: it now goes at once with "Note deleted" and Undo, which writes the same words back (TreeDetail.deleteNote on both phones). Found in the build 46 round, where 4 seconds was too short to reach Undo.

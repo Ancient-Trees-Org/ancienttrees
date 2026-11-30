@@ -188,6 +188,7 @@
     <string name="note_add">Notitie toevoegen</string>
     <string name="note_save">Notitie bewaren</string>
     <string name="note_delete">Notitie verwijderen</string>
+    <string name="note_deleted">Notitie verwijderd</string>
     <string name="note_failed">Dat is niet gelukt. Probeer het zo nog eens.</string>
     <string name="note_placeholder">Wat moeten ze weten? Waar je moet staan, wanneer je moet komen, wat je opviel.</string>
     <string name="note_examples">Bijvoorbeeld: “Het mooist vanaf de noordkant rond vier uur, als de zon erdoorheen komt.” Of: “Op dit plein stond tot 1755 een kerk.”</string>

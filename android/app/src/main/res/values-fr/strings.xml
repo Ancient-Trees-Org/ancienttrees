@@ -188,6 +188,7 @@
     <string name="note_add">Ajouter la note</string>
     <string name="note_save">Enregistrer la note</string>
     <string name="note_delete">Supprimer la note</string>
+    <string name="note_deleted">Note supprimée</string>
     <string name="note_failed">Cela n’a pas abouti. Réessayez dans un instant.</string>
     <string name="note_placeholder">Que faut-il savoir ? Où se placer, quand venir, ce que vous avez remarqué.</string>
     <string name="note_examples">Par exemple : « Plus beau depuis le côté nord vers seize heures, quand le soleil passe à travers. » Ou : « Il y avait une église sur cette place jusqu’en 1755. »</string>

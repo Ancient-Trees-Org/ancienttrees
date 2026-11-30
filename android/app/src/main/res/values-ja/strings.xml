@@ -187,6 +187,7 @@
     <string name="note_add">メモを追加</string>
     <string name="note_save">メモを保存</string>
     <string name="note_delete">メモを削除</string>
+    <string name="note_deleted">メモを削除しました</string>
     <string name="note_failed">送信できませんでした。少ししてからもう一度お試しください。</string>
     <string name="note_placeholder">何を知っておくとよいですか？立つ場所、来る時期、気づいたこと。</string>
     <string name="note_examples">例：「4時ごろ北側から見るのが一番。日が差し込みます。」または「1755年までこの広場には教会がありました。」</string>

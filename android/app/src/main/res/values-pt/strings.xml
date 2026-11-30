@@ -188,6 +188,7 @@
     <string name="note_add">Adicionar nota</string>
     <string name="note_save">Guardar nota</string>
     <string name="note_delete">Apagar nota</string>
+    <string name="note_deleted">Nota apagada</string>
     <string name="note_failed">Não foi possível enviar. Tente de novo daqui a pouco.</string>
     <string name="note_placeholder">O que devem saber? Onde ficar, quando vir, o que reparou.</string>
     <string name="note_examples">Por exemplo: “Mais bonita do lado norte por volta das quatro, quando o sol passa.” Ou: “Havia uma igreja nesta praça até 1755.”</string>

@@ -58,17 +58,24 @@ struct TreePlaceHeader: View {
                 Text(tree.name)
                     .font(.brand(20, .bold, relativeTo: .title3))
                     .foregroundStyle(Brand.ink)
-                    .lineLimit(2)
+                    .lineLimit(3)
                 // A tree you added may have no species or age yet.
                 if !meta.isEmpty {
                     Text(meta)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
-                        .lineLimit(1)
+                        .lineLimit(2)
                 }
             }
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity)
+            // AT THE LARGEST TEXT the name was cut to "The Leidsebo..." and the
+            // species to "London Pla..." between the two circles (build 46
+            // round, 2026-11-30). It wraps now, and stops growing at
+            // accessibility2, as Apple's compact headers do and as My trees'
+            // stat row already does (Collect.swift); the tree page below
+            // scales all the way, which is where reading happens.
+            .dynamicTypeSize(...DynamicTypeSize.accessibility2)
 
             Button(action: onClose) { PlaceCircle(symbol: "xmark") }
                 .buttonStyle(.plain)

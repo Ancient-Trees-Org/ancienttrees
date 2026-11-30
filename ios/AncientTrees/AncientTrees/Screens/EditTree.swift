@@ -244,17 +244,7 @@ struct EditTree: View {
     private var place: some View {
         VStack(alignment: .leading, spacing: 10) {
             heading("Where it stands")
-            let c = CLLocationCoordinate2D(latitude: lat, longitude: lng)
-            Map(position: .constant(.region(MKCoordinateRegion(center: c, latitudinalMeters: 600, longitudinalMeters: 600))),
-                interactionModes: []) {
-                Marker("", coordinate: c).tint(Brand.moss)
-            }
-            .mapStyle(.standard(pointsOfInterest: .excludingAll))
-            .id("\(lat),\(lng)")
-            .frame(height: 150)
-            .clipShape(.rect(cornerRadius: 16))
-            .allowsHitTesting(false)
-            .accessibilityHidden(true)
+            editMap(lat: lat, lng: lng)
             HStack {
                 Text(live.place.flatMap { $0.isEmpty ? nil : $0 } ?? "Your pin")
                     .font(.subheadline)
@@ -603,18 +593,12 @@ func editField<V: View>(_ label: String, @ViewBuilder _ content: () -> V) -> som
     .contentShape(.rect)
 }
 
+/// Our own map, as the tree page's strip draws it (MapInset), so Edit tree and
+/// Suggest an edit wear the same day and night map as every other screen
+/// (2026-11-30, build 46 round: Apple's own map turned purple at night).
 func editMap(lat: Double, lng: Double) -> some View {
-    let c = CLLocationCoordinate2D(latitude: lat, longitude: lng)
-    return Map(position: .constant(.region(MKCoordinateRegion(center: c, latitudinalMeters: 600, longitudinalMeters: 600))),
-               interactionModes: []) {
-        Marker("", coordinate: c).tint(Brand.moss)
-    }
-    .mapStyle(.standard(pointsOfInterest: .excludingAll))
-    .id("\(lat),\(lng)")
-    .frame(height: 150)
-    .clipShape(.rect(cornerRadius: 16))
-    .allowsHitTesting(false)
-    .accessibilityHidden(true)
+    MapInset(lat: lat, lng: lng, side: nil, height: 150, stripCorner: 16)
+        .allowsHitTesting(false)
 }
 
 /// One photograph of a tree you added, from Edit tree: large, the month it was
