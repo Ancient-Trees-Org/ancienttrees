@@ -931,6 +931,45 @@
         "sighting_id": "cf563122-313c-4d9c-9098-bf01cbb35a5a",
         "note": "Photographed by a reader and sent through the app (2026-11-19); viewed and approved on 2026-11-19: the whole camphor, a dense round evergreen crown wider than it is tall, inside a raised circular lawn ringed by posts, the brick clock tower rising behind it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "kyo_021",
+      "name": "The Soapberry of Chion-in",
+      "species": "Chinese Soapberry (Sapindus mukorossi)",
+      "age_estimate": "about 400 years, by Kyoto City's reckoning that it was planted on the early Edo earthwork it stands on",
+      "age_min": 350,
+      "age_max": 425,
+      "age_basis": "source",
+      "height_m": 20.0,
+      "location": {
+        "address": "Chion-in, 400 Rinkacho, Higashiyama-ku, Kyoto",
+        "latitude": 35.0052234437643,
+        "longitude": 135.779529819391,
+        "neighbourhood": "Higashiyama, beside Maruyama Park"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-11",
+      "verified_sources": [
+        "Sign at the tree by Kyoto City (京都市), '知恩院のムクロジ', photographed by us 2026-09-11",
+        "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000338/338778/14_tennenkinenbutsu070401.pdf (Kyoto City natural monuments list: 市指天9, designated S58.6.1 (1983-06-01), 知恩院のムクロジ, one tree, height 20.0 m, Chion-in, Higashiyama-ku)",
+        "https://www.city.kyoto.lg.jp/kensetu/cmsfiles/contents/0000021/21773/higashiyama03.pdf (Kyoto City: stands on the old earthwork (旧築地) built in the early Edo period, probably planted then; a tree this large is rare in Kyoto, near the northern limit of the species in Japan)",
+        "https://ja.wikipedia.org/wiki/ムクロジ (species: seeds used as shuttlecock weights in hanetsuki, saponin-rich husks used as soap)"
+      ],
+      "verify_notes": "Sign at its foot, read from our photograph 2026-11-30: title '知恩院のムクロジ', signed '京都市', closing line '昭和五十八年六月一日 京都市指定天然記念物に指定された' (partly legible). The body text is too small at the photo's resolution to copy whole; what is legible ('ムクロジは、日本では本州（中部以南）・四国・九州・沖縄に分布する落葉高木', 'この知恩院のムクロジは、江戸時代初期に造成された旧築地上にあり', '大木は少なく', '貴重である') matches the city's own text.",
+      "access": "Free; on the open grounds of Chion-in, no ticket needed outside the gardens",
+      "curation_status": "ai_generated",
+      "story": "On the slope where Chion-in's grounds meet the woods above Maruyama Park, a Chinese soapberry stands on a bank of earth older than most of the temple's buildings. Kyoto City, whose sign stands at its foot, says the bank is an old earthen wall raised early in the Edo period and that the tree was most likely planted when it was built, which would make it something like four hundred years old.\n\nThe city made it a natural monument on 1 June 1983 and lists it at 20 metres tall. That is a rare size here. Soapberries grow wild in Japan from central Honshu south to Okinawa, so Kyoto sits near the northern edge of their range, and the city calls a tree this big this far north a valuable one.\n\nIts trunk is what holds you. It rises grey and flaking, swollen with rounded burls, then breaks into stubby old limbs and a few long arms that carry the feathery leaves. In autumn the leaves go yellow and the round fruits ripen. The hard black seeds inside were long used as the weights of the shuttlecocks in hanetsuki, the New Year battledore game, and the husks lather in water like soap, which gave the tree its English name.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kyo_021-chion-in-soapberry.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "how_to_recognise": "A grey trunk thick with rounded burls, broken limbs at the top, and a small white Kyoto City sign headed 知恩院のムクロジ at its foot."
     }
   ],
   "oldest_tree_id": "kyo_007",

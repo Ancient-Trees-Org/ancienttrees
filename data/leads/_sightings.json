@@ -293,10 +293,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-11: a large tree with a heavily burled, gnarled trunk and an official Japanese-language interpretive signboard planted in front of it, in a wooded corner near Maruyama Park/Yasaka Shrine, 184m from kyo_005 (Weeping Cherry of Gion). The signboard is the kind a municipal or shrine register puts up for a named tree; nobody has transcribed it yet. Strongest of the three leads from this batch: worth a return pass to read the sign and find a second source.",
+   "status": "published",
+   "why": "Sign read 2026-11-30: Kyoto City's '知恩院のムクロジ', a city natural monument since 1983-06-01, 20 m, planted on the early Edo earthwork. Live as kyoto/kyo_021 with our photograph.",
    "seen": "2026-09-11",
-   "unlinked": true
+   "unlinked": true,
+   "published_as": "kyoto/kyo_021",
+   "judged": "2026-11-30"
   },
   {
    "sighting_id": "c8842af2-e25c-403a-a0a0-8f3b4e6b37a5",
@@ -316,7 +318,7 @@
     "nearest": []
    },
    "status": "lead",
-   "why": "LOOKED at 2026-09-11: a large tree behind a clipped hedge next to a building with a 立入禁止 (no entry) sign posted at the property line. Likely restricted access under hard rule 10; check what the sign actually restricts (the tree itself, or just the building) before pursuing further. Not corroborated by any register within 100m.",
+   "why": "LOOKED at 2026-09-11: a large tree behind a clipped hedge next to a building with a 立入禁止 (no entry) sign posted at the property line. Likely restricted access under hard rule 10; check what the sign actually restricts (the tree itself, or just the building) before pursuing further. Not corroborated by any register within 100m. SIGN READ 2026-11-30: '関係者以外立入禁止 / Authorized Personnel Only' stands at a bamboo rail beside the gravel path; it closes the ground behind the rail, not the view. The tree (a big multi-stemmed zelkova, by its leaves) is seen from the path inside the Nijo Castle grounds, so not_public does not apply.",
    "seen": "2026-09-11",
    "unlinked": true
   },
@@ -428,7 +430,7 @@
     "nearest": []
    },
    "status": "lead",
-   "why": "LOOKED at 2026-09-23: a large tree standing alone on shrine ground 330m from acd2ee12 (same day, Taketa, Oita), beside a stone torii, lantern and a small offering marker, next to National Route 502. Reads as a shrine's sacred tree (shide/rope visible low on the trunk) but the shrine has no name in OSM (mapped only as an unnamed place_of_worship node) and corroborate.py finds no register entry within 100m and no encyclopaedia article. Checked Taketa's known designated tree (城原八幡社's sugi avenue, a city natural monument since 1974) and it sits 7km away, a different site. Needs the shrine's name before it can be researched further.",
+   "why": "LOOKED at 2026-09-23: a large tree standing alone on shrine ground 330m from acd2ee12 (same day, Taketa, Oita), beside a stone torii, lantern and a small offering marker, next to National Route 502. Reads as a shrine's sacred tree (shide/rope visible low on the trunk) but the shrine has no name in OSM (mapped only as an unnamed place_of_worship node) and corroborate.py finds no register entry within 100m and no encyclopaedia article. Checked Taketa's known designated tree (城原八幡社's sugi avenue, a city natural monument since 1974) and it sits 7km away, a different site. Needs the shrine's name before it can be researched further. SIGN READ 2026-11-30: the torii plaque reads '天満神社' (Tenman Shrine), the name the lead was waiting for; no sign about the tree itself. Species still unsettled from the photo (dense glossy evergreen crown, a camphor is likely).",
    "seen": "2026-09-22",
    "unlinked": true
   },
@@ -451,10 +453,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: a genuinely large Japanese cedar (sugi), single straight bole well over a metre through, towering above a house and a bamboo stand at a shrine roughly 9km north of the other two Taketa sightings (a different site, in a separate part of the same city). A white interpretive signboard and a stone marker reading \"納色\" (offering) stand at its foot, the kind a shrine or municipality uses for a designated tree, and a torii is visible behind it. Nobody has transcribed the sign yet. No shrine name in OSM at this coordinate and corroborate.py finds no register entry within 100m and no encyclopaedia article. Strongest candidate of the Taketa batch: worth a return pass to read the sign or search Taketa city's own cultural-property list (竹田市内指定文化財等一覧表).",
+   "status": "published",
+   "why": "Signs read 2026-11-30: the stone says '名勝 納池' (Nōike, scenic site) and the large board is the Taketa City Board of Education's text on the Nōike spring site, too small to read at this resolution. This is the Noike Shrine cedar, live since as taketa/tkt_001 from the same visit.",
    "seen": "2026-09-22",
-   "unlinked": true
+   "unlinked": true,
+   "published_as": "taketa/tkt_001",
+   "judged": "2026-11-30"
   },
   {
    "sighting_id": "c920cf02-072d-492c-8b22-fc0495614270",
