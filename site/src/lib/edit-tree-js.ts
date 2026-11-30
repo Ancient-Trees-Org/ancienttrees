@@ -383,7 +383,8 @@ export const EDIT_TREE_JS = `
     if (v.name !== orig.name) line('name', orig.name, v.name);
     if (v.species !== orig.species) line('species', orig.species, v.species);
     if (v.age !== orig.age) line('age', orig.age, v.age);
-    if (v.girth !== orig.girth) line('girth', orig.girth && orig.girth + ' m', v.girth && (girthCm(v.girth) ? metres(girthCm(v.girth)) + ' m' : v.girth));
+    // In centimetres, as the iPhone writes it (EditTree.swift SuggestEdit).
+    if (v.girth !== orig.girth) line('girth_cm', orig.girth && String(girthCm(orig.girth)), v.girth && (girthCm(v.girth) ? String(girthCm(v.girth)) : v.girth));
     var pin = moved();
     if (pin) line('pin', orig.lat.toFixed(5) + ',' + orig.lng.toFixed(5), cur.lat.toFixed(5) + ',' + cur.lng.toFixed(5));
     if (!lines.length) { close(); return; }

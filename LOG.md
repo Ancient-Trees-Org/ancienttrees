@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 session: Edit tree and Suggest an edit on the website
+- Live with the next deploy, the web half of SPEC.md (drafts/design-2026-11-30-edit-tree): one form in Sheet.astro, the iPhone's words and order. A tree you added: the ⋯ on your own cards on /account, and on its tree page once your account says the row is yours, opens Edit tree (photos with their month, Move the pin, name, species, age, girth, your words, Remove this tree). Save writes your own sightings row with updated_at, so the phones take it in. "Your changes are pending" on the tree page while your row differs from the feed's seen.
+- Every tree page: "Suggest an edit" is the first line of the report menu, eight languages, the same form with Send (place and facts only). One tree_reports row, reason "suggested edit", lines like the iPhone's (girth_cm in cm, pin to five decimals); "Your suggestion is pending" while yours is open. Signed out it asks to sign in; smoke's signed_out_controls_ask now lists .et-suggest.
+- Looked at in a local copy (no Node here): 375 and desktop, the discard question, the photo sheet, Move the pin, the rows Save and Send write. Not seen on the built site yet; CI builds it.
+- Not done: the website has no page of its own for a tree you added before we approve it, so Edit tree there lives on the /account card; the Pending card shows on the tree page, not on the card.
+
 ## 2026-11-30 night run (window from 10:28 UTC): rung 2, deploy red
 - Rung 1 empty (0 photographs waiting, reader backlog clear). Rung 2: Build and deploy was red on `qa.py` with 29 fields "web-only", `id` and `story` included. Cause: the Edit tree commit nested a struct with its own `enum CodingKeys` inside `Tree` in Models.swift, and `scripts/crosscheck.py` read the first enum it found, so it checked the wrong key list. Fixed to read the struct's own enum (4-space indent); all 35 Tree keys and 16 Photo keys now read, checked by hand against Models.swift. Pushed (9f3b723f1); the other red or cancelled deploys were the same fault or superseded pushes. The next deploy's qa is the real confirmation, which I did not wait for.
 - Left open, not a night run's job: two Android BUG rows. ESC-2026-11-26 (a tree being added lives in memory; the way is a server draft per unsent tree, a new table with personal data, so needs Hidde's yes) and CA-2026-11-29-walk1-species-empty (layout under the tab bar, needs the Android build to verify, which this runner lacks).
