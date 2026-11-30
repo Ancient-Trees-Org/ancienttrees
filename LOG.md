@@ -11,6 +11,14 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night window, third attempt (about 18:25 UTC), nothing shipped
+
+Nothing changed in the product. Same state as the attempt before: no claims, 0 READY leads, own research paused. I ran every depth lane and each came back empty: `reader_words.py` (0 notes; 4 mail sentences wait for the sender's yes), `enrich.py --next` (nothing anywhere), `recognise.py --stuck` (nothing).
+
+- **One page gap**: `pagegaps.py` shows a park page missing for Arnold Arboretum in Boston, with 9 trees behind it. I did not write it. Under the strict cut it would carry the googlebot noindex, so it wins no traffic now.
+- **Both open BUG rows are Android** and need an emulator and a worktree. I did not change layout code blind.
+- **iOS app red**: the 16:43 run failed, and `gh run view --log-failed` printed nothing. The attempt before this one read it as a macOS runner capacity failure.
+
 ## 2026-11-30 night window, second attempt (about 18:15 UTC), nothing shipped
 
 Nothing changed in the product. No claims stood, `leads.py --ready` shows 0, and every `*-verified.json` on the shelf is either already published or sits within 50 m of a live tree under a different id (or claims a live id). Those need a by-hand duplicate check, not a write pass, and I did not start one. Own research is paused, so there was nothing to dispatch.
