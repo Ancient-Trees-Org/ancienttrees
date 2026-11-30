@@ -11,6 +11,20 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night window (18:04 UTC), nothing shipped
+
+Nothing changed in the product. Own research is paused and prepare.py shows 0 READY leads, so there was no write pass. Reader backlog is clear.
+
+health.py was red on five items, and I could fix none of them from here:
+- **Build and deploy**: the 16:32 run failed on a GitHub Pages timeout. The site is 2.2 GB and the file sync ran past 10 minutes. A fix ("wait 30 minutes for file sync") is already pushed, and a deploy was building at the time of this entry. If that run goes green the site updates. If not, the artifact is too big for Pages.
+- **iOS app**: the schedule run failed because no macOS runner was available ("job was not acquired", capacity). It is not a code fault.
+- **Postbox and Live sign-in checks**: both are over 26 hours old (GitHub dropped the schedule).
+- **Re-dispatch**: `gh workflow run` for ios.yml, postbox.yml and livecheck.yml was refused with HTTP 403 ("Resource not accessible by integration"). This runner's token cannot dispatch workflows.
+- **Open BUG rows in code-audit.json (APP)**: both are Android. One is a draft kept in memory, which needs a server-side draft row on the account. The other is the species-filter empty message sitting under the tab bar. Neither is small enough for this window.
+- **Web errors**: one new type, "disabledUntilTimestamp" in a promise. I did not look into it.
+
+For Hidde: re-dispatch ios.yml, postbox.yml and livecheck.yml from a session. The 2.2 GB Pages artifact is the real risk.
+
 ## 2026-11-30 reader judge: the Udrycze-Koniec lime gets its park
 
 - **Changed on the site:** the Lime of Udrycze-Koniec (Poland), live since this morning, now says what its finder wrote back by mail. It stands in a small English-style landscape park that the Zawadzki family laid out around 1850 to 1870, opposite their manor. The park also has limes, ashes and hornbeams and a young arboretum, and it opens on Sunday afternoons. The story, access line, place intro, context and FAQ now carry this as the reader's account. Nothing is quoted, because a mail carries no quote yes (feedback 1939 closed `handled`, reader_words `--done`).
