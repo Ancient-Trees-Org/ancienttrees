@@ -291,6 +291,61 @@ def reader_replied(ids):
         return None
 
 
+def reader_addresses(ids):
+    """{submission id: the reader's address}, for the reader drafts that name none.
+
+    reply-reader-1813 (2026-11-30): the reply went in her own mail thread
+    through outreach_send.py under another batch name, so replied_at stayed
+    empty, the brief said "no address to check", and a session offered Hidde
+    the stale draft to send a day after she had her answer ("hoe voorkom je
+    dat je dubbele mails voorstelt"). With the address, the send log settles
+    it. The address is used in memory only, never written."""
+    if not ids:
+        return {}
+    try:
+        from inbox import SUPA, load_key
+        from sightings_publish import address_of
+        import urllib.request
+        key = load_key()
+        if not key:
+            return None
+        os.environ.setdefault("SUPABASE_SERVICE_KEY", key)  # address_of reads it there
+        out = {}
+        for table in ("submissions", "tree_reports"):
+            cols = "id,email,user_id" if table == "submissions" else "id,user_id"
+            q = "/rest/v1/%s?select=%s&id=in.(%s)" % (table, cols, ",".join(str(i) for i in sorted(ids)))
+            req = urllib.request.Request(SUPA + q, headers={"apikey": key, "Authorization": "Bearer " + key})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                for x in json.load(r):
+                    addr = (x.get("email") or "").strip()
+                    if not addr and x.get("user_id"):
+                        addr = (address_of(x["user_id"]) or "").strip()
+                    if addr:
+                        out[int(x["id"])] = addr.lower()
+        return out
+    except Exception:
+        return None
+
+
+def reply_in_log(rows, address, made):
+    """The day of a reply to `address` in the send log on or after `made`:
+    a mail in their thread (in_reply_to, a "(reply)" outlet, a "Re:" subject)
+    or a contributor reply. Automatic mails (congratulations, fixed-mails)
+    are not an answer to what they wrote, so they do not count."""
+    days = []
+    for r in rows:
+        if not isinstance(r, dict) or (r.get("to") or "").lower() != address:
+            continue
+        d = (r.get("date") or "")[:10]
+        if d < made:
+            continue
+        subj = (r.get("subject") or "").strip().lower()
+        if (r.get("in_reply_to") or "(reply)" in (r.get("outlet") or "")
+                or subj.startswith("re:") or r.get("batch") == "contributor-reply"):
+            days.append(d)
+    return min(days) if days else None
+
+
 def main():
     quiet = "--quiet" in sys.argv
     load_env()
@@ -352,6 +407,7 @@ def main():
         del drafts[rel]
     reader_ids = {int(m.group(1)) for m in (READER_DRAFT.match(os.path.basename(k)) for k in drafts) if m}
     replied = reader_replied(reader_ids)
+    addresses = reader_addresses(reader_ids) or {}
     for rel, v in drafts.items():
         to, subjects, made = v.get("to", []), v.get("subjects", []), v.get("made", "")
         sent = v.setdefault("sent", {})
@@ -389,6 +445,13 @@ def main():
                 if day and day >= made:
                     v["status"], v["sent_on"], v["count"] = "sent", day, "1 of 1"
                     continue
+            if m and int(m.group(1)) in addresses:
+                day = reply_in_log(rows, addresses[int(m.group(1))], made)
+                if day:
+                    v["status"], v["sent_on"], v["count"] = "sent", day, "replied in their thread"
+                    continue
+                v["status"], v["count"] = "open", "0 of 1"
+                continue
             # A mail draft that names no address and no subject (reply-peter-
             # wifi-crash.md: "To: Peter Kálnai") cannot be checked: say so.
             mailish = re.match(r"(reply|mail|ambassador)-", os.path.basename(rel))
