@@ -150,6 +150,24 @@
    "agreed": null
   },
   {
+   "id": "sight:920ac8bc-3e37-4657-a7fd-2dcc94111a96",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Parish Yew, Leigh Woods",
+   "city": "Bristol",
+   "species": "Yew (Taxus baccata)",
+   "photo": "out/sightings/920ac8bc-3e37-4657-a7fd-2dcc94111a96.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 60,
+   "current_photo": null,
+   "verdict": "publish",
+   "reason": "Looked at the photograph: daylight, colour, fluted hollow yew trunk with red flaking bark, matches the recorded species. GPS 60 m off, pin moved and confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
