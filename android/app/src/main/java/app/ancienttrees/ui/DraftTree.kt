@@ -100,9 +100,21 @@ import app.ancienttrees.feed.filterSpecies
 
 private enum class Field { NAME, AGE, GIRTH, STORY }
 
-/** Sightings.girthCm(parsing:): metres as typed ("4.2", "4,2 m"), to centimetres. */
-fun girthCm(text: String): Int? =
-    text.replace(",", ".").replace(Regex("[^0-9.]"), "").toDoubleOrNull()?.takeIf { it > 0 && it < 50 }?.let { (it * 100).toInt() }
+/**
+ * Sightings.girthCm(parsing:), the iPhone's rule exactly: metres as typed
+ * ("4.2", "4,2 m"), centimetres when it says cm or the number is 30 or more
+ * ("350", "350 cm"), to centimetres, kept only between 10 cm and 50 m. Until
+ * 2026-11-30 Android read every number as metres and dropped anything from 50
+ * up, so a girth typed in centimetres vanished on Save without a word.
+ */
+fun girthCm(text: String): Int? {
+    val t = text.lowercase().replace(",", ".").trim()
+    val isCm = t.endsWith("cm")
+    val isM = !isCm && t.endsWith("m")
+    val n = t.filter { it in "0123456789." }.toDoubleOrNull()?.takeIf { it > 0 } ?: return null
+    val cm = Math.round(if (isCm) n else if (isM || n < 30) n * 100 else n).toInt()
+    return cm.takeIf { it in 10..5000 }
+}
 
 /**
  * [account] and [mine] given: Save sends the tree here and, once the account
