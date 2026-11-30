@@ -46,6 +46,14 @@ def run():
         old = rows_of([row("cccccccc3", 7, os_name="Android 16", reason="crash", build="5")])
         assert app_crashes.health_line(old), "a week-old unanswered Android crash went quiet"
 
+        # The query names the SDK's own build and system fields, so a
+        # $exception from Kit/CrashReporter.swift carries its build (2026-11-30).
+        seen = {}
+        app_crashes._q = lambda sql: seen.setdefault("sql", sql) and []
+        app_crashes.load(days=1, all_installs=True)
+        for field in ("properties.$app_build", "properties.$os", "properties.$app_version"):
+            assert field in seen["sql"], "load() no longer reads " + field
+
         # An Android memory kill in the background is still not ours.
         mem = rows_of([row("dddddddd4", 1, os_name="Android 16", reason="memory")])
         assert mem == [], mem

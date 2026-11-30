@@ -90,10 +90,17 @@ def signature(row):
 def load(days=14, all_installs=False):
     """Every crash of `days` days, newest first; None without a PostHog key."""
     ours = "" if all_installs else dd._ph_ours()[0]
+    # PostHog's own crash handler (Kit/CrashReporter.swift) sends $exception
+    # through the SDK, which names the build $app_build and the system $os,
+    # never our Measure fields; without the coalesce an iPhone crash read as
+    # build "?" and no answer in crash-fixes.json could match it (2026-11-30).
     rows = _q("""
         SELECT timestamp, distinct_id, event, properties.reason, properties.on_screen,
-               properties.trace, properties.detail, properties.os, properties.build_number,
-               properties.app_version, toString(properties.$exception_list),
+               properties.trace, properties.detail,
+               coalesce(toString(properties.os), toString(properties.$os)),
+               coalesce(toString(properties.build_number), toString(properties.$app_build)),
+               coalesce(toString(properties.app_version), toString(properties.$app_version)),
+               toString(properties.$exception_list),
                properties.ended_build, properties.last
         FROM events
         WHERE event IN ('app_exit_abnormal', 'app_crash_note', '$exception')
