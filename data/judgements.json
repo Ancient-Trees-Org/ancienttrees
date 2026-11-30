@@ -1184,6 +1184,122 @@
    "agreed": null
   },
   {
+   "id": "lead:666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "The Old Summer Oak in Lummen",
+   "city": "Lummen",
+   "species": "Pedunculate Oak",
+   "photo": "p_15309c1d1aca8e9fc94fc697/666AD0D1-6C04-4C05-AE11-9BB93C93FCDA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 671,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.712,
+    "via": "girth",
+    "note": "171% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Live as lummen/lum_001: three photographs viewed, the whole hollow oak in autumn colour from its foot, the photograph's own GPS fix; it is the Flemish heritage inventory's Duizendjarige eik (130818), girth 657 cm against the reader's 671.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Summer Oak in Lummen",
+   "city": "Lummen",
+   "species": "Pedunculate Oak",
+   "photo": "p_15309c1d1aca8e9fc94fc697/666AD0D1-6C04-4C05-AE11-9BB93C93FCDA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 671,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.712,
+    "via": "girth",
+    "note": "171% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "The whole hollow oak from its foot, trunk split open to grey wood, copper autumn crown, boardwalk and paling fence, daylight, colour; lead photograph of lummen/lum_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-1",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Summer Oak in Lummen",
+   "city": "Lummen",
+   "species": "Pedunculate Oak",
+   "photo": "p_15309c1d1aca8e9fc94fc697/666AD0D1-6C04-4C05-AE11-9BB93C93FCDA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 671,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.712,
+    "via": "girth",
+    "note": "171% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Looking up the same oak's furrowed limbs into the copper crown, nest box on the trunk, daylight, colour; added to the tree's strip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-2",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Summer Oak in Lummen",
+   "city": "Lummen",
+   "species": "Pedunculate Oak",
+   "photo": "p_15309c1d1aca8e9fc94fc697/666AD0D1-6C04-4C05-AE11-9BB93C93FCDA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 671,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.712,
+    "via": "girth",
+    "note": "171% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "The same oak whole beyond the chestnut paling, copper crown against blue sky, daylight, colour; added to the tree's strip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

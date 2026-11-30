@@ -1,0 +1,112 @@
+{
+  "city": "Lummen",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Lummen is a municipality in Belgian Limburg, between Hasselt and Diest. In the hamlet of Mellaar, on a small wooded plot north of the Dikke Eikstraat, stands the Duizendjarige Eik, a hollow pedunculate oak the Flemish heritage inventory records as an old court tree. Local history ties it to a witch trial of 1614, and two old oaks beside it are called its son and grandson. A reader sent us its photographs in its autumn colour.",
+  "meta_description": "The Thousand-Year Oak of Lummen, Belgium: a hollow pedunculate oak, an old court tree linked to a witch trial of 1614, and where to find it.",
+  "hero_tree_id": "lum_001",
+  "oldest_tree_id": "lum_001",
+  "question_meta": "Where is the Thousand-Year Oak of Lummen? A hollow pedunculate oak in Mellaar, 657 cm round, linked to a witch trial of 1614.",
+  "question_answer": "The Duizendjarige Eik, the Thousand-Year Oak, stands on a small municipal plot north of the Dikke Eikstraat in Mellaar, Lummen, in Belgian Limburg. The Flemish heritage inventory measured it in 2007 at 657 centimetres round and 21 metres tall.",
+  "question_context": "The Duizendjarige Eik is a pedunculate oak, Quercus robur, in the hamlet of Mellaar in Lummen, a municipality of Belgian Limburg between Hasselt and Diest. The Flemish heritage inventory lists it as a tree said to have served as a court tree since Carolingian times, and notes that its age is disputed; the name promises a thousand years, which no count has confirmed. Its core has rotted away and the trunk stands open at the front. The inventory measured it on 14 September 2007 at 657 centimetres round at 150 centimetres up, 21 metres tall, with a crown 27 metres across. Local history ties it to a beheading recorded in 1609 and to the witch trial of Odilia Sraets and her daughter Lynke in 1614, and old land maps call the spot Het Verbrand. The tree and its setting were protected as a landscape in 1940, it survived two fires set in 1967, and the municipality bought the plot in 1973. In 2000 a millennium wood of 120 young oaks was planted around it, beside two older oaks called its son and grandson.",
+  "faq": [
+    {
+      "q": "Can I visit the Thousand-Year Oak of Lummen?",
+      "a": "Yes. It stands on a small plot owned by the municipality, north of the Dikke Eikstraat in Mellaar. A low chestnut-paling fence keeps a ring around the tree, and a short boardwalk runs to its foot."
+    },
+    {
+      "q": "How old is the Thousand-Year Oak of Lummen?",
+      "a": "Nobody knows. The name says a thousand years and the reader who sent it agrees, but the Flemish heritage inventory says its age is disputed. Its hollow core means the rings that would tell are gone."
+    },
+    {
+      "q": "How big is the Thousand-Year Oak of Lummen?",
+      "a": "The Flemish heritage inventory measured it in 2007 at 657 centimetres round at 150 centimetres up, 21 metres tall, with a crown 27 metres across. A reader measured 671 centimetres in 2026."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lum_001",
+      "name": "The Thousand-Year Oak of Lummen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 1,000 years by a reader's estimate and by its name; the Flemish heritage inventory calls its age disputed",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Dikke Eikstraat, Mellaar, Lummen, Limburg, Belgium",
+        "latitude": 50.9921916666667,
+        "longitude": 5.162325,
+        "neighbourhood": "Mellaar"
+      },
+      "story": "In 1614, at a great oak in the hamlet of Mellaar, Odilia Sraets of Linkhout and her daughter Lynke were tried as witches. That is the story Lummen tells of this pedunculate oak, and a reader who stood beside it this November sent us the photographs.\n\nThe Flemish heritage inventory knows it as the Duizendjarige Eik, the Thousand-Year Oak, a tree said to have served as a court tree since Carolingian times, though it adds that its age is disputed. Local history, gathered on the Dutch Wikipedia page, says a priest of Berbroek declared in 1609 that he had seen someone beheaded at the thick oak, and that old land maps call the spot Het Verbrand, the burnt place. In 1967 a farmer set fire to the tree twice, and twice the fire was put out.\n\nThe core has rotted away. In the reader's photograph the trunk stands split open at the front to grey, weathered wood, yet the crown above it is still copper with leaves. The inventory measured it in 2007 at 657 centimetres round and 21 metres tall; the reader makes it 671 centimetres and gives it about a thousand years.\n\nThe municipality bought the ground in 1973 and in 2000 planted a millennium wood of 120 young oaks around it. Two old oaks nearby are known as its son and its grandson.",
+      "how_to_recognise": "A broad, hollow oak standing alone inside a ring of chestnut paling, its trunk split open at the front to grey weathered wood, with a short wooden boardwalk running to its foot and a small nest box on the trunk.",
+      "verified_sources": [
+        "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/130818 (Flemish heritage inventory: Duizendjarige eik, Quercus robur, Dikke Eikstraat, Lummen; said to have been a court tree since Carolingian times; measured 2007-09-14 at 657 cm girth at 150 cm, 21 m tall, crown 27 m)",
+        "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/130819 (Flemish heritage inventory: the son and grandson of the Duizendjarige eik on the same domain; its age is disputed)",
+        "https://nl.wikipedia.org/wiki/Duizendjarige_Eik (Dutch Wikipedia: Mellaar, Lummen; girth about 6.3 m, core rotted; 1609 beheading, 1614 witch trial, 1940 protection, 1967 fires, 1973 purchase by the municipality, 2000 millennium wood)",
+        "Sent by a reader through the Ancient Trees app, 2026-11-30, with three photographs."
+      ],
+      "official_register": {
+        "name": "Inventaris Onroerend Erfgoed (Flanders), erfgoedobject 130818",
+        "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/130818"
+      },
+      "girth_cm": 657,
+      "height_m": 21,
+      "access": "Free. On a small municipal plot north of the Dikke Eikstraat in Mellaar; a fence of chestnut paling rings the tree and a short boardwalk leads to its foot.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
+        "moved_m": 0,
+        "date": "2026-11-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. Wikidata's point for the Duizendjarige Eik is about 50 m west."
+      },
+      "found_by_reader": {
+        "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
+        "date": "2026-11-30"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lum_001-the-thousand-year-oak-of-lummen.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_15309c1d1aca8e9fc94fc697",
+        "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole hollow oak from its foot, the trunk split open to grey weathered wood, a boardwalk at its base and a chestnut-paling fence around it, copper autumn crown, low daylight, colour; two further frames up the trunk and of the whole tree beyond the fence. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-11-30 reader judge: reader's tree, three photographs viewed (the whole hollow oak from its foot, the trunk split open to grey weathered wood, a boardwalk at its base and a chestnut-paling fence around it, copper autumn crown, low daylight, colour; two further frames up the trunk and of the whole tree beyond the fence.) No sign in the photographs. Matched to the Flemish heritage inventory's Duizendjarige eik (130818): same species, a rotted core as the photograph shows, girth 657 cm (2007) against the reader's 671 cm; the son and grandson (130819) are not hollow by the inventory's text. Wikidata Q2115659 stands 48 m from the reader's fix. The reader's own figures: name 'The Old Summer Oak in Lummen' (zomereik is Dutch for pedunculate oak), age 1000, girth 671 cm; stated as theirs.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lum_001-the-thousand-year-oak-of-lummen-666ad0d1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_15309c1d1aca8e9fc94fc697",
+          "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lum_001-the-thousand-year-oak-of-lummen-666ad0d1-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_15309c1d1aca8e9fc94fc697",
+          "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

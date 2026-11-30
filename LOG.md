@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: the Thousand-Year Oak of Lummen live
+
+- **New on the map:** the Thousand-Year Oak of Lummen (Belgium, Limburg), a reader's hollow pedunculate oak in autumn colour, all three photographs. It is the Flemish heritage inventory's Duizendjarige eik (130818): 657 cm round and 21 m tall in 2007 (the reader measured 671 cm), an old court tree tied to the 1614 witch trial of Odilia Sraets. The story draws on the inventory and the Dutch Wikipedia page. The pin is the photograph's own GPS fix. Lummen is a new one-tree place, so it has no place page yet.
+- Nothing else waited: no reports, no note checks, no reader edits. The other 33 open sighting leads are Hidde's own test photographs (`mine`), which never go live automatically.
+
 ## 2026-11-30 session: Find people moves off My trees
 
 - **Product:** the Find people disc is gone from My trees on iPhone and Android (it stood under the gear once the sheet was up). Your own Followers and Following lists now carry the "Search people" field on top, searching everybody, the AllTrails way; the list comes back when the field is emptied. Website: same field on both lists; its Find people button stays, since the web has no Feed. CONVENTIONS.md has the lookup (AllTrails, Strava, Instagram, Polarsteps).
