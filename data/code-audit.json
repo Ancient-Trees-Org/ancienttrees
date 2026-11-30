@@ -1441,6 +1441,18 @@
    "found_by": "review",
    "no_test_reason": "walked in the simulator: the first tap after launch and a tap within 2 s of a pan hold still; the timing needs a live MapLibre view, which unit tests do not have",
    "fixed_in": "698afe2df"
+  },
+  {
+   "id": "ESC-2026-11-30-reader-judge-intake-read-only-the-first-",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/sightings_inbox.py",
+   "summary": "Reader judge intake read only the first 1,000 shared sightings (Supabase's silent row cap); every share after 2026-11-29 evening went unjudged",
+   "first_seen": "2026-11-30",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_read_all.py",
+   "fixed_in": "dae7cc657"
   }
  ]
 }
