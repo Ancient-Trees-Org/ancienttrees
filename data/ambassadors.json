@@ -3409,6 +3409,30 @@
       "place_name": "Girona",
       "date": "2026-11-28",
       "note": "catch-up 2026-11-22: badge given without the mail"
+    },
+    {
+      "row": null,
+      "user_id": "p_40111ad6d5fbfa454cb92a3a",
+      "place_slug": "lake-waikaremoana",
+      "place_name": "Lake Waikaremoana",
+      "date": "2026-11-28",
+      "note": "welcomed in a personal reply (drafts/reply-simon-waikaremoana-2026-11-28.md, sent 2026-11-28); the standard mail would repeat it (Hidde 2026-11-30, no double mails)"
+    },
+    {
+      "row": null,
+      "user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+      "place_slug": "katikati",
+      "place_name": "Katikati",
+      "date": "2026-11-28",
+      "note": "welcomed in a personal reply (drafts/reply-philip-katikati-2026-11-28.md, sent 2026-11-28); the standard mail would repeat it (Hidde 2026-11-30, no double mails)"
+    },
+    {
+      "row": null,
+      "user_id": "p_ba6a3a3f5026fe44e85bb4d5",
+      "place_slug": "warlingham",
+      "place_name": "Warlingham",
+      "date": "2026-11-30",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
