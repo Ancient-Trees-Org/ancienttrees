@@ -85,6 +85,17 @@ A reader can change a tree they added after it went live (Hidde, 2026-11-30, "Ja
 
 Then `python3 scripts/reader_edits.py --done <sighting id>`, which clears their Pending once the deploy is out. An edit not taken in after 24 hours is late in reader_backlog.py. No mail: the page changing is the answer.
 
+## Suggested edits on our trees
+
+A report with reason **suggested edit** comes from Suggest an edit on one of our trees (Hidde, 2026-11-30, "Oké, bouw dit"; drafts/design-2026-11-30-edit-tree/SPEC.md). Its `detail` is one line per field the reader changed, old and new (`name: A -> B`, `age:`, `girth_cm:`, `species:`, `pin:`), written by the app, not their own words, so it is not general feedback and needs no draft for Hidde. Their app shows "Your suggestion is pending" until you close it, so handle it the same run:
+
+- **age, girth**: a reader's measurement or age goes on the page as theirs ("by a reader's estimate"), beside any sourced one, never replacing it (CLAUDE.md "Verify").
+- **species**: check it against the photographs; plainly right, fix the name in every language (hard rule 9); unsure, keep ours and say "Oak (Quercus sp.)" if ours was a guess.
+- **name**: a name the place or a sign uses goes in; a name the reader made up for one of our trees does not.
+- **pin**: as a wrong-location report (the coordinate is in `lat`/`lng`).
+
+Close with `python3 scripts/tree_reports.py --close <id> changed` when something went on the page, else `holds`. No reply mail: the page changing, and the card going, is the answer.
+
 ## Tips without a photograph
 
 `python3 scripts/judgement.py --scan` also stubs every tree or place a reader sent as words alone (`tip:<submission id>`, kind "a tip without a photograph"); `--unjudged` lists every stub still without a verdict. Read the tip in full (`python3 scripts/inbox.py` or the submissions row), then: a tree we already map gets `publish` with the tree named (nothing to add, or their words as a note); a tree a source confirms (two sources, or one register plus a life check, per CLAUDE.md "Verify") and that can be placed honestly ships as a reader-found tree (`found_by_reader.tip`, their words quoted, no photograph needed, a recognition line instead); otherwise it is recorded as a lead in data/leads/<place>.json with what is missing, verdict `lead`, and, when one fact would settle it (where exactly, is it public), a reply asking for it (`tree_reports.py`-style reply_text on the submission, or a draft when their own words call for one). Write every verdict with `python3 scripts/judgement.py --verdict tip:<id> publish|lead|hold "why"`.

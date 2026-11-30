@@ -35,7 +35,7 @@ SELECT = ("id,user_id,tree_id,tree,reason,detail,detail_at,lat,lng,location_hint
           "created_at,outcome,reply_text,replied_at,thanked_at,submission_id,detail_submission_id")
 
 # Reasons that are not an answer to "Something's wrong" (WorthIt.swift notAChip).
-NOT_A_CHIP = ("pin moved", "collected far", "merged", "correction")
+NOT_A_CHIP = ("pin moved", "collected far", "merged", "correction", "suggested edit")
 
 
 def is_report(row):

@@ -70,6 +70,40 @@ They show on the tree's page once approved.
 
 No `seen` for this tree (not yet live, or feed older than the change): no card.
 
+## Somebody else's tree: Suggest an edit
+
+Approved 2026-11-30 ("Oké, bouw dit"): on any tree of ours, the report menu (the
+speech-bubble icon) gets **Suggest an edit** as its first line, the Google Maps,
+komoot and AllTrails word. It opens the same screen, titled "Suggest an edit", with
+the button **Send** instead of Save, and only these sections: Where it stands (map,
+Move the pin) and About the tree (Name, Species, Age, roughly, Girth at chest height),
+filled with what the tree has now. No photos, no text (a note or Add a photo does
+that), no Remove. Signed out, the line asks to sign in first (`signed_out_controls_ask()`).
+
+Send inserts one row into `tree_reports` with the reader's own token (RLS allows it):
+`reason` "suggested edit", `tree_id`, `tree` "<id> (<name>)", `city`, `page`, `lat`/`lng`
+only when the pin moved, and `detail` one line per changed field, old and new:
+
+```
+name: The oak -> The Tortworth Chestnut
+age: (none) -> about 600
+pin: 51.63850,-2.45210 -> 51.63912,-2.45188
+```
+
+Nothing changed: Send does nothing and the screen closes. After Send the screen closes
+with the snackbar "Thanks, we will take a look."
+
+**Pending on somebody else's tree**: the app reads the reader's own `tree_reports`
+rows (it already does, WorthIt.standingReports); an open row (`outcome` null) with
+reason "suggested edit" on this tree shows the same yellow card on the tree page:
+
+```
+Your suggestion is pending
+It shows on the tree's page once approved.
+```
+
+The reader judge closes it (`tree_reports.py --close`), and the card goes.
+
 ## The server side
 
 `scripts/reader_edits.py`:
