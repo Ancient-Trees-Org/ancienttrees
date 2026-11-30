@@ -172,7 +172,9 @@ fun MapSheet(
         fun stop(s: SheetHeight): Float = when (s) {
             // The grip and the count: BottomSheet's own sum, 44 + the header + 6.
             SheetHeight.BAR -> with(density) {
-                if (headerHeight > 0) 44.dp.toPx() + headerHeight + 6.dp.toPx() + homeLift else SheetStops.BAR.toPx() + homeLift
+                // Airbnb's lip (BottomSheet.swift; Hidde, 2026-11-30): on a results
+                // sheet the grip row is 24 at the bar and the count sits right under it.
+                if (headerHeight > 0) (if (results) 24.dp.toPx() + headerHeight + 2.dp.toPx() else 44.dp.toPx() + headerHeight + 6.dp.toPx()) + homeLift else SheetStops.BAR.toPx() + homeLift
             }
             SheetHeight.PEEK -> with(density) { SheetStops.PEEK.toPx() } + homeLift
             // The fitted card counts from the floating bar's depth, which is measured
@@ -351,7 +353,7 @@ fun MapSheet(
             Box(
                 Modifier
                     .fillMaxWidth()
-                    .height(44.dp * (1f - fold))
+                    .height((if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp) * (1f - fold))
                     .graphicsLayer { alpha = 1f - fold; clip = true }
                     .dragHandle({ dragNow(it) }, { settleNow(it) }),
                 contentAlignment = Alignment.TopCenter,
@@ -386,7 +388,7 @@ fun MapSheet(
                     .fillMaxWidth()
                     .dragHandle({ dragNow(it) }, { settleNow(it) })
                     .onSizeChanged {
-                        headerBottom = with(density) { 44.dp.toPx() } + it.height
+                        headerBottom = with(density) { (if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp).toPx() } + it.height
                         // Only while it is whole: the count folds away towards full.
                         if (fold == 0f && it.height > 0) headerHeight = it.height.toFloat()
                     },

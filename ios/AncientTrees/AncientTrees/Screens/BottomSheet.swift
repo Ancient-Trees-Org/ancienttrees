@@ -487,7 +487,11 @@ struct BottomSheet<Header: View, Content: View>: View {
                 // From the header's own SIZE, never its position: a frame
                 // this short can push the header up, and a position read
                 // back from it shrank the bar further each pass (the SE).
-                if s == .bar, headerHeight > 0 { return 44 + headerHeight + 6 }
+                // At the bar the grip row is 24, not 44, so the lip is Airbnb's:
+                // the handle, the count right under it, the map everywhere else
+                // (Hidde, 2026-11-30: "dan moet ook juist die 6 trees kleiner en
+                // verder weg toch? we maakte hier airbnb na"). Was 44 + header + 6.
+                if s == .bar, headerHeight > 0 { return (results ? 24 : 44) + headerHeight + (results ? 2 : 6) }
                 if s == .card, cardFits, contentHeight > 0 {
                     return min(fitted, SheetHeight.half.points(in: visible))
                 }
@@ -510,6 +514,9 @@ struct BottomSheet<Header: View, Content: View>: View {
             // which is what the grip was kept for (his 2026-10-10 and 10-13
             // rulings, reversed by this one).
             let fold = results ? pageProgress : 0
+            // The grip row: 44 to hold, 24 at a results sheet's bar, where the
+            // count sits right under the handle (the bar stop above).
+            let gripRow: CGFloat = results && height == .bar ? 24 : 44
             // What sits above the grip as the sheet becomes the page: the
             // status bar, or on a results sheet everything down to the foot of
             // the field floating over it, so the list starts right under it.
@@ -568,9 +575,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                     }
                 }
                 .frame(maxWidth: .infinity)
-                .frame(height: 44)
+                .frame(height: gripRow, alignment: .top)
                 // Folded on a results sheet at full height (see `fold`).
-                .frame(height: 44 * (1 - fold), alignment: .top)
+                .frame(height: gripRow * (1 - fold), alignment: .top)
                 .opacity(1 - fold)
                 .clipped()
                 .contentShape(.rect)
