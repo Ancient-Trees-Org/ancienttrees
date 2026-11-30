@@ -757,7 +757,7 @@
   "own-tree": {
     "status": "parity",
     "differences": [
-      "Merge with another tree is not in its menu yet (MergeChooser.kt sits in the draft's menu; own-tree still needs the server fold, Sightings.fold: tree_id and name on the sighting). Move the pin is in it since 2026-11-29 and, unlike the iPhone, moves your own tree at once on the account instead of sending us a correction (ESC-2026-11-28; the iPhone owes the same, data/code-audit.json).",
+      "Since 2026-11-30 the ⋯ menu is the iPhone's Edit tree (EditTree.kt, one screen for photos, pin, name, species, age, girth, text and Remove), with the iPhone's Cancel/Save bar in Android's full-screen dialog form (SheetNavBar) and Material's outlined fields (FormField). Merge with another tree, the iPhone's second line, is not in it yet (own-tree still needs the server fold, Sightings.fold: tree_id and name on the sighting).",
       "Naming the species uses the map's species picker, not SpeciesChooser (species-pick, not ported).",
       "The hero keeps a 3:4 portrait shape for every photograph; the iPhone takes the photograph's own shape."
     ],

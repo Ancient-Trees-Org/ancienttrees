@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">Boom bewerken</string>
+    <string name="et_title">Boom bewerken</string>
+    <string name="et_photos">Foto\'s</string>
+    <string name="et_add">Toevoegen</string>
+    <string name="et_where">Waar hij staat</string>
+    <string name="et_your_pin">Jouw speld</string>
+    <string name="et_about">Over de boom</string>
+    <string name="et_name">Naam</string>
+    <string name="et_name_prompt">Hoe noem je hem?</string>
+    <string name="et_species">Soort</string>
+    <string name="et_not_sure">Nog niet zeker</string>
+    <string name="et_age">Leeftijd, ongeveer</string>
+    <string name="et_age_prompt">Hoe oud is hij?</string>
+    <string name="et_girth">Omtrek op borsthoogte</string>
+    <string name="et_girth_prompt">In meters. Eén keer omarmen is ongeveer 1,5 m.</string>
+    <string name="et_special">Wat hem bijzonder maakt</string>
+    <string name="et_special_prompt">Een verhaal, wat je zag, waarom hij de wandeling waard is</string>
+    <string name="et_hint">Je woorden staan op de pagina van de boom, met je profielnaam.</string>
+    <string name="et_remove">Deze boom verwijderen</string>
+    <string name="et_discard_title">Wijzigingen weggooien?</string>
+    <string name="et_discard">Weggooien</string>
+    <string name="et_keep_editing">Verder bewerken</string>
+    <string name="et_taken_in">Genomen in</string>
+    <string name="et_delete_photo">Foto verwijderen</string>
+    <string name="et_pending">Je wijzigingen worden bekeken</string>
+    <string name="et_pending_body">Ze staan op de pagina van de boom zodra ze zijn goedgekeurd.</string>
+</resources>

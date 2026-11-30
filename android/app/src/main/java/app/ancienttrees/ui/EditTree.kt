@@ -1,0 +1,397 @@
+// EDIT TREE: everything about a tree you added, on one screen. The iPhone's
+// Screens/EditTree.swift (Hidde, 2026-11-30, "Ja, bouw het"; contract in
+// drafts/design-2026-11-30-edit-tree/SPEC.md), in Android's form where the system
+// has one: Material's full-screen dialog bar (SheetNavBar: the X, the title, Save)
+// and its outlined fields (FormField). The rest is the iPhone's: the sections, their
+// order, the words, the photo sheet and the confirmations.
+//
+// The text fields and the pin are kept here until Save and written in one
+// MyTrees.update; a photograph added, deleted or given another month is written at
+// once, as Polarsteps does with photos. Nothing is kept on the phone (hard rule 11).
+
+package app.ancienttrees.ui
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.core.content.FileProvider
+import app.ancienttrees.R
+import app.ancienttrees.account.Collector
+import app.ancienttrees.account.MyTrees
+import app.ancienttrees.account.OwnSighting
+import app.ancienttrees.feed.Catalogue
+import app.ancienttrees.feed.Geo
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import java.util.Calendar
+import java.util.Locale
+
+/** The month of a photograph, short ("Oct"), in English as the iPhone's EditTree.monthName. */
+fun monthShort(m: Int): String =
+    if (m in 1..12) java.text.DateFormatSymbols(Locale.UK).shortMonths[m - 1] else ""
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+fun EditTree(
+    sighting: OwnSighting,
+    mine: MyTrees,
+    catalogue: Catalogue,
+    onClose: () -> Unit,
+    /** Remove this tree, confirmed here; the page removes it and leaves. */
+    onRemove: () -> Unit,
+) {
+    val brand = Brand.colors
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val live = mine.byId(sighting.id) ?: sighting
+    val girthText = sighting.girthCm?.let { metres(it) }.orEmpty()
+
+    var name by remember { mutableStateOf(sighting.name) }
+    var species by remember { mutableStateOf(sighting.species.orEmpty()) }
+    var age by remember { mutableStateOf(sighting.age.orEmpty()) }
+    var girth by remember { mutableStateOf(girthText) }
+    var note by remember { mutableStateOf(sighting.note) }
+    var lat by remember { mutableStateOf(sighting.lat) }
+    var lng by remember { mutableStateOf(sighting.lng) }
+
+    var choosingSpecies by remember { mutableStateOf(false) }
+    var placing by remember { mutableStateOf(false) }
+    var viewing by remember { mutableStateOf<Int?>(null) } // -1 the lead, n a further one
+    var discarding by remember { mutableStateOf(false) }
+    var removing by remember { mutableStateOf(false) }
+    var addMenu by remember { mutableStateOf(false) }
+
+    val dirty = name != sighting.name || species != sighting.species.orEmpty() || age != sighting.age.orEmpty() ||
+        girth != girthText || note != sighting.note ||
+        kotlin.math.abs(lat - sighting.lat) > 0.000001 || kotlin.math.abs(lng - sighting.lng) > 0.000001
+
+    fun cancel() { if (dirty) discarding = true else onClose() }
+
+    fun save() {
+        val g: Int? = when {
+            girth == girthText -> null
+            girth.isBlank() -> 0
+            // Something unreadable keeps what was there (the field editor's rule).
+            else -> girthCm(girth)
+        }
+        val moved = kotlin.math.abs(lat - sighting.lat) > 0.000001 || kotlin.math.abs(lng - sighting.lng) > 0.000001
+        // Not the sheet's scope: closing it must not cancel the write.
+        CoroutineScope(Dispatchers.Main).launch {
+            mine.update(
+                sighting.id,
+                name = if (name != sighting.name) OwnSighting.oneLine(name) else null,
+                species = if (species != sighting.species.orEmpty()) species else null,
+                age = if (age != sighting.age.orEmpty()) age else null,
+                girthCm = g,
+                note = if (note != sighting.note) note else null,
+                at = if (moved) lat to lng else null,
+            )
+        }
+        onClose()
+    }
+
+    // The add-a-photo flow of MorePhotos: camera or library, each with its month.
+    val shot = remember { java.io.File(context.cacheDir, "photos").apply { mkdirs() }.let { java.io.File(it, "edit-extra.jpg") } }
+    val shotUri = remember { FileProvider.getUriForFile(context, context.packageName + ".photos", shot) }
+    fun add(bytes: ByteArray?, fromCamera: Boolean = false) {
+        scope.launch {
+            val jpeg = bytes?.let { Collector.downsized(it) } ?: return@launch
+            val month = Collector.month(Collector.takenIn(bytes) ?: if (fromCamera) java.util.Date() else null)
+            mine.addExtra(sighting.id, jpeg, month)
+        }
+    }
+    val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
+        if (!ok) return@rememberLauncherForActivityResult
+        val raw = runCatching { shot.readBytes() }.getOrNull()
+        shot.delete()
+        raw?.let { r -> CoroutineScope(Dispatchers.IO).launch { app.ancienttrees.account.CameraRoll.keep(context, r) } }
+        add(raw, fromCamera = true)
+    }
+    val room = (MyTrees.MAX_EXTRAS - live.extras.size).coerceAtLeast(1)
+    val library = rememberGalleryPick(maxOf(2, room)) { uris ->
+        for (u in uris.take(room)) add(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
+    }
+
+    AppSheet(
+        onDismissRequest = { cancel() },
+        containerColor = brand.ground,
+        dragHandle = null,
+        floating = false,
+        modifier = Modifier.statusBarsPadding(),
+    ) {
+        Column(Modifier.fillMaxWidth().fillMaxHeight().imePadding().testTag("edit-tree")) {
+            SheetNavBar(
+                full = true,
+                leading = stringResource(R.string.cancel) to { cancel() },
+                title = stringResource(R.string.et_title),
+                trailing = stringResource(R.string.ot_save) to { save() },
+                leadingTag = "edit-tree-cancel",
+                trailingTag = "edit-tree-save",
+            )
+            Column(
+                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 40.dp).navigationBarsPadding(),
+                verticalArrangement = Arrangement.spacedBy(26.dp),
+            ) {
+                // PHOTOS
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Heading(stringResource(R.string.et_photos))
+                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        if (live.extras.size < MyTrees.MAX_EXTRAS) {
+                            Box {
+                                Tile(stringResource(R.string.et_add), Modifier.clickable(role = Role.Button) { addMenu = true }.testTag("edit-tree-add-photo")) {
+                                    Box(
+                                        Modifier.size(92.dp).border(1.5.dp, brand.hairline, RoundedCornerShape(14.dp)),
+                                        contentAlignment = Alignment.Center,
+                                    ) { Icon(Sym.Add, null, tint = brand.moss, modifier = Modifier.size(30.dp)) }
+                                }
+                                DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }, containerColor = brand.surface) {
+                                    DropdownMenuItem(
+                                        text = { MenuText(stringResource(R.string.collect_camera), brand.ink) },
+                                        leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
+                                        onClick = { addMenu = false; runCatching { camera.launch(shotUri) } },
+                                    )
+                                    DropdownMenuItem(
+                                        text = { MenuText(stringResource(R.string.cf_choose), brand.ink) },
+                                        leadingIcon = { Icon(Sym.PhotoLibrary, null, tint = brand.ink) },
+                                        onClick = { addMenu = false; library() },
+                                    )
+                                }
+                            }
+                        }
+                        if (live.photo != null || live.demo != null) {
+                            val c = Calendar.getInstance().apply { timeInMillis = live.date }
+                            Tile("${monthShort(c.get(Calendar.MONTH) + 1)} ${c.get(Calendar.YEAR)}",
+                                Modifier.clickable(role = Role.Button) { viewing = -1 }.testTag("edit-tree-photo-0")) {
+                                OwnPhoto(live, mine, Modifier.size(92.dp).clip(RoundedCornerShape(14.dp)), maxSide = 300) {}
+                            }
+                        }
+                        live.extras.forEachIndexed { n, path ->
+                            Tile(live.extraMonths.getOrNull(n)?.let { monthShort(it) } ?: " ",
+                                Modifier.clickable(role = Role.Button) { viewing = n }.testTag("edit-tree-photo-${n + 1}")) {
+                                OwnPhoto(live.copy(photo = path, demo = null), mine, Modifier.size(92.dp).clip(RoundedCornerShape(14.dp)), maxSide = 300) {}
+                            }
+                        }
+                    }
+                }
+                // WHERE IT STANDS
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Heading(stringResource(R.string.et_where))
+                    MapInset(lat, lng, side = null, height = 150.dp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        val place = remember(lat, lng, catalogue) { minePlace(catalogue, lat, lng)?.first }
+                        Text(place ?: stringResource(R.string.et_your_pin), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                        Row(
+                            Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { placing = true }.testTag("edit-tree-move-pin"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Icon(Sym.PinDrop, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+                            Text(stringResource(R.string.ot_move_pin), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+                        }
+                    }
+                }
+                // ABOUT THE TREE
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                    Heading(stringResource(R.string.et_about))
+                    FormField(name, { name = it }, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("edit-tree-name"),
+                        placeholder = stringResource(R.string.et_name_prompt))
+                    FormField(
+                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else species.substringBefore("(").trim(),
+                        {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("edit-tree-species"),
+                        trailingIcon = Sym.ChevronRight, onClick = { choosingSpecies = true },
+                    )
+                    FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().testTag("edit-tree-age"),
+                        placeholder = stringResource(R.string.et_age_prompt))
+                    FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("edit-tree-girth"),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        placeholder = stringResource(R.string.et_girth_prompt))
+                    FormField(note, { note = it }, stringResource(R.string.et_special), Modifier.fillMaxWidth().testTag("edit-tree-note"),
+                        singleLine = false, minLines = 4, placeholder = stringResource(R.string.et_special_prompt))
+                    Text(stringResource(R.string.et_hint), fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.padding(horizontal = 2.dp))
+                }
+                // REMOVE, last and marked (Polarsteps' Delete step, iNaturalist's Delete).
+                Box(
+                    Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button) { removing = true }.testTag("edit-tree-remove"),
+                    contentAlignment = Alignment.Center,
+                ) { Text(stringResource(R.string.et_remove), fontSize = 17.sp, color = brand.dangerText) }
+            }
+        }
+    }
+
+    if (choosingSpecies) {
+        SpeciesChooser(
+            catalogue = catalogue,
+            nearby = remember(lat, lng) {
+                catalogue.trees.filter { Geo.km(lat, lng, it.lat, it.lng) < 3 && it.commonName.isNotEmpty() }.map { it.commonName }.distinct()
+            },
+            current = species.substringBefore("(").trim(),
+            onPick = { picked ->
+                val latin = if ('(' in picked) null else catalogue.scientificName(picked)
+                species = if (latin != null) "$picked ($latin)" else picked
+            },
+            onClose = { choosingSpecies = false },
+        )
+    }
+    if (placing) {
+        val start = PinStart.opening(lat, lng, false, PinStart.codes(), catalogue)
+        val pinTree = remember(lat, lng) { live.copy(lat = lat, lng = lng).asTree() }
+        PlacePin(
+            tree = pinTree,
+            account = null,
+            signedIn = true,
+            onNeedsSignIn = { },
+            onDismiss = { placing = false },
+            spanMetres = if (start.metres == PinStart.STREET_METRES) 300.0 else start.metres,
+            startAt = app.ancienttrees.feed.Here(start.lat, start.lng),
+            onPlaced = { la, ln ->
+                placing = false
+                lat = la
+                lng = ln
+            },
+        )
+    }
+    viewing?.let { which ->
+        EditPhotoSheet(live, mine, extra = which.takeIf { it >= 0 }, onClose = { viewing = null })
+    }
+    if (discarding) {
+        BrandSheet(
+            title = stringResource(R.string.et_discard_title),
+            onDismiss = { discarding = false },
+            buttons = listOf(
+                SheetButton(stringResource(R.string.et_discard), SheetKind.DESTRUCTIVE) { discarding = false; onClose() },
+                SheetButton(stringResource(R.string.et_keep_editing), SheetKind.SECONDARY) { discarding = false },
+            ),
+        )
+    }
+    if (removing) {
+        BrandSheet(
+            title = stringResource(R.string.ot_remove_title, OwnSighting.oneLine(sighting.name)),
+            message = stringResource(R.string.ot_remove_body),
+            onDismiss = { removing = false },
+            buttons = listOf(
+                SheetButton(stringResource(R.string.ot_remove), SheetKind.DESTRUCTIVE) {
+                    removing = false
+                    onClose()
+                    onRemove()
+                },
+                SheetButton(stringResource(R.string.ot_keep), SheetKind.SECONDARY) { removing = false },
+            ),
+        )
+    }
+}
+
+@Composable
+private fun Heading(text: String) {
+    Text(text, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Brand.colors.ink)
+}
+
+@Composable
+private fun Tile(caption: String, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        content()
+        Text(caption, fontSize = 12.sp, color = Brand.colors.inkSoft)
+    }
+}
+
+/**
+ * EditPhotoSheet (EditTree.swift): one photograph large, the month it was taken (its
+ * season on the tree's page), and Delete for a further photograph; the lead photograph
+ * is the tree, so it has no Delete.
+ */
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+private fun EditPhotoSheet(s: OwnSighting, mine: MyTrees, extra: Int?, onClose: () -> Unit) {
+    val brand = Brand.colors
+    val scope = rememberCoroutineScope()
+    val current = if (extra == null) Calendar.getInstance().apply { timeInMillis = s.date }.get(Calendar.MONTH) + 1
+        else s.extraMonths.getOrNull(extra)
+    var menu by remember { mutableStateOf(false) }
+    var deleting by remember { mutableStateOf(false) }
+    AppSheet(onDismissRequest = onClose, containerColor = brand.ground) {
+        Column(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 24.dp).navigationBarsPadding(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            val shown = if (extra == null) s else s.copy(photo = s.extras.getOrNull(extra), demo = null)
+            OwnPhoto(shown, mine, Modifier.fillMaxWidth().height(300.dp).clip(RoundedCornerShape(16.dp)), maxSide = 1200) {}
+            Box {
+                FormField(
+                    current?.let { java.text.DateFormatSymbols(Locale.UK).months[it - 1] }.orEmpty(),
+                    {}, stringResource(R.string.et_taken_in), Modifier.fillMaxWidth().testTag("edit-photo-month"),
+                    trailingIcon = Sym.KeyboardArrowDown, onClick = { menu = true },
+                )
+                DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
+                    for (m in 1..12) DropdownMenuItem(
+                        text = { MenuText(java.text.DateFormatSymbols(Locale.UK).months[m - 1], brand.ink) },
+                        onClick = {
+                            menu = false
+                            if (m != current) scope.launch { mine.setMonth(s.id, extra, m) }
+                        },
+                    )
+                }
+            }
+            if (extra != null) {
+                Box(
+                    Modifier.fillMaxWidth().heightIn(min = 44.dp).clickable(role = Role.Button) { deleting = true }.testTag("edit-photo-delete"),
+                    contentAlignment = Alignment.CenterStart,
+                ) { Text(stringResource(R.string.et_delete_photo), fontSize = 17.sp, color = brand.dangerText) }
+            }
+            Spacer(Modifier.height(4.dp))
+        }
+    }
+    if (deleting && extra != null) {
+        BrandSheet(
+            title = stringResource(R.string.photo_delete_title),
+            message = stringResource(R.string.photo_delete_message),
+            onDismiss = { deleting = false },
+            buttons = listOf(
+                SheetButton(stringResource(R.string.et_delete_photo), SheetKind.DESTRUCTIVE) {
+                    deleting = false
+                    CoroutineScope(Dispatchers.Main).launch { mine.removeExtra(s.id, extra) }
+                    onClose()
+                },
+                SheetButton(stringResource(R.string.cancel), SheetKind.SECONDARY) { deleting = false },
+            ),
+        )
+    }
+}

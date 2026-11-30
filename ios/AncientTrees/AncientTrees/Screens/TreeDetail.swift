@@ -41,6 +41,8 @@ struct TreeDetail: View {
     /// What the menu item they chose says, seeded into the report.
     @State private var reportOpening: String?
     @State private var placing = false
+    /// Edit tree, the one screen for everything on a tree you added.
+    @State private var editingTree = false
 
     private func stopSharing() {
         guard let m = mine else { return }
@@ -540,21 +542,16 @@ struct TreeDetail: View {
                 // of your own garden is the wrong way round.
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
-                        Button { editing = .name } label: {
-                            Label("Change the name", systemImage: "pencil")
+                        // ONE EDIT TREE (Hidde, 2026-11-30: "edit tree, en dat
+                        // je dan alles kan aanpassen, in plaats van dat je alle
+                        // opties onder die drie puntjes doet"): iNaturalist's
+                        // Edit Observation, Polarsteps' Edit step, AllTrails'
+                        // Edit activity. The five field lines and Remove moved
+                        // into it (Screens/EditTree.swift).
+                        Button { editingTree = true } label: {
+                            Label("Edit tree", systemImage: "pencil")
                         }
-                        Button { choosingSpecies = true } label: {
-                            Label("Change the species", systemImage: "leaf")
-                        }
-                        Button { editing = .age } label: {
-                            Label("Change the age", systemImage: "calendar")
-                        }
-                        Button { editing = .girth } label: {
-                            Label("Change the girth", systemImage: "ruler")
-                        }
-                        Button { placing = true } label: {
-                            Label("Move the pin", systemImage: "mappin.and.ellipse")
-                        }
+                        .accessibilityIdentifier("mine-menu-edit")
                         // "Stop sharing the link" left this menu on 2026-10-30
                         // (Hidde: "Deze functie begrijp ik niet; die zou ik
                         // liever niet hebben"). Removing the tree still takes
@@ -565,10 +562,6 @@ struct TreeDetail: View {
                             Button { merging = true } label: {
                                 Label("Merge with another tree", systemImage: "arrow.triangle.merge")
                             }
-                        }
-                        Divider()
-                        Button(role: .destructive) { removing = true } label: {
-                            Label("Remove this tree", systemImage: "trash")
                         }
                     } label: {
                         Image(systemName: "ellipsis.circle")
@@ -653,7 +646,16 @@ struct TreeDetail: View {
                      onPlaced: live.map { m in { c in sightings.update(m.id, at: (c.latitude, c.longitude)) } })
                 .environment(account)
         }
-        .sheet(item: $editing) { editor($0) }
+        .fullScreenCover(isPresented: $editingTree) {
+            if let m = live {
+                EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies) {
+                    sightings.remove(m.id)
+                    dismiss()
+                }
+                .environment(sightings)
+                .environment(account)
+            }
+        }
         .sheet(isPresented: $merging) {
             if let m = live {
                 MergeChooser(catalogue: catalogue, origin: (m.lat, m.lng)) { t in
@@ -722,6 +724,7 @@ struct TreeDetail: View {
             // commit as the picker.
             if ProcessInfo.processInfo.arguments.contains("-placepin") { placing = true }
             if ProcessInfo.processInfo.arguments.contains("-speciespick") { choosingSpecies = true }
+            if ProcessInfo.processInfo.arguments.contains("-edittree"), mine != nil { editingTree = true }
             // A screen no argument can open is a screen that ships unseen, and
             // the viewer is a screen (appsweep.py says so in its own comment).
             if ProcessInfo.processInfo.arguments.contains("-photo") { showingPhoto = true }
@@ -1485,7 +1488,7 @@ struct TreeDetail: View {
     /// An empty field, offered rather than hidden. The green says it is
     /// yours to fill; a grey dash would read as missing data on our side.
     private func blank(_ label: String, _ field: EditableField) -> some View {
-        Button { editing = field } label: {
+        Button { editingTree = true } label: {
             HStack(spacing: 5) {
                 Image(systemName: "plus.circle")
                 Text(label)
@@ -1578,7 +1581,7 @@ struct TreeDetail: View {
     @ViewBuilder private var ageColumn: some View {
         if mine != nil, tree.age == nil {
             column("Age") {
-                Button { editing = .age } label: { addValue }
+                Button { editingTree = true } label: { addValue }
                     .buttonStyle(.plain)
                     .frame(minHeight: 44, alignment: .topLeading)
                     .contentShape(.rect)
@@ -1618,7 +1621,7 @@ struct TreeDetail: View {
             // to one (Hidde, 2026-08-29): the read-only species page about
             // a species nobody has named yet is a page about nothing.
             if mine != nil {
-                choosingSpecies = true
+                editingTree = true
             } else {
                 navigator.push = .species(tree.commonName)
             }
@@ -1753,7 +1756,7 @@ struct TreeDetail: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
             } else {
-                Button { editing = .girth } label: { addValue }
+                Button { editingTree = true } label: { addValue }
                     .buttonStyle(.plain)
                     .frame(minHeight: 44, alignment: .topLeading)
                     .contentShape(.rect)
@@ -2046,7 +2049,39 @@ struct TreeDetail: View {
             .background(Brand.moss.opacity(0.12), in: .rect(cornerRadius: 10))
             .accessibilityIdentifier("mine-status")
             .accessibilityElement(children: .combine)
+            // PENDING, Google Maps' word for an edit not yet taken in
+            // (CONVENTIONS.md "Editing what you contributed"): you changed a
+            // tree that is already on the map, and the reader judge has not
+            // put it on the tree's page yet (scripts/reader_edits.py).
+            if pendingEdit {
+                HStack(alignment: .top, spacing: 8) {
+                    Image(systemName: "clock").foregroundStyle(Brand.goldInk)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text("Your changes are pending")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(Brand.ink)
+                        Text("They show on the tree's page once approved.")
+                            .font(.footnote).foregroundStyle(Brand.inkSoft)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(12)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Brand.gold.opacity(0.14), in: .rect(cornerRadius: 10))
+                .accessibilityIdentifier("mine-pending")
+                .accessibilityElement(children: .combine)
+            }
         }
+    }
+
+    /// The tree your sighting became, found by the sighting id the feed
+    /// carries, and whether your row differs from what we last took in.
+    private var pendingEdit: Bool {
+        guard let m = live, m.status == .published else { return false }
+        let sid = m.id.uuidString.lowercased()
+        let ours = catalogue.trees.first { $0.sid == sid }
+        return Sightings.pending(m, seen: ours?.seen)
     }
 
     /// MERGING A TREE OF YOURS INTO ONE OF OURS, from the ⋯ menu

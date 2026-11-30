@@ -261,6 +261,14 @@ object FeedParser {
             bestMonths = o.optJSONObject("best_time")?.ints("months").orEmpty(),
             seasonKey = o.text("season_key"),
             girthCm = o.number("girth_cm")?.toInt()?.takeIf { it > 0 },
+            sid = o.text("sid"),
+            seen = o.optJSONObject("seen")?.let { s ->
+                Tree.Seen(
+                    name = s.text("name"), species = s.text("species"), age = s.text("age"),
+                    girthCm = s.number("girth_cm")?.toInt(),
+                    lat = s.number("lat")?.toDouble(), lng = s.number("lng")?.toDouble(),
+                )
+            },
         )
     }
 

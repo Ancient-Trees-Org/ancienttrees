@@ -91,6 +91,18 @@ data class OwnSighting(
     )
 
     companion object {
+        /**
+         * Sightings.pending (Edit tree, 2026-11-30): your row differs from what we last took
+         * in from it (the feed's `seen`), so the page says "Your changes are pending".
+         */
+        fun pending(s: OwnSighting, seen: app.ancienttrees.feed.Tree.Seen?): Boolean {
+            if (seen == null) return false
+            fun same(a: String?, b: String?) = (a ?: "").trim() == (b ?: "").trim()
+            fun near(a: Double, b: Double?) = b == null || kotlin.math.abs(a - b) <= 0.00005
+            return !same(s.name, seen.name) || !same(s.species, seen.species) || !same(s.age, seen.age) ||
+                (s.girthCm ?: 0) != (seen.girthCm ?: 0) || !near(s.lat, seen.lat) || !near(s.lng, seen.lng)
+        }
+
         /** Sightings.oneLine: a name that arrived on two lines reads as one. */
         fun oneLine(raw: String): String =
             raw.split('\n', '\r', '\t').map { it.trim() }.filter { it.isNotEmpty() }.joinToString(" ")
@@ -303,6 +315,64 @@ class MyTrees(private val account: Account) {
         val hasMonth = months.any { it != null }
         val ok = (hasMonth && patch(true)) || patch(false)
         if (ok) replace(was.copy(extras = extras, extraMonths = months))
+        return ok
+    }
+
+    /**
+     * Sightings.setMonth (Edit tree, 2026-11-30): the month a photograph of your own tree
+     * was taken. [extra] null is the lead photograph (its taken_at, the year kept),
+     * otherwise the n-th further one (extra_photo_months).
+     */
+    suspend fun setMonth(id: String, extra: Int?, month: Int): Boolean {
+        val was = byId(id) ?: return false
+        if (month !in 1..12) return false
+        val now = if (extra == null) {
+            val c = java.util.Calendar.getInstance().apply { timeInMillis = was.date }
+            c.set(java.util.Calendar.DAY_OF_MONTH, minOf(c.get(java.util.Calendar.DAY_OF_MONTH), 28))
+            c.set(java.util.Calendar.MONTH, month - 1)
+            was.copy(date = c.timeInMillis)
+        } else {
+            if (extra !in was.extras.indices) return false
+            val months = was.extras.indices.map { was.extraMonths.getOrNull(it) }.toMutableList()
+            months[extra] = month
+            was.copy(extraMonths = months)
+        }
+        replace(now)
+        if (demoSeeded) return true
+        val s = account.fresh() ?: run { replace(was); return false }
+        val body = JSONObject().put("updated_at", Collector.iso())
+        if (extra == null) {
+            val f = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US).apply { timeZone = TimeZone.getTimeZone("UTC") }
+            body.put("taken_at", f.format(java.util.Date(now.date))).put("taken_basis", "photo")
+        } else {
+            body.put("extra_photo_months", JSONArray(now.extraMonths.map { it ?: JSONObject.NULL }))
+        }
+        val ok = Supa.send(
+            "/rest/v1/sightings?user_id=eq.${s.userId}&id=eq.${enc(was.id)}",
+            method = "PATCH", token = s.accessToken, body = body.toString(), prefer = "return=minimal",
+        ).ok
+        if (!ok) replace(was)
+        return ok
+    }
+
+    /** Sightings.removeExtra: a further photograph off your own tree; the lead goes only with the tree. */
+    suspend fun removeExtra(id: String, n: Int): Boolean {
+        val was = byId(id) ?: return false
+        if (n !in was.extras.indices) return false
+        val extras = was.extras.filterIndexed { i, _ -> i != n }
+        val months = was.extras.indices.map { was.extraMonths.getOrNull(it) }.filterIndexed { i, _ -> i != n }
+        replace(was.copy(extras = extras, extraMonths = months))
+        if (demoSeeded) return true
+        val s = account.fresh() ?: run { replace(was); return false }
+        val ok = Supa.send(
+            "/rest/v1/sightings?user_id=eq.${s.userId}&id=eq.${enc(was.id)}",
+            method = "PATCH", token = s.accessToken,
+            body = JSONObject().put("extra_photos", JSONArray(extras))
+                .put("extra_photo_months", JSONArray(months.map { it ?: JSONObject.NULL }))
+                .put("updated_at", Collector.iso()).toString(),
+            prefer = "return=minimal",
+        ).ok
+        if (ok) deleteObject("sightings", was.extras[n], s.accessToken) else replace(was)
         return ok
     }
 

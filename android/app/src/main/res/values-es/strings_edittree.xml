@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">Editar árbol</string>
+    <string name="et_title">Editar árbol</string>
+    <string name="et_photos">Fotos</string>
+    <string name="et_add">Añadir</string>
+    <string name="et_where">Dónde está</string>
+    <string name="et_your_pin">Tu pin</string>
+    <string name="et_about">Sobre el árbol</string>
+    <string name="et_name">Nombre</string>
+    <string name="et_name_prompt">¿Cómo lo llamas?</string>
+    <string name="et_species">Especie</string>
+    <string name="et_not_sure">Aún no lo sé</string>
+    <string name="et_age">Edad, aproximada</string>
+    <string name="et_age_prompt">¿Qué edad tiene?</string>
+    <string name="et_girth">Perímetro a la altura del pecho</string>
+    <string name="et_girth_prompt">En metros. Un abrazo son unos 1,5 m.</string>
+    <string name="et_special">Qué lo hace especial</string>
+    <string name="et_special_prompt">Una historia, lo que viste, por qué merece el paseo</string>
+    <string name="et_hint">Tus palabras aparecen en la página del árbol con tu nombre de perfil.</string>
+    <string name="et_remove">Quitar este árbol</string>
+    <string name="et_discard_title">¿Descartar los cambios?</string>
+    <string name="et_discard">Descartar</string>
+    <string name="et_keep_editing">Seguir editando</string>
+    <string name="et_taken_in">Tomada en</string>
+    <string name="et_delete_photo">Eliminar foto</string>
+    <string name="et_pending">Tus cambios están pendientes</string>
+    <string name="et_pending_body">Aparecen en la página del árbol cuando se aprueban.</string>
+</resources>

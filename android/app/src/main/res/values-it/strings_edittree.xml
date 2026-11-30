@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">Modifica albero</string>
+    <string name="et_title">Modifica albero</string>
+    <string name="et_photos">Foto</string>
+    <string name="et_add">Aggiungi</string>
+    <string name="et_where">Dove si trova</string>
+    <string name="et_your_pin">Il tuo segnaposto</string>
+    <string name="et_about">L\'albero</string>
+    <string name="et_name">Nome</string>
+    <string name="et_name_prompt">Come lo chiami?</string>
+    <string name="et_species">Specie</string>
+    <string name="et_not_sure">Non ancora sicuro</string>
+    <string name="et_age">Età, circa</string>
+    <string name="et_age_prompt">Quanti anni ha?</string>
+    <string name="et_girth">Circonferenza all\'altezza del petto</string>
+    <string name="et_girth_prompt">In metri. Un abbraccio è circa 1,5 m.</string>
+    <string name="et_special">Cosa lo rende speciale</string>
+    <string name="et_special_prompt">Una storia, cosa hai visto, perché vale la camminata</string>
+    <string name="et_hint">Le tue parole compaiono sulla pagina dell\'albero con il tuo nome profilo.</string>
+    <string name="et_remove">Rimuovi questo albero</string>
+    <string name="et_discard_title">Scartare le modifiche?</string>
+    <string name="et_discard">Scarta</string>
+    <string name="et_keep_editing">Continua a modificare</string>
+    <string name="et_taken_in">Scattata a</string>
+    <string name="et_delete_photo">Elimina foto</string>
+    <string name="et_pending">Le tue modifiche sono in attesa</string>
+    <string name="et_pending_body">Compaiono sulla pagina dell\'albero una volta approvate.</string>
+</resources>

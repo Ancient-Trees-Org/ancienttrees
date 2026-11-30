@@ -712,6 +712,64 @@ final class Sightings {
         if all[i].draft != true { Self.syncOne?(all[i]) }
     }
 
+    /// The month a photograph of a tree you added was taken, changed in Edit
+    /// tree (Hidde, 2026-11-30; a reader asked where to set a photo's season,
+    /// feedback 1092). `extra` nil is the lead photograph, whose month is its
+    /// date's (the year stays); otherwise the n-th further photograph.
+    func setMonth(_ id: UUID, extra: Int?, month: Int) {
+        guard (1...12).contains(month), let i = all.firstIndex(where: { $0.id == id }) else { return }
+        if let n = extra {
+            let files = all[i].extraPhotos ?? []
+            guard files.indices.contains(n) else { return }
+            var months = all[i].extraMonths ?? []
+            while months.count < files.count { months.append(nil) }
+            months[n] = month
+            all[i].extraMonths = months
+        } else {
+            var parts = Calendar.current.dateComponents([.year, .day, .hour, .minute], from: all[i].date)
+            parts.month = month
+            parts.day = min(parts.day ?? 1, 28)
+            if let d = Calendar.current.date(from: parts) { all[i].date = d }
+            all[i].dateBasis = Self.photoDate
+        }
+        persist()
+        if all[i].draft != true { Self.syncOne?(all[i]) }
+    }
+
+    /// A further photograph taken off a tree you added (Edit tree). The lead
+    /// photograph is the tree, so it goes only with Remove this tree.
+    func removeExtra(_ id: UUID, at n: Int) {
+        guard let i = all.firstIndex(where: { $0.id == id }) else { return }
+        var files = all[i].extraPhotos ?? []
+        guard files.indices.contains(n) else { return }
+        try? FileManager.default.removeItem(at: folder.appendingPathComponent(files[n]))
+        files.remove(at: n)
+        var months = all[i].extraMonths ?? []
+        if months.indices.contains(n) { months.remove(at: n) }
+        all[i].extraPhotos = files.isEmpty ? nil : files
+        all[i].extraMonths = months.contains { $0 != nil } ? months : nil
+        persist()
+        if all[i].draft != true { Self.syncOne?(all[i]) }
+    }
+
+    /// Whether you changed a tree of yours after we took it in: the feed
+    /// carries, on the tree your sighting became, the values we last read
+    /// (`seen`, scripts/reader_edits.py). Any field that differs is an edit
+    /// waiting for the reader judge, so the page says Pending. No `seen`
+    /// (not on the map yet, or an older feed) is never pending.
+    nonisolated static func pending(_ s: Sighting, seen: Tree.Seen?) -> Bool {
+        guard let seen else { return false }
+        func same(_ a: String?, _ b: String?) -> Bool {
+            let x = a?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            let y = b?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            return x == y
+        }
+        func near(_ a: Double, _ b: Double?) -> Bool { b.map { abs(a - $0) <= 0.00005 } ?? true }
+        return !same(s.name, seen.name) || !same(s.species, seen.species) || !same(s.age, seen.age)
+            || (s.girthCm ?? 0) != (seen.girthCm ?? 0)
+            || !near(s.lat, seen.lat) || !near(s.lng, seen.lng)
+    }
+
     /// The file name of a sign photograph, here and in the account's bucket.
     /// One place, because the sync, the removal and the orphan count all have
     /// to agree on it.

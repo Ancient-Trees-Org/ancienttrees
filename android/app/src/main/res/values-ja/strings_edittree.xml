@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">木を編集</string>
+    <string name="et_title">木を編集</string>
+    <string name="et_photos">写真</string>
+    <string name="et_add">追加</string>
+    <string name="et_where">場所</string>
+    <string name="et_your_pin">あなたのピン</string>
+    <string name="et_about">この木について</string>
+    <string name="et_name">名前</string>
+    <string name="et_name_prompt">何と呼びますか?</string>
+    <string name="et_species">種類</string>
+    <string name="et_not_sure">まだわからない</string>
+    <string name="et_age">樹齢(だいたい)</string>
+    <string name="et_age_prompt">何年くらいですか?</string>
+    <string name="et_girth">胸の高さの幹回り</string>
+    <string name="et_girth_prompt">メートルで。ひと抱えは約1.5 mです。</string>
+    <string name="et_special">特別なところ</string>
+    <string name="et_special_prompt">物語、見たもの、歩いていく価値がある理由</string>
+    <string name="et_hint">あなたの言葉はプロフィール名と一緒に木のページに表示されます。</string>
+    <string name="et_remove">この木を削除</string>
+    <string name="et_discard_title">変更を破棄しますか?</string>
+    <string name="et_discard">破棄</string>
+    <string name="et_keep_editing">編集を続ける</string>
+    <string name="et_taken_in">撮影月</string>
+    <string name="et_delete_photo">写真を削除</string>
+    <string name="et_pending">変更は確認待ちです</string>
+    <string name="et_pending_body">承認されると木のページに表示されます。</string>
+</resources>

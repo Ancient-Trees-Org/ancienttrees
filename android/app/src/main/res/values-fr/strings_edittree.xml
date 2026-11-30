@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">Modifier l\'arbre</string>
+    <string name="et_title">Modifier l\'arbre</string>
+    <string name="et_photos">Photos</string>
+    <string name="et_add">Ajouter</string>
+    <string name="et_where">Où il se trouve</string>
+    <string name="et_your_pin">Votre repère</string>
+    <string name="et_about">À propos de l\'arbre</string>
+    <string name="et_name">Nom</string>
+    <string name="et_name_prompt">Comment l\'appelez-vous ?</string>
+    <string name="et_species">Espèce</string>
+    <string name="et_not_sure">Pas encore sûr</string>
+    <string name="et_age">Âge, environ</string>
+    <string name="et_age_prompt">Quel âge a-t-il ?</string>
+    <string name="et_girth">Circonférence à hauteur de poitrine</string>
+    <string name="et_girth_prompt">En mètres. Une étreinte fait environ 1,5 m.</string>
+    <string name="et_special">Ce qui le rend spécial</string>
+    <string name="et_special_prompt">Une histoire, ce que vous avez vu, pourquoi il vaut la marche</string>
+    <string name="et_hint">Vos mots apparaissent sur la page de l\'arbre avec votre nom de profil.</string>
+    <string name="et_remove">Retirer cet arbre</string>
+    <string name="et_discard_title">Abandonner vos modifications ?</string>
+    <string name="et_discard">Abandonner</string>
+    <string name="et_keep_editing">Continuer</string>
+    <string name="et_taken_in">Prise en</string>
+    <string name="et_delete_photo">Supprimer la photo</string>
+    <string name="et_pending">Vos modifications sont en attente</string>
+    <string name="et_pending_body">Elles apparaissent sur la page de l\'arbre une fois approuvées.</string>
+</resources>

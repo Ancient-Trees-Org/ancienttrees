@@ -267,6 +267,25 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
     /// ten). Nil in an older snapshot.
     public var highlightRank: Int? = nil
     public var isHighlight: Bool { highlight ?? (photo != nil) }
+    /// A tree a reader added: the sighting it came from, lowercased (Edit
+    /// tree, 2026-11-30). Nil on every other tree and in an older feed.
+    public var sid: String? = nil
+    /// The reader's own values we last took in from that sighting
+    /// (scripts/reader_edits.py). Their phone compares its row with these to
+    /// say "Your changes are pending" (Sightings.pending).
+    public var seen: Seen? = nil
+    public struct Seen: Codable, Hashable, Sendable {
+        public var name: String?
+        public var species: String?
+        public var age: String?
+        public var girthCm: Int?
+        public var lat: Double?
+        public var lng: Double?
+        enum CodingKeys: String, CodingKey {
+            case name, species, age, lat, lng
+            case girthCm = "girth_cm"
+        }
+    }
     public struct DayTrip: Codable, Hashable, Sendable {
         public let place: String
         public let km: Int
@@ -294,6 +313,7 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
         case bestTime = "best_time"
         case girthCm = "girth_cm"
         case saves
+        case sid, seen
         case dayTrip = "day_trip"
         case storyLatin = "story_latin"
     }

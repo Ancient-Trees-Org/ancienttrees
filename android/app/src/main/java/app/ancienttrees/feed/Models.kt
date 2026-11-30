@@ -96,7 +96,21 @@ data class Tree(
     val seasonKey: String? = null,
     /** Round the trunk at chest height, from a register or a plaque (girth_cm). */
     val girthCm: Int? = null,
+    /** A tree a reader added: the sighting it came from, lowercased (Edit tree, 2026-11-30). */
+    val sid: String? = null,
+    /** The reader's values we last took in (scripts/reader_edits.py); their phone compares (Pending). */
+    val seen: Seen? = null,
 ) {
+    /** Models.swift Tree.Seen. */
+    data class Seen(
+        val name: String?,
+        val species: String?,
+        val age: String?,
+        val girthCm: Int?,
+        val lat: Double?,
+        val lng: Double?,
+    )
+
     /** What to show: the set when the feed sent one, otherwise the lead alone. */
     val shots: List<Photo> get() = photos.ifEmpty { listOfNotNull(photo) }
 

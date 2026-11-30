@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit tree (EditTree.kt, Screens/EditTree.swift), 2026-11-30 -->
+<resources>
+    <string name="et_menu">Baum bearbeiten</string>
+    <string name="et_title">Baum bearbeiten</string>
+    <string name="et_photos">Fotos</string>
+    <string name="et_add">Hinzufügen</string>
+    <string name="et_where">Wo er steht</string>
+    <string name="et_your_pin">Deine Markierung</string>
+    <string name="et_about">Über den Baum</string>
+    <string name="et_name">Name</string>
+    <string name="et_name_prompt">Wie nennst du ihn?</string>
+    <string name="et_species">Art</string>
+    <string name="et_not_sure">Noch nicht sicher</string>
+    <string name="et_age">Alter, ungefähr</string>
+    <string name="et_age_prompt">Wie alt ist er?</string>
+    <string name="et_girth">Umfang auf Brusthöhe</string>
+    <string name="et_girth_prompt">In Metern. Eine Umarmung sind etwa 1,5 m.</string>
+    <string name="et_special">Was ihn besonders macht</string>
+    <string name="et_special_prompt">Eine Geschichte, was du gesehen hast, warum er den Weg wert ist</string>
+    <string name="et_hint">Deine Worte stehen mit deinem Profilnamen auf der Seite des Baums.</string>
+    <string name="et_remove">Diesen Baum entfernen</string>
+    <string name="et_discard_title">Änderungen verwerfen?</string>
+    <string name="et_discard">Verwerfen</string>
+    <string name="et_keep_editing">Weiter bearbeiten</string>
+    <string name="et_taken_in">Aufgenommen im</string>
+    <string name="et_delete_photo">Foto löschen</string>
+    <string name="et_pending">Deine Änderungen werden geprüft</string>
+    <string name="et_pending_body">Sie erscheinen auf der Seite des Baums, sobald sie freigegeben sind.</string>
+</resources>

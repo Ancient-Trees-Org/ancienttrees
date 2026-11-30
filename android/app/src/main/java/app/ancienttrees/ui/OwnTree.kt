@@ -141,6 +141,8 @@ private fun OwnTreeInner(
     var choosingSpecies by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf(false) }
     var placing by remember { mutableStateOf(false) }
+    // Edit tree (EditTree.kt), the one screen for everything on a tree you added.
+    var editingTree by remember { mutableStateOf(false) }
     var preparing by remember { mutableStateOf(false) }
     var shareFailed by remember { mutableStateOf(false) }
     val place = remember(s.lat, s.lng, catalogue) { minePlace(catalogue, s.lat, s.lng) }
@@ -230,11 +232,14 @@ private fun OwnTreeInner(
                         }
                     }
                     if (s.published) MineStatus()
-                    OwnFacts(s, onEdit = { editing = it }, onSpecies = { choosingSpecies = true })
+                    // Pending (TreeDetail.swift's mine-pending): the reader judge has not
+                    // taken your change in yet (scripts/reader_edits.py).
+                    if (s.published && OwnSighting.pending(s, catalogue.trees.firstOrNull { it.sid == s.id.lowercase() }?.seen)) MinePending()
+                    OwnFacts(s, onEdit = { editingTree = true }, onSpecies = { editingTree = true })
                 }
                 // story: the blank to fill, or the words you wrote.
                 if (s.note.isEmpty()) {
-                    Blank(stringResource(R.string.ot_prompt_story)) { editing = EditableField.STORY }
+                    Blank(stringResource(R.string.ot_prompt_story)) { editingTree = true }
                 } else {
                     ExpandableText(
                         androidx.compose.ui.text.AnnotatedString(s.note),
@@ -252,10 +257,7 @@ private fun OwnTreeInner(
         OwnTopButtons(
             glassState = ownGlass,
             onBack = onBack,
-            onEdit = { editing = it },
-            onSpecies = { choosingSpecies = true },
-            onMovePin = { placing = true },
-            onRemove = { removing = true },
+            onEditTree = { editingTree = true },
         )
 
         // ONE ACTION, AND IT IS SHARE (Hidde, 2026-09-01): the unlisted page, made on the tap.
@@ -376,6 +378,19 @@ private fun OwnTreeInner(
             },
         )
     }
+    if (editingTree) {
+        EditTree(
+            sighting = s,
+            mine = mine,
+            catalogue = catalogue,
+            onClose = { editingTree = false },
+            onRemove = {
+                // Not the page's scope (ESC-2026-11-28): leaving must not cancel the removal.
+                kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.remove(s.id) }
+                onBack()
+            },
+        )
+    }
     // NEWS IS THE SNACKBAR: a failed share says so and leaves.
     if (shareFailed) {
         LaunchedEffect(Unit) {
@@ -405,6 +420,22 @@ private fun MineStatus() {
         Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(stringResource(R.string.ot_approved), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
             Text(stringResource(R.string.ot_approved_body), fontSize = 13.sp, color = brand.inkSoft)
+        }
+    }
+}
+
+/** mine-pending: you changed a tree on the map and the reader judge has not taken it in yet. */
+@Composable
+private fun MinePending() {
+    val brand = Brand.colors
+    Row(
+        Modifier.fillMaxWidth().background(brand.gold.copy(alpha = 0.14f), RoundedCornerShape(10.dp)).padding(12.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(Sym.History, null, tint = brand.goldInk, modifier = Modifier.size(20.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(stringResource(R.string.et_pending), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.et_pending_body), fontSize = 13.sp, color = brand.inkSoft)
         }
     }
 }
@@ -582,7 +613,7 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
 /** Back, and the ellipsis menu: the fields you can fill, then Remove, last and marked. */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEdit: (EditableField) -> Unit, onSpecies: () -> Unit, onMovePin: () -> Unit, onRemove: () -> Unit) {
+private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEditTree: () -> Unit) {
     val brand = Brand.colors
     var menu by remember { mutableStateOf(false) }
     Row(
@@ -620,13 +651,10 @@ private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: ()
                             go()
                         },
                     )
-                item(R.string.ot_change_name, Sym.Edit) { onEdit(EditableField.NAME) }
-                item(R.string.ot_change_species, Sym.Leaf) { onSpecies() }
-                item(R.string.ot_change_age, Sym.CalendarMonth) { onEdit(EditableField.AGE) }
-                item(R.string.ot_change_girth, Sym.Straighten) { onEdit(EditableField.GIRTH) }
-                item(R.string.ot_move_pin, Sym.PinDrop) { onMovePin() }
-                HorizontalDivider(color = brand.hairline)
-                item(R.string.ot_remove_tree, Sym.Delete, danger = true) { onRemove() }
+                // ONE EDIT TREE (Hidde, 2026-11-30), as the iPhone's menu: the field lines
+                // and Remove moved into EditTree.kt. Merge is the iPhone's second line and
+                // is not on Android yet (data/android-parity.json).
+                item(R.string.et_menu, Sym.Edit) { onEditTree() }
             }
         }
     }

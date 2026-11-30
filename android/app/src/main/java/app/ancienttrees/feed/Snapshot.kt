@@ -21,7 +21,8 @@ object Snapshot {
     // server's name for it, which ATS4 dropped, so after a restart a tree page could
     // not ask whose a visitor's photograph was (the round trip test had been red
     // since 11-25).
-    private const val MAGIC = 0x41545335
+    // ATS6 (2026-11-30): sid and seen on a tree a reader added (Edit tree's Pending).
+    private const val MAGIC = 0x41545336
 
     fun write(file: File, key: String, version: String, trees: List<Tree>) {
         val tmp = File(file.path + ".tmp")
@@ -135,6 +136,13 @@ object Snapshot {
         for (m in t.bestMonths) writeInt(m)
         opt(t.seasonKey)
         optInt(t.girthCm)
+        opt(t.sid)
+        writeBoolean(t.seen != null)
+        t.seen?.let { s ->
+            opt(s.name); opt(s.species); opt(s.age); optInt(s.girthCm)
+            writeBoolean(s.lat != null); writeDouble(s.lat ?: 0.0)
+            writeBoolean(s.lng != null); writeDouble(s.lng ?: 0.0)
+        }
     }
 
     private fun DataInputStream.tree(): Tree {
@@ -175,6 +183,13 @@ object Snapshot {
             story = story, storyLatin = latin, howToRecognise = recognise, url = url,
             precision = precision, photo = photo, saves = saves, mini = mini, photos = photos,
             seasonal = seasonal, bestMonths = months, seasonKey = opt(), girthCm = optInt(),
+            sid = opt(),
+            seen = if (readBoolean()) {
+                val n = opt(); val sp = opt(); val a = opt(); val g = optInt()
+                val la = readBoolean().let { has -> readDouble().takeIf { has } }
+                val ln = readBoolean().let { has -> readDouble().takeIf { has } }
+                Tree.Seen(n, sp, a, g, la, ln)
+            } else null,
         )
     }
 }
