@@ -45,6 +45,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: the night map is slate, not olive black (Hidde: "Voorstel live zetten")
+
+**What changed in the product:**
+- **The dark map, iPhone and Android, live with this deploy (no app build needed; both apps fetch the style from the site):** land `#222528` neutral slate instead of `#0D0F0C` near black, roads clearly lighter, water blue and darker than land, green only in parks. A tester called the app at night "really ugly, everything very dark"; the map was the cause, streets, canals and pins sank into one olive field. Compared first with Google, Strava, Gaia GPS, Apple Maps, AllTrails and Polarsteps (CONVENTIONS.md "Dark mode, and what a map app darkens", 2026-11-30 part); ours now sits between Google's and Strava's night map. scripts/map_style_dark.py holds the values.
+- **The back-to-me button** on the map wore pure black at night; it now wears `Brand.raised` (Apple's raised grey `#2C2C2E`), iPhone and Android, in the next store builds.
+- Before and after: drafts/design-2026-11-26-dark-v2/ (iPhone map, pin step, My trees; Android map; AllTrails, Gaia, Strava and Polarsteps beside ours).
+
+**Not verified here:** the Android shot of the new button (the emulator was in another session's use); the map style itself was seen on both phones.
 ## 2026-11-30 session: "First find" replaces "Approved" (iPhone, Android, web)
 
 - **What changed in the product:** a tree a reader added and we put on the map now says **First find**, never "Approved", on the tile in their collection and on their public profile, beside its name on their own tree's card, and as the heading of the note on its page, now "You put this tree on the map, so everybody can find it." (was a sentence about our check). The moss pill stays; the seal is gold (Brand.gold) with a white tick and glints every 3.6 s, still under Reduce Motion / Remove animations / prefers-reduced-motion. Hidde chose design G2b after three designs and nine variants ("Ja, bouw het"); benchmark and reasoning in CONVENTIONS.md "First find", mockups in drafts/design-2026-11-29-first-finder/.
