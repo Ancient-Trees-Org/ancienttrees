@@ -27,6 +27,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Build 9 so far**: no tester on it yet, only his phone and three Google pre-launch devices (Android 11); Play updates testers on its own pace. No crashes in 14 days on either platform.
 - **Build 6 drop-off**: 65 phones opened it, 51 on one day only, 35 opened a tree, 9 signed in, 4 saved, 4 shared a photo. The 12 "abnormal exits" are Android freeing memory in the background (`on_screen: no`), not crashes. Read at 30 days, not 5.
 
+## 2026-11-30 day window 08:09: one reader photograph live
+
+- Rung 1: a reader's photograph of the Pilgrim Path Nikko Fir (Boston, bos_017) looked at and approved: large fir in daylight among Mount Auburn graves, matches our record, the tree had no photograph. Its pin moved 31 m to their GPS fix and is now confirmed. Preflight 0 problems, committed. `sightings_publish.py` emptied the queue before `judgement.py --scan` could stub the row, so preflight refused until I added the stub and verdict by hand (out/tmp/stub_bos017.py); run `--scan` before publishing.
+- Rung 2: health.py is red only on the two open Android APP rows (account draft needs a server table; species-empty text needs a device look), same as the earlier attempts. Web error `disabledUntilTimestamp` is orange. Own research is paused and READY leads are 0, so nothing else shipped.
+
 ## 2026-11-30 night run, seventh attempt: nothing to ship
 
 - No product change. Claims: none. READY leads: 0. `passcheck.py --pending` holds only stale or duplicate files (one real, taiwan, 1 tree, a 50 m twin of a live tree). Reader backlog clear. health.py: iOS failure is the 22:58 schedule run, a fix push is building; the two open APP rows are the Android account draft (needs a server table) and the species-empty text (needs a device look). Own research is paused. Web error `disabledUntilTimestamp` is orange, one type, not yet rung 2.
