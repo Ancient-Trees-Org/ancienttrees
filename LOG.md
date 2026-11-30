@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (22:29 window)
+
+- **iOS app fix (rung 2, unverified here):** the scheduled ios.yml run failed on appfit: the heart's count button (`photo-like-count`, Kit/PhotoLikes.swift) ended 6 points past the right edge on Feed and Visitors, both phones. Trailing padding of its 44-point tap area changed from -22 to -16, so it ends on the screen edge. This runner has no Xcode, so the next ios.yml run is the proof. Side effect: in rows anchored to the trailing edge the heart and count sit about 6 points further left.
+- Two open BUG rows in data/code-audit.json are Android (draft tree on the account, species empty-state under the tab bar); not touched, no way to build or test Android here.
+- Reader work: no photographs waiting, nothing over 24 hours; two new tree notes (Split ginkgo, Stuyvesant Square elm) read, neither on the closed list, marked seen.
+- Own research is paused and the shelf has 0 READY leads, no photo-less city has a queued candidate. Nothing else on the ladder to do.
+
 ## 2026-11-30 reader judge: the Steinway Street willow oak gets its first photographs and its web page
 
 Product: a reader's four app photographs of The Willow Oak of Steinway Street (nyc_074, New York) are live. The lead photo looks up the trunk into narrow willow leaves turning yellow, in daylight. The gallery holds the street view with the NYC Parks "Willow Oak" plaque on the trunk, a bark close-up and the root flare. Their GPS is 6 m from our confirmed pin, so the pin stays. Until now this was an app-only tree, and the reader's photo gives it its web page. New York's counts move to 32: the meta description now says "thirty more", question_meta "31 more", and the free-to-see FAQ "twenty-eight of the thirty-two". I copied the plaque's one readable line into verify_notes; the line under it is too small to read. The photo is filed under November, and sightings_publish handles the reader's mail. No reports, note checks, reader edits, feedback, tips or reader words were waiting. One thing went wrong: sightings_publish's pin catch-up could not read coordinates (HTTPError). No pin needed moving here.
