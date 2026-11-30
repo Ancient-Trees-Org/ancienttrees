@@ -188,7 +188,11 @@ export const TREE_NOTES_JS = `
       // Shown as: the display name only when the profile is public, else
       // "A visitor". Read from the profile the gate has already verified.
       who.textContent = T('shown-anon');
-      fetch(SB + '/rest/v1/profiles?select=display_name,avatar_url,public&limit=1', { headers: headers(s) })
+      // Your own row, by your id: without it this read the first row of the
+      // whole table, somebody else's name (found 2026-11-30).
+      var myId = null;
+      try { myId = JSON.parse(atob(s.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).sub; } catch (e) {}
+      if (myId) fetch(SB + '/rest/v1/profiles?select=display_name,avatar_url,public&user_id=eq.' + encodeURIComponent(myId), { headers: headers(s) })
         .then(function(r) { return r.ok ? r.json() : []; })
         .then(function(a) {
           var p = a && a[0];

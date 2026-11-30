@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: people are looked up, never listed
+
+- Hidde asked whether scrolling Find people shows every account. The Suggested row does not (public profiles with published tree photos only, signed in; it stays). But the profiles table and the follow graph were readable in full by any signed-in account: every account, private ones too, with country (also when "Don't show" was chosen), signup day and activity time.
+- supabase/people-lookup.sql: `search_people(q, n)` (two letters, at most 25, blocks respected) and `profiles_by_ids(ids)` give out a name and a picture only. iOS, Android and the website (search, follower and following lists, suggestion names) call them, with the old table read as fallback until the file is pasted. Nothing visible changes.
+- Fixed on the website: the note sheet's "shown as" read the first row of the whole profiles table (somebody else's name) instead of your own.
+- FOR HIDDE: paste supabase/people-lookup.sql now. supabase/profiles-lockdown.sql (own row only; a follow readable by others only between two public profiles) waits until the iOS and Android builds carrying this change are in the stores; pasting it earlier shows nameless followers on older phones.
+
 ## 2026-11-30 session: the Bruce Pit Giant live, its reader asked where it stands; a third north star tile
 
 - **Product:** ottawa/ott_027, the Bruce Pit Giant, a reader's sugar maple (tip 1885), live on Hidde's word without a photograph: their figures (381 cm round, 220 to 280 years, 22 to 28 m) stated as theirs, their sentence quoted, pin at their coordinate, approximate. The poster they sent is not used (its pictures read as AI-made).

@@ -274,13 +274,25 @@ class Profiles(private val args: List<String> = emptyList()) {
     suspend fun search(query: String, token: String?): List<Profile> {
         val q = query.trim()
         if (q.length < 2) return emptyList()
+        // The server's door (supabase/people-lookup.sql, 2026-11-30): a name and
+        // a picture, never the table. The table read is the fallback until that
+        // file is pasted, and goes with profiles-lockdown.sql.
+        rpc("search_people", JSONObject().put("q", q).put("n", 25), token)?.let { return it.map(::profile) }
         val e = URLEncoder.encode(q, "UTF-8").replace("+", "%20")
         return get("profiles?select=user_id,display_name,avatar_url&display_name=ilike.*$e*&limit=25", token)?.map(::profile).orEmpty()
     }
 
     suspend fun byIds(ids: List<String>, token: String?): List<Profile> {
         if (ids.isEmpty()) return emptyList()
+        rpc("profiles_by_ids", JSONObject().put("ids", JSONArray(ids.take(200))), token)?.let { return it.map(::profile) }
         return get("profiles?select=user_id,display_name,avatar_url&user_id=in.(${ids.joinToString(",")})", token)?.map(::profile).orEmpty()
+    }
+
+    private suspend fun rpc(name: String, body: JSONObject, token: String?): List<JSONObject>? {
+        if (token == null) return null
+        val r = Supa.send("/rest/v1/rpc/$name", token = token, body = body.toString())
+        if (!r.ok) return null
+        return runCatching { JSONArray(r.body).let { a -> (0 until a.length()).map { a.getJSONObject(it) } } }.getOrNull()
     }
 
     /** Null when private, unknown, or the server cannot say: all three read the same. */

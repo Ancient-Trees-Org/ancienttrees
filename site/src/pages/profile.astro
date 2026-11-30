@@ -334,7 +334,17 @@ const t = ui("en");
           list.innerHTML = '<li class="pp-people-empty">' + (which === "followers" ? "No followers yet." : "Not following anybody yet.") + "</li>";
           return;
         }
-        rest(s, "profiles?select=user_id,display_name,avatar_url&user_id=in.(" + ids.join(",") + ")").then(function(ps) {
+        // Names through the server's door (supabase/people-lookup.sql), the
+        // table read only until that file is pasted.
+        fetch(SB + "/rest/v1/rpc/profiles_by_ids", {
+          method: "POST",
+          headers: { "apikey": KEY, "Authorization": "Bearer " + s.access_token, "Content-Type": "application/json" },
+          body: JSON.stringify({ ids: ids.slice(0, 200) })
+        }).then(function(r) {
+          return r.ok ? r.json() : rest(s, "profiles?select=user_id,display_name,avatar_url&user_id=in.(" + ids.join(",") + ")");
+        }).catch(function() {
+          return rest(s, "profiles?select=user_id,display_name,avatar_url&user_id=in.(" + ids.join(",") + ")");
+        }).then(function(ps) {
           var by = {}; (ps || []).forEach(function(p) { by[p.user_id] = p; });
           var anon = list.getAttribute("data-anon") || "";
           list.innerHTML = ids.map(function(u) {

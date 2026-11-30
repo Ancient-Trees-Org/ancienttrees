@@ -56,6 +56,20 @@ export const PEOPLE_JS = `
   function rows(path) {
     return api('GET', path).then(function(r) { return r.ok ? r.json() : []; }).catch(function() { return []; });
   }
+  // People through the server's doors (supabase/people-lookup.sql, 2026-11-30):
+  // a name and a picture, never the table. The table read is the fallback
+  // until that file is pasted, and goes with profiles-lockdown.sql.
+  function door(name, body, fallback) {
+    return fetch(SB + '/rest/v1/rpc/' + name, {
+      method: 'POST',
+      headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body)
+    }).then(function(r) { return r.ok ? r.json() : rows(fallback); }).catch(function() { return rows(fallback); });
+  }
+  function byIds(ids) {
+    return door('profiles_by_ids', { ids: ids.slice(0, 200) },
+      '/rest/v1/profiles?select=user_id,display_name,avatar_url&user_id=in.(' + ids.join(',') + ')');
+  }
   // Who you are and what you follow, asked again on every open: a follow
   // made on the phone a minute ago is on this list too (hard rule 11).
   function load(s) {
@@ -143,8 +157,7 @@ export const PEOPLE_JS = `
         out = out.filter(function(p) { return !following[p.user_id]; }).slice(0, 12);
         if (!out.length) return;
         // The name and picture as their owner set them today.
-        return rows('/rest/v1/profiles?select=user_id,display_name,avatar_url&user_id=in.('
-                    + out.map(function(p) { return p.user_id; }).join(',') + ')').then(function(ps) {
+        return byIds(out.map(function(p) { return p.user_id; })).then(function(ps) {
           var byId = {};
           ps.forEach(function(p) { byId[p.user_id] = p; });
           out.forEach(function(p) {
@@ -257,7 +270,7 @@ export const PEOPLE_JS = `
     rows(path).then(function(r) {
       var ids = r.map(function(x) { return x.follower || x.followee; });
       if (!ids.length) { empty(); return; }
-      rows('/rest/v1/profiles?select=user_id,display_name,avatar_url&user_id=in.(' + ids.join(',') + ')')
+      byIds(ids)
         .then(function(ps) {
           var byId = {};
           ps.forEach(function(p) { byId[p.user_id] = p; });
@@ -274,7 +287,8 @@ export const PEOPLE_JS = `
     paintSuggestions();
     timer = setTimeout(function() {
       if (q.length < 2) { paint([]); empty(); return; }
-      rows('/rest/v1/profiles?select=user_id,display_name,avatar_url&display_name=ilike.*'
+      door('search_people', { q: q, n: 25 },
+           '/rest/v1/profiles?select=user_id,display_name,avatar_url&display_name=ilike.*'
            + encodeURIComponent(q) + '*&limit=25')
         .then(function(ps) {
           if (el('people-q').value.trim() !== q) return;

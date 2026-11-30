@@ -450,14 +450,24 @@ public final class Profiles {
         return rows.compactMap { $0[key] as? String }
     }
 
-    /// People, by the name they chose. The only way to find somebody, which is
-    /// deliberate: there is no browsing of everybody who ever signed up.
+    /// People, by the name they chose. The only way to find somebody by name,
+    /// which is deliberate: there is no browsing of everybody who ever signed
+    /// up, and the server enforces it (search_people, at most 25).
     public func search(_ query: String, token: String?) async -> [Profile] {
         let q = query.trimmingCharacters(in: .whitespaces)
         guard q.count >= 2 else { return [] }
+        // The server's door (supabase/people-lookup.sql, 2026-11-30): a name
+        // and a picture, never the table. The table read is the fallback for
+        // the days before that file is pasted, and goes with the lockdown.
+        struct Body: Encodable { let q: String; let n: Int }
+        if let data = try? await send(request("rpc/search_people", "POST", token: token,
+                                              body: try? JSONEncoder().encode(Body(q: q, n: 25)))),
+           let rows = try? JSONDecoder().decode([Profile].self, from: data) {
+            return rows
+        }
         let escaped = q.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? q
         guard let data = try? await send(request(
-            "profiles?select=user_id,display_name,avatar_url,units&display_name=ilike.*\(escaped)*&limit=25",
+            "profiles?select=user_id,display_name,avatar_url&display_name=ilike.*\(escaped)*&limit=25",
             "GET", token: token)) else { return [] }
         return (try? JSONDecoder().decode([Profile].self, from: data)) ?? []
     }
@@ -466,9 +476,15 @@ public final class Profiles {
     /// nothing else, and a screen that lists ids is a screen nobody can use.
     public func byIds(_ ids: [String], token: String?) async -> [Profile] {
         guard !ids.isEmpty else { return [] }
+        struct Body: Encodable { let ids: [String] }
+        if let data = try? await send(request("rpc/profiles_by_ids", "POST", token: token,
+                                              body: try? JSONEncoder().encode(Body(ids: Array(ids.prefix(200)))))),
+           let rows = try? JSONDecoder().decode([Profile].self, from: data) {
+            return rows
+        }
         let list = ids.joined(separator: ",")
         guard let data = try? await send(request(
-            "profiles?select=user_id,display_name,avatar_url,units&user_id=in.(\(list))",
+            "profiles?select=user_id,display_name,avatar_url&user_id=in.(\(list))",
             "GET", token: token)) else { return [] }
         return (try? JSONDecoder().decode([Profile].self, from: data)) ?? []
     }

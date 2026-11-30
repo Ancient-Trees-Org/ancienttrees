@@ -8,6 +8,8 @@
     "trending-trees.sql": {"exempt": "stores nothing; a read-only function that counts, per tree, how many different people photographed, hearted, voted for or saved it in the last 30 days, and returns tree ids and counts only, never an account, a name or a date"},
     "PENDING.sql": {"exempt":"a copy kept on hold, never pasted; the live file it copies is mapped"},
     "suggested-more.sql": {"exempt": "stores nothing; a read-only function that lists more public profiles with published photographs under Find people, the same fields suggested-people.sql already shows"},
+    "people-lookup.sql": {"exempt": "stores nothing; read-only functions that find one person by name (at least two letters, at most 25) or give names and pictures for ids already held, never a country, a date or a setting"},
+    "profiles-lockdown.sql": {"exempt": "stores nothing; it narrows who may read profiles and follows (your own row; a follow between two public profiles), so less is shown, never more"},
     "follow-activity.sql": {"exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"},
     "ambassadors.sql": {"phrase": "ambassador of a place"},
     "avatars-policy.sql": {"phrase": "add a picture"},
