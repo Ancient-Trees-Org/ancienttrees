@@ -352,6 +352,29 @@ def fetch_photo(path, dest):
     return True
 
 
+PAGE = 1000
+
+
+def read_all(path):
+    """Every row of a query, a page at a time.
+
+    PostgREST hands out at most 1,000 rows per request (Supabase's max-rows)
+    and says nothing when it stops. On 2026-11-29 the sightings with a
+    photograph passed 1,000; read oldest first, every new share fell off the
+    end, the log read "1039 row(s), 1037 already handled, 0 new" (1,000 plus
+    39 tips) and sixteen readers' trees sat unjudged for a night and a
+    morning. So the query pages by offset until a page comes back short.
+    """
+    out, offset = [], 0
+    sep = "&" if "?" in path else "?"
+    while True:
+        page = supa("%s%slimit=%d&offset=%d" % (path, sep, PAGE, offset)) or []
+        out.extend(page)
+        if len(page) < PAGE:
+            return out
+        offset += PAGE
+
+
 def read_optional(path_fmt, cols, optional, label):
     """supa() over `cols`, dropping an OPTIONAL column the database lacks.
 
@@ -365,7 +388,7 @@ def read_optional(path_fmt, cols, optional, label):
     cols = list(cols)
     while True:
         try:
-            return supa(path_fmt % ",".join(cols)) or []
+            return read_all(path_fmt % ",".join(cols))
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace") if hasattr(e, "read") else ""
             gone = [c for c in optional if c in cols and "does not exist" in body
@@ -729,7 +752,7 @@ def tips_with_photographs():
     cols = ["id", "user_id", "kind", "city", "tree", "why", "girth_cm", "photo",
             "sign_photo", "extra_photos", "photo_month", "extra_photo_months", "created_at"]
     q = ("/rest/v1/submissions?select=%s"
-         "&photo=not.is.null&kind=in.(tree,city)&order=created_at.asc")
+         "&photo=not.is.null&kind=in.(tree,city)&order=created_at.asc,id.asc")
     try:
         # sign_photo is optional: it is in supabase/PENDING.sql until pasted.
         # NOTE a tip carrying ONLY a sign is not read, because the filter is
@@ -811,7 +834,7 @@ def main():
                    "photo", "sign_photo", "extra_photos", "shared", "updated_at",
                    "taken_basis", "extra_photo_months"]
     query = ("/rest/v1/sightings?select=%s"
-             "&or=(photo.not.is.null,extra_photos.not.is.null)&shared=eq.true&order=updated_at.asc")
+             "&or=(photo.not.is.null,extra_photos.not.is.null)&shared=eq.true&order=updated_at.asc,id.asc")
     try:
         rows = read_optional(query, select_cols,
                              ["girth_hugs", "sign_photo", "extra_photos",
