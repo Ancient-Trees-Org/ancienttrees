@@ -39,6 +39,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Android in eight languages (Eerste vondst, Erstfund, Première trouvaille, Primer hallazgo, Prima scoperta, Primeiro achado, 初発見). iOS and the web's profile and My trees pages are English only, as before.
 - Checked: iOS builds and the profile tile was looked at on the simulator (dark); Android compiles; copycheck clean. Not looked at: the Android screen and the web profile chip rendered (no local site build); both arrive with the next app builds and this deploy.
 
+## 2026-11-30 session: Suggest an edit on our trees (iPhone and Android; web in its own session)
+
+**What changed in the product.** Hidde: "Oké, bouw dit". On every tree of ours the report menu starts with Suggest an edit: the Edit tree screen with Send, the place and the facts only, filled with what the tree has now. Send writes one tree_reports row (reason "suggested edit", one line per changed field, old -> new); signed out it asks to sign in. Until the reader judge closes it, the tree page says "Your suggestion is pending", the same yellow card as on your own tree. Judge's rules in BRIEF_READER_JUDGE.md "Suggested edits on our trees"; contract in drafts/design-2026-11-30-edit-tree/SPEC.md. The website gets both screens in its own session (edit-tree-web).
+
+**Checked.** iPhone: built, EditTreeTests pass (also the lines a suggestion sends), the menu, the sign-in ask and the screen looked at in the simulator; Send not tried for real (the simulator's account is a stand-in). Android: compiles; not looked at on an emulator.
+
 ## 2026-11-30 session: Edit tree, one screen for a tree you added (iPhone and Android; web proposed)
 
 **What changed in the product.** Hidde, after readers asked to change what they sent (feedback 1488, 1092, 1813, 1889, 1151): "Ja, bouw het" on one Edit tree screen, designed beside iNaturalist, Polarsteps and AllTrails (drafts/design-2026-11-30-edit-tree/, contract SPEC.md there, convention in CONVENTIONS.md "Editing what you contributed after you sent it").
