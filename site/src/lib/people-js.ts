@@ -242,7 +242,7 @@ export const PEOPLE_JS = `
         el('people-h').textContent = el('people-h').getAttribute('data-' + m);
         var search = m === 'search';
         // THE FIELD ON YOUR TWO LISTS TOO (Hidde, 2026-11-30; People.swift
-        // `searchable`): it searches everybody, the list back when emptied.
+        // searchable): it searches everybody, the list back when emptied.
         el('people-search').hidden = false;
         el('people-share').hidden = !search;
         el('people-q').value = '';
