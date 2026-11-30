@@ -254,6 +254,10 @@ jobs:
             echo "::notice::Nothing waits for a verdict; no agent started."
           fi
 
+      # --max-turns 400, was 120 (2026-11-30): sixteen shares after the
+      # 1,000-row outage took 143 turns and the run went red though every one
+      # was judged. The judge is never stopped for its size (Hidde,
+      # 2026-11-17); 400 only guards against a loop.
       - name: Judge and publish
         id: judge
         if: steps.work.outputs.go == 'yes'
@@ -280,7 +284,7 @@ jobs:
             --model "${{ env.JUDGE_MODEL }}"
             --allowedTools "${{ env.JUDGE_ALLOWED }}"
             --disallowedTools "${{ env.JUDGE_DISALLOWED }}"
-            --max-turns 120
+            --max-turns 400
 
       # The words a reader typed with their tree become their note under it
       # (reader_text_notes.py, Hidde 2026-11-15), now in the same minutes as
