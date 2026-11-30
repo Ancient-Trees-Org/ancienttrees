@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, second attempt: enrichment of six cities
+- No trees added (own research paused, 0 READY leads). Released the stale Ottawa enrich claim and ran the enrich pass on Ottawa, Madeira, Kyoto, Leipzig, Granada and Melbourne (14 trees).
+- Improved 5: Leipzig lpz_031 and lpz_032 pins from the city's tree cadastre (about 10 m moves); Granada gra_011 and gra_012 got their Junta de Andalucia register records plus girth and height; Melbourne mel_020 got its National Trust Trust Trees record and height. Preflight 0 problems. Not pushed yet by this entry.
+- Left open (recorded as 90-day dead ends): Ottawa ott_027, Madeira mdr_012/013, Kyoto kyo_020 (the city PDF's two lists disagree and the tools cannot read it), Melbourne mel_017, 018, 019, 021, 006. vhd.heritagecouncil.vic.gov.au returned 403.
+- Other lanes (readers' words, recognition lines, page gaps) not touched this attempt.
+
 ## 2026-11-30 session: Edit tree and Suggest an edit on the website
 - Live with the next deploy, the web half of SPEC.md (drafts/design-2026-11-30-edit-tree): one form in Sheet.astro, the iPhone's words and order. A tree you added: the ⋯ on your own cards on /account, and on its tree page once your account says the row is yours, opens Edit tree (photos with their month, Move the pin, name, species, age, girth, your words, Remove this tree). Save writes your own sightings row with updated_at, so the phones take it in. "Your changes are pending" on the tree page while your row differs from the feed's seen.
 - Every tree page: "Suggest an edit" is the first line of the report menu, eight languages, the same form with Send (place and facts only). One tree_reports row, reason "suggested edit", lines like the iPhone's (girth_cm in cm, pin to five decimals); "Your suggestion is pending" while yours is open. Signed out it asks to sign in; smoke's signed_out_controls_ask now lists .et-suggest.
