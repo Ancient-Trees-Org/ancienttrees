@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 day window, third attempt: nothing shipped
+
+No claims standing, 0 READY leads, own research paused, health only shows two open Android BUG rows. Neither could be finished safely here: the Android draft-tree row needs a server row per unsent tree (a new table, the device store is closed by Hidde's rule 11), and the Android empty-state text under the tab bar (MapTab.kt:578, iOS has the same 30 pt top padding) is a layout call that needs a render at peek height, which this runner cannot do. Web error "disabledUntilTimestamp" (1 type) is orange, not red.
+
 ## 2026-11-30 day window, second attempt: nothing shipped
 
 Nothing was published. No claims stood, READY leads were 0, and the verified files in data/research are stale or collide with live ids or pins. Own research is paused and reader_words.py has nothing to quote. The two open app BUG rows were left open. ESC-2026-11-26 (Android draft) needs a server row per unsent tree, which is a new personal-data table, so it needs Hidde's yes. CA-2026-11-29-walk1-species-empty (empty-species text under the tab bar at peek height) needs an Android render to fix, and this runner cannot render one. health.py also shows one orange web error, a `disabledUntilTimestamp` TypeError.
