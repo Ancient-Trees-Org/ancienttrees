@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: nothing waiting, one mail reply filed
+
+- No photographs in the queue, no reader trees waiting, no open reports, note checks or edits. The 37 open leads in _sightings.json are all `mine` (our own account's photos), which never auto-publish.
+- Mail reply 1926 (the Corner Poinciana, Brisbane) closed `handled`: the reader's thanks; what it says (a street corner in the eastern suburbs, in colour this season) is already on the page. It is not under the app's terms, so it is marked done in reader_words rather than quoted.
+- The intake's rewrite of data/judgements.json only reordered 20 entries; restored, not committed.
+
 ## 2026-11-30 session: inbox read, Warlingham reply sent, every ambassador's welcome checked
 
 - **Mail sent** on his "send the other": reply_text on submission 1889 to the Warlingham ambassador (drafts/reply-reader-1889-2026-11-29.md): the page names the hollow yew and the 1998 dating; yes to more photos. Ledger closed.
