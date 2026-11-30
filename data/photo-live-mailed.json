@@ -3767,19 +3767,15 @@
    ]
   },
   "p_3582a273771a1d18234ef599": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c",
      "tree_id": "tpa_001",
-     "tree_name": "The DeSoto Oak",
-     "city": "Tampa",
-     "city_slug": "tampa",
-     "display_name": null,
-     "live": "2026-11-30"
+     "mailed": "2026-11-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
