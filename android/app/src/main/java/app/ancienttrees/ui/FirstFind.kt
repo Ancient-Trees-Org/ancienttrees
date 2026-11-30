@@ -41,24 +41,25 @@ import app.ancienttrees.R
  * their find. The moss capsule at the city pill's size (10 sp semibold, 3 by
  * 7 padding, 6 in from the tile's corner, CONVENTIONS.md 2026-11-12); only the
  * seal is gold with a white tick and glints now and then. CONVENTIONS.md
- * "First find". [large] is the size beside a tree's name.
+ * "First find". [large] is the size beside a tree's name; [feed] the Feed's, FeedPill's
+ * 12 semibold and 9 by 5, so it matches the place pill below it (FirstFindPill(feed:)).
  */
 @Composable
-fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false) {
+fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false, feed: Boolean = false) {
     val brand = Brand.colors
     val label = stringResource(R.string.profile_approved)
     Row(
         modifier
             .semantics(mergeDescendants = true) { contentDescription = label }
             .background(brand.moss, CircleShape)
-            .padding(start = if (large) 6.dp else 5.dp, end = if (large) 8.dp else 7.dp,
-                top = if (large) 4.dp else 3.dp, bottom = if (large) 4.dp else 3.dp),
-        horizontalArrangement = Arrangement.spacedBy(if (large) 4.dp else 3.dp),
+            .padding(start = if (feed) 7.dp else if (large) 6.dp else 5.dp, end = if (feed) 9.dp else if (large) 8.dp else 7.dp,
+                top = if (feed) 5.dp else if (large) 4.dp else 3.dp, bottom = if (feed) 5.dp else if (large) 4.dp else 3.dp),
+        horizontalArrangement = Arrangement.spacedBy(if (feed || large) 4.dp else 3.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        FirstFindSeal(if (large) 14.dp else 12.dp)
-        Text(label, fontSize = if (large) 11.sp else 10.sp, fontWeight = FontWeight.SemiBold,
-            color = brand.onMoss, maxLines = 1, lineHeight = if (large) 13.sp else 12.sp)
+        FirstFindSeal(if (feed) 15.dp else if (large) 14.dp else 12.dp)
+        Text(label, fontSize = if (feed) 12.sp else if (large) 11.sp else 10.sp, fontWeight = FontWeight.SemiBold,
+            color = brand.onMoss, maxLines = 1, lineHeight = if (feed) 14.sp else if (large) 13.sp else 12.sp)
     }
 }
 

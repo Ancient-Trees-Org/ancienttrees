@@ -129,18 +129,21 @@ struct TagPill: View {
 /// rather than their find). The moss capsule stays, at the city pill's size
 /// (10 pt semibold, 3 by 7 padding, 6 pt in); only the seal turns gold with
 /// a white tick and glints now and then. CONVENTIONS.md "First find".
-/// `large` is MineCard's size beside a tree's name.
+/// `large` is MineCard's size beside a tree's name; `feed` is the Feed's,
+/// FeedPill's 12 semibold and 9 by 5, so it matches the place pill below it.
 struct FirstFindPill: View {
     var large = false
+    var feed = false
     var body: some View {
-        HStack(spacing: large ? 4 : 3) {
-            FirstFindSeal(size: large ? 13 : 11)
+        HStack(spacing: feed || large ? 4 : 3) {
+            FirstFindSeal(size: feed ? 14 : large ? 13 : 11)
             Text("First find")
-                .font(large ? .caption2.weight(.semibold) : .system(size: 10, weight: .semibold))
+                .font(feed ? .system(size: 12, weight: .semibold)
+                      : large ? .caption2.weight(.semibold) : .system(size: 10, weight: .semibold))
         }
         .foregroundStyle(Brand.onMoss)
-        .padding(.leading, large ? 6 : 5).padding(.trailing, large ? 8 : 7)
-        .padding(.vertical, large ? 4 : 3)
+        .padding(.leading, feed ? 7 : large ? 6 : 5).padding(.trailing, feed ? 9 : large ? 8 : 7)
+        .padding(.vertical, feed ? 5 : large ? 4 : 3)
         .background(Brand.moss, in: .capsule)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("First find")

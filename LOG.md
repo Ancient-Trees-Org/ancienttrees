@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 Feed list: a line between posts, and First find instead of "New on the map"
+
+In the Feed's list view each post now ends with a thin line across the full width: 20, the line, 20. Before, posts stood 28 apart with nothing between them, and since the save moved onto the photo a post ended on its grey story text, so the next person's name read as part of the post above (Hidde: "no visible separation"). The line is Threads', X's and Strava's; a grey band (Strava light, Facebook, LinkedIn) was option C and too heavy beside our rounded photos (design drafts/design-2026-11-30-feed-separation/, his "Yes, build B"). The top-left pill on a tree somebody added is now First find, the same tag those trees wear in a collection and on a profile, at the place pill's size; "New on the map" is gone (it marked exactly the same trees). iPhone and Android in one change, both looked at on a simulator and an emulator. Reaches people with the next app builds (not in build 46).
+
 ## 2026-11-30 iOS build 46 (1.0.5) archived and on Hidde's phone, after a short round on what is new since 45
 
 Build 46 carries Edit tree, Suggest an edit, First find, people in search, people looked up never listed, and the slate night map, on top of build 45's three-pass fixes. Archived from 4e5af118e (ios.yml green on 8dc0d5c2f; nothing iOS since), installed on his phone. The round, on the new parts only: signed in as the test account, Edit tree saved an age that reached the sightings row, and Suggest an edit sent one tree_reports row with only the changed field ("girth_cm: (none) -> 350"), then "Your suggestion is pending" (both cleaned up after); First find on a tile; people search finds public profiles from four letters; Edit tree on the iPhone SE at accessibility-large reads whole; 307 unit tests green.

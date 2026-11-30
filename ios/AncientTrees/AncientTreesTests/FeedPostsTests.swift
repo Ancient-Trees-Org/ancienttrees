@@ -46,7 +46,7 @@ final class FeedPostsTests: XCTestCase {
     func testAnUncheckedPostShowsNoPlaceNoHeartAndOpensTheSharePage() throws {
         let p = try posts()[1]
         XCTAssertFalse(p.isChecked)
-        XCTAssertFalse(p.isNewTree, "no New on the map before the judge looked")
+        XCTAssertFalse(p.isNewTree, "no First find before the judge looked")
         XCTAssertNil(p.likeId, "no heart on a photograph that is not published")
         XCTAssertEqual(p.sharedId, UUID(uuidString: "af38a0d5-0114-4c0e-8b25-336a957b89a8"))
         XCTAssertEqual(FeedPosts.deed(p), "just shared a tree")

@@ -1,0 +1,41 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Feed: scheiding tussen posts en één label</title>
+<style>
+:root{--ink:#26301E;--soft:#5C6350;--moss:#4A6B2A;--line:#E6E6E0;--band:#F2F2EE;--gold:#D9A13F}
+body{margin:0;padding:28px;background:#ECECE6;font:15px/1.4 -apple-system,system-ui;color:var(--ink)}
+h1{font-size:22px;margin:0 0 6px}.lead{max-width:1100px;color:var(--soft);margin:0 0 24px}
+.row{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.col{width:375px}.col h2{font-size:15px;margin:0 0 4px}.col p{font-size:13px;color:var(--soft);margin:0 0 10px;min-height:54px}
+.phone{width:375px;height:760px;overflow:hidden;background:#fff;border-radius:28px;box-shadow:0 2px 14px rgba(0,0,0,.12)}
+.post{padding:0 16px}
+.by{display:flex;align-items:center;gap:10px;height:44px;margin-bottom:10px}
+.face{width:36px;height:36px;border-radius:50%;background:#8a9a6a center/cover}
+.nm{font-weight:600;font-size:15px}.dd{font-size:13px;color:var(--soft)}
+.heart{margin-left:auto;width:20px;height:20px;border:2px solid var(--ink);border-radius:50% 50% 4px 50%;transform:rotate(45deg) scale(.8)}
+.ph{position:relative;width:343px;height:429px;border-radius:14px;background:#999 center/cover}
+.pl{position:absolute;font:600 12px/1 -apple-system,system-ui,sans-serif;color:var(--moss);background:#fff;border-radius:99px;padding:5px 9px}
+.tl{top:10px;left:10px}.bl{bottom:10px;left:10px}
+.ff{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:4px;font:600 12px/1 -apple-system,system-ui,sans-serif;color:#fff;background:var(--moss);border-radius:99px;padding:5px 9px 5px 6px}
+.seal{position:relative;width:14px;height:14px;display:inline-grid}.seal::before{content:"";position:absolute;inset:22%;border-radius:50%;background:#fff}.seal svg{position:relative;width:100%;height:100%;color:var(--gold)}
+.t{font:700 20px/1.2 Georgia,serif;margin:10px 0 4px}.s{font-size:15px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gapA{height:28px}
+.gapB{height:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.gapC{height:8px;background:var(--band);margin:24px 0 16px}
+.ref{font-size:12px;color:var(--soft);margin-top:8px}
+</style></head><body>
+<h1>Feed: waar houdt de ene post op en begint de volgende?</h1>
+<p class="lead">Nu staan posts 28 pt uit elkaar met niets ertussen. Omdat de post eindigt op grijze verhaaltekst (bewaren zit sinds 26-11 op de foto, er is geen knoppenrij meer onder), lijkt de naam van de volgende persoon bij de vorige post te horen. Instagram heeft ook geen lijn, maar sluit elke post af met de knoppenrij en de reacties. Strava, Facebook en LinkedIn zetten een grijze band tussen posts. Threads, X en Strava (donker) gebruiken een haarlijn over de volle breedte. In alle drie de voorstellen staat bovenaan <b>First find</b> in plaats van "New on the map": het gaat om precies dezelfde bomen (een boom die een lezer toevoegde en die wij op de kaart zetten).</p>
+<div class="row" id="row"></div>
+<template id="sealsvg"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.850-28.51-8c-5.25-.08-10.67-.16-13.940-1.520-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.570,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg></template>
+<script>
+const S=`<span class="seal">${document.getElementById('sealsvg').innerHTML}</span>`;
+const P=['../design-2026-11-29-first-finder/muc_006-the-fern-leaved-beech-500.jpg','../design-2026-11-29-first-finder/ldw_001-queen-elizabeth-oak-500.jpg'];
+const post=(i,first)=>`<div class="post"><div class="by"><div class="face"></div><div><div class="nm">${i?'Mossy Oak 1188':'Shady Sequoia 7424'}</div><div class="dd">${i?'photographed a tree · 9h':'added a new tree · 4h'}</div></div><div class="heart"></div></div>
+<div class="ph" style="background-image:url(${P[i]})">${i?'':(first?`<span class="ff">${S}First find</span>`:'<span class="pl tl">New on the map</span>')}<span class="pl bl">${i?'Ludwigsburg':'Mainau'}</span></div>
+<div class="t">${i?'The Queen Elizabeth Oak':'The Giant Sequoia on the Avenue'}</div><div class="s">${i?'A hollow oak older than the palace beside it, still in leaf every spring.':'Count Lennart Bernadotte planted the avenue in the 1860s, and this sequoia is its tallest tree by far.'}</div></div>`;
+const opts=[
+ ['A. Vandaag','28 pt wit, geen lijn, "New on the map" wit.','gapA',false,'Zoals nu in build 46'],
+ ['B. Haarlijn (aanbevolen)','20 pt, een lijn van 1 px over de volle breedte, 20 pt. De naam hoort zichtbaar bij de foto eronder. Rustig, past bij de witte achtergrond.','gapB',true,'Threads, X, Strava donker'],
+ ['C. Grijze band','8 pt grijze band tussen posts. Sterkste scheiding, maakt van elke post een kaart. Voelt zwaarder bij foto\'s met ronde hoeken.','gapC',true,'Strava licht, Facebook, LinkedIn'],
+];
+document.getElementById('row').innerHTML=opts.map(([h,p,g,ff,r])=>`<div class="col"><h2>${h}</h2><p>${p}</p><div class="phone"><div style="height:20px"></div>${post(0,ff)}<div class="${g}"></div>${post(1,ff)}</div><div class="ref">Referentie: ${r}</div></div>`).join('');
+</script></body></html>

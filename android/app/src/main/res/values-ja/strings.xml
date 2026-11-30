@@ -75,7 +75,6 @@
     <string name="feed_added">新しい木を追加しました</string>
     <string name="feed_photographed">木を撮影しました</string>
     <string name="feed_just_shared">木をシェアしました</string>
-    <string name="feed_new_on_map">地図に新登場</string>
     <string name="feed_end">今のところ、すべて見ました。</string>
     <string name="feed_empty">まだ新しい投稿はありません。</string>
     <string name="feed_empty_following_none">人をフォローすると、その人が追加した木がここに表示されます。</string>

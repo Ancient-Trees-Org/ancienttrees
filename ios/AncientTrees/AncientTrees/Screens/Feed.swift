@@ -77,7 +77,12 @@ struct FeedView: View {
             let width = geo.size.width - Self.edge * 2
             ScrollViewReader { proxy in
                 ScrollView {
-                    LazyVStack(alignment: .leading, spacing: 28) {
+                    // The list: 20, a hairline over the whole width, 20 (Hidde,
+                    // 2026-11-30, "Yes, build B": with the save on the photo a
+                    // post ends on its story, so the next name read as the
+                    // last post's; the line of Threads, X and Strava). The
+                    // grid keeps its 28.
+                    LazyVStack(alignment: .leading, spacing: grid ? 28 : 20) {
                         // WHAT THE FILTER NEEDS, ON TOP (Hidde, 2026-11-26):
                         // Following with nobody followed yet shows People you
                         // may know first; Near you without a location asks
@@ -114,7 +119,12 @@ struct FeedView: View {
                             }
                         } else {
                             ForEach(Array(list.enumerated()), id: \.element.post.key) { i, it in
-                                post(it.post, prev: it.prev, width: width)
+                                VStack(alignment: .leading, spacing: 20) {
+                                    post(it.post, prev: it.prev, width: width)
+                                    Rectangle().fill(Brand.hairline).frame(height: 1)
+                                        .padding(.horizontal, -Self.edge)
+                                        .accessibilityHidden(true)
+                                }
                                     .id("feed-\(i)")
                                     .onAppear { if i >= list.count - 6 { Task { await more() } } }
                                 if i == 7 && account.isSignedIn && filter == .everyone {
@@ -419,7 +429,11 @@ struct FeedView: View {
                 TreePhoto(url: p.photo) { Brand.surfaceMuted }
                     .frame(width: width, height: width * 5 / 4)
                     .overlay(alignment: .topLeading) {
-                        if p.isNewTree { FeedPill(text: "New on the map").padding(10) }
+                        // First find, the tag the same tree wears in a
+                        // collection and on a profile (Hidde, 2026-11-30: "new
+                        // on the map is different than first find"), at the
+                        // place pill's size so the two corners match.
+                        if p.isNewTree { FirstFindPill(feed: true).padding(10) }
                     }
                     .overlay(alignment: .bottomLeading) {
                         if !p.place.isEmpty { FeedPill(text: p.place).padding(10) }

@@ -2,7 +2,7 @@
 // slecht"). The Android twin of ios Screens/Feed.swift, read from that source:
 // AllTrails' Community, Strava's Home, iNaturalist, Polarsteps' steps (CONVENTIONS.md
 // "A feed tab"). One post per thing a reader put live, newest first: face, name, what
-// and when; the whole photograph at 4:5 with the place on it ("New on the map" on a
+// and when; the whole photograph at 4:5 with the place on it ("First find" on a
 // tree somebody added); the tree's name and its story's first sentence; heart (a
 // visitor's photograph only), save, share. Chips Everyone, Following, Near you.
 // Endless by the server's keyset paging, pull to refresh. Every post from
@@ -408,16 +408,21 @@ fun FeedScreen(
     } else PullRefresh(onRefresh = { restart() }) {
         LazyColumn(
             state = list,
-            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = listTop - 28.dp, bottom = 100.dp),
-            verticalArrangement = Arrangement.spacedBy(28.dp),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = listTop - 20.dp, bottom = 100.dp),
+            // 20, a hairline over the whole width, 20 (Hidde, 2026-11-30, "Yes, build B"):
+            // a post ends on its story, so the next name read as the last post's (FeedView).
+            verticalArrangement = Arrangement.spacedBy(20.dp),
             modifier = Modifier.fillMaxSize().nestedScroll(quickReturn).testTag("feed"),
         ) {
-            item(key = "top") { Spacer(Modifier.height(0.dp)) } // the anchor; its 28 is taken off the top
+            item(key = "top") { Spacer(Modifier.height(0.dp)) } // the anchor; its 20 is taken off the top
             if (topPeople) item(key = "people-top") { FeedPeopleRow(host, following) }
             if (nearCard) item(key = "near-card") { NearYouCard(host) }
             itemsIndexed(shown, key = { _, it -> it.first.key }) { i, (p, prev) ->
-                FeedPost(p, p.treeId?.let { catalogue.tree(it) }, host, onAuthor = { openAuthor(p, prev) })
-                if (i == 7 && showPeople) FeedPeopleRow(host, following)
+                Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                    FeedPost(p, p.treeId?.let { catalogue.tree(it) }, host, onAuthor = { openAuthor(p, prev) })
+                    Box(Modifier.fullBleed().fillMaxWidth().height(1.dp).background(Brand.colors.hairline))
+                    if (i == 7 && showPeople) FeedPeopleRow(host, following)
+                }
             }
             item(key = "end") { endItem() }
         }
@@ -496,7 +501,7 @@ private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             // The heart at the end of the person's line, as on the tiles (FeedView.byline).
             p.likeId?.let { PhotoHeart(it, size = 22.dp) }
         }
-        // The whole photograph at 4:5, the place on it, "New on the map" on a tree somebody added.
+        // The whole photograph at 4:5, the place on it, First find on a tree somebody added.
         val photoMod = Modifier
             .fillMaxWidth()
             .aspectRatio(4f / 5f)
@@ -506,7 +511,9 @@ private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .testTag("feed-photo")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
-            if (p.isNewTree) FeedPill(stringResource(R.string.feed_new_on_map), Modifier.align(Alignment.TopStart).padding(10.dp))
+            // First find, the tag the same tree wears in a collection and on a profile
+            // (Hidde, 2026-11-30), at the place pill's size so the two corners match.
+            if (p.isNewTree) FirstFindPill(Modifier.align(Alignment.TopStart).padding(10.dp), feed = true)
             if (p.place.isNotEmpty()) FeedPill(p.place, Modifier.align(Alignment.BottomStart).padding(10.dp))
             // One card in two sizes (2026-11-26): the save top right on the photograph, as on every tree card.
             if (p.checked) Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(tree, onPhoto = true) }
