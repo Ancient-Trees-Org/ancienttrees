@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, fourth attempt: nothing to ship
+
+- No product change. Same state as the earlier attempts: no claims, 0 READY leads, every verified-but-unpublished research file is stale or duplicates a live tree, and own research is paused. Both open APP rows (Android draft on the account, species-empty text under the tab bar) need a server table or a look at Android's layout, so they were left alone. ios.yml run 46358469155 was still running.
+
 ## 2026-11-30 night run, second attempt (05:20 UTC): nothing to ship
 
 - No product change. No claims stood, `leads.py --ready` held 0, and `passcheck.py --pending` lists only stale or duplicate research files (cardiff, croatia, cyprus, granada and others fold into trees already live). Own research is paused, so there was nothing to verify. `reader_words.py` has 0 notes waiting; 4 mail sentences wait for the sender's yes.
