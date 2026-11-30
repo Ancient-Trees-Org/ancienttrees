@@ -2,6 +2,35 @@
   "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
   "rows": [
     {
+      "what": "A tapped tree's card header at the largest text: the name wraps to three lines and the species to two, instead of being cut between the share and close circles",
+      "since": "2026-11-30",
+      "web": "map-card-js.ts: the card's title is ordinary wrapping text in a card that grows, so nothing is cut; nothing owed",
+      "ios": "TreePlaceSheet.swift TreePlaceHeader: lineLimit 3 and 2, the header stops growing at accessibility2",
+      "android": "MapTab.kt TreePlaceHeader: maxLines 3 and 2, centred",
+      "status": "done",
+      "owed": ""
+    },
+    {
+      "what": "The map's filter chips stop growing at the largest text",
+      "since": "2026-11-30",
+      "web": "the browser's own zoom scales the whole page; there is no separate text size to cap",
+      "ios": "MapTab.swift map-filters-shelf: dynamicTypeSize up to accessibility1 (one chip had taken the screen's width at AX5)",
+      "android": "chips scale with the font scale as Compose does; Android's largest font scale is 2.0, well under iOS AX5, and the shelf scrolls",
+      "status": "one-sided",
+      "owed": "",
+      "why": "Each platform's own text-size range: iOS AX5 is far beyond Android's 2.0 font scale and the web's page zoom, so only the iPhone needed a cap"
+    },
+    {
+      "what": "The small maps (tree page corner and strip, Edit tree's Where it stands) follow light and dark and wear our own style, with the dot ring in the slate ground",
+      "since": "2026-11-30",
+      "web": "the website's maps stay light: no dark map style is served to the web (none of site/src names map-style-dark), as AllTrails' website stays light with the phone on dark (CONVENTIONS.md)",
+      "ios": "MapInset.swift: dark from the view's colorScheme (not UITraitCollection.current in a task), redrawn when it changes; EditTree.editMap uses MapInset, no longer MapKit; ring 0x222528",
+      "android": "MapInset.kt already used Brand.dark and our styles in Edit tree; ring 0xFF222528",
+      "status": "one-sided",
+      "owed": "",
+      "why": "The website's maps have no dark style (a page, light like AllTrails' site); the phones follow the app's light or dark"
+    },
+    {
       "what": "The map's search shows at most two public people under the trees and places; a tap opens the profile",
       "since": "2026-11-30",
       "web": "search-form.ts peopleAsk/peopleHtml: three letters, word start, two rows under People, signed in only, a link to /profile; the map stays as it was",
