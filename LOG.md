@@ -11,6 +11,15 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (window 20:29 UTC): nothing to build, said plainly
+
+- Nothing shipped for the product. Reader backlog is empty. One new tree note (English Elm, Stuyvesant Square, nyc_121) was read, kept and marked seen. Own research is paused and nothing is ready to write, so prepare.py, the shelf and recognise.py had no work.
+- health.py is red only for 2 open APP bugs in data/code-audit.json, and neither is a night run's fix:
+  - ESC-2026-11-26-android-a-tree-being-added: needs the draft on the account (a new server table of personal data), so it needs Hidde's yes. A device store is closed by hard rule 11.
+  - CA-2026-11-29-walk1-species-empty (MapTab.kt:584): a layout bug at peek height. It is a visible change I can't check without an Android build and a screenshot.
+- pagegaps.py names "Arnold Arboretum" (9 trees), but data/parks/arnold-arboretum-boston.json already has an intro. The gap looks like a park-name match against "Arnold Arboretum of Harvard University". That intro and title still say 6 trees, so both should grow to 9. Not touched.
+- For Hidde: yes or no on the account-side draft table for Android.
+
 ## 2026-11-30 reader judge: the Stuyvesant Square elm gets its first photographs, a reader's
 
 - **New York, The English Elm of Stuyvesant Square (nyc_121)**: a reader's photograph is now its lead. It shows the whole tall elm in April leaf from its foot, taken 6 m from our pin. Three more of their shots (trunk, crown, bark) are in its strip. The photo is filed under April, from its own date. The tree was app-only, so the photograph gives it its web page. New York's meta, question_meta and free-entry FAQ now count 31 trees. The reader got the "on the page" mail.
