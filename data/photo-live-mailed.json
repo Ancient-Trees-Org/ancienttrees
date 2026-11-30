@@ -3678,7 +3678,17 @@
   },
   "p_08293df73d646dc2b1163407": {
    "last": "2026-11-29",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "1cb671e6-a07a-4e94-a512-a348c094edcf",
+     "tree_id": "bos_020",
+     "tree_name": "The Sedum Path Himalayan Pine",
+     "city": "Boston",
+     "city_slug": "boston",
+     "display_name": null,
+     "live": "2026-11-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "fbd22ea4-4570-46a8-a4ce-51adcbd45d45",

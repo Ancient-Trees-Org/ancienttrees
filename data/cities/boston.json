@@ -1623,10 +1623,17 @@
       "verify_notes": "Cemetery inventory: DBH 32.75 in (=104 cm, 261 cm girth), 101 ft, checked alive 2026-09-09. DCR champion Himalayan pine: 96 in circumference (=30.6 in diameter), 91.1 ft, 2022-08-03. Match within 7 percent, only one such pine in the query, flagged as inference. PINS: the coordinate is the cemetery's own mapped tree position (inventory section F9, avenue pair 'Sedum\\Azalea'); not verified against a visible crown. Last inventory check 2026-09-09, measured 2026-09-24, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied.",
       "story": "This pine stands 101 feet tall, close to 31 metres, and its species comes from the Himalaya. The cemetery's own plant inventory measured it in September 2026, with a trunk 32.75 inches across, about 2.61 metres round, which is slender for that height. It is built upward rather than outward.\n\nMassachusetts lists its champion Himalayan pine in Mount Auburn, measured in 2022 at 96 inches round and 91.1 feet tall. The state gives no position inside the cemetery, and this is the only Himalayan pine of any size in the inventory, so it is almost certainly the same tree. The figures sit about seven percent apart, and the state's height is ten feet lower, so read the champion title as very likely rather than certain.\n\nIt keeps its needles all year, so the tree you see in February is the tree you see in July. Its neighbour 25 metres away by Willow Pond is a dawn redwood, a conifer that does the opposite and stands bare from November.\n\nNobody has published a planting date for it, and the inventory gives none. If you know when it went in, tell us.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bos_020-the-sedum-path-himalayan-pine.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_08293df73d646dc2b1163407",
+        "sighting_id": "1cb671e6-a07a-4e94-a512-a348c094edcf",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: Sent for this tree from Mount Auburn Cemetery: a tall, slim-trunked five-needle pine with long drooping blue-green needles and hanging cones, gravestones behind, in daylight and colour, the whole tree in frame. Our pin is approximate from the cemetery inventory and the inventory holds only one Himalayan pine of size, so this is that tree; the reader's point lies 457 m off inside the same cemetery, beyond the 300 m pin rule, so the pin stays. Species seen: long, soft, drooping blue-green needles in bundles, long pendant cones high in the crown, straight grey trunk. Fits the description: a tall pine built upward on a slender trunk in a cemetery setting among graves, as the story and recognition line describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {
