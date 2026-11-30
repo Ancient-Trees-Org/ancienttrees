@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: first photograph of the Barcelona Osage orange
+
+Product: The Osage Orange of Carrer Maria Montessori (barcelona/bcn_042, Poble-sec) has its first photograph. A reader sent it from the app on 2026-11-29. It shows the whole tree at dusk against a blue sky: a low crown on several leaning stems, wider than the tree is tall, green fruit lying beneath it and the city's yellow register post at its foot, 26 m from our pin. Species and description both match. It went up as the lead photograph through sightings_publish.py, filed under November, and the reader was mailed. The register pin is confirmed, so it stays. The page is now reader content, and its story passed the colon-reveal check unchanged.
+
+Nothing else was waiting: no reports, no note checks, no feedback or tips without a verdict, no further photographs and no notes to quote. The 37 leads still marked `lead` are our own account's test sightings, so this run left them alone. qa (source), preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-11-30 reader judge: first photograph of the Mount Auburn Himalayan pine
 
 Product: The Sedum Path Himalayan Pine (boston/bos_020, Mount Auburn Cemetery) has its first photograph. A reader sent it for this tree from the app on 2026-11-29. It shows the whole tree in daylight: a tall, slim grey trunk, long drooping blue-green needles, hanging cones and graves behind. It went up as the lead through sightings_publish.py, filed under November, and the reader was mailed. The point the reader sent lies 457 m from our pin, though still inside the cemetery. The photo has no camera data, so that point is probably where the phone was when the photo was sent. That is beyond the 300 m pin rule, so the approximate pin from the cemetery inventory stays. The inventory holds only one Himalayan pine of any size, so this is that tree. The story is now indexable and passed the colon-reveal check unchanged.

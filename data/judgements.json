@@ -84,6 +84,28 @@
    "agreed": null
   },
   {
+   "id": "sight:fb6fb166-8ed8-4362-b048-6b7104aadce4",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Osage Orange of Carrer Maria Montessori",
+   "city": "Barcelona",
+   "species": "Osage Orange (Maclura pomifera)",
+   "photo": "out/sightings/fb6fb166-8ed8-4362-b048-6b7104aadce4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Osage Orange (Maclura pomifera)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of bcn_042: the whole low, wide-crowned Osage orange at dusk, fallen green fruit beneath and the register post at its foot, 26 m from the register pin. Lead photo, filed under November.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
