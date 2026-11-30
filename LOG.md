@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, fifth attempt: nothing to ship
+
+- No product change. No claims stood, 0 READY leads, `passcheck.py --pending` is stale or duplicate files only, and own research is paused. health.py rung 2 names the iOS run (a fix, CountryStaysWalk, was still building) and two open APP rows: the Android draft on the account needs a server table, and the species-empty text under the tab bar (MapTab.kt, 30 dp top padding at peek height; iOS has the same layout) needs a look on a device before moving it. Neither was changed blind.
+
 ## 2026-11-30 night run (05:44 UTC): Boston scarlet oak photograph live
 
 Rung 1: a reader's photograph of the Moss Path Scarlet Oak (Mount Auburn, Boston) went live as the tree's first photo. I looked at it first: a tall oak in daylight beside a cemetery path, 19 m from our pin, so the pin moved to their GPS fix and is confirmed. The judgement stub had been emptied by the publish step, so I added it by hand and wrote the verdict (preflight 0 problems). Rung 2: the iOS app's newest finished run failed (22:58 schedule), but a fix push (CountryStaysWalk) is already building, so I left it. Own research is paused and nothing is ready to write; I did no enrichment pass this window.
