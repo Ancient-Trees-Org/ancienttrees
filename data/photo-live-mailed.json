@@ -3745,34 +3745,26 @@
    ]
   },
   "p_f51c5139f36243f679f92fbe": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "000f8f83-4de3-44fd-8004-e8a985cbcf29",
      "tree_id": "sct_001",
-     "tree_name": "Winfield Scott's Olive Trees",
-     "city": "Scottsdale",
-     "city_slug": "scottsdale",
-     "display_name": null,
-     "live": "2026-11-30"
+     "mailed": "2026-11-30"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_80583c3de24a553631a6ba66": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "0a1cbaa1-f317-48af-8fc8-ee1b9ee36ffa",
      "tree_id": "cnx_001",
-     "tree_name": "Yang Na of the City Pillar, Wat Chedi Luang",
-     "city": "Chiang Mai",
-     "city_slug": "chiang-mai",
-     "display_name": null,
-     "live": "2026-11-30"
+     "mailed": "2026-11-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
