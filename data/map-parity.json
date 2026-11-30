@@ -391,6 +391,15 @@
       "android": "the same as iOS; nothing to change",
       "status": "one-sided",
       "why": "a web page weight fix; the apps hold the feed already"
+    },
+    {
+      "what": "At night the map is neutral slate (land #222528, lighter roads, blue water, green only in parks) instead of olive near black, and the back-to-me button wears Brand.raised (#2C2C2E at night) instead of pure black",
+      "since": "2026-11-30",
+      "web": "the website has no dark map; it keeps the light style in every appearance",
+      "ios": "TreeMap.swift MapStyle.dark reads site/public/assets/map-style-dark.json (scripts/map_style_dark.py); RecentreButton on Brand.raised",
+      "android": "TreeMapView.kt STYLE_DARK reads the same file; MapTab.kt's back-to-me button on brand.raised",
+      "status": "one-sided",
+      "why": "only the phones follow dark mode; the style is one file both phones fetch, so they cannot differ"
     }
   ]
 }
