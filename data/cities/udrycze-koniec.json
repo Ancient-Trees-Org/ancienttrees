@@ -2,17 +2,25 @@
   "city": "Udrycze-Koniec",
   "country": "Poland",
   "status": "needs_curation",
-  "intro": "Udrycze-Koniec is a farming village in the Lublin region of eastern Poland, south of Krasnystaw and not far from Zamosc. Beside a track at its edge stands a small-leaved lime that a reader sent us, a single thick trunk forking into heavy limbs, with a tall hollow healed round with new wood. The reader puts it at about 180 years old and five metres round.",
-  "meta_description": "A small-leaved lime in the village of Udrycze-Koniec, Lublin region, sent by a reader: a hollow trunk and a wide crown, where to find it.",
+  "intro": "Udrycze-Koniec is a farming village in the Lublin region of eastern Poland, south of Krasnystaw and not far from Zamosc. At the edge of a small landscape park, laid out in the nineteenth century by the family of the manor opposite, stands a small-leaved lime that a reader sent us: one thick trunk forking into heavy limbs, with a tall hollow healed round with new wood.",
+  "meta_description": "A small-leaved lime in a nineteenth-century manor park in Udrycze-Koniec, Lublin region, sent by a reader: a hollow trunk, a wide crown, Sunday opening.",
   "hero_tree_id": "udr_001",
   "oldest_tree_id": "udr_001",
-  "question_meta": "A reader's small-leaved lime in the village of Udrycze-Koniec, Lublin region: a hollow, forked trunk said to be about 180 years old.",
-  "question_answer": "The Lime of Udrycze-Koniec stands beside a track at the edge of the village of Udrycze-Koniec, in the Lublin region of Poland. A reader sent it to us and puts it at about 180 years old and five metres round.",
-  "question_context": "Udrycze-Koniec lies in the gently rolling farmland between Krasnystaw and Zamosc, part of the gmina of Stary Zamosc. A reader who passed through sent us the photographs of a small-leaved lime, Tilia cordata, that stands beside a track at the village edge. Its trunk rises in one thick column and forks high into heavy limbs under a wide crown. On one side a tall hollow opens in the bark, its edges rolled thick with new wood where the lime has grown round an old wound. The reader gives its age as about 180 years and its girth as around five metres. Those are their own estimates, and we have not checked them, nor found a register entry for the tree. Small-leaved limes live for centuries and sprout again from old wood, and in Polish villages they were often planted at a farm, a chapel or a crossing. The photograph was taken in August, with the crown in full leaf. Nothing else about the tree is known yet, and a visitor who knows its story is welcome to add it.",
+  "question_meta": "A reader's small-leaved lime in the manor park of Udrycze-Koniec, Lublin region: a hollow, forked trunk said to be about 180 years old.",
+  "question_answer": "The Lime of Udrycze-Koniec stands at the edge of a small landscape park in the village of Udrycze-Koniec, in the Lublin region of Poland. A reader sent it to us and puts it at about 180 years old and five metres round; the park opens on Sunday afternoons.",
+  "question_context": "Udrycze-Koniec lies in the gently rolling farmland between Krasnystaw and Zamosc, part of the gmina of Stary Zamosc. A reader sent us the photographs of a small-leaved lime, Tilia cordata, that stands beside a gravel track at the edge of a small park. By the reader's account the park was laid out in the English landscape style around 1850 to 1870 by the Zawadzki family, who lived in the manor house opposite, and it holds small-leaved limes, ashes and hornbeams, some of the ashes very tall; a young arboretum has recently been started there. The lime's trunk rises in one thick column and forks high into heavy limbs under a wide crown. On one side a tall hollow opens in the bark, its edges rolled thick with new wood where the tree has grown round an old wound. The reader gives its age as about 180 years and its girth as around five metres. Those are their own estimates, and we have not checked them, nor found a register entry for the tree. The photograph was taken in August, with the crown in full leaf. The park is open on Sunday afternoons.",
   "faq": [
     {
       "q": "Can I visit the Lime of Udrycze-Koniec?",
-      "a": "Yes. It stands beside a track at the edge of the village and can be seen from the road."
+      "a": "Yes. It stands at the edge of a small park in the village, beside a gravel track; the people who keep the park say it is open on Sunday afternoons."
+    },
+    {
+      "q": "How old is the lime?",
+      "a": "About 180 years by the estimate of the reader who sent it. No register entry or measurement has confirmed it yet."
+    },
+    {
+      "q": "What else grows in the park?",
+      "a": "By the reader's account, small-leaved limes, ashes and hornbeams, some of the ashes very tall, planted when the Zawadzki family laid out the park around 1850 to 1870, and a young arboretum started recently."
     }
   ],
   "trees": [
@@ -29,12 +37,13 @@
         "longitude": 23.27792,
         "neighbourhood": "Udrycze-Koniec"
       },
-      "story": "A reader sent us this small-leaved lime from the village of Udrycze-Koniec, in the farmland of the Lublin region south of Krasnystaw, and the trunk shows why. It rises from the grass in one thick column, then forks high up into heavy limbs that carry a wide, dense crown. On its far side the trunk has opened, and a tall hollow runs up the bark, its edges rolled thick with new wood, the way a lime heals around a wound it has carried for decades.\n\nThe reader gives it about 180 years and a girth of around five metres, both their own estimate and not a measurement we have checked. Small-leaved limes are long-lived trees that sprout again from old wood, and in Polish villages they were often planted by a farm, a chapel or a crossing, so a lime this size usually marks a place people once gathered. We do not know the story of this one.\n\nThe photograph was taken in August, when the crown is in full leaf and the lime blossom is long over. If you know who planted it, or you measure it, tell us on the tree's page.",
+      "story": "A reader sent us this small-leaved lime from Udrycze-Koniec, a village in the farmland of the Lublin region south of Krasnystaw, and later wrote to tell us where it belongs. By their account it is one of the trees of a small English-style landscape park that the Zawadzki family laid out around 1850 to 1870, opposite the manor house they lived in. Small-leaved limes, ashes and hornbeams were planted there together, some of the ashes now very tall, and the people who keep the park have recently started a young arboretum beside the old trees.\n\nThe lime rises from the grass in one thick column, then forks high up into heavy limbs that carry a wide, dense crown. On its far side the trunk has opened, and a tall hollow runs up the bark, its edges rolled thick with new wood, the way a lime heals around a wound it has carried for decades.\n\nThe reader gives it about 180 years and a girth of around five metres, their own estimate and not a measurement we have checked. The photograph was taken in August, when the crown is in full leaf and the lime blossom is long over. The park opens on Sunday afternoons, and the limes, ashes and hornbeams around this one are worth the walk too, the reader says.",
       "how_to_recognise": "A single thick lime trunk on open grass that forks high into heavy limbs, with a tall hollow in the bark on one side, its edges rolled thick with healed wood.",
       "verified_sources": [
-        "Sent by a reader through the Ancient Trees app, 2026-11-30, with two photographs; the village is from OpenStreetMap's place data."
+        "Sent by a reader through the Ancient Trees app, 2026-11-30, with two photographs; the village is from OpenStreetMap's place data.",
+        "The park's history (laid out around 1850 to 1870 by the Zawadzki family of the manor opposite) and its Sunday opening, from the reader who sent the tree, by mail, 2026-11-30."
       ],
-      "access": "Stands beside a gravel track in the village of Udrycze-Koniec, in view from the road. The reader sent it as a place to see.",
+      "access": "Stands at the edge of a small landscape park in the village of Udrycze-Koniec, beside a gravel track. The people who keep the park say it is open on Sunday afternoons.",
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "pin_source": {
@@ -62,7 +71,7 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole lime from its base into a full summer crown, backlit daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
-      "verify_notes": "2026-11-30 session: reader's tree, photographs viewed (whole tree, and a close view of the hollow trunk with lime leaves). Register check: nothing within 100 m. Reader gave 180 years and about 500 cm girth, stated as theirs in the story only. Place from Nominatim reverse geocode (Udrycze-Koniec, gmina Stary Zamosc); not in Krasnystaw town, about 20 km south-east.",
+      "verify_notes": "2026-11-30 session: reader's tree, photographs viewed (whole tree, and a close view of the hollow trunk with lime leaves). Register check: nothing within 100 m. Reader gave 180 years and about 500 cm girth, stated as theirs in the story only. Place from Nominatim reverse geocode (Udrycze-Koniec, gmina Stary Zamosc); not in Krasnystaw town, about 20 km south-east. 2026-11-30 reader judge: the reader wrote back by mail (feedback 1939): the tree is part of a small English park laid out around 1850/1870 by the Zawadzki family, who lived in the manor opposite; the park holds Tilia cordata, Fraxinus excelsior (some very tall) and Carpinus betulus; a young arboretum was recently started; the park is open on Sunday afternoons. Stated as theirs, not quoted (no quote yes asked).",
       "photos": [
         {
           "url": "https://ancienttrees.app/photos/udr_001-the-lime-of-udrycze-koniec-1468cedd-x1.jpg",

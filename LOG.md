@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: the Udrycze-Koniec lime gets its park
+
+- **Changed on the site:** the Lime of Udrycze-Koniec (Poland), live since this morning, now says what its finder wrote back by mail. It stands in a small English-style landscape park that the Zawadzki family laid out around 1850 to 1870, opposite their manor. The park also has limes, ashes and hornbeams and a young arboretum, and it opens on Sunday afternoons. The story, access line, place intro, context and FAQ now carry this as the reader's account. Nothing is quoted, because a mail carries no quote yes (feedback 1939 closed `handled`, reader_words `--done`).
+- Nothing else waited: no app photographs, no strangers' leads (the 33 open leads are our own account's), no reports, note checks, edits or tips. Nothing a reader sent has waited over 24 hours. qa (source), preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-11-30 reader judge: the Thousand-Year Oak of Lummen live
 
 - **New on the map:** the Thousand-Year Oak of Lummen (Belgium, Limburg), a reader's hollow pedunculate oak in autumn colour, all three photographs. It is the Flemish heritage inventory's Duizendjarige eik (130818): 657 cm round and 21 m tall in 2007 (the reader measured 671 cm), an old court tree tied to the 1614 witch trial of Odilia Sraets. The story draws on the inventory and the Dutch Wikipedia page. The pin is the photograph's own GPS fix. Lummen is a new one-tree place, so it has no place page yet.
