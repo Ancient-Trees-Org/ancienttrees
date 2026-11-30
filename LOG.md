@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, seventh attempt: nothing to ship
+
+- No product change. Claims: none. READY leads: 0. `passcheck.py --pending` holds only stale or duplicate files (one real, taiwan, 1 tree, a 50 m twin of a live tree). Reader backlog clear. health.py: iOS failure is the 22:58 schedule run, a fix push is building; the two open APP rows are the Android account draft (needs a server table) and the species-empty text (needs a device look). Own research is paused. Web error `disabledUntilTimestamp` is orange, one type, not yet rung 2.
+
 ## 2026-11-30 night run, sixth attempt: nothing to ship
 
 - No product change. No claims, 0 READY leads, own research paused, same two open APP rows as the earlier attempts (Android draft needs a server table; species-empty text needs a device look). ios.yml run 46358469155 still building at the time.
