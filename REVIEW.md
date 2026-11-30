@@ -27,6 +27,14 @@ Web half: the last 24 hours were data-only commits (Boston Moss Path Scarlet Oak
 - WARN site/dist/contribute.html "verified against independent sources" (thirty-fifth review; false since 2026-10-12).
 - WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2).
 
+App half (iPhone SE: species-pick, species, tree-nophoto, tree, visitors, city-map-full): looked at all six.
+
+- NOTE APP city-map-full.png (Aachen): the city's only tree, The Forster Linde, appears twice on one screen, as the Highlights card and again under "The one tree", with the same photo, species and age. A city of one tree could skip Highlights; a session to judge.
+- NOTE APP species.png (African Mahogany): the header says "3 on the map" and the intro names trees in Rio, Plantation and Singapore; fine if those are the three, a session to confirm the count matches the intro.
+- NOTE APP species-pick.png: the "Growing near you first" list shows a count beside every species except the ticked one, so the selected row's count is hidden; fine if intended.
+- NOTE APP tree-nophoto.png: the "No photograph yet" card repeats the "Add a photo" action that the header row of tree.png also carries, and the bottom bar has a camera button too: three routes to the same action on one screen. A session to judge.
+- NOTE APP city-map-full.png: the floating Map pill overlaps the "Help create Ancient Trees Plus" row; likely the sweep's scroll state, not a fault.
+
 ---
 
 ## 2026-11-29
