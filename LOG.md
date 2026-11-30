@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 second retry window: same finding, nothing shipped
+
+Product: no change. Re-checked after the 7-minute stop: no claims, `leads.py --ready` 0, `prepare.py --status` has no workable verify or write (own research paused), `reader_words.py` 0 waiting, health.py red only on the 2 open APP bug rows (Android draft on the account needs a server design and Hidde's yes for a table; the species-empty message at peek height is a visual fix needing a device). Nothing was claimed, so nothing is locked.
+
 ## 2026-11-30 night run, retry window: nothing buildable, nothing shipped
 
 Product: no change. Checked in order: no standing claims; `leads.py --ready` is 0; `passcheck.py --pending` holds only stale files, id clashes with live trees (bristol, cardiff, cyprus-troodos, new-york and others; merging would overwrite live pages) and 1 Taiwan tree that still needs a story; `enrich.py --next` and `recognise.py --stuck` have nothing; `reader_words.py` has 0 notes waiting (4 mail sentences wait for the sender's yes); own research is paused. health.py: only the 2 open APP bug rows are red. One is Android's unsent-tree draft, which needs a server-side draft on the account (a design, not a quick fix). The other is the species-filter empty message under the tab bar, a visible layout fix that needs a device. Both are left for a session.
