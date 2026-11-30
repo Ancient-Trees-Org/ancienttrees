@@ -134,7 +134,8 @@ export const READER_NAMES_JS = `
       slot.textContent = '';
       slot.classList.add('rn-byline');
       slot.appendChild(link);
-      var when = atAgo(r.published_at, true);
+      // Short, as on the tiles ("4h"), so the name keeps its room (Hidde, 2026-11-30).
+      var when = atAgo(r.published_at, false);
       if (when) {
         var w = document.createElement('span');
         w.className = 'nfv-when';

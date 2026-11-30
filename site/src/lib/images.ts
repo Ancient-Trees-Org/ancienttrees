@@ -536,9 +536,16 @@ export function readerPhotoId(p: unknown): string | null {
   const q = (p ?? {}) as { source?: string | null; sighting_id?: unknown };
   if (q.source !== "contributor") return null;
   const raw = String(q.sighting_id ?? "").toLowerCase().trim();
-  const uuid = raw.match(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/);
-  if (uuid) return uuid[0];
-  return /^tip-\d+$/.test(raw) ? raw : null;
+  // A further photograph from the same sending carries its sighting's id plus
+  // "-extra-N" (sightings_publish.py). It is the same person's picture, so it
+  // is asked about by the sighting's own id. Until 2026-11-30 the anchored
+  // match refused it, and 350 readers' second and third photographs showed no
+  // name (Hidde, on the Udrycze-Koniec lime: "waarom is de 1e en 3e foto van
+  // een gebruiker en de tweede zegt niks?").
+  const uuid = raw.match(/^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})(?:-extra-\d+)?$/);
+  if (uuid) return uuid[1];
+  const tip = raw.match(/^(tip-\d+)(?:-extra-\d+)?$/);
+  return tip ? tip[1] : null;
 }
 
 export interface Photo {

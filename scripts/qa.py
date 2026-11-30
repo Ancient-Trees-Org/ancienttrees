@@ -4120,6 +4120,43 @@ def check_one_save_button():
     return problems
 
 
+def check_every_reader_photo_has_an_owner():
+    """Every photograph a reader sent carries the name of the person who took
+    it, on the website and in the apps, through readerPhotoId() in
+    site/src/lib/images.ts, which turns the photo's sighting_id into the id the
+    server's reader-names lookup answers. On 2026-11-30 its anchored match
+    refused the "-extra-N" ids of a sending's further photographs, so 350
+    readers' second and third pictures showed no name (Hidde, on the
+    Udrycze-Koniec lime: "waarom is de 1e en 3e foto van een gebruiker en de
+    tweede zegt niks?"). This applies that function's own pattern to every
+    reader photograph in data/cities and refuses one it would leave nameless.
+
+    Removing this needs Hidde."""
+    src = (ROOT / "site/src/lib/images.ts").read_text()
+    body = src.split("export function readerPhotoId(")[1].split("\n}\n")[0]
+    pats = re.findall(r"raw\.match\(/(.+?)/\)", body)
+    tips = re.findall(r"tip = raw\.match\(/(.+?)/\)", body)
+    if not pats:
+        return ["images.ts readerPhotoId(): no sighting-id pattern found to check against"]
+    uuid, tip = re.compile(pats[0]), re.compile(tips[0]) if tips else None
+    nameless = []
+    for f in sorted((ROOT / "data" / "cities").glob("*.json")):
+        for t in json.loads(f.read_text()).get("trees", []):
+            for p in [t.get("photo") or {}] + list(t.get("photos") or []):
+                if not isinstance(p, dict) or p.get("source") != "contributor":
+                    continue
+                raw = str(p.get("sighting_id") or "").lower().strip()
+                if not raw:
+                    continue
+                if uuid.match(raw) or (tip and tip.match(raw)):
+                    continue
+                nameless.append("%s/%s %s" % (f.stem, t.get("id"), raw))
+    if nameless:
+        return ["%d reader photograph(s) would show no name, readerPhotoId() refuses their id, e.g. %s"
+                % (len(nameless), "; ".join(nameless[:3]))]
+    return []
+
+
 def check_the_save_on_a_photo_is_one_look():
     """The save button on a photograph looks the same on the iPhone, Android
     and the website: the numbers in data/save-on-photo.json (a white disc,
@@ -5407,6 +5444,7 @@ def main():
         check_one_tree_card_on_every_map,
         check_one_save_button,
         check_the_save_on_a_photo_is_one_look,
+        check_every_reader_photo_has_an_owner,
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,

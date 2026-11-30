@@ -2649,7 +2649,10 @@ struct TreeDetail: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("photo-by")
-                if let when = SentAgo.long(a.published_at) {
+                // Short, as on the tiles ("4h"), so the name keeps its room
+                // (Hidde, 2026-11-30: "kun je daar ook gewoon 4 hrs zetten ipv
+                // 4 hours ago zodat meer ruimte overblijft voor post naam").
+                if let when = SentAgo.short(a.published_at) {
                     Text("· \(when)")
                         .font(.system(size: 13))
                         .foregroundStyle(Brand.inkSoft.opacity(0.75))

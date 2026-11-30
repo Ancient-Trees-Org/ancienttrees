@@ -396,7 +396,7 @@ private fun TreeDetailInner(
                                         overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
                                         modifier = Modifier.weight(1f, fill = false),
                                     )
-                                    SentAgo.long(author.publishedAt)?.let { w ->
+                                    SentAgo.short(author.publishedAt)?.let { w -> // short as on the tiles, room for the name (Hidde 2026-11-30)
                                         Text("· $w", fontSize = 13.sp, color = brand.inkSoft.copy(alpha = 0.75f), maxLines = 1, softWrap = false)
                                     }
                                 }

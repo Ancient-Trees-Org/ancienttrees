@@ -1513,6 +1513,17 @@
    "found_by": "test",
    "test": "Which map tiles a picture shows is pixels, not the view tree; checked by screenshot on the simulator in dark mode, 2026-11-30",
    "fixed_in": "815ea1155"
+  },
+  {
+   "id": "ESC-2026-11-30-a-reader-s-second-and-third-photographs-",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/images.ts",
+   "summary": "A reader's second and third photographs of one sending showed no name under them (the Udrycze-Koniec lime): readerPhotoId() refused sighting ids ending -extra-N, 350 photos on web, iPhone and Android",
+   "first_seen": "2026-11-30",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_every_reader_photo_has_an_owner"
   }
  ]
 }
