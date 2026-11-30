@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (window from 10:28 UTC): rung 2, deploy red
+- Rung 1 empty (0 photographs waiting, reader backlog clear). Rung 2: Build and deploy was red on `qa.py` with 29 fields "web-only", `id` and `story` included. Cause: the Edit tree commit nested a struct with its own `enum CodingKeys` inside `Tree` in Models.swift, and `scripts/crosscheck.py` read the first enum it found, so it checked the wrong key list. Fixed to read the struct's own enum (4-space indent); all 35 Tree keys and 16 Photo keys now read, checked by hand against Models.swift. Pushed (9f3b723f1); the other red or cancelled deploys were the same fault or superseded pushes. The next deploy's qa is the real confirmation, which I did not wait for.
+- Left open, not a night run's job: two Android BUG rows. ESC-2026-11-26 (a tree being added lives in memory; the way is a server draft per unsent tree, a new table with personal data, so needs Hidde's yes) and CA-2026-11-29-walk1-species-empty (layout under the tab bar, needs the Android build to verify, which this runner lacks).
+- Web errors ORANGE: one new type, "undefined has no property 'disabledUntilTimestamp'" in a promise, 1 report, under the red threshold. Not looked into.
+- Own research is paused and no READY leads exist, so nothing else was on the ladder; no trees added.
+
 ## 2026-11-30 session: Marŝarto27 entry
 - Hidde entered Ancient Trees in walk · listen · create's archive for the Marŝarto27 walking-art award (winner 500 euros, deadline 31 October 2027, winners around January 2028; Marŝarto26 closed 31 October 2026). Text, collections and images in drafts/marsarto27-entry-2026-11-30.md.
 - Mail to Babak (who suggested it) sent in his thread, Hidde's own text.
