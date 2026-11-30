@@ -1347,8 +1347,8 @@
    },
    "verdict": "hold",
    "reason": "Not the Palm House cycad: the photograph shows an outdoor broadleaf at the garden's street fence, so it went on as a tree of its own (lead below).",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "eens",
+   "agreed": true,
    "shown": [
     "2026-11-28",
     "2026-11-29"
@@ -1372,8 +1372,8 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: a mid-sized bare broadleaf with a leaning forked trunk at the Botanical Garden fence on Gothersgade, an ordinary garden tree in an ordinary frame.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "eens",
+   "agreed": true,
    "shown": [
     "2026-11-28",
     "2026-11-29"
