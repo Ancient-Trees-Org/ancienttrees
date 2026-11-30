@@ -522,7 +522,7 @@ fun MapTab(
                     if (t == null && d != null) {
                         DroppedPinHeader(d, onClose = { clearDropped() })
                     } else if (t == null) {
-                        CountStrip(inReach, fold = sheet.pageProgress)
+                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR)
                     } else {
                         TreePlaceHeader(t, onShare = { onShare(t) }, onClose = { selected = null })
                     }
@@ -773,25 +773,28 @@ private fun Modifier.layoutBleed(by: androidx.compose.ui.unit.Dp): Modifier =
 
 /** The count, small and centred under the grip; its words go at full height, the strip stays. */
 @Composable
-private fun CountStrip(inReach: Int, fold: Float) {
+private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false) {
     // AT FULL HEIGHT THE STRIP GOES, words and room alike, folding with the sheet
     // frame by frame (Hidde, 2026-11-08, Airbnb, build 42; MapTab.swift countStrip).
     Text(
         if (inReach == 0) "No trees in view" else "$inReach ${if (inReach == 1) "tree" else "trees"}",
         fontFamily = BrandFace,
-        fontWeight = FontWeight.Bold,
+        // Airbnb's weight and ink, and lower under the handle at the bar
+        // (MapTab.swift countStrip; Hidde, 2026-11-30: "maak ook de tekst niet zo dik").
+        fontWeight = FontWeight.Medium,
         fontSize = 16.sp,
-        color = Brand.colors.inkSoft,
+        color = Brand.colors.ink,
         textAlign = TextAlign.Center,
         modifier = Modifier
             .fillMaxWidth()
             .testTag("map-count")
+            .padding(top = if (atBar) 10.dp else 0.dp)
             .layout { m, c ->
                 val p = m.measure(c)
                 val height = (p.height * (1f - fold)).toInt()
                 layout(p.width, height) { p.placeRelativeWithLayer(0, 0) { alpha = 1f - fold } }
             }
-            .padding(bottom = 11.dp),
+            .padding(bottom = if (atBar) 2.dp else 11.dp),
     )
 }
 

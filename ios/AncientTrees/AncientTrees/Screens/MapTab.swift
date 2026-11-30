@@ -1083,8 +1083,11 @@ struct MapTab: View {
              // Just the count (Hidde, 2026-10-13, chose "6 trees" over
              // "6 trees you can see"), komoot's "511 routes".
              : "\(inReach) \(inReach == 1 ? "tree" : "trees")")
-            .font(.brand(16, .bold))
-            .foregroundStyle(Brand.inkSoft)
+            // AIRBNB'S WEIGHT AND INK (Hidde, 2026-11-30, with Airbnb's "371
+            // woningen" beside it: "maak ook de tekst niet zo dik"): medium,
+            // dark, not bold grey.
+            .font(.brand(16, .medium))
+            .foregroundStyle(Brand.ink)
             // AT FULL HEIGHT THE WORDS GO, THE STRIP STAYS (Hidde, 2026-10-10:
             // "just delete the text 7 trees you can see then and keep the
             // section in the design and at the place where it was"). The
@@ -1101,7 +1104,11 @@ struct MapTab: View {
             // count adds none above it: 24 from the grip, 16 to the first
             // card, which was 35 and 24 (measured in the simulator; the list
             // itself starts flush under this strip).
-            .padding(.bottom, 11)
+            // At the bar the count sits lower under the handle and nearer the
+            // foot, Airbnb's lip measured: handle 18 from the top, the words
+            // 49, the lip 96 (2026-11-30).
+            .padding(.top, sheetHeight == .bar ? 10 : 0)
+            .padding(.bottom, sheetHeight == .bar ? 2 : 11)
             .accessibilityIdentifier("map-count")
             // AT FULL HEIGHT THE STRIP GOES, words and room alike (Hidde,
             // 2026-11-08, Airbnb, build 42: "er zit veel loze ruimte boven in
