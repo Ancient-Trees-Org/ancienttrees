@@ -1429,6 +1429,22 @@
     "species": "American Beech"
    }
   },
+  "4b676396-10f3-421a-b7e2-ff3138c7de2f": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mcgregor/mcg_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 49.974786,
+    "lng": -98.677765,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": "fd5c58e83ea49d92",
+    "species": null
+   }
+  },
   "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_039",
@@ -1443,6 +1459,22 @@
     "name": "Portuguese Oak in Lisbon",
     "note": null,
     "species": "Portuguese Oak"
+   }
+  },
+  "4df67ec7-5ffb-47d3-926f-227298bf2629": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_003",
+   "values": {
+    "age": "151",
+    "girth_cm": null,
+    "lat": 47.705691,
+    "lng": 9.197286,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia",
+    "note": null,
+    "species": "Giant Sequoia"
    }
   },
   "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8": {
@@ -1635,6 +1667,22 @@
     "name": "Mexican Sycamore",
     "note": null,
     "species": "Mexican Sycamore"
+   }
+  },
+  "5e4cd77c-c4a1-429f-8504-11e89b2364ca": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "florianopolis/fln_004",
+   "values": {
+    "age": "155",
+    "girth_cm": null,
+    "lat": -27.597663,
+    "lng": -48.549867,
+    "months": [
+     11
+    ],
+    "name": "Figueira da praça XV",
+    "note": null,
+    "species": "Fig"
    }
   },
   "5e81af24-c36d-4b03-a6ed-92b1030ccca3": {
@@ -2006,6 +2054,22 @@
     "species": "Ginkgo"
    }
   },
+  "6d933c25-008f-462c-9585-724e482542ad": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "varese/var_008",
+   "values": {
+    "age": "100",
+    "girth_cm": null,
+    "lat": 45.813387,
+    "lng": 8.83697,
+    "months": [
+     11
+    ],
+    "name": "Cedar of Lebanon in Varese",
+    "note": "8d78ccd3a6308e54",
+    "species": "Cedar of Lebanon"
+   }
+  },
   "6eccacce-ef19-4567-ba8e-a5d8248f36ba": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "varese/var_004",
@@ -2100,6 +2164,22 @@
     "name": "The “Married Couple Cherry Trees” at Miyajidake Shrine",
     "note": "5e344662431f0682",
     "species": "Cerasus x kanzakura ‘Ō-kanzakura’"
+   }
+  },
+  "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_005",
+   "values": {
+    "age": "164",
+    "girth_cm": null,
+    "lat": 47.703636,
+    "lng": 9.19975,
+    "months": [
+     11
+    ],
+    "name": "Victoria Lime Tree",
+    "note": "9a8f78817e184966",
+    "species": "Large-leaved Lime"
    }
   },
   "7bf536d3-50d1-49f7-8ded-90a84364ac92": {
@@ -2458,6 +2538,22 @@
     "species": "Populus nigra subsp. Betulifolia"
    }
   },
+  "94210788-0477-4f73-85b6-d3cc0f417d9f": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_006",
+   "values": {
+    "age": "154",
+    "girth_cm": null,
+    "lat": 47.704535,
+    "lng": 9.199423,
+    "months": [
+     11
+    ],
+    "name": "Ginkgo",
+    "note": "9eca4e3a00fe020d",
+    "species": "Ginkgo"
+   }
+  },
   "94be5b76-fd13-46b8-965d-0486dd325d63": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "aihole/aih_001",
@@ -2616,6 +2712,22 @@
     "name": "Ginkgo near Ueki",
     "note": null,
     "species": "Ginkgo"
+   }
+  },
+  "9e21de48-28a6-4542-afeb-c6ecebf82388": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "brisbane/bne_023",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.461522,
+    "lng": 153.104539,
+    "months": [
+     11
+    ],
+    "name": "Royal Poinciana near Brisbane",
+    "note": "86727d65e64421ba",
+    "species": "Royal Poinciana (Delonix regia)"
    }
   },
   "9e9c5f14-9e15-4617-905b-61d19e0ee349": {
@@ -3277,6 +3389,22 @@
     "species": "River Red Gum"
    }
   },
+  "b859fb14-b1a6-4e57-9e40-1641eb16df11": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "varese/var_009",
+   "values": {
+    "age": "100",
+    "girth_cm": null,
+    "lat": 45.813542,
+    "lng": 8.837138,
+    "months": [
+     11
+    ],
+    "name": "Cedar of Lebanon in Varese",
+    "note": "da8fe59319584769",
+    "species": "Cedar of Lebanon"
+   }
+  },
   "b894c217-92b1-4bdd-9353-6e36ef8f210f": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "yakushima/yak_004",
@@ -3643,6 +3771,22 @@
     "name": "Oriental Plane in Tsagarada, Greece",
     "note": "a104d90b8adcf177",
     "species": "Oriental Plane"
+   }
+  },
+  "c5a401e5-de41-4982-9114-587fffb14ffb": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_004",
+   "values": {
+    "age": "162",
+    "girth_cm": null,
+    "lat": 47.705106,
+    "lng": 9.197872,
+    "months": [
+     11
+    ],
+    "name": "Atlas Cedar",
+    "note": null,
+    "species": "Atlas Cedar"
    }
   },
   "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f": {
@@ -4557,6 +4701,22 @@
     "species": "Japanese Black Pine"
    }
   },
+  "f40ed7cf-13d6-4480-8959-a3675ead45a8": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_001",
+   "values": {
+    "age": "164",
+    "girth_cm": null,
+    "lat": 47.705276,
+    "lng": 9.197153,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia",
+    "note": null,
+    "species": "Giant Sequoia"
+   }
+  },
   "f466425f-5733-43bf-ad8b-9a44fe96682b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "livorno/lio_001",
@@ -4619,6 +4779,22 @@
     "name": "Oak in Bristol",
     "note": null,
     "species": "Oak"
+   }
+  },
+  "f8813380-f188-4db3-aac6-b936ffdd426b": {
+   "seen_at": "2026-11-30T11:00:00",
+   "tree": "mainau/mnu_002",
+   "values": {
+    "age": "162",
+    "girth_cm": null,
+    "lat": 47.705576,
+    "lng": 9.197524,
+    "months": [
+     11
+    ],
+    "name": "Giant Sequoia",
+    "note": null,
+    "species": "Giant Sequoia"
    }
   },
   "f8c010fc-a646-477e-b1f8-dc71c5562eec": {
