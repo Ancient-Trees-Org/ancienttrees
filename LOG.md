@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: one mail reply, nothing else waiting
+
+- **Goll Woods (Ohio)**: the reader who added the Chinkapin Oak said no to the ambassador P.S. because they live too far away. They were only invited and never had the badge, so there was nothing to revoke. Closed `handled` (feedback 1947). No mail went out.
+- Nothing was waiting from readers: no photographs, open reports, note checks, edits, tips or notes. The 33 `lead` rows in data/leads/_sightings.json with no `hold` all come from our own account or are old retired Nara entries. None is a stranger's, so none was judged.
+
 ## 2026-11-30 reader judge: the DeSoto Oak gets its first photograph
 
 - **Tampa, The DeSoto Oak (tpa_001)**: a reader's photograph is now its lead (until now the tree had none), with the DAR plaque stone in front of the forked, fern-covered trunk. Two more of their views went in the strip, the bough with resurrection fern and the whole crown over University Drive. A third copy of the crown shot stayed off as a duplicate. I read the plaque ("1539 / 1926 ... marks the tree under which tradition says De Soto parleyed with the Indians") into `verify_notes` and added it to `verified_sources` as the DAR chapter's 1926 tablet. Neither date is an age, so the age stays undocumented. The reader was mailed.
