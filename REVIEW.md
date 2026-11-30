@@ -18,6 +18,17 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30
+
+Web half: the last 24 hours were data-only commits (Boston Moss Path Scarlet Oak and Leigh Woods Parish Yew reader photographs, mail logs, run health, an iOS UI test); no page template or copy changed. No em dashes in site/dist. The four WARNs of 2026-11-29 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
+
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
+- WARN site/dist/explore.html "Each pin opens a tree with its age, its species, why it is worth the walk..." (twenty-fourth review).
+- WARN site/dist/contribute.html "verified against independent sources" (thirty-fifth review; false since 2026-10-12).
+- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2).
+
+---
+
 ## 2026-11-29
 
 Web half: the last 24 hours were data-only commits (New York enrichment access lines, the Buddha Head Fig reader photograph at Ayutthaya, mail logs, run health); no code or page templates changed. The four WARNs of 2026-11-28 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
