@@ -195,6 +195,10 @@ struct ContentView: View {
         // Find people (2026-11-26), so a test can reach its share row:
         // -open=people:all.
         case "people": return .findPeople
+        // Your own two lists with their search field (2026-11-30):
+        // -open=following:me, -open=followers:me.
+        case "following": return .followList(followers: false)
+        case "followers": return .followList(followers: true)
         // A tree of YOURS, which was the last screen here no argument could
         // open. Sightings.demoIDs are the two that -mine-demo always creates.
         case "mine": return UUID(uuidString: value).map { Route.mine($0) }

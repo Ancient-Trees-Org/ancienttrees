@@ -1134,27 +1134,11 @@ struct CollectView: View {
                 }
             }
             Spacer(minLength: 0)
-            // FIND PEOPLE BESIDE THE NAME (Hidde, 2026-10-01: "move the friend
-            // button up next to the profile name"). Instagram puts its
-            // discover-people icon in the profile's own header and Strava in
-            // the top corner of the You tab: a small icon, never a big button.
-            // Same 44pt circle and hairline as the other icon buttons here.
-            if account.isSignedIn {
-                // A plain white disc, the country chips' white, centred
-                // on the photo (2026-10-10): the outline made it one more
-                // style in the header, and grey vanished on the sheet.
-                // THE GEAR'S TWIN (Hidde, 2026-10-30: the two "niet
-                // helemaal goed uitgelijnd of op elkaar afgestemd"): the
-                // same white disc and 18 point glyph, reaching 4 into the
-                // page margin so its circle stands on the gear's 16 point
-                // edge, one column under it. A tap, not a Button: the
-                // header is the sheet's handle (sheetTap, 2026-11-05).
-                HeaderDisc(symbol: "person.badge.plus")
-                    .sheetTap { navigator.push = .findPeople }
-                .padding(.trailing, -4)
-                .accessibilityLabel("Find people")
-                .accessibilityIdentifier("mytrees-find-people")
-            }
+            // NO FIND PEOPLE DISC HERE ANY MORE (Hidde, 2026-11-30): it stood
+            // under the gear once the sheet was the page, a few points apart.
+            // Find people is on the Feed, and your own Followers and Following
+            // lists carry its search field (People.swift `searchable`), as
+            // AllTrails puts member search under Profile, Following.
         }
         // NO identifier on this row, and that is the fix rather than an
         // omission (2026-09-08). It carried "mytrees-who" plus

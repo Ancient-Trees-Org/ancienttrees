@@ -29,6 +29,9 @@ class ProfileRoutes(args: List<String>, private val nav: Nav) {
             nav.push(Page.Privacy)
         }
         if ("-people" in args) nav.push(Page.People(PeopleSource.SEARCH))
+        // Your own two lists with their search field (2026-11-30; ContentView's -open=following:me).
+        if ("-open=following:me" in args) nav.push(Page.People(PeopleSource.FOLLOWING))
+        if ("-open=followers:me" in args) nav.push(Page.People(PeopleSource.FOLLOWERS))
         // -open=person:<id>: somebody's profile (ContentView's -open=person:, the sweep's Marieke).
         args.firstOrNull { it.startsWith("-open=person:") }?.let { nav.push(Page.Person(it.removePrefix("-open=person:"))) }
     }

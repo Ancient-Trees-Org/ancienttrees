@@ -30,6 +30,13 @@ struct PeopleView: View {
     /// "4 ja"; AllTrails and Strava open the list from the number).
     var owner: String? = nil
     private var isMine: Bool { owner == nil || owner == account.session?.userId }
+    /// THE FIELD ON YOUR OWN TWO LISTS TOO (Hidde, 2026-11-30, "Yes, build
+    /// it"): Find people left My trees, where its disc crowded the gear, and
+    /// moved to the number it belongs to, as AllTrails does (Profile,
+    /// Following, a field that searches every member). It searches everybody,
+    /// never only the list, so your profile keeps a way to find new people.
+    private var searchable: Bool { source == .search || isMine }
+    private var typing: Bool { !query.trimmingCharacters(in: .whitespaces).isEmpty }
     /// Find people is a PUSHED PAGE since 2026-11-04 (Route.findPeople), the
     /// field on top and "Suggested" under it (Hidde: "i like all your
     /// proposals please build"; CONVENTIONS.md "The empty Find people
@@ -46,6 +53,9 @@ struct PeopleView: View {
 
     @State private var query = ""
     @State private var results: [Profiles.Profile] = []
+    /// What the field found on your own Followers or Following list; the list
+    /// itself stays in `results` and comes back when the field is emptied.
+    @State private var hits: [Profiles.Profile] = []
     /// What fills the page while the field is empty (Kit/SuggestedPeople.swift).
     @State private var suggestions: [SuggestedPerson] = []
     /// What the page was last loaded for, so coming Back to it keeps the list
@@ -120,7 +130,8 @@ struct PeopleView: View {
         // On somebody else's list you are one of the rows, as on Instagram, so
         // the list agrees with the count; your row has no Follow of its own.
         let me = account.session?.userId
-        let others = isMine ? results.filter { $0.user_id != me } : results
+        let base = source != .search && typing ? hits : results
+        let others = isMine ? base.filter { $0.user_id != me } : base
         return others.filter { !moderation.hides($0.user_id) }
             + others.filter { moderation.hides($0.user_id) }
     }
@@ -217,8 +228,10 @@ struct PeopleView: View {
         case .search: account.session == nil ? "Sign in to find people."
                       : query.isEmpty ? nil
                                       : "Couldn't find that person."
-        case .followers: isMine ? "Nobody follows you yet." : "Nobody follows them yet."
-        case .following: isMine ? "You do not follow anybody yet." : "They do not follow anybody yet."
+        case .followers: typing ? "Couldn't find that person."
+                         : isMine ? "Nobody follows you yet." : "Nobody follows them yet."
+        case .following: typing ? "Couldn't find that person."
+                         : isMine ? "You do not follow anybody yet." : "They do not follow anybody yet."
         }
     }
 
@@ -329,12 +342,11 @@ struct PeopleView: View {
                 await loadFollowing()
                 await loadSuggestions()
             })
-            // The search box belongs to the search list only. A followers list
-            // with a "Search people" bar above it is two features in one
-            // screen, and the bar would filter nothing.
+            // The search box on Find people and on your own two lists
+            // (`searchable`, 2026-11-30); somebody else's list has none.
             // THE FIELD ON TOP (2026-11-04), as Strava's and AllTrails'
             // people search: drawn under the bar always, never at the foot.
-            .modifier(SearchableWhen(on: source == .search, text: $query))
+            .modifier(SearchableWhen(on: searchable, text: $query))
             // ON THE LIST, NOT ON ITS ROW (2026-11-09): a list throws a row
             // away when it scrolls off, and a sheet hung on a rebuilt row may
             // never present on a real iPhone (Discover's ambassador row, build
@@ -414,18 +426,23 @@ struct PeopleView: View {
                 searching = false
             }
             .task(id: query) {
-                if source != .search { return }
+                if !searchable { return }
                 if searchedFor == query, !query.isEmpty { return }
                 searchedFor = query
+                // On a list, an empty field brings the list back untouched.
+                if source != .search && !typing { hits = []; return }
+                func show(_ found: [Profiles.Profile]) {
+                    if source == .search { results = found } else { hits = found }
+                }
                 if DemoPeople.on {
                     // The demo people answer any name typed.
-                    results = query.trimmingCharacters(in: .whitespaces).isEmpty ? [] : DemoPeople.all
+                    show(typing ? DemoPeople.all : [])
                     return
                 }
                 if account.session == nil {
                     // Nothing to search with; the empty line says why, and a
                     // Follow tap opens the sign-in sheet.
-                    results = []
+                    show([])
                     return
                 }
                 // A beat before asking, so typing does not fire a request per
@@ -433,8 +450,9 @@ struct PeopleView: View {
                 searching = true
                 try? await Task.sleep(for: .milliseconds(300))
                 if Task.isCancelled { return }
-                results = await profiles.search(query, token: await account.freshToken())
-                await profiles.loadAmbassadors(for: results.map(\.user_id), token: await account.freshToken())
+                let found = await profiles.search(query, token: await account.freshToken())
+                await profiles.loadAmbassadors(for: found.map(\.user_id), token: await account.freshToken())
+                show(found)
                 searching = false
             }
     }

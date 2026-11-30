@@ -602,28 +602,9 @@ private fun WhoRow(signedIn: Boolean, email: String?, mine: MyTrees, actions: My
                 }
             }
         }
-        // FIND PEOPLE BESIDE THE NAME (Hidde, 2026-10-01): the gear's twin.
-        if (signedIn) {
-            val label = stringResource(R.string.mt_find_people)
-            Box(
-                Modifier
-                    .offset(x = 4.dp)
-                    // The gear's size, so the two stand centre over centre (Hidde,
-                    // 2026-11-17: "zorg dat de settings-knop en de add friend-knop
-                    // uitgelijnd zijn"); the gear went to Polarsteps' 40 that day.
-                    .size(40.dp)
-                    // iOS 26's white circle with its soft shadow (visual review 2026-11-11).
-                    .shadow(8.dp, CircleShape, ambientColor = androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.10f), spotColor = androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.10f))
-                    .clip(CircleShape)
-                    .clickable(role = Role.Button, onClick = actions.findPeople)
-                    // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-                    .background(brand.surface, CircleShape)
-                    .semantics { contentDescription = label },
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(Sym.PersonAddMedium, null, tint = brand.ink, modifier = Modifier.size(24.dp))
-            }
-        }
+        // NO FIND PEOPLE DISC (Hidde, 2026-11-30; Collect.swift): it stood under the
+        // gear once the sheet was the page. Find people is on the Feed, and your own
+        // Followers and Following carry its field (People.kt `searchable`).
     }
 }
 

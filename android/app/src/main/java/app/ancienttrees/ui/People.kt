@@ -166,6 +166,11 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
     val isMine = owner == null || owner == me
     var query by remember { mutableStateOf("") }
     var results by remember { mutableStateOf<List<Profiles.Profile>>(emptyList()) }
+    // THE FIELD ON YOUR OWN TWO LISTS TOO (People.swift `searchable`, Hidde 2026-11-30):
+    // it searches everybody, and an empty field brings the list back.
+    var hits by remember { mutableStateOf<List<Profiles.Profile>>(emptyList()) }
+    val searchable = source == PeopleSource.SEARCH || isMine
+    val typing = query.isNotBlank()
     var suggestions by remember { mutableStateOf(lastSuggestions?.takeIf { it.first == me && source == PeopleSource.SEARCH }?.second.orEmpty()) }
     val followingIds = remember { mutableStateListOf<String>() }
     var searching by remember { mutableStateOf(false) }
@@ -281,23 +286,27 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
         searching = false
     }
     LaunchedEffect(query) {
-        if (source != PeopleSource.SEARCH) return@LaunchedEffect
-        if (demo) { results = if (query.isBlank()) emptyList() else DemoPeople.all; return@LaunchedEffect }
-        if (me == null) { results = emptyList(); return@LaunchedEffect }
+        if (!searchable) return@LaunchedEffect
+        if (source != PeopleSource.SEARCH && query.isBlank()) { hits = emptyList(); return@LaunchedEffect }
+        fun show(found: List<Profiles.Profile>) { if (source == PeopleSource.SEARCH) results = found else hits = found }
+        if (demo) { show(if (query.isBlank()) emptyList() else DemoPeople.all); return@LaunchedEffect }
+        if (me == null) { show(emptyList()); return@LaunchedEffect }
         searching = true
         delay(300)
-        results = host.profiles.search(query, token())
-        host.profiles.loadAmbassadors(results.map { it.userId }, token())
+        val found = host.profiles.search(query, token())
+        host.profiles.loadAmbassadors(found.map { it.userId }, token())
+        show(found)
         searching = false
     }
 
     // On somebody else's list you are a row too, so it agrees with the count.
-    val visible = results.filter { !isMine || it.userId != me }.let { o -> o.filter { !host.moderation.hides(it.userId) } + o.filter { host.moderation.hides(it.userId) } }
+    val base = if (source != PeopleSource.SEARCH && typing) hits else results
+    val visible = base.filter { !isMine || it.userId != me }.let { o -> o.filter { !host.moderation.hides(it.userId) } + o.filter { host.moderation.hides(it.userId) } }
     val showsSuggestions = source == PeopleSource.SEARCH && me != null && query.isBlank() && suggestions.isNotEmpty()
     val emptyLine = when (source) {
         PeopleSource.SEARCH -> if (me == null) stringResource(R.string.people_sign_in) else if (query.isEmpty()) null else stringResource(R.string.people_none)
-        PeopleSource.FOLLOWERS -> stringResource(if (isMine) R.string.people_no_followers else R.string.people_no_followers_them)
-        PeopleSource.FOLLOWING -> stringResource(if (isMine) R.string.people_no_following else R.string.people_no_following_them)
+        PeopleSource.FOLLOWERS -> stringResource(if (typing) R.string.people_none else if (isMine) R.string.people_no_followers else R.string.people_no_followers_them)
+        PeopleSource.FOLLOWING -> stringResource(if (typing) R.string.people_none else if (isMine) R.string.people_no_following else R.string.people_no_following_them)
     }
 
     fun toggle(p: Profiles.Profile) {
@@ -338,7 +347,7 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
             ),
             onBack,
         )
-        if (source == PeopleSource.SEARCH) SearchField(query) { query = it }
+        if (searchable) SearchField(query) { query = it }
         // PULL TO REFRESH on Find people (People.swift RefreshableWhen; Hidde,
         // 2026-11-04, "dat doen ze toch ook bij insta"): who you follow and
         // Suggested load again. Followers and Following keep still.

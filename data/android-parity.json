@@ -529,10 +529,6 @@
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
       },
       {
-        "what": "mytrees-settings -> mytrees-find-people",
-        "why": "The My trees gear stands 10 under Android's status bar, the full sheets' rule; flush against the thin bar it read too high (Hidde 2026-11-17, MyTrees.kt)."
-      },
-      {
         "what": "tab-discover | tab-my-trees",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
       }
