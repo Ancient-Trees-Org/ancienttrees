@@ -435,7 +435,7 @@ struct EditPhotoSheet: View {
         }
         .padding(20)
         .presentationDetents([.medium, .large])
-        .presentationDragIndicator(.visible)
+        .brandSheetHandle()
         .onAppear { month = current ?? Calendar.current.component(.month, from: Date()) }
         .onChange(of: month) { _, m in
             if m != current { sightings.setMonth(sighting.id, extra: ref.extra, month: m) }
