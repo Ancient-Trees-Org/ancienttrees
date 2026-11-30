@@ -128,6 +128,28 @@
    "agreed": null
   },
   {
+   "id": "sight:7f295d18-b737-4e50-8069-ed7c1c823109",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Anemone Path Zelkova",
+   "city": "Boston",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "photo": "out/sightings/7f295d18-b737-4e50-8069-ed7c1c823109.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saw-leaf Zelkova (Zelkova serrata)"
+   },
+   "verdict": "publish",
+   "reason": "The Anemone Path sign stands before the trunk and the broad vase-shaped crown in late autumn leaf is the zelkova the recognition line describes; first photograph of this tree, now its lead, pin confirmed by the reader's fix 5 m off",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

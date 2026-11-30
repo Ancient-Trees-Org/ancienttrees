@@ -8891,6 +8891,18 @@
    "date": "2026-11-30",
    "tree_id": "bos_019",
    "reason": "duplicate: the same frame as the tree's lead photograph, which this reader already sent (sighting fbd22ea4)"
+  },
+  "7f295d18-b737-4e50-8069-ed7c1c823109": {
+   "outcome": "published",
+   "date": "2026-11-30",
+   "tree_id": "bos_018",
+   "city_slug": "boston",
+   "file": "bos_018-the-anemone-path-zelkova.jpg",
+   "reason": "The Anemone Path sign stands in front of the trunk; a broad vase-shaped zelkova in late autumn leaf, in daylight, the tree fills the frame. First photograph of this tree. Species seen: vase-shaped crown of many upright limbs from a short trunk, smooth grey bark, small serrated leaves turning orange-",
+   "lat": 42.37034139,
+   "lon": -71.14551787,
+   "extras": 0,
+   "pin_checked": "2026-11-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

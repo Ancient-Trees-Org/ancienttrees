@@ -1488,8 +1488,8 @@
       "height_m": 25.6,
       "location": {
         "address": "Mount Auburn Cemetery, 580 Mount Auburn St, Cambridge, MA (Anemone and Mound, section 53-G)",
-        "latitude": 42.370318,
-        "longitude": -71.145469,
+        "latitude": 42.370341,
+        "longitude": -71.145518,
         "neighbourhood": "Mount Auburn Cemetery, Cambridge/Watertown"
       },
       "verified_sources": [
@@ -1503,17 +1503,30 @@
       },
       "access": "Mount Auburn Cemetery is open to the public daily, free; gates open about 8 am, closing time varies by season (about 5 pm in winter, 7 pm in summer); check mountauburn.org for current hours. Stay on paths and avenues, no off-path walking over lots.",
       "transport": "MBTA bus 71 or 73 to the cemetery gate on Mount Auburn Street; about 15 to 25 min from Harvard Square.",
-      "location_precision": "approximate",
-      "pin_source": "Mount Auburn Cemetery plant inventory GIS (Flora Mount Auburn, tree-level mapped position, ArcGIS layer 'Trees', checked 2025-04-11); crown not confirmed on aerial imagery",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7f295d18-b737-4e50-8069-ed7c1c823109",
+        "moved_m": 5,
+        "date": "2026-11-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by the crown, recorded by the state as about 28 metres wide, far broader than anything near it. It stands by Anemone Path and Mound Avenue; it is the largest zelkova in the cemetery.",
       "verify_notes": "Cemetery inventory: largest of its zelkovas, DBH 49 in measured at 2 ft (=154 in circumference), 84 ft, checked alive 2025-04-11. DCR champion Japanese zelkova at Mount Auburn: 166 in circumference, 70.4 ft, crown spread 93 ft, 2022-08-03. Girth 7 percent off, but it is the largest zelkova in the inventory; DBH taken at 2 ft vs register at breast height explains some of it. Flagged as inference. PINS: the coordinate is the cemetery's own mapped tree position (inventory section J10, avenue pair 'Anemone/Mound'); not verified against a visible crown. Last inventory check 2025-04-11, measured 2025-10-01, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied.",
       "story": "The champion zelkova of Massachusetts has a crown 93 feet across, wider than the state measured the tree to be tall. That was in 2022, when the register recorded a Japanese zelkova in Mount Auburn Cemetery at 166 inches round, 70.4 feet high and 93 feet from one side of the crown to the other. Japanese zelkova is the register's name for the saw-leaf zelkova.\n\nThe register gives no spot within the cemetery. The cemetery's own plant inventory points to this tree by Anemone Path and Mound Avenue, its largest zelkova, at 49 inches across and 84 feet tall. The trunk figures do not quite agree, about seven percent apart, and the inventory measured at two feet off the ground where the state measured at chest height, which accounts for some of it. So this is very likely the champion, and not proven to be.\n\nWhat you can see for yourself is the spread. A crown nearly 28 metres wide throws a pool of summer shade over a good stretch of the lots beneath it. In autumn the leaves turn yellow to rusty orange, varying from tree to tree.\n\nNobody has dated it. The inventory gives no planting year, and the cemetery has been planting since 1831. If you know when this one went in, tell us.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bos_018-the-anemone-path-zelkova.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_08293df73d646dc2b1163407",
+        "sighting_id": "7f295d18-b737-4e50-8069-ed7c1c823109",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The Anemone Path sign stands in front of the trunk; a broad vase-shaped zelkova in late autumn leaf, in daylight, the tree fills the frame. First photograph of this tree. Species seen: vase-shaped crown of many upright limbs from a short trunk, smooth grey bark, small serrated leaves turning orange-russet. Fits the description: a wide spreading crown far broader than its neighbours, by the Anemone Path sign at a road junction in Mount Auburn Cemetery, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {
