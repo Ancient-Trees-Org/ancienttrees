@@ -489,15 +489,28 @@ def north_star_html(today):
                 % (W, H, W, H, html.escape(label), ", ".join(map(str, vals)),
                    P, H - P, W - P, H - P, pts, dots))
 
-    def tile(label, vals):
+    def tile(label, vals, note=""):
         now, delta = vals[-1], vals[-1] - vals[-2]
         d = ('<span class="ns-delta up">+%d this week</span>' % delta if delta > 0
              else '<span class="ns-delta">+0 this week</span>')
         return ('<div class="ns-tile"><div class="ns-label">%s</div>'
-                '<div class="ns-value">%d</div>%s%s'
+                '<div class="ns-value">%d</div>%s%s%s'
                 '<div class="ns-axis"><span>%s</span><span>now</span></div></div>'
-                % (html.escape(label), now, d, spark(vals, label),
+                % (html.escape(label), now, d,
+                   '<span class="ns-delta">%s</span>' % html.escape(note) if note else "",
+                   spark(vals, label),
                    (weeks[0] - datetime.timedelta(days=1)).strftime("%d %b")))
+
+    def photo_tile():
+        # The third tile (Hidde, 2026-11-30): trees with a photograph only we
+        # have, the count Google's return rests on. daily_digest.own_photo_trees.
+        try:
+            op = daily_digest.own_photo_trees()
+        except Exception:  # noqa: BLE001
+            return ""
+        vals = [sum(1 for d in op["days"] if d < c) for c in cuts]
+        return tile("Trees with a photograph of their own (a reader's or given to us)", vals,
+                    "of %d trees; %d only a stock photo, %d none" % (op["total"], op["commons"], op["none"]))
 
     style = ('<style>.ns{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 22px}'
              '.ns-cap{font-weight:700;margin:0 0 8px}'
@@ -509,7 +522,7 @@ def north_star_html(today):
              '.ns-axis{display:flex;justify-content:space-between;font-size:11px;color:#5d6457;margin-top:2px}</style>')
     return (style + '<p class="ns-cap">North star</p><div class="ns">'
             + tile("People who uploaded a tree or photo of their own", series(0))
-            + tile("... and did it on more than one day", series(1)) + "</div>")
+            + tile("... and did it on more than one day", series(1)) + photo_tile() + "</div>")
 
 
 def quality_html():

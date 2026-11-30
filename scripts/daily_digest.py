@@ -4171,6 +4171,62 @@ def contributors(today):
     return _CONTRIBUTORS["days"]
 
 
+def own_photo_trees():
+    """Trees whose photograph is ours alone, next to the two north star numbers
+    (Hidde, 2026-11-30: "amount of trees with photos by users instead of none
+    or cc photos"; "i think this is a key metric for google"). Under the reader
+    cut a tree page reaches Google only with reader content, and a photograph
+    unique to us is the main one, so this is the count Google's return rests on.
+
+    A tree counts when its lead photograph is unique to us (thin_pages.
+    unique_photo: a reader's, our own, or given with permission) or a reader's
+    photograph sits in its strip. The day it started counting is the earliest
+    known day of those photographs: the sightings verdict date for a reader's
+    (data/sightings-processed.json), the permission date for one given by mail;
+    a photograph with no known day counts from before the chart starts.
+
+    Returns {"days": [YYYY-MM-DD or "" per own-photo tree], "total": trees,
+    "commons": trees with only a stock photograph, "none": without one}."""
+    import thin_pages
+    try:
+        with open(os.path.join(ROOT, "data", "sightings-processed.json"), encoding="utf-8") as fh:
+            sp = json.load(fh)
+    except (OSError, ValueError):
+        sp = {}
+    when = {}
+    for k, v in (sp.get("done") or {}).items():
+        if isinstance(v, dict) and v.get("date"):
+            when[k.lower()] = v["date"]
+    for k, v in sp.items():
+        if isinstance(v, dict) and v.get("date") and k not in ("done", "_note"):
+            when[k.lower()] = v["date"]
+
+    def day_of(p):
+        sid = (p.get("sighting_id") or "").lower()
+        if sid in when:
+            return when[sid]
+        perm = p.get("permission") or {}
+        return perm.get("date") or ""
+
+    out = {"days": [], "total": 0, "commons": 0, "none": 0}
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "cities", "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees") or []
+        for t in trees:
+            out["total"] += 1
+            lead = t.get("photo") or {}
+            mine = [lead] if thin_pages.unique_photo(t) else []
+            mine += [p for p in t.get("photos") or [] if (p or {}).get("source") == "contributor"]
+            if mine:
+                days = [day_of(p) for p in mine]
+                out["days"].append("" if "" in days else min(days))
+            elif lead.get("status") == "approved" and lead.get("url"):
+                out["commons"] += 1
+            else:
+                out["none"] += 1
+    return out
+
+
 def north_star_line(today):
     """The north star, all time, above everything else (Hidde, 2026-11-12: "een
     totaallijst ... van mensen die ooit hebben geupload en mensen die dat vaker
@@ -4186,8 +4242,17 @@ def north_star_line(today):
     again = sum(1 for d in days.values() if len(d) > 1)
     new = sum(1 for d in days.values() if d[0] >= week_start)
     new_again = sum(1 for d in days.values() if len(d) > 1 and d[1] >= week_start)
-    return ("**North star: %d people have uploaded a tree or photo of their own (+%d this week); "
-            "%d of them did it on more than one day (+%d).**" % (ever, new, again, new_again))
+    line = ("**North star: %d people have uploaded a tree or photo of their own (+%d this week); "
+            "%d of them did it on more than one day (+%d)." % (ever, new, again, new_again))
+    try:
+        op = own_photo_trees()
+        line += (" %d of %d trees have a photograph of their own (+%d this week); "
+                 "%d only a stock photo, %d none."
+                 % (len(op["days"]), op["total"], sum(1 for d in op["days"] if d >= week_start),
+                    op["commons"], op["none"]))
+    except Exception as e:  # noqa: BLE001
+        print("own_photo_trees: %s" % str(e)[:100])
+    return line + "**"
 
 
 def _hl_downloads(_today):
