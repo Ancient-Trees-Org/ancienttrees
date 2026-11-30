@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run, fourth attempt: one reader's tree live
+
+- **New on the map:** the Lime of Udrycze-Koniec (Poland, Lublin region), a reader's small-leaved lime with a healed hollow, two photographs. It stands in the village of Udrycze-Koniec, about 20 km from Krasnystaw town, so it got its own one-tree place rather than Krasnystaw's page. The reader's 180 years and 5 m girth appear as theirs only. Pin is their GPS fix.
+- Nothing else shippable: no claims standing, the ready list held only this reader tree, own research stays paused.
+
 ## 2026-11-30 night run, third attempt: nothing to ship, same findings
 
 No claims stood. `leads.py --ready` still lists only the reader's Krasnystaw lime, which the reader judge owns. Own research is paused, so no verify dispatch, and `prepare.py --status` names only depth lanes on readers' trees. Reader backlog is clear. Two open Android BUG rows remain. One needs a server-side draft table, which needs Hidde's yes. The other is a visible layout change, which a run does not make. Nothing changed in the product.

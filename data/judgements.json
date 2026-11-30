@@ -1100,6 +1100,90 @@
    "reason": "Further photograph 1 viewed: looking up the deeply ridged trunk to the fork; in the gallery of midhurst/mdh_001."
   },
   {
+   "id": "lead:1468cedd-7185-4735-9134-de8780782b10",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "Small-leaved Lime near Krasnystaw",
+   "city": null,
+   "species": "Small-leaved Lime",
+   "photo": "p_f0ee460d680557ce72ebfa79/1468CEDD-7185-4735-9134-DE8780782B10.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Small-leaved Lime"
+   },
+   "verdict": "publish",
+   "reason": "Large small-leaved lime, forked trunk with a healed hollow, full leaf, daylight, colour; GPS fix at the tree; the reader's 180 years and 5 m girth stated as theirs. Live as udrycze-koniec/udr_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1468cedd-7185-4735-9134-de8780782b10",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "Small-leaved Lime near Krasnystaw",
+   "city": null,
+   "species": "Small-leaved Lime",
+   "photo": "p_f0ee460d680557ce72ebfa79/1468CEDD-7185-4735-9134-DE8780782B10.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Small-leaved Lime"
+   },
+   "verdict": "publish",
+   "reason": "Large small-leaved lime, forked trunk with a healed hollow, full leaf, daylight, colour; GPS fix at the tree; the reader's 180 years and 5 m girth stated as theirs. Live as udrycze-koniec/udr_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1468cedd-7185-4735-9134-de8780782b10-extra-1",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "Small-leaved Lime near Krasnystaw",
+   "city": null,
+   "species": "Small-leaved Lime",
+   "photo": "p_f0ee460d680557ce72ebfa79/1468CEDD-7185-4735-9134-DE8780782B10.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Small-leaved Lime"
+   },
+   "verdict": "publish",
+   "reason": "Close view of the same lime's hollow trunk with its leaves, daylight, colour; added to the tree's strip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
