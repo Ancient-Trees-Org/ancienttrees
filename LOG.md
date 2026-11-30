@@ -309,6 +309,8 @@ Rung 1: reader backlog clear; read 3 new tree notes (Wilmington Yew, Varese ceda
 - **Not done yet:** build 9's button walk is to be rerun on the restarted emulator, followed by the walks. Hidde's Google sign-in trouble on his own phone was his phone's dead Google account (BadAuthentication in Play Services), not the app: we already send `prompt=select_account`.
 ## 2026-11-30 session: lighter tree pages
 
+- The website's menu and footer link to /contribute now says "Add a tree" (was "Suggest a tree"), the app's own words, in all eight languages (site/src/lib/ui-strings.ts). Hidde's yes after three readers this month asked how to add one; 338 reader trees went live in November, so nothing else moves.
+
 - Your own map with trees on it is now checked before every deploy. The check signs in the test account (scripts/test_session.py, now with `sign_in()`), collects one tree and saves another for the length of the walk, and checks that /account draws the collected one on Collected and the saved one on Want to visit, then deletes both rows (pagecheck.py walk_mine; deploy.yml hands it SUPABASE_SERVICE_KEY). Run live: green, rows gone.
 - The small map on every tree page no longer downloads every pin in the world (about 80 KB compressed plus the species list) to draw three or four trees. The build writes the trees within 3 km into the page itself (at most 120, site/src/lib/pins-around.ts), a couple of kilobytes. Same pins, same tap.
 
