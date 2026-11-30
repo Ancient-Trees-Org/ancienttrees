@@ -21,6 +21,9 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 day window, fourth attempt: nothing shipped
+No claims standing, READY leads 0 (own research paused), reader backlog clear, health red only on two open Android BUG rows: the unsent-tree draft (needs a server draft row per Hidde's no-local rule, a design call) and the species-filter empty text under the tab bar (a visible layout change). Neither is a safe invisible fix, so left open.
+
 ## 2026-11-30 day window, third attempt: nothing shipped
 
 No claims standing, 0 READY leads, own research paused, health only shows two open Android BUG rows. Neither could be finished safely here: the Android draft-tree row needs a server row per unsent tree (a new table, the device store is closed by Hidde's rule 11), and the Android empty-state text under the tab bar (MapTab.kt:578, iOS has the same 30 pt top padding) is a layout call that needs a render at peek height, which this runner cannot do. Web error "disabledUntilTimestamp" (1 type) is orange, not red.
