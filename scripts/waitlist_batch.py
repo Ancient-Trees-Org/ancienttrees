@@ -107,13 +107,17 @@ def history():
 
 
 def rows(url, key):
-    req = urllib.request.Request(
+    # 2,408 rows on 2026-11-30: one request stopped at 1,000 without saying so.
+    import supa_page
+
+    def one(path):
+        req = urllib.request.Request(path, headers={"apikey": key, "Authorization": f"Bearer {key}"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    return supa_page.read_all(one,
         f"{url.rstrip('/')}/rest/v1/waitlist"
         f"?select=email,created_at,source&created_at=lt.{CUTOFF}"
-        "&order=created_at.asc",
-        headers={"apikey": key, "Authorization": f"Bearer {key}"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+        "&order=created_at.asc,email.asc")
 
 
 def source_rows(url, key):

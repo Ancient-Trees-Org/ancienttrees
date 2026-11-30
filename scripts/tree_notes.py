@@ -53,6 +53,9 @@ PENDING = os.path.join(ROOT, "out", "tmp", "notes-pending.json")
 
 
 def supa(path, method="GET", body=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method) and body is None:
+        return supa_page.read_all(lambda p: supa(p, method, body), path)
     h = {"apikey": KEY, "Authorization": "Bearer " + KEY}
     data = None
     if body is not None:

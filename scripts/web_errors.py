@@ -50,10 +50,15 @@ def fetch(key, days=8):
     since = (datetime.datetime.now(datetime.timezone.utc)
              - datetime.timedelta(days=days)).isoformat()
     q = ("/rest/v1/web_errors?select=message,source,line,path,browser,build,created_at"
-         "&created_at=gte." + urllib.parse.quote(since) + "&order=created_at.desc&limit=5000")
-    req = urllib.request.Request(SUPA + q, headers={"apikey": key, "Authorization": "Bearer " + key})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+         "&created_at=gte." + urllib.parse.quote(since) + "&order=created_at.desc,id.desc")
+    # Was &limit=5000, which the server cut to 1,000 without a word (2026-11-30).
+    import supa_page
+
+    def one(path):
+        req = urllib.request.Request(SUPA + path, headers={"apikey": key, "Authorization": "Bearer " + key})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    return supa_page.read_all(one, q)
 
 
 def _when(iso):

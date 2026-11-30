@@ -115,6 +115,9 @@ def load_fixes():
 
 
 def _get(path, key, timeout=30):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path):
+        return supa_page.read_all(lambda p: _get(p, key, timeout), path)
     # gzip (2026-11-13): MetricKit payloads are large and every health check
     # reads two days of them; Supabase's free plan counts the bytes sent.
     req = urllib.request.Request(SUPA + path, headers={

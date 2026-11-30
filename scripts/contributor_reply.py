@@ -286,6 +286,9 @@ THANKS_SUBJECT = {
 
 
 def supa(path, key, method="GET", body=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method):
+        return supa_page.read_all(lambda p: supa(p, key, method, body), path)
     req = urllib.request.Request(SUPA + path, method=method, headers={
         "apikey": key, "Authorization": "Bearer " + key,
         "Content-Type": "application/json", "Prefer": "return=minimal"})

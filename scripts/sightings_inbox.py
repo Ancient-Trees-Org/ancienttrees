@@ -53,6 +53,7 @@ import people  # noqa: E402  account ids as codes in public files (2026-10-19)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corroborate  # noqa: E402
 import ours  # noqa: E402
+import supa_page  # noqa: E402  every table read pages past the 1,000 cap (2026-11-30)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
@@ -79,6 +80,8 @@ HUGS = {
 
 
 def supa(path):
+    if supa_page.wants_paging(path):
+        return supa_page.read_all(supa, path)
     req = urllib.request.Request(SUPA + path, headers={
         "apikey": KEY, "Authorization": "Bearer " + KEY})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -141,7 +144,7 @@ def location_kind(sighting_id):
         _KINDS = {}
         try:
             rows = supa("/rest/v1/submissions?select=tree,location_hint"
-                        "&location_hint=not.is.null&limit=10000") or []
+                        "&location_hint=not.is.null") or []
         except Exception as e:
             print(f"sightings inbox: could not read location hints ({e.__class__.__name__})")
             rows = []
@@ -352,9 +355,6 @@ def fetch_photo(path, dest):
     return True
 
 
-PAGE = 1000
-
-
 def read_all(path):
     """Every row of a query, a page at a time.
 
@@ -365,14 +365,7 @@ def read_all(path):
     39 tips) and sixteen readers' trees sat unjudged for a night and a
     morning. So the query pages by offset until a page comes back short.
     """
-    out, offset = [], 0
-    sep = "&" if "?" in path else "?"
-    while True:
-        page = supa("%s%slimit=%d&offset=%d" % (path, sep, PAGE, offset)) or []
-        out.extend(page)
-        if len(page) < PAGE:
-            return out
-        offset += PAGE
+    return supa(path) or []
 
 
 def read_optional(path_fmt, cols, optional, label):

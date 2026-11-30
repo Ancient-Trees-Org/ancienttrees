@@ -168,6 +168,9 @@ def server_rows(sids):
 
 
 def _get(si, q):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(q):
+        return supa_page.read_all(lambda p: _get(si, p), q)
     import urllib.request
     req = urllib.request.Request(si.SUPA + q, headers={"apikey": si.KEY, "Authorization": "Bearer " + si.KEY})
     with urllib.request.urlopen(req, timeout=60) as r:

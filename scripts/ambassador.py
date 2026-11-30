@@ -107,6 +107,9 @@ FILE = os.path.join(ROOT, "data", "ambassadors.json")
 
 
 def _req(path, method="GET", body=None, prefer=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method):
+        return supa_page.read_all(lambda p: _req(p, method, body, prefer), path)
     headers = {"apikey": KEY, "Authorization": "Bearer " + KEY,
                "Content-Type": "application/json"}
     if prefer:
@@ -1112,7 +1115,7 @@ def dropped(since="2026-10-04"):
     cities = {f[:-5] for f in os.listdir(os.path.join(ROOT, "data", "cities")) if f.endswith(".json")}
     rows = _req("/rest/v1/events?select=created_at,name,detail,path"
                 f"&name=in.(signin-open,signin-done)&created_at=gte.{since}T00:00:00Z"
-                "&order=created_at.asc&limit=5000") or []
+                "&order=created_at.asc,id.asc") or []
 
     def city_of(path):
         parts = [p for p in (path or "").split("/") if p]
@@ -1142,7 +1145,7 @@ def dropped(since="2026-10-04"):
         # seat and leaves. Nothing here names a person, the beacon has none.
         print("each tap, with what else that page sent within ten minutes:")
         everything = _req(f"/rest/v1/events?select=created_at,name,detail,path&created_at=gte.{since}T00:00:00Z"
-                          "&order=created_at.asc&limit=20000") or []
+                          "&order=created_at.asc,id.asc") or []
         import datetime as _dt
         def _t(x):
             return _dt.datetime.fromisoformat(x[:19])

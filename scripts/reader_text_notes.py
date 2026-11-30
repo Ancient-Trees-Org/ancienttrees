@@ -71,6 +71,9 @@ def eligible(text, sent_at, since):
 
 
 def supa(path, method="GET", body=None, prefer="return=minimal"):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method) and body is None:
+        return supa_page.read_all(lambda p: supa(p, method, body, prefer), path)
     h = {"apikey": KEY, "Authorization": "Bearer " + KEY}
     data = None
     if body is not None:

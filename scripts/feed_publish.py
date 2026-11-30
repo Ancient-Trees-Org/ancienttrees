@@ -208,6 +208,9 @@ def collect(places=None, mine=None, ok=None):
 
 
 def _req(path, key, method="GET", body=None, headers=None, raw=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method) and raw is None and body is None:
+        return supa_page.read_all(lambda p: _req(p, key, method, body, headers, raw), path)
     h = {"apikey": key, "Authorization": "Bearer " + key}
     if body is not None:
         h["Content-Type"] = "application/json"

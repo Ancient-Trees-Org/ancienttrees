@@ -1364,6 +1364,20 @@ def check_no_daily_cap_on_reader_mail():
     return out
 
 
+def check_every_supabase_read_pages():
+    """No script reads a Supabase table in one request (Hidde, 2026-11-30: "ik
+    wil geen alarm ik wil dat dit niet meer gebeurd"). PostgREST stops at
+    1,000 rows without a word; the reader intake read the oldest 1,000 shared
+    sightings and sixteen readers' trees went unjudged for a night and a
+    morning while every check stayed green. Every helper that GETs a table
+    hands it to scripts/supa_page.py, and a limit= above 1,000 is refused
+    (the server cuts it). Rule and allow list: scripts/supa_readcheck.py.
+    Removing this check needs Hidde."""
+    import supa_readcheck
+    return ["%s: reads a Supabase table in one request (stops at 1,000 rows); "
+            "go through supa_page.read_all" % s for s in supa_readcheck.suspects()]
+
+
 def check_a_website_tree_says_approved_on_my_trees():
     """A tree a reader added on the website and we published reads "Approved"
     on their own My trees page, mail or no mail (2026-11-16: the Arbour Oak's
@@ -5272,6 +5286,7 @@ def main():
         # through, and every deploy failed on it for over an hour).
         check_no_reader_traces_in_the_repo,
         check_no_daily_cap_on_reader_mail,
+        check_every_supabase_read_pages,
         check_a_website_tree_says_approved_on_my_trees,
         check_one_mail_route_rule,
         check_no_script_mails_through_google,

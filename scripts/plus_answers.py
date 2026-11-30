@@ -44,6 +44,16 @@ LABELS = {
 
 
 def get(key, path):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path):
+        first = {}
+
+        def one(p):
+            rows, total = get(key, p)
+            first.setdefault("total", total)
+            return rows
+        rows = supa_page.read_all(one, path)
+        return rows, first.get("total", str(len(rows)))
     req = urllib.request.Request(SUPA + path, headers={"apikey": key, "Authorization": "Bearer " + key,
                                                        "Prefer": "count=exact"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -66,7 +76,7 @@ def counted_answers(rows):
 
 def waitlist_count(key):
     skip = set(not_counted()["waitlist"])
-    rows, _ = get(key, "/rest/v1/plus_waitlist?select=created_at&limit=5000")
+    rows, _ = get(key, "/rest/v1/plus_waitlist?select=created_at")
     return sum(1 for r in rows if r.get("created_at") not in skip)
 
 
@@ -80,12 +90,12 @@ def main():
         try:
             # other_text arrived 2026-11-05 ("Something else"); a table not yet
             # upgraded reads without it.
-            rows, _ = get(key, f"/rest/v1/plus_answers?select={cols},other_text&order=created_at.asc&limit=5000")
+            rows, _ = get(key, f"/rest/v1/plus_answers?select={cols},other_text&order=created_at.asc")
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 raise
             print("(other_text column missing: paste supabase/plus-answers.sql again)\n")
-            rows, _ = get(key, f"/rest/v1/plus_answers?select={cols}&order=created_at.asc&limit=5000")
+            rows, _ = get(key, f"/rest/v1/plus_answers?select={cols}&order=created_at.asc")
         listed = waitlist_count(key)
         rows = counted_answers(rows)
     except urllib.error.HTTPError as e:

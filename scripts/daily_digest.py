@@ -1417,6 +1417,16 @@ def _weekly(lines):
 
 
 def _supa(path, key, timeout=30):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path):
+        first = {}
+
+        def one(p):
+            rows, h = _supa(p, key, timeout)
+            first.setdefault("h", h)
+            return rows
+        rows = supa_page.read_all(one, path)
+        return rows, first.get("h", {})
     req = urllib.request.Request(SUPA + path, headers={
         "apikey": key, "Authorization": "Bearer " + key})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -4483,7 +4493,7 @@ def plus_section(today):
     if not key:
         return ""
     try:
-        rows, _ = pa.get(key, "/rest/v1/plus_answers?select=created_at,choices,idea&limit=5000")
+        rows, _ = pa.get(key, "/rest/v1/plus_answers?select=created_at,choices,idea")
         listed = pa.waitlist_count(key)
         rows = pa.counted_answers(rows)
     except urllib.error.HTTPError as e:

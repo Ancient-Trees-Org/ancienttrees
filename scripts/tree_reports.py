@@ -147,6 +147,9 @@ def _key():
 
 
 def _req(p, key, method="GET", body=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(p, method) and body is None:
+        return supa_page.read_all(lambda q: _req(q, key, method, body), p)
     import json
     import urllib.request
     data = json.dumps(body).encode() if body is not None else None

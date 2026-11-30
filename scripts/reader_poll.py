@@ -26,6 +26,9 @@ SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 
 
 def get(path, key):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path):
+        return supa_page.read_all(lambda p: get(p, key), path)
     req = urllib.request.Request(SUPA + path, headers={"apikey": key, "Authorization": "Bearer " + key})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read() or b"[]")

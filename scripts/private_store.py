@@ -114,6 +114,9 @@ def key():
 
 
 def req(path, method="GET", body=None, prefer=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method):
+        return supa_page.read_all(lambda p: req(p, method, body, prefer), path)
     k = key()
     h = {"apikey": k, "Authorization": "Bearer " + k, "Content-Type": "application/json",
          "Accept-Encoding": "gzip"}

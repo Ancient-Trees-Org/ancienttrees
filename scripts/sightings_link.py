@@ -32,6 +32,9 @@ KEY = os.environ.get("SUPABASE_SERVICE_KEY")
 
 
 def _req(path, method="GET", body=None):
+    import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+    if supa_page.wants_paging(path, method):
+        return supa_page.read_all(lambda p: _req(p, method, body), path)
     headers = {"apikey": KEY, "Authorization": "Bearer " + KEY,
                "Content-Type": "application/json", "Prefer": "return=representation"}
     req = urllib.request.Request(SUPA + path, method=method, headers=headers,
@@ -133,6 +136,9 @@ def drop_public_copies_of_gone_accounts(dry):
     folder whose account no longer exists. Never a private original, never a
     living account's file."""
     def call(path, method="GET", body=None):
+        import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
+        if supa_page.wants_paging(path, method):
+            return supa_page.read_all(lambda p: call(p, method, body), path)
         req = urllib.request.Request(SUPA + path, method=method,
                                      data=json.dumps(body).encode() if body is not None else None,
                                      headers={"apikey": KEY, "Authorization": "Bearer " + KEY,
@@ -219,9 +225,11 @@ def tick_collected(dry):
     # "upload datum is relevanter"); a sighting row has no created_at, and
     # updated_at is that day for every row nobody edited since.
     sights = _req("/rest/v1/sightings?select=id,user_id,tree_id,updated_at"
-                  "&photo=not.is.null&tree_id=not.is.null&limit=10000") or []
+                  "&photo=not.is.null&tree_id=not.is.null&order=id.asc") or []
+    # Both asked limit=10000 / 100000 until 2026-11-30, which the server cut to
+    # 1,000 without a word; _req pages now.
     have = {(v["user_id"], v["tree_id"]) for v in
-            (_req("/rest/v1/visited?select=user_id,tree_id&limit=100000") or [])}
+            (_req("/rest/v1/visited?select=user_id,tree_id&order=user_id.asc,tree_id.asc") or [])}
     rows = {}
     for r in sights:
         key = (r["user_id"], r["tree_id"])
