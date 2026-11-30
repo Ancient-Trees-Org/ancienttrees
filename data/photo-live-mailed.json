@@ -3535,6 +3535,15 @@
      "city_slug": "barcelona",
      "display_name": null,
      "live": "2026-11-29"
+    },
+    {
+     "sighting_id": "74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
+     "tree_id": "bcn_052",
+     "tree_name": "The Japanese Pagoda Tree of Carrer de la Guardia Urbana",
+     "city": "Barcelona",
+     "city_slug": "barcelona",
+     "display_name": null,
+     "live": "2026-11-30"
     }
    ],
    "sent": [

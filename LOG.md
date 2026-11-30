@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: first photograph of the Poble-sec pagoda tree
+
+Product: The Japanese Pagoda Tree of Carrer de la Guardia Urbana (barcelona/bcn_052) has its first photograph. A reader sent it from the app on 2026-11-29. It shows the whole furrowed trunk forking into a crown of pinnate leaves, taken at dusk under the street lamps against a blue sky, 43 m from our pin. It went up as the lead photograph through sightings_publish.py, filed under November, and the reader was mailed. The register pin is confirmed, so it stays where it is. The photograph makes the page indexable, which brought it under the colon-reveal check. I rewrote one sentence ("honest rather than evasive: the species...") as two sentences, in English and in the Spanish overlay.
+
+Nothing else was waiting: no reports, no note checks, no feedback without a verdict, no unjudged tips, and no further photographs.
+
 ## 2026-11-30 reader judge: first photograph of the Leamington Caucasian oak
 
 Product: The Caucasian Oak in Jephson Gardens (leamington-spa/lsp_004) has its first photograph. It came from a reader's app on 2026-11-29: the tall, bare, single-stemmed oak in late-afternoon light, with the glasshouse behind it, which matches the recognition line. It went up as the lead photograph through sightings_publish.py, filed under November, and the reader was mailed. The pin did not move, because the app's coordinate was our own pin and not a GPS fix. The photograph makes the page reader content and so indexable. That brought it under the colon-reveal check, so I rewrote one sentence of the story ("as the council suggests: a single tall oak") as two plain sentences. The page has no translations.

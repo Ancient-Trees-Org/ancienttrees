@@ -40,6 +40,28 @@
    "agreed": null
   },
   {
+   "id": "sight:74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Japanese Pagoda Tree of Carrer de la Guardia Urbana",
+   "city": "Barcelona",
+   "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+   "photo": "out/sightings/74d256bd-eb4c-4c43-a449-d8ca0bf80f9f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 43,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Pagoda Tree (Styphnolobium japonicum)"
+   },
+   "verdict": "publish",
+   "reason": "Pagoda tree in Poble-sec, whole trunk and crown at dusk, pinnate leaves; first photograph of bcn_052, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",

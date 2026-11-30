@@ -2430,7 +2430,7 @@
       "transport": "Poble Sec metro station (L3), about 10 minutes' walk",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The Japanese pagoda tree is not from Japan. Styphnolobium japonicum is native to China, planted for centuries around Buddhist and Taoist temples there, and reached Europe under a name that stuck long after botanists sorted out the mistake. Barcelona's specimen on Carrer de la Guardia Urbana, a short walk from Montjuic's Greek Theatre, is 2.3 metres round and 20 metres tall, added to the city's catalogue of trees of local interest in 2024.\n\nIts age is officially listed as under study, which is honest rather than evasive: the species can live for centuries in the right conditions, but nobody has aged this individual specimen, by ring count or by any other method. What earned it protection was size alone.\n\nThe tree flowers in late summer, cream white clusters that are one of the few genuine bursts of colour on Barcelona's streets in August, when most of the city's flowering trees have already finished for the year. It stands on an ordinary residential street in Poble-sec, no garden, no gate, nothing to mark it beyond the tree itself.",
+      "story": "The Japanese pagoda tree is not from Japan. Styphnolobium japonicum is native to China, planted for centuries around Buddhist and Taoist temples there, and reached Europe under a name that stuck long after botanists sorted out the mistake. Barcelona's specimen on Carrer de la Guardia Urbana, a short walk from Montjuic's Greek Theatre, is 2.3 metres round and 20 metres tall, added to the city's catalogue of trees of local interest in 2024.\n\nIts age is officially listed as under study, which is honest rather than evasive. The species can live for centuries in the right conditions, but nobody has aged this individual specimen, by ring count or by any other method. What earned it protection was size alone.\n\nThe tree flowers in late summer, cream white clusters that are one of the few genuine bursts of colour on Barcelona's streets in August, when most of the city's flowering trees have already finished for the year. It stands on an ordinary residential street in Poble-sec, no garden, no gate, nothing to mark it beyond the tree itself.",
       "best_time": {
         "months": [
           7,
@@ -2441,10 +2441,17 @@
       },
       "verify_notes": "Single official source (barcelona-ail.json, id 99400761024, catalogued 2024): girth 2.3m, height 20m, crown 15m, planted 'En estudi' (under study), ownership field blank. Place field 'C. Guardia Urbana' is a public street name, treated as public street frontage per convention (no gate, no institution named). No second source found this pass; ships single-sourced and flagged per Step 2. Late-summer flowering is a well documented species trait (Styphnolobium japonicum blooms July-August across temperate climates including the Mediterranean), not specific to this individual, stated as such. Height from Arbres d'interès local (Ajuntament de Barcelona) no. 99400761024 (data/registers/barcelona-ail.json), matched on our pin at 0 m (register_match.py, 2026-10-12).",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bcn_052-the-japanese-pagoda-tree-of-carrer-de-la-guardia-urbana.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_2b760ccfef19d83856c999e0",
+        "sighting_id": "74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The Poble-sec pagoda tree at dusk under the street lamps: the whole furrowed trunk forking into a broad crown of pinnate leaves, street and sports hall behind; daylight sky, colour, the tree fills the frame. First photograph this tree has. Species seen: pinnate leaves of small oval leaflets, deeply furrowed grey-brown bark, low fork into spreading limbs. Fits the description: a single big street tree on a paved corner with parked cars and street lamps, nothing else on the street of its size.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by being the only thing on the street worth looking at, 20 metres tall on a trunk 2.3 metres round, with cream white flower clusters in late summer. It stands on Carrer de la Guardia Urbana in Poble-sec.",
       "height_m": 20.0
