@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (12:49 UTC window): Kyoto enrichment, little else
+
+Rung 1: only three of our own Japan photographs wait (kyo_021, kyo_022, tkt_002), and those trees already have approved photos, so they stay queued. Rung 2: health shows two open Android BUG rows. One is the draft on the account, which needs a server table and Hidde's yes. The other is the species-filter empty text sitting under the tab bar at peek height. It is a visible layout change that cannot be checked here, so I left it. Web errors ORANGE: one new type, the `disabledUntilTimestamp` TypeError, which looks like a browser extension. Rung 5: enrichment pass on brisbane, kyoto, las-vegas, oslo, charleston and padua. Two trees improved. kyo_021 got its register record (Kyoto City natural monument 市指天9) and a 20.0 m height from the city's own list. The agent did not reopen the PDF, so I checked nothing against the page this run. kyo_022 got its Nijo Castle access line. The other eight went unresearched within the time-box and are recorded as 90-day dead ends. Charleston chs_004 has a possible champion-tree measurement (about 1115 cm girth, 16.2 m) for an oak 130 m from our pin. It is not confirmed as the same tree, so it was left out. Preflight reports 0 problems.
+
 ## 2026-11-30 session: signs in photographs are read and used
 
 - **Rule** (Hidde: "Gebruik jij de informatie die op die bordjes in je tekst? Want dat lijkt me wel verstandig"): every plaque, board or marker in a reader's photograph is read, in any language, copied into `verify_notes`, named in `verified_sources`, and its age, girth, height and history used "by the plaque" (BRIEF_READER_JUDGE.md "Putting it live", CLAUDE.md "Reader input"). A spot check of nine readers' sign trees (Isparta, Madison, Tortworth, Mainau, Split, Castlemaine, Bremen, Langwarrin, Divonne) found the judge already did this; it was practice, not a rule.

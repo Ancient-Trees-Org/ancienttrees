@@ -953,7 +953,8 @@
         "Sign at the tree by Kyoto City (京都市), '知恩院のムクロジ', photographed by us 2026-09-11",
         "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000338/338778/14_tennenkinenbutsu070401.pdf (Kyoto City natural monuments list: 市指天9, designated S58.6.1 (1983-06-01), 知恩院のムクロジ, one tree, height 20.0 m, Chion-in, Higashiyama-ku)",
         "https://www.city.kyoto.lg.jp/kensetu/cmsfiles/contents/0000021/21773/higashiyama03.pdf (Kyoto City: stands on the old earthwork (旧築地) built in the early Edo period, probably planted then; a tree this large is rare in Kyoto, near the northern limit of the species in Japan)",
-        "https://ja.wikipedia.org/wiki/ムクロジ (species: seeds used as shuttlecock weights in hanetsuki, saponin-rich husks used as soap)"
+        "https://ja.wikipedia.org/wiki/ムクロジ (species: seeds used as shuttlecock weights in hanetsuki, saponin-rich husks used as soap)",
+        "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000338/338778/14_tennenkinenbutsu070401.pdf"
       ],
       "verify_notes": "Sign at its foot, read from our photograph 2026-11-30: title '知恩院のムクロジ', signed '京都市', closing line '昭和五十八年六月一日 京都市指定天然記念物に指定された' (partly legible). The body text is too small at the photo's resolution to copy whole; what is legible ('ムクロジは、日本では本州（中部以南）・四国・九州・沖縄に分布する落葉高木', 'この知恩院のムクロジは、江戸時代初期に造成された旧築地上にあり', '大木は少なく', '貴重である') matches the city's own text.",
       "access": "Free; on the open grounds of Chion-in, no ticket needed outside the gardens",
@@ -969,7 +970,11 @@
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date"
       },
-      "how_to_recognise": "A grey trunk thick with rounded burls, broken limbs at the top, and a small white Kyoto City sign headed 知恩院のムクロジ at its foot."
+      "how_to_recognise": "A grey trunk thick with rounded burls, broken limbs at the top, and a small white Kyoto City sign headed 知恩院のムクロジ at its foot.",
+      "official_register": {
+        "name": "Kyoto City Natural Monument (京都市天然記念物), no. 市指天9",
+        "url": null
+      }
     },
     {
       "id": "kyo_022",
@@ -986,10 +991,11 @@
       "verified_sources": [
         "On-site visit 2026-09-11: the tree photographed from the gravel path inside Nijo Castle",
         "https://whc.unesco.org/en/list/688 (Historic Monuments of Ancient Kyoto, Nijo Castle among them)",
-        "https://nijo-jocastle.city.kyoto.lg.jp/ (Nijo Castle, built from 1603 for Tokugawa Ieyasu; admission charged)"
+        "https://nijo-jocastle.city.kyoto.lg.jp/ (Nijo Castle, built from 1603 for Tokugawa Ieyasu; admission charged)",
+        "https://nijo-jocastle.city.kyoto.lg.jp/information/fee/"
       ],
       "verify_notes": "Sign read from our photograph 2026-11-30: '関係者以外立入禁止 / Authorized Personnel Only' on a post at the bamboo rail; it closes the ground behind the rail, the tree is seen whole from the path. Species from the photograph (small saw-edged leaves reddening in September, mossy multi-stemmed trunk).",
-      "access": "Paid entry to Nijo Castle; seen from the gravel path inside the grounds, the ground behind the rail is staff only",
+      "access": "Paid entry to Nijo Castle: 800 yen for adults, 400 yen for junior and senior high school students, 300 yen for primary school pupils, free under primary school age. Open 8:45 to 16:00 (closes 17:00), closed 29 to 31 December. The tree is seen from the gravel path inside the grounds; the ground behind the rail is staff only.",
       "paid_entry": true,
       "curation_status": "flagged",
       "story": "Most visitors to Nijo Castle walk past this tree on their way to the palace. Just inside the grounds, behind a clipped hedge beside low white-walled buildings, a saw-leaf zelkova splits close to the ground into several great stems that climb into a crown far wider than the roofs beneath it. Its trunk is green with moss, and a clump of strap-leaved fern has taken root in the fork.\n\nNo record we found names or measures it, so its age is an open question. If you know more about it, tell us.\n\nA small sign beside it says staff only, but that closes the ground behind the bamboo rail, not the view: you see the whole tree from the gravel path.\n\nZelkova, keyaki in Japanese, is the timber Japan has long prized for temple building, and in autumn its small saw-edged leaves turn copper and red, already starting when this photograph was taken in September. Nijo was built for the shogun Tokugawa Ieyasu from 1603 and is part of UNESCO's Historic Monuments of Ancient Kyoto.",

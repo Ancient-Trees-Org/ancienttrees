@@ -541,7 +541,8 @@
       },
       "verified_sources": [
         "https://unalberoalgiorno.blog/2025/01/16/il-cipresso-del-canova/",
-        "https://ufficiostampa.diocesipadova.it/wp-content/uploads/sites/19/2025/03/03_-CS2_ilcanovamaivisto2.pdf"
+        "https://ufficiostampa.diocesipadova.it/wp-content/uploads/sites/19/2025/03/03_-CS2_ilcanovamaivisto2.pdf",
+        "italy-masaf.json, no. 12/G224/PD/05"
       ],
       "access": "View only. The cypress grows in a small walled garden behind the apse that is not open to visitors, and a high wall hides the trunk; the crown is seen from the street beside the apse, over the railing. Visitors leaving the church's Ovetari chapel see it beside the apse.",
       "transport": "About 1 km walk south of Padova railway station along Corso del Popolo and Corso Garibaldi",
@@ -561,8 +562,12 @@
         "taken_month": 1
       },
       "how_to_recognise": "You can recognise it by its dark, narrow crown rising beside the brick apse of the Eremitani church, as tall as the nave wall and leaning slightly east, its trunk hidden behind a high garden wall.",
-      "verify_notes": "Two sources. un albero al giorno (2025 post, updated after a visit): small garden facing the apse, monument by Canova from 1803 to Countess von Callenberg, tree 'quasi certamente anteriore', monument destroyed in the bombing of 11 March 1944, bark missing and lean east read as blast effects, girth about 2 m and height about 15 m measured by the author, a high wall hides the trunk. Diocese of Padua press release (March 2025, exhibition 'Il Canova mai visto'): the urn arrived late summer 1807 and was placed in a small cemetery behind the apse 'dove venne piantato appositamente quel cipresso che ancora oggi esiste'; tree more than 200 years old, being entered in the tree census; the urn, thought destroyed in 1944, was found in the rectory. The two disagree on whether the tree predates the urn; the story states both. Previously blocked in data/leads/padova.json (2026-08-23) for hard rule 10: the garden itself is closed. Shipped 2026-11-03 as a view-only tree: the author's photograph is taken from the street over the railing, and the diocese says visitors leaving the Ovetari chapel see the cypress beside the apse. Pin is the earlier lead coordinate on Piazza Eremitani beside the apse (approximate). Not yet in the national register.",
-      "pin_source": "lead coordinate, data/leads/padova.json (approximate, street beside the apse)"
+      "verify_notes": "Two sources. un albero al giorno (2025 post, updated after a visit): small garden facing the apse, monument by Canova from 1803 to Countess von Callenberg, tree 'quasi certamente anteriore', monument destroyed in the bombing of 11 March 1944, bark missing and lean east read as blast effects, girth about 2 m and height about 15 m measured by the author, a high wall hides the trunk. Diocese of Padua press release (March 2025, exhibition 'Il Canova mai visto'): the urn arrived late summer 1807 and was placed in a small cemetery behind the apse 'dove venne piantato appositamente quel cipresso che ancora oggi esiste'; tree more than 200 years old, being entered in the tree census; the urn, thought destroyed in 1944, was found in the rectory. The two disagree on whether the tree predates the urn; the story states both. Previously blocked in data/leads/padova.json (2026-08-23) for hard rule 10: the garden itself is closed. Shipped 2026-11-03 as a view-only tree: the author's photograph is taken from the street over the railing, and the diocese says visitors leaving the Ovetari chapel see the cypress beside the apse. Pin is the earlier lead coordinate on Piazza Eremitani beside the apse (approximate). Not yet in the national register. Register number from Elenco degli alberi monumentali d'Italia (MASAF) no. 12/G224/PD/05 (data/registers/italy-masaf.json), matched on our pin at 0 m (register_match.py, 2026-11-30).",
+      "pin_source": "lead coordinate, data/leads/padova.json (approximate, street beside the apse)",
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 12/G224/PD/05",
+        "url": null
+      }
     },
     {
       "id": "pad_014",
