@@ -94,3 +94,5 @@ Alles hieronder zit in de volgende build, niet in 46.
 | Proefcrash iPhone | `-crash-now` in debug-builds; stappen in RELEASE_CHECKLIST.md |
 
 **Proefcrash gedraaid (simulator):** de melding "app viel uit terwijl open" komt aan en het script leest hem, met buildnummer. De echte crashmelding van PostHog komt niet: in PostHog staat "Exception autocapture" uit, dus de app zet zijn crashvanger nooit aan. Dat geldt voor elke build tot nu. Aanzetten in PostHog (project 261516, Settings, Error tracking) lost het op zonder nieuwe build.
+
+**Na de ja van 30 november:** exception autocapture staat aan (gratis, kan niets kosten; de website gebruikt geen PostHog). De proefcrash is geslaagd: binnen een minuut in PostHog, en het script wees hem aan als CrashReporter.swift regel 65. Onze eigen proefcrashes tellen niet mee in health.

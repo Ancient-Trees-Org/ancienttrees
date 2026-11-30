@@ -225,7 +225,8 @@ crashes three seconds after launch in CrashProbe.fire; open it again with
 `-measure`, and within a minute `python3 scripts/app_crashes.py --all --days 1`
 must show the `$exception` with its build number and its frame. This needs PostHog's
 project setting "Exception autocapture" on (the SDK reads it at launch and
-installs no crash handler without it; it was off until at least 2026-11-30).
+installs no crash handler without it; it was off until 2026-11-30, turned on
+that day, and the proof passed: CrashProbe.fire, CrashReporter.swift:65).
 No dSYM goes
 to PostHog: app_crashes.py reads the line from our own symbol map
 (data/crash-symbols/, made by `release.py` for every new archive).

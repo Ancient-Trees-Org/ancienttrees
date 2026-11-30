@@ -106,7 +106,8 @@ def load(days=14, all_installs=False):
     rows = _q("""
         SELECT timestamp, distinct_id, event, properties.reason, properties.on_screen,
                properties.trace, properties.detail,
-               coalesce(toString(properties.os), toString(properties.$os)),
+               coalesce(toString(properties.os), toString(properties.$os),
+                        concat(toString(properties.$os_name), ' ', toString(properties.$os_version))),
                coalesce(toString(properties.build_number), toString(properties.$app_build)),
                coalesce(toString(properties.app_version), toString(properties.$app_version)),
                toString(properties.$exception_list),
@@ -170,6 +171,11 @@ def _frame_line(f, images):
     "None:None" and could name no line."""
     if f.get("lineno") is not None:
         return "%s.%s:%s" % (str(f.get("module", "")).split(".")[-1], f.get("function"), f.get("lineno"))
+    # PostHog's server keeps an unsymbolicated Apple frame's addresses in
+    # junk_drawer.raw_frame, not on the frame itself (seen on the first iPhone
+    # proof crash, 2026-11-30).
+    raw = (f.get("junk_drawer") or {}).get("raw_frame") or {}
+    f = dict(raw, **{k: v for k, v in f.items() if v is not None})
     addr, base = _hex(f.get("instruction_addr")), _hex(f.get("image_addr"))
     if addr is not None and base is not None:
         img = next((i for i in images if _hex(i.get("image_addr")) == base), None)
@@ -195,6 +201,11 @@ def _exception_line(raw, images_raw=None):
     except ValueError:
         images = []
     types = " < ".join(e.get("type", "?") for e in lst)
+    # A Swift trap's message says what went wrong ("Index out of range");
+    # the type alone is "Fatal error".
+    value = str(lst[0].get("value") or "").split("Fatal error: ")[-1].strip()
+    if value and value not in types:
+        types += " (%s)" % value[:80]
     frames = (lst[0].get("stacktrace") or {}).get("frames") or []
     ours = [f for f in reversed(frames) if f.get("in_app")][:5]
     lines = " | ".join(_frame_line(f, images) for f in ours)

@@ -79,6 +79,18 @@ def run():
                             "image_addr": "0x%016x" % base}])
         line = app_crashes._exception_line(exc, imgs)
         assert line == "EXC_BAD_ACCESS @ " + want, line
+        # As PostHog's server stores it: the addresses inside
+        # junk_drawer.raw_frame, and the Swift trap's message in value.
+        exc_server = json.dumps([{"type": "Fatal error",
+                                  "value": "Swift/ContiguousArrayBuffer.swift:692: Fatal error: Index out of range",
+                                  "stacktrace": {"frames": [
+            {"in_app": True, "junk_drawer": {"raw_frame": {
+                "instruction_addr": "0x%016x" % (base + off), "image_addr": "0x%016x" % base,
+                "module": "AncientTrees", "function": None, "lineno": None}}}]}}])
+        line2 = app_crashes._exception_line(exc_server, imgs)
+        assert line2 == "Fatal error (Index out of range) @ " + want, line2
+        assert app_crashes.signature({"trace": line2, "reason": "exception"}) == "Fatal error @ " + want
+
         # Without a map for the build it still says where, as an offset.
         imgs2 = json.dumps([{"debug_id": "00000000-0000-0000-0000-000000000000",
                              "image_addr": "0x%016x" % base}])
