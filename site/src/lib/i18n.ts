@@ -1599,7 +1599,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etGirthPh: "En metros. Un abrazo son unos 1,5 m.",
     etNote: "Qué lo hace especial",
     etNotePh: "Una historia, lo que viste, por qué merece el paseo",
-    etNoteHint: "Tus palabras aparecen en la página del árbol con tu nombre de perfil.",
+    etNoteHint: "Tus palabras aparecen en la página del árbol junto a tu nombre de perfil.",
     etRemove: "Quitar este árbol",
     etRemoveBody: "Tu foto se va con él. Lo que ya nos enviaste se queda con nosotros.",
     etRemoveYes: "Quitar",
