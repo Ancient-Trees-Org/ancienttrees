@@ -17,9 +17,12 @@ Status: DRAFT, not submitted. Hidde is logged in; step 1 of the form asks Name, 
 Ancient Trees
 
 **Summary** (221 of 250)
+```
 A walk to a tree you have passed a hundred times without seeing. Ancient Trees shows you the remarkable old trees around you, tells you what they have stood through, and lets you add the ones you find for the next walker.
+```
 
 **Description**
+```
 Open it wherever you are and it points you to a tree worth walking to: a fig in Ayutthaya whose roots have grown around the head of a Buddha, a tree in Germany the subway was built around, an old oak in the churchyard you pass every day. You walk there, stand in front of it, read what it is and what it has stood through, and tick it off.
 
 Most people walk past these trees without seeing them. The piece is about noticing: turning an ordinary walk into a visit to something that was there long before you.
@@ -27,10 +30,14 @@ Most people walk past these trees without seeing them. The piece is about notici
 It began in Lisbon, on a day walking from park to park with an espresso. I am not a botanist and did not know a single tree name when I started.
 
 The map is no longer mine alone. Walkers send a photo of an old tree they found, where it stands and what they know about it, and it goes on the map for the next person. Some now look after the trees of their whole town.
+```
 
-## Later steps (unseen until step 1 is sent)
-- URL: https://ancienttrees.app
-- Documentation (the jury asks for more of it): 3 to 4 images, e.g. a walker's photo of a tree they found and added (the Ayutthaya fig), the map around you, a tree page.
+Note: the description Hidde actually pasted may differ (his last edits were to an earlier version); the live entry on walklistencreate.org is the record.
+
+## Later steps (as filled 2026-11-30)
+- Step 2: year 2026, multiple locations, website https://ancienttrees.app, free, languages Dutch, French, German, Italian, Japanese, Portuguese, Spanish.
+- Step 3 collections: trees, ageing trees (holds the Guardian piece about us), apps, Ecology / Environment.
+- Step 6: URLs ancienttrees.app and the App Store link; images out/marsarto/00-three-screens.jpg (the press image, featured), 3-tree.jpg, 6-add.jpg, credit Ancient Trees, CC-BY-NC. Not the Unsplash hero (not CC) and not a reader's photo on its own (permission covers our app and site only).
 
 ## After submitting
 - Short note to Babak in his thread: it is in the archive for Marŝarto27, thanks.
