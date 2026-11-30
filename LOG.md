@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 session: Find people moves off My trees
+
+- **Product:** the Find people disc is gone from My trees on iPhone and Android (it stood under the gear once the sheet was up). Your own Followers and Following lists now carry the "Search people" field on top, searching everybody, the AllTrails way; the list comes back when the field is emptied. Website: same field on both lists; its Find people button stays, since the web has no Feed. CONVENTIONS.md has the lookup (AllTrails, Strava, Instagram, Polarsteps).
+- **Seen:** iOS My trees and Following, Android My trees and Following with text typed. Not seen: the website (no local build; look after the deploy) and a real search result on a list (the demo answers any name).
+- **For Hidde:** reaches phones with the next iOS and Android builds.
+
 ## 2026-11-30 night run, fourth attempt: one reader's tree live
 
 - **New on the map:** the Lime of Udrycze-Koniec (Poland, Lublin region), a reader's small-leaved lime with a healed hollow, two photographs. It stands in the village of Udrycze-Koniec, about 20 km from Krasnystaw town, so it got its own one-tree place rather than Krasnystaw's page. The reader's 180 years and 5 m girth appear as theirs only. Pin is their GPS fix.
