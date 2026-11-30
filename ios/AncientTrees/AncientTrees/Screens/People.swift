@@ -242,6 +242,23 @@ struct PeopleView: View {
                              : source == .followers ? "Followers" : "Following")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar(.visible, for: .navigationBar)
+            // ADD PEOPLE FROM YOUR OWN FOLLOWING LIST (Hidde, 2026-11-30: "moet
+            // daar rechtsboven niet ook het + circle die je naar toevoegen
+            // vrienden brengt want het is echt niet duidelijk dat dat kan
+            // daar"). Instagram's and Strava's following lists carry the same
+            // add-person mark top right; ours is the Feed header's, to the same
+            // Find people page. Only on your own list: someone else's is theirs.
+            .toolbar {
+                if source == .following && isMine {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button { navigator.push = .findPeople } label: {
+                            Image(systemName: "person.badge.plus")
+                        }
+                        .accessibilityLabel("Find people")
+                        .accessibilityIdentifier("following-add-people")
+                    }
+                }
+            }
             // A CONTAINER with the id, so the sweep's root is an ancestor of the
             // rows (without .contain iOS gave the id to one leaf, and SweepFrames
             // measured nothing under it; android_spacing.py, 2026-11-11).

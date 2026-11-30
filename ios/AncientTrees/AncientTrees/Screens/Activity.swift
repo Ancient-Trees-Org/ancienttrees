@@ -106,9 +106,10 @@ struct ActivityView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                Text("Hearts on your photographs, and new followers.")
-                    .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                    .padding(.horizontal, 16).padding(.bottom, 8)
+                // No line under the title saying what lands here (Hidde,
+                // 2026-11-30: "it can be whatever in the future do we need a
+                // sentence there"): the rows say it, and a list that grows
+                // would make the line false. Instagram's Notifications has none.
                 let fresh = store.rows.filter(\.is_new)
                 let old = store.rows.filter { !$0.is_new }
                 if !fresh.isEmpty { section("New", fresh) }

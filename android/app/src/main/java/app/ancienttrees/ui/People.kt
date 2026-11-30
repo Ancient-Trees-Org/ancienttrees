@@ -138,6 +138,8 @@ class PeopleHost(
     val openPerson: (String) -> Unit,
     /** Somebody else's followers (true) or following, from the counts on their profile. */
     val openFollowList: (String, Boolean) -> Unit = { _, _ -> },
+    /** Find people, from the person-with-a-plus on your own Following list. */
+    val findPeople: () -> Unit = {},
     val openTree: (Tree) -> Unit,
     /** An ambassador's badge opens their place on the map (PersonProfile.swift, 2026-11-26). */
     val openPlace: (slug: String, name: String) -> Unit = { _, _ -> },
@@ -346,6 +348,12 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
                 },
             ),
             onBack,
+            // ADD PEOPLE FROM YOUR OWN FOLLOWING LIST (People.swift's toolbar; Hidde,
+            // 2026-11-30: "het is echt niet duidelijk dat dat kan daar"): the Feed
+            // header's person-with-a-plus, to Find people. Only on your own list.
+            trailing = if (source == PeopleSource.FOLLOWING && isMine) {
+                { BarIcon(Sym.PersonAdd, stringResource(R.string.people_find), host.findPeople, Modifier.testTag("following-add-people")) }
+            } else null,
         )
         if (searchable) SearchField(query) { query = it }
         // PULL TO REFRESH on Find people (People.swift RefreshableWhen; Hidde,

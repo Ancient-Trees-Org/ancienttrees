@@ -159,10 +159,7 @@ fun ActivityPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> Unit)
         // Pull to refresh, as Instagram's Activity (Hidde, 2026-11-22, "5 ja"; Activity.swift).
         PullRefresh({ val t = act.token(); ActivityStore.load(t); ActivityStore.seen(t) }) {
         LazyColumn(Modifier.fillMaxSize()) {
-            item {
-                Text("Hearts on your photographs, and new followers.", fontSize = 15.sp, color = brand.inkSoft,
-                    modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 8.dp))
-            }
+            // No line saying what lands here (Activity.swift; Hidde, 2026-11-30).
             val fresh = ActivityStore.rows.filter { it.isNew }
             val old = ActivityStore.rows.filter { !it.isNew }
             if (fresh.isNotEmpty()) {

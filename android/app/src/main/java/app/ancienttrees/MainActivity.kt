@@ -847,6 +847,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         editName = { routes.editProfile = true },
         openPerson = { routes.openPerson(it) },
         openFollowList = { id, followers -> routes.openPeople(if (followers) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING, id) },
+        findPeople = { routes.openPeople(app.ancienttrees.ui.PeopleSource.SEARCH) },
         openTree = { openTree(it) },
         openPlace = { slug, name ->
             val t = catalogue?.trees(slug)?.firstOrNull()
