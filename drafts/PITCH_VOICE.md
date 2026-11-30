@@ -278,6 +278,16 @@ belongs in Helpful Details or nowhere.
 - NO: "Er staan nu zo'n 570 Nederlandse bomen op, waarvan een paar hier om de hoek in Baarn en Hilversum, en mensen vullen de kaart zelf aan met foto's en bomen die ze vinden."
 - YES: "De Guardian schreef er laatst over. <link> Korter is beter."
 
+**a closing line that argues the case with a clever turn instead of saying what the reader gets** (added 2026-11-30)
+
+- NO: "There is nothing to do with it except go outside and walk to a tree. The trees cannot come to you."
+- YES: "(cut; ending on what it gives people instead)"
+
+**describing our mechanics (GPS fix, ambassadors) where the reader wants to know what it gives them** (added 2026-11-30)
+
+- NO: "They send a photo and a GPS fix of a tree they found, write what they know, and it goes on the map for the next person. A few now look after a whole city as its ambassador."
+- YES: "It gives people a reason to go outside: enjoy nature, learn about trees and their stories, be outside."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**

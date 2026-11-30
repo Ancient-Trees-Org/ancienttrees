@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 session: Marŝarto27 entry
+- Hidde entered Ancient Trees in walk · listen · create's archive for the Marŝarto27 walking-art award (winner 500 euros, deadline 31 October 2027, winners around January 2028; Marŝarto26 closed 31 October 2026). Text, collections and images in drafts/marsarto27-entry-2026-11-30.md.
+- Mail to Babak (who suggested it) sent in his thread, Hidde's own text.
+- Not done: the inbox read for Babak's earlier answer timed out after 5 minutes and was not retried (one door to Google).
+- Pitch corrections recorded in drafts/PITCH_VOICE.md (closing line that argues; mechanics instead of what it gives people).
+
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
 - [2026-11](archive/LOG-2026-11.md)
