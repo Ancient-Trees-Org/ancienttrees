@@ -14410,11 +14410,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "why": "2026-11-29, looked at: not a photograph but a designed poster ('The Bruce Pit Giant') with a title, quick facts (age 220-280, circumference 381 cm, height 'to be confirmed'), a timeline, a location map giving 45.322434, -75.798856 in Bruce Pit (NCC Greenbelt), Ottawa, and a recommendation to the NCC. Layout and text read as AI-made and its tree pictures may be too; we cannot tell who made them. No register entry within 100 m, no article within 300 m. Held until the sender's own photographs (drafts/reply-reader-1885-2026-11-29.md asks for the originals); with them it goes live at that coordinate, approximate, their girth stated as theirs, the poster's age and timeline left off.",
+   "status": "published",
+   "why": "2026-11-29, looked at: not a photograph but a designed poster ('The Bruce Pit Giant') with a title, quick facts (age 220-280, circumference 381 cm, height 'to be confirmed'), a timeline, a location map giving 45.322434, -75.798856 in Bruce Pit (NCC Greenbelt), Ottawa, and a recommendation to the NCC. Layout and text read as AI-made and its tree pictures may be too; we cannot tell who made them. No register entry within 100 m, no article within 300 m. Held until the sender's own photographs (drafts/reply-reader-1885-2026-11-29.md asks for the originals); with them it goes live at that coordinate, approximate, their girth stated as theirs, the poster's age and timeline left off. 2026-11-30: live on Hidde's word without a photograph, the poster's figures stated as the reader's; mail asks for the spot and their own photos.",
    "seen": "2026-11-29",
-   "hold": "doubt_photo",
-   "judged": "2026-11-29"
+   "judged": "2026-11-29",
+   "published_as": "ottawa/ott_027"
   }
  ]
 }

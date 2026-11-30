@@ -819,8 +819,11 @@
    },
    "verdict": "hold",
    "reason": "Sent for the Japanese oak lsp_003, but it shows a tall pine by a brick gateway and steps; not this tree, so it became a lead of its own (other_tree)",
-   "hidde": null,
-   "agreed": null
+   "hidde": "im not sure which tree it is but its worth its own page if its not the one you think",
+   "agreed": false,
+   "shown": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "lead:d6e6a8cb-447d-41e9-968b-02f3551ad765",
@@ -844,7 +847,10 @@
    "verdict": "hold",
    "reason": "doubt_location: a tall pine worth a page, but no GPS in the file and its coordinate is our oak's pin, so where it stands is unknown; no submissions row to ask through",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "lead:tip-1885",
@@ -864,8 +870,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_photo: the image is a designed poster (title, quick facts, timeline, map, a recommendation to the NCC) that reads as AI-made, not a camera photograph, so we cannot tell who took its tree pictures. Poster gives 45.322434, -75.798856 in Bruce Pit and a 381 cm girth; no register or article nearby. Draft for Hidde asks the sender for the original photos; with them it goes live at that spot.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "laten we dan de pagina online zetten met de info en de schrijver mailen om locatie en foto",
+   "agreed": false,
+   "shown": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "sight:dbc6ce41-aa74-438b-961f-4b8756f0339c",

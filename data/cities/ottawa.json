@@ -3,10 +3,10 @@
   "country": "Canada",
   "status": "needs_curation",
   "intro": "Eight of these trees stand within half a kilometre of Parliament Hill, across Confederation Square, Confederation Park and Major's Hill Park; six line the Rideau Canal further south, along Queen Elizabeth Driveway, Green Island and Dow's Lake; five more stand a short walk beyond, in the Dominion Arboretum. Canada's National Capital Commission keeps an official register of remarkable trees for the capital region, holding a lime beside the National War Memorial, a rare pair of vine-leaved limes and a Kentucky coffeetree among them. Most have never been dated precisely.",
-  "meta_description": "Twenty-two remarkable trees across Ottawa's canal, downtown and arboretum, from a lime by the National War Memorial to a vine-leaved lime pair.",
+  "meta_description": "Twenty-three remarkable trees on Ottawa's canal, downtown, arboretum and Greenbelt, from the lime by the National War Memorial to a vine-leaved lime pair.",
   "question_meta": "Six of Ottawa's twenty-one register trees share a roughly 125-year estimate from one 1900s planting programme. Most of the rest have never been dated.",
   "question_answer": "Nobody can name a single oldest tree in this collection with full confidence, though one now has the best claim. Six trees, both Vitifolia lindens in Major's Hill Park, the horse chestnut nearby, the sycamore and coffeetree on Queen Elizabeth Driveway and the linden at Dow's Lake, share the same roughly 125-year estimate, all tied to the same 1900-era planting programme run out of the Central Experimental Farm under William Saunders. A seventh, the willow at Dow's Lake, is dated to the same era in looser terms, around a century old. The Founding-Era Bitternut Hickory in the Dominion Arboretum carries the tightest documented window of any tree here, a planting between 1886 and 1890 recorded by the National Capital Commission's own register, which would put it a decade or so ahead of the 1900 group if the dates hold exactly. The register hedges most of the rest with likely and circa, and no second document dates any of them more precisely, so this page will not force a ranking where the sources themselves overlap. A newer addition, the Mound Elm on Queen Elizabeth Driveway, comes close to the 1900-era group at a register-derived estimate of roughly 120 years, though its planting is not tied to the same documented programme so it is kept as its own estimate rather than folded into the group of six. Ten trees, including the linden beside the National War Memorial, two of the Arboretum's newest additions and the driveway's Red Oak, have no documented age at all. If you can date any of these from a photograph, a planting record or a park document, tell us and the answer here will change.",
-  "question_context": "Ottawa protects trees through the National Capital Commission's own register, A Living Legacy: Remarkable Trees of Canada's Capital, compiled in 2020 as a curated survey rather than a routine inventory. It covers federal land across Ottawa and Gatineau, and for each tree it gives a genuine descriptive paragraph rather than a bare data table, which is unusually rich as sources go. What it does not give is numbers: no age field, no girth, no height, no vitality rating, so most measurement questions here come back as an honest gap rather than a figure.\n\nThat shapes what this page can say about age. Where the register's own prose ties a tree to a documented event, the planting programme William Saunders ran through the Central Experimental Farm around 1900, or the Dominion Arboretum's own founding years in the 1880s, this page repeats that estimate with the register's own hedges intact. Where a nearby monument's date could be mistaken for the tree's own, as with the National War Memorial's 1939 unveiling beside the Response Linden, this page keeps the two facts separate rather than joining them into a claim the register never makes. All twenty-two sit on public parkland with no entry barrier.",
+  "question_context": "Ottawa protects trees through the National Capital Commission's own register, A Living Legacy: Remarkable Trees of Canada's Capital, compiled in 2020 as a curated survey rather than a routine inventory. It covers federal land across Ottawa and Gatineau, and for each tree it gives a genuine descriptive paragraph rather than a bare data table, which is unusually rich as sources go. What it does not give is numbers: no age field, no girth, no height, no vitality rating, so most measurement questions here come back as an honest gap rather than a figure.\n\nThat shapes what this page can say about age. Where the register's own prose ties a tree to a documented event, the planting programme William Saunders ran through the Central Experimental Farm around 1900, or the Dominion Arboretum's own founding years in the 1880s, this page repeats that estimate with the register's own hedges intact. Where a nearby monument's date could be mistaken for the tree's own, as with the National War Memorial's 1939 unveiling beside the Response Linden, this page keeps the two facts separate rather than joining them into a claim the register never makes. All twenty-three sit on public parkland with no entry barrier.",
   "faq": [
     {
       "q": "What is the oldest tree in this Ottawa cluster?",
@@ -18,7 +18,7 @@
     },
     {
       "q": "Are they free to visit?",
-      "a": "Yes, all twenty-two. Every site is open public parkland with no entrance fee and no gate."
+      "a": "Yes, all twenty-three. Every site is open public parkland with no entrance fee and no gate."
     },
     {
       "q": "Why don't all of these trees have a recorded age?",
@@ -942,6 +942,45 @@
       "access": "Free. Inside the Dominion Arboretum, Central Experimental Farm (Agriculture and Agri-Food Canada); open to walk in dawn to dusk, no admission charge (Wikipedia, Dominion Arboretum, citing AAFC; one aggregator lists 10:00 to 16:00, treated as outdated).",
       "location_precision": "approximate",
       "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "ott_027",
+      "name": "The Bruce Pit Giant",
+      "species": "Sugar Maple (Acer saccharum)",
+      "age_estimate": "220 to 280 years by a reader's estimate",
+      "age_min": 220,
+      "age_max": 280,
+      "age_basis": "source",
+      "location": {
+        "address": "Woods beside a trail in Bruce Pit, NCC Greenbelt, Ottawa",
+        "neighbourhood": "Bruce Pit, NCC Greenbelt",
+        "latitude": 45.322434,
+        "longitude": -75.798856
+      },
+      "how_to_recognise": "In the woods beside a Bruce Pit trail: a broad sugar maple whose trunk is about 1.2 metres across, 381 centimetres round by the reader's measure.",
+      "access": "Free, on public National Capital Commission Greenbelt land at Bruce Pit, reached on foot by its trails.",
+      "story": "A reader who knows Bruce Pit sent us this sugar maple as the Bruce Pit Giant, \"a powerful symbol of resilience, history, and the heritage of Canada's National Capital Region\", in their words.\n\nBy their measure the trunk is 381 centimetres round, 150 inches, which puts it about 1.2 metres across at chest height. That is a big trunk for a sugar maple. They estimate its age at 220 to 280 years, and its height at 22 to 28 metres, a figure they mark as still to be confirmed. All three numbers are theirs; as far as we know nobody else has measured it.\n\nIf their estimate holds, the maple was already growing in these woods when Bytown, the settlement that became Ottawa, was founded in 1826, and it was older still when the Rideau Canal opened in 1832.\n\nBruce Pit is part of the National Capital Commission's Greenbelt in the west of the city, a stretch of woodland laced with trails. The tree stands in the woods beside one of them, at the spot the reader gave us. Our pin is theirs and only approximate, so look for the widest maple near it rather than at the pin itself.\n\nWe have no photograph of it yet. If you are ever walking there, a picture of the whole trunk would help the next visitor find it, and tell us if you know more of its story.",
+      "verified_sources": [
+        "A reader's tip with the tree's coordinate, girth and age estimate (submission 1885, 2026-11-29); their figures, stated as theirs"
+      ],
+      "found_by_reader": {
+        "tip": "1885",
+        "date": "2026-11-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's coordinate",
+        "date": "2026-11-30",
+        "note": "The coordinate the reader typed on their poster (45.322434, -75.798856); not a fix taken at the tree, so approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-11-30 session: a reader's website tip (submission 1885, lead tip-1885), sent as a designed poster ('The Bruce Pit Giant') rather than a photograph. Held doubt_photo on 2026-11-29; Hidde 2026-11-30: \"laten we dan de pagina online zetten met de info en de schrijver mailen om locatie en foto\", \"use all the info of the poster for that page and his words as well\". The poster's own figures, stated on the page as the reader's: Sugar Maple (Acer saccharum, 'likely'), age 220 to 280 years (best estimate about 240), circumference 150 in (381 cm), DBH 47.7 in (121 cm), height 22 to 28 m and crown 24 to 28 m (both 'to be confirmed'), health good, at 45.322434, -75.798856 in Bruce Pit, NCC Greenbelt. Kept out of girth_cm and height_m (a reader's figures). The poster's pictures read as AI-made and are not used. No register entry within 100 m, no article within 300 m (2026-11-29). Their note quoted: 'This tree is a powerful symbol of resilience, history, and the heritage of Canada's National Capital Region.' The Bytown (1826) and Rideau Canal (1832) lines follow from their age, stated as conditional. Mail drafted asking for the spot and their own photographs: drafts/reply-reader-1885-2026-11-30.md.",
       "photo": {
         "url": null,
         "license": null,
