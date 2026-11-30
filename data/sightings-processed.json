@@ -8885,6 +8885,12 @@
    "lon": 2.1554368,
    "extras": 0,
    "pin_checked": "2026-11-30"
+  },
+  "42492f94-f3ea-4d38-ac64-77b92c8c4823": {
+   "outcome": "rejected",
+   "date": "2026-11-30",
+   "tree_id": "bos_019",
+   "reason": "duplicate: the same frame as the tree's lead photograph, which this reader already sent (sighting fbd22ea4)"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

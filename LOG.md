@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: a duplicate Mount Auburn photograph turned down
+
+Product: no change. The one photograph waiting (sighting 42492f94, sent for The Willow Pond Dawn Redwood, boston/bos_019) is the same frame as that tree's lead photograph, which the same reader already sent and which is already live: rust-coloured needles across Willow Pond. It was rejected as a duplicate through sightings_publish.py, so no mail went out, and the verdict is recorded in judgements.json. The pin read gave an HTTPError again, with no effect.
+
+Nothing else was waiting: no reports, note checks, feedback, tips, extra photographs or notes to quote, and nothing late. The 37 unheld leads are our own account's (`mine`). qa (source), preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-11-30 reader judge: first photograph of the Barcelona Osage orange
 
 Product: The Osage Orange of Carrer Maria Montessori (barcelona/bcn_042, Poble-sec) has its first photograph. A reader sent it from the app on 2026-11-29. It shows the whole tree at dusk against a blue sky: a low crown on several leaning stems, wider than the tree is tall, green fruit lying beneath it and the city's yellow register post at its foot, 26 m from our pin. Species and description both match. It went up as the lead photograph through sightings_publish.py, filed under November, and the reader was mailed. The register pin is confirmed, so it stays. The page is now reader content, and its story passed the colon-reveal check unchanged.
