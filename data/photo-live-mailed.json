@@ -1,54 +1,8 @@
 {
  "readers": {
   "p_cdc28055a82c5ea92ef49afc": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "0298ec99-643a-4979-a63e-731f1a48b96b",
-     "tree_id": "par_016",
-     "tree_name": "The Twisted Beech of Square des Arenes de Lutece",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-11-23"
-    },
-    {
-     "sighting_id": "9a75b453-1b54-495f-b324-eebda711e1c6",
-     "tree_id": "cma_001",
-     "tree_name": "The Weeping Cedar of the Vallée-aux-Loups (Cèdre pleureur)",
-     "city": "Chatenay-Malabry",
-     "city_slug": "chatenay-malabry",
-     "display_name": null,
-     "live": "2026-11-23"
-    },
-    {
-     "sighting_id": "bf32ba20-2f33-4321-808f-9456ead136e1",
-     "tree_id": "par_076",
-     "tree_name": "The Bur Oak by the Cuvier Gate",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-11-23"
-    },
-    {
-     "sighting_id": "f06ad221-ad18-496b-b15a-50f61b06504c",
-     "tree_id": "par_077",
-     "tree_name": "The Tall Plane of the Jardin des Plantes",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-11-23"
-    },
-    {
-     "sighting_id": "7759ac15-4448-4656-8b4d-6a3b0ba89f83",
-     "tree_id": "rng_001",
-     "tree_name": "The Large-leaved Lime of Rungis",
-     "city": "Rungis",
-     "city_slug": "rungis",
-     "display_name": null,
-     "live": "2026-11-23"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "0f3ee1e1-ad84-4a57-bf98-6a0b50826651",
@@ -59,6 +13,31 @@
      "sighting_id": "15fdc51f-8f67-4820-bf71-f26b55ff2000",
      "tree_id": "par_076",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "0298ec99-643a-4979-a63e-731f1a48b96b",
+     "tree_id": "par_016",
+     "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "9a75b453-1b54-495f-b324-eebda711e1c6",
+     "tree_id": "cma_001",
+     "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "bf32ba20-2f33-4321-808f-9456ead136e1",
+     "tree_id": "par_076",
+     "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "f06ad221-ad18-496b-b15a-50f61b06504c",
+     "tree_id": "par_077",
+     "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "7759ac15-4448-4656-8b4d-6a3b0ba89f83",
+     "tree_id": "rng_001",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -964,18 +943,8 @@
    ]
   },
   "p_4a3e8be0cafb822ba00b39d3": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "e494bdab-3974-4a47-9974-23dbe270e2af",
-     "tree_id": "wai_001",
-     "tree_name": "Tāne Mahuta",
-     "city": "Waipoua Forest",
-     "city_slug": "waipoua-forest",
-     "display_name": null,
-     "live": "2026-11-23"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ab926a56-7355-4115-aaeb-20715143d5c0",
@@ -986,6 +955,11 @@
      "sighting_id": "e5b4eedf-8140-4bf4-8ce2-c32a1f921168",
      "tree_id": "bai_001",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "e494bdab-3974-4a47-9974-23dbe270e2af",
+     "tree_id": "wai_001",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -1483,27 +1457,8 @@
    ]
   },
   "p_dc0896ccc090a0d74571d474": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "73aeb10a-7d8d-4715-acc3-7370c496056e",
-     "tree_id": "stb_002",
-     "tree_name": "The Plane of Largo Doutor Francisco Soveral",
-     "city": "Setubal",
-     "city_slug": "setubal",
-     "display_name": null,
-     "live": "2026-11-23"
-    },
-    {
-     "sighting_id": "45cea55f-dae1-40ab-8e95-9f3dd886587e",
-     "tree_id": "agm_001",
-     "tree_name": "The Whistler Cork Oak (Sobreiro Assobiador)",
-     "city": "Aguas de Moura",
-     "city_slug": "aguas-de-moura",
-     "display_name": null,
-     "live": "2026-11-27"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "f696cf2f-53e9-4a97-b27a-fba78e23a118",
@@ -1519,6 +1474,16 @@
      "sighting_id": "0cece63a-83e2-492f-9f2e-2e2096a92cfa",
      "tree_id": "stb_003",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "73aeb10a-7d8d-4715-acc3-7370c496056e",
+     "tree_id": "stb_002",
+     "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "45cea55f-dae1-40ab-8e95-9f3dd886587e",
+     "tree_id": "agm_001",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -2989,18 +2954,8 @@
    ]
   },
   "p_6f0fc411c4867f6898ab03d7": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "d5762513-97f9-4f10-87eb-f80e6a8bdc4d",
-     "tree_id": "rom_008",
-     "tree_name": "The Cedar of Celimontana",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2026-11-24"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "24f17594-d71b-47fd-b1c2-30c43609034f",
@@ -3011,6 +2966,11 @@
      "sighting_id": "49ad0d36-9014-440e-adc0-64bb5a26d48c",
      "tree_id": "rom_028",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "d5762513-97f9-4f10-87eb-f80e6a8bdc4d",
+     "tree_id": "rom_008",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -3048,18 +3008,8 @@
    ]
   },
   "p_da3da5a4ed100473ae2ad2cf": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "00433fac-03a3-48ed-a513-56ddfa936aa9",
-     "tree_id": "spl_001",
-     "tree_name": "The Hajdukova Murva (Hajduk's Mulberry)",
-     "city": "Split",
-     "city_slug": "split",
-     "display_name": null,
-     "live": "2026-11-25"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "e585bee9-5973-43f0-83aa-027decd6bd22",
@@ -3075,6 +3025,11 @@
      "sighting_id": "1e28fed5-dc3f-43f0-ac7c-db9df877e6e8",
      "tree_id": "cdl_003",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "00433fac-03a3-48ed-a513-56ddfa936aa9",
+     "tree_id": "spl_001",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -3106,23 +3061,18 @@
    ]
   },
   "p_f0928aeb25ec62a35e302db8": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "c3ef540c-ec5e-417e-bdc0-56886dab62d4",
-     "tree_id": "cls_002",
-     "tree_name": "The Cedar near Clingoe Hill",
-     "city": "Colchester",
-     "city_slug": "colchester",
-     "display_name": null,
-     "live": "2026-11-24"
-    }
-   ],
+   "last": "2026-11-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "3f14603e-26fa-4c63-b724-60c53457095d",
      "tree_id": "cls_001",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "c3ef540c-ec5e-417e-bdc0-56886dab62d4",
+     "tree_id": "cls_002",
+     "mailed": "2026-11-30"
     }
    ]
   },
@@ -3631,19 +3581,15 @@
    ]
   },
   "p_a30725b92f30d3f70303155e": {
-   "last": null,
-   "pending": [
+   "last": "2026-11-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "ce4c5494-56a0-4303-8b8c-2cf49f8ff25c",
      "tree_id": "tro_008",
-     "tree_name": "The Pine of Ashbridges Bay",
-     "city": "Toronto",
-     "city_slug": "toronto",
-     "display_name": null,
-     "live": "2026-11-28"
+     "mailed": "2026-11-30"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_38747cbba7c8398a4aa974ff": {
    "last": "2026-11-28",

@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-11-29T21:52Z",
+  "synced": "2026-11-30T00:30Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -131,21 +131,21 @@
       "profile_public": true
     },
     {
-      "user_id": "04e23b6d-749a-4f67-9508-bd0bb94cfba7",
-      "place_slug": "melbourne",
-      "place_name": "Melbourne",
-      "public": true,
-      "since": "2026-11-16",
-      "display_name": "Kate A.",
-      "profile_public": true
-    },
-    {
       "user_id": "003fead1-db2b-4f48-adef-4d7a14eb9a9d",
       "place_slug": "toronto",
       "place_name": "Toronto",
       "public": true,
       "since": "2026-11-16",
       "display_name": "Cher T.",
+      "profile_public": true
+    },
+    {
+      "user_id": "04e23b6d-749a-4f67-9508-bd0bb94cfba7",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "public": true,
+      "since": "2026-11-16",
+      "display_name": "Kate A.",
       "profile_public": true
     },
     {
@@ -266,21 +266,21 @@
       "profile_public": true
     },
     {
-      "user_id": "ecd4a9d5-a6e9-4eed-90dc-9d49a89a55fd",
-      "place_slug": "stratford-upon-avon",
-      "place_name": "Stratford-upon-Avon",
-      "public": true,
-      "since": "2026-11-20",
-      "display_name": "Kathryn T",
-      "profile_public": true
-    },
-    {
       "user_id": "01777e9c-5a6f-45bf-b2c0-c9a394ba2cc4",
       "place_slug": "la-tene",
       "place_name": "La Tène",
       "public": true,
       "since": "2026-11-20",
       "display_name": "Green Fig 1965",
+      "profile_public": true
+    },
+    {
+      "user_id": "ecd4a9d5-a6e9-4eed-90dc-9d49a89a55fd",
+      "place_slug": "stratford-upon-avon",
+      "place_name": "Stratford-upon-Avon",
+      "public": true,
+      "since": "2026-11-20",
+      "display_name": "Kathryn T",
       "profile_public": true
     },
     {
@@ -536,6 +536,33 @@
       "public": true,
       "since": "2026-11-29",
       "display_name": "Alex R.",
+      "profile_public": true
+    },
+    {
+      "user_id": "15753ca0-472e-4e2e-808d-2ae4055f1452",
+      "place_slug": "groningen",
+      "place_name": "Groningen",
+      "public": true,
+      "since": "2026-11-30",
+      "display_name": "Ricardo S.",
+      "profile_public": true
+    },
+    {
+      "user_id": "46131158-1a3f-4710-9405-e662370356fe",
+      "place_slug": "warsaw",
+      "place_name": "Warsaw",
+      "public": true,
+      "since": "2026-11-30",
+      "display_name": "Peter Kálnai",
+      "profile_public": true
+    },
+    {
+      "user_id": "aa519e2d-e072-4aff-9186-0f2e5d24984c",
+      "place_slug": "munich",
+      "place_name": "Munich",
+      "public": true,
+      "since": "2026-11-30",
+      "display_name": "Michael H.",
       "profile_public": true
     },
     {
@@ -2925,6 +2952,42 @@
         "The Churchyard Yew of Warlingham"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_c7a4ca5cb6b3ec857ef912cc",
+      "place_slug": "groningen",
+      "place_name": "Groningen",
+      "date": "2026-11-30",
+      "trees": [
+        "The Oak of Martinikerkhof",
+        "The Green Beeches of the Nieuwe Kerkhof",
+        "The Mespilifolia Oak of Noorderplantsoen",
+        "The ANWB Linden of Wilhelminakade",
+        "The Pollarded Lindens of the Pepergasthuis"
+      ]
+    },
+    {
+      "user_id": "p_3ede14c55de0e0de9b87562a",
+      "place_slug": "warsaw",
+      "place_name": "Warsaw",
+      "date": "2026-11-30",
+      "trees": [
+        "Dab Mieszko I (King Mieszko I's Oak)",
+        "King Jan's Linden"
+      ]
+    },
+    {
+      "user_id": "p_33b43ae363d99d9b3112f7f6",
+      "place_slug": "munich",
+      "place_name": "Munich",
+      "date": "2026-11-30",
+      "trees": [
+        "The Oak of the Dörfchen, Nymphenburg",
+        "The Copper Beech of the Badenburg",
+        "The Leaning Lime of the Badenburger See",
+        "The Fern-leaved Beech of the Amalienburg",
+        "The Weeping Beech of the Schwanenbrücke"
+      ]
     }
   ],
   "requested": [
@@ -4776,6 +4839,143 @@
         "wrl_001"
       ],
       "since": "2026-11-29",
+      "mailed": []
+    },
+    "groningen": {
+      "trees": [
+        "gro_001",
+        "gro_002",
+        "gro_003",
+        "gro_004",
+        "gro_005",
+        "gro_007",
+        "gro_011",
+        "gro_012",
+        "gro_013",
+        "gro_014",
+        "gro_015",
+        "gro_016",
+        "gro_017",
+        "gro_018",
+        "gro_019",
+        "gro_020",
+        "gro_021"
+      ],
+      "since": "2026-11-30",
+      "mailed": []
+    },
+    "warsaw": {
+      "trees": [
+        "war_001",
+        "war_002",
+        "war_004",
+        "war_005",
+        "war_006",
+        "war_007",
+        "war_008",
+        "war_009",
+        "war_010",
+        "war_011",
+        "war_012",
+        "war_013",
+        "war_014",
+        "war_015",
+        "war_016",
+        "war_017",
+        "war_018",
+        "war_019",
+        "war_020",
+        "war_021",
+        "war_022",
+        "war_023",
+        "war_024",
+        "war_025",
+        "war_026",
+        "war_027",
+        "war_028",
+        "war_029",
+        "war_030",
+        "war_031",
+        "war_032",
+        "war_033",
+        "war_034",
+        "war_035",
+        "war_036",
+        "war_037",
+        "war_038",
+        "war_039",
+        "war_040"
+      ],
+      "since": "2026-11-30",
+      "mailed": []
+    },
+    "munich": {
+      "trees": [
+        "muc_001",
+        "muc_002",
+        "muc_003",
+        "muc_004",
+        "muc_005",
+        "muc_006",
+        "muc_007",
+        "muc_008",
+        "muc_009",
+        "muc_010",
+        "muc_011",
+        "muc_012",
+        "muc_013",
+        "muc_014",
+        "muc_019",
+        "muc_020",
+        "muc_021",
+        "muc_022",
+        "muc_023",
+        "muc_024",
+        "muc_025",
+        "muc_026",
+        "muc_027",
+        "muc_028",
+        "muc_029",
+        "muc_030",
+        "muc_031",
+        "muc_032",
+        "muc_033",
+        "muc_034",
+        "muc_035",
+        "muc_036",
+        "muc_037",
+        "muc_038",
+        "muc_039",
+        "muc_040",
+        "muc_041",
+        "muc_042",
+        "muc_043",
+        "muc_044",
+        "muc_045",
+        "muc_046",
+        "muc_047",
+        "muc_048",
+        "muc_049",
+        "muc_050",
+        "muc_051",
+        "muc_052",
+        "muc_053",
+        "muc_054",
+        "muc_055",
+        "muc_056",
+        "muc_057",
+        "muc_058",
+        "muc_059",
+        "muc_060",
+        "muc_061",
+        "muc_063",
+        "muc_064",
+        "muc_065",
+        "muc_066",
+        "muc_067",
+        "muc_068"
+      ],
+      "since": "2026-11-30",
       "mailed": []
     }
   }
