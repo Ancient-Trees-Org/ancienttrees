@@ -22,6 +22,7 @@
     "SpeciesPicker": "a list to pick a species from",
     "editor": "a one-field form on your own tree (FieldEditor)",
     "EditTree": "a form: everything about a tree you added on one screen (Edit tree, Hidde 2026-11-30; iNaturalist's Edit Observation); its confirmations are BrandSheets",
+    "SuggestEdit": "a form: Suggest an edit on one of our trees, the Edit tree screen with Send (Hidde 2026-11-30; Google Maps' Suggest an edit)",
     "photoSheet": "one photograph of a tree you added, from Edit tree: the picture, its month and Delete (EditPhotoSheet); its confirmation is a BrandSheet",
     "accountSheet": "a page: your account and deleting it, with a field to type DELETE",
     "legalSheet": "a page of map and photo credits",
