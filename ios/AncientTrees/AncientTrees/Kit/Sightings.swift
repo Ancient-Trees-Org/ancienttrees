@@ -60,7 +60,7 @@ final class Sightings {
             case .mine: "Yours"
             case .sent: "Sent to us"
             case .checking: "Being checked"
-            case .published: "Approved"
+            case .published: "First find"
             case .declined: "Not this time"
             }
         }

@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: "First find" replaces "Approved" (iPhone, Android, web)
+
+- **What changed in the product:** a tree a reader added and we put on the map now says **First find**, never "Approved", on the tile in their collection and on their public profile, beside its name on their own tree's card, and as the heading of the note on its page, now "You put this tree on the map, so everybody can find it." (was a sentence about our check). The moss pill stays; the seal is gold (Brand.gold) with a white tick and glints every 3.6 s, still under Reduce Motion / Remove animations / prefers-reduced-motion. Hidde chose design G2b after three designs and nine variants ("Ja, bouw het"); benchmark and reasoning in CONVENTIONS.md "First find", mockups in drafts/design-2026-11-29-first-finder/.
+- Android in eight languages (Eerste vondst, Erstfund, Première trouvaille, Primer hallazgo, Prima scoperta, Primeiro achado, 初発見). iOS and the web's profile and My trees pages are English only, as before.
+- Checked: iOS builds and the profile tile was looked at on the simulator (dark); Android compiles; copycheck clean. Not looked at: the Android screen and the web profile chip rendered (no local site build); both arrive with the next app builds and this deploy.
+
 ## 2026-11-30 session: Edit tree, one screen for a tree you added (iPhone and Android; web proposed)
 
 **What changed in the product.** Hidde, after readers asked to change what they sent (feedback 1488, 1092, 1813, 1889, 1151): "Ja, bouw het" on one Edit tree screen, designed beside iNaturalist, Polarsteps and AllTrails (drafts/design-2026-11-30-edit-tree/, contract SPEC.md there, convention in CONVENTIONS.md "Editing what you contributed after you sent it").

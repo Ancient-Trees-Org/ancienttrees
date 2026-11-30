@@ -44,8 +44,8 @@
     <string name="ot_remove_body">写真も一緒に削除されます。すでに送ってくれたものは私たちの元に残ります。</string>
     <string name="ot_remove">削除</string>
     <string name="ot_keep">残す</string>
-    <string name="ot_approved">承認済み</string>
-    <string name="ot_approved_body">あなたの木を確認し、Ancient Treesに追加しました。誰でも見つけられます。</string>
+    <string name="ot_approved">初発見</string>
+    <string name="ot_approved_body">あなたがこの木を地図に載せました。誰でも見つけられます。</string>
     <string name="ot_more_photos">ほかの写真</string>
     <string name="ot_more_photos_body">任意です。看板の写真があると助かります。木の名前、種、樹齢が書かれていることが多いです。</string>
     <string name="ot_add_photo">写真を追加</string>

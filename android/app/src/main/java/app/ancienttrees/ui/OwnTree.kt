@@ -416,7 +416,8 @@ private fun MineStatus() {
         Modifier.fillMaxWidth().background(brand.moss.copy(alpha = 0.12f), RoundedCornerShape(10.dp)).padding(12.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        Icon(Sym.Verified, null, tint = brand.moss, modifier = Modifier.size(20.dp))
+        // The First find seal, gold with a white tick (2026-11-30).
+        FirstFindSeal(20.dp)
         Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(stringResource(R.string.ot_approved), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
             Text(stringResource(R.string.ot_approved_body), fontSize = 13.sp, color = brand.inkSoft)

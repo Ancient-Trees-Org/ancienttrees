@@ -24,9 +24,9 @@ struct CollectedTile: View {
     /// Your newest photograph of this tree of ours, looked up once for the
     /// whole grid by the screen (Sightings.newestShotByTree).
     var ownShot: Sightings.Sighting? = nil
-    /// A tree this person added that we took into the map: "Approved"
-    /// top-left (Hidde, 2026-11-12; CONVENTIONS.md "Your own trees on a
-    /// public profile").
+    /// A tree this person added that we took into the map: "First find"
+    /// top-left (Hidde, 2026-11-12, worded 2026-11-30; CONVENTIONS.md "Your
+    /// own trees on a public profile" and "First find").
     var approved: Bool = false
     /// Which of the tree's photographs to show instead of its lead: New from
     /// visitors passes the one that visitor sent (Hidde, 2026-11-15).
@@ -41,7 +41,7 @@ struct CollectedTile: View {
             // the tile before the clip, which read as off-screen (appfit).
             .overlay { picture.accessibilityHidden(true) }
             .overlay(alignment: .bottomLeading) { tag.padding(6) }
-            .overlay(alignment: .topLeading) { if approved { ApprovedPill().padding(6) } }
+            .overlay(alignment: .topLeading) { if approved { FirstFindPill().padding(6) } }
             .clipped()
             .contentShape(.rect)
             // ONE element the size of the tile, read as its tag. A landscape
@@ -49,7 +49,7 @@ struct CollectedTile: View {
             // clip, and its own frame read as running off the screen (appfit,
             // 2026-10-10, the third column of Discover's grid).
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel([city, approved ? "Approved" : nil].compactMap { $0 }.joined(separator: ", "))
+            .accessibilityLabel([city, approved ? "First find" : nil].compactMap { $0 }.joined(separator: ", "))
     }
 
     @ViewBuilder private var picture: some View {
@@ -123,20 +123,76 @@ struct TagPill: View {
     }
 }
 
-/// "Approved" on a tile: MineCard's capsule (moss, white seal-check, Google
-/// Maps' word for a contribution it accepted, CONVENTIONS.md 2026-10-09) at
-/// the city pill's size, so the two labels on one tile read as one family
-/// (CONVENTIONS.md 2026-11-12: 10 pt semibold, 3 by 7 padding, 6 pt in).
-struct ApprovedPill: View {
+/// "First find" on a tree a person added that we put on the map: the one
+/// tag that marks the highest thing a reader can do (Hidde, 2026-11-30,
+/// "Ja, bouw het", design G2b; was "Approved", which talked about our check
+/// rather than their find). The moss capsule stays, at the city pill's size
+/// (10 pt semibold, 3 by 7 padding, 6 pt in); only the seal turns gold with
+/// a white tick and glints now and then. CONVENTIONS.md "First find".
+/// `large` is MineCard's size beside a tree's name.
+struct FirstFindPill: View {
+    var large = false
     var body: some View {
-        HStack(spacing: 3) {
-            Image(systemName: "checkmark.seal.fill").font(.system(size: 11))
-            Text("Approved").font(.system(size: 10, weight: .semibold))
+        HStack(spacing: large ? 4 : 3) {
+            FirstFindSeal(size: large ? 13 : 11)
+            Text("First find")
+                .font(large ? .caption2.weight(.semibold) : .system(size: 10, weight: .semibold))
         }
         .foregroundStyle(Brand.onMoss)
-        .padding(.leading, 5).padding(.trailing, 7).padding(.vertical, 3)
+        .padding(.leading, large ? 6 : 5).padding(.trailing, large ? 8 : 7)
+        .padding(.vertical, large ? 4 : 3)
         .background(Brand.moss, in: .capsule)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("First find")
+    }
+}
+
+/// The gold seal with a white tick: a white disc behind SF Symbols' seal, so
+/// the tick it cuts out shows white whatever the ground. Every 3.6 s it grows
+/// a little, turns 12 degrees and glows, the way a gold badge catches the
+/// light in Apple Fitness and Duolingo; still for Reduce Motion.
+struct FirstFindSeal: View {
+    var size: CGFloat = 11
+    @Environment(\.accessibilityReduceMotion) private var still
+
+    var body: some View {
+        ZStack {
+            Circle().fill(.white).frame(width: size * 0.56, height: size * 0.56)
+            Image(systemName: "checkmark.seal.fill")
+                .font(.system(size: size))
+                .foregroundStyle(Brand.gold)
+        }
+        .keyframeAnimator(initialValue: Glint(), repeating: !still) { seal, g in
+            seal.scaleEffect(g.scale)
+                .rotationEffect(.degrees(g.turn))
+                .shadow(color: Color(red: 1, green: 0.86, blue: 0.5).opacity(g.glow), radius: size * 0.3)
+        } keyframes: { _ in
+            KeyframeTrack(\.scale) {
+                LinearKeyframe(1, duration: 2.0)
+                CubicKeyframe(1.2, duration: 0.5)
+                CubicKeyframe(1, duration: 0.5)
+                LinearKeyframe(1, duration: 0.6)
+            }
+            KeyframeTrack(\.turn) {
+                LinearKeyframe(0, duration: 2.0)
+                CubicKeyframe(12, duration: 0.5)
+                CubicKeyframe(0, duration: 0.5)
+                LinearKeyframe(0, duration: 0.6)
+            }
+            KeyframeTrack(\.glow) {
+                LinearKeyframe(0, duration: 2.0)
+                CubicKeyframe(0.95, duration: 0.5)
+                CubicKeyframe(0, duration: 0.5)
+                LinearKeyframe(0, duration: 0.6)
+            }
+        }
         .accessibilityHidden(true)
+    }
+
+    private struct Glint {
+        var scale: CGFloat = 1
+        var turn: Double = 0
+        var glow: Double = 0
     }
 }
 

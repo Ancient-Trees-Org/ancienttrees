@@ -42,15 +42,9 @@ struct MineCard: View {
                     // filled one the day it makes the map, and nothing said
                     // about anything in between or about a no.
                     if sighting.status == .published {
-                        // "Approved", Google Maps' word for a place or edit you
-                        // sent that it accepted (Hidde, 2026-10-09, after "On
-                        // the map" and "Official" both read wrong: "what do
-                        // competitors do"). CONVENTIONS.md 2026-10-09.
-                        Label("Approved", systemImage: "checkmark.seal.fill")
-                            .font(.caption2.weight(.semibold))
-                            .foregroundStyle(Brand.onMoss)
-                            .padding(.horizontal, 8).padding(.vertical, 4)
-                            .background(Brand.moss, in: .capsule)
+                        // "First find" (Hidde, 2026-11-30; "Approved" from
+                        // 2026-10-09 until then). CONVENTIONS.md "First find".
+                        FirstFindPill(large: true)
                     } else {
                         Text("Your tree")
                             .font(.caption2.weight(.semibold))

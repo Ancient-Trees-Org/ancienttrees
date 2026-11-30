@@ -257,7 +257,7 @@ struct PersonProfileView: View {
         .accessibilityIdentifier(id)
     }
 
-    /// Collected is our trees they ticked, "Approved" on the ones they added
+    /// Collected is our trees they ticked, "First find" on the ones they added
     /// that we took in, then their own trees that are not in our selection,
     /// each opening its shared page (Hidde, 2026-11-12; profile.astro's
     /// lists() and ownTile(), CONVENTIONS.md "Your own trees on a public
@@ -283,7 +283,7 @@ struct PersonProfileView: View {
                                     .clipShape(Self.tileShape)
                             }
                             .accessibilityIdentifier("tree-card")
-                            .accessibilityLabel(approved.contains(t.id) ? "\(t.name), Approved" : t.name)
+                            .accessibilityLabel(approved.contains(t.id) ? "\(t.name), First find" : t.name)
                         }
                     case .own(let o):
                         if let id = o.uuid {

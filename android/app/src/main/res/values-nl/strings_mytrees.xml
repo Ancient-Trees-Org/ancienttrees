@@ -45,8 +45,8 @@
     <string name="ot_remove_body">Je foto gaat mee. Wat je ons al stuurde, blijft bij ons.</string>
     <string name="ot_remove">Verwijderen</string>
     <string name="ot_keep">Houden</string>
-    <string name="ot_approved">Goedgekeurd</string>
-    <string name="ot_approved_body">We hebben je boom bekeken en aan Ancient Trees toegevoegd, zodat iedereen hem kan vinden.</string>
+    <string name="ot_approved">Eerste vondst</string>
+    <string name="ot_approved_body">Je hebt deze boom op de kaart gezet, zodat iedereen hem kan vinden.</string>
     <string name="ot_more_photos">Meer foto\'s</string>
     <string name="ot_more_photos_body">Optioneel. Een foto van het bordje helpt: daarop staan vaak de naam, de soort en de leeftijd.</string>
     <string name="ot_add_photo">Foto toevoegen</string>

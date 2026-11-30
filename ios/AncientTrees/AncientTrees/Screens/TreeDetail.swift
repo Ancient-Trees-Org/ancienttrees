@@ -2032,8 +2032,8 @@ struct TreeDetail: View {
     @ViewBuilder private var mineStatus: some View {
         if let m = mine, m.status == .published {
             HStack(alignment: .top, spacing: 8) {
-                Image(systemName: icon(for: m.status))
-                    .foregroundStyle(Brand.moss)
+                // The First find seal, gold with a white tick (2026-11-30).
+                FirstFindSeal(size: 17)
                 VStack(alignment: .leading, spacing: 3) {
                     Text(headline(for: m.status))
                         .font(.subheadline.weight(.semibold))
@@ -2112,17 +2112,9 @@ struct TreeDetail: View {
         navigator.snack = .init(text: "Trees merged", symbol: "checkmark.seal")
     }
 
-    private func icon(for status: Sightings.Status) -> String {
-        switch status {
-        case .published: "checkmark.seal"
-        case .declined: "leaf"
-        default: "checkmark.circle"
-        }
-    }
-
     private func headline(for status: Sightings.Status) -> String {
         switch status {
-        case .published: "Approved"
+        case .published: "First find"
         case .declined: "Yours only"
         default: "Added to your trees"
         }
@@ -2131,7 +2123,7 @@ struct TreeDetail: View {
     private func sentence(for status: Sightings.Status) -> String {
         switch status {
         case .published:
-            "We checked your tree and added it to Ancient Trees, so everybody can find it."
+            "You put this tree on the map, so everybody can find it."
         case .declined:
             // Honest, and it never was before: a declined tree carried the
             // sentence about us still looking at it, which is a promise we had

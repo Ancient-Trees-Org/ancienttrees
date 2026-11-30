@@ -45,8 +45,8 @@
     <string name="ot_remove_body">Tu foto se va con él. Lo que ya nos enviaste se queda con nosotros.</string>
     <string name="ot_remove">Quitar</string>
     <string name="ot_keep">Conservarlo</string>
-    <string name="ot_approved">Aprobado</string>
-    <string name="ot_approved_body">Revisamos tu árbol y lo añadimos a Ancient Trees, para que todos puedan encontrarlo.</string>
+    <string name="ot_approved">Primer hallazgo</string>
+    <string name="ot_approved_body">Pusiste este árbol en el mapa para que todos puedan encontrarlo.</string>
     <string name="ot_more_photos">Más fotos</string>
     <string name="ot_more_photos_body">Opcional. Una foto del cartel ayuda: suele indicar el árbol, la especie y su edad.</string>
     <string name="ot_add_photo">Añadir foto</string>

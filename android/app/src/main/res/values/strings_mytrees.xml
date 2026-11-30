@@ -45,8 +45,8 @@
     <string name="ot_remove_body">Your photograph goes with it. Anything you already sent us stays with us.</string>
     <string name="ot_remove">Remove</string>
     <string name="ot_keep">Keep it</string>
-    <string name="ot_approved">Approved</string>
-    <string name="ot_approved_body">We checked your tree and added it to Ancient Trees, so everybody can find it.</string>
+    <string name="ot_approved">First find</string>
+    <string name="ot_approved_body">You put this tree on the map, so everybody can find it.</string>
     <string name="ot_more_photos">More photographs</string>
     <string name="ot_more_photos_body">Optional. A photo of the sign helps: it often names the tree, the species and its age.</string>
     <string name="ot_add_photo">Add photo</string>

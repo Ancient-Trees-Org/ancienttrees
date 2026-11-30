@@ -905,7 +905,7 @@ private fun GridTile(t: Tree, approved: Boolean, modifier: Modifier, onOpen: () 
         else Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, color = brand.inkSoft,
             textAlign = TextAlign.Center, maxLines = 4, modifier = Modifier.align(Alignment.Center).padding(8.dp))
         if (t.city.isNotEmpty()) TagPill(t.city, Modifier.align(Alignment.BottomStart).padding(6.dp))
-        if (approved) ApprovedPill(Modifier.align(Alignment.TopStart).padding(6.dp))
+        if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
     }
 }
 

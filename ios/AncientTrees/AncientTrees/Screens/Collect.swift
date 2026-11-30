@@ -385,7 +385,7 @@ struct CollectView: View {
             let sends = Submission.sentCount
             let args0 = ProcessInfo.processInfo.arguments
             sent = await Submission.mine(token: account.freshToken())
-            // "Approved" on the trees you added that we took in (2026-11-12),
+            // "First find" on the trees you added that we took in (2026-11-12),
             // the server's answer; -approved=<id,id> draws it for the sweep.
             if let arg = args0.first(where: { $0.hasPrefix("-approved=") }) {
                 approvedIds = Set(arg.dropFirst(10).split(separator: ",").map(String.init))
@@ -727,7 +727,7 @@ struct CollectView: View {
                         case .tree(let t, _):
                             SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: shots[t.id], approved: approvedIds.contains(t.id)).clipShape(Self.tileShape) }
                                 .accessibilityIdentifier("tree-card")
-                                .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.name), Approved" : t.name)
+                                .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.name), First find" : t.name)
                         }
                     }
                 }

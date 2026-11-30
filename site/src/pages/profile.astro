@@ -499,7 +499,7 @@ const t = ui("en");
         if (!known.length && !ownList.length) { el(emptyId).hidden = false; return; }
         var tiles = known.map(function(id) {
           var city = String(cards[id].c || "").replace(/[&"<>]/g, "");
-          var chip = isApproved[id] ? '<span class="appr-chip">' + SEAL + 'Approved</span>' : '';
+          var chip = isApproved[id] ? '<span class="appr-chip"><span class="ff-seal">' + SEAL + '</span>First find</span>' : '';
           return { k: "t:" + id, html: '<li' + (city ? ' data-city="' + city + '"' : '') + '>' + chip + C.card(id, cards[id], false, false) + '</li>' };
         }).concat(ownList.map(function(o) { return { k: "o:" + String(o.id).toLowerCase(), html: ownTile(o) }; }));
         if (order) {

@@ -808,7 +808,7 @@ private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved
         picture()
         if (!city.isNullOrEmpty()) TagPill(city, Modifier.align(Alignment.BottomStart).padding(6.dp))
         // A tree you added that we took into the map (Hidde, 2026-11-12).
-        if (approved) ApprovedPill(Modifier.align(Alignment.TopStart).padding(6.dp))
+        if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
     }
 }
 
