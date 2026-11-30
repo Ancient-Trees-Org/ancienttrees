@@ -1102,8 +1102,26 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_041-the-pepper-tree-of-carrer-joaquim-blume.jpg": {
+   "base": "bcn_041-the-pepper-tree-of-carrer-joaquim-blume",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_042-the-osage-orange-of-carrer-maria-montessori.jpg": {
+   "base": "bcn_042-the-osage-orange-of-carrer-maria-montessori",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d9/Arbre_de_l%27amor_de_la_pla%C3%A7a_Joanic_-_arbre_d%27inter%C3%A8s_local_-_20240806_151140.jpg": {
    "base": "bcn_046-the-judas-tree-of-placa-joanic",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_052-the-japanese-pagoda-tree-of-carrer-de-la-guardia-urbana.jpg": {
+   "base": "bcn_052-the-japanese-pagoda-tree-of-carrer-de-la-guardia-urbana",
    "widths": [
     500
    ]
@@ -1918,6 +1936,42 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bos_015-the-moss-path-scarlet-oak.jpg": {
+   "base": "bos_015-the-moss-path-scarlet-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bos_017-the-pilgrim-path-nikko-fir.jpg": {
+   "base": "bos_017-the-pilgrim-path-nikko-fir",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bos_018-the-anemone-path-zelkova.jpg": {
+   "base": "bos_018-the-anemone-path-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bos_019-the-willow-pond-dawn-redwood.jpg": {
+   "base": "bos_019-the-willow-pond-dawn-redwood",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bos_019-the-willow-pond-dawn-redwood-cd496438.jpg": {
+   "base": "bos_019-the-willow-pond-dawn-redwood-cd496438",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bos_020-the-sedum-path-himalayan-pine.jpg": {
+   "base": "bos_020-the-sedum-path-himalayan-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://live.staticflickr.com/65535/48749879178_93bffbd9aa_b.jpg": {
    "base": "bld_003-naropa-sycamores",
    "widths": [
@@ -2062,6 +2116,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bne_023-corner-poinciana.jpg": {
+   "base": "bne_023-corner-poinciana",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bri_003-the-cedar-of-lebanon-at-blaise-castle.jpg": {
    "base": "bri_003-the-cedar-of-lebanon-at-blaise-castle",
    "widths": [
@@ -2082,6 +2142,12 @@
   },
   "https://ancienttrees.app/photos/bri_007-the-cedar-of-lebanon-in-victoria-square.jpg": {
    "base": "bri_007-the-cedar-of-lebanon-in-victoria-square",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bri_013-the-parish-yew-leigh-woods.jpg": {
+   "base": "bri_013-the-parish-yew-leigh-woods",
    "widths": [
     500
    ]
@@ -2861,6 +2927,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang.jpg": {
+   "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-0a1cbaa1-x1.jpg": {
+   "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-0a1cbaa1-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cnx_002-fig-that-holds-the-stones.jpg": {
    "base": "cnx_002-fig-that-holds-the-stones",
    "widths": [
@@ -3307,6 +3385,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cop_046-the-plane-tree-of-gr-br-dre-torv-f26aeeeb.jpg": {
+   "base": "cop_046-the-plane-tree-of-gr-br-dre-torv-f26aeeeb",
+   "widths": [
+    500
+   ]
+  },
   "http://www.dendron.dk/dtr/photos/2023/Platan_Gr%C3%A5b%C3%B8dre_HEL_20131218_MG_3497.JPG": {
    "base": "cop_046-the-plane-tree-of-gr-br-dre-torv",
    "widths": [
@@ -3459,6 +3543,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b6/Orange_Tree_Courtyard_%2814603047357%29.jpg": {
    "base": "cdb_002-the-orange-courtyard-of-the-mezquita",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdo_001-walled-garden-oak-of-corigliano-d-otranto.jpg": {
+   "base": "cdo_001-walled-garden-oak-of-corigliano-d-otranto",
    "widths": [
     500
    ]
@@ -4676,6 +4766,12 @@
   },
   "https://ancienttrees.app/photos/fln_003-the-fan-palm-above-the-horto-trail-81bfa129-x3.jpg": {
    "base": "fln_003-the-fan-palm-above-the-horto-trail-81bfa129-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fln_004-fig-of-pra-a-xv.jpg": {
+   "base": "fln_004-fig-of-pra-a-xv",
    "widths": [
     500
    ]
@@ -6968,6 +7064,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/kyo_021-chion-in-soapberry.jpg": {
+   "base": "kyo_021-chion-in-soapberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kyo_022-nijo-castle-zelkova.jpg": {
+   "base": "kyo_022-nijo-castle-zelkova",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/llp_001-the-hollow-yew-of-la-lande-patry.jpg": {
    "base": "llp_001-the-hollow-yew-of-la-lande-patry",
    "widths": [
@@ -7211,6 +7319,24 @@
   },
   "https://ancienttrees.app/photos/lsp_002-redwood-at-the-gate-of-victoria-park.jpg": {
    "base": "lsp_002-redwood-at-the-gate-of-victoria-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lsp_004-the-caucasian-oak-in-jephson-gardens.jpg": {
+   "base": "lsp_004-the-caucasian-oak-in-jephson-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lsp_005-the-sweet-gum-on-the-aviary-path.jpg": {
+   "base": "lsp_005-the-sweet-gum-on-the-aviary-path",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lsp_006-the-holm-oak-in-jephson-gardens.jpg": {
+   "base": "lsp_006-the-holm-oak-in-jephson-gardens",
    "widths": [
     500
    ]
@@ -8723,6 +8849,84 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mnu_001-giant-sequoia-by-the-cedar.jpg": {
+   "base": "mnu_001-giant-sequoia-by-the-cedar",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x1.jpg": {
+   "base": "mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x2.jpg": {
+   "base": "mnu_001-the-giant-sequoia-by-the-cedar-f40ed7cf-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_002-giant-sequoia-on-the-avenue.jpg": {
+   "base": "mnu_002-giant-sequoia-on-the-avenue",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_002-the-giant-sequoia-on-the-avenue-f8813380-x1.jpg": {
+   "base": "mnu_002-the-giant-sequoia-on-the-avenue-f8813380-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_003-younger-giant-sequoia.jpg": {
+   "base": "mnu_003-younger-giant-sequoia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_003-the-younger-giant-sequoia-4df67ec7-x1.jpg": {
+   "base": "mnu_003-the-younger-giant-sequoia-4df67ec7-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_004-atlas-cedar-of-mainau.jpg": {
+   "base": "mnu_004-atlas-cedar-of-mainau",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_004-the-atlas-cedar-of-mainau-c5a401e5-x1.jpg": {
+   "base": "mnu_004-the-atlas-cedar-of-mainau-c5a401e5-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_005-victoria-lime.jpg": {
+   "base": "mnu_005-victoria-lime",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_005-the-victoria-lime-79b43f0c-x1.jpg": {
+   "base": "mnu_005-the-victoria-lime-79b43f0c-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_006-ginkgo-by-the-castle-church.jpg": {
+   "base": "mnu_006-ginkgo-by-the-castle-church",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_006-the-ginkgo-by-the-castle-church-94210788-x1.jpg": {
+   "base": "mnu_006-the-ginkgo-by-the-castle-church-94210788-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/60/Plaza_del_Olivo_Centenario.JPG": {
    "base": "mlg_001-the-transplanted-olive-of-la-concepcion",
    "widths": [
@@ -8900,6 +9104,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Buk_v_Podles%C3%AD_%281%29.jpg": {
    "base": "mce_001-buk-v-podles",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mcg_001-halfway-tree.jpg": {
+   "base": "mcg_001-halfway-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mcg_001-the-halfway-tree-4b676396-x1.jpg": {
+   "base": "mcg_001-the-halfway-tree-4b676396-x1",
    "widths": [
     500
    ]
@@ -9111,6 +9327,18 @@
   },
   "https://ancienttrees.app/photos/mbr_001-the-blackbutt-of-bird-tree-road-657dd07e-x2.jpg": {
    "base": "mbr_001-the-blackbutt-of-bird-tree-road-657dd07e-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mdh_001-fenced-oak-of-cowdray-park.jpg": {
+   "base": "mdh_001-fenced-oak-of-cowdray-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mdh_001-the-fenced-oak-of-cowdray-park-efa223bb-x1.jpg": {
+   "base": "mdh_001-the-fenced-oak-of-cowdray-park-efa223bb-x1",
    "widths": [
     500
    ]
@@ -10018,6 +10246,12 @@
   },
   "https://ancienttrees.app/photos/nol_008-the-enrique-alferez-oak-trunk.jpg": {
    "base": "nol_008-the-enrique-alferez-oak-trunk",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_010-the-long-limbed-oak-of-the-old-grove.jpg": {
+   "base": "nol_010-the-long-limbed-oak-of-the-old-grove",
    "widths": [
     500
    ]
@@ -12522,6 +12756,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/sca_001-the-raincliffe-woods-beech.jpg": {
+   "base": "sca_001-the-raincliffe-woods-beech",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sca_002-the-east-ayton-chestnut.jpg": {
+   "base": "sca_002-the-east-ayton-chestnut",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b3/2015-05_ND-Gerichtslinde-Scheessel_Niedersachsen_01.jpg": {
    "base": "sch_001-the-gerichtslinde-of-scheessel",
    "widths": [
@@ -12538,6 +12784,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dd/Winterlinde._700_Jahre_alt..IMG_7886BE.jpg": {
    "base": "slt_001-schlosslinde-schlettau",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sct_001-winfield-scott-s-olive-trees.jpg": {
+   "base": "sct_001-winfield-scott-s-olive-trees",
    "widths": [
     500
    ]
@@ -13354,6 +13606,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tkt_002-tenman-shrine-katakase.jpg": {
+   "base": "tkt_002-tenman-shrine-katakase",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lichgate_Oak.jpg": {
    "base": "tlh_001-lichgate-oak",
    "widths": [
@@ -14131,6 +14389,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/udr_001-the-lime-of-udrycze-koniec.jpg": {
+   "base": "udr_001-the-lime-of-udrycze-koniec",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/udr_001-the-lime-of-udrycze-koniec-1468cedd-x1.jpg": {
+   "base": "udr_001-the-lime-of-udrycze-koniec-1468cedd-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d6/Aizenkatsura_Tree.jpg": {
    "base": "bsh_001-aizen-katsura",
    "widths": [
@@ -14405,6 +14675,24 @@
   },
   "https://ancienttrees.app/photos/var_007-the-blue-cedar-of-villa-cagnola-16c8b4f6-x1.jpg": {
    "base": "var_007-the-blue-cedar-of-villa-cagnola-16c8b4f6-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/var_008-great-cedar-of-villa-augusta.jpg": {
+   "base": "var_008-great-cedar-of-villa-augusta",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/var_008-the-great-cedar-of-villa-augusta-6d933c25-x1.jpg": {
+   "base": "var_008-the-great-cedar-of-villa-augusta-6d933c25-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/var_009-second-cedar-of-villa-augusta.jpg": {
+   "base": "var_009-second-cedar-of-villa-augusta",
    "widths": [
     500
    ]
@@ -14893,6 +15181,12 @@
   },
   "https://ancienttrees.app/photos/wnt_001-the-pollard-oaks-of-wantisden.jpg": {
    "base": "wnt_001-the-pollard-oaks-of-wantisden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wrl_001-churchyard-yew-of-warlingham.jpg": {
+   "base": "wrl_001-churchyard-yew-of-warlingham",
    "widths": [
     500
    ]
