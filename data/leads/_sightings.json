@@ -14963,6 +14963,43 @@
    "seen": "2026-11-30",
    "judged": "2026-11-30",
    "published_as": "lummen/lum_001"
+  },
+  {
+   "sighting_id": "004f8e8c-ea19-4df7-9c02-0b109ce37558",
+   "user_id": "p_2050a0571723a3a62475f8d3",
+   "mine": false,
+   "name": "Lacebark Elm",
+   "unsure_among": null,
+   "species": "Lacebark Elm",
+   "age": "20-25 years",
+   "girth_cm": 30,
+   "girth_hugs": null,
+   "note": "Another great bark tree.  They have several of these planted in the parking lot of Aldi's in Shelby NC.  I figure that they are not very old...maybe 20+ years old.  Lovely tree that stays at a medium high.  Also noteworthy is that they produce prodigious amounts of seeds that will readily sprout.",
+   "latitude": 35.2777555,
+   "longitude": -81.5351022,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_2050a0571723a3a62475f8d3/004F8E8C-EA19-4DF7-9C02-0B109CE37558.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/004f8e8c-ea19-4df7-9c02-0b109ce37558-extra-1.jpg"
+   ],
+   "extra_months": [
+    11
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photographs show a young multi-stemmed lacebark elm in a supermarket car park island, mottled orange bark, mostly bare in late autumn; the reader gives 20 to 25 years and a 30 cm girth and says several were planted there. A young parking-lot planting, lovely bark but nothing a walker would come for.",
+   "seen": "2026-11-30",
+   "hold": "not_special",
+   "judged": "2026-11-30"
   }
  ]
 }

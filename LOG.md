@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: the DeSoto Oak gets its first photograph
+
+- **Tampa, The DeSoto Oak (tpa_001)**: a reader's photograph is now its lead (until now the tree had none), with the DAR plaque stone in front of the forked, fern-covered trunk. Two more of their views went in the strip, the bough with resurrection fern and the whole crown over University Drive. A third copy of the crown shot stayed off as a duplicate. I read the plaque ("1539 / 1926 ... marks the tree under which tradition says De Soto parleyed with the Indians") into `verify_notes` and added it to `verified_sources` as the DAR chapter's 1926 tablet. Neither date is an age, so the age stays undocumented. The reader was mailed.
+- **Shelby NC, Lacebark Elm (lead 004f8e8c)**: held as `not_special`. It is a young multi-stemmed planting in a supermarket car park, 20 to 25 years and 30 cm by the reader's own estimate. The bark is pretty, but a walker would not go out of their way for it. This reason sends no mail.
+- No open reports, note checks, reader edits, tips or feedback. qa source-only, preflight and i18ncheck are clean.
+
 ## 2026-11-30 night window, fourth attempt, nothing shipped
 
 Nothing changed in the product. No claims standing, 0 READY leads, own research paused. `passcheck.py --pending` lists only stale files, duplicates of live trees under other ids, and id collisions with live trees (Bristol, Cardiff, Cyprus, Croatia, Troodos). The one real file is Taiwan, with 1 tree against a floor of 4 for a new city, outside the focus countries. `reader_words.py` has 0 notes waiting. Merging any of the collision files as they stand would overwrite live trees, so I left them alone.

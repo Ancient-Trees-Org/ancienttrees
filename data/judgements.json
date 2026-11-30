@@ -1300,6 +1300,56 @@
    "agreed": null
   },
   {
+   "id": "sight:4ab330f7-194f-4b5f-92ae-de2882d2e31c",
+   "seen": "2026-11-30",
+   "kind": "photo of a tree we map",
+   "tree": "The DeSoto Oak",
+   "city": "Tampa",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "photo": "out/sightings/4ab330f7-194f-4b5f-92ae-de2882d2e31c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Live Oak (Quercus virginiana)"
+   },
+   "verdict": "publish",
+   "reason": "The DeSoto Oak itself, the DAR plaque stone in front of the forked fern-covered live oak; first photograph the tree has, now its lead, plus two further views; plaque text read into verify_notes",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:004f8e8c-ea19-4df7-9c02-0b109ce37558",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "Lacebark Elm",
+   "city": null,
+   "species": "Lacebark Elm",
+   "photo": "p_2050a0571723a3a62475f8d3/004F8E8C-EA19-4DF7-9C02-0B109CE37558.jpg",
+   "reader_note": "Another great bark tree.  They have several of these planted in the parking lot of Aldi's in Shelby NC.  I figure that they are not very old...maybe 20+ years old.  Lovely tree that stays at a medium high.  Also noteworthy is that they produce prodigious amounts of seeds that will readily sprout.",
+   "reader_girth_cm": 30,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lacebark Elm"
+   },
+   "verdict": "hold",
+   "reason": "not_special: a young lacebark elm planted in a supermarket car park in Shelby NC, 20 to 25 years and 30 cm girth by the reader's own estimate; pretty bark, nothing a walker would come for",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
