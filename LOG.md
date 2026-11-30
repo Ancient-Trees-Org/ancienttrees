@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 session: inbox read, Warlingham reply sent, every ambassador's welcome checked
+
+- **Mail sent** on his "send the other": reply_text on submission 1889 to the Warlingham ambassador (drafts/reply-reader-1889-2026-11-29.md): the page names the hollow yew and the 1998 dating; yes to more photos. Ledger closed.
+- Inbox: the only other person owed a word is the Bella di Ceciliano reader (1710). Her "I took it myself" put the photo back on 11-26, but nobody told her; draft drafts/reply-reader-1710-2026-11-30.md waits for his yes.
+- Ambassador welcomes: all 62 badge holders with an account have an ambassador mail in data/outreach-sent.json (welcome, request answer, invitation or a personal reply); the six October mail ambassadors were mailed by hand. Glasgow and Rome are one person, one mail. Checked by address, not by the records in ambassadors.json (out/tmp/amb_welcome_audit.py).
+
 ## 2026-11-30 session: readers' trees stopped reaching the judge, fixed at the root
 - Breakage: Supabase returns at most 1,000 rows per request without saying so. On 2026-11-29 evening the shared sightings passed 1,000; the reader intake read them oldest first and every new share fell off the end ("1039 rows, 1037 handled, 0 new" = 1,000 sightings plus 39 tips). Sixteen readers' shares (six trees in Bregenz, two in Varese, Brisbane, Florianopolis, Chiang Mai and photos on our trees) waited unjudged from last night to late morning. Hidde saw it as the web feed's newest post standing at 16 h. No check rang because they all read through the same cut.
 - Fixed for good (Hidde: "ik wil geen alarm ik wil dat dit niet meer gebeurd"): scripts/supa_page.py is the one way to read a table, every helper in 30 scripts goes through it (~100 reads), and qa `check_every_supabase_read_pages()` (scripts/supa_readcheck.py) refuses on every push a table read that does not, and any limit= over 1,000. Same sweep found reads the server had been cutting quietly: the waitlist (2,411 rows, read as 1,000), web errors (asked 5,000), visited and sightings in sightings_link (asked 10,000 and 100,000), ambassador sign-in events, Plus answers. Tests: scripts/test_read_all.py. Escaped bug recorded and closed.
