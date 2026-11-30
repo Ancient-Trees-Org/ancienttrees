@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 night run (third attempt, nothing shipped)
+
+No claims standing; `leads.py --ready` 0; own research paused. Of the verified-but-unpublished research files only taiwan (1 tree) is clean, the rest are duplicates within 50 m or id clashes with live trees (hard rule 3), so no write pass. Reader backlog empty, reader_words 0 waiting (4 mail sentences wait for the sender's yes). Rung 2: the ios.yml failure of 21:01 predates the heart-count clip fix, whose run was still in progress at the end of this attempt; the two open APP BUG rows are Android (the draft on the account needs a new table, which needs Hidde's yes; the species-empty row is layout that cannot be checked on a runner). Nothing safe left to do.
+
 ## 2026-11-30 night run (second attempt, short)
 
 - Nothing shipped. Claims: none standing. READY leads: 0. Every verified-but-unpublished research file is either stale, a duplicate within 50 m of a live tree, or claims an id that belongs to a different live tree, so none is safe to write. enrich.py and recognise.py: nothing to do. reader_words: nothing waiting (4 mail sentences wait for the sender's yes).
