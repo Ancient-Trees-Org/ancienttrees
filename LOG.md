@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-11-30 session: the Bruce Pit Giant live, its reader asked where it stands; a third north star tile
+
+- **Product:** ottawa/ott_027, the Bruce Pit Giant, a reader's sugar maple (tip 1885), live on Hidde's word without a photograph: their figures (381 cm round, 220 to 280 years, 22 to 28 m) stated as theirs, their sentence quoted, pin at their coordinate, approximate. The poster they sent is not used (its pictures read as AI-made).
+- **Mail sent** on his "Ja, verstuur": reply_text on submission 1885 (drafts/reply-reader-1885-2026-11-30.md) asks where exactly it stands, and separately for a photo of their own if they pass by.
+- **Digest:** a third north star tile, trees with a photograph of their own (809 of 5,197 that day, +121 in the week; 1,059 stock only, 3,329 none). Hidde: "i think this is a key metric for google".
+- **Open:** the Leamington pine (lead d6e6a8cb) is worth its own page per Hidde, but has no GPS and no known spot; the Leamington ambassador sent it, so ask her where it stands.
+
 ## 2026-11-30 session: reader reply drafts that already went no longer show as waiting
 
 A session offered Hidde reply-reader-1813 (Genziana, Bentivoglio fir) to send, a day after her reply had gone in her own thread under another batch name: the draft named no address, so sent_drafts.py said "no address to check" and the brief listed it as unsent. sent_drafts.py now looks up the reader's address (in memory only) and counts a mail in their thread after the draft as the answer; automatic mails do not count. 13 reader drafts that read "no address to check" now read sent; the rest read "0 of 1" instead of unknown. Test: scripts/test_sent_drafts_reader.py. The 1813 draft is CLOSED.
