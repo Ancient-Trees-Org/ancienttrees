@@ -9986,6 +9986,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nol_002-the-anseman-oak-burls.jpg": {
+   "base": "nol_002-the-anseman-oak-burls",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/472367462/large.jpeg": {
    "base": "nol_003-the-dueling-oak",
    "widths": [
@@ -10012,12 +10018,6 @@
   },
   "https://ancienttrees.app/photos/nol_008-the-enrique-alferez-oak-trunk.jpg": {
    "base": "nol_008-the-enrique-alferez-oak-trunk",
-   "widths": [
-    500
-   ]
-  },
-  "https://ancienttrees.app/photos/nol_009-burled-live-oak-of-the-city-park-grove.jpg": {
-   "base": "nol_009-burled-live-oak-of-the-city-park-grove",
    "widths": [
     500
    ]

@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 reader judge: the New Orleans ambassador's two corrections
+
+- **New Orleans**: our ambassador (Bill) wrote that "The Burled Live Oak of the City Park Grove" (nol_009) is a close-up of the Anseman Oak and that its pin was out of place. His own Anseman photograph shows the same burl at head height and the same knotted foot, and nol_009's coordinate was the app's area-only point with no camera data. So nol_009 is retired as a duplicate (its URL redirects to the city page) and its reader photograph is now in the Anseman Oak's gallery (nol_002). The reader had sent it for the Anseman Oak in the first place.
+- He also named "The Long-Limbed Oak of the Old Grove" (nol_010): it is **the Dreyfous Oak**. It is renamed, the old URL redirects (RENAMED_TREE_SLUGS), and the story no longer says it has no name. Its pin is still in the middle of the Old Grove, because the 1999 tour brochure scan with its spot is not on this machine. A session with the scan (out/mail-photos/bill/) should move the pin and add the brochure's story.
+- Counts follow: the city has 9 trees and City Park has 7 (intro, meta, question_meta, FAQ, park title and meta). Feedback 1932 closed `handled`; he said he would fix a pin himself, and nothing needed an answer.
+- Nothing else waited: no app photographs, no strangers' leads (the 33 open leads are our own account's), no reports, note checks, edits or tips.
+
 ## 2026-11-30 Feed list: a line between posts, and First find instead of "New on the map"
 
 In the Feed's list view each post now ends with a thin line across the full width: 20, the line, 20. Before, posts stood 28 apart with nothing between them, and since the save moved onto the photo a post ended on its grey story text, so the next person's name read as part of the post above (Hidde: "no visible separation"). The line is Threads', X's and Strava's; a grey band (Strava light, Facebook, LinkedIn) was option C and too heavy beside our rounded photos (design drafts/design-2026-11-30-feed-separation/, his "Yes, build B"). The top-left pill on a tree somebody added is now First find, the same tag those trees wear in a collection and on a profile, at the place pill's size; "New on the map" is gone (it marked exactly the same trees). iPhone and Android in one change, both looked at on a simulator and an emulator. Reaches people with the next app builds (not in build 46).

@@ -100,6 +100,52 @@
    "status": "lead",
    "species": "Southern Live Oak (Quercus virginiana)",
    "why": "2026-11-29: two infrared photographs by William Guion (mail of 2026-11-27, \"Here are a couple of images to add to your City Park post\"; files 'Oak on Tracks study 2' and 'Oak on the tracks City Park 2', taken 2019-04-09, in out/mail-photos/bill/, not committed): a big many-limbed live oak beside the narrow-gauge track of City Park's miniature train. no_location: the train loops about two miles round the park and no file carries a location, so it cannot be pinned honestly. Ask him where on the line it stands; then it ships with his photos, permission already given."
+  },
+  {
+   "id": "nol_009",
+   "name": "The Burled Live Oak of the City Park Grove",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "location": {
+    "address": "Old live oak grove, City Park, New Orleans (the pin marks where the reader stood)",
+    "latitude": 29.983274,
+    "longitude": -90.098953,
+    "neighbourhood": "City Park"
+   },
+   "story": "City Park holds one of the largest stands of old live oaks anywhere, dozens of them with names of their own, and a reader sent us this one from the heart of the grove. We do not yet know which of the named oaks it is, so for now it goes by what everyone notices first, its burls.\n\nThe trunk is enormous, and it is lumpy all the way up. Great rounded swellings the size of boulders crowd its foot, another bulges out at head height, and the bark between them is cut into small dark blocks. Above, the limbs leave the trunk almost level, each one furred with resurrection fern, a fern that curls up brown in dry weather and turns green again after rain, and hung with Spanish moss.\n\nIf you know this oak's name, or have measured it, tell us here and we will add it. Walk all the way round, the burls look different from every side.",
+   "how_to_recognise": "A colossal live oak trunk swollen with rounded burls the size of boulders at its foot and halfway up, its great limbs furred with resurrection fern and hung with Spanish moss, palmettos behind it.",
+   "verified_sources": [
+    "https://www.openstreetmap.org/?mlat=29.98327&mlon=-90.09895#map=18/29.98327/-90.09895 (OpenStreetMap: the reader's coordinate falls in City Park, New Orleans, among its old live oaks)"
+   ],
+   "access": "Free, in New Orleans City Park, open daily.",
+   "curation_status": "flagged",
+   "location_precision": "approximate",
+   "pin_source": {
+    "kind": "reader's pin",
+    "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+    "date": "2026-11-28",
+    "note": "The coordinate the app sent with the photograph, without camera data; it marks the area, not the trunk (Hidde, 2026-11-28: \"find out what you need to put it live\")."
+   },
+   "found_by_reader": {
+    "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+    "date": "2026-11-28"
+   },
+   "photo": {
+    "url": "https://ancienttrees.app/photos/nol_009-burled-live-oak-of-the-city-park-grove.jpg",
+    "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+    "attribution": null,
+    "status": "approved",
+    "width": 1193,
+    "height": 1600,
+    "source": "contributor",
+    "contributor_user_id": "p_802261c7cf0cd9b255100c55",
+    "sighting_id": "91f2f869-b590-4465-8512-c49c7ca04a54",
+    "taken_month": 11,
+    "taken_month_basis": "the photograph's own date",
+    "note": "Photographed by a reader and sent through the app (2026-11-15); viewed and approved on 2026-11-28: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+   },
+   "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"find out what you need to put it live\", overruling our doubt_location hold. Sent by a reader through the app (sighting 91f2f869-b590-4465-8512-c49c7ca04a54). Photograph viewed: looking up a massive live oak trunk covered in burls and knots, resurrection fern along the limbs and Spanish moss hanging from them, palmettos behind, overcast daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented.",
+   "removed": "2026-11-30",
+   "removed_reason": "duplicate of nol_002: the city's ambassador wrote 2026-11-30 that this burled close-up is the Anseman Oak; his photo shows the same burl and foot; photo moved to nol_002's gallery"
   }
  ],
  "blocked": [

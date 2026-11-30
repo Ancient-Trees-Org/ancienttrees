@@ -1074,6 +1074,32 @@
    "agreed": null
   },
   {
+   "id": "sight:efa223bb-5d9b-4ba1-a60b-d46503c642d8",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "The Fenced Oak of Cowdray Park",
+   "city": "Midhurst",
+   "species": "Oak (Quercus sp.)",
+   "photo": "p_7843d961eb317db3681c9004/EFA223BB-5D9B-4BA1-A60B-D46503C642D8.jpg",
+   "verdict": "publish",
+   "hidde": null,
+   "agreed": null,
+   "reason": "Lead photograph viewed: the whole fenced oak alone on Cowdray parkland in November daylight; live on midhurst/mdh_001."
+  },
+  {
+   "id": "sight:efa223bb-5d9b-4ba1-a60b-d46503c642d8-extra-1",
+   "seen": "2026-11-30",
+   "kind": "a tree we do not map",
+   "tree": "The Fenced Oak of Cowdray Park",
+   "city": "Midhurst",
+   "species": "Oak (Quercus sp.)",
+   "photo": "p_7843d961eb317db3681c9004/EFA223BB-5D9B-4BA1-A60B-D46503C642D8.jpg",
+   "verdict": "publish",
+   "hidde": null,
+   "agreed": null,
+   "reason": "Further photograph 1 viewed: looking up the deeply ridged trunk to the fork; in the gallery of midhurst/mdh_001."
+  },
+  {
    "id": "sight:36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a",
    "seen": "2026-11-29",
    "kind": "photo of a tree a reader added",
@@ -28909,7 +28935,7 @@
    "hidde": null,
    "agreed": null,
    "verdict": "publish",
-   "reason": "approve: Tree has no photograph; a massive burled live oak trunk with Spanish moss and resurrection fern in City Park, the reader's GPS 92 m inside the entrance the pin marks. Basis is the reader's pick plus GPS; the grove holds many old oaks.",
+   "reason": "2026-11-30: the ambassador says this burled close-up is the Anseman Oak, the tree it was sent for; his photo shows the same head-height burl and knotted foot. Now in nol_002's gallery; nol_009 retired as a duplicate.",
    "shown": [
     "2026-11-16",
     "2026-11-17"
@@ -34204,32 +34230,6 @@
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
    "hidde": null,
    "agreed": null
-  },
-  {
-   "id": "sight:efa223bb-5d9b-4ba1-a60b-d46503c642d8",
-   "seen": "2026-11-30",
-   "kind": "a tree we do not map",
-   "tree": "The Fenced Oak of Cowdray Park",
-   "city": "Midhurst",
-   "species": "Oak (Quercus sp.)",
-   "photo": "p_7843d961eb317db3681c9004/EFA223BB-5D9B-4BA1-A60B-D46503C642D8.jpg",
-   "verdict": "publish",
-   "hidde": null,
-   "agreed": null,
-   "reason": "Lead photograph viewed: the whole fenced oak alone on Cowdray parkland in November daylight; live on midhurst/mdh_001."
-  },
-  {
-   "id": "sight:efa223bb-5d9b-4ba1-a60b-d46503c642d8-extra-1",
-   "seen": "2026-11-30",
-   "kind": "a tree we do not map",
-   "tree": "The Fenced Oak of Cowdray Park",
-   "city": "Midhurst",
-   "species": "Oak (Quercus sp.)",
-   "photo": "p_7843d961eb317db3681c9004/EFA223BB-5D9B-4BA1-A60B-D46503C642D8.jpg",
-   "verdict": "publish",
-   "hidde": null,
-   "agreed": null,
-   "reason": "Further photograph 1 viewed: looking up the deeply ridged trunk to the fork; in the gallery of midhurst/mdh_001."
   }
  ]
 }
