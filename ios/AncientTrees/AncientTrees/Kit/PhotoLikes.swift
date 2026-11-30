@@ -191,9 +191,12 @@ struct PhotoHeart: View {
                         .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                // The same 44 for the count, reaching right into empty space
-                // so the number stays where it stood.
-                .padding(.trailing, -22)
+                // The same 44 for the count, reaching right into empty space.
+                // 16, not 22 (2026-11-30): at the end of the Feed's and the
+                // visitors' rows the 44 ended 6 points past the 16 point margin
+                // and appfit called it CLIPPED on every phone. 16 is the margin,
+                // so the tap area ends on the screen's edge and no further.
+                .padding(.trailing, -16)
                 .accessibilityLabel(s.count == 1 ? "1 heart. See who gave a heart" : "\(s.count) hearts. See who gave a heart")
                 .accessibilityIdentifier("photo-like-count")
             }
