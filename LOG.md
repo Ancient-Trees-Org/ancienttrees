@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-11-30 retry window: the failed deploy fixed
+
+The Build and deploy had failed on a QA line: the Scarborough city hero (the beech, 240px as the reader mailed it) was soft while the chestnut's 1600px photo sat in the same city. The hero is now the chestnut (sca_002), pushed; the beech keeps its reader photographs. I could not run the full QA here because there is no site build, so CI is the proof. Nothing else was shipped. READY leads: 0. No claims stood. The pending shelf is nearly all stale files. Own research is paused and the next enrichment target is off the roster. The two Android BUG rows still wait: the draft on the account needs a server table and Hidde's yes, and the empty-species text needs an emulator.
+
 ## 2026-11-30 night run (12:49 UTC window): Kyoto enrichment, little else
 
 Rung 1: only three of our own Japan photographs wait (kyo_021, kyo_022, tkt_002), and those trees already have approved photos, so they stay queued. Rung 2: health shows two open Android BUG rows. One is the draft on the account, which needs a server table and Hidde's yes. The other is the species-filter empty text sitting under the tab bar at peek height. It is a visible layout change that cannot be checked here, so I left it. Web errors ORANGE: one new type, the `disabledUntilTimestamp` TypeError, which looks like a browser extension. Rung 5: enrichment pass on brisbane, kyoto, las-vegas, oslo, charleston and padua. Two trees improved. kyo_021 got its register record (Kyoto City natural monument 市指天9) and a 20.0 m height from the city's own list. The agent did not reopen the PDF, so I checked nothing against the page this run. kyo_022 got its Nijo Castle access line. The other eight went unresearched within the time-box and are recorded as 90-day dead ends. Charleston chs_004 has a possible champion-tree measurement (about 1115 cm girth, 16.2 m) for an oak 130 m from our pin. It is not confirmed as the same tree, so it was left out. Preflight reports 0 problems.
