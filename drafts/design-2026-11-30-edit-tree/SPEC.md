@@ -1,6 +1,6 @@
-# Edit tree: the contract for iPhone, Android and the website
+# A reader changes a tree they added, on iPhone, Android and the website
 
-Hidde said yes on 2026-11-30 ("Ja, bouw het") to the design in this folder
+Approved on 2026-11-30 ("Ja, bouw het"): the design in this folder
 (index.html, claude.ai/artifact/BaF7zJN57mHrmxySewDmBg). Conventions: CONVENTIONS.md
 "Editing what you contributed after you sent it". This file is what every surface
 builds to; the iPhone is the reference for interaction and copy, Android copies it
@@ -63,8 +63,10 @@ On the owner's page, when the sighting's current values differ from `seen` (stri
 equal after trimming, girth equal, pin within 0.00005 degrees), the status card under
 "Approved" reads:
 
-- **Your changes are pending**
-- "They show on the tree's page once approved."
+```
+Your changes are pending
+They show on the tree's page once approved.
+```
 
 No `seen` for this tree (not yet live, or feed older than the change): no card.
 
