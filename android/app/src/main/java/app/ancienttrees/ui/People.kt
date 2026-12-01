@@ -351,8 +351,10 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
             // ADD PEOPLE FROM YOUR OWN FOLLOWING LIST (People.swift's toolbar; Hidde,
             // 2026-11-30: "het is echt niet duidelijk dat dat kan daar"): the Feed
             // header's person-with-a-plus, to Find people. Only on your own list.
-            trailing = if (source == PeopleSource.FOLLOWING && isMine) {
-                { BarIcon(Sym.PersonAdd, stringResource(R.string.people_find), host.findPeople, Modifier.testTag("following-add-people")) }
+            // On Followers too, in the gear's white disc (Hidde, 2026-12-01: "Die
+            // moet gewoon bij alle twee staan ... gelijk aan de gear").
+            trailing = if (source != PeopleSource.SEARCH && isMine) {
+                { HeaderDisc(Sym.PersonAdd, "following-add-people", label = stringResource(R.string.people_find), onClick = host.findPeople) }
             } else null,
         )
         if (searchable) SearchField(query) { query = it }

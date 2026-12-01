@@ -248,15 +248,22 @@ struct PeopleView: View {
             // daar"). Instagram's and Strava's following lists carry the same
             // add-person mark top right; ours is the Feed header's, to the same
             // Find people page. Only on your own list: someone else's is theirs.
+            // ON BOTH LISTS, AND THE GEAR'S DISC (Hidde, 2026-12-01: "Die moet
+            // gewoon bij alle twee staan ... trek het design van dat cirkeltje
+            // ook gelijk aan de gear"): Followers too, drawn as HeaderDisc, the
+            // white disc of the gear on My trees and the Feed's add-people, with
+            // the toolbar's own glass behind it switched off on iOS 26.
             .toolbar {
-                if source == .following && isMine {
+                if source != .search && isMine {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button { navigator.push = .findPeople } label: {
-                            Image(systemName: "person.badge.plus")
+                            HeaderDisc(symbol: "person.badge.plus")
                         }
+                        .buttonStyle(.plain)
                         .accessibilityLabel("Find people")
                         .accessibilityIdentifier("following-add-people")
                     }
+                    .hidingSharedBackground()
                 }
             }
             // A CONTAINER with the id, so the sweep's root is an ancestor of the
@@ -749,4 +756,11 @@ struct PersonActions: ViewModifier {
         }
     }
 
+}
+
+private extension ToolbarContent {
+    /// The disc is its own background; iOS 26 would set it on a glass capsule.
+    @ToolbarContentBuilder func hidingSharedBackground() -> some ToolbarContent {
+        if #available(iOS 26, *) { self.sharedBackgroundVisibility(.hidden) } else { self }
+    }
 }
