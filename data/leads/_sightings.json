@@ -15137,6 +15137,37 @@
    "seen": "2026-12-01",
    "judged": "2026-12-01",
    "published_as": "goll-woods/gol_004"
+  },
+  {
+   "sighting_id": "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
+   "user_id": "p_a76ab43a2cae587ebaea6dd4",
+   "mine": false,
+   "name": "A tree in Vienna",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.2259742142048,
+   "longitude": 16.3352031936971,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a76ab43a2cae587ebaea6dd4/1AA0A017-3D93-4520-84A1-8B8CC0C06B5C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 110,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-01"
   }
  ]
 }
