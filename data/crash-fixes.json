@@ -99,7 +99,8 @@
         "47"
       ],
       "answered_at": "2026-12-01",
-      "what": "One crash (2026-12-01 07:21, iOS 26.5.2, build 47): SIGBUS (BUS_ADRERR) at a stack address, five frames all in our binary, same phone as the 'exit on screen after pin_tapped' report seconds earlier (map moved, pin tapped on glz_001, relaunch 12 s later). Unsymbolicated here (no dSYM on this runner), so the line is not named; the pin tap on the map is the last thing the phone did. Looked into 2026-12-01 from the report alone, no cause found; a repeat or a symbolicated trace rings again."
+      "first_fixed_build": "48",
+      "what": "The TreeDetail.body stack overflow (see the next entry): each of these SIGBUS reports arrives beside a symbolicated twin naming TreeDetail.body (TreeDetail.swift:362/371) on the same phone and minute, on five phones of build 47 (iOS 18.7.8 and 26.x) on 2026-12-01. Fixed by b52273926, in build 48."
     },
     {
       "platform": "ios",
@@ -128,6 +129,36 @@
         "47"
       ],
       "what": "Opening a tree page (after a pin tap, glz_001, and after a map move): SIGBUS, a stack overflow while Swift instantiated TreeDetail.body's one huge nested view type, which build 46/47's new sections (suggestion card, First find, pending states) deepened. Fixed 2026-12-01: every section of the page wrapped in AnyView, so the type stays shallow. Not reproducible in the simulator (bigger stack); the two exit_on_screen rows at the same minutes are these crashes.",
+      "first_fixed_build": "48",
+      "answered_at": "2026-12-01"
+    },
+    {
+      "platform": "ios",
+      "kind": "crash",
+      "signature": "(no AncientTrees frame)",
+      "build": "47",
+      "fix_commit": "b52273926",
+      "first_fixed_build": "48",
+      "answered_at": "2026-12-01",
+      "what": "Five crashes 12:58 to 13:01 on 2026-12-01, one iPhone SE (2nd gen), iOS 18.7.8: SIGSEGV with the fault in thread 0's stack guard page every time (bytes after start 16184), so a main-thread stack overflow; the crashed thread's stack is empty because the overflow left nothing to unwind. Not a crash at every launch: PostHog shows the same phone opening the app between them and each time tapping a tree (pin taps wdc_016, wdc_025, a Discover row) before it died. The same TreeDetail.body stack overflow as the glz_001 SIGBUS on iOS 26, reached sooner on a small old phone. Fixed by b52273926 (sections in AnyView), which build 48 carries. No server cause: the trees open fine elsewhere."
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after discover_tap",
+      "builds": [
+        "47"
+      ],
+      "what": "Same as the build 47 '(no AncientTrees frame)' crashes: tapping a tree (here a Discover row) opened TreeDetail and its body overflowed the main stack. Two phones (iOS 18 and iOS 26). Fixed by b52273926, in build 48.",
+      "first_fixed_build": "48",
+      "answered_at": "2026-12-01"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after tab",
+      "builds": [
+        "47"
+      ],
+      "what": "Same as the build 47 '(no AncientTrees frame)' crashes: a tab switch to Discover followed by a tree tap opened TreeDetail and its body overflowed the main stack. Fixed by b52273926, in build 48.",
       "first_fixed_build": "48",
       "answered_at": "2026-12-01"
     }

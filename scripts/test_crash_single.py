@@ -55,6 +55,17 @@ def run():
         assert "hang(s)" in crashes.message(
             crashes.assess([sig([30], kind="hang", secs=8)], {"41": 1}, now=NOW)[0])
 
+        # Picked up (Hidde, 2026-12-01: "onthou ook als we het oppakken"): a
+        # burst whose fix build is with Apple waits; before it is sent, URGENT.
+        fixed = {"signature": "X", "first_fixed_build": "42"}
+        burst = sig([1, 1.5, 2, 2.5, 3], fixed)
+        on_sale = {"41": {"state": "READY_FOR_SALE"}}
+        assert [a["level"] for a in crashes.assess([burst], on_sale, now=NOW)] == ["urgent"]
+        sent = dict(on_sale, **{"42": {"state": "WAITING_FOR_REVIEW"}})
+        got = crashes.assess([burst], sent, now=NOW)
+        assert [a["level"] for a in got] == ["waiting"], got
+        assert "with Apple (WAITING_FOR_REVIEW)" in got[0]["label"], got[0]["label"]
+
         assert crashes._secs("2 sec") == 2.0 and crashes._secs("750 ms") == 0.75 and crashes._secs(None) == 0.0
     finally:
         crashes.is_store = orig

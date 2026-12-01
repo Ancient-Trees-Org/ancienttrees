@@ -1525,6 +1525,16 @@
    "found_by": "hidde",
    "test": "scripts/qa.py check_every_reader_photo_has_an_owner",
    "fixed_in": "4278cc635"
+  },
+  {
+   "id": "ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
+   "summary": "Build 47 crashed when opening a tree page on 5 of 40 phones: TreeDetail.body's nested view type overflowed the 1 MB main-thread stack on a device. The simulator's 8 MB main stack hides it, so no test or walk ever saw it.",
+   "first_seen": "2026-12-01",
+   "status": "open",
+   "found_by": "reader"
   }
  ]
 }

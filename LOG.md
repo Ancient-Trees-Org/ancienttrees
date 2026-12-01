@@ -21,6 +21,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 session: the URGENT build 47 crash is the tree-page crash build 48 fixes
+
+- **Broken on readers' phones**: build 47 (1.0.5) crashes when a tree page opens, on 5 of the 40 phones that opened it since 11-29 (iOS 18 and 26), one iPhone SE five times in three minutes. Every report is a main-thread stack overflow in TreeDetail.body: the same crash b52273926 fixed (page sections in AnyView). Build 48 carries it and is with Apple (WAITING_FOR_REVIEW). No server-side cause; an older build cannot be offered again in the App Store.
+- **Recorded**: data/crash-fixes.json answers the MetricKit "(no AncientTrees frame)" signature and the "exit on screen after discover_tap / tab" rows with first_fixed_build 48, so health.py stops ringing for them.
+- **Changed**: crashes.py no longer calls a crash URGENT "needs a new build" once the build carrying its fix is with Apple (in review, pending release); it waits and says so (Hidde: "onthou ook als we het oppakken"). Test in scripts/test_crash_single.py.
+- **Why the test line missed it**: the simulator gives the app an 8 MB main stack, a phone 1 MB, so no test or walk could overflow it. Open escaped bug ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag until a test opens a tree page on a phone-sized stack.
+- For Hidde: if not done yet, ask for expedited review of build 48 (developer.apple.com/contact/app-store/?topic=expedite).
+
 ## 2026-12-01 session: the ambassador ask rides in the photo mail
 
 - **Changed** (Hidde, "Yes, build it", after seeing the mail): the "your photo(s) are on the page" mail that takes a reader to two photographed trees in one place with an open seat ends with the P.S. "<place> is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.", the congratulation mail's own words. That P.S. is recorded as their invitation (ambassadors.json `invited`), so `--invite-scan` skips the place; a yes by reply is `--grant --send` (BRIEF_READER_JUDGE.md). `AMBASSADOR_PS` in scripts/sightings_publish.py; False leaves the ask to --invite-scan. Tests: scripts/test_photo_mail_ps.py.

@@ -370,13 +370,37 @@ def released(fix, stores):
     return None
 
 
+# App Store states of a build Hidde has already sent to Apple
+# (Hidde, 2026-12-01: "goed dat de alarmbel er is voor deze situatie maar
+# onthou ook als we het oppakken"): once the fix build is in one of these the
+# crash is picked up, so it waits instead of ringing URGENT for a new build.
+SUBMITTED = {"WAITING_FOR_REVIEW", "IN_REVIEW", "PENDING_DEVELOPER_RELEASE",
+             "PENDING_APPLE_RELEASE", "PROCESSING_FOR_APP_STORE",
+             "WAITING_FOR_EXPORT_COMPLIANCE"}
+
+
+def submitted(fix, stores):
+    """(build, state) of a build carrying this fix that is with Apple, or None."""
+    try:
+        first = int(fix.get("first_fixed_build"))
+    except (TypeError, ValueError):
+        return None
+    for b, v in sorted(stores.items()):
+        if v.get("state") in SUBMITTED and b.isdigit() and int(b) >= first:
+            return b, v["state"]
+    return None
+
+
 def fix_label(s, stores):
     f = s.get("fix")
     if not f:
         return ""
     if f.get("first_fixed_build"):
         r = released(f, stores)
+        sub = None if r else submitted(f, stores)
         label = ("fixed in build %s, released" % r if r else
+                 "fixed in build %s, with Apple (%s); ask for expedited review if not done yet"
+                 % sub if sub else
                  "fixed in build %s, waiting for release" % f["first_fixed_build"])
     else:
         label = "no code fix yet"
@@ -457,7 +481,8 @@ def assess(sigs, stores, now=None):
         if f.get("server_remedy"):
             level = "reapply"
         elif f.get("first_fixed_build"):
-            level = "urgent" if pattern and not released(f, stores) else "waiting"
+            level = ("urgent" if pattern and not released(f, stores)
+                     and not submitted(f, stores) else "waiting")
         else:
             level = "urgent" if pattern else "act"
         out.append({"s": s, "level": level, "n": n, "phones": phones,
@@ -480,7 +505,7 @@ def message(a):
         head += (". Answer it in data/crash-fixes.json: first_fixed_build with the fix, "
                  "or answered_at plus what was looked at when no cause is found")
     if a["same_phone"] >= URGENT_SAME_PHONE:
-        head += ", one phone %d times inside %dh (a crash at every launch)" % (
+        head += ", one phone %d times inside %dh (the same phone, again and again)" % (
             a["same_phone"], URGENT_PHONE_HOURS)
     if a["level"] == "urgent":
         if f.get("first_fixed_build"):
