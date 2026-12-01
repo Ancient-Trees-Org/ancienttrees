@@ -15066,6 +15066,77 @@
    "seen": "2026-12-01",
    "judged": "2026-12-01",
    "published_as": "mangaluru/mlr_003"
+  },
+  {
+   "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74",
+   "user_id": "p_ed3ce913cbfa6c389149b684",
+   "mine": false,
+   "name": "Rock Elm",
+   "unsure_among": null,
+   "species": "Rock Elm",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.5513422050447,
+   "longitude": -84.3577750779183,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_ed3ce913cbfa6c389149b684/F164BEB1-52B2-48B0-BCE5-B7EF17025C74.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f164beb1-52b2-48b0-bce5-b7ef17025c74-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 146,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-01: the tall, slightly leaning trunk of the elm in bare November woods, a brown wooden sign on a post in front reading 'STATE CHAMP ROCK ELM', blue sky, daylight, colour; a second photograph looks up the same trunk with the sign at the edge. Live as goll-woods/gol_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-01",
+   "judged": "2026-12-01",
+   "published_as": "goll-woods/gol_003"
+  },
+  {
+   "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40",
+   "user_id": "p_ed3ce913cbfa6c389149b684",
+   "mine": false,
+   "name": "Bur Oak",
+   "unsure_among": null,
+   "species": "Bur Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.5535052837005,
+   "longitude": -84.3601076532654,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_ed3ce913cbfa6c389149b684/6ED24AC9-D565-41D9-8D7B-4D702B3B2A40.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/6ed24ac9-d565-41d9-8d7b-4d702b3b2a40-extra-1.jpg",
+    "out/sightings/6ed24ac9-d565-41d9-8d7b-4d702b3b2a40-extra-2.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 88,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-01: the huge straight trunk of the bur oak from its mossy, buttressed foot, deep corky ridged bark, bare woods with a few orange beech leaves, daylight, colour; a second photograph is the Ohio Department of Natural Resources sign beside it; a third looks up the whole trunk to the crown with the sign post at the right. Live as goll-woods/gol_004 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-01",
+   "judged": "2026-12-01",
+   "published_as": "goll-woods/gol_004"
   }
  ]
 }

@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 reader judge: two more Goll Woods trees, and the white oak's sign read
+
+- **Live**: two app trees from the reader who sent Goll Woods' first two oaks (Ohio), both on their GPS fix. `goll-woods/gol_003` is a rock elm with a preserve sign at its foot reading "State Champ Rock Elm". `goll-woods/gol_004` is a bur oak whose Ohio DNR sign says a 2017 core sample found its earliest ring at 1692. That makes it the place's oldest tree. Both signs are copied into `verify_notes` and named in `verified_sources`. Every further photograph went up (`reader_extras.py`, 4).
+- **Sign read on a live tree**: the white oak (`gol_002`) had a photo of its ODNR sign from 2026-11-25 that nobody had read. The sign says a core sample shows the oak was about 4 feet tall in 1805, with a diameter of over 52 inches in 2017. Both facts are now on the page as the sign's (age over 220 years, `age_basis` source). Goll Woods now has four trees, and its intro, meta, question texts and FAQ were rewritten to match. It has no kept translation.
+- Nothing else waited: no reports, note checks, reader edits, tips or feedback. reader_words: feedback 1947 (a mail declining the ambassador ask) closed as not about the tree.
+
 ## 2026-12-01 session: the URGENT build 47 crash is the tree-page crash build 48 fixes
 
 - **Broken on readers' phones**: build 47 (1.0.5) crashes when a tree page opens, on 5 of the 40 phones that opened it since 11-29 (iOS 18 and 26), one iPhone SE five times in three minutes. Every report is a main-thread stack overflow in TreeDetail.body: the same crash b52273926 fixed (page sections in AnyView). Build 48 carries it and is with Apple (WAITING_FOR_REVIEW). No server-side cause; an older build cannot be offered again in the App Store.

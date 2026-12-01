@@ -23,6 +23,21 @@
    },
    "tree": "tilaran/tlr_001"
   },
+  "017ca42d-d76d-4780-b798-67c72e4e0dca": {
+   "extras": {
+    "1": {
+     "date": "2026-12-01",
+     "file": "gol_002-the-white-oak-of-goll-woods-017ca42d-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-01",
+     "file": "gol_002-white-oak-of-goll-woods.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "goll-woods/gol_002"
+  },
   "023bf7b4-8706-4819-ba17-6bc7fb6dc744": {
    "extras": {
     "1": {
@@ -1608,6 +1623,21 @@
     }
    },
    "tree": "varese/var_008"
+  },
+  "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40": {
+   "extras": {
+    "1": {
+     "date": "2026-12-01",
+     "file": "gol_004-the-1692-bur-oak-of-goll-woods-6ed24ac9-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-01",
+     "file": "gol_004-the-1692-bur-oak-of-goll-woods-6ed24ac9-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "goll-woods/gol_004"
   },
   "6f2cee0c-369d-4da5-a2e3-6e08f138a29f": {
    "extras": {
@@ -3504,6 +3534,16 @@
     }
    },
    "tree": "sydney/syd_006"
+  },
+  "f164beb1-52b2-48b0-bce5-b7ef17025c74": {
+   "extras": {
+    "1": {
+     "date": "2026-12-01",
+     "file": "gol_003-the-state-champion-rock-elm-of-goll-woods-f164beb1-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "goll-woods/gol_003"
   },
   "f1faa5f9-5750-4863-8920-2ce31bf5d01a": {
    "extras": {

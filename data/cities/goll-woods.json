@@ -3,10 +3,10 @@
   "country": "United States",
   "state": "Ohio",
   "status": "needs_curation",
-  "intro": "Goll Woods is a state nature preserve of old forest in Fulton County, in the farm country of north-west Ohio near Archbold. A reader walked its trails in November and sent us two of its oaks: a chinkapin oak rising straight and tall beside a preserve sign, and a white oak with pale, almost silver bark about three hundred metres away.",
-  "meta_description": "Two tall oaks in Goll Woods State Nature Preserve, Ohio, sent by a reader: a chinkapin oak and a white oak, and how to find them.",
+  "intro": "Goll Woods is a state nature preserve of old forest in Fulton County, in the farm country of north-west Ohio near Archbold. A reader walked its trails in November and sent us four of its trees: a tall chinkapin oak, a pale-barked white oak, a rock elm signed as Ohio's state champion, and a bur oak whose earliest ring, by the sign beside it, dates to 1692.",
+  "meta_description": "Four trees in Goll Woods State Nature Preserve, Ohio, sent by a reader: a bur oak from 1692, a state champion rock elm, a chinkapin oak and a white oak.",
   "hero_tree_id": "gol_001",
-  "oldest_tree_id": "gol_001",
+  "oldest_tree_id": "gol_004",
   "trees": [
     {
       "id": "gol_001",
@@ -75,10 +75,12 @@
         "longitude": -84.3590704560327,
         "neighbourhood": "Goll Woods"
       },
-      "how_to_recognise": "A tall oak with pale, almost silver bark in shallow scales, its trunk straight and branchless for a long way before it opens into a broad fan of grey limbs.",
+      "how_to_recognise": "A tall oak with pale, almost silver bark in shallow scales, straight and branchless for a long way before a broad fan of grey limbs, a white Ohio Department of Natural Resources sign headed White Oak beside it.",
       "access": "Free. In a state nature preserve, on its trails, open in daylight.",
-      "story": "The reader who sent us the chinkapin oak in Goll Woods found this white oak about three hundred metres away, and photographed it from its foot on a clear November day.\n\nWhite oak is the great oak of the eastern American forests, and its bark gives it away: pale grey, almost silver in the sun, broken into shallow scales and plates rather than the deep ridges of its relatives. Here that pale trunk climbs straight and clean through the bare woods for a long way before it branches, and the crown opens high up into a broad fan of grey limbs against the sky. In front of it a sapling still holds its dark red leaves, the last colour left in the wood.\n\nGoll Woods is an Ohio state nature preserve of old forest, and trunks like this one, grown tall and straight among their neighbours, are the reason to walk its trails. We have no girth or age for this tree. If you have measured it, or know its story, tell us here and we will add your figures.\n\nGo in late autumn or winter, when the bare woods let you see it from top to bottom.",
-      "verified_sources": [],
+      "story": "The reader who sent us the chinkapin oak in Goll Woods found this white oak about three hundred metres away, and photographed it from its foot on a clear November day.\n\nWhite oak is the great oak of the eastern American forests, and its bark gives it away: pale grey, almost silver in the sun, broken into shallow scales and plates rather than the deep ridges of its relatives. Here that pale trunk climbs straight and clean through the bare woods for a long way before it branches, and the crown opens high up into a broad fan of grey limbs against the sky. In front of it a sapling still holds its dark red leaves, the last colour left in the wood.\n\nA sign from the Ohio Department of Natural Resources stands beside it, and it gives the tree a date. A core sample, the sign says, shows this white oak was about four feet tall in 1805, and by 2017 its trunk was over 52 inches across. The same sign calls white oak one of the most important hardwoods there is, and counts more than a hundred kinds of American animals that eat its acorns.\n\nGo in late autumn or winter, when the bare woods let you see it from top to bottom.",
+      "verified_sources": [
+        "Ohio Department of Natural Resources sign at the tree in Goll Woods State Nature Preserve (core sample: about 4 feet tall in 1805; diameter over 52 inches in 2017), photographed by a reader 2026-11-25"
+      ],
       "found_by_reader": {
         "sighting_id": "017ca42d-d76d-4780-b798-67c72e4e0dca",
         "date": "2026-11-25"
@@ -92,7 +94,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-25 reader judge: sent by a reader through the app (sighting 017ca42d-d76d-4780-b798-67c72e4e0dca), their name 'White Oak', species 'White Oak', age 'None', girth None cm, location_kind device. Photograph viewed: looking up the pale, scaly trunk into a broad bare crown against blue sky, a sapling's red leaves in the foreground, clear November daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Every figure not in verified_sources is stated as the reader's.",
+      "verify_notes": "2026-11-25 reader judge: sent by a reader through the app (sighting 017ca42d-d76d-4780-b798-67c72e4e0dca), their name 'White Oak', species 'White Oak', age 'None', girth None cm, location_kind device. Photograph viewed: looking up the pale, scaly trunk into a broad bare crown against blue sky, a sapling's red leaves in the foreground, clear November daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Every figure not in verified_sources is stated as the reader's. 2026-12-01 reader judge: the reader's second photograph is the sign at its foot, read and copied: Ohio Department of Natural Resources, Natural Areas: 'WHITE OAK, QUERCUS ALBA. White Oak, native to the entire eastern half of the United States, is found throughout all of Ohio, in habitats ranging from dry forests and fields to mesic woodlands and down slopes. It is the most important timber tree of the White Oak group and in fact one of the most important hardwoods, with its hard, heavy, tough wood used as lumber for beams, railroad ties, flooring, barrels, furniture, and many other uses. We all know that from tiny acorns mighty oak trees grow, but we should add that from tiny acorns also grow deer, gray squirrels, red squirrels, chipmunks, wild turkeys, crows, flying squirrels, rabbits, opossums, blue jays, quail, raccoons, wood ducks [dash on the sign] more than 100 U.S. vertebrate species eat acorns. Acorns can compose more than 75 percent of a white-tailed deer's diet in late fall and early winter. A core sample from this large white oak reveals that it was about 4 feet tall in 1805. As of 2017, it had a diameter of over 52 inches.' Age and diameter now on the page as the sign's; girth_cm left empty (the sign gives a diameter).",
       "photo": {
         "url": "https://ancienttrees.app/photos/gol_002-white-oak-of-goll-woods.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -106,12 +108,164 @@
         "note": "Photographed by a reader and sent through the app (2026-11-25); viewed and approved by the reader judge on 2026-11-25: looking up the pale, scaly trunk into a broad bare crown against blue sky, a sapling's red leaves in the foreground, clear November daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date"
-      }
+      },
+      "age_estimate": "over 220 years (about four feet tall in 1805, by the core sample on the sign at its foot)",
+      "age_min": 221,
+      "age_max": null,
+      "age_basis": "source",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gol_002-the-white-oak-of-goll-woods-017ca42d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+          "sighting_id": "017ca42d-d76d-4780-b798-67c72e4e0dca-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "gol_003",
+      "name": "The State Champion Rock Elm of Goll Woods",
+      "species": "Rock Elm (Ulmus thomasii)",
+      "location": {
+        "address": "Goll Woods State Nature Preserve, Township Road 26, near Archbold, Fulton County, Ohio",
+        "latitude": 41.5513422050447,
+        "longitude": -84.3577750779183,
+        "neighbourhood": "Goll Woods"
+      },
+      "how_to_recognise": "A tall, slightly leaning trunk with close, ridged grey-brown bark, and a brown wooden sign on a post in front of it reading State Champ Rock Elm.",
+      "access": "Free. In a state nature preserve, on its trails, open in daylight.",
+      "verified_sources": [
+        "Sign at the tree in Goll Woods State Nature Preserve reading 'State Champ Rock Elm', photographed by a reader 2026-12-01"
+      ],
+      "story": "A small brown sign on a post in Goll Woods says it in three words: State Champ Rock Elm. A reader walking the preserve in late November photographed the sign and the trunk behind it, and sent us both.\n\nA state champion, in the big tree lists American states keep, is the largest known tree of its species in that state. This one does not look like a squat giant. It has grown the way trees grow in a closed forest, racing its neighbours for the light. The trunk leans a little and rises long and clean, its grey-brown bark in close, corky ridges, until its crown disappears among the bare branches far overhead.\n\nRock elm is a native elm of the Great Lakes country, and far less often met than the American elm that once lined so many town streets. Finding one big enough to carry a sign is the kind of thing Goll Woods, an old forest left standing in the farmland of north-west Ohio, is for.\n\nThe sign gives no measurements and we have none yet. If you know its girth or height, or the year it was named champion, tell us here and we will add your figures.\n\nWalk the trail to the sign post, then look up the leaning trunk.",
+      "found_by_reader": {
+        "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74",
+        "date": "2026-12-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74",
+        "moved_m": 0,
+        "date": "2026-12-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-01 reader judge: sent by a reader through the app (sighting f164beb1-52b2-48b0-bce5-b7ef17025c74), their name 'Rock Elm', species 'Rock Elm', age 'None', girth None cm, location_kind device. Photograph viewed: the tall, slightly leaning trunk of the elm in bare November woods, a brown wooden sign on a post in front reading 'STATE CHAMP ROCK ELM', blue sky, daylight, colour; a second photograph looks up the same trunk with the sign at the edge. Sign on a post at its foot: 'STATE CHAMP ROCK ELM'. No maker named on it; no measurements given. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Every figure not in verified_sources is stated as the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gol_003-state-champion-rock-elm-of-goll-woods.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+        "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74",
+        "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved by the reader judge on 2026-12-01: the tall, slightly leaning trunk of the elm in bare November woods, a brown wooden sign on a post in front reading 'STATE CHAMP ROCK ELM', blue sky, daylight, colour; a second photograph looks up the same trunk with the sign at the edge. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gol_003-the-state-champion-rock-elm-of-goll-woods-f164beb1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+          "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "gol_004",
+      "name": "The 1692 Bur Oak of Goll Woods",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "over 330 years (earliest ring 1692, by the core sample on the sign at its foot)",
+      "age_min": 334,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Goll Woods State Nature Preserve, Township Road 26, near Archbold, Fulton County, Ohio",
+        "latitude": 41.5535052837005,
+        "longitude": -84.3601076532654,
+        "neighbourhood": "Goll Woods"
+      },
+      "how_to_recognise": "A huge straight trunk with deep, corky ridged bark and a mossy flared foot, a green and white Ohio Department of Natural Resources sign headed Bur Oak on a post beside it.",
+      "access": "Free. In a state nature preserve, on its trails, open in daylight.",
+      "verified_sources": [
+        "Ohio Department of Natural Resources sign at the tree in Goll Woods State Nature Preserve (core sample 2017, earliest ring 1692), photographed by a reader 2026-12-01"
+      ],
+      "story": "The sign beside this bur oak in Goll Woods tells its age better than we could. A core sample taken in 2017, the Ohio Department of Natural Resources writes, found the tree's earliest ring dating to 1692, decades before the birth of the nation, as the sign puts it.\n\nA reader walking the preserve in late November sent us its photograph. The trunk is enormous and straight, its dark bark cut into deep, corky ridges that run up it like ropes, and at the foot it flares into broad roots grown over with moss. It climbs clean through the younger woods before a wide crown of crooked limbs opens far overhead.\n\nThat bark is thick for a reason. The sign explains that it protected bur oaks from the wildfires that once shaped Ohio's prairies and savannas, and calls the tree a silent witness to the story of the Ohio Country. Its leaves are fiddle-shaped and leathery, its acorns massive, each half wrapped in a fringed cup.\n\nA core can miss the very centre of a trunk, so 1692 is the oldest ring found, not necessarily the year the acorn sprouted. The tree may be older still.\n\nLook for the green and white sign on its post, then step back to see the whole trunk.",
+      "found_by_reader": {
+        "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40",
+        "date": "2026-12-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40",
+        "moved_m": 0,
+        "date": "2026-12-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-01 reader judge: sent by a reader through the app (sighting 6ed24ac9-d565-41d9-8d7b-4d702b3b2a40), their name 'Bur Oak', species 'Bur Oak', age 'None', girth None cm, location_kind device. Photograph viewed: the huge straight trunk of the bur oak from its mossy, buttressed foot, deep corky ridged bark, bare woods with a few orange beech leaves, daylight, colour; a second photograph is the Ohio Department of Natural Resources sign beside it; a third looks up the whole trunk to the crown with the sign post at the right. Sign at its foot, Ohio Department of Natural Resources, Division of Natural Areas & Preserves: 'BUR OAK, Quercus Macrocarpa. With its fiddle-shaped, leathery leaves and massive, fringed acorns, the mature BUR OAK is a standout amidst other trees. Often seen in Ohio's savannahs and woodlands, the bur oak's thick, deeply ridged bark provided protection from wildfires, which often shaped the prairie landscape. A core sample taken of this tree in 2017 revealed this bur oak's earliest ring dates to 1692 [dash on the sign] decades before the birth of our nation. This tree has stood as a silent witness to the story of the Ohio Country. Now, 250 years later, this tree is a wonderful reminder of how deeply connected we are to the roots of our natural heritage. Fine examples of old-growth trees can be found thriving in state nature preserves across Ohio. One of the most exceptional bur oaks can be seen at Daughmer Prairie Savannah State Nature Preserve in Crawford County. To learn more visit ohiodnr.gov.' Published under the closed list for a reader's tree (Hidde, 2026-11-17). Every figure not in verified_sources is stated as the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gol_004-1692-bur-oak-of-goll-woods.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+        "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40",
+        "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved by the reader judge on 2026-12-01: the huge straight trunk of the bur oak from its mossy, buttressed foot, deep corky ridged bark, bare woods with a few orange beech leaves, daylight, colour; a second photograph is the Ohio Department of Natural Resources sign beside it; a third looks up the whole trunk to the crown with the sign post at the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gol_004-the-1692-bur-oak-of-goll-woods-6ed24ac9-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+          "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gol_004-the-1692-bur-oak-of-goll-woods-6ed24ac9-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
+          "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
-  "question_meta": "Two tall oaks in Goll Woods State Nature Preserve, Ohio, sent by a reader: a chinkapin oak and a white oak, and how to find them.",
-  "question_answer": "A reader sent us two oaks in Goll Woods State Nature Preserve near Archbold, Ohio: a tall chinkapin oak beside a preserve sign and a pale-barked white oak nearby.",
-  "question_context": "Goll Woods is a state nature preserve of old forest in Fulton County, north-west Ohio, near the town of Archbold, and a reader who walked its trails in November sent us two of its oaks. The first is a chinkapin oak with a broad mossy flare at its foot, rising grey and almost branchless far above the younger trees before it spreads its crown. A sign from the Ohio Department of Natural Resources stands on a post beside it, naming the species and noting that chinkapin acorns are among the sweetest of any oak. The reader gives its girth as 450 centimetres. About three hundred metres away stands a white oak, its pale, almost silver bark broken into shallow scales, its trunk straight and clean for a long way before a broad crown opens high above the bare woods. We have no ages for either tree yet. The preserve is free to visit on its trails in daylight, and late autumn or winter, when the leaves are down, shows both trunks best.",
+  "question_meta": "Four trees in Goll Woods State Nature Preserve, Ohio, sent by a reader: a bur oak from 1692, a state champion rock elm, a chinkapin oak and a white oak.",
+  "question_answer": "A bur oak beside an Ohio Department of Natural Resources sign, whose earliest ring dates to 1692 by a 2017 core sample, is the oldest of the four trees a reader sent us from Goll Woods near Archbold, Ohio.",
+  "question_context": "Goll Woods is a state nature preserve of old forest in Fulton County, north-west Ohio, near the town of Archbold, and a reader who walked its trails in November sent us four of its trees. The oldest we can date is a bur oak with deep, corky bark and a mossy flared foot: a sign from the Ohio Department of Natural Resources beside it says a core sample taken in 2017 found its earliest ring dating to 1692. Nearby a small brown sign marks a tall, slightly leaning rock elm as the state champion of its species. A chinkapin oak rises grey and almost branchless far above the younger trees beside its own sign, and the reader gives its girth as 450 centimetres. A white oak with pale, almost silver bark stands about three hundred metres from it; its own sign says a core sample shows it was about four feet tall in 1805. The preserve is free to visit on its trails in daylight, and late autumn or winter, when the leaves are down, shows the trunks best.",
   "faq": [
     {
       "q": "Where is Goll Woods?",
@@ -119,11 +273,11 @@
     },
     {
       "q": "Which trees do we map in Goll Woods?",
-      "a": "A tall chinkapin oak beside an Ohio Department of Natural Resources sign, and a pale-barked white oak about three hundred metres away, both sent by a reader."
+      "a": "A bur oak whose earliest ring dates to 1692, a rock elm signed as Ohio's state champion, a tall chinkapin oak and a pale-barked white oak, all sent by a reader."
     },
     {
-      "q": "When is the best time to see them?",
-      "a": "Late autumn or winter, when the bare woods let you see each trunk from foot to crown."
+      "q": "How old is the oldest tree in Goll Woods?",
+      "a": "The bur oak beside the Ohio Department of Natural Resources sign is over 330 years old: a core sample taken in 2017 found its earliest ring dating to 1692."
     }
   ]
 }
