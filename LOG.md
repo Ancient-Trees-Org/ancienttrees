@@ -21,6 +21,9 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 reader judge: Maits Rest myrtle beech pin moved onto the walk
+
+Product: the Myrtle Beech of Maits Rest (apollo-bay/apb_001) now has its pin on the Maits Rest rainforest walk. Report 1000174 ("collected far") came from a second reader. Their GPS fix, taken standing at the tree, is about 240 m up the walk from the car park (OSM), which matches the National Trust register's "200 m along the walking track". Our old pin was the first reader's hand-placed one, about 480 m south of the car park and off the walk. The pin moved 724 m and is now confirmed, because a GPS fix at the tree counts as confirmed (preflight enforces this). The collect's photograph is not in the sightings table, so nobody looked at it. The report is closed with the standard pin thank-you. Nothing else was waiting: the sighting queue, the leads (33 with no hold, all our own and marked `mine`), note checks, reader edits, feedback and unjudged tips are all empty, and reader_words has 0 notes.
 ## 2026-11-30 night run (third attempt, nothing shipped)
 
 No claims standing; `leads.py --ready` 0; own research paused. Of the verified-but-unpublished research files only taiwan (1 tree) is clean, the rest are duplicates within 50 m or id clashes with live trees (hard rule 3), so no write pass. Reader backlog empty, reader_words 0 waiting (4 mail sentences wait for the sender's yes). Rung 2: the ios.yml failure of 21:01 predates the heart-count clip fix, whose run was still in progress at the end of this attempt; the two open APP BUG rows are Android (the draft on the account needs a new table, which needs Hidde's yes; the species-empty row is layout that cannot be checked on a runner). Nothing safe left to do.

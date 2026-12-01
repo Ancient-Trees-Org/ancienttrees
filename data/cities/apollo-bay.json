@@ -35,8 +35,8 @@
       "height_m": 30,
       "location": {
         "address": "Maits Rest Rainforest Walk, Great Ocean Road, Great Otway National Park, near Apollo Bay, Victoria",
-        "latitude": -38.7601726181846,
-        "longitude": 143.554294015707,
+        "latitude": -38.75375,
+        "longitude": 143.555573,
         "neighbourhood": "Maits Rest, Great Otway National Park"
       },
       "how_to_recognise": "On the Maits Rest rainforest loop, beside a green Heritage Tree disc on the boardwalk rail: two or three fused red-brown beech trunks rising from one fern-filled base, one heavy mossy limb lined with ferns.",
@@ -53,16 +53,20 @@
         "sighting_id": "7bf536d3-50d1-49f7-8ded-90a84364ac92",
         "date": "2026-11-19"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "sighting_id": "7bf536d3-50d1-49f7-8ded-90a84364ac92",
-        "moved_m": 0,
-        "date": "2026-11-19",
-        "note": "The reader placed this pin on the map by hand in the app (its submission says so); not a GPS fix, so approximate until a fix or a sighting confirms it (session 2026-11-20; it had been labelled a GPS fix)."
+        "kind": "reader report 1000174, GPS fix of a collect",
+        "report_id": 1000174,
+        "moved_m": 724,
+        "date": "2026-12-01",
+        "note": "A second reader collected this tree with a photograph and a GPS fix taken standing at the tree (the app's own words), about 240 m up the Maits Rest walk from its car park (OSM car park -38.75588, 143.55446), which fits the register's '200 m along the walking track'. The earlier pin was hand-placed about 480 m south of the car park, off the walk. A GPS fix at the tree is a confirmed pin (Hidde, 2026-10-14).",
+        "previous": [
+          -38.7601726181846,
+          143.554294015707
+        ]
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-19 reader judge: sent by a reader through the app (sighting 7bf536d3-50d1-49f7-8ded-90a84364ac92) with a GPS fix. Photograph viewed: the great reddish, furrowed trunk of a myrtle beech rising out of a bed of ferns, a mossy limb carrying epiphytic ferns, a second trunk beside it, tree ferns behind, daylight, colour; further frames show two or three fused trunks and the green Heritage Tree disc at the boardwalk ('over 200 years old', 'listed on the Register of Significant Trees with the National Trust of Australia'). The fix sits on the Maits Rest Rainforest Walk; the reader's own photograph of the Heritage Tree disc names the National Trust register, and trusttrees.org.au lists the Maits Rest myrtle beech (about 200 years, 30 m, possibly 2 or 3 trees grown together). One official register plus a reader's photograph of the living tree today (life check). The reader's own entry: name 'Myrtle Beech near Weeaproinah', species 'Myrtle Beech', age '200 years', no girth. 13 km from wee_001 (the same reader's fern-lined beech near the Otway Fly), a different tree.",
+      "verify_notes": "2026-11-19 reader judge: sent by a reader through the app (sighting 7bf536d3-50d1-49f7-8ded-90a84364ac92) with a GPS fix. Photograph viewed: the great reddish, furrowed trunk of a myrtle beech rising out of a bed of ferns, a mossy limb carrying epiphytic ferns, a second trunk beside it, tree ferns behind, daylight, colour; further frames show two or three fused trunks and the green Heritage Tree disc at the boardwalk ('over 200 years old', 'listed on the Register of Significant Trees with the National Trust of Australia'). The fix sits on the Maits Rest Rainforest Walk; the reader's own photograph of the Heritage Tree disc names the National Trust register, and trusttrees.org.au lists the Maits Rest myrtle beech (about 200 years, 30 m, possibly 2 or 3 trees grown together). One official register plus a reader's photograph of the living tree today (life check). The reader's own entry: name 'Myrtle Beech near Weeaproinah', species 'Myrtle Beech', age '200 years', no girth. 13 km from wee_001 (the same reader's fern-lined beech near the Otway Fly), a different tree. 2026-12-01 reader judge: report 1000174 (collected far) put a reader's GPS fix 722 m from our hand-placed pin; the fix sits on the walk about 240 m from the car park, as the register describes, so the pin moved there and is confirmed.",
       "photo": {
         "url": "https://ancienttrees.app/photos/apb_001-myrtle-beech-of-maits-rest.jpg",
         "taken_month_basis": "evergreen rainforest and tree ferns, no season shown (season pass, 2026-11-19)",
