@@ -10,6 +10,12 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-01 session: the ambassador ask rides in the photo mail
+
+- **Changed** (Hidde, "Yes, build it", after seeing the mail): the "your photo(s) are on the page" mail that takes a reader to two photographed trees in one place with an open seat ends with the P.S. "<place> is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.", the congratulation mail's own words. That P.S. is recorded as their invitation (ambassadors.json `invited`), so `--invite-scan` skips the place; a yes by reply is `--grant --send` (BRIEF_READER_JUDGE.md). `AMBASSADOR_PS` in scripts/sightings_publish.py; False leaves the ask to --invite-scan. Tests: scripts/test_photo_mail_ps.py.
+- Why: the Bilbao reader photographed two Bilbao trees by 11-16 and got the invitation on 12-01. Our mails of 11-16, 11-17 and 11-23 each restarted the week's rest, and the invitation waited behind them. Now the ask comes with the mail that celebrates the photos, and it's one mail fewer.
+- Also answered: the Bilbao photos are in the feed (posts 617 to 620 of 857, dated 11-16), and the feed carries photos on existing trees (509 posts) beside new trees (348).
+
 ## 2026-12-01 session: the Dreyfous Oak from the City Park tour, and the New Orleans ambassador answered
 
 - **New Orleans**: the Dreyfous Oak (nol_010) now tells its own story from City Park's 1999 walking tour, which our ambassador (Bill) sent on 11-26 and named as the source on 11-30. It is tour no. 65, named for Felix Jonathan Dreyfous, who wrote the charter of the City Park Improvement Association and was board president from 1929 to 1946. Girth 574 cm and height 15.2 m are from the tour. The pin moved about 50 m to where the tour map draws it, between the McDonogh and Anseman oaks on the avenue side, and stays approximate because the map is a sketch.

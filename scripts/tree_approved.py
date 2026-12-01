@@ -183,14 +183,16 @@ def seat_open(uid, slug):
     return True
 
 
-def note_invited(uid, slug, place, tree_name):
+def note_invited(uid, slug, place, tree_name,
+                 note="asked in a P.S. under the congratulation mail (tree_approved.py)"):
     """Record the P.S. as the invitation, so ambassador.py --invite-scan does
-    not send a second mail for the same place."""
+    not send a second mail for the same place. sightings_publish.py's photo
+    mail records its own P.S. here too, with its own note."""
     doc = load(AMBASSADORS, {})
     doc.setdefault("invited", []).append({
         "user_id": people.ref(uid), "place_slug": slug, "place_name": place,
         "date": datetime.date.today().isoformat(), "trees": [tree_name],
-        "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"})
+        "note": note})
     save(AMBASSADORS, doc, indent=2)
 
 

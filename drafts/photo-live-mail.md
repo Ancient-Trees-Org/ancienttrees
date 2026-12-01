@@ -30,6 +30,13 @@ Thanks again,
 Ancient Trees
 
 
+## THE AMBASSADOR P.S. (since 2026-12-01, Hidde: "Yes, build it")
+
+Under any of these mails, once, when it takes the reader to two photographed trees in one place that has no ambassador (AMBASSADOR_PS in scripts/sightings_publish.py). It is their invitation; the separate "Your <place> trees" mail then does not go.
+
+P.S. Bilbao is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.
+
+
 ## LATER MAIL, several photos
 
 Subject: Your photos are on the trees' pages

@@ -647,11 +647,12 @@ def page_url(t):
     return f"{BASE_URL}/{t['city_slug']}/{page_slug(name)}"
 
 
-def mail_for(trees, first, display_name=None):
+def mail_for(trees, first, display_name=None, seat_place=None):
     """One mail for every photograph of one reader that went live since the
     last. `first` is their first mail from us: it carries the one ask, and a
     later mail is a thank-you only (the tree ask goes once per thread,
-    HIS_VOICE.md 2026-10-20). Signed Ancient Trees, never as Hidde."""
+    HIS_VOICE.md 2026-10-20). Signed Ancient Trees, never as Hidde.
+    `seat_place` adds the ambassador P.S. (ambassador_seat())."""
     name = (display_name or "").strip()
     hi = f"Hi {name}," if name else "Hi,"
     # One line per tree, however many of its photographs went live (2026-11-15:
@@ -672,7 +673,49 @@ def mail_for(trees, first, display_name=None):
             f"{tree}, {city}\n{page}\n" for tree, city, page in pages)
     ask = ("\nIf you know another old tree that should be on the map, "
            "you can add it in the app the same way.\n") if first else ""
-    return subject, f"{hi}\n\n{said}{ask}\nThanks again,\nAncient Trees\n"
+    body = f"{hi}\n\n{said}{ask}\nThanks again,\nAncient Trees\n"
+    if seat_place:
+        body += AMBASSADOR_PS_LINE.format(place=seat_place)
+    return subject, body
+
+
+# THE AMBASSADOR ASK RIDES IN THIS MAIL (Hidde, 2026-12-01: "Yes, build it",
+# after the Bilbao reader's invitation came two weeks late: they had
+# photographed two Bilbao trees by 11-16, but each of our mails to them started
+# a new week's rest and the separate invitation waited until 12-01). The mail
+# that takes a reader to two photographed trees in one place asks in a P.S.,
+# in the same words as the P.S. under the congratulation for an added tree
+# (tree_approved.py), and that P.S. is their invitation: ambassador.py
+# --invite-scan skips the place. A yes by reply is --grant --send, as for the
+# invitation. False sends the photo mail without it and leaves the ask to
+# --invite-scan.
+AMBASSADOR_PS = True
+AMBASSADOR_PS_LINE = ("\nP.S. {place} is still looking for an ambassador, somebody who adds "
+                      "photos and keeps an eye on the list. Let us know if you're interested.\n")
+AMBASSADOR_PS_NOTE = "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+
+
+def ambassador_seat(ref, pending, contributions=None, seat_open=None):
+    """(place slug, place name, tree name) of the first place in this mail
+    where the reader now has photographs on two or more trees (the bar of
+    ambassador.py --invite-scan, read the same way by its _contributions())
+    and the seat is open for them (tree_approved.seat_open: no ambassador
+    there, they are none anywhere, never asked for it, not on the never-mail
+    list). None when there is no such place."""
+    if not AMBASSADOR_PS:
+        return None
+    if contributions is None:
+        import ambassador
+        contributions = ambassador._contributions()
+    if seat_open is None:
+        import tree_approved
+        seat_open = tree_approved.seat_open
+    uid = people.uid(ref) or ref
+    for p in pending:
+        slug = p.get("city_slug")
+        if slug and len(contributions.get((uid, slug)) or []) >= 2 and seat_open(ref, slug):
+            return slug, p.get("city") or slug, p.get("tree_name") or ""
+    return None
 
 
 # AT MOST ONE MAIL PER READER PER MAIL_GAP_DAYS (Hidde, 2026-10-23: "eerste
@@ -730,6 +773,7 @@ def flush_mail(really, today):
         mailed_today = {str(s.get("to") or "").lower() for s in log.get("sent", []) if s.get("date") == today}
     except (OSError, ValueError):
         mailed_today = set()
+    contributions = None  # read once, only when a mail is about to go
     for ref, r in doc["readers"].items():
         if not r["pending"] or ours.is_ours(ref):
             continue
@@ -745,12 +789,20 @@ def flush_mail(really, today):
         if addr.lower() in mailed_today:
             print(f"  mail {ref}: mailed by us today already, tomorrow's knock")
             continue
+        if AMBASSADOR_PS and contributions is None:
+            import ambassador
+            contributions = ambassador._contributions()
+        seat = ambassador_seat(ref, r["pending"], contributions=contributions)
         subject, body = mail_for(r["pending"], first=not r["last"],
-                                 display_name=r["pending"][-1].get("display_name"))
+                                 display_name=r["pending"][-1].get("display_name"),
+                                 seat_place=seat[1] if seat else None)
         if send_mail(addr, subject, body, really, r["pending"][0]["sighting_id"]):
             r["sent"] += [{"sighting_id": p["sighting_id"], "tree_id": p["tree_id"], "mailed": today}
                           for p in r["pending"]]
             r["pending"], r["last"] = [], today
+            if seat and really:
+                import tree_approved
+                tree_approved.note_invited(ref, seat[0], seat[1], seat[2], note=AMBASSADOR_PS_NOTE)
     save(MAILED, doc)
 
 
