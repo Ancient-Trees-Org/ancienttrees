@@ -10,6 +10,11 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-01 session: the Dreyfous Oak from the City Park tour, and the New Orleans ambassador answered
+
+- **New Orleans**: the Dreyfous Oak (nol_010) now tells its own story from City Park's 1999 walking tour, which our ambassador (Bill) sent on 11-26 and named as the source on 11-30. It is tour no. 65, named for Felix Jonathan Dreyfous, who wrote the charter of the City Park Improvement Association and was board president from 1929 to 1946. Girth 574 cm and height 15.2 m are from the tour. The pin moved about 50 m to where the tour map draws it, between the McDonogh and Anseman oaks on the avenue side, and stays approximate because the map is a sketch.
+- **Mail sent** on Hidde's "Yes, send it", after the page was live: reply_text on submission 1932 (drafts/reply-bill-guion-dreyfous-2026-12-01.md). It says the burled close-up is on the Anseman page and its wrong pin is gone (the reader judge did that on 11-30), points him to the Dreyfous page, and asks whether the pin is in the right spot.
+
 ## 2026-12-01 session: ambassadors checked in on, the digest on Supabase's clock
 
 - **Every ambassador who said yes gets a check-in** in Hidde's words ("How are things in <place>?", their favourite tree, anything they'd like in the app). 20 sent today through Resend; 23 still in their week's rest go from the night run as their week passes. Pamplona and Porto wait for a Spanish and Portuguese version. Of the 40 app ambassadors who said yes, 22 sent something since their badge (55%); seven people send most of it.
