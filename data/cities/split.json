@@ -188,10 +188,17 @@
       "access": "Free, public garden, open daily",
       "transport": "At the Golden Gate, a 5 minute walk from Diocletian's Palace's Peristil",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/spl_004-the-black-walnut-of-ardin.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_da3da5a4ed100473ae2ad2cf",
+        "sighting_id": "2b683b86-64bf-4bc1-945c-4de4e919f30a",
+        "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-01: looking up the dark, deeply furrowed trunk into a crown of long pinnate leaves turning yellow, in daylight; the garden's golden ginkgo stands beside it, as the story says Species seen: pinnate compound leaves with many narrow leaflets, dark ridged bark: a walnut, Juglans nigra fits. Fits the description: a mature walnut among the park trees of Đardin with the ginkgo the story names next to it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

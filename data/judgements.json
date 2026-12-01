@@ -84,6 +84,28 @@
    "agreed": null
   },
   {
+   "id": "sight:2b683b86-64bf-4bc1-945c-4de4e919f30a",
+   "seen": "2026-12-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Black Walnut of Đardin",
+   "city": "Split",
+   "species": "Black Walnut (Juglans nigra)",
+   "photo": "out/sightings/2b683b86-64bf-4bc1-945c-4de4e919f30a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Walnut (Juglans nigra)"
+   },
+   "verdict": "publish",
+   "reason": "the Đardin black walnut, looking up its dark furrowed trunk into pinnate leaves turning yellow, the garden's golden ginkgo beside it; first photograph this tree has",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a561474f-57f2-4ca1-a22a-bee974198578",
    "seen": "2026-11-30",
    "kind": "photo of a tree we map",
