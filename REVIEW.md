@@ -27,6 +27,13 @@ Web half: the last 24 hours were data and log commits (reader photographs at Ste
 - WARN site/dist/contribute.html "verified against independent sources" (thirty-sixth review; false since 2026-10-12).
 - WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2).
 
+App half (iPhone SE: city, collect-away, collect-compare, collect-describe, collect-identify, collect-intro): looked at all six.
+
+- NOTE APP collect-away.png is pixel-identical to collect-intro.png (the "Add a tree" sheet over Amsterdam), so the screen named "away" is not being reached by the sweep; a session to check the sweep step, as with signin-email on 11-29.
+- NOTE APP collect-describe.png ("A tree in Amsterdam"): the top half is an empty white block where a photograph would sit, with Age, Girth and Species all "Add"; likely the sweep has no photo loaded, but a session to confirm a real photo fills that space.
+- NOTE APP collect-compare.png and collect-identify.png: "2.5 metres round" and "Nobody has established which lime it is, so tell us if you know" read as written by a person, fine; but the list row truncates the same text at "2.5..." mid-number, a session to judge.
+- NOTE APP city.png (Aachen): the Highlights card's text is cut by the tab bar ("Small-leaved Lime · 1,000 years" sits against it); likely the sweep's scroll state, not a fault.
+
 ---
 
 ## 2026-11-30
