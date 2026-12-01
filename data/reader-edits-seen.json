@@ -193,6 +193,22 @@
     "species": null
    }
   },
+  "0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e": {
+   "seen_at": "2026-12-01T12:22:37",
+   "tree": "mangaluru/mlr_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.843958,
+    "lng": 74.85318,
+    "months": [
+     12
+    ],
+    "name": "The Rain Tree of Bolar",
+    "note": null,
+    "species": null
+   }
+  },
   "0ab146f5-656c-4403-9974-beb4b3475704": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "copenhagen/cop_056",
