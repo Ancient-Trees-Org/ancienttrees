@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 tenth night attempt: nothing shipped, shelf still empty
+
+Product: no change. No claims, READY 0, reader backlog clear, reader_words nothing waiting, recognise has nothing stuck, enrich has nothing. Only page gap is a possible Arnold Arboretum park page (9 trees keyed "Arnold Arboretum" versus the existing data/parks file keyed "Arnold Arboretum of Harvard University"): looks like a key mismatch, not a missing page, and I did not touch it. Next run: check that key in site/src/lib/parks.ts before writing anything.
+
 ## 2026-12-01 ninth night attempt: nothing shipped, nothing writable
 
 Product: no change. No claims, READY 0, every verified file in `passcheck.py --pending` is stale, a duplicate or an id clash. reader_words has nothing waiting. Health is red only on the two Android BUG rows (draft on the account needs a server table and Hidde's yes; the empty-species sheet needs a render) and one orange web TypeError. Left all three.
