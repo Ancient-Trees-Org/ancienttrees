@@ -10,6 +10,11 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-01 session: Android, "Which one is it?" redesigned; large text; freezes name their line
+
+- **Which one is it?** (Hidde's design and copy, drafts/design-2026-12-01-which-tree): close button on the title's line, your photo as a labelled strip, search always. Within 80 m of one of ours the list leads ("Which one is it?"), further it asks "A new tree?"; a green "Add new tree" at the foot in both. "I'm not sure which" no longer ends: it opens the tree page with the shortlist, the facts and "Anything that tells it apart?", then Send and the thanks; no tick, no new tree. All eight languages. Walked on the emulator; convention in CONVENTIONS.md. Comes with build 10. Handed to the iOS session for the iPhone.
+- **Large text on Android** (the iPhone's build 45 walk 2): Feed chips, Settings rows, Trending names; plus the tab bar and photo tags, which also cut. Build 10.
+- **A freeze names its line**: the Bucharest build 9 freeze was not reproduced; from build 10 an ANR sends the frozen main thread's lines.
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
