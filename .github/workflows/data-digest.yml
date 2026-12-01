@@ -20,6 +20,10 @@ on:
         description: "Rewrite today's entry even if it already exists"
         type: boolean
         default: false
+      knock:
+        description: "A clock's knock (supabase/digest-clock.sql): do nothing when the entry exists"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,7 +42,10 @@ concurrency:
 jobs:
   # A scheduled knock whose day is already in DATA.md does nothing at all, so
   # the extra crons never rerun the watchdog or recommit the side files.
-  # A manual dispatch always goes through.
+  # A manual dispatch always goes through, except a clock's knock
+  # (inputs.knock, sent by Supabase's pg_cron in supabase/digest-clock.sql
+  # since 2026-12-01: GitHub delivered the first cron at 07:40 to 10:00 UTC
+  # most days from 11-22 on, so Hidde waited 20 minutes every morning).
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 2
@@ -51,7 +58,9 @@ jobs:
       - id: check
         run: |
           yday=$(date -u -d yesterday +%Y-%m-%d)
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^## $yday" DATA.md; then
+          knock=no
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.knock }}" = "true" ]; then knock=yes; fi
+          if [ "$knock" = yes ] && grep -q "^## $yday" DATA.md; then
             echo "Entry for $yday already written; this knock does nothing."
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
