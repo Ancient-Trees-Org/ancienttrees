@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 07:30 night window: iOS SIGBUS answered, nothing writable
+
+Rung 2. prepare.py: nothing writable (READY 0, own research paused, enrich has nothing). Health was red on one iOS crash: build 47 SIGBUS at a stack address after a pin tap on glz_001. This runner has no symbols, so no line is named. I recorded the answer in data/crash-fixes.json and with health.py --answer. The two open BUG rows are Android items (a draft on the account, a sheet under the tab bar) that need a device, so I left them. No reader work waiting. For Hidde: a symbolicated trace of 0x13ab0 would settle the SIGBUS if it repeats.
+
 ## 2026-12-01 night run, eighth attempt: nothing shipped, nothing writable
 
 Product: no change. No claims, READY leads 0, `prepare.py --status` has 382 trees "awaiting a writer" but `passcheck.py --pending` shows only stale, duplicate or id-clash files, so there is nothing to brief. Own research stays paused. The Android empty-species line (MapTab.kt:581) is a layout fix I could not render here, so I left it. The draft-on-account row needs a server table and Hidde's yes. health.py is red only on those two rows, plus an orange web TypeError.
