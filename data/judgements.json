@@ -18,6 +18,50 @@
    "agreed": null
   },
   {
+   "id": "sight:3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
+   "seen": "2026-12-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Ada Tree",
+   "city": "Powelltown",
+   "species": "Mountain Ash (Eucalyptus regnans)",
+   "photo": "out/sightings/3380e8d7-a3f1-4c3a-b91c-d05a259963eb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mountain Ash (Eucalyptus regnans)"
+   },
+   "verdict": "publish",
+   "reason": "The Ada Tree from its viewing platform in mist: buttressed mountain ash trunk with the railing in frame. Right tree; softer than the sunlit lead, so it went into the gallery behind it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:3279a50c-43dc-4336-b022-537128799087",
+   "seen": "2026-12-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Myrtle Beech of Maits Rest",
+   "city": "Apollo Bay",
+   "species": "Myrtle Beech (Nothofagus cunninghamii)",
+   "photo": "out/sightings/3279a50c-43dc-4336-b022-537128799087.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Myrtle Beech (Nothofagus cunninghamii)"
+   },
+   "verdict": "publish",
+   "reason": "The fused Maits Rest myrtle beech trunks with the mossy side limb, in sun among tree ferns. Right tree; the lead shows the limb better, so it went into the gallery behind it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a561474f-57f2-4ca1-a22a-bee974198578",
    "seen": "2026-11-30",
    "kind": "photo of a tree we map",

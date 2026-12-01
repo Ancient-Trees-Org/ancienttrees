@@ -116,6 +116,19 @@
           "contributor_user_id": "p_55b71f863ab5453c822af0ed",
           "sighting_id": "7bf536d3-50d1-49f7-8ded-90a84364ac92-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/apb_001-the-myrtle-beech-of-maits-rest-3279a50c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_d775fd982ae19352b9e88d8c",
+          "sighting_id": "3279a50c-43dc-4336-b022-537128799087",
+          "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-01: The fused Maits Rest beech trunks with the heavy mossy limb to the left, in sun; the lead shows the limb better, so this joins the gallery Species seen: red-brown flaky bark, small dark evergreen leaves, epiphytic ferns on the trunks. Fits the description: two or three fused trunks rising from one base among tree ferns, a mossy side limb.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

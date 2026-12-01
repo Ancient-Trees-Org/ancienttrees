@@ -3793,6 +3793,30 @@
      "mailed": "2026-11-30"
     }
    ]
+  },
+  "p_d775fd982ae19352b9e88d8c": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
+     "tree_id": "pwt_001",
+     "tree_name": "The Ada Tree",
+     "city": "Powelltown",
+     "city_slug": "powelltown",
+     "display_name": null,
+     "live": "2026-12-01"
+    },
+    {
+     "sighting_id": "3279a50c-43dc-4336-b022-537128799087",
+     "tree_id": "apb_001",
+     "tree_name": "The Myrtle Beech of Maits Rest",
+     "city": "Apollo Bay",
+     "city_slug": "apollo-bay",
+     "display_name": null,
+     "live": "2026-12-01"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

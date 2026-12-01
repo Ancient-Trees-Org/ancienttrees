@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 reader judge: two reader photographs in the Australian galleries
+
+- The Ada Tree (Powelltown): a reader's misty shot from the viewing platform, railing in frame, went into the gallery behind the sunlit lead (`strip`); right tree, softer frame.
+- The Myrtle Beech of Maits Rest (Apollo Bay): the fused trunks and mossy limb in sun, into the gallery behind the lead, which shows the limb better.
+- Nothing else waiting: no open reports, note checks, edits, feedback, tips or further photographs. The 33 `lead` rows without a hold in data/leads/_sightings.json are all Hidde's own account (`mine`, never auto-published, no files on the runner), so not reader work.
+- sightings_publish could not read coordinates for its pin catch-up (HTTPError); both trees' pins are untouched and neither needed a move.
+
 ## 2026-12-01 eleventh night attempt: nothing shipped, shelf still empty
 
 Product: no change. No claims, READY 0, pending files all stale, duplicate or id clash, reader_words nothing waiting. The two open Android BUG rows still need a server table with Hidde's yes and a render; left alone. Own research stays paused, so there is nothing to dispatch.
