@@ -2134,6 +2134,22 @@
     "species": "Cedar"
    }
   },
+  "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40": {
+   "seen_at": "2026-12-01T13:42:11",
+   "tree": "goll-woods/gol_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.553505,
+    "lng": -84.360108,
+    "months": [
+     11
+    ],
+    "name": "Bur Oak",
+    "note": null,
+    "species": "Bur Oak"
+   }
+  },
   "6fb2ee82-0df9-4f02-8885-66f4d018275b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "east-hampton/ehp_004",
@@ -4667,6 +4683,22 @@
     "name": "Raintree in Bengaluru",
     "note": null,
     "species": "Raintree (Samanea sp.)"
+   }
+  },
+  "f164beb1-52b2-48b0-bce5-b7ef17025c74": {
+   "seen_at": "2026-12-01T13:42:11",
+   "tree": "goll-woods/gol_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.551342,
+    "lng": -84.357775,
+    "months": [
+     11
+    ],
+    "name": "Rock Elm",
+    "note": null,
+    "species": "Rock Elm"
    }
   },
   "f1faa5f9-5750-4863-8920-2ce31bf5d01a": {
