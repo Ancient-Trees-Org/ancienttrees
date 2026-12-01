@@ -30,11 +30,12 @@ invitation once, from the Ancient Trees address the other contributor mails use.
 The three ambassador mails (invitation, request answer, heads-up) end with
 "Hidde" above "Ancient Trees" (Hidde, 2026-10-25: "better to end with my name;
 Hidde make it more personal"), the one exception to hard rule 4's signature;
-every other automatic mail stays signed Ancient Trees. Since 2026-11-02 the badge
-is granted with the mail (Hidde: "why is the badge a manual step that should go
-automatically", then "Yes, both"): two trees in one place earn it, as a Local
-Guide's level or a komoot Pioneer's region does, and the mail says so with a
-reply as the way out. Without --send it prints the mails it would send.
+every other automatic mail stays signed Ancient Trees. From 2026-11-02 to
+2026-12-01 the badge came with this mail and a reply took it off; since
+2026-12-01 (Hidde, "Ja, ombouwen") the mail asks, and the badge waits for their
+yes, which the reader judge grants with --grant --send. A request through the
+app's button is still the yes by itself. Without --send it prints the mails it
+would send.
 The invitations live in data/ambassadors.json under "invited".
 
 --requests answers the OPEN SEAT (Hidde, 2026-10-04: every city with nobody
@@ -370,17 +371,24 @@ INVITE_SUBJECT = "Your {place} trees"
 # fo collecting the xx trees"): the product's own word for standing at a tree,
 # counted from what they collected in the place, then the photographs. One
 # thanks, at the top; the sign-off is the name alone.
+# ASKED, NOT GIVEN (Hidde, 2026-12-01, "Ja, ombouwen", on reading the mail that
+# made 19 people ambassador unasked: "Dit is heel raar"): the invitation asks,
+# and the badge comes with their yes (a reply, filed by the reader judge, which
+# grants with --grant --send and so sends the "Looking after" mail).
 INVITE_BODY = (
     "Hi,\n\n"
     "Thanks for collecting {count} in {place}. Your photographs of {what} are on the trees' "
     "pages now, for everybody to see:\n"
     "{links}\n\n"
-    "That makes you our ambassador for {place}: somebody who adds photos, checks the facts and "
-    "helps sharpen the list. The badge is beside your name now. What do you think of our {place} "
-    "list, is it missing any, are some wrong?\n{listlink}\n\n"
-    "If you would rather not have the badge, just reply and I will take it off.\n\n"
+    "Would you like to be our ambassador for {place}? An ambassador adds photos, checks the facts "
+    "and helps sharpen the list, whenever they have time, with a badge beside their name. "
+    "If you'd like that, just reply to this mail.\n\n"
+    "And what do you think of our {place} list, is it missing any, are some wrong?\n{listlink}\n\n"
     "Hidde\nAncient Trees\n"
 )
+# The note on an invitation that asked: it carries no ways to help in full, so
+# a yes to it still gets the "Looking after" mail (_had_ambassador_mail).
+INVITE_ASKED_NOTE = "asked in the invitation; the badge waits for their yes"
 _NUMBER_WORDS = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
                  "ten", "eleven", "twelve"]
 
@@ -511,7 +519,6 @@ def invite_scan(send):
     never = {people.ref(i["user_id"]) for i in invited if i.get("place_slug") == "*"}
     sent_log_path = os.path.join(ROOT, "data", "outreach-sent.json")
     n = 0
-    granted = 0
     for (uid, slug), pairs in sorted(_contributions().items()):
         names = [n for n, _ in pairs]
         if ours.is_ours(uid) or slug in covered or uid in badged or (people.ref(uid), slug) in already or people.ref(uid) in never:
@@ -558,7 +565,7 @@ def invite_scan(send):
             continue
         today = datetime.date.today().isoformat()
         invited.append({"user_id": people.ref(uid), "place_slug": slug, "place_name": place,
-                        "date": today, "trees": names})
+                        "date": today, "trees": names, "note": INVITE_ASKED_NOTE})
         try:
             with open(sent_log_path, encoding="utf-8") as fh:
                 log = json.load(fh)
@@ -571,17 +578,10 @@ def invite_scan(send):
             pass
         n += 1
         print(f"invite {uid[:8]} / {slug}: sent ({', '.join(names)[:60]})")
-        # EARNED, NOT ASKED (Hidde, 2026-11-02, "Yes, both"): two trees in one
-        # place is the badge, the way a Local Guide reaches level 4 and a
-        # komoot Pioneer tops a region; the mail tells them, and a reply is
-        # the way out.
-        _grant_row(uid, slug)
-        granted += 1
+        # No badge here since 2026-12-01 (INVITE_BODY): it waits for their yes.
     with open(FILE, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    if granted and KEY:
-        sync()
     print(f"invite-scan: {n} invitation(s) sent")
     return 0
 
@@ -639,8 +639,9 @@ def _had_ambassador_mail(doc, uid):
     # The one-line ask under the congratulation mail (tree_approved.py) is
     # recorded as an invitation, but it carries no list and no ways to help:
     # their yes to it still needs the editor mail (Joanna, Teresa, David).
+    # Since 2026-12-01 the invitation asks too (INVITE_ASKED_NOTE): same case.
     return any(r.get("user_id") in (ref, uid) and r.get("date")
-               and not (r.get("note") or "").startswith("asked in a P.S.")
+               and not (r.get("note") or "").startswith(("asked in a P.S.", INVITE_ASKED_NOTE))
                for r in doc.get("requested", []) + doc.get("invited", []))
 
 

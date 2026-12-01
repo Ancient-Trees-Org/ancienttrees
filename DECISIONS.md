@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-01: the ambassador invitation asks, the badge waits for a yes
+
+Since 2026-11-02 a reader with photographs of two trees in one place got the badge with the invitation ("That makes you our ambassador ... If you would rather not have the badge, just reply"). Hidde had agreed to the rule ("Yes, both") but had not seen the mail; on reading it: "Dit is heel raar ik wist niet dat we het mensen zo vroegen". Local Guides and komoot give a badge unasked, but theirs carries no task, and ours names three. Now the invitation thanks them and asks "Would you like to be our ambassador for <place>?"; a yes by reply is granted by the reader judge with `ambassador.py --grant --send`, which sends the "Looking after" mail with the ways to help. A request through the button stays the yes by itself. The 19 badges given the old way stay (none objected, one reader declined and had none); a second mail about something they did not ask for would be worse. Hidde: "Ja, ombouwen".
+
 ## 2026-11-20: Resend Pro
 
 Around 12:00 UTC, wave 3 of the Android invitation, the replies and the catch-ups took his personal Gmail (the sending account behind info@) past its daily limit ("550 5.4.5 Daily user sending limit exceeded"), and the overflow filled Resend's free 100. From then on every sign-in and welcome mail failed on both routes; a test at 14:40 UTC confirmed Gmail still refusing. Choice put to Hidde: Resend Pro, which restores sign-in at once and lifts the daily cap, or wait until Resend's reset at midnight UTC and Gmail's within 24 hours. He chose Pro ("Yes, Pro") and upgraded himself. A sign-in request for the test account went through right after. The 11-16 route rule stands (Gmail first for expected mail); moving sign-in mail to Resend first is a proposal, not done.
