@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 night run, third attempt: nothing shipped
+
+Product: no change. Re-checked in order: no claims, `leads.py --ready` 0, `prepare.py --status` ready 0 and own research paused, `reader_words.py` 0 notes waiting (4 mail sentences wait for the sender's yes), health green except the same two Android BUG rows. Tried a padding change for the empty-species text (MapTab.kt:584), reverted it: no emulator here to see it, so still open.
+
 ## 2026-12-01 night run, second attempt: nothing shipped, shelf empty
 
 Product: no change. No claims standing; `leads.py --ready` 0; `passcheck.py --pending` holds only stale files, twins of live trees under other ids, or id clashes with live trees (alpujarras, bristol, cardiff, coimbra, cordoba, croatia, cyprus), so no verified tree is writable; own research is paused (no verify pass); `enrich.py --next`, `recognise.py --stuck`, `reader_words.py` empty; reader backlog clear; health green except two open Android BUG rows in data/code-audit.json.
