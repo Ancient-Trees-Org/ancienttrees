@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 session: ambassadors are asked, never given a badge unasked
+
+- **The invitation asks now** (Hidde, "Ja, ombouwen", after reading the mail that had made 19 people ambassador unasked: "Dit is heel raar"): "Your <place> trees" thanks them and asks "Would you like to be our ambassador for <place>?"; a yes by reply is `--grant --send` by the reader judge, with the "Looking after" mail.
+- **The 19 are asked after all** (Hidde, "Ja, verstuur", his own words): "Your <place> badge", keep it with a reply, off after 14 quiet days. Paris answered the invitation with a tip and counts as yes; 18 on `keep_ask` in data/ambassadors.json. Dresden sent today; the other 17 had a mail from us this week and go out from the knock (`ambassador.py --keep-ask --send`) as their week's rest ends. A yes is `--keep <account> <place>`; replies to the new subject are filed (reader_mail_replies.py).
+- Breakage caught: the first send run loaded a stale Supabase key from the mail env, matched nobody and marked all 18 "badge already gone" (no mail, no revoke); reset, and `--keep-ask` now refuses when the key cannot read accounts and never marks a miss as gone.
+
 ## 2026-12-01 reader judge: the Black Walnut of Đardin in Split has its first photograph
 
 - A reader's app photograph of spl_004, looking up its dark furrowed trunk into pinnate leaves turning yellow, with the garden's golden ginkgo beside it: species and setting match, so it is the tree's lead photograph (`sightings_publish.py`, approve; the tree had none). Pin not moved: the coordinate sent was our own pin, not a GPS fix.
