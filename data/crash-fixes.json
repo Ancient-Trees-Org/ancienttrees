@@ -81,7 +81,7 @@
         "9"
       ],
       "answered_at": "2026-12-01",
-      "what": "One ANR (2026-12-01 00:32, Android 13, build 9): 'Input dispatching timed out' about 40 s after a second app_open, the app on screen, no trace and nothing else in the breadcrumbs. Cold start on a phone that had just opened the app; no line of ours is named. Looked into 2026-12-01 from the report alone, no cause found; a repeat rings again."
+      "what": "One ANR (2026-12-01 00:32, Android 13, build 9): 'Input dispatching timed out' about 40 s after a second app_open, the app on screen, no trace and nothing else in the breadcrumbs. Cold start on a phone that had just opened the app; no line of ours is named. Looked into 2026-12-01 from the report alone, no cause found; a repeat rings again. Session dig the same day (Hidde: 'ga dieper in op roemenie'): the phone's whole record is app_open at 00:31:41, no location answer, the freeze about 37 s in, closed by the person ('user request after error'), one reopen and nothing after. Build 9 cold-started on the emulator with taps every 1.5 s for 45 s: catalogue 5,166 trees in 531 ms off the main thread, first pins at 1,297 ms, no freeze, no skipped frames logged. Play's Android vitals shows no ANR in 7 days. Not reproduced. Build 10 sends the frozen main thread's state and lines with every ANR (ExitWatch.mainThread from ApplicationExitInfo.getTraceInputStream, ExitWatchTest), so a repeat names its line."
     },
     {
       "platform": "ios",

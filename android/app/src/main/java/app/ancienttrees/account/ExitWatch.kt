@@ -118,6 +118,13 @@ object ExitWatch {
             val onScreen = e.importance <= ActivityManager.RunningAppProcessInfo.IMPORTANCE_FOREGROUND
             val props = mutableMapOf("reason" to why, "on_screen" to if (onScreen) "yes" else "no")
             e.description?.takeIf { it.isNotBlank() }?.let { props["detail"] = scrub(it) }
+            // A FREEZE NAMES ITS LINE (2026-12-01, a build 9 tester in Bucharest whose
+            // first launch froze, "Input dispatching timed out", and the report said
+            // nothing more): for an ANR Android keeps the thread dump it took
+            // (ApplicationExitInfo.getTraceInputStream, the same text Play vitals
+            // shows). The main thread's state and its top lines, ours first, go as
+            // `trace`, scrubbed and short, like the crash note.
+            if (why == "anr") anrTrace(e)?.let { props["trace"] = it }
             // The exits come newest first: the note belongs to the newest crash.
             if (crashNote != null && !noteSent && why == "crash") {
                 props["trace"] = crashNote
@@ -129,6 +136,55 @@ object ExitWatch {
         if (mark != seen) prefs.edit().putLong(SEEN, mark).apply()
         return noteSent
     }
+
+    /** The ANR's dump, read at most 512 KB in; null when Android kept none. */
+    private fun anrTrace(e: ApplicationExitInfo): String? = try {
+        e.traceInputStream?.use { s ->
+            val buf = ByteArray(512 * 1024)
+            var n = 0
+            while (n < buf.size) {
+                val r = s.read(buf, n, buf.size - n)
+                if (r < 0) break
+                n += r
+            }
+            mainThread(String(buf, 0, n))
+        }
+    } catch (_: Throwable) {
+        null
+    }
+
+    private val FRAME = Regex("^\\s+at ([\\w.$]+)\\.([\\w$<>-]+)\\((?:[^:)]*:)?(\\d+)?[^)]*\\)")
+    private val HEADER = Regex("^\"main\".*tid=1 (\\w+)")
+
+    /**
+     * The main thread out of an ANR dump: its state, the top two lines and up to
+     * five of ours, the same shape as the crash note. Pure, for the unit test.
+     */
+    internal fun mainThread(dump: String): String? {
+        val lines = dump.lines()
+        val start = lines.indexOfFirst { HEADER.containsMatchIn(it) }
+        if (start < 0) return null
+        val state = HEADER.find(lines[start])?.groupValues?.get(1) ?: "?"
+        val frames = ArrayList<Pair<String, String>>()
+        var waiting: String? = null
+        for (l in lines.drop(start + 1)) {
+            if (l.isBlank()) break
+            if (waiting == null && l.trimStart().startsWith("- waiting to lock")) {
+                waiting = l.substringAfter("held by ", "").trim().takeIf { it.isNotEmpty() }?.let { "held by $it" }
+            }
+            val m = FRAME.find(l) ?: continue
+            val (cls, fn, line) = m.destructured
+            frames.add(cls to (cls.substringAfterLast('.') + "." + fn + (if (line.isNotEmpty()) ":$line" else "")))
+        }
+        val ours = frames.filter { it.first.startsWith("app.ancienttrees") }.take(5)
+        val shown = (frames.take(2) + ours).distinct().joinToString(" | ") { it.second }
+        val head = "main $state" + (waiting?.let { " ($it)" } ?: "")
+        return scrubTrace("$head @ $shown").take(600)
+    }
+
+    /** No addresses or long numbers in a dump line; keeps the line numbers. */
+    private fun scrubTrace(s: String): String =
+        s.replace(MAIL, "<mail>").replace(ADDRESS, "<address>").replace(LONG_NUMBER, "<n>")
 
     /**
      * The mark after a look. The first look sets it to now even when the phone has
