@@ -232,7 +232,11 @@ struct TreeDetail: View {
                         .padding(.bottom, -4)
                         .task(id: tree.id + (account.session?.userId ?? "")) { await loadPhotoAuthors() }
                     }
-                    header
+                    // TYPE-ERASED SECTIONS (2026-12-01, build 47 crashed twice on a stranger's
+                    // phone opening a tree: SIGBUS on the stack in TreeDetail.body, Swift
+                    // instantiating the page's one huge nested view type). AnyView around
+                    // each section keeps that type shallow. TreeDetailDepthTests.
+                    AnyView(header)
                     // THE CONFIRMATION, WHERE YOU LAND (Hidde, 2026-09-01: "ook
                     // krijg je geen bevestiging dat iets is opgeslagen"). It
                     // sat under the story, which is below the fold on every
@@ -247,8 +251,8 @@ struct TreeDetail: View {
                     // A toast alone would not do: it leaves no trace, and
                     // somebody opening this page an hour later has no way to
                     // ask what happened to their tree.
-                    if mine != nil && !isDraft { mineStatus }
-                    if mine == nil && suggestionPending { suggestionCard }
+                    if mine != nil && !isDraft { AnyView(mineStatus) }
+                    if mine == nil && suggestionPending { AnyView(suggestionCard) }
                     // ONE BLOCK, because it answers one question: what a
                     // person needs to know before setting off (2026-09-04,
                     // after Hidde walked eight drawings of it). Two columns
@@ -263,15 +267,15 @@ struct TreeDetail: View {
                     // own blue rather than gold: gold means paid-by-us
                     // everywhere in this app, and sharing it made a garden's
                     // entrance fee read as one of our own tiers (2026-08-25).
-                    factsBlock
+                    AnyView(factsBlock)
                     }
                     // THE SEASONS ROW under the facts (Hidde, 2026-10-31: "op
                     // mobile ... zit het wel in weg" directly under the photo).
-                    if mine == nil { seasonsRow }
+                    if mine == nil { AnyView(seasonsRow) }
                     // YOUR PHOTOGRAPHS OF THIS TREE, high, because they are
                     // the reason somebody who has been here opens the page
                     // again. See Sightings.ofTree for how they went missing.
-                    yourPhotos
+                    AnyView(yourPhotos)
                     // THE WHOLE VOTE SITS HERE, above the story (Hidde,
                     // 2026-09-04: "de hele interactie moet daarboven zitten en
                     // niet meer onderaan qua thumbs").
@@ -291,8 +295,8 @@ struct TreeDetail: View {
                     // worth the visit is a question to nobody, and the access
                     // and transport lines are ours to research, not blanks for
                     // you to fill about a tree you already stood at.
-                    story
-                    if mine != nil { morePhotosRow }
+                    AnyView(story)
+                    if mine != nil { AnyView(morePhotosRow) }
                     // THE ORDER OF THE REFERENCES (2026-10-24, AllTrails,
                     // Google Maps, komoot): the practical rows before the
                     // contributions, the contributions before the sources.
@@ -300,13 +304,13 @@ struct TreeDetail: View {
                     // Notes above Getting there (Hidde, 2026-10-24 16:09: "onder
                     // getting there te veel niet interessante info om zo hoog
                     // te staan, dus omwisselen"). Same on the website.
-                    if mine == nil { notesSection }
-                    if mine == nil, hasGettingThere { gettingThere }
+                    if mine == nil { AnyView(notesSection) }
+                    if mine == nil, hasGettingThere { AnyView(gettingThere) }
                     // "Something's wrong", low on the page, which is where he
                     // asked for it (2026-09-04: "de something's wrong knop maar
                     // wel naar beneden"). The vote that used to head this block
                     // is now the thumb beside the place name.
-                    if mine == nil { WorthItView(tree: tree) }
+                    if mine == nil { AnyView(WorthItView(tree: tree)) }
                     // The "Nobody has photographed this one" card is gone
                     // (Hidde, 2026-08-26: "die mag helemaal weg"). It was a
                     // paragraph explaining a control that now exists: the
@@ -338,7 +342,7 @@ struct TreeDetail: View {
                     // and its own facet pills, Google Maps closes a place with
                     // "More places nearby". A reading page that simply stops is
                     // a dead end, and this page had one.
-                    if mine == nil { discoverMore }
+                    if mine == nil { AnyView(discoverMore) }
                     if let p = shownPhoto, let c = Photos.credit(p) {
                         // "Photo:" in front, as the website writes it: a bare
                         // name at the foot of a page reads as a signature, not
