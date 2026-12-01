@@ -106,6 +106,31 @@
    "agreed": null
   },
   {
+   "id": "lead:0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+   "seen": "2026-12-01",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_d08befbb4870fc0971e550d1/0A3FB00C-1D03-4F95-BEBC-E5A08EA7B23E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: neither rain tree it was sent as unsure between, but a fig hung with a curtain of aerial roots (banyan build) on a bank in Bolar; live as mangaluru/mlr_003 at the photograph's own location.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a561474f-57f2-4ca1-a22a-bee974198578",
    "seen": "2026-11-30",
    "kind": "photo of a tree we map",
@@ -34670,6 +34695,22 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+   "seen": "2026-12-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Root Curtain Banyan of Bolar",
+   "city": "Mangaluru",
+   "species": "Fig (Ficus sp.)",
+   "photo": "p_d08befbb4870fc0971e550d1/0A3FB00C-1D03-4F95-BEBC-E5A08EA7B23E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a fig hung with a curtain of aerial roots in Bolar; the lead photograph of the new tree mangaluru/mlr_003.",
    "hidde": null,
    "agreed": null
   }

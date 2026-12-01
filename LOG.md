@@ -10,6 +10,12 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-01 reader judge: a root-curtain fig in Mangaluru
+
+- **New tree, Mangaluru/mlr_003, "The Root Curtain Banyan of Bolar"**: the reader behind our two Bolar rain trees sent a photo marked "not sure which" between them. It shows neither tree. It is a fig whose trunk is hidden inside hanging and fused aerial roots, with more root columns running along a bank. It went live at the photo's own location (confirmed pin, 123 m from mlr_001). The species is left at the genus, *Fig (Ficus sp.)*, and the story gives banyan as our reading and asks readers. The place's intro, meta, question texts and FAQ now say three trees. No kept translation for Mangaluru.
+- Report 1000176 (the collect flow's "could not tell which tree" for this sighting) is settled by the new tree and closed `holds`, so no templated mail goes. The tree's congratulation comes through tree_approved.py.
+- Nothing else waited: no queue photos, no note checks, no reader edits, no feedback, no unjudged tips, no further photos.
+
 ## 2026-12-01 session: Android, "Which one is it?" redesigned; large text; freezes name their line
 
 - **Which one is it?** (Hidde's design and copy, drafts/design-2026-12-01-which-tree): close button on the title's line, your photo as a labelled strip, search always. Within 80 m of one of ours the list leads ("Which one is it?"), further it asks "A new tree?"; a green "Add new tree" at the foot in both. "I'm not sure which" no longer ends: it opens the tree page with the shortlist, the facts and "Anything that tells it apart?", then Send and the thanks; no tick, no new tree. All eight languages. Walked on the emulator; convention in CONVENTIONS.md. Comes with build 10. Handed to the iOS session for the iPhone.

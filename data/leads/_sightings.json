@@ -15033,6 +15033,39 @@
    "seen": "2026-11-30",
    "hold": "wrong_subject",
    "judged": "2026-11-30"
+  },
+  {
+   "sighting_id": "0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+   "user_id": "p_d08befbb4870fc0971e550d1",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Rain Tree of Bolar (mlr_001); The Tree House Rain Tree of the Netravati Promenade (mlr_002)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 12.8439583333333,
+   "longitude": 74.85318,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_d08befbb4870fc0971e550d1/0A3FB00C-1D03-4F95-BEBC-E5A08EA7B23E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 123,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-01: looking up a fig from the leaf-strewn bank beside it: a trunk hidden inside a curtain of hanging and fused aerial roots, a broken limb resting on a root pillar, more root columns running away along the bank to the right, a lacy canopy and blue sky above, dry season daylight, colour. Neither rain tree it was sent as unsure between; live as mangaluru/mlr_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-01",
+   "judged": "2026-12-01",
+   "published_as": "mangaluru/mlr_003"
   }
  ]
 }

@@ -2,8 +2,8 @@
   "city": "Mangaluru",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Mangaluru is the port city of the Karnataka coast, where the Netravati and Gurupura rivers reach the Arabian Sea. In Bolar, its riverside quarter, a reader found two giant rain trees a few minutes' walk apart: one spreading over a lane behind a garden wall, its limbs lined with ferns, and one on the new riverside promenade carrying a wooden tree house in its limbs. We would like readers to tell us more about both.",
-  "meta_description": "Two giant rain trees in Bolar, Mangaluru, sent by a reader: one over a lane, one with a tree house on the Netravati promenade, and how to find them.",
+  "intro": "Mangaluru is the port city of the Karnataka coast, where the Netravati and Gurupura rivers reach the Arabian Sea. In Bolar, its riverside quarter, a reader found three big trees a few minutes' walk apart: a giant rain tree spreading over a lane behind a garden wall, a second carrying a wooden tree house on the new riverside promenade, and between them a fig hidden in a curtain of its own aerial roots. We would like readers to tell us more about all three.",
+  "meta_description": "Three big trees in Bolar, Mangaluru, sent by a reader: a rain tree over a lane, one with a tree house by the river, and a fig hung with roots.",
   "hero_tree_id": "mlr_001",
   "oldest_tree_id": "mlr_001",
   "trees": [
@@ -110,22 +110,67 @@
           "live_first_on": "2026-11-23"
         }
       ]
+    },
+    {
+      "id": "mlr_003",
+      "name": "The Root Curtain Banyan of Bolar",
+      "species": "Fig (Ficus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Bank beside a path in Bolar, near the Netravati, Mangaluru, Karnataka",
+        "latitude": 12.8439583333333,
+        "longitude": 74.85318,
+        "neighbourhood": "Bolar"
+      },
+      "story": "A reader walking in Bolar, the riverside quarter of Mangaluru, sent us this tree from the same few streets as our two rain trees. They were not sure whether it was one of them, and it turns out to be something else again.\n\nThe photograph looks up from a bank of dry leaves at a fig that has hidden its own trunk. Hundreds of aerial roots hang from its limbs, some thin as cord and swaying, others thick as a leg where they have reached the ground, rooted and fused into pillars. A broken limb lies across one of them as if on a post. To the right the columns go on along the bank, root after root, so that the tree reads less like one trunk than a hall of them.\n\nThat is the way of a banyan, Ficus benghalensis, the tree that India makes its meeting places under, which props its spreading limbs on roots dropped from above and can walk across a field this way over centuries. We think it is one, but the reader named no species, so tell us here if you know it.\n\nWe have no age, girth or history for it yet. Walk along the bank and count the root columns.",
+      "how_to_recognise": "On a bank of dry leaves beside a path: a fig whose trunk disappears inside a curtain of hanging and fused aerial roots, a broken limb resting on one root pillar, and a long line of root columns running on along the bank.",
+      "verified_sources": [],
+      "access": "The reader photographed it from the bank beside a path in Bolar. We have not confirmed who owns the ground; look from the path if in doubt.",
+      "found_by_reader": {
+        "sighting_id": "0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+        "date": "2026-12-01"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+        "moved_m": 0,
+        "date": "2026-12-01",
+        "note": "The pin is the photograph's own location (report 1000176 gives it as such); the photograph was checked to show this tree."
+      },
+      "verify_notes": "2026-12-01 reader judge: sent through the app by the reader who sent mlr_001 and mlr_002, marked 'not sure which' between those two (sighting 0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e, report 1000176 from the collect flow). No name, species, age, girth or note. Photograph viewed: looking up a fig from the leaf-strewn bank beside it: a trunk hidden inside a curtain of hanging and fused aerial roots, a broken limb resting on a root pillar, more root columns running away along the bank to the right, a lacy canopy and blue sky above, dry season daylight, colour. It shows neither rain tree: a fig with banyan-style prop roots, 123 m from the nearest tree of ours, so a new tree (BRIEF_READER_JUDGE.md 'unsure_among'). Species left at the genus; the story names banyan as our reading and asks readers. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Published under the closed list for a reader's tree (Hidde, 2026-11-17). India is out of focus for our own research only, never for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mlr_003-root-curtain-banyan-of-bolar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d08befbb4870fc0971e550d1",
+        "sighting_id": "0a3fb00c-1d03-4f95-bebc-e5a08ea7b23e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved on 2026-12-01: looking up a fig from the leaf-strewn bank beside it: a trunk hidden inside a curtain of hanging and fused aerial roots, a broken limb resting on a root pillar, more root columns running away along the bank to the right, a lacy canopy and blue sky above, dry season daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "Two giant rain trees in Bolar, Mangaluru, sent by a reader: one over a lane, one with a tree house on the Netravati promenade, and how to find them.",
-  "question_answer": "Two giant rain trees stand a few minutes apart in Bolar, Mangaluru: the Rain Tree of Bolar on a lane, seen from the street, and a rain tree carrying a tree house on the public Netravati riverfront promenade.",
-  "question_context": "A reader walking in Bolar, the riverside quarter of Mangaluru on the Karnataka coast, sent us two trees. The first stands behind a garden wall on a lane, with an electricity transformer and a pair of power poles in front of it, and it dwarfs all of them: a short, very thick trunk splitting low into long, heavy limbs lined with ferns, under a wide flat umbrella of fine leaves. The garden may be private, but the whole tree is seen from the lane. The second is a few minutes' walk away on the new riverside promenade along the Netravati, free to walk, where a thick leaning trunk throws one huge limb out low towards the water and a wooden tree house with a long stair sits in its fork, the railway bridge behind. Both have the build of a rain tree, Samanea saman, the South American shade tree planted widely in South India, though we would like readers to confirm it. We have no age, girth or planting date for either yet; the reader's photographs are what put them on the map.",
+  "question_meta": "Three big trees in Bolar, Mangaluru, sent by a reader: a rain tree over a lane, one with a tree house by the river, and a fig hung with roots.",
+  "question_answer": "Three big trees stand a few minutes apart in Bolar, Mangaluru: the Rain Tree of Bolar on a lane, seen from the street, a rain tree carrying a tree house on the public Netravati riverfront promenade, and a fig hung with aerial roots on a bank between them.",
+  "question_context": "A reader walking in Bolar, the riverside quarter of Mangaluru on the Karnataka coast, sent us three trees. The first stands behind a garden wall on a lane, with an electricity transformer and a pair of power poles in front of it, and it dwarfs all of them: a short, very thick trunk splitting low into long, heavy limbs lined with ferns, under a wide flat umbrella of fine leaves. The garden may be private, but the whole tree is seen from the lane. The second is a few minutes' walk away on the new riverside promenade along the Netravati, free to walk, where a thick leaning trunk throws one huge limb out low towards the water and a wooden tree house with a long stair sits in its fork. Between the two, on a bank of dry leaves, stands a fig whose trunk has vanished inside a curtain of hanging and fused aerial roots, the way a banyan props itself up. The first two have the build of rain trees, Samanea saman. We have no age or girth for any of them yet.",
   "faq": [
     {
-      "q": "Can I visit the rain trees of Bolar?",
-      "a": "Yes. The tree on the riverside promenade is on free public ground. The Rain Tree of Bolar stands behind a garden wall that may be private, but the whole tree is seen from the public lane."
+      "q": "Can I visit the big trees of Bolar?",
+      "a": "Yes. The tree on the riverside promenade is on free public ground. The Rain Tree of Bolar stands behind a garden wall that may be private, but the whole tree is seen from the public lane. The root-hung fig stands on a bank beside a path; look from the path if in doubt."
     },
     {
       "q": "What kind of trees are they?",
-      "a": "Both have the build of a rain tree, Samanea saman: a massive trunk, long low limbs and a wide umbrella crown. A reader's photographs are all we have, so we ask visitors to confirm it."
+      "a": "Two have the build of a rain tree, Samanea saman: a massive trunk, long low limbs and a wide umbrella crown. The third is a fig propped on aerial roots, most likely a banyan. A reader's photographs are all we have, so we ask visitors to confirm."
     },
     {
-      "q": "How old are the rain trees of Bolar?",
+      "q": "How old are the trees of Bolar?",
       "a": "We do not know yet. No age, girth or planting date has reached us; if you know one, tell us on the tree's page."
     }
   ]
