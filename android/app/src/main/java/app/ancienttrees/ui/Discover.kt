@@ -703,10 +703,16 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
             // .monospacedDigit(); Hidde on build 9, 2026-11-29: "not aligned").
             Text("$rank", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
                 style = androidx.compose.ui.text.TextStyle(fontFeatureSettings = "tnum"))
+            // One line at the usual size; at large text the name may take three
+            // and the place two rather than a single cut word (Home.swift, build 45
+            // walk 2: "The Totte..."). Android's large sizes start at 1.3 (the
+            // iPhone's accessibility sizes start a little above its largest
+            // standard one).
+            val large = androidx.compose.ui.platform.LocalDensity.current.fontScale >= 1.3f
             Column(verticalArrangement = Arrangement.spacedBy(2.dp), modifier = Modifier.weight(1f)) {
                 Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
-                    maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Text(t.city, fontSize = 15.sp, color = brand.inkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    maxLines = if (large) 3 else 1, overflow = TextOverflow.Ellipsis)
+                Text(t.city, fontSize = 15.sp, color = brand.inkSoft, maxLines = if (large) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
         }
         Box {
@@ -911,14 +917,19 @@ private fun Tile(tree: Tree, tag: String, modifier: Modifier = Modifier, shot: a
 @Composable
 fun TagPill(text: String, modifier: Modifier = Modifier) {
     val brand = Brand.colors
+    // A tag on a photograph grows only so far (2026-12-01, the large-text walk:
+    // at the largest text a one-word place broke mid-word, "Powellto / wn"): up to
+    // 1.3 times, like the tab bar, so the tag stays a tag on its photo.
+    val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+    val k = minOf(scale, 1.3f) / scale
     Text(
         text,
-        fontSize = 10.sp,
+        fontSize = (10f * k).sp,
         fontWeight = FontWeight.SemiBold,
         color = brand.moss,
         maxLines = 2,
         overflow = TextOverflow.Ellipsis,
-        lineHeight = 12.sp,
+        lineHeight = (12f * k).sp,
         modifier = modifier.background(brand.surface, RoundedCornerShape(8.dp)).padding(horizontal = 6.dp, vertical = 3.dp),
     )
 }

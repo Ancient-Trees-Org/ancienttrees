@@ -33,6 +33,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
@@ -276,7 +278,13 @@ fun FeedScreen(
                     if (host.signedIn()) host.findPeople() else host.signIn { host.findPeople() }
                 }
             }
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            // A ROW THAT SCROLLS, never a cut word (FeedView, build 45 walk 2: at
+            // large text the chips read "Everyo...", "Followi..."): edge to edge
+            // with the list's 16 inside, each chip as wide as its whole word.
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fullBleed().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
+            ) {
                 FeedPosts.Filter.entries.forEach { f ->
                     val label = when (f) {
                         FeedPosts.Filter.EVERYONE -> stringResource(R.string.feed_everyone)

@@ -386,6 +386,27 @@ class FlowWalk {
         Step("discover-further") { drag(0.8f, 0.35f); Thread.sleep(1_500) },
     )
 
+    // LARGE TEXT (build 45 walk 2 on the iPhone, carried to Android 2026-12-01): at
+    // the phone's largest text the Feed's chips keep their whole words in a row that
+    // scrolls, Trending's names wrap, Settings puts the value under the title.
+    @Test fun largeTextFrames() {
+        val ui = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().uiAutomation
+        fun shell(cmd: String) = ui.executeShellCommand(cmd).close()
+        shell("settings put system font_scale 2.0")
+        try {
+            walk("large-text", listOf("-tab=4", "-AppleLocale=en_NL"),
+                Step("feed-chips") { waitFor("feed-filter-everyone"); Thread.sleep(2_000) },
+                Step("discover") { tap("Discover"); Thread.sleep(3_000) },
+                Step("discover-trending") { drag(0.8f, 0.35f); Thread.sleep(1_500) },
+            )
+            walk("large-text-settings", listOf("-tab=2", "-settings") + signedIn,
+                Step("settings") { Thread.sleep(2_000) },
+            )
+        } finally {
+            shell("settings put system font_scale 1.0")
+        }
+    }
+
     // The lane picker, reported dead three times on the iPhone before it was pinned.
     @Test fun myTreesLanes() = walk("my-trees-lanes", listOf("-tab=2") + signedIn,
         Step("raise-the-sheet") { drag(0.55f, 0.16f) },

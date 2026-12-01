@@ -490,14 +490,57 @@ private fun SettingsRow(
     onClick: () -> Unit,
 ) {
     val brand = Brand.colors
-    RowFrame(onClick, tag) {
+    RowFrame(onClick, tag, vertical = if (value != null) 6.dp else 0.dp) {
         Icon(icon, null, tint = brand.moss, modifier = Modifier.size(SETTINGS_GLYPH))
-        Text(title, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
-        value?.let { Text(it, fontSize = 16.sp, color = brand.inkSoft) }
+        if (value == null) {
+            Text(title, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
+        } else {
+            TitleThenValue(title, value, Modifier.weight(1f))
+        }
         if (trailing != null) {
             // Centred on a 10 wide frame, so the value stands where it stood with the glyph.
             Box(Modifier.width(10.dp), contentAlignment = Alignment.Center) {
                 Icon(trailing, null, tint = brand.inkSoft, modifier = Modifier.requiredSize(16.dp))
+            }
+        }
+    }
+}
+
+/**
+ * THE VALUE UNDER THE TITLE WHEN BOTH DO NOT FIT (PrefRow on the iPhone, build 45
+ * walk 2: at large text "Distanc... Kilomete..."; Apple's Settings, and Android's
+ * own, stack them the same way). Each keeps its whole words on one line beside
+ * the other while they fit, 8 apart; otherwise the value goes under the title.
+ */
+@Composable
+private fun TitleThenValue(title: String, value: String, modifier: Modifier = Modifier) {
+    val brand = Brand.colors
+    androidx.compose.ui.layout.Layout(
+        content = {
+            Text(title, fontSize = 16.sp, color = brand.ink)
+            Text(value, fontSize = 16.sp, color = brand.inkSoft)
+        },
+        modifier = modifier,
+    ) { ms, c ->
+        val gap = 8.dp.roundToPx()
+        val tw = ms[0].maxIntrinsicWidth(c.maxHeight)
+        val vw = ms[1].maxIntrinsicWidth(c.maxHeight)
+        val loose = c.copy(minWidth = 0, minHeight = 0)
+        if (tw + gap + vw <= c.maxWidth) {
+            val t = ms[0].measure(loose)
+            val v = ms[1].measure(loose)
+            val h = maxOf(t.height, v.height)
+            layout(c.maxWidth, h) {
+                t.place(0, (h - t.height) / 2)
+                v.place(c.maxWidth - v.width, (h - v.height) / 2)
+            }
+        } else {
+            val t = ms[0].measure(loose)
+            val v = ms[1].measure(loose)
+            val between = 2.dp.roundToPx()
+            layout(c.maxWidth, t.height + between + v.height) {
+                t.place(0, 0)
+                v.place(0, t.height + between)
             }
         }
     }
