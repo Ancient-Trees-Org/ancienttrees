@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 night run, eighth attempt: nothing shipped, nothing writable
+
+Product: no change. No claims, READY leads 0, `prepare.py --status` has 382 trees "awaiting a writer" but `passcheck.py --pending` shows only stale, duplicate or id-clash files, so there is nothing to brief. Own research stays paused. The Android empty-species line (MapTab.kt:581) is a layout fix I could not render here, so I left it. The draft-on-account row needs a server table and Hidde's yes. health.py is red only on those two rows, plus an orange web TypeError.
+
 ## 2026-12-01 night run, seventh attempt: nothing shipped, nothing writable
 
 Product: no change. No claims standing, `leads.py --ready` 0, `prepare.py --status` ready 0 with own research paused, `passcheck.py --pending` only stale files, near-duplicates and id clashes, `reader_words.py` 0, `recognise.py --stuck` 0. Health: the same two open Android BUG rows (draft-on-account needs a server table and Hidde's yes; the empty-species line under the tab bar needs a rendered Android check), one orange web error (new TypeError in an inline script), and the iOS scheduled run failing twice, though it was green 4.7 hours ago.
