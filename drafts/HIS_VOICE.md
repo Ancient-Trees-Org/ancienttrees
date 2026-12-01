@@ -559,6 +559,10 @@ A forest bathing guide replied to the Android invite, glad to test. My draft poi
 
 My draft hid the cause in "mijn oude mailbox is eruit geklapt" and added a compliment and a way out. He cut it to three lines and named the cause plainly: the unexpected crowd blocked the address. One sorry-shaped sentence with the real reason, the ask, out.
 
+## 2026-12-01: a check-in with ambassadors is a question, not a status report
+
+My first check-in to the ambassadors opened "Thanks again for looking after Melbourne! It now has 21 trees on the map, 9 of them with a photo", a link, then three questions in a row. His verdict: **"ik weet niet hoe uitnodigend ik je mail vind"**. The second version he called "beter": it opens with a question to them ("How are things in Melbourne?"), asks one question that is fun to answer (their favourite tree there) plus what they would like in the app, makes the answer small ("A line or two is perfect"), and closes with something true that is happening (many new people joined and added their own trees) and "Thanks for being part of it!". No numbers, no link: those make it a report, and the heads-up mail already tells them about new trees.
+
 ## 2026-11-30: a press follow-up leads with people, not trees (Ursula, Bristol24/7)
 
 My follow-up opened with Bristol growing from 12 to 26 trees. His verdict: **"maybe not start about the amount of trees but just the amount of users and trees uploaded?"** To a journalist, the news is the people: how many joined and how many trees and photos they added themselves. The tree count is our inventory; lead with the users and their uploads, then the local example.

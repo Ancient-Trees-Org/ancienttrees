@@ -10,6 +10,13 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-01 session: ambassadors checked in on, the digest on Supabase's clock
+
+- **Every ambassador who said yes gets a check-in** in Hidde's words ("How are things in <place>?", their favourite tree, anything they'd like in the app). 20 sent today through Resend; 23 still in their week's rest go from the night run as their week passes. Pamplona and Porto wait for a Spanish and Portuguese version. Of the 40 app ambassadors who said yes, 22 sent something since their badge (55%); seven people send most of it.
+- **Fixed: an approved batch could close before it reached everyone.** outreach_continue.py read "SENT" only at the start of a line (outreach_send indents it) and did not count an address in its week's rest as waiting, so a batch was marked sent_complete on the first night with nothing left but rest-week addresses. Test: scripts/test_outreach_continue.py.
+- **The daily digest starts from Supabase's clock** (supabase/digest-clock.sql, FOR HIDDE to paste): GitHub delivered the first morning cron at 07:40 to 10:00 UTC most days since 11-22. Four knocks 00:25 to 03:25 UTC; a knock skips when the entry exists. The job's limit is 35 minutes (it was cut off mid-push at 20 today).
+- **Leamington pine**: Joanna asked where it stands; it goes live with her answer.
+
 ## 2026-12-01 reader judge: a root-curtain fig in Mangaluru
 
 - **New tree, Mangaluru/mlr_003, "The Root Curtain Banyan of Bolar"**: the reader behind our two Bolar rain trees sent a photo marked "not sure which" between them. It shows neither tree. It is a fig whose trunk is hidden inside hanging and fused aerial roots, with more root columns running along a bank. It went live at the photo's own location (confirmed pin, 123 m from mlr_001). The species is left at the genus, *Fig (Ficus sp.)*, and the story gives banyan as our reading and asks readers. The place's intro, meta, question texts and FAQ now say three trees. No kept translation for Mangaluru.

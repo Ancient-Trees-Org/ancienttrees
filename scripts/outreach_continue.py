@@ -50,6 +50,23 @@ def started(name):
     return any(s.get("batch") == name for s in sent)
 
 
+def tally(stdout):
+    """(sent, still waiting) from outreach_send.py's output.
+
+    outreach_send.py indents its result lines ("  SENT  ..."), so they are
+    read stripped; the bare startswith counted 0 sent forever. And an address
+    still in its week's rest is waiting, not done: without counting it, a
+    batch whose rest-week addresses were all that was left flipped to
+    sent_complete and never reached them (found 2026-12-01 on the ambassador
+    check-in, 23 of 43 in their rest week). scripts/test_outreach_continue.py.
+    """
+    lines = [l.lstrip() for l in stdout.splitlines()]
+    sent = sum(1 for l in lines if l.startswith("SENT"))
+    held = sum(1 for l in lines if l.startswith("HOLD")
+               or (l.startswith("SKIP") and "A week's rest" in l))
+    return sent, held
+
+
 def main():
     really = "--send" in sys.argv
     touched = 0
@@ -74,9 +91,7 @@ def main():
             print(f"   outreach_send.py exited {out.returncode}; batch left as is")
             sys.stderr.write(out.stderr)
             continue
-        lines = out.stdout.splitlines()
-        sent = sum(1 for l in lines if l.startswith("SENT"))
-        held = sum(1 for l in lines if l.lstrip().startswith("HOLD"))
+        sent, held = tally(out.stdout)
         print(f"   sent {sent}, held for tomorrow {held}")
         if really and sent == 0 and held == 0:
             batch["status"] = "sent_complete"
