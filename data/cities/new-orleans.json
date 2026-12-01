@@ -479,17 +479,17 @@
       "age_min": null,
       "age_max": null,
       "location": {
-        "address": "Old Grove, City Park, between City Park Avenue and the Bayou Metairie lagoon, between the McDonogh Oak and the Anseman Oak",
-        "latitude": 29.98415,
-        "longitude": -90.0967,
+        "address": "Old Grove, City Park, between the McDonogh Oak and the Anseman Oak, on the City Park Avenue side of the grove",
+        "latitude": 29.98372,
+        "longitude": -90.0969,
         "neighbourhood": "City Park"
       },
-      "story": "Its lowest limbs leave the trunk almost sideways and run out across the lawn in long arcs, dipping until their tips nearly touch the ground several metres away. Our New Orleans ambassador, who has spent years photographing City Park's oaks, made this infrared picture in August 2014 and filed it as oak number six of the Old Grove.\n\nThe Old Grove is the strip of high ground between City Park Avenue and the lagoon that was once Bayou Metairie. City Park's own walking tour says the park's oldest and largest live oaks grow there, and names the McDonogh Oak, the Anseman Oak and the Suicide Oak as remnants of the ancient forest that stood beside the bayou long before New Orleans was founded. Our ambassador knows this one as the Dreyfous Oak, a name on City Park's oak tour, though we have no girth or age for it yet.\n\nIt is a southern live oak, evergreen and hung with Spanish moss like its neighbours. Walk the grove between the McDonogh and Anseman oaks and look for the tree whose limbs reach out to rest on the grass. If you know exactly where it stands, tell us.",
-      "how_to_recognise": "In City Park's Old Grove: a mossy live oak whose lowest limbs leave the trunk almost sideways and arc out over the lawn until their tips nearly touch the grass.",
+      "story": "Felix Jonathan Dreyfous gave City Park fifty-five years, and his son F. Julius Dreyfous then gave it fifty-five more on the park's board. This oak carries the family name.\n\nFelix was an attorney and notary. City Park's 1999 walking tour credits him with writing the charter of the City Park Improvement Association, the group Victor Anseman pulled together in 1891, and with drawing up the state act that confirmed the Association's right to manage the park. He was president of the board from 1929 until he died in 1946, and in 1931 the Times-Picayune gave him its Loving Cup for his public service.\n\nThe tree stands in the Old Grove, the strip of high ground between City Park Avenue and the lagoon that was once Bayou Metairie, where the park's oldest and largest live oaks grow. Look between the McDonogh Oak and the Anseman Oak, a little nearer the avenue. The same tour measured it at 18 feet 10 inches round, 50 feet tall and 124 feet across the crown. Its lowest limbs leave the trunk almost sideways and run out over the lawn in long arcs, dipping until their tips nearly touch the grass. Nobody publishes an age for it.",
+      "how_to_recognise": "In City Park's Old Grove, between the McDonogh and Anseman oaks on the avenue side: a mossy live oak whose lowest limbs leave the trunk almost sideways and arc out over the lawn until their tips nearly touch the grass.",
       "verified_sources": [
         "William Guion (100 Oaks project, New Orleans ambassador), mail and photograph to Ancient Trees, 2026-11-27; mail of 2026-11-30 naming it the Dreyfous Oak",
         "https://neworleanscitypark.org/venues/mcdonogh-oak/ (City Park: the Old Grove of live oaks along Bayou Metairie)",
-        "City Park, 'City Park's Historic Live Oak Trees: A Visitor's Walking Tour' (Friends of City Park, 1999; scan sent by the city's ambassador)"
+        "City Park, 'City Park's Historic Live Oak Trees: A Visitor's Walking Tour' (Friends of City Park, 1999 measurements; scan sent by the city's ambassador): no. 65, the Dreyfous Oak, its story, size and place on the tour map"
       ],
       "access": "Free. Public city park, open daily.",
       "photo": {
@@ -510,14 +510,16 @@
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {
-        "kind": "ambassador's photograph caption",
-        "date": "2026-11-29",
-        "note": "His caption places it in City Park's Old Grove; no location in the file and no tree number on the 1999 tour (his '#6' is his own numbering, not shown to be the tour's #6, the Don Jose Llulla Oak). Pin in the middle of the grove between the McDonogh Oak (nol_001) and the Anseman Oak (nol_002); the grove is about 300 m long, so approximate. 2026-11-30: named the Dreyfous Oak by the ambassador; the brochure map has its spot (not yet read)."
+        "kind": "walking tour map",
+        "date": "2026-12-01",
+        "note": "The 1999 City Park walking tour map (scan sent by the ambassador, who named the tree) draws no. 65 between the McDonogh Oak (no. 0) and the Anseman Oak (no. 49), about 55% of the way from the first to the second and nearer City Park Avenue than either. Placed by proportion between our two confirmed pins on a schematic map, so approximate; moved about 50 m from the middle-of-the-grove pin of 2026-11-29."
       },
-      "verify_notes": "2026-11-29: added from William Guion's photograph and caption (mail of 2026-11-27). Unnamed on the 1999 walking tour; no girth or age. Ask him or a reader for the exact spot. 2026-11-30: William Guion wrote that this is the Dreyfous Oak and that the 1999 oak tour brochure gives its placement and story; renamed (old URL redirects). Pin still the middle of the Old Grove: the brochure scan was not on the run's machine; a session with the scan moves it.",
+      "verify_notes": "2026-11-29: added from William Guion's photograph and caption (mail of 2026-11-27). Unnamed on the 1999 walking tour; no girth or age. Ask him or a reader for the exact spot. 2026-11-30: William Guion wrote that this is the Dreyfous Oak and that the 1999 oak tour brochure gives its placement and story; renamed (old URL redirects). Pin still the middle of the Old Grove: the brochure scan was not on the run's machine; a session with the scan moves it. 2026-12-01: brochure scan read (out/mail-photos/bill/, his mail of 2026-11-26): tour no. 65, Dreyfous Oak, 18'10\" circumference, 50' height, 124' crown spread; named for Felix Jonathan Dreyfous (charter of the City Park Improvement Association, board president 1929-1946, Times-Picayune Loving Cup 1931; son F. Julius Dreyfous 55 years on the board). Story rewritten from it, pin moved by the tour map. No age in the brochure.",
       "found_by_reader": {
         "tip": "mail, 2026-11-27"
-      }
+      },
+      "girth_cm": 574,
+      "height_m": 15.2
     }
   ]
 }
