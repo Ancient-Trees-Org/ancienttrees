@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 night run, second attempt: nothing shipped, shelf empty
+
+Product: no change. No claims standing; `leads.py --ready` 0; `passcheck.py --pending` holds only stale files, twins of live trees under other ids, or id clashes with live trees (alpujarras, bristol, cardiff, coimbra, cordoba, croatia, cyprus), so no verified tree is writable; own research is paused (no verify pass); `enrich.py --next`, `recognise.py --stuck`, `reader_words.py` empty; reader backlog clear; health green except two open Android BUG rows in data/code-audit.json.
+Left open: `ESC-2026-11-26-android-a-tree-being-added...` needs a server draft table (no local storage rule), too big for a window; `CA-2026-11-29-walk1-species-empty` (empty-state text under the tab bar, MapTab.kt:581) needs an Android render to check and this runner has none, so no blind layout change.
+Next: clean the stale and duplicate files in data/research/ by hand (fold the 0 m twins into leads marked duplicate).
+
 ## 2026-12-01 night window (started 00:48 UTC)
 
 Rung 2 (health exit 1). Reader backlog empty, so rung 1 had nothing. Two app crash reports sat unanswered: an Android build 9 ANR (input dispatch timeout after app_open) and an iPhone build 47 abnormal exit after app_open. Neither has a trace or a line of ours. I recorded both as answered in data/crash-fixes.json (no cause found, a repeat rings again). `app_crashes.py --open` is now clear. Two open app BUG rows stay open: the Android draft tree on the account (needs a server table and Hidde's privacy yes) and the empty-species text under the tab bar (a visible layout change I can't render here). Own research is paused and the shelf has 0 ready leads, so no tree work. No commands were refused.
