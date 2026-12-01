@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 reader judge: the Silver Maple of Jazdów in Warsaw is felled and off the map
+
+- A reader reported war_038 "Tree got cut down" (report 1000175) and the same day sent an app photograph taken 6 m from our pin: the cut stump and sawn trunk sections on gravel beside the Na Rozdrozu cafe pavilion. Report plus photograph settle it, so the tree is retired (`retire.py`, moved to data/leads/warsaw.json, redirect added). Warsaw now has 38: the FAQ ("33 of the 38" public) and question_meta follow, and the sentence about the Jazdów tree left the silver maple species intro.
+- The photograph is `reject` (no living tree in frame), verdict recorded in judgements.json and sightings-processed.json.
+- The standard dead thank-you was refused because the report carries a line of its own, so it closed `holds` and a suggested reply waits in drafts/reply-reader-1000175-2026-12-01.md. For Hidde: send it if you want to.
+- Nothing else waited: no leads, tips, feedback, note checks, reader edits or unquoted notes.
+
 ## 2026-12-01 reader judge: two reader photographs in the Australian galleries
 
 - The Ada Tree (Powelltown): a reader's misty shot from the viewing platform, railing in frame, went into the gallery behind the sunlit lead (`strip`); right tree, softer frame.

@@ -55,6 +55,44 @@
       },
       "why_leads_not_shipped": "Thin sourcing, improved but still short of two independent sources this pass (2026-09-12). A WebSearch AI summary claims it was planted in 1930 by Wincenty Hoser; per the search-summary-is-a-lead-never-a-source rule that was NOT used as a fact directly. What is now confirmed by a FETCHED page (not a summary): Wikidata Q93610712 carries structured, referenced claims -- inception 1930 (P571), height 23m (P2048), girth 237cm (P2547), species link to Quercus robur 'Fastigiata' -- and its inventory-number claim (P217, value D328759) is referenced to http://mapa.um.warszawa.pl/mapaApp1/mapa?service=zielen (the City of Warsaw's own official green-space/tree map, retrieved by the Wikidata editor 2020-05-08), which is a genuine government source distinct from the GDOS/CRFOP pomniki przyrody register (this tree is NOT in GDOS at all, confirmed again this pass). The Commons category (fetched as wikitext) independently tags it Category:Street trees in Warsaw, Category:Trees planted in 1930 and Category:Quercus robur 'Fastigiata' in Poland, which is a second editorial confirmation but traces back to the same ultimate city-map source rather than being a truly separate discovery, so it does not by itself clear the two-INDEPENDENT-sources bar. Two attempts each to fetch the underlying primary sources failed: bo.um.warszawa.pl/projekt/3469 (the participatory-budget educational-plaque proposal) is a flat 403 both this pass and the last; mapa.um.warszawa.pl's own service redirects to a 404 (it is a JS map viewer, per the pattern already seen on other Polish city services, and would need a rendering fetch); encyklopedia.biolog.pl serves a Cloudflare JS challenge. Access looks more solid than before: 'Category:Street trees in Warsaw' plus OSM's retail-building frontage at ul. 1 Sierpnia 46 both point to an ordinary public street tree beside Aleja Krakowska, not enclosed ground. Next pass: a rendering fetch of the city's own zielen map service, or the participatory-budget page via a browser session, would likely supply the missing second independent source outright.",
       "verify_notes": "If confirmed, roughly 95-96 years old (planted 1930), 23m tall, 237cm girth, a columnar/fastigiate form of pedunculate oak, standing on the site of the pre-war Hoser family plant nursery (Bracia Hoser, est. Rakowiec 1879) on what is now Aleja Krakowska near ul. 1 Sierpnia. Do not repeat the 1930/Wincenty Hoser planting story as fact in a published story until seen on a directly fetched primary page; the height/girth/date ARE now sourced (Wikidata, referenced) even though the story detail about who planted it is not."
+    },
+    {
+      "id": "war_038",
+      "name": "The Silver Maple of Jazdów",
+      "species": "Silver Maple (Acer saccharinum)",
+      "age_estimate": "not documented; see girth",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": null,
+      "height_m": null,
+      "location": {
+        "address": "Jazdów 2, skwer Stefana Kisielewskiego ('Kisiela'), near the 'Na Rozdrożu' café, roughly 30m from Trasa Łazienkowska, Śródmieście",
+        "latitude": 52.21895932694758,
+        "longitude": 21.0269793590891,
+        "neighbourhood": "Śródmieście"
+      },
+      "verified_sources": [
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3473",
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
+      ],
+      "access": "Free: a named public square (skwer Stefana Kisielewskiego) beside a café, in central Śródmieście. No access concern found.",
+      "transport": "Śródmieście, near Plac Na Rozdrożu / Trasa Łazienkowska; multiple tram and bus lines serve Aleje Ujazdowskie nearby. Exact stop not verified this pass.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "story": "An expressway opened 30 metres from this maple in July 1974. Four months later, in November, Warsaw declared the tree a protected natural monument. Nobody wrote down whether the two facts are connected. The road, Trasa Lazienkowska, is still there, cut straight through the middle of the city, and so is the tree.\n\nIt stands on skwer Stefana Kisielewskiego, a small named square beside the Na Rozdrozu cafe in Srodmiescie: a square, a cafe and a tree, which is a generous amount of direction from a register that mostly gives street numbers. The university botanical garden, whose twenty-three protected trees were designated the same year, is a couple of hundred metres away, so the two make one walk.\n\nWhat the register does not give is a single measurement. No girth, no height, which is unusual and means no age either, because there is nothing to derive one from. What it names is the species, Acer saccharinum, an American maple with leaves cut nearly to the midrib and silvered on the back, and a date, 8 November 1974. A photograph from 2021 shows it standing and in leaf.\n\nSo this entry has a hole in the middle of it. If you get a tape around the trunk, or you know when the tree went in, send us the number and it goes on the page.",
+      "how_to_recognise": "You can recognise it by the leaves, cut almost to the midrib and silver-white underneath, flickering pale in any wind. It stands on skwer Stefana Kisielewskiego beside the Na Rozdrozu cafe, near Trasa Lazienkowska.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "official_register": {
+        "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3473"
+      },
+      "removed": "2026-12-01",
+      "removed_reason": "felled: reader report 1000175 ('Tree got cut down') and a reader's photograph of 2026-12-01 taken 6 m from the pin showing the cut stump and sawn trunk sections beside the Na Rozdrozu cafe"
     }
   ],
   "blocked": [

@@ -206,6 +206,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-01, scripts/retire.py: felled: reader report 1000175 ('Tree got cut down') and a reader's photograph of 2026-12-0
+  ["warsaw", "silver-maple-of-jazdow"],
   // 2026-11-30, scripts/retire.py: duplicate of nol_002: the city's ambassador wrote 2026-11-30 that this burled close-up is 
   ["new-orleans", "burled-live-oak-of-the-city-park-grove"],
   // 2026-11-27, scripts/retire.py: duplicate of nol_002: the same Anseman Oak, confirmed by the city's ambassador 2026-11-26;
