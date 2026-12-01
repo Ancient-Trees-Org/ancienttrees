@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 eleventh night attempt: nothing shipped, shelf still empty
+
+Product: no change. No claims, READY 0, pending files all stale, duplicate or id clash, reader_words nothing waiting. The two open Android BUG rows still need a server table with Hidde's yes and a render; left alone. Own research stays paused, so there is nothing to dispatch.
+
 ## 2026-12-01 tenth night attempt: nothing shipped, shelf still empty
 
 Product: no change. No claims, READY 0, reader backlog clear, reader_words nothing waiting, recognise has nothing stuck, enrich has nothing. Only page gap is a possible Arnold Arboretum park page (9 trees keyed "Arnold Arboretum" versus the existing data/parks file keyed "Arnold Arboretum of Harvard University"): looks like a key mismatch, not a missing page, and I did not touch it. Next run: check that key in site/src/lib/parks.ts before writing anything.
