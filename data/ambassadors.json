@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-01T00:49Z",
+  "synced": "2026-12-01T20:30Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -572,6 +572,15 @@
       "public": true,
       "since": "2026-12-01",
       "display_name": "Chris W.",
+      "profile_public": true
+    },
+    {
+      "user_id": "0f05a03a-6043-4f8e-89fa-6447ad2d9fd2",
+      "place_slug": "fort-lauderdale",
+      "place_name": "Fort Lauderdale",
+      "public": true,
+      "since": "2026-12-01",
+      "display_name": "Golden Ash 3480",
       "profile_public": true
     },
     {
@@ -3494,6 +3503,13 @@
       "place_name": "Warlingham",
       "date": "2026-11-30",
       "note": "catch-up 2026-11-22: badge given without the mail"
+    },
+    {
+      "row": 1992,
+      "user_id": "p_ca474e91be243db9beb540be",
+      "place_slug": "fort-lauderdale",
+      "place_name": "Fort Lauderdale",
+      "date": "2026-12-01"
     }
   ],
   "told": {
@@ -5077,6 +5093,28 @@
         "bil_002",
         "bil_003",
         "bil_004"
+      ],
+      "since": "2026-12-01",
+      "mailed": []
+    },
+    "fort-lauderdale": {
+      "trees": [
+        "ftl_001",
+        "ftl_002",
+        "ftl_003",
+        "ftl_004",
+        "ftl_005",
+        "ftl_006",
+        "ftl_007",
+        "ftl_008",
+        "ftl_009",
+        "ftl_010",
+        "ftl_011",
+        "ftl_012",
+        "ftl_013",
+        "ftl_014",
+        "ftl_015",
+        "ftl_016"
       ],
       "since": "2026-12-01",
       "mailed": []
