@@ -281,6 +281,9 @@ jobs:
           # photograph is live in a place with no ambassador is invited once,
           # from the same address. The badge follows their answer, by hand.
           python3 scripts/ambassador.py --invite-scan --send
+          # The badges that invitation gave unasked until 2026-12-01 are asked
+          # once (an address mailed this week waits), and off after 14 quiet days.
+          python3 scripts/ambassador.py --keep-ask --send || true
           # The open seat (2026-10-04): somebody who pressed "Become the
           # ambassador" on a city page gets the editor questions once.
           python3 scripts/ambassador.py --requests --send

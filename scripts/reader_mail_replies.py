@@ -69,7 +69,9 @@ SUBJECTS = ("about what you sent us", "your tree is on ancient trees",
 NEW_SUBJECTS = ("fixed, thanks to you", "opgelost, dankzij jou", "the fix is in the app now",
                 "de oplossing staat nu in de app", "looking after ", "new on the ",
                 "help us test the android app", "the android test has moved")
-NEW_SUBJECT_RE = re.compile(r"^your .{1,60} trees$")   # the ambassador invitation, "Your Lisbon trees"
+# The ambassador invitation, "Your Lisbon trees", and since 2026-12-01 the ask
+# to the badges it gave unasked, "Your Lisbon badge" (ambassador.py --keep-ask).
+NEW_SUBJECT_RE = re.compile(r"^your .{1,60} (trees|badge)$")
 NEW_SINCE = datetime.datetime(2026, 11, 30, tzinfo=datetime.timezone.utc)
 # Google Play Console's mail about a tester's private feedback or a store
 # review (alerts on since 2026-11-30). Matched loosely, because no such mail

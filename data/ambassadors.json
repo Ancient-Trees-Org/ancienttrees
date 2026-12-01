@@ -5081,5 +5081,151 @@
       "since": "2026-12-01",
       "mailed": []
     }
-  }
+  },
+  "keep_ask": [
+    {
+      "user_id": "p_d00d72ab54e49aca19cb8386",
+      "place_slug": "dresden",
+      "place_name": "Dresden",
+      "asked": "2026-12-01",
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_1eb12dc79856c2f3c36b83bd",
+      "place_slug": "olympic-national-park",
+      "place_name": "Olympic National Park",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_2fb168cd887679f3b6633670",
+      "place_slug": "ardkinglas",
+      "place_name": "Ardkinglas",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_ab50071883c0a2df1b7a50bb",
+      "place_slug": "houston",
+      "place_name": "Houston",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_5774dc8ff2d6e8e3fdb946d4",
+      "place_slug": "boston",
+      "place_name": "Boston",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_8762d5eeaf614cc69438a40e",
+      "place_slug": "hiroshima",
+      "place_name": "Hiroshima",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_7e44bc8df9bd3137413fdca6",
+      "place_slug": "geneva",
+      "place_name": "Geneva",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_f127bf781505453e3305184d",
+      "place_slug": "new-forest",
+      "place_name": "New Forest",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_dabd74bef1d935f48a2bb1d7",
+      "place_slug": "hobart",
+      "place_name": "Hobart",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_301957e27a3ccd7b6fb69a01",
+      "place_slug": "new-york",
+      "place_name": "New York",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_9f7b25dda38d08dabcad19bf",
+      "place_slug": "kyoto",
+      "place_name": "Kyoto",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_3187c89ebb9a049f017c6aa5",
+      "place_slug": "pemberton",
+      "place_name": "Pemberton",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_697eb4a0c77311e0508c5fb0",
+      "place_slug": "sequoia-national-park",
+      "place_name": "Sequoia National Park",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_5a515e0f132d13f33cc32d58",
+      "place_slug": "waipoua-forest",
+      "place_name": "Waipoua Forest",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_c7a4ca5cb6b3ec857ef912cc",
+      "place_slug": "groningen",
+      "place_name": "Groningen",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_3ede14c55de0e0de9b87562a",
+      "place_slug": "warsaw",
+      "place_name": "Warsaw",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_33b43ae363d99d9b3112f7f6",
+      "place_slug": "munich",
+      "place_name": "Munich",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    },
+    {
+      "user_id": "p_c35c044ba2fb9ea5470abeae",
+      "place_slug": "bilbao",
+      "place_name": "Bilbao",
+      "asked": null,
+      "kept": null,
+      "removed": null
+    }
+  ]
 }

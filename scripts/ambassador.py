@@ -11,6 +11,7 @@ CLAUDE.md ("Ambassadors"); this script only records the answer.
     python3 scripts/ambassador.py --list
     python3 scripts/ambassador.py --grant <user_id> <place_slug> [--send]
     python3 scripts/ambassador.py --welcome-missing [--send] [--skip <slug>,<uid prefix>]
+    python3 scripts/ambassador.py --keep-ask-seed [--skip <slug>,...] | --keep-ask [--send] | --keep <account|code> <slug>
     python3 scripts/ambassador.py --public <user_id> <place_slug> yes|no
     python3 scripts/ambassador.py --revoke <user_id> <place_slug>
     python3 scripts/ambassador.py --sync
@@ -738,6 +739,152 @@ def welcome_missing(send, skip=()):
     return 0
 
 
+# ASKED AFTER ALL (Hidde, 2026-12-01, "Ja, verstuur"): the badges the
+# invitation gave unasked between 2026-11-02 and 2026-12-01 are asked about
+# once, in his words; a yes keeps it (--keep, by the reader judge), silence
+# takes it off after KEEP_ASK_DAYS. The list is doc["keep_ask"], seeded once
+# with --keep-ask-seed; Paris answered the invitation with a tip and counts as yes.
+KEEP_ASK_SUBJECT = "Your {place} badge"
+KEEP_ASK_BODY = (
+    "Hi,\n\n"
+    "Ancient Trees is growing fast and we make some mistakes in these early days. Recently we "
+    "gave you the ambassador badge for {place} without asking you first. Would you like to be "
+    "our ambassador there? An ambassador adds photos, checks the facts and helps sharpen the "
+    "list, whenever they have time.\n\n"
+    "If you'd like to keep the badge, just reply to this mail. If I don't hear from you, I'll "
+    "take it off in two weeks.\n\n"
+    "Hidde\nAncient Trees\n"
+)
+KEEP_ASK_DAYS = 14
+
+
+def keep_ask_seed(skip=()):
+    """Badges whose only route was an invitation of the 2026-11-02 kind (no
+    note) and no request: the people the invitation made ambassador unasked."""
+    with open(FILE, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    have = {(e["user_id"], e["place_slug"]) for e in doc.get("keep_ask", [])}
+    out = doc.setdefault("keep_ask", [])
+    for a in doc.get("ambassadors", []):
+        uid = a.get("user_id")
+        if not uid:
+            continue
+        ref, slug = people.ref(uid), a["place_slug"]
+        if slug in skip or (ref, slug) in have:
+            continue
+        if any(r.get("user_id") in (uid, ref) for r in doc.get("requested", [])):
+            continue
+        if not any(r.get("user_id") in (uid, ref) and r.get("place_slug") == slug and not r.get("note")
+                   and r.get("date", "9") <= "2026-12-01" for r in doc.get("invited", [])):
+            continue
+        out.append({"user_id": ref, "place_slug": slug, "place_name": a.get("place_name"),
+                    "asked": None, "kept": None, "removed": None})
+        print(f"keep-ask: {ref} / {slug} added")
+    with open(FILE, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+    return 0
+
+
+def _uid_of(ref, doc):
+    for a in doc.get("ambassadors", []):
+        if a.get("user_id") and people.ref(a["user_id"]) == ref:
+            return a["user_id"]
+    return None
+
+
+def keep_ask(send):
+    """Send the ask to whoever has not had it (an address mailed in the last
+    week waits for a later knock: mailer.py refuses it), then take the badge
+    off where the ask is KEEP_ASK_DAYS old with no yes."""
+    # People codes are made with the service key; a stale one (the mail env
+    # carried one, 2026-11-28 and again 2026-12-01) matches nobody.
+    if people.accounts() is None:
+        print("ambassador --keep-ask: the service key cannot read the accounts; nothing done")
+        return 1
+    with open(FILE, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    today = datetime.date.today()
+    creds = {k: os.environ.get(f"OUTREACH_{k}") for k in ("SMTP_HOST", "SMTP_PORT", "SMTP_USER", "SMTP_PASS", "FROM")}
+    sent = removed = 0
+    for e in doc.get("keep_ask", []):
+        if e.get("kept") or e.get("removed"):
+            continue
+        uid = _uid_of(e["user_id"], doc)
+        if not uid:
+            print(f"keep-ask {e['user_id']} / {e['place_slug']}: no badge row found, left alone")
+            continue
+        if e.get("asked"):
+            if (today - datetime.date.fromisoformat(e["asked"])).days >= KEEP_ASK_DAYS:
+                if send and KEY:
+                    revoke(uid, e["place_slug"])
+                    with open(FILE, encoding="utf-8") as fh:
+                        fresh = json.load(fh)
+                    doc["ambassadors"] = fresh.get("ambassadors", doc["ambassadors"])
+                    e["removed"] = today.isoformat()
+                    removed += 1
+                else:
+                    print(f"keep-ask {e['user_id']} / {e['place_slug']}: would take the badge off (dry)")
+            continue
+        place = place_name(e["place_slug"])
+        subject = KEEP_ASK_SUBJECT.format(place=place)
+        body = KEEP_ASK_BODY.format(place=place)
+        addr = _address(uid)
+        if not send or not addr or not all(creds.values()):
+            why = "dry run" if not send else ("no address" if not addr else "no mail credentials")
+            print(f"keep-ask {e['user_id']} / {e['place_slug']} ({why}): {subject}")
+            continue
+        if "burgmans.hidde" in creds["FROM"].lower():
+            print("REFUSED: a mail would go out under a personal address")
+            return 1
+        msg = EmailMessage()
+        msg["From"], msg["To"], msg["Subject"] = creds["FROM"], addr, subject
+        msg.set_content(body)
+        try:
+            with mailer.connect(creds, timeout=60, kind=mailer.EXPECTED) as server:
+                server.send_message(msg)
+        except Exception as ex:
+            print(f"keep-ask {e['user_id']} / {e['place_slug']}: not now ({ex.__class__.__name__})")
+            continue
+        e["asked"] = today.isoformat()
+        sent += 1
+        try:
+            log_path = os.path.join(ROOT, "data", "outreach-sent.json")
+            with open(log_path, encoding="utf-8") as fh:
+                log = json.load(fh)
+            log.setdefault("sent", []).append({"date": today.isoformat(), "to": addr,
+                                               "outlet": "ambassador keep-ask", "subject": subject,
+                                               "batch": "ambassador-keep-ask"})
+            with open(log_path, "w", encoding="utf-8") as fh:
+                json.dump(log, fh, indent=2, ensure_ascii=False)
+                fh.write("\n")
+        except Exception:
+            pass
+        print(f"keep-ask {e['user_id']} / {e['place_slug']}: sent")
+    with open(FILE, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+    print(f"ambassador --keep-ask: {sent} sent, {removed} badge(s) taken off")
+    return 0
+
+
+def keep(who, slug):
+    """Their yes to the keep-ask: the badge stays. `who` is the account id or its code."""
+    with open(FILE, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    ref = who if who.startswith("p_") else people.ref(who)
+    for e in doc.get("keep_ask", []):
+        if e["user_id"] == ref and e["place_slug"] == slug:
+            e["kept"] = datetime.date.today().isoformat()
+            with open(FILE, "w", encoding="utf-8") as fh:
+                json.dump(doc, fh, indent=2, ensure_ascii=False)
+                fh.write("\n")
+            print(f"keep: {ref} / {slug} keeps the badge")
+            return 0
+    print(f"keep: {ref} / {slug} is not on the keep-ask list")
+    return 1
+
+
 def _slug_for(city):
     """The page slug for the English city name the request row carries."""
     want = (city or "").strip().lower()
@@ -1190,6 +1337,14 @@ def main(argv):
     if "--welcome-missing" in argv:
         skip = argv[argv.index("--skip") + 1].split(",") if "--skip" in argv else ()
         return welcome_missing("--send" in argv, skip)
+    if "--keep-ask-seed" in argv:
+        skip = argv[argv.index("--skip") + 1].split(",") if "--skip" in argv else ()
+        return keep_ask_seed(skip)
+    if "--keep-ask" in argv:
+        return keep_ask("--send" in argv)
+    if "--keep" in argv:
+        i = argv.index("--keep")
+        return keep(argv[i + 1], argv[i + 2])
     if "--grant" in argv:
         i = argv.index("--grant")
         return grant(argv[i + 1], argv[i + 2], send="--send" in argv)

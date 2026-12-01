@@ -27,7 +27,7 @@ def main():
     assert r.ours("Re: About what you sent us: beech", None)
     # The new ones, from NEW_SINCE on.
     for s in ("Re: Fixed, thanks to you", "Re: The fix is in the app now", "RE: Opgelost, dankzij jou",
-              "Re: Looking after Warlingham", "Re: Your Lisbon trees", "Re: New on the New Orleans list",
+              "Re: Looking after Warlingham", "Re: Your Lisbon trees", "Re: Your Bilbao badge","Re: New on the New Orleans list",
               "Re: Help us test the Android app", "Re: The Android test has moved"):
         assert r.ours(s, NEW), s
         assert not r.ours(s, OLD), "answered by hand before the change: " + s
