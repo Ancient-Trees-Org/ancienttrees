@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-11-29",
- "tagged_pages_shown": 1019,
- "impressions": 4356,
- "clicks": 82,
+ "google_data_through": "2026-11-30",
+ "tagged_pages_shown": 1025,
+ "impressions": 4369,
+ "clicks": 84,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -689,6 +689,16 @@
    "last_day": "2026-11-03"
   },
   {
+   "path": "/ja/kyoto/twisted-muku-of-omiya-gate-kyoto-gyoen",
+   "impressions": 2,
+   "clicks": 1,
+   "days": [
+    "2026-11-29"
+   ],
+   "first_day": "2026-11-29",
+   "last_day": "2026-11-29"
+  },
+  {
    "path": "/leuven",
    "impressions": 2,
    "clicks": 1,
@@ -720,6 +730,16 @@
    ],
    "first_day": "2026-11-07",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/ljubljana/corner-plane-of-streliska-and-strossmayerjeva",
+   "impressions": 2,
+   "clicks": 1,
+   "days": [
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-30",
+   "last_day": "2026-11-30"
   },
   {
    "path": "/montreal/last-elm-of-mont-royal",
@@ -1646,6 +1666,22 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/ja/osaka",
+   "impressions": 14,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-09",
+    "2026-11-15",
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-11-30"
+  },
+  {
    "path": "/antwerp/park-trees-of-den-brandt",
    "impressions": 13,
    "clicks": 0,
@@ -1692,21 +1728,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/ja/osaka",
-   "impressions": 13,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-09",
-    "2026-11-15"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-15"
   },
   {
    "path": "/kagoshima/great-camphor-of-kamo",
@@ -2919,6 +2940,19 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/cadiz/floss-silk-tree-of-parque-genoves",
+   "impressions": 6,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-08",
+    "2026-11-29"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-11-29"
+  },
+  {
    "path": "/christchurch/avon-river-poplars",
    "impressions": 6,
    "clicks": 0,
@@ -3278,18 +3312,6 @@
     "2026-11-08"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-11-08"
-  },
-  {
-   "path": "/cadiz/floss-silk-tree-of-parque-genoves",
-   "impressions": 5,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-03",
    "last_day": "2026-11-08"
   },
   {
@@ -4880,6 +4902,18 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/de/vienna/plane-of-dr-karl-lueger-platz",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-11-21",
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-11-30"
+  },
+  {
    "path": "/de/vienna/turkish-hazels-of-resselpark",
    "impressions": 3,
    "clicks": 0,
@@ -6235,17 +6269,6 @@
    "last_day": "2026-11-10"
   },
   {
-   "path": "/de/vienna/plane-of-dr-karl-lueger-platz",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-09",
-    "2026-11-21"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-21"
-  },
-  {
    "path": "/de/vienna/plane-of-hugelgasse",
    "impressions": 2,
    "clicks": 0,
@@ -7056,6 +7079,16 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/ljubljana/elder-plane-of-streliska",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-30",
+   "last_day": "2026-11-30"
+  },
+  {
    "path": "/ljubljana/furmanska-lipa-carters-linden",
    "impressions": 2,
    "clicks": 0,
@@ -7631,6 +7664,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/species/ryukyu-pine",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-30",
+   "last_day": "2026-11-30"
   },
   {
    "path": "/spokane/towering-norwegian",
@@ -9102,6 +9145,16 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/geneva/holm-oak-of-cimetiere-des-rois",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-30",
+   "last_day": "2026-11-30"
+  },
+  {
    "path": "/giessen/lindengruppe-an-der-lindbachquelle",
    "impressions": 1,
    "clicks": 0,
@@ -10380,6 +10433,16 @@
    ],
    "first_day": "2026-11-26",
    "last_day": "2026-11-26"
+  },
+  {
+   "path": "/osaka/namba-shrine-camphor",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-30",
+   "last_day": "2026-11-30"
   },
   {
    "path": "/otoyo/sugi-no-osugi",

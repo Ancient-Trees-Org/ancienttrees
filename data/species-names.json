@@ -12678,6 +12678,44 @@
    }
   },
   {
+   "common": "Royal Poinciana",
+   "latin": "Delonix regia",
+   "names": {
+    "en": [
+     "Flamboyant",
+     "Flame Tree",
+     "Gold Mohar",
+     "flamboyan"
+    ],
+    "nl": [
+     "Flamboyant"
+    ],
+    "de": [
+     "Feuerakazie",
+     "Flammenbaum"
+    ],
+    "es": [
+     "Acacia roja",
+     "Chivato",
+     "Flamboyan",
+     "Flamboyant"
+    ],
+    "fr": [
+     "Flamboyan",
+     "Flamboyant",
+     "Gulmohur"
+    ],
+    "pt": [
+     "Flamboiã",
+     "Flamboyant"
+    ],
+    "ja": [
+     "ホウオウボク",
+     "鳳凰木"
+    ]
+   }
+  },
+  {
    "common": "Rubber Fig",
    "latin": "Ficus elastica",
    "names": {
@@ -18348,45 +18386,6 @@
     "ja": [
      "マルメロ",
      "マルメロ属"
-    ]
-   }
-  },
-  {
-   "common": "Royal Poinciana",
-   "latin": "Delonix regia",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Flamboyant",
-     "Flame Tree",
-     "Gold Mohar",
-     "flamboyan"
-    ],
-    "nl": [
-     "Flamboyant"
-    ],
-    "de": [
-     "Feuerakazie",
-     "Flammenbaum"
-    ],
-    "es": [
-     "Acacia roja",
-     "Chivato",
-     "Flamboyan",
-     "Flamboyant"
-    ],
-    "fr": [
-     "Flamboyan",
-     "Flamboyant",
-     "Gulmohur"
-    ],
-    "pt": [
-     "Flamboiã",
-     "Flamboyant"
-    ],
-    "ja": [
-     "ホウオウボク",
-     "鳳凰木"
     ]
    }
   },

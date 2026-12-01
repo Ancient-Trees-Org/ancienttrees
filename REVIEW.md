@@ -277,18 +277,6 @@ App half (iPhone SE: early-adopter-sheet, early-adopter, explore, feedback, map-
 
 - NOTE APP feedback.png: the "Feedback" screen opens a sign-in sheet titled "Sign in to have your say" over a line that says "You need an account to send a tree". Reads consistently; no action. Nothing else a person would notice: the badge sheet, Discover counts ("532 trees at their best this month") and the Amsterdam list read honestly.
 
-## 2026-11-16
-
-Web half: the last 24 hours were the Hanoi banyan (hni_003, a reader's tip, visible from the pavement, sources named), Leipzig and Philadelphia app-only trees, reader photographs into strips, sign-in "Did you mean" copy and the tree_votes table. No em dashes in the Hanoi built page.
-
-- WARN site/dist/explore.html still says "Each pin opens a tree with its age, its species, why it is worth the walk, and directions from where you are" while app-only pins open a card with no story. Tenth review. Hard rule 2 and "a decision that changes what the product does also changes what the product says". Replacement: "Each pin opens a tree; some stories are in the app." Translations too.
-- WARN site/dist/contribute.html (source site/src/pages/contribute.astro) still says "verified against independent sources before it goes live". False since "Good reader input IS the source" (2026-10-12). Twenty-first review. Replacement: "We read every submission before it is kept."
-
-App half (iPhone SE: collect-voted, collection-tab, collection, contribute, directions): looked at all six.
-
-- WARN APP collection.png, the "Europe's Ancient Oaks" collection intro: "every coordinate verified". Not true of the data (1,715 pins are approximate, `location_precision` says so); hard rule 2 "faked precision" and Never cuttable list. The intro is machine-written text in data/collections/ and reaches web and app; replacement: "every entry is publicly accessible and every page links onward with a map", and grep other collection intros for "verified". Data fix, so a run may do it.
-- Nothing else a person would notice: vote sheet, sign-in sheet and directions sheet read honestly.
-
 ## 2026-11-18 code
 
 - WEB-BUG-refresh-blip-signs-out, site/src/lib/signin-js.ts:254: a 429 or 5xx from the token refresh clears the stored session and signs the visitor out; only 400/401/403 mean the refresh token is spent.
