@@ -3131,18 +3131,8 @@
    ]
   },
   "p_0ff8aaa6b520db6499506ff3": {
-   "last": "2026-11-24",
-   "pending": [
-    {
-     "sighting_id": "bf974f50-cd09-4f72-8f18-b010bd334f3d",
-     "tree_id": "ver_001",
-     "tree_name": "The Cedar of Piazza Bra",
-     "city": "Verona",
-     "city_slug": "verona",
-     "display_name": null,
-     "live": "2026-11-25"
-    }
-   ],
+   "last": "2026-12-01",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "fbbb5d62-a663-48e7-a6ad-cb638ae823a2",
@@ -3153,27 +3143,27 @@
      "sighting_id": "1dac0633-bdf5-4a8e-89ec-f76e4652a9ac",
      "tree_id": "ver_003",
      "mailed": "2026-11-24"
+    },
+    {
+     "sighting_id": "bf974f50-cd09-4f72-8f18-b010bd334f3d",
+     "tree_id": "ver_001",
+     "mailed": "2026-12-01"
     }
    ]
   },
   "p_3fb43f5e6eaea7434db9a7e8": {
-   "last": "2026-11-24",
-   "pending": [
-    {
-     "sighting_id": "720f86c7-9f24-4969-83c4-6214a5ac80dd",
-     "tree_id": "ams_003",
-     "tree_name": "The Vondelpark Poplar",
-     "city": "Amsterdam",
-     "city_slug": "amsterdam",
-     "display_name": null,
-     "live": "2026-11-24"
-    }
-   ],
+   "last": "2026-12-01",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "4f2dbb86-f2a1-4c74-874c-3d18bec6703e",
      "tree_id": "ams_003",
      "mailed": "2026-11-24"
+    },
+    {
+     "sighting_id": "720f86c7-9f24-4969-83c4-6214a5ac80dd",
+     "tree_id": "ams_003",
+     "mailed": "2026-12-01"
     }
    ]
   },
@@ -3232,23 +3222,18 @@
    ]
   },
   "p_aad7d9ef9052b9ddb73256d9": {
-   "last": "2026-11-24",
-   "pending": [
-    {
-     "sighting_id": "dc24cfa4-d29d-405c-b603-538df9e37cc6",
-     "tree_id": "msn_001",
-     "tree_name": "The Carolyn Black Tupelo",
-     "city": "Madison",
-     "city_slug": "madison",
-     "display_name": null,
-     "live": "2026-11-25"
-    }
-   ],
+   "last": "2026-12-01",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "fd7d9144-7117-4787-95fa-41774c530290",
      "tree_id": "msn_001",
      "mailed": "2026-11-24"
+    },
+    {
+     "sighting_id": "dc24cfa4-d29d-405c-b603-538df9e37cc6",
+     "tree_id": "msn_001",
+     "mailed": "2026-12-01"
     }
    ]
   },
