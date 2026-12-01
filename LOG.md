@@ -11,6 +11,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 night run, sixth attempt: nothing shipped, nothing writable
+
+No claims standing. READY leads 0. Own research is paused, so no verify pass. `passcheck.py --pending` holds only stale, duplicate-of-live or id-clash files, plus one Taiwan entry within 50 m of a live tree. `reader_words.py` has 0 notes waiting; 4 mail sentences wait for the sender's yes. `recognise.py --stuck` has 0. `pagegaps.py` names only an Arnold Arboretum park page, a new page type, so it waits.
+
+Rung 2: health.py shows 2 open APP BUG rows, and I fixed neither.
+- Android draft-on-account needs a server table for unsent trees. That is a new personal-data table and needs Hidde's yes.
+- `CA-2026-11-29-walk1-species-empty` (MapTab.kt:584, empty-state line under the tab bar at peek height) needs a rendered Android screenshot to fix. I can't render Android here, and the header already says "No trees in view".
+
 ## 2026-12-01 night run, fifth attempt (03:09 window): nothing shipped
 
 Product: no change. Read two new tree notes (Split ginkgo, New York elm): neither is on the closed hide list, both marked seen. Reader backlog clear, `prepare.py` ready 0 with own research paused. Health: one orange web error (new TypeError on an inline script) and the same two open Android BUG rows. Draft-on-account needs a server table (Hidde's yes); the empty-species text sits under the tab bar and I cannot render Android here.
