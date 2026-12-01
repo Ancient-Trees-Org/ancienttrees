@@ -24,7 +24,7 @@
     <string name="cf_blurb_photo">Je foto is bij deze bomen gemaakt. Kies de boom die je fotografeerde, of zeg dat het geen van deze is.</string>
     <string name="cf_add_new">Nieuwe boom toevoegen</string>
     <string name="cf_none_of_these">Het is geen van deze</string>
-    <string name="cf_not_sure">Ik weet niet welke</string>
+    <string name="cf_not_sure">Ik weet niet zeker welke</string>
     <string name="cf_work_it_out">We zoeken het uit aan de hand van je foto</string>
     <string name="cf_compare_named">%1$s vergelijken</string>
     <string name="cf_search">Zoek onze bomen op naam</string>
@@ -93,4 +93,17 @@
     <string name="pin_address_none">Geen adres gevonden. Schuif de kaart naar de plek.</string>
     <string name="pin_address_coords">Coördinaten</string>
     <string name="pin_address_clear">Wissen</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">Een nieuwe boom?</string>
+    <string name="cf_your_photo">Jouw foto</string>
+    <string name="cf_near_one">Eén van onze bomen staat binnen %1$s ervan. Is het de boom hieronder? Of is het een nieuwe boom?</string>
+    <string name="cf_near_many">%1$s van onze bomen staan binnen %2$s ervan. Is het een van de bomen hieronder? Of is het een nieuwe boom?</string>
+    <string name="cf_far_intro">De dichtstbijzijnde boom in onze database staat %1$s ervandaan, dus dit is waarschijnlijk een nieuwe boom.</string>
+    <string name="cf_or_ours">Of is het een van de onze?</string>
+    <string name="cf_unsure_title">Niet zeker welke</string>
+    <string name="cf_unsure_card">Je wist niet zeker welke van deze het is</string>
+    <string name="cf_unsure_card_sub">We zoeken het uit aan de hand van je foto.</string>
+    <string name="cf_tells_apart">Iets waaraan je hem herkent?</string>
+    <string-array name="cf_count"><item>Twee</item><item>Drie</item><item>Vier</item><item>Vijf</item></string-array>
 </resources>

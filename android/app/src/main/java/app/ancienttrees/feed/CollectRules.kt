@@ -73,6 +73,24 @@ object CollectRules {
             .map { it.first }
     }
 
+    /**
+     * WHICH ANSWER LEADS ON "WHICH ONE IS IT?" (Hidde, 2026-12-01: "als alle bomen
+     * 500 m wegstaan, moet de meest duidelijke knop Add a new tree zijn"): the list
+     * of ours leads only when one of them stands within 80 m, the honest GPS error
+     * in a city and the distance [confident] already ticks a tree off at. Further
+     * than that the screen asks "A new tree?" (drafts/design-2026-12-01-which-tree).
+     */
+    const val LIST_LEADS_METRES = 80.0
+
+    fun listLeads(lat: Double, lng: Double, candidates: List<Tree>): Boolean =
+        candidates.any { Geo.km(lat, lng, it.lat, it.lng) * 1000 <= LIST_LEADS_METRES }
+
+    /** "within 60 m": the farthest tree listed, up to the next ten metres. */
+    fun withinMetres(lat: Double, lng: Double, candidates: List<Tree>): Int {
+        val far = candidates.maxOfOrNull { Geo.km(lat, lng, it.lat, it.lng) * 1000 } ?: 0.0
+        return ((far.toInt() + 9) / 10 * 10).coerceAtLeast(10)
+    }
+
     /** Further than `nearby` reaches, so picking it says our pin is wrong. */
     fun isFar(lat: Double, lng: Double, t: Tree): Boolean = Geo.km(lat, lng, t.lat, t.lng) > 0.4
 

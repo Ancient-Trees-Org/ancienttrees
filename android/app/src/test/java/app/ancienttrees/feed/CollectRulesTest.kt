@@ -36,6 +36,24 @@ class CollectRulesTest {
         assertEquals(listOf("m100", "m300"), CollectRules.nearby(lat, lng, listOf(km1, m300, m100)).map { it.id })
     }
 
+    // Which one is it?, 2026-12-01: the list leads within 80 m, else "A new tree?" with
+    // Add new tree; Hidde's case, the only tree 325 m off, is a new tree.
+    @Test fun theListLeadsOnlyWithinEightyMetres() {
+        val m50 = tree("m50", lat + 0.00045, lng)
+        assertTrue(CollectRules.listLeads(lat, lng, listOf(m50, m300)))
+        assertFalse(CollectRules.listLeads(lat, lng, listOf(m100, m300)))
+        assertFalse(CollectRules.listLeads(lat, lng, listOf(km1)))
+        assertFalse(CollectRules.listLeads(lat, lng, emptyList()))
+    }
+
+    @Test fun withinIsTheFarthestListedUpToTenMetres() {
+        val m50 = tree("m50", lat + 0.00045, lng)
+        val m54 = tree("m54", lat + 0.00049, lng)
+        assertEquals(50, CollectRules.withinMetres(lat, lng, listOf(m50)))
+        assertEquals(60, CollectRules.withinMetres(lat, lng, listOf(m50, m54)))
+        assertEquals(300, CollectRules.withinMetres(lat, lng, listOf(m50, m300)))
+    }
+
     @Test fun closestIsBeyondNearbyAndWithinThreeKilometres() {
         assertEquals(listOf("km1"), CollectRules.closest(lat, lng, listOf(m100, km1, km5)).map { it.id })
     }

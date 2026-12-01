@@ -24,7 +24,7 @@
     <string name="cf_blurb_photo">写真はこれらの木の近くで撮影されました。撮った木を選ぶか、どれでもないと教えてください。</string>
     <string name="cf_add_new">新しい木を追加</string>
     <string name="cf_none_of_these">どれでもない</string>
-    <string name="cf_not_sure">どれかわからない</string>
+    <string name="cf_not_sure">どれか分からない</string>
     <string name="cf_work_it_out">写真から私たちが判断します</string>
     <string name="cf_compare_named">%1$sを比べる</string>
     <string name="cf_search">名前で木を探す</string>
@@ -93,4 +93,17 @@
     <string name="pin_address_none">住所が見つかりません。地図を動かして場所に合わせてください。</string>
     <string name="pin_address_coords">座標</string>
     <string name="pin_address_clear">消去</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">新しい木ですか？</string>
+    <string name="cf_your_photo">あなたの写真</string>
+    <string name="cf_near_one">%1$s以内に私たちの木が1本あります。下の木ですか？それとも新しい木ですか？</string>
+    <string name="cf_near_many">%2$s以内に私たちの木が%1$s本あります。下の木のどれかですか？それとも新しい木ですか？</string>
+    <string name="cf_far_intro">データベースで一番近い木は%1$s離れているので、おそらく新しい木です。</string>
+    <string name="cf_or_ours">それとも私たちの木ですか？</string>
+    <string name="cf_unsure_title">どれか分からない</string>
+    <string name="cf_unsure_card">どの木か分からなかった候補</string>
+    <string name="cf_unsure_card_sub">写真から私たちが確認します。</string>
+    <string name="cf_tells_apart">見分けるための特徴は？</string>
+    <string-array name="cf_count"><item>2</item><item>3</item><item>4</item><item>5</item></string-array>
 </resources>

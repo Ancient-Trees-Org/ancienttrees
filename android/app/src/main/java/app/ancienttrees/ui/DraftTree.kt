@@ -162,6 +162,11 @@ fun DraftTree(
     var saveFailed by remember { mutableStateOf(false) }
     var savedId by remember { mutableStateOf<String?>(null) }
     var savedName by remember { mutableStateOf<String?>(null) }
+    // "I'M NOT SURE WHICH" (Hidde, 2026-12-01): the same page with the shortlist on
+    // top, Send at the foot, and the thank-you after it (Collector.saveUnsure).
+    val among = remember(draft.unsureOf, catalogue) { draft.unsureOf.mapNotNull { catalogue.byId[it] } }
+    val unsure = draft.unsureOf.isNotEmpty()
+    var sentUnsure by remember { mutableStateOf(false) }
     // placeLink: the nearest city we publish within 30 km, as on your saved tree.
     val place = remember(draft.lat, draft.lng, catalogue) { minePlace(catalogue, draft.lat, draft.lng) }
     val city = place?.first
@@ -193,6 +198,14 @@ fun DraftTree(
         }
         if (saving) return
         saving = true
+        if (unsure) {
+            scope.launch {
+                val ok = Collector.saveUnsure(account, d, city, among.map { it.id to it.name })
+                saving = false
+                if (ok) sentUnsure = true else saveFailed = true
+            }
+            return
+        }
         scope.launch {
             val ok = Collector.saveDraft(account, d, city)
             if (ok) mine.keepStandIn(d)
@@ -258,16 +271,18 @@ fun DraftTree(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(
-                        name,
+                        if (unsure) stringResource(R.string.cf_unsure_title) else name,
                         fontFamily = BrandFace,
                         fontWeight = FontWeight.ExtraBold,
                         fontSize = 28.sp,
                         lineHeight = 33.sp,
                         color = brand.ink,
-                        modifier = Modifier.clickable(role = Role.Button) { editing = Field.NAME },
+                        modifier = if (unsure) Modifier else Modifier.clickable(role = Role.Button) { editing = Field.NAME },
                     )
-                    // placeLink: the city near it, tappable, or nothing when none is near.
-                    if (place != null) {
+                    if (unsure) {
+                        UnsureCard(among)
+                    } else if (place != null) {
+                        // placeLink: the city near it, tappable, or nothing when none is near.
                         val see = stringResource(R.string.see_every_tree_in, place.first)
                         Box(Modifier.heightIn(min = 44.dp), contentAlignment = Alignment.CenterStart) {
                             Text(
@@ -294,7 +309,7 @@ fun DraftTree(
                     ) {
                         Icon(Sym.AddCircle, null, tint = brand.moss, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(5.dp))
-                        Text(stringResource(R.string.cf_special), fontSize = 15.sp, color = brand.moss)
+                        Text(stringResource(if (unsure) R.string.cf_tells_apart else R.string.cf_special), fontSize = 15.sp, color = brand.moss)
                     }
                 } else {
                     Text(story, fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink, modifier = Modifier.clickable { editing = Field.STORY })
@@ -361,7 +376,8 @@ fun DraftTree(
             onSpecies = { choosingSpecies = true },
             onRemove = { removing = true },
             onMovePin = { placing = true },
-            onMerge = if (account != null && onMerged != null) ({ merging = true }) else null,
+            onMerge = if (account != null && onMerged != null && !unsure) ({ merging = true }) else null,
+            nameable = !unsure,
         )
 
         // SAVE, on a tree still being added: the bar at the foot. After it the
@@ -369,12 +385,24 @@ fun DraftTree(
         Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().background(brand.ground)) {
             HorizontalDivider(color = brand.hairline)
             SheetButtonView(
-                SheetButton(stringResource(if (saving) R.string.cf_adding else R.string.cf_save_tree), SheetKind.PRIMARY, Sym.Check) { save() },
+                if (unsure) SheetButton(stringResource(if (saving) R.string.cf_adding else R.string.send), SheetKind.PRIMARY, Sym.SendFill) { save() }
+                else SheetButton(stringResource(if (saving) R.string.cf_adding else R.string.cf_save_tree), SheetKind.PRIMARY, Sym.Check) { save() },
                 Modifier.padding(horizontal = 20.dp, vertical = 10.dp).navigationBarsPadding().testTag("draft-save"),
             )
         }
     }
     if (saveFailed) CollectFailedSheet(onDismiss = { saveFailed = false })
+    // After Send: today's thank-you, and Done closes the page (nothing was added
+    // to your trees, so the page does not turn into one).
+    if (sentUnsure) {
+        BrandSheet(
+            icon = Sym.SendFill,
+            title = stringResource(R.string.cf_thanks),
+            message = stringResource(R.string.cf_unsure_message),
+            onDismiss = onDiscard,
+            buttons = listOf(SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "collect-unsure-done") { onDiscard() }),
+        )
+    }
     // MOVE THE PIN (TreeDetail's mine-menu): the same full-screen map as on ours.
     if (placing && account != null) {
         PlacePin(
@@ -528,6 +556,8 @@ private fun DraftTopButtons(
     onRemove: () -> Unit,
     onMovePin: () -> Unit,
     onMerge: (() -> Unit)?,
+    /** "I'm not sure which": no name to change, the shortlist stands for it. */
+    nameable: Boolean = true,
 ) {
     val brand = Brand.colors
     var menu by remember { mutableStateOf(false) }
@@ -565,7 +595,7 @@ private fun DraftTopButtons(
                             go()
                         },
                     )
-                item(R.string.ot_change_name, Sym.Edit) { onEdit(Field.NAME) }
+                if (nameable) item(R.string.ot_change_name, Sym.Edit) { onEdit(Field.NAME) }
                 item(R.string.ot_change_species, Sym.Leaf) { onSpecies() }
                 item(R.string.ot_change_age, Sym.CalendarMonth) { onEdit(Field.AGE) }
                 item(R.string.ot_change_girth, Sym.Straighten) { onEdit(Field.GIRTH) }
@@ -574,6 +604,34 @@ private fun DraftTopButtons(
                 if (onMerge != null) item(R.string.ot_merge, Sym.Merge) { onMerge() }
                 HorizontalDivider(color = brand.hairline)
                 item(R.string.ot_remove_tree, Sym.Delete, danger = true) { onRemove() }
+            }
+        }
+    }
+}
+
+/**
+ * "You weren't sure which of these it is": the shortlist from the list you came
+ * from, each with its photo (or its species mark), in the Facts block's border.
+ * Nothing in it is a button: which trunk it is, we work out (design C, 2026-12-01).
+ */
+@Composable
+private fun UnsureCard(among: List<Tree>) {
+    val brand = Brand.colors
+    Column(
+        Modifier.fillMaxWidth().border(1.dp, brand.hairline, RoundedCornerShape(16.dp)).padding(horizontal = 16.dp, vertical = 12.dp)
+            .testTag("unsure-card"),
+    ) {
+        Text(stringResource(R.string.cf_unsure_card), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
+        Text(stringResource(R.string.cf_unsure_card_sub), fontSize = 14.sp, color = brand.inkSoft, modifier = Modifier.padding(top = 2.dp, bottom = 6.dp))
+        among.forEachIndexed { i, t ->
+            if (i > 0) HorizontalDivider(color = brand.hairline)
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                Box(Modifier.size(36.dp).clip(RoundedCornerShape(8.dp)).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
+                    val p = t.photo
+                    if (p != null) RemoteImage(p.card, null, Modifier.fillMaxSize()) else SpeciesMark(t.commonName, brand.moss, Modifier.fillMaxSize())
+                }
+                Spacer(Modifier.width(10.dp))
+                Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2)
             }
         }
     }

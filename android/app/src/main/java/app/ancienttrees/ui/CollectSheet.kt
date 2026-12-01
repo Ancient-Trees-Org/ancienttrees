@@ -69,6 +69,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringArrayResource
@@ -238,11 +239,14 @@ fun CollectSheet(
 
     val here = at ?: origin
     val nothingNear = CollectRules.nearby(here.lat, here.lng, trees).isEmpty()
-    val candidates = if (nothingNear) {
-        if (query.isBlank()) CollectRules.closest(here.lat, here.lng, trees) else CollectRules.search(query, here.lat, here.lng, trees)
-    } else {
-        CollectRules.nearby(here.lat, here.lng, trees)
+    // THE SEARCH IS ALWAYS THERE (Hidde, 2026-12-01): a name typed wins over the list.
+    val candidates = when {
+        query.isNotBlank() -> CollectRules.search(query, here.lat, here.lng, trees)
+        nothingNear -> CollectRules.closest(here.lat, here.lng, trees)
+        else -> CollectRules.nearby(here.lat, here.lng, trees)
     }
+    // The trees near you, whatever is typed: what "I'm not sure which" sends.
+    val shortlist = if (nothingNear) CollectRules.closest(here.lat, here.lng, trees) else CollectRules.nearby(here.lat, here.lng, trees)
     val ownNear = host.mine?.let { yoursNear(here.lat, here.lng, it.yoursOnly) }.orEmpty()
 
     val hasWork = when (stage) {
@@ -425,30 +429,26 @@ fun CollectSheet(
             host.needsSignIn { }
             return
         }
+        // GOES ON (Hidde, 2026-12-01: "dan moet je gewoon doorgaan met de flow, net
+        // zoals bij de rest"): to the page a new tree opens on, the shortlist on top
+        // and Send at the foot (DraftTree's unsure page, Collector.saveUnsure). Still
+        // no tick and no new tree; the shortlist is the trees near you, whatever was
+        // typed into the search.
         val h = at ?: origin
-        val picks = candidates
-        val image = shot
-        val more = extras
-        val months = extraMonths
-        val id = Collector.newId()
-        val name = picks.firstOrNull()?.name ?: context.getString(R.string.cf_unplaced)
+        val picks = shortlist
         val d = dated()
-        val note = fix.note
-        val city = CollectRules.nearestTree(h.lat, h.lng, trees)?.first?.city.orEmpty()
-        host.send {
-            val ok = Collector.send(host.account, id, null, name, h.lat, h.lng, image, more, d.date,
-                takenBasis = d.basis, extraMonths = months)
-            Submission.correction(
-                city, id, String.format(Locale.ROOT, "%.5f, %.5f (%s)", h.lat, h.lng, note),
-                "could not tell which tree: " + picks.joinToString("; ") { "${it.name} (${it.id})" },
-                "app:collect-unsure", host.account.fresh()?.accessToken,
-            )
-            ok
-        }
+        host.openDraft(
+            Collector.Draft(
+                id = Collector.newId(), name = picks.firstOrNull()?.name ?: context.getString(R.string.cf_unplaced),
+                lat = h.lat, lng = h.lng, jpeg = shot, extras = extras, taken = d.date, fixNote = fix.note,
+                place = placePhrase(h), takenBasis = d.basis, extraMonths = extraMonths,
+                unsureOf = picks.map { it.id },
+            ),
+        )
         extras = emptyList()
         extraMonths = emptyList()
         shot = null
-        stage = Stage.Unsure
+        onDismiss()
     }
 
     // A FAR PICK IS A PIN CORRECTION as well as a find (PlacePin's channel).
@@ -479,7 +479,12 @@ fun CollectSheet(
                 stage = Stage.Ticked(first.id)
             }
             launch.describe -> { at = origin; shot = null; startDraft(force = true) }
-            launch.identify -> { at = origin; shot = stand; stage = Stage.Identify }
+            // A real picture for "Your photo" (hero_1), so the strip shows in the frames.
+            launch.identify -> {
+                at = origin
+                shot = runCatching { context.resources.openRawResource(R.drawable.hero_1).use { it.readBytes() } }.getOrNull() ?: stand
+                stage = Stage.Identify
+            }
             launch.place -> { placing = origin; placedBlind = !located; stage = Stage.Place }
             start.shotIn != null -> resolve(start.shotIn)
             start.pickedIn != null -> Collector.downsized(start.pickedIn.raw)?.let { picked(it, start.pickedIn, start.pickedMore, start.pickedMoreMonths) }
@@ -601,15 +606,10 @@ fun CollectSheet(
                     mine = host.mine,
                     onYours = { addToYours(it) },
                     nothingNear = nothingNear,
+                    shortlist = shortlist,
+                    shot = shot,
                     query = query,
                     onQuery = { query = it },
-                    blurb = when {
-                        candidates.isEmpty() && ownNear.isNotEmpty() -> stringResource(R.string.cf_blurb_yours)
-                        nothingNear -> stringResource(if (query.isBlank()) R.string.cf_blurb_far else R.string.cf_blurb_far_query)
-                        candidates.any { it.precision == Precision.APPROXIMATE } -> stringResource(R.string.cf_blurb_rough)
-                        fix == Fix.DEVICE -> stringResource(R.string.cf_blurb_device)
-                        else -> stringResource(R.string.cf_blurb_photo)
-                    },
                     onPick = { t ->
                         if (CollectRules.isFar(here.lat, here.lng, t)) {
                             stage = Stage.Compare(t.id)
@@ -858,6 +858,17 @@ private fun PlaceStep(
 
 // MARK: - Which one is it
 
+/**
+ * WHICH ONE IS IT, REDESIGNED (Hidde, 2026-12-01; drafts/design-2026-12-01-which-tree,
+ * CONVENTIONS.md "Which one is it: the distance decides what leads"). The title and
+ * the close button on one line, as Apple's and Google's map sheets carry them; your
+ * own photograph as a wide strip with its own label, never a tile like the trees,
+ * so it is something to compare with and not a fourth choice (it matters most for a
+ * photo from your library, taken days before); the search always; and the foot
+ * always in reach: green "Add new tree", and while one of ours stands within 80 m
+ * the quiet "I'm not sure which", which goes on to the tree page instead of ending.
+ * Within 80 m the list leads ("Which one is it?"); further, "A new tree?".
+ */
 @Composable
 private fun IdentifyStep(
     here: Here,
@@ -867,9 +878,11 @@ private fun IdentifyStep(
     mine: MyTrees?,
     onYours: (OwnSighting) -> Unit,
     nothingNear: Boolean,
+    /** The trees near you whatever is typed: what the screen's line talks about. */
+    shortlist: List<Tree>,
+    shot: ByteArray?,
     query: String,
     onQuery: (String) -> Unit,
-    blurb: String,
     onPick: (Tree) -> Unit,
     onCompare: (Tree) -> Unit,
     onNew: () -> Unit,
@@ -878,42 +891,70 @@ private fun IdentifyStep(
 ) {
     val brand = Brand.colors
     val searchKeyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
+    // The list the screen talks about is the one near you, never search results.
+    val near = if (nothingNear) emptyList() else shortlist
+    val leads = CollectRules.listLeads(here.lat, here.lng, near)
+    val intro = when {
+        candidates.isEmpty() && ownNear.isNotEmpty() -> stringResource(R.string.cf_blurb_yours)
+        leads && near.size == 1 -> stringResource(R.string.cf_near_one,
+            CollectRules.distance(CollectRules.withinMetres(here.lat, here.lng, near), Units.now))
+        leads -> stringResource(R.string.cf_near_many,
+            stringArrayResource(R.array.cf_count)[(near.size - 2).coerceIn(0, 3)],
+            CollectRules.distance(CollectRules.withinMetres(here.lat, here.lng, near), Units.now))
+        else -> CollectRules.nearestTree(here.lat, here.lng, shortlist, withinKm = 3.0)?.let { (_, km) ->
+            stringResource(R.string.cf_far_intro, CollectRules.distance((km * 1000).toInt(), Units.now))
+        }
+    }
     Column(Modifier.fillMaxSize()) {
-        CloseRow(onClose)
+        // THE CLOSE BUTTON ON THE TITLE'S LINE (it floated 44 above it).
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 4.dp),
+        ) {
+            Text(
+                stringResource(if (leads || (candidates.isEmpty() && ownNear.isNotEmpty())) R.string.cf_which else R.string.cf_new_tree_q),
+                fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, lineHeight = 30.sp,
+                color = brand.ink, modifier = Modifier.weight(1f),
+            )
+            SheetCloseButton(onClose)
+        }
         Column(
-            verticalArrangement = Arrangement.spacedBy(20.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
             modifier = Modifier
                 .fillMaxWidth()
+                .weight(1f)
                 .verticalScroll(rememberScrollState())
                 .padding(horizontal = 20.dp)
-                .padding(bottom = 32.dp)
-                .navigationBarsPadding(),
+                .padding(top = 12.dp, bottom = 16.dp),
         ) {
-            Text(stringResource(R.string.cf_which), fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = brand.ink)
-            Text(blurb, fontSize = 15.sp, color = brand.inkSoft)
-            if (candidates.isNotEmpty()) {
-                val parts = stringResource(R.string.cf_tap_to_compare, "\u0000").split("\u0000")
-                Text(
-                    buildAnnotatedString {
-                        append(parts.first())
-                        appendInlineContent("info", "(i)")
-                        append(parts.getOrElse(1) { "" })
-                    },
-                    inlineContent = mapOf(
-                        "info" to InlineTextContent(Placeholder(14.sp, 14.sp, PlaceholderVerticalAlign.TextCenter)) {
-                            Icon(Sym.Info, null, tint = brand.inkSoft, modifier = Modifier.fillMaxSize())
-                        },
-                    ),
-                    fontSize = 13.sp,
-                    color = brand.inkSoft,
-                )
+            val photo = remember(shot) { shot?.takeIf { it.size > 1 }?.let { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) } }
+            if (photo != null) {
+                Box(Modifier.fillMaxWidth().height(128.dp).clip(RoundedCornerShape(16.dp)).testTag("collect-your-photo")) {
+                    androidx.compose.foundation.Image(
+                        photo.asImageBitmap(), null,
+                        contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize(),
+                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .padding(10.dp)
+                            .background(brand.surface, RoundedCornerShape(50))
+                            .padding(horizontal = 9.dp, vertical = 5.dp),
+                    ) {
+                        Icon(Sym.PhotoCamera, null, tint = brand.moss, modifier = Modifier.size(15.dp))
+                        Text(stringResource(R.string.cf_your_photo), fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+                    }
+                }
             }
+            intro?.let { Text(it, fontSize = 15.sp, lineHeight = 21.sp, color = brand.inkSoft) }
             if (mine != null) {
                 ownNear.forEachIndexed { i, s ->
                     OwnRow(s, here, mine, Modifier.clickable(role = Role.Button) { onYours(s) }.testTag("collect-yours-$i"))
                 }
             }
-            if (nothingNear) {
+            run {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier
@@ -945,6 +986,10 @@ private fun IdentifyStep(
                 }
             }
             val compass = stringArrayResource(R.array.cf_compass)
+            if (!leads && candidates.isNotEmpty() && query.isBlank()) {
+                Text(stringResource(R.string.cf_or_ours), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.inkSoft,
+                    modifier = Modifier.padding(top = 4.dp))
+            }
             candidates.forEachIndexed { i, t ->
                 Box {
                     CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onPick(t) }.testTag("collect-candidate-$i"))
@@ -963,31 +1008,25 @@ private fun IdentifyStep(
                     }
                 }
             }
-            HorizontalDivider(color = brand.hairline, modifier = Modifier.padding(vertical = 4.dp))
-            ChoiceRow(Sym.AddCircleFill, brand.moss, stringResource(R.string.cf_add_new), stringResource(R.string.cf_none_of_these), "collect-none-of-these", onNew)
-            if (candidates.isNotEmpty()) {
-                ChoiceRow(Sym.HelpFill, brand.inkSoft, stringResource(R.string.cf_not_sure), stringResource(R.string.cf_work_it_out), "collect-not-sure", onNotSure)
+        }
+        // THE FOOT, always in reach: one green button, and the quiet way out while
+        // one of ours stands close enough to be unsure between.
+        Column(Modifier.fillMaxWidth().background(brand.ground).navigationBarsPadding()) {
+            HorizontalDivider(color = brand.hairline)
+            SheetButtonView(
+                SheetButton(stringResource(R.string.cf_add_new), SheetKind.PRIMARY, Sym.Add, action = onNew),
+                Modifier.padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = if (leads) 0.dp else 16.dp).testTag("collect-none-of-these"),
+            )
+            if (leads) {
+                SheetButtonView(
+                    SheetButton(stringResource(R.string.cf_not_sure), SheetKind.QUIET, null, action = onNotSure),
+                    Modifier.padding(horizontal = 20.dp).padding(top = 4.dp, bottom = 8.dp).testTag("collect-not-sure"),
+                )
             }
         }
     }
 }
 
-@Composable
-private fun ChoiceRow(icon: androidx.compose.ui.graphics.vector.ImageVector, tint: androidx.compose.ui.graphics.Color, title: String, sub: String, tag: String, onClick: () -> Unit) {
-    val brand = Brand.colors
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        // The iPhone's Button hugs its HStack (CollectSheet.swift, collect-not-sure).
-        modifier = Modifier.heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onClick).testTag(tag),
-    ) {
-        Icon(icon, null, tint = tint, modifier = Modifier.size(24.dp))
-        Spacer(Modifier.width(10.dp))
-        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Text(title, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
-            Text(sub, fontSize = 13.sp, color = brand.inkSoft)
-        }
-    }
-}
 
 /** ownRow: a tree you added, in the same card as ours: your photograph, its name, how far. */
 @Composable

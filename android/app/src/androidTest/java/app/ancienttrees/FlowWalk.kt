@@ -308,9 +308,14 @@ class FlowWalk {
         Step("done") { tap("collect-done") },
     )
 
-    // The honest exit, which must never lose a photograph.
-    @Test fun notSureWhich() = walk("not-sure-which", listOf("-collect", "-collect-identify") + signedIn,
-        Step("say-you-cannot-tell") { tap("collect-not-sure") },
+    // The honest exit, which must never lose a photograph, and goes on to the tree
+    // page with the shortlist on top (Hidde, 2026-12-01), then Send and the thanks.
+    // In Florence's Giardino dei Semplici, five of ours within 70 m: the list leads
+    // there and "I'm not sure which" is offered (it is only within 80 m).
+    @Test fun notSureWhich() = walk("not-sure-which", listOf("-collect", "-collect-identify", "-at=43.77860,11.26140") + signedIn,
+        Step("the-list-leads") { waitFor("collect-not-sure"); Thread.sleep(1_500) },
+        Step("say-you-cannot-tell") { tap("collect-not-sure"); waitFor("unsure-card") },
+        Step("send-it") { tap("draft-save"); waitFor("collect-unsure-done") },
         Step("done") { tap("collect-unsure-done") },
     )
 

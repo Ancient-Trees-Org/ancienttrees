@@ -24,7 +24,7 @@
     <string name="cf_blurb_photo">Dein Foto wurde bei diesen Bäumen aufgenommen. Wähle den, den du fotografiert hast, oder sag, dass es keiner davon ist.</string>
     <string name="cf_add_new">Neuen Baum hinzufügen</string>
     <string name="cf_none_of_these">Es ist keiner davon</string>
-    <string name="cf_not_sure">Ich weiß nicht, welcher</string>
+    <string name="cf_not_sure">Ich bin nicht sicher, welcher</string>
     <string name="cf_work_it_out">Wir finden es anhand deines Fotos heraus</string>
     <string name="cf_compare_named">%1$s vergleichen</string>
     <string name="cf_search">Unsere Bäume nach Namen suchen</string>
@@ -93,4 +93,17 @@
     <string name="pin_address_none">Keine Adresse gefunden. Verschiebe die Karte zur Stelle.</string>
     <string name="pin_address_coords">Koordinaten</string>
     <string name="pin_address_clear">Löschen</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">Ein neuer Baum?</string>
+    <string name="cf_your_photo">Dein Foto</string>
+    <string name="cf_near_one">Einer unserer Bäume steht im Umkreis von %1$s. Ist es der Baum unten? Oder ist es ein neuer Baum?</string>
+    <string name="cf_near_many">%1$s unserer Bäume stehen im Umkreis von %2$s. Ist es einer der Bäume unten? Oder ist es ein neuer Baum?</string>
+    <string name="cf_far_intro">Der nächste Baum in unserer Datenbank steht %1$s entfernt, also ist das wahrscheinlich ein neuer Baum.</string>
+    <string name="cf_or_ours">Oder ist es einer von unseren?</string>
+    <string name="cf_unsure_title">Nicht sicher, welcher</string>
+    <string name="cf_unsure_card">Du warst nicht sicher, welcher es ist</string>
+    <string name="cf_unsure_card_sub">Wir finden es anhand deines Fotos heraus.</string>
+    <string name="cf_tells_apart">Woran erkennt man ihn?</string>
+    <string-array name="cf_count"><item>Zwei</item><item>Drei</item><item>Vier</item><item>Fünf</item></string-array>
 </resources>

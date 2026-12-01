@@ -353,6 +353,27 @@ object Collector {
         return true
     }
 
+    /**
+     * "I'm not sure which", sent from its page (Hidde, 2026-12-01: "dan moet je
+     * gewoon doorgaan met de flow"): the photograph and whatever the person added
+     * (species, age, girth, more photos, a line that tells it apart) as one row, no
+     * tree named and nothing ticked, and the "could not tell which tree" report with
+     * the shortlist, their line beside it, from "app:collect-unsure" as before. No
+     * new tree is offered, so no duplicate; a run settles which trunk it is.
+     */
+    suspend fun saveUnsure(account: Account, d: Draft, city: String?, among: List<Pair<String, String>>): Boolean {
+        if (account.standIn) return true
+        if (!send(account, d.id, null, d.name, d.lat, d.lng, d.jpeg, d.extras, d.taken, note = d.note, species = d.species,
+                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths)) {
+            return false
+        }
+        val hint = String.format(Locale.ROOT, "%.5f, %.5f (%s)", d.lat, d.lng, d.fixNote)
+        val why = "could not tell which tree: " + among.joinToString("; ") { (id, name) -> "$name ($id)" } +
+            (if (d.note.isNotBlank()) "\nTells it apart: ${d.note.trim()}" else "")
+        Submission.correction(city.orEmpty(), d.id, hint, why, "app:collect-unsure", account.fresh()?.accessToken)
+        return true
+    }
+
     /** A tree only you have, still being added: in memory until Save (Sighting.draft). */
     data class Draft(
         val id: String,
@@ -372,5 +393,7 @@ object Collector {
         val takenBasis: String? = null,
         /** The month of each of [extras], same order, null where unknown. */
         val extraMonths: List<Int?> = emptyList(),
+        /** "I'm not sure which": the ids of the trees it may be; empty for a new tree. */
+        val unsureOf: List<String> = emptyList(),
     )
 }

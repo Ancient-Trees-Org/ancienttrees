@@ -4046,6 +4046,14 @@ What we do: when nothing of ours is within 400 m, "Which one is it?" still shows
 
 ---
 
+## Which one is it: the distance decides what leads (2026-12-01)
+
+Hidde: "I am not sure which" ended the flow ("we gaan het voor je uitzoeken, maar misschien heeft die persoon wel informatie"), and "als alle bomen 500 m wegstaan, moet de meest duidelijke knop Add a new tree zijn"; the close button "niet helemaal lekker in die overlay"; search "moet altijd er zijn".
+
+**iNaturalist**: an observation can be saved with no identification ("Unknown"); notes, place and more photos are still added and others identify it ([app guide](https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/texas_nature_trackers/naturechallenge/docs/iNat-App-User-Guide.pdf)). It and PictureThis show your own photo above the suggestions (from memory). **Google Maps** (add a photo): suggests places near where it was taken and lets you search; a photo cannot go on a bare coordinate ([help](https://support.google.com/maps/answer/2622947)). **Apple and Google Maps sheets**: the title and the round close button on one line (from memory; Apple HIG sheets asks for a clear close).
+
+**What we do** (design drafts/design-2026-12-01-which-tree, his copy word for word): the title and the close button on one line; your photo as a wide strip labelled "Your photo", never a tile like the trees (it matters most for a library photo days later); the search always. Within 80 m of one of ours (`CollectRules.LIST_LEADS_METRES`, the distance a tree is ticked off at without asking) "Which one is it?", "N of our trees stand within D of it. Is it one of the trees below? Or is it a new tree?", the list, then at the foot a green "Add new tree" (his call: green in both states) and the quiet "I'm not sure which". Further: "A new tree?", "The nearest tree in our database is D from it, so this is probably a new tree.", "Or is it one of ours?" over the nearest three, and the green button alone. "I'm not sure which" goes on to the new-tree page in a not-sure mode: "Not sure which", a card "You weren't sure which of these it is / We'll work it out from your photo." with the shortlist, the facts, "Anything that tells it apart?", Send, then the old thank-you; no tick and no new tree (`Collector.saveUnsure`). Android first (build 10); the iPhone takes the same.
+
 ## Adding a tree that is already on the map (2026-10-18, from memory)
 
 Hidde, in Baarn: the app held a second Town Hall Plane among his own trees, a few metres from ours, made by "Add a new tree" in the collect list. "dat moet niet kunnen dan krijg je allemaal rommelige duplicaten", and "dat je alsnog achteraf bomen kan mergen right?"

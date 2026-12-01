@@ -27,9 +27,9 @@
     <string name="cf_blurb_rough">Our pin is rough for some of these, so we cannot tell you which is which. Pick one if you know, or say you are not sure.</string>
     <string name="cf_blurb_device">You are standing among trees we map. Pick the one in your photograph.</string>
     <string name="cf_blurb_photo">Your photograph was taken near these trees. Pick the one you photographed, or say it is none of them.</string>
-    <string name="cf_add_new">Add a new tree</string>
+    <string name="cf_add_new">Add new tree</string>
     <string name="cf_none_of_these">It is none of these</string>
-    <string name="cf_not_sure">I am not sure which</string>
+    <string name="cf_not_sure">I\'m not sure which</string>
     <string name="cf_work_it_out">We will work it out from your photograph</string>
     <string name="cf_compare_named">Compare %1$s</string>
     <string name="cf_search">Search our trees by name</string>
@@ -103,4 +103,17 @@
     <string name="pin_address_none">No address found. Move the map to the spot instead.</string>
     <string name="pin_address_coords">Coordinates</string>
     <string name="pin_address_clear">Clear</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">A new tree?</string>
+    <string name="cf_your_photo">Your photo</string>
+    <string name="cf_near_one">One of our trees stands within %1$s of it. Is it the tree below? Or is it a new tree?</string>
+    <string name="cf_near_many">%1$s of our trees stand within %2$s of it. Is it one of the trees below? Or is it a new tree?</string>
+    <string name="cf_far_intro">The nearest tree in our database is %1$s from it, so this is probably a new tree.</string>
+    <string name="cf_or_ours">Or is it one of ours?</string>
+    <string name="cf_unsure_title">Not sure which</string>
+    <string name="cf_unsure_card">You weren\'t sure which of these it is</string>
+    <string name="cf_unsure_card_sub">We\'ll work it out from your photo.</string>
+    <string name="cf_tells_apart">Anything that tells it apart?</string>
+    <string-array name="cf_count"><item>Two</item><item>Three</item><item>Four</item><item>Five</item></string-array>
 </resources>

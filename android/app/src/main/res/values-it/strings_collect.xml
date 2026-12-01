@@ -22,9 +22,9 @@
     <string name="cf_blurb_rough">Il nostro segnaposto è approssimativo per alcuni, quindi non possiamo dirti quale sia quale. Scegline uno se lo sai, o di\' che non sei sicuro.</string>
     <string name="cf_blurb_device">Sei tra alberi che mappiamo. Scegli quello della tua foto.</string>
     <string name="cf_blurb_photo">La tua foto è stata scattata vicino a questi alberi. Scegli quello che hai fotografato, o di\' che non è nessuno di questi.</string>
-    <string name="cf_add_new">Aggiungi un nuovo albero</string>
+    <string name="cf_add_new">Aggiungi nuovo albero</string>
     <string name="cf_none_of_these">Non è nessuno di questi</string>
-    <string name="cf_not_sure">Non so quale</string>
+    <string name="cf_not_sure">Non so quale sia</string>
     <string name="cf_work_it_out">Lo capiremo dalla tua foto</string>
     <string name="cf_compare_named">Confronta %1$s</string>
     <string name="cf_search">Cerca i nostri alberi per nome</string>
@@ -93,4 +93,17 @@
     <string name="pin_address_none">Nessun indirizzo trovato. Sposta la mappa sul punto.</string>
     <string name="pin_address_coords">Coordinate</string>
     <string name="pin_address_clear">Cancella</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">Un albero nuovo?</string>
+    <string name="cf_your_photo">La tua foto</string>
+    <string name="cf_near_one">Uno dei nostri alberi è entro %1$s. È l\'albero qui sotto? O è un albero nuovo?</string>
+    <string name="cf_near_many">%1$s dei nostri alberi sono entro %2$s. È uno degli alberi qui sotto? O è un albero nuovo?</string>
+    <string name="cf_far_intro">L\'albero più vicino nel nostro database è a %1$s, quindi probabilmente è un albero nuovo.</string>
+    <string name="cf_or_ours">O è uno dei nostri?</string>
+    <string name="cf_unsure_title">Non so quale</string>
+    <string name="cf_unsure_card">Non eri sicuro di quale di questi fosse</string>
+    <string name="cf_unsure_card_sub">Lo scopriremo dalla tua foto.</string>
+    <string name="cf_tells_apart">Qualcosa che lo distingue?</string>
+    <string-array name="cf_count"><item>Due</item><item>Tre</item><item>Quattro</item><item>Cinque</item></string-array>
 </resources>

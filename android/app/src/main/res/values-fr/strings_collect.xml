@@ -93,4 +93,17 @@
     <string name="pin_address_none">Aucune adresse trouvée. Déplacez la carte jusqu\'à l\'endroit.</string>
     <string name="pin_address_coords">Coordonnées</string>
     <string name="pin_address_clear">Effacer</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">Un nouvel arbre ?</string>
+    <string name="cf_your_photo">Ta photo</string>
+    <string name="cf_near_one">Un de nos arbres se trouve à moins de %1$s. Est-ce l\'arbre ci-dessous ? Ou est-ce un nouvel arbre ?</string>
+    <string name="cf_near_many">%1$s de nos arbres se trouvent à moins de %2$s. Est-ce l\'un des arbres ci-dessous ? Ou est-ce un nouvel arbre ?</string>
+    <string name="cf_far_intro">L\'arbre le plus proche dans notre base est à %1$s, donc c\'est sans doute un nouvel arbre.</string>
+    <string name="cf_or_ours">Ou est-ce l\'un des nôtres ?</string>
+    <string name="cf_unsure_title">Je ne sais pas lequel</string>
+    <string name="cf_unsure_card">Tu ne savais pas lequel de ceux-ci c\'est</string>
+    <string name="cf_unsure_card_sub">Nous le retrouverons grâce à ta photo.</string>
+    <string name="cf_tells_apart">Un détail qui le distingue ?</string>
+    <string-array name="cf_count"><item>Deux</item><item>Trois</item><item>Quatre</item><item>Cinq</item></string-array>
 </resources>
