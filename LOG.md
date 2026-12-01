@@ -11,6 +11,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-01 night run, fifth attempt (03:09 window): nothing shipped
+
+Product: no change. Read two new tree notes (Split ginkgo, New York elm): neither is on the closed hide list, both marked seen. Reader backlog clear, `prepare.py` ready 0 with own research paused. Health: one orange web error (new TypeError on an inline script) and the same two open Android BUG rows. Draft-on-account needs a server table (Hidde's yes); the empty-species text sits under the tab bar and I cannot render Android here.
+
 ## 2026-12-01 night run, fourth attempt: nothing shipped
 
 Product: no change. Same state as the earlier attempts: no claims, `leads.py --ready` 0, `prepare.py --status` ready 0 with own research paused, `passcheck.py --pending` only stale files, near-duplicates and id clashes, `reader_words.py` 0. Health shows only the two open Android BUG rows. The draft-on-account row needs a new server table, which needs Hidde's yes (hard list 1). The empty-species text row is a visible change I cannot check without an emulator.
