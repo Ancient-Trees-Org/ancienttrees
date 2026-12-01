@@ -30,7 +30,7 @@ Thanks again,
 Ancient Trees
 
 
-## THE AMBASSADOR P.S. (since 2026-12-01, Hidde: "Yes, build it")
+## THE AMBASSADOR P.S. (since 2026-12-01)
 
 Under any of these mails, once, when it takes the reader to two photographed trees in one place that has no ambassador (AMBASSADOR_PS in scripts/sightings_publish.py). It is their invitation; the separate "Your <place> trees" mail then does not go.
 
