@@ -26,6 +26,17 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-01 session: Google has not visited the new reader pages
+
+- Asked Search Console (URL Inspection) about 60 open tree pages: 40 reader-found pages live since 11-15 and 20 older pages with reader content. Of the 40 new ones Google crawled none: 33 "URL is unknown to Google", 7 "Discovered, currently not indexed", although all 40 are in sitemap.xml, which Google read on 11-30. Of the 20 older ones 7 are indexed, 4 were last crawled while they still carried the noindex, the rest unknown or discovered. Newest crawl anywhere in the sample: 11-09. Answers in data/research/gsc-inspection-2026-12-01-paths.json.
+- Counted: 4,581 tree pages on the web, 814 open to Google, every one with reader content (438 unique lead photo, 356 reader-found, 16 reader photo in the strip, 2 notes, 2 earned back). The reader cut does what it says; the bottleneck is that Google does not crawl what it lets in.
+- Corrected: the December 2026 core update was only preannounced on 11-24 and had not started on 12-01 (status.search.google.com). The "13 December" waiting date rested on reading it as started 11-24.
+- Crawl stats (Hidde's paste, 90 days to 11-29): 14.8K requests, a normal day 50 to 150 before and after 09-28 (no fall at the demotion), peaks ~550 around 10-06 and ~1,200 on 11-15 to 11-17 (the Guardian week), back to 50 to 100 by 11-29. 82% refresh, 18% discovery; 6% "moved (other)" are our own meta-refresh stubs (one-tree places, walks, question pages). In 30 examples Google fetched 3 pages, 2 of them noindexed (a kept /it/ translation, a Barcelona tree), no reader page. Low crawl is a young site with few links, separate from the demotion; press brings Google as well as people.
+- Fixed: `site/public/app-ads.txt` (IAB placeholder, no ads), which Google kept fetching as a 404.
+- Not changed: the 64 translation pairs on data/translations-kept.json are built and carry the googlebot tag by Hidde's 11-05 design (kept because Google still showed them). Whether to keep building them goes into the mid-December question below.
+- **For Hidde, mid-December** (he agreed 2026-12-01 to get it then): re-run the reader-page sample, then put the one decision to him: stop building the pages Google may not show (~3,700 tree pages, the kept translations), so its few dozen visits a day go to reader pages. Downside: those trees leave the web as pages and stay in the app and on the maps.
+- Nothing else changed in the product. Re-run the same sample in two weeks to see whether Google picks the reader pages up: `python3 scripts/gsc_inspect.py --paths "<contents of data/research/gsc-reader-sample-2026-12-01.txt>"` (first 40 new, last 20 older) with ~/.ancienttrees-gsc.env loaded.
+
 ## 2026-12-01 session: ambassadors are asked, never given a badge unasked
 
 - **The invitation asks now** (Hidde, "Ja, ombouwen", after reading the mail that had made 19 people ambassador unasked: "Dit is heel raar"): "Your <place> trees" thanks them and asks "Would you like to be our ambassador for <place>?"; a yes by reply is `--grant --send` by the reader judge, with the "Looking after" mail.

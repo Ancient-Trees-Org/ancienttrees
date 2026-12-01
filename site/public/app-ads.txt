@@ -1,0 +1,3 @@
+# Ancient Trees shows no ads and authorises no ad sellers.
+# IAB Tech Lab app-ads.txt placeholder for an app without advertising.
+placeholder.example.com, placeholder, DIRECT, placeholder
