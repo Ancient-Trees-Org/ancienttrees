@@ -3594,6 +3594,14 @@
       "place_slug": "fort-lauderdale",
       "place_name": "Fort Lauderdale",
       "date": "2026-12-01"
+    },
+    {
+      "row": null,
+      "user_id": "p_43296b4149990a775a24a4a6",
+      "place_slug": "denver",
+      "place_name": "Denver",
+      "date": "2026-12-02",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
