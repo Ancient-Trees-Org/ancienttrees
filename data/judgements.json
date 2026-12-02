@@ -1174,6 +1174,16 @@
    },
    "verdict": "publish",
    "reason": "Live as bologna/bol_016: a tall Himalayan cedar filling an enclosed University of Bologna courtyard, its crown above the roofs; the department building takes walk-in visitors.",
+   "hidde": "nee dit is prima onthou dat",
+   "agreed": true
+  },
+  {
+   "id": "sight:b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/b3f9f6cc-5523-439f-87cb-33e086ef8efa.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
    "hidde": null,
    "agreed": null
   },
@@ -36008,16 +36018,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:b3f9f6cc-5523-439f-87cb-33e086ef8efa",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/b3f9f6cc-5523-439f-87cb-33e086ef8efa.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
    "hidde": null,
    "agreed": null
   }
