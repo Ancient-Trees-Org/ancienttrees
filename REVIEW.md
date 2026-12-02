@@ -260,23 +260,6 @@ App half (iPhone SE: map-pin, map, own-tree, people, photo-viewer, place-pin): l
 - NOTE APP map-pin.png: the sheet shows a Polish oak (Łódź) over a map of Amsterdam. Probably the sweep's fixture, not a real state; mentioned only so nobody reads it as a pin-to-card mismatch.
 - Nothing else a person would notice: Find people, the photo viewer credit and the "Where is it really?" sheet read honestly.
 
-## 2026-11-17 compliance
-
-- hans-photos-app-only-yes: Hans Hofele's Frankfurt photographs have a phone yes for the app only, yet show on the website too (copyright, scope of permission). Privacy page checked against the week's new tables (votes, reports), crash reports and mail route: still true.
-
-## 2026-11-17
-
-Web half: the last 24 hours were the Miami, Allentown, Aspromonte, Castelbuono, Serra San Bruno and Tremiti write passes (app-only, no web pages), reader photographs into Hobart and Takayama, seven new reader trees, Thailand and Philippines country intros. No em dashes and no banned words in the changed city and country files.
-
-- WARN site/dist/miami/baobabs-of-collins-park.html and site/dist/key-west/strangler-figs-of-the-key-west-cemetery.html show a brief note to the writer as page text in the access line: "hours not fetched, writer must not invent any" (source data/cities/miami.json:260, data/cities/key-west.json:87). It leaks process as text ("public copy never narrates our process"). Replacement: "Free. Open access; opening hours not confirmed." A data fix a run may do; `grep -rn "writer must" data/cities` also hits miami `transport` x3, key-west `transport` and bamberg `notes` (transport is not shown, clean it with the rest). Worth a preflight check for "writer must" in `access` and `story`.
-- WARN site/dist/explore.html still says "Each pin opens a tree with its age, its species, why it is worth the walk, and directions from where you are". Eleventh review; app-only pins open a card without a story. Replacement: "Each pin opens a tree; some stories are in the app."
-- WARN site/dist/contribute.html still says "verified against independent sources before it goes live". Twenty-second review. False since "Good reader input IS the source" (2026-10-12). Replacement: "We read every submission before it is kept."
-- WARN data/collections/ancient-oaks-of-europe.json and data/collections/europes-most-remarkable-yews.json still say "every coordinate verified" (flagged 2026-11-16, unchanged). Many pins are approximate; hard rule 2 "faked precision". Replacement: "every entry is publicly accessible and links onward with a map".
-
-App half (iPhone SE: early-adopter-sheet, early-adopter, explore, feedback, map-bar, map-full): looked at all six.
-
-- NOTE APP feedback.png: the "Feedback" screen opens a sign-in sheet titled "Sign in to have your say" over a line that says "You need an account to send a tree". Reads consistently; no action. Nothing else a person would notice: the badge sheet, Discover counts ("532 trees at their best this month") and the Amsterdam list read honestly.
-
 ## 2026-11-18 code
 
 - WEB-BUG-refresh-blip-signs-out, site/src/lib/signin-js.ts:254: a 429 or 5xx from the token refresh clears the stored session and signs the visitor out; only 400/401/403 mean the refresh token is spent.

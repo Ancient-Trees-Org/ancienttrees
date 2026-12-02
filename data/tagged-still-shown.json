@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-11-30",
- "tagged_pages_shown": 1025,
- "impressions": 4369,
+ "google_data_through": "2026-12-01",
+ "tagged_pages_shown": 1024,
+ "impressions": 4376,
  "clicks": 84,
  "pages": [
   {
@@ -2238,6 +2238,20 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/de/vienna/pagoda-tree-of-the-stadtpark",
+   "impressions": 9,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-30",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-01"
+  },
+  {
    "path": "/de/zurich",
    "impressions": 9,
    "clicks": 0,
@@ -2632,6 +2646,22 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/species/california-fan-palm",
+   "impressions": 8,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-15",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-30"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-11-30"
+  },
+  {
    "path": "/species/pecan",
    "impressions": 8,
    "clicks": 0,
@@ -2761,6 +2791,20 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/ghent",
+   "impressions": 7,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-09",
+    "2026-11-12",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-01"
+  },
+  {
    "path": "/ibiza",
    "impressions": 7,
    "clicks": 0,
@@ -2848,21 +2892,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-14"
-  },
-  {
-   "path": "/species/california-fan-palm",
-   "impressions": 7,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-10",
-    "2026-11-15",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-22"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-22"
   },
   {
    "path": "/species/japanese-bay-tree",
@@ -3069,19 +3098,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-20"
-  },
-  {
-   "path": "/ghent",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-12"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-12"
   },
   {
    "path": "/higashi-hiroshima/great-ginkgo-of-renko-ji",
@@ -3375,18 +3391,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/de/vienna/pagoda-tree-of-the-stadtpark",
-   "impressions": 5,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/es/alicante/fig-of-paseito-de-ramiro",
    "impressions": 5,
    "clicks": 0,
@@ -3672,6 +3676,18 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/ottawa/yellow-wood-of-majors-hill-park",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-11-12",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-12-01"
+  },
+  {
    "path": "/palo-alto/el-palo-alto",
    "impressions": 5,
    "clicks": 0,
@@ -3952,18 +3968,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-16"
-  },
-  {
-   "path": "/chicago",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/cyprus",
@@ -4443,17 +4447,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/ottawa/yellow-wood-of-majors-hill-park",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-08",
-    "2026-11-12"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-12"
-  },
-  {
    "path": "/paris/sophora-by-the-lake",
    "impressions": 4,
    "clicks": 0,
@@ -4524,6 +4517,18 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/salzburg",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-09",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-01"
   },
   {
    "path": "/singapore/nemesu-of-the-rainforest",
@@ -4810,6 +4815,18 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/de/leipzig/ginkgo-of-karl-heine-strasse",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-01"
+  },
+  {
    "path": "/de/munich/red-oak-of-hartmannshofer-park",
    "impressions": 3,
    "clicks": 0,
@@ -4912,6 +4929,17 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-30"
+  },
+  {
+   "path": "/de/vienna/sisi-platane-of-volksgarten",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-01"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-01"
   },
   {
    "path": "/de/vienna/turkish-hazels-of-resselpark",
@@ -5496,17 +5524,6 @@
     "2026-11-09"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
-  },
-  {
-   "path": "/salzburg",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-03",
    "last_day": "2026-11-09"
   },
   {
@@ -6222,17 +6239,6 @@
     "2026-11-08"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-11-08"
-  },
-  {
-   "path": "/de/leipzig/ginkgo-of-karl-heine-strasse",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-03",
    "last_day": "2026-11-08"
   },
   {
@@ -8566,16 +8572,6 @@
   },
   {
    "path": "/de/vienna/sessile-oak-of-belvedereallee",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-02"
-  },
-  {
-   "path": "/de/vienna/sisi-platane-of-volksgarten",
    "impressions": 1,
    "clicks": 0,
    "days": [
