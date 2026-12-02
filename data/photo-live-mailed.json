@@ -285,7 +285,26 @@
   },
   "p_9f7b25dda38d08dabcad19bf": {
    "last": "2026-11-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "c16ad28d-0da3-4fe1-92e5-25373f1b5359",
+     "tree_id": "mnu_006",
+     "tree_name": "The Ginkgo by the Castle Church",
+     "city": "Mainau",
+     "city_slug": "mainau",
+     "display_name": null,
+     "live": "2026-12-02"
+    },
+    {
+     "sighting_id": "50b071cf-55ea-48c1-a0f4-1c288a809dca",
+     "tree_id": "mnu_005",
+     "tree_name": "The Victoria Lime",
+     "city": "Mainau",
+     "city_slug": "mainau",
+     "display_name": null,
+     "live": "2026-12-02"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ca9fc102-0921-422a-ab13-5d1712d2e630",

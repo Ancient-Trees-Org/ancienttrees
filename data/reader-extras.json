@@ -2085,6 +2085,17 @@
    },
    "tree": "ashbrittle/asb_001"
   },
+  "91a05164-37fb-4d24-b428-ecc2c8a9bdf7": {
+   "extras": {
+    "1": {
+     "date": "2026-12-02",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same frame as the lead photograph, sent twice"
+    }
+   },
+   "tree": "trowutta/trw_001"
+  },
   "94210788-0477-4f73-85b6-d3cc0f417d9f": {
    "extras": {
     "1": {
@@ -3454,6 +3465,26 @@
     }
    },
    "tree": "cardiff/crd_012"
+  },
+  "e42a929e-26dd-4a6e-9278-3a8915a43459": {
+   "extras": {
+    "1": {
+     "date": "2026-12-02",
+     "file": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-02",
+     "file": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-02",
+     "file": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "glenmoore/gle_003"
   },
   "e4c07e02-2e9d-4391-8581-47e61bab1fc6": {
    "extras": {

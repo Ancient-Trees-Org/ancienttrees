@@ -5,7 +5,7 @@
   "intro": "Bologna's oldest trees mostly answer to the same two centuries: Napoleon's brief but consequential redesign of the city's public spaces after 1805, and the private estates of 19th century Bolognese families who filled their gardens with imported cedars and ginkgos as a mark of taste. A porticoed city famous for hiding its sky rarely gets credit for its trees, but eight of Italy's official monumental specimens grow within its walls, more than in most Italian cities its size, scattered from a public cemetery to a hospital garden to a poet's tomb.",
   "meta_description": "Bologna's most remarkable trees, from Napoleonic-era planes in a public park to a cypress standing over poet Giosue Carducci's own grave.",
   "question_answer": "Bologna's oldest precisely dated tree is one of the monumental plane trees of the Parco della Montagnola, planted around 1820 during Giovanni Battista Martinetti's Napoleonic-era redesign of the city's first public park, making it roughly 206 years old. It stands free to visit in the historic centre, a short walk from Via Indipendenza.",
-  "question_meta": "Bologna's oldest tree is a roughly 206-year-old plane in Parco della Montagnola, planted in the Napoleonic-era redesign. Its story and thirteen more trees.",
+  "question_meta": "Bologna's oldest tree is a roughly 206-year-old plane in Parco della Montagnola, planted in the Napoleonic-era redesign. Its story and fourteen more trees.",
   "question_context": "Bologna's monumental trees are documented through Italy's national register (the Alberi Monumentali d'Italia list, created under a 2013 law) and the Emilia-Romagna region's own parallel catalogue, together covering eight specimens within the city itself. Among those, the oldest with a precisely traceable planting is one of the large plane trees in the Parco della Montagnola, the city's first public park, laid out from 1805 under instructions passed down through Napoleonic administration and redesigned by the architect Giovanni Battista Martinetti. Several of the park's planes from that era survive today with trunks exceeding four metres around, roughly matching the age of a second Montagnola-era plane now standing alone in Piazza Minghetti a short walk away. A coast redwood in the Giardini Margherita, planted decades later as part of that park's own 19th century landscaping, is not far behind in size but carries no comparably precise date. The Montagnola park is free and open daily, a few minutes' walk from Bologna Centrale station.",
   "faq": [
     {
@@ -620,6 +620,51 @@
         "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
         "sighting_id": "tip-995",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the website); viewed and approved on 2026-11-17: looking up a thick white poplar trunk that splits into several stems, pale upper bark, fresh green leaves, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "bol_015",
+      "name": "The Golden Ginkgo of Via de Rolandis",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "location": {
+        "address": "Via Giovanni Battista de Rolandis, near no. 7, 40126 Bologna",
+        "latitude": 44.4983524602042,
+        "longitude": 11.3539680656991,
+        "neighbourhood": "Irnerio"
+      },
+      "how_to_recognise": "A big ginkgo rising above a high ochre-yellow wall with a metal gate, its crown wider than the courtyard it stands in, gold in late autumn.",
+      "access": "In a private courtyard behind a wall; seen from the street, Via Giovanni Battista de Rolandis, where the pin is.",
+      "story": "Behind a yellow wall on Via Giovanni Battista de Rolandis, in Bologna's university quarter, a ginkgo fills a whole courtyard with gold, and a reader passing in early December stopped to photograph it from the street.\n\nIn the picture the crown rises far above the wall and the gate, broader than the ochre houses around it, every fan-shaped leaf turned the clear yellow that ginkgos reach at the very end of autumn. The trunk is thick and dark, swollen into a knot just above the wall, and it divides into a dozen long limbs that spread almost evenly on every side. Ginkgos hold their leaves late and then drop nearly all of them within a few days, so the gold here does not last long.\n\nGinkgo came to Europe from East Asia in the eighteenth century, and Bologna has several old ones; the Botanical Garden's, about 150 metres away on Via Irnerio, is on the region's list of monumental trees. This one has no record we know of, no age and no girth. If you know its story, tell us here.\n\nThe courtyard is private. Look from the street, best in late November and early December.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (457844d5-b93c-4483-8bce-f79993d18a2e): Via Giovanni Battista de Rolandis, near no. 7, 40126 Bologna"
+      ],
+      "found_by_reader": {
+        "sighting_id": "457844d5-b93c-4483-8bce-f79993d18a2e",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "457844d5-b93c-4483-8bce-f79993d18a2e",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand, 13:00): sent by a reader (457844d5-b93c-4483-8bce-f79993d18a2e, 2026-12-02, through the app). Photograph viewed: a big ginkgo in full gold rising behind an ochre-yellow wall and metal gate, a thick dark trunk dividing into many spreading limbs, ochre houses around it, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginkgo in Bologna', species 'Ginkgo', age 'None', girth None cm, note ''. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bol_015-golden-ginkgo-of-via-de-rolandis.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5dad6fa0101a7166e2a6bb7b",
+        "sighting_id": "457844d5-b93c-4483-8bce-f79993d18a2e",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: a big ginkgo in full gold rising behind an ochre-yellow wall and metal gate, a thick dark trunk dividing into many spreading limbs, ochre houses around it, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
       }
     }
   ]

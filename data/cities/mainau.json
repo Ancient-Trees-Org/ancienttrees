@@ -326,6 +326,19 @@
           "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
           "sighting_id": "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mnu_005-the-victoria-lime-50b071cf.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1067,
+          "height": 1600,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "50b071cf-55ea-48c1-a0f4-1c288a809dca",
+          "note": "Photographed by a reader and sent through the app (2026-11-30); a viewing pass approved it on 2026-12-02: The Victoria Lime at night with light strips along its trunk and main limbs for the Christmas Garden (the lead photograph shows the barriers and the wiring on its trunk); same reader, same spot as our pin. Only the lights show, so it goes behind the lead. Species seen: the outline of a single trunk dividing into many long limbs, traced in light; the bark itself is dark. Fits the description: the lone tree on the terrace edge with the Christmas Garden barriers at its foot, as in the lead photograph.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -388,6 +401,19 @@
           "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
           "sighting_id": "94210788-0477-4f73-85b6-d3cc0f417d9f-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mnu_006-the-ginkgo-by-the-castle-church-c16ad28d.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1514,
+          "height": 1067,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "c16ad28d-0da3-4fe1-92e5-25373f1b5359",
+          "note": "Photographed by a reader and sent through the app (2026-11-30); a viewing pass approved it on 2026-12-02: The same ginkgo at night during Mainau's Christmas Garden, its bare limbs lit purple, green and red, a stone balustrade with lights at its foot; the same reader's GPS fix as our pin. A night frame, so it joins the gallery behind the daylight lead. Species seen: bare upright ginkgo crown, many short spur shoots on the twigs, a tall trunk with stout ascending limbs. Fits the description: the tall bare tree beside the castle terrace with its balustrade, the spot of our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

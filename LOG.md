@@ -11,6 +11,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 reader judge (by hand, 13:00): the King White Oak joins the Queen, a Bologna ginkgo and a Tasmanian myrtle beech
+
+Run by hand from a session (the reader-judge workflow's agent fails on Claude's weekly limit). Every photograph viewed.
+
+- **New trees, all live**: glenmoore/gle_003 the King White Oak of Springton Manor (the Queen's partner by the pond, limbs that sweep to the grass and climb back; reader's hand-placed pin, approximate; same written sources as the Queen; three gallery photos), bologna/bol_015 the Golden Ginkgo of Via de Rolandis (private courtyard, seen over the wall from the street, pin on the street; Italian overlay entry and counts 14 to 15), trowutta/trw_001 the Giant Myrtle Beech of Trowutta (rainforest near Trowutta Arch, north-west Tasmania, photo GPS fix; new one-tree place, no place page). Glenmoore texts and FAQ now name three trees. Congratulation mails wait for the deploy (tree_approved.py on the next knock).
+- **Photos on our trees**: two night photos of Mainau's Christmas Garden lights (mnu_006 ginkgo, mnu_005 Victoria Lime) into the galleries behind the daylight leads (`strip`); the reader's photo mail is bundled for their weekly mail.
+- **Reports**: 1000180 (wtn_006 is in Malvern, on Malvern Retreat land open at certain times) and 1000182 (wtn_005 is in Tredyffrin Township): address, access, story and Willistown texts fixed; wtn_006 keeps "of Willistown" in its name so its page address stays. 1000181 (the Queen sent twice, the King to follow): answered by gle_003. All three in the reader's own words, closed `holds`, one draft for Hidde: drafts/reply-reader-1000180-2026-12-02.md.
+- **Readers' words**: the Queen's and the Tauranga bald cypress's notes now quoted on their pages.
+- **Nothing waiting**: 0 unjudged, 0 feedback, 0 doubting notes, 0 reader edits, reader_text_notes 0. `sightings_publish.py --pins` still fails with HTTPError (all day).
+
 ## 2026-12-02 session: Android takes photographs inside the app
 
 - **What changed in the product**: Android's camera now runs inside the app (Google's CameraX), as the iPhone's always has. Until now every photograph opened the phone's camera app, Android ended ours behind it when memory ran short (106 background memory kills on 47 phones in 30 days, none on screen), and a tree being added was lost with its name, story and photographs. All five camera paths use it. Hidde: "Ja, bouw het", after choosing it over a draft on the account (that needs signal at the tree and puts unsent photos on the server).

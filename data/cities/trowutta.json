@@ -1,0 +1,73 @@
+{
+  "city": "Trowutta",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Trowutta is a farming hamlet in north-west Tasmania, south of Smithton, on the edge of the Tarkine, one of the largest stretches of cool temperate rainforest left in Australia. Its best-known sight is Trowutta Arch, a natural rock arch reached on foot through myrtle beech forest. A reader sent us one tree from that forest: a huge, moss-covered myrtle beech, its trunk scaled red-brown and studded with fungus, its crown far above the canopy.",
+  "meta_description": "A huge myrtle beech in the rainforest near Trowutta Arch, Tasmania, sent by a reader: what it is and how to find it.",
+  "question_meta": "The giant myrtle beech near Trowutta Arch in Tasmania's Tarkine: what kind of tree it is and where it grows.",
+  "question_answer": "The tree we map at Trowutta is a myrtle beech, Nothofagus cunninghamii, in the rainforest near Trowutta Arch in north-west Tasmania. The reader who sent us its photograph called it ancient and huge, its trunk covered in moss and lichen. Nobody has published its girth or age that we know of. It is free to see on the walk to the arch.",
+  "question_context": "Myrtle beech is the main tree of Tasmania's cool temperate rainforest, an evergreen southern beech with small, toothed leaves whose relatives grow in South America and New Zealand. In the Tarkine, the forested country of the island's north-west, it forms a dark canopy over tree ferns, mosses and fungi, in forest that has changed little since Tasmania was part of the old southern continent of Gondwana. Trowutta is a small farming hamlet south of Smithton, and its rainforest is best known for Trowutta Arch, a natural rock arch reached on foot. A reader walking there in December photographed this tree from its foot, looking straight up a broad trunk of scaly red-brown bark patched with moss and bracket fungi to a crown of twisting grey limbs far overhead. They called it ancient and huge. We have no measurement of it and no age; anyone who passes with a tape measure can add one on the tree's page.",
+  "faq": [
+    {
+      "q": "Where is the myrtle beech at Trowutta?",
+      "a": "In the rainforest near Trowutta Arch in north-west Tasmania, where the reader who sent it to us stood to photograph it. Stay on the walking track."
+    },
+    {
+      "q": "What is a myrtle beech?",
+      "a": "Nothofagus cunninghamii, an evergreen southern beech and the main tree of Tasmania's cool temperate rainforest. Its relatives grow in South America and New Zealand."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age or a girth for this tree that we know of. The reader who sent it called it ancient; a measurement from a visitor would help."
+    }
+  ],
+  "hero_tree_id": "trw_001",
+  "oldest_tree_id": "trw_001",
+  "trees": [
+    {
+      "id": "trw_001",
+      "name": "The Giant Myrtle Beech of Trowutta",
+      "species": "Myrtle Beech (Nothofagus cunninghamii)",
+      "location": {
+        "address": "Rainforest near Trowutta Arch, Trowutta, north-west Tasmania",
+        "latitude": -41.0683166666667,
+        "longitude": 145.1091,
+        "neighbourhood": "Trowutta"
+      },
+      "how_to_recognise": "A broad, straight trunk of scaly reddish bark with brackets of fungus up its side and moss on it, far wider than the slim trunk growing beside it, its crown of twisting grey limbs high above the canopy.",
+      "access": "Free, in the rainforest on the way to Trowutta Arch; stay on the walking track.",
+      "story": "\"Ancient, covered in moss and lichen, huge,\" wrote the reader who sent us this myrtle beech from the rainforest near Trowutta Arch in north-west Tasmania, and their photograph, taken looking straight up the trunk, shows all three.\n\nMyrtle beech, an evergreen southern beech with small, toothed, glossy leaves, is the tree that makes Tasmania's cool temperate rainforest. Its relatives are the southern beeches of South America and New Zealand rather than the beeches of Europe. Most grow tall and narrow in the shade of their neighbours. This one has a trunk that dwarfs everything else in the frame. It rises broad and straight, its reddish bark broken into scales, patched with moss and studded with brackets of fungus, until far overhead it opens into a crown of twisting grey limbs hung with ferns. A slimmer trunk beside it only makes it look bigger.\n\nThe reader gave us no girth or age, and nobody has published either for this tree that we know of. A measurement from the next visitor would help.\n\nTrowutta Arch, a natural rock arch, is reached on foot through this forest. Stop on the way and look up.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (91a05164-37fb-4d24-b428-ecc2c8a9bdf7): Rainforest near Trowutta Arch, Trowutta, north-west Tasmania"
+      ],
+      "found_by_reader": {
+        "sighting_id": "91a05164-37fb-4d24-b428-ecc2c8a9bdf7",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "91a05164-37fb-4d24-b428-ecc2c8a9bdf7",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand, 13:00): sent by a reader (91a05164-37fb-4d24-b428-ecc2c8a9bdf7, 2026-12-02, through the app). Photograph viewed: looking straight up a huge, straight trunk of scaly reddish bark with moss and bracket fungi, a slimmer trunk beside it, the crown of twisting grey limbs hung with ferns far overhead, rainforest around, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Myrtle Beech', species 'Myrtle Beech', age 'Unknown', girth None cm, note 'Ancient, covered in moss and lichen, huge'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/trw_001-giant-myrtle-beech-of-trowutta.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_20f71a184e8d54513d06c61e",
+        "sighting_id": "91a05164-37fb-4d24-b428-ecc2c8a9bdf7",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: looking straight up a huge, straight trunk of scaly reddish bark with moss and bracket fungi, a slimmer trunk beside it, the crown of twisting grey limbs hung with ferns far overhead, rainforest around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    }
+  ]
+}

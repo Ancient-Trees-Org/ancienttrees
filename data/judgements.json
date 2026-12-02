@@ -965,6 +965,191 @@
    "agreed": null
   },
   {
+   "id": "sight:c16ad28d-0da3-4fe1-92e5-25373f1b5359",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo by the Castle Church",
+   "city": "Mainau",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/c16ad28d-0da3-4fe1-92e5-25373f1b5359.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "The ginkgo lit in colour for Mainau's Christmas Garden at night; into mnu_006's gallery behind the daylight lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:50b071cf-55ea-48c1-a0f4-1c288a809dca",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Victoria Lime",
+   "city": "Mainau",
+   "species": "Large-leaved Lime (Tilia platyphyllos)",
+   "photo": "out/sightings/50b071cf-55ea-48c1-a0f4-1c288a809dca.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Large-leaved Lime (Tilia platyphyllos)"
+   },
+   "verdict": "publish",
+   "reason": "The Victoria Lime traced in light strips for the Christmas Garden at night; into mnu_005's gallery behind the daylight lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:91a05164-37fb-4d24-b428-ecc2c8a9bdf7",
+   "seen": "2026-12-02",
+   "kind": "a tree we do not map",
+   "tree": "Myrtle Beech",
+   "city": null,
+   "species": "Myrtle Beech",
+   "photo": "p_20f71a184e8d54513d06c61e/91A05164-37FB-4D24-B428-ECC2C8A9BDF7.jpg",
+   "reader_note": "Ancient, covered in moss and lichen, huge",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Myrtle Beech"
+   },
+   "verdict": "publish",
+   "reason": "Huge moss- and fungus-covered myrtle beech near Trowutta Arch, photo fix at the tree; live as trowutta/trw_001 (new place).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:457844d5-b93c-4483-8bce-f79993d18a2e",
+   "seen": "2026-12-02",
+   "kind": "a tree we do not map",
+   "tree": "Ginkgo in Bologna",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_5dad6fa0101a7166e2a6bb7b/457844D5-B93C-4483-8BCE-F79993D18A2E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo"
+   },
+   "verdict": "publish",
+   "reason": "Big gold ginkgo in a private courtyard, seen over the wall from Via de Rolandis, pin on the street; live as bologna/bol_015.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e42a929e-26dd-4a6e-9278-3a8915a43459",
+   "seen": "2026-12-02",
+   "kind": "a tree we do not map",
+   "tree": "The King White Oak of Springton Manor Farm",
+   "city": null,
+   "species": null,
+   "photo": "p_3bb2d9b77f839015a3f92de9/E42A929E-26DD-4A6E-9278-3A8915A43459.jpg",
+   "reader_note": "Together with The Queen both these trees are claimed to have been here since before William Penns’ arrival in America, 1682 — the county park staff will tell you. The King’s limbs extend out far to the ground and then reach upward making a spectacular and majestic sight!",
+   "reader_girth_cm": 580,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "The King White Oak, limbs sweeping to the ground, the Queen's partner by the pond; live as glenmoore/gle_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:457844d5-b93c-4483-8bce-f79993d18a2e",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/457844d5-b93c-4483-8bce-f79993d18a2e.jpg",
+   "verdict": "publish",
+   "reason": "Lead photograph of bologna/bol_015: the gold ginkgo over the courtyard wall, from the street.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:91a05164-37fb-4d24-b428-ecc2c8a9bdf7",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/91a05164-37fb-4d24-b428-ecc2c8a9bdf7.jpg",
+   "verdict": "publish",
+   "reason": "Lead photograph of trowutta/trw_001: looking up the huge myrtle beech trunk with moss and fungus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e42a929e-26dd-4a6e-9278-3a8915a43459",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e42a929e-26dd-4a6e-9278-3a8915a43459.jpg",
+   "verdict": "publish",
+   "reason": "Lead photograph of glenmoore/gle_003: the whole King White Oak, limbs sweeping to the grass.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e42a929e-26dd-4a6e-9278-3a8915a43459-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e42a929e-26dd-4a6e-9278-3a8915a43459-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "gle_003 gallery: the low limbs running along the ground, the trunk behind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e42a929e-26dd-4a6e-9278-3a8915a43459-extra-2",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e42a929e-26dd-4a6e-9278-3a8915a43459-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "gle_003 gallery: the trunk and crown from below, a person small beside it, seen from behind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e42a929e-26dd-4a6e-9278-3a8915a43459-extra-3",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e42a929e-26dd-4a6e-9278-3a8915a43459-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "gle_003 gallery: the massive trunk with a person at its foot for scale, seen from behind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
    "seen": "2026-12-01",
    "kind": "photo of a tree we map",
