@@ -3094,6 +3094,16 @@
         "The Oudemanhuispoort Elm"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_a76ab43a2cae587ebaea6dd4",
+      "place_slug": "vienna",
+      "place_name": "Vienna",
+      "date": "2026-12-02",
+      "trees": [
+        "The Two-Stemmed Plane near Ebner-Eschenbach-Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
