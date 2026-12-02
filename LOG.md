@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 - Android tester David Rowley gets the new test link
+
+- **Sent on Hidde's "ja verstuur"** (batch reply-david-rowley-android-2026-12-02): David joined the old tester group from the wave 3 invite of 11-24 and Play would not install. Hidde checked: he is on the new Alpha list. He got only the new link (app.ancienttrees.map), nothing about the old account. On the tester score as `yes`.
+- Found on the way (PostHog, Android): the old app still has a steady ~9 phones a day, but no new phone has started on it since 11-25 (8 on 11-24). Likely the old listing no longer takes new installs; not seen directly. So anyone who joined only the old group and writes in gets the new link, as David did.
+
 ## 2026-12-02 - Night run 2026-12-02 15:09 UTC ended without saying anything
 
 Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
