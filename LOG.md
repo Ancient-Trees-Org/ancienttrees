@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-02 reader judge: a red run's work no longer goes missing
+
+- **Fixed (Hidde: "go")**: the reader judge's poll looked back only to the last green run, and a green run that found nothing counts too. Last night the judge agent failed from 02:40 to 05:50 UTC (Claude's weekly limit), the 06:00 run was green with nothing new, and after that every poll said "nothing new" while 20 submissions and 15 photographs waited unseen until Hidde asked. Now `scripts/judge_gap.py` (tests: scripts/test_judge_gap.py) also opens the run when a failure came after the last run whose judge step succeeded; "Is anything waiting" still decides whether an agent starts. On an error it says "no gap", so the poll behaves as before.
+- **Still broken**: the judge agent in GitHub fails in 0.4 s (weekly limit). Until it runs again, this session judges by hand twice an hour (:17 and :47, 08:00 to 23:00), and stops when a GitHub run judges again.
+
 ## 2026-12-02 session: the Queen white oak gets its written sources (the Willistown ambassador's mail)
 
 - **Changed**: glenmoore/gle_001, the Queen White Oak, now names America250 Chester County (April 2026: two massive Penn Charter Oaks by the children's fishing pond) and the 1932 Penn Charter Oak recognition, and its story says so instead of "we have not seen the park's own record". Prompted by the ambassador's mail placing the King and Queen in Wallace Township.
