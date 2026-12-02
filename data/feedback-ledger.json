@@ -510,6 +510,11 @@
    "status": "handled",
    "what": "Reply sent 2026-12-02 on Hidde's yes: the fix needs the new Android build, link to the new test (on the Alpha list); Genziana (1813) got the same"
   },
+  "2021": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Android tester who joined the old group could not install; already answered this afternoon with the new test link (LOG, batch reply-david-rowley-android-2026-12-02)"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
