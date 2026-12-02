@@ -1547,7 +1547,7 @@
    "found_by": "reader",
    "test": "scripts/test_bug_fixed_mail.py test_old_android_app_is_never_told_to_update",
    "reader_line": "our mails now only say a fix is out when your app can get it",
-   "fixed_in": "a13624c1f"
+   "fixed_in": "a775d1fda"
   }
  ]
 }
