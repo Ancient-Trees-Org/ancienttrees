@@ -3868,6 +3868,45 @@
      "mailed": "2026-12-02"
     }
    ]
+  },
+  "p_eab0659dbaa0823acc829928": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "45f70545-acfd-4fa6-a770-134d272b4908",
+     "tree_id": "ext_001",
+     "tree_name": "The Shamona Creek White Oak",
+     "city": "Exton",
+     "city_slug": "exton",
+     "display_name": null,
+     "live": "2026-12-02"
+    }
+   ],
+   "sent": []
+  },
+  "p_63bc4c074c2476a9ff1ca466": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "4c695474-f7f0-4174-9b33-85b8ee063397",
+     "tree_id": "lmr_001",
+     "tree_name": "The Cedar of Monfalletto",
+     "city": "La Morra",
+     "city_slug": "la-morra",
+     "display_name": null,
+     "live": "2026-12-02"
+    },
+    {
+     "sighting_id": "bbf044b0-b4e3-4833-b700-dfda4fd59ed6",
+     "tree_id": "lmr_001",
+     "tree_name": "The Cedar of Monfalletto",
+     "city": "La Morra",
+     "city_slug": "la-morra",
+     "display_name": null,
+     "live": "2026-12-02"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

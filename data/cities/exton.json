@@ -103,6 +103,20 @@
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-45f70545.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 6,
+          "source": "contributor",
+          "contributor_user_id": "p_eab0659dbaa0823acc829928",
+          "sighting_id": "45f70545-acfd-4fa6-a770-134d272b4908",
+          "note": "Photographed by a reader and sent through the app (2026-06-26); in the strip since 2026-12-02, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-02"
         }
       ]
     }
