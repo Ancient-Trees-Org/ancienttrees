@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 reader judge (by hand, 11:20): the Union Ridge bur oaks get their first photograph
+
+- **Live**: chicago/chi_003, the Bur Oak Savanna of Union Ridge Cemetery, now leads with a reader's summer photograph of the old oaks among the gravestones (sent from the tree's page on the website; the pin stays, the row carried our own coordinate).
+- **Bookkeeping**: the stub for the Vienna photo already placed this morning on vie_063 got its verdict.
+- **Breakage**: the judge agent started at the 10:47 tick stopped on Claude's 5-hour limit (resets 12:50 CET), so this tick was judged by the session itself. `sightings_publish.py --pins` still fails with an HTTPError reading coordinates.
+
 ## 2026-12-02 session: report 1686 wrote back, "still can't add a tree"
 
 - **Cause**: PostHog shows the reader's phone still on Android build 5, the old app under the blocked Play account. Build 9 (both fixes) can never reach it, so our automatic "The fix is in the app now, update the app" mail of 11-29 was wrong. Report 1813 got the same mail and is also on build 5.

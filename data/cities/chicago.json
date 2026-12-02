@@ -122,10 +122,17 @@
       "access": "Free, cemetery grounds open to visitors during posted hours",
       "transport": "Metra Union Pacific Northwest Line to Norwood Park station, about 22 minutes from Ogilvie Transportation Center downtown, then a short walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 8,
+        "source": "contributor",
+        "contributor_user_id": "p_cf68f2a0e65552b6e332c9ef",
+        "sighting_id": "51f1e1b4-7a84-483c-9eb4-9d5c247dc2f2",
+        "note": "Photographed by a reader and sent through the app (2020-08-16); a viewing pass approved it on 2026-12-02: Old open-grown oaks with broad spreading crowns standing among nineteenth-century gravestones on mown grass, in summer daylight: the savanna in the cemetery the page describes. Species seen: deeply lobed oak leaves, thick furrowed grey bark, wide low limbs: bur oak. Fits the description: several large old oaks spread over the headstones of a cemetery lawn, a savanna remnant rather than a forest.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

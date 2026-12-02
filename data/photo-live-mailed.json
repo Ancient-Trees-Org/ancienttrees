@@ -3838,6 +3838,21 @@
     }
    ],
    "sent": []
+  },
+  "p_cf68f2a0e65552b6e332c9ef": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "51f1e1b4-7a84-483c-9eb4-9d5c247dc2f2",
+     "tree_id": "chi_003",
+     "tree_name": "The Bur Oak Savanna of Union Ridge Cemetery",
+     "city": "Chicago",
+     "city_slug": "chicago",
+     "display_name": null,
+     "live": "2026-12-02"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

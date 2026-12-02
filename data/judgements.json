@@ -454,8 +454,270 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "publish",
+   "reason": "Already published this morning as the second photograph of vienna/vie_063, the two-stemmed plane 110 m from the black pine; this closes the bookkeeping stub",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:00b36e53-2bb4-4e42-99f4-17f55656a391",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/00b36e53-2bb4-4e42-99f4-17f55656a391.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:15b3a213-9994-4f86-b40c-f998bb37f9ae",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/15b3a213-9994-4f86-b40c-f998bb37f9ae.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:15b3a213-9994-4f86-b40c-f998bb37f9ae-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/15b3a213-9994-4f86-b40c-f998bb37f9ae-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/1aa0a017-3d93-4520-84a1-8b8cc0c06b5c.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-2",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-2",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-2",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-3",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-1994",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-1994.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-1995",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-1995.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-1999",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-1999.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-1999-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-1999-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-2001",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-2001.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-2001-extra-1",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-2001-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:51f1e1b4-7a84-483c-9eb4-9d5c247dc2f2",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Bur Oak Savanna of Union Ridge Cemetery",
+   "city": "Chicago",
+   "species": "Bur Oak (Quercus macrocarpa)",
+   "photo": "out/sightings/51f1e1b4-7a84-483c-9eb4-9d5c247dc2f2.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bur Oak (Quercus macrocarpa)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph of chicago/chi_003: old bur oaks among the gravestones of Union Ridge Cemetery, summer daylight",
    "hidde": null,
    "agreed": null
   },
@@ -35287,246 +35549,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:00b36e53-2bb4-4e42-99f4-17f55656a391",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/00b36e53-2bb4-4e42-99f4-17f55656a391.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:15b3a213-9994-4f86-b40c-f998bb37f9ae",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/15b3a213-9994-4f86-b40c-f998bb37f9ae.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:15b3a213-9994-4f86-b40c-f998bb37f9ae-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/15b3a213-9994-4f86-b40c-f998bb37f9ae-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/1aa0a017-3d93-4520-84a1-8b8cc0c06b5c.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-2",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/63eec9cd-4e93-48aa-ae82-1e0c573a131e-extra-2.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-2",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-2.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-2",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-2.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:d154ad48-c150-4631-ad2c-f192da020616-extra-3",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/d154ad48-c150-4631-ad2c-f192da020616-extra-3.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-1994",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-1994.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-1995",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-1995.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-1999",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-1999.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-1999-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-1999-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-2001",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-2001.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-2001-extra-1",
-   "seen": "2026-12-02",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-2001-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
    "hidde": null,
    "agreed": null
   }
