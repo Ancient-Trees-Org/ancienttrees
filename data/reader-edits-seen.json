@@ -1319,6 +1319,22 @@
     "species": "Wheatley Elm"
    }
   },
+  "457844d5-b93c-4483-8bce-f79993d18a2e": {
+   "seen_at": "2026-12-02T12:13:07",
+   "tree": "bologna/bol_015",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 44.498352,
+    "lng": 11.353968,
+    "months": [
+     12
+    ],
+    "name": "Ginkgo in Bologna",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
   "45ea816d-259f-4437-ac86-d3499f0269a4": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "adelaide/ads_001",
@@ -2650,6 +2666,22 @@
     "name": "Ficus macrophylla near Naples",
     "note": null,
     "species": "Ficus macrophylla (Villa di)"
+   }
+  },
+  "91a05164-37fb-4d24-b428-ecc2c8a9bdf7": {
+   "seen_at": "2026-12-02T12:13:07",
+   "tree": "trowutta/trw_001",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": -41.068317,
+    "lng": 145.1091,
+    "months": [
+     12
+    ],
+    "name": "Myrtle Beech",
+    "note": "fde5692bdf9a2e2c",
+    "species": "Myrtle Beech"
    }
   },
   "91f2f869-b590-4465-8512-c49c7ca04a54": {
@@ -4493,6 +4525,22 @@
     "name": "Ginkgo at Kuhombutsu Temple 九品仏浄真寺",
     "note": "3047aecd040b1732",
     "species": "Ginkgo"
+   }
+  },
+  "e42a929e-26dd-4a6e-9278-3a8915a43459": {
+   "seen_at": "2026-12-02T12:13:07",
+   "tree": "glenmoore/gle_003",
+   "values": {
+    "age": null,
+    "girth_cm": 580,
+    "lat": 40.074749,
+    "lng": -75.774869,
+    "months": [
+     11
+    ],
+    "name": "The King White Oak of Springton Manor Farm",
+    "note": "f1314f05626f5afb",
+    "species": null
    }
   },
   "e4c07e02-2e9d-4391-8581-47e61bab1fc6": {
