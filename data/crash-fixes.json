@@ -94,6 +94,15 @@
     },
     {
       "platform": "ios",
+      "signature": "exit on screen after nothing measured",
+      "builds": [
+        "47"
+      ],
+      "answered_at": "2026-12-02",
+      "what": "One abnormal exit (2026-12-01 21:18 UTC, iOS 26, Sydney, signed out): the phone's first launch of build 47 after 1.0.4 (last opened 11-20). app_open at 21:18:14, the app came to the screen and nothing at all was measured after (no tap, no map move: ExitWatch's 'last' stayed empty), then the process ended on screen; the next launch 22 s later reported it, moved the map 7 s in and ran normally. No MetricKit report from this phone, no $exception, no trace. Not the TreeDetail stack overflow (no tree was opened). The only 'nothing measured' exit of any App Store build in 21 days, so most likely a one-off on the first launch after an update (the watchdog or the memory killer while the new build's catalogue and map load); or the phone lost power (locking it or swiping the app away passes through the background and leaves no flag). Looked into 2026-12-02 from the report alone, no cause found; a repeat, or one on build 48, rings again."
+    },
+    {
+      "platform": "ios",
       "signature": "SIGBUS @ AncientTrees+0x13ab0",
       "builds": [
         "47"
