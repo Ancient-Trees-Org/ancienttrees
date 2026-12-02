@@ -25,8 +25,46 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def main_checkout(here=HERE):
+    """The main checkout, also when this runs from a worktree under .claude/worktrees/.
+
+    ONE ROOT FOR EVERY WORKTREE (2026-12-02, the Warsaw maple listed twice in one
+    session): a session that moved into a worktree read its own copy of
+    judgements.json and kept its own marker, so a tree already asked about was
+    asked again, and an answer filed in the main checkout was not seen."""
+    marker = os.sep + os.path.join(".claude", "worktrees") + os.sep
+    i = here.find(marker)
+    return here[:i] if i >= 0 else here
+
+
+ROOT = main_checkout()
 DAYS = 3
+
+
+def commands_run(path):
+    """Every shell command the session itself ran (Bash tool calls), one per line.
+
+    ONLY WHAT RAN COUNTS (2026-12-02, Hidde: "why does this turn up in every
+    conv"): the hook looked for inspect_readers.py or show_digest.py anywhere in
+    the transcript, and CLAUDE.md, loaded into every session, names both, so
+    every session counted as one that had shown him the trees."""
+    out = []
+    for line in open(path, encoding="utf-8"):
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if e.get("type") != "assistant":
+            continue
+        for b in (e.get("message") or {}).get("content") or []:
+            if isinstance(b, dict) and b.get("type") == "tool_use":
+                cmd = (b.get("input") or {}).get("command")
+                if isinstance(cmd, str):
+                    out.append(cmd)
+    return "\n".join(out)
 
 
 def human_messages(path):
@@ -110,7 +148,7 @@ def main():
         path = event.get("transcript_path") or ""
         if not os.path.exists(path):
             return
-        text = open(path, encoding="utf-8").read()
+        text = commands_run(path)
         msgs = human_messages(path)
         rows = pending()
         mpath = os.path.join(ROOT, "out/tmp", "verdict-stop-%s.txt" % (event.get("session_id") or "x"))

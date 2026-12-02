@@ -33,4 +33,21 @@ assert v.decide({}, SHOWN, MSGS + [("u3", "the house is done")], [CPH], {"last":
 assert v.decide({}, SHOWN, MORE, [ROW, CPH], ASKED)
 # An old plain-uuid marker still works.
 assert v.decide({}, SHOWN, MSGS, [ROW], "u2") is None
-print("verdict_stop: 12 cases ok")
+
+# ONLY A COMMAND THAT RAN COUNTS (2026-12-02): CLAUDE.md names both scripts and
+# is in every transcript, so a session that only loaded it is not one that showed him trees.
+import json
+import tempfile
+with tempfile.NamedTemporaryFile("w", suffix=".jsonl", delete=False) as f:
+    f.write(json.dumps({"type": "user", "message": {"content": "<system-reminder>CLAUDE.md: run python3 scripts/inspect_readers.py</system-reminder>"}}) + "\n")
+    f.write(json.dumps({"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "Bash", "input": {"command": "./gradlew test"}}]}}) + "\n")
+assert "inspect_readers.py" not in v.commands_run(f.name)
+assert v.decide({}, v.commands_run(f.name), MSGS, [ROW], "") is None
+with open(f.name, "a") as g:
+    g.write(json.dumps({"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "Bash", "input": {"command": "python3 scripts/inspect_readers.py"}}]}}) + "\n")
+assert v.decide({}, v.commands_run(f.name), MSGS, [ROW], "")
+os.unlink(f.name)
+# A worktree reads and marks in the main checkout.
+assert v.main_checkout("/r/.claude/worktrees/x") == "/r"
+assert v.main_checkout("/r") == "/r"
+print("verdict_stop: 17 cases ok")
