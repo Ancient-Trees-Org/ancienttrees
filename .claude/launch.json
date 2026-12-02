@@ -70,7 +70,8 @@
       "name": "inspect",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "/private/tmp/claude-501/-Users-hidde-Documents-Ancienttrees/preview/serve_inspect.py"
+        "-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory",
+        "/private/tmp/claude-501/-Users-hidde-Documents-Ancienttrees/preview/inspect"
       ],
       "port": 8766
     },
