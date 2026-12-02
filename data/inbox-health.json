@@ -1,7 +1,5 @@
 {
   "checked_day": "2026-12-02",
-  "error": "The read operation timed out",
-  "failing_since": "2026-12-02",
   "newest_mail_day": "2026-12-02",
-  "status": "failing"
+  "status": "ok"
 }
