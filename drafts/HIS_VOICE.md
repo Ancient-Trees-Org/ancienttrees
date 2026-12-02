@@ -563,6 +563,10 @@ My draft hid the cause in "mijn oude mailbox is eruit geklapt" and added a compl
 
 My first check-in to the ambassadors opened "Thanks again for looking after Melbourne! It now has 21 trees on the map, 9 of them with a photo", a link, then three questions in a row. His verdict: **"ik weet niet hoe uitnodigend ik je mail vind"**. The second version he called "beter": it opens with a question to them ("How are things in Melbourne?"), asks one question that is fun to answer (their favourite tree there) plus what they would like in the app, makes the answer small ("A line or two is perfect"), and closes with something true that is happening (many new people joined and added their own trees) and "Thanks for being part of it!". No numbers, no link: those make it a report, and the heads-up mail already tells them about new trees.
 
+## 2026-12-02: a tester stuck on an old build gets the step, not our story (Andrea, Android)
+
+My draft explained that their phone had the first test version, which "no longer gets updates", and that our last mail had been wrong. He rewrote it: **"can we make it as simple as possible for her. not mentioning our problems"**. His version: "sorry for the bug. I'm afraid you will have to download a new build for it to be fixed", the link, remove the old one, and "Sorry for the inconvenience and thanks for the testing effort, this is exactly what it is for". So when a fix needs the person to do something: the sorry, the one step, the link, thanks for testing. Never why it happened on our side (old account, old build, our wrong mail); see the memory "our problems are not theirs".
+
 ## 2026-11-30: a press follow-up leads with people, not trees (Ursula, Bristol24/7)
 
 My follow-up opened with Bristol growing from 12 to 26 trees. His verdict: **"maybe not start about the amount of trees but just the amount of users and trees uploaded?"** To a journalist, the news is the people: how many joined and how many trees and photos they added themselves. The tree count is our inventory; lead with the users and their uploads, then the local example.

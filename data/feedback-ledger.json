@@ -507,8 +507,8 @@
   },
   "2013": {
    "date": "2026-12-02",
-   "status": "needs_hidde",
-   "what": "Andrea (report 1686) still on old Android build 5, so the fix never reached them; reply drafted offering the new test app, waits for Hidde's yes"
+   "status": "handled",
+   "what": "Reply sent 2026-12-02 on Hidde's yes: the fix needs the new Android build, link to the new test (on the Alpha list); Genziana (1813) got the same"
   },
   "405": {
    "date": "2026-11-17",

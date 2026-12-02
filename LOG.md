@@ -28,7 +28,8 @@
 
 - **Cause**: PostHog shows the reader's phone still on Android build 5, the old app under the blocked Play account. Build 9 (both fixes) can never reach it, so our automatic "The fix is in the app now, update the app" mail of 11-29 was wrong. Report 1813 got the same mail and is also on build 5.
 - **Fixed (a775d1fda)**: bug_fixed_mail.py asks PostHog which Android build the reader's account last ran; an old-app reader is skipped and printed "For Hidde", and the mail waits when PostHog cannot be read. nightly.yml and tell-readers.yml carry POSTHOG_READ_KEY. Escaped bug row with test.
-- **For Hidde**: reply drafted, drafts/reply-andrea-add-tree-2026-12-02.md (the new test link, remove the old app). Waits for his yes. Feedback 2013 closed as needs_hidde.
+- **Sent on Hidde's "yes"** (his own text, batch reply-android-new-build-2026-12-02): Andrea and Genziana (1813) are told the fix needs the new build, with the new test link. Hidde checked the Alpha list in Play: Andrea was on it, he added Genziana. Feedback 2013 handled.
+- **Scale** (PostHog, 30 days): 158 phones on the old app, 36 active in the last week, 21 sent a tree through it; at most ~22 were killed by Android and never sent anything. Only the two who wrote are mailed; the rest stay alone.
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
