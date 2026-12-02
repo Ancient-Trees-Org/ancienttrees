@@ -2457,6 +2457,22 @@
     "species": "Palmeira leque"
    }
   },
+  "821b2734-40a3-40e3-b9d9-b974e28cac57": {
+   "seen_at": "2026-12-02T21:51:29",
+   "tree": "ruvo-di-puglia/rdp_001",
+   "values": {
+    "age": "60",
+    "girth_cm": 280,
+    "lat": 41.114434,
+    "lng": 16.486498,
+    "months": [
+     12
+    ],
+    "name": "Cedrus Libanii in Ruvo di Puglia",
+    "note": "bbee1734fd5d04c4",
+    "species": "Cedar of Lebanon"
+   }
+  },
   "8350d39b-7429-41c8-b1e6-18f499d6df51": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "yellowstone/yel_001",
