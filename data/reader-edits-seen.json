@@ -3439,6 +3439,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "b3f9f6cc-5523-439f-87cb-33e086ef8efa": {
+   "seen_at": "2026-12-02T15:02:04",
+   "tree": "bologna/bol_016",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 44.489788,
+    "lng": 11.348845,
+    "months": [
+     12
+    ],
+    "name": "Himalayan Cedar in Bologna",
+    "note": null,
+    "species": "Himalayan Cedar"
+   }
+  },
   "b40ceb87-e4e0-4441-8c93-32d663a7cc50": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "girona/gir_008",
