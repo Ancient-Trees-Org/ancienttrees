@@ -112,6 +112,7 @@ class MainActivity : ComponentActivity() {
         app.ancienttrees.ui.ImageStore.prepareCache(applicationContext)
         link = intent?.data
         launch = LaunchArgs.from(intent, applicationInfo)
+        app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
         launch.locale?.let { java.util.Locale.setDefault(it) }
         // Kilometres or miles, for every distance on screen (Units.now), after the
         // launch's locale so the parity frames read km as the iPhone's do.

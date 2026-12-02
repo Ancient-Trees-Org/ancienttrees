@@ -161,6 +161,9 @@ jobs:
           cores: 4
           ram-size: 4096M
           disable-animations: true
+          # The runner's own defaults plus a camera, so FlowWalk's camera walks run
+          # here instead of skipping (ui/InAppCamera.kt, 2026-12-02).
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
           working-directory: android
           # The frames every step left (FlowWalk.shoot) come out whether it passed or not.
           # A HANG FAILS FAST (2026-11-12: one sat 35 minutes after test 1 and the

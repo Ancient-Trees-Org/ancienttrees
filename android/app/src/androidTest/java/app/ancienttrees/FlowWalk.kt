@@ -142,7 +142,8 @@ class Walker(val rule: ComposeTestRule) {
         if (exists("tab-map")) return true
         // The map's list at its count bar hides the tab bar (build 42); the bar is the way back.
         if (exists("sheet-show-list") || exists("map-count")) return true
-        for (id in listOf("Back", "Back to the map", "back-to-map", "draft-back", "Cancel", "Close", "Done", "Not now")) {
+        // The camera's review: Retake is its way back to the viewfinder (UIImagePickerController's own).
+        for (id in listOf("Back", "Back to the map", "back-to-map", "draft-back", "Cancel", "Close", "Done", "Not now", "camera-retake")) {
             if (exists(id)) return true
         }
         // A sheet you drag away: the grabber is the handle and the way out. On
@@ -458,6 +459,82 @@ class FlowWalk {
             assertTrue("signed in, the camera still asked to sign in", !exists("signin-sheet"))
         },
     )
+
+    // MARK: - the camera inside the app (ui/InAppCamera.kt; Hidde, 2026-12-02: "yes",
+    // to a walk that keeps it from breaking unseen). The emulator's camera is a
+    // drawn room; what is checked is that the photograph never leaves the app and
+    // lands where it was asked for. A phone without a camera skips these.
+
+    /** Camera allowed. Refusing it cannot be done here: Android ends the app's process, this test's with it. */
+    private fun cameraAllowed() {
+        val ctx = InstrumentationRegistry.getInstrumentation().targetContext
+        org.junit.Assume.assumeTrue("no camera on this emulator", ctx.packageManager.hasSystemFeature(android.content.pm.PackageManager.FEATURE_CAMERA_ANY))
+        InstrumentationRegistry.getInstrumentation().uiAutomation.grantRuntimePermission(ctx.packageName, android.Manifest.permission.CAMERA)
+    }
+
+    /** The shutter, once the viewfinder is live, then Use photo. */
+    private fun Walker.shootAndUse() {
+        waitFor("in-app-camera")
+        tap("camera-shutter")
+        waitFor("camera-retake")
+        tap("camera-use")
+        rule.waitUntilDoesNotExist(hasTestTag("in-app-camera"), slow)
+    }
+
+    // A photograph from the Collect tab, taken inside the app, opens the flow with it:
+    // the shortlist near Amsterdam, or the page a new tree opens on, or where it stands.
+    @Test fun theCameraTakesAPhotographInsideTheApp() {
+        cameraAllowed()
+        walk("camera-inside-the-app", listOf("-tab=0") + signedIn,
+            Step("open-the-camera") { tap("tab-collect"); tap("add-start"); waitFor("camera-shutter") },
+            Step("shoot") { tap("camera-shutter"); waitFor("camera-retake") },
+            Step("retake") { tap("camera-retake"); waitFor("camera-shutter") },
+            Step("shoot-and-use") {
+                shootAndUse()
+                rule.waitUntil(slow) { listOf("draft-back", "collect-search", "collect-compare-0", "Where does it stand?").any { exists(it) } }
+            },
+        )
+    }
+
+    // THE CASE IT WAS BUILT FOR: a tree being added lives in memory only, and a
+    // further photograph through the phone's camera app lost all of it when Android
+    // ended the app behind the camera. Far from any tree the photograph opens a new
+    // tree's page; a further one comes back to the same page, the first still there.
+    @Test fun aFurtherPhotographKeepsTheTreeBeingAdded() {
+        cameraAllowed()
+        walk("camera-further-photo", listOf("-tab=0", "-at=68.35,18.83") + signedIn,
+            Step("first-photograph") {
+                tap("tab-collect")
+                tap("add-start")
+                shootAndUse()
+                waitFor("add-extra-photo")
+            },
+            Step("a-further-one") {
+                // The tile sits below the fold, behind Save tree: up, as a thumb would.
+                drag(0.7f, 0.25f)
+                drag(0.7f, 0.25f)
+                tap("add-extra-photo")
+                tap("Take a photograph")
+                shootAndUse()
+                rule.waitUntilAtLeastOneExists(hasTestTag("draft-extra-photo"), slow)
+                assertTrue("the tree being added was lost after a further photograph", exists("draft-back"))
+            },
+        )
+    }
+
+    // Refused for good: the iPhone's sheet with Open Settings and a way on, never a dead button.
+    // -camera-refused: the state after Android's second no (InAppCamera.cameraRefusedForTest).
+    @Test fun aRefusedCameraShowsTheWayOn() {
+        walk("camera-refused", listOf("-tab=0", "-camera-refused") + signedIn,
+            Step("tap-the-camera") {
+                tap("tab-collect")
+                tap("add-start")
+                waitFor("Open Settings")
+                waitFor("Choose a photo instead")
+                assertTrue("a refused camera still opened the viewfinder", !exists("in-app-camera"))
+            },
+        )
+    }
 
     // A LIBRARY PHOTOGRAPH THAT DOES NOT SAY WHERE (LibraryPicker.swift, iNaturalist):
     // never refused, it asks where the tree stands. The system picker cannot be

@@ -327,7 +327,7 @@ fun DraftTree(
                         for (e in extras) {
                             val b = remember(e) { BitmapFactory.decodeByteArray(e, 0, e.size) }
                             if (b != null) {
-                                Image(b.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = Modifier.size(88.dp).clip(RoundedCornerShape(12.dp)))
+                                Image(b.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = Modifier.size(88.dp).clip(RoundedCornerShape(12.dp)).testTag("draft-extra-photo"))
                             }
                         }
                         if (extras.size < Collector.MAX_EXTRAS) {

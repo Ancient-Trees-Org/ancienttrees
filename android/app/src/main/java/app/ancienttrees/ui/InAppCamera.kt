@@ -103,7 +103,15 @@ class InAppCamera internal constructor(private val start: (File) -> Unit) {
 /** Where a tap on the camera goes; pure, so the unit test holds every case (CameraPicker.source on the iPhone). */
 internal enum class CameraRoute { OPEN, ASK, REFUSED, NO_CAMERA }
 
+/**
+ * -camera-refused (debuggable builds, LaunchArgs): the state after Android's second
+ * no, for FlowWalk. A test cannot refuse the permission itself: revoking it ends the
+ * app's process, and the test runs inside that process.
+ */
+@Volatile var cameraRefusedForTest = false
+
 internal fun cameraRoute(hasCamera: Boolean, granted: Boolean, askedBefore: Boolean, systemWillAsk: Boolean): CameraRoute = when {
+    cameraRefusedForTest -> CameraRoute.REFUSED
     !hasCamera -> CameraRoute.NO_CAMERA
     granted -> CameraRoute.OPEN
     // Never asked, or Android will still show its question: ask. The question is
