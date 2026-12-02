@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-02 session: the Queen white oak gets its written sources (the Willistown ambassador's mail)
+
+- **Changed**: glenmoore/gle_001, the Queen White Oak, now names America250 Chester County (April 2026: two massive Penn Charter Oaks by the children's fishing pond) and the 1932 Penn Charter Oak recognition, and its story says so instead of "we have not seen the park's own record". Prompted by the ambassador's mail placing the King and Queen in Wallace Township.
+- **Nothing else from this session ships**: it judged the same backlog in parallel with the session below and found it already published on origin. Its duplicate commits are kept on the local branch `backup/joey-duplicate-2026-12-02` (never pushed); delete it once nobody wants it. A standard no_location mail it had queued on submission 1994 (the Melbourne Algerian oak, live as mel_022) was cleared before any knock sent it.
+- **Lesson**: the judge brief has no claim step. Two sessions judged the same 15 readers' trees within the hour; `passcheck.py --claim` covers research passes only.
 ## 2026-12-02 reader judge (by hand, the workflow's agent failed): twelve readers' trees live, three new places, the Leamington pine placed
 
 The reader-judge workflow's agent has failed instantly since 02:40 UTC, so a session ran the judge by hand.
