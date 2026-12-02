@@ -49,6 +49,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 BUCKET = "feed"
 WIDTH = 800
+# A 400 px copy under feed/s/ for standard (1x) screens, which turned an 800 px
+# picture grainy in a ~190 px tile (Hidde, 2026-12-02; lib/visitors-row-js.ts feedImg).
+SMALL = 400
 UUID = __import__("re").compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
 JUDGED = ("published", "added", "approve", "add", "lead")
 
@@ -244,6 +247,39 @@ def small_jpeg(path):
     return buf.getvalue(), im.width, im.height
 
 
+def small_copy(data):
+    from PIL import Image
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    if im.width > SMALL:
+        im = im.resize((SMALL, round(im.height * SMALL / im.width)), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=80, optimize=True)
+    return buf.getvalue()
+
+
+def backfill_small(key):
+    """Every feed picture without its 400 px copy gets one (--small)."""
+    have = existing(key)
+    done = 0
+    for k, r in have.items():
+        url = r.get("photo_url") or ""
+        mark = f"/object/public/{BUCKET}/"
+        if mark not in url:
+            continue
+        name = url.split(mark, 1)[1]
+        if "/" in name:
+            continue
+        try:
+            with urllib.request.urlopen(url, timeout=20) as f:
+                data = f.read()
+            upload(key, f"s/{urllib.parse.unquote(name)}", small_copy(data))
+            done += 1
+        except Exception as e:
+            print(f"  no small copy for {k}: {e}")
+    print(f"feed: {done} small copies written")
+    return 0
+
+
 def upload(key, name, data):
     _req(f"/storage/v1/object/{BUCKET}/{urllib.parse.quote(name)}", key, method="POST", raw=data,
          headers={"Content-Type": "image/jpeg", "x-upsert": "true",
@@ -254,7 +290,11 @@ def upload(key, name, data):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--small", action="store_true", help="write the 400 px copy of every feed picture that lacks one")
     args = ap.parse_args()
+    if args.small:
+        key = people.service_key()
+        return backfill_small(key) if key else 0
     rows = collect()
     kinds = {}
     for r in rows.values():
@@ -298,6 +338,7 @@ def main():
         try:
             data, w, h = small_jpeg(src)
             url = upload(key, f"{k.replace(':', '-')}.jpg", data)
+            upload(key, f"s/{k.replace(':', '-')}.jpg", small_copy(data))
         except Exception as e:  # one bad file never stops the rest
             print(f"  could not upload {k}: {e}")
             failed += 1

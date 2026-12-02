@@ -36,6 +36,21 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
   ${visitorTileFn()}
   function esc(t) { return String(t == null ? '' : t)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  // THE PICTURE AT THE TILE'S SIZE (Hidde, 2026-12-02: the photos looked
+  // rough on his monitor and fine on his laptop). A feed picture is 800 px; on
+  // a standard (1x) screen the browser shrank it four times into a ~190 px
+  // tile and it went grainy, on a retina screen only 1.3 times. Since this
+  // day scripts/feed_publish.py also writes a 400 px copy under feed/s/, and
+  // the browser takes whichever fits the screen. A missing small copy falls
+  // back to the large one.
+  function feedImg(u) {
+    var src = esc(u);
+    var m = /\/object\/public\/feed\/([^\/?]+)$/.exec(String(u || ''));
+    if (!m) return '<img src="' + src + '" alt="" loading="lazy">';
+    var small = esc(String(u).replace(/\/feed\/([^\/?]+)$/, '/feed/s/$1'));
+    return '<img src="' + src + '" srcset="' + small + ' 400w, ' + src + ' 800w" sizes="(max-width: 800px) 72vw, 320px"' +
+      ' alt="" loading="lazy" onerror="this.onerror=null;this.removeAttribute(\'srcset\')">';
+  }
   function rpc(name, body, token) {
     return fetch(SB + '/rest/v1/rpc/' + name, {
       method: 'POST',
@@ -68,11 +83,18 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
       // made up name"); only a private profile, which has no name to give,
       // stays "A visitor". The tile is /visitors' own (nfvTile).
       html.push('<div class="shelf-card nfv-card">' +
-        nfvTile(r, c, '<img src="' + esc(c.p) + '" alt="" loading="lazy">', 'home-visitors', 'nfv-ask', '') +
+        nfvTile(r, c, feedImg(c.p), 'home-visitors', 'nfv-ask', '') +
         '</div>');
     });
-    if (html.length < MIN) return;
+    if (html.length < MIN) {
+      // Short of the minimum: the placeholders fold away; a later answer (the
+      // signed-in one) may still bring the row back.
+      if (box.classList.contains('nfv-loading')) { box.hidden = true; box.removeAttribute('aria-busy'); }
+      return;
+    }
     row.innerHTML = html.join('');
+    box.classList.remove('nfv-loading');
+    box.removeAttribute('aria-busy');
     box.hidden = false;
     if (window.atPaintSaveButtons) window.atPaintSaveButtons();
     if (window.atPhotoLikes) window.atPhotoLikes.load();

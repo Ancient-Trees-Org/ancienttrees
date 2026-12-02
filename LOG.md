@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-02, session: New from visitors loads without a jump, and sharp on a standard monitor
+
+- The homepage row stood hidden until the server answered and then pushed the page down. It now stands from the first frame as five pulsing placeholders of the tile's exact size (the app's Airbnb pulse, CONVENTIONS.md), and the tiles fade in where they stood.
+- Its photographs looked grainy on Hidde's external monitor and fine on his laptop: an 800 px picture shrunk four times into a ~190 px tile on a 1x screen, against 1.3 times on retina. scripts/feed_publish.py now writes a 400 px copy under feed/s/ beside every feed picture (`--small` backfilled 883; 6 got a 429 and fall back to the large one), and the tile offers both through srcset.
+
 ## 2026-12-02 reader judge: a red run's work no longer goes missing
 
 - **Fixed (Hidde: "go")**: the reader judge's poll looked back only to the last green run, and a green run that found nothing counts too. Last night the judge agent failed from 02:40 to 05:50 UTC (Claude's weekly limit), the 06:00 run was green with nothing new, and after that every poll said "nothing new" while 20 submissions and 15 photographs waited unseen until Hidde asked. Now `scripts/judge_gap.py` (tests: scripts/test_judge_gap.py) also opens the run when a failure came after the last run whose judge step succeeded; "Is anything waiting" still decides whether an agent starts. On an error it says "no gap", so the poll behaves as before.

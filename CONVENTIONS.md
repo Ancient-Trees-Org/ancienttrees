@@ -4481,6 +4481,11 @@ on dark. The content fades in (0.2 s) where the placeholder stood. A row whose a
 comes back short of its minimum folds away; a row that has already loaded once in a
 session never shows the placeholder again. Both phones in the same change.
 
+**Web, 2026-12-02** (Hidde: "hij springt erin"): the homepage's New from visitors row
+stands from the build as five placeholder tiles of the same pulse and size (.skel in
+style.css, HomePage.astro), measured to the pixel against the real tile, and the
+tiles fade in over them. Short of four it folds away.
+
 
 ## Editing what you contributed after you sent it (2026-11-25 and 11-30, looked up)
 
