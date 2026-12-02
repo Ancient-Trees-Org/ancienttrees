@@ -1020,7 +1020,7 @@
    "status": "fixed",
    "found_by": "review",
    "note": "Reopened 2026-11-26: the fix kept the draft on the phone (DraftStore.kt) and was undone. Hidde: \"NOOIT IETS LOKAALS OPSLAAN ALTIJD AAN ACCOUNT\". The way is the draft on the account (a server row per unsent tree), never the device; crossdevice.py refuses a new device store.",
-   "fixed_in": "8ac140d0a",
+   "fixed_in": "ebf968d3d",
    "test": "android/app/src/test/java/app/ancienttrees/ui/InAppCameraTest.kt (routing); seen on the emulator: the camera runs inside the app, no other app opens"
   },
   {
