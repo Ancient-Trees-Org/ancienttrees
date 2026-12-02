@@ -1,0 +1,77 @@
+{
+  "city": "Ruvo di Puglia",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Ruvo di Puglia is an old town in the Murgia hills west of Bari, known for its Romanesque cathedral and its ancient painted vases. A reader sent us one tree here: a big cedar in Piazza Giovanni Bovio, in the old town, which the town strings with lights each December. The reader tells us it has been crowned the tallest Christmas tree in Puglia, and puts it at about 60 years old.",
+  "meta_description": "A big cedar in Piazza Bovio, Ruvo di Puglia, sent by a reader: the living tree the town lights each December, and how to find it.",
+  "question_meta": "The Christmas cedar of Piazza Bovio in Ruvo di Puglia: how old a reader says it is, how big, and where it stands.",
+  "question_answer": "The tree we map in Ruvo di Puglia is a cedar in Piazza Giovanni Bovio, in the old town. A reader who sent us its photograph puts it at about 60 years old and about 280 centimetres round, and tells us it has been crowned the tallest Christmas tree in Puglia: each December the town hangs it with lights where it stands. Those figures are the reader's; we have found no record of its planting. It is free to see in a public square.",
+  "question_context": "Ruvo di Puglia sits in the Murgia, the limestone upland behind the Adriatic coast west of Bari, and its old town gathers around a Romanesque cathedral. Piazza Giovanni Bovio is one of its squares, and the cedar there is a living tree that the town decorates for Christmas, rather than a cut one brought in for the season. The reader who sent it to us in December 2026 says it has been crowned the tallest Christmas tree in Puglia; we have not found that title in print, so it is their account. Their photograph looks up into a dense crown of grey-green needles with cones among them and strings of lights hanging from the top. The reader knows it as a cedar of Lebanon. The drooping shoot tips in the picture could also point to a Himalayan cedar, so for now we name it simply as a cedar and would welcome a closer look. Its age, about 60 years, and its girth, about 280 centimetres, are the reader's figures.",
+  "faq": [
+    {
+      "q": "Where is the cedar in Ruvo di Puglia?",
+      "a": "In Piazza Giovanni Bovio, a public square in the old town. Its tall crown rises above the square."
+    },
+    {
+      "q": "Is it the town's Christmas tree?",
+      "a": "Yes, by the reader's account: each December the living cedar is hung with lights where it stands, and the reader says it has been crowned the tallest Christmas tree in Puglia."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 60 years by the estimate of the reader who sent it to us. We have found no record of its planting."
+    }
+  ],
+  "hero_tree_id": "rdp_001",
+  "oldest_tree_id": "rdp_001",
+  "trees": [
+    {
+      "id": "rdp_001",
+      "name": "The Christmas Cedar of Piazza Bovio",
+      "species": "Cedar (Cedrus sp.)",
+      "age_estimate": "about 60 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Piazza Giovanni Bovio, centro storico, 70037 Ruvo di Puglia (BA)",
+        "latitude": 41.1144338931108,
+        "longitude": 16.4864981836443,
+        "neighbourhood": "Centro storico"
+      },
+      "how_to_recognise": "A big cedar in Piazza Giovanni Bovio in the old town, its dense tiers of grey-green needles rising above the square, and in December strung from top to bottom with lights.",
+      "access": "Free. It stands in Piazza Giovanni Bovio, a public square in the old town of Ruvo di Puglia.",
+      "story": "\"Crowned the tallest Christmas tree in Puglia,\" wrote the reader who sent us this cedar from Piazza Giovanni Bovio in Ruvo di Puglia, and in their December photograph it is already dressed for the part.\n\nThe picture looks straight up into the crown. Long dark limbs climb out of a hidden trunk and carry tier on tier of grey-green needles, with a few cones still sitting among them. From the very top, strings of lights hang down through the branches, waiting for the evening. It is a living tree, not one cut and brought in for the season, and the town lights it where it stands.\n\n\"It is not a monumental tree,\" the reader added, \"but it is surely among the most majestic in the area.\" They put it at about 60 years old and about 280 centimetres round. Those figures are theirs; we have found no record of its planting.\n\nThe reader knows it as a cedar of Lebanon. The soft, drooping tips of the shoots in the photograph made us wonder about a Himalayan cedar instead, so we have called it simply a cedar for now. If you know which it is, tell us here.\n\nCome after dark in December, when the lights are on.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (821b2734-40a3-40e3-b9d9-b974e28cac57): Piazza Giovanni Bovio, centro storico, 70037 Ruvo di Puglia (BA)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "821b2734-40a3-40e3-b9d9-b974e28cac57",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "821b2734-40a3-40e3-b9d9-b974e28cac57",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand, evening): sent by a reader (821b2734-40a3-40e3-b9d9-b974e28cac57, 2026-12-02, through the app). Photograph viewed: looking up into the dense crown of a big cedar, tiers of grey-green needles on long dark limbs, cones among them, strings of Christmas lights hung from the top down through the branches, a building's edge at the bottom right, overcast daylight, colour. No sign in the photograph. Not one of ours: nearest published tree 13.7 km (bsg_001, Bisceglie); no register entry within 100 m. The pin reverse-geocodes (OpenStreetMap) to Piazza Giovanni Bovio in the centro storico, a public square. A web search found no print source for the 'tallest Christmas tree in Puglia' title, so the page states it as the reader's. Species: the reader says Cedrus libani; the drooping shoot tips in the photo suggest C. deodara, so it is named Cedar (Cedrus sp.) and the page asks. The reader's own figures: name 'Cedrus Libanii in Ruvo di Puglia', species 'Cedar of Lebanon', age '60', girth 280 cm, note 'Incoronato come l’albero di Natale più alto di Puglia, non è un albero monumentale ma di sicuro è tra i più maestosi del territorio.'. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rdp_001-christmas-cedar-of-piazza-bovio.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_395c707c58a45cf42eb70af8",
+        "sighting_id": "821b2734-40a3-40e3-b9d9-b974e28cac57",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: looking up into the dense crown of a big cedar, tiers of grey-green needles on long dark limbs, cones among them, strings of Christmas lights hung from the top down through the branches, a building's edge at the bottom right, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    }
+  ]
+}

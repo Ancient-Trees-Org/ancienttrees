@@ -525,6 +525,16 @@
    "status": "handled",
    "what": "Katikati ambassador said yes to Tauranga too; badge granted with ambassador.py --grant, no second mail (already had the ambassador mail)."
   },
+  "2027": {
+   "date": "2026-12-02",
+   "status": "needs_hidde",
+   "what": "Fort Lauderdale ambassador says people around them ask whether there will be an Android app; when and how to answer about Android is his call. No draft written."
+  },
+  "2028": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Declined Salt Lake City, asked for Denver where they live: granted Denver ambassador on their yes; the standard welcome mail did not go (no mail credentials on this machine), waits for ambassador.py --welcome-missing --send."
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

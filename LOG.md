@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 reader judge (by hand, evening): a Christmas cedar in Ruvo di Puglia, a Denver ambassador
+
+- **New on the site: ruvo-di-puglia/rdp_001, The Christmas Cedar of Piazza Bovio**, a reader's tree from the app. Photograph viewed: looking up into a big cedar crown with cones, strung with Christmas lights; GPS fix in Piazza Giovanni Bovio, a public square in the old town. The reader says it was crowned the tallest Christmas tree in Puglia (no print source found, so stated as theirs), about 60 years and 280 cm round by their figures. Named Cedar (Cedrus sp.): the reader says cedar of Lebanon, the drooping shoot tips look more like a deodar, so the page asks. New one-tree place (no place page under the two-tree rule). `city_names.py` not yet run for it.
+- **Denver has an ambassador**: a reader declined Salt Lake City by mail and asked for Denver, where they live; granted on their yes (feedback 2028 handled). **The standard "Looking after Denver" mail did not go**: this machine has no mail credentials. A session with them runs `python3 scripts/ambassador.py --welcome-missing --send`.
+- **For Hidde:** the Fort Lauderdale ambassador writes that people around them ask whether there will be an Android app (feedback 2027, needs_hidde; no draft written).
+
 ## 2026-12-02 - Night run 2026-12-02 19:29 UTC ended without saying anything
 
 Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.

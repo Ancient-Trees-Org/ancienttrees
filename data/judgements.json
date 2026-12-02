@@ -1254,6 +1254,34 @@
    "agreed": null
   },
   {
+   "id": "lead:821b2734-40a3-40e3-b9d9-b974e28cac57",
+   "seen": "2026-12-02",
+   "kind": "a tree we do not map",
+   "tree": "Cedrus Libanii in Ruvo di Puglia",
+   "city": null,
+   "species": "Cedar of Lebanon",
+   "photo": "p_395c707c58a45cf42eb70af8/821B2734-40A3-40E3-B9D9-B974E28CAC57.jpg",
+   "reader_note": "Incoronato come l’albero di Natale più alto di Puglia, non è un albero monumentale ma di sicuro è tra i più maestosi del territorio.",
+   "reader_girth_cm": 280,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big cedar crown hung with Christmas lights in Piazza Bovio, GPS fix at the square; live as ruvo-di-puglia/rdp_001, named Cedrus sp. with the species asked.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
    "seen": "2026-12-01",
    "kind": "photo of a tree we map",
@@ -36084,6 +36112,16 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:821b2734-40a3-40e3-b9d9-b974e28cac57",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/821b2734-40a3-40e3-b9d9-b974e28cac57.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
    "hidde": null,
    "agreed": null
   }

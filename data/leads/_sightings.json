@@ -15815,6 +15815,39 @@
    "seen": "2026-12-02",
    "judged": "2026-12-02",
    "published_as": "bologna/bol_016"
+  },
+  {
+   "sighting_id": "821b2734-40a3-40e3-b9d9-b974e28cac57",
+   "user_id": "p_395c707c58a45cf42eb70af8",
+   "mine": false,
+   "name": "Cedrus Libanii in Ruvo di Puglia",
+   "unsure_among": null,
+   "species": "Cedar of Lebanon",
+   "age": "60",
+   "girth_cm": 280,
+   "girth_hugs": null,
+   "note": "Incoronato come l’albero di Natale più alto di Puglia, non è un albero monumentale ma di sicuro è tra i più maestosi del territorio.",
+   "latitude": 41.1144338931108,
+   "longitude": 16.4864981836443,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_395c707c58a45cf42eb70af8/821B2734-40A3-40E3-B9D9-B974E28CAC57.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: looking up into the dense crown of a big cedar, tiers of grey-green needles on long dark limbs, cones among them, strings of Christmas lights hung from the top down through the branches, a building's edge at the bottom right, overcast daylight, colour. Live as ruvo-di-puglia/rdp_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "ruvo-di-puglia/rdp_001"
   }
  ]
 }
