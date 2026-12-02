@@ -515,6 +515,16 @@
    "status": "handled",
    "what": "Android tester who joined the old group could not install; already answered this afternoon with the new test link (LOG, batch reply-david-rowley-android-2026-12-02)"
   },
+  "2024": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Android tester confirms the new app is installed; nothing to answer."
+  },
+  "2025": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Katikati ambassador said yes to Tauranga too; badge granted with ambassador.py --grant, no second mail (already had the ambassador mail)."
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
