@@ -11,6 +11,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 - Night run 2026-12-02 13:09 UTC ended without saying anything
+
+Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 2 commit(s), none of them a published tree.
+
+This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
+
+What each attempt said as it stopped, in its own words (secrets scrubbed):
+
+- Attempt 1: You've hit your weekly limit · resets 5am (UTC)
+
 ## 2026-12-02 reader judge (by hand, 13:00): the King White Oak joins the Queen, a Bologna ginkgo and a Tasmanian myrtle beech
 
 Run by hand from a session (the reader-judge workflow's agent fails on Claude's weekly limit). Every photograph viewed.
