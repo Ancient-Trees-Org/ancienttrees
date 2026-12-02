@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-02 session: Android build 9 read; wave 9 waits for tomorrow
+
+- **Build 9** (PostHog, 11-29 to 12-02): 12 phones, about 8 of them strangers; no crash, one ANR (answered), four background memory kills. Most testers still run build 6 (66 phones in 14 days); Play moves them at its own pace. Of 1,029 on Play's tester list about 74 opted in.
+- **Wave 9, waiting (Hidde: "Yes, wave 9", then "well do it tomorrow")**: 22 Gmail waitlist sign-ups never invited, batch drafts/batches/android-test-invite-newapp-wave9-2026-12-02.json (private, `status: on_hold`, wave 8's text unchanged), addresses in out/play/wave9.txt (built by out/tmp/wave9_build.py). Claude in Chrome would not connect. **Next session**: re-run out/tmp/wave9_build.py first (picks up newer sign-ups), paste out/play/wave9.txt into Play's "Android testers" list (link in memory play-console-links; list was 1,029), save, then on Hidde's "send": flip status, send through Resend as wave 8 did, `private_store.py push`.
+- Not done: the ~900 non-Gmail sign-ups stay for the public launch mail (production access around 12-09); no reminder to the ~950 who never opted in.
+
 ## 2026-12-02 - Night run 2026-12-02 07:29 UTC ended without saying anything
 
 Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
