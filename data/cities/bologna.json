@@ -5,7 +5,7 @@
   "intro": "Bologna's oldest trees mostly answer to the same two centuries: Napoleon's brief but consequential redesign of the city's public spaces after 1805, and the private estates of 19th century Bolognese families who filled their gardens with imported cedars and ginkgos as a mark of taste. A porticoed city famous for hiding its sky rarely gets credit for its trees, but eight of Italy's official monumental specimens grow within its walls, more than in most Italian cities its size, scattered from a public cemetery to a hospital garden to a poet's tomb.",
   "meta_description": "Bologna's most remarkable trees, from Napoleonic-era planes in a public park to a cypress standing over poet Giosue Carducci's own grave.",
   "question_answer": "Bologna's oldest precisely dated tree is one of the monumental plane trees of the Parco della Montagnola, planted around 1820 during Giovanni Battista Martinetti's Napoleonic-era redesign of the city's first public park, making it roughly 206 years old. It stands free to visit in the historic centre, a short walk from Via Indipendenza.",
-  "question_meta": "Bologna's oldest tree is a roughly 206-year-old plane in Parco della Montagnola, planted in the Napoleonic-era redesign. Its story and fourteen more trees.",
+  "question_meta": "Bologna's oldest tree is a roughly 206-year-old plane in Parco della Montagnola, planted in the Napoleonic-era redesign. Its story and fifteen more trees.",
   "question_context": "Bologna's monumental trees are documented through Italy's national register (the Alberi Monumentali d'Italia list, created under a 2013 law) and the Emilia-Romagna region's own parallel catalogue, together covering eight specimens within the city itself. Among those, the oldest with a precisely traceable planting is one of the large plane trees in the Parco della Montagnola, the city's first public park, laid out from 1805 under instructions passed down through Napoleonic administration and redesigned by the architect Giovanni Battista Martinetti. Several of the park's planes from that era survive today with trunks exceeding four metres around, roughly matching the age of a second Montagnola-era plane now standing alone in Piazza Minghetti a short walk away. A coast redwood in the Giardini Margherita, planted decades later as part of that park's own 19th century landscaping, is not far behind in size but carries no comparably precise date. The Montagnola park is free and open daily, a few minutes' walk from Bologna Centrale station.",
   "faq": [
     {
@@ -663,6 +663,52 @@
         "contributor_user_id": "p_5dad6fa0101a7166e2a6bb7b",
         "sighting_id": "457844d5-b93c-4483-8bce-f79993d18a2e",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: a big ginkgo in full gold rising behind an ochre-yellow wall and metal gate, a thick dark trunk dividing into many spreading limbs, ochre houses around it, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "bol_016",
+      "name": "The Himalayan Cedar of the Languages Courtyard",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "location": {
+        "address": "Inner courtyard, Department of Modern Languages, Literatures and Cultures (LILEC), University of Bologna, near Via de' Chiari 5, 40124 Bologna",
+        "latitude": 44.4897877624034,
+        "longitude": 11.3488452552656,
+        "neighbourhood": "Santo Stefano"
+      },
+      "how_to_recognise": "A single tall cedar with a dark, straight trunk standing alone in an enclosed courtyard of ochre-yellow university buildings, its drooping grey-green sprays reaching the windows and its crown above the roofs.",
+      "access": "In an inner courtyard of the University of Bologna's modern languages department (LILEC); the building and its library take walk-in visitors in university hours. It is not a park: look quietly, and not when the doors are shut.",
+      "story": "A reader walking through Bologna's old university quarter in early December stepped into an inner courtyard of the University of Bologna's modern languages department and photographed this Himalayan cedar from its foot, looking straight up.\n\nThe trunk rises dark and dead straight from the courtyard floor, past storey after storey of ochre-yellow walls and tall windows, and only near the rooftops does it break into a crown of long, level limbs. From them hang the soft, drooping sprays of grey-green needles that set the deodar apart from the other true cedars, whose branches stand stiffer. In the photograph low winter sun catches the top of the crown and the far wall, while the lower branches trail towards the windows on every side. The tree is taller than the buildings that enclose it, and from wall to wall it fills the court.\n\nHimalayan cedars came to Europe from the western Himalaya in the nineteenth century, and Bologna already has two celebrated old ones, at the Rizzoli and at Villa Ghigi. This one has no record we know of, no age and no girth. If you know when it was planted, tell us here.\n\nThe courtyard belongs to the university. Go in university hours, when the department's library welcomes walk-in visitors, and keep your voice down.",
+      "verified_sources": [
+        "Reader's photograph, sent to Ancient Trees 2026-12-02, through the app (b3f9f6cc-5523-439f-87cb-33e086ef8efa): Inner courtyard, Department of Modern Languages, Literatures and Cultures (LILEC), University of Bologna, near Via de' Chiari 5, 40124 Bologna",
+        "https://sba.unibo.it/en/almare/almare-tools-and-services/extended-access/walk-in-users"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand, 15:30): sent by a reader (b3f9f6cc-5523-439f-87cb-33e086ef8efa, 2026-12-02, through the app), the same account that sent bol_015 the same day. Photograph viewed: looking straight up a tall, straight dark trunk of a Himalayan cedar in an enclosed courtyard of ochre-yellow university buildings, its crown of long level limbs with soft drooping sprays rising above the rooftops, low sun on the upper crown and the far wall, blue sky, daylight, colour. Not one of ours: nearest published tree 377 m (bol_003, a plane); no register entry within 100 m. The pin reverse-geocodes (OpenStreetMap) to the LILEC department library, near Via de' Chiari 5; the University of Bologna's library system lists the LILEC library among those open to walk-in users (https://sba.unibo.it/en/almare/almare-tools-and-services/extended-access/walk-in-users), so the building is entered in university hours without anyone's permission (hard rule 10); access line says it is not a park. Species is the reader's word, consistent with the drooping sprays in the photo. The reader's own figures: name 'Himalayan Cedar in Bologna', species 'Himalayan Cedar', age 'None', girth None cm, note ''. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bol_016-himalayan-cedar-of-the-languages-courtyard.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5dad6fa0101a7166e2a6bb7b",
+        "sighting_id": "b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: looking straight up a tall, straight dark trunk of a Himalayan cedar in an enclosed courtyard of ochre-yellow university buildings, its crown of long level limbs with soft drooping sprays rising above the rooftops, low sun on the upper crown and the far wall, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }

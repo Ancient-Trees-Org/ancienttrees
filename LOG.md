@@ -11,6 +11,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 reader judge (by hand, 15:30): a Himalayan cedar in a Bologna university courtyard
+
+- **New tree, Bologna**: bologna/bol_016, The Himalayan Cedar of the Languages Courtyard, from the same reader who sent the Via de Rolandis ginkgo (bol_015) earlier today. Photograph viewed: a tall straight deodar filling an enclosed courtyard of ochre university buildings, crown above the roofs. Not one of ours (nearest 377 m, a plane). The pin is the LILEC department library of the University of Bologna, which the university lists as open to walk-in users, so it ships with an honest access line (university hours, not a park). GPS fix, confirmed pin. Italian overlay entry added; Bologna now 16 trees in question_meta and the Italian title, meta and question_meta.
+- Nothing else waited: no queue photos, reports, feedback, doubting notes, edits, further photographs or unquoted words. reader_text_notes wrote 0.
+- No mail sent by this run; the congratulation goes through tree_approved.py on the knock.
+
 ## 2026-12-02 session: every deploy failed from 09:40 to 15:00, fixed
 
 - **Breakage**: the New from visitors change of 09:37 (34b8ebc39) added a `feedImg()` with regexes full of backslashes inside a TypeScript template literal, which eats them; the browser got a broken regex, the page script stopped parsing ("Unexpected keyword 'if'"), and qa's inline-script check failed every deploy for over five hours. The live site stayed on the 08:32 build, so the trees the reader judge put live since (Chicago's photo, Trowutta, Bologna, the King White Oak, the Mainau photos, the Willistown corrections) were not on the site or in the app feed. Found when Hidde asked why the new trees were missing from New from visitors.

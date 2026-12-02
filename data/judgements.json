@@ -1150,6 +1150,34 @@
    "agreed": null
   },
   {
+   "id": "lead:b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+   "seen": "2026-12-02",
+   "kind": "a tree we do not map",
+   "tree": "Himalayan Cedar in Bologna",
+   "city": null,
+   "species": "Himalayan Cedar",
+   "photo": "p_5dad6fa0101a7166e2a6bb7b/B3F9F6CC-5523-439F-87CB-33E086EF8EFA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar"
+   },
+   "verdict": "publish",
+   "reason": "Live as bologna/bol_016: a tall Himalayan cedar filling an enclosed University of Bologna courtyard, its crown above the roofs; the department building takes walk-in visitors.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
    "seen": "2026-12-01",
    "kind": "photo of a tree we map",
@@ -35980,6 +36008,16 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+   "seen": "2026-12-02",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/b3f9f6cc-5523-439f-87cb-33e086ef8efa.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-02 (reader judge by hand): the reader's own photograph of the tree it is on; lead photo or gallery on its page.",
    "hidde": null,
    "agreed": null
   }

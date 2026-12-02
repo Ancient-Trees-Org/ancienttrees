@@ -15782,6 +15782,39 @@
    "seen": "2026-12-02",
    "judged": "2026-12-02",
    "published_as": "glenmoore/gle_003"
+  },
+  {
+   "sighting_id": "b3f9f6cc-5523-439f-87cb-33e086ef8efa",
+   "user_id": "p_5dad6fa0101a7166e2a6bb7b",
+   "mine": false,
+   "name": "Himalayan Cedar in Bologna",
+   "unsure_among": null,
+   "species": "Himalayan Cedar",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 44.4897877624034,
+   "longitude": 11.3488452552656,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5dad6fa0101a7166e2a6bb7b/B3F9F6CC-5523-439F-87CB-33E086EF8EFA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 377,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: looking straight up a tall, straight dark trunk of a Himalayan cedar in an enclosed courtyard of ochre-yellow university buildings, its crown of long level limbs with soft drooping sprays rising above the rooftops, low sun on the upper crown and the far wall, blue sky, daylight, colour. Live as bologna/bol_016 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "bologna/bol_016"
   }
  ]
 }
