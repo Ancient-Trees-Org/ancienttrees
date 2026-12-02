@@ -43,13 +43,19 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
   // day scripts/feed_publish.py also writes a 400 px copy under feed/s/, and
   // the browser takes whichever fits the screen. A missing small copy falls
   // back to the large one.
+  // NO BACKSLASHES in this function: it sits inside a TypeScript template
+  // literal, which eats them, and the regex that matched feed paths reached
+  // the browser as a broken one, so the whole page script failed to parse and every
+  // deploy failed QA from 09:40 to 15:00 on 2026-12-02. Plain string
+  // methods instead.
   function feedImg(u) {
-    var src = esc(u);
-    var m = /\/object\/public\/feed\/([^\/?]+)$/.exec(String(u || ''));
-    if (!m) return '<img src="' + src + '" alt="" loading="lazy">';
-    var small = esc(String(u).replace(/\/feed\/([^\/?]+)$/, '/feed/s/$1'));
+    var s = String(u || ''), src = esc(s);
+    var k = s.lastIndexOf('/feed/'), name = k < 0 ? '' : s.slice(k + 6);
+    if (s.indexOf('/object/public/feed/') < 0 || !name || name.indexOf('/') >= 0 || name.indexOf('?') >= 0)
+      return '<img src="' + src + '" alt="" loading="lazy">';
+    var small = esc(s.slice(0, k) + '/feed/s/' + name);
     return '<img src="' + src + '" srcset="' + small + ' 400w, ' + src + ' 800w" sizes="(max-width: 800px) 72vw, 320px"' +
-      ' alt="" loading="lazy" onerror="this.onerror=null;this.removeAttribute(\'srcset\')">';
+      ' alt="" loading="lazy" onerror="this.onerror=null;this.removeAttribute(&quot;srcset&quot;)">';
   }
   function rpc(name, body, token) {
     return fetch(SB + '/rest/v1/rpc/' + name, {

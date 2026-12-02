@@ -11,6 +11,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 session: every deploy failed from 09:40 to 15:00, fixed
+
+- **Breakage**: the New from visitors change of 09:37 (34b8ebc39) added a `feedImg()` with regexes full of backslashes inside a TypeScript template literal, which eats them; the browser got a broken regex, the page script stopped parsing ("Unexpected keyword 'if'"), and qa's inline-script check failed every deploy for over five hours. The live site stayed on the 08:32 build, so the trees the reader judge put live since (Chicago's photo, Trowutta, Bologna, the King White Oak, the Mainau photos, the Willistown corrections) were not on the site or in the app feed. Found when Hidde asked why the new trees were missing from New from visitors.
+- **Fixed**: feedImg() rewritten with plain string methods, no backslashes, and a comment saying why. Checked both ways with JavaScriptCore (osascript): main's version fails with the same error, the new one parses.
+
 ## 2026-12-02 - Night run 2026-12-02 13:09 UTC ended without saying anything
 
 Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 2 commit(s), none of them a published tree.
