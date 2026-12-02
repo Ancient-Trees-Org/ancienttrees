@@ -11,6 +11,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 session: Android takes photographs inside the app
+
+- **What changed in the product**: Android's camera now runs inside the app (Google's CameraX), as the iPhone's always has. Until now every photograph opened the phone's camera app, Android ended ours behind it when memory ran short (106 background memory kills on 47 phones in 30 days, none on screen), and a tree being added was lost with its name, story and photographs. All five camera paths use it. Hidde: "Ja, bouw het", after choosing it over a draft on the account (that needs signal at the tree and puts unsent photos on the server).
+- **Looks like**: the system camera's shape: viewfinder on black, white ring shutter, front/back switch, ✕; then Retake and Use photo. Camera asked at the first tap; refused for good, the iPhone's sheet with Choose a photo instead. Seen on the emulator end to end.
+- **Closed**: the open bug of 11-26 (a tree being added lived in memory only). Reaches readers with Android build 10; build 9 and older still use the phone's camera app.
+- **Also read**: iOS 1.0.6 (build 48), less than a day in: 25 phones, 44 tree pages opened, no crash or abnormal exit (1.0.5: 29 on 104 phones). MetricKit reports a day late.
+
 ## 2026-12-02 reader judge (by hand, 11:20): the Union Ridge bur oaks get their first photograph
 
 - **Live**: chicago/chi_003, the Bur Oak Savanna of Union Ridge Cemetery, now leads with a reader's summer photograph of the old oaks among the gravestones (sent from the tree's page on the website; the pin stays, the row carried our own coordinate).
