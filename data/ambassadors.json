@@ -5236,6 +5236,20 @@
       ],
       "since": "2026-12-01",
       "mailed": []
+    },
+    "tauranga": {
+      "trees": [
+        "tgr_001"
+      ],
+      "since": "2026-12-02",
+      "mailed": []
+    },
+    "denver": {
+      "trees": [
+        "dnv_001"
+      ],
+      "since": "2026-12-02",
+      "mailed": []
     }
   },
   "keep_ask": [
