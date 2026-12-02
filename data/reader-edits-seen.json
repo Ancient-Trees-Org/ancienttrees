@@ -1,6 +1,24 @@
 {
  "_note": "Per sighting id, the tree a reader's own sighting became and the values we last took in from it (scripts/reader_edits.py, Hidde 2026-11-30). The app feed carries them as `seen`; a difference is an edit waiting for the reader judge. The note is a hash only.",
  "seen": {
+  "00b36e53-2bb4-4e42-99f4-17f55656a391": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "tauranga/tgr_001",
+   "values": {
+    "age": "80",
+    "girth_cm": 394,
+    "lat": -37.697363,
+    "lng": 176.146747,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Bald Cypress in Faulkner Park, Tauranga",
+    "note": "e92507d43f8b6bf3",
+    "species": "Bald Cypress"
+   }
+  },
   "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tilaran/tlr_001",
@@ -465,6 +483,22 @@
     "species": null
    }
   },
+  "15b3a213-9994-4f86-b40c-f998bb37f9ae": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "willistown/wtn_005",
+   "values": {
+    "age": null,
+    "girth_cm": 480,
+    "lat": 40.039444,
+    "lng": -75.48447,
+    "months": [
+     12
+    ],
+    "name": "The Sycamore with Burl on Circular Avenue",
+    "note": "4a7a56c5a2f70346",
+    "species": "American Sycamore"
+   }
+  },
   "15c9c8eb-0f24-4f63-8b09-9f54138fbcfc": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "murs/mur_001",
@@ -527,6 +561,22 @@
     "name": "Another Key West Kapok",
     "note": null,
     "species": "Kapok"
+   }
+  },
+  "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "vienna/vie_063",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 48.225974,
+    "lng": 16.335203,
+    "months": [
+     12
+    ],
+    "name": "A tree in Vienna",
+    "note": null,
+    "species": null
    }
   },
   "1c528293-5004-4f58-9db6-1d635195b42a": {
@@ -1878,6 +1928,22 @@
     "species": "Oak"
    }
   },
+  "63eec9cd-4e93-48aa-ae82-1e0c573a131e": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "willistown/wtn_006",
+   "values": {
+    "age": null,
+    "girth_cm": 470,
+    "lat": 40.02998,
+    "lng": -75.504531,
+    "months": [
+     11
+    ],
+    "name": "Chestnut Oak in the Malvern Retreat",
+    "note": null,
+    "species": "Chestnut Oak"
+   }
+  },
   "64e94530-a55e-4174-b649-85eda345db92": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "humboldt-redwoods-state-park/hum_002",
@@ -2260,6 +2326,22 @@
     "name": "Myrtle Beech near Weeaproinah",
     "note": null,
     "species": "Myrtle Beech"
+   }
+  },
+  "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "glenmoore/gle_002",
+   "values": {
+    "age": null,
+    "girth_cm": 350,
+    "lat": 40.072416,
+    "lng": -75.774637,
+    "months": [
+     11
+    ],
+    "name": "The Springton Manor Linden Tree",
+    "note": "3db0102ed4b19485",
+    "species": "Linden"
    }
   },
   "7c8a8735-4486-4b48-a5ea-5ac657f58122": {
@@ -2712,6 +2794,22 @@
     "name": "The Great Indian Banyan Tree",
     "note": null,
     "species": "Indian Banyan"
+   }
+  },
+  "98d3e6ae-ddd2-431f-85a2-a568a79e923c": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "glenmoore/gle_001",
+   "values": {
+    "age": "300-400 Years Old",
+    "girth_cm": 510,
+    "lat": 40.075004,
+    "lng": -75.774313,
+    "months": [
+     11
+    ],
+    "name": "The Queen White Oak at Springton Manor Farm Park",
+    "note": "5f7ffbff25bd4789",
+    "species": "White Oak"
    }
   },
   "993d2833-d88b-43cc-a6e2-804c1e2c6921": {
@@ -3997,6 +4095,22 @@
     "species": "European Beech"
    }
   },
+  "d154ad48-c150-4631-ad2c-f192da020616": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "exton/ext_001",
+   "values": {
+    "age": null,
+    "girth_cm": 550,
+    "lat": 40.059958,
+    "lng": -75.684131,
+    "months": [
+     11
+    ],
+    "name": "The Shamona Creek Great White Oak",
+    "note": "71502bb577720c17",
+    "species": "White Oak"
+   }
+  },
   "d291140e-1665-4036-a4cb-e826d8ff6328": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "saulkrasti/slk_001",
@@ -4091,6 +4205,22 @@
     "name": "Bodhi Tree",
     "note": "6cb34f1ef739b86a",
     "species": "Bodhi Tree"
+   }
+  },
+  "d6e6a8cb-447d-41e9-968b-02f3551ad765": {
+   "seen_at": "2026-12-02T07:51:51",
+   "tree": "leamington-spa/lsp_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.28794,
+    "lng": -1.53082,
+    "months": [
+     11
+    ],
+    "name": "The Japanese Oak in Jephson Gardens",
+    "note": null,
+    "species": null
    }
   },
   "d73478fa-e39a-4757-8a48-45ec7674aa24": {
