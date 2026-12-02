@@ -54,34 +54,6 @@
           "width": 4032,
           "height": 3024,
           "taken_month": 7
-        },
-        {
-          "url": "https://ancienttrees.app/photos/lmr_001-the-cedar-of-monfalletto-4c695474.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1206,
-          "height": 798,
-          "taken_month": 12,
-          "source": "contributor",
-          "contributor_user_id": "p_63bc4c074c2476a9ff1ca466",
-          "sighting_id": "4c695474-f7f0-4174-9b33-85b8ee063397",
-          "note": "Photographed by a reader and sent through the app (2026-12-02); in the strip since 2026-12-02, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-12-02"
-        },
-        {
-          "url": "https://ancienttrees.app/photos/lmr_001-the-cedar-of-monfalletto-bbf044b0.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1206,
-          "height": 769,
-          "taken_month": 12,
-          "source": "contributor",
-          "contributor_user_id": "p_63bc4c074c2476a9ff1ca466",
-          "sighting_id": "bbf044b0-b4e3-4833-b700-dfda4fd59ed6",
-          "note": "Photographed by a reader and sent through the app (2026-12-02); in the strip since 2026-12-02, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-12-02"
         }
       ],
       "curation_status": "ai_generated",

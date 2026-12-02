@@ -1188,6 +1188,72 @@
    "agreed": null
   },
   {
+   "id": "sight:45f70545-acfd-4fa6-a770-134d272b4908",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Shamona Creek White Oak",
+   "city": "Exton",
+   "species": "White Oak (Quercus alba)",
+   "photo": "out/sightings/45f70545-acfd-4fa6-a770-134d272b4908.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4783,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Oak (Quercus alba)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at it: the Shamona Creek oak from the bank in summer daylight, broken grey limbs low over the creek and vines, matching the recognition line. Stays in the strip beside the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:4c695474-f7f0-4174-9b33-85b8ee063397",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar of Monfalletto",
+   "city": "La Morra",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/4c695474-f7f0-4174-9b33-85b8ee063397.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the Monfalletto cedar, but a polished summer view sent on 2 December with no camera date; looks published rather than the reader's own. Out of the strip until they confirm they took it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:bbf044b0-b4e3-4833-b700-dfda4fd59ed6",
+   "seen": "2026-12-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar of Monfalletto",
+   "city": "La Morra",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/bbf044b0-b4e3-4833-b700-dfda4fd59ed6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the Monfalletto cedar over a farmhouse with a pool, summer light, framed like a hotel picture, sent in December with no camera date. Out of the strip until the reader confirms they took it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
    "seen": "2026-12-01",
    "kind": "photo of a tree we map",
