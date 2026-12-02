@@ -567,6 +567,10 @@ My first check-in to the ambassadors opened "Thanks again for looking after Melb
 
 My draft explained that their phone had the first test version, which "no longer gets updates", and that our last mail had been wrong. He rewrote it: **"can we make it as simple as possible for her. not mentioning our problems"**. His version: "sorry for the bug. I'm afraid you will have to download a new build for it to be fixed", the link, remove the old one, and "Sorry for the inconvenience and thanks for the testing effort, this is exactly what it is for". So when a fix needs the person to do something: the sorry, the one step, the link, thanks for testing. Never why it happened on our side (old account, old build, our wrong mail); see the memory "our problems are not theirs".
 
+## 2026-12-02: a reminder is only a reminder (Derek Mooney, RTÉ)
+
+Derek had said his researcher would be in touch; nothing came. My follow-up opened with our growth since the Guardian (accounts, trees sent in). His verdict: **"make it just a reminder dont sell the product"**. When someone already said yes and we are only nudging, the mail is the nudge and nothing else: no numbers, no news, no pitch. The Ursula rule below is for a follow-up that needs a new reason, not for this.
+
 ## 2026-11-30: a press follow-up leads with people, not trees (Ursula, Bristol24/7)
 
 My follow-up opened with Bristol growing from 12 to 26 trees. His verdict: **"maybe not start about the amount of trees but just the amount of users and trees uploaded?"** To a journalist, the news is the people: how many joined and how many trees and photos they added themselves. The tree count is our inventory; lead with the users and their uploads, then the local example.
