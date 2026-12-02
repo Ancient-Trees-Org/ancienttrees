@@ -11,6 +11,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-02 - Night run 2026-12-02 15:09 UTC ended without saying anything
+
+Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
+
+This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
+
+What each attempt said as it stopped, in its own words (secrets scrubbed):
+
+- Attempt 1: You've hit your weekly limit · resets 5am (UTC)
+
 ## 2026-12-02 reader judge (by hand, 15:30): a Himalayan cedar in a Bologna university courtyard
 
 - **New tree, Bologna**: bologna/bol_016, The Himalayan Cedar of the Languages Courtyard, from the same reader who sent the Via de Rolandis ginkgo (bol_015) earlier today. Photograph viewed: a tall straight deodar filling an enclosed courtyard of ochre university buildings, crown above the roofs. Not one of ours (nearest 377 m, a plane). The pin is the LILEC department library of the University of Bologna, which the university lists as open to walk-in users, so it ships with an honest access line (university hours, not a park). GPS fix, confirmed pin. Italian overlay entry added; Bologna now 16 trees in question_meta and the Italian title, meta and question_meta.
