@@ -50,6 +50,10 @@
       "why": "Android's photo picker removes a photograph's location before the app sees it, so a photograph chosen from the library always asks where the tree stands (the iPhone reads it off the photograph). The camera path is the same on both."
     },
     {
+      "what": "The camera",
+      "why": "Both phones take the photograph inside the app (Hidde, 2026-12-02, \"Ja, bouw het\"): the iPhone through Apple's UIImagePickerController (CameraPicker.swift), Android through Google's CameraX (ui/InAppCamera.kt), because Android has no system camera that runs inside an app and its camera app sent ours behind it, where Android ended it and a tree being added was lost (106 background memory kills in 30 days, none on screen). The shape is the system camera's on both: viewfinder on black, a white shutter in the middle of the bottom bar, the front/back switch beside it, then the photograph with Retake and Use photo. Close is Android's ✕ where the iPhone writes Cancel (Airbnb's line). Android has no flash or zoom control on screen; the flash is on Auto, as the iPhone's starts."
+    },
+    {
       "what": "Sending a collect",
       "why": "The iPhone keeps a copy on the phone and sends it in the background; Android keeps nothing on the phone (hard rule 11), so it sends at once and says so when it did not arrive."
     },

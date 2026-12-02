@@ -270,4 +270,8 @@
     <string name="tree_your_photo_share_text">Ma photo de %1$s à %2$s est sur Ancient Trees.</string>
     <string name="catalogue_broken">Un problème avec le catalogue</string>
     <string name="catalogue_broken_sub">Les arbres n\'ont pas pu être lus. Ferme l\'app et rouvre-la.</string>
+    <string name="camera_retake">Reprendre</string>
+    <string name="camera_use_photo">Utiliser la photo</string>
+    <string name="camera_shutter">Prendre une photo</string>
+    <string name="camera_switch">Changer de caméra</string>
 </resources>

@@ -546,7 +546,6 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
     val scope = rememberCoroutineScope()
     var menu by remember { mutableStateOf(false) }
     val shot = remember { java.io.File(context.cacheDir, "photos").apply { mkdirs() }.let { java.io.File(it, "extra.jpg") } }
-    val shotUri = remember { FileProvider.getUriForFile(context, context.packageName + ".photos", shot) }
     // Each with the month its file says, the camera's being now (2026-11-20).
     fun add(bytes: ByteArray?, fromCamera: Boolean = false) {
         scope.launch {
@@ -555,17 +554,18 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
             mine.addExtra(s.id, jpeg, month)
         }
     }
-    val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        if (!ok) return@rememberLauncherForActivityResult
+    val room = (MyTrees.MAX_EXTRAS - s.extras.size).coerceAtLeast(1)
+    val library = rememberGalleryPick(maxOf(2, room)) { uris ->
+        for (u in uris.take(room)) add(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
+    }
+    // The camera inside the app (InAppCamera.kt, 2026-12-02), so Android never ends it behind the camera.
+    val camera = rememberInAppCamera(onChooseInstead = { library() }) { ok ->
+        if (!ok) return@rememberInAppCamera
         val raw = runCatching { shot.readBytes() }.getOrNull()
         shot.delete()
         // Every camera photograph also in the gallery (CameraPicker.swift: CameraRoll.keep).
         raw?.let { r -> kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.IO).launch { app.ancienttrees.account.CameraRoll.keep(context, r) } }
         add(raw, fromCamera = true)
-    }
-    val room = (MyTrees.MAX_EXTRAS - s.extras.size).coerceAtLeast(1)
-    val library = rememberGalleryPick(maxOf(2, room)) { uris ->
-        for (u in uris.take(room)) add(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(stringResource(R.string.ot_more_photos), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
@@ -593,7 +593,7 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
                             leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
                             onClick = {
                                 menu = false
-                                runCatching { camera.launch(shotUri) }
+                                runCatching { camera.launch(shot) }
                             },
                         )
                         DropdownMenuItem(

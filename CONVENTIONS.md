@@ -961,6 +961,23 @@ entry above supersedes this one for the LIBRARY half: the system camera stays
 right for taking a photograph now, and PHPicker is the convention for choosing
 an existing one.
 
+**ON ANDROID, INSIDE THE APP (2026-12-02, Hidde: "Ja, bouw het").** Android
+has no system camera that runs inside an app: its equivalent of
+UIImagePickerController is an intent to the phone's camera app, which sends
+ours behind it, and behind is where Android ends an app when memory runs short
+(106 background memory kills in 30 days, none on screen; a tree being added
+lives in memory only, hard rule 11, so it was lost). So Android draws the
+camera itself with Google's own library, CameraX, and copies the system
+camera's shape as the iPhone shows it rather than inventing one: the
+viewfinder on black, a white ring-and-disc shutter centred in the bottom bar,
+the front/back switch to its right, close at the top left (Android's ✕), and
+after the shot the photograph with Retake left and Use photo right, the
+iPhone's own words. In-app cameras on Android (WhatsApp, Instagram, Google
+Lens) share that layout. No zoom or flash control on screen: the iPhone's
+system camera has them, ours leaves flash on Auto as the iPhone's starts.
+Recorded from our own corpus and memory of those apps; no source URL
+captured. ui/InAppCamera.kt, data/android-parity.json "The camera".
+
 ---
 
 ## A sign-in button

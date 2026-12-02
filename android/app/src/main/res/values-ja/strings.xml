@@ -269,4 +269,8 @@
     <string name="tree_your_photo_share_text">%2$sの%1$sを撮った私の写真がAncient Treesに載っています。</string>
     <string name="catalogue_broken">カタログに問題があります</string>
     <string name="catalogue_broken_sub">木を読み込めませんでした。アプリを閉じてもう一度開いてください。</string>
+    <string name="camera_retake">再撮影</string>
+    <string name="camera_use_photo">写真を使用</string>
+    <string name="camera_shutter">写真を撮る</string>
+    <string name="camera_switch">カメラを切り替え</string>
 </resources>

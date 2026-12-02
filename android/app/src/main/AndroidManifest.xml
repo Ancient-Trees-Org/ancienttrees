@@ -7,6 +7,10 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <!-- The place stored in a photograph picked from the gallery (Collector.read, setRequireOriginal). -->
     <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+    <!-- The camera inside the app (ui/InAppCamera.kt): asked at the first tap on the camera.
+         Not required: a phone without one still installs and picks from the gallery. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
 
     <!-- allowBackup false: hard rule 11, nothing a person does lives on the device.
          enableOnBackInvokedCallback: the back gesture drags a pushed page with the finger

@@ -270,4 +270,8 @@
     <string name="tree_your_photo_share_text">Mijn foto van %1$s in %2$s staat op Ancient Trees.</string>
     <string name="catalogue_broken">Er is iets mis met de catalogus</string>
     <string name="catalogue_broken_sub">De bomen konden niet worden gelezen. Sluit de app en open hem opnieuw.</string>
+    <string name="camera_retake">Opnieuw</string>
+    <string name="camera_use_photo">Gebruik foto</string>
+    <string name="camera_shutter">Foto maken</string>
+    <string name="camera_switch">Wissel camera</string>
 </resources>

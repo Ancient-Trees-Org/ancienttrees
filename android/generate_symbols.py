@@ -168,6 +168,9 @@ GLYPHS = {
     "Building": ("domain", False, 400, False),  # building.2
     "MapPin": ("map-pin-simple", True, 400, False, {"src": "phosphor"}),  # mappin: Phosphor's round head on a needle, the one glyph from outside the set (docstring)
     "CloseBold": ("close", False, 700, False),  # xmark .bold
+    # The in-app camera's switch between back and front (2026-12-02), as the
+    # system camera draws it: arrow.triangle.2.circlepath.camera on the iPhone.
+    "Cameraswitch": ("cameraswitch", False, 400, False),
     "CheckBold": ("check", False, 700, False),  # checkmark .bold
     "ChevronRightSemibold": ("chevron_right", False, 600, True),  # chevron.right .semibold
     "InfoSemibold": ("info", False, 600, False),  # info.circle, heavier

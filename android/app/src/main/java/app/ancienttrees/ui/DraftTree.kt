@@ -221,7 +221,6 @@ fun DraftTree(
 
     // A FURTHER PHOTOGRAPH (morePhotosRow): camera or your photos, kept with the draft.
     val shotFile = remember { java.io.File(context.cacheDir, "photos").apply { mkdirs() }.let { java.io.File(it, "draft-extra.jpg") } }
-    val shotUri = remember { FileProvider.getUriForFile(context, context.packageName + ".photos", shotFile) }
     // Each with the month its file says, the camera's being now (2026-11-20).
     fun addExtra(raw: ByteArray?, fromCamera: Boolean = false) {
         scope.launch {
@@ -233,17 +232,21 @@ fun DraftTree(
             }
         }
     }
-    val extraCamera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        if (!ok) return@rememberLauncherForActivityResult
+    val room = (Collector.MAX_EXTRAS - extras.size).coerceAtLeast(1)
+    val extraLibrary = rememberGalleryPick(maxOf(2, Collector.MAX_EXTRAS)) { uris ->
+        for (u in uris.take(room)) addExtra(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
+    }
+    // THE CAMERA INSIDE THE APP (InAppCamera.kt, 2026-12-02): the tree being added
+    // lives in memory only (hard rule 11), and the system camera sent the app
+    // behind it, where Android ended it and the whole draft was gone. In the app,
+    // the app stays on screen and the draft with it.
+    val extraCamera = rememberInAppCamera(onChooseInstead = { extraLibrary() }) { ok ->
+        if (!ok) return@rememberInAppCamera
         val raw = runCatching { shotFile.readBytes() }.getOrNull()
         shotFile.delete()
         // Every camera photograph also in the gallery (CameraPicker.swift: CameraRoll.keep).
         raw?.let { r -> kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.IO).launch { app.ancienttrees.account.CameraRoll.keep(context, r) } }
         addExtra(raw, fromCamera = true)
-    }
-    val room = (Collector.MAX_EXTRAS - extras.size).coerceAtLeast(1)
-    val extraLibrary = rememberGalleryPick(maxOf(2, Collector.MAX_EXTRAS)) { uris ->
-        for (u in uris.take(room)) addExtra(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
     }
 
     BackHandler { if (!saving) confirmingDiscard = true }
@@ -347,7 +350,7 @@ fun DraftTree(
                                         leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
                                         onClick = {
                                             tileMenu = false
-                                            runCatching { extraCamera.launch(shotUri) }
+                                            runCatching { extraCamera.launch(shotFile) }
                                         },
                                     )
                                     DropdownMenuItem(

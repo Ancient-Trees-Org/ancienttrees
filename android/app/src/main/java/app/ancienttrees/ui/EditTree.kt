@@ -134,7 +134,6 @@ fun EditTree(
 
     // The add-a-photo flow of MorePhotos: camera or library, each with its month.
     val shot = remember { java.io.File(context.cacheDir, "photos").apply { mkdirs() }.let { java.io.File(it, "edit-extra.jpg") } }
-    val shotUri = remember { FileProvider.getUriForFile(context, context.packageName + ".photos", shot) }
     fun add(bytes: ByteArray?, fromCamera: Boolean = false) {
         scope.launch {
             val jpeg = bytes?.let { Collector.downsized(it) } ?: return@launch
@@ -142,16 +141,18 @@ fun EditTree(
             mine.addExtra(sighting.id, jpeg, month)
         }
     }
-    val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        if (!ok) return@rememberLauncherForActivityResult
+    val room = (MyTrees.MAX_EXTRAS - live.extras.size).coerceAtLeast(1)
+    val library = rememberGalleryPick(maxOf(2, room)) { uris ->
+        for (u in uris.take(room)) add(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
+    }
+    // The camera inside the app (InAppCamera.kt, 2026-12-02): the edits on this
+    // sheet live in memory until Save, and the system camera could cost them.
+    val camera = rememberInAppCamera(onChooseInstead = { library() }) { ok ->
+        if (!ok) return@rememberInAppCamera
         val raw = runCatching { shot.readBytes() }.getOrNull()
         shot.delete()
         raw?.let { r -> CoroutineScope(Dispatchers.IO).launch { app.ancienttrees.account.CameraRoll.keep(context, r) } }
         add(raw, fromCamera = true)
-    }
-    val room = (MyTrees.MAX_EXTRAS - live.extras.size).coerceAtLeast(1)
-    val library = rememberGalleryPick(maxOf(2, room)) { uris ->
-        for (u in uris.take(room)) add(runCatching { context.contentResolver.openInputStream(u)?.use { it.readBytes() } }.getOrNull())
     }
 
     AppSheet(
@@ -190,7 +191,7 @@ fun EditTree(
                                     DropdownMenuItem(
                                         text = { MenuText(stringResource(R.string.collect_camera), brand.ink) },
                                         leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
-                                        onClick = { addMenu = false; runCatching { camera.launch(shotUri) } },
+                                        onClick = { addMenu = false; runCatching { camera.launch(shot) } },
                                     )
                                     DropdownMenuItem(
                                         text = { MenuText(stringResource(R.string.cf_choose), brand.ink) },

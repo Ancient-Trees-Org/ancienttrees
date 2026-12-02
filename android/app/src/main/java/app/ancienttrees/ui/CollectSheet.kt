@@ -15,9 +15,7 @@
 
 package app.ancienttrees.ui
 
-import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -375,12 +373,13 @@ fun CollectSheet(
         }
     }
 
-    // The system camera writes into our cache; read, downsized, deleted.
-    // A shot Android killed the app over is handed back at the next start (Collector.rescueShot).
+    // The camera inside the app (InAppCamera.kt) writes into our cache; read,
+    // downsized, deleted. The app stays on screen, so Android does not end it
+    // behind the camera; Collector.rescueShot still hands back a shot left over.
     val file = remember { Collector.shotFile(context.cacheDir) }
-    val fileUri = remember { androidx.core.content.FileProvider.getUriForFile(context, context.packageName + ".photos", file) }
-    val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        if (!ok) return@rememberLauncherForActivityResult
+    var libraryInstead by remember { mutableStateOf(false) }
+    val camera = rememberInAppCamera(onChooseInstead = { libraryInstead = true }) { ok ->
+        if (!ok) return@rememberInAppCamera
         reading = true
         scope.launch {
             val raw = runCatching { file.readBytes() }.getOrNull()
@@ -412,7 +411,7 @@ fun CollectSheet(
             return
         }
         if (!located) host.askLocation()
-        runCatching { camera.launch(fileUri) }
+        runCatching { camera.launch(file) }
     }
 
     fun openLibrary() {
@@ -421,6 +420,13 @@ fun CollectSheet(
             return
         }
         library()
+    }
+    // "Choose a photo instead" from a refused camera, or a phone without one.
+    LaunchedEffect(libraryInstead) {
+        if (libraryInstead) {
+            libraryInstead = false
+            openLibrary()
+        }
     }
 
     // THE "I AM NOT SURE" ANSWER: no tick, the photograph and the shortlist go to us.

@@ -297,25 +297,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     var collectStart by remember { mutableStateOf<app.ancienttrees.ui.CollectStart?>(null) }
     var draft by remember { mutableStateOf<Collector.Draft?>(null) }
     val shot = remember { Collector.shotFile(context.cacheDir) }
-    val shotUri = remember {
-        androidx.core.content.FileProvider.getUriForFile(context, context.packageName + ".photos", shot)
-    }
-    // From a tree page's own collect sheet: the camera first, then the flow opens
-    // at the photograph (TreeDetail.openFlowWithPhoto), the tree already known.
-    val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        val t = collecting
-        collecting = null
-        if (!ok || t == null) return@rememberLauncherForActivityResult
-        scope.launch {
-            val raw = runCatching { shot.readBytes() }.getOrNull()
-            shot.delete()
-            // A copy in the phone's gallery, as the iPhone keeps one in Photos (CameraRoll).
-            raw?.let { app.ancienttrees.account.CameraRoll.keep(context, it) }
-            val jpeg = raw?.let { Collector.downsized(it) } ?: return@launch
-            collectStart = app.ancienttrees.ui.CollectStart(about = t.name, knownTree = t.id, shotIn = jpeg)
-        }
-    }
-    // The same from the library: the flow reads the photograph's own place and date.
+    // The library: the flow reads the photograph's own place and date.
     var choosingFor by remember { mutableStateOf<Tree?>(null) }
     val library = app.ancienttrees.ui.rememberGalleryPick(1 + Collector.MAX_EXTRAS) { uris ->
         val t = choosingFor
@@ -329,6 +311,32 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             }
             collectStart = app.ancienttrees.ui.CollectStart(about = t.name, knownTree = t.id, pickedIn = p,
                 pickedMore = more.map { it.first }, pickedMoreMonths = more.map { it.second })
+        }
+    }
+    // From a tree page's own collect sheet: the camera first, then the flow opens
+    // at the photograph (TreeDetail.openFlowWithPhoto), the tree already known.
+    // The camera inside the app (InAppCamera.kt), so Android never ends the app
+    // behind it; "Choose a photo instead" from a refused camera goes to the library.
+    val camera = app.ancienttrees.ui.rememberInAppCamera(
+        onChooseInstead = {
+            val t = collecting
+            collecting = null
+            if (t != null) {
+                choosingFor = t
+                library()
+            }
+        },
+    ) { ok ->
+        val t = collecting
+        collecting = null
+        if (!ok || t == null) return@rememberInAppCamera
+        scope.launch {
+            val raw = runCatching { shot.readBytes() }.getOrNull()
+            shot.delete()
+            // A copy in the phone's gallery, as the iPhone keeps one in Photos (CameraRoll).
+            raw?.let { app.ancienttrees.account.CameraRoll.keep(context, it) }
+            val jpeg = raw?.let { Collector.downsized(it) } ?: return@launch
+            collectStart = app.ancienttrees.ui.CollectStart(about = t.name, knownTree = t.id, shotIn = jpeg)
         }
     }
     // READ AT THE TAP, not captured: the tab bar is remembered movable content, so
@@ -352,7 +360,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         collecting = t
         collectFailed = false
-        runCatching { camera.launch(shotUri) }.onFailure { collecting = null }
+        runCatching { camera.launch(shot) }.onFailure { collecting = null }
     }
 
     // SIGN IN FIRST, THEN THE SHEET, and the sheet still opens after it (Hidde,
@@ -505,7 +513,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         pendingCollect?.let { t ->
             pendingCollect = null
             collecting = t
-            runCatching { camera.launch(shotUri) }.onFailure { collecting = null }
+            runCatching { camera.launch(shot) }.onFailure { collecting = null }
         }
     }
 

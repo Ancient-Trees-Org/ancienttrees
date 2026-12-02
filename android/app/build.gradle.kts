@@ -151,6 +151,16 @@ dependencies {
     // backdrop blur on Android 12+ (ui/Glass.kt). 1.7.2 is the release built
     // against this app's Compose 1.10 and Kotlin 2.2.21 (hard list 5).
     implementation("dev.chrisbanes.haze:haze:1.7.2")
+    // THE CAMERA INSIDE THE APP (ui/InAppCamera.kt; Hidde, 2026-12-02, "Ja, bouw
+    // het"): Google's own camera library, so taking a photograph never sends the
+    // app behind another app, where Android ends it when memory runs short and a
+    // tree being added was lost (106 background memory kills in 30 days, none on
+    // screen). The iPhone's camera already runs inside the app (CameraPicker.swift).
+    val camerax = "1.4.2"
+    implementation("androidx.camera:camera-core:$camerax")
+    implementation("androidx.camera:camera-camera2:$camerax")
+    implementation("androidx.camera:camera-lifecycle:$camerax")
+    implementation("androidx.camera:camera-view:$camerax")
 
     testImplementation("junit:junit:4.13.2")
     // The flow walk on the emulator (FlowWalk.kt), the iPhone's FlowWalk.swift.

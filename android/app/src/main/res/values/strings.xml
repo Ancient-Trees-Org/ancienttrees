@@ -281,4 +281,8 @@
     <string name="photo_delete_title">Delete this photo?</string>
     <string name="photo_delete_message">It leaves your trees. If it is already on the tree\'s page, it stays there.</string>
     <string name="photo_deleted">Photo deleted</string>
+    <string name="camera_retake">Retake</string>
+    <string name="camera_use_photo">Use photo</string>
+    <string name="camera_shutter">Take photo</string>
+    <string name="camera_switch">Switch camera</string>
 </resources>
