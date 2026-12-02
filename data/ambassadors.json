@@ -3058,6 +3058,42 @@
         "The Centenary Trees of Parque de la Misericordia",
         "The Centenary Horse Chestnut of Parque de Doña Casilda"
       ]
+    },
+    {
+      "user_id": "p_43296b4149990a775a24a4a6",
+      "place_slug": "salt-lake-city",
+      "place_name": "Salt Lake City",
+      "date": "2026-12-02",
+      "trees": [
+        "The Liberty Park London Planetree",
+        "The Washington Square Hackberry",
+        "The Washington Square Ohio Buckeye",
+        "The Temple Square Cedar of Lebanon"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_3c788cea8bd6bb5caafb5b4d",
+      "place_slug": "vienna",
+      "place_name": "Vienna",
+      "date": "2026-12-02",
+      "trees": [
+        "The Sisi-Platane of Volksgarten",
+        "The Pagoda Tree of the Stadtpark",
+        "The Plane of Dr. Karl Lueger-Platz"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_0f6b42161f64e6f916e0bea7",
+      "place_slug": "amsterdam",
+      "place_name": "Amsterdam",
+      "date": "2026-12-02",
+      "trees": [
+        "The Leidsebosje Planes",
+        "The Oudemanhuispoort Elm"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -4127,7 +4163,8 @@
         "lon_052",
         "lon_053",
         "lon_054",
-        "lon_055"
+        "lon_055",
+        "lon_056"
       ],
       "since": "2026-11-15",
       "mailed": [
@@ -4137,6 +4174,12 @@
             "lon_053",
             "lon_054",
             "lon_055"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "trees": [
+            "lon_056"
           ]
         }
       ]
@@ -4207,7 +4250,9 @@
         "tro_004",
         "tro_005",
         "tro_006",
-        "tro_007"
+        "tro_007",
+        "tro_008",
+        "tro_009"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -4215,6 +4260,13 @@
           "date": "2026-11-24",
           "trees": [
             "tro_007"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "trees": [
+            "tro_008",
+            "tro_009"
           ]
         }
       ]
@@ -4257,10 +4309,20 @@
         "syd_004",
         "syd_005",
         "syd_006",
-        "syd_007"
+        "syd_007",
+        "syd_008",
+        "syd_009"
       ],
       "since": "2026-11-16",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-02",
+          "trees": [
+            "syd_008",
+            "syd_009"
+          ]
+        }
+      ]
     },
     "sofia": {
       "trees": [
@@ -5133,7 +5195,7 @@
       "user_id": "p_1eb12dc79856c2f3c36b83bd",
       "place_slug": "olympic-national-park",
       "place_name": "Olympic National Park",
-      "asked": null,
+      "asked": "2026-12-02",
       "kept": null,
       "removed": null
     },
@@ -5141,7 +5203,7 @@
       "user_id": "p_2fb168cd887679f3b6633670",
       "place_slug": "ardkinglas",
       "place_name": "Ardkinglas",
-      "asked": null,
+      "asked": "2026-12-02",
       "kept": null,
       "removed": null
     },
@@ -5149,7 +5211,7 @@
       "user_id": "p_ab50071883c0a2df1b7a50bb",
       "place_slug": "houston",
       "place_name": "Houston",
-      "asked": null,
+      "asked": "2026-12-02",
       "kept": null,
       "removed": null
     },
@@ -5157,7 +5219,7 @@
       "user_id": "p_5774dc8ff2d6e8e3fdb946d4",
       "place_slug": "boston",
       "place_name": "Boston",
-      "asked": null,
+      "asked": "2026-12-02",
       "kept": null,
       "removed": null
     },

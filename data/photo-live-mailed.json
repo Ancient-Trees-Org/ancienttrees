@@ -3189,23 +3189,18 @@
    ]
   },
   "p_0a92b73bb85b607e09b323ee": {
-   "last": "2026-11-25",
-   "pending": [
-    {
-     "sighting_id": "a072a9b8-cc9a-4c72-995f-b9d2bb875526",
-     "tree_id": "ver_011",
-     "tree_name": "The Silk Mulberry of Ca' di David",
-     "city": "Verona",
-     "city_slug": "verona",
-     "display_name": null,
-     "live": "2026-11-26"
-    }
-   ],
+   "last": "2026-12-02",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "421f46f9-e2f0-4010-9611-dc19762ef95d",
      "tree_id": "ver_011",
      "mailed": "2026-11-25"
+    },
+    {
+     "sighting_id": "a072a9b8-cc9a-4c72-995f-b9d2bb875526",
+     "tree_id": "ver_011",
+     "mailed": "2026-12-02"
     }
    ]
   },
@@ -3805,28 +3800,20 @@
    ]
   },
   "p_d775fd982ae19352b9e88d8c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-02",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3380e8d7-a3f1-4c3a-b91c-d05a259963eb",
      "tree_id": "pwt_001",
-     "tree_name": "The Ada Tree",
-     "city": "Powelltown",
-     "city_slug": "powelltown",
-     "display_name": null,
-     "live": "2026-12-01"
+     "mailed": "2026-12-02"
     },
     {
      "sighting_id": "3279a50c-43dc-4336-b022-537128799087",
      "tree_id": "apb_001",
-     "tree_name": "The Myrtle Beech of Maits Rest",
-     "city": "Apollo Bay",
-     "city_slug": "apollo-bay",
-     "display_name": null,
-     "live": "2026-12-01"
+     "mailed": "2026-12-02"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
