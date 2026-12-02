@@ -1212,8 +1212,8 @@
    },
    "verdict": "reject",
    "reason": "Photograph shows the cut stump and sawn trunk sections 6 m from our pin, no living tree; with report 1000175 it confirmed the maple was felled, and war_038 was retired.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "this is not a tree",
+   "agreed": true,
    "shown": [
     "2026-12-02"
    ]
