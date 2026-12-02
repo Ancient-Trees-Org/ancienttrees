@@ -1543,8 +1543,11 @@
    "file": "scripts/bug_fixed_mail.py",
    "summary": "bug_fixed_mail told readers on the old Android app (old Play account, build 5) that the fix was out and to update; no update reaches them, so report 1686 wrote back that adding a tree still failed (2026-12-02); 1813 got the same mail",
    "first_seen": "2026-12-02",
-   "status": "open",
-   "found_by": "reader"
+   "status": "fixed",
+   "found_by": "reader",
+   "test": "scripts/test_bug_fixed_mail.py test_old_android_app_is_never_told_to_update",
+   "reader_line": "our mails now only say a fix is out when your app can get it",
+   "fixed_in": "a13624c1f"
   }
  ]
 }

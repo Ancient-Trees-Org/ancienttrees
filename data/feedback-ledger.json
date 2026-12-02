@@ -505,6 +505,11 @@
    "status": "handled",
    "what": "The Leamington ambassador placed the held pine just left of the Japanese oak; it is live as leamington-spa/lsp_007."
   },
+  "2013": {
+   "date": "2026-12-02",
+   "status": "needs_hidde",
+   "what": "Andrea (report 1686) still on old Android build 5, so the fix never reached them; reply drafted offering the new test app, waits for Hidde's yes"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
