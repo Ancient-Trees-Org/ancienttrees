@@ -1535,6 +1535,16 @@
    "first_seen": "2026-12-01",
    "status": "open",
    "found_by": "reader"
+  },
+  {
+   "id": "ESC-2026-12-02-bug-fixed-mail-told-readers-on-the-old-a",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/bug_fixed_mail.py",
+   "summary": "bug_fixed_mail told readers on the old Android app (old Play account, build 5) that the fix was out and to update; no update reaches them, so report 1686 wrote back that adding a tree still failed (2026-12-02); 1813 got the same mail",
+   "first_seen": "2026-12-02",
+   "status": "open",
+   "found_by": "reader"
   }
  ]
 }

@@ -258,6 +258,9 @@ jobs:
           RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
           RESEND_READ_KEY: ${{ secrets.RESEND_READ_KEY }}
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+          # bug_fixed_mail.py asks which Android app the reader runs: the old
+          # Play account's (build 5 and below) never gets an update.
+          POSTHOG_READ_KEY: ${{ secrets.POSTHOG_READ_KEY }}
         run: |
           # People's addresses live in Supabase, not in this public repository
           # (scripts/private_store.py, 2026-10-06). No pull, no send: an empty

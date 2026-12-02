@@ -213,6 +213,56 @@ def state(row, store, live):
     return ("coming" if app else "unfixed"), app, why
 
 
+# The Android app under the blocked Play account is builds 2 to 5; the new
+# account's starts at 6 (memory: android numbers per account). A phone on the
+# old app never receives a new build, so "update the app" is false for it:
+# report 1686, 2026-12-02, the reader updated nothing, still had build 5, and
+# wrote back that adding a tree still failed.
+FIRST_NEW_ANDROID_BUILD = 6
+UNREADABLE = "unreadable"
+
+
+def newest_android_build(uid):
+    """The build_number of this account's newest Android event in PostHog,
+    None when the account has none (an iPhone or web reader), UNREADABLE when
+    PostHog cannot be asked."""
+    if not uid or not re.fullmatch(r"[0-9a-fA-F-]{36}", uid):
+        return None
+    try:
+        import posthog
+        import daily_digest as dd
+        key = posthog.read_key()
+        if not key:
+            return UNREADABLE
+        project, _ = dd._ph_project(key)
+        if not project:
+            return UNREADABLE
+        rows = dd._posthog(
+            "SELECT argMax(properties.build_number, timestamp) FROM events "
+            "WHERE properties.account = '%s' AND properties.build = 'play' "
+            "AND timestamp > now() - INTERVAL 60 DAY" % uid, key, project)
+    except Exception:
+        return UNREADABLE
+    val = rows[0][0] if rows and rows[0] else None
+    try:
+        return int(val)
+    except (TypeError, ValueError):
+        return None
+
+
+def android_block(plats, newest):
+    """None when the mail may go; else (kind, why): "skip" for a reader on
+    the old Android app, whom no update reaches (a person answers them), or
+    "wait" when we could not tell."""
+    if "android" not in plats:
+        return None
+    if newest == UNREADABLE:
+        return "wait", "PostHog unreadable, cannot tell which Android app they run"
+    if newest is not None and newest < FIRST_NEW_ANDROID_BUILD:
+        return "skip", "on the old Android app (build %d), which no update reaches: answer by hand" % newest
+    return None
+
+
 def load(path, default):
     try:
         with open(path, encoding="utf-8") as fh:
@@ -294,6 +344,14 @@ def main():
         entry = mailed["mailed"].setdefault(fid, {"bug": row["id"]})
         if ours.is_ours(uid):
             entry["skipped"] = "our own account"
+            continue
+        block = android_block(platforms(row), newest_android_build(uid)) if app else None
+        if block and block[0] == "skip":
+            entry["skipped"] = block[1]
+            print("  For Hidde: #%s %s" % (fid, block[1]))
+            continue
+        if block:
+            print("  waits  #%s %s" % (fid, block[1]))
             continue
         addr = (address_of(uid) if uid else None) or (sub.get("email") or "").strip()
         if not addr:

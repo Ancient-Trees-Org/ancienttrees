@@ -44,6 +44,9 @@ jobs:
           RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
           RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+          # bug_fixed_mail.py asks which Android app the reader runs: the old
+          # Play account's (build 5 and below) never gets an update.
+          POSTHOG_READ_KEY: ${{ secrets.POSTHOG_READ_KEY }}
         run: |
           # GitHub Pages serves with a ten-minute cache, and tree_approved.py
           # mails only a tree it finds in the live /api/trees.json. Read it

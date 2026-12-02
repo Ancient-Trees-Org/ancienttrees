@@ -55,6 +55,20 @@ class Order(unittest.TestCase):
         ready, waiting = b.plan({"1": {"status": "handled"}}, {"ESC-x": BUG}, {}, {}, None, st("live"))
         self.assertEqual((ready, waiting), ([], []))
 
+    def test_old_android_app_is_never_told_to_update(self):
+        # Report 1686, 2026-12-02: build 5 is the old Play account's app.
+        self.assertEqual(b.android_block({"android"}, 5)[0], "skip")
+        self.assertEqual(b.android_block({"ios", "android"}, 2)[0], "skip")
+
+    def test_new_android_app_and_other_readers_are_told(self):
+        self.assertIsNone(b.android_block({"android"}, 9))
+        self.assertIsNone(b.android_block({"android"}, None))
+        self.assertIsNone(b.android_block({"ios"}, 5))
+        self.assertIsNone(b.android_block({"web"}, b.UNREADABLE))
+
+    def test_android_waits_when_posthog_is_unreadable(self):
+        self.assertEqual(b.android_block({"android"}, b.UNREADABLE)[0], "wait")
+
     def test_unfixed_row_state(self):
         self.assertEqual(b.state(dict(BUG, status="open"), {}, None)[0], "unfixed")
         self.assertEqual(b.state(dict(BUG, fixed_in=None), {}, None)[0], "unfixed")
