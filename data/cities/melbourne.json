@@ -2,9 +2,9 @@
   "city": "Melbourne",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Dutch elm disease never reached Australia, so Melbourne still has elms of a size and age Europe lost, and one of them anchors this page. Twenty-one trees, two walks, three botanic garden finds. Nine stand within about 1.7 kilometres of each other in the small parks of Carlton North, Fitzroy North and Clifton Hill, three kilometres north of the CBD. The other nine run from Burnley Gardens, a free university botanic garden on the Yarra, out along Yarra Boulevard and on to Madden Grove: eucalypts, a hoop pine, a peppercorn tree and the oldest dated tree in the city.",
+  "intro": "Dutch elm disease never reached Australia, so Melbourne still has elms of a size and age Europe lost, and one of them anchors this page. Twenty-five trees, two walks, seven botanic garden finds. Nine stand within about 1.7 kilometres of each other in the small parks of Carlton North, Fitzroy North and Clifton Hill, three kilometres north of the CBD. The other nine run from Burnley Gardens, a free university botanic garden on the Yarra, out along Yarra Boulevard and on to Madden Grove: eucalypts, a hoop pine, a peppercorn tree and the oldest dated tree in the city.",
   "meta_description": "Melbourne's old trees stand in the parks north of the CBD and in Burnley Gardens: a 135-year-old English elm, a fig on a filled quarry, three red gums.",
-  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and nineteen more of the city's trees.",
+  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-four more of the city's trees.",
   "question_answer": "The oldest tree in Melbourne that anyone has put a date on is the Osage Orange of Yarra Boulevard, in Yarra Bend Park at Burnley, dated to the 1860s and so around 160 years old. The Victorian Heritage Database's citation for the Boulevard Parklands records an Osage orange north-east of the point where Yarra Boulevard meets Swan Street and puts it in that decade; the City of Yarra's significant tree register lists one at the same spot, 27 metres tall and 169 centimetres of diameter at breast height, roughly 5.31 metres round. That is a claim about the best-dated tree rather than the oldest thing growing in the city: most of the trees on this page carry only the register's band of over a hundred years, with no year attached at all, and a 2015 account of Burnley Gardens describes a river red gum there believed to exceed 400 years without tying the claim to a particular trunk.",
   "question_context": "This page is built on the City of Yarra's significant tree register, walked in 2012, and two things about that source shape everything here. It publishes the diameter of a trunk at breast height rather than the circumference, so every girth quoted on this page is a conversion. And its age field is a set of bands rather than years: most of its trees here carry nothing more precise than over a hundred years. The dates that do exist come from elsewhere. The National Trust of Australia dated the English elm in Darling Gardens at about 120 years in February 2011, making it roughly 135 now, and the Victorian Heritage Database puts the Osage orange on Yarra Boulevard in the 1860s, which is why that tree carries the answer. One rival claim cannot be checked: a 2015 account of Burnley Gardens describes a river red gum believed to exceed 400 years, but nobody has matched it to a trunk. The Osage orange sits on the second of two walks here, nine trees from Burnley Gardens to Madden Grove; the other eight are three kilometres north of the CBD. See the full list on the Melbourne page.",
   "faq": [
@@ -18,7 +18,7 @@
     },
     {
       "q": "Can I see them all in one walk?",
-      "a": "Not all twenty-one, but the trees split into two walks of nine trees each, and three more stand in the Royal Botanic Gardens. Curtain Square, Edinburgh Gardens and Darling Gardens run in a line through Carlton North, Fitzroy North and Clifton Hill, about 1.7 kilometres end to end and roughly three kilometres from the CBD. The second walk starts in Burnley Gardens, where four of the trees stand within a few hundred metres of each other, follows Yarra Boulevard out to the Osage orange and the river red gum in Yarra Bend Park, and continues on to the peppercorn and the lemon-scented gum in Madden Grove, Richmond, about 1.5 kilometres further."
+      "a": "Not all twenty-five, but the trees split into two walks of nine trees each, and seven more stand in the Royal Botanic Gardens. Curtain Square, Edinburgh Gardens and Darling Gardens run in a line through Carlton North, Fitzroy North and Clifton Hill, about 1.7 kilometres end to end and roughly three kilometres from the CBD. The second walk starts in Burnley Gardens, where four of the trees stand within a few hundred metres of each other, follows Yarra Boulevard out to the Osage orange and the river red gum in Yarra Bend Park, and continues on to the peppercorn and the lemon-scented gum in Madden Grove, Richmond, about 1.5 kilometres further."
     },
     {
       "q": "Which has the thickest trunk?",
@@ -986,6 +986,218 @@
           "contributor_user_id": "p_e2c999cdc7d88128b77253b8",
           "sighting_id": "87930ec6-49a8-4d09-b1aa-233e645888c9",
           "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk and crown from a second reader, a little to the left, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
+    },
+    {
+      "id": "mel_022",
+      "name": "The Algerian Oak of the Botanic Gardens",
+      "species": "Algerian Oak (Quercus canariensis)",
+      "age_estimate": "about 130 years: planted in 1895, by a reader's account",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
+        "latitude": -37.828167,
+        "longitude": 144.978783,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "A short, very thick oak trunk that splits low into a fan of a dozen upright limbs with rusty, furrowed bark, a single park bench in its shade.",
+      "access": "Free, in the Royal Botanic Gardens; open daily.",
+      "story": "Planted in 1895, according to the reader who sent it to us, this Algerian oak in Melbourne's Royal Botanic Gardens has had well over a century to spread, and it has used every year.\n\nThe photograph is taken from beneath it, looking up. A short trunk, massive and deeply furrowed, flares into the ground at the bottom and breaks a little above head height into a fan of a dozen or more limbs. They climb almost straight up at first, their bark a rusty red-brown, before bending out to carry a broad canopy of fresh green leaves. A single bench stands in the shade on one side, and beyond it the lawns open out in sunlight.\n\nAlgerian oak, Quercus canariensis, comes from the mountains of North Africa and southern Iberia and keeps much of its foliage through a mild winter. The reader gives this one a girth of about five metres; that figure is theirs, not a measurement we have seen.\n\nSit on the bench and look straight up into the fan of limbs.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the website (tip-1994): Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra"
+      ],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "tip-1994",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinates",
+        "sighting_id": "tip-1994",
+        "date": "2026-12-02",
+        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-1994, 2026-12-01, through the website). Photograph viewed: standing under the oak: a short, massive trunk breaking into a crown of many upright rust-barked limbs, a garden bench on the left, lawn beyond, dappled daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Algerian Oak, Quercus canariensis', species 'None', age 'None', girth 500 cm, note 'Planted 1895.'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_022-algerian-oak-of-the-botanic-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+        "sighting_id": "tip-1994",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: standing under the oak: a short, massive trunk breaking into a crown of many upright rust-barked limbs, a garden bench on the left, lawn beyond, dappled daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "mel_023",
+      "name": "The Bunya Pine by the Garden Road",
+      "species": "Bunya Pine (Araucaria bidwillii)",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
+        "latitude": -37.829431,
+        "longitude": 144.979411,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "Beside a curving garden road: a straight, broad grey trunk with ringed bark rising into a high dome of branches that end in dark, spiky tufts.",
+      "access": "Free, in the Royal Botanic Gardens; open daily.",
+      "story": "\"Famous indigenous food source in Queensland,\" wrote the reader who sent us this bunya pine from Melbourne's Royal Botanic Gardens, and that is the first thing worth knowing about the species.\n\nBunya pines grow wild in the hills of south-east Queensland, where their giant cones, each as heavy as a small child, ripen in big seasons every few years. Aboriginal groups travelled long distances to gather for those harvests and feast on the nuts. Planted far to the south in a city garden, the tree keeps its wild shape, with a straight trunk and a high, rounded dome of branches that end in tufts of sharp, glossy leaves.\n\nIn the reader's photograph the trunk rises broad and grey beside a garden road, its bark marked in faint rings, and the crown climbs far above the shrubs and palms around it. The reader puts its girth at about four metres; that figure is theirs.\n\nA falling bunya cone is no small thing, so read any warning signs in the summer cone season before you stand underneath.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the website (tip-1995): Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-1995",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinates",
+        "sighting_id": "tip-1995",
+        "date": "2026-12-02",
+        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-1995, 2026-12-01, through the website). Photograph viewed: the whole bunya pine from its broad grey trunk beside a garden road up to the domed crown of tufted branches against blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Bunya Pine, Araucaria bidwillii', species 'None', age 'None', girth 400 cm, note 'Famous indigenous food source in Queensland'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_023-bunya-pine-by-the-garden-road.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+        "sighting_id": "tip-1995",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: the whole bunya pine from its broad grey trunk beside a garden road up to the domed crown of tufted branches against blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "mel_024",
+      "name": "The Moreton Bay Fig Hung with Roots",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
+        "latitude": -37.83126,
+        "longitude": 144.98324,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "A fig whose trunk you can hardly see for the roots hanging down it, some as thick as limbs and grown together, others thin as rope, with a small garden label among them and clivias at its foot.",
+      "access": "Free, in the Royal Botanic Gardens; open daily.",
+      "story": "\"Normally smooth trunked, this huge tree is festooned with hanging aerial roots,\" wrote the reader who sent us this Moreton Bay fig from Melbourne's Royal Botanic Gardens, and that is the reason to go and find it.\n\nMost Moreton Bay figs in southern Australia show a smooth grey trunk standing on flared buttress roots. This one has let its roots come down from above instead. In the photograph they hang from the limbs in a curtain: some thin as rope, some already as thick as a leg, and some fused into the trunk so completely that it is hard to say where the tree ends and the roots begin. It is the way the species grows in the wet forests it comes from, where a fig can drop root after root until it stands on a whole colonnade.\n\nThe reader puts its girth at about fifteen metres, counting the roots it stands on. That figure is theirs. A small garden label is tied among the roots, and clivias crowd its foot.\n\nWalk round the whole tree; every side has a different tangle.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the website (tip-1999): Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-1999",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinates",
+        "sighting_id": "tip-1999",
+        "date": "2026-12-02",
+        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-1999, 2026-12-01, through the website). Photograph viewed: the lower trunk as a mass of hanging aerial roots, some thick as limbs and fused, some fine as rope, a garden label on the trunk, clivias at its foot, dappled daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Moreton Bay Fig, Ficus macrophylla', species 'None', age 'None', girth 1500 cm, note 'Normally smooth trunked, this huge tree is festooned with hanging aerial roots.'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_024-moreton-bay-fig-hung-with-roots.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+        "sighting_id": "tip-1999",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: the lower trunk as a mass of hanging aerial roots, some thick as limbs and fused, some fine as rope, a garden label on the trunk, clivias at its foot, dappled daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_024-the-moreton-bay-fig-hung-with-roots-tip-1999-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+          "sighting_id": "tip-1999-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "mel_025",
+      "name": "The Bunya Pine with Branches to the Ground",
+      "species": "Bunya Pine (Araucaria bidwillii)",
+      "age_estimate": "about 147 years: planted in 1879, by a reader's account",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
+        "latitude": -37.830718,
+        "longitude": 144.97953,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "A bunya pine you cannot see the trunk of: it is clothed in branches from the ground to the top, the lower ones bright yellow-green, the high dome dark and spiky, with a tall palm and a jacaranda beside it.",
+      "access": "Free, in the Royal Botanic Gardens; open daily.",
+      "story": "Planted in 1879, according to the reader who sent it to us, this bunya pine in Melbourne's Royal Botanic Gardens is one of the older trees in the gardens, and it does not look like the others of its kind.\n\n\"Usually with a bare trunk, this one has branches down on the ground,\" the reader wrote. Bunya pines normally lift their crowns high on a clean grey column. This one is clothed from the grass to the top. In the photograph the lower branches spill outward in layers of bright yellow-green, hiding the trunk entirely, while the high dome above is dark and spiky against the sky. A palm and a jacaranda in purple flower stand beside it.\n\nThe species comes from the hills of south-east Queensland, where its huge cones were a feast that brought Aboriginal groups together from far away when the harvest came. The reader puts this tree's girth at about four metres; that figure is theirs, and with branches to the ground it is hard to check.\n\nStand back across the lawn to take in the whole green cone.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the website (tip-2001): Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra"
+      ],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "tip-2001",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinates",
+        "sighting_id": "tip-2001",
+        "date": "2026-12-02",
+        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-2001, 2026-12-01, through the website). Photograph viewed: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Bunya Pine, Araucaria bidwillii', species 'None', age 'None', girth 400 cm, note 'Famous indigenous Queensland food tree, planted 1879. Usually with a bare trunk, this one has branches down on the ground.'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+        "sighting_id": "tip-2001",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+          "sighting_id": "tip-2001-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

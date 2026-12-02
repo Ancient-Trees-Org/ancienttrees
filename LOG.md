@@ -21,6 +21,29 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-02 reader judge (by hand, the workflow's agent failed): twelve readers' trees live, three new places, the Leamington pine placed
+
+The reader-judge workflow's agent has failed instantly since 02:40 UTC, so a session ran the judge by hand.
+
+- **New trees (12)**, every photograph viewed:
+  - Vienna: vie_063, a two-stemmed plane 110 m from the black pine. The reader sent it twice, once as its own tree and once for vie_030. Species left at the genus.
+  - Tauranga (new place): tgr_001, the bald cypress of Faulkner Park. The pin is the photo's own location.
+  - Melbourne, in the Royal Botanic Gardens: mel_022 Algerian oak (planted 1895 by the reader's account), mel_023 and mel_025 bunya pines, mel_024 the Moreton Bay fig hung with roots. The pins come from coordinates the reader typed, so they are approximate. Intro and FAQ now say 25 trees, seven of them in the botanic gardens.
+  - Glenmoore, PA (new place, Springton Manor Farm Park): gle_001 the Queen White Oak (a Penn Charter tree by park staff's word; sent twice, folded into one) and gle_002 the manor-lawn lime.
+  - Exton, PA (new place): ext_001, the Shamona Creek white oak.
+  - Willistown: wtn_005, the burled sycamore on Circular Avenue, and wtn_006, a knobbly chestnut oak. The place texts now say six trees.
+  - Leamington: lsp_007, the pine held on 11-29. The ambassador's mail reply placed it just left of the Japanese oak, so the pin is approximate at lsp_003.
+- **Photos on our trees**: vie_030, the Black Pine of Ebner-Eschenbach-Park, has its first photograph (the lead) and a second one in the gallery. The photo-live mail went through sightings_publish.py --send (data/photo-live-mailed.json).
+- **Held**: three Hangzhou night photographs as `not_special` (a young cherry, a young sweetgum, young roadside trees). No mail.
+- **Tip without a photo**: tip 2000, a Montezuma cypress in the Botanic Gardens, is a lead in data/leads/melbourne.json.
+- **Reports**: 1000177 and 1000178 on Ulverston are closed `holds`, no mail (their words go to Hidde). Acted on: the access lines now say the Priory Woods are free to walk. The "Woodland Trust wood beside them" wording is gone, because Sea Wood is two miles away.
+- **Feedback**:
+  - Closed `handled`: 1982, 1993 (Fort Lauderdale ambassador; the West Palm Beach kapok is a lead) and 1996 (the Leamington pine).
+  - For Hidde: 1985 (Scarborough beech photos by mail plus a profile question; draft in drafts/reply-reader-1985-2026-12-02.md). 1991 (declines the Bilbao badge, gives Melbourne tips; the Ngargee Tree is a lead, the Burnley Oval stump is blocked). The Bilbao badge is still on: revoke it by hand if you agree. Draft in drafts/reply-reader-1991-2026-12-02.md.
+- **Other runs**: note checks and reader edits had nothing waiting. reader_extras put 13 further photos up. reader_text_notes wrote 4 notes. reader_words closed two rows as not quotable.
+- **Breakage**: `sightings_publish.py --pins` could not read coordinates (HTTPError), both times it ran. The pin catch-up did not run this round.
+- **For Hidde**: the reader-judge workflow's agent still needs looking at. Until it works, readers' trees wait for a session.
+
 ## 2026-12-02 session: Android build 9 read; wave 9 waits for tomorrow
 
 - **Build 9** (PostHog, 11-29 to 12-02): 12 phones, about 8 of them strangers; no crash, one ANR (answered), four background memory kills. Most testers still run build 6 (66 phones in 14 days); Play moves them at its own pace. Of 1,029 on Play's tester list about 74 opted in.

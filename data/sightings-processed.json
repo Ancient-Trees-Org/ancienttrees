@@ -8816,10 +8816,8 @@
    "pin_checked": "2026-11-29"
   },
   "d6e6a8cb-447d-41e9-968b-02f3551ad765": {
-   "outcome": "held",
-   "date": "2026-11-29",
-   "tree_id": "lsp_003",
-   "reason": "the photograph shows a tall pine (long needles in tufts, plated bark, orange upper trunk) beside a brick gateway and steps, not the glossy-leaved Japanese evergreen oak it was sent for"
+   "outcome": "published",
+   "date": "2026-12-02"
   },
   "tip-1885": {
    "outcome": "held",
@@ -9162,63 +9160,91 @@
    "date": "2026-12-01"
   },
   "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c": {
-   "outcome": "lead",
-   "date": "2026-12-01"
+   "outcome": "published",
+   "date": "2026-12-02"
   },
   "00b36e53-2bb4-4e42-99f4-17f55656a391": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "tip-1994": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "tip-1995": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "tip-1999": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "tip-2001": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "16e302dd-b61e-4baa-aee0-7eba6db1197d": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "98d3e6ae-ddd2-431f-85a2-a568a79e923c": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "d154ad48-c150-4631-ad2c-f192da020616": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "15b3a213-9994-4f86-b40c-f998bb37f9ae": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "63eec9cd-4e93-48aa-ae82-1e0c573a131e": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-02"
   },
   "f47c0134-83c3-465d-838a-905e0255ee0c": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-02"
   },
   "5a45a927-d0a0-4637-8a8c-cd89121dc07b": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-02"
   },
   "9f1d5397-326d-4937-87c6-a61c8af986ec": {
-   "outcome": "lead",
+   "outcome": "held",
+   "date": "2026-12-02"
+  },
+  "e20d79fe-7176-4753-947c-6dcd1fbf13af": {
+   "outcome": "published",
+   "date": "2026-12-02",
+   "tree_id": "vie_030",
+   "city_slug": "vienna",
+   "file": "vie_030-the-black-pine-of-ebner-eschenbach-park.jpg",
+   "reason": "The whole black pine from beneath on a snowy day: straight plated trunk with the city's orange natural-monument tag, broad umbrella crown, park fence and street behind; the reader's GPS fix is 11 m from our pin. Species seen: deeply plated grey-brown pine bark, long dark needles in dense tufts, spre",
+   "lat": 48.2269132581099,
+   "lon": 16.3348039646154,
+   "extras": 0,
+   "pin_checked": "2026-12-02"
+  },
+  "62bbe882-256c-412b-a83b-748fa76c2e40": {
+   "outcome": "added",
+   "date": "2026-12-02",
+   "tree_id": "vie_030",
+   "city_slug": "vienna",
+   "file": "vie_030-the-black-pine-of-ebner-eschenbach-park-62bbe882.jpg",
+   "reason": "The same pine from the same spot with a visitor hugging the trunk, which shows its girth; joins the gallery behind the lead. Species seen: plated pine bark, long needles in tufts, umbrella crown of a black pine, orange tag on the trunk. Fits the description: the same single pine in the small fenced ",
+   "lat": 48.2269132581099,
+   "lon": 16.3348039646154,
+   "extras": 0,
+   "pin_checked": "2026-12-02"
+  },
+  "f8ceac36-3884-471c-b104-95ccb4027a3d": {
+   "outcome": "published",
    "date": "2026-12-02"
   }
  },

@@ -1,0 +1,91 @@
+{
+  "city": "Tauranga",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand. A reader sent us one tree here: a bald cypress, a swamp conifer from the southern United States, growing in damp ground east of the main entrance to Faulkner Park. The reader puts it at about 30 metres tall and 80 years old. Its soft green crown rises far above the tree ferns around it.",
+  "meta_description": "A tall bald cypress in Faulkner Park, Tauranga, sent by a reader: a swamp conifer from America rising above the tree ferns, and how to find it.",
+  "question_meta": "The tall bald cypress of Faulkner Park in Tauranga: what it is, how tall a reader says it is, and where it grows.",
+  "question_answer": "The tree we map in Tauranga is a bald cypress, Taxodium distichum, in Faulkner Park, growing in swampy ground east of the park's main entrance. A reader who sent us its photograph puts it at about 30 metres tall, about 80 years old and 394 centimetres round. Those are the reader's figures; no published measurement exists that we know of. It is free to see in a public park.",
+  "question_context": "Bald cypress is a conifer from the swamps and river bottoms of the southern United States, the tree that stands in the water of Louisiana's bayous. It was planted widely in parks and gardens far from home, including New Zealand, where it grows well in wet ground. Unusually for a conifer it is deciduous: in autumn its soft, feathery needles turn rust-brown and fall, and the tree stands bare through the winter before turning bright green again in spring. In Faulkner Park the reader found it in a swampy patch east of the main entrance, surrounded by native tree ferns, puriri and kawakawa, with its crown rising well clear of them. The reader also tells us the park is named after a former mayor of Tauranga. We have not seen a measurement of the tree beyond the reader's own figures, or a planting date, and would be glad to hear from anyone who knows its history.",
+  "faq": [
+    {
+      "q": "Where is the bald cypress in Faulkner Park?",
+      "a": "In swampy ground east of the park's main entrance, among tree ferns. Its feathery green crown stands well above the trees around it."
+    },
+    {
+      "q": "How tall is it?",
+      "a": "About 30 metres by the estimate of the reader who sent it to us. No published measurement exists that we know of."
+    },
+    {
+      "q": "When does it change colour?",
+      "a": "In autumn, roughly April and May in New Zealand, when its needles turn rust-brown before they fall. Bald cypress is one of the few conifers that loses its leaves."
+    }
+  ],
+  "hero_tree_id": "tgr_001",
+  "oldest_tree_id": "tgr_001",
+  "trees": [
+    {
+      "id": "tgr_001",
+      "name": "The Bald Cypress of Faulkner Park",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "about 80 years, by a reader's estimate",
+      "location": {
+        "address": "Faulkner Park, east of the main entrance, Tauranga",
+        "latitude": -37.6973629,
+        "longitude": 176.146746699722,
+        "neighbourhood": "Tauranga"
+      },
+      "how_to_recognise": "In the swampy ground east of the park's main entrance: a tall conifer with soft, feathery bright-green foliage standing well above the tree ferns, its dark trunk hidden in the undergrowth.",
+      "access": "Free, in a public park.",
+      "story": "\"A very tall Taxodium,\" wrote the reader who sent us this tree from Faulkner Park in Tauranga, and their photograph shows exactly that, a column of soft green rising far above everything around it.\n\nBald cypress comes from the swamps of the southern United States, where it stands in water for months of the year, and this one has found the same kind of ground here. It grows in a swampy patch east of the park's main entrance, among New Zealand tree ferns, broad-leaved puriri and kawakawa, and its trunk disappears into that green tangle. Above it the crown climbs in loose, feathery tiers of needles, the bright green of early summer.\n\nThe reader puts it at about 30 metres tall, around 80 years old, and 394 centimetres round. Those are their figures; we have not seen a measurement. Bald cypress is deciduous, unusual for a conifer, so in autumn the whole crown turns rust-brown before the needles drop.\n\nLook for it from the path near the entrance, and come back in autumn to see it change colour.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the app (00b36e53-2bb4-4e42-99f4-17f55656a391): Faulkner Park, east of the main entrance, Tauranga"
+      ],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (00b36e53-2bb4-4e42-99f4-17f55656a391, 2026-12-01, through the app). Photograph viewed: the whole tall bald cypress rising out of a damp gully of tree ferns, puriri and kawakawa, its feathery green crown against a blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Bald Cypress in Faulkner Park, Tauranga', species 'Bald Cypress', age '80', girth 394 cm, note 'This is a very tall Taxodium (30m) growing in a swampy area east of the main entrance to Faulkner Park (named after Eric Lee's Faulkner who was mayor of Tauranga from 1977 and 1980)'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgr_001-bald-cypress-of-faulkner-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+        "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the whole tall bald cypress rising out of a damp gully of tree ferns, puriri and kawakawa, its feathery green crown against a blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tgr_001-the-bald-cypress-of-faulkner-park-00b36e53-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

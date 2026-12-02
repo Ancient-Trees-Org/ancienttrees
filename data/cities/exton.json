@@ -1,0 +1,110 @@
+{
+  "city": "Exton",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Exton is a town in Chester County, west of Philadelphia, and Eagleview is its newer neighbourhood on the Shamona Creek in Uwchlan Township. A reader sent us a white oak there that the workers of a local grocery pointed out to them: a gnarled old tree clinging to a very steep bank at the edge of the creek, its long grey limbs twisting out over the water.",
+  "meta_description": "A gnarled white oak on the steep bank of the Shamona Creek near Eagleview, Exton, PA, sent by a reader, and how to see it safely.",
+  "question_meta": "The big white oak on the Shamona Creek near Eagleview, Exton, PA: how big a reader says it is, and where to look from.",
+  "question_answer": "The tree we map at Exton is a white oak on the very edge of the Shamona Creek near the Eagleview Town Center, in Uwchlan Township. A reader who sent us its photograph puts its girth at about 550 centimetres. It grows on a very steep slope above the water, so it is best seen from the opposite bank. No age or official record for it has been published that we know of.",
+  "question_context": "The Shamona Creek runs through Uwchlan Township past the Eagleview Town Center, a neighbourhood of Exton in Chester County. The reader who sent us this white oak heard about it from the workers of a local grocery, who, the reader says, are looking for ways to help it survive. It stands on a very steep slope at the edge of the creek. In the reader's late-autumn photograph several limbs have broken, vines climb the trunk and lichen greys the bark, but the long limbs that twist out over the water make it one of the most striking trees we have been sent from the county. The girth is the reader's figure, about 550 centimetres, which would make it a big white oak by any measure. We have no age for it, no record from the township and no photograph from the top of the bank. Anyone who knows its history, or who looks after this stretch of creek, can tell us on the tree's page.",
+  "faq": [
+    {
+      "q": "Where is the Shamona Creek white oak?",
+      "a": "On the steep bank at the very edge of the Shamona Creek near the Eagleview Town Center, in Uwchlan Township. Look from the opposite bank."
+    },
+    {
+      "q": "How big is it?",
+      "a": "About 550 centimetres round by the measure of the reader who sent it to us. No published measurement exists that we know of."
+    },
+    {
+      "q": "Can you walk up to it?",
+      "a": "The slope is very steep and its roots hold the bank above the water, so it is best seen from across the creek. Please stay off the slope."
+    }
+  ],
+  "hero_tree_id": "ext_001",
+  "oldest_tree_id": "ext_001",
+  "trees": [
+    {
+      "id": "ext_001",
+      "name": "The Shamona Creek White Oak",
+      "species": "White Oak (Quercus alba)",
+      "location": {
+        "address": "Bank of the Shamona Creek near Eagleview Town Center, Uwchlan Township, Exton, Pennsylvania",
+        "latitude": 40.0599579098969,
+        "longitude": -75.6841306729294,
+        "neighbourhood": "Uwchlan Township"
+      },
+      "how_to_recognise": "On the very edge of the creek, on a steep bank: a thick oak trunk wrapped in vines, its long grey limbs twisting out low over the water, several of them broken.",
+      "access": "On the steep bank of the Shamona Creek near Eagleview Town Center; the reader photographed it from across the water. The slope is very steep, so look from the opposite bank.",
+      "story": "This white oak was pointed out to the reader who sent it to us by the workers of a local grocery, who, the reader says, are looking for ways to help it survive.\n\nIt has a hard place to live. The tree stands on a very steep slope at the very edge of the Shamona Creek, near the Eagleview Town Center in Uwchlan Township, and its roots hold on above the water. The reader calls it struggling, and the photograph shows why: several limbs have snapped, vines climb the trunk, and lichen greys the bark. Yet what is left is spectacular. The trunk is thick and dark, and from it long limbs twist out in every direction, low over the creek, bending and turning back on themselves like something drawn rather than grown.\n\nThe reader puts its girth at about 550 centimetres. That figure is theirs; we have no age or record for it yet. If you know its story, or who looks after this stretch of creek, tell us here.\n\nLook at it from the opposite bank, and leave the slope and its roots alone.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (d154ad48-c150-4631-ad2c-f192da020616): Bank of the Shamona Creek near Eagleview Town Center, Uwchlan Township, Exton, Pennsylvania"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616",
+        "date": "2026-12-02",
+        "note": "The reader placed this pin on the map in the app; not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (d154ad48-c150-4631-ad2c-f192da020616, 2026-12-02, through the app). Photograph viewed: the gnarled oak on a steep creek bank, a thick trunk under long twisting lichen-grey limbs reaching out over the water, the creek at the foot of the frame, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'The Shamona Creek Great White Oak', species 'White Oak', age 'None', girth 550 cm, note 'This struggling white oak on the banks of the Shamona Creek near the Eagleview Town Center stands on a very steep slope on the very edge of the Shamona Creek in Uwchlan Township. Great thanks to the workers of the local grocery who told me about this tree and are looking for ways to aid its survival'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ext_001-shamona-creek-white-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the gnarled oak on a steep creek bank, a thick trunk under long twisting lichen-grey limbs reaching out over the water, the creek at the foot of the frame, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

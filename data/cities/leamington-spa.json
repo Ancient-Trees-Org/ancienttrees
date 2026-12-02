@@ -312,6 +312,48 @@
       "found_by_reader": {
         "tip": "mail, 2026-11-29"
       }
+    },
+    {
+      "id": "lsp_007",
+      "name": "The Pine by the Gateway in Jephson Gardens",
+      "species": "Pine (Pinus sp.)",
+      "location": {
+        "address": "Jephson Gardens, beside the Japanese oak, near a brick gateway and steps, Royal Leamington Spa",
+        "latitude": 52.28794,
+        "longitude": -1.53082,
+        "neighbourhood": "Town centre"
+      },
+      "how_to_recognise": "A tall pine just to the left of the Japanese evergreen oak, by a brick gateway with steps and railings: a straight trunk, orange bark high up, and one long low limb reaching out over the gate.",
+      "access": "Free, in Jephson Gardens, a public park open in daytime.",
+      "verified_sources": [
+        "Reader's photograph sent through the app (2026-11-29) and her mail of 2026-12-01 placing it just to the left of tree 91, the Japanese oak, on Warwick District Council's Jephson Gardens tree map"
+      ],
+      "story": "Our ambassador in Royal Leamington Spa sent this photograph for the Japanese oak in Jephson Gardens, and it showed something else, a tall pine catching the last of the evening sun. When we asked where it stands, she wrote back that it is just to the left of the oak, which the council's tree map numbers 91.\n\nIt is worth a look of its own. The trunk climbs straight and tall, the bark grey and plated low down and turning orange higher up, where the light catches it. The crown opens in loose layers of dark needles far above the paths. One long limb has grown out low and sideways, reaching across a brick gateway at the top of a flight of steps, so that anyone walking through passes under it. A white building stands at the edge of the frame and bare winter trees around it.\n\nWhich pine it is, and how old, we do not know yet; the orange upper bark suggests a Scots pine, but we would like a closer look at its needles and cones. If you know, tell us here.\n\nFind the Japanese oak first, then look just to its left for the gateway and the long limb.",
+      "found_by_reader": {
+        "sighting_id": "d6e6a8cb-447d-41e9-968b-02f3551ad765",
+        "date": "2026-12-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's description",
+        "sighting_id": "d6e6a8cb-447d-41e9-968b-02f3551ad765",
+        "date": "2026-12-02",
+        "note": "Placed at the Japanese oak's pin (lsp_003, council leaflet), which the reader says it stands just to the left of; not a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 reader judge (by hand): photograph sent through the app 2026-11-29 for lsp_003, held doubt_location for want of a spot; the reader's mail reply (feedback 1996, 2026-12-01) puts it just to the left of tree 91 (the Japanese oak) on the council's map. Photograph viewed: the whole tall pine in low evening sun, a straight trunk with orange upper bark under a high, layered crown, a long low limb reaching left over a brick gateway with steps and railings, a white building at left, colour. Species left at the genus; Hidde 2026-11-30 judged it worth its own page.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lsp_007-pine-by-the-gateway-in-jephson-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1205,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_c571dc455621f9521a0fc1f6",
+        "sighting_id": "d6e6a8cb-447d-41e9-968b-02f3551ad765",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-12-02: the whole tall pine in low evening sun, a straight trunk with orange upper bark under a high, layered crown, a long low limb reaching left over a brick gateway with steps and railings, a white building at left, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ]
 }

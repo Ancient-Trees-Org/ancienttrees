@@ -14389,12 +14389,12 @@
    "extra_files": [],
    "nearest_published_m": 0,
    "sent_for": "lsp_003",
-   "status": "held",
-   "why": "Sent for lsp_003 (Japanese evergreen oak) but the photograph shows a tall pine, somewhat special, at the foot of steps by a brick gateway and a white building, apparently in or beside Jephson Gardens. No GPS in the file and the coordinate is our oak's leaflet pin, so where the pine stands is not known; worth a page once placed. No submissions row, so hold_reply.py could not ask.",
+   "status": "published",
+   "why": "Sent for lsp_003 (Japanese evergreen oak) but the photograph shows a tall pine, somewhat special, at the foot of steps by a brick gateway and a white building, apparently in or beside Jephson Gardens. No GPS in the file and the coordinate is our oak's leaflet pin, so where the pine stands is not known; worth a page once placed. No submissions row, so hold_reply.py could not ask. 2026-12-02: her mail reply (feedback 1996) places it: just to the left of tree 91 on the council's map, the Japanese oak (our lsp_003). Re-opened to go live. Live as leamington-spa/lsp_007, 2026-12-02.",
    "seen": "2026-11-29",
-   "hold": "doubt_location",
-   "judged": "2026-11-29",
-   "ask_next": "Hidde 2026-11-30: worth its own page ('im not sure which tree it is but its worth its own page'). The sender is the Leamington ambassador; she was mailed 2026-11-29, so the question waits ('Ja, bewaar hem'): the next reply in her thread 'Looking after Royal Leamington Spa' asks where this pine by the brick gateway and steps stands. With the spot, it goes live. Asked 2026-12-01 in her thread (reply-joanna-leamington-2026-12-01, on Hidde's \"Verstuur\"): where the pine stands; her answer puts it live."
+   "judged": "2026-12-02",
+   "ask_next": "Hidde 2026-11-30: worth its own page ('im not sure which tree it is but its worth its own page'). The sender is the Leamington ambassador; she was mailed 2026-11-29, so the question waits ('Ja, bewaar hem'): the next reply in her thread 'Looking after Royal Leamington Spa' asks where this pine by the brick gateway and steps stands. With the spot, it goes live. Asked 2026-12-01 in her thread (reply-joanna-leamington-2026-12-01, on Hidde's \"Verstuur\"): where the pine stands; her answer puts it live.",
+   "published_as": "leamington-spa/lsp_007"
   },
   {
    "sighting_id": "tip-1885",
@@ -15165,9 +15165,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-01"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the whole plane from its swollen foot up into a crown still holding brown leaves and seed balls, snow on the grass, tall Gründerzeit houses and parked cars behind, daylight, colour. Live as vienna/vie_063 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-01",
+   "judged": "2026-12-02",
+   "published_as": "vienna/vie_063"
   },
   {
    "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391",
@@ -15202,9 +15204,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the whole tall bald cypress rising out of a damp gully of tree ferns, puriri and kawakawa, its feathery green crown against a blue sky, daylight, colour. Live as tauranga/tgr_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "tauranga/tgr_001"
   },
   {
    "sighting_id": "tip-1994",
@@ -15229,9 +15233,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: standing under the oak: a short, massive trunk breaking into a crown of many upright rust-barked limbs, a garden bench on the left, lawn beyond, dappled daylight, colour. Live as melbourne/mel_022 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "melbourne/mel_022"
   },
   {
    "sighting_id": "tip-1995",
@@ -15256,9 +15262,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the whole bunya pine from its broad grey trunk beside a garden road up to the domed crown of tufted branches against blue sky, daylight, colour. Live as melbourne/mel_023 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "melbourne/mel_023"
   },
   {
    "sighting_id": "tip-1999",
@@ -15287,9 +15295,11 @@
    ],
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the lower trunk as a mass of hanging aerial roots, some thick as limbs and fused, some fine as rope, a garden label on the trunk, clivias at its foot, dappled daylight, colour. Live as melbourne/mel_024 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "melbourne/mel_024"
   },
   {
    "sighting_id": "tip-2001",
@@ -15318,9 +15328,11 @@
    ],
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Live as melbourne/mel_025 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "melbourne/mel_025"
   },
   {
    "sighting_id": "16e302dd-b61e-4baa-aee0-7eba6db1197d",
@@ -15352,9 +15364,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "The same photograph and tree as 98d3e6ae, sent twice a few minutes apart; live as glenmoore/gle_001.",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "glenmoore/gle_001"
   },
   {
    "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c",
@@ -15386,9 +15400,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the whole oak bare in late autumn, a massive short trunk under wide twisting limbs, beside a paved path and a pond, boulders on the lawn, cloudy blue sky, daylight, colour. Live as glenmoore/gle_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "glenmoore/gle_001"
   },
   {
    "sighting_id": "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4",
@@ -15420,9 +15436,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the whole linden alone on a sloping lawn, a short dark trunk under a broad domed crown still half in leaf, boulders in the grass, overcast daylight, colour. Live as glenmoore/gle_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "glenmoore/gle_002"
   },
   {
    "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616",
@@ -15455,9 +15473,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the gnarled oak on a steep creek bank, a thick trunk under long twisting lichen-grey limbs reaching out over the water, the creek at the foot of the frame, overcast daylight, colour. Live as exton/ext_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "exton/ext_001"
   },
   {
    "sighting_id": "15b3a213-9994-4f86-b40c-f998bb37f9ae",
@@ -15488,9 +15508,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: the lower trunk of a pale, mottled sycamore with a big rounded burl swelling out of it, a second sycamore trunk behind, yellow leaves on the ground beside a path, daylight, colour. Live as willistown/wtn_005 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "willistown/wtn_005"
   },
   {
    "sighting_id": "63eec9cd-4e93-48aa-ae82-1e0c573a131e",
@@ -15522,9 +15544,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-02: a bare chestnut oak beside a paved path, its thick knobbly trunk splitting into two lumpy, moss-covered stems among tall pines, a car park and a red sign behind, overcast daylight, colour. Live as willistown/wtn_006 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "willistown/wtn_006"
   },
   {
    "sighting_id": "f47c0134-83c3-465d-838a-905e0255ee0c",
@@ -15553,9 +15577,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-02: a young flowering cherry, a few years planted, on a road verge at night; an ordinary young street planting.",
+   "seen": "2026-12-02",
+   "hold": "not_special",
+   "judged": "2026-12-02"
   },
   {
    "sighting_id": "5a45a927-d0a0-4637-8a8c-cd89121dc07b",
@@ -15588,9 +15614,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-02: looking up a young sweetgum by a street lamp at night; a slim trunk, an ordinary young planting.",
+   "seen": "2026-12-02",
+   "hold": "not_special",
+   "judged": "2026-12-02"
   },
   {
    "sighting_id": "9f1d5397-326d-4937-87c6-a61c8af986ec",
@@ -15619,9 +15647,36 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-02"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-02: young roadside trees under a street lamp at night beside a pavement; nothing in the frame stands out.",
+   "seen": "2026-12-02",
+   "hold": "not_special",
+   "judged": "2026-12-02"
+  },
+  {
+   "sighting_id": "f8ceac36-3884-471c-b104-95ccb4027a3d",
+   "user_id": "p_a76ab43a2cae587ebaea6dd4",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.2259742142048,
+   "longitude": 16.3352031936971,
+   "near": "Vienna",
+   "photo": "p_a76ab43a2cae587ebaea6dd4/F8CEAC36-3884-471C-B104-95CCB4027A3D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 110,
+   "sent_for": "vie_030",
+   "status": "published",
+   "why": "Second photograph of the same plane, sent for vie_030 (other_tree); on vienna/vie_063's gallery.",
+   "seen": "2026-12-02",
+   "judged": "2026-12-02",
+   "published_as": "vienna/vie_063"
   }
  ]
 }

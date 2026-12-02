@@ -23,9 +23,33 @@
       "species": "Sugar Gum, Yate, Bhutan Cypress, River Red Gum",
       "location": "Yarra Boulevard, Burnley, approx -37.827,145.017",
       "reason": "About 0.6km from mel_007 (the Osage Orange). Not individually verified this pass; candidates for filling out the second Yarra Boulevard cluster."
+    },
+    {
+      "source": "reader tip tip:2000, 2026-12-01, through the website, no photograph",
+      "name": "Montezuma Cypress in the Royal Botanic Gardens",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "location": "Royal Botanic Gardens Victoria, Melbourne Gardens; reader's typed coordinates -37.830660, 144.980384 (minus sign restored)",
+      "reason": "A reader names it the tallest tree in Melbourne Botanic Gardens. Waiting for a photograph or a source (the gardens' own record) to confirm the species and spot; the same reader's four photographed trees nearby went live 2026-12-02 (mel_022 to mel_025).",
+      "found": "2026-12-02"
+    },
+    {
+      "source": "reader's mail reply (feedback 1991, 2026-12-01), a retired Burnley Gardens worker; links https://www.weekendnotes.com/the-corroboree-tree-st-kilda/ and https://burnleygardenswalk.stqry.app/2",
+      "name": "The Ngargee Tree (Corroboree Tree), St Kilda",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "location": "St Kilda, by the junction of Fitzroy Street and Queens Road, Albert Park side (to be checked)",
+      "reason": "Named by a reader as one of Melbourne's significant old trees; needs the usual two sources and a placeable spot. The reader also points to the Burnley Gardens walk app for further old trees there.",
+      "found": "2026-12-02"
     }
   ],
-  "blocked": [],
+  "blocked": [
+    {
+      "source": "reader's mail reply (feedback 1991, 2026-12-01); https://vhd.heritagecouncil.vic.gov.au/places/103862",
+      "name": "The Corroboree Tree, Burnley Oval",
+      "location": "Burnley Oval, about 500 m from Burnley Gardens",
+      "reason": "A stump now by the reader's own account, though of great significance to the Wurundjeri people; a stump never ships.",
+      "found": "2026-12-02"
+    }
+  ],
   "notes": [
     "DATA QUALITY FLAG, melbourne-boroondara-significant-trees.json: the girth_m field is NOT consistently in metres. Plotting all 314 values shows a clean bimodal split: ~120 entries between 0 and 8 (genuine metres, e.g. the sample front-garden records: Magnolia grandiflora girth_m 1.5, River Red Gum girth_m 4) and ~190 entries between 68 and 235 (these are almost certainly CENTIMETRES mislabelled as girth_m, since a 68-235 METRE circumference is physically impossible for any tree; e.g. a Victoria Park River Red Gum with height 14m and canopy 16m carries girth_m: 98, which would be a 98-metre trunk if taken literally). This is exactly the register-units pitfall BRIEF_RESEARCH.md warns about. NO Boroondara tree was used in this pass because of this: rather than guess at a /100 correction per record without external confirmation, I left the whole file unused and worked entirely from the Yarra register instead, which has a single, physically-sane dbh_cm field throughout (39-230, checked). A future pass importing or using Boroondara data should sanity-check every girth_m value against height/canopy before publishing anything from it, and should flag this to whoever maintains the register import script since it may be an import-time bug (two source tables merged with different units) rather than a source-data problem.",
     "melbourne-boroondara-significant-trees.json also has a POSITION field showing roughly a third of its 314 entries as 'Front garden', 'Rear garden' or private golf/sports clubs (Green Acres Golf Club 26 entries, Kew Golf Club 4). Hard rule 10 applies directly: none of these are usable without evidence the specific ground is open to the public. The genuinely public-park POSITION values (Victoria Park, Maranoa Gardens, St James Park, Cato Park, Grace Park, Belmont Park, Kellet Reserve, Nettleton Park, Stradbroke Park) are the only ones worth returning to, and only once the girth unit problem above is resolved.",

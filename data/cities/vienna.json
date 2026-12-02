@@ -4,9 +4,9 @@
   "status": "needs_curation",
   "hero_tree_id": "vie_014",
   "intro": "Vienna keeps its oldest trees on an official register: since 1936, remarkable specimens have qualified as Naturdenkmäler, natural monuments protected the same way a listed building is. That bureaucratic habit is why this city can name an exact protection date for almost every tree on this list, down to the day. The trees below range from a plane tree Mozart is said to have walked past on his way to piano lessons to a ginkgo planted beside a composer's statue in the city's first public park. All of them are free to see.",
-  "meta_description": "Vienna's ancient trees range from a Mozart-era plane to twin ginkgos a century apart. 58 remarkable trees, all free to visit.",
+  "meta_description": "Vienna's ancient trees range from a Mozart-era plane to twin ginkgos a century apart. 59 remarkable trees, all free to visit.",
   "question_answer": "The oldest tree in Vienna is a plane tree tucked into the Fähnrichhof courtyard off Singerstraße in the old town, estimated at more than 280 years old. A 1987 survey already measured its age at over 250 years, and in the centuries since it has grown around part of the iron fence from St Stephen's old cathedral graveyard, closed in the 1730s. It stands a short walk from Stephansplatz, reached through a public passage from Blutgasse.",
-  "question_meta": "Vienna's oldest tree is a 280-year-old plane hidden in a Singerstrasse courtyard. Where it stands, and 56 more remarkable trees.",
+  "question_meta": "Vienna's oldest tree is a 280-year-old plane hidden in a Singerstrasse courtyard. Where it stands, and 58 more remarkable trees.",
   "question_context": "Vienna's natural monument register, running since 1936, gives an exact protection date for almost every historic tree in the city, but planting dates are rarer, so ages here are mostly expert estimates rather than documented facts. The Singerstraße plane is the exception: a formal 1987 survey put its age at more than 250 years even then, which is about as close to a hard number as Vienna's tree records get, ahead of the ginkgo by the Schubert monument and the Hauptallee's chestnut avenue, both estimated rather than surveyed. It grows in the Fähnrichhof, a courtyard reached through a passage (a Durchhaus, in local terms) connecting Blutgasse and Singerstraße in the first district, a few minutes on foot from Stephansplatz. The tree's most remarkable feature is not visible: part of the iron fence that once enclosed St Stephen's Cathedral's own graveyard, closed to burials in the 1730s, is sealed inside its trunk, absorbed by decades of growth.",
   "faq": [
     {
@@ -1263,12 +1263,34 @@
       "verify_notes": "Verified as standing inside Ebner-Eschenbach-Park itself, not a private courtyard: this address (Klostergasse) is one of the streets that borders the park (confirmed via search: the park is 'surrounded by Staudgasse, Lacknergasse, Paulinengasse, and Klostergasse'), and both the register and the city's own official Naturdenkmal district-18 page independently give the location as 'Klostergasse, Ebner-Eschenbach-Park', not a street number. This distinguishes it from several other nearby register entries in the same Wahring 'Cottage' area (Paulinengasse 9 'Innenhof des Lindenhofes', Koehlergasse 20 'im Garten hinter dem Gebaeude', Lacknergasse 79 'behind building') which ARE private-courtyard trees and were left as leads below, and from Klostergasse 37 (a plain street-number address, likely private, also left as a lead). No girth, height or age figure found in any of the three sources checked this pass (register, wien.gv.at, German Wikipedia); only the 1942 protection date is documented, which implies the tree was already notable by then but does not by itself support a numeric age estimate, so age_estimate is left descriptive rather than a derived figure. Nearest published Vienna tree is vie_010 (Twin Giants of Sternwartepark), about 0.85 km away, so this extends rather than joins that Wahring-area walk. Species Pinus nigra confirmed consistently across all three sources; no conflicting identification found.",
       "story": "Ebner-Eschenbach-Park takes its name from Marie von Ebner-Eschenbach, the Austrian writer whose village stories and epigrams made her one of the most important German-language writers of her era, and this Austrian pine has stood on the park's lawn for longer than the park has carried her name. Vienna protected the tree as a natural monument in 1942, citing its size and its role in the park's landscape, but nobody has published a girth, a height or a planting year for it since, an unusually thin record for a tree the city thought worth protecting outright.\n\nAustrian pine, Pinus nigra, is native to the mountains ringing the Mediterranean and was planted across Vienna's parks through the nineteenth century for its tolerance of poor, dry soil, exactly the conditions of ground that had recently been fields rather than forest. This one has had eight decades of legal protection and, going by the timing of that 1942 order, considerably longer than that actually growing.\n\nThe park itself is small, about 6,200 square metres, bordered by Klostergasse and three other streets in the Cottage district of Wahring, open at all times with playgrounds and lawns around it. It sits roughly 850 metres from the ginkgo and giant sequoia already published at Sternwartepark, close enough to walk between the two on the same outing.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/vie_030-the-black-pine-of-ebner-eschenbach-park-62bbe882.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
+        "sighting_id": "62bbe882-256c-412b-a83b-748fa76c2e40",
+        "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The same pine from the same spot with a visitor hugging the trunk, which shows its girth; joins the gallery behind the lead. Species seen: plated pine bark, long needles in tufts, umbrella crown of a black pine, orange tag on the trunk. Fits the description: the same single pine in the small fenced park, same buildings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "how_to_recognise": "You can recognise it by being an Austrian pine standing on open lawn in a small park of playgrounds and grass. It stands in Ebner-Eschenbach-Park on Klostergasse, about 850 metres from the Sternwartepark pair."
+      "how_to_recognise": "You can recognise it by being an Austrian pine standing on open lawn in a small park of playgrounds and grass. It stands in Ebner-Eschenbach-Park on Klostergasse, about 850 metres from the Sternwartepark pair.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vie_030-the-black-pine-of-ebner-eschenbach-park.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
+          "sighting_id": "e20d79fe-7176-4753-947c-6dcd1fbf13af",
+          "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The whole black pine from beneath on a snowy day: straight plated trunk with the city's orange natural-monument tag, broad umbrella crown, park fence and street behind; the reader's GPS fix is 11 m from our pin. Species seen: deeply plated grey-brown pine bark, long dark needles in dense tufts, spreading umbrella-shaped crown of a black pine. Fits the description: a single big pine on open ground in a small park ringed by a low fence, school buildings and a street beyond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "vie_031",
@@ -2507,6 +2529,67 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "vie_063",
+      "name": "The Two-Stemmed Plane near Ebner-Eschenbach-Park",
+      "species": "Plane (Platanus sp.)",
+      "location": {
+        "address": "Grass strip by the street, about 100 m south of Ebner-Eschenbach-Park, Währing, Vienna",
+        "latitude": 48.2259742142048,
+        "longitude": 16.3352031936971,
+        "neighbourhood": "Währing"
+      },
+      "how_to_recognise": "A big plane on a strip of lawn between a school building and a row of parked cars: a broad, swollen foot, then a trunk that splits into two pale, flaking stems climbing side by side.",
+      "access": "Free. It stands on a grass strip beside the street and can be seen from the pavement.",
+      "story": "A short walk south of the black pine in Ebner-Eschenbach-Park, a reader stopped at this plane on a snowy December day and sent us two photographs of it from either side.\n\nIt is a tree that grew up among apartment blocks and outlasted whatever stood here before them. The foot is broad and swollen, bulging out over the grass, and a little way up the trunk splits into two stems that climb side by side, their bark flaking in the grey, cream and olive patches every plane wears. In the reader's pictures the crown still holds its last brown leaves and the round seed balls that hang on through the winter, while snow lies on the lawn below.\n\nVienna plants London planes and oriental planes, and from these winter photographs we cannot say which this is. A summer photograph of its leaves would settle it; so would its girth, which nobody has given us yet.\n\nWalk round to the school side to see where the two stems part, then go on to the pine in the park.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-01, through the app (1aa0a017-3d93-4520-84a1-8b8cc0c06b5c): Grass strip by the street, about 100 m south of Ebner-Eschenbach-Park, Währing, Vienna"
+      ],
+      "found_by_reader": {
+        "sighting_id": "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
+        "date": "2026-12-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
+        "moved_m": 0,
+        "date": "2026-12-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (1aa0a017-3d93-4520-84a1-8b8cc0c06b5c, 2026-12-01, through the app). Photograph viewed: the whole plane from its swollen foot up into a crown still holding brown leaves and seed balls, snow on the grass, tall Gründerzeit houses and parked cars behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Vienna', species 'None', age 'None', girth None cm, note ''. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vie_063-two-stemmed-plane-near-ebner-eschenbach-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
+        "sighting_id": "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the whole plane from its swollen foot up into a crown still holding brown leaves and seed balls, snow on the grass, tall Gründerzeit houses and parked cars behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vie_063-two-stemmed-plane-near-ebner-eschenbach-park-f8ceac36.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
+          "sighting_id": "f8ceac36-3884-471c-b104-95ccb4027a3d",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the same plane from the other side, its two stems parting above the trunk, a school building on the right and a painted wall on the left, snow, daylight, colour. Sent by the same reader for the black pine nearby; same spot as the lead photograph. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date"
+        }
+      ]
     }
   ],
   "oldest_tree_id": "vie_001"

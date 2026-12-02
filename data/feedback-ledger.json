@@ -480,6 +480,31 @@
    "status": "handled",
    "what": "Declined the ambassador invitation for Goll Woods (lives too far away); only invited in a P.S., no badge was granted, nothing to revoke"
   },
+  "1982": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Thanks for our New Orleans reply; nothing to do."
+  },
+  "1985": {
+   "date": "2026-12-02",
+   "status": "needs_hidde",
+   "what": "Third try sending beech photos by mail, plus a question about his profile name; attachments only readable in the inbox. Draft in drafts/reply-reader-1985-2026-12-02.md."
+  },
+  "1991": {
+   "date": "2026-12-02",
+   "status": "needs_hidde",
+   "what": "Declines the Bilbao ambassador badge (a visiting cyclist); Melbourne tips filed in data/leads/melbourne.json (Ngargee Tree a lead, Burnley Oval stump blocked). Badge still on, revoke by hand; draft in drafts/reply-reader-1991-2026-12-02.md."
+  },
+  "1993": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "Our new Fort Lauderdale ambassador plans to photograph trees in four Florida places; already granted 2026-12-01; the West Palm Beach kapok filed as a lead."
+  },
+  "1996": {
+   "date": "2026-12-02",
+   "status": "handled",
+   "what": "The Leamington ambassador placed the held pine just left of the Japanese oak; it is live as leamington-spa/lsp_007."
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
