@@ -140,6 +140,7 @@ jobs:
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           prev=$(gh api "repos/${{ github.repository }}/actions/workflows/reader-judge.yml/runs?per_page=30" --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .conclusion == \"success\")][0].created_at // empty" 2>/dev/null || true)
           mins=25
@@ -150,7 +151,10 @@ jobs:
           [ "$mins" -gt 1440 ] && mins=1440
           polled=no
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.poll }}" = "yes" ]; then polled=yes; fi
-          if [ "$polled" = "no" ] || python3 scripts/reader_poll.py --minutes "$mins"; then
+          # A red run's leftovers are looked at again even when nothing new
+          # came in (scripts/judge_gap.py, 2026-12-02: a night of red runs
+          # left 20 submissions and 15 photographs behind a green no-op run).
+          if [ "$polled" = "no" ] || python3 scripts/reader_poll.py --minutes "$mins" || python3 scripts/judge_gap.py --run-id "${{ github.run_id }}"; then
             echo "new=yes" >> "$GITHUB_OUTPUT"
           else
             echo "new=no" >> "$GITHUB_OUTPUT"
