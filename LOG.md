@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 third attempt in the window: nothing shipped
+
+- Same state as the second attempt: no claims, 0 READY leads, own research paused, reader backlog empty, health red only on the Android empty-state BUG row (needs an emulator look, MapTab.kt line 584) and an orange web error (`null has no property 'textContent'` in an inline script). Did not touch either blind.
+
 ## 2026-12-03 second attempt in the window: nothing shipped
 
 - Rung 2: the one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt) needs an emulator look. I tried 8 dp of top padding instead of 30 on the text, but the pre-push map-parity hook refuses a phones-only map change without a data/map-parity.json row and I cannot view Android here, so I reverted it. The row stays open. Nothing else to do: no claims, 0 READY leads, own research paused, reader backlog empty.
