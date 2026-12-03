@@ -21,6 +21,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: inbox walked, the Ngargee Tree live, Bruce answered
+
+- **Product:** melbourne/mel_026, the Ngargee Tree (Corroboree Tree) in Albert Park, live from a reader's mail tip (feedback 1991): National Trust register (about 300 years, 15 m, 2 m across in 1982) and the 2024 TWiSK report of the storm it survived; pin from the Trust's map marker, approximate.
+- **Sent** on Hidde's "Ja, verstuur": the reply to Bruce (Android, Melbourne Botanic Gardens, mail of 12-01 found in Spam): the Android test if he has a Gmail account, otherwise the Play Store by the end of next week (his words). On the tester score as `asked`.
+- **Backlog:** PRODUCT_TODO.md item 23, adding a tree on the website while standing at it (no "use my location" on the form), on Hidde's word.
+- **Dave's beech photos failed a third time:** the 12-01 attachments are byte for byte the 240 x 320 files of 11-29; his iPhone Mail shrinks them. Draft points him to the app's Add a photo (drafts/reply-reader-1985-2026-12-02.md).
+- **Waiting for his word:** drafts to Dave (1985), Chris (1991, revoke the Bilbao badge first), Pauline (page draft attached), Menno (his own to write). Everyone else since 11-23 is answered or needs no reply.
+
 ## 2026-12-03 reader judge: a night photo of the Eagle Street figs
 
 - **Brisbane, The Eagle Street Fig Trees (bne_006)**: a reader's app photograph of the three figs at night under the island's lamps (the banyan's curtain of aerial roots, a white fig's buttress, the CBD towers around) is on the page, in the gallery behind the lead: it is this tree, whole, but a night frame does not lead under the Cadiz standard. The lead stays the Commons picture for now; a daylight reader photo would replace it. Photo GPS 87 m from our confirmed pin, which stays.
