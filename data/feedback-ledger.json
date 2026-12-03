@@ -545,6 +545,11 @@
    "status": "handled",
    "what": "yes to the keep-ask mail: Dresden ambassador badge kept (ambassador.py --keep)"
   },
+  "2045": {
+   "date": "2026-12-03",
+   "status": "needs_hidde",
+   "what": "A reader asked how the map differs from the Woodland Trust's Ancient Tree Inventory; suggested answer in drafts/reply-reader-2045-2026-12-03.md"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

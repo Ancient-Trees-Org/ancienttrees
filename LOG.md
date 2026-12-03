@@ -25,6 +25,10 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 No claims standing, 0 READY leads, own research paused, no enrichment to do. health.py is red on the iPhone build 47 exit rate (app_crashes.py shows no crashes in 14 days, so nothing to dive into) and on one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt:584: the "No tree of ours within fifty kilometres." text sits under the tab bar at peek height). iOS has the same text and layout (MapTab.swift:1344). The fix is a visible layout change that cannot be checked on a render here, so the row stays open for a session with an emulator. No product change.
 
+## 2026-12-03 reader judge: one question for Hidde, nothing else waiting
+
+No reader's tree or photograph was waiting, and there were no open reports, note checks or edits. The 33 rows in _sightings.json still marked `lead` are all `mine` (our own account), so they are not reader work. One mail reply asked how the map differs from the Woodland Trust's Ancient Tree Inventory. It is general feedback, so it is closed `needs_hidde` with a suggested answer in drafts/reply-reader-2045-2026-12-03.md (mailcheck clean). The thread did not match any of our sends, so check which mail he answered before replying.
+
 ## 2026-12-03 night run: build 47 tree-page crash gets its test
 
 Rung 2. Reader backlog empty, no unanswered crashes, nothing staged to write (own research paused, 0 ready leads). The open BUG row for the build 47 stack overflow in TreeDetail.body (fixed in build 48 by b52273926) had no test. Added scripts/test_treedetail_depth.py, which reads TreeDetail.swift and fails if any page section stands outside AnyView (green now, red with one wrapper removed, verified). Row set fixed with the test and a reader line, so the fix mail goes. For Hidde: nothing. Still red in health.py: "iPhone build 47 exit rate" and "build 48: 0 of 83" are the rolling window of the already-fixed crash. The other open BUG row is Android's species-filter message under the tab bar, which waits for an Android build.
