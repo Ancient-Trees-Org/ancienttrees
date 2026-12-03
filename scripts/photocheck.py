@@ -48,7 +48,7 @@ from pagecheck import DIST, LIVE, launch, serve  # noqa: E402
 
 # Real devices, not the 1x of a headless default: an iPhone is 3x, a laptop 2x.
 SCREENS = [(390, 844, 3, "phone"), (1280, 800, 2, "desktop")]
-PAGES = ["/", "/visitors", "/london", "/united-kingdom", "/cities"]
+PAGES = ["/", "/feed", "/london", "/united-kingdom", "/cities"]
 NEWEST_TREES = 3
 
 SOFT_AT = 2.0        # one file pixel over more than 2 screen pixels: blurry

@@ -59,7 +59,7 @@ PAGES = [
     ("/united-kingdom", "country page"),
     ("/cities", "cities index"),
     ("/contribute", "contribute"),
-    ("/visitors", "New from visitors, See all"),
+    ("/feed", "the Feed (was /visitors)"),
     ("/nl/amsterdam", "translated city page"),
     # The one map's mine view (mapPageScript({kind: "mine"})): it draws
     # signed out too, an empty world, so a fault in it shows here.

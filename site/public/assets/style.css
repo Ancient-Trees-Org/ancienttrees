@@ -4395,3 +4395,129 @@ dialog.at-sheet.et-photo { text-align: left; }
   background: rgba(217,161,63,0.16); color: var(--ink); font-size: 14px; }
 .et-pending b { font-size: 15px; }
 .et-pending[hidden] { display: none; }
+
+/* THE FEED (/feed, components/FeedPage.astro; Hidde, 2026-12-03, "it looks
+   great build it", from drafts/design-2026-11-30-web-feed/v2). Only what the
+   /visitors page did not already have; every number is taken from a part the
+   site already carries. */
+.nav-drop-menu a[aria-current="page"] { background: var(--cream); }
+/* Head: the /visitors title and intro, then the map's chip row (.mf, 34 drawn,
+   44 hit), then the profile's tab row (.lane-picker). */
+.fd-page .answer-first { margin-bottom: 0.9rem; }
+.fd-grid { margin-bottom: 6px; }
+.fd-person-link, .fd-row-link { display: flex; color: inherit; text-decoration: none; }
+.fd-person-link { flex-direction: column; align-items: center; }
+.fd-row-link { align-items: center; gap: 12px; min-width: 0; flex: 1 1 auto; }
+.fd-person-link > span:not(.fd-pface) { font-size: 12px; color: var(--ink-mid); line-height: 1.3; margin: 2px 0 10px; min-height: 2.6em; }
+.fd-person-link b { font-size: 14px; font-weight: 700; line-height: 1.25; }
+.fd-chips { display: flex; gap: 0.35rem; align-items: center; margin: 0 0 0.35rem -2px;
+  overflow-x: auto; scrollbar-width: none; }
+.fd-chips::-webkit-scrollbar { display: none; }
+.fd-tools { margin-bottom: 1.5rem; }
+.fd-chips { margin-bottom: 0.5rem !important; }
+.fd-lanes { display: flex; box-shadow: inset 0 -1px 0 var(--cream-dark); }
+/* Desktop: the chips left, the toggle at the end of the same row (Pinterest's
+   and YouTube's view switch), two tabs of 56 with the app's line under them. */
+@media (min-width: 801px) {
+  .fd-tools { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+    box-shadow: inset 0 -1px 0 var(--cream-dark); padding-bottom: 0; }
+  .fd-chips { margin-bottom: 10px !important; }
+  .fd-lanes { flex: none; box-shadow: none; }
+  .fd-tools .fd-lanes .lane { flex: 0 0 56px; min-height: 48px; }
+}
+/* Grid or one by one: the app's toggle (Feed.swift layoutToggle, Feed.kt), a row
+   across the width, one glyph per half (Material GridView / ViewAgenda, the paths
+   Android draws), the one on screen in ink with a 1.5 line under its half. */
+.fd-lanes .lane { flex: 1 1 0; display: grid; place-items: center; min-height: 44px; padding: 0; border: 0;
+  background: none; cursor: pointer; color: rgba(92,99,80,.6); position: relative; border-radius: 0; }
+.fd-lanes .lane:hover { color: var(--ink-mid); }
+.fd-lanes .lane.on { color: var(--ink); }
+.fd-lanes .lane.on::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--ink); }
+.fd-lanes .lane:focus-visible { outline: 2px solid var(--moss); outline-offset: -2px; }
+.fd-glyph { width: 24px; height: 24px; display: block; }
+.fd-note { font-size: 15px; color: var(--ink-mid); margin: -0.5rem 0 1.25rem; }
+.fd-empty { color: var(--ink-mid); font-size: 15px; padding: 1rem 0 1.5rem; }
+
+/* Body: the list, and beside the one-by-one list a rail (Instagram's and
+   Strava's right column) from 1100 wide. */
+.fd-body { display: flex; gap: 56px; align-items: flex-start; }
+.fd-list { flex: 1 1 auto; min-width: 0; }
+.fd-rail { display: none; }
+.fd-page.is-one .fd-list { flex: 0 1 600px; }
+@media (min-width: 1100px) {
+  .fd-page.is-one .fd-rail { display: block; flex: 0 0 300px; position: sticky; top: calc(var(--header-h) + 24px); }
+}
+
+/* "First find" on a tree a reader added (Hidde 2026-11-30, was "New on the map"):
+   the profile's chip (.appr-chip in style.css) and its glinting gold seal, top left. */
+.fd-new { position: absolute; left: 6px; top: 6px; z-index: 2; display: inline-flex; align-items: center; gap: 3px;
+  font-size: 10px; line-height: 16px; font-weight: 600; padding: 3px 7px 3px 5px; border-radius: 999px;
+  background: var(--moss); color: #fff; pointer-events: none; }
+.nfv-av.is-initial, .fd-face.is-initial, .fd-pface.is-initial, .fd-rface.is-initial {
+  background: var(--moss-light); color: var(--moss); font-weight: 800; display: inline-grid; place-items: center; }
+.nfv-av.is-initial { font-size: 9px; }
+button.nfv-who.fd-ask, button.fd-by { background: none; border: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
+
+/* One post big. The app's post: face and who above, the photograph at 4:5, the
+   tree's name under it; save on the photograph, heart at the end of the line. */
+.fd-post { margin: 0 0 2.25rem; }
+.fd-post-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.fd-by { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0; }
+.fd-face { flex: none; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; font-size: 16px; }
+.fd-face img, .fd-pface img, .fd-rface img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fd-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.fd-who b { font-size: 15px; font-weight: 700; }
+.fd-who span { font-size: 13.5px; color: var(--ink-mid); }
+.fd-by:hover .fd-who b { text-decoration: underline; }
+.fd-post-top .nfv-like { margin-left: auto; }
+.fd-ph-wrap { position: relative; }
+.fd-post .shelf-ph.fd-ph { aspect-ratio: 4 / 5; margin-bottom: 0; }
+.fd-post .fd-ph .nfv-tag { left: 12px; bottom: 12px; font-size: 12px; padding: 4px 9px; border-radius: 10px; }
+.fd-post .fd-ph .fd-new { left: 12px; top: 12px; font-size: 12px; padding: 4px 10px 4px 7px; gap: 4px; }
+.fd-post .fd-ph .fd-new .ff-seal { width: 14px; height: 14px; }
+.fd-ph-wrap > .heart-card { position: absolute; z-index: 2; top: 12px; right: 12px; width: 40px; height: 40px; }
+.fd-ph-wrap > .heart-btn.heart-card .heart { width: 18px; height: 18px; }
+.fd-title { display: block; margin-top: 0.6rem; font-size: 1.2rem; font-weight: 800; line-height: 1.25;
+  color: var(--ink); text-decoration: none; }
+.fd-title:hover { text-decoration: underline; }
+
+/* People you may know between the photographs: the app's small cards on the
+   surface tone, the profile's Follow button. */
+.fd-strip { background: var(--surface); border-radius: 16px; padding: 16px 16px 18px; margin: 6px 0 22px; }
+.fd-list > .fd-strip { margin-top: 0; }
+.fd-strip-h, .fd-rail-h { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+.fd-strip-h h2, .fd-rail-h h2 { font-size: 16px; font-weight: 800; margin: 0; }
+.fd-strip-h a, .fd-rail-h a { font-size: 14px; font-weight: 700; text-decoration: none; }
+.fd-cards { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
+.fd-cards::-webkit-scrollbar { display: none; }
+.fd-person { position: relative; flex: 0 0 150px; scroll-snap-align: start; background: #fff; border-radius: 14px;
+  padding: 16px 10px 12px; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: var(--shadow); }
+.fd-pface { width: 60px; height: 60px; border-radius: 50%; overflow: hidden; margin-bottom: 8px; font-size: 22px; }
+.fd-person b { font-size: 14px; font-weight: 700; line-height: 1.25; }
+.fd-person > span:not(.fd-pface) { font-size: 12px; color: var(--ink-mid); line-height: 1.3; margin: 2px 0 10px; min-height: 2.6em; }
+.fd-person .profile-follow-btn { height: 32px; font-size: 13px; width: 100%; }
+.fd-x { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; border: 0; background: none; color: var(--ink-light);
+  cursor: pointer; display: grid; place-items: center; border-radius: 50%; }
+.fd-x:hover { background: var(--surface); }
+.fd-xi { width: 12px; height: 12px; }
+
+/* The rail: Instagram's "Suggested for you" rows; signed out one card that asks. */
+.fd-row { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+.fd-rface { flex: none; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; font-size: 17px; }
+.fd-rtext { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.fd-rtext b { font-size: 14px; font-weight: 700; }
+.fd-rtext span { font-size: 12.5px; color: var(--ink-mid); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fd-follow-link { margin-left: auto; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 700; color: var(--moss); cursor: pointer; }
+.fd-follow-link.on { color: var(--ink-mid); }
+.fd-join { background: var(--surface); border-radius: 16px; padding: 20px; }
+.fd-join h2 { font-size: 17px; font-weight: 800; margin: 0 0 14px; line-height: 1.3; }
+.fd-join p { font-size: 14px; color: var(--ink-mid); margin: 0 0 14px; line-height: 1.45; }
+.fd-join .fd-join-btn { display: inline-flex; align-items: center; text-decoration: none; }
+
+@media (max-width: 800px) {
+  .fd-post { margin-bottom: 1.75rem; }
+  .fd-face { width: 36px; height: 36px; font-size: 15px; }
+  .fd-title { font-size: 1.1rem; }
+  .fd-strip { margin-left: -4px; margin-right: -4px; }
+  .fd-person { flex-basis: 140px; }
+}

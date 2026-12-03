@@ -510,6 +510,14 @@ export function buildRedirectStubs(): RedirectStub[] {
     canonical: `${BASE_URL}/app`,
     title: "Moved: The Ancient Trees app",
   });
+  // /visitors and its seven language twins became the Feed on 2026-12-03
+  // (Hidde: "it looks great build it"; components/FeedPage.astro).
+  for (const lang of ["", "es", "it", "nl", "de", "pt", "fr", "ja"]) {
+    const dir = lang ? `${lang}/` : "";
+    const canonical = `${BASE_URL}/${dir}feed`;
+    stubs.push({ outputPath: `${dir}visitors.html`, targetRelative: "./feed", canonical, title: "Moved: Feed" });
+    stubs.push({ outputPath: `${dir}visitors/index.html`, targetRelative: "../feed", canonical, title: "Moved: Feed" });
+  }
   // /support, removed 2026-11-01 (Hidde: "absolute onzin, haal maar helemaal
   // weg"). It is the App Store listing's Support URL, so it lands on /about,
   // which carries the address Apple wants a support page to give.

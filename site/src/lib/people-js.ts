@@ -412,6 +412,9 @@ export const PEOPLE_JS = `
   el('people-open').addEventListener('click', function() { open('search'); });
   el('n-followers-btn').addEventListener('click', function() { open('followers'); });
   el('n-following-btn').addEventListener('click', function() { open('following'); });
+  // The Feed's People you may know, See all (/account#people): the search
+  // with its suggestions, as the app's See all opens Find people.
+  if (location.hash === '#people') open('search');
 })();
 </script>
 `;

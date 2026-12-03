@@ -550,7 +550,7 @@ const scripts = TREE_ACTIONS_JS + searchWidgetJs(lang) + visitorsRowJs(u.noteVis
    the server", the app's Discover row since 2026-11-29; on the web Hidde,
    2026-12-02: "hij springt erin"). Short of four tiles it folds away. */}
 <section class="shelf nfv nfv-loading" id="nfv" aria-busy="true">
-  <div class="shelf-head"><h2>{u.homeVisitorsH}</h2><Fragment set:html={seeAllLink(L("/visitors"), u.homeVisitorsH)} /></div>
+  <div class="shelf-head"><h2>{u.homeVisitorsH}</h2><Fragment set:html={seeAllLink(L("/feed"), u.homeVisitorsH)} /></div>
   <div class="shelf-row shelf-row-wide"><Fragment set:html={[0, 1, 2, 3, 4].map((i) =>
     `<div class="shelf-card nfv-card nfv-skel" aria-hidden="true" style="--i:${i}"><span class="shelf-ph skel"></span>` +
     `<span class="skel skel-t"></span><span class="skel skel-t skel-short"></span><div class="nfv-by"><span class="nfv-who"><span class="skel skel-av"></span><span class="skel skel-name"></span></span></div></div>`).join("")} /></div>

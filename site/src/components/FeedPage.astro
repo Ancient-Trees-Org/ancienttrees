@@ -1,0 +1,74 @@
+---
+// /feed and its seven language twins: the app's Feed tab on the website
+// (Hidde, 2026-12-03, on drafts/design-2026-11-30-web-feed/v2: "it looks
+// great build it"). Grown out of /visitors, which now redirects here; the
+// home page's New from visitors row's See all opens it.
+//
+// Convention: CONVENTIONS.md "The Feed on the website" (Instagram's and
+// Pinterest's signed-out feeds, the app's own Feed). Everything on it is a
+// part the site already carries: the map's chips (.mf), the /visitors tile and
+// masonry, the save button, the photo heart, the profile's Follow button and
+// First find chip, the one sign-in sheet. The page is filled in the browser
+// from the server's feed() (lib/feed-page-js.ts).
+//
+// Not for Google while recovery mode holds, as /visitors was not: the posts
+// arrive by script, so the page has nothing of its own to index, and no new
+// page joins the sitemap (CLAUDE.md, Google recovery mode).
+import Base from "../layouts/Base.astro";
+import { ui } from "../lib/i18n";
+import { BASE_URL } from "../lib/schema";
+import { icon, materialIcon } from "../lib/icons";
+import { feedPageJs } from "../lib/feed-page-js";
+import PhotoLikers from "./PhotoLikers.astro";
+import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
+
+interface Props {
+  lang?: string;
+}
+const { lang = "en" } = Astro.props as Props;
+const u = ui(lang);
+const path = lang === "en" ? "/feed" : `/${lang}/feed`;
+const canonical = `${BASE_URL}${path}`;
+const S = {
+  visitor: u.noteVisitor, save: u.cardSave, saved: u.cardSaved, justShared: u.visitorsJustShared,
+  added: u.feedAddedTree, photographed: u.feedPhotographed, firstFind: u.feedFirstFind,
+  peopleH: u.feedPeopleH, seeAll: u.seeAll, follow: u.feedFollow, following: u.activityFollowing, notNow: u.feedNotNow,
+  joinH: u.feedJoinH, signIn: u.feedSignIn, treesOne: u.feedTreesOne, treesMany: u.feedTreesMany,
+  emptyAll: u.feedEmptyAll, emptyFollowing: u.feedEmptyFollowing, emptyNoOne: u.feedEmptyNoOne, emptyNear: u.feedEmptyNear,
+  locationOff: u.feedLocationOff, failed: u.feedLoadFailed,
+};
+const I = { seal: icon("seal-check", "fill", "ic"), x: icon("x", "bold", "fd-xi") };
+---
+<Base
+  title={u.feedNav}
+  description={u.feedIntro}
+  canonical={canonical}
+  ogType="website"
+  lang={lang}
+  headExtra={'<meta name="robots" content="noindex, follow">'}>
+<main class="vp-page fd-page" id="fd-page">
+  <h1>{u.feedNav}</h1>
+  <p class="answer-first">{u.feedIntro}</p>
+  <div class="fd-tools">
+    <div class="fd-chips" role="group" aria-label={u.feedNav}>
+      <button type="button" class="mf is-on" data-chip="everyone" aria-pressed="true"><span class="mf-pill">{u.feedEveryone}</span></button>
+      <button type="button" class="mf" data-chip="following" aria-pressed="false"><span class="mf-pill">{u.feedFollowingChip}</span></button>
+      <button type="button" class="mf" data-chip="near" aria-pressed="false"><span class="mf-pill"><Fragment set:html={icon("map-pin", "bold", "mf-ic mf-ic-solid")} />{u.feedNear}</span></button>
+    </div>
+    <div class="fd-lanes" role="tablist" aria-label={u.feedNav}>
+      <button type="button" class="lane on" role="tab" aria-selected="true" data-view="grid" aria-label={u.feedShowGrid} title={u.feedShowGrid}><Fragment set:html={materialIcon("grid-view", "fd-glyph")} /></button>
+      <button type="button" class="lane" role="tab" aria-selected="false" data-view="one" aria-label={u.feedShowOne} title={u.feedShowOne}><Fragment set:html={materialIcon("view-agenda", "fd-glyph")} /></button>
+    </div>
+  </div>
+  <p class="fd-note" id="fd-note" hidden></p>
+  <div class="fd-body">
+    <div class="fd-list" id="fd-list"></div>
+    <aside class="fd-rail" id="fd-rail" aria-label={u.feedPeopleH}></aside>
+  </div>
+  <div class="vp-more" id="fd-more"><span class="vp-spin" role="status" aria-label={u.visitorsLoading}></span></div>
+  <p class="vp-end" id="fd-end" hidden>{u.feedEnd}</p>
+</main>
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS} />
+<Fragment set:html={feedPageJs(S, I)} />
+<PhotoLikers lang={lang} />
+</Base>

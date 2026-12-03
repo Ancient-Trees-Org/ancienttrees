@@ -84,7 +84,7 @@ const L = (path: string) =>
   // would give "/es/" where every other link here is written without a
   // trailing slash. qa.py resolves links literally, so the shapes must match.
   lang === "en" ? path : path === "/" ? `/${lang}` : `/${lang}${path}`;
-const TRANSLATED_PATHS = new Set(["/", "/explore", "/cities"]);
+const TRANSLATED_PATHS = new Set(["/", "/explore", "/cities", "/feed"]);
 const nav = (path: string) => (TRANSLATED_PATHS.has(path) ? L(path) : path);
 /** The page you are on keeps the hover fill of its item in the bar
  * (Hidde, 2026-12-03, on the Feed mockup: "i like the circle behind the
@@ -214,6 +214,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       either width. */}
   <nav class="bar-links">
     <a href={nav("/explore")} class="bar-map only-desktop" aria-current={cur("/explore")}>{t.map}</a>
+    <a href={nav("/feed")} class="bar-map bar-feed only-desktop" aria-current={cur("/feed")}>{u.feedNav}</a>
     <details class="nav-drop nav-search only-mobile">
       <summary class="bar-search-btn" aria-label={t.search}><Fragment set:html={icon("magnifying-glass", "bold")} /></summary>
       <div class="nav-drop-menu nav-search-panel">
@@ -258,6 +259,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
         )}
         <p class="nav-group">{t.browse}</p>
         <a href={nav("/explore")} class="only-mobile"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4z"/><path d="M9 4v13M15 6.5v13"/></svg></span>{t.map}</a>
+        <a href={nav("/feed")} class="only-mobile" aria-current={cur("/feed")}><span class="mi"><Fragment set:html={icon("users-three", "bold")} /></span>{u.feedNav}</a>
         <a href={nav("/cities")}><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l5-3v16M9 21V10l6 2v9M15 21V7l5 2v12"/><path d="M2 21h20"/></svg></span>{t.cities}</a>
         <a href="/countries"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg></span>{t.countries}</a>
         <a href="/species"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C6 10 12 4 20 4c0 8-6 14-16 16z"/><path d="M4 20c4-6 8-9 12-11"/></svg></span>{t.species}</a>

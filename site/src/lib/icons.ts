@@ -33,3 +33,15 @@ export function icon(name: string, weight: IconWeight = "bold", cls = "ic"): str
   }
   return svg.trim().replace("<svg ", `<svg class="${cls}" aria-hidden="true" focusable="false" `);
 }
+
+// Material Symbols, only where the app's glyph is Material and Phosphor has no
+// twin (site/src/icons/material/README.md): the Feed's grid / one-by-one toggle.
+const MATERIAL = import.meta.glob("../icons/material/*.svg", {
+  query: "?raw", import: "default", eager: true,
+}) as Record<string, string>;
+
+export function materialIcon(name: string, cls = "ic"): string {
+  const svg = MATERIAL[`../icons/material/${name}.svg`];
+  if (!svg) throw new Error(`material icon ${name} is not vendored in site/src/icons/material/`);
+  return svg.trim().replace("<svg ", `<svg class="${cls}" aria-hidden="true" focusable="false" `);
+}
