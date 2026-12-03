@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: the Ranelagh wingnut has its first photograph, and it still stands
+
+Product: The Wingnut of the Ranelagh Garden (paris/par_071) now has a lead photograph. A reader sent it from the tree's page on the website, and it shows the whole wingnut on the lawn in December sun. Their second photograph is the Paris Nature plaque at the tree's foot, and it is in the gallery. Before this, the page's story said nobody had confirmed the tree was still standing and asked for a photograph. That paragraph is rewritten in English and French: a reader confirmed it in December 2026, and the story now quotes the plaque, "classé remarquable pour son ampleur et son empreinte dans le paysage". The plaque's text is copied into `verify_notes`, the plaque is listed in `verified_sources`, and the recognition line no longer says "if it stands". Both photos are filed under December (`taken_month_basis` is the photo's own date). The reader got the photo-live mail through `--send`.
+- Report 1000183 is the same reader's pin moved by hand, 2 m, on an approximate pin. The pin moved to their spot and stays approximate, and the report was closed with the standard pin thank-you.
+- Nothing else waited: no note checks, reader edits, feedback, tips, further photographs or readers' words. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: Dave's photo upload filed as an app bug
 
 - **Feedback 2047 (Dave, Scarborough, mail reply)**: he wrote that adding the full-size beech photos through the iPhone app "doesn't seem to work", and that he is sharing two beech photos by Dropbox instead. One did arrive (three identical copies at 13:30 UTC) and has led sca_001 since then. The second never came, and he could not tell the upload had worked. Filed as bug ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone (ios Kit/SightingSync.swift, with a reader line so he gets the fix mail). The feedback is closed `bug`.

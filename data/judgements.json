@@ -337,6 +337,50 @@
    "agreed": null
   },
   {
+   "id": "sight:b98afdc9-9076-4d66-8e87-e4f4d45bc1be",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Wingnut of the Ranelagh Garden",
+   "city": "Paris",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/b98afdc9-9076-4d66-8e87-e4f4d45bc1be.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Whole wingnut in daylight on the Ranelagh lawn; now the lead photograph of par_071, which had none",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:de3c707e-c309-45fb-974a-1f67bd74b651",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Wingnut of the Ranelagh Garden",
+   "city": "Paris",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/de3c707e-c309-45fb-974a-1f67bd74b651.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "The Paris Nature plaque at its foot; in the gallery behind the lead, its text copied into verify_notes",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

@@ -9431,6 +9431,30 @@
    "date": "2026-12-03",
    "tree_id": "sca_001",
    "reason": "duplicate: byte for byte the same file as 7482f05f, sent again by the app"
+  },
+  "b98afdc9-9076-4d66-8e87-e4f4d45bc1be": {
+   "outcome": "published",
+   "date": "2026-12-03",
+   "tree_id": "par_071",
+   "city_slug": "paris",
+   "file": "par_071-the-wingnut-of-the-ranelagh-garden.jpg",
+   "reason": "The whole wingnut in late-autumn daylight on the Ranelagh lawn: a short massive trunk forking low into a wide crown, last yellow leaflets hanging. Meets the Cadiz standard. Species seen: pinnate yellow leaflets, furrowed grey bark, broad low-forking crown of a wingnut. Fits the description: a big-gi",
+   "lat": 48.86003338,
+   "lon": 2.26913462,
+   "extras": 0,
+   "pin_checked": "2026-12-03"
+  },
+  "de3c707e-c309-45fb-974a-1f67bd74b651": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "par_071",
+   "city_slug": "paris",
+   "file": "par_071-the-wingnut-of-the-ranelagh-garden-de3c707e.jpg",
+   "reason": "The Paris Nature plaque at its foot naming it Noyer du Caucase, Pterocarya fraxinifolia, classed remarkable; the trunk base behind it. Belongs in the gallery, not the lead. Species seen: plaque names Pterocarya fraxinifolia; furrowed grey wingnut bark and roots behind it. Fits the description: the c",
+   "lat": 48.86003338,
+   "lon": 2.26913462,
+   "extras": 0,
+   "pin_checked": "2026-12-03"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
