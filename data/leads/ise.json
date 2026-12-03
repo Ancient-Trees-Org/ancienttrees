@@ -1,0 +1,14 @@
+{
+  "leads": [
+    {
+      "name": "A tree a reader sent from the Outer Shrine at Ise",
+      "species": null,
+      "latitude": 34.48622,
+      "longitude": 136.70323,
+      "location_precision": "approximate",
+      "source": "reader tip, submission 2032 (2026-12-03), coordinate from the photograph's own location",
+      "why": "2026-12-03 reader judge: the app sent the photograph's own location but the photograph (sighting 6A06D1A7) has not reached the server yet; no name and no note (the app guessed Toba). It stands about 260 m from ise_001, the Kiyomori camphor the same app sent an hour earlier, inside the Outer Shrine (Geku) grounds. When the photograph arrives, judge it under the closed list. Nothing else is missing."
+    }
+  ],
+  "blocked": []
+}

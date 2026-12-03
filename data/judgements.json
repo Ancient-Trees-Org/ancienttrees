@@ -165,8 +165,48 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "Only the photograph's own coordinate inside the Outer Shrine at Ise, 260 m from ise_001; the photograph (sighting 6A06D1A7) has not reached the server and there are no words. Kept in data/leads/ise.json, judged when the photograph arrives.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): the two propped halves of the split Kiyomori camphor inside its rail, overcast daylight, colour; the lead photograph of ise_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): the left half's mossy limb and a cut branch stump above the rail, same tree; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): the hollow, lichen-pale base between the two halves, same tree; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): the gap between the two halves, the right half's furrowed trunk and a prop, same tree; in the gallery.",
    "hidde": null,
    "agreed": null
   },
@@ -36275,46 +36315,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
-   "seen": "2026-12-03",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-03 (reader judge): the two propped halves of the split Kiyomori camphor inside its rail, overcast daylight, colour; the lead photograph of ise_001.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1",
-   "seen": "2026-12-03",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-03 (reader judge): the left half's mossy limb and a cut branch stump above the rail, same tree; in the gallery.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2",
-   "seen": "2026-12-03",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-03 (reader judge): the hollow, lichen-pale base between the two halves, same tree; in the gallery.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3",
-   "seen": "2026-12-03",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-03 (reader judge): the gap between the two halves, the right half's furrowed trunk and a prop, same tree; in the gallery.",
    "hidde": null,
    "agreed": null
   }

@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: one Ise tip kept as a lead, nothing else waiting
+
+Product: no change. Tip 2032 (the same app, an hour after the Kiyomori camphor) carries only its photograph's coordinate inside the Outer Shrine at Ise, 260 m from ise_001; the photograph (sighting 6A06D1A7) has not reached the server and there are no words, so it is a lead in data/leads/ise.json, judged when the photo arrives. No app photographs, open reports, note checks, reader edits, feedback without a verdict, further photographs or unquoted notes; nothing late. The 33 unheld leads in _sightings.json are our own account's (`mine`) or old retired Nara rows. data/judgements.json was only reordered by the scan. qa (source), preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: the Kiyomori Camphor at Ise goes live, five Sydney fig photos judged, a Humboldt ambassador
 
 - **New tree, new place**: ise/ise_001, the Kiyomori Camphor on the Outer Shrine's main approach at Ise. A reader sent it through the app as "Camphor Tree near Toba", which was the app's guess of a place; the photograph's GPS is 20 m from Rurubu's coordinate for Kiyomori-kusu. Rurubu and Kintetsu give the legend and "over 1,000 years", which the page calls tradition. Its lead photograph and the reader's three further photographs are live; the new place has an intro, question texts and three FAQ.
