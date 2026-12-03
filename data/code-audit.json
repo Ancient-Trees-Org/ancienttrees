@@ -1535,8 +1535,11 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
    "summary": "Build 47 crashed when opening a tree page on 5 of 40 phones: TreeDetail.body's nested view type overflowed the 1 MB main-thread stack on a device. The simulator's 8 MB main stack hides it, so no test or walk ever saw it.",
    "first_seen": "2026-12-01",
-   "status": "open",
-   "found_by": "reader"
+   "status": "fixed",
+   "found_by": "reader",
+   "test": "scripts/test_treedetail_depth.py",
+   "reader_line": "Opening a tree page no longer closes the app",
+   "fixed_in": "b52273926"
   },
   {
    "id": "ESC-2026-12-02-bug-fixed-mail-told-readers-on-the-old-a",

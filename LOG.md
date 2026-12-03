@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 night run: build 47 tree-page crash gets its test
+
+Rung 2. Reader backlog empty, no unanswered crashes, nothing staged to write (own research paused, 0 ready leads). The open BUG row for the build 47 stack overflow in TreeDetail.body (fixed in build 48 by b52273926) had no test. Added scripts/test_treedetail_depth.py, which reads TreeDetail.swift and fails if any page section stands outside AnyView (green now, red with one wrapper removed, verified). Row set fixed with the test and a reader line, so the fix mail goes. For Hidde: nothing. Still red in health.py: "iPhone build 47 exit rate" and "build 48: 0 of 83" are the rolling window of the already-fixed crash. The other open BUG row is Android's species-filter message under the tab bar, which waits for an Android build.
+
 ## 2026-12-03 reader judge: Dave's beech at full size
 
 - **Scarborough, The Raincliffe Woods Beech (sca_001)**: Dave sent his beech photo through the app as the 12-02 reply suggested, and it arrived full size. Same frame as the 240 x 320 copy his iPhone Mail had shrunk; it is now the lead at 1200 x 1600 (filed November, the frame's own date 11-15). The wider mailed shot stays in the gallery. The pin stays: the app sent our own pin, not a GPS fix. His photo-live mail went through `--send`.
