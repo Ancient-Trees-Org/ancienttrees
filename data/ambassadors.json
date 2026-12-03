@@ -5298,6 +5298,14 @@
       ],
       "since": "2026-12-02",
       "mailed": []
+    },
+    "humboldt-redwoods-state-park": {
+      "trees": [
+        "hum_001",
+        "hum_002"
+      ],
+      "since": "2026-12-03",
+      "mailed": []
     }
   },
   "keep_ask": [
