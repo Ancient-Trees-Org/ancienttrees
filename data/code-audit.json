@@ -1564,7 +1564,7 @@
    "status": "fixed",
    "found_by": "reader",
    "reader_line": "when you add photos to a tree in the app, it now shows clearly that each one has been sent",
-   "fixed_in": "PENDING",
+   "fixed_in": "ebdd23344",
    "test": "ios/AncientTrees/AncientTreesTests/OnePhotoOnceTests.swift"
   }
  ]
