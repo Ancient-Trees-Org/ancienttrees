@@ -10,6 +10,9 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-03 session: Android test wave 9 sent
+
+- **Wave 9** (Hidde: "Yes, send all 27"): the 22 Gmail waitlist sign-ups of wave 9 plus 5 that came in since, all 27 on Play's Android testers list first (1,030 to 1,058, saved, his Chrome; 81 active testers), then wave 8's text through Resend only. 25 sent; the mail brake held 2 (blind without RESEND_READ_KEY, at most 25 first mails a run). The batch stays approved, so the next run sends those 2. Batch drafts/batches/android-test-invite-newapp-wave9-2026-12-02.json (private). 915 non-Gmail waitlist addresses still uninvited, his call.
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
