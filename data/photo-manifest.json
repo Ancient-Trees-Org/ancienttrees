@@ -1852,6 +1852,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bol_015-golden-ginkgo-of-via-de-rolandis.jpg": {
+   "base": "bol_015-golden-ginkgo-of-via-de-rolandis",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bol_016-himalayan-cedar-of-the-languages-courtyard.jpg": {
+   "base": "bol_016-himalayan-cedar-of-the-languages-courtyard",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bwd_001-the-borrowdale-yews-the-fraternal-four-b24f5c1e.jpg": {
    "base": "bwd_001-the-borrowdale-yews-the-fraternal-four-b24f5c1e",
    "widths": [
@@ -2959,6 +2971,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chiapa_de_Corzo_-_1000j%C3%A4hriger_Ceiba-Baum_2.jpg": {
    "base": "cdc_001-la-pochota",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery.jpg": {
+   "base": "chi_003-the-bur-oak-savanna-of-union-ridge-cemetery",
    "widths": [
     500
    ]
@@ -4578,6 +4596,36 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ext_001-shamona-creek-white-oak.jpg": {
+   "base": "ext_001-shamona-creek-white-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x1.jpg": {
+   "base": "ext_001-the-shamona-creek-white-oak-d154ad48-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x2.jpg": {
+   "base": "ext_001-the-shamona-creek-white-oak-d154ad48-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x3.jpg": {
+   "base": "ext_001-the-shamona-creek-white-oak-d154ad48-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-45f70545.jpg": {
+   "base": "ext_001-the-shamona-creek-white-oak-45f70545",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/51/2015_Olive_Tree_from_Canneto_Sabino_IT.jpg": {
    "base": "far_001-l-olivo-di-canneto-sabino",
    "widths": [
@@ -5501,6 +5549,66 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tree_and_cottage_-_Jack_London%27s_Cottage_-_DSC03862.JPG": {
    "base": "snm_002-jack-s-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_001-queen-white-oak-of-springton-manor.jpg": {
+   "base": "gle_001-queen-white-oak-of-springton-manor",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x1.jpg": {
+   "base": "gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x2.jpg": {
+   "base": "gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_002-linden-of-springton-manor.jpg": {
+   "base": "gle_002-linden-of-springton-manor",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_002-the-linden-of-springton-manor-7c5a5865-x1.jpg": {
+   "base": "gle_002-the-linden-of-springton-manor-7c5a5865-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_002-the-linden-of-springton-manor-7c5a5865-x2.jpg": {
+   "base": "gle_002-the-linden-of-springton-manor-7c5a5865-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_003-king-white-oak-of-springton-manor.jpg": {
+   "base": "gle_003-king-white-oak-of-springton-manor",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_003-the-king-white-oak-of-springton-manor-e42a929e-x1.jpg": {
+   "base": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_003-the-king-white-oak-of-springton-manor-e42a929e-x2.jpg": {
+   "base": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gle_003-the-king-white-oak-of-springton-manor-e42a929e-x3.jpg": {
+   "base": "gle_003-the-king-white-oak-of-springton-manor-e42a929e-x3",
    "widths": [
     500
    ]
@@ -7383,6 +7491,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lsp_007-pine-by-the-gateway-in-jephson-gardens.jpg": {
+   "base": "lsp_007-pine-by-the-gateway-in-jephson-gardens",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/a3/2021_Millennial_Carrasca_of_Lecina_ES.jpg": {
    "base": "lec_001-carrasca-milenaria-de-lecina",
    "widths": [
@@ -8975,6 +9089,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mnu_005-the-victoria-lime-50b071cf.jpg": {
+   "base": "mnu_005-the-victoria-lime-50b071cf",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mnu_006-ginkgo-by-the-castle-church.jpg": {
    "base": "mnu_006-ginkgo-by-the-castle-church",
    "widths": [
@@ -8983,6 +9103,12 @@
   },
   "https://ancienttrees.app/photos/mnu_006-the-ginkgo-by-the-castle-church-94210788-x1.jpg": {
    "base": "mnu_006-the-ginkgo-by-the-castle-church-94210788-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnu_006-the-ginkgo-by-the-castle-church-c16ad28d.jpg": {
+   "base": "mnu_006-the-ginkgo-by-the-castle-church-c16ad28d",
    "widths": [
     500
    ]
@@ -9327,6 +9453,42 @@
   },
   "https://ancienttrees.app/photos/mel_021-furrowed-giant-of-curtain-square-c.jpg": {
    "base": "mel_021-furrowed-giant-of-curtain-square-c",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_022-algerian-oak-of-the-botanic-gardens.jpg": {
+   "base": "mel_022-algerian-oak-of-the-botanic-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_023-bunya-pine-by-the-garden-road.jpg": {
+   "base": "mel_023-bunya-pine-by-the-garden-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_024-moreton-bay-fig-hung-with-roots.jpg": {
+   "base": "mel_024-moreton-bay-fig-hung-with-roots",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_024-the-moreton-bay-fig-hung-with-roots-tip-1999-x1.jpg": {
+   "base": "mel_024-the-moreton-bay-fig-hung-with-roots-tip-1999-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg": {
+   "base": "mel_025-bunya-pine-with-branches-to-the-ground",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg": {
+   "base": "mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1",
    "widths": [
     500
    ]
@@ -12462,6 +12624,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rdp_001-christmas-cedar-of-piazza-bovio.jpg": {
+   "base": "rdp_001-christmas-cedar-of-piazza-bovio",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tanzlinde_Sachsenbrunn_1.jpg": {
    "base": "sac_001-tanzlinde-sachsenbrunn",
    "widths": [
@@ -13670,6 +13838,36 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-69bddb6f.jpg": {
+   "base": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-69bddb6f",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-4c65c74e.jpg": {
+   "base": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-4c65c74e",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-fe3bb245.jpg": {
+   "base": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-fe3bb245",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-b8623d92.jpg": {
+   "base": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-b8623d92",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-e3301a06.jpg": {
+   "base": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-e3301a06",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/syd_009-zetland-hill-s-fig.jpg": {
    "base": "syd_009-zetland-hill-s-fig",
    "widths": [
@@ -13825,6 +14023,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/44/2016_The_Thousand_Year_Old_Lime_CZ.jpg": {
    "base": "tat_001-the-thousand-year-lime-of-tatobity",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_001-bald-cypress-of-faulkner-park.jpg": {
+   "base": "tgr_001-bald-cypress-of-faulkner-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_001-the-bald-cypress-of-faulkner-park-00b36e53-x1.jpg": {
+   "base": "tgr_001-the-bald-cypress-of-faulkner-park-00b36e53-x1",
    "widths": [
     500
    ]
@@ -14367,6 +14577,12 @@
   },
   "https://ancienttrees.app/photos/trs_001-trolleken-the-troll-oak-of-trollskogen-54dc7d2a.jpg": {
    "base": "trs_001-trolleken-the-troll-oak-of-trollskogen-54dc7d2a",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/trw_001-giant-myrtle-beech-of-trowutta.jpg": {
+   "base": "trw_001-giant-myrtle-beech-of-trowutta",
    "widths": [
     500
    ]
@@ -15153,6 +15369,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/vie_030-the-black-pine-of-ebner-eschenbach-park-62bbe882.jpg": {
+   "base": "vie_030-the-black-pine-of-ebner-eschenbach-park-62bbe882",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vie_030-the-black-pine-of-ebner-eschenbach-park.jpg": {
+   "base": "vie_030-the-black-pine-of-ebner-eschenbach-park",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/70/Naturdenkmal_818_2014-03-20_%2812%29_Wien02_Belvedereallee_Traubeneiche_GuentherZ.JPG": {
    "base": "vie_031-the-sessile-oak-of-belvedereallee",
    "widths": [
@@ -15197,6 +15425,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/86/Naturdenkmal_671_2012-07-31_0003_Wien19_Strassergasse_Stieleiche_GuentherZ.JPG": {
    "base": "vie_058-the-strassergasse-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vie_063-two-stemmed-plane-near-ebner-eschenbach-park.jpg": {
+   "base": "vie_063-two-stemmed-plane-near-ebner-eschenbach-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vie_063-two-stemmed-plane-near-ebner-eschenbach-park-f8ceac36.jpg": {
+   "base": "vie_063-two-stemmed-plane-near-ebner-eschenbach-park-f8ceac36",
    "widths": [
     500
    ]
@@ -15659,6 +15899,36 @@
   },
   "https://ancienttrees.app/photos/wtn_004-the-meetinghouse-oak-of-willistown.jpg": {
    "base": "wtn_004-the-meetinghouse-oak-of-willistown",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wtn_005-burled-sycamore-of-circular-avenue.jpg": {
+   "base": "wtn_005-burled-sycamore-of-circular-avenue",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wtn_005-the-burled-sycamore-of-circular-avenue-15b3a213-x1.jpg": {
+   "base": "wtn_005-the-burled-sycamore-of-circular-avenue-15b3a213-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wtn_006-knobbly-chestnut-oak-of-willistown.jpg": {
+   "base": "wtn_006-knobbly-chestnut-oak-of-willistown",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wtn_006-the-knobbly-chestnut-oak-of-willistown-63eec9cd-x1.jpg": {
+   "base": "wtn_006-the-knobbly-chestnut-oak-of-willistown-63eec9cd-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wtn_006-the-knobbly-chestnut-oak-of-willistown-63eec9cd-x2.jpg": {
+   "base": "wtn_006-the-knobbly-chestnut-oak-of-willistown-63eec9cd-x2",
    "widths": [
     500
    ]
