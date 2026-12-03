@@ -38,6 +38,12 @@ struct SignInSheet: View {
     @State private var code = ""
     @State private var rawNonce = ""
     @State private var merged: Int?
+    /// For the sign-in events (2026-12-03): where the sheet was asked from,
+    /// which button signed in (nil means the email route), and whether
+    /// "signin_done" already went.
+    @State private var origin = ""
+    @State private var method: String?
+    @State private var reported = false
     @State private var apple = AppleSignIn()
     /// The sheet stands as tall as what it holds, measured (the add sheet's
     /// fix of 2026-09-28), so no fixed number leaves a gap to explain.
@@ -129,12 +135,21 @@ struct SignInSheet: View {
         .onDisappear { nudge.sheetGone() }
         .scrollBounceBehavior(.basedOnSize)
         .onAppear {
+            // WHO MEETS THIS SHEET AND WHO GOES THROUGH (Hidde, 2026-12-03,
+            // on 10% of phones signed in). Where it was asked from and why,
+            // never who: "signin_done" below closes the pair.
+            origin = nudge.from ?? Measure.tab
+            nudge.from = nil
+            if !account.isSignedIn {
+                Measure.event("signin_shown", ["reason": Self.kind(reason), "from": origin])
+            }
             apple.onCredential = { cred in
                 guard let data = cred.identityToken,
                       let token = String(data: data, encoding: .utf8) else { return }
                 let given = [cred.fullName?.givenName, cred.fullName?.familyName]
                     .compactMap { $0 }.joined(separator: " ")
                 Task {
+                    method = "apple"
                     await account.signInWithApple(idToken: token, nonce: rawNonce, name: given)
                     await finishIfSignedIn()
                 }
@@ -201,6 +216,7 @@ struct SignInSheet: View {
 
                 GoogleSignInButton {
                     Task {
+                        method = "google"
                         await account.signInWithGoogle()
                         await finishIfSignedIn()
                     }
@@ -521,7 +537,26 @@ struct SignInSheet: View {
 
     private func finishIfSignedIn() async {
         guard account.isSignedIn, merged == nil else { return }
+        // Once per sheet, before the merge: the button's own call and the
+        // `done` view's call can both arrive while `merged` is still nil.
+        if !reported {
+            reported = true
+            Measure.event("signin_done", ["reason": Self.kind(reason), "from": origin,
+                                          "method": method ?? "email"])
+        }
         merged = await CloudSync.merge(account: account, saved: saved)
+    }
+
+    /// The reason as one plain word for the events, never the tree's or the
+    /// person's name it may carry.
+    static func kind(_ r: SignInReason) -> String {
+        switch r {
+        case .general: "general"
+        case .keepTree: "keep_tree"
+        case .feedback: "feedback"
+        case .ambassador: "ambassador"
+        case .follow: "follow"
+        }
     }
 
     // MARK: - Apple's nonce

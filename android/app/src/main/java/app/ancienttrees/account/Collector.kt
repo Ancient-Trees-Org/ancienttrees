@@ -260,6 +260,8 @@ object Collector {
         girthCm: Int? = null,
         takenBasis: String? = null,
         extraMonths: List<Int?> = emptyList(),
+        /** "camera" or "library" (Sightings.record photoFrom), for the event only. */
+        photoFrom: String? = null,
     ): Boolean {
         val s = account.fresh() ?: return false
         // -signed-in's stand-in (Account.useStandIn): the iPhone keeps the row on the
@@ -292,8 +294,12 @@ object Collector {
                 Supa.upsert(url, s.accessToken, JSONArray().put(full.apply { remove("taken_basis"); remove("extra_photo_months") }))) ||
             (full.has("extra_photos") && Supa.upsert(url, s.accessToken, JSONArray().put(full.apply { remove("extra_photos") })))
         // A NEW sighting, not a row changed afterwards (Sightings.record and .commit). The
-        // name, note and coordinates of somebody's own tree are deliberately not sent.
-        if (ok && storedPath == null) Measure.event("sighting_recorded", mapOf("known_tree" to if (treeId == null) "no" else "yes"))
+        // name, note and coordinates of somebody's own tree are deliberately not sent;
+        // whether the photograph came from the camera or the camera roll is (2026-12-03).
+        if (ok && storedPath == null) Measure.event("sighting_recorded", mapOf(
+            "known_tree" to if (treeId == null) "no" else "yes",
+            "photo" to if (jpeg == null) "none" else (photoFrom ?: "unknown"),
+        ))
         return ok
     }
 
@@ -326,9 +332,10 @@ object Collector {
         taken: Date = Date(),
         takenBasis: String? = null,
         extraMonths: List<Int?> = emptyList(),
+        photoFrom: String? = null,
     ): Boolean {
         if (!send(account, newId(), treeId, name, lat, lng, jpeg, extras, taken,
-                takenBasis = takenBasis, extraMonths = extraMonths)) return false
+                takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom)) return false
         return tick(account, treeId)
     }
 
@@ -340,7 +347,7 @@ object Collector {
     suspend fun saveDraft(account: Account, d: Draft, city: String?): Boolean {
         if (account.standIn) return true
         if (!send(account, d.id, null, d.name, d.lat, d.lng, d.jpeg, d.extras, d.taken, note = d.note, species = d.species,
-                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths)) {
+                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom)) {
             return false
         }
         val hint = String.format(Locale.ROOT, "%.5f, %.5f (%s)", d.lat, d.lng, d.fixNote)
@@ -364,7 +371,7 @@ object Collector {
     suspend fun saveUnsure(account: Account, d: Draft, city: String?, among: List<Pair<String, String>>): Boolean {
         if (account.standIn) return true
         if (!send(account, d.id, null, d.name, d.lat, d.lng, d.jpeg, d.extras, d.taken, note = d.note, species = d.species,
-                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths)) {
+                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom)) {
             return false
         }
         val hint = String.format(Locale.ROOT, "%.5f, %.5f (%s)", d.lat, d.lng, d.fixNote)
@@ -395,5 +402,7 @@ object Collector {
         val extraMonths: List<Int?> = emptyList(),
         /** "I'm not sure which": the ids of the trees it may be; empty for a new tree. */
         val unsureOf: List<String> = emptyList(),
+        /** "camera" or "library", for the "sighting_recorded" event only (2026-12-03). */
+        val photoFrom: String? = null,
     )
 }

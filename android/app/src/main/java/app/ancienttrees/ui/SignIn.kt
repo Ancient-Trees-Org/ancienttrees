@@ -85,6 +85,7 @@ import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
 import app.ancienttrees.account.Account
 import app.ancienttrees.account.EmailSuggest
+import app.ancienttrees.account.Measure
 import app.ancienttrees.account.Problem
 import app.ancienttrees.account.SignIn
 import kotlinx.coroutines.launch
@@ -96,6 +97,15 @@ sealed class SignInReason {
     data object Feedback : SignInReason()
     data object Ambassador : SignInReason()
     data class Follow(val name: String) : SignInReason()
+}
+
+/** The reason as one plain word for the events, never the name it may carry (SignIn.swift kind). */
+fun SignInReason.kind(): String = when (this) {
+    SignInReason.General -> "general"
+    is SignInReason.KeepTree -> "keep_tree"
+    SignInReason.Feedback -> "feedback"
+    SignInReason.Ambassador -> "ambassador"
+    is SignInReason.Follow -> "follow"
 }
 
 @Composable
@@ -135,6 +145,16 @@ fun SignInSheet(account: Account, treeName: String?, onDismiss: () -> Unit) =
 @Composable
 fun SignInSheet(account: Account, reason: SignInReason, onDismiss: () -> Unit) {
     val brand = Brand.colors
+    // WHO MEETS THIS SHEET (Hidde, 2026-12-03; SignIn.swift onAppear): why and
+    // from where, never who. MainActivity sends "signin_done" when it goes through.
+    LaunchedEffect(Unit) {
+        if (account.state !is SignIn.SignedIn) {
+            val ask = mutableMapOf("reason" to reason.kind(), "from" to (Measure.signInFrom ?: Measure.tab))
+            Measure.signInFrom = null
+            Measure.signInAsk = ask
+            Measure.event("signin_shown", ask.toMap())
+        }
+    }
     AppSheet(
         // Fitted, and a drag up grows it to the full height (BrandSheet.swift:193, SignIn.swift:148).
         grows = true,
@@ -228,7 +248,7 @@ private fun Ask(account: Account, reason: SignInReason) {
             // hidden address. Once email is chosen, the pills under it go. The iPhone
             // keeps Apple first.
             SignInPill(stringResource(R.string.signin_google), loud = true, enabled = !working, tag = "signin-google",
-                mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { account.openGoogle(context) }
+                mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { Measure.signInAsk?.put("method", "google"); account.openGoogle(context) }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_email), loud = false, enabled = true, tag = "signin-email") {
                     emailOpen = true
@@ -245,6 +265,7 @@ private fun Ask(account: Account, reason: SignInReason) {
                     if (suggestion != null && heldFor != address.trim()) {
                         heldFor = address.trim()
                     } else {
+                        Measure.signInAsk?.put("method", "email")
                         scope.launch { account.sendLink(address) }
                     }
                     Unit
@@ -300,7 +321,7 @@ private fun Ask(account: Account, reason: SignInReason) {
             }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_apple), loud = false, enabled = !working, tag = "signin-apple",
-                    mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { account.openApple(context) }
+                    mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { Measure.signInAsk?.put("method", "apple"); account.openApple(context) }
             }
         }
         account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }

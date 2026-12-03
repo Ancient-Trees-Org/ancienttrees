@@ -349,7 +349,8 @@ struct ContentView: View {
                     // Hidde's first session read as two Discovers a second
                     // apart (2026-08-30, the first data this app ever produced).
                     if new != tab {
-                        Measure.event("tab", ["tab": TabBar.items.first { $0.tag == new }?.title ?? String(new)])
+                        Measure.tab = TabBar.items.first { $0.tag == new }?.title ?? String(new)
+                        Measure.event("tab", ["tab": Measure.tab])
                     }
                     tab = new
                 })
@@ -428,7 +429,7 @@ struct ContentView: View {
         // the tap, so a photograph already taken on a tree page was lost to
         // the sign-in.
         guard account.isSignedIn else {
-            nudge.require(.general) { rootSheet = .spot }
+            nudge.require(.general, from: "add_tree") { rootSheet = .spot }
             return
         }
         rootSheet = .spot

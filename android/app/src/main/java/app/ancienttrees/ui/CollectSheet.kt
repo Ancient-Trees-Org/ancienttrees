@@ -219,6 +219,8 @@ fun CollectSheet(
     var extraMonths by remember { mutableStateOf<List<Int?>>(emptyList()) }
     var fromLibrary by remember { mutableStateOf(false) }
     fun dated() = Collector.dated(taken, fromCamera = !fromLibrary)
+    // The same fact as one word for "sighting_recorded" (CollectSheet.swift photoFrom, 2026-12-03).
+    fun photoFrom() = if (fromLibrary) "library" else "camera"
     var newFind by remember { mutableStateOf(true) }
     var at by remember { mutableStateOf<Here?>(null) }
     var confirmingDiscard by remember { mutableStateOf(false) }
@@ -263,7 +265,8 @@ fun CollectSheet(
         extras = emptyList()
         extraMonths = emptyList()
         host.ticked(t.id)
-        host.send { Collector.collect(host.account, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months) }
+        val from = photoFrom()
+        host.send { Collector.collect(host.account, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months, from) }
         stage = Stage.Ticked(t.id)
     }
 
@@ -288,7 +291,7 @@ fun CollectSheet(
             Collector.Draft(
                 id = Collector.newId(), name = name, lat = h.lat, lng = h.lng, jpeg = shot, extras = extras,
                 taken = dated().date, fixNote = fix.note, place = place,
-                takenBasis = dated().basis, extraMonths = extraMonths,
+                takenBasis = dated().basis, extraMonths = extraMonths, photoFrom = photoFrom(),
             ),
         )
         extras = emptyList()
@@ -448,7 +451,7 @@ fun CollectSheet(
                 id = Collector.newId(), name = picks.firstOrNull()?.name ?: context.getString(R.string.cf_unplaced),
                 lat = h.lat, lng = h.lng, jpeg = shot, extras = extras, taken = d.date, fixNote = fix.note,
                 place = placePhrase(h), takenBasis = d.basis, extraMonths = extraMonths,
-                unsureOf = picks.map { it.id },
+                unsureOf = picks.map { it.id }, photoFrom = photoFrom(),
             ),
         )
         extras = emptyList()

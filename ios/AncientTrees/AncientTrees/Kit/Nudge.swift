@@ -100,8 +100,15 @@ public final class Nudge {
     public func ticked(treeName: String, signedIn: Bool, total: Int) {
         guard !signedIn, !quiet, !fired.contains("first-tick") else { return }
         mark("first-tick")
+        from = "first_tick"
         pending = .keepTree(treeName)
     }
+
+    /// WHAT RAISED THE SHEET, for the "signin_shown" and "signin_done" events
+    /// (2026-12-03). Only the callers that differ from their tab say it (the
+    /// camera button); the sheet reads it once and clears it, and falls back
+    /// to the tab in front.
+    public var from: String?
 
     /// A GATE rather than a nudge, and the difference is the whole reason this
     /// method is separate from the two above it.
@@ -119,7 +126,8 @@ public final class Nudge {
     /// The comment at the top of this file is the argument he overruled. It is
     /// left standing because it is still the reasoning, and if signups fall
     /// after this it is the first thing to read.
-    public func require(_ reason: SignInReason, then: (() -> Void)? = nil) {
+    public func require(_ reason: SignInReason, from: String? = nil, then: (() -> Void)? = nil) {
+        self.from = from
         pending = reason
         finish = then
     }

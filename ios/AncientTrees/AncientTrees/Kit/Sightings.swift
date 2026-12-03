@@ -956,7 +956,7 @@ final class Sightings {
                 place: String? = nil, sign: UIImage? = nil,
                 draft: Bool = false, fixNote: String? = nil,
                 extras: [UIImage] = [], extraMonths: [Int?] = [],
-                dateBasis: String? = nil) -> Sighting {
+                dateBasis: String? = nil, photoFrom: String? = nil) -> Sighting {
         var s = Sighting(treeId: treeId, name: Self.oneLine(name), note: note,
                          lat: lat, lng: lng, date: date, photo: nil, status: status)
         s.unsureOf = unsureOf
@@ -980,12 +980,14 @@ final class Sightings {
         s.fixNote = fixNote
         all.append(s)
         persist()
+        let from = s.photo == nil ? "none" : (photoFrom ?? "unknown")
         // A draft stops here: it is on this phone and nowhere else until Save.
-        if draft { return s }
+        if draft { photoFromByDraft[s.id] = from; return s }
         // The NAME, NOTE and COORDINATES of somebody's own tree are deliberately
         // not sent. They are theirs, and the question here is only whether this
-        // happens at all.
-        Measure.event("sighting_recorded", ["known_tree": treeId == nil ? "no" : "yes"])
+        // happens at all, and (2026-12-03) whether the photograph came from the
+        // camera or the camera roll.
+        Measure.event("sighting_recorded", ["known_tree": treeId == nil ? "no" : "yes", "photo": from])
         // TO THE ACCOUNT AS WELL, if there is one. Hidde, 2026-08-27: "niemand
         // wil een backup my trees knop, je wilt gewoon dat dit automatisch goed
         // gaat." Signed out this does nothing and the app behaves as it did.
@@ -1000,10 +1002,19 @@ final class Sightings {
         guard let i = all.firstIndex(where: { $0.id == id }) else { return nil }
         all[i].draft = nil
         persist()
-        Measure.event("sighting_recorded", ["known_tree": all[i].treeId == nil ? "no" : "yes"])
+        Measure.event("sighting_recorded", ["known_tree": all[i].treeId == nil ? "no" : "yes",
+                                            "photo": photoFromByDraft.removeValue(forKey: id)
+                                                ?? (all[i].photo == nil ? "none" : "unknown")])
         Self.syncOne?(all[i])
         return all[i]
     }
+
+    /// CAMERA OR CAMERA ROLL, for a draft until Save sends its event
+    /// (Hidde, 2026-12-03: "ik kan me voorstellen dat het niet in één keer
+    /// duidelijk is dat ze ook uit een galerij kunnen"). In memory only:
+    /// nothing about it is kept, and a draft saved after a relaunch says
+    /// "unknown".
+    @ObservationIgnored private var photoFromByDraft: [UUID: String] = [:]
 
     /// A tree you added that turns out to be one of ours becomes your
     /// photograph of that tree (Hidde, 2026-10-18: a second Town Hall Plane in

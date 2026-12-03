@@ -69,6 +69,17 @@ object Measure {
     @Volatile var account: String? = null
 
     /**
+     * WHO MEETS THE SIGN-IN SHEET AND WHO GOES THROUGH (Hidde, 2026-12-03, on
+     * 10% of phones signed in; Measure.swift `tab`, Nudge.swift `from`). All in
+     * memory, never kept. `tab` is the tab in front (the app opens on the map);
+     * `signInFrom` names a caller its tab does not explain (the add-tree gate);
+     * `signInAsk` is the open ask (reason, from, method) that "signin_done" closes.
+     */
+    @Volatile var tab = "Map"
+    @Volatile var signInFrom: String? = null
+    @Volatile var signInAsk: MutableMap<String, String>? = null
+
+    /**
      * Once, at launch. THE LINE IS THE EMULATOR, NOT THE BUILD (Measure.swift's
      * simulator rule): every parity shot, flow walk and CI run happens on an
      * emulator and no real person is ever on one, so an emulator stays silent

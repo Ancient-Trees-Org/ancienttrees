@@ -154,6 +154,9 @@ struct CollectSheet: View {
     /// a library photo whose file has no date gets the moment it was picked,
     /// and the row says so (`Sightings.dated`, 2026-11-20).
     @State private var fromLibrary = false
+    /// The same fact as one word for the "sighting_recorded" event
+    /// (2026-12-03): did people find the camera roll, or only the camera.
+    private var photoFrom: String { fromLibrary ? "library" : "camera" }
     /// The date to file the photograph under and what it rests on.
     private var dated: (date: Date, basis: String) {
         Sightings.dated(taken: taken, fromCamera: !fromLibrary)
@@ -819,7 +822,8 @@ struct CollectSheet: View {
         // drawn (Collect.swift, `yoursOnly`).
         sightings.record(treeId: t.id, name: t.name, lat: here.lat, lng: here.lng,
                          image: image, date: dated.date, extras: extras,
-                         extraMonths: extraMonths, dateBasis: dated.basis)
+                         extraMonths: extraMonths, dateBasis: dated.basis,
+                         photoFrom: photoFrom)
         extras = []
         extraMonths = []
         withAnimation(.snappy) { stage = .ticked(t.id) }
@@ -1099,7 +1103,8 @@ struct CollectSheet: View {
                                  lat: here.lat, lng: here.lng, image: shot,
                                  date: dated.date,
                                  unsureOf: picks.map(\.id), extras: extras,
-                                 extraMonths: extraMonths, dateBasis: dated.basis)
+                                 extraMonths: extraMonths, dateBasis: dated.basis,
+                         photoFrom: photoFrom)
         extras = []
         extraMonths = []
         shot = nil
@@ -1514,7 +1519,8 @@ struct CollectSheet: View {
                                  lat: here.lat, lng: here.lng, image: shot,
                                  date: dated.date, place: place,
                                  draft: true, fixNote: fix.note, extras: extras,
-                                 extraMonths: extraMonths, dateBasis: dated.basis)
+                                 extraMonths: extraMonths, dateBasis: dated.basis,
+                         photoFrom: photoFrom)
         extras = []
         extraMonths = []
         shot = nil

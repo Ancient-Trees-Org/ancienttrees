@@ -443,7 +443,7 @@ fun DraftTree(
                     val jpeg = draft.jpeg
                     val ok = if (jpeg != null) {
                         Collector.collect(account, t.id, t.name, jpeg, draft.lat, draft.lng, extras, draft.taken,
-                            draft.takenBasis, extraMonths)
+                            draft.takenBasis, extraMonths, draft.photoFrom)
                     } else {
                         Collector.tick(account, t.id)
                     }

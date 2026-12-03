@@ -138,6 +138,13 @@ public enum Measure {
     /// see the top of this file). Set beside `signedIn` by ContentView.
     public static var account: String?
 
+    /// WHICH TAB IS IN FRONT, so the sign-in sheet can say where it was asked
+    /// from (Hidde, 2026-12-03, on 10% of phones signed in: nobody could say
+    /// how many people met the sign-in and how many went through). In memory
+    /// only, never kept; set by ContentView beside the "tab" event. The app
+    /// opens on the map.
+    public static var tab = "Map"
+
     /// Record one thing somebody did. Never blocks, never retries in the moment,
     /// never surfaces an error: a measurement that costs somebody a spinner has
     /// cost more than it is worth.

@@ -372,6 +372,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             collectStart = app.ancienttrees.ui.CollectStart(droppedAt = at)
         } else {
             pendingAfterSignIn = { collectStart = app.ancienttrees.ui.CollectStart(droppedAt = at) }
+            Measure.signInFrom = "add_tree"
             asking = true
         }
     }
@@ -479,7 +480,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // "You are signed in", after the person signed in on the sheet (not after a
     // quiet restore at launch): ContentView's onChange(of: isSignedIn).
     LaunchedEffect(signedIn) {
-        if (signedIn && asking) snack = app.ancienttrees.ui.Snack(signedInText, icon = app.ancienttrees.ui.SignedInIcon)
+        if (signedIn && asking) {
+            snack = app.ancienttrees.ui.Snack(signedInText, icon = app.ancienttrees.ui.SignedInIcon)
+            // The sheet's ask, closed (SignIn.kt "signin_shown"; SignIn.swift finishIfSignedIn).
+            Measure.signInAsk?.let { Measure.event("signin_done", it.toMap() + ("method" to (it["method"] ?: "?"))) }
+            Measure.signInAsk = null
+        }
     }
     LaunchedEffect(signedIn) {
         if (!signedIn) {
@@ -1025,7 +1031,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         select = { i ->
                             if (i in 0..2 || i == app.ancienttrees.ui.Feed.TAB) {
                                 // ONLY A REAL SWITCH: tapping the tab you are on is another action (ContentView).
-                                if (i != nav.tab) Measure.event("tab", mapOf("tab" to (mapOf(0 to "Map", 1 to "Discover", 2 to "My trees", app.ancienttrees.ui.Feed.TAB to "Feed")[i] ?: "$i")))
+                                if (i != nav.tab) {
+                                    Measure.tab = mapOf(0 to "Map", 1 to "Discover", 2 to "My trees", app.ancienttrees.ui.Feed.TAB to "Feed")[i] ?: "$i"
+                                    Measure.event("tab", mapOf("tab" to Measure.tab))
+                                }
                                 if (i == nav.tab) {
                                     // The tab you are on: back to its root, and on the root, to the
                                     // top (ContentView.tabSelection).

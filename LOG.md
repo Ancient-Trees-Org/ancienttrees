@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: measuring the sign-in wall and camera versus photos
+
+Hidde asked about onboarding, adding trees and 10% of phones signed in ("Ja, doe beide": measure, then design). PostHog, 30 days: about 8,800 phones opened the app signed out, 1,615 of them tapped My trees, and nothing could say how many met the sign-in sheet or went through it. Both apps now send `signin_shown` and `signin_done` (reason, where it was asked from: the tab or `add_tree`, and on done Apple, Google or email) and `sighting_recorded` carries `photo` (camera, library, none). No name, tree or place. iOS and Android compiled; reaches people with the next build of each. A rough read from the 56 sightings with a real photo time: about half were sent hours or days after the photo was taken, so the camera roll matters. The design for the add-tree tip, the sign-in line and the empty My trees is in drafts/design-2026-12-03-add-tree-hint/ and waits for his look.
+
 ## 2026-12-03 session: CI lights back to green (deploy on its clock, iOS, web errors)
 
 - **The scheduled deploy was never failing because of its clock.** Every red deploy of 12-02 and 12-03 (scheduled or by hand) stopped in preflight on a reader's input still waiting for the reader judge: the knock puts a reader's photo live first (rule of 2026-10-24) and files a new reader lead, and preflight called both a FAIL until the judge had written a verdict. The judge answered within hours, so the hand-started runs after it went green and the clock's runs, landing in the gap at night, stayed red. Now `check_every_submission_got_a_verdict()` and `check_a_reader_lead_names_a_closed_reason()` print a NOTE for input that arrived at most `READER_QUEUE_GRACE_DAYS` (2) ago and was never judged, and FAIL past it as before; a judged lead without a closed reason still fails at once, and reader_backlog.py still rings red after 24 hours. Test: `scripts/test_preflight_reader_queue.py`.
