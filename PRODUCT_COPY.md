@@ -119,6 +119,15 @@ Hidde, 2026-11-04, on the Plus question where each option carried a sentence ("C
 
 Options a person picks from are short noun phrases of about the same length and shape, one idea each. A longer or more vivid option wins for being longer, which also spoils the answer as a measurement.
 
+## A control's name is not the subject of a sentence
+
+Hidde, 2026-12-03, on the web Feed's sign-in sheet: "do a copy check this is weird text".
+
+> bad **Sign in and Following shows the trees they put on the map.**
+> good (no line: the app's Following chip opens the general sign-in sheet, and the web does the same)
+
+Making a chip or tab ("Following", "Favourites") the thing that acts reads like a manual, and "they" points at people the sentence never named. When a control needs a sign-in, use the sheet the app already uses for it before writing a new line. If a line is still needed, the reader is the subject and it names what they get.
+
 ## Before it ships
 
 `python3 scripts/copycheck.py` greps every user-facing string for these tics.
