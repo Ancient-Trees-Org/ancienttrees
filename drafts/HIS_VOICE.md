@@ -512,6 +512,8 @@ My closing line said "Whenever you come across another tree between Bologna and 
 
 Thirty replies sat in Gmail Spam for up to a month. His instruction for every late answer: **"geef maar eerst excuses voor de late reactie ik kom er net achter dat deze mail in mn spam was beland"**. So the first line is the sorry with the true reason, said as just discovered ("Sorry for the late reply, I only just found out your mail had ended up in my spam folder"), then the reply as usual. Never a vague "busy weeks".
 
+Limit (Hidde, 2026-12-03, on a reader's mail found in spam three days late: **"3 dagen geleden hoef je niet je excuses voor te geven"**): a few days is a normal reply time. The sorry is only for a mail that really waited long (weeks); otherwise just answer.
+
 ## 2026-11-19: a follow-up opens with the new reason, not with our silence (Glasgow Treelovers)
 
 My follow-up opened "I wrote to you a month ago about Ancient Trees. Since then...". His verdict: **"this is a weird opening"**. A second mail to someone who never answered does not remind them they did not answer. Open with what is new (here a second referral: "Annette Mullen ... suggested I get in touch with you"), then the agreed intro, as if it were a first mail.
