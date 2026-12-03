@@ -15951,6 +15951,36 @@
    "seen": "2026-12-03",
    "judged": "2026-12-03",
    "published_as": "nave/nav_001"
+  },
+  {
+   "sighting_id": "tip-2058",
+   "user_id": "p_b1c2adb628ba9e82109fb468",
+   "mine": false,
+   "name": "43.249399375867824, -1.764424516767691   10km east north east of Lesaka along Carr. de Aritxulegi/NA-4000/ Dirígete hacia el nordeste por Carr. de Aritxulegi/NA-4000",
+   "unsure_among": null,
+   "species": "Coast Redwood (Sequoia sempervirens)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Highest tree in Navarra / El árbol más alto de Navarra",
+   "latitude": 43.249399375867824,
+   "longitude": -1.764424516767691,
+   "location_kind": "typed",
+   "near": "43.249399375867824, -1.764424516767691   10km east north east of Lesaka along Carr. de Aritxulegi/NA-4000/ Dirígete hacia el nordeste por Carr. de Aritxulegi/NA-4000",
+   "taken_month": null,
+   "photo": "p_b1c2adb628ba9e82109fb468/4c27a74c-2057-43bf-87b7-f8c2a5471db8.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "published",
+   "why": "Photograph viewed 2026-12-03: a big redwood trunk with a white paint ring at its foot, into its crown, autumn bracken, daylight, colour. The typed coordinate is 11 m from Navarre's Natural Monument 'Sequoya del embalse de Domiko', so the tree is live as lesaka/les_001 on the register. The photo has no camera data (724x1086 exported frame) and waits for the reader's yes (doubt_photo_live).",
+   "seen": "2026-12-03",
+   "judged": "2026-12-03",
+   "published_as": "lesaka/les_001",
+   "photo_hold": "doubt_photo"
   }
  ]
 }

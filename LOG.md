@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-03 reader judge: the Domiko reservoir redwood near Lesaka is live
+
+- **New tree: The Redwood of the Domiko Reservoir** (lesaka/les_001, Navarre, new one-tree place, so no place page). A reader sent it through the website (tip 2058) with "Highest tree in Navarra" and directions from Lesaka. Their typed coordinate is 11 m from Navarre's Natural Monument register entry "Sequoya del embalse de Domiko" (Sequoia sempervirens, declared 2009), so the tree went live on the register's point, `approximate`. Noticias de Navarra (2020-11-29) backs the claim in a narrower form: tallest of Navarre's declared Natural Monuments. No height or girth has been published, so none is given.
+- **Their photograph is held** as `doubt_photo`. It fits the tree (a big red trunk at the waterside in autumn), but it has no camera data and is a small 724x1086 exported frame. The standard `doubt_photo_live` mail asking whether they took it goes out at the next knock; their yes puts it up.
+- No reports, note checks, edits of readers' own trees, feedback or readers' words were waiting.
+
 ## 2026-12-03 reader judge: the Taconera giant sequoia has its first photograph
 
 - **Live**: a reader's photo of the Giant Sequoia of the Taconera (Pamplona, pam_023) is now its lead photo. It was sent from the tree's page on the website, and until now the tree had no photo. It is a tall phone shot looking up the red trunk, with the garden pavilion and a bench in view. Unlike the two Palacio de Navarra frames held earlier today, the file carried its own date (August 2022) and is no screenshot, so it went up. Filed under August (`taken_month` 8). Ours is the only Taconera sequoia we map, and the photo was sent for it. The reader is mailed through sightings_publish `--send`.

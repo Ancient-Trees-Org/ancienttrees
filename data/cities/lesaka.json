@@ -1,0 +1,70 @@
+{
+  "city": "Lesaka",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Lesaka is a Basque-speaking town in the north of Navarre, in the wet green hills of the Bidasoa valley near the border with Gipuzkoa. A few kilometres west, at the Domiko reservoir, stands a coast redwood that Navarre declared a Natural Monument in 2009, said to be the tallest of all the trees on that list. A reader sent it to us.",
+  "meta_description": "The coast redwood at the Domiko reservoir near Lesaka, a Natural Monument of Navarre said to be its tallest: where it stands and how to reach it.",
+  "question_meta": "Lesaka's notable tree is the coast redwood at the Domiko reservoir, a Natural Monument of Navarre. What we know and how to reach it.",
+  "question_answer": "The notable tree near Lesaka is the Sequoya del embalse de Domiko, a coast redwood on the shore of the Domiko reservoir, about seven kilometres by road west of the town. Navarre declared it a Natural Monument in 2009, and Noticias de Navarra calls it the tallest of all the trees on that list.",
+  "question_context": "Two sources carry this tree. The Government of Navarre's register of Natural Monuments lists the Sequoya del embalse de Domiko, Domikoko Urtegiko sekuoia in Basque, as a single coast redwood in the municipality of Lesaka, declared in 2009, with its own coordinates on the reservoir shore. Noticias de Navarra, writing about walks around Mount Agina in 2020, says the shore of Domiko holds the tallest of all the trees Navarre has declared a Natural Monument. The reader who sent it to us calls it the tallest tree in Navarre. None of these gives a height, a girth or a planting date, so we publish none, and the register says nothing of its age. Coast redwoods are not native to Europe; this one was planted, and it has done well in the rain and mild winters of the Bidasoa hills. It stands on the open shore of the reservoir, reached by a side road off the NA-4000 from Lesaka toward Oiartzun. Our pin is the register's point. The nearest town with shops and buses is Lesaka itself; the last stretch is on foot or by car.",
+  "faq": [
+    {
+      "q": "Is the Domiko redwood the tallest tree in Navarre?",
+      "a": "Noticias de Navarra says it is the tallest of the trees Navarre has declared a Natural Monument, and the reader who sent it calls it the tallest in Navarre. No published height backs a number yet."
+    },
+    {
+      "q": "How do you get to the Domiko reservoir from Lesaka?",
+      "a": "Take the NA-4000 from Lesaka toward Oiartzun for a little over seven kilometres, then the turning on the left to the reservoir. The redwood stands at one end of the water, close to the edge."
+    },
+    {
+      "q": "Can you visit the redwood?",
+      "a": "Yes, free. It stands on the open shore of the reservoir; no gate or ticket was found in any source."
+    }
+  ],
+  "hero_tree_id": "les_001",
+  "oldest_tree_id": "les_001",
+  "trees": [
+    {
+      "id": "les_001",
+      "name": "The Redwood of the Domiko Reservoir",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "location": {
+        "address": "Shore of the Domiko reservoir (embalse de Domiko), off the NA-4000 between Lesaka and Oiartzun, Lesaka, Navarre",
+        "latitude": 43.24942,
+        "longitude": -1.76429,
+        "neighbourhood": "Domiko reservoir, about 7 km by road west of Lesaka"
+      },
+      "story": "\"Highest tree in Navarra,\" wrote the reader who sent us this redwood from the Domiko reservoir, in the green hills above Lesaka. Noticias de Navarra says much the same: of all the trees the Government of Navarre has declared a Natural Monument, the one on the shore of Domiko is the tallest.\n\nIt is a coast redwood, Sequoia sempervirens, the species of the fog belt of northern California that holds the record for the tallest trees on earth. Somebody planted it here, in the wet Atlantic corner of Navarre where the Bidasoa valley meets the border with Gipuzkoa, and the rain and mild winters suited it. Navarre added it to its list of Natural Monuments in 2009, under the name Sequoya del embalse de Domiko, Domikoko Urtegiko sekuoia in Basque.\n\nWe have no published height, girth or planting date for it yet, so we cannot say by how much it beats the rest. If you have measured it, or know who planted it and when, tell us here and we will add it.\n\nFrom Lesaka, the reader says, take the NA-4000 toward Oiartzun for a little over seven kilometres, then the turning on the left to the reservoir. The redwood stands at one end of the water, close to the edge. Stand at its foot and look up the red, fibrous trunk.",
+      "how_to_recognise": "A tall coast redwood with red, fibrous bark standing by itself at one end of the Domiko reservoir, close to the water's edge.",
+      "verified_sources": [
+        "Gobierno de Navarra, SITNA/IDENA, Monumentos Naturales (CC BY 4.0, data/registers/navarra-sitna.json): Sequoya del embalse de Domiko / Domikoko Urtegiko sekuoia, Sequoia sempervirens, Lesaka, declared 2009, at 43.24942, -1.76429. Informacion geografica propiedad del Gobierno de Navarra.",
+        "https://www.noticiasdenavarra.com/navarra/2020/11/29/prehistoria-monte-historia-agina-2207352.html (Noticias de Navarra, 2020-11-29: the shore of the Domiko reservoir holds the tallest of all the trees declared a Natural Monument in Navarre)"
+      ],
+      "access": "Free. On the open shore of the Domiko reservoir, reached by a side road off the NA-4000 from Lesaka toward Oiartzun; no gate or ticket found in any source.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register",
+        "sighting_id": "tip-2058",
+        "date": "2026-12-03",
+        "note": "Navarre's Natural Monument register coordinate; the reader's own typed coordinate (43.249399, -1.764425) lies 11 m from it."
+      },
+      "official_register": {
+        "name": "Monumento Natural de Navarra (Gobierno de Navarra), Sequoya del embalse de Domiko, declared 2009",
+        "url": "https://idena.navarra.es/descargas/BIODIV_Sym_MonumNat.zip"
+      },
+      "found_by_reader": {
+        "sighting_id": "tip-2058",
+        "date": "2026-12-03"
+      },
+      "verify_notes": "2026-12-03 reader judge: sent through the website (tip 2058) with one photograph, the note 'Highest tree in Navarra / El árbol más alto de Navarra' and directions from Lesaka along the NA-4000. The coordinate they typed sits 11 m from Navarre's register entry 'Sequoya del embalse de Domiko' (Sequoia sempervirens, Lesaka, declared 2009), so the tree is settled on the register. Photograph viewed: a big redwood trunk with a white paint ring at its foot, up into its crown, autumn bracken and birches, daylight, colour; it fits. It carries no camera data and is a 724x1086 exported frame, so under the screenshot rule (2026-11-26) it is held as doubt_photo and the reader is asked whether they took it (hold_reply.py 2058 doubt_photo_live). The tallest claim is stated as the reader's and Noticias de Navarra's; no height or girth is published."
+    }
+  ]
+}

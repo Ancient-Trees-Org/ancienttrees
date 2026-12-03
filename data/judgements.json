@@ -551,6 +551,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-2058",
+   "seen": "2026-12-03",
+   "kind": "a tree we do not map",
+   "tree": "43.249399375867824, -1.764424516767691   10km east north east of Lesaka along Carr. de Aritxulegi/NA-4000/ Dirígete hacia el nordeste por Carr. de Aritxulegi/NA-4000",
+   "city": "43.249399375867824, -1.764424516767691   10km east north east of Lesaka along Carr. de Aritxulegi/NA-4000/ Dirígete hacia el nordeste por Carr. de Aritxulegi/NA-4000",
+   "species": null,
+   "photo": "p_b1c2adb628ba9e82109fb468/4c27a74c-2057-43bf-87b7-f8c2a5471db8.jpg",
+   "reader_note": "Highest tree in Navarra / El árbol más alto de Navarra",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Coast redwood at the Domiko reservoir, Lesaka: the typed coordinate is 11 m from Navarre's Natural Monument 'Sequoya del embalse de Domiko' (declared 2009), so live as lesaka/les_001 on the register; the photograph fits but has no camera data (724x1086 exported frame) and waits for the reader's yes (doubt_photo_live mail).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",
