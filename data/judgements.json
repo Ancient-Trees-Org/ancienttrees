@@ -441,6 +441,50 @@
    "agreed": null
   },
   {
+   "id": "sight:4719535f-e707-4e21-b5ec-5ac6cc351db1",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Moreton Bay Fig of Santa Barbara",
+   "city": "Santa Barbara",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/4719535f-e707-4e21-b5ec-5ac6cc351db1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the fig itself, buttresses and the Chapala corner, but sent as screenshots of the phone's Photos app (2018 header and controls in frame), so the photographer's yes comes first; the plaque in the third picture is read into the tree's notes",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b8d2a531-3e63-466c-8d51-92e64a1fbe57",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Moreton Bay Fig of Santa Barbara",
+   "city": "Santa Barbara",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/b8d2a531-3e63-466c-8d51-92e64a1fbe57.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: same reader, same 2018 visit, same screenshots of the Photos app as 4719535f; held until the photographer says yes",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: the Santa Barbara fig gets its plaque; a reader's screenshots wait for their yes
+
+- Two app photographs of the Moreton Bay Fig of Santa Barbara (sbr_001), four pictures each, from one reader's 2018 visit. They show the fig itself, but as screenshots of the phone's Photos app (date header and controls in frame), so both are held `doubt_photo` until the photographer says yes.
+- One picture shows the bronze plaque at the tree's foot: "The Children's Peace, Love and Understanding Tree", in English and Spanish, for John Lennon's birthday as an International Day of Peace. Its text is in verify_notes, the plaque is a source, and the story now names it (250 words; English only, no overlays).
+- For a session: these were photos of a tree we map, so there is no submissions row and hold_reply.py could not queue the ask. The standard `doubt_photo` text, ready to send as a one-mail batch through Resend, is in drafts/ask-photo-yes-santa-barbara-fig-2026-12-03.md.
+- No open reports, note checks, reader edits, feedback or tips. The 33 "waiting" leads in _sightings.json are the owner account's own test photographs and retired Nara rows, as before.
+
 ## 2026-12-03 reader judge: a sweet chestnut in autumn colour above Cortine, Nave (Brescia), goes live
 
 Product: a new tree and a new one-tree place. **nave/nav_001, The Chestnut above Cortine** is live. A reader sent it through the app as "Sweet Chestnut near Gavardo", but that name was the app's guess. Their hand-placed pin is on a grassy slope above Via Ronchi Alti in Cortine, Nave, about 13 km west of Gavardo. The photograph shows the whole tree: a broad crown in copper autumn leaf, a furrowed trunk that splits low, other chestnuts and a bench around it. It counts as special under the 2026-11-24 rule ("a big tree blazing in autumn colour"). The pin is approximate (`reader's hand-placed pin`). There is no register entry within 100 m, and no girth or age, so the story asks readers for them.
