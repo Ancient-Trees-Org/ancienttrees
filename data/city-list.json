@@ -7,19 +7,19 @@
  },
  "cities": [
   {
-   "city": "Lisbon",
-   "country": "Portugal",
-   "slug": "lisbon",
-   "status": "published",
-   "trees": 38
-  },
-  {
    "city": "Malaga",
    "country": "Spain",
    "slug": "malaga",
    "status": "published",
    "demand_views_90d": 117780,
    "trees": 10
+  },
+  {
+   "city": "Lisbon",
+   "country": "Portugal",
+   "slug": "lisbon",
+   "status": "published",
+   "trees": 38
   },
   {
    "city": "Paris",
@@ -29,19 +29,19 @@
    "trees": 60
   },
   {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
-  },
-  {
    "city": "Montreal",
    "country": "Canada",
    "slug": "montreal",
    "status": "published",
    "demand_views_90d": null,
    "trees": 14
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
+   "status": "published",
+   "trees": 63
   },
   {
    "city": "Amsterdam",
@@ -58,12 +58,11 @@
    "trees": 32
   },
   {
-   "city": "Seoul",
-   "country": "South Korea",
-   "slug": "seoul",
+   "city": "Munich",
+   "country": "Germany",
+   "slug": "munich",
    "status": "published",
-   "demand_views_90d": 206265,
-   "trees": 8
+   "trees": 63
   },
   {
    "city": "Cadiz",
@@ -81,19 +80,27 @@
    "trees": 57
   },
   {
-   "city": "Munich",
-   "country": "Germany",
-   "slug": "munich",
-   "status": "published",
-   "trees": 63
-  },
-  {
    "city": "Bologna",
    "country": "Italy",
    "slug": "bologna",
    "status": "published",
    "demand_views_90d": 146161,
-   "trees": 14
+   "trees": 16
+  },
+  {
+   "city": "Seoul",
+   "country": "South Korea",
+   "slug": "seoul",
+   "status": "published",
+   "demand_views_90d": 206265,
+   "trees": 8
+  },
+  {
+   "city": "London",
+   "country": "United Kingdom",
+   "slug": "london",
+   "status": "published",
+   "trees": 55
   },
   {
    "city": "Vilnius",
@@ -110,14 +117,6 @@
    "status": "published",
    "demand_views_90d": 125046,
    "trees": 4
-  },
-  {
-   "city": "Los Angeles",
-   "country": "United States",
-   "slug": "los-angeles",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 20
   },
   {
    "city": "Barcelona",
@@ -171,20 +170,12 @@
    "trees": 0
   },
   {
-   "city": "London",
-   "country": "United Kingdom",
-   "slug": "london",
+   "city": "Granada",
+   "country": "Spain",
+   "slug": "granada",
    "status": "published",
-   "trees": 55
-  },
-  {
-   "city": "Fukuoka",
-   "country": "Japan",
-   "slug": "fukuoka",
-   "status": "published",
-   "note": "Hidde, 2026-08-02: he is travelling there, so this one is worth doing properly and soon. Search order per Step 1: name the shrine and temple precincts first (Kushida-jinja and its ginkgo, Sumiyoshi-jinja, Shofuku-ji, Tochoji, Ohori Park, Maizuru Park and the castle ruins, Rakusuien, Atago-jinja), then the national Natural Monument register, then the generic sweep. Note the CURATION.md entry closing Fukuoka is about the REGISTER LAYER only (no openly licensed prefectural dataset), which says nothing about whether the city has remarkable trees to curate.",
-   "demand_views_90d": 77485,
-   "trees": 19
+   "demand_views_90d": 86361,
+   "trees": 11
   },
   {
    "city": "Edinburgh",
@@ -192,6 +183,14 @@
    "slug": "edinburgh",
    "status": "published",
    "trees": 22
+  },
+  {
+   "city": "Los Angeles",
+   "country": "United States",
+   "slug": "los-angeles",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 20
   },
   {
    "city": "Santiago de Compostela",
@@ -249,14 +248,6 @@
    "trees": 26
   },
   {
-   "city": "Alicante",
-   "country": "Spain",
-   "slug": "alicante",
-   "status": "published",
-   "demand_views_90d": 77454,
-   "trees": 21
-  },
-  {
    "city": "Nijmegen",
    "country": "Netherlands",
    "slug": "nijmegen",
@@ -309,7 +300,7 @@
    "country": "Austria",
    "slug": "vienna",
    "status": "published",
-   "trees": 61
+   "trees": 62
   },
   {
    "city": "Chicago",
@@ -375,13 +366,6 @@
    "trees": 9
   },
   {
-   "city": "Madrid",
-   "country": "Spain",
-   "slug": "madrid",
-   "status": "published",
-   "trees": 19
-  },
-  {
    "city": "Kyoto",
    "country": "Japan",
    "slug": "kyoto",
@@ -406,6 +390,15 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 22
+  },
+  {
+   "city": "Fukuoka",
+   "country": "Japan",
+   "slug": "fukuoka",
+   "status": "published",
+   "note": "Hidde, 2026-08-02: he is travelling there, so this one is worth doing properly and soon. Search order per Step 1: name the shrine and temple precincts first (Kushida-jinja and its ginkgo, Sumiyoshi-jinja, Shofuku-ji, Tochoji, Ohori Park, Maizuru Park and the castle ruins, Rakusuien, Atago-jinja), then the national Natural Monument register, then the generic sweep. Note the CURATION.md entry closing Fukuoka is about the REGISTER LAYER only (no openly licensed prefectural dataset), which says nothing about whether the city has remarkable trees to curate.",
+   "demand_views_90d": 77485,
+   "trees": 19
   },
   {
    "city": "Ho Chi Minh City",
@@ -574,7 +567,7 @@
    "slug": "melbourne",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 21
+   "trees": 25
   },
   {
    "city": "Rotterdam",
@@ -625,9 +618,16 @@
    "trees": 0
   },
   {
-   "city": "Budapest",
-   "country": "Hungary",
-   "slug": "budapest",
+   "city": "Madrid",
+   "country": "Spain",
+   "slug": "madrid",
+   "status": "published",
+   "trees": 19
+  },
+  {
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
    "status": "published",
    "trees": 13
   },
@@ -778,6 +778,13 @@
    "trees": 14
   },
   {
+   "city": "Budapest",
+   "country": "Hungary",
+   "slug": "budapest",
+   "status": "published",
+   "trees": 13
+  },
+  {
    "city": "Nice",
    "country": "France",
    "slug": "nice",
@@ -831,13 +838,6 @@
    "status": "published",
    "demand_views_90d": 63714,
    "trees": 8
-  },
-  {
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "status": "published",
-   "trees": 13
   },
   {
    "city": "Mumbai",
@@ -1067,6 +1067,14 @@
    "trees": 4
   },
   {
+   "city": "Alicante",
+   "country": "Spain",
+   "slug": "alicante",
+   "status": "published",
+   "demand_views_90d": 77454,
+   "trees": 21
+  },
+  {
    "city": "Amersfoort",
    "country": "Netherlands",
    "slug": "amersfoort",
@@ -1200,14 +1208,6 @@
    "slug": "venlo",
    "status": "published",
    "trees": 7
-  },
-  {
-   "city": "Granada",
-   "country": "Spain",
-   "slug": "granada",
-   "status": "published",
-   "demand_views_90d": 86361,
-   "trees": 11
   },
   {
    "city": "Arnhem",
