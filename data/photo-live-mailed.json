@@ -3956,6 +3956,21 @@
     }
    ],
    "sent": []
+  },
+  "p_b1c2adb628ba9e82109fb468": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "a1fa02b6-d3f6-4935-8e93-c50f000550da",
+     "tree_id": "pam_023",
+     "tree_name": "The Giant Sequoia of the Taconera",
+     "city": "Pamplona",
+     "city_slug": "pamplona",
+     "display_name": null,
+     "live": "2026-12-03"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -876,10 +876,17 @@
       "access": "Free, in the public Taconera gardens",
       "transport": "In the Taconera gardens on the western edge of the old town, about 10 minutes on foot west of the Plaza del Castillo; the tree is on the right as you come in by the main entrance",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/pam_023-the-giant-sequoia-of-the-taconera.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 461,
+        "height": 1024,
+        "taken_month": 8,
+        "source": "contributor",
+        "contributor_user_id": "p_b1c2adb628ba9e82109fb468",
+        "sighting_id": "a1fa02b6-d3f6-4935-8e93-c50f000550da",
+        "note": "Photographed by a reader and sent through the app (2022-08-25); a viewing pass approved it on 2026-12-03: A phone photo looking up a giant sequoia with deep red, fibrous bark on one straight trunk, in a park garden with a pavilion and a bench. The file carried its own date, 2022-08-25, and it is no screenshot. Sent from this tree's page, and it is the only sequoia of ours in the Taconera. Species seen: thick spongy red-brown fibrous bark, single straight trunk, tiered drooping scale-leaved conifer crown: giant sequoia. Fits the description: one straight trunk of sequoia girth among the Taconera's garden beds and benches, with the pavilion at the left as at the park's entrance.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

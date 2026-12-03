@@ -529,6 +529,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a1fa02b6-d3f6-4935-8e93-c50f000550da",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Sequoia of the Taconera",
+   "city": "Pamplona",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/a1fa02b6-d3f6-4935-8e93-c50f000550da.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "a phone photo up the trunk of the Taconera giant sequoia, dated 2022-08 in the file; now its lead photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

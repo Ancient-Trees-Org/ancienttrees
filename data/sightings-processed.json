@@ -9490,6 +9490,18 @@
    "date": "2026-12-03",
    "tree_id": "pam_001",
    "reason": "doubt_photo: a 992x558 press-style frame of a fallen limb at the foot of the sequoia behind the palace railings, no camera data; it is this tree, but we cannot tell who took it, so it waits for its maker's yes"
+  },
+  "a1fa02b6-d3f6-4935-8e93-c50f000550da": {
+   "outcome": "published",
+   "date": "2026-12-03",
+   "tree_id": "pam_023",
+   "city_slug": "pamplona",
+   "file": "pam_023-the-giant-sequoia-of-the-taconera.jpg",
+   "reason": "A phone photo looking up a giant sequoia with deep red, fibrous bark on one straight trunk, in a park garden with a pavilion and a bench. The file carried its own date, 2022-08-25, and it is no screenshot. Sent from this tree's page, and it is the only sequoia of ours in the Taconera. Species seen: ",
+   "lat": 42.816605,
+   "lon": -1.650156,
+   "extras": 0,
+   "pin_checked": "2026-12-03"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

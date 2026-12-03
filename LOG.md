@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-03 reader judge: the Taconera giant sequoia has its first photograph
+
+- **Live**: a reader's photo of the Giant Sequoia of the Taconera (Pamplona, pam_023) is now its lead photo. It was sent from the tree's page on the website, and until now the tree had no photo. It is a tall phone shot looking up the red trunk, with the garden pavilion and a bench in view. Unlike the two Palacio de Navarra frames held earlier today, the file carried its own date (August 2022) and is no screenshot, so it went up. Filed under August (`taken_month` 8). Ours is the only Taconera sequoia we map, and the photo was sent for it. The reader is mailed through sightings_publish `--send`.
+- The pin did not move: the row's coordinate is our own pin, not a GPS fix.
+- No reports, note checks, edits of readers' own trees, feedback, tips or readers' words were waiting.
+
 ## 2026-12-03 reader judge: two Pamplona sequoia photographs held for their maker's yes
 
 - **Nothing went live.** A first-time reader sent two photographs from the page of the Sequoia of the Palacio de Navarra (Pamplona, pam_001, which has no photograph yet). Both plainly show this tree, but neither looks like a phone photo: a 1600×900 still that looks like it came from a broadcast (the nativity scene under the trunk) and a 992×558 news-style frame of a large fallen limb at its foot. Neither file carries camera data. Under the screenshot rule (2026-11-26) both are held as `doubt_photo`.
