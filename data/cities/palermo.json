@@ -186,13 +186,22 @@
       "access": "Paid entry, Orto Botanico di Palermo (standard ticket, around 6 euros)",
       "transport": "20 min walk from Palermo Centrale station, or bus to Via Lincoln",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ficus_macrophylla_%28Palermo%29.JPG",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Giuseppe ME, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/pal_003-the-ficus-of-the-orto-botanico-61ca336b.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2048,
-        "height": 1536,
-        "taken_month": 11
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 10,
+        "source": "contributor",
+        "contributor_user_id": "p_1b307984d390c70572636421",
+        "sighting_id": "61ca336b-c1eb-4f2a-8709-bcb29e63a2c6",
+        "note": "Photographed by a reader and sent through the app (2026-10-28); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-15",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's ficus with its aerial-root columns fills the frame, daylight"
+        }
       },
       "curation_status": "flagged",
       "notes": "Location taken directly from Italy's official AMI national monumental-trees register (Orto Botanico entry matching the 'Fico magnolioide' species and confirmed as the tallest-listed of several ficus specimens the garden holds), confirmed. Age and the 2023 European Tree of the Year placement corroborated by the contest's own official site and Wikipedia's Orto botanico di Palermo article; one source names the species' native range as Queensland/New South Wales and another as Norfolk Island, a minor discrepancy likely reflecting the broader native range rather than a factual conflict, noted rather than resolved. The 'largest canopy in Europe' claim is sourced specifically to the European Tree of the Year contest's own published measurement (roughly 3,000 square metres), a different and more specific metric than the trunk-size superlative sometimes attached to the Piazza Marina fig (pal_001), so both are kept without contradiction. Photo viewed directly: an enormous fig with a person for scale standing beneath its spreading aerial-root canopy, consistent with the garden setting and story.",
@@ -208,18 +217,13 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/pal_003-the-ficus-of-the-orto-botanico-61ca336b.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ficus_macrophylla_%28Palermo%29.JPG",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Giuseppe ME, via Wikimedia Commons",
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "taken_month": 10,
-          "source": "contributor",
-          "contributor_user_id": "p_1b307984d390c70572636421",
-          "sighting_id": "61ca336b-c1eb-4f2a-8709-bcb29e63a2c6",
-          "note": "Photographed by a reader and sent through the app (2026-10-28); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "width": 2048,
+          "height": 1536,
+          "taken_month": 11
         }
       ]
     },

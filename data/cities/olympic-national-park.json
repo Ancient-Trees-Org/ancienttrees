@@ -136,28 +136,32 @@
       "story": "There is nothing under this tree. A creek has cut through the bluff beneath it and carried the soil away, and the Sitka spruce now hangs over the gap on an arch of its own exposed roots, with open air where the ground used to be. Locals call the hollow underneath the root cave.\n\nIt is one of the most photographed single trees on the Washington coast, and it has been a known sight for a long time. Staff at Kalaloch Lodge say people have been coming to look at it since at least the 1950s, and that it is probably much older than that. Nobody has dated it or measured it, so how old it really is stays an open question. If you know, tell us.\n\nWhat is known is that the clock is running. The erosion that made it famous has not stopped. In January 2025, after storms, king tides and heavy rain, the tree slumped about five feet into the gully beneath it, and a feature that July reported branches in decline. In November 2026 a visitor who saw it in 2022 told us it is no longer standing; we have not yet seen that confirmed. If you have been there lately, tell us what you found.\n\nFrom the Kalaloch Campground day-use parking, walk onto the beach, turn right and go a few hundred feet. The pin marks the campground rather than the trunk, but on this stretch of sand you will not miss it.",
       "how_to_recognise": "You can recognise it by the trunk suspended over a gap in the bluff, held up by an arch of bare roots with a hollow beneath. It stands on the beach a few hundred feet to the right of the Kalaloch Campground access.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tree_of_Life_on_Kalaloch_Beach_in_Olympic_National_Park.jpg",
-        "license": "CC0",
-        "attribution": "Sven-the-Green, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/oly_003-the-tree-of-life-d8212c9e.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4080,
-        "height": 3072,
-        "taken_month": 9
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 6,
+        "source": "contributor",
+        "contributor_user_id": "p_1eb12dc79856c2f3c36b83bd",
+        "sighting_id": "d8212c9e-e921-4b28-b931-44a7ff01fec4",
+        "note": "Photographed by a reader and sent through the app (2022-06-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-16",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's Tree of Life whole, roots over the cave, daylight"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/oly_003-the-tree-of-life-d8212c9e.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tree_of_Life_on_Kalaloch_Beach_in_Olympic_National_Park.jpg",
+          "license": "CC0",
+          "attribution": "Sven-the-Green, via Wikimedia Commons",
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "taken_month": 6,
-          "source": "contributor",
-          "contributor_user_id": "p_1eb12dc79856c2f3c36b83bd",
-          "sighting_id": "d8212c9e-e921-4b28-b931-44a7ff01fec4",
-          "note": "Photographed by a reader and sent through the app (2022-06-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-16"
+          "width": 4080,
+          "height": 3072,
+          "taken_month": 9
         }
       ],
       "pin_source": {

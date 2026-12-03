@@ -308,20 +308,38 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-27 reader judge: sent by a reader through the app (2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68). Photograph viewed: a broad, deeply furrowed oak trunk forking into great limbs, autumn leaf litter around it, a bronze plaque on a post in front reading '1787 1987 The National Arborist Association and the International Society of Arboriculture jointly recognize this significant tree in this bicentennial year as having lived here at the time of the signing of our Constitution. Presented by Wis. Arborist Assn.', houses beyond the trees, daylight, colour. Two further photographs: the plaque close up, and the whole trunk and limbs from below. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'White Oak in Madison', species 'White Oak', age '250+', girth 400 cm; note: 'National arborist assoc named it a significant tree in Bicentennial year'. No register entry within 100 m. A search found a Vilas Park master plan (MSA, 2022) said to mention a bur oak with a 1987 Wisconsin Arborist Association plaque, but its text could not be read and nothing ties it to this pin, so it is not named; the species stays the reader's white oak and the page asks.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/msn_006-constitution-year-oak.jpg",
+        "url": "https://ancienttrees.app/photos/msn_006-the-constitution-year-oak-2c29b653-x3.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date, kept by the app",
         "source": "contributor",
         "contributor_user_id": "p_308cc43e79e474818099fff4",
-        "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-11-27); viewed and approved on 2026-11-27: a broad, deeply furrowed oak trunk forking into great limbs, autumn leaf litter around it, a bronze plaque on a post in front reading '1787 1987 The National Arborist Association and the International Society of Arboriculture jointly recognize this significant tree in this bicentennial year as having lived here at the time of the signing of our Constitution. Presented by Wis. Arborist Assn.', houses beyond the trees, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68-extra-3",
+        "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is the plaque in front with the trunk behind; 2 shows the oak's trunk and limbs"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/msn_006-constitution-year-oak.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_308cc43e79e474818099fff4",
+          "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-11-27); viewed and approved on 2026-11-27: a broad, deeply furrowed oak trunk forking into great limbs, autumn leaf litter around it, a bronze plaque on a post in front reading '1787 1987 The National Arborist Association and the International Society of Arboriculture jointly recognize this significant tree in this bicentennial year as having lived here at the time of the signing of our Constitution. Presented by Wis. Arborist Assn.', houses beyond the trees, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/msn_006-the-constitution-year-oak-2c29b653-x2.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -335,20 +353,6 @@
           "contributor_user_id": "p_308cc43e79e474818099fff4",
           "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/msn_006-the-constitution-year-oak-2c29b653-x3.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "taken_month_basis": "the photograph's own date, kept by the app",
-          "source": "contributor",
-          "contributor_user_id": "p_308cc43e79e474818099fff4",
-          "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

@@ -87,31 +87,35 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-21 run: sent by a reader (ade84360-ee78-453e-b6f1-36db50f6bc90). Photograph viewed: the whole multi-stemmed bodhi tree seen from above, its pale limbs rising out of a gravel enclosure with a seated Buddha at its foot, red-tiled temple roofs around it, daylight, colour. Published under the closed list for a reader's tree. Reader's own figures: name 'A tree in Kandy', species 'None', age 'None', girth None cm; every figure on the page not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/kdy_002-bodhi-tree-in-the-hillside-shrine.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/kdy_002-the-bodhi-tree-in-the-hillside-shrine-ade84360-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
         "source": "contributor",
         "contributor_user_id": "p_7299f0be8eeb0bd88d7dafca",
-        "sighting_id": "ade84360-ee78-453e-b6f1-36db50f6bc90",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees; viewed and approved on 2026-11-21: the whole multi-stemmed bodhi tree seen from above, its pale limbs rising out of a gravel enclosure with a seated Buddha at its foot, red-tiled temple roofs around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "ade84360-ee78-453e-b6f1-36db50f6bc90-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead looks down into foliage from above; 1 shows trunk and crown of the bo tree"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/kdy_002-the-bodhi-tree-in-the-hillside-shrine-ade84360-x1.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "url": "https://ancienttrees.app/photos/kdy_002-bodhi-tree-in-the-hillside-shrine.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_7299f0be8eeb0bd88d7dafca",
-          "sighting_id": "ade84360-ee78-453e-b6f1-36db50f6bc90-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "ade84360-ee78-453e-b6f1-36db50f6bc90",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees; viewed and approved on 2026-11-21: the whole multi-stemmed bodhi tree seen from above, its pale limbs rising out of a gravel enclosure with a seated Buddha at its foot, red-tiled temple roofs around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
     }

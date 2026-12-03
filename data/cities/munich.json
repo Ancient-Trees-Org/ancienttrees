@@ -567,13 +567,22 @@
       "access": "Free, public park, open daily (the palace, Amalienburg and Badenburg interiors charge separate admission)",
       "transport": "Tram 17 to Schloss Nymphenburg, then about 20 min walk west through the park",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nymphenburg_Blutbuche_Badenburg-1.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Rufus46, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/muc_011-the-copper-beech-of-the-badenburg-a1e5696d.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2000,
-        "height": 1536,
-        "taken_month": 8
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_33b43ae363d99d9b3112f7f6",
+        "sighting_id": "a1e5696d-07f6-4ad8-b33d-af8a195ee53a",
+        "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-15",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's copper beech whole by the Badenburg, daylight colour"
+        }
       },
       "curation_status": "flagged",
       "notes": "Age undated: Munich's Naturdenkmal ordinance carries no age or girth column, and no second source gives this tree a date, so the 150-250 range is inferred from Sckell's documented 1799-1823 landscape redesign rather than measured. Existence, species, location and protection are legally attested by the 2021 ordinance; ownership is Freistaat Bayern, public parkland. Flagged because the ordinance is effectively the only source on the tree itself. Photo viewed directly at 1280px before approval: daylight, colour, deep blue sky, the dark purple crown unmistakable against the green trees beside it, trunk visible at the base, and the yellow baroque Badenburg in frame at left, which corroborates the register's stated Badenburg connection. Survives a wide card crop; the tree holds the centre band.",
@@ -585,18 +594,13 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/muc_011-the-copper-beech-of-the-badenburg-a1e5696d.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nymphenburg_Blutbuche_Badenburg-1.jpg",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Rufus46, via Wikimedia Commons",
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "source": "contributor",
-          "contributor_user_id": "p_33b43ae363d99d9b3112f7f6",
-          "sighting_id": "a1e5696d-07f6-4ad8-b33d-af8a195ee53a",
-          "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "width": 2000,
+          "height": 1536,
+          "taken_month": 8
         }
       ]
     },

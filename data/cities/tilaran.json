@@ -40,29 +40,33 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-17 session: sent by a reader (00fd8d2f-72a7-44c8-9d4a-7f1eb5380462, 2026-11-16, through the app). Photograph viewed: the whole lower trunk from below, a lattice of roots and an arch at the left, forest around it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17: \"we need either a gps or photo and it needs to be somewhat special\"). The reader's own figures: name 'Kapok', species 'Kapok', age '300 to 400 years old', girth 2000 cm. Every figure on the page that is not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/tlr_001-elephant-trunk-fig-of-tilar-n.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/tlr_001-the-elephant-trunk-fig-of-tilar-n-00fd8d2f-x3.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 828,
-        "height": 1472,
+        "width": 1200,
+        "height": 1600,
         "source": "contributor",
         "contributor_user_id": "p_e6628375ba1aea1573317fad",
-        "sighting_id": "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the app); viewed and approved on 2026-11-17: the whole lower trunk from below, a lattice of roots and an arch at the left, forest around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462-extra-3",
+        "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead has grey bars baked in top and bottom; 1 shows the fig roots and crown filling the frame"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/tlr_001-the-elephant-trunk-fig-of-tilar-n-00fd8d2f-x3.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "url": "https://ancienttrees.app/photos/tlr_001-elephant-trunk-fig-of-tilar-n.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
+          "width": 828,
+          "height": 1472,
           "source": "contributor",
           "contributor_user_id": "p_e6628375ba1aea1573317fad",
-          "sighting_id": "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the app); viewed and approved on 2026-11-17: the whole lower trunk from below, a lattice of roots and an arch at the left, forest around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
     },

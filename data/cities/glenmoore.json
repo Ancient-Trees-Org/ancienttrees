@@ -61,20 +61,36 @@
       "curation_status": "flagged",
       "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (98d3e6ae-ddd2-431f-85a2-a568a79e923c, 2026-12-02, through the app). Photograph viewed: the whole oak bare in late autumn, a massive short trunk under wide twisting limbs, beside a paved path and a pond, boulders on the lawn, cloudy blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'The Queen White Oak at Springton Manor Farm Park', species 'White Oak', age '300-400 Years Old', girth 510 cm, note 'This is a short distance NW of the King Oak. Park staff say they are both Penn Charter Trees meaning they were here before William Penn arrived from England in 1682. The human figure for scale is 5’2” tall.'. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-02 session: written sources added. America250 Chester County, April 2026 (read): two massive Penn Charter Oaks 'next to the children's fishing pond', 'low, sweeping branches', park 'Open to the public year-round'. Chester County Press 2018 and Iron and Steel Heritage (search summaries only): 1932 recognition at the 250th anniversary, 'the stately Penn Oaks, which grace the lower pond'. The reader's ambassador mail the same day names them the King and Queen White Oaks of Wallace Township. monumentaltrees.com (facts only, not used) lists the King about 630 cm and the Queen about 546 cm girth from the 'Penn's Woods 1682-1982' inventory; not entered, that inventory was not seen.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/gle_001-queen-white-oak-of-springton-manor.jpg",
+        "url": "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
+        "width": 900,
         "height": 1600,
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
-        "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the whole oak bare in late autumn, a massive short trunk under wide twisting limbs, beside a paved path and a pond, boulders on the lawn, cloudy blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead shows the oak small under a big sky; 2 fills the frame with trunk and limbs"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gle_001-queen-white-oak-of-springton-manor.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the whole oak bare in late autumn, a massive short trunk under wide twisting limbs, beside a paved path and a pond, boulders on the lawn, cloudy blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date"
+        },
         {
           "url": "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -86,18 +102,6 @@
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 900,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
-          "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     },

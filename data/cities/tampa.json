@@ -49,19 +49,35 @@
       "curation_status": "flagged",
       "verify_notes": "Plant Museum (Henry B. Plant Museum, occupies Plant Hall on UT's campus; publishes the park history): 'Early Tampa residents claimed that this majestic live oak, The DeSoto Oak, was standing well before the hotel was built' (Tampa Bay Hotel opened 1891, so the claim is only 'older than 1891' by local recollection, no measured age). The Spanish explorer legend (bargaining with Native Americans under it) is tradition; the DAR plaque itself says 'tradition says'. Plaque text per Waymarking: 'This tablet erected by De Soto Chapter DAR marks the tree under which tradition says De Soto parlayed with the Indians.' Waymarking coordinate N 27 56.775 W 082 27.830 is the plaque stone 'located under the old oak', hence the pin; precision is about 2 m, so treated as a GPS-at-the-tree position. Early-20th-century postcards (USF Digital Commons, Hampton Dunn collection records dunn_postcards/3949, 3950, 3951) show a large live oak in the grounds; not checked that postcard tree is this exact trunk. NO age basis: do not bridge to 1539 or to 1891. No girth, height or register. Alive: lifecheck RECENT, iNaturalist observation 411446834 dated 2026-10-28 within range (not confirmed to be this trunk); no storm-loss report found for the oak after Hurricane Milton (UT reported no significant campus damage, Minaret 2024-11-20). One-source basis (ground owner) plus plaque. Which trunk: this is the named one; Plant Park also holds many other planted oaks and Anton Fiehe's palm walk (1890s planting, not tied to this tree). A transplanted 65 ft, 36 in oak (UT award 2012) and two oaks moved in 2000 are different trees. Plaque at its foot, read from a reader's photograph 2026-11-30: bronze tablet with an eagle, dates '1539' and '1926' in its top corners, text 'This tablet erected by De Soto Chapter D.A.R. marks the tree under which tradition says De Soto parleyed with the Indians'. 1926 is the tablet's date, 1539 De Soto's landing year; neither is an age for the tree.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/tpa_001-the-desoto-oak.jpg",
+        "url": "https://ancienttrees.app/photos/tpa_001-the-desoto-oak-4ab330f7-x2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
-        "taken_month": 11,
+        "width": 1600,
+        "height": 1200,
         "source": "contributor",
         "contributor_user_id": "p_3582a273771a1d18234ef599",
-        "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c",
-        "note": "Photographed by a reader and sent through the app (2026-11-30); a viewing pass approved it on 2026-11-30: The DeSoto Oak itself: the DAR plaque stone (1539-1926, 'marks the tree under which tradition says De Soto parleyed with the Indians') in front of the forked, fern-covered live oak trunk on University Drive. Daylight, colour, tree fills the frame. Species seen: live oak: blocky grey bark, small evergreen leaves, resurrection fern and Spanish moss on spreading limbs. Fits the description: the DAR plaque on a stone at its foot naming De Soto, on University Drive beside the Plant Park lawn and railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead has the stone plaque in front of the trunk; 2 shows the oak whole"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tpa_001-the-desoto-oak.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_3582a273771a1d18234ef599",
+          "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c",
+          "note": "Photographed by a reader and sent through the app (2026-11-30); a viewing pass approved it on 2026-11-30: The DeSoto Oak itself: the DAR plaque stone (1539-1926, 'marks the tree under which tradition says De Soto parleyed with the Indians') in front of the forked, fern-covered live oak trunk on University Drive. Daylight, colour, tree fills the frame. Species seen: live oak: blocky grey bark, small evergreen leaves, resurrection fern and Spanish moss on spreading limbs. Fits the description: the DAR plaque on a stone at its foot naming De Soto, on University Drive beside the Plant Park lawn and railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
         {
           "url": "https://ancienttrees.app/photos/tpa_001-the-desoto-oak-4ab330f7-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -73,18 +89,6 @@
           "contributor_user_id": "p_3582a273771a1d18234ef599",
           "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/tpa_001-the-desoto-oak-4ab330f7-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "source": "contributor",
-          "contributor_user_id": "p_3582a273771a1d18234ef599",
-          "sighting_id": "4ab330f7-194f-4b5f-92ae-de2882d2e31c-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

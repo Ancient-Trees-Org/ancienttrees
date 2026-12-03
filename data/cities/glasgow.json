@@ -521,32 +521,36 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-26 reader judge: sent by a reader (892f8835-dd62-4bdf-8707-7a87cd59bfde, through the app). Photograph viewed: a tall, feathery deciduous conifer blazing fox-red and orange beside a pond with ice on it, reeds and a young birch in yellow at its side, sandstone tenements behind black railings, blue sky, low sun, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'European Larch in Glasgow', species 'European Larch', note 'The change of the colour during autumn and the image of the tree in the water pond closed by.'. Every figure on the page not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/gla_012-the-red-conifer-by-the-pond-3b16d0c8.jpg",
-        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "url": "https://ancienttrees.app/photos/gla_012-red-conifer-by-the-pond.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
+        "width": 1502,
         "height": 1600,
-        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
-        "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
-        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: A second reader's photograph of the same bald cypress: the tall feathery column fox-red in autumn at the edge of the reedy pond, its reflection in the water, sandstone tenements behind, blue sky. The tree stands centred and whole, a strong frame beside the first reader's frosty one. Species seen: deciduous conifer with soft feathery foliage turned rust-orange, narrow columnar crown. Fits the description: tall narrow feathery conifer at the edge of a reedy pond, fox-red in autumn, sandstone tenements behind the railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_0ddef0e98eb66d46e84f8d2c",
+        "sighting_id": "892f8835-dd62-4bdf-8707-7a87cd59bfde",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-26, through the app); viewed and approved on 2026-11-26: a tall, feathery deciduous conifer blazing fox-red and orange beside a pond with ice on it, reeds and a young birch in yellow at its side, sandstone tenements behind black railings, blue sky, low sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead tree small beside reflection; 1 the same tree fills the centre"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/gla_012-red-conifer-by-the-pond.jpg",
-          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "url": "https://ancienttrees.app/photos/gla_012-the-red-conifer-by-the-pond-3b16d0c8.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1502,
+          "width": 1200,
           "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_0ddef0e98eb66d46e84f8d2c",
-          "sighting_id": "892f8835-dd62-4bdf-8707-7a87cd59bfde",
-          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-26, through the app); viewed and approved on 2026-11-26: a tall, feathery deciduous conifer blazing fox-red and orange beside a pond with ice on it, reeds and a young birch in yellow at its side, sandstone tenements behind black railings, blue sky, low sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
           "taken_month": 11,
-          "taken_month_basis": "the photograph's own date"
+          "source": "contributor",
+          "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+          "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: A second reader's photograph of the same bald cypress: the tall feathery column fox-red in autumn at the edge of the reedy pond, its reflection in the water, sandstone tenements behind, blue sky. The tree stands centred and whole, a strong frame beside the first reader's frosty one. Species seen: deciduous conifer with soft feathery foliage turned rust-orange, narrow columnar crown. Fits the description: tall narrow feathery conifer at the edge of a reedy pond, fox-red in autumn, sandstone tenements behind the railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

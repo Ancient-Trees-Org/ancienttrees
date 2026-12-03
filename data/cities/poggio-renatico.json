@@ -46,32 +46,36 @@
         "note": "MASAF's register coordinate for sheet 01/G768/FE/08, converted from its sexagesimal text."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo.jpg",
-        "taken_month_basis": "oak in green leaf at low sun beside a ploughed field, no clear season shown (season pass, 2026-11-19)",
+        "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo-c42df403.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
-        "sighting_id": "tip-875",
-        "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak alone in a field, trunk and crown readable, sun low behind the crown, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "sighting_id": "c42df403-c159-4896-9c07-223d1122c3d6",
+        "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead oak small with a parked car in front; 1 the same oak fills the frame, no car"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo-c42df403.jpg",
+          "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo.jpg",
+          "taken_month_basis": "oak in green leaf at low sun beside a ploughed field, no clear season shown (season pass, 2026-11-19)",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
+          "width": 1600,
+          "height": 1200,
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
-          "sighting_id": "c42df403-c159-4896-9c07-223d1122c3d6",
-          "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
+          "sighting_id": "tip-875",
+          "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak alone in a field, trunk and crown readable, sun low behind the crown, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         },
         {
           "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo-tip-875-x2.jpg",

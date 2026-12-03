@@ -54,34 +54,38 @@
       "access": "Free, unenclosed rural site on the D45 between Sorèze and Arfons; only the trunk itself carries a light protective fence and two branches are propped. No gate, no ticket, open ground.",
       "transport": "Rural Montagne Noire, no public transport; reached by car or on foot/bike via the D45, roughly 8km from Sorèze centre.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes-20dc8d53.jpg",
+        "url": "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
-        "height": 1280,
+        "height": 1067,
         "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_05cc15a3f44a1e9f51181213",
-        "sighting_id": "20dc8d53-91c1-4087-963b-583bb1d5d7ce",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same beech in fog from further back: the whole wide crown, a steel prop under a limb, the light fence in front and low ruined stone walls of the chapel to the right. Same sender, a second view that shows the setting; behind the lead. Species seen: beech crown in autumn, smooth grey limbs, last brown-yellow leaves. Fits the description: the propped limb, the protective fence and the ruins of the Chapelle de Saint-Jammes beside the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "sighting_id": "62e38d75-fb0b-4430-b3dc-791865129b6c",
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole beech from the grass: a short massive fluted trunk opening into great sinuous grey limbs, one long limb carried on two steel props, a light post-and-wire fence behind, leaves turning, a walker beside the trunk for scale. Daylight, colour; first photograph of this tree. Species seen: smooth grey beech bark, small oval leaves turning yellow-green, beech mast litter on the grass. Fits the description: a huge low-forking trunk with limbs resting on props inside a light protective fence, on open mountain grassland.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is grey and washed out in fog; 1 is the beech whole in clear daylight"
+        }
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "height_m": 20,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes.jpg",
+          "url": "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes-20dc8d53.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1600,
-          "height": 1067,
+          "height": 1280,
           "taken_month": 11,
           "source": "contributor",
           "contributor_user_id": "p_05cc15a3f44a1e9f51181213",
-          "sighting_id": "62e38d75-fb0b-4430-b3dc-791865129b6c",
-          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole beech from the grass: a short massive fluted trunk opening into great sinuous grey limbs, one long limb carried on two steel props, a light post-and-wire fence behind, leaves turning, a walker beside the trunk for scale. Daylight, colour; first photograph of this tree. Species seen: smooth grey beech bark, small oval leaves turning yellow-green, beech mast litter on the grass. Fits the description: a huge low-forking trunk with limbs resting on props inside a light protective fence, on open mountain grassland.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "sighting_id": "20dc8d53-91c1-4087-963b-583bb1d5d7ce",
+          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same beech in fog from further back: the whole wide crown, a steel prop under a limb, the light fence in front and low ruined stone walls of the chapel to the right. Same sender, a second view that shows the setting; behind the lead. Species seen: beech crown in autumn, smooth grey limbs, last brown-yellow leaves. Fits the description: the propped limb, the protective fence and the ruins of the Chapelle de Saint-Jammes beside the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

@@ -1104,17 +1104,21 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://ancienttrees.app/photos/lis_027-the-moreton-bay-fig-of-jardim-constantino.jpg",
+        "url": "https://ancienttrees.app/photos/lis_027-the-moreton-bay-fig-of-jardim-constantino-c33bbde9.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
+        "width": 1600,
+        "height": 900,
         "source": "contributor",
-        "contributor_user_id": "p_0ca44ad155ecd346c570f251",
-        "sighting_id": "9a081475-2fea-4507-85b9-4f3480a59f69",
-        "note": "Photographed by a reader and sent through the app (2026-10-18); a viewing pass approved it on 2026-10-18: Looked at it: the whole tree in daylight, trunk, buttresses and the wide surface roots spreading across the ground, crown overhead; survives the card crop. Species seen: large glossy oval fig leaves, smooth grey bark, buttressed trunk, surface roots and hanging aerial roots. Fits the description: the wide fig whose crown shades the small garden; the white Prometheus statue stands in the left background.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 10
+        "contributor_user_id": "p_742e4f4b38d1bead996f5a7d",
+        "sighting_id": "c33bbde9-798f-4a25-a895-b2a0adb0fbc2",
+        "note": "Photographed by a reader and sent through the app (2026-10-20); a viewing pass approved it on 2026-10-20: Whole crown and buttress roots in low sun, tree fills the frame. Species seen: glossy broad leaves, buttressed trunk, aerial roots. Fits the description: wide crown and buttressing roots.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 10,
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is roots and lower trunk with the crown cut; 2 is the whole fig, trunk and spread"
+        }
       },
       "girth_cm": 233,
       "how_to_recognise": "You can recognise it by its wide 26 metre crown and buttressing roots, the shade tree of a quarter-hectare garden. It stands in Jardim Constantino, a few steps from the paperbark.",
@@ -1124,6 +1128,19 @@
       },
       "height_m": 24,
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lis_027-the-moreton-bay-fig-of-jardim-constantino.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_0ca44ad155ecd346c570f251",
+          "sighting_id": "9a081475-2fea-4507-85b9-4f3480a59f69",
+          "note": "Photographed by a reader and sent through the app (2026-10-18); a viewing pass approved it on 2026-10-18: Looked at it: the whole tree in daylight, trunk, buttresses and the wide surface roots spreading across the ground, crown overhead; survives the card crop. Species seen: large glossy oval fig leaves, smooth grey bark, buttressed trunk, surface roots and hanging aerial roots. Fits the description: the wide fig whose crown shades the small garden; the white Prometheus statue stands in the left background.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 10
+        },
         {
           "url": "https://ancienttrees.app/photos/lis_027-the-moreton-bay-fig-of-jardim-constantino-3dcae924.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1135,19 +1152,6 @@
           "contributor_user_id": "p_0ca44ad155ecd346c570f251",
           "sighting_id": "3dcae924-1609-4868-b248-d493560024ef",
           "note": "Photographed by a reader and sent through the app (2026-10-18); a viewing pass approved it on 2026-10-18: Looked at it: the same fig from under the crown, showing its 26 m spread and hanging aerial roots, people for scale; a second view beside the lead. Species seen: large glossy fig leaves, smooth grey limbs radiating from one buttressed trunk, aerial roots. Fits the description: the wide crown that makes most of the garden's shade.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "taken_month": 10
-        },
-        {
-          "url": "https://ancienttrees.app/photos/lis_027-the-moreton-bay-fig-of-jardim-constantino-c33bbde9.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1600,
-          "height": 900,
-          "source": "contributor",
-          "contributor_user_id": "p_742e4f4b38d1bead996f5a7d",
-          "sighting_id": "c33bbde9-798f-4a25-a895-b2a0adb0fbc2",
-          "note": "Photographed by a reader and sent through the app (2026-10-20); a viewing pass approved it on 2026-10-20: Whole crown and buttress roots in low sun, tree fills the frame. Species seen: glossy broad leaves, buttressed trunk, aerial roots. Fits the description: wide crown and buttressing roots.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "taken_month": 10
         },
         {

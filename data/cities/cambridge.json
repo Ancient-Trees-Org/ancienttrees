@@ -457,20 +457,36 @@
       },
       "curation_status": "flagged",
       "photo": {
-        "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-tip748.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-b43d0c0b-x3.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1024,
-        "height": 768,
+        "width": 1200,
+        "height": 1600,
         "source": "contributor",
-        "contributor_user_id": "p_91f2bfb867b1664b26521ade",
-        "sighting_id": "tip-748",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the website); viewed and approved on 2026-11-18: the plane in spring from under its crown, the mottled trunk at left, long limbs sweeping down to the grass and up again, rows of chairs beneath, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "taken_month": 4,
-        "taken_month_basis": "fresh leaves and bluebells in flower: spring"
+        "contributor_user_id": "p_5c22c3030ca37ddafb789ab6",
+        "sighting_id": "b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc-extra-3",
+        "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is low sprawling limbs with no trunk or crown; 4 shows the twisted trunk and crown together"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-tip748.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1024,
+          "height": 768,
+          "source": "contributor",
+          "contributor_user_id": "p_91f2bfb867b1664b26521ade",
+          "sighting_id": "tip-748",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the website); viewed and approved on 2026-11-18: the plane in spring from under its crown, the mottled trunk at left, long limbs sweeping down to the grass and up again, rows of chairs beneath, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "taken_month": 4,
+          "taken_month_basis": "fresh leaves and bluebells in flower: spring"
+        },
         {
           "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-b43d0c0b.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -508,18 +524,6 @@
           "contributor_user_id": "p_5c22c3030ca37ddafb789ab6",
           "sighting_id": "b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-b43d0c0b-x3.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_5c22c3030ca37ddafb789ab6",
-          "sighting_id": "b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         },
         {
           "url": "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-tip-748-x1.jpg",

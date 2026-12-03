@@ -37,14 +37,22 @@
       "verify_notes": "2026-11-15: tipped by a reader in the app (tip-727, girth 950, 'Has his own website'). The two pictures they attached are phone screenshots of a gallery app showing a photograph of the oak; we cannot tell they are the reader's own photograph, so neither ships; a Commons photograph is the lead instead. oldknobbley.com: 800-year-old English oak, trunk circumference about 9.5 m, 4.3 m high, Furze Hill woodland, parking at the Village Hall, Mistley station a few minutes' walk; about page: Mistley Parish Council bought Furze Hills after WWII, army huts c.1945, set on fire in 2018, second in England's first Tree of the Year 2014, 465 votes behind the Major Oak. Chris Gibson (wildlife writer): 'at least' 800 years, limbs like elephants, a moose or a stag. 2010 blog: 600, maybe 800. Pin: the Commons/geograph file's depicted-place coordinate (51.939025, 1.081317), camera 30 m east looking west; kept approximate.",
       "access": "Free, in the public Furze Hill woodland owned by Mistley Parish Council; parking at Mistley Village Hall, a few minutes' walk from Mistley station.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Chris Holifield, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
+        "url": "https://ancienttrees.app/photos/okb_001-old-knobbley-a477d312.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4032,
-        "height": 3024,
-        "taken_month": 7
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 6,
+        "source": "contributor",
+        "contributor_user_id": "p_1905608b536eabc2b3f4b749",
+        "sighting_id": "a477d312-0d76-4189-9217-ef167b0b1bc7",
+        "note": "Photographed by a reader and sent through the app (2023-06-04); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's Old Knobbley, the burred trunk and crown whole in daylight"
+        }
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
@@ -55,18 +63,14 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/okb_001-old-knobbley-a477d312.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "Chris Holifield, via Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 6,
-          "source": "contributor",
-          "contributor_user_id": "p_1905608b536eabc2b3f4b749",
-          "sighting_id": "a477d312-0d76-4189-9217-ef167b0b1bc7",
-          "note": "Photographed by a reader and sent through the app (2023-06-04); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
+          "width": 4032,
+          "height": 3024,
+          "taken_month": 7
         }
       ]
     }

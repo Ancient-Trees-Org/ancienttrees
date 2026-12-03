@@ -60,30 +60,34 @@
       "notes": "Replanting date genuinely disputed between sources (1917 vs. 1952); presented as a range rather than a single confident figure. Age fields describe the physical wood standing today, not the mythologised 2,500-year lineage, which is stated as legend in the story text rather than as the tree's verified age. Photo fetched and viewed directly: the olive tree growing hard against the Erechtheion's wall, matching the story exactly. Pin corrected 2026-07-27 via an OpenStreetMap node individually named \"Holy olive tree\"/\"Heiliger Olivenbaum\", tagged place_of_worship=sacred_tree and linking a Wikimedia Commons photo (viewed directly, confirms the same walled olive against the Erechtheion) captioned \"Pandroseion sacred-olive-tree\"; moved about 90m and corrected \"north side\" to the Pandroseion on the temple's west side, which sources agree is the tree's actual position.",
       "location_precision": "confirmed",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/The_olive_tree_on_the_Acropolis_of_Athens%2C_28_April_2021.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "George E. Koronaios, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/ath_001-the-sacred-olive-tree-of-the-acropolis-c86414b5.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 6000,
-        "height": 4000,
-        "taken_month": 4
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_d896707ada9895130ce0c366",
+        "sighting_id": "c86414b5-1884-40c9-aff2-724f25f8e1f4",
+        "note": "Photographed by a reader and sent through the app (2026-11-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-16",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's whole olive at the Erechtheion, daylight colour, unique beats the stock"
+        }
       },
       "paid_entry": true,
       "how_to_recognise": "You can recognise it by its trunk walled inside a small stone enclosure of its own. It stands against the west side of the Erechtheion, in the Pandroseion.",
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/ath_001-the-sacred-olive-tree-of-the-acropolis-c86414b5.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/The_olive_tree_on_the_Acropolis_of_Athens%2C_28_April_2021.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "George E. Koronaios, via Wikimedia Commons",
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "source": "contributor",
-          "contributor_user_id": "p_d896707ada9895130ce0c366",
-          "sighting_id": "c86414b5-1884-40c9-aff2-724f25f8e1f4",
-          "note": "Photographed by a reader and sent through the app (2026-11-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-16"
+          "width": 6000,
+          "height": 4000,
+          "taken_month": 4
         }
       ]
     },

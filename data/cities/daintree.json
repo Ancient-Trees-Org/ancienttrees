@@ -58,31 +58,35 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-17 reader judge: sent by a reader (4fe1cb00-e56f-42e1-8c89-ec11bc883f73, through the app). Photograph viewed: looking up from the boardwalk at a strangler fig whose lattice of fused roots climbs a great leaning column into the canopy, fan palms around it, a visitor at the rail for scale, daylight, colour. The second file they sent is a 194 by 260 pixel thumbnail of a strangler fig trunk, not used (it may not be theirs). Their note reads partly like a description of the centre; only their sentence about the lost host tree is quoted. Their figure: age '600 years'. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
       "photo": {
-        "url": "https://ancienttrees.app/photos/dtr_001-strangler-fig-of-the-daintree-discovery-centre.jpg",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/dtr_001-the-strangler-fig-of-the-daintree-discovery-centre-4fe1cb00-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
+        "width": 194,
+        "height": 260,
         "source": "contributor",
         "contributor_user_id": "p_216cd518521fbdf73dfba32c",
-        "sighting_id": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: looking up from the boardwalk at a strangler fig whose lattice of fused roots climbs a great leaning column into the canopy, fan palms around it, a visitor at the rail for scale, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead dominated by a posing man, subject unclear; 1 the strangler fig itself clean"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/dtr_001-the-strangler-fig-of-the-daintree-discovery-centre-4fe1cb00-x1.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "url": "https://ancienttrees.app/photos/dtr_001-strangler-fig-of-the-daintree-discovery-centre.jpg",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 194,
-          "height": 260,
+          "width": 1200,
+          "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_216cd518521fbdf73dfba32c",
-          "sighting_id": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: looking up from the boardwalk at a strangler fig whose lattice of fused roots climbs a great leaning column into the canopy, fan palms around it, a visitor at the rail for scale, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
     }

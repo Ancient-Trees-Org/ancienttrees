@@ -56,12 +56,22 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Olivenbaum_pla%C3%A7a_de_Cort_Palma_2019-10-30.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Z thomas, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5120,
-        "height": 3840
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 10,
+        "source": "contributor",
+        "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
+        "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b",
+        "note": "Photographed by a reader and sent through the app (2025-10-05); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-15",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: stock lead (viewed) has scaffolding and a yellow cherry picker beside the olive; 1 shows the twisted trunk and crown clean"
+        }
       },
       "best_time": {
         "months": [
@@ -79,18 +89,12 @@
       "height_m": 6,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Olivenbaum_pla%C3%A7a_de_Cort_Palma_2019-10-30.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Z thomas, via Wikimedia Commons",
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "taken_month": 10,
-          "source": "contributor",
-          "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
-          "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b",
-          "note": "Photographed by a reader and sent through the app (2025-10-05); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "width": 5120,
+          "height": 3840
         },
         {
           "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-3c756f92.jpg",

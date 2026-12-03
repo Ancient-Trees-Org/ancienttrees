@@ -65,28 +65,32 @@
       "curation_status": "flagged",
       "verify_notes": "Pin: OSM node 3997134068 'Veteran Lime Tree' (natural=tree), mapped by the Parks_Trust account (the ground's manager), last edited 2021-06-15, lat 52.0738341 lon -0.7572204. Geograph 7455243 (taken 2023-01-29, subject grid SP8542, ICBM 52.07377,-0.75715) and the Commons copy geotag 52.073772,-0.757438 agree within about 10 m. Alive: Geograph photo 2023-01-29 caption 'ancient Lime tree', Heritage Open Days listing for an event celebrating the tree (2025 per search listing). Age conflict: Parks Trust notable-trees factsheet (read via search extract only, PDF page itself not retrievable behind cookie wall) says planted in the 18th century; Heritage Open Days listing says 'a tree aged between 300-500 years old'; Geograph caption says 'Believed to part of the original 18th century landscaping'. Both figures kept, flagged. Parks Trust heritage project page: 'A boardwalk now leads underneath the ancient Lime Tree to protect its roots for the future', placed in the Wilderness section of the park; park history goes back at least to Saxon times (not linked to the tree). Factsheet (extract) says the tree was pollarded many years ago, hence the huge base and distinctive shape, and that it was shortlisted in 2015 for a Tree of the Year competition (factsheet wrongly credits National Trust; no independent confirmation, do not state). Girth not published. Parks Trust named the sculpture 'Lime Leaf Chair' after Linford Lime trees. Prior Stony Stratford Wesley elm is dead (see leads). Photo approved (writing pass 2026-11-03) after viewing the pixels: the bare lime stands centre frame in bright winter daylight with the boardwalk leading to it, geotag within about 10 m of the Parks Trust's own OSM node; bare not in leaf (tiebreaker only), the trunk and crown survive a centre crop. 2026-11-15 session: a reader's website tip (submission 680, 'Thought to be 300 to 500 years old. Was shortlisted in 2015 by the Woodland Trust for their Tree of the Year award') with a photograph of this pollarded lime; merged here, photo in the strip. The reader is the second account of the 2015 shortlisting beside the Parks Trust factsheet, so the story now states it as theirs.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/geophotos/07/45/52/7455243_e84cee6f.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Philip Jeffrey, via Geograph",
-        "attribution_url": "https://www.geograph.org.uk/profile/20983",
+        "url": "https://ancienttrees.app/photos/mkn_001-linford-lime-tip680.jpg",
+        "taken_month": 9,
+        "taken_month_basis": "lime still green with first yellow leaves, fallen brown leaves underneath, sent 2026-09-04: early autumn (season pass, 2026-11-19)",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 640,
-        "height": 427
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_661451df9068526bb1585984",
+        "sighting_id": "tip-680",
+        "note": "Sent by a reader through the website on 2026-11-15 as 'Veteran Lime (Linden) Tree' in Milton Keynes; looked at 2026-11-15: the pollarded head of many heavy stems, the low timber edging round the root plate and the path beside it, in leaf, daylight. No GPS; matched by place, species, shape and the 2015 shortlisting. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: reader's lime in leaf fills the frame (sprouting base, fenced); stock lead is bare and off-centre"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/mkn_001-linford-lime-tip680.jpg",
-          "taken_month": 9,
-          "taken_month_basis": "lime still green with first yellow leaves, fallen brown leaves underneath, sent 2026-09-04: early autumn (season pass, 2026-11-19)",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
+          "url": "https://s0.geograph.org.uk/geophotos/07/45/52/7455243_e84cee6f.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "Philip Jeffrey, via Geograph",
+          "attribution_url": "https://www.geograph.org.uk/profile/20983",
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "source": "contributor",
-          "contributor_user_id": "p_661451df9068526bb1585984",
-          "sighting_id": "tip-680",
-          "note": "Sent by a reader through the website on 2026-11-15 as 'Veteran Lime (Linden) Tree' in Milton Keynes; looked at 2026-11-15: the pollarded head of many heavy stems, the low timber edging round the root plate and the path beside it, in leaf, daylight. No GPS; matched by place, species, shape and the 2015 shortlisting. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "width": 640,
+          "height": 427
         }
       ]
     },

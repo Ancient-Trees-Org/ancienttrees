@@ -105,8 +105,8 @@
         "note": "The reader who found this tree and took the GPS fix dragged their own pin 55 m onto the fig in the wall (reader report 1000029). Earlier: reader GPS fix."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall.jpg",
-        "taken_month_basis": "fig in green leaf on the church wall, no clear season shown (season pass, 2026-11-19)",
+        "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-crown.jpg",
+        "taken_month_basis": "green fig leaf with some wilting, no clear season cue (season pass, 2026-11-19)",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
@@ -115,12 +115,16 @@
         "source": "contributor",
         "contributor_user_id": "p_071683a079961a9398789c42",
         "sighting_id": "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b",
-        "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the tower and south wall with the fig growing from the corner, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "The same reader's photograph of the fig's crown against the tower, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is mostly church tower with the fig small; 1 has the fig in the wall filling the frame"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-crown.jpg",
-          "taken_month_basis": "green fig leaf with some wilting, no clear season cue (season pass, 2026-11-19)",
+          "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall.jpg",
+          "taken_month_basis": "fig in green leaf on the church wall, no clear season shown (season pass, 2026-11-19)",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
@@ -129,7 +133,7 @@
           "source": "contributor",
           "contributor_user_id": "p_071683a079961a9398789c42",
           "sighting_id": "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b",
-          "note": "The same reader's photograph of the fig's crown against the tower, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the tower and south wall with the fig growing from the corner, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         },
         {
           "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-stems.jpg",

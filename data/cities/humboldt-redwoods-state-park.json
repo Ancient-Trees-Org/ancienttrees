@@ -33,17 +33,22 @@
       "verify_notes": "2026-11-15 session (c): sent by a reader through the app as 'Giant Tree', species given as Giant Sequoia, girth 1615 cm, note pointing to famousredwoods.com/giant_tree. The park's sign in their second photograph (and the HMdb marker): national champion coast redwood, Sequoia sempervirens, recognised by the American Forestry Association November 1991, height 363 ft, circumference 53.2 ft, average crown spread 62 ft. girth_cm and height_m are the sign's figures converted (53.2 ft = 1622 cm, 363 ft = 110.6 m). Save the Redwoods League: champion for the best combination of height, diameter and crown. Wikipedia: Rockefeller Forest is the world's largest remaining contiguous old-growth coast redwood forest; park founded 1921 by Save the Redwoods League largely from Pacific Lumber land; about 5% of old coast redwood forest remains. The Rockefeller money and the 10,000-acre figure were not in Wikipedia and are not stated. Photographs: the main one shows a recognisable person at the trunk and is not published; the other is the sign only, which would become the hero on a photo-less page, so it is not published either. Pin: the reader's own hand-moved pin (submission 803), 664 m from their GPS fix; approximate. No age.",
       "access": "Free, on a short loop trail from the Big Tree Area day-use parking in the state park.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/hum_001-the-giant-tree.jpg",
+        "url": "https://ancienttrees.app/photos/hum_001-the-giant-tree-45373393.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 8,
+        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_492afbdde23d69af867aff0f",
-        "sighting_id": "ed5bd210-4a52-4fe2-90a8-f121559ef711",
-        "note": "Photographed by a reader and sent through the app (2009-08-13); a viewing pass approved it on 2026-11-17: this tree, the trunk is the point Species seen: coast redwood fluted trunk base. Fits the description: enormous redwood trunk base beside a boardwalk, reader sitting for scale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+        "sighting_id": "45373393-9b42-4b86-904f-cb9fc689d00f",
+        "note": "Photographed by a reader and sent through the app (2026-11-24); in the strip since 2026-11-25, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-25",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is a man posing at a trunk base; 1 shows the giant redwood rising, the most of the tree on file"
+        }
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -57,18 +62,17 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/hum_001-the-giant-tree-45373393.jpg",
+          "url": "https://ancienttrees.app/photos/hum_001-the-giant-tree.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 11,
+          "taken_month": 8,
           "source": "contributor",
-          "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
-          "sighting_id": "45373393-9b42-4b86-904f-cb9fc689d00f",
-          "note": "Photographed by a reader and sent through the app (2026-11-24); in the strip since 2026-11-25, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-25"
+          "contributor_user_id": "p_492afbdde23d69af867aff0f",
+          "sighting_id": "ed5bd210-4a52-4fe2-90a8-f121559ef711",
+          "note": "Photographed by a reader and sent through the app (2009-08-13); a viewing pass approved it on 2026-11-17: this tree, the trunk is the point Species seen: coast redwood fluted trunk base. Fits the description: enormous redwood trunk base beside a boardwalk, reader sitting for scale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         },
         {
           "url": "https://ancienttrees.app/photos/hum_001-the-giant-tree-45373393-x1.jpg",
@@ -143,19 +147,35 @@
         "note": "The reader's GPS fix with their photographs of the tree and its sign."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree.jpg",
-        "taken_month_basis": "evergreen redwood trunk, no season shown (season pass, 2026-11-19)",
+        "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree-67933e44-x1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
         "source": "contributor",
-        "contributor_user_id": "p_492afbdde23d69af867aff0f",
-        "sighting_id": "64e94530-a55e-4174-b649-85eda345db92",
-        "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the furrowed trunk looking straight up into the crown, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+        "sighting_id": "67933e44-d017-44fd-9497-68b5a39e964f-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is an overexposed view straight up the trunk; 3 shows the redwood trunk from the base up in even light"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree.jpg",
+          "taken_month_basis": "evergreen redwood trunk, no season shown (season pass, 2026-11-19)",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_492afbdde23d69af867aff0f",
+          "sighting_id": "64e94530-a55e-4174-b649-85eda345db92",
+          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the furrowed trunk looking straight up into the crown, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree-sign.jpg",
           "taken_month_basis": "sign and ferns, no season shown (season pass, 2026-11-19)",
@@ -182,18 +202,6 @@
           "sighting_id": "67933e44-d017-44fd-9497-68b5a39e964f",
           "note": "Photographed by a reader and sent through the app (2026-11-24); in the strip since 2026-11-25, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "live_first_on": "2026-11-25"
-        },
-        {
-          "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree-67933e44-x1.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
-          "sighting_id": "67933e44-d017-44fd-9497-68b5a39e964f-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         },
         {
           "url": "https://ancienttrees.app/photos/hum_002-the-tall-tree-67933e44-x2.jpg",

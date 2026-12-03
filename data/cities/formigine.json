@@ -48,33 +48,37 @@
       },
       "verify_notes": "2026-11-24 reader judge: sent by a reader through the app (745e0fd4-abaf-413b-a870-67eb466731e0). Photographs viewed: four photographs: the two ginkgos in full gold beyond the pond with the villa on the right, reflected in the water, blue sky; the crown of one sweeping almost to the ground with people under it; one framed through ginkgo leaves; one whole, its dark short trunk, a bench and the pond fence, overcast daylight. All colour, daylight. The reader's own figures: name 'The Golden Ginkos', species 'Ginkgo', age '135-150', girth 457 cm; note: 'The spectacular foliage in November'. Identified as the pair of ginkgos on the south side of Villa Gandini, Formigine, named by the comune's tourism page as the park's symbols; the villa, pond and fence in the photographs agree. An ensemble: the pair is the destination, seen from one spot across the pond. Published under the closed list for a reader's tree (Hidde, 2026-11-17); approximate because the pin was placed by hand. Age and girth are the reader's.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini.jpg",
+        "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini-whole.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
         "height": 1200,
-        "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
+        "taken_month": 11,
+        "taken_month_basis": "autumn colour shown in the photograph",
         "source": "contributor",
         "contributor_user_id": "p_def84f4332241b7d0ced972d",
         "sighting_id": "745e0fd4-abaf-413b-a870-67eb466731e0",
-        "note": "Photographed by a reader and sent through the app (2026-11-24); viewed and approved 2026-11-24: the two ginkgos in gold beyond the pond, the villa on the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Same sighting, viewed 2026-11-24: one ginkgo whole, its short dark trunk, a bench and the pond fence. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is a pond and villa with the ginkgos far off; 1 is the ginkgo whole, crown and trunk"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini-whole.jpg",
+          "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1600,
           "height": 1200,
-          "taken_month": 11,
-          "taken_month_basis": "autumn colour shown in the photograph",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
           "source": "contributor",
           "contributor_user_id": "p_def84f4332241b7d0ced972d",
           "sighting_id": "745e0fd4-abaf-413b-a870-67eb466731e0",
-          "note": "Same sighting, viewed 2026-11-24: one ginkgo whole, its short dark trunk, a bench and the pond fence. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app (2026-11-24); viewed and approved 2026-11-24: the two ginkgos in gold beyond the pond, the villa on the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         },
         {
           "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini-crown.jpg",

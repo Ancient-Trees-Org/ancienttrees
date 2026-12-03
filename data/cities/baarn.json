@@ -102,17 +102,22 @@
       "access": "Free, public park, open 08:00-19:00 daily",
       "transport": "Baarn train station, roughly 15-20 minute walk; local bus to Cantonlaan/Javalaan area stops closer",
       "photo": {
-        "url": "https://ancienttrees.app/photos/brn_002-the-cantonspark-giant-sequoia.jpg",
+        "url": "https://ancienttrees.app/photos/brn_002-the-cantonspark-giant-sequoia-cc8a74d4.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_6312cf4c9007b0fcfae9011c",
-        "sighting_id": "a6971e9a-593b-4718-8ff6-00e0c898c566",
-        "note": "Photographed by a reader and sent through the app (2026-09-05); a viewing pass approved it on 2026-09-05: Whole tree in frame, crown to base, good daylight, in leaf, unmistakably the sequoia. Cadiz standard.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 9
+        "contributor_user_id": "p_b8bc66b4c7ccebc591c9d75c",
+        "sighting_id": "cc8a74d4-d8a7-42fa-865c-f5a12e490f7f",
+        "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead sequoia hemmed in by other trees; 1 the whole sequoia clear on its lawn"
+        }
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -126,18 +131,17 @@
       "height_m": 28,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/brn_002-the-cantonspark-giant-sequoia-cc8a74d4.jpg",
+          "url": "https://ancienttrees.app/photos/brn_002-the-cantonspark-giant-sequoia.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 11,
           "source": "contributor",
-          "contributor_user_id": "p_b8bc66b4c7ccebc591c9d75c",
-          "sighting_id": "cc8a74d4-d8a7-42fa-865c-f5a12e490f7f",
-          "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
+          "contributor_user_id": "p_6312cf4c9007b0fcfae9011c",
+          "sighting_id": "a6971e9a-593b-4718-8ff6-00e0c898c566",
+          "note": "Photographed by a reader and sent through the app (2026-09-05); a viewing pass approved it on 2026-09-05: Whole tree in frame, crown to base, good daylight, in leaf, unmistakably the sequoia. Cadiz standard.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 9
         },
         {
           "url": "https://ancienttrees.app/photos/brn_002-the-cantonspark-giant-sequoia-cc8a74d4-x1.jpg",

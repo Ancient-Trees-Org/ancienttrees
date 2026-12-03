@@ -43,32 +43,36 @@
       },
       "curation_status": "flagged",
       "photo": {
-        "url": "https://ancienttrees.app/photos/wkm_001-giant-rata-of-the-ngamoko-track.jpg",
+        "url": "https://ancienttrees.app/photos/wkm_001-the-giant-rata-of-the-ngamoko-track-24fdccb3-x1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
+        "width": 1600,
+        "height": 1200,
         "source": "contributor",
         "contributor_user_id": "p_40111ad6d5fbfa454cb92a3a",
-        "sighting_id": "24fdccb3-a454-4556-8169-2bad2fb36abd",
-        "note": "Photographed by a reader and sent through the app (2026-11-27); viewed and approved on 2026-11-27: the huge braided trunk of a northern rata behind the rail of a wooden viewing platform with benches, tufts of perching lilies on its shoulders, ferns at its foot, a green Department of Conservation sign at the right, forest daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "sighting_id": "24fdccb3-a454-4556-8169-2bad2fb36abd-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "best-photo pass 2026-12-03: lead is mostly boardwalk with the tree behind; 1 has the trunk filling the frame"
+        }
       },
       "verify_notes": "2026-11-27 reader judge: sent by a reader through the app (sighting 24fdccb3-a454-4556-8169-2bad2fb36abd), location kind photo. Photograph viewed: the huge braided trunk of a northern rata behind the rail of a wooden viewing platform with benches, tufts of perching lilies on its shoulders, ferns at its foot, a green Department of Conservation sign at the right, forest daylight, colour. No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Reader's own figures: name 'Northern Rata : Metrosideros Robusta', species 'Northern Rata : Metrosideros Robusta', age '800 to 1000 years', girth 1300 cm. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/wkm_001-the-giant-rata-of-the-ngamoko-track-24fdccb3-x1.jpg",
+          "url": "https://ancienttrees.app/photos/wkm_001-giant-rata-of-the-ngamoko-track.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
+          "width": 1200,
+          "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_40111ad6d5fbfa454cb92a3a",
-          "sighting_id": "24fdccb3-a454-4556-8169-2bad2fb36abd-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "24fdccb3-a454-4556-8169-2bad2fb36abd",
+          "note": "Photographed by a reader and sent through the app (2026-11-27); viewed and approved on 2026-11-27: the huge braided trunk of a northern rata behind the rail of a wooden viewing platform with benches, tufts of perching lilies on its shoulders, ferns at its foot, a green Department of Conservation sign at the right, forest daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date"
         },
         {
           "url": "https://ancienttrees.app/photos/wkm_001-the-giant-rata-of-the-ngamoko-track-24fdccb3-x2.jpg",
