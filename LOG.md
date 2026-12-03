@@ -10,6 +10,17 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+
+**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
+
+- [2026-11](archive/LOG-2026-11.md)
+- [2026-10](archive/LOG-2026-10.md)
+- [2026-09](archive/LOG-2026-09.md)
+- [2026-08](archive/LOG-2026-08.md)
+- [2026-07](archive/LOG-2026-07.md)
+
+So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+<!-- archive-index -->
 ## 2026-12-03 reader judge: Dave's beech at full size
 
 - **Scarborough, The Raincliffe Woods Beech (sca_001)**: Dave sent his beech photo through the app as the 12-02 reply suggested, and it arrived full size. Same frame as the 240 x 320 copy his iPhone Mail had shrunk; it is now the lead at 1200 x 1600 (filed November, the frame's own date 11-15). The wider mailed shot stays in the gallery. The pin stays: the app sent our own pin, not a GPS fix. His photo-live mail went through `--send`.
@@ -30,7 +41,6 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-<!-- archive-index -->
 ## 2026-12-03 session: inbox walked, the Ngargee Tree live, Bruce answered
 
 - **Product:** melbourne/mel_026, the Ngargee Tree (Corroboree Tree) in Albert Park, live from a reader's mail tip (feedback 1991): National Trust register (about 300 years, 15 m, 2 m across in 1982) and the 2024 TWiSK report of the storm it survived; pin from the Trust's map marker, approximate.
