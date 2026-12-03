@@ -21,6 +21,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: the Feed is on the website (/feed), and the header marks the page you are on
+
+What changed in the product:
+- **/feed** in all eight languages: the app's Feed on the web. Everyone / Following / Near you (100 km), the app's grid and one-by-one glyphs, First find with the gold seal, People you may know (signed in), the save and the photo heart. Hidde on the v2 mockup: "it looks great build it". Feed sits beside Map in the desktop header and under Map in the phone menu.
+- **/visitors redirects to /feed** (and the seven language twins); the home row's See all opens /feed. /account#people opens Find people.
+- **The header keeps the soft pill behind the page you are on** (Map on the map, Explore on the pages its menu opens, Feed on the Feed). Hidde: "i like the circle behind the menu item you are at".
+- Signed out, Following opens the general sign-in sheet, as the app's chip does. The line "Sign in and Following shows the trees they put on the map." never shipped (Hidde: "this is weird text"; rule in PRODUCT_COPY.md).
+
+Not done: the app does not open /feed links yet (excluded in the association file until WebLink knows the Feed). Noindexed while recovery mode holds. CONVENTIONS.md "The Feed on the website".
+
 ## 2026-12-03 reader judge: the Santa Barbara fig gets its plaque; a reader's screenshots wait for their yes
 
 - Two app photographs of the Moreton Bay Fig of Santa Barbara (sbr_001), four pictures each, from one reader's 2018 visit. They show the fig itself, but as screenshots of the phone's Photos app (date header and controls in frame), so both are held `doubt_photo` until the photographer says yes.
