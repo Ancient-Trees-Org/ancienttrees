@@ -627,6 +627,22 @@
     "species": "Bur Oak"
    }
   },
+  "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1": {
+   "seen_at": "2026-12-03T05:11:32",
+   "tree": "ise/ise_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 34.487113,
+    "lng": 136.705872,
+    "months": [
+     12
+    ],
+    "name": "Camphor Tree near Toba",
+    "note": null,
+    "species": "Camphor Tree"
+   }
+  },
   "1ff6cc31-6be5-40d3-90e8-62b0a221bd07": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "nairobi/nbo_001",
