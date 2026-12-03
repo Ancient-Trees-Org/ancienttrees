@@ -3172,6 +3172,16 @@
         "The Tall Tree"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_c012131bf04247df547791e5",
+      "place_slug": "ise",
+      "place_name": "Ise",
+      "date": "2026-12-03",
+      "trees": [
+        "The Kiyomori Camphor"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
