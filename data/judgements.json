@@ -249,6 +249,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6e645f81-f585-48a5-9553-72f109dd8d95",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Eagle Street Fig Trees",
+   "city": "Brisbane",
+   "species": "White Fig and Banyan Fig (Ficus virens and Ficus benghalensis)",
+   "photo": "out/sightings/6e645f81-f585-48a5-9553-72f109dd8d95.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 87,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Fig and Banyan Fig (Ficus virens and Ficus benghalensis)"
+   },
+   "verdict": "publish",
+   "reason": "The Eagle Street figs whole, at night under the island lamps (banyan aerial roots, white fig buttress, CBD towers); on the page in the gallery behind the lead, since a night frame does not lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

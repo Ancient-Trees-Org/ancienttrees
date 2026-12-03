@@ -222,7 +222,22 @@
         "name": "Queensland Heritage Register (QHR 602440), Brisbane City Council heritage places entry",
         "url": "https://heritage.brisbane.qld.gov.au/heritage-places/328"
       },
-      "height_m": 29
+      "height_m": 29,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bne_006-the-eagle-street-fig-trees-6e645f81.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+          "sighting_id": "6e645f81-f585-48a5-9553-72f109dd8d95",
+          "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-03: The Eagle Street figs at night under the island's lamps: the banyan's curtain of aerial roots and pillar trunks with a white fig's buttressed trunk on the right, office towers around. This tree, whole, but taken at night, so it joins the gallery behind the lead rather than leading. Species seen: fig crowns with hanging aerial roots and pillar roots of a banyan, smooth pale buttressed fig trunks, small glossy leaves. Fits the description: several big figs sharing a paved triangular island at a CBD street corner, lamp posts and towers around, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "bne_007",

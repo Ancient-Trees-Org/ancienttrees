@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: a night photo of the Eagle Street figs
+
+- **Brisbane, The Eagle Street Fig Trees (bne_006)**: a reader's app photograph of the three figs at night under the island's lamps (the banyan's curtain of aerial roots, a white fig's buttress, the CBD towers around) is on the page, in the gallery behind the lead: it is this tree, whole, but a night frame does not lead under the Cadiz standard. The lead stays the Commons picture for now; a daylight reader photo would replace it. Photo GPS 87 m from our confirmed pin, which stays.
+- Nothing else waited: 0 reports, 0 note checks, 0 edits to readers' own trees, 0 tips, 0 feedback rows, no further photographs on the sheet. The 33 rows at `lead` in data/leads/_sightings.json are all Hidde's own photographs (`mine`), never a run's to publish.
+- Breakage: Supabase timed out once on `reader_extras.py --sheet` (fine on the retry); `sightings_publish.py` could not read coordinates for its pin catch-up (HTTPError), harmless here since the pin is confirmed.
+
 ## 2026-12-03 session: measuring the sign-in wall and camera versus photos
 
 Hidde asked about onboarding, adding trees and 10% of phones signed in ("Ja, doe beide": measure, then design). PostHog, 30 days: about 8,800 phones opened the app signed out, 1,615 of them tapped My trees, and nothing could say how many met the sign-in sheet or went through it. Both apps now send `signin_shown` and `signin_done` (reason, where it was asked from: the tab or `add_tree`, and on done Apple, Google or email) and `sighting_recorded` carries `photo` (camera, library, none). No name, tree or place. iOS and Android compiled; reaches people with the next build of each. A rough read from the 56 sightings with a real photo time: about half were sent hours or days after the photo was taken, so the camera roll matters. The design for the add-tree tip, the sign-in line and the empty My trees is in drafts/design-2026-12-03-add-tree-hint/ and waits for his look.
