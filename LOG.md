@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 reader judge: a reader's photograph now leads the Tree of Life in New Orleans
+
+- A reader sent a photograph through the app for The Tree of Life (new-orleans/nol_004). It shows the whole lower tree in daylight: the huge knobbed root flare, the furrowed trunk with a person standing at its foot for scale, and limbs hung with Spanish moss. The species and the description fit. It was applied as `add`, so the reader's photograph now leads and the earlier photograph moves into the gallery. A person posing beside the tree was not a reason to hold it: Hidde disagreed with the 2026-11-28 hold on the Tsagarada plane ("this one is very cool!"). The photo-live mail went through sightings_publish. Its pin catch-up could not read coordinates (HTTPError), but nol_004 already has its pin.
+- Nothing else waited: no reports, note checks, reader edits, feedback, tips, further photographs or readers' words. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: a pin moved on a reader's own held beech near Bergamo, hold stands
 
 - Report 1000184 ("pin moved", 138 m) is not about a tree of ours. The same account moved the pin on its own tree "A tree near Bergamo" (lead 91240112), which was held `not_special` on 2026-11-28. I looked at the photograph again: a beech the size of its neighbours in a beech wood beside a forest track, so the hold stands. The reader's new spot is written into the lead's `why`, to be used if the tree reopens. The report is closed `holds` with no mail: a pin a reader moves on their own unpublished tree is not a report on one of ours.

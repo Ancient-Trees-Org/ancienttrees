@@ -572,6 +572,28 @@
    "agreed": null
   },
   {
+   "id": "sight:642eb112-fea0-41de-84e6-c89c2023fdaf",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Tree of Life",
+   "city": "New Orleans",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "photo": "out/sightings/642eb112-fea0-41de-84e6-c89c2023fdaf.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Live Oak (Quercus virginiana)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole lower Tree of Life in daylight, vast knobbed root flare and furrowed trunk with a person at its foot for scale, limbs sweeping out under Spanish moss. Now the lead photograph of new-orleans/nol_004 (add).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

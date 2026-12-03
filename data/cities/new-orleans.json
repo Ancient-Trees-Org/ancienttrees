@@ -258,13 +258,17 @@
       "access": "Free. Public park, outside the zoo fence, no ticket needed.",
       "transport": "Audubon Park, about 8 km upriver from the French Quarter. St Charles Streetcar to Audubon Park, then walk toward the river.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tree_of_life_2021.jpg",
-        "license": "CC0",
-        "attribution": "MallardTV, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/nol_004-the-tree-of-life-642eb112.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3024,
-        "height": 4032,
-        "taken_month": 7
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_82e83785d717321d4934dd0e",
+        "sighting_id": "642eb112-fea0-41de-84e6-c89c2023fdaf",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-03: Photograph viewed: an enormous live oak in daylight, the whole lower tree in frame, a vast knobbed root flare and furrowed trunk with a person standing at its foot for scale, thick limbs sweeping out and down hung with Spanish moss, mown parkland behind. Sent for The Tree of Life from its spot; it is that tree. A person beside the tree for scale is no reason to keep it off (Hidde on the Tsagarada plane, 2026-11-28: 'this one is very cool!'). Leads: unique to us and it fills the frame. Species seen: live oak: dark furrowed bark, small evergreen leaves, Spanish moss in the limbs, a low wide-spreading crown. Fits the description: a huge low live oak whose limbs run out horizontally and arc back down, on open parkland.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "An enormous low live oak with limbs running horizontally to the ground and back up again, right against the zoo fence.",
       "curation_status": "ai_generated",
@@ -272,7 +276,18 @@
       "official_register": {
         "name": "Live Oak Society registry (Louisiana Garden Club Federation), no. 21",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tree_of_life_2021.jpg",
+          "license": "CC0",
+          "attribution": "MallardTV, via Wikimedia Commons",
+          "status": "approved",
+          "width": 3024,
+          "height": 4032,
+          "taken_month": 7
+        }
+      ]
     },
     {
       "id": "nol_005",
