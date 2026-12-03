@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: Dresden ambassador keeps the badge
+
+- A reader answered the 2026-12-01 "Your Dresden badge" mail glad to stay ambassador: `ambassador.py --keep` for Dresden, feedback 2037 closed `handled`.
+- Nothing else waited: no queued photographs, reports, note checks, reader edits, tips, further photographs or readers' words. The 33 `lead` rows without a hold in data/leads/_sightings.json are Hidde's own account (`mine`), left as before.
+
 ## 2026-12-03 night run, fourth attempt: nothing shipped
 
 No claims standing, 0 READY leads, own research paused, no reader work waiting. Build 47's TreeDetail crash is already answered (build 48 fix); its bug row waits for a phone-sized-stack test that needs Xcode. Web errors orange: eight one-page "self.<random> is not a function" errors, extension-shaped, not ours. Dispatching postbox.yml, livecheck.yml and review.yml from the run failed with HTTP 403 (token cannot dispatch): a session with access should run them. iOS app red 16h ago needs a Mac to read its xcresult.
