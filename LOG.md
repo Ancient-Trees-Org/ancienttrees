@@ -11,6 +11,11 @@
 - New preflight FAIL `check_place_and_country_intros_state_no_count()`, the twin of the species rule: a count tied to "mapped", "so far", "on this page" or "we map" in a country or place intro. Preflight 0 problems.
 - Not done, and why: the intros themselves stay as written. Country and park pages carry the googlebot noindex (STRICT_CUT), so rewriting them waits until Google lets places and countries back in. Three parks have earned a page and have none (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens; `pagegaps.py`).
 
+## 2026-12-03 night run (window from 22:29 UTC): nothing to ship
+
+- Rung 1: no reader backlog, and five new tree notes were read and marked seen (none on the closed list). Rung 2: health is red only on one open app BUG row, `CA-2026-11-29-walk1-species-empty` (Android MapTab.kt: the "No tree of ours within fifty kilometres." line sits under the tab bar at peek height). I left it open: it is a layout fix I cannot render or verify on this runner, so it needs a session with the emulator. The web error (`null has no property 'textContent'`, one type) is orange and stays a note.
+- Own research is paused, 0 READY leads, enrich says nothing to do, `reader_words.py` and `recognise.py --stuck` list nothing. No trees added, no deploy dispatched.
+
 ## 2026-12-03 reader judge: a reader's photograph now leads the Tree of Life in New Orleans
 
 - A reader sent a photograph through the app for The Tree of Life (new-orleans/nol_004). It shows the whole lower tree in daylight: the huge knobbed root flare, the furrowed trunk with a person standing at its foot for scale, and limbs hung with Spanish moss. The species and the description fit. It was applied as `add`, so the reader's photograph now leads and the earlier photograph moves into the gallery. A person posing beside the tree was not a reason to hold it: Hidde disagreed with the 2026-11-28 hold on the Tsagarada plane ("this one is very cool!"). The photo-live mail went through sightings_publish. Its pin catch-up could not read coordinates (HTTPError), but nol_004 already has its pin.
