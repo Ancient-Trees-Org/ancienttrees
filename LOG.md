@@ -11,6 +11,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-03 - Night run 2026-12-03 00:09 UTC ended without saying anything
+
+Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 2 commit(s), none of them a published tree.
+
+This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
+
+What each attempt said as it stopped, in its own words (secrets scrubbed):
+
+- Attempt 1: You've hit your weekly limit · resets 5am (UTC)
+
 ## 2026-12-02 reader judge (by hand, evening): a Christmas cedar in Ruvo di Puglia, a Denver ambassador
 
 - **New on the site: ruvo-di-puglia/rdp_001, The Christmas Cedar of Piazza Bovio**, a reader's tree from the app. Photograph viewed: looking up into a big cedar crown with cones, strung with Christmas lights; GPS fix in Piazza Giovanni Bovio, a public square in the old town. The reader says it was crowned the tallest Christmas tree in Puglia (no print source found, so stated as theirs), about 60 years and 280 cm round by their figures. Named Cedar (Cedrus sp.): the reader says cedar of Lebanon, the drooping shoot tips look more like a deodar, so the page asks. New one-tree place (no place page under the two-tree rule). `city_names.py` not yet run for it.
