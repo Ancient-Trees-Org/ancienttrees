@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 night run, third attempt: nothing shipped, state re-checked
+
+- Pulled, no claims standing, 0 READY leads, `prepare.py --status` names only stale "awaiting a writer" files (see the entry below) and paused own research. health.py: one rung-2 item, the open Android bug CA-2026-11-29-walk1-species-empty (MapTab.kt:584, empty-state text under the tab bar at peek height). Not fixed: it is a visible layout change that needs an emulator to verify, and a blind edit is not allowed. Left open for a session with an Android emulator. Web errors orange: one `textContent` of null in an inline script, not yet on 3 pages. No trees added, no deploy.
+
 ## 2026-12-03 night run, second attempt: nothing to write
 
 - Resolved a LOG.md rebase conflict (kept both entries). No claims standing, 0 READY leads. The 382 "awaiting a writer" trees in `prepare.py --status` are stale research files: entries already live under another id (same pin, 0 to 30 m) or ids that collide with live trees (bri_013, bri_017, car_001, cdl_003, lar_001, tro_001 to 003, dnv_001). Writing them would overwrite live trees, so none were touched. Own research stays paused. No trees added, no deploy.
