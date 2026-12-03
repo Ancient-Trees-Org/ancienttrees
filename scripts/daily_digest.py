@@ -4488,6 +4488,93 @@ def headline_section(today):
                "as new, and GA cannot leave our own visits out, so read the came-back row as a "
                "direction, not a count. The 30-day row is the phones that arrived five weeks ago, "
                "so it moves slowly.")
+    try:
+        ret = return_section(today)
+        if ret:
+            out += ["", ret]
+    except Exception as e:
+        out += ["", "**Return per week**: failed today (%s)." % str(e)[:90]]
+    return "\n".join(out)
+
+
+# The weeks a phone is counted back in, as days after its own first day:
+# week 2 is days 7 to 13, week 4 days 21 to 27 (an investor's W2 and W4).
+RETURN_WEEKS = (("Week 2", 7, 13), ("Week 4", 21, 27))
+RETURN_COHORTS = 6
+
+
+def return_section(today):
+    """How many phones of each arrival week came back in their week 2 and
+    week 4, the uploaders apart (Hidde, 2026-12-03, "punt 3 lijkt me goed",
+    after the cohort analysis showed uploaders return almost three times as
+    often). One row per arrival week (Monday to Sunday, the phone's first day
+    in PostHog), strangers only; a cell shows "..." until every phone of that
+    week has had the whole window, so a young week never reads as a fall."""
+    key = os.environ.get("POSTHOG_READ_KEY")
+    if not key:
+        return ""
+    project, _why = _ph_project(key)
+    if not project:
+        return ""
+    ours, _cfg = _ph_ours()
+    where = ("WHERE " + ours) if ours else ""
+    # Whole weeks only: the week still running would show nothing but "...".
+    this_monday = today - datetime.timedelta(days=today.weekday())
+    since = this_monday - datetime.timedelta(days=7 * RETURN_COHORTS)
+    cols = ", ".join(
+        "uniqExactIf(f.d, dateDiff('day', f.d0, a.day) BETWEEN %d AND %d)" % (lo, hi)
+        for _n, lo, hi in RETURN_WEEKS)
+    up_cols = ", ".join(
+        "uniqExactIf(f.d, f.up = 1 AND dateDiff('day', f.d0, a.day) BETWEEN %d AND %d)" % (lo, hi)
+        for _n, lo, hi in RETURN_WEEKS)
+    r = _posthog("""
+        SELECT toStartOfWeek(f.d0, 1) AS wk, uniqExact(f.d), uniqExactIf(f.d, f.up = 1), %s, %s
+        FROM (
+          SELECT e.distinct_id AS d, any(g.d0) AS d0,
+                 countIf(e.event = 'sighting_recorded'
+                         AND toDate(e.timestamp) <= g.d0 + 2) > 0 AS up
+          FROM events e
+          JOIN (SELECT distinct_id, min(toDate(timestamp)) AS d0
+                FROM events %s GROUP BY distinct_id) g ON g.distinct_id = e.distinct_id
+          GROUP BY e.distinct_id) f
+        LEFT JOIN (
+          SELECT DISTINCT distinct_id AS d, toDate(timestamp) AS day
+          FROM events %s) a ON a.d = f.d
+        WHERE f.d0 >= toDate('%s') AND f.d0 < toDate('%s')
+        GROUP BY wk ORDER BY wk
+        """ % (cols, up_cols, where, where, since.isoformat(), this_monday.isoformat()),
+        key, project)
+    if not r:
+        return ""
+
+    def pct(part, whole, complete):
+        if not complete:
+            return "..."
+        if not whole:
+            return "-"
+        return "%d%%" % round(100.0 * part / whole)
+
+    head = "| Arrived (week of) | Phones | " + " | ".join(
+        "%s | %s, uploaders" % (n, n) for n, _lo, _hi in RETURN_WEEKS) + " |"
+    out = ["**Return per week** (phones by the week they first opened the app; the share "
+           "seen again in their week 2 and week 4; \"uploaders\" are the phones that sent a "
+           "tree or photo in their first three days; strangers only; \"...\" until every phone of "
+           "that week has had the whole window)", "", head,
+           "|---|---:|" + "---:|---:|" * len(RETURN_WEEKS)]
+    n = len(RETURN_WEEKS)
+    for row in r:
+        wk = row[0]
+        wk = wk if isinstance(wk, datetime.date) else datetime.date.fromisoformat(str(wk)[:10])
+        phones, ups = int(row[1] or 0), int(row[2] or 0)
+        cells = []
+        for i, (_n, _lo, hi) in enumerate(RETURN_WEEKS):
+            # The last phone of the week arrived on Sunday (wk + 6); its window
+            # ends hi days later, and yesterday is the last full day we read.
+            complete = wk + datetime.timedelta(days=6 + hi) < today
+            cells.append(pct(int(row[3 + i] or 0), phones, complete))
+            up = pct(int(row[3 + n + i] or 0), ups, complete)
+            cells.append(up + (" of %d" % ups if up.endswith("%") else ""))
+        out.append("| %s | %d | %s |" % (wk.strftime("%d %b"), phones, " | ".join(cells)))
     return "\n".join(out)
 
 
