@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 night run, fourth attempt: nothing shipped, same state
+
+- Same findings as the third attempt: no claims, 0 READY leads, own research paused, 382 "awaiting a writer" files are stale. The only rung-2 item is still the Android layout bug CA-2026-11-29-walk1-species-empty (MapTab.kt:584), which needs an emulator walk to verify; left open. No trees added, no deploy.
+
 ## 2026-12-03 night run, third attempt: nothing shipped, state re-checked
 
 - Pulled, no claims standing, 0 READY leads, `prepare.py --status` names only stale "awaiting a writer" files (see the entry below) and paused own research. health.py: one rung-2 item, the open Android bug CA-2026-11-29-walk1-species-empty (MapTab.kt:584, empty-state text under the tab bar at peek height). Not fixed: it is a visible layout change that needs an emulator to verify, and a blind edit is not allowed. Left open for a session with an Android emulator. Web errors orange: one `textContent` of null in an inline script, not yet on 3 pages. No trees added, no deploy.
