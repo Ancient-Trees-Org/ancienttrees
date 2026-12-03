@@ -15981,6 +15981,39 @@
    "judged": "2026-12-03",
    "published_as": "lesaka/les_001",
    "photo_hold": "doubt_photo"
+  },
+  {
+   "sighting_id": "106ca84b-97b8-4142-9103-ca781de91748",
+   "user_id": "p_00f2a515812040bc3825969e",
+   "mine": false,
+   "name": "A tree in Baarn",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.2139724609748,
+   "longitude": 5.29699932799105,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_00f2a515812040bc3825969e/106CA84B-97B8-4142-9103-CA781DE91748.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 516,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "the photograph shows no tree (an indoor shot of a living room at night, the same account and spot as the indoor shot held 2026-11-30); nothing to place or judge",
+   "seen": "2026-12-03",
+   "hold": "wrong_subject",
+   "judged": "2026-12-03"
   }
  ]
 }

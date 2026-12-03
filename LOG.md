@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 reader judge: one indoor photo held, nothing else waiting
+
+- Held lead:106ca84b ("A tree in Baarn") as `wrong_subject`: the photo is a living room at night with no tree in it. It's the same account and the same spot as the indoor photo held on 11-30. No mail goes out for this reason. Nothing went live.
+- Reports, note checks, reader edits, tips, feedback and reader words: none open.
+
 ## 2026-12-03 session: My trees offers both ways to add a tree, signed out too (iOS and Android)
 
 - Hidde: "Moeten we niet gewoon überhaupt, als mensen niet ingelogd zijn, die knoppen neerzetten en niet een boom in de buurt?" Then "Ja, bouw het".

@@ -594,6 +594,31 @@
    "agreed": null
   },
   {
+   "id": "lead:106ca84b-97b8-4142-9103-ca781de91748",
+   "seen": "2026-12-03",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Baarn",
+   "city": null,
+   "species": null,
+   "photo": "p_00f2a515812040bc3825969e/106CA84B-97B8-4142-9103-CA781DE91748.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "wrong_subject: an indoor shot of a living room, no tree in frame; same account and spot as the 11-30 indoor shot",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",
