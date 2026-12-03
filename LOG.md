@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 second attempt in the window: nothing shipped
+
+- Rung 2: the one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt) needs an emulator look. I tried 8 dp of top padding instead of 30 on the text, but the pre-push map-parity hook refuses a phones-only map change without a data/map-parity.json row and I cannot view Android here, so I reverted it. The row stays open. Nothing else to do: no claims, 0 READY leads, own research paused, reader backlog empty.
+
 ## 2026-12-03 night run (window 20:10): nothing useful shipped
 
 - Rung 1: reader backlog empty, the reader judge ran 0.1 h ago. Rung 2: health.py exits 1 on one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt:584, the "No tree of ours within fifty kilometres." text sits under the tab bar at peek height). It is a layout fix that needs an emulator look and I could not build or view Android here, so I left it open. Web errors: one new type, `null has no property 'textContent'`, on 1 page, below the 3-pages-or-5-reports bar, so a note only.
