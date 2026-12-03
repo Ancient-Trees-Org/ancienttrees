@@ -1,5 +1,8 @@
 # LOG
 
+## 2026-12-03 night window (18:09 UTC), short run
+
+Rung 1: no reader backlog; one tree note (Santa Barbara fig, harmless) read and marked seen. Rung 2: health.py showed a red deploy (Base.astro typed `{u.feedNav}`) and one open app bug, but a concurrent session had already fixed both on main (a04711ef5, and the iPhone photo-upload bug with its test); a new deploy was building when I checked. Own research is paused and no write pass is ready, so I changed no data this window.
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
