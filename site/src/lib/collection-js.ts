@@ -239,6 +239,27 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
     },
     /** Tree ids this account has checked in at, newest first. */
     visited: function() { return ids('/rest/v1/visited?select=tree_id&order=created_at.desc'); },
+    /** Tree id -> when it was collected (visited_at, else created_at), for My trees' one
+        newest-first order across collected, added and sent (Collect.swift's timeline). */
+    visitedWhen: function() {
+      var s = session();
+      if (!s) return Promise.resolve({});
+      return api('/rest/v1/visited?select=tree_id,visited_at,created_at', s)
+        .then(function(r) { return r.ok ? r.json() : []; })
+        .then(function(rows) {
+          var m = {};
+          (rows || []).forEach(function(x) { m[x.tree_id] = x.visited_at || x.created_at || ''; });
+          return m;
+        })
+        .catch(function() { return {}; });
+    },
+    /** A grid order for a My trees tile: newer is smaller, undated goes last. The three
+        lists under Collected are one grid (display: contents), so this orders across them
+        whichever request lands first. */
+    timeOrder: function(iso) {
+      var t = Date.parse(iso || '');
+      return isNaN(t) ? 99999999 : Math.max(1, 40000000 - Math.floor(t / 60000));
+    },
     save: function(id, on) {
       var s = session();
       if (!s) return Promise.resolve(false);

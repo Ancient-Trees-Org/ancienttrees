@@ -210,6 +210,14 @@ export const MY_TREES_JS = `
   // die tags toch maar om aan te geven welke stad"), the app's CollectedTile.
   // A tree you added is placed by the nearest tree we map within 50 km, as
   // the app does.
+  // MY TREES IS ONE TIMELINE, newest first (Hidde, 2026-12-03: "andersom
+  // chronologisch gezet op app en web"; Collect.swift's timeline). The three
+  // lists under Collected are one grid, so each tile carries its grid order
+  // from its date and the order holds whichever request lands first.
+  function ord(iso) {
+    return window.atCollection ? ' style="order:' + window.atCollection.timeOrder(iso) + '"' : '';
+  }
+
   function cityAttr(city) {
     return city ? ' data-city="' + String(city).replace(/[&"<>]/g, '') + '"' : '';
   }
@@ -293,7 +301,7 @@ export const MY_TREES_JS = `
         if (window.atSentCounted) window.atSentCounted(groups.length);
         if (!groups.length) { sentList.innerHTML = ''; sentList.hidden = true; return; }
         sentList.innerHTML = groups.map(function(g) {
-          return '<li' + cityAttr(g.newest.city) + '>' + sentCard(g) + '</li>';
+          return '<li' + cityAttr(g.newest.city) + ord(g.newest.created_at) + '>' + sentCard(g) + '</li>';
         }).join('');
         sentList.hidden = false;
       })
@@ -305,8 +313,10 @@ export const MY_TREES_JS = `
     loadSent(token);
     var cards = window.atCollection ? window.atCollection.catalogue()
                                     : Promise.resolve({});
-    var rows = fetch(SB + '/rest/v1/sightings?select=id,tree_id,name,species,status,photo,lat,lng,shared,taken_at'
-                     + '&order=taken_at.desc',
+    var rows = fetch(SB + '/rest/v1/sightings?select=id,tree_id,name,species,status,photo,lat,lng,shared,taken_at,created_at'
+                     // Newest UPLOAD first, as the app (2026-11-26): a photograph
+                     // from the camera roll can be years older than its upload.
+                     + '&order=created_at.desc',
       { headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token } })
       .then(function(r) { return r.ok ? r.json() : null; })
       .catch(function() { return null; });
@@ -363,19 +373,20 @@ export const MY_TREES_JS = `
       // photograph you just sent is in My trees rather than nowhere.
       var isTicked = {};
       visitedIds.forEach(function(id) { isTicked[id] = true; });
-      var photographed = [];
+      var photographed = [], addedAt = {};
       linked.forEach(function(row) {
         if (!row.photo || isTicked[row.tree_id] || photographed.indexOf(row.tree_id) !== -1) return;
         photographed.push(row.tree_id);
+        addedAt[row.tree_id] = row.created_at;
       });
       var ours = photographed.map(function(id) {
-        return '<li' + cityAttr(known[id] && known[id].c) + '>' + window.atCollection.card(id, known[id], false, false) + '</li>';
+        return '<li' + cityAttr(known[id] && known[id].c) + ord(addedAt[id]) + '>' + window.atCollection.card(id, known[id], false, false) + '</li>';
       });
 
       if (window.atPhotographedCounted) window.atPhotographedCounted(ours.length);
       if (!own.length && !ours.length) { list.innerHTML = ''; list.hidden = true; return; }
       list.innerHTML = ours.join('')
-        + own.map(function(row) { return '<li' + cityAttr(nearestCity(row, known)) + '>' + card(row) + '</li>'; }).join('');
+        + own.map(function(row) { return '<li' + cityAttr(nearestCity(row, known)) + ord(row.created_at) + '>' + card(row) + '</li>'; }).join('');
       list.hidden = false;
       paintYours();
       if (window.atPaintSaves) window.atPaintSaves();

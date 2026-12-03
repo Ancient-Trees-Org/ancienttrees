@@ -147,7 +147,7 @@ export const PROFILE_JS = `
   // visited and hearted showed an empty heart on its My trees card, because
   // that whole list was rendered with hearted=false regardless of what the
   // tree actually was.
-  function list(node, empty, ids, cards, savedSet, visitedSet) {
+  function list(node, empty, ids, cards, savedSet, visitedSet, when) {
     if (!node) return;
     var known = ids.filter(function(id) { return cards[id]; });
     if (!known.length) {
@@ -164,7 +164,11 @@ export const PROFILE_JS = `
     node.innerHTML = known.map(function(id) {
       var k = String(cards[id].k || '').replace(/[&"<>]/g, '');
       var city = String(cards[id].c || '').replace(/[&"<>]/g, '');
-      return '<li data-k="' + k + '"' + (city ? ' data-city="' + city + '"' : '') + '>' + C.card(id, cards[id], savedSet[id] === true, visitedSet[id] === true) + '</li>';
+      // My trees is ONE timeline, newest first, over what you collected, added
+      // and sent (Hidde, 2026-12-03: "andersom chronologisch op app en web";
+      // Collect.swift's timeline): the grid order, from the collection date.
+      var ord = when ? ' style="order:' + C.timeOrder(when[id]) + '"' : '';
+      return '<li data-k="' + k + '"' + (city ? ' data-city="' + city + '"' : '') + ord + '>' + C.card(id, cards[id], savedSet[id] === true, visitedSet[id] === true) + '</li>';
     }).join('');
     node.hidden = false;
     // No share button on each Want to visit card (Hidde, 2026-11-03: "a bit
@@ -221,8 +225,8 @@ export const PROFILE_JS = `
 
   function load(token) {
     identity(token);
-    Promise.all([C.saves(), C.visited(), C.catalogue()]).then(function(r) {
-      var saves = r[0], visited = r[1], cards = r[2];
+    Promise.all([C.saves(), C.visited(), C.catalogue(), C.visitedWhen()]).then(function(r) {
+      var saves = r[0], visited = r[1], cards = r[2], when = r[3];
       pins(saves, visited, cards);
       // The two sets a card is judged against, independent of which list it
       // happens to render in: a tree can be saved, visited, both or neither,
@@ -238,7 +242,7 @@ export const PROFILE_JS = `
       // My trees holds what you checked in at. The trees you ADDED are
       // rendered under it by my-trees-js, from a different table and behind a
       // signed url, because those photographs are private.
-      list(el('visited-list'), null, visited, cards, savedSet, visitedSet);
+      list(el('visited-list'), null, visited, cards, savedSet, visitedSet, when);
 
       // The app's three numbers, from the app's own definitions. Trees adds
       // the sightings count that my-trees-js reports separately.

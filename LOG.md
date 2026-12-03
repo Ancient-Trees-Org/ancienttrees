@@ -226,6 +226,11 @@ Rung 2. Reader backlog empty, no unanswered crashes, nothing staged to write (ow
 - [2026-07](archive/LOG-2026-07.md)
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+## 2026-12-03 session: Bruce asked to try Edit tree; web My trees newest first
+
+- **Product, web:** My trees on /account is now one newest-first timeline over what you collected (visited_at), added (the upload's created_at, no longer the photograph's taken_at) and sent through the form, as Collect.swift's timeline has done since 11-26 (Hidde: "die hadden we andersom chronologisch gezet op app en web"). Collected used to come first, then your own trees, then what you sent. The three lists are one grid already (display: contents), so each tile carries a grid `order` from its date (`atCollection.timeOrder`, `visitedWhen`) and the order holds whichever request lands first. Visual order only: a keyboard still tabs list by list.
+- **Sent** on Hidde's "Verstuur": the second reply to Bruce (Melbourne), who asked how to get into his own tree posts: Edit tree on /account behind the three dots, Suggest an edit on our trees, and whether it was easy to find and what would make it better. His answer is product feedback for the edit form.
+
 ## 2026-12-03 session: inbox walked, the Ngargee Tree live, Bruce answered
 
 - **Product:** melbourne/mel_026, the Ngargee Tree (Corroboree Tree) in Albert Park, live from a reader's mail tip (feedback 1991): National Trust register (about 300 years, 15 m, 2 m across in 1982) and the 2024 TWiSK report of the storm it survived; pin from the Trust's map marker, approximate.
