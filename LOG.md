@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 reader judge: a pin moved on a reader's own held beech near Bergamo, hold stands
+
+- Report 1000184 ("pin moved", 138 m) is not about a tree of ours. The same account moved the pin on its own tree "A tree near Bergamo" (lead 91240112), which was held `not_special` on 2026-11-28. I looked at the photograph again: a beech the size of its neighbours in a beech wood beside a forest track, so the hold stands. The reader's new spot is written into the lead's `why`, to be used if the tree reopens. The report is closed `holds` with no mail: a pin a reader moves on their own unpublished tree is not a report on one of ours.
+- Nothing else waited: no queued photographs, waiting reader leads, note checks, reader edits or new submissions, and nothing is late in the reader backlog. The qa source checks and preflight (0 problems) are clean.
+
 ## 2026-12-03 reader judge: one thank-you from the Humboldt ambassador, nothing else waiting
 
 - Mail reply 2064 is a thank-you from the reader who became ambassador of Humboldt Redwoods State Park earlier today, sent in reply to the "Looking after" mail. They already have the badge, so the row is closed as `handled` with nothing more to do.
