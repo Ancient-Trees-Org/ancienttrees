@@ -89,6 +89,11 @@ Rung 1: no reader backlog; one tree note (Santa Barbara fig, harmless) read and 
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: the Feed's People you may know looks like the app's, and its link says Find people
+
+- What changed: on /feed the suggested people are no longer in a beige box with full-width green buttons. They are the app's cards (muted grey, no shadow, black Follow sized to its word), and the link beside the head reads "Find people" with a magnifier in all eight languages, where it said "See all" (Hidde: it opens a search). In the grid the row now leads the list, so no lone tile stands above it.
+- Not checked signed in: rendered with sample people on the live page at 1280 and 375; the real row needs a signed-in account.
+
 ## 2026-12-03 session: iPhone shows each photo being sent; one tap saves one photo
 
 - What changed (iOS, on main, next build): after Save, the sheet shows the photos you added, each marked with a spinner, a moss tick or a clock, above one line: "Sending…", "Sent" or "Waiting for a connection. We'll send them automatically." (Hidde's words on the mockup). With several photos the title reads "N photos added to …". Photos that have not gone yet are sent again by themselves when the connection comes back or the app reopens, so that line is true. The same photo of the same tree is now saved only once.

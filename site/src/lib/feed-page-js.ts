@@ -29,12 +29,12 @@ export const NEAR_KM = 100;
 export interface FeedStrings {
   visitor: string; save: string; saved: string; justShared: string;
   added: string; photographed: string; firstFind: string;
-  peopleH: string; seeAll: string; follow: string; following: string; notNow: string;
+  peopleH: string; findPeople: string; follow: string; following: string; notNow: string;
   joinH: string; signIn: string; treesOne: string; treesMany: string;
   emptyAll: string; emptyFollowing: string; emptyNoOne: string; emptyNear: string;
   locationOff: string; failed: string;
 }
-export interface FeedIcons { seal: string; x: string; }
+export interface FeedIcons { seal: string; x: string; search: string; }
 
 export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   return `
@@ -129,11 +129,17 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   function followBtn(p, cls) {
     return '<button type="button" class="' + cls + '" data-follow="' + esc(p.user_id) + '">' + esc(S.follow) + '</button>';
   }
+  // FIND PEOPLE, not See all (Hidde, 2026-12-03: "je gaat naar een
+  // zoekopdracht, niet see all"): the link opens Find people's search, so it
+  // says so, with the magnifier, as the app's page is called Find people.
+  function findLink() {
+    return '<a class="fd-find" href="/account#people">' + I.search + '<span>' + esc(S.findPeople) + '</span></a>';
+  }
   function strip() {
     if (!people || !people.length) return null;
     var el = document.createElement('section');
     el.className = 'fd-strip';
-    el.innerHTML = '<div class="fd-strip-h"><h2>' + esc(S.peopleH) + '</h2><a href="/account#people">' + esc(S.seeAll) + '</a></div>' +
+    el.innerHTML = '<div class="fd-strip-h"><h2>' + esc(S.peopleH) + '</h2>' + findLink() + '</div>' +
       '<div class="fd-cards">' + people.slice(0, 8).map(function (p) {
         return '<div class="fd-person"><button type="button" class="fd-x" aria-label="' + esc(S.notNow) + '">' + I.x + '</button>' +
           '<a class="fd-person-link" href="/profile?u=' + encodeURIComponent(p.user_id) + '">' + personFace(p, 'fd-pface') +
@@ -147,7 +153,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       return '<div class="fd-join"><h2>' + esc(S.joinH) + '</h2><button type="button" class="profile-follow-btn fd-join-btn">' + esc(S.signIn) + '</button></div>';
     }
     if (!people || !people.length) return '';
-    return '<div class="fd-rail-h"><h2>' + esc(S.peopleH) + '</h2><a href="/account#people">' + esc(S.seeAll) + '</a></div>' +
+    return '<div class="fd-rail-h"><h2>' + esc(S.peopleH) + '</h2>' + findLink() + '</div>' +
       people.slice(0, 5).map(function (p) {
         return '<div class="fd-row"><a class="fd-row-link" href="/profile?u=' + encodeURIComponent(p.user_id) + '">' + personFace(p, 'fd-rface') +
           '<span class="fd-rtext"><b>' + esc(p.display_name) + '</b><span>' + esc(trees(p.trees)) + '</span></span></a>' +
@@ -160,7 +166,10 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     var w = list.clientWidth;
     return w >= 1100 ? 5 : w >= 860 ? 4 : w >= 560 ? 3 : 2;
   }
-  function stripAt() { return view === 'grid' ? (columns() <= 2 ? 6 : columns() * 2) : 3; }
+  // In the grid the strip leads (Hidde, 2026-12-03, a lone tile left standing
+  // above it: the masonry's columns never end level, so a row across them
+  // always left a gap). One by one it comes after the third post, as in the app.
+  function stripAt() { return view === 'grid' ? 0 : 3; }
   function wantStrip() { return !!token && chip === 'everyone' && (view === 'grid' || innerWidth < 1100); }
   function place(x, i) {
     if (view === 'one') {
@@ -169,9 +178,9 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       return;
     }
     if (i === stripAt() && wantStrip()) {
-      // The strip breaks the masonry: a fresh set of columns under it.
+      // Above the columns: the grid made in render() moves under it.
       var s2 = strip();
-      if (s2) { list.appendChild(s2); newCols(); }
+      if (s2) list.insertBefore(s2, list.firstChild);
     }
     var low = cols[0];
     for (var k = 1; k < cols.length; k++) if (cols[k].offsetHeight < low.offsetHeight) low = cols[k];

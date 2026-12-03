@@ -32,12 +32,12 @@ const canonical = `${BASE_URL}${path}`;
 const S = {
   visitor: u.noteVisitor, save: u.cardSave, saved: u.cardSaved, justShared: u.visitorsJustShared,
   added: u.feedAddedTree, photographed: u.feedPhotographed, firstFind: u.feedFirstFind,
-  peopleH: u.feedPeopleH, seeAll: u.seeAll, follow: u.feedFollow, following: u.activityFollowing, notNow: u.feedNotNow,
+  peopleH: u.feedPeopleH, findPeople: u.feedFindPeople, follow: u.feedFollow, following: u.activityFollowing, notNow: u.feedNotNow,
   joinH: u.feedJoinH, signIn: u.feedSignIn, treesOne: u.feedTreesOne, treesMany: u.feedTreesMany,
   emptyAll: u.feedEmptyAll, emptyFollowing: u.feedEmptyFollowing, emptyNoOne: u.feedEmptyNoOne, emptyNear: u.feedEmptyNear,
   locationOff: u.feedLocationOff, failed: u.feedLoadFailed,
 };
-const I = { seal: icon("seal-check", "fill", "ic"), x: icon("x", "bold", "fd-xi") };
+const I = { seal: icon("seal-check", "fill", "ic"), x: icon("x", "bold", "fd-xi"), search: icon("magnifying-glass", "bold", "fd-fi") };
 ---
 <Base
   title={u.feedNav}

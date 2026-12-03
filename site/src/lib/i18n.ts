@@ -661,6 +661,8 @@ export interface UIStrings {
   feedPhotographed: string;
   feedFirstFind: string;
   feedPeopleH: string;
+  /** The link beside People you may know: opens Find people's search (Hidde, 2026-12-03: "See all" is wrong, it goes to a search). */
+  feedFindPeople: string;
   feedFollow: string;
   feedJoinH: string;
   feedSignIn: string;
@@ -1129,6 +1131,7 @@ const EN: UIStrings = {
   feedPhotographed: "photographed a tree",
   feedFirstFind: "First find",
   feedPeopleH: "People you may know",
+  feedFindPeople: "Find people",
   feedFollow: "Follow",
   feedJoinH: "Follow people who find trees",
   feedSignIn: "Sign in",
@@ -1278,6 +1281,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "fotografió un árbol",
     feedFirstFind: "Primer hallazgo",
     feedPeopleH: "Personas que quizá conozcas",
+    feedFindPeople: "Buscar personas",
     feedFollow: "Seguir",
     feedJoinH: "Sigue a quienes encuentran árboles",
     feedSignIn: "Iniciar sesión",
@@ -1736,6 +1740,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "ha fotografato un albero",
     feedFirstFind: "Prima scoperta",
     feedPeopleH: "Persone che potresti conoscere",
+    feedFindPeople: "Cerca persone",
     feedFollow: "Segui",
     feedJoinH: "Segui chi trova alberi",
     feedSignIn: "Accedi",
@@ -2194,6 +2199,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "fotografeerde een boom",
     feedFirstFind: "Eerste vondst",
     feedPeopleH: "Mensen die je misschien kent",
+    feedFindPeople: "Mensen zoeken",
     feedFollow: "Volgen",
     feedJoinH: "Volg mensen die bomen vinden",
     feedSignIn: "Inloggen",
@@ -2652,6 +2658,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "hat einen Baum fotografiert",
     feedFirstFind: "Erstfund",
     feedPeopleH: "Personen, die du vielleicht kennst",
+    feedFindPeople: "Personen finden",
     feedFollow: "Folgen",
     feedJoinH: "Folge Menschen, die Bäume finden",
     feedSignIn: "Anmelden",
@@ -3110,6 +3117,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "fotografou uma árvore",
     feedFirstFind: "Primeira descoberta",
     feedPeopleH: "Pessoas que talvez conheças",
+    feedFindPeople: "Encontrar pessoas",
     feedFollow: "Seguir",
     feedJoinH: "Segue quem encontra árvores",
     feedSignIn: "Iniciar sessão",
@@ -3568,6 +3576,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "a photographié un arbre",
     feedFirstFind: "Première trouvaille",
     feedPeopleH: "Personnes que vous connaissez peut-être",
+    feedFindPeople: "Trouver des personnes",
     feedFollow: "Suivre",
     feedJoinH: "Suivez ceux qui trouvent des arbres",
     feedSignIn: "Se connecter",
@@ -4026,6 +4035,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     feedPhotographed: "木を撮影しました",
     feedFirstFind: "はじめての発見",
     feedPeopleH: "知り合いかも",
+    feedFindPeople: "人を探す",
     feedFollow: "フォロー",
     feedJoinH: "木を見つける人をフォロー",
     feedSignIn: "ログイン",
