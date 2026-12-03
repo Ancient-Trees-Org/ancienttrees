@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 reader judge: one thank-you from the Humboldt ambassador, nothing else waiting
+
+- Mail reply 2064 is a thank-you from the reader who became ambassador of Humboldt Redwoods State Park earlier today, sent in reply to the "Looking after" mail. They already have the badge, so the row is closed as `handled` with nothing more to do.
+- Nothing else waited: no queued photographs, reader leads, reports, note checks, reader edits, tips or readers' words. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 fourth attempt in the window: nothing shipped
 
 - Re-checked: no claims, 0 READY leads, own research paused, 382 trees await a writer only in staged batches that are not verified-ready. Health unchanged (Android empty-state BUG row, orange web error). Nothing safe to do without an emulator.
