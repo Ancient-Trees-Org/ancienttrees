@@ -88,6 +88,17 @@ public enum Launch {
     /// as the two above: it comes after a camera a simulator does not have.
     public static let collectTicked = ProcessInfo.processInfo.arguments.contains("-collect-ticked")
 
+    /// The payoff with its photographs in one send state (2026-12-03):
+    /// -collect-send=sending|sent|waiting, beside -collect-ticked.
+    static let collectSend: Sightings.SendState? = {
+        switch ProcessInfo.processInfo.arguments.first(where: { $0.hasPrefix("-collect-send=") })?.dropFirst(14) {
+        case "sending": return .sending
+        case "sent": return .sent
+        case "waiting": return .waiting
+        default: return nil
+        }
+    }()
+
     /// The payoff after the thumb, where the note is offered (2026-10-25).
     public static let collectVoted = ProcessInfo.processInfo.arguments.contains("-collect-voted")
 

@@ -52,6 +52,7 @@ final class SweepFrames: XCTestCase {
         ("collect-place", ["-collect", "-collect-place"], "collect-place"),
         ("collect-identify", ["-collect", "-collect-identify"], "collect-not-sure"),
         ("collect-ticked", ["-collect", "-collect-ticked"], "collect-done"),
+        ("collect-send-waiting", ["-collect", "-collect-ticked", "-collect-send=waiting"], "collect-send-state"),
         ("collect-voted", ["-collect", "-collect-ticked", "-collect-voted"], "collect-note-field"),
         ("collect-compare", ["-collect", "-collect-compare"], "collect-this-is-the-one"),
         ("collect-describe", ["-collect", "-collect-describe", "-signed-in"], "draft-save"),

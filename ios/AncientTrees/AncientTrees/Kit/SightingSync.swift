@@ -22,7 +22,36 @@
 // Signed out, nothing here runs and the app behaves exactly as it did.
 
 import Foundation
+import Network
 import UIKit
+
+/// THE CONNECTION COMING BACK, for `SightingSync.retryUnsent` (2026-12-03).
+/// Apple's own NWPathMonitor: it only watches, it sends nothing, so every
+/// request still goes through Kit/Net.swift. Fires on the step from no
+/// connection to one, never on every change.
+@MainActor
+final class ConnectionWatch {
+    static let shared = ConnectionWatch()
+    var onRestore: (() -> Void)?
+    private var monitor: NWPathMonitor?
+    private var online = true
+
+    func start() {
+        guard monitor == nil else { return }
+        let m = NWPathMonitor()
+        m.pathUpdateHandler = { path in
+            let now = path.status == .satisfied
+            Task { @MainActor in ConnectionWatch.shared.changed(now) }
+        }
+        m.start(queue: DispatchQueue(label: "connection-watch"))
+        monitor = m
+    }
+
+    private func changed(_ now: Bool) {
+        if now, !online { onRestore?() }
+        online = now
+    }
+}
 
 @MainActor
 enum SightingSync {
@@ -193,7 +222,10 @@ enum SightingSync {
     /// catch-up for sends that failed, and re-sending the rest only stamped
     /// them as freshly saved with nothing new in them.
     static func pushAll(session s: Session, sightings: Sightings) async {
-        for sighting in sightings.all where Sightings.needsPush(sighting) {
+        // Not one already on its way: the retry below can fire while the
+        // first send of a new photograph is still uploading.
+        for sighting in sightings.all where Sightings.needsPush(sighting)
+                                        && sightings.inFlight[sighting.id] == nil {
             await push(session: s, sightings: sightings, sighting: sighting)
         }
     }
@@ -204,14 +236,42 @@ enum SightingSync {
         // Changed here, so not what the account holds until this lands, even
         // when there is no session to send it with right now.
         sightings.markUnsent(sighting.id)
-        guard let s = await account.freshSession() else { return }
-        await push(session: s, sightings: sightings, sighting: sighting)
+        guard sighting.draft != true else { return }
+        // Sending from the first moment, though the session is fetched first.
+        sightings.sendStarted(sighting.id)
+        // No session to send with (no signal to refresh one): it waits, and
+        // the retry when the connection or the app comes back sends it.
+        let s = await account.freshSession()
+        if let s { await push(session: s, sightings: sightings, sighting: sighting) }
+        sightings.sendEnded(sighting.id, landed: s != nil && landed(sighting.id, in: sightings))
+    }
+
+    private static func landed(_ id: UUID, in sightings: Sightings) -> Bool {
+        guard let now = sightings.all.first(where: { $0.id == id }) else { return false }
+        return !Sightings.needsPush(now)
+    }
+
+    /// THE RETRY (2026-12-03). Unsent photographs went up again only at the
+    /// next sign-in, so one taken without signal could sit on the phone for
+    /// weeks while the payoff said it was added. Now they go whenever the app
+    /// comes to the front or the connection comes back, which is what the
+    /// sheet's "We'll send them automatically" promises. Only what is unsent,
+    /// and never one already on its way.
+    static func retryUnsent(account: Account, sightings: Sightings) async {
+        guard account.isSignedIn,
+              sightings.all.contains(where: { Sightings.needsPush($0) && sightings.inFlight[$0.id] == nil }),
+              let session = await account.freshSession() else { return }
+        await pushAll(session: session, sightings: sightings)
     }
 
     static func push(session s: Session, sightings: Sightings,
                      sighting: Sightings.Sighting) async {
         // A draft is nobody's yet: it goes up when Save is pressed, not before.
         guard sighting.draft != true else { return }
+        // On its way, for the payoff's send state and so the retry and the
+        // catch-up never send it twice at once (Sightings.SendState).
+        sightings.sendStarted(sighting.id)
+        defer { sightings.sendEnded(sighting.id, landed: landed(sighting.id, in: sightings)) }
 
         // The photograph first, so a row never points at a file that is not
         // there yet. Uploaded once: the name is the sighting's own id, and a

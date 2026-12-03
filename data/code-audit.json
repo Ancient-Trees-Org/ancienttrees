@@ -1561,9 +1561,11 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/SightingSync.swift",
    "summary": "Adding photos to a tree we map on iPhone: a reader could not tell the upload went through; the same file arrived three times (byte for byte) and only one of his two beech photos reached us, so he wrote that it does not seem to work. Storage times (checked 2026-12-03): two copies landed 0.12 s apart at 13:16:31 (one tap saved twice: two sightings from one Save, look for a double fire or a missing guard on Save), the third 46 s later (his second try, the same photo again); no extra-photo file exists, so the second photo never left the phone",
    "first_seen": "2026-12-03",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
-   "reader_line": "when you add photos to a tree in the app, it now shows clearly that each one has been sent"
+   "reader_line": "when you add photos to a tree in the app, it now shows clearly that each one has been sent",
+   "fixed_in": "PENDING",
+   "test": "ios/AncientTrees/AncientTreesTests/OnePhotoOnceTests.swift"
   }
  ]
 }

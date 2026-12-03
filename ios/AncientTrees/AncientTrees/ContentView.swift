@@ -1080,6 +1080,10 @@ struct ContentView: View {
             // few-dozen-byte version feed; refresh() ignores a second call while
             // one runs, so the launch and this never fetch twice.
             if phase == .active { Task { await store.refresh() } }
+            // And photographs that never left the phone (2026-12-03).
+            if phase == .active {
+                Task { await SightingSync.retryUnsent(account: account, sightings: sightings) }
+            }
         }
         .task {
             // AT LAUNCH TOO, not only on the transition (Hidde, 2026-08-29:
@@ -1258,6 +1262,13 @@ struct ContentView: View {
             Sightings.syncGone = { [account, sightings] id in
                 Task { await SightingSync.remove(account: account, sightings: sightings, id: id) }
             }
+            // A photograph saved without signal goes the moment there is one
+            // (2026-12-03; the payoff promises it). The app coming to the front
+            // tries too, below at scenePhase.
+            ConnectionWatch.shared.onRestore = { [account, sightings] in
+                Task { await SightingSync.retryUnsent(account: account, sightings: sightings) }
+            }
+            ConnectionWatch.shared.start()
             // Kilometres or miles follows the account too, so it does not stay
             // behind on an old phone.
             Units.sync = { [account, profiles] u in

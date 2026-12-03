@@ -193,6 +193,10 @@ struct CollectSheet: View {
     /// Whether this collect also sent a pin correction, so the last screen
     /// can say what happens with it.
     @State private var pinReported = false
+    /// The sighting this Save wrote and the photographs in it, so the payoff
+    /// can show each one going out (Hidde, 2026-12-03, "Yes, build it").
+    @State private var claimedId: UUID?
+    @State private var sentPhotos: [UIImage] = []
 
     /// Everything close enough to be the tree in front of the lens. 400 metres
     /// is deliberately wide: GPS under a canopy is poor and a short list beats
@@ -485,6 +489,13 @@ struct CollectSheet: View {
                 pinReported = isFar(t)
                 shot = UIGraphicsImageRenderer(size: .init(width: 1, height: 1))
                     .image { _ in }
+                // -collect-send=sending|sent|waiting shows the photographs
+                // going out, for the sweep and the release walk (2026-12-03).
+                if Launch.collectSend != nil {
+                    newFind = false
+                    claimedId = UUID()
+                    sentPhotos = ["hero-1", "hero-2"].compactMap { Bundle.main.url(forResource: $0, withExtension: "jpg").flatMap { UIImage(contentsOfFile: $0.path) } }
+                }
                 stage = .ticked(t.id)
                 return
             }
@@ -820,10 +831,12 @@ struct CollectSheet: View {
         // The tree is not lost by this: treeId carries the link. Nothing plots
         // these on a map either, since only sightings WITHOUT a tree id are
         // drawn (Collect.swift, `yoursOnly`).
-        sightings.record(treeId: t.id, name: t.name, lat: here.lat, lng: here.lng,
-                         image: image, date: dated.date, extras: extras,
-                         extraMonths: extraMonths, dateBasis: dated.basis,
-                         photoFrom: photoFrom)
+        let rec = sightings.record(treeId: t.id, name: t.name, lat: here.lat, lng: here.lng,
+                                   image: image, date: dated.date, extras: extras,
+                                   extraMonths: extraMonths, dateBasis: dated.basis,
+                                   photoFrom: photoFrom)
+        claimedId = rec.id
+        sentPhotos = [image] + extras
         extras = []
         extraMonths = []
         withAnimation(.snappy) { stage = .ticked(t.id) }
@@ -1408,8 +1421,12 @@ struct CollectSheet: View {
             SheetIconTile(symbol: newFind ? "checkmark.seal.fill" : "photo.fill").padding(.bottom, 16)
             // A tree already in your trees is not found again: the photo is
             // the news, so the title says that and nothing celebrates.
-            sheetTitle(newFind ? "You found \(Self.midSentence(t.name))" : "Photo added to \(Self.midSentence(t.name))")
+            sheetTitle(newFind ? "You found \(Self.midSentence(t.name))"
+                       : Self.addedTitle(count: sentPhotos.count, name: t.name))
             sheetMessage(subtitle(t))
+            if let claimedId, !sentPhotos.isEmpty {
+                sendRow(claimedId)
+            }
             if pinReported {
                 sheetFootnote("Thank you for the location. We will check it and move our pin.")
             }
@@ -1463,6 +1480,66 @@ struct CollectSheet: View {
             // No footnote (Hidde, 2026-10-14: "it is in your trees now with
             // photograph clutters, less is more"): the title already says it.
             // What we may do with a photograph lives in the terms (2026-10-12).
+        }
+    }
+
+    nonisolated static func addedTitle(count: Int, name: String) -> String {
+        count > 1 ? "\(count) photos added to \(midSentence(name))"
+                  : "Photo added to \(midSentence(name))"
+    }
+
+    /// EACH PHOTOGRAPH, AND WHETHER IT HAS GONE (Hidde, 2026-12-03, after a
+    /// reader in Scarborough tapped Save again because nothing said his
+    /// photograph had left the phone). Google Photos and WhatsApp show the
+    /// state on the item itself: a spinner while it goes, a tick once it is
+    /// there, a clock while it waits for a connection. Only the sending is
+    /// shown, never a review (Hidde, 2026-10-08: no pending message). The line
+    /// under it says nothing more needs doing ("maar het is wel goed om te
+    /// laten weten dat er verder geen actie hoeft").
+    private func sendRow(_ id: UUID) -> some View {
+        let state = Launch.collectSend ?? sightings.sendState(id)
+        return VStack(spacing: 10) {
+            HStack(spacing: 8) {
+                ForEach(Array(sentPhotos.prefix(4).enumerated()), id: \.offset) { _, img in
+                    Image(uiImage: img)
+                        .resizable().scaledToFill()
+                        .frame(width: 64, height: 64)
+                        .clipShape(.rect(cornerRadius: 12))
+                        .overlay(alignment: .bottomTrailing) { sendBadge(state).padding(4) }
+                }
+            }
+            Text(Self.sendLine(state, count: sentPhotos.count))
+                .font(.footnote)
+                .foregroundStyle(Brand.inkSoft)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("collect-send-state")
+        }
+        .padding(.top, 16)
+        .animation(.snappy, value: state)
+    }
+
+    @ViewBuilder private func sendBadge(_ state: Sightings.SendState) -> some View {
+        ZStack {
+            Circle().fill(state == .sent ? Brand.moss : .white).frame(width: 22, height: 22)
+            switch state {
+            // Fixed colours, not Brand.ink: the disc is white in both modes and
+            // ink turns light in dark mode (seen on the first render, 2026-12-03).
+            case .sending: ProgressView().controlSize(.mini).tint(Color(white: 0.15))
+            case .sent: Image(systemName: "checkmark").font(.system(size: 11, weight: .bold)).foregroundStyle(.white)
+            case .waiting: Image(systemName: "clock").font(.system(size: 12, weight: .semibold)).foregroundStyle(Color(white: 0.15))
+            }
+        }
+        .shadow(color: .black.opacity(0.15), radius: 2, y: 1)
+    }
+
+    nonisolated static func sendLine(_ state: Sightings.SendState, count: Int) -> String {
+        switch state {
+        case .sending: return "Sending…"
+        case .sent: return "Sent"
+        case .waiting: return count > 1
+            ? "Waiting for a connection. We'll send them automatically."
+            : "Waiting for a connection. We'll send it automatically."
         }
     }
 

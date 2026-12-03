@@ -479,9 +479,10 @@
     ]
   },
   "collect-ticked": {
-    "status": "parity",
+    "status": "in-progress",
     "differences": [
-      "The App Store style review ask two seconds after a new tick is not ported (session 8)."
+      "The App Store style review ask two seconds after a new tick is not ported (session 8).",
+      "Owed from iOS 2026-12-03 (bug ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone): the payoff shows each photograph with its send state (spinner, moss tick, clock) and one line, \"Sending…\", \"Sent\" or \"Waiting for a connection. We'll send them automatically.\"; the title says \"N photos added to\" for several; the same photograph of the same tree is saved once; unsent photos retry when the connection returns and when the app comes back (CollectSheet.sendRow, Sightings.sendState, SightingSync.retryUnsent, ConnectionWatch)."
     ]
   },
   "collect-voted": {
@@ -1150,6 +1151,12 @@
       "The words are translated on Android (Novedades, Novità, Feed, Fil, フィード); the iPhone app is English only, as everywhere.",
       "2026-11-26, design v4 (Hidde approved): both phones open zoomed out (masonry), People you may know after six photographs, Find people top right, save on the photo and heart on the byline. The iPhone's tab bar took Polarsteps' option 3 (22 pt glyph, 10 pt semibold word, grey pill); Android keeps its own docked bar by the 2026-11-17 ruling, so that change is iOS only. Android draws the masonry with LazyVerticalStaggeredGrid (each tile into the shorter column, as iOS's own columns do).",
       "2026-11-26 walk fixes on both phones: checked posts only, Following and Near you lead with People you may know and a location card, the bell moved to the Feed in one header disc, the photo viewer slides, bigger bylines, My trees newest upload first, an ambassador's badge opens the place. The light and dark setting was 'Appearance' on the iPhone and 'Theme' on Android then; both now say 'Dark mode' (build 45 pass 3). The iPhone also fixed Back reloading lists and a dead Share your profile row; Android's PageStack keeps its tabs composed and shares through an Intent, so neither applied there."
+    ]
+  },
+  "collect-send-waiting": {
+    "status": "not-ported",
+    "differences": [
+      "New iOS frame 2026-12-03: the payoff with its photographs waiting for a connection (-collect-send=waiting). See collect-ticked."
     ]
   }
 }

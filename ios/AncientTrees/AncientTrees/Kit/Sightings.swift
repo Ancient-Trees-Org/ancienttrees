@@ -957,6 +957,20 @@ final class Sightings {
                 draft: Bool = false, fixNote: String? = nil,
                 extras: [UIImage] = [], extraMonths: [Int?] = [],
                 dateBasis: String? = nil, photoFrom: String? = nil) -> Sighting {
+        let photoData = image.flatMap { Self.downsized($0) }
+        // ONE PHOTOGRAPH IS SAVED ONCE (2026-12-03, a reader in Scarborough).
+        // One tap on a tree of ours stored the same photograph as two trees
+        // 0.12 s apart (the sheet was built twice and both copies ran their
+        // start), and his own second try 46 s later made a third. The same
+        // picture, byte for byte, of the same tree of ours is the tree you
+        // already have, so that one is handed back and nothing new is written
+        // or sent. Byte for byte because the downsizing is the same every time:
+        // his three files were identical.
+        if let treeId, !draft, let photoData,
+           let same = all.first(where: { $0.treeId == treeId && $0.draft != true
+                                         && photoFile($0) == photoData }) {
+            return same
+        }
         var s = Sighting(treeId: treeId, name: Self.oneLine(name), note: note,
                          lat: lat, lng: lng, date: date, photo: nil, status: status)
         s.unsureOf = unsureOf
@@ -966,7 +980,7 @@ final class Sightings {
         // that thanks somebody for this tree links straight to it, and that
         // only works if the page is already live by the time the mail sends.
         s.shared = true
-        if let image, let data = Self.downsized(image) {
+        if let data = photoData {
             let file = s.id.uuidString + ".jpg"
             try? data.write(to: folder.appendingPathComponent(file))
             s.photo = file
@@ -1079,6 +1093,48 @@ final class Sightings {
               all[i].sentPrint != nil else { return }
         all[i].sentPrint = nil
         persist()
+    }
+
+    /// The stored bytes of a sighting's photograph, for `record`'s
+    /// one-photograph-once check.
+    private func photoFile(_ s: Sighting) -> Data? {
+        s.photo.flatMap { try? Data(contentsOf: folder.appendingPathComponent($0)) }
+    }
+
+    // MARK: - is it off the phone yet
+
+    /// WHETHER A PHOTOGRAPH HAS LEFT THE PHONE (Hidde, 2026-12-03, after a
+    /// reader in Scarborough tried three times because nothing told him his
+    /// photograph had gone; CONVENTIONS.md "Landing after you have added
+    /// something": iNaturalist keeps the upload state on the observation until
+    /// it is in). Sending only, never our check: Hidde ruled out a "waiting
+    /// for review" line on 2026-10-08 (`photoState`).
+    enum SendState: Equatable { case sending, sent, waiting }
+
+    /// Sends running now, counted per sighting so two overlapping sends do
+    /// not clear each other. In memory only, like the failures below: the
+    /// state is shown on the sheet that just saved the photograph, and a
+    /// relaunch starts the retry that sets it again.
+    private(set) var inFlight: [UUID: Int] = [:]
+    /// Sightings whose last send did not land (no signal, no session).
+    private(set) var sendFailed: Set<UUID> = []
+
+    func sendStarted(_ id: UUID) {
+        inFlight[id, default: 0] += 1
+        sendFailed.remove(id)
+    }
+
+    func sendEnded(_ id: UUID, landed: Bool) {
+        if let n = inFlight[id] { inFlight[id] = n > 1 ? n - 1 : nil }
+        if landed { sendFailed.remove(id) } else if inFlight[id] == nil { sendFailed.insert(id) }
+    }
+
+    func sendState(_ id: UUID) -> SendState {
+        guard let s = all.first(where: { $0.id == id }) else { return .waiting }
+        if !Self.needsPush(s) { return .sent }
+        if inFlight[id] != nil { return .sending }
+        // Just recorded, its send not begun yet: that is sending, not a failure.
+        return sendFailed.contains(id) ? .waiting : .sending
     }
 
     /// What the account holds of a sighting, as a short hash of exactly the
