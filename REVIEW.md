@@ -18,6 +18,11 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-03 code (full)
+
+Nothing new in the code. Sampled, not read line by line: force unwraps, `!!`, `[0]`/`first()` on possibly empty lists, GlobalScope, timers and observers in the iPhone and Android apps, and the listeners and debounce in the website's sign-in, people and map scripts. Every hit read was guarded or intentional. Open rows still stand: CA-2026-11-29-walk1-species-empty, ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag.
+
 ## 2026-12-03
 
 Web half: the last 24 hours were data and log commits only (Ise Kiyomori Camphor live, Melbourne opening hours, walking routes, mail logs, run health); no template or copy changed. No em dashes in site/dist. The WARNs of 2026-12-01 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry, not repeated in full:
