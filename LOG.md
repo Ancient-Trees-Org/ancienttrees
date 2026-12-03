@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-03 reader judge: the Denver Shakespeare Elm pin follows the ambassador
+
+- **Shakespeare Elm (Denver, dnv_001) moved**: the Denver ambassador wrote in a mail reply (feedback 2057) that it stands closer to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path. The pin went from 39.7475,-104.9407 to 39.7440,-104.9418, set by hand from their description and still `approximate`. The story's finding paragraph, the recognition line, the first FAQ answer and question_context now point there. There are no translations of Denver.
+- **Two tips filed as Denver leads**: a bur oak in Civic Center Park ("the best tree in Denver", planted 1914 by their word), and big street cottonwoods and sycamores. They say they will post photos in the app.
+- No photographs, reports, note checks or edits of their own trees were waiting. Mail-reply 2057 is closed `handled`.
+
 ## 2026-12-03 night window, third attempt
 
 Shipped 0 trees. Same state as the second attempt: no claims, READY 0, own research paused, reader backlog empty. `preflight.py` at HEAD is clean (the `feedNav` line no longer fails); the deploy red in health.py is the older 18:03 run, and newer deploys were still building. Android CA-2026-11-29-walk1-species-empty stays open (needs a device).
