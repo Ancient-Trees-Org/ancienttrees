@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 night run, third attempt: nothing shipped, why
+
+Nothing changed in the product. Checked: no claims standing; leads.py --ready is 0; every verified-but-unpublished research file is either stale or a duplicate of a live tree under another id, so there is nothing to write; own research is paused; reader_words has 0 waiting (4 mail sentences wait for the sender's yes); recognise --stuck is empty; app_crashes has none open. The one open app bug (build 47 TreeDetail stack overflow) is already fixed in build 48 and needs a Mac build to get a test, so not a Linux run's. Workflow dispatch (postbox, livecheck, review) returned 403 from this runner, so those three stale schedules still need a session: `gh workflow run postbox.yml livecheck.yml review.yml`.
+
 ## 2026-12-03 night run, second attempt: nothing shipped, why
 
 No claims standing. leads.py --ready is 0, and own research is paused (OWN_RESEARCH_PAUSED), so there was no write or verify pass to dispatch. The 382 "awaiting a writer" trees in prepare.py are mostly stale research files (already published, or duplicates under another id), not READY leads. This runner cannot dispatch workflows (HTTP 403 on postbox.yml, livecheck.yml, review.yml), so those three stale-schedule alarms in health.py need a session to run `gh workflow run`. The one open escaped bug (build 47 TreeDetail stack overflow) already has its fix in build 48; it stays open until a phone-sized-stack test exists, which needs Xcode (not on this Linux runner). iPhone exit-rate RED on build 48 and the iOS app CI failure need a Mac session.
