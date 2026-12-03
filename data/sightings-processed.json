@@ -9327,8 +9327,64 @@
    "date": "2026-12-02"
   },
   "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1": {
-   "outcome": "lead",
-   "date": "2026-12-03"
+   "outcome": "published",
+   "date": "2026-12-03",
+   "tree": "ise/ise_001"
+  },
+  "69bddb6f-a241-4800-8d2d-a5259a57c2a7": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "syd_008",
+   "city_slug": "sydney",
+   "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-69bddb6f.jpg",
+   "reason": "close view of the buttressed trunk with the open hollow at its base; this tree, in daylight; the lead (a whole-tree frame) stays Species seen: smooth grey fig bark, flaring buttress roots, large glossy leaves. Fits the description: massive short trunk, buttress roots over mulch, the hollow in the ba",
+   "lat": -33.8758616666667,
+   "lon": 151.230561666667,
+   "pin_checked": "2026-12-03"
+  },
+  "4c65c74e-4d37-471b-9d61-a6fb4b8ea619": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "syd_008",
+   "city_slug": "sydney",
+   "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-4c65c74e.jpg",
+   "reason": "looking up into the crown from under the tree; grey limbs and glossy leaves; belongs in the strip, never the lead Species seen: glossy oval fig leaves with rusty undersides, smooth grey limbs. Fits the description: many grey limbs splitting from the trunk under a dome of leaves.",
+   "lat": -33.87588,
+   "lon": 151.230683333333,
+   "pin_checked": "2026-12-03"
+  },
+  "fe3bb245-22f9-44d0-b3a3-f5b69bfb1fce": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "syd_008",
+   "city_slug": "sydney",
+   "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-fe3bb245.jpg",
+   "reason": "trunk and lower limbs from a few metres, path and lawn behind; this tree in good daylight Species seen: smooth grey fig bark, buttress roots, glossy leaves. Fits the description: short massive trunk splitting into many limbs, buttress roots over bark mulch, open lawn.",
+   "lat": -33.8758783333333,
+   "lon": 151.230683333333,
+   "pin_checked": "2026-12-03"
+  },
+  "b8623d92-c899-4011-87e6-a49a2ec6e4d8": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "syd_008",
+   "city_slug": "sydney",
+   "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-b8623d92.jpg",
+   "reason": "the whole tree alone on the lawn under blue sky, bench and bike beside it; good, but the current lead shows the same view closer Species seen: dense dome of glossy dark fig leaves, buttressed trunk. Fits the description: lone fig on open lawn, ring of mulch, crown wider than tall.",
+   "lat": -33.8760116666667,
+   "lon": 151.231078333333,
+   "pin_checked": "2026-12-03"
+  },
+  "e3301a06-8fd1-450d-ae0f-a349d25c28c6": {
+   "outcome": "added",
+   "date": "2026-12-03",
+   "tree_id": "syd_008",
+   "city_slug": "sydney",
+   "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-e3301a06.jpg",
+   "reason": "the whole tree from further back, much sky; same tree as the lead, kept in the strip Species seen: dense dome of glossy fig leaves, buttressed trunk. Fits the description: lone fig on open lawn with mulch ring, bench to the right.",
+   "lat": -33.875995,
+   "lon": 151.230958333333,
+   "pin_checked": "2026-12-03"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,0 +1,116 @@
+{
+  "city": "Ise",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ise in Mie Prefecture is the home of Ise Grand Shrine, Japan's most sacred Shinto site, whose Outer Shrine stands a short walk from Iseshi Station. On its main approach grows the Kiyomori Camphor, a tree split into two propped halves that tradition puts at over a thousand years old and names after Taira no Kiyomori. A reader sent us its photograph.",
+  "meta_description": "The Kiyomori Camphor at the Outer Shrine of Ise: a split, propped camphor said to be over 1,000 years old, and the legend of its name.",
+  "question_meta": "The Kiyomori Camphor at Ise's Outer Shrine: a split camphor said to be over 1,000 years old, named after Taira no Kiyomori.",
+  "question_answer": "The best-known old tree at Ise is the Kiyomori Camphor, on the main approach of the Outer Shrine (Geku) opposite the purification fountain. Shrine guides put it at over 1,000 years old and about 10 metres tall. Entry is free.",
+  "question_context": "The Kiyomori Camphor stands in the precinct of the Outer Shrine of Ise, Toyouke Daijingu, on the main approach opposite the purification fountain. It is named after Taira no Kiyomori, the twelfth-century warrior and courtier who, the story goes, came to the shrine as the emperor's envoy and had a branch of the tree cut after it brushed his ceremonial cap. Guides to the shrine give it more than a thousand years and a height of about ten metres; both the age and the story are tradition, not a measurement. A reader's photograph shows a tree that has split down the middle into two great halves, one leaning, one upright, with a hollow of mossy wood between them. Dark timber frames lashed with rope hold up the heaviest limbs, and both halves still carry living crowns. A low wooden rail keeps visitors on the gravel path. The Outer Shrine is about five minutes' walk from Iseshi Station, entry is free, and the precinct opens daily from early morning.",
+  "faq": [
+    {
+      "q": "Where is the Kiyomori Camphor?",
+      "a": "In the precinct of the Outer Shrine of Ise Grand Shrine, on the main approach opposite the hand-washing fountain, about five minutes' walk from Iseshi Station."
+    },
+    {
+      "q": "How old is the Kiyomori Camphor?",
+      "a": "Guides to the shrine give it more than 1,000 years. That is tradition; no measurement of its age has been published."
+    },
+    {
+      "q": "Why is it called the Kiyomori Camphor?",
+      "a": "The story goes that Taira no Kiyomori, visiting the shrine as the emperor's envoy in the twelfth century, had one of its branches cut after it struck his cap."
+    }
+  ],
+  "hero_tree_id": "ise_001",
+  "oldest_tree_id": "ise_001",
+  "trees": [
+    {
+      "id": "ise_001",
+      "name": "The Kiyomori Camphor",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "over 1,000 years, by tradition",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Outer Shrine (Toyouke Daijingu, Geku), 279 Toyokawa-cho, Ise, Mie",
+        "latitude": 34.4871133333333,
+        "longitude": 136.705871666667,
+        "neighbourhood": "Toyokawa-cho"
+      },
+      "story": "Taira no Kiyomori, the warrior who ruled Japan's court in the twelfth century, came to the Outer Shrine of Ise as the emperor's envoy, and the story goes that a branch of this camphor brushed his ceremonial cap. He had it cut. The tree has carried his name ever since: Kiyomori-kusu, the Kiyomori camphor.\n\nGuides to the shrine put it at more than a thousand years old and about ten metres tall, and both the story and the age are tradition rather than a measurement. A reader sent us its photograph from the main approach, opposite the purification fountain where visitors rinse their hands.\n\nWhat the picture shows is a tree that has broken in two and kept going. The trunk has split down the middle into two great halves, one leaning away to the left, the other standing upright on the right, and the ground between them is a hollow of mossy, lichen-pale wood and ferns. Dark timber frames, lashed with rope, hold up the heaviest limbs, and from both halves green crowns still rise into the shrine forest.\n\nA low wooden rail keeps the gravel path a step away. Stand at the rail and look into the gap between the halves.",
+      "how_to_recognise": "On the main approach opposite the hand-washing fountain: a camphor split into two great halves inside a low wooden rail, both held up on dark timber frames lashed with rope, a mossy hollow between them.",
+      "access": "Free. In the Outer Shrine precinct of Ise Grand Shrine, open daily from early morning to evening; about five minutes' walk from Iseshi Station.",
+      "verified_sources": [
+        "https://rurubu.jp/andmore/spot/80024569 (Rurubu: Kiyomori-kusu, opposite the temizusha on the Outer Shrine's main approach, about 10 m tall, over 1,000 years old, named for Taira no Kiyomori having a branch cut that struck his cap; 34.48729, 136.70582)",
+        "https://www.kintetsu.co.jp/ise_toba_shima/yururi_ise/geku/ (Kintetsu railway guide to the Outer Shrine: a great camphor nearly 1,000 years old, with the legend of Kiyomori's cap)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
+        "date": "2026-12-03"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
+        "moved_m": 0,
+        "date": "2026-12-03",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. Rurubu's coordinate for Kiyomori-kusu stands about 20 m away."
+      },
+      "verify_notes": "2026-12-03 reader judge: sent by a reader through the app (sighting 1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1), named 'Camphor Tree near Toba' (the app's place guess; the photo's GPS is in the Outer Shrine precinct, Ise), species 'Camphor Tree', no age, girth or note. Photograph viewed: the two great halves of a split camphor trunk inside a timber rail, both propped on dark wooden frames, a hollow moss-covered base between them and live crowns above, the precinct's gravel in front, overcast daylight, colour. Three more photographs of the same split trunk. Identified as Kiyomori-kusu: Rurubu puts it opposite the Geku temizusha at 34.48729, 136.70582, 20 m from the reader's fix, 'high 10m, 樹齢1000余年'; Kintetsu '樹齢1000年近くある大楠'. Age and the Kiyomori legend are tradition, stated as such. No sign in the photographs. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ise_001-kiyomori-camphor.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); viewed and approved on 2026-12-03: the two great halves of a split camphor trunk inside a timber rail, both propped on dark wooden frames, a hollow moss-covered base between them and live crowns above, the precinct's gravel in front, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ise_001-the-kiyomori-camphor-1dc1c0e5-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-03 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ise_001-the-kiyomori-camphor-1dc1c0e5-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-03 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ise_001-the-kiyomori-camphor-1dc1c0e5-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-03 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

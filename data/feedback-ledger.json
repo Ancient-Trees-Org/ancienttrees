@@ -535,6 +535,11 @@
    "status": "handled",
    "what": "Declined Salt Lake City, asked for Denver where they live: granted Denver ambassador on their yes; the standard welcome mail did not go (no mail credentials on this machine), waits for ambassador.py --welcome-missing --send."
   },
+  "2030": {
+   "date": "2026-12-03",
+   "status": "handled",
+   "what": "yes to our ambassador invitation: badge for Humboldt Redwoods State Park granted; the welcome mail goes with the next run that holds mail credentials (--welcome-missing)"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

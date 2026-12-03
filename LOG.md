@@ -21,6 +21,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: the Kiyomori Camphor at Ise goes live, five Sydney fig photos judged, a Humboldt ambassador
+
+- **New tree, new place**: ise/ise_001, the Kiyomori Camphor on the Outer Shrine's main approach at Ise. A reader sent it through the app as "Camphor Tree near Toba", which was the app's guess of a place; the photograph's GPS is 20 m from Rurubu's coordinate for Kiyomori-kusu. Rurubu and Kintetsu give the legend and "over 1,000 years", which the page calls tradition. Its lead photograph and the reader's three further photographs are live; the new place has an intro, question texts and three FAQ.
+- **Sydney, syd_008**: five photographs from one reader (trunk, crown, whole tree), all of this fig. They were already live first in the strip and stay there. The current lead, another reader's whole-tree frame, is better, so it keeps the lead.
+- **Mail reply 2030**: the reader we invited today for Humboldt Redwoods State Park said yes (they live in Berkeley and offered to act until someone closer turns up). The badge is granted. This run had no mail credentials, so the "Looking after" mail was not sent; `--welcome-missing` on a run with credentials sends it.
+- **Left open**: tip 2032 (Toba, app:collect, 34.48622, 136.70323, 280 m from the camphor inside the same shrine). Its sighting row is not in the database yet, so there is no photograph to judge; the next run takes it once it arrives.
+- Reader words: the Ruvo cedar note is already quoted in translation, and the Tauranga text was an ambassador reply, so both are marked done. There were no reports, note checks or reader edits.
+
 ## 2026-12-03 - Night run 2026-12-03 02:29 UTC ended without saying anything
 
 Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 2 commit(s), none of them a published tree.

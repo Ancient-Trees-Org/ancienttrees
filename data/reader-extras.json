@@ -511,6 +511,26 @@
    },
    "tree": "santa-maria-del-tule/tul_001"
   },
+  "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1": {
+   "extras": {
+    "1": {
+     "date": "2026-12-03",
+     "file": "ise_001-the-kiyomori-camphor-1dc1c0e5-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-03",
+     "file": "ise_001-the-kiyomori-camphor-1dc1c0e5-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-03",
+     "file": "ise_001-the-kiyomori-camphor-1dc1c0e5-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "ise/ise_001"
+  },
   "1eefef4c-ae9c-4f79-ac36-91fb08061476": {
    "extras": {
     "1": {
@@ -2739,6 +2759,26 @@
     }
    },
    "tree": "adelaide/ads_003"
+  },
+  "b8623d92-c899-4011-87e6-a49a2ec6e4d8": {
+   "extras": {
+    "1": {
+     "date": "2026-12-03",
+     "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-e3301a06.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-12-03",
+     "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-69bddb6f.jpg",
+     "verdict": "already_live"
+    },
+    "3": {
+     "date": "2026-12-03",
+     "file": "syd_008-the-moreton-bay-fig-of-rushcutters-bay-park-4c65c74e.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "sydney/syd_008"
   },
   "b894c217-92b1-4bdd-9353-6e36ef8f210f": {
    "extras": {

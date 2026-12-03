@@ -15880,9 +15880,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-03"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-03: the two great halves of a split camphor trunk inside a timber rail, both propped on dark wooden frames, a hollow moss-covered base between them and live crowns above, the precinct's gravel in front, overcast daylight, colour. The Kiyomori camphor of the Outer Shrine, Ise (Rurubu, Kintetsu). Live as ise/ise_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-03",
+   "judged": "2026-12-03",
+   "published_as": "ise/ise_001"
   }
  ]
 }
