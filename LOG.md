@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 third retry: nothing to ship, checked again
+
+Nothing changed for readers. No claims stood. `leads.py --ready` is 0. The 382 "awaiting a writer" trees in `prepare.py --status` are stale research files or duplicates of live trees under other ids (`passcheck.py --pending`), so they are not writable. `reader_words.py` has 0 notes (3 mail sentences wait for the sender's yes), `recognise.py --stuck` is empty, `enrich.py --next` has nothing, and `pagegaps.py` shows only 3 species and 3 park intros, which stay out of Google under the strict cut. Own research is paused, so no verify pass was dispatched.
+
 ## 2026-12-03 second retry: still nothing to ship
 
 Re-checked after the earlier retry: no claims, 0 READY leads, the only unpublished verified tree (taiwan) sits within 50 m of a live one, reader_words has 0 notes (3 mail sentences wait for the sender's yes), recognise --stuck is empty, no reader backlog. Own research is paused, so no verify pass. The Android species-empty BUG row stays open (visible layout, needs an emulator). Nothing changed in the product.
