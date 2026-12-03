@@ -24,7 +24,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-03 session: iPhone shows each photo being sent; one tap saves one photo
 
 - What changed (iOS, on main, next build): after Save, the sheet shows the photos you added, each marked with a spinner, a moss tick or a clock, above one line: "Sending…", "Sent" or "Waiting for a connection. We'll send them automatically." (Hidde's words on the mockup). With several photos the title reads "N photos added to …". Photos that have not gone yet are sent again by themselves when the connection comes back or the app reopens, so that line is true. The same photo of the same tree is now saved only once.
-- Why: Dave in Scarborough tapped Save once and got two copies 0.12 s apart, then a third when he tried again. His second beech photo never left his phone. Bug ESC-2026-12-03 is fixed in ebdd23344 with OnePhotoOnceTests. He gets the "fixed, next update" mail by himself (bug_fixed_mail.py).
+- Why: Dave in Scarborough tapped Save once and got two copies 0.12 s apart, then a third when he tried again. His second beech photo never left his phone. Bug ESC-2026-12-03 is fixed in e0234057f with OnePhotoOnceTests. He gets the "fixed, next update" mail by himself (bug_fixed_mail.py).
 - Android is owed this before its next release (android-parity.json, collect-ticked and collect-send-waiting).
 - Checked: new tests plus SyncOnlyChanged and MyTrees pass on the iPhone 17 Pro. All three states were screenshotted in dark mode, which caught a clock you could not see on its white disc (fixed). netcheck is clean.
 
