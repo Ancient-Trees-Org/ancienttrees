@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 night window, third attempt
+
+Shipped 0 trees. Same state as the second attempt: no claims, READY 0, own research paused, reader backlog empty. `preflight.py` at HEAD is clean (the `feedNav` line no longer fails); the deploy red in health.py is the older 18:03 run, and newer deploys were still building. Android CA-2026-11-29-walk1-species-empty stays open (needs a device).
+
 ## 2026-12-03 night window, second attempt
 
 Shipped 0 trees. No claims standing, `leads.py --ready` is 0, and `passcheck.py --pending` shows only stale or id-colliding research files (nothing to write). Own research is paused. Reader backlog is empty and no reader words are waiting. Health: the deploy red is the old `feedNav` line, already fixed on main (`t.feed` exists in all eight languages) and a newer deploy was building. The one open app bug (Android species-filter empty text under the tab bar, CA-2026-11-29-walk1-species-empty) is a visible layout change that needs a device, so I left it open. The photos-live red could not be inspected here (no playwright); the next session with a browser should run `python3 scripts/photocheck.py --live`.
