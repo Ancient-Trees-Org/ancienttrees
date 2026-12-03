@@ -530,6 +530,14 @@ the proposal in drafts/menu-options.html.
 
 ---
 
+## Settings in the phone menu (2026-12-03, from memory)
+
+Hidde: on mobile web nothing said Settings was behind My trees (the gear on the profile). Sites whose phone menu is a sheet list Settings as a row in the account group: AllTrails, Strava, komoot, and Airbnb's Profile list (Account settings near the top). Instagram and Polarsteps keep only the gear on the profile, but they have tabs, no menu sheet. Nobody puts a loose gear button inside a menu sheet. Signed-in menus could not be reopened, so this is from memory.
+
+What we do: a third row in the phone sheet's Yours group, after Activity: Phosphor gear-six in the same tile, the existing "Settings" string (`yourAccount`), to /account/settings. Phone only; desktop keeps the face to the profile and its gear, and the profile gear stays on both. Base.astro.
+
+---
+
 ## A my-location control over a bottom sheet (2026-09-13)
 
 Written because this one control has been reported four times and fixed three

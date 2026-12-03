@@ -273,6 +273,14 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
                 2026-10-12), so Activity is a row here and the dot sits on the
                 menu button (2026-11-22). */}
             <a href="/activity" class="only-mobile nav-yours nav-activity"><span class="mi"><Fragment set:html={icon("bell", "bold")} /></span><span>{t.activity}</span><span class="bell-dot" hidden></span></a>
+            {/* Settings as its own row (Hidde, 2026-12-03: "niet helemaal
+                duidelijk dat je daar je settings ... bij My Trees ziet").
+                Menus that are a sheet (AllTrails, Strava, komoot, Airbnb)
+                list Settings as a row in the account group; the gear on the
+                profile stays, as theirs does. Phone only: on desktop the face
+                in the bar opens the profile and its gear. CONVENTIONS.md
+                "Settings in the phone menu". */}
+            <a href="/account/settings" class="only-mobile nav-yours"><span class="mi"><Fragment set:html={icon("gear-six", "bold")} /></span><span>{t.yourAccount}</span></a>
           </Fragment>
         )}
         <p class="nav-group only-mobile">{t.takePart}</p>
