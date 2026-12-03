@@ -3722,6 +3722,18 @@
       "Navaixes",
       "Navachas"
     ],
+    "nave": [
+      "Schip",
+      "Kirchenschiff",
+      "Nef",
+      "Navata",
+      "Nau",
+      "Kirkeskib",
+      "Skepp",
+      "Kyrkjeskip",
+      "Laiva",
+      "Nawa"
+    ],
     "neuenrade": [
       "Niggenroe"
     ],
@@ -6586,7 +6598,7 @@
     "narita": "Narita, Chiba",
     "nashville": "Nashville, Tennessee",
     "navajas": "Navajas",
-    "nave": "Nave, Lombardy",
+    "nave": "Nave",
     "nedvedice": "Nedvědice",
     "nether-alderley": "Nether Alderley",
     "neudrossenfeld": "Neudrossenfeld",
