@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 session: Google Play location declaration sent; the red iOS night test was the test's tap
+
+- Google Play wants a declaration by 2027-01-27 for apps using ACCESS_FINE_LOCATION. Sent for review from the new developer account on Hidde's word: nearby search, user location tagging and navigation; why approximate location fails (collect within 30 m, distances in metres, a new tree's pin from GPS); foreground only; targets API 36, so the location button does not apply yet. Google answers within about 7 days.
+- iOS night run (ios.yml floor, iPhone SE iOS 18) failed on `SignedOutWalk.testAmbassadorSeatAsks`. Not the app: in Cadiz the ambassador box sits under the Highlights shelf (since 2026-11-06), and with two-line card titles it fell behind the tab bar at the sheet's opening height; the walk's blind tap at its middle opened Feed. The walk now scrolls a drawn-but-unreachable control into reach before tapping, as a person would. Ran locally on the SE iOS 18.6: the two ambassador tests and the camera test pass.
+
 ## 2026-12-03 session: country and place intros no longer state how many trees we map
 
 - Hidde asked whether the country, place and park pages were ever brought up to date. Mostly not: they were written in August and September and the counts in their intros had drifted, for example the United Kingdom said "Twenty-four places are mapped so far" while it has 152, and Cyprus said "these four trees" above 15. On his "Ja, haal ze weg" the counts came out of 23 country intros and 33 place intros, plus the Spanish Tenerife and French Venon overlays. Each sentence was rewritten to say what is there instead of how many. Facts about registers and parks ("Berlin protects around 600 trees") stay.

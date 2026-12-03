@@ -37,6 +37,12 @@ final class SignedOutWalk: XCTestCase {
         var tries = 0
         while !b.waitForExistence(timeout: 3) && tries < 14 { app.swipeUp(); tries += 1 }
         XCTAssertTrue(b.exists, "no control \(id) on screen", file: file, line: line)
+        // DRAWN BUT BELOW THE FOLD: scroll to it as a person would. A blind
+        // tap at its middle landed on the tab bar (2026-12-03, iOS 18 SE:
+        // Cadiz's ambassador box under a Highlights shelf of two-line titles
+        // sat behind the bar, the tap opened Feed and the walk went red).
+        var scrolls = 0
+        while b.exists && !b.isHittable && scrolls < 4 { app.swipeUp(); scrolls += 1 }
         if b.isHittable { b.tap() }
         else { b.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() }
     }
