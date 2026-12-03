@@ -41,20 +41,17 @@
       "verify_notes": "2026-11-28 session: published from the reader's tip (submission 1654) and their what3words spot by mail (2026-11-25, subject 'beech'), on Hidde's yes to the reply saying it is on the map. No photograph, no source for the tree itself; the woods are sourced. OSM puts the spot on Low Road. Genus only, girth theirs. 2026-11-30 session: the reader's two photographs (resent by mail 2026-11-29 after the first ones were lost) put on the page; small files as mailed.",
       "photo": {
         "url": "https://ancienttrees.app/photos/sca_001-the-raincliffe-woods-beech.jpg",
-        "license": "Provided by a reader by mail, with permission",
-        "source": "mail",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 240,
-        "height": 320,
+        "width": 1200,
+        "height": 1600,
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date, 2026-11-15",
-        "note": "Sent by mail by the reader who tipped this beech, 2026-11-29, in answer to our ask to resend the photos we lost (taken 2026-11-15, no location in the file). Looked at before approval: a tall beech in autumn colour, a straight grey trunk forking into a wide crown, red leaf litter around it, daylight, colour. Small file (240 x 320) as mailed; a larger copy asked for. Not an open licence: ask before reuse elsewhere. No name printed.",
-        "permission": {
-          "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / Sure thing, this is the beech (his reply, 2026-11-29)",
-          "date": "2026-11-29",
-          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
-        }
+        "source": "contributor",
+        "contributor_user_id": "p_99937a46dea700f64376d240",
+        "sighting_id": "7482f05f-0c6e-4020-a7b4-a7216b9507a4",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-03: The full-size copy of the reader's own lead photograph (the same frame he mailed at 240 x 320 on 11-29, sent through the app as we asked): the whole beech in autumn colour, grey fluted trunk forking into a wide crown, red leaf litter, daylight. Replaces the small mailed copy as lead. Species seen: beech: smooth grey fluted trunk, oval toothed leaves turning yellow and copper, beech mast litter. Fits the description: the biggest grey trunk in the stand on the wooded slope, wide crown, same tree and frame as our current lead.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month_basis": "the photograph's own date, 2026-11-15 (the same frame the reader mailed small on 2026-11-29)"
       },
       "photos": [
         {

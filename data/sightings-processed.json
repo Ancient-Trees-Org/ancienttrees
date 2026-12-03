@@ -9407,6 +9407,30 @@
    "lon": 153.029433333333,
    "extras": 0,
    "pin_checked": "2026-12-03"
+  },
+  "7482f05f-0c6e-4020-a7b4-a7216b9507a4": {
+   "outcome": "published",
+   "date": "2026-12-03",
+   "tree_id": "sca_001",
+   "city_slug": "scarborough",
+   "file": "sca_001-the-raincliffe-woods-beech.jpg",
+   "reason": "The full-size copy of the reader's own lead photograph (the same frame he mailed at 240 x 320 on 11-29, sent through the app as we asked): the whole beech in autumn colour, grey fluted trunk forking into a wide crown, red leaf litter, daylight. Replaces the small mailed copy as lead. Species seen: b",
+   "lat": 54.284673,
+   "lon": -0.473462,
+   "extras": 0,
+   "pin_checked": "2026-12-03"
+  },
+  "f9d59188-73a3-4569-9853-f57b4d8e54f1": {
+   "outcome": "rejected",
+   "date": "2026-12-03",
+   "tree_id": "sca_001",
+   "reason": "duplicate: byte for byte the same file as 7482f05f, sent again by the app"
+  },
+  "0c4541ff-2a8f-4071-af8b-eb10127fda52": {
+   "outcome": "rejected",
+   "date": "2026-12-03",
+   "tree_id": "sca_001",
+   "reason": "duplicate: byte for byte the same file as 7482f05f, sent again by the app"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

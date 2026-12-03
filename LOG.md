@@ -10,6 +10,13 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 <!-- archive-index -->
+## 2026-12-03 reader judge: Dave's beech at full size
+
+- **Scarborough, The Raincliffe Woods Beech (sca_001)**: Dave sent his beech photo through the app as the 12-02 reply suggested, and it arrived full size. Same frame as the 240 x 320 copy his iPhone Mail had shrunk; it is now the lead at 1200 x 1600 (filed November, the frame's own date 11-15). The wider mailed shot stays in the gallery. The pin stays: the app sent our own pin, not a GPS fix. His photo-live mail went through `--send`.
+- The app sent the same file three times (byte for byte): two copies rejected as duplicates. They are recorded as `hold` in judgements.json because the script only has publish, lead or hold, so they may show in his inspect list as duplicates.
+- Nothing else was waiting: 0 reports, 0 note checks, 0 edits to readers' own trees, 0 feedback rows, 0 tips, 0 further photos on the sheet, 0 readers' words to quote. The 33 rows at `lead` in data/leads/_sightings.json are still Hidde's own photographs (`mine`).
+- Breakage: `sightings_publish.py` pin catch-up got an HTTPError again (harmless, no pin to move).
+
 ## 2026-12-03 session: Android test wave 9 sent
 
 - **Wave 9** (Hidde: "Yes, send all 27"): the 22 Gmail waitlist sign-ups of wave 9 plus 5 that came in since, all 27 on Play's Android testers list first (1,030 to 1,058, saved, his Chrome; 81 active testers), then wave 8's text through Resend only. 25 sent; the mail brake held 2 (blind without RESEND_READ_KEY, at most 25 first mails a run). The batch stays approved, so the next run sends those 2. Batch drafts/batches/android-test-invite-newapp-wave9-2026-12-02.json (private). 915 non-Gmail waitlist addresses still uninvited, his call.

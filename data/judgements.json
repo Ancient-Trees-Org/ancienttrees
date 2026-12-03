@@ -271,6 +271,72 @@
    "agreed": null
   },
   {
+   "id": "sight:7482f05f-0c6e-4020-a7b4-a7216b9507a4",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Raincliffe Woods Beech",
+   "city": "Scarborough",
+   "species": "Beech (Fagus sp.)",
+   "photo": "out/sightings/7482f05f-0c6e-4020-a7b4-a7216b9507a4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Beech (Fagus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Full-size copy of the reader's own lead photo of the Raincliffe Woods Beech (sca_001), sent through the app as we asked; looked at: whole beech in autumn colour, daylight. Now the lead at 1200 x 1600, replacing the 240 x 320 mailed copy.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f9d59188-73a3-4569-9853-f57b4d8e54f1",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Raincliffe Woods Beech",
+   "city": "Scarborough",
+   "species": "Beech (Fagus sp.)",
+   "photo": "out/sightings/f9d59188-73a3-4569-9853-f57b4d8e54f1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Beech (Fagus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "Duplicate: byte for byte the same file as 7482f05f (the app sent it three times); that copy is on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0c4541ff-2a8f-4071-af8b-eb10127fda52",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Raincliffe Woods Beech",
+   "city": "Scarborough",
+   "species": "Beech (Fagus sp.)",
+   "photo": "out/sightings/0c4541ff-2a8f-4071-af8b-eb10127fda52.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Beech (Fagus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "Duplicate: byte for byte the same file as 7482f05f (the app sent it three times); that copy is on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",
