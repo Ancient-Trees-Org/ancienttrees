@@ -3898,19 +3898,15 @@
    ]
   },
   "p_63bc4c074c2476a9ff1ca466": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-03",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4c695474-f7f0-4174-9b33-85b8ee063397",
      "tree_id": "lmr_001",
-     "tree_name": "The Cedar of Monfalletto",
-     "city": "La Morra",
-     "city_slug": "la-morra",
-     "display_name": null,
-     "live": "2026-12-03"
+     "mailed": "2026-12-03"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
