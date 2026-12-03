@@ -2,25 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-09-22T23:54:39+00:00",
-   "date": "2026-09-22",
-   "run_id": "35799612752",
-   "minutes": 0.1,
-   "minutes_basis": "wall clock: the agent wrote no duration, which usually means the job was cancelled at its timeout",
-   "attempts": 1,
-   "turns": null,
-   "denials": null,
-   "denials_source": "NOT FOUND; result keys were: ",
-   "ended": "cut off at the cap, no result record",
-   "tokens": null,
-   "claims_held": [],
-   "commits": 0,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": false
-  },
-  {
    "started": "2026-09-23T02:18:54+00:00",
    "date": "2026-09-23",
    "run_id": "35809827885",
@@ -16829,6 +16810,158 @@
    "commits": 6,
    "cities_touched": 0,
    "cities": [],
+   "trees": 0,
+   "logged": true
+  },
+  {
+   "started": "2026-12-03T22:29:29+00:00",
+   "date": "2026-12-03",
+   "run_id": "47217726573",
+   "minutes": 5.8,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 68,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(git)",
+   "ended": "success",
+   "tokens": 819507,
+   "claims_held": [],
+   "commits": 10,
+   "cities_touched": 33,
+   "cities": [
+    {
+     "city": "aruba",
+     "trees": 0
+    },
+    {
+     "city": "bridgetown",
+     "trees": 0
+    },
+    {
+     "city": "brighton",
+     "trees": 0
+    },
+    {
+     "city": "busan",
+     "trees": 0
+    },
+    {
+     "city": "cardiff",
+     "trees": 0
+    },
+    {
+     "city": "curacao",
+     "trees": 0
+    },
+    {
+     "city": "cyprus",
+     "trees": 0
+    },
+    {
+     "city": "fara-in-sabina",
+     "trees": 0
+    },
+    {
+     "city": "fort-worth",
+     "trees": 0
+    },
+    {
+     "city": "fujikawaguchiko",
+     "trees": 0
+    },
+    {
+     "city": "gutau",
+     "trees": 0
+    },
+    {
+     "city": "hawaii",
+     "trees": 0
+    },
+    {
+     "city": "imperia",
+     "trees": 0
+    },
+    {
+     "city": "indianapolis",
+     "trees": 0
+    },
+    {
+     "city": "innsbruck",
+     "trees": 0
+    },
+    {
+     "city": "kawazu",
+     "trees": 0
+    },
+    {
+     "city": "kununurra",
+     "trees": 0
+    },
+    {
+     "city": "leeds",
+     "trees": 0
+    },
+    {
+     "city": "liverpool",
+     "trees": 0
+    },
+    {
+     "city": "melbourne",
+     "trees": 0
+    },
+    {
+     "city": "miharu",
+     "trees": 0
+    },
+    {
+     "city": "motosu",
+     "trees": 0
+    },
+    {
+     "city": "mottisfont",
+     "trees": 0
+    },
+    {
+     "city": "perugia",
+     "trees": 0
+    },
+    {
+     "city": "pittsburgh",
+     "trees": 0
+    },
+    {
+     "city": "salt-lake-city",
+     "trees": 0
+    },
+    {
+     "city": "takachiho",
+     "trees": 0
+    },
+    {
+     "city": "tamboril",
+     "trees": 0
+    },
+    {
+     "city": "tenerife",
+     "trees": 0
+    },
+    {
+     "city": "valley-forge",
+     "trees": 0
+    },
+    {
+     "city": "venon",
+     "trees": 0
+    },
+    {
+     "city": "vieques",
+     "trees": 0
+    },
+    {
+     "city": "wroclaw",
+     "trees": 0
+    }
+   ],
    "trees": 0,
    "logged": true
   }
