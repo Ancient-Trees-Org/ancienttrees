@@ -31,6 +31,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Backlog:** PRODUCT_TODO.md item 23, adding a tree on the website while standing at it (no "use my location" on the form), on Hidde's word.
 - **Dave's beech photos failed a third time:** the 12-01 attachments are byte for byte the 240 x 320 files of 11-29; his iPhone Mail shrinks them. Draft points him to the app's Add a photo (drafts/reply-reader-1985-2026-12-02.md).
 - **Sent later the same session, each on his yes:** Dave (1985: the contribute link, iPhone or Android, what a generated profile name is); Chris (1991: Bilbao badge taken off at his word, the Ngargee page link); the standard "Looking after <place>" mail to the Dresden and Tauranga ambassadors, who had said yes but never had it (Tauranga with all three points on his word, though it has one tree), now recorded as `requested` rows so the welcome step knows.
+- **Breakage:** every site deploy since 10:35 was refused by preflight: the best-photo pass (87af42356) took three gallery photos out of the data (prf_002 x1, thl_001 x2 and x3) but left their files and manifest rows uncommitted. Removed in b347531ab. The iOS run of 09:40 failed because GitHub never found a Mac runner for its test job (no code fault; the 04:45 run was green); rerun.
 - **Waiting for his word:** Pauline (read the page draft first), Menno (his own to write). Everyone else since 11-23 is answered or needs no reply.
 
 ## 2026-12-03 reader judge: a night photo of the Eagle Street figs
