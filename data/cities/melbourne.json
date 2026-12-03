@@ -1204,6 +1204,51 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "mel_026",
+      "name": "The Ngargee Tree",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "age_estimate": "about 300 years, by the National Trust's estimate; up to 500 in a 2024 local report",
+      "age_min": 300,
+      "age_max": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "Albert Park, the corner behind the Junction Oval, by St Kilda Junction (Queens Road), St Kilda VIC 3182",
+        "latitude": -37.8558044978484,
+        "longitude": 144.982043356047,
+        "neighbourhood": "St Kilda"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "National Trust of Australia, Trust Trees map marker for 'St Kilda Junction, Queens Road' (tree 14839)",
+        "date": "2026-12-03"
+      },
+      "how_to_recognise": "A big old river red gum on its own in a small patch of native bush and grasses in the corner of Albert Park behind the Junction Oval, beside St Kilda Junction, with a plaque at its foot about the ceremonies held under it.",
+      "access": "Free, always open. Public parkland in the corner of Albert Park; the National Trust records access as unrestricted.",
+      "story": "A plaque at the foot of this river red gum says that Aboriginal people of the early settlement days gathered and held their ceremonies under and around it. Parks Victoria describes it as holding deep history and cultural significance for the Bunurong people.\n\nIt is known as the Ngargee Tree, or the Corroboree Tree, and it stands in the corner of Albert Park behind the Junction Oval, a few steps from the traffic of St Kilda Junction. The National Trust of Australia lists it as a significant tree and puts its age at about 300 years; a 2024 local news report gives 300 to 500. When the Trust measured it in 1982 it stood 15 metres tall, with a trunk two metres across.\n\nThe Trust calls it one of the few remnant trees left in the inner city, a tree that was growing here before it was planted around. That has not made it safe. On 28 August 2024 a wind storm brought down two big boughs and scattered timber through the small patch of native bush and grasses around it. Parks Victoria and the Bunurong Land Council assessed the damage, and the tree came through it, a little sparse in the crown.\n\nIt is a tree to stand beside quietly. Read the plaque, look up into the crown, and remember that this was a meeting place long before the oval and the tram lines arrived.",
+      "verified_sources": [
+        "National Trust of Australia, Trust Trees register: River Red Gum 'The Corroboree Tree', St Kilda Junction, Queens Road, St Kilda (age approx. 300, height 15 m, diameter 2 m, measured 1 February 1982; classified 26 January 2015; access unrestricted; plaque text quoted) https://trusttrees.org.au/tree/VIC/St_Kilda/St_Kilda_Junction_Queens_Road",
+        "TWiSK (gdaystkilda.com.au), 'Ngargee tree damaged in wild winds', 1 September 2024: in the corner of Albert Park behind the Junction Oval, 300 to 500 years, storm of 28 August 2024, two boughs down, surviving; Parks Victoria and the Bunurong Land Council assessing https://gdaystkilda.com.au/ngargee-tree-damaged-in-wild-winds/",
+        "A reader's mail, 2026-12-01 (feedback 1991), naming it among Melbourne's significant old trees, with https://www.weekendnotes.com/the-corroboree-tree-st-kilda/"
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria) significant tree register",
+        "url": "https://trusttrees.org.au/tree/VIC/St_Kilda/St_Kilda_Junction_Queens_Road"
+      },
+      "height_m": 15,
+      "found_by_reader": {
+        "tip": "a reader's mail, 2026-12-01"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-03 session, finishing a reader's tip (feedback 1991). Existence, species, place and age: National Trust register page (two-metre diameter, 15 m in 1982, condition 'Poor', significance Aboriginal association and remnant; map marker gives the coordinate and 'State') and the 2024 TWiSK report (Parks Victoria quoted on Bunurong significance; storm of 28 August 2024, two boughs lost, surviving). Heights differ: 15 m (Trust, 1982) against about 20 m (TWiSK 2024); the page uses the measured 15 m from 1982. Weekend Notes refused the fetch (403). Alive as of September 2024; no later report of loss found. Pin from the Trust's map marker, kept approximate. The Burnley Oval Corroboree Tree the same reader named is a stump and stays blocked."
     }
   ]
 }
