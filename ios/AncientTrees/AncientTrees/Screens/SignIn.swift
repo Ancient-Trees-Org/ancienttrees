@@ -553,6 +553,7 @@ struct SignInSheet: View {
         switch r {
         case .general: "general"
         case .keepTree: "keep_tree"
+        case .addTree: "add_tree"
         case .feedback: "feedback"
         case .ambassador: "ambassador"
         case .follow: "follow"

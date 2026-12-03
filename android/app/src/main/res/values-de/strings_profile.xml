@@ -8,6 +8,8 @@
     <string name="signin_ambassador_sub">Über dein Konto schreiben wir dir zur Liste.</string>
     <string name="signin_follow">Melde dich an, um %1$s zu folgen</string>
     <string name="signin_follow_sub">Ein Konto merkt sich, wem du folgst, auf jedem Gerät.</string>
+    <string name="signin_add">Melde dich an, um einen Baum hinzuzufügen</string>
+    <string name="signin_add_sub">Mit deiner Kamera oder aus deinen Fotos.</string>
     <string name="signin_prompt">Registriere dich und melde dich an, um Bäume hinzuzufügen und zu speichern.</string>
     <string name="signin_terms_1">Wenn du fortfährst, stimmst du den\u0020</string>
     <string name="signin_terms_link">Bedingungen</string>

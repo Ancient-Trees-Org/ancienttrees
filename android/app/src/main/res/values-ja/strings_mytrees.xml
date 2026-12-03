@@ -5,7 +5,7 @@
     <string name="mt_your_trees">あなたの木</string>
     <string name="mt_signin_prompt">登録してサインインすると、木を追加して保存できます。</string>
     <string name="mt_collected">コレクション</string>
-    <string name="mt_signin_collect">サインインして木のコレクションを始めましょう。</string>
+    <string name="mt_signin_collect">ログインすると、カメラや写真から木を追加できます。</string>
     <string name="mt_collected_empty">カメラボタンで撮影すると、ここに木が追加されます。</string>
     <string name="mt_all">すべて %1$d</string>
     <plurals name="mt_followers">
@@ -18,10 +18,10 @@
     <string name="mt_change_photo">写真と名前を変更</string>
     <string name="mt_first_tree">最初の木まであと%1$s</string>
     <string name="mt_start_with">この木から始めましょう</string>
-    <string name="mt_mission_body">その場で撮影するとコレクションに加わります。木ごとに、あなたの木、種、場所が増え、樹齢が合計に加わります。</string>
+    <string name="mt_mission_body">その場で撮影するか、あとで写真から選ぶとコレクションに加わります。</string>
     <string name="mt_show_way">道順を見る</string>
     <string name="mt_no_trees">まだ木がありません</string>
-    <string name="mt_no_trees_body">どんな木でも撮影すればコレクションが始まります。</string>
+    <string name="mt_no_trees_body">撮影した木は、今でも、あとで写真からでも追加できます。</string>
     <string name="ot_gone">その木はなくなりました</string>
     <string name="ot_add">追加</string>
     <string name="ot_add_age">樹齢を追加</string>

@@ -8,6 +8,8 @@
     <string name="signin_ambassador_sub">Usiamo il tuo account per scriverti a proposito della lista.</string>
     <string name="signin_follow">Accedi per seguire %1$s</string>
     <string name="signin_follow_sub">Un account ricorda chi segui, su ogni dispositivo.</string>
+    <string name="signin_add">Accedi per aggiungere un albero</string>
+    <string name="signin_add_sub">Puoi usare la fotocamera o le tue foto.</string>
     <string name="signin_prompt">Registrati e accedi per aggiungere e salvare alberi.</string>
     <string name="signin_terms_1">Continuando accetti i\u0020</string>
     <string name="signin_terms_link">termini</string>

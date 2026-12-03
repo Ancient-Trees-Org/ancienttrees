@@ -110,6 +110,8 @@ class MyTreesActions(
     val findPeople: () -> Unit,
     val followList: (followers: Boolean) -> Unit,
     val showMap: () -> Unit,
+    /** My trees' empty state: the camera (false) or the photo library (true), no tree in mind. */
+    val addPhoto: (fromLibrary: Boolean) -> Unit = {},
     /** The Activity bell beside the gear (Collect.swift, Hidde 2026-11-26), signed in only. */
     val bell: @Composable () -> Unit = {},
 )
@@ -597,9 +599,8 @@ private fun WhoRow(signedIn: Boolean, email: String?, mine: MyTrees, actions: My
                         Count(me?.followers ?: 0, androidx.compose.ui.res.pluralStringResource(R.plurals.mt_followers, me?.followers ?: 0)) { actions.followList(true) }
                         Count(me?.following ?: 0, stringResource(R.string.mt_following)) { actions.followList(false) }
                     }
-                } else {
-                    Text(stringResource(R.string.mt_signin_prompt), fontSize = 12.sp, color = brand.inkSoft)
                 }
+                // Signed out, no line here (Collect.swift, 2026-12-03): the lane below says it.
             }
         }
         // NO FIND PEOPLE DISC (Hidde, 2026-11-30; Collect.swift): it stood under the
@@ -920,6 +921,11 @@ private fun Mission(catalogue: Catalogue, origin: Here, located: Boolean, wishli
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(stringResource(R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = brand.ink)
             Text(stringResource(R.string.mt_no_trees_body), fontSize = 15.sp, color = brand.inkSoft)
+            // The add sheet's own pair (CollectIntro), each opening its picker straight away.
+            Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                SheetButtonView(SheetButton(stringResource(R.string.cf_take), SheetKind.PRIMARY, Sym.PhotoCamera) { actions.addPhoto(false) })
+                SheetButtonView(SheetButton(stringResource(R.string.cf_choose), SheetKind.SECONDARY, Sym.PhotoLibrary) { actions.addPhoto(true) })
+            }
         }
     }
 }

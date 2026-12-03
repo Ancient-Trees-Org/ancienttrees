@@ -8,6 +8,8 @@
     <string name="signin_ambassador_sub">リストについてのご連絡にアカウントを使います。</string>
     <string name="signin_follow">ログインして%1$sさんをフォロー</string>
     <string name="signin_follow_sub">アカウントがあれば、フォローがどの端末にも残ります。</string>
+    <string name="signin_add">ログインして木を追加</string>
+    <string name="signin_add_sub">カメラでも、写真からでも追加できます。</string>
     <string name="signin_prompt">登録してログインすると、木を追加して保存できます。</string>
     <string name="signin_terms_1">続行すると、</string>
     <string name="signin_terms_link">利用規約</string>

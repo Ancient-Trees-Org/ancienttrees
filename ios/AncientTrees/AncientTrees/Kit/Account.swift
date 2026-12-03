@@ -687,6 +687,8 @@ public enum SignInReason: Equatable, Identifiable {
                                  // rather than "have your say" (2026-10-08)
     case follow(String)          // Follow on somebody's profile, by name
                                  // (2026-10-28, the website's titleFollow)
+    case addTree                 // the add button: says both ways in, camera
+                                 // and photos (2026-12-03, design)
 
     /// SHALLOW ON PURPOSE (Hidde, 2026-08-29, reading "Sign in to keep your 7
     /// trees" over "Sign in and they follow you": "kijk even naar conventies
@@ -721,6 +723,7 @@ public enum SignInReason: Equatable, Identifiable {
         case .feedback: "Sign in to have your say"
         case .ambassador: "Sign in to apply"
         case .follow(let name): "Sign in to follow \(name)"
+        case .addTree: "Sign in to add a tree"
         }
     }
 
@@ -734,6 +737,8 @@ public enum SignInReason: Equatable, Identifiable {
             "We use your account to write to you about the list."
         case .follow:
             "An account keeps who you follow, on every device."
+        case .addTree:
+            "You can use your camera or your photos."
         }
     }
 }

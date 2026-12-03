@@ -5,7 +5,7 @@
     <string name="mt_your_trees">Your trees</string>
     <string name="mt_signin_prompt">Register and sign in to add and save trees.</string>
     <string name="mt_collected">Collected</string>
-    <string name="mt_signin_collect">Sign in to start your tree collection.</string>
+    <string name="mt_signin_collect">Sign in to add trees with your camera or from your photos.</string>
     <string name="mt_collected_empty">You can add a tree here by photographing it with the camera button.</string>
     <string name="mt_all">All %1$d</string>
     <plurals name="mt_followers">
@@ -19,10 +19,10 @@
     <string name="mt_change_photo">Change your photo and name</string>
     <string name="mt_first_tree">Your first tree is %1$s away</string>
     <string name="mt_start_with">Start with this tree</string>
-    <string name="mt_mission_body">You can collect it by photographing it while you stand there. Each tree adds to your trees, species and places, and its years to your total.</string>
+    <string name="mt_mission_body">You can collect it by photographing it there, or later from your photos.</string>
     <string name="mt_show_way">Show the way</string>
     <string name="mt_no_trees">No trees yet</string>
-    <string name="mt_no_trees_body">You can start your collection by photographing any tree.</string>
+    <string name="mt_no_trees_body">You can add any tree you photograph, now or from your photos.</string>
     <string name="ot_gone">That tree is gone</string>
     <string name="ot_add">Add</string>
     <string name="ot_add_age">Add the age</string>

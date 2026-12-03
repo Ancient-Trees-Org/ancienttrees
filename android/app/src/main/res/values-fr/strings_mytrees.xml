@@ -5,7 +5,7 @@
     <string name="mt_your_trees">Tes arbres</string>
     <string name="mt_signin_prompt">Inscris-toi et connecte-toi pour ajouter et garder des arbres.</string>
     <string name="mt_collected">Collectés</string>
-    <string name="mt_signin_collect">Connecte-toi pour commencer ta collection d\'arbres.</string>
+    <string name="mt_signin_collect">Connecte-toi pour ajouter des arbres avec ton appareil photo ou depuis tes photos.</string>
     <string name="mt_collected_empty">Tu ajoutes un arbre ici en le photographiant avec le bouton appareil photo.</string>
     <string name="mt_all">Tous %1$d</string>
     <plurals name="mt_followers">
@@ -19,10 +19,10 @@
     <string name="mt_change_photo">Changer ta photo et ton nom</string>
     <string name="mt_first_tree">Ton premier arbre est à %1$s</string>
     <string name="mt_start_with">Commence par cet arbre</string>
-    <string name="mt_mission_body">Tu le collectes en le photographiant sur place. Chaque arbre s\'ajoute à tes arbres, espèces et lieux, et ses années à ton total.</string>
+    <string name="mt_mission_body">Tu le collectes en le photographiant sur place, ou plus tard depuis tes photos.</string>
     <string name="mt_show_way">Montrer le chemin</string>
     <string name="mt_no_trees">Pas encore d\'arbres</string>
-    <string name="mt_no_trees_body">Tu commences ta collection en photographiant n\'importe quel arbre.</string>
+    <string name="mt_no_trees_body">Tu peux ajouter n\'importe quel arbre que tu photographies, maintenant ou depuis tes photos.</string>
     <string name="ot_gone">Cet arbre n\'est plus là</string>
     <string name="ot_add">Ajouter</string>
     <string name="ot_add_age">Ajouter l\'âge</string>
