@@ -295,6 +295,11 @@ def main():
         save_from = sys.argv[sys.argv.index("--save-from") + 1].lower()
         save_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                                 "out", "mail-photos", save_from.split("@")[0])
+    # --from <address>: only that sender's mails, with their Message-ID, so a
+    # reply can go in their thread (in_reply_to) without reading everyone's.
+    only_from = None
+    if "--from" in sys.argv:
+        only_from = sys.argv[sys.argv.index("--from") + 1].lower()
     since = FIRST_BATCH
     if "--since" in sys.argv:
         since = sys.argv[sys.argv.index("--since") + 1]
@@ -405,8 +410,19 @@ def main():
             print(f"  {date}  {subj[:70]}")
         print()
     for i, frm, subj, date in matched:
+        if only_from and frm != only_from:
+            continue
         where = "  (IN SPAM: mark it Not spam)" if i[0] == SPAM else ""
         print(f"--- {date}{where}\n    from: {frm}\n    subj: {subj}")
+        if only_from:
+            if i[0] != current:
+                d.select(folder(d, i[0]), readonly=True)
+                current = i[0]
+            ok, hd = d.fetch(i[1], "(BODY.PEEK[HEADER.FIELDS (MESSAGE-ID REFERENCES)])")
+            if ok == "OK" and hd and hd[0]:
+                hm = email.message_from_bytes(hd[0][1])
+                print(f"    message-id: {' '.join((hm.get('Message-ID') or '').split())}")
+                print(f"    references: {' '.join((hm.get('References') or '').split())}")
         if read_bodies:
             if i[0] != current:
                 d.select(folder(d, i[0]), readonly=True)
