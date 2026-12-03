@@ -364,7 +364,13 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     }
     /** My trees' empty state: the camera or the library straight away, no tree in mind. */
     fun addAny(fromLibrary: Boolean) {
-        if (!signedInNow()) { signInReason = app.ancienttrees.ui.SignInReason.AddTree; asking = true; return }
+        if (!signedInNow()) {
+            pendingAfterSignIn = { addAny(fromLibrary) }
+            Measure.signInFrom = "my_trees"
+            signInReason = app.ancienttrees.ui.SignInReason.AddTree
+            asking = true
+            return
+        }
         addingAny = true
         if (fromLibrary) library()
         else runCatching { camera.launch(shot) }.onFailure { addingAny = false }

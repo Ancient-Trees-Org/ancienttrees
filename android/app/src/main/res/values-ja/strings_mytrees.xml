@@ -18,7 +18,7 @@
     <string name="mt_change_photo">写真と名前を変更</string>
     <string name="mt_first_tree">最初の木まであと%1$s</string>
     <string name="mt_start_with">この木から始めましょう</string>
-    <string name="mt_mission_body">その場で撮影するか、あとで写真から選ぶとコレクションに加わります。</string>
+    <string name="mt_mission_body">その場で撮影するとコレクションに加わります。</string>
     <string name="mt_show_way">道順を見る</string>
     <string name="mt_no_trees">まだ木がありません</string>
     <string name="mt_no_trees_body">撮影した木は、今でも、あとで写真からでも追加できます。</string>

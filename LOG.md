@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-03 session: My trees offers both ways to add a tree, signed out too (iOS and Android)
+
+- Hidde: "Moeten we niet gewoon überhaupt, als mensen niet ingelogd zijn, die knoppen neerzetten en niet een boom in de buurt?" Then "Ja, bouw het".
+- Signed out, My trees' Collected lane now shows "You can add any tree you photograph, now or from your photos." with two buttons, Take a photograph and Choose from your photos. A tap opens the sign-in sheet "Sign in to add a tree", and the chosen picker opens after sign-in. Want to visit keeps its own Sign in button.
+- Signed in with no trees: "No trees yet" with the same two buttons comes first. The nearest tree ("Your first tree is X away", "You can collect it by photographing it there.", the card and Show the way) moves below it, 28 apart.
+- Android carries the same, its mission line in all seven languages. I looked at both on screen: the iPhone 17 simulator and the Android emulator, signed out, signed in, and the tap into sign-in.
+
 ## 2026-12-03 session: the Android empty-species line is readable again
 
 - Fixed CA-2026-11-29-walk1-species-empty, the open app bug every night run since 11-29 left for an emulator. Seen on the emulator (Amsterdam, species filter Moreton Bay Fig, location off): "No tree of ours within fifty kilometres." sat half under the tab bar at peek. It now sits 8 dp below "No trees in view" instead of 30, fully above the bar (MapTab.kt). Reaches phones with the next Android build.

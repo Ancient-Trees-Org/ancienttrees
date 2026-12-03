@@ -40,6 +40,7 @@ struct CollectView: View {
     @Environment(Account.self) private var account
     @Environment(Sightings.self) private var sightings
     @Environment(Navigator.self) private var navigator
+    @Environment(Nudge.self) private var nudge
     @Environment(\.floatingBarDepth) private var barDepth
 
     @State private var signingIn = false
@@ -431,6 +432,17 @@ struct CollectView: View {
         .sheet(isPresented: $signingIn) {
             SignInSheet(reason: .general)
                 .environment(account).environment(saved)
+        }
+        // The empty state's pair (addPair): the picker, then the add flow.
+        .fullScreenCover(isPresented: $photoCamera, onDismiss: openFlowWithPhoto) {
+            CameraPicker { image in pendingShot = image }.ignoresSafeArea()
+        }
+        .fullScreenCover(isPresented: $photoLibrary, onDismiss: openFlowWithPhoto) {
+            LibraryPicker(limit: 1 + Sightings.maxExtras) { p in pendingPicked = p }.ignoresSafeArea()
+        }
+        .sheet(item: $photoRefused) { which in
+            PermissionRecovery(permission: which,
+                               onDecline: which == .camera ? { photoLibrary = true } : nil)
         }
     }
 
@@ -876,7 +888,7 @@ struct CollectView: View {
                  // Hidde, 2026-10-14: "register and login to start your
                  // tree collection". One "Sign in", because the same tap
                  // makes the account (Apple, Google, email all do).
-                 : "Sign in to add trees with your camera or from your photos.")
+                 : "You can add any tree you photograph, now or from your photos.")
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)
             // THE GREEN ONE, and it is the only one on the page while nobody
@@ -885,13 +897,19 @@ struct CollectView: View {
             // out, Add a tree opens this same sheet, so the two were one
             // control drawn twice; the one that goes is the one whose label
             // describes something you cannot do yet.
-            Text("Sign in")
-                .font(.brand(16, .bold))
-                .foregroundStyle(Brand.surface)
-                .frame(maxWidth: .infinity).frame(height: 48)
-                .background(Brand.moss, in: .capsule)
-                .sheetTap { signingIn = true }
-                .accessibilityIdentifier("lane-signin")
+            if lane == .want {
+                Text("Sign in")
+                    .font(.brand(16, .bold))
+                    .foregroundStyle(Brand.surface)
+                    .frame(maxWidth: .infinity).frame(height: 48)
+                    .background(Brand.moss, in: .capsule)
+                    .sheetTap { signingIn = true }
+                    .accessibilityIdentifier("lane-signin")
+            } else {
+                // Collected: the two ways in, each asking for the account
+                // first (2026-12-03), rather than a bare Sign in.
+                addPair
+            }
         }
         .padding(.top, 4)
         .padding(.bottom, barDepth)
@@ -1210,72 +1228,71 @@ struct CollectView: View {
         navigator.collectNearby = true
     }
 
-    @ViewBuilder private var mission: some View {
-        if let t = missionTree {
-            VStack(alignment: .leading, spacing: 12) {
-                if !location.known {
-                    LocationOffChip().padding(.bottom, 2)
-                }
-                Text(Self.missionTitle(locationKnown: location.known,
-                                       distance: distanceLabel(t)))
-                    .font(.brand(24, .bold, relativeTo: .title))
-                    .foregroundStyle(Brand.ink)
-                Text("You can collect it by photographing it there, or later from your photos.")
-                    .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                    .fixedSize(horizontal: false, vertical: true)
-                SheetLink(route: .tree(t.id)) { TreeCard(tree: t) }
-                NavigationLink(value: Route.tree(t.id)) {
-                    Label("Show the way", systemImage: "arrow.turn.up.right")
-                }
-                // SECONDARY, because the filled green control on this screen
-                // is the one that collects. AllTrails colours exactly one
-                // thing per screen and this app's own style rule says the
-                // same; two green pills was the screen shouting twice.
-                .buttonStyle(BrandButtonStyle(prominent: false))
+    /// THE TWO WAYS IN, named before anybody finds the camera disc
+    /// (2026-12-03, Hidde: "als mensen niet ingelogd zijn, die knoppen
+    /// neerzetten"): the add sheet's own pair (CollectIntro), Take a photograph
+    /// and Choose from your photos, as Google Maps' Contribute and AllTrails'
+    /// Add photos name them. Each opens its picker straight away, as the tree
+    /// page's pair does (TreeDetail.startPhoto); signed out, a tap asks for
+    /// the account first ("Sign in to add a tree") and the picker follows.
+    @ViewBuilder private var addPair: some View {
+        VStack(spacing: 12) {
+            Button { addPhoto(library: false) } label: {
+                Label("Take a photograph", systemImage: "camera")
             }
-            .accessibilityElement(children: .contain)
-            .accessibilityIdentifier("collect-mission")
-        } else {
-            // Nowhere near any tree we map: honest, and it still points out.
+            .buttonStyle(SheetButtonStyle(kind: .primary))
+            .accessibilityIdentifier("mytrees-add-camera")
+            Button { addPhoto(library: true) } label: {
+                Label("Choose from your photos", systemImage: "photo.on.rectangle")
+            }
+            .buttonStyle(SheetButtonStyle(kind: .secondary))
+            .accessibilityIdentifier("mytrees-add-library")
+        }
+    }
+
+    private func addPhoto(library: Bool) {
+        let open = {
+            if library { photoLibrary = true; return }
+            if !location.known && !location.denied { location.ask() }
+            if CameraPicker.isRefused { photoRefused = .camera } else { photoCamera = true }
+        }
+        if account.isSignedIn { open() } else { nudge.require(.addTree, from: "my_trees", then: open) }
+    }
+
+    /// Day zero: the two ways in first, then the nearest tree worth the walk
+    /// (goal 1), when there is one.
+    @ViewBuilder private var mission: some View {
+        VStack(alignment: .leading, spacing: 28) {
             VStack(alignment: .leading, spacing: 10) {
                 Text("No trees yet")
                     .font(.brand(24, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
                 Text("You can add any tree you photograph, now or from your photos.")
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .fixedSize(horizontal: false, vertical: true)
-                // The add sheet's own pair (CollectIntro), so the two ways in
-                // are named before anybody finds the camera disc (2026-12-03,
-                // design: Google Maps' Contribute and AllTrails' Add photos
-                // both open on the photos people already have).
-                // Each opens its picker straight away, as the tree page's own
-                // pair does (TreeDetail.startPhoto); the flow follows with
-                // the picture in hand.
-                VStack(spacing: 12) {
-                    Button {
-                        if !location.known && !location.denied { location.ask() }
-                        if CameraPicker.isRefused { photoRefused = .camera } else { photoCamera = true }
-                    } label: {
-                        Label("Take a photograph", systemImage: "camera")
+                addPair.padding(.top, 6)
+            }
+            if let t = missionTree {
+                VStack(alignment: .leading, spacing: 12) {
+                    if !location.known {
+                        LocationOffChip().padding(.bottom, 2)
                     }
-                    .buttonStyle(SheetButtonStyle(kind: .primary))
-                    .accessibilityIdentifier("mytrees-add-camera")
-                    Button { photoLibrary = true } label: {
-                        Label("Choose from your photos", systemImage: "photo.on.rectangle")
+                    Text(Self.missionTitle(locationKnown: location.known,
+                                           distance: distanceLabel(t)))
+                        .font(.brand(24, .bold, relativeTo: .title))
+                        .foregroundStyle(Brand.ink)
+                    Text("You can collect it by photographing it there.")
+                        .font(.subheadline).foregroundStyle(Brand.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                    SheetLink(route: .tree(t.id)) { TreeCard(tree: t) }
+                    NavigationLink(value: Route.tree(t.id)) {
+                        Label("Show the way", systemImage: "arrow.turn.up.right")
                     }
-                    .buttonStyle(SheetButtonStyle(kind: .secondary))
-                    .accessibilityIdentifier("mytrees-add-library")
+                    // SECONDARY, because the filled green control on this screen
+                    // is the one that collects (AllTrails colours one thing).
+                    .buttonStyle(BrandButtonStyle(prominent: false))
                 }
-                .padding(.top, 6)
-            }
-            .fullScreenCover(isPresented: $photoCamera, onDismiss: openFlowWithPhoto) {
-                CameraPicker { image in pendingShot = image }.ignoresSafeArea()
-            }
-            .fullScreenCover(isPresented: $photoLibrary, onDismiss: openFlowWithPhoto) {
-                LibraryPicker(limit: 1 + Sightings.maxExtras) { p in pendingPicked = p }.ignoresSafeArea()
-            }
-            .sheet(item: $photoRefused) { which in
-                PermissionRecovery(permission: which,
-                                   onDecline: which == .camera ? { photoLibrary = true } : nil)
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("collect-mission")
             }
         }
     }

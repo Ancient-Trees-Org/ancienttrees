@@ -19,7 +19,7 @@
     <string name="mt_change_photo">Change your photo and name</string>
     <string name="mt_first_tree">Your first tree is %1$s away</string>
     <string name="mt_start_with">Start with this tree</string>
-    <string name="mt_mission_body">You can collect it by photographing it there, or later from your photos.</string>
+    <string name="mt_mission_body">You can collect it by photographing it there.</string>
     <string name="mt_show_way">Show the way</string>
     <string name="mt_no_trees">No trees yet</string>
     <string name="mt_no_trees_body">You can add any tree you photograph, now or from your photos.</string>

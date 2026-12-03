@@ -688,7 +688,7 @@ private fun LaneContent(
     val brand = Brand.colors
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         if (!shows) {
-            SignedOutLane(lane, actions.signIn)
+            SignedOutLane(lane, actions)
             return@Column
         }
         val shots = mine.newestShotByTree
@@ -866,26 +866,37 @@ private fun WantInvite(showMap: () -> Unit) {
 
 /** signedOutLane: what the lane is FOR, and the one green control that opens it. */
 @Composable
-private fun SignedOutLane(lane: TreesLane, signIn: () -> Unit) {
+private fun SignedOutLane(lane: TreesLane, actions: MyTreesActions) {
     val brand = Brand.colors
     Column(Modifier.padding(top = 4.dp).padding(bottom = TabBar.floatDepth), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Text(
-            stringResource(if (lane == TreesLane.WANT) R.string.discover_want_signin else R.string.mt_signin_collect),
+            stringResource(if (lane == TreesLane.WANT) R.string.discover_want_signin else R.string.mt_no_trees_body),
             fontSize = 15.sp,
             color = brand.inkSoft,
         )
-        Box(
+        // Collected: the two ways in, each asking for the account first
+        // (Collect.swift addPair, 2026-12-03); Want to visit keeps Sign in.
+        if (lane == TreesLane.WANT) Box(
             Modifier
                 .fillMaxWidth()
                 .height(48.dp)
                 .clip(CircleShape)
-                .clickable(role = Role.Button, onClick = signIn)
+                .clickable(role = Role.Button, onClick = actions.signIn)
                 // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
                 .background(brand.moss, CircleShape),
             contentAlignment = Alignment.Center,
         ) {
             Text(stringResource(R.string.sign_in), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.surface)
-        }
+        } else AddPair(actions)
+    }
+}
+
+/** Collect.swift addPair: the add sheet's own pair, each opening its picker straight away. */
+@Composable
+private fun AddPair(actions: MyTreesActions) {
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        SheetButtonView(SheetButton(stringResource(R.string.cf_take), SheetKind.PRIMARY, Sym.PhotoCamera) { actions.addPhoto(false) }, Modifier.testTag("mytrees-add-camera"))
+        SheetButtonView(SheetButton(stringResource(R.string.cf_choose), SheetKind.SECONDARY, Sym.PhotoLibrary) { actions.addPhoto(true) }, Modifier.testTag("mytrees-add-library"))
     }
 }
 
@@ -901,30 +912,28 @@ private fun Mission(catalogue: Catalogue, origin: Here, located: Boolean, wishli
             .filter { it.id !in saves.hearts && it.id !in saves.collected && it.photo != null }
             .minByOrNull { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }
     }
-    if (t != null) {
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            val km = Geo.km(origin.lat, origin.lng, t.lat, t.lng)
-            val far = Units.label(km)
-            Text(
-                if (located) stringResource(R.string.mt_first_tree, far) else stringResource(R.string.mt_start_with),
-                fontFamily = BrandFace,
-                fontWeight = FontWeight.Bold,
-                fontSize = 24.sp,
-                lineHeight = 29.sp,
-                color = brand.ink,
-            )
-            Text(stringResource(R.string.mt_mission_body), fontSize = 15.sp, color = brand.inkSoft)
-            TreeCard(t, onOpen = { actions.openTree(t) })
-            SheetButtonView(SheetButton(stringResource(R.string.mt_show_way), SheetKind.SECONDARY, Sym.TurnUpRight) { actions.openTree(t) })
-        }
-    } else {
+    // The two ways in first, then the nearest tree worth the walk (Collect.swift mission).
+    Column(verticalArrangement = Arrangement.spacedBy(28.dp)) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(stringResource(R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = brand.ink)
             Text(stringResource(R.string.mt_no_trees_body), fontSize = 15.sp, color = brand.inkSoft)
-            // The add sheet's own pair (CollectIntro), each opening its picker straight away.
-            Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                SheetButtonView(SheetButton(stringResource(R.string.cf_take), SheetKind.PRIMARY, Sym.PhotoCamera) { actions.addPhoto(false) })
-                SheetButtonView(SheetButton(stringResource(R.string.cf_choose), SheetKind.SECONDARY, Sym.PhotoLibrary) { actions.addPhoto(true) })
+            Box(Modifier.padding(top = 6.dp)) { AddPair(actions) }
+        }
+        if (t != null) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                val km = Geo.km(origin.lat, origin.lng, t.lat, t.lng)
+                val far = Units.label(km)
+                Text(
+                    if (located) stringResource(R.string.mt_first_tree, far) else stringResource(R.string.mt_start_with),
+                    fontFamily = BrandFace,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 24.sp,
+                    lineHeight = 29.sp,
+                    color = brand.ink,
+                )
+                Text(stringResource(R.string.mt_mission_body), fontSize = 15.sp, color = brand.inkSoft)
+                TreeCard(t, onOpen = { actions.openTree(t) })
+                SheetButtonView(SheetButton(stringResource(R.string.mt_show_way), SheetKind.SECONDARY, Sym.TurnUpRight) { actions.openTree(t) })
             }
         }
     }
