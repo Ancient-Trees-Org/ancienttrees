@@ -1553,6 +1553,17 @@
    "test": "scripts/test_bug_fixed_mail.py test_old_android_app_is_never_told_to_update",
    "reader_line": "our mails now only say a fix is out when your app can get it",
    "fixed_in": "a775d1fda"
+  },
+  {
+   "id": "ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/SightingSync.swift",
+   "summary": "Adding photos to a tree we map on iPhone: a reader could not tell the upload went through; the same file arrived three times (byte for byte) and only one of his two beech photos reached us, so he wrote that it does not seem to work",
+   "first_seen": "2026-12-03",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "when you add photos to a tree in the app, it now shows clearly that each one has been sent"
   }
  ]
 }

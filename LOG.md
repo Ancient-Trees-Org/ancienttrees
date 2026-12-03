@@ -21,6 +21,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: Dave's photo upload filed as an app bug
+
+- **Feedback 2047 (Dave, Scarborough, mail reply)**: he wrote that adding the full-size beech photos through the iPhone app "doesn't seem to work", and that he is sharing two beech photos by Dropbox instead. One did arrive (three identical copies at 13:30 UTC) and has led sca_001 since then. The second never came, and he could not tell the upload had worked. Filed as bug ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone (ios Kit/SightingSync.swift, with a reader line so he gets the fix mail). The feedback is closed `bug`.
+- For Hidde: a suggested reply in drafts/reply-reader-2047-2026-12-03.md (mailcheck clean). His Dropbox invitation goes to your inbox. Accepting it and adding the second beech photo needs a session. His photos were sent in answer to our ask, so the permission is already there.
+- Nothing else waited: no queued photographs, reader leads, reports, note checks, reader edits, tips or quotable notes. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 third retry: nothing to ship, checked again
 
 Nothing changed for readers. No claims stood. `leads.py --ready` is 0. The 382 "awaiting a writer" trees in `prepare.py --status` are stale research files or duplicates of live trees under other ids (`passcheck.py --pending`), so they are not writable. `reader_words.py` has 0 notes (3 mail sentences wait for the sender's yes), `recognise.py --stuck` is empty, `enrich.py --next` has nothing, and `pagegaps.py` shows only 3 species and 3 park intros, which stay out of Google under the strict cut. Own research is paused, so no verify pass was dispatched.

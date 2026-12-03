@@ -550,6 +550,12 @@
    "status": "needs_hidde",
    "what": "A reader asked how the map differs from the Woodland Trust's Ancient Tree Inventory; suggested answer in drafts/reply-reader-2045-2026-12-03.md"
   },
+  "2047": {
+   "bug": "ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone",
+   "date": "2026-12-03",
+   "status": "bug",
+   "what": "upload worked once but showed no sign it went and the second photo never came; bug filed, reply drafted for Hidde about the Dropbox share"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
