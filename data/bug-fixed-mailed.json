@@ -19,6 +19,10 @@
    "bug": "ESC-2026-11-28-android-adding-a-tree-the-reader-could-n",
    "coming": "2026-11-29",
    "date": "2026-11-29"
+  },
+  "2047": {
+   "bug": "ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone",
+   "coming": "2026-12-03"
   }
  }
 }
