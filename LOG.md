@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 night run, second attempt: nothing to write
+
+- Resolved a LOG.md rebase conflict (kept both entries). No claims standing, 0 READY leads. The 382 "awaiting a writer" trees in `prepare.py --status` are stale research files: entries already live under another id (same pin, 0 to 30 m) or ids that collide with live trees (bri_013, bri_017, car_001, cdl_003, lar_001, tro_001 to 003, dnv_001). Writing them would overwrite live trees, so none were touched. Own research stays paused. No trees added, no deploy.
+
 ## 2026-12-03 session: Google Play location declaration sent; the red iOS night test was the test's tap
 
 - Google Play wants a declaration by 2027-01-27 for apps using ACCESS_FINE_LOCATION. Sent for review from the new developer account on Hidde's word: nearby search, user location tagging and navigation; why approximate location fails (collect within 30 m, distances in metres, a new tree's pin from GPS); foreground only; targets API 36, so the location button does not apply yet. Google answers within about 7 days.
