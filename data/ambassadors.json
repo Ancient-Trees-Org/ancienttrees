@@ -3152,6 +3152,17 @@
         "The Christmas Cedar of Piazza Bovio"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_69e1f1cf04e80010dc3bd761",
+      "place_slug": "humboldt-redwoods-state-park",
+      "place_name": "Humboldt Redwoods State Park",
+      "date": "2026-12-03",
+      "trees": [
+        "The Giant Tree",
+        "The Tall Tree"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -5307,7 +5318,7 @@
       "user_id": "p_8762d5eeaf614cc69438a40e",
       "place_slug": "hiroshima",
       "place_name": "Hiroshima",
-      "asked": null,
+      "asked": "2026-12-03",
       "kept": null,
       "removed": null
     },
@@ -5315,7 +5326,7 @@
       "user_id": "p_7e44bc8df9bd3137413fdca6",
       "place_slug": "geneva",
       "place_name": "Geneva",
-      "asked": null,
+      "asked": "2026-12-03",
       "kept": null,
       "removed": null
     },

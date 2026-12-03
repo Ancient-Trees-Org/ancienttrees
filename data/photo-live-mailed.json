@@ -3835,28 +3835,20 @@
    ]
   },
   "p_a76ab43a2cae587ebaea6dd4": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-03",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "e20d79fe-7176-4753-947c-6dcd1fbf13af",
      "tree_id": "vie_030",
-     "tree_name": "The Black Pine of Ebner-Eschenbach-Park",
-     "city": "Vienna",
-     "city_slug": "vienna",
-     "display_name": null,
-     "live": "2026-12-02"
+     "mailed": "2026-12-03"
     },
     {
      "sighting_id": "62bbe882-256c-412b-a83b-748fa76c2e40",
      "tree_id": "vie_030",
-     "tree_name": "The Black Pine of Ebner-Eschenbach-Park",
-     "city": "Vienna",
-     "city_slug": "vienna",
-     "display_name": null,
-     "live": "2026-12-02"
+     "mailed": "2026-12-03"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_cf68f2a0e65552b6e332c9ef": {
    "last": "2026-12-02",
