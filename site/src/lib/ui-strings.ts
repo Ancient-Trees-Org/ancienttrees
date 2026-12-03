@@ -20,6 +20,7 @@ export type Lang = "en" | "es" | "it" | "nl" | "de" | "pt" | "fr" | "ja";
 
 export interface UiStrings {
   map: string;
+  feed: string;
   explore: string;
   browse: string;
   cities: string;
@@ -88,7 +89,7 @@ export interface UiStrings {
 
 export const UI: Record<Lang, UiStrings> = {
   en: {
-    map: "Map", explore: "Explore", browse: "Browse", cities: "Cities",
+    feed: "Feed", map: "Map", explore: "Explore", browse: "Browse", cities: "Cities",
     countries: "Countries", species: "Species", parks: "Parks",
     collections: "Collections", yours: "Yours", savedTrees: "My trees",
     yourAccount: "Settings", suggestTree: "Add a tree",
@@ -104,7 +105,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "This website uses cookies", consentAccept: "Accept all", consentDecline: "Only necessary", cookies: "Cookies",
   },
   es: {
-    map: "Mapa", explore: "Explorar", browse: "Navegar", cities: "Ciudades",
+    feed: "Feed", map: "Mapa", explore: "Explorar", browse: "Navegar", cities: "Ciudades",
     countries: "Países", species: "Especies", parks: "Parques",
     collections: "Colecciones", yours: "Tu perfil", savedTrees: "Mis árboles",
     yourAccount: "Ajustes", suggestTree: "Añadir un árbol",
@@ -120,7 +121,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Este sitio web utiliza cookies", consentAccept: "Aceptar todo", consentDecline: "Solo necesarias", cookies: "Cookies",
   },
   it: {
-    map: "Mappa", explore: "Esplora", browse: "Sfoglia", cities: "Città",
+    feed: "Feed", map: "Mappa", explore: "Esplora", browse: "Sfoglia", cities: "Città",
     countries: "Paesi", species: "Specie", parks: "Parchi",
     collections: "Collezioni", yours: "Il tuo profilo", savedTrees: "I miei alberi",
     yourAccount: "Impostazioni", suggestTree: "Aggiungi un albero",
@@ -136,7 +137,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Questo sito utilizza i cookie", consentAccept: "Accetta tutto", consentDecline: "Solo necessari", cookies: "Cookie",
   },
   nl: {
-    map: "Kaart", explore: "Ontdekken", browse: "Bladeren", cities: "Steden",
+    feed: "Feed", map: "Kaart", explore: "Ontdekken", browse: "Bladeren", cities: "Steden",
     countries: "Landen", species: "Soorten", parks: "Parken",
     collections: "Collecties", yours: "Jouw profiel", savedTrees: "Mijn bomen",
     yourAccount: "Instellingen", suggestTree: "Boom toevoegen",
@@ -152,7 +153,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Deze website gebruikt cookies", consentAccept: "Alles accepteren", consentDecline: "Alleen noodzakelijke", cookies: "Cookies",
   },
   de: {
-    map: "Karte", explore: "Entdecken", browse: "Stöbern", cities: "Städte",
+    feed: "Feed", map: "Karte", explore: "Entdecken", browse: "Stöbern", cities: "Städte",
     countries: "Länder", species: "Arten", parks: "Parks",
     collections: "Sammlungen", yours: "Dein Profil", savedTrees: "Meine Bäume",
     yourAccount: "Einstellungen", suggestTree: "Baum hinzufügen",
@@ -168,7 +169,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Diese Website verwendet Cookies", consentAccept: "Alle akzeptieren", consentDecline: "Nur notwendige", cookies: "Cookies",
   },
   pt: {
-    map: "Mapa", explore: "Explorar", browse: "Navegar", cities: "Cidades",
+    feed: "Feed", map: "Mapa", explore: "Explorar", browse: "Navegar", cities: "Cidades",
     countries: "Países", species: "Espécies", parks: "Parques",
     collections: "Coleções", yours: "O teu perfil", savedTrees: "As minhas árvores",
     yourAccount: "Definições", suggestTree: "Adicionar uma árvore",
@@ -184,7 +185,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Este site utiliza cookies", consentAccept: "Aceitar todos", consentDecline: "Apenas necessários", cookies: "Cookies",
   },
   fr: {
-    map: "Carte", explore: "Explorer", browse: "Parcourir", cities: "Villes",
+    feed: "Fil", map: "Carte", explore: "Explorer", browse: "Parcourir", cities: "Villes",
     countries: "Pays", species: "Espèces", parks: "Parcs",
     collections: "Collections", yours: "Votre profil", savedTrees: "Mes arbres",
     yourAccount: "Paramètres", suggestTree: "Ajouter un arbre",
@@ -200,7 +201,7 @@ export const UI: Record<Lang, UiStrings> = {
     consentTitle: "Ce site utilise des cookies", consentAccept: "Tout accepter", consentDecline: "Tout refuser", cookies: "Cookies",
   },
   ja: {
-    map: "地図", explore: "さがす", browse: "一覧", cities: "都市",
+    feed: "フィード", map: "地図", explore: "さがす", browse: "一覧", cities: "都市",
     countries: "国", species: "樹種", parks: "公園",
     collections: "コレクション", yours: "マイページ", savedTrees: "自分の木",
     yourAccount: "設定", suggestTree: "木を追加",
