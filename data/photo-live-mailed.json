@@ -1754,7 +1754,53 @@
   },
   "p_222183a8bfd1e5262ec0f187": {
    "last": "2026-11-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "69bddb6f-a241-4800-8d2d-a5259a57c2a7",
+     "tree_id": "syd_008",
+     "tree_name": "The Moreton Bay Fig of Rushcutters Bay Park",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-03"
+    },
+    {
+     "sighting_id": "4c65c74e-4d37-471b-9d61-a6fb4b8ea619",
+     "tree_id": "syd_008",
+     "tree_name": "The Moreton Bay Fig of Rushcutters Bay Park",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-03"
+    },
+    {
+     "sighting_id": "fe3bb245-22f9-44d0-b3a3-f5b69bfb1fce",
+     "tree_id": "syd_008",
+     "tree_name": "The Moreton Bay Fig of Rushcutters Bay Park",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-03"
+    },
+    {
+     "sighting_id": "b8623d92-c899-4011-87e6-a49a2ec6e4d8",
+     "tree_id": "syd_008",
+     "tree_name": "The Moreton Bay Fig of Rushcutters Bay Park",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-03"
+    },
+    {
+     "sighting_id": "e3301a06-8fd1-450d-ae0f-a349d25c28c6",
+     "tree_id": "syd_008",
+     "tree_name": "The Moreton Bay Fig of Rushcutters Bay Park",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-03"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4be001d1-ee21-48f8-81df-67bf1bb02d41",
