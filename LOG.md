@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-03 reader judge: two Pamplona sequoia photographs held for their maker's yes
+
+- **Nothing went live.** A first-time reader sent two photographs from the page of the Sequoia of the Palacio de Navarra (Pamplona, pam_001, which has no photograph yet). Both plainly show this tree, but neither looks like a phone photo: a 1600×900 still that looks like it came from a broadcast (the nativity scene under the trunk) and a 992×558 news-style frame of a large fallen limb at its foot. Neither file carries camera data. Under the screenshot rule (2026-11-26) both are held as `doubt_photo`.
+- **No mail went out**: they were sent through the website's Add a photo, so there is no submissions row, and `hold_reply.py` has no route. A session that wants their yes would have to mail the account address by hand.
+- The fallen-limb frame suggests recent storm damage to the tree. The tree is still standing in it; nothing on the page changes without a source.
+- No reports, note checks, edits of readers' own trees, feedback or readers' words were waiting. The 33 open leads in _sightings.json are all owner-account test photographs (`mine`).
+
 ## 2026-12-03 reader judge: the Denver Shakespeare Elm pin follows the ambassador
 
 - **Shakespeare Elm (Denver, dnv_001) moved**: the Denver ambassador wrote in a mail reply (feedback 2057) that it stands closer to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path. The pin went from 39.7475,-104.9407 to 39.7440,-104.9418, set by hand from their description and still `approximate`. The story's finding paragraph, the recognition line, the first FAQ answer and question_context now point there. There are no translations of Denver.

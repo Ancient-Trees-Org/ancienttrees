@@ -9478,6 +9478,18 @@
    "date": "2026-12-03",
    "tree_id": "sbr_001",
    "reason": "doubt_photo: screenshots of the Photos app from the same visit as 4719535f (same reader), the maker's yes is asked first"
+  },
+  "e582164a-d1eb-4a3e-8350-f5a3fca27b86": {
+   "outcome": "held",
+   "date": "2026-12-03",
+   "tree_id": "pam_001",
+   "reason": "doubt_photo: a 1600x900 broadcast-style still (nativity scene under the sequoia in the Palacio de Navarra garden) with no camera data; it is this tree, but we cannot tell who took it, so it waits for its maker's yes"
+  },
+  "61f9c945-cf35-4905-a8b2-4d31183c2048": {
+   "outcome": "held",
+   "date": "2026-12-03",
+   "tree_id": "pam_001",
+   "reason": "doubt_photo: a 992x558 press-style frame of a fallen limb at the foot of the sequoia behind the palace railings, no camera data; it is this tree, but we cannot tell who took it, so it waits for its maker's yes"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
