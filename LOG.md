@@ -21,6 +21,9 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 night run, fourth attempt: nothing shipped
+
+No claims standing, 0 READY leads, own research paused, no reader work waiting. Build 47's TreeDetail crash is already answered (build 48 fix); its bug row waits for a phone-sized-stack test that needs Xcode. Web errors orange: eight one-page "self.<random> is not a function" errors, extension-shaped, not ours. Dispatching postbox.yml, livecheck.yml and review.yml from the run failed with HTTP 403 (token cannot dispatch): a session with access should run them. iOS app red 16h ago needs a Mac to read its xcresult.
 ## 2026-12-03 night run, third attempt: nothing shipped, why
 
 Nothing changed in the product. Checked: no claims standing; leads.py --ready is 0; every verified-but-unpublished research file is either stale or a duplicate of a live tree under another id, so there is nothing to write; own research is paused; reader_words has 0 waiting (4 mail sentences wait for the sender's yes); recognise --stuck is empty; app_crashes has none open. The one open app bug (build 47 TreeDetail stack overflow) is already fixed in build 48 and needs a Mac build to get a test, so not a Linux run's. Workflow dispatch (postbox, livecheck, review) returned 403 from this runner, so those three stale schedules still need a session: `gh workflow run postbox.yml livecheck.yml review.yml`.
