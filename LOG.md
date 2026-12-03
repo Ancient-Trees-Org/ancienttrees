@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 night run, second attempt: nothing shipped, why
+
+No claims standing. leads.py --ready is 0, and own research is paused (OWN_RESEARCH_PAUSED), so there was no write or verify pass to dispatch. The 382 "awaiting a writer" trees in prepare.py are mostly stale research files (already published, or duplicates under another id), not READY leads. This runner cannot dispatch workflows (HTTP 403 on postbox.yml, livecheck.yml, review.yml), so those three stale-schedule alarms in health.py need a session to run `gh workflow run`. The one open escaped bug (build 47 TreeDetail stack overflow) already has its fix in build 48; it stays open until a phone-sized-stack test exists, which needs Xcode (not on this Linux runner). iPhone exit-rate RED on build 48 and the iOS app CI failure need a Mac session.
+<!-- keep -->
+
 ## 2026-12-03 night run 06:31 UTC: Melbourne gardens trees got opening hours
 
 Rung 1 clear (no reader backlog; one Sydney fig note, positive, marked read). Rung 2: health.py lists iOS app, review, postbox and livecheck; the runner got a 403 dispatching those workflows (not allowed from here), so they still need a dispatch. The build 47 crash is already answered (build 48). Rung 5: enrichment pass on Vienna and Melbourne closed the access line (Gardens' published hours, with source) on mel_022 to mel_025; no register page or measurement exists online for them or for vie_063, so 12 gaps recorded as dead ends. Preflight 0 problems. Nothing else visible changed.
