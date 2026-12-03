@@ -15848,6 +15848,41 @@
    "seen": "2026-12-02",
    "judged": "2026-12-02",
    "published_as": "ruvo-di-puglia/rdp_001"
+  },
+  {
+   "sighting_id": "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1",
+   "user_id": "p_c012131bf04247df547791e5",
+   "mine": false,
+   "name": "Camphor Tree near Toba",
+   "unsure_among": null,
+   "species": "Camphor Tree",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 34.4871133333333,
+   "longitude": 136.705871666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c012131bf04247df547791e5/1DC1C0E5-DAD1-4B2C-B752-3DEE805FF6F1.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-1.jpg",
+    "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-2.jpg",
+    "out/sightings/1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-03"
   }
  ]
 }
