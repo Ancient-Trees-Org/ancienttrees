@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 night run 06:31 UTC: Melbourne gardens trees got opening hours
+
+Rung 1 clear (no reader backlog; one Sydney fig note, positive, marked read). Rung 2: health.py lists iOS app, review, postbox and livecheck; the runner got a 403 dispatching those workflows (not allowed from here), so they still need a dispatch. The build 47 crash is already answered (build 48). Rung 5: enrichment pass on Vienna and Melbourne closed the access line (Gardens' published hours, with source) on mel_022 to mel_025; no register page or measurement exists online for them or for vie_063, so 12 gaps recorded as dead ends. Preflight 0 problems. Nothing else visible changed.
+
 ## 2026-12-03 reader judge: one Ise tip kept as a lead, nothing else waiting
 
 Product: no change. Tip 2032 (the same app, an hour after the Kiyomori camphor) carries only its photograph's coordinate inside the Outer Shrine at Ise, 260 m from ise_001; the photograph (sighting 6A06D1A7) has not reached the server and there are no words, so it is a lead in data/leads/ise.json, judged when the photo arrives. No app photographs, open reports, note checks, reader edits, feedback without a verdict, further photographs or unquoted notes; nothing late. The 33 unheld leads in _sightings.json are our own account's (`mine`) or old retired Nara rows. data/judgements.json was only reordered by the scan. qa (source), preflight (0 problems) and i18ncheck are clean.
