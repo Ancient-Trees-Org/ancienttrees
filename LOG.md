@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 second retry: still nothing to ship
+
+Re-checked after the earlier retry: no claims, 0 READY leads, the only unpublished verified tree (taiwan) sits within 50 m of a live one, reader_words has 0 notes (3 mail sentences wait for the sender's yes), recognise --stuck is empty, no reader backlog. Own research is paused, so no verify pass. The Android species-empty BUG row stays open (visible layout, needs an emulator). Nothing changed in the product.
+
 ## 2026-12-03 retry run: nothing shipped, and why
 
 No claims standing, 0 READY leads, own research paused, no enrichment to do. health.py is red on the iPhone build 47 exit rate (app_crashes.py shows no crashes in 14 days, so nothing to dive into) and on one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt:584: the "No tree of ours within fifty kilometres." text sits under the tab bar at peek height). iOS has the same text and layout (MapTab.swift:1344). The fix is a visible layout change that cannot be checked on a render here, so the row stays open for a session with an emulator. No product change.
