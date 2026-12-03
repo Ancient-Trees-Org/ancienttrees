@@ -1810,6 +1810,27 @@ READER_HOLD_REASONS = ("bad_frame", "wrong_tree", "wrong_subject", "not_special"
                        "doubt_location", "doubt_photo", "doubt_info", "inappropriate")
 READER_HOLD_SINCE = "2026-11-17"
 
+# A reader's input that arrived and has not been looked at yet is a QUEUE,
+# not a fault (2026-12-03). The knock files a new reader lead and puts a
+# reader's photograph live first (2026-10-24 rule) before the reader judge
+# has looked; until today preflight failed on both at once, so every deploy
+# between a reader sending something and the judge answering went red (the
+# scheduled deploys of 12-02 and 12-03 among them) and the site stood still.
+# Inside this grace the two checks below print a NOTE instead; past it they
+# FAIL as before, and reader_backlog.py already rings red after 24 hours.
+READER_QUEUE_GRACE_DAYS = 2
+
+
+def _within_reader_grace(day):
+    """True when `day` (YYYY-MM-DD) is today or up to READER_QUEUE_GRACE_DAYS ago, UTC."""
+    import datetime
+    try:
+        d = datetime.date.fromisoformat(str(day)[:10])
+    except ValueError:
+        return False
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    return (today - d).days <= READER_QUEUE_GRACE_DAYS
+
 
 def check_every_further_photo_has_a_verdict():
     """Every photograph a reader sent with a tree that went live is on the page,
@@ -1852,7 +1873,10 @@ def check_a_reader_lead_names_a_closed_reason():
             continue
         if r.get("hold") in READER_HOLD_REASONS:
             continue
-        out.append("sighting %s (%s) is a reader's tree kept as a lead without a closed reason. "
+        # Just arrived and never judged: waiting for the reader judge, not held.
+        prefix = ("NOTE " if not r.get("judged") and _within_reader_grace(r.get("seen"))
+                  else "")
+        out.append(prefix + "sighting %s (%s) is a reader's tree kept as a lead without a closed reason. "
                    "Publish it, or set `hold` to one of %s (Hidde, 2026-11-17: no girth, age, "
                    "source or site name is a reason)."
                    % ((r.get("sighting_id") or "?")[:12], r.get("name"), ", ".join(READER_HOLD_REASONS)))
@@ -2415,7 +2439,11 @@ def check_every_submission_got_a_verdict():
                 base = re.sub(r"-extra-\d+$", "", str(sid))
                 j = judged.get("sight:" + str(sid)) or judged.get("sight:" + base)
                 if not j or not j.get("verdict"):
-                    out.append("%s/%s carries a contributor photograph (sighting %s) with no "
+                    # Live first, then checked (2026-10-24): a photo the knock put
+                    # in the strip waits for its look inside the grace, as a NOTE.
+                    prefix = ("NOTE " if p.get("live_first_on")
+                              and _within_reader_grace(p.get("live_first_on")) else "")
+                    out.append(prefix + "%s/%s carries a contributor photograph (sighting %s) with no "
                                "written verdict. Run scripts/judgement.py --scan, look at it, then "
                                "--verdict sight:%s publish|lead|hold \"why\"."
                                % (d.get("city"), t.get("id"), sid, sid))

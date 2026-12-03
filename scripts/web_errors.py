@@ -79,7 +79,13 @@ FOREIGN = re.compile(
     r"|Unable to load image data:image/svg\+xml|Can't find variable: ResizeObserver"
     # a fetch that died on the visitor's own connection (offline, tab closed,
     # a request cancelled by navigation), the same in every browser's words
-    r"|NetworkError when attempting to fetch resource|^TypeError: (Failed to fetch|Load failed)$",
+    r"|NetworkError when attempting to fetch resource|^TypeError: (Failed to fetch|Load failed)$"
+    # A script injected into the page calling itself by a random name, a new
+    # one on every load (2026-12-03: 14 reports on 14 pages in three days, all
+    # Chrome 156, line 1, "self.7kkqy1i20pn7ve is not a function"). Nothing in
+    # site/src names a property at random, so each load read as a new type and
+    # lit the quality line orange nine times for one fault that is not ours.
+    r"|^(Uncaught )?TypeError: self\.[a-z0-9]{8,} is not a function$",
     re.I)
 
 
