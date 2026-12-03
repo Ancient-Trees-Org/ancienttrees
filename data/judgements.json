@@ -381,6 +381,28 @@
    "agreed": null
   },
   {
+   "id": "sight:19b56826-7e57-4846-907b-21c3f32b7649",
+   "seen": "2026-12-03",
+   "kind": "photo of a tree we map",
+   "tree": "The Wingnut of the Ranelagh Garden",
+   "city": "Paris",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/19b56826-7e57-4846-907b-21c3f32b7649.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 2,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: the same frame as the wingnut's lead photograph (sighting b98afdc9, same reader), sent again from the tree's web page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

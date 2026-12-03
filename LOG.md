@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: a second copy of the Ranelagh wingnut photo, turned down as a duplicate
+
+Product: no change. The same reader sent the wingnut photograph again from the tree's web page (sighting 19b56826). It is the same frame as the lead that went up an hour earlier (b98afdc9), so it was rejected as a duplicate through `sightings_publish.py`. No mail went out, and the verdict is in judgements.json.
+- Nothing else waited: no open reports, note checks, reader edits, feedback, tips, further photographs or readers' words, and nothing is over 24 hours. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: the Ranelagh wingnut has its first photograph, and it still stands
 
 Product: The Wingnut of the Ranelagh Garden (paris/par_071) now has a lead photograph. A reader sent it from the tree's page on the website, and it shows the whole wingnut on the lawn in December sun. Their second photograph is the Paris Nature plaque at the tree's foot, and it is in the gallery. Before this, the page's story said nobody had confirmed the tree was still standing and asked for a photograph. That paragraph is rewritten in English and French: a reader confirmed it in December 2026, and the story now quotes the plaque, "classé remarquable pour son ampleur et son empreinte dans le paysage". The plaque's text is copied into `verify_notes`, the plaque is listed in `verified_sources`, and the recognition line no longer says "if it stands". Both photos are filed under December (`taken_month_basis` is the photo's own date). The reader got the photo-live mail through `--send`.

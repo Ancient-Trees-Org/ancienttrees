@@ -9455,6 +9455,12 @@
    "lon": 2.26913462,
    "extras": 0,
    "pin_checked": "2026-12-03"
+  },
+  "19b56826-7e57-4846-907b-21c3f32b7649": {
+   "outcome": "rejected",
+   "date": "2026-12-03",
+   "tree_id": "par_071",
+   "reason": "duplicate: the same photograph as the tree's lead (sighting b98afdc9, same reader), sent again from the tree's page on the website"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
