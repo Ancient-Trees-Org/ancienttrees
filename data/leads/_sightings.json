@@ -15885,6 +15885,39 @@
    "seen": "2026-12-03",
    "judged": "2026-12-03",
    "published_as": "ise/ise_001"
+  },
+  {
+   "sighting_id": "6a06d1a7-9b3c-4251-a370-29725a684e93",
+   "user_id": "p_c012131bf04247df547791e5",
+   "mine": false,
+   "name": "Hinoki Cypress near Toba",
+   "unsure_among": null,
+   "species": "Hinoki Cypress",
+   "age": null,
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 34.4862166666667,
+   "longitude": 136.70323,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c012131bf04247df547791e5/6A06D1A7-9B3C-4251-A370-29725A684E93.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 262,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-03: a tall straight conifer trunk from its foot, rust-red stringy bark silvered with lichen higher up, mossy boulders at its base, the plain plank fences and a thatched roof with crossed ridge beams of the sanctuary behind it, a low rope on posts over the gravel, overcast daylight, colour. Live as ise/ise_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-03",
+   "judged": "2026-12-03",
+   "published_as": "ise/ise_002"
   }
  ]
 }

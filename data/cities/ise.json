@@ -2,8 +2,8 @@
   "city": "Ise",
   "country": "Japan",
   "status": "needs_curation",
-  "intro": "Ise in Mie Prefecture is the home of Ise Grand Shrine, Japan's most sacred Shinto site, whose Outer Shrine stands a short walk from Iseshi Station. On its main approach grows the Kiyomori Camphor, a tree split into two propped halves that tradition puts at over a thousand years old and names after Taira no Kiyomori. A reader sent us its photograph.",
-  "meta_description": "The Kiyomori Camphor at the Outer Shrine of Ise: a split, propped camphor said to be over 1,000 years old, and the legend of its name.",
+  "intro": "Ise in Mie Prefecture is the home of Ise Grand Shrine, Japan's most sacred Shinto site, whose Outer Shrine stands a short walk from Iseshi Station. On its main approach grows the Kiyomori Camphor, a tree split into two propped halves that tradition puts at over a thousand years old. Further in, beside the plank fences of the sanctuary, rises a straight hinoki trunk about six metres round by a reader's measure. A reader sent us both.",
+  "meta_description": "Two old trees at the Outer Shrine of Ise: the split Kiyomori Camphor, said to be over 1,000 years old, and a great hinoki by the sanctuary.",
   "question_meta": "The Kiyomori Camphor at Ise's Outer Shrine: a split camphor said to be over 1,000 years old, named after Taira no Kiyomori.",
   "question_answer": "The best-known old tree at Ise is the Kiyomori Camphor, on the main approach of the Outer Shrine (Geku) opposite the purification fountain. Shrine guides put it at over 1,000 years old and about 10 metres tall. Entry is free.",
   "question_context": "The Kiyomori Camphor stands in the precinct of the Outer Shrine of Ise, Toyouke Daijingu, on the main approach opposite the purification fountain. It is named after Taira no Kiyomori, the twelfth-century warrior and courtier who, the story goes, came to the shrine as the emperor's envoy and had a branch of the tree cut after it brushed his ceremonial cap. Guides to the shrine give it more than a thousand years and a height of about ten metres; both the age and the story are tradition, not a measurement. A reader's photograph shows a tree that has split down the middle into two great halves, one leaning, one upright, with a hollow of mossy wood between them. Dark timber frames lashed with rope hold up the heaviest limbs, and both halves still carry living crowns. A low wooden rail keeps visitors on the gravel path. The Outer Shrine is about five minutes' walk from Iseshi Station, entry is free, and the precinct opens daily from early morning.",
@@ -111,6 +111,52 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-03 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "ise_002",
+      "name": "The Hinoki by the Outer Shrine Sanctuary",
+      "species": "Hinoki Cypress (Chamaecyparis obtusa)",
+      "location": {
+        "address": "Outer Shrine (Toyouke Daijingu, Geku), 279 Toyokawa-cho, Ise, Mie",
+        "latitude": 34.4862166666667,
+        "longitude": 136.70323,
+        "neighbourhood": "Toyokawa-cho"
+      },
+      "story": "A reader who had already sent us the Kiyomori Camphor kept walking into the Outer Shrine of Ise, Toyouke Daijingu, and stopped again a few hundred metres further on, where the gravel path reaches the sanctuary buildings. This is the tree they photographed there. They name it a hinoki, the Japanese cypress whose timber Ise's shrines are rebuilt from every twenty years.\n\nThe trunk is the picture. It rises from mossy boulders at the edge of the path as one straight column, wide at the foot and barely narrowing, its bark hanging in long fibrous strips, rust-red low down and silvered with lichen higher up, with no branch for the first several metres. Behind it stand the plain unpainted plank fences of the sanctuary and, over them, a thatched roof with crossed beams at its ridge. Older conifers crowd round it, and a low rope on wooden posts keeps the gravel beds beyond it clear.\n\nThe reader puts its girth at about six metres. That figure is theirs; we have found no measurement or age for this tree, and the shrine forest holds many big trunks. If you know which one it is, or what the shrine says about it, tell us here.\n\nStand on the gravel beside the boulders and look straight up the trunk.",
+      "how_to_recognise": "Beside the sanctuary's plain plank fences, on the gravel path: a straight, branchless column of stringy red-brown bark patched pale with lichen, mossy boulders at its foot.",
+      "access": "Free. In the Outer Shrine precinct of Ise Grand Shrine, open daily from early morning to evening; about ten minutes' walk from Iseshi Station.",
+      "verified_sources": [
+        "Photograph by a reader at the tree, sent through the app on 2026-12-03 (sighting 6a06d1a7-9b3c-4251-a370-29725a684e93)",
+        "https://en.wikipedia.org/wiki/Ise_Grand_Shrine (the shrine buildings are rebuilt in hinoki every twenty years)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "6a06d1a7-9b3c-4251-a370-29725a684e93",
+        "date": "2026-12-03"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "6a06d1a7-9b3c-4251-a370-29725a684e93",
+        "moved_m": 0,
+        "date": "2026-12-03",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-03 reader judge: sent by a reader through the app (sighting 6a06d1a7-9b3c-4251-a370-29725a684e93), named 'Hinoki Cypress near Toba' (the app's place guess; the photo's GPS is in the Outer Shrine precinct, Ise, about 260 m from ise_001), species 'Hinoki Cypress', girth 600 cm (theirs, kept in the story only), no age or note. Same reader as ise_001. Photograph viewed: a tall straight conifer trunk from its foot, rust-red stringy bark silvered with lichen higher up, mossy boulders at its base, the plain plank fences and a thatched roof with crossed ridge beams of the sanctuary behind it, a low rope on posts over the gravel, overcast daylight, colour. No sign in the photograph. The bark could also be a sugi's; the reader's species stands. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ise_002-outer-shrine-hinoki.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "6a06d1a7-9b3c-4251-a370-29725a684e93",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); viewed and approved on 2026-12-03: a tall straight conifer trunk from its foot, rust-red stringy bark silvered with lichen higher up, mossy boulders at its base, the plain plank fences and a thatched roof with crossed ridge beams of the sanctuary behind it, a low rope on posts over the gravel, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

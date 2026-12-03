@@ -21,6 +21,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: a second tree at Ise, the hinoki by the Outer Shrine sanctuary
+
+- New on the site: **ise/ise_002, The Hinoki by the Outer Shrine Sanctuary**, from the reader who sent the Kiyomori Camphor this morning. Photograph viewed: a straight red-barked trunk with mossy boulders at its foot beside the sanctuary's plank fences, overcast, colour. Photo GPS in the precinct (confirmed pin), their girth of 6 m kept in the story as theirs, photo filed under December. Ise now has two trees, so its place page appears; intro and meta widened to both.
+- Nothing else waited: no queued photographs, reports, note checks, reader edits, unjudged feedback, tips, further photographs or readers' words. Supabase timed out once on the first scans; they passed on retry.
+
 ## 2026-12-03 reader judge: Dresden ambassador keeps the badge
 
 - A reader answered the 2026-12-01 "Your Dresden badge" mail glad to stay ambassador: `ambassador.py --keep` for Dresden, feedback 2037 closed `handled`.

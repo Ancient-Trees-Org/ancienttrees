@@ -211,6 +211,44 @@
    "agreed": null
   },
   {
+   "id": "lead:6a06d1a7-9b3c-4251-a370-29725a684e93",
+   "seen": "2026-12-03",
+   "kind": "a tree we do not map",
+   "tree": "Hinoki Cypress near Toba",
+   "city": null,
+   "species": "Hinoki Cypress",
+   "photo": "p_c012131bf04247df547791e5/6A06D1A7-9B3C-4251-A370-29725A684E93.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hinoki Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Live as ise/ise_002: a straight red-barked conifer trunk beside the sanctuary fences of Ise's Outer Shrine, the reader's girth of 6 m kept as theirs; photo GPS in the precinct, 260 m from ise_001 (same reader).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6a06d1a7-9b3c-4251-a370-29725a684e93",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/6a06d1a7-9b3c-4251-a370-29725a684e93.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): a straight red-barked trunk with mossy boulders at its foot beside the sanctuary's plank fences, overcast daylight, colour; the lead photograph of ise_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",
