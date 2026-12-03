@@ -153,7 +153,9 @@ def mailed():
     except (OSError, ValueError):
         return []
     rows = [w for w in doc.get("words", []) if w.get("tree_id")]
-    waiting = [w for w in rows if not w.get("quote_ok")]
+    # A row closed with --done (e.g. Hidde chose not to ask) no longer waits.
+    closed = done()
+    waiting = [w for w in rows if not w.get("quote_ok") and w.get("id") not in closed]
     if waiting:
         print("reader_words: %d sentence(s) from mails wait for the sender's yes before "
               "they are quoted (ask in the reply, then set quote_ok in "
