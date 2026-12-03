@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 reader judge: the Zaandam wingnut's neighbourhood corrected
+
+- **Fixed on the page**: the reader who tipped the Wingnut of the Talmaplein (Zaanstad, zaa_006) wrote back (feedback 2059): the square is in the Talmabuurt, part of the Prins Hendrikbuurt in Zaandam-Zuid. The Rosmolenbuurt is on the other side of the Peperstraat. The address, the neighbourhood field and the story's last paragraph now follow them, and verify_notes records it. No translation of the page exists. Closed as `handled`. They also wrote that they have no iPhone right now; no reply was drafted.
+- Nothing else waited: no queued photographs, reader leads, reports, note checks, reader edits, tips, further photographs or readers' words. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: the Domiko reservoir redwood near Lesaka is live
 
 - **New tree: The Redwood of the Domiko Reservoir** (lesaka/les_001, Navarre, new one-tree place, so no place page). A reader sent it through the website (tip 2058) with "Highest tree in Navarra" and directions from Lesaka. Their typed coordinate is 11 m from Navarre's Natural Monument register entry "Sequoya del embalse de Domiko" (Sequoia sempervirens, declared 2009), so the tree went live on the register's point, `approximate`. Noticias de Navarra (2020-11-29) backs the claim in a narrower form: tallest of Navarre's declared Natural Monuments. No height or girth has been published, so none is given.
