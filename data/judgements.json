@@ -403,6 +403,44 @@
    "agreed": null
   },
   {
+   "id": "lead:11acb5fa-1851-45f0-a658-5a55eca40839",
+   "seen": "2026-12-03",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut near Gavardo",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_4365e35b1bc52b7dbbfe79fd/11ACB5FA-1851-45F0-A658-5A55ECA40839.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Live as nave/nav_001: the whole sweet chestnut on an open grassy slope above Cortine, Nave, broad crown in copper autumn leaf, daylight. A big tree blazing in autumn colour in its own setting is special (2026-11-24). Hand-placed pin, approximate; access not confirmed, said so on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:11acb5fa-1851-45f0-a658-5a55eca40839",
+   "seen": "2026-12-03",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/11acb5fa-1851-45f0-a658-5a55eca40839.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-03 (reader judge): the whole sweet chestnut on a grassy slope, crown in copper autumn leaf against a blue sky, daylight, colour; the lead photograph of nave/nav_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
    "seen": "2026-12-02",
    "kind": "photo of a tree we map",

@@ -21,6 +21,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 reader judge: a sweet chestnut in autumn colour above Cortine, Nave (Brescia), goes live
+
+Product: a new tree and a new one-tree place. **nave/nav_001, The Chestnut above Cortine** is live. A reader sent it through the app as "Sweet Chestnut near Gavardo", but that name was the app's guess. Their hand-placed pin is on a grassy slope above Via Ronchi Alti in Cortine, Nave, about 13 km west of Gavardo. The photograph shows the whole tree: a broad crown in copper autumn leaf, a furrowed trunk that splits low, other chestnuts and a bench around it. It counts as special under the 2026-11-24 rule ("a big tree blazing in autumn colour"). The pin is approximate (`reader's hand-placed pin`). There is no register entry within 100 m, and no girth or age, so the story asks readers for them.
+- Public access is not confirmed. Overpass was down, and the photo shows open ground with a bench. The `access` line says we have not confirmed who owns the ground, as the Tilarán trees do.
+- `city_names.py` matched "Nave" to the church-architecture article. I took out those aliases and set the title to "Nave, Lombardy".
+- Nothing else was waiting: no reports, note checks, reader edits, feedback, further photographs or readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-03 reader judge: a second copy of the Ranelagh wingnut photo, turned down as a duplicate
 
 Product: no change. The same reader sent the wingnut photograph again from the tree's web page (sighting 19b56826). It is the same frame as the lead that went up an hour earlier (b98afdc9), so it was rejected as a duplicate through `sightings_publish.py`. No mail went out, and the verdict is in judgements.json.

@@ -1,0 +1,72 @@
+{
+  "city": "Nave",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Nave is a small town in the hills of the lower Val Trompia, a few kilometres north-east of Brescia in Lombardy, where old sweet chestnut groves still cover the slopes. Above its hamlet of Cortine a reader photographed a broad chestnut in full autumn colour on a grassy bank and sent it to us. We do not yet know its girth or age, and we would like to.",
+  "meta_description": "A broad sweet chestnut on the slopes above Cortine, Nave, near Brescia: sent by a reader in autumn colour, where it stands and what we know.",
+  "question_meta": "The old sweet chestnut above Cortine in Nave, near Brescia: where it stands on the slope and what a reader's photograph shows.",
+  "question_answer": "The tree we map in Nave is a sweet chestnut on a grassy slope above Via Ronchi Alti in the hamlet of Cortine, sent to us by a reader. Its age has not been measured; it is free to see from the slope.",
+  "question_context": "Nave lies in the lower Val Trompia, the valley that runs north from Brescia into the Lombard Prealps, and its hillsides have been planted with sweet chestnuts for centuries, for flour, nuts and timber. The tree we map stands above the hamlet of Cortine, on an open grassy bank reached from Via Ronchi Alti, among other chestnuts on the same slope. A reader photographed it in autumn: a short, thick and deeply furrowed trunk that breaks low into twisting limbs, under a round crown as wide as the tree is tall, all copper and gold against a blue sky, with fallen leaves over the grass and a low wooden bench a little way uphill. No register lists it and no girth or age has been published, so we do not give one. Our pin marks the slope where the reader placed it rather than the exact trunk, and we have not confirmed who owns the ground, so keep to the paths. Late October and November, when the leaves turn, is the time to go.",
+  "faq": [
+    {
+      "q": "Where is the old chestnut in Nave?",
+      "a": "On a grassy slope above Via Ronchi Alti in Cortine, a hamlet of Nave in the hills north-east of Brescia. Our pin marks the slope, not the exact trunk."
+    },
+    {
+      "q": "How old is the chestnut above Cortine?",
+      "a": "We do not know. No register lists it and no measurement has been published; if you know its girth or age, tell us on its page."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "Late October and November, when its crown turns copper and gold, as in the photograph a reader sent us."
+    }
+  ],
+  "hero_tree_id": "nav_001",
+  "oldest_tree_id": "nav_001",
+  "trees": [
+    {
+      "id": "nav_001",
+      "name": "The Chestnut above Cortine",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "location": {
+        "address": "Grassy chestnut slope above Via Ronchi Alti, Cortine, Nave, Brescia",
+        "latitude": 45.5939016911604,
+        "longitude": 10.2585991124699,
+        "neighbourhood": "Cortine"
+      },
+      "story": "On the slopes above Cortine, a hamlet of Nave in the Val Trompia hills just north-east of Brescia, a reader stopped under this sweet chestnut and sent us its photograph.\n\nIt stands on a grassy bank among other chestnuts, and it is the one the eye goes to. A short, thick trunk with deeply furrowed bark rises from the slope and breaks within a few metres into heavy limbs that twist outwards and up, holding a crown as wide as the tree is tall. In the reader's picture the whole crown has turned copper and gold against a clear blue sky, and the grass around its foot is covered in fallen leaves.\n\nSweet chestnuts have been grown on the hills around Brescia for centuries, for their nuts and their timber, and the old groves are full of broad, low-branched trees like this one. We do not yet know its girth or its age, or whether this slope has a name of its own. If you know this tree, or have measured it, tell us here and we will add it with your figures.\n\nOur pin marks the slope the reader placed it on, above Via Ronchi Alti. Come in late October or November, when the leaves turn.",
+      "how_to_recognise": "On a grassy slope among younger chestnuts: a short, deeply furrowed trunk splitting low into twisting limbs under a broad round crown, a low wooden bench a few metres uphill.",
+      "access": "The reader walked to it on the open grassy slope above Via Ronchi Alti. We have not confirmed who owns the ground; keep to paths and ask locally if in doubt.",
+      "verified_sources": [
+        "Photograph by a reader at the tree, sent through the app on 2026-12-03 (sighting 11acb5fa-1851-45f0-a658-5a55eca40839)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "11acb5fa-1851-45f0-a658-5a55eca40839",
+        "date": "2026-12-03"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "11acb5fa-1851-45f0-a658-5a55eca40839",
+        "date": "2026-12-03",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-03 reader judge: sent by a reader through the app (sighting 11acb5fa-1851-45f0-a658-5a55eca40839), named 'Sweet Chestnut near Gavardo' (the app's place guess; the hand-placed pin is above Via Ronchi Alti, Cortine, Nave, about 13 km west of Gavardo; OpenStreetMap reverse lookup), species 'Sweet Chestnut', no age, girth or note. Photograph viewed: the whole sweet chestnut on a grassy slope, short thick trunk and a broad crown in copper and gold autumn leaf against a blue sky, fallen leaves on the grass, other chestnuts and a low wooden bench behind, daylight, colour. A small white tag on a tree at the right edge is too small to read. No register entry within 100 m (corroborate.py). Public access not confirmed (Overpass was down); the photograph shows an open grassy slope with a bench, so it ships with an honest access line. Published under the closed list for a reader's tree (Hidde, 2026-11-17): somewhat special, a big chestnut blazing in autumn colour in its own setting (2026-11-24).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nav_001-chestnut-above-cortine.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_4365e35b1bc52b7dbbfe79fd",
+        "sighting_id": "11acb5fa-1851-45f0-a658-5a55eca40839",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); viewed and approved on 2026-12-03: the whole sweet chestnut on a grassy slope, short thick trunk and a broad crown in copper and gold autumn leaf against a blue sky, fallen leaves on the grass, other chestnuts and a low wooden bench behind, daylight, colour. A small white tag on a tree at the right edge is too small to read. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
