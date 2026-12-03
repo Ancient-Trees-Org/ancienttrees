@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 night run (window 20:10): nothing useful shipped
+
+- Rung 1: reader backlog empty, the reader judge ran 0.1 h ago. Rung 2: health.py exits 1 on one open APP BUG row (CA-2026-11-29-walk1-species-empty, Android MapTab.kt:584, the "No tree of ours within fifty kilometres." text sits under the tab bar at peek height). It is a layout fix that needs an emulator look and I could not build or view Android here, so I left it open. Web errors: one new type, `null has no property 'textContent'`, on 1 page, below the 3-pages-or-5-reports bar, so a note only.
+- Own research is paused and prepare.py shows 0 leads ready to write, so there was no write pass. No trees, photos or data changed.
+
 ## 2026-12-03 reader judge: the Zaandam wingnut's neighbourhood corrected
 
 - **Fixed on the page**: the reader who tipped the Wingnut of the Talmaplein (Zaanstad, zaa_006) wrote back (feedback 2059): the square is in the Talmabuurt, part of the Prins Hendrikbuurt in Zaandam-Zuid. The Rosmolenbuurt is on the other side of the Peperstraat. The address, the neighbourhood field and the story's last paragraph now follow them, and verify_notes records it. No translation of the page exists. Closed as `handled`. They also wrote that they have no iPhone right now; no reply was drafted.
