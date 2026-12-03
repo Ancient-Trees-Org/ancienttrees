@@ -30,7 +30,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Sent** on Hidde's "Ja, verstuur": the reply to Bruce (Android, Melbourne Botanic Gardens, mail of 12-01 found in Spam): the Android test if he has a Gmail account, otherwise the Play Store by the end of next week (his words). On the tester score as `asked`.
 - **Backlog:** PRODUCT_TODO.md item 23, adding a tree on the website while standing at it (no "use my location" on the form), on Hidde's word.
 - **Dave's beech photos failed a third time:** the 12-01 attachments are byte for byte the 240 x 320 files of 11-29; his iPhone Mail shrinks them. Draft points him to the app's Add a photo (drafts/reply-reader-1985-2026-12-02.md).
-- **Waiting for his word:** drafts to Dave (1985), Chris (1991, revoke the Bilbao badge first), Pauline (page draft attached), Menno (his own to write). Everyone else since 11-23 is answered or needs no reply.
+- **Sent later the same session, each on his yes:** Dave (1985: the contribute link, iPhone or Android, what a generated profile name is); Chris (1991: Bilbao badge taken off at his word, the Ngargee page link); the standard "Looking after <place>" mail to the Dresden and Tauranga ambassadors, who had said yes but never had it (Tauranga with all three points on his word, though it has one tree), now recorded as `requested` rows so the welcome step knows.
+- **Waiting for his word:** Pauline (read the page draft first), Menno (his own to write). Everyone else since 11-23 is answered or needs no reply.
 
 ## 2026-12-03 reader judge: a night photo of the Eagle Street figs
 
