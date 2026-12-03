@@ -86,6 +86,13 @@ const L = (path: string) =>
   lang === "en" ? path : path === "/" ? `/${lang}` : `/${lang}${path}`;
 const TRANSLATED_PATHS = new Set(["/", "/explore", "/cities"]);
 const nav = (path: string) => (TRANSLATED_PATHS.has(path) ? L(path) : path);
+/** The page you are on keeps the hover fill of its item in the bar
+ * (Hidde, 2026-12-03, on the Feed mockup: "i like the circle behind the
+ * menu item you are at"; YouTube's and Pinterest's current tab). */
+const here = (path: string) => enPath === path || enPath.startsWith(path + "/");
+const cur = (path: string) => (here(path) ? "page" : undefined);
+const EXPLORE_MENU = ["/cities", "/countries", "/species", "/parks", "/collections"];
+const exploreHere = EXPLORE_MENU.some(here);
 
 if (title.length > TITLE_MAX) {
   throw new Error(`${canonical}: title exceeds ${TITLE_MAX} chars (${title.length}): ${JSON.stringify(title)}`);
@@ -206,7 +213,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       only-mobile/only-desktop pair is what swaps them; nothing is dropped at
       either width. */}
   <nav class="bar-links">
-    <a href={nav("/explore")} class="bar-map only-desktop">{t.map}</a>
+    <a href={nav("/explore")} class="bar-map only-desktop" aria-current={cur("/explore")}>{t.map}</a>
     <details class="nav-drop nav-search only-mobile">
       <summary class="bar-search-btn" aria-label={t.search}><Fragment set:html={icon("magnifying-glass", "bold")} /></summary>
       <div class="nav-drop-menu nav-search-panel">
@@ -217,7 +224,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       </div>
     </details>
     <details class="nav-drop">
-      <summary aria-label={t.menu}><span class="sum-desktop">{t.explore}<Fragment set:html={CARET} /></span><span class="sum-mobile" aria-hidden="true"><Fragment set:html={icon("list", "bold")} /><span class="bell-dot" hidden></span></span></summary>
+      <summary aria-label={t.menu} class:list={[{ "is-here": exploreHere }]}><span class="sum-desktop">{t.explore}<Fragment set:html={CARET} /></span><span class="sum-mobile" aria-hidden="true"><Fragment set:html={icon("list", "bold")} /><span class="bell-dot" hidden></span></span></summary>
       <div class="nav-drop-menu">
         {/* Below 800px this panel is a full-screen sheet rather than a
             dropdown, copied from AllTrails' own phone menu (CONVENTIONS.md

@@ -1532,6 +1532,9 @@ a.nfv-who:hover .nfv-name, button.nfv-who:hover .nfv-name { text-decoration: und
   .bar-links > a.bar-map, .bar-links > details.nav-drop > summary { display: inline-flex; align-items: center; height: 36px;
     padding: 0 12px; border-radius: 999px; }
   .bar-links > a.bar-map:hover, .bar-links > details.nav-drop > summary:hover { background: rgba(38,48,30,.06); }
+  /* The page you are on keeps that fill (Hidde, 2026-12-03; YouTube's and
+     Pinterest's current tab): Map on the map, Explore on the pages its menu opens. */
+  .bar-links > a.bar-map[aria-current="page"], .bar-links > details.nav-drop > summary.is-here { background: rgba(38,48,30,.06); }
   .bar-links > a.bar-cta { order: 1; margin: 0 8px 0 12px; }
   .bar-links > .bar-bell-wrap, .bar-links > a.bar-face, .bar-links > a.bar-signin { order: 2; }
   .bar-links > a.bar-face { width: 40px; height: 40px; justify-content: center; border-radius: 50%; }
