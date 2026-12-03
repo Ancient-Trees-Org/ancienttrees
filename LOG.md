@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-03 session: country and place intros no longer state how many trees we map
+
+- Hidde asked whether the country, place and park pages were ever brought up to date. Mostly not: they were written in August and September and the counts in their intros had drifted, for example the United Kingdom said "Twenty-four places are mapped so far" while it has 152, and Cyprus said "these four trees" above 15. On his "Ja, haal ze weg" the counts came out of 23 country intros and 33 place intros, plus the Spanish Tenerife and French Venon overlays. Each sentence was rewritten to say what is there instead of how many. Facts about registers and parks ("Berlin protects around 600 trees") stay.
+- New preflight FAIL `check_place_and_country_intros_state_no_count()`, the twin of the species rule: a count tied to "mapped", "so far", "on this page" or "we map" in a country or place intro. Preflight 0 problems.
+- Not done, and why: the intros themselves stay as written. Country and park pages carry the googlebot noindex (STRICT_CUT), so rewriting them waits until Google lets places and countries back in. Three parks have earned a page and have none (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens; `pagegaps.py`).
+
 ## 2026-12-03 reader judge: a reader's photograph now leads the Tree of Life in New Orleans
 
 - A reader sent a photograph through the app for The Tree of Life (new-orleans/nol_004). It shows the whole lower tree in daylight: the huge knobbed root flare, the furrowed trunk with a person standing at its foot for scale, and limbs hung with Spanish moss. The species and the description fit. It was applied as `add`, so the reader's photograph now leads and the earlier photograph moves into the gallery. A person posing beside the tree was not a reason to hold it: Hidde disagreed with the 2026-11-28 hold on the Tsagarada plane ("this one is very cool!"). The photo-live mail went through sightings_publish. Its pin catch-up could not read coordinates (HTTPError), but nol_004 already has its pin.

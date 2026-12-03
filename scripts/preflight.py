@@ -1545,6 +1545,32 @@ def check_species_copy_states_no_count():
     return out
 
 
+def check_place_and_country_intros_state_no_count():
+    """A country or place intro never states how many trees or places we map.
+
+    The same fault as the species rule above, found on 2026-12-03: country
+    intros written in September still said "Twenty-four places are mapped so
+    far" for a United Kingdom of 152, and 44 place intros named a total the
+    list below no longer had. Hidde: "Ja, haal ze weg". A fact about a
+    register or a park ("Berlin protects around 600 trees") is not our map
+    and is left alone; only a count tied to "mapped", "so far", "on this page"
+    or "we map" fails. "One of the trees we map" and "the one country on this
+    map" are not counts, and a comma ends the reach ("an olive, so far never
+    dated"). Removing this check needs Hidde."""
+    import re
+    pat = re.compile(r"(?<!the )\b%s\b(?! of the trees\b)(?! country\b)(?:[^\w.,]+\w+){0,3}?[^\w.,]+"
+                     r"(?:mapped|so far|on (?:this|the) map|on this page|we map)\b" % COUNT_WORDS, re.I)
+    out = []
+    for p in sorted(glob.glob("data/countries/*.json")) + sorted(glob.glob("data/cities/*.json")):
+        with open(p, encoding="utf-8") as fh:
+            d = json.load(fh)
+        m = pat.search(d.get("intro") or "")
+        if m:
+            out.append("%s: intro states a count of our map (%r); the page prints its own, "
+                       "say what is there instead" % (os.path.relpath(p), m.group(0)))
+    return out
+
+
 def check_a_tree_can_be_told_apart():
     """Nothing ships with a rough pin, no photograph and no recognition line.
 
@@ -4108,6 +4134,7 @@ def main():
                 + check_no_null_objects()
                 + check_publishing_pace()
                 + check_species_copy_states_no_count()
+                + check_place_and_country_intros_state_no_count()
                 + check_a_tree_can_be_told_apart()
                 + check_covered_countries_want_a_photo_or_a_pin()
                 + check_a_new_tree_is_rich_or_a_readers()
