@@ -300,17 +300,22 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val shot = remember { Collector.shotFile(context.cacheDir) }
     // The library: the flow reads the photograph's own place and date.
     var choosingFor by remember { mutableStateOf<Tree?>(null) }
+    // My trees' empty state opens the camera or the library with no tree in mind
+    // (Collect.swift openFlowWithPhoto, 2026-12-03).
+    var addingAny by remember { mutableStateOf(false) }
     val library = app.ancienttrees.ui.rememberGalleryPick(1 + Collector.MAX_EXTRAS) { uris ->
         val t = choosingFor
+        val any = addingAny
         choosingFor = null
-        if (uris.isEmpty() || t == null) return@rememberGalleryPick
+        addingAny = false
+        if (uris.isEmpty() || (t == null && !any)) return@rememberGalleryPick
         scope.launch {
             val p = Collector.read(context, uris.first()) ?: return@launch
             // Each further one with the month its own file says (2026-11-20).
             val more = uris.drop(1).mapNotNull { u ->
                 Collector.read(context, u)?.let { m -> Collector.downsized(m.raw)?.let { it to Collector.month(m.taken) } }
             }
-            collectStart = app.ancienttrees.ui.CollectStart(about = t.name, knownTree = t.id, pickedIn = p,
+            collectStart = app.ancienttrees.ui.CollectStart(about = t?.name, knownTree = t?.id, pickedIn = p,
                 pickedMore = more.map { it.first }, pickedMoreMonths = more.map { it.second })
         }
     }
@@ -321,23 +326,27 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val camera = app.ancienttrees.ui.rememberInAppCamera(
         onChooseInstead = {
             val t = collecting
+            val any = addingAny
             collecting = null
-            if (t != null) {
+            if (t != null || any) {
                 choosingFor = t
+                addingAny = any
                 library()
             }
         },
     ) { ok ->
         val t = collecting
+        val any = addingAny
         collecting = null
-        if (!ok || t == null) return@rememberInAppCamera
+        addingAny = false
+        if (!ok || (t == null && !any)) return@rememberInAppCamera
         scope.launch {
             val raw = runCatching { shot.readBytes() }.getOrNull()
             shot.delete()
             // A copy in the phone's gallery, as the iPhone keeps one in Photos (CameraRoll).
             raw?.let { app.ancienttrees.account.CameraRoll.keep(context, it) }
             val jpeg = raw?.let { Collector.downsized(it) } ?: return@launch
-            collectStart = app.ancienttrees.ui.CollectStart(about = t.name, knownTree = t.id, shotIn = jpeg)
+            collectStart = app.ancienttrees.ui.CollectStart(about = t?.name, knownTree = t?.id, shotIn = jpeg)
         }
     }
     // READ AT THE TAP, not captured: the tab bar is remembered movable content, so
@@ -352,6 +361,13 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         choosingFor = t
         library()
+    }
+    /** My trees' empty state: the camera or the library straight away, no tree in mind. */
+    fun addAny(fromLibrary: Boolean) {
+        if (!signedInNow()) { signInReason = app.ancienttrees.ui.SignInReason.AddTree; asking = true; return }
+        addingAny = true
+        if (fromLibrary) library()
+        else runCatching { camera.launch(shot) }.onFailure { addingAny = false }
     }
     fun collect(t: Tree) {
         if (!signedInNow()) {
@@ -373,6 +389,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         } else {
             pendingAfterSignIn = { collectStart = app.ancienttrees.ui.CollectStart(droppedAt = at) }
             Measure.signInFrom = "add_tree"
+            signInReason = app.ancienttrees.ui.SignInReason.AddTree
             asking = true
         }
     }
@@ -1250,6 +1267,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         findPeople = { routes.openPeople(app.ancienttrees.ui.PeopleSource.SEARCH) },
                                         followList = { f -> routes.openPeople(if (f) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING) },
                                         showMap = { nav.tab = 0 },
+                                        addPhoto = { lib -> addAny(lib) },
                                         bell = {
                                             if (mtSignedIn) app.ancienttrees.ui.ActivityBell({ account.fresh()?.accessToken }) {
                                                 nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity))

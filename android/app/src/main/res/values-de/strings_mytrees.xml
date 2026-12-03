@@ -5,7 +5,7 @@
     <string name="mt_your_trees">Deine Bäume</string>
     <string name="mt_signin_prompt">Registriere dich und melde dich an, um Bäume hinzuzufügen und zu speichern.</string>
     <string name="mt_collected">Gesammelt</string>
-    <string name="mt_signin_collect">Melde dich an, um deine Baumsammlung zu beginnen.</string>
+    <string name="mt_signin_collect">Melde dich an, um Bäume mit deiner Kamera oder aus deinen Fotos hinzuzufügen.</string>
     <string name="mt_collected_empty">Du fügst hier einen Baum hinzu, indem du ihn mit der Kamerataste fotografierst.</string>
     <string name="mt_all">Alle %1$d</string>
     <plurals name="mt_followers">
@@ -19,10 +19,10 @@
     <string name="mt_change_photo">Foto und Namen ändern</string>
     <string name="mt_first_tree">Dein erster Baum ist %1$s entfernt</string>
     <string name="mt_start_with">Fang mit diesem Baum an</string>
-    <string name="mt_mission_body">Du sammelst ihn, indem du ihn fotografierst, während du davor stehst. Jeder Baum zählt zu deinen Bäumen, Arten und Orten, und seine Jahre zu deiner Summe.</string>
+    <string name="mt_mission_body">Du sammelst ihn, indem du ihn dort fotografierst, oder später aus deinen Fotos.</string>
     <string name="mt_show_way">Weg zeigen</string>
     <string name="mt_no_trees">Noch keine Bäume</string>
-    <string name="mt_no_trees_body">Du beginnst deine Sammlung, indem du irgendeinen Baum fotografierst.</string>
+    <string name="mt_no_trees_body">Du kannst jeden Baum hinzufügen, den du fotografierst, jetzt oder aus deinen Fotos.</string>
     <string name="ot_gone">Dieser Baum ist nicht mehr da</string>
     <string name="ot_add">Hinzufügen</string>
     <string name="ot_add_age">Alter hinzufügen</string>

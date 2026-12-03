@@ -429,7 +429,7 @@ struct ContentView: View {
         // the tap, so a photograph already taken on a tree page was lost to
         // the sign-in.
         guard account.isSignedIn else {
-            nudge.require(.general, from: "add_tree") { rootSheet = .spot }
+            nudge.require(.addTree, from: "add_tree") { rootSheet = .spot }
             return
         }
         rootSheet = .spot
@@ -1184,7 +1184,9 @@ struct ContentView: View {
                     navigator.snack = .init(text: "Added to Want to visit", viewWantToVisit: true)
                 }
             }
-            if args.contains("-signin") {
+            if args.contains("-signin-add") {
+                rootSheet = .signIn(.addTree)
+            } else if args.contains("-signin") {
                 rootSheet = .signIn(.keepTree("The Last Elm of Stationsplein"))
             } else if args.contains("-review-ask") {
                 // The review ask, openable without a finger. In real use it

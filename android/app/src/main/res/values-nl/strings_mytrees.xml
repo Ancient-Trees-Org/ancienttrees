@@ -5,7 +5,7 @@
     <string name="mt_your_trees">Jouw bomen</string>
     <string name="mt_signin_prompt">Registreer en log in om bomen toe te voegen en te bewaren.</string>
     <string name="mt_collected">Verzameld</string>
-    <string name="mt_signin_collect">Log in om je bomenverzameling te beginnen.</string>
+    <string name="mt_signin_collect">Log in om bomen toe te voegen met je camera of uit je foto\'s.</string>
     <string name="mt_collected_empty">Je voegt hier een boom toe door hem te fotograferen met de cameraknop.</string>
     <string name="mt_all">Alle %1$d</string>
     <plurals name="mt_followers">
@@ -19,10 +19,10 @@
     <string name="mt_change_photo">Je foto en naam wijzigen</string>
     <string name="mt_first_tree">Je eerste boom is %1$s verderop</string>
     <string name="mt_start_with">Begin met deze boom</string>
-    <string name="mt_mission_body">Je verzamelt hem door hem te fotograferen terwijl je erbij staat. Elke boom telt mee voor je bomen, soorten en plaatsen, en zijn jaren voor je totaal.</string>
+    <string name="mt_mission_body">Je verzamelt hem door hem daar te fotograferen, of later uit je foto\'s.</string>
     <string name="mt_show_way">Wijs de weg</string>
     <string name="mt_no_trees">Nog geen bomen</string>
-    <string name="mt_no_trees_body">Je begint je verzameling door een willekeurige boom te fotograferen.</string>
+    <string name="mt_no_trees_body">Je kunt elke boom toevoegen die je fotografeert, nu of uit je foto\'s.</string>
     <string name="ot_gone">Die boom is weg</string>
     <string name="ot_add">Toevoegen</string>
     <string name="ot_add_age">Leeftijd toevoegen</string>

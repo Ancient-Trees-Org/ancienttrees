@@ -8,6 +8,8 @@
     <string name="signin_ambassador_sub">We gebruiken je account om je over de lijst te schrijven.</string>
     <string name="signin_follow">Log in om %1$s te volgen</string>
     <string name="signin_follow_sub">Een account onthoudt wie je volgt, op elk apparaat.</string>
+    <string name="signin_add">Log in om een boom toe te voegen</string>
+    <string name="signin_add_sub">Dat kan met je camera of met je foto\'s.</string>
     <string name="signin_prompt">Registreer en log in om bomen toe te voegen en te bewaren.</string>
     <string name="signin_terms_1">Door verder te gaan ga je akkoord met de\u0020</string>
     <string name="signin_terms_link">voorwaarden</string>

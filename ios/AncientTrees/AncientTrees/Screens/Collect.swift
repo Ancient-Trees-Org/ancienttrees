@@ -43,6 +43,12 @@ struct CollectView: View {
     @Environment(\.floatingBarDepth) private var barDepth
 
     @State private var signingIn = false
+    // The empty state's camera and photos buttons (2026-12-03).
+    @State private var photoCamera = false
+    @State private var photoLibrary = false
+    @State private var photoRefused: Permission?
+    @State private var pendingShot: UIImage?
+    @State private var pendingPicked: LibraryPicker.Picked?
     /// OPENS ON YOUR OWN TREES, not on the wishlist (Hidde, 2026-08-26: "ik
     /// zou daar op openen, niet op favourites"). The page is called My trees
     /// and the trees that are yours are the ones you photographed; a list of
@@ -870,7 +876,7 @@ struct CollectView: View {
                  // Hidde, 2026-10-14: "register and login to start your
                  // tree collection". One "Sign in", because the same tap
                  // makes the account (Apple, Google, email all do).
-                 : "Sign in to start your tree collection.")
+                 : "Sign in to add trees with your camera or from your photos.")
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)
             // THE GREEN ONE, and it is the only one on the page while nobody
@@ -1127,10 +1133,9 @@ struct CollectView: View {
                         // stories and the page copy below scale all the way,
                         // which is where reading actually happens.
                         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-                    } else {
-                        Text(SignInReason.prompt)
-                            .font(.caption).foregroundStyle(Brand.inkSoft)
                     }
+                    // Signed out, no line here (2026-12-03): the lane below
+                    // already says what signing in is for, camera and photos.
                 }
             }
             Spacer(minLength: 0)
@@ -1194,6 +1199,17 @@ struct CollectView: View {
                       : "Start with this tree"
     }
 
+    /// Hands the photograph from the empty state's pair to the add flow,
+    /// once the picker has gone (the tree page's openFlowWithPhoto).
+    private func openFlowWithPhoto() {
+        guard pendingShot != nil || pendingPicked != nil else { return }
+        navigator.collectShot = pendingShot
+        navigator.collectPicked = pendingPicked
+        pendingShot = nil
+        pendingPicked = nil
+        navigator.collectNearby = true
+    }
+
     @ViewBuilder private var mission: some View {
         if let t = missionTree {
             VStack(alignment: .leading, spacing: 12) {
@@ -1204,7 +1220,7 @@ struct CollectView: View {
                                        distance: distanceLabel(t)))
                     .font(.brand(24, .bold, relativeTo: .title))
                     .foregroundStyle(Brand.ink)
-                Text("You can collect it by photographing it while you stand there. Each tree adds to your trees, species and places, and its years to your total.")
+                Text("You can collect it by photographing it there, or later from your photos.")
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .fixedSize(horizontal: false, vertical: true)
                 SheetLink(route: .tree(t.id)) { TreeCard(tree: t) }
@@ -1224,9 +1240,42 @@ struct CollectView: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text("No trees yet")
                     .font(.brand(24, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
-                Text("You can start your collection by photographing any tree.")
+                Text("You can add any tree you photograph, now or from your photos.")
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .fixedSize(horizontal: false, vertical: true)
+                // The add sheet's own pair (CollectIntro), so the two ways in
+                // are named before anybody finds the camera disc (2026-12-03,
+                // design: Google Maps' Contribute and AllTrails' Add photos
+                // both open on the photos people already have).
+                // Each opens its picker straight away, as the tree page's own
+                // pair does (TreeDetail.startPhoto); the flow follows with
+                // the picture in hand.
+                VStack(spacing: 12) {
+                    Button {
+                        if !location.known && !location.denied { location.ask() }
+                        if CameraPicker.isRefused { photoRefused = .camera } else { photoCamera = true }
+                    } label: {
+                        Label("Take a photograph", systemImage: "camera")
+                    }
+                    .buttonStyle(SheetButtonStyle(kind: .primary))
+                    .accessibilityIdentifier("mytrees-add-camera")
+                    Button { photoLibrary = true } label: {
+                        Label("Choose from your photos", systemImage: "photo.on.rectangle")
+                    }
+                    .buttonStyle(SheetButtonStyle(kind: .secondary))
+                    .accessibilityIdentifier("mytrees-add-library")
+                }
+                .padding(.top, 6)
+            }
+            .fullScreenCover(isPresented: $photoCamera, onDismiss: openFlowWithPhoto) {
+                CameraPicker { image in pendingShot = image }.ignoresSafeArea()
+            }
+            .fullScreenCover(isPresented: $photoLibrary, onDismiss: openFlowWithPhoto) {
+                LibraryPicker(limit: 1 + Sightings.maxExtras) { p in pendingPicked = p }.ignoresSafeArea()
+            }
+            .sheet(item: $photoRefused) { which in
+                PermissionRecovery(permission: which,
+                                   onDecline: which == .camera ? { photoLibrary = true } : nil)
             }
         }
     }

@@ -21,6 +21,17 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: adding a tree names the camera and your photos, on iPhone and Android
+
+On Hidde's yes ("Ja, bouw het"), after he asked whether competitors really use a tooltip (they do not: Google Maps, AllTrails, iNaturalist and komoot name both ways in, camera and the photos you already have; CONVENTIONS.md "Teaching a feature people miss").
+- The sign-in sheet you meet from the add button now says "Sign in to add a tree" / "You can use your camera or your photos." (was "Keep your trees on every device"). iOS SignInReason.addTree, Android SignInReason.AddTree; events carry reason add_tree.
+- My trees, signed out: "Sign in to add trees with your camera or from your photos." The duplicate line under "Your trees" is gone.
+- My trees, first tree nearby: "You can collect it by photographing it there, or later from your photos."
+- My trees, no tree near: Take a photograph / Choose from your photos, each opening its picker straight away.
+- Android in all seven languages; the iPhone app is English only. Ships with the next builds of both. Effect readable from signin_shown/signin_done (from add_tree) and camera vs library on each added tree.
+- Known gap, not new: Android's My trees always finds a "first tree" however far away (2,167 mi from the test spot), so its "No trees yet" state with the two buttons almost never shows; iOS shows it when nothing is near.
+- Design page: drafts/design-2026-12-03-add-tree-hint/ (before/after screens, iPhone and Android).
+
 ## 2026-12-03 session: the Feed is on the website (/feed), and the header marks the page you are on
 
 What changed in the product:

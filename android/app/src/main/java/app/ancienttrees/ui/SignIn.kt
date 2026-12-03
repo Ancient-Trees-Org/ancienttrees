@@ -97,6 +97,8 @@ sealed class SignInReason {
     data object Feedback : SignInReason()
     data object Ambassador : SignInReason()
     data class Follow(val name: String) : SignInReason()
+    /** The add button: both ways in, camera and photos (2026-12-03). */
+    data object AddTree : SignInReason()
 }
 
 /** The reason as one plain word for the events, never the name it may carry (SignIn.swift kind). */
@@ -106,6 +108,7 @@ fun SignInReason.kind(): String = when (this) {
     SignInReason.Feedback -> "feedback"
     SignInReason.Ambassador -> "ambassador"
     is SignInReason.Follow -> "follow"
+    SignInReason.AddTree -> "add_tree"
 }
 
 @Composable
@@ -115,6 +118,7 @@ private fun headline(r: SignInReason): String = when (r) {
     SignInReason.Feedback -> stringResource(R.string.signin_feedback)
     SignInReason.Ambassador -> stringResource(R.string.signin_ambassador)
     is SignInReason.Follow -> stringResource(R.string.signin_follow, r.name)
+    SignInReason.AddTree -> stringResource(R.string.signin_add)
 }
 
 @Composable
@@ -123,6 +127,7 @@ private fun detail(r: SignInReason): String = when (r) {
     SignInReason.Feedback -> stringResource(R.string.signin_feedback_sub)
     SignInReason.Ambassador -> stringResource(R.string.signin_ambassador_sub)
     is SignInReason.Follow -> stringResource(R.string.signin_follow_sub)
+    SignInReason.AddTree -> stringResource(R.string.signin_add_sub)
 }
 
 @Composable
