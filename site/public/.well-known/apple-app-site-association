@@ -80,6 +80,10 @@
             "exclude": true
           },
           {
+            "/": "/feed",
+            "exclude": true
+          },
+          {
             "/": "/activity",
             "exclude": true
           },
@@ -180,6 +184,10 @@
             "exclude": true
           },
           {
+            "/": "/de/feed",
+            "exclude": true
+          },
+          {
             "/": "/de/activity",
             "exclude": true
           },
@@ -193,6 +201,10 @@
           },
           {
             "/": "/es/visitors",
+            "exclude": true
+          },
+          {
+            "/": "/es/feed",
             "exclude": true
           },
           {
@@ -212,6 +224,10 @@
             "exclude": true
           },
           {
+            "/": "/fr/feed",
+            "exclude": true
+          },
+          {
             "/": "/fr/activity",
             "exclude": true
           },
@@ -225,6 +241,10 @@
           },
           {
             "/": "/it/visitors",
+            "exclude": true
+          },
+          {
+            "/": "/it/feed",
             "exclude": true
           },
           {
@@ -244,6 +264,10 @@
             "exclude": true
           },
           {
+            "/": "/nl/feed",
+            "exclude": true
+          },
+          {
             "/": "/nl/activity",
             "exclude": true
           },
@@ -260,6 +284,10 @@
             "exclude": true
           },
           {
+            "/": "/pt/feed",
+            "exclude": true
+          },
+          {
             "/": "/pt/activity",
             "exclude": true
           },
@@ -273,6 +301,10 @@
           },
           {
             "/": "/ja/visitors",
+            "exclude": true
+          },
+          {
+            "/": "/ja/feed",
             "exclude": true
           },
           {
