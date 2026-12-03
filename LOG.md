@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-03 night window, second attempt
+
+Shipped 0 trees. No claims standing, `leads.py --ready` is 0, and `passcheck.py --pending` shows only stale or id-colliding research files (nothing to write). Own research is paused. Reader backlog is empty and no reader words are waiting. Health: the deploy red is the old `feedNav` line, already fixed on main (`t.feed` exists in all eight languages) and a newer deploy was building. The one open app bug (Android species-filter empty text under the tab bar, CA-2026-11-29-walk1-species-empty) is a visible layout change that needs a device, so I left it open. The photos-live red could not be inspected here (no playwright); the next session with a browser should run `python3 scripts/photocheck.py --live`.
+
 ## 2026-12-03 night window (18:09 UTC), short run
 
 Rung 1: no reader backlog; one tree note (Santa Barbara fig, harmless) read and marked seen. Rung 2: health.py showed a red deploy (Base.astro typed `{u.feedNav}`) and one open app bug, but a concurrent session had already fixed both on main (a04711ef5, and the iPhone photo-upload bug with its test); a new deploy was building when I checked. Own research is paused and no write pass is ready, so I changed no data this window.
