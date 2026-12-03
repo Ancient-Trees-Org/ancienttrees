@@ -438,6 +438,15 @@
    "android": "MapSheet.kt: the same grip row, handle and stop at BAR; MapTab.kt CountStrip FontWeight.Medium, ink, the same paddings",
    "status": "one-sided",
    "why": "only the phones have the full-map state where the tab bar steps away (Hidde, 2026-11-30: 'deze vorm is bedoelt als het menu onderin weg is')"
+  },
+  {
+   "what": "The map tab with a species filter and none of that species near: under the header \"No trees in view\", Android adds \"No tree of ours within fifty kilometres.\"; the iPhone shows the header alone (simulator, Amsterdam, Moreton Bay Fig, 2026-12-03)",
+   "since": "2026-12-03",
+   "web": "the website's map pages have no tab bar over the list sheet; their empty state is their own",
+   "ios": "MapTab.swift draws the same Text with .padding(.top, 30), but in this state it does not show at all: only the header",
+   "android": "MapTab.kt: the line moved from 30 to 8 below the header, so at peek it clears the tab bar instead of hiding half under it (CA-2026-11-29-walk1-species-empty, seen on the emulator before and after)",
+   "status": "open",
+   "owed": "decide which is right: Android drops the line as the iPhone does, or the iPhone gets it back; until then Android's line is at least readable"
   }
  ]
 }

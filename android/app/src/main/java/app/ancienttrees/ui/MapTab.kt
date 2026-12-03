@@ -585,7 +585,11 @@ fun MapTab(
                             fontSize = 13.sp,
                             color = brand.inkSoft,
                             textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth().padding(top = 30.dp),
+                            // 8, not 30: at peek only the first line under the
+                            // header clears the floating tab bar (where Highlights
+                            // sits), and at 30 this line sat half under it
+                            // (CA-2026-11-29-walk1-species-empty).
+                            modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                         )
                     }
                 }
