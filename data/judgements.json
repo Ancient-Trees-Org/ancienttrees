@@ -1459,8 +1459,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the Monfalletto cedar, but a polished summer view sent on 2 December with no camera date; looks published rather than the reader's own. Out of the strip until they confirm they took it.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "mooie foto graag live maar is het ons probleem om steeds te vragen of het mensen hun eigenn foto is als ze het zelfd uploaden?",
+   "agreed": false,
+   "shown": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "sight:bbf044b0-b4e3-4833-b700-dfda4fd59ed6",
