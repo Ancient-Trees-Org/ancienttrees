@@ -21,6 +21,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-03 session: the best photograph leads, not the first one sent
+
+Hidde, on the Mainau sequoia (https://ancienttrees.app/mainau/younger-giant-sequoia), which led with a bark-and-label close-up while the reader's whole-tree shot sat second in its gallery: "can we make a rule that the best pictures of trees are chosen as main?" Now the rule (CLAUDE.md Photos, BRIEF_READER_JUDGE.md): of a tree's photos, the one that best meets the Cadiz standard leads; close-ups of bark, plaques or leaves go in the gallery; a reader's photo is never swapped out for a stock one (only a unique lead keeps a page in Google). New `scripts/lead_photo.py --swap <city> <id> <n> "why"` (keeps the old lead first in the gallery, records `lead_since`) and `--list` (live trees whose lead reads as a close-up). Applied today: Mainau mnu_003 (whole tree), Castlemaine cmn_002 (the whole forked crown), Lisbon lis_026 (the whole paperbark in its square). The other 11 the list named were looked at and already lead with their best frame.
+
 ## 2026-12-03 reader judge: a second tree at Ise, the hinoki by the Outer Shrine sanctuary
 
 - New on the site: **ise/ise_002, The Hinoki by the Outer Shrine Sanctuary**, from the reader who sent the Kiyomori Camphor this morning. Photograph viewed: a straight red-barked trunk with mossy boulders at its foot beside the sanctuary's plank fences, overcast, colour. Photo GPS in the precinct (confirmed pin), their girth of 6 m kept in the story as theirs, photo filed under December. Ise now has two trees, so its place page appears; intro and meta widened to both.

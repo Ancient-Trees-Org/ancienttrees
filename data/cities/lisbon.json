@@ -1042,17 +1042,21 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://ancienttrees.app/photos/lis_026-the-paperbark-of-jardim-constantino.jpg",
+        "url": "https://ancienttrees.app/photos/lis_026-the-paperbark-of-jardim-constantino-85adce04.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
         "source": "contributor",
-        "contributor_user_id": "p_0ca44ad155ecd346c570f251",
-        "sighting_id": "e52911e0-b8d8-4885-9255-dfbec62e6335",
-        "note": "Photographed by a reader and sent through the app (2026-10-18); a viewing pass approved it on 2026-10-18: Looked at it: looking up the forked trunk in daylight, the papery white bark filling the lower frame, crown against blue sky. The bark is the reason the tree is grown and it is unmistakable here. Species seen: white spongy bark peeling in papery layers, fine small needle-like leaves. Fits the description: the white, papery, peeling bark our story describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 10
+        "contributor_user_id": "p_742e4f4b38d1bead996f5a7d",
+        "sighting_id": "85adce04-5a65-40b2-a9e2-204356105fd2",
+        "note": "Photographed by a reader and sent through the app (2026-10-20); a viewing pass approved it on 2026-10-20: Full trunk with papery peeling bark and plaque, tall thin tree. Species seen: pale spongy bark peeling in sheets, fine needle-like foliage. Fits the description: white spongy peeling bark on a tall thin tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month": 10,
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "the whole tree standing in its square beats the view up the fork (Hidde's best-photo rule, 2026-12-03)"
+        }
       },
       "girth_cm": 158,
       "how_to_recognise": "You can recognise it by its white, spongy bark peeling in papery sheets on a tall, thin 18 metre tree. It stands in Jardim Constantino, a few steps from the garden's wide Moreton Bay fig.",
@@ -1063,16 +1067,16 @@
       "height_m": 18,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/lis_026-the-paperbark-of-jardim-constantino-85adce04.jpg",
+          "url": "https://ancienttrees.app/photos/lis_026-the-paperbark-of-jardim-constantino.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
           "source": "contributor",
-          "contributor_user_id": "p_742e4f4b38d1bead996f5a7d",
-          "sighting_id": "85adce04-5a65-40b2-a9e2-204356105fd2",
-          "note": "Photographed by a reader and sent through the app (2026-10-20); a viewing pass approved it on 2026-10-20: Full trunk with papery peeling bark and plaque, tall thin tree. Species seen: pale spongy bark peeling in sheets, fine needle-like foliage. Fits the description: white spongy peeling bark on a tall thin tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "contributor_user_id": "p_0ca44ad155ecd346c570f251",
+          "sighting_id": "e52911e0-b8d8-4885-9255-dfbec62e6335",
+          "note": "Photographed by a reader and sent through the app (2026-10-18); a viewing pass approved it on 2026-10-18: Looked at it: looking up the forked trunk in daylight, the papery white bark filling the lower frame, crown against blue sky. The bark is the reason the tree is grown and it is unmistakable here. Species seen: white spongy bark peeling in papery layers, fine small needle-like leaves. Fits the description: the white, papery, peeling bark our story describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "taken_month": 10
         }
       ]

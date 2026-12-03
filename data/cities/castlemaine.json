@@ -121,7 +121,7 @@
       },
       "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (sighting 4dff68aa-5e39-4db5-be9e-d2cdf8c261d8), photograph's own location. Photograph viewed: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: age '150 years', note 'Appears in the Victorian Register of Significant Trees.'. Age and register listing stated as theirs. A further photograph shows a twin-stemmed stone pine by a gazebo; not used, since it may be a different tree.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/cmn_002-forked-stone-pine-of-castlemaine.jpg",
+        "url": "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-4dff68aa-x2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
@@ -129,14 +129,16 @@
         "height": 1600,
         "source": "contributor",
         "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
-        "sighting_id": "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved by the reader judge on 2026-11-21: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-03",
+          "why": "the whole forked crown beats the trunk-up view (Hidde's best-photo rule, 2026-12-03)"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-4dff68aa-x2.jpg",
+          "url": "https://ancienttrees.app/photos/cmn_002-forked-stone-pine-of-castlemaine.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
@@ -144,8 +146,10 @@
           "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
-          "sighting_id": "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved by the reader judge on 2026-11-21: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
     }
