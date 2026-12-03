@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-03 session: the Android empty-species line is readable again
+
+- Fixed CA-2026-11-29-walk1-species-empty, the open app bug every night run since 11-29 left for an emulator. Seen on the emulator (Amsterdam, species filter Moreton Bay Fig, location off): "No tree of ours within fifty kilometres." sat half under the tab bar at peek. It now sits 8 dp below "No trees in view" instead of 30, fully above the bar (MapTab.kt). Reaches phones with the next Android build.
+- Not done, and why: the iPhone, in the same state in the simulator, shows the header alone, without the line at all. Which is right is not settled, so the iOS code is untouched and data/map-parity.json has an open row for it.
+
 ## 2026-12-03 night run, fourth attempt: nothing shipped, same state
 
 - Same findings as the third attempt: no claims, 0 READY leads, own research paused, 382 "awaiting a writer" files are stale. The only rung-2 item is still the Android layout bug CA-2026-11-29-walk1-species-empty (MapTab.kt:584), which needs an emulator walk to verify; left open. No trees added, no deploy.

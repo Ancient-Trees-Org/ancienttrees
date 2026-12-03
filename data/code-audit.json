@@ -1356,8 +1356,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/MapTab.kt",
    "summary": "Android: species filter with nothing within 50 km: \"No tree of ours within fifty kilometres.\" sits under the tab bar at peek height.",
    "first_seen": "2026-11-29",
-   "status": "open",
-   "found_by": "session (walk 1, build 8)"
+   "status": "fixed",
+   "found_by": "session (walk 1, build 8)",
+   "fixed_in": "04542dfb1",
+   "no_test_reason": "a screen state at peek height under the tab bar; no unit seam sees where a line lands under the bar; seen on the emulator before (half under the bar) and after (whole above it), 2026-12-03"
   },
   {
    "id": "CA-2026-11-29-walk1-back-city",
