@@ -7,6 +7,7 @@
 - Rungs 5 to 9: own research is paused and 0 leads are ready to write. `enrich.py --next` says nothing to do, `recognise.py --stuck` is empty, `reader_words.py` has no note to quote (3 mail sentences wait for the sender's yes). The 382 trees "awaiting a writer" are held or stale shelf files that preflight refuses without a photo or pin.
 - Nothing merged. Nothing refused in the shell.
 - Second attempt, same window: no claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only stale files and id or 50 m collisions with live trees (none safe to write), smoke "skipped" confirmed as concurrency cancels (deploy green). Nothing shipped.
+- Third attempt: same state again. No claims, 0 READY, no open code-audit rows, enrich/recognise/reader_words empty, web error still under threshold. Nothing to dispatch while own research is paused.
 
 ## 2026-12-03 reader judge: one indoor photo held, nothing else waiting
 
