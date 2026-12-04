@@ -3245,6 +3245,16 @@
         "The Redwood of the Domiko Reservoir"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_00478ec21fe14f47b109bdd1",
+      "place_slug": "belton",
+      "place_name": "Belton",
+      "date": "2026-12-04",
+      "trees": [
+        "Oak No. 1577 of Belton Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
