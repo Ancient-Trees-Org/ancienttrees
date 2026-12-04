@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run (second attempt, 13:45): nothing shipped, nothing to write
+
+No claims standing. `leads.py --ready` lists 0. `passcheck.py --pending` holds only stale files (already published) and entries that duplicate or share an id with live trees; none is safe to write without a hand check, so no write pass was dispatched. Own research is paused, so no verify pass either. Rung 2: the failed deploy is the Pages sync timeout already logged above; workflow dispatch is 403 here (deploy, postbox, livecheck), so the postbox and live sign-in checks (29h, threshold 26h) and the deploy need a session or the next non-bot push. Web errors ORANGE: two new types, first "null has no property 'textContent'" in an inline script, not looked into this attempt.
+
 ## 2026-12-04 night run (13:29 window): two London trees sent without a photograph judged, deploy timed out
 
 Rung 1 and 2. Two app trees from the same reader sat over 24 hours with no verdict (submissions 2040 and 2041, health's reader backlog). The app sent no photograph for either, only a GPS fix, so the intake never queued them. The Master Oak (2040) is our lon_051 at Bentley Priory: the reader's fix, 28 m from the register's grid point, is now its confirmed pin, and their age of about 450 years sits beside the sourced one as a reader's estimate (the register's 7.28 m girth stays; they gave about 5 m). The two yews beside it (2041, 1.5 m round, about 200 years by their guess, no photograph) are held `not_special`, no mail; a photograph or a story would settle it again. Both are recorded in data/leads/_sightings.json, so reader_backlog.py is quiet. Why the judge missed them: a tree sent with no photograph has no queue row and no judgement stub, so only the backlog alarm sees it. Worth a session looking at whether `judgement.py --scan` or the intake should stub photo-less app trees.
