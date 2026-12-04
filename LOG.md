@@ -4,6 +4,10 @@
 
 Every queue was empty: no photographs in the sighting queue, no waiting leads, no open reports, note checks or edits by readers to their own trees, no new tips, no unanswered feedback, no reader words or further photographs. The night run had judged the Master Oak (merged into lon_051) and the two Bentley Priory yews (held `not_special`) but left their stubs in data/judgements.json without a verdict. Those verdicts are now written, so the digest and `--unjudged` agree with the leads file. Nothing to deploy.
 
+## 2026-12-04 night run (fourth attempt): nothing shipped; one finding on the deploy failure
+
+Same shelf: no claims, 0 READY, 1 verified tree awaiting a story (Taiwan, under the six minimum), enrich/reader_words/recognise empty, pagegaps only thin species and parks (no new page types). The failing deploy log (run 47335442527) shows `Uploaded artifact size of 2311514201 bytes exceeds the allowed size of 1 GB. Deployment might fail.` and then `syncing_files` for 10 minutes until the Pages timeout. Deploys at 12:11 and 11:41 on the same day did succeed, so it is intermittent, but the artifact is more than twice the Pages limit and will keep failing at random. For Hidde: the site output needs to shrink (images are the likely bulk) or move off GitHub Pages. Not touched by a run. Web errors ORANGE ("null has no property 'textContent'" in an inline script) still not looked into; that needs a browser session.
+
 ## 2026-12-04 night run (third attempt): nothing shipped, same state
 
 No claims, 0 READY leads, enrich nothing to do, reader_words 0, recognise --stuck empty. The deploy failure (run 47335442527) is the Pages "syncing_files" timeout, not a code fault; `gh workflow run deploy.yml` is 403 from here, so it needs a session or a human-pushed commit. Postbox and livecheck dispatches are 403 the same way.
