@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 reader judge: the Plantation Woods mahogany pin follows a reader
+
+- What changed: the Plantation Woods Senegal mahogany (Fort Lauderdale, ftl_007) moved 70 m to where a reader put it (report 1000186); still approximate, as it is a hand-placed pin. Their first move four minutes earlier (1000185, 251 m north-east) was superseded by the second and closed `holds`, so they got one pin thank-you, not two.
+- Nothing else waited: no photographs or reader trees in the queue, no note checks, no edits to readers' own trees, no feedback without a verdict, no reader words unquoted.
+
 ## 2026-12-04 session: tree stories arrive translated on both phones
 
 What changed in the product: on an iPhone or Android phone set to Dutch, German, French, Spanish, Italian, Portuguese or Japanese, a tree's story and its Getting there lines now show in that language, translated on the phone itself, with "Vertaald door je telefoon · Toon origineel" under the story (the Google Maps and Airbnb way, Hidde: "Ja, bouw het"). iPhone uses Apple's translation (only automatic when the language is already on the phone, else a "Vertaal" link, because Apple asks before downloading); Android uses Google's ML Kit (fetches the ~30 MB model by itself on Wi-Fi, a "Vertaal" link on mobile data). Names and species stay as they are. Nothing leaves the phone and nothing is kept. The privacy page says so and names ML Kit under Google.

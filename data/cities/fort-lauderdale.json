@@ -281,10 +281,11 @@
       "height_m": 28.0,
       "location": {
         "address": "Plantation Woods Park, 5555 Palm Tree Rd, Plantation, FL 33317",
-        "latitude": 26.12881,
-        "longitude": -80.22569,
+        "latitude": 26.1282,
+        "longitude": -80.225864,
         "neighbourhood": "Plantation"
       },
+      "pin_source": "reader report 1000186, hand-moved pin on the map (their second move, 4 minutes after a first one 251 m north-east)",
       "verified_sources": [
         "https://services3.arcgis.com/XYg2eF8UuxZVuVmF/arcgis/rest/services/Florida_Champion_Trees_Public_View/FeatureServer/0/701",
         "https://ffs.fdacs.gov/ChampionTrees/home.mvc/Detail/1287",
