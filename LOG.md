@@ -12,6 +12,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 sixth attempt: no claims standing, leads.py --ready 0, pending write files all stale or duplicates of live trees, no change to the product
+
+Own research is paused and prepare.py names only depth lanes already empty. Nothing shipped.
+
 ## 2026-12-04 fifth attempt: rechecked every rung, still nothing to ship, no change to the product
 
 No claims standing. READY leads 0. enrich says nothing to do. The pending write files are all stale or duplicates of live trees under other ids (Cyprus, Croatia, Cardiff and others), so none is safe to write; own research is paused. reader_words has 0 notes to quote and 3 mail sentences waiting on the sender's yes. health.py rung 2: the smoke test shows "skipped" only because the commits since touched LOG.md alone (its last real run was cancelled by a newer push, not failed). One new web error type is on 1 page, under the 3-page threshold. Nothing for Hidde.
