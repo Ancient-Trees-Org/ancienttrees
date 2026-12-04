@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-04 night run: nothing to do on any rung, no change to the product
+
+- Rung 1: no reader photographs, reports or notes waiting. 5 new tree notes read (Fortingall, New Orleans, Lesaka, Pamplona x2), none on the closed hide list, marked seen. Backlog over 24h: none.
+- Rung 2: health.py exits 1 only because the Smoke test shows "skipped". The skipped run was a LOG-only push (cancelled or skipped by concurrency). Build and deploy are green, so this is not a broken site. Web errors: one orange type (`null has no property 'textContent'`, 1 page), under the red threshold. No open BUG rows in code-audit.json, crashes all answered.
+- Rungs 5 to 9: own research is paused and 0 leads are ready to write. `enrich.py --next` says nothing to do, `recognise.py --stuck` is empty, `reader_words.py` has no note to quote (3 mail sentences wait for the sender's yes). The 382 trees "awaiting a writer" are held or stale shelf files that preflight refuses without a photo or pin.
+- Nothing merged. Nothing refused in the shell.
+
 ## 2026-12-03 reader judge: one indoor photo held, nothing else waiting
 
 - Held lead:106ca84b ("A tree in Baarn") as `wrong_subject`: the photo is a living room at night with no tree in it. It's the same account and the same spot as the indoor photo held on 11-30. No mail goes out for this reason. Nothing went live.
