@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, third attempt: nothing to publish, one stale claim released
+
+- Released the Ireland verify claim: own research is paused and nothing was running on it. `leads.py --ready` is empty, the reader backlog is clear, the reader judge is green. The iOS app failure (15:29) left no failed-step log and a newer run is in progress; the web errors are two single-occurrence types, below the rung-2 threshold. Nothing published.
+
 ## 2026-12-04 night run, second attempt: shelf checked, nothing writable, nothing published
 
 - Rebased onto main (two conflicts, both resolved toward main: the Fort Lauderdale fig photo entries keep the judged versions, LOG.md keeps both entries) and pushed. The only standing claim is Ireland (the RTÉ verify pass, another session's, 228 minutes left), so it was left alone. `leads.py --ready` is empty. The "awaiting a writer" shelf of 382 is stale files or duplicates within 50 m of live trees under other ids; the one real entry is a single Taiwan tree, below the six-candidate floor for a pass. Own research is paused, so no verify or scouting. The two ftl_017 photographs are already judged by the reader judge.
