@@ -79,7 +79,9 @@ struct SpotSplit {
         #expect(CollectSheet.search("ombu", origin: byTheMonastery, trees: cat.trees)
                     .first?.id == "sev_002", "searching ombu does not find the Ombú")
         #expect(CollectSheet.search("o", origin: byTheMonastery, trees: cat.trees).isEmpty)
-        #expect(CollectSheet.distance(1672) == "1.7 km")
+        // In the phone's own number format since the app speaks eight languages
+        // (2026-12-04): "1.7 km" in English, "1,7 km" on a Dutch phone.
+        #expect(CollectSheet.distance(1672) == "\(1.7.formatted(.number.precision(.fractionLength(1)))) km")
         #expect(CollectSheet.distance(40) == "40 m")
     }
 

@@ -227,10 +227,11 @@ internal fun SheetSearchField(query: String, onQuery: (String) -> Unit, prompt: 
                 }
                 // .searchable's clear button once there is text (MapSearch.kt's).
                 if (query.isNotEmpty()) {
+                    val clearSaid = androidx.compose.ui.res.stringResource(app.ancienttrees.R.string.pin_address_clear)
                     Box(
                         contentAlignment = Alignment.Center,
                         modifier = Modifier.size(44.dp).clickable { onQuery("") }
-                            .semantics { contentDescription = "Clear" },
+                            .semantics { contentDescription = clearSaid },
                     ) { Icon(Sym.CancelFill, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp)) }
                 }
             }

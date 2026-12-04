@@ -567,7 +567,7 @@ fun MapTab(
                         catalogue?.let { c ->
                             c.trees.minByOrNull { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }?.let { n ->
                                 Column {
-                                    Eyebrow("Nearest", Modifier.padding(vertical = 6.dp))
+                                    Eyebrow(stringResource(R.string.map_nearest), Modifier.padding(vertical = 6.dp))
                                     PlainResultRow(
                                         name = n.name,
                                         sub = "${far(Geo.km(focus.lat, focus.lng, n.lat, n.lng))} · ${n.city}",
@@ -581,7 +581,7 @@ fun MapTab(
                     } else if (listed.isEmpty()) {
                         val lookingAtYou = region == null || Geo.km(focus.lat, focus.lng, origin.lat, origin.lng) < 3
                         Text(
-                            if (lookingAtYou) "No tree of ours within fifty kilometres." else "No tree of ours in view. Try moving the map.",
+                            stringResource(if (lookingAtYou) R.string.map_none_within_fifty else R.string.map_none_in_view),
                             fontSize = 13.sp,
                             color = brand.inkSoft,
                             textAlign = TextAlign.Center,
@@ -711,7 +711,7 @@ private fun PlaceList(
         listed.filter { it.tree.isHighlight }.sortedBy { it.tree.highlightRank ?: Int.MAX_VALUE }.take(10)
     }
     if (highlights.isNotEmpty()) {
-        SheetSectionHead("Highlights")
+        SheetSectionHead(stringResource(R.string.map_highlights))
         Shelf(highlights.map { it.tree }, onOpen)
     }
     val collected = remember(listed, marks.collected) { listed.filter { it.tree.id in marks.collected }.take(10) }
@@ -719,7 +719,7 @@ private fun PlaceList(
     // added first, then the trees of ours you collected, in view (MapTab.swift).
     val shownMines = if (myTrees != null) mines else emptyList()
     if (shownMines.isNotEmpty() || collected.isNotEmpty()) {
-        SheetSectionHead("Collected")
+        SheetSectionHead(stringResource(R.string.mt_collected))
         val collectedRow = androidx.compose.foundation.lazy.rememberLazyListState()
         LazyRow(
             state = collectedRow,
@@ -739,9 +739,9 @@ private fun PlaceList(
     if (listed.isNotEmpty()) {
         SheetSectionHead(
             when {
-                inReach > listed.size -> "The ${listed.size} nearest"
-                listed.size == 1 -> "The one tree"
-                else -> "All ${listed.size} trees"
+                inReach > listed.size -> stringResource(R.string.map_the_nearest, listed.size)
+                listed.size == 1 -> stringResource(R.string.map_the_one_tree)
+                else -> stringResource(R.string.map_all_trees, listed.size)
             },
         )
         Column {
@@ -781,7 +781,7 @@ private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false) {
     // AT FULL HEIGHT THE STRIP GOES, words and room alike, folding with the sheet
     // frame by frame (Hidde, 2026-11-08, Airbnb, build 42; MapTab.swift countStrip).
     Text(
-        if (inReach == 0) "No trees in view" else "$inReach ${if (inReach == 1) "tree" else "trees"}",
+        if (inReach == 0) stringResource(R.string.map_no_trees_in_view) else androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_view, inReach, inReach),
         fontFamily = BrandFace,
         // Airbnb's weight and ink, and lower under the handle at the bar
         // (MapTab.swift countStrip; Hidde, 2026-11-30: "maak ook de tekst niet zo dik").
@@ -863,7 +863,7 @@ internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Uni
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).offset(y = (-14).dp).padding(bottom = 2.dp),
     ) {
-        PlaceCircle(Sym.Share, "Share ${tree.name}", onShare)
+        PlaceCircle(Sym.Share, stringResource(R.string.map_share_tree, tree.name), onShare)
         Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 tree.name,
@@ -882,7 +882,7 @@ internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Uni
                 Text(meta, fontSize = 15.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
             }
         }
-        PlaceCircle(Sym.Close, "Close", onClose)
+        PlaceCircle(Sym.Close, stringResource(R.string.close), onClose)
     }
 }
 
@@ -922,7 +922,7 @@ private fun SearchField(place: String?, onOpen: () -> Unit, onClear: () -> Unit,
         ) {
             Icon(Sym.SearchSemibold, null, tint = brand.ink, modifier = Modifier.size(22.dp))
             Text(
-                place ?: SEARCH_PLACEHOLDER,
+                place ?: stringResource(R.string.discover_search),
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Medium,
                 color = if (place == null) brand.inkSoft else brand.ink,
@@ -933,6 +933,7 @@ private fun SearchField(place: String?, onOpen: () -> Unit, onClear: () -> Unit,
             if (place != null) Spacer(Modifier.width(28.dp))
         }
         if (place != null) {
+            val clearSaid = stringResource(R.string.pin_address_clear)
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
@@ -940,7 +941,7 @@ private fun SearchField(place: String?, onOpen: () -> Unit, onClear: () -> Unit,
                     .padding(end = 6.dp)
                     .size(44.dp)
                     .clickable(interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current, onClick = onClear)
-                    .semantics { contentDescription = "Clear" },
+                    .semantics { contentDescription = clearSaid },
             ) {
                 Box(Modifier.size(24.dp).background(brand.surfaceMuted, CircleShape), contentAlignment = Alignment.Center) {
                     // xmark at 11 bold in the muted disc (MapTab.swift leavePlace).
@@ -951,8 +952,7 @@ private fun SearchField(place: String?, onOpen: () -> Unit, onClear: () -> Unit,
     }
 }
 
-/** The words on every search field (Kit/Search.swift). */
-const val SEARCH_PLACEHOLDER = "Search a place, a tree or a species"
+/** The words on every search field (Kit/Search.swift): R.string.discover_search. */
 
 @Composable
 private fun FilterRow(
@@ -968,10 +968,10 @@ private fun FilterRow(
         modifier = modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
     ) {
         // The iPhone's chip glyphs are .caption2.weight(.semibold) (FilterChip.swift).
-        FilterChip("Want to visit", Sym.BookmarkSemibold, filters.favouritesOnly, onFavourites)
-        FilterChip("Collected", Sym.VerifiedSemibold, filters.collectedOnly, onCollected)
-        FilterChip(filters.species ?: "Species", Sym.LeafSemibold, filters.species != null, onSpecies)
-        FilterChip("Free to visit", Sym.TicketSemibold, filters.freeOnly, onFree)
+        FilterChip(stringResource(R.string.want_to_visit), Sym.BookmarkSemibold, filters.favouritesOnly, onFavourites)
+        FilterChip(stringResource(R.string.mt_collected), Sym.VerifiedSemibold, filters.collectedOnly, onCollected)
+        FilterChip(filters.species ?: stringResource(R.string.species), Sym.LeafSemibold, filters.species != null, onSpecies)
+        FilterChip(stringResource(R.string.map_free_to_visit), Sym.TicketSemibold, filters.freeOnly, onFree)
     }
 }
 
@@ -1026,7 +1026,7 @@ private fun MapPill(onClick: () -> Unit) {
     ) {
         // Label("Map", systemImage: "map.fill") at .brand(15, .bold): the glyph at 15 pt.
         Icon(Sym.MapFill, null, tint = brand.ink, modifier = Modifier.size(20.dp))
-        Text("Map", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
+        Text(stringResource(R.string.tab_map), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
     }
 }
 
@@ -1034,6 +1034,7 @@ private fun MapPill(onClick: () -> Unit) {
 @Composable
 internal fun RecentreButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
     val brand = Brand.colors
+    val backSaid = stringResource(R.string.map_back_to_my_location)
     Box(
         contentAlignment = Alignment.Center,
         modifier = modifier
@@ -1045,7 +1046,7 @@ internal fun RecentreButton(onClick: () -> Unit, modifier: Modifier = Modifier) 
             .clickable(role = Role.Button, onClick = onClick)
             // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
             .background(brand.raised.copy(alpha = 0.92f), RoundedCornerShape(10.dp))
-            .semantics { contentDescription = "Back to my location" },
+            .semantics { contentDescription = backSaid },
     ) {
         Icon(Sym.NearMeFill, null, tint = brand.moss, modifier = Modifier.size(22.dp))
     }
@@ -1071,11 +1072,11 @@ private fun LocationOffChip(refused: Boolean, onClick: () -> Unit, modifier: Mod
         // The whole sentence when it fits; at large text the action alone, which is the
         // half worth tapping (MapTab.swift's ViewThatFits; walk 2026-11-25: at XXL the
         // chip ran into the locate arrow).
-        val action = if (refused) "Turn on location" else "Use my location"
+        val action = stringResource(if (refused) R.string.turn_on_location else R.string.use_my_location)
         FitsOrElse(
             whole = {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("Location off", fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1, softWrap = false)
+                    Text(stringResource(R.string.location_off), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1, softWrap = false)
                     Text("·", fontSize = 15.sp, color = brand.inkSoft, maxLines = 1)
                     Text(action, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss, maxLines = 1, softWrap = false)
                 }
@@ -1110,7 +1111,7 @@ private fun ArrivalCard(tree: Tree, collected: Boolean, onCollect: () -> Unit) {
         verticalArrangement = Arrangement.spacedBy(10.dp),
         modifier = Modifier.fillMaxWidth().background(brand.surfaceMuted, RoundedCornerShape(14.dp)).padding(16.dp),
     ) {
-        Text("You are standing in front of", fontSize = 12.sp, color = brand.inkSoft)
+        Text(stringResource(R.string.map_standing_in_front), fontSize = 12.sp, color = brand.inkSoft)
         Text(tree.name, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = brand.ink, textAlign = TextAlign.Center)
         Row(
             horizontalArrangement = Arrangement.Center,
@@ -1125,7 +1126,7 @@ private fun ArrivalCard(tree: Tree, collected: Boolean, onCollect: () -> Unit) {
         ) {
             Icon(if (collected) Sym.Verified else Sym.PhotoCameraFill, null, tint = Color.White, modifier = Modifier.size(16.dp))
             Spacer(Modifier.width(6.dp))
-            Text(if (collected) "Collected" else "Photograph to collect", fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Color.White)
+            Text(stringResource(if (collected) R.string.mt_collected else R.string.map_photograph_to_collect), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Color.White)
         }
     }
 }
@@ -1140,8 +1141,8 @@ fun EmptyPlaceCard(place: String? = null, onAdd: () -> Unit) {
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Icon(Sym.Park, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(24.dp))
-            Text(if (place != null) "No trees mapped in $place yet" else "No trees mapped here yet", fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-            Text("Know an old tree here? Add the first one.", fontSize = 14.sp, color = brand.inkSoft)
+            Text(if (place != null) stringResource(R.string.map_none_mapped_in, place) else stringResource(R.string.map_none_mapped_here), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.map_know_an_old_tree), fontSize = 14.sp, color = brand.inkSoft)
         }
         Row(
             horizontalArrangement = Arrangement.Center,
@@ -1156,7 +1157,7 @@ fun EmptyPlaceCard(place: String? = null, onAdd: () -> Unit) {
         ) {
             Icon(Sym.PhotoCameraFill, null, tint = brand.ink, modifier = Modifier.size(17.dp))
             Spacer(Modifier.width(6.dp))
-            Text("Add a tree", fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.cf_add_tree), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
         }
     }
 }

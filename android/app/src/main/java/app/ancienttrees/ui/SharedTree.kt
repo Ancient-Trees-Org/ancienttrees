@@ -72,7 +72,7 @@ private suspend fun loadShared(id: String): SharedState {
         runCatching { SimpleDateFormat("yyyy-MM-dd", Locale.ROOT).parse(raw.take(10)) }.getOrNull()
     }
     return SharedState.Found(
-        name = str("name") ?: "A tree",
+        name = str("name") ?: app.ancienttrees.account.Unnamed.aTree,
         species = str("species"),
         age = str("age"),
         note = str("note"),

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy that was typed into Kotlin until 2026-12-04, moved here so every screen speaks the phone's language. Words shared with the iPhone come from its Localizable.xcstrings. -->
+<resources>
+    <string name="activity_title">Activiteit</string>
+    <string name="activity_new_label">Activiteit, nieuw</string>
+    <string name="activity_day_new">Nieuw</string>
+    <string name="activity_day_earlier">Eerder</string>
+    <string name="activity_empty">Nog niets. Als iemand een van je foto\'s een hartje geeft of je volgt, zie je dat hier.</string>
+    <string name="activity_followed">**%1$s** volgt je nu.</string>
+    <string name="activity_a_tree">een boom</string>
+    <string name="activity_heart_one">**%1$s** gaf je foto van **%2$s** een hartje.</string>
+    <string name="activity_heart_two">**%1$s** en **%2$s** gaven je foto van **%3$s** een hartje.</string>
+    <plurals name="activity_heart_many">
+        <item quantity="one">**%1$s** en **%2$d ander** gaven je foto van **%3$s** een hartje.</item>
+        <item quantity="other">**%1$s** en **%2$d anderen** gaven je foto van **%3$s** een hartje.</item>
+    </plurals>
+    <string name="likes_you_liked">Je gaf deze foto een hartje</string>
+    <string name="likes_like">Geef deze foto een hartje</string>
+    <string name="likes_you">Jij</string>
+    <plurals name="likes_hearts">
+        <item quantity="one">%1$d hartje</item>
+        <item quantity="other">%1$d hartjes</item>
+    </plurals>
+    <plurals name="likes_see_who">
+        <item quantity="one">%1$d hartje. Bekijk wie een hartje gaf</item>
+        <item quantity="other">%1$d hartjes. Bekijk wie een hartje gaf</item>
+    </plurals>
+    <string name="search_lane_top">Beste resultaten</string>
+    <string name="search_lane_places">Plaatsen</string>
+    <string name="search_lane_species">Soorten</string>
+    <string name="search_lane_trees">Bomen</string>
+    <string name="search_lane_people">Mensen</string>
+    <plurals name="search_country_sub">
+        <item quantity="one">%1$s in %2$d plaats</item>
+        <item quantity="other">%1$s in %2$d plaatsen</item>
+    </plurals>
+    <string name="search_show_on_map">Toon op de kaart</string>
+    <string name="search_country_show_on_map">%1$s · toon op de kaart</string>
+    <string name="search_recent">Recent</string>
+    <string name="search_clear_all">Alles wissen</string>
+    <string name="search_remove_recent">%1$s uit recent verwijderen</string>
+    <string name="search_places_worth">Plaatsen die een reis waard zijn</string>
+    <string name="search_nearest_tree">Dichtstbijzijnde boom</string>
+    <string name="search_distance_from">%1$s uit %2$s · %3$s</string>
+    <string name="search_nothing_matches">Niets past bij “%1$s”. Controleer de spelling, of probeer een plaats in de buurt.</string>
+    <string name="search_nothing_under">Niets onder %1$s. Probeer Beste resultaten.</string>
+    <string name="map_nearest">Dichtstbij</string>
+    <string name="map_none_within_fifty">Geen boom van ons binnen vijftig kilometer.</string>
+    <string name="map_none_in_view">Geen boom van ons in beeld. Verschuif de kaart.</string>
+    <string name="map_highlights">Hoogtepunten</string>
+    <string name="map_the_nearest">De %1$d dichtstbijzijnde</string>
+    <string name="map_the_one_tree">De enige boom</string>
+    <string name="map_all_trees">Alle %1$d bomen</string>
+    <string name="map_no_trees_in_view">Geen bomen in beeld</string>
+    <string name="map_share_tree">%1$s delen</string>
+    <string name="map_free_to_visit">Gratis te bezoeken</string>
+    <string name="map_back_to_my_location">Terug naar mijn locatie</string>
+    <string name="map_standing_in_front">Je staat voor</string>
+    <string name="map_photograph_to_collect">Fotografeer om te verzamelen</string>
+    <string name="map_none_mapped_in">In %1$s staan nog geen bomen op de kaart</string>
+    <string name="map_none_mapped_here">Hier staan nog geen bomen op de kaart</string>
+    <string name="map_know_an_old_tree">Ken je hier een oude boom? Voeg de eerste toe.</string>
+    <string name="worth_the_visit">Een bezoek waard</string>
+    <string name="own_unnamed_photographed">Een boom die je fotografeerde</string>
+</resources>

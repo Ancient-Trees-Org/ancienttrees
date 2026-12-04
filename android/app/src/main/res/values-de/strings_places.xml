@@ -55,4 +55,6 @@
     <string name="dropped_pin">Markierter Ort</string>
     <string name="dropped_add">Hier einen Baum hinzufügen</string>
     <string name="dropped_share">Diesen Ort teilen</string>
+    <string name="pp_zoom_own">Zoome so weit du willst und verschieb dann die Karte zu deinem Baum.</string>
+    <string name="pp_far_own">Das sind %1$d m von dort, wo die Nadel war.</string>
 </resources>

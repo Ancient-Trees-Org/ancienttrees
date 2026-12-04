@@ -273,4 +273,13 @@
     <string name="camera_use_photo">写真を使用</string>
     <string name="camera_shutter">写真を撮る</string>
     <string name="camera_switch">カメラを切り替え</string>
+    <string name="shared_a_tree">木</string>
+    <string name="shared_overline">誰かが見つけた木</string>
+    <string name="shared_find_near">近くの木を探す</string>
+    <string name="shared_missing">このリンクは木につながっていません</string>
+    <string name="shared_missing_why">共有した人が取り下げた可能性があります。</string>
+    <string name="photo_delete">写真を削除</string>
+    <string name="photo_delete_title">この写真を削除しますか？</string>
+    <string name="photo_delete_message">あなたの木から外れます。すでにその木のページに載っている場合は、そのまま残ります。</string>
+    <string name="photo_deleted">写真を削除しました</string>
 </resources>

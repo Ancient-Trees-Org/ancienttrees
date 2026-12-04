@@ -102,6 +102,8 @@ class MainActivity : ComponentActivity() {
         app.ancienttrees.account.CrashReporter.start(this)
         // In front of it: a one-line note of where it crashed, kept for the next launch.
         app.ancienttrees.account.ExitWatch.install(this)
+        // The words for a tree without a name, in the phone's language (account/Unnamed.kt).
+        app.ancienttrees.account.Unnamed.load(this)
         // The system splash, then the app's theme (themes.xml Theme.AncientTrees.Starting).
         androidx.core.splashscreen.SplashScreen.Companion.run { installSplashScreen() }
         super.onCreate(savedInstanceState)

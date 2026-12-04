@@ -274,4 +274,13 @@
     <string name="camera_use_photo">Foto benutzen</string>
     <string name="camera_shutter">Foto aufnehmen</string>
     <string name="camera_switch">Kamera wechseln</string>
+    <string name="shared_a_tree">Ein Baum</string>
+    <string name="shared_overline">Ein Baum, den jemand gefunden hat</string>
+    <string name="shared_find_near">Bäume in deiner Nähe finden</string>
+    <string name="shared_missing">Dieser Link führt zu keinem Baum</string>
+    <string name="shared_missing_why">Er wurde vielleicht von der Person entfernt, die ihn geteilt hat.</string>
+    <string name="photo_delete">Foto löschen</string>
+    <string name="photo_delete_title">Dieses Foto löschen?</string>
+    <string name="photo_delete_message">Es verschwindet aus deinen Bäumen. Steht es schon auf der Seite des Baums, bleibt es dort.</string>
+    <string name="photo_deleted">Foto gelöscht</string>
 </resources>

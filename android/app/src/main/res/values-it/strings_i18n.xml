@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy that was typed into Kotlin until 2026-12-04, moved here so every screen speaks the phone's language. Words shared with the iPhone come from its Localizable.xcstrings. -->
+<resources>
+    <string name="activity_title">Attività</string>
+    <string name="activity_new_label">Attività, novità</string>
+    <string name="activity_day_new">Nuove</string>
+    <string name="activity_day_earlier">Precedenti</string>
+    <string name="activity_empty">Ancora niente. Quando qualcuno mette un cuore a una tua fotografia o ti segue, lo vedrai qui.</string>
+    <string name="activity_followed">**%1$s** ha iniziato a seguirti.</string>
+    <string name="activity_a_tree">un albero</string>
+    <string name="activity_heart_one">**%1$s** ha messo un cuore alla tua fotografia di **%2$s**.</string>
+    <string name="activity_heart_two">**%1$s** e **%2$s** hanno messo un cuore alla tua fotografia di **%3$s**.</string>
+    <plurals name="activity_heart_many">
+        <item quantity="one">**%1$s** e **%2$d altro** hanno messo un cuore alla tua fotografia di **%3$s**.</item>
+        <item quantity="other">**%1$s** e **altri %2$d** hanno messo un cuore alla tua fotografia di **%3$s**.</item>
+    </plurals>
+    <string name="likes_you_liked">Hai messo un cuore a questa foto</string>
+    <string name="likes_like">Metti un cuore a questa foto</string>
+    <string name="likes_you">Tu</string>
+    <plurals name="likes_hearts">
+        <item quantity="one">%1$d cuore</item>
+        <item quantity="other">%1$d cuori</item>
+    </plurals>
+    <plurals name="likes_see_who">
+        <item quantity="one">%1$d cuore. Vedi chi ha messo un cuore</item>
+        <item quantity="other">%1$d cuori. Vedi chi ha messo un cuore</item>
+    </plurals>
+    <string name="search_lane_top">Risultati migliori</string>
+    <string name="search_lane_places">Luoghi</string>
+    <string name="search_lane_species">Specie</string>
+    <string name="search_lane_trees">Alberi</string>
+    <string name="search_lane_people">Persone</string>
+    <plurals name="search_country_sub">
+        <item quantity="one">%1$s in %2$d luogo</item>
+        <item quantity="other">%1$s in %2$d luoghi</item>
+    </plurals>
+    <string name="search_show_on_map">Mostra sulla mappa</string>
+    <string name="search_country_show_on_map">%1$s · mostra sulla mappa</string>
+    <string name="search_recent">Recenti</string>
+    <string name="search_clear_all">Cancella tutto</string>
+    <string name="search_remove_recent">Rimuovi %1$s dai recenti</string>
+    <string name="search_places_worth">Luoghi che valgono il viaggio</string>
+    <string name="search_nearest_tree">Albero più vicino</string>
+    <string name="search_distance_from">%1$s da %2$s · %3$s</string>
+    <string name="search_nothing_matches">Nessun risultato per «%1$s». Controlla come l\'hai scritto, o prova una città vicina.</string>
+    <string name="search_nothing_under">Niente sotto %1$s. Prova Risultati migliori.</string>
+    <string name="map_nearest">Più vicini</string>
+    <string name="map_none_within_fifty">Nessuno dei nostri alberi entro cinquanta chilometri.</string>
+    <string name="map_none_in_view">Nessuno dei nostri alberi in vista. Prova a spostare la mappa.</string>
+    <string name="map_highlights">In evidenza</string>
+    <string name="map_the_nearest">I %1$d più vicini</string>
+    <string name="map_the_one_tree">L\'unico albero</string>
+    <string name="map_all_trees">Tutti i %1$d alberi</string>
+    <string name="map_no_trees_in_view">Nessun albero in vista</string>
+    <string name="map_share_tree">Condividi %1$s</string>
+    <string name="map_free_to_visit">Visita gratuita</string>
+    <string name="map_back_to_my_location">Torna alla mia posizione</string>
+    <string name="map_standing_in_front">Sei davanti a</string>
+    <string name="map_photograph_to_collect">Fotografa per collezionare</string>
+    <string name="map_none_mapped_in">Ancora nessun albero sulla mappa a %1$s</string>
+    <string name="map_none_mapped_here">Ancora nessun albero sulla mappa qui</string>
+    <string name="map_know_an_old_tree">Conosci un albero antico qui? Aggiungi il primo.</string>
+    <string name="worth_the_visit">Vale la visita</string>
+    <string name="own_unnamed_photographed">Un albero che hai fotografato</string>
+</resources>

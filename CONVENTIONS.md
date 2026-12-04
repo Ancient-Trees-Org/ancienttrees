@@ -2942,6 +2942,14 @@ English otherwise). It also settles that the app needs no language control at
 all, and that `/api/trees.json` carrying a `lang` is the mechanism, since the
 app must not re-decide anything the server already knows.
 
+**Somebody who prefers English on a Dutch phone (Hidde, 2026-12-04: "ik vind
+bv vaak engels lekkerder dan NLs") is served by the system, not by us.** iOS
+adds a Language row to Settings › <app> for every app that ships more than one
+localisation, and Android 13+ has App languages per app once the app declares
+its locales (`generateLocaleConfig`). That is the setting AllTrails points to
+on Android and the reason neither reference builds its own picker. Built that
+way on both phones 2026-12-04.
+
 Read 2026-09-17:
 - https://support.alltrails.com/hc/en-us/articles/360028396712-How-to-change-your-AllTrails-language-settings
 - https://support.komoot.com/hc/en-us/articles/10272835126426-Changing-Language-Settings-on-the-komoot-App (via search summary; the domain is blocked by this sandbox's egress proxy)

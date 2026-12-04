@@ -68,7 +68,7 @@ class Profiles(private val args: List<String> = emptyList()) {
         val title: String
             get() = name?.trim()?.takeIf { it.isNotEmpty() }
                 ?: species.orEmpty().substringBefore("(").trim().takeIf { it.isNotEmpty() }
-                ?: "A tree"
+                ?: Unnamed.aTree
         /** The shared copy, the only photograph a visitor may load. */
         val photoUrl: String?
             get() = photo?.takeIf { it.isNotEmpty() }?.let { p ->

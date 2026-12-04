@@ -55,4 +55,6 @@
     <string name="dropped_pin">Segnaposto</string>
     <string name="dropped_add">Aggiungi un albero qui</string>
     <string name="dropped_share">Condividi questo punto</string>
+    <string name="pp_zoom_own">Ingrandisci quanto vuoi, poi sposta la mappa fino al tuo albero.</string>
+    <string name="pp_far_own">Sono %1$d m da dove era il segnaposto.</string>
 </resources>

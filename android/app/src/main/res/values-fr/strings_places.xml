@@ -55,4 +55,6 @@
     <string name="dropped_pin">Repère placé</string>
     <string name="dropped_add">Ajouter un arbre ici</string>
     <string name="dropped_share">Partager ce lieu</string>
+    <string name="pp_zoom_own">Zoome autant que tu veux, puis déplace la carte jusqu\'à ton arbre.</string>
+    <string name="pp_far_own">C\'est à %1$d m de l\'endroit où se trouvait l\'épingle.</string>
 </resources>

@@ -55,4 +55,6 @@
     <string name="dropped_pin">Gemarkeerde plek</string>
     <string name="dropped_add">Voeg hier een boom toe</string>
     <string name="dropped_share">Deel deze plek</string>
+    <string name="pp_zoom_own">Zoom zo ver in als je wilt en verschuif dan de kaart naar je boom.</string>
+    <string name="pp_far_own">Dat is %1$d m van waar de speld stond.</string>
 </resources>

@@ -67,12 +67,13 @@ fun HeroCover(dismiss: () -> Unit) {
     val context = LocalContext.current
     val i = remember { Heroes.pick(context) }
     val shadow = Shadow(Color.Black.copy(alpha = 0.4f), Offset(0f, 2f), 20f)
+    val said = stringResource(R.string.discover_hero_1) + " " + stringResource(R.string.discover_hero_2)
     Box(
         Modifier
             .fillMaxSize()
             .background(Color.Black)
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = dismiss)
-            .semantics { contentDescription = "Trees worth the walk, wherever you are" },
+            .semantics { contentDescription = said },
     ) {
         Image(painterResource(Heroes.image(i)), null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
         // Dark from 60 percent down, only behind the words (2026-10-14).

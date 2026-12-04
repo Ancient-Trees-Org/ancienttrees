@@ -434,7 +434,7 @@ class MyTrees(private val account: Account) {
         return OwnSighting(
             id = id,
             treeId = o.str("tree_id"),
-            name = o.str("name") ?: "A tree you photographed",
+            name = o.str("name") ?: Unnamed.photographed,
             note = o.str("note").orEmpty(),
             species = o.str("species"),
             age = o.str("age"),

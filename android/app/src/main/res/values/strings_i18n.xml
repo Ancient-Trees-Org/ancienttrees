@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy that was typed into Kotlin until 2026-12-04, moved here so every screen speaks the phone's language. Words shared with the iPhone come from its Localizable.xcstrings. -->
+<resources>
+    <string name="activity_title">Activity</string>
+    <string name="activity_new_label">Activity, new</string>
+    <string name="activity_day_new">New</string>
+    <string name="activity_day_earlier">Earlier</string>
+    <string name="activity_empty">Nothing yet. When someone gives one of your photographs a heart or follows you, it shows here.</string>
+    <string name="activity_followed">**%1$s** started following you.</string>
+    <string name="activity_a_tree">a tree</string>
+    <string name="activity_heart_one">**%1$s** gave your photograph of **%2$s** a heart.</string>
+    <string name="activity_heart_two">**%1$s** and **%2$s** gave your photograph of **%3$s** a heart.</string>
+    <plurals name="activity_heart_many">
+        <item quantity="one">**%1$s** and **%2$d other** gave your photograph of **%3$s** a heart.</item>
+        <item quantity="other">**%1$s** and **%2$d others** gave your photograph of **%3$s** a heart.</item>
+    </plurals>
+    <string name="likes_you_liked">You liked this photo</string>
+    <string name="likes_like">Like this photo</string>
+    <string name="likes_you">You</string>
+    <plurals name="likes_hearts">
+        <item quantity="one">%1$d heart</item>
+        <item quantity="other">%1$d hearts</item>
+    </plurals>
+    <plurals name="likes_see_who">
+        <item quantity="one">%1$d heart. See who gave a heart</item>
+        <item quantity="other">%1$d hearts. See who gave a heart</item>
+    </plurals>
+    <string name="search_lane_top">Top results</string>
+    <string name="search_lane_places">Places</string>
+    <string name="search_lane_species">Species</string>
+    <string name="search_lane_trees">Trees</string>
+    <string name="search_lane_people">People</string>
+    <plurals name="search_country_sub">
+        <item quantity="one">%1$s in %2$d place</item>
+        <item quantity="other">%1$s in %2$d places</item>
+    </plurals>
+    <string name="search_show_on_map">Show on the map</string>
+    <string name="search_country_show_on_map">%1$s · show on the map</string>
+    <string name="search_recent">Recent</string>
+    <string name="search_clear_all">Clear all</string>
+    <string name="search_remove_recent">Remove %1$s from recent</string>
+    <string name="search_places_worth">Places worth a trip</string>
+    <string name="search_nearest_tree">Nearest tree</string>
+    <string name="search_distance_from">%1$s from %2$s · %3$s</string>
+    <string name="search_nothing_matches">Nothing matches “%1$s”. Check the spelling, or try a town nearby.</string>
+    <string name="search_nothing_under">Nothing under %1$s. Try Top results.</string>
+    <string name="map_nearest">Nearest</string>
+    <string name="map_none_within_fifty">No tree of ours within fifty kilometres.</string>
+    <string name="map_none_in_view">No tree of ours in view. Try moving the map.</string>
+    <string name="map_highlights">Highlights</string>
+    <string name="map_the_nearest">The %1$d nearest</string>
+    <string name="map_the_one_tree">The one tree</string>
+    <string name="map_all_trees">All %1$d trees</string>
+    <string name="map_no_trees_in_view">No trees in view</string>
+    <string name="map_share_tree">Share %1$s</string>
+    <string name="map_free_to_visit">Free to visit</string>
+    <string name="map_back_to_my_location">Back to my location</string>
+    <string name="map_standing_in_front">You are standing in front of</string>
+    <string name="map_photograph_to_collect">Photograph to collect</string>
+    <string name="map_none_mapped_in">No trees mapped in %1$s yet</string>
+    <string name="map_none_mapped_here">No trees mapped here yet</string>
+    <string name="map_know_an_old_tree">Know an old tree here? Add the first one.</string>
+    <string name="worth_the_visit">Worth the visit</string>
+    <string name="own_unnamed_photographed">A tree you photographed</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy that was typed into Kotlin until 2026-12-04, moved here so every screen speaks the phone's language. Words shared with the iPhone come from its Localizable.xcstrings. -->
+<resources>
+    <string name="activity_title">アクティビティ</string>
+    <string name="activity_new_label">アクティビティ、新着</string>
+    <string name="activity_day_new">新着</string>
+    <string name="activity_day_earlier">以前</string>
+    <string name="activity_empty">まだありません。誰かがあなたの写真にハートを贈ったりフォローしたりすると、ここに表示されます。</string>
+    <string name="activity_followed">**%1$s**さんがあなたをフォローしました。</string>
+    <string name="activity_a_tree">木</string>
+    <string name="activity_heart_one">**%1$s**さんが、あなたの**%2$s**の写真にハートを贈りました。</string>
+    <string name="activity_heart_two">**%1$s**さんと**%2$s**さんが、あなたの**%3$s**の写真にハートを贈りました。</string>
+    <plurals name="activity_heart_many">
+        <item quantity="other">**%1$s**さんほか**%2$d人**が、あなたの**%3$s**の写真にハートを贈りました。</item>
+    </plurals>
+    <string name="likes_you_liked">この写真にハートを贈りました</string>
+    <string name="likes_like">この写真にハートを贈る</string>
+    <string name="likes_you">あなた</string>
+    <plurals name="likes_hearts">
+        <item quantity="other">ハート%1$d件</item>
+    </plurals>
+    <plurals name="likes_see_who">
+        <item quantity="other">ハート%1$d件。ハートを贈った人を見る</item>
+    </plurals>
+    <string name="search_lane_top">上位の結果</string>
+    <string name="search_lane_places">場所</string>
+    <string name="search_lane_species">樹種</string>
+    <string name="search_lane_trees">木</string>
+    <string name="search_lane_people">人</string>
+    <plurals name="search_country_sub">
+        <item quantity="other">%1$s（%2$d か所）</item>
+    </plurals>
+    <string name="search_show_on_map">地図で見る</string>
+    <string name="search_country_show_on_map">%1$s · 地図で見る</string>
+    <string name="search_recent">最近</string>
+    <string name="search_clear_all">すべて消去</string>
+    <string name="search_remove_recent">%1$sを最近の履歴から削除</string>
+    <string name="search_places_worth">足を運びたい場所</string>
+    <string name="search_nearest_tree">一番近い木</string>
+    <string name="search_distance_from">%1$s（%2$s）· %3$s</string>
+    <string name="search_nothing_matches">「%1$s」に一致するものはありません。綴りを確認するか、近くの町を試してください。</string>
+    <string name="search_nothing_under">%1$sにはありません。「上位の結果」をお試しください。</string>
+    <string name="map_nearest">近い順</string>
+    <string name="map_none_within_fifty">50 km以内に私たちの木はありません。</string>
+    <string name="map_none_in_view">表示範囲に私たちの木はありません。地図を動かしてみてください。</string>
+    <string name="map_highlights">注目の木</string>
+    <string name="map_the_nearest">近い順に%1$d本</string>
+    <string name="map_the_one_tree">この1本</string>
+    <string name="map_all_trees">%1$d本すべて</string>
+    <string name="map_no_trees_in_view">表示範囲に木はありません</string>
+    <string name="map_share_tree">%1$sをシェア</string>
+    <string name="map_free_to_visit">無料で訪問できる</string>
+    <string name="map_back_to_my_location">現在地に戻る</string>
+    <string name="map_standing_in_front">いま目の前にいるのは</string>
+    <string name="map_photograph_to_collect">集めるために撮影</string>
+    <string name="map_none_mapped_in">%1$sにはまだ地図上の木がありません</string>
+    <string name="map_none_mapped_here">ここにはまだ地図上の木がありません</string>
+    <string name="map_know_an_old_tree">ここに古い木をご存じですか？最初の1本を追加しましょう。</string>
+    <string name="worth_the_visit">訪れる価値あり</string>
+    <string name="own_unnamed_photographed">あなたが撮影した木</string>
+</resources>

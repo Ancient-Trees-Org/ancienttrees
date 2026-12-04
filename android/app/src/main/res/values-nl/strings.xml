@@ -274,4 +274,13 @@
     <string name="camera_use_photo">Gebruik foto</string>
     <string name="camera_shutter">Foto maken</string>
     <string name="camera_switch">Wissel camera</string>
+    <string name="shared_a_tree">Een boom</string>
+    <string name="shared_overline">Een boom die iemand vond</string>
+    <string name="shared_find_near">Vind bomen bij jou in de buurt</string>
+    <string name="shared_missing">Deze link leidt niet naar een boom</string>
+    <string name="shared_missing_why">Misschien is hij weggehaald door degene die hem deelde.</string>
+    <string name="photo_delete">Foto verwijderen</string>
+    <string name="photo_delete_title">Deze foto verwijderen?</string>
+    <string name="photo_delete_message">De foto verdwijnt uit je bomen. Staat hij al op de pagina van de boom, dan blijft hij daar staan.</string>
+    <string name="photo_deleted">Foto verwijderd</string>
 </resources>

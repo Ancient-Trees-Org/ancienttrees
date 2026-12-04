@@ -204,6 +204,8 @@ fun PhotoHeart(
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     val s = PhotoLikes.state(photoId)
+    val likeSaid = androidx.compose.ui.res.stringResource(if (s.mine) app.ancienttrees.R.string.likes_you_liked else app.ancienttrees.R.string.likes_like)
+    val countSaid = androidx.compose.ui.res.pluralStringResource(app.ancienttrees.R.plurals.likes_see_who, s.count, s.count)
     var likers by remember { mutableStateOf(false) }
     LaunchedEffect(photoId, marks.signedIn) { PhotoLikes.want(photoId, marks.token()) }
     val tint = when {
@@ -227,7 +229,7 @@ fun PhotoHeart(
                     }
                 }
                 // Spoken as the iPhone says it (PhotoLikes.swift), never the test name.
-                .semantics { contentDescription = if (s.mine) "You liked this photo" else "Like this photo" }
+                .semantics { contentDescription = likeSaid }
                 .testTag("photo-like"),
         ) {
             Box(lineMod, contentAlignment = Alignment.Center) {
@@ -243,7 +245,7 @@ fun PhotoHeart(
                     .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, role = Role.Button) {
                         if (marks.signedIn) likers = true else marks.signIn()
                     }
-                    .semantics { contentDescription = if (s.count == 1) "1 heart. See who gave a heart" else "${s.count} hearts. See who gave a heart" }
+                    .semantics { contentDescription = countSaid }
                     .testTag("photo-like-count"),
             ) {
                 Box(lineMod, contentAlignment = Alignment.CenterStart) {
@@ -264,8 +266,8 @@ data class Liker(val userId: String?, val name: String?, val avatar: String?)
  * for anyone else, else "A visitor". The iOS walk of 2026-11-25 saw a private test
  * account as "A visitor" in its own list; Instagram's likers list says "You".
  */
-fun likerLabel(r: Liker, me: String?): String =
-    if (r.userId != null && me != null && r.userId.equals(me, ignoreCase = true)) "You" else r.name ?: "A visitor"
+fun likerLabel(r: Liker, me: String?, you: String = "You", visitor: String = "A visitor"): String =
+    if (r.userId != null && me != null && r.userId.equals(me, ignoreCase = true)) you else r.name ?: visitor
 
 /** Kit/PhotoLikes.swift PhotoLikersSheet: who gave one, oldest first; a private profile is "A visitor". */
 @Composable
@@ -290,12 +292,14 @@ fun PhotoLikersSheet(photoId: String, onDismiss: () -> Unit) {
     }
     val n = maxOf(rows.size, PhotoLikes.state(photoId).count)
     BrandSheet(
-        title = if (n == 1) "1 heart" else "$n hearts",
+        title = androidx.compose.ui.res.pluralStringResource(app.ancienttrees.R.plurals.likes_hearts, n, n),
         onDismiss = onDismiss,
         buttons = emptyList(),
     ) {
+        val youWord = androidx.compose.ui.res.stringResource(app.ancienttrees.R.string.likes_you)
+        val visitorWord = androidx.compose.ui.res.stringResource(app.ancienttrees.R.string.discover_a_visitor)
         rows.forEach { p ->
-            val name = likerLabel(p, me)
+            val name = likerLabel(p, me, youWord, visitorWord)
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),

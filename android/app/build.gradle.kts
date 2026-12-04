@@ -51,11 +51,15 @@ android {
         versionName = "0.1.0"
     }
 
-    // ENGLISH ONLY, as the iPhone app is (Hidde, 2026-11-17: "eens"). The translations
-    // covered part of the app, so a Dutch phone got a Dutch menu over English screens.
-    // They stay in res/values-xx for the day both apps are translated together; this
-    // line leaves them out of the build.
-    androidResources { localeFilters += listOf("en") }
+    // EIGHT LANGUAGES, the phone's own, as the iPhone app (Hidde, 2026-12-04: "doe").
+    // Was English only from 2026-11-17 while a Dutch phone got a Dutch menu over English
+    // screens; every string is now a resource in all eight. generateLocaleConfig lists
+    // them for Android 13+'s per-app language setting (CONVENTIONS.md, "Translating an
+    // APP"), so somebody who prefers English keeps English on a Dutch phone.
+    androidResources {
+        localeFilters += listOf("en", "nl", "de", "fr", "es", "it", "pt", "ja")
+        generateLocaleConfig = true
+    }
 
     buildFeatures { compose = true }
 

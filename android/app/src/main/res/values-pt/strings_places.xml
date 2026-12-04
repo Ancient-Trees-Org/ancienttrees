@@ -55,4 +55,6 @@
     <string name="dropped_pin">Local marcado</string>
     <string name="dropped_add">Adicionar uma árvore aqui</string>
     <string name="dropped_share">Partilhar este local</string>
+    <string name="pp_zoom_own">Aproxima o mapa quanto quiseres e depois move-o até à tua árvore.</string>
+    <string name="pp_far_own">Fica a %1$d m de onde estava o pin.</string>
 </resources>

@@ -45,6 +45,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import android.content.res.Resources
+import app.ancienttrees.R
 import androidx.compose.ui.platform.testTag
 import app.ancienttrees.account.RecentSearches
 import kotlinx.coroutines.CoroutineScope
@@ -84,7 +87,7 @@ import app.ancienttrees.feed.SpeciesSearch
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.filterSpecies
 
-private enum class Lane(val label: String) { TOP("Top results"), PLACES("Places"), SPECIES("Species"), TREES("Trees"), PEOPLE("People") }
+private enum class Lane(val label: Int) { TOP(R.string.search_lane_top), PLACES(R.string.search_lane_places), SPECIES(R.string.search_lane_species), TREES(R.string.search_lane_trees), PEOPLE(R.string.search_lane_people) }
 
 private data class CityRow(val slug: String, val name: String, val country: String, val count: Int, val lat: Double, val lng: Double)
 private data class CountryRow(val name: String, val count: Int, val cities: Int)
@@ -124,7 +127,8 @@ data class SearchAccount(
 val LocalSearchAccount = compositionLocalOf { SearchAccount() }
 
 private fun fold(s: String) = SpeciesSearch.fold(s)
-private fun treesLabel(n: Int) = if (n == 1) "1 tree" else "$n trees"
+/** "12 trees" in the phone's language; null resources write the English the account stores (recent_searches). */
+private fun treesLabel(res: Resources?, n: Int) = res?.getQuantityString(R.plurals.discover_trees, n, n) ?: if (n == 1) "1 tree" else "$n trees"
 
 @Composable
 fun MapSearch(
@@ -143,6 +147,9 @@ fun MapSearch(
     val brand = Brand.colors
     var query by remember { mutableStateOf(initial) }
     var lane by remember { mutableStateOf(Lane.TOP) }
+    val res = LocalContext.current.resources
+    val backSaid = stringResource(R.string.back_to_map)
+    val clearSaid = stringResource(R.string.pin_address_clear)
     val index = remember(catalogue) { SearchIndex(catalogue) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { if (!instant) runCatching { focus.requestFocus() } }
@@ -263,10 +270,10 @@ fun MapSearch(
         ) {
             Box(
                 contentAlignment = Alignment.Center,
-                modifier = Modifier.size(44.dp).clip(CircleShape).clickable { leave(onBack) }.semantics { contentDescription = "Back to the map" },
+                modifier = Modifier.size(44.dp).clip(CircleShape).clickable { leave(onBack) }.semantics { contentDescription = backSaid },
             ) { Icon(Sym.ArrowBack, null, tint = brand.ink, modifier = Modifier.size(22.dp)) }
             Box(Modifier.weight(1f)) {
-                if (query.isEmpty()) Text(SEARCH_PLACEHOLDER, fontSize = 17.sp, fontWeight = FontWeight.Medium, color = brand.inkSoft, maxLines = 1)
+                if (query.isEmpty()) Text(stringResource(R.string.discover_search), fontSize = 17.sp, fontWeight = FontWeight.Medium, color = brand.inkSoft, maxLines = 1)
                 BasicTextField(
                     value = query,
                     onValueChange = { query = it },
@@ -284,7 +291,7 @@ fun MapSearch(
             if (query.isNotEmpty()) {
                 Box(
                     contentAlignment = Alignment.Center,
-                    modifier = Modifier.size(44.dp).clickable { query = "" }.semantics { contentDescription = "Clear" },
+                    modifier = Modifier.size(44.dp).clickable { query = "" }.semantics { contentDescription = clearSaid },
                 ) { Icon(Sym.CancelFill, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp)) }
             }
         }
@@ -298,7 +305,7 @@ fun MapSearch(
                     val on = lane == l
                     Box(Modifier.height(44.dp).clickable { lane = l }, contentAlignment = Alignment.Center) {
                         Text(
-                            l.label,
+                            stringResource(l.label),
                             fontSize = 14.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = if (on) Color.White else brand.ink,
@@ -314,16 +321,16 @@ fun MapSearch(
         Box(Modifier.fillMaxWidth().height(0.5.dp).background(brand.hairline))
         LazyColumn(Modifier.fillMaxWidth().weight(1f).nestedScroll(dropKeyboard)) {
             if (query.length < 2) {
-                val mine = recentRows(catalogue, index, recent.rows)
+                val mine = recentRows(res, catalogue, index, recent.rows)
                 if (mine.isNotEmpty()) {
                     item {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             modifier = Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp).padding(top = 6.dp),
                         ) {
-                            Eyebrow("Recent", Modifier.weight(1f))
+                            Eyebrow(stringResource(R.string.search_recent), Modifier.weight(1f))
                             Text(
-                                "Clear all",
+                                stringResource(R.string.search_clear_all),
                                 fontSize = 14.sp,
                                 fontWeight = FontWeight.SemiBold,
                                 color = brand.moss,
@@ -335,6 +342,7 @@ fun MapSearch(
                         }
                     }
                     for (r in mine) item(key = "recent-" + r.entry.id) {
+                        val removeSaid = stringResource(R.string.search_remove_recent, r.name)
                         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().testTag("recent-row")) {
                             Box(Modifier.weight(1f)) {
                                 PlainResultRow(r.name, r.sub, Sym.History, onClick = { pick(r.hit) }, iconTint = brand.inkSoft)
@@ -345,7 +353,7 @@ fun MapSearch(
                                     .padding(end = 2.dp)
                                     .size(44.dp)
                                     .clickable { scope.launch { recent.remove(r.entry, who.token()) } }
-                                    .semantics { contentDescription = "Remove ${r.name} from recent" },
+                                    .semantics { contentDescription = removeSaid },
                             ) { Icon(Sym.Close, null, tint = brand.inkSoft, modifier = Modifier.size(19.dp)) }
                         }
                     }
@@ -356,19 +364,19 @@ fun MapSearch(
                     .sortedWith(compareBy<Tree>({ it.photo == null }, { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }))
                     .take(4)
                 if (near.isNotEmpty()) {
-                    item { Head("Near you") }
+                    item { Head(stringResource(R.string.feed_near)) }
                     for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
-                item { Head("Places worth a trip") }
+                item { Head(stringResource(R.string.search_places_worth)) }
                 for (c in index.cities.take(6)) {
                     item {
-                        ResultRow(c.name, "${c.country} · ${treesLabel(c.count)}", Sym.Building, query) {
+                        ResultRow(c.name, "${c.country} · ${treesLabel(res, c.count)}", Sym.Building, query) {
                             pick(SearchHit.City(c.slug, c.name, c.lat, c.lng))
                         }
                     }
                 }
             } else {
-                val r = rank(catalogue, index, query, lane, origin)
+                val r = rank(res, catalogue, index, query, lane, origin)
                 val showPlaces = lane == Lane.TOP || lane == Lane.PLACES
                 val showSpecies = lane == Lane.TOP || lane == Lane.SPECIES
                 val showTrees = lane == Lane.TOP || lane == Lane.TREES
@@ -385,27 +393,27 @@ fun MapSearch(
                             EmptyPlaceCard(place = town.name, onAdd = who.addTree)
                         }
                     }
-                    item { Head("Places") }
+                    item { Head(stringResource(R.string.search_lane_places)) }
                     for (pl in listOf(town) + realPlaces.filter { it != town }) item(key = "town-" + pl.id) {
                         Box(Modifier.testTag("empty-place-town")) {
                             PlainResultRow(
                                 pl.name,
-                                if (pl.country.isEmpty()) "Show on the map" else "${pl.country} · show on the map",
+                                if (pl.country.isEmpty()) stringResource(R.string.search_show_on_map) else stringResource(R.string.search_country_show_on_map, pl.country),
                                 Sym.PinDrop,
                                 onClick = { pick(SearchHit.Place(pl.name, pl.lat, pl.lng)) },
                             )
                         }
                     }
                     EmptyPlace.nearest(catalogue, town.lat, town.lng)?.let { (t, km) ->
-                        item { Head("Nearest tree") }
+                        item { Head(stringResource(R.string.search_nearest_tree)) }
                         item {
                             Box(Modifier.testTag("empty-place-nearest")) {
-                                PlainResultRow(t.name, "${EmptyPlace.distance(km)} from ${town.name} · ${t.city}", Sym.Park, onClick = { pick(SearchHit.OneTree(t)) })
+                                PlainResultRow(t.name, stringResource(R.string.search_distance_from, EmptyPlace.distance(km), town.name, t.city), Sym.Park, onClick = { pick(SearchHit.OneTree(t)) })
                             }
                         }
                     }
                 } else if (ours && showPlaces && answered == query && whoRows.isEmpty()) {
-                    item { Note("Nothing matches “$query”. Check the spelling, or try a town nearby.") }
+                    item { Note(stringResource(R.string.search_nothing_matches, query)) }
                 } else if (ours && showPlaces && query.trim().length >= 2) {
                     // Asking the geocoder for towns: a spinner at once, never an empty
                     // screen for the seconds it takes (the user walk, 2026-11-17).
@@ -415,14 +423,14 @@ fun MapSearch(
                         }
                     }
                 } else if (empty && !(ours && showPlaces)) {
-                    item { Note("Nothing under ${lane.label.lowercase()}. Try Top results.") }
+                    item { Note(stringResource(R.string.search_nothing_under, stringResource(lane.label).let { if (java.util.Locale.getDefault().language == "de") it else it.lowercase() })) }
                 }
                 if (town == null && showPlaces && r.places.isNotEmpty()) {
-                    if (lane == Lane.TOP) item { Head("Places") }
+                    if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_places)) }
                     for (p in r.places) item { ResultRow(p.name, p.sub, p.icon, query) { pick(p.hit) } }
                 }
                 if (showSpecies && r.species.isNotEmpty()) {
-                    if (lane == Lane.TOP) item { Head("Species") }
+                    if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_species)) }
                     for ((s, hit) in r.species) {
                         item {
                             SpeciesResultRow(catalogue, s, hit, query) { pick(SearchHit.Species(s)) }
@@ -430,12 +438,12 @@ fun MapSearch(
                     }
                 }
                 if (showTrees && r.trees.isNotEmpty()) {
-                    if (lane == Lane.TOP) item { Head("Trees") }
+                    if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_trees)) }
                     for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 // Below everything of ours, as Spotify puts people under the music.
                 if (whoRows.isNotEmpty()) {
-                    if (lane == Lane.TOP) item { Head("People") }
+                    if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_people)) }
                     for (p in whoRows) item(key = "person-" + p.userId) { PersonResultRow(p, query) { pick(SearchHit.Person(p.userId)) } }
                 }
             }
@@ -446,13 +454,13 @@ fun MapSearch(
 
 private class Ranked(val places: List<PlaceRow>, val species: List<Pair<String, SpeciesHit>>, val trees: List<Tree>)
 
-private fun rank(c: Catalogue, idx: SearchIndex, query: String, lane: Lane, origin: Here): Ranked {
+private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, lane: Lane, origin: Here): Ranked {
     val q = fold(query)
     if (q.length < 2) return Ranked(emptyList(), emptyList(), emptyList())
     val places = ArrayList<PlaceRow>()
     for (k in idx.countries) {
         if (fold(k.name).startsWith(q)) {
-            places.add(PlaceRow("k:" + k.name, k.name, "${treesLabel(k.count)} in ${k.cities} ${if (k.cities == 1) "place" else "places"}", Sym.Public, SearchHit.Country(k.name)))
+            places.add(PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name)))
         }
     }
     fun startsAWord(name: String) = name.startsWith(q) || name.contains(" $q")
@@ -460,7 +468,7 @@ private fun rank(c: Catalogue, idx: SearchIndex, query: String, lane: Lane, orig
         val n = fold(city.name)
         val other = c.aka(city.slug).any { startsAWord(fold(it)) }
         if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other) {
-            places.add(PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng)))
+            places.add(PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng)))
         }
     }
     val species = c.filterSpecies(c.speciesNames, query)
@@ -544,7 +552,7 @@ private fun PersonResultRow(p: app.ancienttrees.account.Profiles.Profile, query:
 @Composable
 private fun SpeciesResultRow(c: Catalogue, name: String, hit: SpeciesHit, query: String, onClick: () -> Unit) {
     val brand = Brand.colors
-    val count = treesLabel(c.treesOfSpecies(name).size)
+    val count = treesLabel(LocalContext.current.resources, c.treesOfSpecies(name).size)
     val sci = c.scientificName(name)
     val via = (hit as? SpeciesHit.Other)?.via
     PlainResultRow(
@@ -598,16 +606,17 @@ private fun cardTown(c: Catalogue, idx: SearchIndex, r: Ranked, query: String, a
     return towns.firstOrNull { fold(it.name) == q }
 }
 
-private fun countrySub(k: CountryRow) = "${treesLabel(k.count)} in ${k.cities} ${if (k.cities == 1) "place" else "places"}"
+private fun countrySub(res: Resources?, k: CountryRow) = res?.getQuantityString(R.plurals.search_country_sub, k.cities, treesLabel(res, k.count), k.cities)
+    ?: "${treesLabel(null, k.count)} in ${k.cities} ${if (k.cities == 1) "place" else "places"}"
 
 /** What a pick is recorded as (MapSearch.entry(for:)). */
 private fun entryFor(c: Catalogue, idx: SearchIndex, hit: SearchHit): RecentSearches.Entry? = when (hit) {
     is SearchHit.City -> RecentSearches.Entry(
         "city", hit.slug, hit.name,
-        idx.cities.firstOrNull { it.slug == hit.slug }?.let { "${it.country} · ${treesLabel(it.count)}" }.orEmpty(),
+        idx.cities.firstOrNull { it.slug == hit.slug }?.let { "${it.country} · ${treesLabel(null, it.count)}" }.orEmpty(),
     )
-    is SearchHit.Country -> RecentSearches.Entry("country", hit.name, hit.name, idx.countries.firstOrNull { it.name == hit.name }?.let(::countrySub).orEmpty())
-    is SearchHit.Species -> RecentSearches.Entry("species", hit.name, hit.name, treesLabel(c.treesOfSpecies(hit.name).size))
+    is SearchHit.Country -> RecentSearches.Entry("country", hit.name, hit.name, idx.countries.firstOrNull { it.name == hit.name }?.let { countrySub(null, it) }.orEmpty())
+    is SearchHit.Species -> RecentSearches.Entry("species", hit.name, hit.name, treesLabel(null, c.treesOfSpecies(hit.name).size))
     is SearchHit.OneTree -> RecentSearches.Entry("tree", hit.tree.id, hit.tree.name, "${hit.tree.commonName} · ${hit.tree.city}")
     is SearchHit.Place -> RecentSearches.Entry(
         "place", String.format(java.util.Locale.US, "%.4f,%.4f", hit.lat, hit.lng), hit.name, "Show on the map",
@@ -619,21 +628,22 @@ private fun entryFor(c: Catalogue, idx: SearchIndex, hit: SearchHit): RecentSear
 private class RecentRow(val entry: RecentSearches.Entry, val name: String, val sub: String, val hit: SearchHit)
 
 /** The account's rows read against today's catalogue; a row no longer ours is left out. */
-private fun recentRows(c: Catalogue, idx: SearchIndex, rows: List<RecentSearches.Entry>): List<RecentRow> = rows.mapNotNull { e ->
+private fun recentRows(res: Resources, c: Catalogue, idx: SearchIndex, rows: List<RecentSearches.Entry>): List<RecentRow> = rows.mapNotNull { e ->
     when (e.kind) {
         "city" -> idx.cities.firstOrNull { it.slug == e.ref }?.let {
-            RecentRow(e, it.name, "${it.country} · ${treesLabel(it.count)}", SearchHit.City(it.slug, it.name, it.lat, it.lng))
+            RecentRow(e, it.name, "${it.country} · ${treesLabel(res, it.count)}", SearchHit.City(it.slug, it.name, it.lat, it.lng))
         }
-        "country" -> idx.countries.firstOrNull { it.name == e.ref }?.let { RecentRow(e, it.name, countrySub(it), SearchHit.Country(it.name)) }
+        "country" -> idx.countries.firstOrNull { it.name == e.ref }?.let { RecentRow(e, it.name, countrySub(res, it), SearchHit.Country(it.name)) }
         "species" -> if (e.ref in c.speciesNames) {
             val sci = c.scientificName(e.ref)
-            val n = treesLabel(c.treesOfSpecies(e.ref).size)
+            val n = treesLabel(res, c.treesOfSpecies(e.ref).size)
             RecentRow(e, e.ref, if (sci != null) "$sci · $n" else n, SearchHit.Species(e.ref))
         } else null
         "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.commonName} · ${it.city}", SearchHit.OneTree(it)) }
         "place" -> {
             val p = e.ref.split(",").mapNotNull { it.toDoubleOrNull() }
-            if (p.size == 2) RecentRow(e, e.label, e.sub.ifEmpty { "Show on the map" }, SearchHit.Place(e.label, p[0], p[1])) else null
+            // The account keeps the English words; the row speaks the phone's language.
+            if (p.size == 2) RecentRow(e, e.label, e.sub.takeIf { it.isNotEmpty() && it != "Show on the map" } ?: res.getString(R.string.search_show_on_map), SearchHit.Place(e.label, p[0], p[1])) else null
         }
         else -> null
     }

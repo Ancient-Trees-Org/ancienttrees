@@ -46,6 +46,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.stringResource
+import app.ancienttrees.R
 import app.ancienttrees.account.Supa
 import app.ancienttrees.feed.Catalogue
 import org.json.JSONArray
@@ -113,7 +115,7 @@ fun ActivityBell(token: suspend () -> String?, open: () -> Unit) {
     LaunchedEffect(Unit) { ActivityStore.load(token(), 5) }
     // Spoken as the iPhone says it (Activity.swift), never the test name.
     HeaderDisc(Sym.Bell, "activity-bell", dot = ActivityStore.fresh,
-        label = if (ActivityStore.fresh) "Activity, new" else "Activity", onClick = open)
+        label = stringResource(if (ActivityStore.fresh) R.string.activity_new_label else R.string.activity_title), onClick = open)
 }
 
 /**
@@ -155,7 +157,7 @@ fun ActivityPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> Unit)
         ActivityStore.seen(t)
     }
     Column(Modifier.fillMaxSize().background(brand.ground)) {
-        PushedBar("Activity", onBack)
+        PushedBar(stringResource(R.string.activity_title), onBack)
         // Pull to refresh, as Instagram's Activity (Hidde, 2026-11-22, "5 ja"; Activity.swift).
         PullRefresh({ val t = act.token(); ActivityStore.load(t); ActivityStore.seen(t) }) {
         LazyColumn(Modifier.fillMaxSize()) {
@@ -163,16 +165,16 @@ fun ActivityPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> Unit)
             val fresh = ActivityStore.rows.filter { it.isNew }
             val old = ActivityStore.rows.filter { !it.isNew }
             if (fresh.isNotEmpty()) {
-                item { Day("New") }
+                item { Day(stringResource(R.string.activity_day_new)) }
                 items(fresh, key = { "n" + it.key }) { ActivityRow(it, catalogue, act) }
             }
             if (old.isNotEmpty()) {
-                item { Day("Earlier") }
+                item { Day(stringResource(R.string.activity_day_earlier)) }
                 items(old, key = { "o" + it.key }) { ActivityRow(it, catalogue, act) }
             }
             if (ActivityStore.loaded && ActivityStore.rows.isEmpty()) {
                 item {
-                    Text("Nothing yet. When someone gives one of your photographs a heart or follows you, it shows here.",
+                    Text(stringResource(R.string.activity_empty),
                         fontSize = 15.sp, color = brand.inkSoft, modifier = Modifier.padding(16.dp))
                 }
             }
@@ -207,10 +209,11 @@ private fun Face(name: String, avatar: String?) {
 private fun FollowRow(r: ActivityStore.Row, act: DiscoverActions) {
     val brand = Brand.colors
     val scope = androidx.compose.runtime.rememberCoroutineScope()
-    val name = r.names.firstOrNull() ?: "A visitor"
+    val name = r.names.firstOrNull() ?: stringResource(R.string.discover_a_visitor)
+    val followed = boldArgs(stringResource(R.string.activity_followed), SpanStyle(fontWeight = FontWeight.Bold), name)
     val words = buildAnnotatedString {
-        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(name) }
-        append(" started following you.  ")
+        append(followed)
+        append("  ")
         withStyle(SpanStyle(color = brand.inkSoft)) { append(SentAgo.short(r.latestAt) ?: "") }
     }
     Row(
@@ -252,17 +255,18 @@ private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: Discove
     val brand = Brand.colors
     val tree = r.treeId?.let { catalogue.tree(it) }
     val shot = tree?.shots?.firstOrNull { it.sighting == r.photoId.lowercase() } ?: tree?.photo
-    val a = r.names.firstOrNull() ?: "A visitor"
-    val t = tree?.name ?: "a tree"
+    val visitor = stringResource(R.string.discover_a_visitor)
+    val a = r.names.firstOrNull() ?: visitor
+    val t = tree?.name ?: stringResource(R.string.activity_a_tree)
+    val bold = SpanStyle(fontWeight = FontWeight.Bold)
+    val said = when {
+        r.hearts <= 1 -> boldArgs(stringResource(R.string.activity_heart_one), bold, a, t)
+        r.hearts == 2 && r.names.size > 1 -> boldArgs(stringResource(R.string.activity_heart_two), bold, a, r.names[1], t)
+        else -> boldArgs(androidx.compose.ui.res.pluralStringResource(R.plurals.activity_heart_many, r.hearts - 1), bold, a, r.hearts - 1, t)
+    }
     val words = buildAnnotatedString {
-        val bold = SpanStyle(fontWeight = FontWeight.Bold)
-        withStyle(bold) { append(a) }
-        when {
-            r.hearts <= 1 -> {}
-            r.hearts == 2 && r.names.size > 1 -> { append(" and "); withStyle(bold) { append(r.names[1]) } }
-            else -> { append(" and "); withStyle(bold) { append("${r.hearts - 1} others") } }
-        }
-        append(" gave your photograph of "); withStyle(bold) { append(t) }; append(" a heart.  ")
+        append(said)
+        append("  ")
         withStyle(SpanStyle(color = brand.inkSoft)) { append(SentAgo.short(r.latestAt) ?: "") }
     }
     Row(
@@ -278,7 +282,7 @@ private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: Discove
         Box(Modifier.size(44.dp, 40.dp)) {
             val n = maxOf(1, minOf(2, r.names.size))
             for (i in 0 until n) {
-                val name = r.names.getOrNull(i) ?: "A visitor"
+                val name = r.names.getOrNull(i) ?: visitor
                 val av = r.avatars.getOrNull(i)?.ifEmpty { null }
                 Box(Modifier.offset(x = (i * 14).dp, y = if (n == 1) 5.dp else (i * 10).dp)) {
                     Box(

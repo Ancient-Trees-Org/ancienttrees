@@ -52,7 +52,7 @@ Weekly analysis retries Tue/Wed; Canada map (phone slide-north awaiting deploy);
 ### Ideas from readers (typed Plus answers, filed by the reader judge; his call, never a run's)
 - Notifications when you come near a mapped tree (Plus answers 16 and 23, 2026-11-17 and 11-21). Overlaps the parked Season Radar alerts; a Plus candidate.
 - Species identification from the camera (Plus answers 11 and 24, 2026-11-15 and 11-22). PictureThis and iNaturalist do it; a third-party model would need his yes (hard list 5).
-- Choosing the app's language (feedback 1813, 2026-11-28, an Italian reader on Android). The website has eight languages; check what the apps offer today before proposing anything.
+- Choosing the app's language (feedback 1813, 2026-11-28, an Italian reader on Android): DONE 2026-12-04, both apps in eight languages, following the phone, with the system's per-app Language setting. Next, on his word: a "Translate" button on tree stories (on-device translation, original one tap away, the Google Maps way).
 
 ### Open for Hidde, no rush
 - My trees vs Seen: AllTrails keeps Lists (want to go) and Completed (been) apart, because they are two intents, plan and trophy. Check the current app (the 09-18 fix split My trees and Favourites) before proposing anything.
@@ -84,9 +84,9 @@ repeated here. Do not re-derive an order in this file.
    are hand-written per subject (Contracts F and G). An index linking to seven
    English leaves is a worse page than no index. Do the homepage first.
 
-3. **The app is English-only and nothing reaches it.** No `.xcstrings` and no
-   `.lproj` anywhere under ios/, and `/api/trees.json` carries no `lang`, so not
-   one of the 67 overlays can reach a phone. CONVENTIONS.md 2026-09-17 records
+3. **The app's interface is translated (2026-12-04), its stories are not.**
+   Both apps carry the interface in eight languages, but `/api/trees.json`
+   carries no `lang`, so not one of the 67 overlays can reach a phone. CONVENTIONS.md 2026-09-17 records
    what the reference apps do here, so the design question is answered and only
    the work is left. Note the honest sequence: the feed has to carry the
    language before any String Catalog is worth filling, because translating the

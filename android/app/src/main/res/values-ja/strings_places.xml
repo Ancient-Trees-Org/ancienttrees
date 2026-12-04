@@ -55,4 +55,6 @@
     <string name="dropped_pin">ドロップしたピン</string>
     <string name="dropped_add">ここに木を追加</string>
     <string name="dropped_share">この場所を共有</string>
+    <string name="pp_zoom_own">好きなだけ拡大して、地図を動かして木に合わせてください。</string>
+    <string name="pp_far_own">ピンのあった場所から%1$d m離れています。</string>
 </resources>

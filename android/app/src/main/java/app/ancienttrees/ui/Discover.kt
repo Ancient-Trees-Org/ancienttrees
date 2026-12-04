@@ -1359,10 +1359,11 @@ private fun IndexPage(kind: IndexKind, c: Catalogue, act: DiscoverActions, onBac
                     // .searchable's clear button once there is text (MapSearch.kt's),
                     // as tall as this 36 field.
                     if (search.isNotEmpty()) {
+                        val clearSaid = androidx.compose.ui.res.stringResource(app.ancienttrees.R.string.pin_address_clear)
                         Box(
                             contentAlignment = Alignment.Center,
                             modifier = Modifier.size(36.dp).clickable { search = "" }
-                                .semantics { contentDescription = "Clear" },
+                                .semantics { contentDescription = clearSaid },
                         ) { Icon(Sym.CancelFill, null, tint = brand.inkSoft, modifier = Modifier.size(18.dp)) }
                     }
                 }
