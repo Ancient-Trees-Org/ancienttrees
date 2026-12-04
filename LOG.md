@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, eleventh attempt: same state, nothing writable
+
+- No claims, leads.py --ready 0, passcheck --pending holds only 2 unwritten trees (Taiwan 1, Wexford 1; under the six-tree minimum, own research paused), reader_words 0, enrich nothing, recognise --stuck empty. The red iOS run (47393881325) is one simulator launch timeout in AmbassadorAskWalk ("Timed out while launching application via Xcode") with the log ending in TEST SUCCEEDED: infrastructure, not an assertion. Build 48 exit rate 3 of 148 phones: app_crashes --open lists no crash, so there is no trace to fix from. Nothing shipped.
+
 ## 2026-12-04 reader judge: the Master Oak in Stanmore has its first photographs
 
 - A reader sent three photographs of the Master Oak (lon_051, Bentley Priory Nature Reserve): the whole railed, pollarded oak in winter (now the lead, on a page that had none), a close view of the trunk, and the Friends of Bentley Priory Nature Reserve board. The board is read into verify_notes and named in verified_sources. The story now uses it: Henry VIII as likely king when it was an acorn, the pollard shape, the squirrel-stash theory, and Scott writing Marmion in a summerhouse about 75 m away. The story's "no photograph yet" ending is gone and the recognition line names the iron railings and the board. The reader got the photo-live mail. No open reports, note checks, reader edits, feedback or tips. The 33 waiting leads are our own account's, as in the run before. qa, preflight and i18ncheck are clean.
