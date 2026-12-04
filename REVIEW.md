@@ -18,6 +18,20 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04
+
+Web half: the last 24 hours were data, log and run-health commits plus 11 vendored photographs (Ise, Eagle Street, Navacerrada, Nol, Ranelagh); no template or copy changed. No em dashes in site/dist. The WARNs of 2026-12-03 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
+
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
+- WARN site/dist/contribute.html "verified against independent sources" (false since 2026-10-12, good reader input is the source).
+- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2; about 1,860 pins are approximate). The same sentence reaches the iPhone app's collection screen (collection.png).
+
+App half (iPhone SE: collection-tab, collection, contribute, directions, early-adopter-sheet, early-adopter): looked at all six.
+
+- WARN APP collection.png: the intro of "Europe's Ancient Oaks You Can Act..." says "every coordinate verified", the same false precision claim as the web twin above; the fix is in the collection's data/collections file, so it fixes both surfaces.
+- NOTE APP collection.png: the navigation title is cut to "Europe's Ancient Oaks You Can Act..." so a reader never sees the full name; a session to judge whether a two-line title or a shorter name is right.
+- collection-tab, contribute, directions, early-adopter-sheet and early-adopter read cleanly and agree with their screens (the "Paris ambassador" badge beside Amsterdam photographs is test data).
+
 ## 2026-12-03 code (full)
 
 Nothing new in the code. Sampled, not read line by line: force unwraps, `!!`, `[0]`/`first()` on possibly empty lists, GlobalScope, timers and observers in the iPhone and Android apps, and the listeners and debounce in the website's sign-in, people and map scripts. Every hit read was guarded or intentional. Open rows still stand: CA-2026-11-29-walk1-species-empty, ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag.
