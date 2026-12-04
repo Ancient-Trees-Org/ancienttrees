@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-04T01:41Z",
+  "synced": "2026-12-04T13:30Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -608,6 +608,15 @@
       "public": true,
       "since": "2026-12-04",
       "display_name": "Gink",
+      "profile_public": true
+    },
+    {
+      "user_id": "cfa132cd-1f5b-4390-81e8-4ffeee7329e7",
+      "place_slug": "utrecht",
+      "place_name": "Utrecht",
+      "public": true,
+      "since": "2026-12-04",
+      "display_name": "Sarieke B.",
       "profile_public": true
     },
     {
@@ -3715,6 +3724,13 @@
       "place_slug": "atlanta",
       "place_name": "Atlanta",
       "date": "2026-12-04"
+    },
+    {
+      "row": 2101,
+      "user_id": "p_0004fda3194afc84b38e13bc",
+      "place_slug": "utrecht",
+      "place_name": "Utrecht",
+      "date": "2026-12-04"
     }
   ],
   "told": {
@@ -5407,6 +5423,42 @@
         "atl_010",
         "atl_011",
         "atl_012"
+      ],
+      "since": "2026-12-04",
+      "mailed": []
+    },
+    "utrecht": {
+      "trees": [
+        "utr_001",
+        "utr_002",
+        "utr_003",
+        "utr_004",
+        "utr_005",
+        "utr_006",
+        "utr_007",
+        "utr_008",
+        "utr_009",
+        "utr_011",
+        "utr_012",
+        "utr_013",
+        "utr_014",
+        "utr_015",
+        "utr_016",
+        "utr_017",
+        "utr_018",
+        "utr_019",
+        "utr_020",
+        "utr_021",
+        "utr_022",
+        "utr_023",
+        "utr_026",
+        "utr_031",
+        "utr_032",
+        "utr_033",
+        "utr_034",
+        "utr_035",
+        "utr_036",
+        "utr_037"
       ],
       "since": "2026-12-04",
       "mailed": []
