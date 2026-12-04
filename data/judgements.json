@@ -40,6 +40,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6859e43d-fe23-4f26-8792-feae81be1c43",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Millennial Olives of Azeitao",
+   "city": "Azeitao",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/6859e43d-fe23-4f26-8792-feae81be1c43.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "publish",
+   "reason": "The Azeitao olive trio on the EN10 shoulder, 7 m from our confirmed pin; species and setting match; lead photo on a page that had none, two further frames in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",

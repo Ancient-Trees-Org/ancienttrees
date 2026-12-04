@@ -51,19 +51,51 @@
       "access": "Free, visible from the roadside of EN10. Whether the trunks stand on the public verge or just inside a bordering plot is not stated by any source, so this is a roadside view rather than a guaranteed path up to the trees.",
       "transport": "On EN10 between Vila Nogueira de Azeitao and Vila Fresca de Azeitao, Setubal; nearest named stops are at Quinta da Bassaqueira (about 350m) and Urbanizacao Bom Pastor.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/aze_001-the-millennial-olives-of-azeitao.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_dc0896ccc090a0d74571d474",
+        "sighting_id": "6859e43d-fe23-4f26-8792-feae81be1c43",
+        "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: The Azeitao olive trio itself: hollow, split, gnarled trunks on the grass shoulder of the EN10 beside the guardrail, green crowns above, daylight and colour; sent 7 m from our pin. Closes a gap, the tree had no photograph. Species seen: olive: narrow grey-green willow-like leaves, silvery crown, deeply fluted grey trunks. Fits the description: several massive hollow, twisted olive trunks standing together right on the roadside of a two-lane road with a guardrail, olive grove behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [],
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise them as three hollow, split and heavily gnarled olive trunks standing together, still green in the crown. They stand on the roadside of the EN10 near Quinta Nova, Vila Fresca de Azeitao.",
       "official_register": {
         "name": "Arvoredo de Interesse Público (ICNF), no. KNJ1/153",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/aze_001-the-millennial-olives-of-azeitao-6859e43d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_dc0896ccc090a0d74571d474",
+          "sighting_id": "6859e43d-fe23-4f26-8792-feae81be1c43-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/aze_001-the-millennial-olives-of-azeitao-6859e43d-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_dc0896ccc090a0d74571d474",
+          "sighting_id": "6859e43d-fe23-4f26-8792-feae81be1c43-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

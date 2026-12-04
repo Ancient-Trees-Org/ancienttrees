@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 reader judge: first photograph of the Azeitao olives
+
+A reader sent three photographs of The Millennial Olives of Azeitao (aze_001) from the EN10 roadside, 7 m from our confirmed pin. The page had no photograph until now. The best frame leads: the hollow, twisted trunks with the crowns above and the road beside them. The other two are in the gallery, filed under December. No other trees, reports, note checks, reader edits, tips or feedback were waiting.
+
 ## 2026-12-04 night run (fourth attempt, same window): nothing shipped
 
 Followed the restart list: no claims, 0 READY leads, every "awaiting a writer" file is stale, a duplicate within 50 m of a live tree, or an id collision (taiwan's one real tree is also flagged duplicate). Own research is paused, so there is nothing to verify or write. The iOS red is the same three UI walks (BackKeepsPlaceWalk, CountryStaysWalk). They started with the iOS String Catalog commit 9f2dee899 and need a Mac session. postbox.yml and livecheck.yml are still stale and dispatch is refused with 403.

@@ -1618,6 +1618,21 @@
    },
    "tree": "jelasnica/jls_001"
   },
+  "6859e43d-fe23-4f26-8792-feae81be1c43": {
+   "extras": {
+    "1": {
+     "date": "2026-12-04",
+     "file": "aze_001-the-millennial-olives-of-azeitao-6859e43d-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-04",
+     "file": "aze_001-the-millennial-olives-of-azeitao-6859e43d-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "azeitao/aze_001"
+  },
   "685b7bb6-a189-4c1e-a74e-701215bb89c7": {
    "extras": {
     "1": {
