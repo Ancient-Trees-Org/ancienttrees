@@ -3984,19 +3984,15 @@
    ]
   },
   "p_6323086e62be498275a713e8": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "69a93d0a-35bf-40f1-8d49-89e93e89278a",
      "tree_id": "bcn_037",
-     "tree_name": "The Japanese Cheesewood of the Ciutadella",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
