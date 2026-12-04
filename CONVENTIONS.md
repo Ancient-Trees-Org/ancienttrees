@@ -2956,7 +2956,12 @@ the original reachable; Airbnb translates listings and reviews by default and
 puts "show original" behind its globe; neither AllTrails nor komoot was found
 translating trail text or highlight tips at all. Mocked for Hidde as a link
 under the story, "Vertaal naar Nederlands", turning into "Vertaald op je
-telefoon · Toon origineel" (drafts/design-2026-12-04-translate/).
+telefoon · Toon origineel" (drafts/design-2026-12-04-translate/). His answer,
+the same day: "ik denk dat we beter conventies kunnen volgen", so the story
+and the access line arrive translated by themselves, Google Maps' and Airbnb's
+way, with "Vertaald door je telefoon · Toon origineel" under them. Somebody who
+wants the English sets the app to English in the system and sees no
+translation at all.
 
 Read 2026-09-17:
 - https://support.alltrails.com/hc/en-us/articles/360028396712-How-to-change-your-AllTrails-language-settings
