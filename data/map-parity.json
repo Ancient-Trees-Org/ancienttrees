@@ -447,6 +447,16 @@
    "android": "MapTab.kt: the line moved from 30 to 8 below the header, so at peek it clears the tab bar instead of hiding half under it (CA-2026-11-29-walk1-species-empty, seen on the emulator before and after)",
    "status": "open",
    "owed": "decide which is right: Android drops the line as the iPhone does, or the iPhone gets it back; until then Android's line is at least readable"
+  },
+  {
+   "what": "The words on the map tab and map search (filter chips, sheet headings, empty states, distance labels) in the phone's own language, eight languages",
+   "since": "2026-12-04",
+   "web": "the website's maps already speak eight languages through UIStrings (site/src/lib/i18n.ts), per URL rather than per phone",
+   "ios": "MapTab.swift strings through String(localized:) and Localizable.xcstrings; no change to what the map draws or does",
+   "android": "MapTab.kt and MapSearch.kt strings moved to res/values*/strings_i18n.xml; localeFilters no longer English only; no change to what the map draws or does",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "words only, the same on both phones; the website speaks the same eight languages per URL instead of per phone, by design (CONVENTIONS.md 'Translating an APP')"
   }
  ]
 }
