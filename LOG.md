@@ -4,6 +4,10 @@
 
 - A reader sent three photographs of the Master Oak (lon_051, Bentley Priory Nature Reserve): the whole railed, pollarded oak in winter (now the lead, on a page that had none), a close view of the trunk, and the Friends of Bentley Priory Nature Reserve board. The board is read into verify_notes and named in verified_sources. The story now uses it: Henry VIII as likely king when it was an acorn, the pollard shape, the squirrel-stash theory, and Scott writing Marmion in a summerhouse about 75 m away. The story's "no photograph yet" ending is gone and the recognition line names the iron railings and the board. The reader got the photo-live mail. No open reports, note checks, reader edits, feedback or tips. The 33 waiting leads are our own account's, as in the run before. qa, preflight and i18ncheck are clean.
 
+## 2026-12-04 night run, tenth attempt: re-checked, nothing writable
+
+- No claims standing, leads.py --ready 0, prepare.py 0 to write with own research paused, reader_words 0 (3 mail sentences wait for the sender's yes), recognise --stuck empty, reader backlog empty. Web errors: two new types on 1 page each, under the red bar. iOS red and build 48 exit rate (3 of 148) unchanged from the ninth attempt. Nothing shipped.
+
 ## 2026-12-04 night run, ninth attempt (23:09 window): same state, nothing writable
 
 - prepare.py: shelf stocked, 0 ready to write, own research paused, enrich has nothing to do. Reader backlog empty. Health: iOS red (same artifact-upload failure as before) and iPhone build 48 exit rate 3 of 148 (2.0%), both flagged RED; the web-error orange is the same two `moved.textContent` types. For Hidde: consider pausing the build 48 phased release if the exit rate climbs. Nothing shipped.
