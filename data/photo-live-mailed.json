@@ -4074,19 +4074,15 @@
    "sent": []
   },
   "p_5f5d89af98d0abaca591cc20": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "834c48aa-b7e8-4805-9eae-2f7ae67c11c7",
      "tree_id": "san_002",
-     "tree_name": "The Big Tree at the Alamo",
-     "city": "San Antonio",
-     "city_slug": "san-antonio",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
