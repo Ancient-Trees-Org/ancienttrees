@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-02",
+ "google_data_through": "2026-12-03",
  "tagged_pages_shown": 1024,
  "impressions": 4381,
- "clicks": 85,
+ "clicks": 87,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -381,6 +381,19 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/cadiz/pohutukawa-of-parque-genoves",
+   "impressions": 7,
+   "clicks": 1,
+   "days": [
+    "2026-11-02",
+    "2026-11-08",
+    "2026-11-24",
+    "2026-12-02"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-02"
   },
   {
    "path": "/de/salzburg",
@@ -772,6 +785,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/bologna/camphor-of-san-michele-in-bosco",
+   "impressions": 1,
+   "clicks": 1,
+   "days": [
+    "2026-12-02"
+   ],
+   "first_day": "2026-12-02",
+   "last_day": "2026-12-02"
   },
   {
    "path": "/canberra/lone-pine-australian-war-memorial",
@@ -3167,19 +3190,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/new-orleans/tree-of-life",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/nl/amsterdam",
    "impressions": 6,
    "clicks": 0,
@@ -3331,18 +3341,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/cadiz/pohutukawa-of-parque-genoves",
-   "impressions": 5,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-08",
-    "2026-11-24"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-24"
   },
   {
    "path": "/coimbra/karri-knight",
@@ -3948,6 +3946,19 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/aubers/linden-of-joncquoy",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-20",
+    "2026-12-02"
+   ],
+   "first_day": "2026-11-07",
+   "last_day": "2026-12-02"
+  },
+  {
    "path": "/barcelona/regrown-carob-of-placa-de-la-natura",
    "impressions": 4,
    "clicks": 0,
@@ -3958,18 +3969,6 @@
    ],
    "first_day": "2026-11-04",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/brisbane/eagle-street-fig-trees",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-10"
   },
   {
    "path": "/cambridge/milton-mulberry",
@@ -4329,6 +4328,19 @@
    "last_day": "2026-11-03"
   },
   {
+   "path": "/kyoto/emperors-camphor-of-imakumano",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-03"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-03"
+  },
+  {
    "path": "/leiden",
    "impressions": 4,
    "clicks": 0,
@@ -4673,18 +4685,6 @@
    "last_day": "2026-11-26"
   },
   {
-   "path": "/aubers/linden-of-joncquoy",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-07",
-    "2026-11-08",
-    "2026-11-20"
-   ],
-   "first_day": "2026-11-07",
-   "last_day": "2026-11-20"
-  },
-  {
    "path": "/bangkok",
    "impressions": 3,
    "clicks": 0,
@@ -4740,6 +4740,17 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/breda/moeierboom",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-12-02"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-02"
   },
   {
    "path": "/brisbane/white-rabbit-tree-of-newstead-park",
@@ -5274,18 +5285,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-15"
-  },
-  {
-   "path": "/kyoto/emperors-camphor-of-imakumano",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/leiden/elm-inside-the-burcht",
@@ -5972,6 +5971,17 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/bologna/ginkgo-of-piazza-cavour",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-02"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-02"
+  },
+  {
    "path": "/bonnerue/li-beni-hesse",
    "impressions": 2,
    "clicks": 0,
@@ -5993,16 +6003,6 @@
   },
   {
    "path": "/bratislava",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-03"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-03"
-  },
-  {
-   "path": "/breda/moeierboom",
    "impressions": 2,
    "clicks": 0,
    "days": [
@@ -6565,6 +6565,17 @@
    "last_day": "2026-11-24"
   },
   {
+   "path": "/fr/paris/twin-planes-of-avenue-winston-churchill",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-02"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-02"
+  },
+  {
    "path": "/fukuoka/camphor-of-kego-shrine",
    "impressions": 2,
    "clicks": 0,
@@ -6862,6 +6873,17 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/it/milan/il-platano-della-biodiversita",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-12-03"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-03"
   },
   {
    "path": "/it/milan/la-quercia-rossa-del-trotter",
@@ -8225,16 +8247,6 @@
    "last_day": "2026-11-02"
   },
   {
-   "path": "/bologna/ginkgo-of-piazza-cavour",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-02"
-  },
-  {
    "path": "/bologna/himalayan-cedar-of-the-rizzoli",
    "impressions": 1,
    "clicks": 0,
@@ -9095,16 +9107,6 @@
    "last_day": "2026-11-03"
   },
   {
-   "path": "/fr/paris/twin-planes-of-avenue-winston-churchill",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-02"
-  },
-  {
    "path": "/france",
    "impressions": 1,
    "clicks": 0,
@@ -9423,16 +9425,6 @@
    ],
    "first_day": "2026-11-24",
    "last_day": "2026-11-24"
-  },
-  {
-   "path": "/it/milan/il-platano-della-biodiversita",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-03"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-03"
   },
   {
    "path": "/it/milan/il-platano-di-viale-cervantes",
@@ -10513,6 +10505,16 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/paris/horse-chestnut-of-square-louise-michel",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-03"
+   ],
+   "first_day": "2026-12-03",
+   "last_day": "2026-12-03"
   },
   {
    "path": "/paris/old-hazel-of-square-maurice-gardette",

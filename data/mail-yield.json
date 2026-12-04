@@ -1,6 +1,6 @@
 {
  "_note": "Per outreach group: addresses mailed, how many answered (a human reply, out-of-office left out), how many link to us. 'weeks' is keyed by the Monday of the week of our FIRST mail, so a week's answers keep arriving for weeks after. Counts only, no addresses. Built by scripts/outreach_yield.py.",
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "mailbox_read": true,
  "total": {
   "archive": {
@@ -10,13 +10,13 @@
    "linked": 0
   },
   "nature": {
-   "mailed": 83,
+   "mailed": 85,
    "answered": 8,
    "only_auto": 1,
    "linked": 1
   },
   "guide": {
-   "mailed": 43,
+   "mailed": 45,
    "answered": 2,
    "only_auto": 0,
    "linked": 1
@@ -28,9 +28,9 @@
    "linked": 0
   },
   "press": {
-   "mailed": 217,
+   "mailed": 231,
    "answered": 13,
-   "only_auto": 2,
+   "only_auto": 4,
    "linked": 0
   },
   "tourism": {
@@ -58,23 +58,35 @@
    "linked": 0
   },
   "other": {
-   "mailed": 2285,
-   "answered": 127,
+   "mailed": 2318,
+   "answered": 132,
    "only_auto": 0,
    "linked": 2
   }
  },
  "weeks": {
   "2026-11-30": {
-   "press": {
-    "mailed": 9,
+   "nature": {
+    "mailed": 2,
     "answered": 0,
     "only_auto": 0,
     "linked": 0
    },
+   "guide": {
+    "mailed": 2,
+    "answered": 0,
+    "only_auto": 0,
+    "linked": 0
+   },
+   "press": {
+    "mailed": 23,
+    "answered": 0,
+    "only_auto": 2,
+    "linked": 0
+   },
    "other": {
-    "mailed": 47,
-    "answered": 2,
+    "mailed": 80,
+    "answered": 5,
     "only_auto": 0,
     "linked": 0
    }
@@ -182,7 +194,7 @@
    },
    "other": {
     "mailed": 187,
-    "answered": 17,
+    "answered": 19,
     "only_auto": 0,
     "linked": 0
    }
