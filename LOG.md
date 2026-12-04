@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run (third attempt, same window): nothing shipped
+
+Same picture as the second attempt: no claims, 0 READY leads, the "awaiting a writer" shelf is stale or duplicate files, own research paused. I read the iOS red this time (run 47313352943, Map parity push): three UI tests fail on the simulator, BackKeepsPlaceWalk (Back button not found; the Feed tile moved from 103 to 5.5 after Back) and CountryStaysWalk (the list did not go back to the editor). They need a Mac simulator to reproduce, so I changed no app code. postbox.yml and livecheck.yml dispatch is still refused with 403. For Hidde: the two walks above, and the 2.3 GB Pages artifact.
+
 ## 2026-12-04 night run (second attempt, same window): nothing shipped
 
 No claims stood and READY leads are 0. Of the 382 trees "awaiting a writer", the ones I read in passcheck --pending are stale files, duplicates within 50 m of live trees, or ids that collide with live trees. Only taiwan has one real unwritten tree, and own research is paused, so I wrote nothing. reader_words has 0 notes to place (3 mail sentences wait for the sender's yes). The deploy has recovered: 47323793218 succeeded after the 10:23 timeout, and 47324477733 was still running. The artifact is still 2.3 GB against a 1 GB limit, so it may fail again. The new web errors are below the red threshold (2 pages, 3 reports). The iOS app red and the stale postbox and livecheck runs (dispatch is refused with 403) are untouched.
