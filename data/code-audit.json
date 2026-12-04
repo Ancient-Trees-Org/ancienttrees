@@ -1576,10 +1576,11 @@
    "file": "site/src/lib/my-trees-js.ts",
    "summary": "My trees on /account: trees sent through the website form (submissions) have no ⋯ / Edit tree and no way to add a photo afterwards; Edit tree only reaches app-made sightings rows, so an Android reader cannot correct or add photos to their own trees (Bruce, Melbourne, mail 2026-12-04); and My trees asked sightings for created_at, a column it lacks, so it showed nobody any tree from 12-03",
    "first_seen": "2026-12-04",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "test": "scripts/test_form_trees.py; qa check_the_web_reads_columns_that_exist()",
-   "reader_line": "The trees you added on the website now show in My trees, each with the ⋯ to edit it"
+   "reader_line": "The trees you added on the website now show in My trees, each with the ⋯ to edit it",
+   "fixed_in": "da1bf0971"
   }
  ]
 }
