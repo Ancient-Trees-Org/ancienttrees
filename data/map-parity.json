@@ -457,6 +457,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "words only, the same on both phones; the website speaks the same eight languages per URL instead of per phone, by design (CONVENTIONS.md 'Translating an APP')"
+  },
+  {
+   "what": "The tree page's 'suggest a better pin' dialog no longer throws when its distance label or send button is missing from the markup",
+   "since": "2026-12-04",
+   "web": "tree-page-js.ts paintMoved() returns early without .pin-moved or .pin-send; the map and what it draws are unchanged",
+   "ios": "no change: the app moves a pin in its own edit screen",
+   "android": "no change: the app moves a pin in its own edit screen",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "a web-only error guard (web_errors.py, 2026-12-04); nothing the phones draw or do differs"
   }
  ]
 }
