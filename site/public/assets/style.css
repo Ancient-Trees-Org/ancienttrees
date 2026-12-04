@@ -4445,7 +4445,7 @@ dialog.at-sheet.et-photo { text-align: left; }
 .fd-rail { display: none; }
 .fd-page.is-one .fd-list { flex: 0 1 600px; }
 @media (min-width: 1100px) {
-  .fd-page.is-one .fd-rail { display: block; flex: 0 0 300px; position: sticky; top: calc(var(--header-h) + 24px); }
+  .fd-page.has-rail .fd-rail { display: block; flex: 0 0 300px; position: sticky; top: calc(var(--header-h) + 24px); }
 }
 
 /* "First find" on a tree a reader added (Hidde 2026-11-30, was "New on the map"):
@@ -4489,8 +4489,7 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
 
 /* People you may know between the photographs: the app's small cards on the
    surface tone, the profile's Follow button. */
-.fd-strip { margin: 0 0 28px; }
-.fd-list > .vp-grid + .fd-strip, .fd-post + .fd-strip { margin-top: 4px; }
+.fd-strip { margin: 4px 0 28px; }
 .fd-strip-h, .fd-rail-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .fd-strip-h h2, .fd-rail-h h2 { font-size: 18px; font-weight: 800; margin: 0; }
 .fd-rail-h h2 { font-size: 16px; }

@@ -166,21 +166,34 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     var w = list.clientWidth;
     return w >= 1100 ? 5 : w >= 860 ? 4 : w >= 560 ? 3 : 2;
   }
-  // In the grid the strip leads (Hidde, 2026-12-03, a lone tile left standing
-  // above it: the masonry's columns never end level, so a row across them
-  // always left a gap). One by one it comes after the third post, as in the app.
-  function stripAt() { return view === 'grid' ? 0 : 3; }
-  function wantStrip() { return !!token && chip === 'everyone' && (view === 'grid' || innerWidth < 1100); }
+  // WHERE PEOPLE YOU MAY KNOW STANDS (Hidde, 2026-12-04, choosing between a
+  // tile, a row and the rail: "this version was the best option"). From 1100
+  // wide the rail beside the list, in both views, as Instagram's desktop feed.
+  // Narrower there is no room, so the row goes where the app puts it
+  // (Feed.swift): one by one after the eighth post; in the grid never opening
+  // the page, after five to eight rows, where the columns end level (the app's
+  // FeedPosts.evenCut, measured here on the columns themselves).
+  function railHere() { return innerWidth >= 1100; }
+  function wantStrip() { return !!token && chip === 'everyone' && !railHere(); }
+  var stripped = false;
+  function gridCut(i) {
+    var lo = 5 * ncols, hi = 8 * ncols;
+    if (i < lo) return false;
+    if (i >= hi) return true;
+    var h = cols.map(function (c) { return c.offsetHeight; });
+    return Math.max.apply(null, h) - Math.min.apply(null, h) < 48;
+  }
   function place(x, i) {
     if (view === 'one') {
-      if (i === stripAt() && wantStrip()) { var s1 = strip(); if (s1) list.appendChild(s1); }
+      if (i === 8 && wantStrip()) { var s1 = strip(); if (s1) list.appendChild(s1); }
       list.appendChild(post(x));
       return;
     }
-    if (i === stripAt() && wantStrip()) {
-      // Above the columns: the grid made in render() moves under it.
+    if (!stripped && wantStrip() && gridCut(i)) {
+      // Under the columns so far, and a fresh set of columns under it.
+      stripped = true;
       var s2 = strip();
-      if (s2) list.insertBefore(s2, list.firstChild);
+      if (s2) { list.appendChild(s2); newCols(); }
     }
     var low = cols[0];
     for (var k = 1; k < cols.length; k++) if (cols[k].offsetHeight < low.offsetHeight) low = cols[k];
@@ -201,10 +214,12 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     page.classList.toggle('is-one', view === 'one');
     list.innerHTML = '';
     shown = [];
+    stripped = false;
     ncols = columns();
     if (view === 'grid') newCols();
     rows.forEach(function (x) { if (passes(x)) { place(x, shown.length); shown.push(x); } });
-    rail.innerHTML = view === 'one' ? railHtml() : '';
+    page.classList.toggle('has-rail', railHere());
+    rail.innerHTML = railHere() ? railHtml() : '';
     status();
     paint();
   }
@@ -337,7 +352,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     var resized;
     addEventListener('resize', function () {
       clearTimeout(resized);
-      resized = setTimeout(function () { if (view === 'grid' && columns() !== ncols) render(); }, 150);
+      resized = setTimeout(function () { if ((view === 'grid' && columns() !== ncols) || railHere() !== page.classList.contains('has-rail')) render(); }, 150);
     });
   }
 

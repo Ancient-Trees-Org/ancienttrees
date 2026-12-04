@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 session: the Feed's people go beside the grid on a computer
+
+- What changed: on /feed from 1100 wide, People you may know is a column to the right of the photographs in the grid too, not a row across them (Hidde chose it from three mockups). On a phone the row comes where the app puts it: after five to eight rows of trees where the columns end level, or after the eighth post one by one.
+- Not checked signed in on the live site; the placement was looked at in drafts/design-2026-11-30-web-feed/v2.
+
 ## 2026-12-04 session: one more Android tester invited
 
 - **Sent on Hidde's "Ja, verstuur"**: one address Hidde named added to Play's "Android testers" list (1,058 to 1,059, saved, his Chrome), then the wave 9 invitation without its "thanks for signing up" line, through Resend (batch drafts/batches/android-test-invite-jidzenga-2026-12-04.json, private). On the tester score as `invited`.

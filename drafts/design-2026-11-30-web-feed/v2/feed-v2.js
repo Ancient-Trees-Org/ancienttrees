@@ -7,6 +7,8 @@
   var IN = Q.get('in') === '1';
   var view = Q.get('view') === 'one' ? 'one' : 'grid';
   var chip = 'everyone';
+  // Where People you may know sits in the grid (2026-12-04): tile | rail.
+  var PEOPLE = Q.get('people') || 'app';
   var I = window.FD_ICONS;
   var page = document.querySelector('.fd-page');
   var list = document.getElementById('fd-list');
@@ -67,13 +69,13 @@
     return '<span class="nfv-like"><button type="button" class="photo-like" aria-pressed="false" aria-label="Like this photo">' +
       ic('heart', 'pl-off') + ic('hearted', 'pl-on') + '</button></span>';
   }
-  function badge(r) { return r.kind === 'tree' ? '<span class="fd-new">New on the map</span>' : ''; }
+  function badge(r) { return r.kind === 'tree' ? '<span class="fd-new"><span class="ff-seal">' + FD_ICONS.seal + '</span>First find</span>' : ''; }
   function nameBtn(r, inner, cls) {
     if (!r.author_name) return '<span class="' + cls + '">' + inner + '</span>';
     return '<button type="button" class="' + cls + ' fd-ask">' + inner + '</button>';
   }
 
-  // The live /visitors tile, plus the app's "New on the map".
+  // The live /visitors tile, plus the app's "First find".
   function tile(r) {
     var img = '<img src="' + esc(r.photo_url) + '"' + (r.photo_w ? ' width="' + r.photo_w + '" height="' + r.photo_h + '"' : '') + ' alt="">';
     var line = face(r, 'nfv-av') + '<span class="nfv-name">' + esc(who(r)) + '</span><span class="nfv-when">' + ago(r.published_at) + '</span>';
@@ -101,27 +103,54 @@
       var places = {}; mine.forEach(function (x) { places[x.place] = (places[x.place] || 0) + 1; });
       var top = Object.keys(places).sort(function (a, b) { return places[b] - places[a]; })[0];
       seen[r.author_name] = 1;
-      out.push({ r: r, why: mine.length > 1 ? mine.length + ' trees in ' + top : 'Shares trees in ' + top });
+      // The app's line (SuggestedPeople.reason): "Photographed 4 trees in Utrecht".
+      var n = places[top];
+      var all = mine.length; out.push({ r: r, why: 'Photographed ' + all + (all === 1 ? ' tree' : ' trees') });
     });
     return out.slice(0, 6);
   }
   function stripHtml() {
-    return '<section class="fd-strip" aria-label="People you may know"><div class="fd-strip-h"><h2>People you may know</h2><a href="/people">See all</a></div><div class="fd-cards">' +
+    return '<section class="fd-strip" aria-label="People you may know"><div class="fd-strip-h"><h2>People you may know</h2><a class="fd-find" href="/people">' + ic('search', 'fd-fi') + '<span>Find people</span></a></div><div class="fd-cards">' +
       people().map(function (p) {
-        return '<div class="fd-person"><button type="button" class="fd-x" aria-label="Not now">' + ic('x', 'fd-xi') + '</button>' + face(p.r, 'fd-pface') +
-          '<b>' + esc(p.r.author_name) + '</b><span>' + esc(p.why) + '</span><button type="button" class="profile-follow-btn">Follow</button></div>';
+        return '<div class="fd-person"><button type="button" class="fd-x" aria-label="Not now">' + ic('x', 'fd-xi') + '</button><a class="fd-person-link" href="#">' + face(p.r, 'fd-pface') +
+          '<b>' + esc(p.r.author_name) + '</b><span>' + esc(p.why) + '</span></a><button type="button" class="profile-follow-btn">Follow</button></div>';
       }).join('') + '</div></section>';
   }
   function railHtml() {
     if (!IN) {
-      return '<div class="fd-join"><h2>Follow the people who find trees</h2><p>Sign in and Following shows what they put on the map.</p>' +
+      return '<div class="fd-join"><h2>Follow people who find trees</h2>' +
         '<a href="/account" class="profile-follow-btn fd-join-btn">Sign in</a></div>';
     }
-    return '<div class="fd-rail-h"><h2>People you may know</h2><a href="/people">See all</a></div>' +
+    return '<div class="fd-rail-h"><h2>People you may know</h2><a class="fd-find" href="/people">' + ic('search', 'fd-fi') + '<span>Find people</span></a></div>' +
       people().slice(0, 5).map(function (p) {
         return '<div class="fd-row">' + face(p.r, 'fd-rface') + '<span class="fd-rtext"><b>' + esc(p.r.author_name) + '</b><span>' + esc(p.why) + '</span></span><button type="button" class="fd-follow-link">Follow</button></div>';
       }).join('');
   }
+
+  // Option A, a tile among the trees (Pinterest's and Instagram's own module
+  // inside a grid): the size of a photograph, so the columns carry it like
+  // any other and nothing breaks across them.
+  function peopleTile() {
+    return '<section class="fd-ptile" aria-label="People you may know"><h2>People you may know</h2>' +
+      people().slice(0, 4).map(function (p) {
+        return '<div class="fd-row">' + face(p.r, 'fd-rface') + '<span class="fd-rtext"><b>' + esc(p.r.author_name) + '</b><span>' + esc(p.why) + '</span></span><button type="button" class="fd-follow-link">Follow</button></div>';
+      }).join('') + '<a class="fd-find fd-ptile-find" href="/people">' + ic('search', 'fd-fi') + '<span>Find people</span></a></section>';
+  }
+  // The app's place (Feed.swift, Hidde 2026-11-26/27): never opening the page,
+  // after five to eight rows, where the columns end most level.
+  function evenCut(items) {
+    var n = cols(), lo = 5 * n, hi = 8 * n, h = [], best = { cut: Math.min(lo, items.length), gap: Infinity };
+    if (items.length <= lo) return items.length;
+    for (var i = 0; i < n; i++) h.push(0);
+    for (var j = 0; j < Math.min(hi, items.length); j++) {
+      var r = items[j], k = h.indexOf(Math.min.apply(null, h));
+      h[k] += (r.photo_h && r.photo_w ? r.photo_h / r.photo_w : 1.33) + 0.32;
+      var gap = Math.max.apply(null, h) - Math.min.apply(null, h);
+      if (j + 1 >= lo && gap < best.gap - 0.01) best = { cut: j + 1, gap: gap };
+    }
+    return best.cut;
+  }
+  function railHere() { return PEOPLE === 'rail' && window.innerWidth >= 1100; }
 
   // ---- layout ------------------------------------------------------------
   function shown() {
@@ -143,10 +172,14 @@
     var w = list.clientWidth;
     return w >= 1100 ? 5 : w >= 860 ? 4 : w >= 560 ? 3 : 2;
   }
-  function masonry(items) {
+  function masonry(items, tileAt) {
     var n = cols(), c = [], h = [];
     for (var i = 0; i < n; i++) { c.push([]); h.push(0); }
-    items.forEach(function (r) {
+    items.forEach(function (r, i) {
+      if (i === tileAt) {
+        var j = h.indexOf(Math.min.apply(null, h));
+        c[j].push(peopleTile()); h[j] += 1.45;
+      }
       var k = h.indexOf(Math.min.apply(null, h));
       c[k].push(tile(r));
       h[k] += (r.photo_h && r.photo_w ? r.photo_h / r.photo_w : 1.33) + 0.32;
@@ -159,35 +192,35 @@
     page.classList.toggle('is-in', IN);
     var items = shown();
     if (!items.length) {
-      list.innerHTML = '<p class="fd-empty">' + (chip === 'near' ? 'No new trees within 100 km of you yet.' : 'Nothing yet from the people you follow.') + '</p>' + (IN ? stripHtml() : '');
+      list.innerHTML = '<p class="fd-empty">' + (chip === 'near' ? 'Nothing new within 100 km of you yet.' : chip === 'following' ? 'Nobody you follow has added anything yet.' : 'Nothing new yet.') + '</p>' + (IN ? stripHtml() : '');
     } else if (view === 'grid') {
       // People you may know after the first rows, signed in only (the app's six).
-      var at = cols() <= 2 ? 6 : cols() * 2;
-      list.innerHTML = IN && chip === 'everyone' && items.length > at
-        ? masonry(items.slice(0, at)) + stripHtml() + masonry(items.slice(at))
-        : masonry(items);
+      // A: a tile in the columns after the first row. B: the rail beside the
+      // grid on a wide screen (a phone has no room, so it takes the tile).
+      var tileAt = PEOPLE === 'tile' && IN && chip === 'everyone' && !railHere() ? cols() + (cols() <= 2 ? 2 : 1) : -1;
+      if (PEOPLE === 'app' && IN && chip === 'everyone') {
+        var cut = evenCut(items);
+        list.innerHTML = masonry(items.slice(0, cut)) + (items.length > cut ? stripHtml() + masonry(items.slice(cut)) : '');
+      } else list.innerHTML = masonry(items, tileAt);
     } else {
       var html = items.map(post);
       // On a phone there is no rail, so the strip goes between posts as in the app.
-      if (IN && chip === 'everyone' && window.innerWidth < 1100) html.splice(3, 0, stripHtml());
+      if (IN && chip === 'everyone' && window.innerWidth < 1100) html.splice(8, 0, stripHtml());
       list.innerHTML = html.join('');
     }
-    rail.innerHTML = view === 'one' ? railHtml() : '';
+    page.classList.toggle('has-rail', view === 'one' || railHere());
+    rail.innerHTML = view === 'one' || railHere() ? railHtml() : '';
     more.style.display = 'none';
   }
 
   // ---- controls ----------------------------------------------------------
   // The live sign-in sheet (signin-js's atOpenSignIn), as the map's Favourites
-  // chip uses it: the chip switches on after the sign-in. Following gets its
-  // own two lines, the way follow and ambassador have theirs (new strings).
+  // chip uses it: the chip switches on after the sign-in. Its own words, as
+  // the app's Following chip asks with the general sheet (Feed.swift choose(),
+  // nudge.require(.general)); no new strings.
   function askSignIn(following) {
     if (!window.atOpenSignIn) return;
     window.atOpenSignIn(null, null, following ? { kind: 'filter', filter: 'following' } : null);
-    if (following) {
-      var t = document.getElementById('signin-title'), s = document.getElementById('signin-sub');
-      if (t) t.textContent = 'See who you follow';
-      if (s) s.textContent = 'Sign in and Following shows the trees they put on the map.';
-    }
   }
   function setChip(c) {
     chip = c;
@@ -207,7 +240,7 @@
       navigator.geolocation.getCurrentPosition(function (p) {
         here = { lat: p.coords.latitude, lng: p.coords.longitude }; setChip('near');
       }, function () {
-        note.textContent = 'Allow your location in the browser to see trees near you.'; note.hidden = false;
+        note.textContent = 'Turn on your location to see the trees people added within 100 km.'; note.hidden = false;
       }, { timeout: 8000 });
       return;
     }
@@ -241,7 +274,7 @@
     render();
     if (Q.get('menu') === '1') { var d = document.querySelector('header.bar details.nav-drop:not(.nav-search)'); if (d) d.open = true; }
     if (Q.get('gate') === '1') setTimeout(function () { document.querySelector('.mf[data-chip="following"]').click(); }, 600);
-    if (Q.get("at") === "strip") { var go = function () { var s = document.querySelector(".fd-strip"); if (s) window.scrollTo(0, s.getBoundingClientRect().top + window.scrollY - window.innerHeight / 2 + 160); }; setTimeout(go, 2500); setTimeout(go, 6000); }
+    if (Q.get("at") === "strip") { var go = function () { var s = document.querySelector(".fd-ptile, .fd-strip"); if (s) window.scrollTo(0, s.getBoundingClientRect().top + window.scrollY - window.innerHeight / 2 + 160); }; setTimeout(go, 2500); setTimeout(go, 6000); }
   });
   var w = window.innerWidth;
   window.addEventListener('resize', function () { if (Math.abs(window.innerWidth - w) > 40) { w = window.innerWidth; render(); } });
