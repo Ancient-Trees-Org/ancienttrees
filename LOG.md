@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 reader judge: one mail reply, nothing else waiting
+
+- Nothing to judge: no photographs waiting, no unmapped sightings, no open reports, no note checks, no reader edits, no unjudged tips. `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes).
+- Feedback 2115, a mail reply from the Copenhagen ambassador to the 01:50 heads-up: no time to visit the four new Birkerød trees, finds them far from Copenhagen, would rather see more Dyrehaven oaks, and says his society treats oaks under 5 m girth as usually not interesting. Closed `needs_hidde`. Nothing changed on the site: the Birkerød trees are a reader's and stay under the closed list, and new Dyrehaven oaks would be own research, which is paused. For Hidde: a suggested answer in drafts/reply-reader-2115-2026-12-04.md.
+
 ## 2026-12-04 night run, fourth attempt: nothing to ship
 
 - Shipped nothing. No claims, `leads.py --ready` 0, own research paused. Read the iOS run 47365419779: its jobs are cancelled and skipped, no failed step, so no failure to fix. The 16:03 deploy was pending.
