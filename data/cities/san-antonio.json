@@ -94,15 +94,30 @@
       "curation_status": "ai_generated",
       "story": "The most photographed tree at the Alamo arrived on a mule cart. It did not watch the 1836 battle, and it was not even growing here: in 1912 or 1913 the nurseryman Walter Whall dug up a live oak already around forty years old from a ranch outside town and hauled it whole to the Convento Courtyard, said to be the first transplant of its size anyone in San Antonio had attempted. It survived the move, it launched Whall a business shifting trees, and it has stood beside the old well for well over a century since. Add the head start and it comes to roughly 155 to 160 years.\n\nLocals just call it the Big Tree, and the name is about spread rather than height. It is 389 centimetres round and only about twelve metres tall, with a crown reaching some 27 metres across, more than twice its own height. Live oak wood is heavy enough that the tree's own limbs sag under themselves, so the branches are cabled and pruned to keep them off the limestone of the barracks wall.\n\nThe Alamo is in the middle of a 400 million dollar rebuild of its plaza, running five years, and the tree is explicitly excluded from the works. Grounds and courtyards are free to walk into. Only the exhibits inside need a ticket.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Huge_old_tree_in_the_Alamo._-_panoramio.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "olekinderhook, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/san_002-the-big-tree-at-the-alamo-834c48aa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
         "width": 1600,
-        "height": 1200,
-        "taken_month": 7
+        "height": 900,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_5f5d89af98d0abaca591cc20",
+        "sighting_id": "834c48aa-b7e8-4805-9eae-2f7ae67c11c7",
+        "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: The Big Tree itself, 7 m from our pin, from below in daylight: a short massive trunk throwing long low twisting limbs out far wider than the tree is tall, the Alamo's stone walls and a plaque post at its foot. A reader's photo of the whole spreading crown leads ahead of the stock frame. Species seen: live oak: dark furrowed bark, small evergreen grey-green leaves, long sinuous horizontal limbs. Fits the description: a crown spreading far beyond its height, limbs reaching out over a courtyard with limestone walls behind, matching the Convento Courtyard setting.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "how_to_recognise": "You can recognise it by its crown spreading some 27 metres, more than twice its own height, with limbs cabled against the barracks wall. It stands beside an old well in the Alamo's Convento Courtyard."
+      "how_to_recognise": "You can recognise it by its crown spreading some 27 metres, more than twice its own height, with limbs cabled against the barracks wall. It stands beside an old well in the Alamo's Convento Courtyard.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Huge_old_tree_in_the_Alamo._-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "attribution": "olekinderhook, via Wikimedia Commons",
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 7
+        }
+      ]
     },
     {
       "id": "san_003",

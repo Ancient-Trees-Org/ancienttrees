@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 reader judge: a reader's photo now leads the Big Tree at the Alamo
+
+- A reader's photograph of the Big Tree at the Alamo (san_002, San Antonio), taken 7 m from our pin, is now the lead photo. It shows the whole spreading live-oak crown in daylight. The stock frame moved to the gallery and the reader got the photo-live mail. No open reports, note checks, reader edits, feedback or tips. The 33 leads still marked `lead` with no hold are older entries from September and October (our own account, or already looked at), so they were left alone this run. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-04 night run, fourth attempt: same finding, nothing published
 
 - No claims standing, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for senders' yes). The write shelf is stale or duplicates of live trees under other ids. iOS run 47393881325 is in progress (the 15:29 failure was the earlier push); the new web error `moved.textContent` is on one page, below the threshold. Own research stays paused, so nothing was dispatched.

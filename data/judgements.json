@@ -1075,6 +1075,28 @@
    "agreed": null
   },
   {
+   "id": "sight:834c48aa-b7e8-4805-9eae-2f7ae67c11c7",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Big Tree at the Alamo",
+   "city": "San Antonio",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "photo": "out/sightings/834c48aa-b7e8-4805-9eae-2f7ae67c11c7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Live Oak (Quercus virginiana)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: the Big Tree's whole spreading live-oak crown from below, 7 m from our pin; now the lead photograph of san_002, the stock frame moved to its gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",
