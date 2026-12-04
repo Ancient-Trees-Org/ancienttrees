@@ -1,0 +1,32 @@
+[
+ {
+  "id": "klg_001",
+  "name": "The Killeighter Graveyard Ash",
+  "species": "Common Ash (Fraxinus excelsior)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Killeighter Graveyard, Co. Kildare",
+   "latitude": 53.4257,
+   "longitude": -6.74232,
+   "neighbourhood": "Maynooth"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Old graveyard open to visitors.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "Killeighter graveyard",
+   "radius_m": 40
+  },
+  "story": "This ash in Killeighter graveyard has a name, by the word of Ireland's register of heritage trees. The register just never published it. The Tree Council's survey filed the tree among its \"named trees\" on 4 September 2009, recorded it as a maiden ash, grown on a single trunk and never cut back, and gave its age as 200 to 300 years. The name itself is missing from the data. So is any girth, height or story. The age is the surveyor's estimate rather than a measurement, and it was given in 2009, so add the years since. Taken at its word, the band means this ash was growing among the graves before the Famine, and at its old end around the start of the eighteenth century. There is a harder question than its name. The survey came before ash dieback became a serious problem in Ireland, and the disease has since killed and weakened ash trees across the country. The 2009 record is the latest we have of this one standing, and we cannot say whether it escaped. The graveyard is open to visitors, near Maynooth in County Kildare. If you visit, tell us whether the ash is still there, and if you know its name, tell us that too.",
+  "how_to_recognise": "You can recognise it as an ash on one uncut trunk, with leaves of paired leaflets and black buds in winter. It stands in Killeighter graveyard near Maynooth."
+ }
+]

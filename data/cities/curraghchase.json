@@ -1,0 +1,60 @@
+{
+  "city": "Curraghchase",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Curraghchase Forest Park in County Limerick was once the demesne of the de Vere family and is now a public forest park run by Coillte, open daily. Among its trees is a yew grown on a single trunk, which Ireland's heritage tree survey recorded on 2 October 2009 as an exceptional specimen and put at 300 to 500 years. By that reckoning it may have been a sapling when Henry VIII came to the throne, or it may be two centuries younger.",
+  "meta_description": "A yew of 300 to 500 years in Curraghchase Forest Park, Co. Limerick, the old de Vere demesne, now a public forest park.",
+  "hero_tree_id": "cch_001",
+  "oldest_tree_id": "cch_001",
+  "question_meta": "The yew in Curraghchase Forest Park, Co. Limerick, put at 300 to 500 years, and how to see it in the old de Vere demesne.",
+  "question_answer": "The oldest tree we know of at Curraghchase is a single-trunked yew in Curraghchase Forest Park, which Ireland's heritage tree survey put at 300 to 500 years in 2009. The park is run by Coillte and open daily.",
+  "question_context": "The band is wide for good reason. Yews hollow out as they age and lose their oldest rings, so nobody can count them, and the register's figure is an estimate rather than a measurement. It was also given in 2009, so the clock has run on since. The survey called the tree a maiden, grown on one trunk and never cut back. The ground it grows on was the demesne of the Vere family, later de Vere, the family of Aubrey de Vere. The surveyor who logged the tree was another Aubrey, Aubrey Fennell, a coincidence a yew this old has had time to collect. The estate is now a public forest park, run by Coillte and open daily. The survey recorded the yew there on 2 October 2009 as an exceptional specimen. The register gives no girth or height, and the pin is good to about a hundred metres, so the tree takes a little looking for.",
+  "faq": [
+    {
+      "q": "How old is the Curraghchase yew?",
+      "a": "About 300 to 500 years by Ireland's heritage tree survey of 2009, an estimate rather than a ring count."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. Curraghchase is a public forest park run by Coillte and open daily."
+    },
+    {
+      "q": "Who owned the land?",
+      "a": "It was the demesne of the de Vere family before it became a forest park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cch_001",
+      "name": "The Curraghchase Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Curraghchase Forest Park, Co. Limerick",
+        "latitude": 52.60395,
+        "longitude": -8.87013,
+        "neighbourhood": "Kilcornan"
+      },
+      "story": "By the register's reckoning, this yew in Curraghchase Forest Park may have been a sapling when Henry VIII came to the throne, or it may be two centuries younger. Ireland's Heritage Trees survey recorded it on 2 October 2009 as an exceptional specimen, a maiden yew grown on a single trunk, and put its age at 300 to 500 years. That band is wide for good reason. Yews hollow out as they age and lose their oldest rings, so nobody can count them, and the register's figure is an estimate rather than a measurement. It was also given in 2009, so the clock has run on since. The ground it grows on was the demesne of the Vere family, later de Vere, the family of Aubrey de Vere. The surveyor who logged the tree was another Aubrey, Aubrey Fennell, which is the sort of coincidence a yew this old has had time to collect. The estate is now a public forest park run by Coillte and open daily. The register gives no girth or height, and the pin is good to about a hundred metres. If you find the tree, tell us what it looks like today.",
+      "how_to_recognise": "You can recognise it as a yew on one uncut trunk, dark evergreen needles all year, rather than the many-stemmed habit yews often take. It stands in Curraghchase Forest Park, the old de Vere demesne.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Curraghchase Forest Park, Coillte, public forest park, open daily.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

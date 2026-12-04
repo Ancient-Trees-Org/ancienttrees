@@ -2,60 +2,256 @@
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
     "2026-11-29": [
-      {"date": "2026-11-29", "kind": "verify", "target": "enrich: edinburgh+brussels+dublin+brisbane+paris+malaga+vienna", "tokens": 94000, "trees": 0, "note": "enrichment of 10 trees: 6 improved (2 register links, 1 register id, 2 best_time, 1 source); Edinburgh, Dublin, Malaga unchanged; vie_062 pin refused for lack of a source URL"}
+      {
+        "date": "2026-11-29",
+        "kind": "verify",
+        "target": "enrich: edinburgh+brussels+dublin+brisbane+paris+malaga+vienna",
+        "tokens": 94000,
+        "trees": 0,
+        "note": "enrichment of 10 trees: 6 improved (2 register links, 1 register id, 2 best_time, 1 source); Edinburgh, Dublin, Malaga unchanged; vie_062 pin refused for lack of a source URL"
+      }
     ],
     "2026-11-28": [
-      {"date": "2026-11-28", "kind": "write", "target": "page intros: 8 species", "tokens": 95000, "trees": 0, "note": "page gaps: species intros American Beech, Apple, Aleppo Oak, Yellow Buckeye, Willow (Salix sp.), Torrey Pine, Til / Stinkwood, Scarlet Oak; Arnold Arboretum skipped again (a second intro would split one arboretum into two pages; needs the bos_030-038 addresses unified with the existing intro's key); Prefargier false gap fixed in pagegaps.py (parks keyed on the city file slug, not slugify of 'Latena'); no trees; estimate"},
-      {"date": "2026-11-28", "kind": "write", "target": "page intros: 9 species", "tokens": 70000, "trees": 0, "note": "page gaps, second batch: species intros Portuguese Oak, Oriental Cork Oak, Northern Catalpa, Mulberry (Morus sp.), Lemon-scented Gum, Japanese Umbrella Pine, Hoop Pine, Green Ash, Great Basin Bristlecone Pine, each from its own three live trees; Arnold Arboretum skipped (address mismatch, Hidde's call); no trees; estimate"}
+      {
+        "date": "2026-11-28",
+        "kind": "write",
+        "target": "page intros: 8 species",
+        "tokens": 95000,
+        "trees": 0,
+        "note": "page gaps: species intros American Beech, Apple, Aleppo Oak, Yellow Buckeye, Willow (Salix sp.), Torrey Pine, Til / Stinkwood, Scarlet Oak; Arnold Arboretum skipped again (a second intro would split one arboretum into two pages; needs the bos_030-038 addresses unified with the existing intro's key); Prefargier false gap fixed in pagegaps.py (parks keyed on the city file slug, not slugify of 'Latena'); no trees; estimate"
+      },
+      {
+        "date": "2026-11-28",
+        "kind": "write",
+        "target": "page intros: 9 species",
+        "tokens": 70000,
+        "trees": 0,
+        "note": "page gaps, second batch: species intros Portuguese Oak, Oriental Cork Oak, Northern Catalpa, Mulberry (Morus sp.), Lemon-scented Gum, Japanese Umbrella Pine, Hoop Pine, Green Ash, Great Basin Bristlecone Pine, each from its own three live trees; Arnold Arboretum skipped (address mismatch, Hidde's call); no trees; estimate"
+      }
     ],
     "2026-11-27": [
-      {"date": "2026-11-27", "kind": "write", "target": "york+guimaraes+leamington-spa", "tokens": 45000, "trees": 0, "note": "3 READY leads handed back unwritten as status held: York riverside plane (no source, photo or facts), Sanfins cypress (Pacos de Ferreira, no life or access check, outside the day trip), Jephson silver pendant lime (no honest pin, no size); READY pool now 0; estimate"},
-      {"date": "2026-11-27", "kind": "write", "target": "page intros: 6 species", "tokens": 110000, "trees": 0, "note": "page gaps: species intros Cedar (Cedrus sp.), Eastern Cottonwood, Sweet Gum, Grand Fir, Empress Tree, Elm (Ulmus sp.); skipped Arnold Arboretum (its newer trees key as 'Arnold Arboretum', the existing intro as 'Arnold Arboretum of Harvard University': a second file would split one park into two pages) and Prefargier (false gap: intro exists under city_slug la-tene, pagegaps slugifies the city name 'Latena'); no trees; estimate"}
+      {
+        "date": "2026-11-27",
+        "kind": "write",
+        "target": "york+guimaraes+leamington-spa",
+        "tokens": 45000,
+        "trees": 0,
+        "note": "3 READY leads handed back unwritten as status held: York riverside plane (no source, photo or facts), Sanfins cypress (Pacos de Ferreira, no life or access check, outside the day trip), Jephson silver pendant lime (no honest pin, no size); READY pool now 0; estimate"
+      },
+      {
+        "date": "2026-11-27",
+        "kind": "write",
+        "target": "page intros: 6 species",
+        "tokens": 110000,
+        "trees": 0,
+        "note": "page gaps: species intros Cedar (Cedrus sp.), Eastern Cottonwood, Sweet Gum, Grand Fir, Empress Tree, Elm (Ulmus sp.); skipped Arnold Arboretum (its newer trees key as 'Arnold Arboretum', the existing intro as 'Arnold Arboretum of Harvard University': a second file would split one park into two pages) and Prefargier (false gap: intro exists under city_slug la-tene, pagegaps slugifies the city name 'Latena'); no trees; estimate"
+      }
     ],
     "2026-11-26": [
-      {"date": "2026-11-26", "kind": "write", "target": "pending shelf (US/UK verified files + 3 READY leads)", "tokens": 0, "trees": 0, "note": "nothing to write: every US/UK verified file is stale; the 10 id-collision entries (bri_017, car_001, nyc_027, nyc_031, wol_001, cdl_003, lar_001, tro_001-003, sct_001) are live already under the same or another id; READY leads york plane (no source, no photo), guimaraes cypress (other concelho, alive and access unchecked), leamington lime (no pin, no size) not writable; tokens unknown"}
+      {
+        "date": "2026-11-26",
+        "kind": "write",
+        "target": "pending shelf (US/UK verified files + 3 READY leads)",
+        "tokens": 0,
+        "trees": 0,
+        "note": "nothing to write: every US/UK verified file is stale; the 10 id-collision entries (bri_017, car_001, nyc_027, nyc_031, wol_001, cdl_003, lar_001, tro_001-003, sct_001) are live already under the same or another id; READY leads york plane (no source, no photo), guimaraes cypress (other concelho, alive and access unchecked), leamington lime (no pin, no size) not writable; tokens unknown"
+      }
     ],
     "2026-11-24": [
-      {"date": "2026-11-24", "kind": "session", "target": "reader judge: tsagarada/tsg_001", "tokens": 0, "trees": 1, "note": "session work, no agent: submission 1414 (main photo empty, three further photos) never reached a lead; Tsagarada plane live as a one-tree place; sightings_inbox fixed to read such rows"},
-      {"date": "2026-11-24", "kind": "verify", "target": "san-francisco", "tokens": 45000, "trees": 0, "note": "13th pass, register exhausted; Presidio and Golden Gate Park planted-forest angle found no individual specimen; claim released with --force, wall set; estimate"},
-      {"date": "2026-11-24", "kind": "write", "target": "page intros: 5 parks + Vietnam", "tokens": 140000, "trees": 0, "note": "page gaps: Flamingo Gardens, Wright Park, Bute Park, Jardin des Plantes, Bois de Boulogne, Vietnam country intro; no trees; estimate"}
+      {
+        "date": "2026-11-24",
+        "kind": "session",
+        "target": "reader judge: tsagarada/tsg_001",
+        "tokens": 0,
+        "trees": 1,
+        "note": "session work, no agent: submission 1414 (main photo empty, three further photos) never reached a lead; Tsagarada plane live as a one-tree place; sightings_inbox fixed to read such rows"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "verify",
+        "target": "san-francisco",
+        "tokens": 45000,
+        "trees": 0,
+        "note": "13th pass, register exhausted; Presidio and Golden Gate Park planted-forest angle found no individual specimen; claim released with --force, wall set; estimate"
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "write",
+        "target": "page intros: 5 parks + Vietnam",
+        "tokens": 140000,
+        "trees": 0,
+        "note": "page gaps: Flamingo Gardens, Wright Park, Bute Park, Jardin des Plantes, Bois de Boulogne, Vietnam country intro; no trees; estimate"
+      }
     ],
     "2026-11-22": [
-      {"date": "2026-11-22", "kind": "session", "target": "reader judge: fontainebleau/fon_001", "tokens": 0, "trees": 1, "note": "session work, no agent: reader's giant sequoia in the Fontainebleau gardens live as a new place; Argyle Street ash frame already in the gallery"},
-      {"date": "2026-11-22", "kind": "verify", "target": "leamington-spa", "tokens": 174000, "trees": 3, "note": "Jephson Gardens deepen from a reader-ambassador's links: Japanese oak, Caucasian oak, sweet gum from the council's tree records, pins read off the 2024 leaflet map; Tree of the Year holm oak found felled 2025; 4 leads, 1 blocked. Stories written in the session."},
-      {"date": "2026-11-22", "kind": "write", "target": "miami+birmingham", "tokens": 70000, "trees": 4, "note": "mia_018 Bayshore Park rubber fig, mia_019 Chase Avenue sea grape, mia_020 MBBG weeping fig (proximity flag to mia_010 checked by hand: different species, register-distinct), hwp_001 Handsworth Park black poplar as a one-tree Birmingham file; species renamed Rubber Fig per hard rule 9; no best_time (none has a real peak in the notes); estimate"},
-      {"date": "2026-11-22", "kind": "write", "target": "las-vegas+new-york", "tokens": 95000, "trees": 3, "note": "pending pool nearly empty: lvg_015, lvg_016, nyc_029 written (proximity flags checked by hand, different species); every other unpublished entry live under another id, folded, or Birmingham hwp_001 (verify claim in flight); estimate"}
+      {
+        "date": "2026-11-22",
+        "kind": "session",
+        "target": "reader judge: fontainebleau/fon_001",
+        "tokens": 0,
+        "trees": 1,
+        "note": "session work, no agent: reader's giant sequoia in the Fontainebleau gardens live as a new place; Argyle Street ash frame already in the gallery"
+      },
+      {
+        "date": "2026-11-22",
+        "kind": "verify",
+        "target": "leamington-spa",
+        "tokens": 174000,
+        "trees": 3,
+        "note": "Jephson Gardens deepen from a reader-ambassador's links: Japanese oak, Caucasian oak, sweet gum from the council's tree records, pins read off the 2024 leaflet map; Tree of the Year holm oak found felled 2025; 4 leads, 1 blocked. Stories written in the session."
+      },
+      {
+        "date": "2026-11-22",
+        "kind": "write",
+        "target": "miami+birmingham",
+        "tokens": 70000,
+        "trees": 4,
+        "note": "mia_018 Bayshore Park rubber fig, mia_019 Chase Avenue sea grape, mia_020 MBBG weeping fig (proximity flag to mia_010 checked by hand: different species, register-distinct), hwp_001 Handsworth Park black poplar as a one-tree Birmingham file; species renamed Rubber Fig per hard rule 9; no best_time (none has a real peak in the notes); estimate"
+      },
+      {
+        "date": "2026-11-22",
+        "kind": "write",
+        "target": "las-vegas+new-york",
+        "tokens": 95000,
+        "trees": 3,
+        "note": "pending pool nearly empty: lvg_015, lvg_016, nyc_029 written (proximity flags checked by hand, different species); every other unpublished entry live under another id, folded, or Birmingham hwp_001 (verify claim in flight); estimate"
+      }
     ],
     "2026-11-21": [
-      {"date": "2026-11-21", "kind": "verify", "target": "birmingham", "tokens": 140000, "trees": 0, "note": "pass 14: hwp_001 Handsworth Park black poplar verified (2 of 4 needed for a page); OSM veteran oaks left as one lead; Botanical Gardens list unreadable"},
-      {"date": "2026-11-21", "kind": "verify", "target": "spokane", "tokens": 87221, "trees": 0, "note": "dry: every register lead already live; Reid Family Tree is a private-residence maple with no second source, left as lead"},
-      {"date": "2026-11-21", "kind": "verify", "target": "birmingham", "tokens": 74029, "trees": 0, "note": "twelfth dry pass; one blog-only Cannon Hill oak lead added; no named body or coordinates; cft_001 stays held (Woodland Trust source)"},
-      {"date": "2026-11-21", "kind": "verify", "target": "birmingham", "tokens": 79707, "trees": 0, "note": "fourteenth dry pass, three searches, nothing new; stop plain-web passes until the Gardens Plant Explorer can be rendered or the Highbury survey read"},
-      {"date": "2026-11-21", "kind": "session", "target": "york", "tokens": 0, "trees": 1, "note": "reader's Minster Beech (yor_007) folded with the ambassador's Minster Yard Beech lead"}
-    ],
-    "2026-11-21": [
-      {"date": "2026-11-21", "kind": "session", "target": "reader judge: kandy/kdy_002", "tokens": 0, "trees": 1, "note": "session work, no agent: bodhi tree in a Kandy shrine live; Bristol, Leamington Spa and Le Porge trees were published first by a parallel run, duplicates dropped"},
-      {"date": "2026-11-21", "kind": "verify", "target": "birmingham", "tokens": 75000, "trees": 0, "note": "thirteenth dry pass; Kings Norton and Edgbaston yews have no usable source; one lead added; estimate, not a measured count"}
+      {
+        "date": "2026-11-21",
+        "kind": "session",
+        "target": "reader judge: kandy/kdy_002",
+        "tokens": 0,
+        "trees": 1,
+        "note": "session work, no agent: bodhi tree in a Kandy shrine live; Bristol, Leamington Spa and Le Porge trees were published first by a parallel run, duplicates dropped"
+      },
+      {
+        "date": "2026-11-21",
+        "kind": "verify",
+        "target": "birmingham",
+        "tokens": 75000,
+        "trees": 0,
+        "note": "thirteenth dry pass; Kings Norton and Edgbaston yews have no usable source; one lead added; estimate, not a measured count"
+      }
     ],
     "2026-11-20": [
-      {"date": "2026-11-20", "kind": "verify", "target": "coimbra", "tokens": 77544, "trees": 0, "note": "4 unmined ICNF rows all within 80 m of live trees; botanical garden eucalyptus blocked on UC tomography PDF 302 loop; claim released with --force, wall set"},
-      {"date": "2026-11-20", "kind": "verify", "target": "birmingham", "tokens": 95348, "trees": 0, "note": "tenth dry pass (a ninth ran earlier today, not seen when claimed); OSM bbox API works but names no veteran; cft_001 rests partly on Woodland Trust record 253329, must not ship"},
-      {"date": "2026-11-20", "kind": "verify", "target": "sintra", "tokens": 113021, "trees": 0, "note": "council classified-tree survey (91 trees) found, no per-tree pins; Volta do Duche planes kept as leads"},
-      {"date": "2026-11-20", "kind": "verify", "target": "birmingham", "tokens": 108883, "trees": 0, "note": "ninth dry pass; Garden Explorer champion tour is JS-only, Highbury survey PDF image-only, Wikidata 0; claim released"},
-      {"date": "2026-11-20", "kind": "verify", "target": "miami", "tokens": 89565, "trees": 0, "note": "one flagged Deering black olive (mia_017, register and 2026 blog girths conflict), approximate pin, not merged; city a wall"}
+      {
+        "date": "2026-11-20",
+        "kind": "verify",
+        "target": "coimbra",
+        "tokens": 77544,
+        "trees": 0,
+        "note": "4 unmined ICNF rows all within 80 m of live trees; botanical garden eucalyptus blocked on UC tomography PDF 302 loop; claim released with --force, wall set"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "verify",
+        "target": "birmingham",
+        "tokens": 95348,
+        "trees": 0,
+        "note": "tenth dry pass (a ninth ran earlier today, not seen when claimed); OSM bbox API works but names no veteran; cft_001 rests partly on Woodland Trust record 253329, must not ship"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "verify",
+        "target": "sintra",
+        "tokens": 113021,
+        "trees": 0,
+        "note": "council classified-tree survey (91 trees) found, no per-tree pins; Volta do Duche planes kept as leads"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "verify",
+        "target": "birmingham",
+        "tokens": 108883,
+        "trees": 0,
+        "note": "ninth dry pass; Garden Explorer champion tour is JS-only, Highbury survey PDF image-only, Wikidata 0; claim released"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "verify",
+        "target": "miami",
+        "tokens": 89565,
+        "trees": 0,
+        "note": "one flagged Deering black olive (mia_017, register and 2026 blog girths conflict), approximate pin, not merged; city a wall"
+      }
     ],
     "2026-11-19": [
-      {"date": "2026-11-19", "kind": "verify", "target": "san-francisco", "tokens": 74000, "trees": 0, "note": "eleventh pass on an exhausted register; nothing new, lead note appended"},
-      {"date": "2026-11-19", "kind": "verify", "target": "birmingham", "tokens": 90890, "trees": 0, "note": "eighth dry pass; Garden Explorer champion tour unreadable to curl, Northfield yew still one source"},
-      {"date": "2026-11-19", "kind": "session", "target": "gdansk+madeira readers", "tokens": 0, "trees": 1, "note": "session work: reader photographs judged, Palheiro stone pines live, fallen Ivy Elm retired"}
+      {
+        "date": "2026-11-19",
+        "kind": "verify",
+        "target": "san-francisco",
+        "tokens": 74000,
+        "trees": 0,
+        "note": "eleventh pass on an exhausted register; nothing new, lead note appended"
+      },
+      {
+        "date": "2026-11-19",
+        "kind": "verify",
+        "target": "birmingham",
+        "tokens": 90890,
+        "trees": 0,
+        "note": "eighth dry pass; Garden Explorer champion tour unreadable to curl, Northfield yew still one source"
+      },
+      {
+        "date": "2026-11-19",
+        "kind": "session",
+        "target": "gdansk+madeira readers",
+        "tokens": 0,
+        "trees": 1,
+        "note": "session work: reader photographs judged, Palheiro stone pines live, fallen Ivy Elm retired"
+      }
     ],
     "2026-11-18": [
-      {"date": "2026-11-18", "kind": "verify", "target": "birmingham", "tokens": 79260, "trees": 0, "note": "two new angles (churchyard yews, Bournville/Aston/Handsworth); Uffculme yew is a stump, Perry Barr yew only an 1898 photo, both leads; claim released"},
-      {"date": "2026-11-18", "kind": "verify", "target": "fort-worth", "tokens": 68342, "trees": 0, "note": "deepen pass; the three READY leads and the rest rest on the city's heritage layer alone, nothing verified, claim released, city a wall for 48h"},
-      {"date": "2026-11-18", "kind": "write", "target": "session: bengaluru/ben_001", "tokens": 0, "trees": 1, "note": "session work, no agent: reader's rain tree live, pin on the reader's hand-placed spot in the museum grounds"},
-      {"date": "2026-11-18", "kind": "verify", "target": "philadelphia", "tokens": 122592, "trees": 1, "note": "deepen pass, city mined out; phl_022 Morris elm flagged, 5 leads, 3 blocked"},
-      {"date": "2026-11-18", "kind": "verify", "target": "baltimore", "tokens": 87198, "trees": 1, "note": "no register; bal_005 Bolton Hill walnut flagged, 5 leads"},
-      {"date": "2026-11-18", "kind": "write", "target": "philadelphia+baltimore", "tokens": 103332, "trees": 2, "note": "2 merged; 3 Fort Worth READY leads already declined, 5 held for access or duplicate"},
+      {
+        "date": "2026-11-18",
+        "kind": "verify",
+        "target": "birmingham",
+        "tokens": 79260,
+        "trees": 0,
+        "note": "two new angles (churchyard yews, Bournville/Aston/Handsworth); Uffculme yew is a stump, Perry Barr yew only an 1898 photo, both leads; claim released"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "verify",
+        "target": "fort-worth",
+        "tokens": 68342,
+        "trees": 0,
+        "note": "deepen pass; the three READY leads and the rest rest on the city's heritage layer alone, nothing verified, claim released, city a wall for 48h"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "write",
+        "target": "session: bengaluru/ben_001",
+        "tokens": 0,
+        "trees": 1,
+        "note": "session work, no agent: reader's rain tree live, pin on the reader's hand-placed spot in the museum grounds"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "verify",
+        "target": "philadelphia",
+        "tokens": 122592,
+        "trees": 1,
+        "note": "deepen pass, city mined out; phl_022 Morris elm flagged, 5 leads, 3 blocked"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "verify",
+        "target": "baltimore",
+        "tokens": 87198,
+        "trees": 1,
+        "note": "no register; bal_005 Bolton Hill walnut flagged, 5 leads"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "write",
+        "target": "philadelphia+baltimore",
+        "tokens": 103332,
+        "trees": 2,
+        "note": "2 merged; 3 Fort Worth READY leads already declined, 5 held for access or duplicate"
+      },
       {
         "date": "2026-11-18",
         "kind": "verify",
@@ -16919,6 +17115,54 @@
       "tokens": 60000,
       "trees": 0,
       "note": "Deepen pass on a heavily worked city (frk_007 to frk_029 delivered, 11+ earlier passes); two searches, no new verifiable tree, one lead note added. Token count estimated."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "verify",
+      "target": "ireland",
+      "tokens": 246268,
+      "trees": 63,
+      "note": "Hidde's exception for the RTE Mooney Goes Wild interview (12-06): Heritage Trees of Ireland register, 724 rows, 63 verified across 20 counties, 646 rejected into data/leads/ireland.json. Subagent token count measured."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "write",
+      "target": "ireland-east",
+      "tokens": 176182,
+      "trees": 20,
+      "note": "wxf_001 not written: pin is in Bunclody, address says Wexford town. Measured."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "write",
+      "target": "ireland-south",
+      "tokens": 170548,
+      "trees": 21,
+      "note": "Measured."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "write",
+      "target": "ireland-west",
+      "tokens": 185013,
+      "trees": 21,
+      "note": "Measured."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "write",
+      "target": "ireland-place-headers-a",
+      "tokens": 161708,
+      "trees": 0,
+      "note": "19 place headers (intro, question block, FAQ) for new Irish places. Measured."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "write",
+      "target": "ireland-place-headers-b",
+      "tokens": 161822,
+      "trees": 0,
+      "note": "19 place headers for new Irish places. Measured."
     }
   ]
 }

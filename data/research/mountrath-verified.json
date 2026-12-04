@@ -1,0 +1,32 @@
+[
+ {
+  "id": "mtr_001",
+  "name": "St Fintan's Wish Tree",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Clonenagh, Mountrath, Co. Laois",
+   "latitude": 53.01073,
+   "longitude": -7.41912,
+   "neighbourhood": "Mountrath"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Roadside beside the N7 between Mountrath and Portlaoise, next to the Clonenagh church and cross slabs; open ground.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "Clonenagh holy tree",
+   "radius_m": 30
+  },
+  "story": "By local tradition, St Fintan's holy well moved into this tree. The story told at Clonenagh, between Mountrath and Portlaoise, is that water gathered in the trunk of the sycamore by the roadside, and people came to it the way they came to wells, tying rags to the branches and hammering coins into the bark.\n\nBy the same accounts, the old tree came down in a storm in the early 1990s and grew again from its stump. In 2009 the tree there had many stems. None of this is confirmed by a record we could check, so read it as the tradition of the place, not as proven history.\n\nIreland's heritage tree survey, which visited in July 2009, listed it among the named trees of the country as St Fintan's Tree, a multi-stemmed sycamore of 200 to 300 years. That age cannot belong to the stems if the tree regrew in the 1990s. If it belongs to anything, it is the stump and roots underneath, and even that is a judgement by eye.\n\nThe tree stands on open ground by the road, beside the Clonenagh church and its old cross slabs. The last record of it we have is the 2009 survey. If you pass, tell us how it looks now.",
+  "how_to_recognise": "You can recognise it as the many-stemmed sycamore by the roadside at Clonenagh, between Mountrath and Portlaoise, beside the church and its cross slabs."
+ }
+]

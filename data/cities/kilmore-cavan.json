@@ -1,0 +1,64 @@
+{
+  "city": "Kilmore",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Kilmore Cathedral in County Cavan belongs to the Church of Ireland, and its churchyard is open to visitors. In the grounds stands a sycamore that Ireland's heritage tree survey recorded in July 2009 among its named trees, though the name is missing from the published data. The survey put it at 300 to 500 years, a startling band for a fast-growing species that few expect to pass 400. Even the lower end would make it a very old sycamore. It is the one tree we map at Kilmore.",
+  "meta_description": "A named sycamore on Ireland's heritage tree register in the grounds of Kilmore Cathedral, Co. Cavan, with a disputed age.",
+  "hero_tree_id": "kmr_001",
+  "oldest_tree_id": "kmr_001",
+  "question_meta": "The sycamore at Kilmore Cathedral, County Cavan: the age Ireland's register gives it, why that is disputed, and how to see it.",
+  "question_answer": "The old tree to look for at Kilmore is the sycamore in the grounds of Kilmore Cathedral, which Ireland's heritage tree survey put at 300 to 500 years in 2009, a band that looks high for the species. The churchyard belongs to the Church of Ireland and is open to visitors.",
+  "question_context": "The Tree Council of Ireland's survey recorded the sycamore on 30 July 2009 under named trees, a maiden with a single trunk never cut back. The name it meant is missing from the published data. The age of 300 to 500 years is a band judged on the day, not a count of rings. Sycamores grow fast and put on girth quickly, which can make a big one look older than it is, and few are thought to live much beyond 400 years, so the upper end in particular looks high. If even the lower end holds, it is a very old sycamore. What is not in doubt is that the register thought the tree special enough to name. No recent photograph places this trunk, and our pin comes from a 100-metre grid square, so look for it in the cathedral grounds rather than at the dot. A measured girth would do more to settle its age than anything written so far.",
+  "faq": [
+    {
+      "q": "How old is the Kilmore Cathedral sycamore?",
+      "a": "Ireland's heritage tree survey put it at 300 to 500 years in 2009. For a sycamore the upper end looks high, and the band is an estimate, not a ring count."
+    },
+    {
+      "q": "What is the tree called?",
+      "a": "The register filed it among its named trees, but the name is missing from the published data."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. The cathedral grounds belong to the Church of Ireland and the churchyard is open to visitors."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kmr_001",
+      "name": "The Kilmore Cathedral Sycamore",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Kilmore Cathedral, Co. Cavan",
+        "latitude": 53.98036,
+        "longitude": -7.41463,
+        "neighbourhood": "Kilmore"
+      },
+      "location_site": {
+        "name": "Kilmore Cathedral grounds",
+        "radius_m": 50
+      },
+      "story": "Ireland's national heritage register put this sycamore at Kilmore Cathedral at 300 to 500 years old. For a sycamore, that is a startling claim, and it deserves a second look before anyone repeats it.\n\nThe Tree Council of Ireland's survey recorded the tree on 30 July 2009 under named trees, a maiden with a single trunk never cut back, though the name itself is missing from the published data. The age is a band judged on the day, not a count of rings. Sycamores grow fast and put on girth quickly, which can make a big one look older than it is, and few are thought to live much beyond 400 years. So the upper end in particular looks high. If even the lower end holds, it is a very old sycamore.\n\nWhat is not in doubt is that the register thought this tree special enough to name and record in the cathedral grounds. The grounds belong to the Church of Ireland and the churchyard is open to visitors.\n\nNo recent photograph places this trunk, so the register of 2009 is what vouches for it, and our pin comes from a 100-metre grid square. If you know the name the register meant, or have measured the trunk, tell us. A girth would do more to settle its age than anything we can write.",
+      "how_to_recognise": "You can recognise it as a sycamore by its broad five-lobed leaves and paired winged seeds, on a single uncut trunk. It stands in the grounds of Kilmore Cathedral, County Cavan.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Cathedral grounds (Church of Ireland), churchyard open to visitors.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

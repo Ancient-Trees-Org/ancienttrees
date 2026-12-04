@@ -1,0 +1,28 @@
+[
+ {
+  "id": "kbg_001",
+  "name": "The Kells Bay Chilean Wine Palm",
+  "species": "Chilean Wine Palm (Jubaea chilensis)",
+  "age_estimate": "roughly 50 to 100 years",
+  "age_min": 67,
+  "location": {
+   "address": "Kells Bay House and Gardens, Co. Kerry",
+   "latitude": 52.02277,
+   "longitude": -10.09949,
+   "neighbourhood": "Kells"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Kells Bay House and Gardens, paid entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 117,
+  "story": "Ireland's register of heritage trees is mostly oaks, yews and beeches. Then, on the Kerry coast at Kells Bay, it lists a palm from Chile. The Tree Council's surveyor, Aubrey Fennell, recorded this Chilean wine palm on 1 October 2009 and filed it, fairly enough, among his \"arboricultural curiosities\". He put its age at 50 to 100 years. That is an estimate rather than a measurement, and it was given in 2009, so add the years since. For this species the number matters more than it seems. The Chilean wine palm grows slowly, and a specimen that has reached any size on an Irish coast has been at it for decades. In its home country, the central valleys of Chile, it was long tapped for its sugary sap, fermented into palm wine or boiled down into palm honey, which is where the name comes from. This one grows as a single trunk in the gardens of Kells Bay House, which charge for entry and open daily. The register gives no girth or height, and nobody has published who planted it or when. The pin is good to about a hundred metres, though a palm of this kind is not easy to mistake. If you know its story, tell us.",
+  "how_to_recognise": "You can recognise it as a palm on a single thick grey trunk, crowned with long feathered fronds, an unusual sight among Irish trees. It stands in the gardens of Kells Bay House."
+ }
+]

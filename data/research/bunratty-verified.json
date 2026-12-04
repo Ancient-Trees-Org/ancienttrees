@@ -1,0 +1,35 @@
+[
+ {
+  "id": "bnu_001",
+  "name": "The Bunratty House Sweet Chestnut",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Bunratty Castle and Folk Park, Co. Clare",
+   "latitude": 52.70193,
+   "longitude": -8.81356,
+   "neighbourhood": "Bunratty"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Bunratty Castle and Folk Park, paid entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Sweet chestnut is not an Irish tree. Every one on the island grew from planting, so an old one like this, which Ireland's register of heritage trees rated an exceptional specimen, stands where somebody once chose to put it. Nobody has published who that was. The Tree Council's survey recorded it on 18 September 2009, under the name Bunratty House, as a maiden sweet chestnut, grown on a single trunk and never cut back. The surveyor, Aubrey Fennell, estimated its age at 200 to 300 years. That band is a judgement, not a measurement, and it was given in 2009, so add the years since. Taken at its word, the tree was already growing here before the Famine and has dropped its chestnuts every autumn after. Today it stands inside Bunratty Castle and Folk Park, which charges for entry and opens daily. Sweet chestnut bark splits into long ridges that twist around the trunk as the tree ages, which makes an old one easy to read even in winter. The register gives no girth or height, and the pin is good to about a hundred metres. The 2009 survey is the latest firm record of this trunk. If you find it, tell us how it is doing.",
+  "how_to_recognise": "You can recognise it by the sweet chestnut's bark, deep ridges that twist around a single trunk, and spiny burs underfoot in autumn. It stands in the grounds of Bunratty Castle and Folk Park.",
+  "best_time": {
+   "months": [
+    10
+   ],
+   "kind": "fruit",
+   "label": "October, when the chestnuts drop in their spiny burs"
+  }
+ }
+]

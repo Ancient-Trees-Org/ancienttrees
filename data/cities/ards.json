@@ -1,0 +1,64 @@
+{
+  "city": "Ards",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Ards Friary stands beside Ards Forest Park near Creeslough in County Donegal, on the shore of Sheephaven Bay, and its grounds are open to visitors. Two Californians grow there about 15 metres apart. One is a many-stemmed Monterey cypress that Ireland's heritage tree survey filed as an exceptional specimen in 2009 and put at 100 to 150 years. The other is a Monterey pine from the same stretch of California coast. Both take salt wind well, which suits a friary on the shore.",
+  "meta_description": "A many-stemmed Monterey cypress on Ireland's heritage tree register, in the Ards Friary grounds near Creeslough, Co. Donegal.",
+  "hero_tree_id": "ard_001",
+  "oldest_tree_id": "ard_001",
+  "question_meta": "The Monterey cypress in the Ards Friary grounds near Creeslough, Co. Donegal, put at 100 to 150 years, and how to find it.",
+  "question_answer": "The oldest tree we know of at Ards is a many-stemmed Monterey cypress in the grounds of the Capuchin friary, which Ireland's heritage tree survey put at 100 to 150 years in 2009. The friary grounds sit beside Ards Forest Park near Creeslough and are open to visitors.",
+  "question_context": "The Tree Council of Ireland's survey recorded the cypress on 21 October 2009 and filed it among its exceptional specimen trees. Its age band was judged on the day rather than counted from rings. It grows as several stems rather than one trunk, a common shape for the species in the open. Monterey cypress grows wild in only two small groves on the California coast near Monterey, and its neighbour here, a Monterey pine about 15 metres away and also on the register, comes from the same stretch of shore. Planters in Ireland and Britain took to both because they shrug off salt wind, which suits grounds on Sheephaven Bay. The register gives no girth, height or planting date, so who brought the cypress to Ards is not on record. Its pin comes from a 100-metre grid square, which puts you in the right part of the grounds rather than at the tree.",
+  "faq": [
+    {
+      "q": "How old is the Ards Friary cypress?",
+      "a": "About 100 to 150 years by Ireland's heritage tree survey of 2009, an estimate rather than a count."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the grounds of Ards Friary, beside Ards Forest Park near Creeslough, County Donegal."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. The friary grounds are open to visitors."
+    },
+    {
+      "q": "Why does a Californian tree grow on the Donegal coast?",
+      "a": "Monterey cypress and Monterey pine both stand up to salt wind, which is why planters in Ireland and Britain took to them."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ard_001",
+      "name": "The Ards Friary Monterey Cypress",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Ards Friary, Creeslough, Co. Donegal",
+        "latitude": 55.15928,
+        "longitude": -7.86116,
+        "neighbourhood": "Creeslough"
+      },
+      "story": "Two Californians stand about 15 metres apart in the grounds of a Capuchin friary on the Donegal coast. Both are on Ireland's national heritage register, and this one is the cypress.\n\nMonterey cypress grows wild in only two small groves on the California coast near Monterey. Its neighbour here, a Monterey pine, comes from the same stretch of shore. Planters in Ireland and Britain took to both because they shrug off salt wind, which suits grounds on the shore of Sheephaven Bay.\n\nThe Tree Council of Ireland's survey recorded the cypress on 21 October 2009, filed it among its exceptional specimen trees and put it at 100 to 150 years old, a band judged on the day rather than counted. It grows as several stems rather than one trunk, a common shape for the species in the open.\n\nThe register gives no girth or height and no planting date, so who brought it to Ards is a question we cannot answer yet. Our pin comes from a 100-metre grid square, which puts you in the right part of the grounds rather than at the tree. The friary grounds sit beside Ards Forest Park and are open to visitors. If you know the friary's planting records, tell us.",
+      "how_to_recognise": "You can recognise it by its several stems and the tight, scale-like foliage of a cypress. It stands about 15 metres from a Monterey pine, whose long needles set the pair apart, in the Ards Friary grounds.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Ards Friary grounds (Capuchin) beside Ards Forest Park, open to the public (per site).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

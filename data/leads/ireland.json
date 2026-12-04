@@ -1,0 +1,6878 @@
+{
+ "city": "Ireland",
+ "country": "Ireland",
+ "updated": "2026-12-04",
+ "about": "Rows of the full Heritage Trees of Ireland file (724 records, fetched 2026-12-04) not shipped by the 2026-12-04 country-wide verify pass for the RTE broadcast. Each site group carries a one-line reason. Coordinates from scripts/irish_grid.py, about 100 m and approximate. Records at Dublin/Cork places or in earlier files (18, 19, 20, 58, 411, 412 and others already published or recorded in data/registers/ireland-heritage-trees.json) are not repeated if they appear in earlier lead files.",
+ "leads": [
+  {
+   "site": "47 Sandford Road, Dublin",
+   "register_records": [
+    "431"
+   ],
+   "species": [
+    "Populus x vernirubens"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.32072,
+   "longitude": -6.24481,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Abbeyleix Estate, Co. Laois",
+   "register_records": [
+    "390",
+    "406",
+    "478",
+    "488",
+    "495"
+   ],
+   "species": [
+    "Picea sitchensis",
+    "Pinus sylvestris",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "300 - 500 years",
+    "500 + years"
+   ],
+   "latitude": 52.89791,
+   "longitude": -7.37606,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private estate that opens to the public only a few days a year (Midlands Ireland piece, search pointer); oak 500+ years (record 495) and Scots pine 300-500 (406) would be strong if a public route is confirmed."
+  },
+  {
+   "site": "Abbeyshrule, Co. Longford",
+   "register_records": [
+    "691"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.58105,
+   "longitude": -7.65491,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Adare Manor Hotel and Golf Club, Co. Limerick",
+   "register_records": [
+    "119",
+    "287",
+    "332",
+    "653"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Ginkgo biloba",
+    "Liquidambar styraciflua",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.56341,
+   "longitude": -8.77669,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Analore, Co. Monaghan",
+   "register_records": [
+    "683"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 54.17564,
+   "longitude": -7.17437,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Annalivia Mills, Dublin",
+   "register_records": [
+    "288"
+   ],
+   "species": [
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.36838,
+   "longitude": -6.43313,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Annsfort, Co. Tipperary",
+   "register_records": [
+    "319"
+   ],
+   "species": [
+    "Juglans regia"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.40978,
+   "longitude": -7.67679,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ardfert House, Co. Tipperary",
+   "register_records": [
+    "229"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.68526,
+   "longitude": -7.81715,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ardnagashel Estate, Co. Cork",
+   "register_records": [
+    "155",
+    "359",
+    "422"
+   ],
+   "species": [
+    "Cryptomeria japonica",
+    "Metasequoia glyptostroboides",
+    "Podocarpus salignus"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 51.71904,
+   "longitude": -9.4765,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ardnagashel Lodge, Co. Cork",
+   "register_records": [
+    "342"
+   ],
+   "species": [
+    "Luma apiculata"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 51.72302,
+   "longitude": -9.47192,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Ardnavaha House, Co. Cork",
+   "register_records": [
+    "301"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 51.66982,
+   "longitude": -8.81949,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ardsallagh House, Co. Meath",
+   "register_records": [
+    "628"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 53.61311,
+   "longitude": -6.64462,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ardtully Castle, Co. Kerry",
+   "register_records": [
+    "612"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 51.8988,
+   "longitude": -9.47342,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ashbourne House, Cork",
+   "register_records": [
+    "120",
+    "165",
+    "293",
+    "348"
+   ],
+   "species": [
+    "Cercidiphyllum japonicum",
+    "Cupressus cashmeriana",
+    "Ginkgo biloba",
+    "Magnolia grandiflora"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.91137,
+   "longitude": -8.32398,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ashford Castle Hotel, Co. Mayo",
+   "register_records": [
+    "1",
+    "161"
+   ],
+   "species": [
+    "Abies alba",
+    "Cryptomeria japonica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.53538,
+   "longitude": -9.28827,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Assolas House, Cork",
+   "register_records": [
+    "636",
+    "640"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.17345,
+   "longitude": -8.83758,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Avondale, Co. Wicklow",
+   "register_records": [
+    "12",
+    "439"
+   ],
+   "species": [
+    "Abies procera",
+    "Pseudotsuga menziesii"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.914,
+   "longitude": -6.22147,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballinacree, Co. Meath",
+   "register_records": [
+    "216"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.75924,
+   "longitude": -7.2189,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballinakill, Co. Laois",
+   "register_records": [
+    "699"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.87828,
+   "longitude": -7.30808,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballincrea, Co. Carlow",
+   "register_records": [
+    "299"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.69668,
+   "longitude": -6.76668,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballinlough Castle, Co. Westmeath",
+   "register_records": [
+    "317",
+    "664"
+   ],
+   "species": [
+    "Juglans regia",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.63606,
+   "longitude": -7.02395,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballinrobe Golf Course, Co. Mayo",
+   "register_records": [
+    "24"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.64842,
+   "longitude": -9.16211,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Golf course; walkable access not established."
+  },
+  {
+   "site": "Ballinter House, Co. Meath",
+   "register_records": [
+    "225"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.59721,
+   "longitude": -6.66153,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballyarthur House, Co.Wicklow",
+   "register_records": [
+    "96",
+    "403"
+   ],
+   "species": [
+    "Castanea sativa",
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 52.83673,
+   "longitude": -6.22452,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballybrada Graveyard, Co. Tipperary",
+   "register_records": [
+    "527"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.34729,
+   "longitude": -7.91734,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballyclerahan, Co. Tipperary",
+   "register_records": [
+    "516"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.40714,
+   "longitude": -7.74826,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballyconnell House, Co. Donegal",
+   "register_records": [
+    "179",
+    "716"
+   ],
+   "species": [
+    "Cupressus macrocarpa",
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 55.14391,
+   "longitude": -8.09363,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballydavidwood House, Co. Tipperary",
+   "register_records": [
+    "334",
+    "521"
+   ],
+   "species": [
+    "Liriodendron tulipifera",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.40763,
+   "longitude": -8.02995,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballyduff, Co. Laois",
+   "register_records": [
+    "479"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.00624,
+   "longitude": -7.10467,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballyfinska Crossroads, Co. Laois",
+   "register_records": [
+    "498"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.87459,
+   "longitude": -6.96116,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Ballyhamilton House, Co. Wexford",
+   "register_records": [
+    "484"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.57097,
+   "longitude": -6.64106,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballyhurst, Co. Tipperary",
+   "register_records": [
+    "250"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.48298,
+   "longitude": -8.09988,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballykelly, Co. Wexford",
+   "register_records": [
+    "571"
+   ],
+   "species": [
+    "Sorbus devoniensis"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.34087,
+   "longitude": -6.9475,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballykilcavan, Co. Laois",
+   "register_records": [
+    "314",
+    "519"
+   ],
+   "species": [
+    "Juglans nigra",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.01841,
+   "longitude": -7.11407,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballyloughan House, Co. Donegal",
+   "register_records": [
+    "226"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.63302,
+   "longitude": -8.40528,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballymagauran, Co. Leitrim",
+   "register_records": [
+    "425"
+   ],
+   "species": [
+    "Populus nigra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.06163,
+   "longitude": -7.68769,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballymore Castle, Galway",
+   "register_records": [
+    "6"
+   ],
+   "species": [
+    "Abies alba"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.23001,
+   "longitude": -8.1794,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballymount, Kildare",
+   "register_records": [
+    "136"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.05871,
+   "longitude": -6.77321,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballynacloona, Co. Tipperary",
+   "register_records": [
+    "434"
+   ],
+   "species": [
+    "Prunus avium"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.40119,
+   "longitude": -7.47923,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballynahown, Co. Westmeath",
+   "register_records": [
+    "247"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.35647,
+   "longitude": -7.84712,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballynakilly Wood, Palatine, Co. Carlow",
+   "register_records": [
+    "614"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.86104,
+   "longitude": -6.8401,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ballynastragh Estate, Co. Wexford",
+   "register_records": [
+    "188"
+   ],
+   "species": [
+    "Eucalyptus johnstonii"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.72095,
+   "longitude": -6.2878,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballynatray Estate, Waterford",
+   "register_records": [
+    "233"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 51.99868,
+   "longitude": -7.89009,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Ash pollard 300-500 years on a private estate."
+  },
+  {
+   "site": "Ballyraheen, Co. Wicklow",
+   "register_records": [
+    "93"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.77351,
+   "longitude": -6.49902,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Sweet chestnut 300-500 years, \"Named trees\"; site is a townland, no public access source found."
+  },
+  {
+   "site": "Ballytobin House, Co. Kilkenny",
+   "register_records": [
+    "242"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.5063,
+   "longitude": -7.34695,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballyvacum House, Co. Laois",
+   "register_records": [
+    "721"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.11854,
+   "longitude": -7.16422,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ballywalter House, Co. Tipperary",
+   "register_records": [
+    "238"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.53766,
+   "longitude": -8.00346,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Balrigh House, Co. Meath",
+   "register_records": [
+    "729"
+   ],
+   "species": [
+    "Ulmus minor"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.5854,
+   "longitude": -6.71317,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Bangor Erris, Co. Mayo",
+   "register_records": [
+    "148"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.14431,
+   "longitude": -9.72339,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Bantry House, Cork",
+   "register_records": [
+    "290",
+    "291"
+   ],
+   "species": [
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.67403,
+   "longitude": -9.46811,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Barmeath Castle, Co. Louth",
+   "register_records": [
+    "213",
+    "328",
+    "668"
+   ],
+   "species": [
+    "Fagus sylvatica",
+    "Laurus nobilis",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.8262,
+   "longitude": -6.33988,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Barraderry House, Co. Wicklow",
+   "register_records": [
+    "195"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.90175,
+   "longitude": -6.6222,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Baunreagh, Mountrath, Co. Laois",
+   "register_records": [
+    "391"
+   ],
+   "species": [
+    "Picea sitchensis"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.07855,
+   "longitude": -7.57464,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Belgrove, Cork",
+   "register_records": [
+    "313",
+    "346",
+    "377"
+   ],
+   "species": [
+    "Juglans ailanthifolia",
+    "Magnolia campbellii",
+    "Phoenix canariensis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years"
+   ],
+   "latitude": 51.86782,
+   "longitude": -8.21582,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Belmont House, Cork",
+   "register_records": [
+    "170"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.76594,
+   "longitude": -8.67156,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Berkley Court Hotel, Dublin",
+   "register_records": [
+    "75"
+   ],
+   "species": [
+    "Arbutus unedo x andrachne = A. x andrachnoides"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.33315,
+   "longitude": -6.23097,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Birr Castle, Co. Offaly",
+   "register_records": [
+    "79",
+    "222",
+    "355",
+    "430",
+    "508"
+   ],
+   "species": [
+    "Buxus sempervirens",
+    "Fagus sylvatica",
+    "Metasequoia glyptostroboides",
+    "Populus alba x tremula = P. x canescens",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "300 - 500 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.10008,
+   "longitude": -7.91619,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Bishops Court, Co. Kildare",
+   "register_records": [
+    "687"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.26547,
+   "longitude": -6.57858,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Blackhills, Co. Laois",
+   "register_records": [
+    "90"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.91862,
+   "longitude": -7.37309,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Blackpatch, Swinford, Co. Mayo",
+   "register_records": [
+    "151"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.97562,
+   "longitude": -8.95473,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Blarney Estate, Co. Cork",
+   "register_records": [
+    "17",
+    "202",
+    "583",
+    "671"
+   ],
+   "species": [
+    "Acer cappadocicum",
+    "Fagus sylvatica",
+    "Taxus baccata",
+    "Thuja plicata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 51.92762,
+   "longitude": -8.56999,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Bloomsbury House, Co. Meath",
+   "register_records": [
+    "336"
+   ],
+   "species": [
+    "Liriodendron tulipifera"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.71274,
+   "longitude": -6.80344,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Boherard, Co. Westmeath",
+   "register_records": [
+    "284"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.67274,
+   "longitude": -7.05391,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Borkill Beg, Co. Wicklow",
+   "register_records": [
+    "464"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.89681,
+   "longitude": -6.5622,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Borris House, Co. Carlow",
+   "register_records": [
+    "84",
+    "428",
+    "499"
+   ],
+   "species": [
+    "Castanea sativa",
+    "Populus nigra x deltoides = P. x canadensis",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.5956,
+   "longitude": -6.92765,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Breaffy House Hotel, Co. Mayo",
+   "register_records": [
+    "367"
+   ],
+   "species": [
+    "Morus nigra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.84319,
+   "longitude": -9.23831,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Breanaski, Co. Mayo",
+   "register_records": [
+    "128"
+   ],
+   "species": [
+    "Cordyline australis"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.91145,
+   "longitude": -9.95585,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Bridge Cottage, Glenties, Co. Donegal",
+   "register_records": [
+    "715"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.83253,
+   "longitude": -8.33156,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Brittas Estate, Co. Meath",
+   "register_records": [
+    "669",
+    "696",
+    "697"
+   ],
+   "species": [
+    "Taxus baccata",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.82408,
+   "longitude": -6.77492,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Broadleas, Co. Kildare",
+   "register_records": [
+    "304"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.11051,
+   "longitude": -6.61104,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Brockley Park, Co. Laois",
+   "register_records": [
+    "477"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 53.02017,
+   "longitude": -7.131,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Bruckles House, Co. Donegal",
+   "register_records": [
+    "706",
+    "707"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.63812,
+   "longitude": -8.3855,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Bunclody, Co. Wexford",
+   "register_records": [
+    "324",
+    "616"
+   ],
+   "species": [
+    "Larix decidua",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "500 + years"
+   ],
+   "latitude": 52.61747,
+   "longitude": -6.59628,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Burnchurch House, Co. Kilkenny",
+   "register_records": [
+    "316"
+   ],
+   "species": [
+    "Juglans nigra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.58179,
+   "longitude": -7.19988,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Burton Hall Campus, Dublin",
+   "register_records": [
+    "77",
+    "173"
+   ],
+   "species": [
+    "Betula pendula",
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.27199,
+   "longitude": -6.20546,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "By Kenmare Road, Co. Kerry",
+   "register_records": [
+    "410"
+   ],
+   "species": [
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.00564,
+   "longitude": -9.53277,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Caher House, Co. Clare",
+   "register_records": [
+    "157",
+    "435"
+   ],
+   "species": [
+    "Cryptomeria japonica",
+    "Prunus laurocerasus"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.96892,
+   "longitude": -8.66084,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Caheroyan, Athenry, Co. Galway",
+   "register_records": [
+    "55"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.30263,
+   "longitude": -8.74765,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Cahir Golf Club, Co. Tipperary",
+   "register_records": [
+    "523"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.36206,
+   "longitude": -7.92968,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Golf course; walkable access not established."
+  },
+  {
+   "site": "Cappnashanna",
+   "register_records": [
+    "209"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.89745,
+   "longitude": -7.30521,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Cappoquin House, Co. Waterford",
+   "register_records": [
+    "87"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.14722,
+   "longitude": -7.84597,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Capuchin Friary, Cresslough, Co. Donegal",
+   "register_records": [
+    "397"
+   ],
+   "species": [
+    "Pinus radiata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 55.15942,
+   "longitude": -7.86114,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Carnalway Lodge, Co. Kildare",
+   "register_records": [
+    "237"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.14286,
+   "longitude": -6.70298,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Carra Castle, Co. Mayo",
+   "register_records": [
+    "82"
+   ],
+   "species": [
+    "Carpinus betulus"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.72239,
+   "longitude": -9.25379,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Carrablagh, Co. Donegal",
+   "register_records": [
+    "717"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 55.22013,
+   "longitude": -7.60977,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Carraig Dun, Co. Mayo",
+   "register_records": [
+    "228"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.6175,
+   "longitude": -9.22734,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Carton Estate, Maynooth, Co. Kildare",
+   "register_records": [
+    "109",
+    "594",
+    "678"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Taxus baccata",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.39084,
+   "longitude": -6.56439,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Cashel House Hotel, Connemara, Co. Galway",
+   "register_records": [
+    "373",
+    "379"
+   ],
+   "species": [
+    "Nothofagus cunninghamii",
+    "Photinia serrulata"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.41936,
+   "longitude": -9.80595,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Cashel Palace Hotel, Co. Tipperary",
+   "register_records": [
+    "368",
+    "369"
+   ],
+   "species": [
+    "Morus nigra"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.51736,
+   "longitude": -7.88868,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Two black mulberries 300-500 years (368, 369) in hotel garden; hotel grounds, public access unconfirmed."
+  },
+  {
+   "site": "Castle Forbes, Co. Roscommon",
+   "register_records": [
+    "110",
+    "111",
+    "112",
+    "475",
+    "690"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Quercus robur",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.77111,
+   "longitude": -7.84908,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castle Leslie, Co. Monaghan",
+   "register_records": [
+    "10",
+    "80",
+    "113",
+    "223",
+    "387",
+    "392"
+   ],
+   "species": [
+    "Abies nordmanniana",
+    "Calocedrus decurrens",
+    "Cedrus libani",
+    "Fagus sylvatica",
+    "Picea sitchensis",
+    "Pinus cembra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.32315,
+   "longitude": -6.88877,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel and estate; guest or tour access only."
+  },
+  {
+   "site": "Castle Mary, Cork",
+   "register_records": [
+    "98",
+    "153",
+    "363",
+    "376",
+    "648"
+   ],
+   "species": [
+    "Castanea sativa",
+    "Cryptomeria japonica",
+    "Metrosideros excelsa",
+    "Paulownia tomentosa",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years",
+    "300 - 500 years",
+    "50 - 100 years"
+   ],
+   "latitude": 51.85865,
+   "longitude": -8.14704,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlebellew, Galway",
+   "register_records": [
+    "33"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.46665,
+   "longitude": -8.56334,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlecomer Golf Club, Co. Kilkenny",
+   "register_records": [
+    "192",
+    "582"
+   ],
+   "species": [
+    "Fagus sylvatica",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.79602,
+   "longitude": -7.20655,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Golf course; beech 200-300 and yew 150-200 not established as walkable."
+  },
+  {
+   "site": "Castlecoote, Co. Roscommon",
+   "register_records": [
+    "240",
+    "592",
+    "595",
+    "642"
+   ],
+   "species": [
+    "Fraxinus excelsior",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.61621,
+   "longitude": -8.29141,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlefreke Estate, Co. Cork",
+   "register_records": [
+    "340"
+   ],
+   "species": [
+    "Luma apiculata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.57117,
+   "longitude": -8.97561,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlefreke Forest, Co. Cork",
+   "register_records": [
+    "389"
+   ],
+   "species": [
+    "Picea sitchensis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.57136,
+   "longitude": -8.97404,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlefreke, Co. Cork",
+   "register_records": [
+    "343"
+   ],
+   "species": [
+    "Luma apiculata"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 51.571,
+   "longitude": -8.97555,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlegrove House Hotel, Co. Donegal",
+   "register_records": [
+    "569",
+    "596"
+   ],
+   "species": [
+    "Sorbus aucuparia",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years"
+   ],
+   "latitude": 54.98768,
+   "longitude": -7.64634,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Castlehamilton, Co. Cavan",
+   "register_records": [
+    "480",
+    "493",
+    "528"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 54.0229,
+   "longitude": -7.52239,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castlekeeran, Co. Meath",
+   "register_records": [
+    "144"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.73877,
+   "longitude": -6.95779,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castletown House, Co. Carlow",
+   "register_records": [
+    "518"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.79149,
+   "longitude": -6.88034,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Castletownsend, Co. Cork",
+   "register_records": [
+    "35"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 51.5278,
+   "longitude": -9.17464,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Catholic Church, Co. Kilkenny",
+   "register_records": [
+    "641"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.38718,
+   "longitude": -7.34176,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Celbridge Abbey, Co. Kildare",
+   "register_records": [
+    "415"
+   ],
+   "species": [
+    "Platanus orientalis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.33588,
+   "longitude": -6.54205,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Charleville Estate, Co. Wicklow",
+   "register_records": [
+    "555"
+   ],
+   "species": [
+    "Sequoiadendron giganteum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.17482,
+   "longitude": -6.18057,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Charleville Forest, Co. Offaly",
+   "register_records": [
+    "190",
+    "466",
+    "470",
+    "473",
+    "500",
+    "502",
+    "503",
+    "512",
+    "513",
+    "514",
+    "515",
+    "520",
+    "529",
+    "620"
+   ],
+   "species": [
+    "Euonymus europaeus",
+    "Quercus robur",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.25104,
+   "longitude": -7.52573,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Woodland and pollard oaks, 300-500 years, register only; 100 m pin inside a wood, no names in the data, no recognition anchor; King Oak and yew already published. A pass with a guide on site could name them."
+  },
+  {
+   "site": "Chesterfield Road, Dublin",
+   "register_records": [
+    "43"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.3526,
+   "longitude": -6.30704,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Chrysalis Centre, Donard, Co. Wicklow",
+   "register_records": [
+    "303"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.00121,
+   "longitude": -6.63294,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clareen, Co. Offaly",
+   "register_records": [
+    "139",
+    "152"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "150 - 200 years"
+   ],
+   "latitude": 53.06685,
+   "longitude": -7.79377,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Cloghfune, Co. Kerry",
+   "register_records": [
+    "309"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 51.98772,
+   "longitude": -9.54392,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clonbrock, Ballinasloe, Co. Galway",
+   "register_records": [
+    "31",
+    "88"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.40146,
+   "longitude": -8.38093,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clonfert Cathedral, Co. Galway",
+   "register_records": [
+    "54"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.2399,
+   "longitude": -8.05857,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clonmacnoise, Co. Offaly",
+   "register_records": [
+    "140"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 53.32064,
+   "longitude": -7.99338,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clonmahan House, Co. Meath",
+   "register_records": [
+    "252"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.4854,
+   "longitude": -6.73643,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Clonmel, Co. Tipperary",
+   "register_records": [
+    "8"
+   ],
+   "species": [
+    "Abies alba"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.48237,
+   "longitude": -7.53292,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clonmullan House, Co. Donegal",
+   "register_records": [
+    "713",
+    "714",
+    "725",
+    "726"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 55.09904,
+   "longitude": -7.52779,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Clonogan, Co. Carlow",
+   "register_records": [
+    "666"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.70643,
+   "longitude": -6.62848,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Clontarf Road, Dublin",
+   "register_records": [
+    "722"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 53.36188,
+   "longitude": -6.17836,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Clontra House, Dublin",
+   "register_records": [
+    "171"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.23204,
+   "longitude": -6.11167,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Cloone Grange, Co. Leitrim",
+   "register_records": [
+    "459"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.93665,
+   "longitude": -7.79264,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Colebrooke Estate, Co. Fermanagh",
+   "register_records": [
+    "3",
+    "16",
+    "279",
+    "322",
+    "323",
+    "407"
+   ],
+   "species": [
+    "Abies alba",
+    "Acer campestre",
+    "Fraxinus excelsior",
+    "Laburnum alpinum",
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 54.35116,
+   "longitude": -7.36889,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Collis-Sands House, Tralee, Co. Kerry",
+   "register_records": [
+    "396"
+   ],
+   "species": [
+    "Pinus radiata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.28728,
+   "longitude": -9.68852,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Coolaghmore Hill, Co. Kilkenny",
+   "register_records": [
+    "141"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.50146,
+   "longitude": -7.38222,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Coolaghmore, Co. Kilkenny",
+   "register_records": [
+    "262"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.51024,
+   "longitude": -7.38358,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Coolatore, Horseleap, Co. Westmeath",
+   "register_records": [
+    "564"
+   ],
+   "species": [
+    "Sophora japonica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.44469,
+   "longitude": -7.63935,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Coole Park, Co. Galway",
+   "register_records": [
+    "105",
+    "221",
+    "448",
+    "685"
+   ],
+   "species": [
+    "Catalpa bignonioides",
+    "Fagus sylvatica",
+    "Quercus ilex",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 53.09427,
+   "longitude": -8.83647,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Coolusty, Co. Roscommon",
+   "register_records": [
+    "352"
+   ],
+   "species": [
+    "Malus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.56156,
+   "longitude": -8.23495,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Coppenagh, Co. Carlow",
+   "register_records": [
+    "249"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.82226,
+   "longitude": -6.72731,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Courtmacsherry Hotel, Co. Cork",
+   "register_records": [
+    "341",
+    "531"
+   ],
+   "species": [
+    "Luma apiculata",
+    "Quercus suber"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 51.63272,
+   "longitude": -8.69837,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Crockaneran, Collon, Co. Meath",
+   "register_records": [
+    "507"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.76435,
+   "longitude": -6.47619,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Crossneen, Co. Laois",
+   "register_records": [
+    "492"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.83319,
+   "longitude": -6.94891,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Crumlin Park House, Galway",
+   "register_records": [
+    "26",
+    "567"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Sorbus aria"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.39893,
+   "longitude": -8.77892,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Curraghmore, Portlaw, Co. Waterfod",
+   "register_records": [
+    "156",
+    "386",
+    "394",
+    "405",
+    "557"
+   ],
+   "species": [
+    "Cryptomeria japonica",
+    "Picea sitchensis",
+    "Pinus pinaster",
+    "Pinus sylvestris",
+    "Sequoiadendron giganteum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.28581,
+   "longitude": -7.35881,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Dairy Hill, Co. Kilkenny",
+   "register_records": [
+    "491"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.57905,
+   "longitude": -7.37856,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Dalemount, Co. Kildare",
+   "register_records": [
+    "326"
+   ],
+   "species": [
+    "Larix decidua"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.97846,
+   "longitude": -6.81165,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Danestown, Navan, Co. Meath",
+   "register_records": [
+    "269"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.61887,
+   "longitude": -6.52903,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Davidstown House, Co. Kildare",
+   "register_records": [
+    "232"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.94548,
+   "longitude": -6.78791,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Deerpark, Co. Carlow",
+   "register_records": [
+    "540"
+   ],
+   "species": [
+    "Salix alba"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.84602,
+   "longitude": -6.90568,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Deerpark, Co. Wicklow",
+   "register_records": [
+    "248"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.74714,
+   "longitude": -6.52989,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Derreen Gardens, Co. Cork",
+   "register_records": [
+    "163",
+    "184",
+    "298"
+   ],
+   "species": [
+    "Cryptomeria japonica",
+    "Dicksonia antarctica",
+    "Griselinia littoralis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.76848,
+   "longitude": -9.78093,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Donard House, Co. Wicklow",
+   "register_records": [
+    "471"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.0241,
+   "longitude": -6.60701,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Doneraille Park, Co. Cork",
+   "register_records": [
+    "580"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "Not known"
+   ],
+   "latitude": 52.21484,
+   "longitude": -8.58013,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Doo Lough, Co. Mayo",
+   "register_records": [
+    "401"
+   ],
+   "species": [
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.6462,
+   "longitude": -9.74689,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Dromoland, Co. Clare",
+   "register_records": [
+    "143"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.78905,
+   "longitude": -8.92126,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Druids Glen, Co. Wicklow",
+   "register_records": [
+    "29"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.09477,
+   "longitude": -6.07308,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Drumdeel/Springmount, Co. Tipperary",
+   "register_records": [
+    "496"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.45006,
+   "longitude": -7.67002,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Drumersee, Co. Cavan",
+   "register_records": [
+    "133",
+    "570"
+   ],
+   "species": [
+    "Crataegus monogyna",
+    "Sorbus aucuparia"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years",
+    "50 - 100 years"
+   ],
+   "latitude": 54.1727,
+   "longitude": -7.6536,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Drumhalry, Co. Leitrim",
+   "register_records": [
+    "505"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.00526,
+   "longitude": -7.63063,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Drummin House, Co. Kildare",
+   "register_records": [
+    "50"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.32184,
+   "longitude": -6.92855,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Dunganstown Castle",
+   "register_records": [
+    "81",
+    "644"
+   ],
+   "species": [
+    "Carpinus betulus",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.91587,
+   "longitude": -6.09415,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Dunganstown Castle, Co. Wicklow",
+   "register_records": [
+    "643"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.9153,
+   "longitude": -6.09355,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Dunleckney Farm, Co. Carlow",
+   "register_records": [
+    "95"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.71231,
+   "longitude": -6.939,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Dunloe Castle Hotel, Killarney, Co. Kerry",
+   "register_records": [
+    "565",
+    "637",
+    "638"
+   ],
+   "species": [
+    "Sophora japonica",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.06134,
+   "longitude": -9.62801,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Dysartgallen, Co. Laois",
+   "register_records": [
+    "436"
+   ],
+   "species": [
+    "Prunus spinosa"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.89592,
+   "longitude": -7.27553,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Eccles Hotel, Co. Cork",
+   "register_records": [
+    "186",
+    "187"
+   ],
+   "species": [
+    "Eucalyptus globulus"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.75232,
+   "longitude": -9.53914,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Emo Court, Co. Laois",
+   "register_records": [
+    "178",
+    "551",
+    "624"
+   ],
+   "species": [
+    "Cupressus macrocarpa",
+    "Sequoiadendron giganteum",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.10893,
+   "longitude": -7.19689,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Enfield, Co. Meath",
+   "register_records": [
+    "246"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.41647,
+   "longitude": -6.79354,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Fair Green, Co. Kerry",
+   "register_records": [
+    "175"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 51.87995,
+   "longitude": -9.58325,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Fairfield House, Galway",
+   "register_records": [
+    "285"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.37309,
+   "longitude": -8.32918,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Farnham Estate, Co. Cavan",
+   "register_records": [
+    "481"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 53.99972,
+   "longitude": -7.41093,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Resort estate; oak 300-500 years, public access to the grounds not established."
+  },
+  {
+   "site": "Fitzgerald Park, Cork",
+   "register_records": [
+    "106"
+   ],
+   "species": [
+    "Catalpa x erubescens"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 51.89629,
+   "longitude": -8.49409,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Floodhall, Co. Kilkenny",
+   "register_records": [
+    "446"
+   ],
+   "species": [
+    "Quercus cerris"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.50676,
+   "longitude": -7.21796,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Fore, Co. Westmeath",
+   "register_records": [
+    "266",
+    "267"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "Not known"
+   ],
+   "latitude": 53.68234,
+   "longitude": -7.22663,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Ash pollard \"Named trees\" (record 266) probably the holy-well ash of Fore (Tobernacogany, the tree that will not burn, one of the Seven Wonders of Fore); tradition says the original tree died from coins hammered into it and today's one is a replacement, so register age band 100-150 is doubtful and the match is unproven."
+  },
+  {
+   "site": "Fota Arboretum, Co. Cork",
+   "register_records": [
+    "125",
+    "164",
+    "378",
+    "380",
+    "452",
+    "550"
+   ],
+   "species": [
+    "Cinnamomum camphora",
+    "Cryptomeria japonica",
+    "Phoenix canariensis",
+    "Phyllocladus trichomanoides",
+    "Quercus ilex",
+    "Sequoia sempervirens"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 51.89382,
+   "longitude": -8.3015,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Fota Wildlife Park, Co. Cork",
+   "register_records": [
+    "575",
+    "576"
+   ],
+   "species": [
+    "Taxodium distichum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.89262,
+   "longitude": -8.31416,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Foxhall, Co. Longford",
+   "register_records": [
+    "487"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.62464,
+   "longitude": -7.62276,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Freestone Hill, Cliften, Co. Kilkenny",
+   "register_records": [
+    "137"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.654,
+   "longitude": -7.12969,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Furness House, Co. Kildare",
+   "register_records": [
+    "630"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 53.22347,
+   "longitude": -6.60177,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Garda Headquarters, Dublin",
+   "register_records": [
+    "41",
+    "42",
+    "677"
+   ],
+   "species": [
+    "Acer saccharinum",
+    "Tilia tomentosa"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.35065,
+   "longitude": -6.2999,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Garrendenny, Co. Laois",
+   "register_records": [
+    "231"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.84092,
+   "longitude": -7.11245,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Garryhill, Co. Carlow",
+   "register_records": [
+    "460"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.67683,
+   "longitude": -6.84557,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Glanleam, Valentia, Co. Kerry",
+   "register_records": [
+    "70",
+    "126",
+    "183",
+    "344"
+   ],
+   "species": [
+    "Araucaria heterophylla",
+    "Clethra arborea",
+    "Cyathea dealbata",
+    "Luma apiculata"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 51.92562,
+   "longitude": -10.31812,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Glebe Gallery, Co. Donegal",
+   "register_records": [
+    "197"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 55.00397,
+   "longitude": -7.90225,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Glenam House, Co. Tipperary",
+   "register_records": [
+    "68",
+    "533"
+   ],
+   "species": [
+    "Araucaria araucana",
+    "Quercus suber"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.35128,
+   "longitude": -7.68313,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Glenbrook House, Co. Wicklow",
+   "register_records": [
+    "335"
+   ],
+   "species": [
+    "Liriodendron tulipifera"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.12782,
+   "longitude": -6.08334,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Glencormac, Co. Wicklow",
+   "register_records": [
+    "181",
+    "611"
+   ],
+   "species": [
+    "Cupressus macrocarpa",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "500 + years"
+   ],
+   "latitude": 53.17294,
+   "longitude": -6.14054,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Glendine House, Waterford",
+   "register_records": [
+    "48"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.11444,
+   "longitude": -7.59069,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Glengarra Woods, Co. Tipperary",
+   "register_records": [
+    "382",
+    "560",
+    "574"
+   ],
+   "species": [
+    "Picea abies",
+    "Sequoiadendron giganteum",
+    "Sorbus aucuparia x aria = S. x thuringiaca"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 52.3244,
+   "longitude": -8.10755,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Glenveagh Castle, Co. Donegal",
+   "register_records": [
+    "702"
+   ],
+   "species": [
+    "Trochodendron aralioides"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 55.03669,
+   "longitude": -7.96645,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Gormanstown College, Co. Meath",
+   "register_records": [
+    "28",
+    "659",
+    "660"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.63604,
+   "longitude": -6.2382,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Gort na mona, Co. Galway",
+   "register_records": [
+    "201",
+    "208",
+    "622"
+   ],
+   "species": [
+    "Fagus sylvatica",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "500 + years"
+   ],
+   "latitude": 53.24962,
+   "longitude": -8.23997,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Grand Canal, Dublin",
+   "register_records": [
+    "417"
+   ],
+   "species": [
+    "Platanus occidentalis x orientalis = P. x hispanica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.33309,
+   "longitude": -6.24781,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Green House, Co. Donegal",
+   "register_records": [
+    "227"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 55.03594,
+   "longitude": -7.65506,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Green Street, Kilkenny",
+   "register_records": [
+    "426",
+    "427"
+   ],
+   "species": [
+    "Populus nigra"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years",
+    "Not known"
+   ],
+   "latitude": 52.65777,
+   "longitude": -7.25422,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Greene Park, Co. Tipperary",
+   "register_records": [
+    "708"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.55752,
+   "longitude": -8.01407,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Greenside, Curragh, Co. Kildare",
+   "register_records": [
+    "542"
+   ],
+   "species": [
+    "Sambucus nigra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.13256,
+   "longitude": -6.8054,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Grennan, Co. Meath",
+   "register_records": [
+    "198"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.71608,
+   "longitude": -7.20197,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Griffith Avenue, Dublin",
+   "register_records": [
+    "418"
+   ],
+   "species": [
+    "Platanus occidentalis x orientalis = P. x hispanica"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.36859,
+   "longitude": -6.22771,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Guinness Brewery, Liberties, Dublin",
+   "register_records": [
+    "442"
+   ],
+   "species": [
+    "Pyrus communis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.34361,
+   "longitude": -6.28296,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Gurteen le Poer, Kilsheelan, Co. Waterford",
+   "register_records": [
+    "121",
+    "277",
+    "432",
+    "538",
+    "549",
+    "558",
+    "676"
+   ],
+   "species": [
+    "Chamaecyparis lawsoniana",
+    "Fraxinus excelsior",
+    "Prunus avium",
+    "Robinia pseudoacacia",
+    "Sequoia sempervirens",
+    "Sequoiadendron giganteum",
+    "Tilia platyphyllos"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.35753,
+   "longitude": -7.59297,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Gurteen, Mullinahone, Co. Tipperary",
+   "register_records": [
+    "256"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.48162,
+   "longitude": -7.53066,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Gyles Quay, Co. Kilkenny",
+   "register_records": [
+    "176"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.25893,
+   "longitude": -7.06712,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Harley Park, Tipperary",
+   "register_records": [
+    "490",
+    "494",
+    "509",
+    "537"
+   ],
+   "species": [
+    "Quercus robur",
+    "Robinia pseudoacacia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "300 - 500 years"
+   ],
+   "latitude": 52.56455,
+   "longitude": -7.46909,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Hawthorn Heights",
+   "register_records": [
+    "297"
+   ],
+   "species": [
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.63156,
+   "longitude": -8.36173,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Hazelwood Forest, Co. Sligo",
+   "register_records": [
+    "453"
+   ],
+   "species": [
+    "Quercus ilex"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 54.2522,
+   "longitude": -8.42695,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Headford Golf Club, Co. Meath",
+   "register_records": [
+    "25",
+    "357",
+    "383"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Metasequoia glyptostroboides",
+    "Picea breweriana"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.72596,
+   "longitude": -6.85118,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Golf course; walkable access not established."
+  },
+  {
+   "site": "Hilton Park, Co. Monaghan",
+   "register_records": [
+    "206",
+    "280",
+    "548",
+    "657"
+   ],
+   "species": [
+    "Fagus sylvatica",
+    "Fraxinus excelsior",
+    "Sequoia sempervirens",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 54.12951,
+   "longitude": -7.24668,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private country house (tours by arrangement); yew 300-500, beech 200-300, redwood 150-200 would be strong if open."
+  },
+  {
+   "site": "Hollymount, Co. Donegal",
+   "register_records": [
+    "723",
+    "724"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 55.08781,
+   "longitude": -7.56667,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Holy Trinity Church, Tipperary",
+   "register_records": [
+    "626"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.46503,
+   "longitude": -7.69438,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Innisfallen Island, Co. Kerry",
+   "register_records": [
+    "306"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.04464,
+   "longitude": -9.55559,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holly record 306 band 500+ years is implausible for holly; nothing recent found (only a 19th-century travel text with a 14 ft stem, not fetched). Yew 613 shipped as kly_002."
+  },
+  {
+   "site": "Islandmore, Co. Limerick",
+   "register_records": [
+    "235"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.51187,
+   "longitude": -8.70702,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Japanese Gardens, Co. Kildare",
+   "register_records": [
+    "354"
+   ],
+   "species": [
+    "Metasequoia glyptostroboides"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.14426,
+   "longitude": -6.90079,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Jiggenstown, Naas, Co. Kildare",
+   "register_records": [
+    "350"
+   ],
+   "species": [
+    "Malus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.21957,
+   "longitude": -6.6978,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "John F. Kennedy Arboretum, Co. Wexford",
+   "register_records": [
+    "13"
+   ],
+   "species": [
+    "Acacia dealbata"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 52.31205,
+   "longitude": -6.93618,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Johnstown Castle, Co. Wexford",
+   "register_records": [
+    "330",
+    "358"
+   ],
+   "species": [
+    "Liquidambar styraciflua",
+    "Metasequoia glyptostroboides"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.29368,
+   "longitude": -6.50369,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Kells Bay Gardens, Co. Kerry",
+   "register_records": [
+    "185"
+   ],
+   "species": [
+    "Dicksonia antarctica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.02217,
+   "longitude": -10.09948,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Kilboy, Co. Tipperary",
+   "register_records": [
+    "104"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.79647,
+   "longitude": -8.21331,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Kilbraghan Cross Roads, Co. Tipperary",
+   "register_records": [
+    "692"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.5935,
+   "longitude": -7.45925,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Kilcarrig Lodge, Co. Carlow",
+   "register_records": [
+    "710"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.69329,
+   "longitude": -6.93125,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Kilcullen Road, Athy, Co. Kildare",
+   "register_records": [
+    "404"
+   ],
+   "species": [
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.00733,
+   "longitude": -6.94133,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Kildalton College, Co. Kilkenny",
+   "register_records": [
+    "114"
+   ],
+   "species": [
+    "Cedrus libani"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.35402,
+   "longitude": -7.31445,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Kilfane House, Co. Kilkenny",
+   "register_records": [
+    "47"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.55032,
+   "longitude": -7.11753,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Horse chestnut colony 200-300; Kilfane Glen is a paid garden but the colony sits at the house, access unclear."
+  },
+  {
+   "site": "Killaloan Lodge, Co. Tipperary",
+   "register_records": [
+    "423"
+   ],
+   "species": [
+    "Populus nigra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.36447,
+   "longitude": -7.62375,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Killary Harbour, Co. Galway",
+   "register_records": [
+    "145"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.59559,
+   "longitude": -9.76414,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Killcreene Hospital, Co. Kilkenny",
+   "register_records": [
+    "268"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.65061,
+   "longitude": -7.27444,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Killegar, Co. Leitrim",
+   "register_records": [
+    "46",
+    "211",
+    "698"
+   ],
+   "species": [
+    "Aesculus hippocastanum",
+    "Fagus sylvatica",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 54.00203,
+   "longitude": -7.60188,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Kilmacurragh, Co. Wicklow",
+   "register_records": [
+    "7",
+    "124",
+    "160",
+    "167",
+    "292",
+    "327"
+   ],
+   "species": [
+    "Abies alba",
+    "Chamaecyparis lawsoniana",
+    "Cryptomeria japonica",
+    "Cupressus lusitanica",
+    "Ginkgo biloba",
+    "Laureliopsis philippiana"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.92773,
+   "longitude": -6.14671,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Kilronan Castle, Ballyfarnon, Co. Roscommon",
+   "register_records": [
+    "9",
+    "703"
+   ],
+   "species": [
+    "Abies bracteata",
+    "Tsuga heterophylla"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.06198,
+   "longitude": -8.18116,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Kiltinan Castle, Co. Tipperary",
+   "register_records": [
+    "467"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.43826,
+   "longitude": -7.65679,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Kinahown, Co. Laois",
+   "register_records": [
+    "489"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 53.14519,
+   "longitude": -7.23895,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Kings Inns, Dublin",
+   "register_records": [
+    "419"
+   ],
+   "species": [
+    "Platanus occidentalis x orientalis = P. x hispanica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.35186,
+   "longitude": -6.27213,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Knockabbey Gardens, Co. Louth",
+   "register_records": [
+    "30",
+    "338",
+    "617"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Liriodendron tulipifera",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.93033,
+   "longitude": -6.57927,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private garden open on a few days; yew 300-500 and sycamore 200-300 would be strong with an open day."
+  },
+  {
+   "site": "Knocklofty House, Co. Tipperary",
+   "register_records": [
+    "108",
+    "429"
+   ],
+   "species": [
+    "Cedrus deodara",
+    "Populus nigra x deltoides = P. x canadensis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.33325,
+   "longitude": -7.78693,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Kylemore Abbey, Co. Galway",
+   "register_records": [
+    "127",
+    "400"
+   ],
+   "species": [
+    "Cordyline australis",
+    "Pinus radiata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.56369,
+   "longitude": -9.90863,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lackagh, Galway",
+   "register_records": [
+    "214"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.36702,
+   "longitude": -8.90225,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lahardan, Co. Tipperary",
+   "register_records": [
+    "264"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.6556,
+   "longitude": -7.7521,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lakefield House, Fethard, Co. Tipperary",
+   "register_records": [
+    "497"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.43754,
+   "longitude": -7.69588,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Landscape House, Co. Waterford",
+   "register_records": [
+    "526"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.35567,
+   "longitude": -7.56554,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Leamonaghan, Co. Offaly",
+   "register_records": [
+    "263"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.29256,
+   "longitude": -7.7419,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Legan, Co. Longford",
+   "register_records": [
+    "60"
+   ],
+   "species": [
+    "Alnus glutinosa"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.61852,
+   "longitude": -7.61428,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Limbrick Cross Roads, Co. Wexford",
+   "register_records": [
+    "318"
+   ],
+   "species": [
+    "Juglans regia"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.73356,
+   "longitude": -6.2935,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Lions Den House, Co. Meath",
+   "register_records": [
+    "200",
+    "695"
+   ],
+   "species": [
+    "Fagus sylvatica",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.48648,
+   "longitude": -6.9321,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Lisabuck, Co. Monaghan",
+   "register_records": [
+    "658"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 54.15565,
+   "longitude": -7.22572,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lisbeg Stud, Galway",
+   "register_records": [
+    "270",
+    "271",
+    "272",
+    "273"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.23862,
+   "longitude": -8.09786,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lismore Castle, Co. Waterford",
+   "register_records": [
+    "40",
+    "251",
+    "347",
+    "362"
+   ],
+   "species": [
+    "Acer rubrum",
+    "Fraxinus excelsior",
+    "Magnolia delavayi",
+    "Metasequoia glyptostroboides"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.14282,
+   "longitude": -7.93391,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Littleton, Co. Tipperary",
+   "register_records": [
+    "103"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.63953,
+   "longitude": -7.7339,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lough Crew Garden, Co. Meath",
+   "register_records": [
+    "682"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.73348,
+   "longitude": -7.14277,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Lough Fea, Co. Monaghan",
+   "register_records": [
+    "67",
+    "203"
+   ],
+   "species": [
+    "Araucaria araucana",
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.9624,
+   "longitude": -6.73635,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private demesne."
+  },
+  {
+   "site": "Lough Key Forest Park, Co. Roscommon",
+   "register_records": [
+    "672"
+   ],
+   "species": [
+    "Thuja plicata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.98487,
+   "longitude": -8.23855,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Lough Rinn Hotel, Co. Leitrim",
+   "register_records": [
+    "66",
+    "123",
+    "337",
+    "449",
+    "704",
+    "705"
+   ],
+   "species": [
+    "Araucaria araucana",
+    "Chamaecyparis lawsoniana",
+    "Liriodendron tulipifera",
+    "Quercus ilex",
+    "Tsuga heterophylla"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 53.89235,
+   "longitude": -7.84913,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Ludden, Limerick",
+   "register_records": [
+    "712"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.59353,
+   "longitude": -8.51814,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Luttrelstown Castle, Dublin",
+   "register_records": [
+    "553"
+   ],
+   "species": [
+    "Sequoiadendron giganteum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.36913,
+   "longitude": -6.41822,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Magheramore, Wicklow",
+   "register_records": [
+    "375"
+   ],
+   "species": [
+    "Olea europaea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.93471,
+   "longitude": -6.03159,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Main Street, Cork",
+   "register_records": [
+    "36"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.23361,
+   "longitude": -8.66916,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Main Street, Kildare.",
+   "register_records": [
+    "663"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.13936,
+   "longitude": -7.06413,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Yew 200-300 (record 663) at Monasterevin Main Street coordinates; whether it stands on public ground or inside Moore Abbey wall not established."
+  },
+  {
+   "site": "Manor Kilbride, Co. Wicklow",
+   "register_records": [
+    "402"
+   ],
+   "species": [
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.16422,
+   "longitude": -6.37675,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Markree Castle, Co. Sligo",
+   "register_records": [
+    "241"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 54.18024,
+   "longitude": -8.47113,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Markree House, Co. Sligo",
+   "register_records": [
+    "15"
+   ],
+   "species": [
+    "Acer campestre"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.17498,
+   "longitude": -8.4583,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Marley Park, Dublin",
+   "register_records": [
+    "117",
+    "603"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.27385,
+   "longitude": -6.26752,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Marlfield House, Co. Tipperary",
+   "register_records": [
+    "239",
+    "333",
+    "684"
+   ],
+   "species": [
+    "Fraxinus excelsior",
+    "Liquidambar styraciflua",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.34254,
+   "longitude": -7.75428,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Mellifont Abbey, Co. Meath",
+   "register_records": [
+    "254"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.74265,
+   "longitude": -6.46458,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mental Health Centre, Co. Sligo",
+   "register_records": [
+    "220"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 54.27998,
+   "longitude": -8.45771,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Mercy Convent, Co. Kerry",
+   "register_records": [
+    "296"
+   ],
+   "species": [
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.06303,
+   "longitude": -9.5123,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Merlin House, Clonmel, Co. Tipperary",
+   "register_records": [
+    "315"
+   ],
+   "species": [
+    "Juglans nigra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.35069,
+   "longitude": -7.69114,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Millford House, Co. Mayo",
+   "register_records": [
+    "618"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 53.57393,
+   "longitude": -9.05867,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Milltown, Co. Monaghan",
+   "register_records": [
+    "286"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.2545,
+   "longitude": -6.98335,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Millvale, Ashford, Co. Wicklow",
+   "register_records": [
+    "604"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.99523,
+   "longitude": -6.10097,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Moat of Ardscull, Co. Kildare",
+   "register_records": [
+    "215"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.02401,
+   "longitude": -6.91447,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Monaincha Abbey, Co. Tipperary",
+   "register_records": [
+    "217"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.94594,
+   "longitude": -7.74724,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Beech 200-300 near the Monaincha ruin near Roscrea; public access to the ruin not established."
+  },
+  {
+   "site": "Monaincha House, Co. Tipperary",
+   "register_records": [
+    "278",
+    "605"
+   ],
+   "species": [
+    "Fraxinus excelsior",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 52.95255,
+   "longitude": -7.75973,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Money House, Co. Wicklow",
+   "register_records": [
+    "23",
+    "196"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.76636,
+   "longitude": -6.63433,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Moore Abbey, Co. Kildare",
+   "register_records": [
+    "584",
+    "651"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.13303,
+   "longitude": -7.05707,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Yew 200-300 and multi-stem yew 300-500; private community grounds."
+  },
+  {
+   "site": "Mount Congreve, Co. Waterford",
+   "register_records": [
+    "177",
+    "349",
+    "364"
+   ],
+   "species": [
+    "Cupressus macrocarpa",
+    "Magnolia sargentiana",
+    "Michelia doltsopa"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 52.2405,
+   "longitude": -7.2207,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mount Juliet, Co. Kilkenny",
+   "register_records": [
+    "524"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.52691,
+   "longitude": -7.18372,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mount Leader, Co. Cork",
+   "register_records": [
+    "568"
+   ],
+   "species": [
+    "Sorbus aucuparia"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.04683,
+   "longitude": -9.06718,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mount St. Josephs, Co. Tipperary",
+   "register_records": [
+    "365",
+    "366"
+   ],
+   "species": [
+    "Morus alba"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.96391,
+   "longitude": -7.8565,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Mount Trenchard, Co. Limerick",
+   "register_records": [
+    "174"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.60441,
+   "longitude": -9.15386,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mount Usher Gardens, Co. Wicklow",
+   "register_records": [
+    "189",
+    "331",
+    "371",
+    "374",
+    "393",
+    "444"
+   ],
+   "species": [
+    "Eucryphia x nymansensis",
+    "Liquidambar styraciflua",
+    "Nothofagus alpina",
+    "Nothofagus dombeyi",
+    "Pinus montezumae",
+    "Quercus castaneifolia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.00718,
+   "longitude": -6.10217,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Paid garden, young Southern beech and others 50-100 years; Monterey pine 100-150 (393) could ship in a depth pass."
+  },
+  {
+   "site": "Moyvore, Co. Westmeath",
+   "register_records": [
+    "462"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.55095,
+   "longitude": -7.65164,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Muckross Abbey, Co. Kerry",
+   "register_records": [
+    "627"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 52.02567,
+   "longitude": -9.49453,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Mullaghmore House, Co. Monaghan",
+   "register_records": [
+    "545",
+    "674"
+   ],
+   "species": [
+    "Sequoia sempervirens",
+    "Thuja plicata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 54.28926,
+   "longitude": -7.04521,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Mullaghmore North, Galway",
+   "register_records": [
+    "150"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.4802,
+   "longitude": -8.59773,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Myross Wood Retreat Centre, Cork",
+   "register_records": [
+    "388"
+   ],
+   "species": [
+    "Picea sitchensis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.5733,
+   "longitude": -9.14818,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Myrtle Grove, Cork",
+   "register_records": [
+    "300",
+    "631",
+    "632",
+    "633",
+    "634",
+    "635"
+   ],
+   "species": [
+    "Ilex aquifolium",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 51.95516,
+   "longitude": -7.85209,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Myshall Community Centre, Co. Carlow",
+   "register_records": [
+    "37",
+    "69"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Araucaria araucana"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.68279,
+   "longitude": -6.78291,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "National Botanic Gardens, Dublin",
+   "register_records": [
+    "74",
+    "107",
+    "356",
+    "577",
+    "588",
+    "730"
+   ],
+   "species": [
+    "Arbutus unedo x andrachne = A. x andrachnoides",
+    "Cedrus atlantica",
+    "Metasequoia glyptostroboides",
+    "Taxodium distichum",
+    "Taxus baccata",
+    "Zelkova carpinifolia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.37245,
+   "longitude": -6.27075,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "National University of Ireland, Galway",
+   "register_records": [
+    "440"
+   ],
+   "species": [
+    "Pterocarya fraxinifolia"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.27677,
+   "longitude": -9.06088,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Newbay House Hotel, Wexford",
+   "register_records": [
+    "360"
+   ],
+   "species": [
+    "Metasequoia glyptostroboides"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 52.32663,
+   "longitude": -6.51104,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  },
+  {
+   "site": "Newbridge Road, Galway",
+   "register_records": [
+    "720"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.48224,
+   "longitude": -8.48841,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Newpass House, Co. Westmeath",
+   "register_records": [
+    "4"
+   ],
+   "species": [
+    "Abies alba"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.65991,
+   "longitude": -7.55059,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Newtownanner House, Co. Tipperary",
+   "register_records": [
+    "115",
+    "578",
+    "689"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Taxodium distichum",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.37152,
+   "longitude": -7.64073,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Newtownanner Stud, Co. Tipperary",
+   "register_records": [
+    "22"
+   ],
+   "species": [
+    "Acer platanoides"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.36526,
+   "longitude": -7.63874,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "No recorded",
+   "register_records": [
+    "719"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.47341,
+   "longitude": -6.80993,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "O'Gulla Shrine, Roscommon",
+   "register_records": [
+    "265"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 53.77735,
+   "longitude": -8.27543,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Oak House, Co. Clare",
+   "register_records": [
+    "482"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.93246,
+   "longitude": -8.42381,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Old Glebe, Co. Dublin",
+   "register_records": [
+    "639"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 53.30083,
+   "longitude": -6.5046,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Old Rectory, Co. Laois",
+   "register_records": [
+    "474"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.09044,
+   "longitude": -7.21434,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Organic Galloway Farm, Drumkeeran, Co. Leitrim",
+   "register_records": [
+    "274",
+    "424"
+   ],
+   "species": [
+    "Fraxinus excelsior",
+    "Populus nigra"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 54.14148,
+   "longitude": -8.09843,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Pink House, Co. Donegal",
+   "register_records": [
+    "709"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 55.09369,
+   "longitude": -7.54175,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Pollinmounty Mill, Co. Carlow",
+   "register_records": [
+    "14"
+   ],
+   "species": [
+    "Acacia dealbata"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 52.46671,
+   "longitude": -6.90049,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Portumna Castle, Co. Galway",
+   "register_records": [
+    "321"
+   ],
+   "species": [
+    "Juniperus communis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.08414,
+   "longitude": -8.22098,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Portumna, Co. Galway",
+   "register_records": [
+    "234"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.09575,
+   "longitude": -8.20441,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Powerscourt, Co. Wicklow",
+   "register_records": [
+    "21",
+    "63",
+    "65",
+    "91",
+    "158",
+    "182",
+    "191",
+    "361",
+    "372",
+    "437",
+    "552"
+   ],
+   "species": [
+    "Acer opalus",
+    "Araucaria araucana",
+    "Castanea sativa",
+    "Cryptomeria japonica",
+    "Cupressus sempervirens",
+    "Fagus sylvatica",
+    "Metasequoia glyptostroboides",
+    "Nothofagus betuloides",
+    "Pseudotsuga menziesii",
+    "Sequoiadendron giganteum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years",
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.18495,
+   "longitude": -6.18403,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Quakers Field, Co. Laois",
+   "register_records": [
+    "351"
+   ],
+   "species": [
+    "Malus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.84922,
+   "longitude": -6.9869,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "RTE  Studio, Donnybrook, Dublin",
+   "register_records": [
+    "76"
+   ],
+   "species": [
+    "Arbutus unedo x andrachne = A. x andrachnoides"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.31567,
+   "longitude": -6.22429,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Ragwell, Clonmel, Co. Waterford",
+   "register_records": [
+    "138"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.34631,
+   "longitude": -7.68339,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rahardrum, Co. Cavan",
+   "register_records": [
+    "458"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.82887,
+   "longitude": -7.0677,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Raheen Woods, Co. Clare",
+   "register_records": [
+    "504"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.8968,
+   "longitude": -8.50622,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Brian Boru Oak (register Named tree, 300-500 years, 52.8968 -8.50622). Sources conflict: a Clare library page describes an easy nature walk through the wood, another source says the tree is on private land; the Offaly Express columnist found it hard to locate. Tradition (not verified) ties it to Brian Boru and a bough sawn for a Viking boat. Needs a session to settle access, then it is a strong ship."
+  },
+  {
+   "site": "Ratharney, Longford",
+   "register_records": [
+    "212"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.59948,
+   "longitude": -7.64991,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rathdrum Road, Co. Wicklow",
+   "register_records": [
+    "465"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.94622,
+   "longitude": -6.17871,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Rathkenny House, Co. Meath",
+   "register_records": [
+    "606",
+    "607",
+    "608",
+    "609",
+    "610"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 53.76106,
+   "longitude": -6.65741,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Rathmore, Co. Longford",
+   "register_records": [
+    "218"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.54547,
+   "longitude": -7.77976,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rathwade, Co. Carlow",
+   "register_records": [
+    "681"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.74226,
+   "longitude": -6.93796,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Ravenswell, Wicklow",
+   "register_records": [
+    "395"
+   ],
+   "species": [
+    "Pinus pinea"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.20751,
+   "longitude": -6.11279,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Red House, Co. Louth",
+   "register_records": [
+    "116",
+    "219",
+    "302"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Fagus sylvatica",
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.86712,
+   "longitude": -6.53869,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Redhills House, Co. Cavan",
+   "register_records": [
+    "27",
+    "662"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 54.09972,
+   "longitude": -7.31595,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Reenadinna Wood, Killarney National Park, Co. Kerry",
+   "register_records": [
+    "59",
+    "73",
+    "310",
+    "581"
+   ],
+   "species": [
+    "Alnus glutinosa",
+    "Arbutus unedo",
+    "Ilex aquifolium",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.01487,
+   "longitude": -9.52117,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Earlier pass: 25 ha wood, no tree-level position; Ancient Yew Group has the largest yew at 3.56 m girth, 14 m tall (2010 visit). Wood is the destination; needs a GPS fix."
+  },
+  {
+   "site": "Reenagross Woodland Park, Co. Kerry",
+   "register_records": [
+    "399"
+   ],
+   "species": [
+    "Pinus radiata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.87732,
+   "longitude": -9.57756,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Reynella House, Mullingar, Co. Westmeath",
+   "register_records": [
+    "294"
+   ],
+   "species": [
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.5716,
+   "longitude": -7.16161,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Richardstown Castle, Co. Louth",
+   "register_records": [
+    "172"
+   ],
+   "species": [
+    "Cupressus macrocarpa"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.85432,
+   "longitude": -6.45695,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Riverview, Co. Wexford",
+   "register_records": [
+    "566"
+   ],
+   "species": [
+    "Sorbus aria"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.24238,
+   "longitude": -6.93468,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Roachestown House, Co. Meath",
+   "register_records": [
+    "615"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "500 + years"
+   ],
+   "latitude": 53.72357,
+   "longitude": -6.62557,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Robinstown, Co. Meath",
+   "register_records": [
+    "711"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.59137,
+   "longitude": -6.71966,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rockfield House, Co. Westmeath",
+   "register_records": [
+    "102"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.64262,
+   "longitude": -7.55613,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Rockview, Ballyhaise, Co. Cavan",
+   "register_records": [
+    "210"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.04211,
+   "longitude": -7.34824,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rossanna, Co. Wicklow",
+   "register_records": [
+    "53",
+    "94",
+    "457",
+    "645"
+   ],
+   "species": [
+    "Aesculus hippocastanum",
+    "Castanea sativa",
+    "Quercus petraea",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years",
+    "500 + years"
+   ],
+   "latitude": 53.00549,
+   "longitude": -6.10077,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rossylongon, Co. Donegal",
+   "register_records": [
+    "718"
+   ],
+   "species": [
+    "Ulmus glabra"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.64559,
+   "longitude": -8.13433,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Rubble, Swinford, Co. Mayo",
+   "register_records": [
+    "134"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.97242,
+   "longitude": -8.97597,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Russellstown Park, Co. Carlow",
+   "register_records": [
+    "532"
+   ],
+   "species": [
+    "Quercus suber"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.85963,
+   "longitude": -6.83261,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Ryecourt, Cork",
+   "register_records": [
+    "483"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 51.85611,
+   "longitude": -8.79221,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Saffron Hill, Cork",
+   "register_records": [
+    "409"
+   ],
+   "species": [
+    "Pinus sylvestris"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.20617,
+   "longitude": -8.57982,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Salterbridge House, Waterford",
+   "register_records": [
+    "421",
+    "534",
+    "667"
+   ],
+   "species": [
+    "Platanus occidentalis x orientalis = P. x hispanica",
+    "Quercus suber",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.14951,
+   "longitude": -7.87969,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Screggan, Co. Offaly",
+   "register_records": [
+    "433"
+   ],
+   "species": [
+    "Prunus avium"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.25155,
+   "longitude": -7.55511,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Shanbally Castle, Co. Tipperary",
+   "register_records": [
+    "97"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.29264,
+   "longitude": -8.04175,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Shannongrove, Co. Limerick",
+   "register_records": [
+    "99",
+    "100",
+    "101"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.6599,
+   "longitude": -8.86122,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Shelton Abbey, Co. Wicklow",
+   "register_records": [
+    "339",
+    "385",
+    "621"
+   ],
+   "species": [
+    "Liriodendron tulipifera",
+    "Picea sitchensis",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "200 - 300 years",
+    "300 - 500 years"
+   ],
+   "latitude": 52.81474,
+   "longitude": -6.19115,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Open prison grounds; yew 300-500 and tulip tree 200-300 not open ground."
+  },
+  {
+   "site": "Shercock Road, Monaghan",
+   "register_records": [
+    "51"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.97919,
+   "longitude": -6.73214,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Shillelagh, Co. Wicklow",
+   "register_records": [
+    "456",
+    "535",
+    "544"
+   ],
+   "species": [
+    "Quercus petraea",
+    "Quercus suber",
+    "Sequoia sempervirens"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 52.75351,
+   "longitude": -6.49442,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Sligo Road, Donegal",
+   "register_records": [
+    "52"
+   ],
+   "species": [
+    "Aesculus hippocastanum"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.65126,
+   "longitude": -8.11044,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Somerville House, Co. Meath",
+   "register_records": [
+    "224"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.62957,
+   "longitude": -6.50854,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "St Anne's Park, Dublin",
+   "register_records": [
+    "447",
+    "450"
+   ],
+   "species": [
+    "Quercus ilex"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.37245,
+   "longitude": -6.1673,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "St Benin's Well, Tuam, Co. Galway",
+   "register_records": [
+    "230"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.53939,
+   "longitude": -8.89263,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Bernard's Well, Co. Limerick",
+   "register_records": [
+    "275"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.48613,
+   "longitude": -8.95704,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Brigid's Well, Co. Westmeath",
+   "register_records": [
+    "258"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.48465,
+   "longitude": -7.58178,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Colman's Well, Gort, Co. Galway",
+   "register_records": [
+    "130",
+    "261"
+   ],
+   "species": [
+    "Crataegus monogyna",
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.11492,
+   "longitude": -8.80265,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Colmcilles Holy Well, Portsalon, Co. Donegal",
+   "register_records": [
+    "129"
+   ],
+   "species": [
+    "Corylus avellana"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 55.22691,
+   "longitude": -7.62155,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Flannan's Well, Co. Clare",
+   "register_records": [
+    "260"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.90534,
+   "longitude": -9.15504,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Mary's Well, Ballina, Co. Mayo",
+   "register_records": [
+    "132"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 54.16869,
+   "longitude": -9.14397,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Marys Church, Co. Leitrim",
+   "register_records": [
+    "655"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.97105,
+   "longitude": -7.64537,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St Patricks Bush, Co. Roscommon",
+   "register_records": [
+    "146"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 53.67333,
+   "longitude": -8.34043,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St Patricks Well, Aughnasheelan, Co. Leitrim",
+   "register_records": [
+    "255"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.08503,
+   "longitude": -7.87036,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Patricks Well, Co. Sligo",
+   "register_records": [
+    "276"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 54.20993,
+   "longitude": -8.65742,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St Pauls Church, Co. Wicklow",
+   "register_records": [
+    "623"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 53.20455,
+   "longitude": -6.109,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St Stephens Green, Dublin",
+   "register_records": [
+    "541"
+   ],
+   "species": [
+    "Salix alba x babylonica = S. x sepulcralis"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 53.33847,
+   "longitude": -6.25888,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St. Mollins Well, Thomastown, Co. Kilkenny",
+   "register_records": [
+    "62"
+   ],
+   "species": [
+    "Alnus glutinosa"
+   ],
+   "age_bands_2009": [
+    "Not known"
+   ],
+   "latitude": 52.43037,
+   "longitude": -7.11509,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "St. Patrick's Bush, Co. Kilkenny",
+   "register_records": [
+    "147"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "Not known"
+   ],
+   "latitude": 52.60836,
+   "longitude": -7.26488,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St.Carthach Church, Tullamore, Co. Offaly",
+   "register_records": [
+    "149",
+    "625"
+   ],
+   "species": [
+    "Crataegus monogyna",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.27873,
+   "longitude": -7.61243,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St.Finbar's Oratory, Ballingeary, Co. Cork",
+   "register_records": [
+    "253"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 51.83944,
+   "longitude": -9.31821,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "St.Patrick's College, Co. Kildare",
+   "register_records": [
+    "57",
+    "629",
+    "646"
+   ],
+   "species": [
+    "Ailanthus altissima",
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years",
+    "500 + years"
+   ],
+   "latitude": 53.38022,
+   "longitude": -6.59448,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Yews of 500+ years, two records (629 named, 646); on the Maynooth seminary grounds, public access not established."
+  },
+  {
+   "site": "Stradbally Hall, Co. Laois",
+   "register_records": [
+    "204"
+   ],
+   "species": [
+    "Fagus sylvatica"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.01338,
+   "longitude": -7.15098,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Strokestown Park, Co. Roscommon",
+   "register_records": [
+    "472",
+    "686"
+   ],
+   "species": [
+    "Quercus robur",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.78011,
+   "longitude": -8.0979,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Shipped sweet chestnut 85 and oak 476; lime 686 (multi-stem, 200-300) left for depth."
+  },
+  {
+   "site": "Swiss Cottage, Co. Tipperary",
+   "register_records": [
+    "647"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.35689,
+   "longitude": -7.92255,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tankardstown House, Co. Meath",
+   "register_records": [
+    "118",
+    "295"
+   ],
+   "species": [
+    "Cedrus libani",
+    "Ginkgo biloba"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 53.74051,
+   "longitude": -6.6098,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Temple House, Co. Sligo",
+   "register_records": [
+    "236",
+    "543"
+   ],
+   "species": [
+    "Fraxinus excelsior",
+    "Sambucus nigra"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years",
+    "50 - 100 years"
+   ],
+   "latitude": 54.11832,
+   "longitude": -8.59341,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Templeathea, Co. Limerick",
+   "register_records": [
+    "122"
+   ],
+   "species": [
+    "Chamaecyparis lawsoniana"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 52.47038,
+   "longitude": -9.27339,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Templeport, Bawnboy, Co. Cavan",
+   "register_records": [
+    "32",
+    "207",
+    "688"
+   ],
+   "species": [
+    "Acer pseudoplatanus",
+    "Fagus sylvatica",
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 54.09567,
+   "longitude": -7.67792,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tentore House, Co. Laois",
+   "register_records": [
+    "443"
+   ],
+   "species": [
+    "Pyrus communis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.87902,
+   "longitude": -7.47109,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "The Bishop's See, Co. Cavan",
+   "register_records": [
+    "345"
+   ],
+   "species": [
+    "Magnolia acuminata"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.98332,
+   "longitude": -7.4132,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "The Cedars, Wicklow",
+   "register_records": [
+    "311"
+   ],
+   "species": [
+    "Ilex aquifolium x perado = I. x altaclerensis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.91493,
+   "longitude": -6.08135,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "The Cottage, Roscrea, Co. Tipperary",
+   "register_records": [
+    "281"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.95593,
+   "longitude": -7.78775,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "The Gearagh, Macroom, Co. Cork",
+   "register_records": [
+    "454"
+   ],
+   "species": [
+    "Quercus petraea"
+   ],
+   "age_bands_2009": [
+    "Not known"
+   ],
+   "latitude": 51.88855,
+   "longitude": -8.97407,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "The Mall, Co. Offaly",
+   "register_records": [
+    "413"
+   ],
+   "species": [
+    "Platanus orientalis"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.09543,
+   "longitude": -7.90821,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "The Old Bog Road, Connemara, Co. Galway",
+   "register_records": [
+    "142",
+    "305"
+   ],
+   "species": [
+    "Crataegus monogyna",
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "50 - 100 years"
+   ],
+   "latitude": 53.45075,
+   "longitude": -9.94521,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "The Old Rectory, Ardee, Co. Louth",
+   "register_records": [
+    "727",
+    "728"
+   ],
+   "species": [
+    "Ulmus laevis"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 53.85422,
+   "longitude": -6.54573,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "The Presbytry, Dublin ",
+   "register_records": [
+    "701"
+   ],
+   "species": [
+    "Toona sinensis"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.35749,
+   "longitude": -6.26765,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "The Square, Co. Kilkenny",
+   "register_records": [
+    "56"
+   ],
+   "species": [
+    "Aesculus x carnea"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 52.7318,
+   "longitude": -7.39759,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Street or roadside tree; single young or unremarkable record, no page names it."
+  },
+  {
+   "site": "Thilly Church, Tullamore, Co. Offaly",
+   "register_records": [
+    "282",
+    "283"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "300 - 500 years"
+   ],
+   "latitude": 53.31065,
+   "longitude": -7.54337,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Threecastles House, Co. Kilkenny",
+   "register_records": [
+    "445"
+   ],
+   "species": [
+    "Quercus cerris"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.7089,
+   "longitude": -7.31868,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Tinarana House, Co. Clare",
+   "register_records": [
+    "244"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.86393,
+   "longitude": -8.45835,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Tinnranny, Co. Kilkenny",
+   "register_records": [
+    "135"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.40841,
+   "longitude": -6.99243,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tober lachteen, Manister, Co. Limerick",
+   "register_records": [
+    "257"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.53686,
+   "longitude": -8.6677,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tomies Wood, Killarney, Co. Kerry",
+   "register_records": [
+    "308"
+   ],
+   "species": [
+    "Ilex aquifolium"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.03085,
+   "longitude": -9.56907,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tomnafinnoge Wood, Co. Wicklow",
+   "register_records": [
+    "381"
+   ],
+   "species": [
+    "Picea abies"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.76222,
+   "longitude": -6.50163,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Toureen, Co. Tipperary",
+   "register_records": [
+    "731"
+   ],
+   "species": [
+    "Zelkova carpinifolia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.41005,
+   "longitude": -7.9898,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tourin Castle, Co. Waterfod",
+   "register_records": [
+    "420"
+   ],
+   "species": [
+    "Platanus occidentalis x orientalis = P. x hispanica"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.1194,
+   "longitude": -7.86084,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Tower Wood, Co. Kerry",
+   "register_records": [
+    "72"
+   ],
+   "species": [
+    "Arbutus unedo"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 51.98051,
+   "longitude": -9.57314,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tromroe, Co. Westmeath",
+   "register_records": [
+    "245"
+   ],
+   "species": [
+    "Fraxinus excelsior"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.69368,
+   "longitude": -7.31121,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tuamgraney, Co. Clare",
+   "register_records": [
+    "694"
+   ],
+   "species": [
+    "Tilia platyphyllos x cordata = T. x europaea"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 52.89784,
+   "longitude": -8.53964,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Lime in Tuamgraney village (register \"Unusual location\", 150-200 years); exact spot and public access not established."
+  },
+  {
+   "site": "Tullowbrin, Kilkenny",
+   "register_records": [
+    "38"
+   ],
+   "species": [
+    "Acer pseudoplatanus"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years"
+   ],
+   "latitude": 52.72378,
+   "longitude": -7.17383,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tully, Co. Kildare",
+   "register_records": [
+    "384",
+    "670"
+   ],
+   "species": [
+    "Picea sitchensis",
+    "Tetradium daniellii"
+   ],
+   "age_bands_2009": [
+    "0 - 50 years",
+    "100 - 150 years"
+   ],
+   "latitude": 53.14248,
+   "longitude": -6.90722,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tullymore, Co. Donegal",
+   "register_records": [
+    "131"
+   ],
+   "species": [
+    "Crataegus monogyna"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 54.53803,
+   "longitude": -8.13946,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Tullynally Castle, Co. Westmeath",
+   "register_records": [
+    "5",
+    "199",
+    "205",
+    "501"
+   ],
+   "species": [
+    "Abies alba",
+    "Fagus sylvatica",
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years",
+    "200 - 300 years"
+   ],
+   "latitude": 53.6866,
+   "longitude": -7.32094,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Paid garden; King Lir beech ambiguous between two records (earlier pass), others unnamed."
+  },
+  {
+   "site": "University College Cork",
+   "register_records": [
+    "329",
+    "441"
+   ],
+   "species": [
+    "Ligustrum lucidum",
+    "Pterocarya fraxinifolia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 51.89331,
+   "longitude": -8.49029,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "University College Dublin",
+   "register_records": [
+    "416"
+   ],
+   "species": [
+    "Platanus orientalis"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.30274,
+   "longitude": -6.21201,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Institution, farm or office grounds; not open to the public."
+  },
+  {
+   "site": "Virginia, Co. Cavan",
+   "register_records": [
+    "665"
+   ],
+   "species": [
+    "Taxus baccata"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.83517,
+   "longitude": -7.08319,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Well of Doon, Co. Donegal",
+   "register_records": [
+    "78"
+   ],
+   "species": [
+    "Betula pendula"
+   ],
+   "age_bands_2009": [
+    "Not known"
+   ],
+   "latitude": 55.02465,
+   "longitude": -7.82108,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "Wells House, Wexford",
+   "register_records": [
+    "572",
+    "573"
+   ],
+   "species": [
+    "Sorbus x latifolia"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years"
+   ],
+   "latitude": 52.52827,
+   "longitude": -6.34696,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Holy-well tree (ash or hawthorn); possibly open ground but no source for access or girth; a depth pass could place it."
+  },
+  {
+   "site": "Westfield, Co. Laois",
+   "register_records": [
+    "86"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "300 - 500 years"
+   ],
+   "latitude": 52.97645,
+   "longitude": -7.50239,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Westport House, Westport, Co. Mayo",
+   "register_records": [
+    "579"
+   ],
+   "species": [
+    "Taxodium distichum"
+   ],
+   "age_bands_2009": [
+    "50 - 100 years"
+   ],
+   "latitude": 53.80064,
+   "longitude": -9.53592,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Bald cypress 50-100 years, young and unremarkable."
+  },
+  {
+   "site": "Woodlawn House, Kilconnell, Co. Galway",
+   "register_records": [
+    "673",
+    "675"
+   ],
+   "species": [
+    "Thuja plicata",
+    "Tilia platyphyllos"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 53.33125,
+   "longitude": -8.48133,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Private house or demesne; no source says the public may walk in."
+  },
+  {
+   "site": "Woodlawn, Galway",
+   "register_records": [
+    "353"
+   ],
+   "species": [
+    "Malus sylvestris"
+   ],
+   "age_bands_2009": [
+    "150 - 200 years"
+   ],
+   "latitude": 53.33151,
+   "longitude": -8.48683,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Woodpark Golf Club, Co. Clare",
+   "register_records": [
+    "522"
+   ],
+   "species": [
+    "Quercus robur"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 52.92536,
+   "longitude": -8.45959,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Golf course; walkable access not established."
+  },
+  {
+   "site": "Woodstock Gardens, Co. Kilkenny",
+   "register_records": [
+    "11",
+    "64",
+    "546",
+    "547",
+    "554"
+   ],
+   "species": [
+    "Abies procera",
+    "Araucaria araucana",
+    "Sequoia sempervirens",
+    "Sequoiadendron giganteum"
+   ],
+   "age_bands_2009": [
+    "100 - 150 years",
+    "150 - 200 years"
+   ],
+   "latitude": 52.47403,
+   "longitude": -7.0579,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Site not established as open to the public; register-only row kept as a lead."
+  },
+  {
+   "site": "Zephyr Lodge, Co. Meath",
+   "register_records": [
+    "89"
+   ],
+   "species": [
+    "Castanea sativa"
+   ],
+   "age_bands_2009": [
+    "200 - 300 years"
+   ],
+   "latitude": 53.74935,
+   "longitude": -6.86743,
+   "source": "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0)",
+   "reason": "Hotel or retreat grounds; public access not established."
+  }
+ ],
+ "blocked": []
+}

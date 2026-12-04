@@ -1,0 +1,64 @@
+{
+  "city": "Mountrath",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "At Clonenagh, by the N7 between Mountrath and Portlaoise in County Laois, a sycamore stands on open ground beside an old church and its cross slabs. Ireland's heritage tree survey of 2009 listed it among the country's named trees as St Fintan's Tree. Local tradition says the saint's holy well moved into its trunk, and that people tied rags to its branches and hammered coins into its bark. By the same accounts, the old tree fell in a storm in the early 1990s and grew again from its stump.",
+  "meta_description": "St Fintan's Tree at Clonenagh near Mountrath, Co. Laois, a sycamore on Ireland's heritage tree register with a holy well tradition.",
+  "hero_tree_id": "mtr_001",
+  "oldest_tree_id": "mtr_001",
+  "question_meta": "St Fintan's Tree at Clonenagh near Mountrath, County Laois: the sycamore of the holy well tradition, its age and how to find it.",
+  "question_answer": "The tree to see near Mountrath is St Fintan's Tree at Clonenagh, a many-stemmed sycamore that Ireland's heritage tree survey listed in 2009 and put at 200 to 300 years. It stands on open ground beside the N7 between Mountrath and Portlaoise, next to the Clonenagh church and its cross slabs.",
+  "question_context": "The story told at Clonenagh is that St Fintan's holy well moved into this tree, and that water gathered in the trunk of the roadside sycamore. People came to it as they came to wells, tying rags to the branches and hammering coins into the bark. By the same accounts the old tree came down in a storm in the early 1990s and grew again from its stump. None of this is confirmed by a record we could check, so it stands as the tradition of the place rather than proven history. Ireland's heritage tree survey visited in July 2009 and listed it as St Fintan's Tree, a multi-stemmed sycamore of 200 to 300 years. That age cannot belong to stems that regrew in the 1990s. If it belongs to anything, it is the stump and roots beneath them, and even that is a judgement by eye. The 2009 survey is the last record of the tree we have.",
+  "faq": [
+    {
+      "q": "Why is it called St Fintan's Tree?",
+      "a": "By local tradition, St Fintan's holy well moved into its trunk, and people came to it as they came to wells. No record we could check confirms the story."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Ireland's heritage tree survey put it at 200 to 300 years in 2009. If the tree regrew from its stump in the 1990s, that age can only belong to the stump and roots."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. It stands on open ground by the N7 between Mountrath and Portlaoise, beside the Clonenagh church and its cross slabs."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mtr_001",
+      "name": "St Fintan's Wish Tree",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Clonenagh, Mountrath, Co. Laois",
+        "latitude": 53.01073,
+        "longitude": -7.41912,
+        "neighbourhood": "Mountrath"
+      },
+      "location_site": {
+        "name": "Clonenagh holy tree",
+        "radius_m": 30
+      },
+      "story": "By local tradition, St Fintan's holy well moved into this tree. The story told at Clonenagh, between Mountrath and Portlaoise, is that water gathered in the trunk of the sycamore by the roadside, and people came to it the way they came to wells, tying rags to the branches and hammering coins into the bark.\n\nBy the same accounts, the old tree came down in a storm in the early 1990s and grew again from its stump. In 2009 the tree there had many stems. None of this is confirmed by a record we could check, so read it as the tradition of the place, not as proven history.\n\nIreland's heritage tree survey, which visited in July 2009, listed it among the named trees of the country as St Fintan's Tree, a multi-stemmed sycamore of 200 to 300 years. That age cannot belong to the stems if the tree regrew in the 1990s. If it belongs to anything, it is the stump and roots underneath, and even that is a judgement by eye.\n\nThe tree stands on open ground by the road, beside the Clonenagh church and its old cross slabs. The last record of it we have is the 2009 survey. If you pass, tell us how it looks now.",
+      "how_to_recognise": "You can recognise it as the many-stemmed sycamore by the roadside at Clonenagh, between Mountrath and Portlaoise, beside the church and its cross slabs.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Roadside beside the N7 between Mountrath and Portlaoise, next to the Clonenagh church and cross slabs; open ground.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

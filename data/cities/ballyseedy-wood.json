@@ -1,0 +1,96 @@
+{
+  "city": "Ballyseedy Wood",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Ballyseedy Wood is public woodland just outside Tralee in County Kerry, with free walking paths through it. Ireland's heritage tree survey passed through on 1 October 2009 and recorded two trees here. One is a yew that grew several trunks instead of one, given 200 to 300 years. The other is an alder the survey called an exceptional specimen and put at 150 to 200 years, which is old for a short-lived species. They stand nearly two kilometres apart, so seeing both makes a walk.",
+  "meta_description": "Two heritage trees in Ballyseedy Wood near Tralee, a many-stemmed yew and an old alder, on free woodland paths.",
+  "hero_tree_id": "trl_001",
+  "oldest_tree_id": "trl_001",
+  "question_meta": "The yew and alder in Ballyseedy Wood near Tralee, Co. Kerry, on Ireland's heritage tree register, and how to find them.",
+  "question_answer": "The oldest tree we know of in Ballyseedy Wood is a many-stemmed yew, given 200 to 300 years by Ireland's heritage tree survey in 2009. It stands beside the free public paths in the wood outside Tralee, nearly two kilometres west of an alder from the same survey.",
+  "question_context": "Aubrey Fennell recorded both trees for the Tree Council of Ireland on 1 October 2009. He listed the yew among his trees with character for its many stems. Yews are hard to date, because their hearts hollow out with age and the oldest rings go with them, so the band is an estimate rather than a measurement. If it holds, the yew was growing in the wood before the Famine. The alder is a maiden, grown on its own trunk and never cut back, and the register called it an exceptional specimen with an age of 150 to 200 years. That is old for an alder, and a tree that has grown broad on wet ground can look older than it is, so read the band as the surveyor's judgement. The register gives no girth or height for either tree. Both pins are good to about a hundred metres, so look for the cluster of yew stems among the trees around it.",
+  "faq": [
+    {
+      "q": "How old are the trees in Ballyseedy Wood?",
+      "a": "The 2009 survey gave the yew 200 to 300 years and the alder 150 to 200, both estimates rather than measurements."
+    },
+    {
+      "q": "Is Ballyseedy Wood free?",
+      "a": "Yes. Its woodland paths are public and free to walk."
+    },
+    {
+      "q": "How far apart are the two trees?",
+      "a": "Nearly two kilometres, the alder to the east of the yew."
+    },
+    {
+      "q": "How do you find the yew?",
+      "a": "Its pin is good to about a hundred metres, so look for a cluster of stems rising from one base."
+    }
+  ],
+  "trees": [
+    {
+      "id": "trl_001",
+      "name": "The Ballyseedy Wood Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Ballyseedy Wood, Tralee, Co. Kerry",
+        "latitude": 52.25383,
+        "longitude": -9.6671,
+        "neighbourhood": "Tralee"
+      },
+      "story": "This yew in Ballyseedy Wood, just outside Tralee, grew not one trunk but several, and that shape is why Ireland's register of heritage trees took note of it. The Tree Council's survey reached the wood on 1 October 2009, and its recorder, Aubrey Fennell, listed the tree among his \"trees with character\" as a multi-stemmed yew. He put its age at 200 to 300 years. That is an estimate rather than a measurement, and yews make liars of everyone who tries to date them, because their hearts hollow out with age and the oldest rings go with them. The band was also given in 2009, so the tree has added years since. If the estimate holds, this yew was already growing in the wood before the Famine, and it has kept its dark needles through every winter after. The register says nothing more about it, no girth, no height, no name. What it does give is a place to walk to, on the free public paths through the wood. An alder from the same survey stands nearly two kilometres east. The pin is good to about a hundred metres, so look for the cluster of stems among the trees around it.",
+      "how_to_recognise": "You can recognise it by its several stems rising together under dark evergreen needles, the yew's habit all year. It stands in Ballyseedy Wood near Tralee, nearly two kilometres west of the old alder.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Ballyseedy Wood, public woodland walks near Tralee, free.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trl_002",
+      "name": "The Ballyseedy Wood Alder",
+      "species": "Black Alder (Alnus glutinosa)",
+      "age_estimate": "roughly 150 to 200 years",
+      "age_min": 167,
+      "age_max": 217,
+      "location": {
+        "address": "Ballyseedy Wood, Tralee, Co. Kerry",
+        "latitude": 52.2545,
+        "longitude": -9.64086,
+        "neighbourhood": "Tralee"
+      },
+      "story": "Alder is a short-lived tree, which makes this one in Ballyseedy Wood either a rarity or a misjudgement. Ireland's register of heritage trees called it an \"exceptional specimen\" when the Tree Council's survey passed through on 1 October 2009, and gave it an age of 150 to 200 years. That is old for an alder, old enough that the figure deserves a raised eyebrow. The register's ages are estimates, not measurements, and an alder that has grown big and broad on wet ground can look older than it is. So read the band as the surveyor's judgement, and the true age as an open question. Whatever its years, the tree itself impressed him enough to make the list. It is a maiden tree, grown on its own trunk and never cut back. The register gives no girth or height. It stands beside the free public paths that wind through the wood outside Tralee, nearly two kilometres east of a many-stemmed yew from the same survey. The 2009 record is the latest we have of it standing. If you know its age, or see it, tell us.",
+      "how_to_recognise": "You can recognise it as an alder on a single uncut trunk, with small woody cones hanging on through winter. It stands in Ballyseedy Wood near Tralee, nearly two kilometres east of the many-stemmed yew.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Ballyseedy Wood, public woodland walks, free.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

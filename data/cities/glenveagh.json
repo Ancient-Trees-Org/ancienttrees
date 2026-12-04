@@ -1,0 +1,96 @@
+{
+  "city": "Glenveagh",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Glenveagh National Park in County Donegal is run by the NPWS and free to enter, with castle gardens reached on foot or by shuttle bus. Ireland's heritage tree survey recorded two trees here on 21 October 2009, each put at 100 to 150 years. One is a sessile oak out in the park that somebody gave a name the published data leaves out. The other is a holly in the castle gardens, allowed to grow into a tree on a single trunk.",
+  "meta_description": "Two heritage trees in Glenveagh National Park, Co. Donegal, a holly in the castle gardens and a named sessile oak out in the park.",
+  "hero_tree_id": "gvh_001",
+  "oldest_tree_id": "gvh_001",
+  "question_meta": "The named sessile oak and the castle holly in Glenveagh National Park, Co. Donegal, and how to see them on a free visit.",
+  "question_answer": "Glenveagh's two heritage-register trees are a named sessile oak out in the park and a holly in the castle gardens, both put at 100 to 150 years by Ireland's heritage tree survey in 2009. They stand about a kilometre and a half apart, and entry to the national park is free.",
+  "question_context": "Both bands were judged on the day rather than counted from rings, which makes these mature trees rather than ancient ones. The oak is a maiden, one trunk never cut back, and if the band is right it was planted or seeded between about 1860 and 1910. Sessile oak is the oak of Ireland's western hills and old woods, its acorns sitting straight on the twig with no stalk. The register filed it under named trees but left the name out of its data. The holly is also a maiden, recorded as part of the castle garden's tree collection. Holly grows slowly and is usually a hedge plant or an understorey shrub, so a single-stemmed tree past its first century is not a common sight. Only female hollies carry berries, and the register does not say which this is. The gardens are open daily in season. Both pins come from 100-metre grid squares.",
+  "faq": [
+    {
+      "q": "How old are the Glenveagh trees?",
+      "a": "Ireland's heritage tree survey put the oak and the holly at 100 to 150 years each in 2009."
+    },
+    {
+      "q": "Is Glenveagh free?",
+      "a": "Yes. Entry to the national park is free, and the castle gardens are reached on foot or by shuttle bus."
+    },
+    {
+      "q": "How far is the oak from the castle?",
+      "a": "About a kilometre and a half, so it is a walk rather than a stop on the way."
+    },
+    {
+      "q": "What is the oak called?",
+      "a": "The register lists it as a named tree but leaves the name out. If you know it, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gvh_001",
+      "name": "The Glenveagh Castle Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Glenveagh National Park, Co. Donegal",
+        "latitude": 55.04858,
+        "longitude": -7.94441,
+        "neighbourhood": "Churchill"
+      },
+      "story": "Somebody in Donegal gave this oak a name, and Ireland's national heritage register agreed it deserved one. The name itself is missing from the published data.\n\nThe Tree Council of Ireland's survey recorded it on 21 October 2009 under named trees, a sessile oak growing as a maiden, one trunk never cut back. It put the tree at 100 to 150 years old, a band judged on the day rather than counted from rings. That makes it a mature oak rather than an ancient one, planted or seeded between about 1860 and 1910 if the band is right.\n\nSessile oak is the oak of Ireland's western hills and old woods. Its acorns sit straight on the twig with no stalk, which is what the name means, and the leaves carry the stalk instead. In a park better known for its castle gardens, this is a native tree on its own ground.\n\nThis oak stands out in the park, about a kilometre and a half from the castle gardens, so it is a walk rather than a stop on the way to the castle. Entry to Glenveagh is free. Our pin comes from a 100-metre grid square and the register holds no girth or height. If you know the name it was given, or why, tell us.",
+      "how_to_recognise": "You can recognise it as a sessile oak by its stalkless acorns and stalked leaves, on a single trunk. It stands out in Glenveagh National Park, about 1.5 kilometres from the castle gardens.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Glenveagh National Park (NPWS), free entry; castle gardens reached by shuttle bus or walk.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "gvh_002",
+      "name": "The Glenveagh Castle Holly",
+      "species": "Common Holly (Ilex aquifolium)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Glenveagh Castle Gardens, Co. Donegal",
+        "latitude": 55.03706,
+        "longitude": -7.96593,
+        "neighbourhood": "Churchill"
+      },
+      "story": "Most holly in Ireland is a hedge plant or an understorey shrub. This one in the Glenveagh Castle gardens was allowed to become a tree, and Ireland's national heritage register put it on the list.\n\nThe Tree Council of Ireland's survey recorded it on 21 October 2009 as part of the garden's tree collection, a holly growing as a maiden, one trunk never cut back. It put the age at 100 to 150 years, a band judged on the day rather than counted. Holly grows slowly and rarely gets the chance to age undisturbed, so a single-stemmed tree past its first century is not a common sight.\n\nHolly is native to Ireland and one of its few native evergreens, which is why it stays dark and glossy when the deciduous trees around it have gone bare. Only female hollies carry berries. The register does not say which this is, so whether it turns red in winter is something you can find out on the day and we cannot.\n\nThe gardens are open daily in season, and Glenveagh National Park charges no entry. Our pin comes from a 100-metre grid square, which puts you in the right part of the gardens. If you know whether it berries, or how big it is round, tell us.",
+      "how_to_recognise": "You can recognise it by the glossy, spiny evergreen leaves of a holly grown as a single-trunked tree rather than a shrub. It stands in the Glenveagh Castle gardens, among the garden's tree collection.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Glenveagh National Park (NPWS), free entry; castle gardens open daily in season.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

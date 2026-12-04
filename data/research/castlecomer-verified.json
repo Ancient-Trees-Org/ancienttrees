@@ -1,0 +1,28 @@
+[
+ {
+  "id": "cmr_001",
+  "name": "The Castlecomer House Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 300 to 500 years",
+  "age_min": 317,
+  "location": {
+   "address": "Castlecomer Discovery Park, Co. Kilkenny",
+   "latitude": 52.80438,
+   "longitude": -7.20245,
+   "neighbourhood": "Castlecomer"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Castlecomer Discovery Park (former Castlecomer House demesne): paid entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 517,
+  "story": "This yew at Castlecomer may be up to five hundred years old, and it never settled for a single trunk. Ireland's Heritage Trees survey recorded it on 21 August 2009 among its \"trees with character\", a yew on several stems, and put its age at 300 to 500 years. Hold that band loosely. Yews are among the hardest trees to date, because they hollow as they grow old and lose the rings that would settle it, and the register's figure is the surveyor's estimate rather than a measurement. It was also given in 2009, so add the years since. At the top of the band the tree was a sapling as the sixteenth century opened. At the bottom, around 1700. The ground was the demesne of Castlecomer House and is now Castlecomer Discovery Park, which charges for entry and opens daily. Nobody has published who planted the yew, or whether it was planted at all. The register gives no girth or height, and the pin is good to about a hundred metres. The 2009 survey is the latest record of it standing. If you visit, tell us how many stems it carries today.",
+  "how_to_recognise": "You can recognise it by its several stems rising together under dark evergreen needles. It stands in Castlecomer Discovery Park, the old Castlecomer House demesne."
+ }
+]

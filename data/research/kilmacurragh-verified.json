@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": "kmc_001",
+  "name": "The Kilmacurragh Mexican Cypress",
+  "species": "Mexican Cypress (Cupressus lusitanica)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Kilmacurragh Arboretum, Co. Wicklow",
+   "latitude": 52.92677,
+   "longitude": -6.1475,
+   "neighbourhood": "Rathdrum"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Kilmacurragh Botanic Gardens (National Botanic Gardens), free entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Its Latin name says Portugal and its common name says Mexico. The Mexican cypress was described by botanists from trees growing in Portugal, hence lusitanica, but it comes from the mountains of Mexico and Central America. This one grows in Wicklow, at Kilmacurragh, which is part of Ireland's National Botanic Gardens.\n\nIreland's heritage tree survey listed it in 2009 among its arboricultural curiosities and gave it 200 to 300 years at the time. Treat that with care. The band looks high for this species, a cypress that puts on size quickly, and a big, fast-grown trunk can read older to the eye than it is. Without a planting record or a core, it could be a good deal younger.\n\nThere is a second thread worth knowing. Irish press reports have named a Mexican cypress at Kilmacurragh as a national champion, without saying which tree, and the register lists two of them here within a few tens of metres of each other. This could be the champion, or its neighbour could.\n\nThe gardens are free to enter and open daily. A tree rhododendron from the same survey stands about 70 metres away. If you know which cypress holds the title, or when either was planted, tell us.",
+  "how_to_recognise": "You can recognise it by the grey-green, scale-like foliage in drooping sprays, a cypress. Two stand close together here; this is the one nearer the pin, about 70 metres from the tree rhododendron."
+ },
+ {
+  "id": "kmc_002",
+  "name": "The Kilmacurragh Tree Rhododendron",
+  "species": "Tree Rhododendron (Rhododendron arboreum)",
+  "age_estimate": "roughly 150 to 200 years",
+  "age_min": 167,
+  "location": {
+   "address": "Kilmacurragh Arboretum, Co. Wicklow",
+   "latitude": 52.92706,
+   "longitude": -6.14658,
+   "neighbourhood": "Rathdrum"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Kilmacurragh Botanic Gardens, free entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 217,
+  "story": "Most people know rhododendrons as shrubs. This one is a tree, grown on its own trunk and never cut back, and Ireland's heritage tree survey put it among the exceptional specimen trees of the country in 2009.\n\nRhododendron arboreum comes from the Himalaya, where it grows as a true forest tree and is the national flower of Nepal. Across its wild range the flowers run from deep red through pink to white, in tight rounded heads at the ends of the branches. In Ireland the species is an early bloomer, and spring is when this tree earns the walk.\n\nThe survey gave it 150 to 200 years at the time, which puts it somewhere around 170 to 220 today. As with every age in that register, it is an estimate by eye rather than a count, and nobody has published a planting date for this tree that we have found. Even the lower end makes it an old rhododendron by any standard.\n\nIt grows at Kilmacurragh, part of Ireland's National Botanic Gardens, free to enter and open daily. A Mexican cypress from the same survey stands about 70 metres away, so the two make an easy pair.\n\nIf you know what colour it flowers, tell us, and send a photograph if you have one.",
+  "how_to_recognise": "You can recognise it by its size, a rhododendron grown into a tree on one trunk, with long, leathery evergreen leaves. It stands about 70 metres from the Mexican cypress from the same survey.",
+  "best_time": {
+   "months": [
+    3,
+    4
+   ],
+   "kind": "flowers",
+   "label": "March and April, when the Himalayan tree rhododendron flowers"
+  }
+ }
+]

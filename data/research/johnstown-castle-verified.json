@@ -1,0 +1,54 @@
+[
+ {
+  "id": "jhn_001",
+  "name": "The Johnstown Castle Japanese Cedar",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "roughly 100 to 150 years",
+  "age_min": 117,
+  "location": {
+   "address": "Johnstown Castle Estate, Co. Wexford",
+   "latitude": 52.29224,
+   "longitude": -6.50497,
+   "neighbourhood": "Wexford"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Johnstown Castle Estate, paid entry, open daily (Irish Heritage Trust).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 167,
+  "story": "This Japanese cedar never grew up, at least not in its leaves. It belongs to the Elegans Group, forms of Cryptomeria that keep the soft, feathery foliage of a young seedling for their whole lives instead of the stiff, short needles of an adult tree. In the cold months that foliage turns a bronze or purplish red, so the tree looks half dead to anyone who does not know it.\n\nIreland's heritage tree survey listed it in October 2009 among its arboricultural curiosities, which seems fair, and gave it 100 to 150 years at the time. That band is a judgement by eye, not a ring count, and nobody has published a planting date for this tree that we have found. Elegans forms are known for growing broad and heavy rather than tall and tidy, so size alone is a weak guide to age here.\n\nThe tree stands at Johnstown Castle, a few kilometres south-west of Wexford town, on an estate run by the Irish Heritage Trust, open daily for a charge. A Douglas fir from the same survey grows about 300 metres to the north. If you know when this cedar went in, or have a photograph of it in its winter colour, tell us.",
+  "how_to_recognise": "You can recognise it by soft, feathery foliage that turns bronze-red in winter, unlike an ordinary Japanese cedar's stiff needles. It stands at Johnstown Castle, about 300 metres south of the Douglas fir."
+ },
+ {
+  "id": "jhn_002",
+  "name": "The Johnstown Castle Douglas Fir",
+  "species": "Douglas Fir (Pseudotsuga menziesii)",
+  "age_estimate": "roughly 100 to 150 years",
+  "age_min": 117,
+  "location": {
+   "address": "Johnstown Castle Estate, Co. Wexford",
+   "latitude": 52.29491,
+   "longitude": -6.5042,
+   "neighbourhood": "Wexford"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Johnstown Castle Estate, paid entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 167,
+  "story": "Powerscourt in Wicklow claims Ireland's tallest tree for one of its Douglas firs, and this one at Johnstown Castle is the same species, a Pacific giant growing in Wexford. Ireland's heritage tree survey listed it in October 2009 as one of its trees with character and gave it 100 to 150 years at the time.\n\nThe species comes from the Pacific north-west of North America and carries the name of David Douglas, the Scottish plant collector who sent its seed back to Britain in the 1820s. It grows fast and tall, and on the Pacific coast it is among the tallest trees in the world.\n\nWhat the register does not say is how tall or how wide this tree is, or why its character caught the surveyor's eye. Its age band is an estimate by eye, not a ring count. Read 100 to 150 years as of 2009 as a range, and treat anything sharper as a guess.\n\nJohnstown Castle is a few kilometres south-west of Wexford town, run by the Irish Heritage Trust and open daily for a charge. A Japanese cedar from the same survey stands about 300 metres to the south. If you have stood under this fir, tell us what made it a character.",
+  "how_to_recognise": "You can recognise it by its cones, with three-pointed bracts poking out between the scales, the mark of a Douglas fir. It stands at Johnstown Castle, about 300 metres north of the Japanese cedar."
+ }
+]

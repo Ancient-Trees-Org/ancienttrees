@@ -1,0 +1,75 @@
+{
+  "city": "Kilbixy",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Kilbixy churchyard in County Westmeath is open ground, and in it stands a horse chestnut on Ireland's heritage tree register. The Tree Council of Ireland's survey recorded it in October 2009, filed it among its arboricultural curiosities and put it at 200 to 300 years. That may be high for a species that reached these islands from the Balkans in the 1600s, since few horse chestnuts live much past two or three centuries. It flowers in May, and it is the one tree we map at Kilbixy.",
+  "meta_description": "A horse chestnut in Kilbixy churchyard, Co. Westmeath, on Ireland's heritage tree register with an age that may be high.",
+  "hero_tree_id": "kbx_001",
+  "oldest_tree_id": "kbx_001",
+  "question_meta": "The horse chestnut in Kilbixy churchyard, County Westmeath: the age Ireland's register gives it, why that may be high, and how to visit.",
+  "question_answer": "The old tree to look for at Kilbixy is the horse chestnut in the churchyard, which Ireland's heritage tree survey put at 200 to 300 years in 2009, though the lower end is the more likely reading for the species. The churchyard is open ground.",
+  "question_context": "The Tree Council of Ireland's survey judged this tree on 19 October 2009, without a ring count or a planting record, and gave it 200 to 300 years. Horse chestnut is not native to Ireland. It comes from the mountains of the Balkans and reached these islands in the 1600s, and few horse chestnuts are thought to live much past two or three centuries, so the top of that band would make it one of the earliest of its kind on the island. An open-grown horse chestnut can look older than it is, and the lower end is the more likely reading. The register recorded it as a maiden, a single trunk never cut back, and filed it among its arboricultural curiosities without saying what made it curious. No girth or height was taken. In May it carries upright white candles of flowers, and in autumn its conkers fall into the churchyard. No recent photograph places this trunk, so the 2009 record is what vouches for it.",
+  "faq": [
+    {
+      "q": "How old is the Kilbixy horse chestnut?",
+      "a": "Ireland's heritage tree survey said 200 to 300 years in 2009. For a horse chestnut that looks high, and the lower end is the more likely reading."
+    },
+    {
+      "q": "When is it at its best?",
+      "a": "In May, when it carries upright white candles of flowers, and in autumn, when the conkers fall."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. It stands in Kilbixy churchyard, which is open ground."
+    },
+    {
+      "q": "Is it still standing?",
+      "a": "The 2009 survey is the latest record we have. No recent photograph places this trunk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kbx_001",
+      "name": "The Kilbixy Church Horse Chestnut",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Kilbixy Church, Co. Westmeath",
+        "latitude": 53.60257,
+        "longitude": -7.51416,
+        "neighbourhood": "Kilbixy"
+      },
+      "location_site": {
+        "name": "Kilbixy churchyard",
+        "radius_m": 40
+      },
+      "story": "Ireland's national heritage register put this horse chestnut in Kilbixy churchyard at 200 to 300 years old. If the top of that band were right, it would be one of the earliest generation of its kind planted on the island.\n\nHorse chestnut is not native. It comes from the mountains of the Balkans and reached these islands in the 1600s, and few horse chestnuts are thought to live much past two or three centuries. So treat the age with care. The Tree Council of Ireland's survey judged it on the day, 19 October 2009, without a ring count or a planting record, and an open-grown horse chestnut can look older than it is. The lower end is the more likely reading, and even that makes it an old tree for its kind.\n\nThe register filed it under arboricultural curiosities and recorded it as a maiden, a single trunk never cut back. It does not say what made it curious, and no girth or height was taken.\n\nIn May it lifts upright white candles of flowers across the crown, and in autumn the conkers fall into the churchyard. No recent photograph places this trunk, so the register of 2009 is what vouches for it. If you have stood under it lately, or know how old it really is, tell us.",
+      "how_to_recognise": "You can recognise it by its big leaves of five to seven leaflets spread like a hand, white flower candles in May and conkers in autumn, on a single trunk. It stands in Kilbixy churchyard.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Churchyard open ground.",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "May, when the white flower candles stand up across the crown"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "wtf_001",
+  "name": "The People's Park Fennessii Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 50 to 100 years",
+  "age_min": 67,
+  "location": {
+   "address": "People's Park, Waterford, Co. Waterford",
+   "latitude": 52.25715,
+   "longitude": -7.10206,
+   "neighbourhood": "Waterford"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Public park in Waterford city, free.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 117,
+  "story": "This oak in Waterford's People's Park got into Ireland's register of heritage trees for being odd, not old. The Tree Council's survey recorded it on 7 September 2009 and filed it among its \"arboricultural curiosities\", listing it not simply as a pedunculate oak but as the variety Fennessii, a named form of the species. Its estimated age at the time was a modest 50 to 100 years, which makes it a young tree by the standards of the register, and by the standards of an oak, which can live many centuries. The band is an estimate rather than a measurement, and it was given in 2009, so add the years since. At most it has known the twentieth century and a little of this one. What the register does not say is what makes the variety worth the label, how this tree came to the park, or who planted it. The park itself is public and free to walk. The register gives no girth or height, and the pin is good to about a hundred metres. If you know where this oak came from, tell us.",
+  "how_to_recognise": "You can recognise it as a pedunculate oak, acorns on long stalks, that the register names as the variety Fennessii. It stands in the People's Park in Waterford city."
+ }
+]

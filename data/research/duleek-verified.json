@@ -1,0 +1,32 @@
+[
+ {
+  "id": "dlk_001",
+  "name": "The Duleek Green Lime",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "roughly 300 to 500 years",
+  "age_min": 317,
+  "location": {
+   "address": "The Green, Duleek, Co. Meath",
+   "latitude": 53.65519,
+   "longitude": -6.41596,
+   "neighbourhood": "Duleek"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "On the village green, open public ground.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 517,
+  "location_site": {
+   "name": "The Green, Duleek",
+   "radius_m": 30
+  },
+  "story": "The lime on Duleek's village green is tied to 1690, the year of the Battle of the Boyne, fought about seven kilometres to the north. That is how an online historical marker entry tells it, and the same entry calls it the oldest and largest lime in Ireland. We have not been able to confirm either claim from a source of our own, so read them as what Duleek says about its tree, not as settled fact.\n\nWhat is on record is this. Ireland's heritage tree survey listed it in October 2009 among the named trees of the country, a maiden lime never cut back for its wood, and gave it 300 to 500 years at the time. A planting in 1690 would have made it 319 that year, inside the survey's band, which fits the tradition without proving it. Another web page gives it 318 years, a figure we cannot check either.\n\nThe common lime is a cross between the small-leaved and large-leaved limes. It has heart-shaped leaves, and in July small, pale flowers with a sweet scent that carries across a green on a warm evening.\n\nThe tree stands on open public ground in the middle of the village. The six Oldbridge yews on the Boyne battlefield are a short drive north. If you know where the 1690 story first came from, tell us.",
+  "how_to_recognise": "You can recognise it as the big lime on the village green in Duleek, a single uncut trunk with heart-shaped leaves. It stands on The Green in the middle of the village."
+ }
+]

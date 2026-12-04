@@ -1,0 +1,64 @@
+{
+  "city": "Castletown",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Castletown House stands at Celbridge in County Kildare. The house tours are ticketed, but the parkland around it is run by the Office of Public Works, open daily and free. In that parkland Ireland's heritage tree survey found a landmark lime in September 2009, a maiden never pollarded or coppiced, and gave it 200 to 300 years. The common lime has heart-shaped leaves and flowers in July, small, pale and sweet-scented, and on a warm day its crown hums with bees.",
+  "meta_description": "A landmark lime of 200 to 300 years by Ireland's heritage tree register, in the free parkland of Castletown House, Celbridge.",
+  "hero_tree_id": "ctl_001",
+  "oldest_tree_id": "ctl_001",
+  "question_meta": "The landmark lime in the free parkland of Castletown House, Celbridge, put at 200 to 300 years in 2009, and how to see it.",
+  "question_answer": "The oldest tree we know of at Castletown is a landmark lime in the parkland of Castletown House, which Ireland's heritage tree survey put at 200 to 300 years in 2009. The parkland is run by the Office of Public Works and is free and open daily, so you need no ticket to see it.",
+  "question_context": "Ireland's heritage tree survey found the lime in September 2009 and listed it as a landmark tree. It called the lime a maiden, a tree that has grown on its own terms, never pollarded at head height or cut to the ground for its wood. Its band was judged by eye rather than counted from rings, and it was given in 2009, so the tree is something like 220 to 320 years old today. No planting record for it has been found. The common lime is a cross between the small-leaved and large-leaved limes. It has heart-shaped leaves and a habit of sprouting shoots and burrs around its base, which helps pick it out. In July it flowers, small, pale and sweet-scented, and the crown fills with bees. The register gives no girth or height for it. The house tours at Castletown are paid, but the tree stands in the parkland, which costs nothing to walk.",
+  "faq": [
+    {
+      "q": "How old is the Castletown lime?",
+      "a": "About 200 to 300 years by Ireland's heritage tree survey of 2009, so roughly 220 to 320 today."
+    },
+    {
+      "q": "Do you need a ticket to see it?",
+      "a": "No. The parkland is free and open daily; only the house tours are ticketed."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "July, when it flowers and the crown hums with bees."
+    },
+    {
+      "q": "Where is Castletown House?",
+      "a": "At Celbridge in County Kildare."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ctl_001",
+      "name": "The Castletown House Lime",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Castletown House, Celbridge, Co. Kildare",
+        "latitude": 53.34145,
+        "longitude": -6.53587,
+        "neighbourhood": "Celbridge"
+      },
+      "story": "You do not need a ticket to see this lime. The house tours at Castletown in Celbridge are paid, but the parkland around the house is run by the Office of Public Works, open daily and free, and that is where Ireland's heritage tree survey found a landmark lime in September 2009.\n\nThe survey called it a maiden, a tree that has grown on its own terms, never pollarded at head height or cut to the ground for its wood. It gave it 200 to 300 years at the time, so something like 220 to 320 today. That band is a judgement by eye rather than a count of rings, and we have found no planting record for this tree that would pin it down.\n\nThe common lime is a cross between the small-leaved and large-leaved limes, with heart-shaped leaves and a habit of sprouting shoots and burrs around its base. In July it flowers, small, pale and sweet-scented, and on a warm day the crown hums with bees.\n\nThe register gives no girth or height. If you have measured it, or know who planted it, tell us.",
+      "how_to_recognise": "You can recognise it by the heart-shaped leaves and the single uncut trunk of a common lime. It stands in the free OPW parkland of Castletown House, within about 100 metres of the pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Castletown House parkland, OPW, parkland open daily, free; house tours ticketed.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

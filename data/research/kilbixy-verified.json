@@ -1,0 +1,39 @@
+[
+ {
+  "id": "kbx_001",
+  "name": "The Kilbixy Church Horse Chestnut",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Kilbixy Church, Co. Westmeath",
+   "latitude": 53.60257,
+   "longitude": -7.51416,
+   "neighbourhood": "Kilbixy"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Churchyard open ground.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "Kilbixy churchyard",
+   "radius_m": 40
+  },
+  "story": "Ireland's national heritage register put this horse chestnut in Kilbixy churchyard at 200 to 300 years old. If the top of that band were right, it would be one of the earliest generation of its kind planted on the island.\n\nHorse chestnut is not native. It comes from the mountains of the Balkans and reached these islands in the 1600s, and few horse chestnuts are thought to live much past two or three centuries. So treat the age with care. The Tree Council of Ireland's survey judged it on the day, 19 October 2009, without a ring count or a planting record, and an open-grown horse chestnut can look older than it is. The lower end is the more likely reading, and even that makes it an old tree for its kind.\n\nThe register filed it under arboricultural curiosities and recorded it as a maiden, a single trunk never cut back. It does not say what made it curious, and no girth or height was taken.\n\nIn May it lifts upright white candles of flowers across the crown, and in autumn the conkers fall into the churchyard. No recent photograph places this trunk, so the register of 2009 is what vouches for it. If you have stood under it lately, or know how old it really is, tell us.",
+  "how_to_recognise": "You can recognise it by its big leaves of five to seven leaflets spread like a hand, white flower candles in May and conkers in autumn, on a single trunk. It stands in Kilbixy churchyard.",
+  "best_time": {
+   "months": [
+    5
+   ],
+   "kind": "flowers",
+   "label": "May, when the white flower candles stand up across the crown"
+  }
+ }
+]

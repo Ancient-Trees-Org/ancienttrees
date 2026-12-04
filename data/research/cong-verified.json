@@ -1,0 +1,32 @@
+[
+ {
+  "id": "cng_001",
+  "name": "The Cong Abbey Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Cong Abbey, Cong, Co. Mayo",
+   "latitude": 53.53981,
+   "longitude": -9.28728,
+   "neighbourhood": "Cong"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Cong Abbey is a public National Monument on the village edge; free to walk in.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "Cong Abbey grounds",
+   "radius_m": 50
+  },
+  "story": "Among the ruins of Cong Abbey grows a yew with several trunks where most trees manage one, and Ireland's national heritage register thought it worth a line of its own.\n\nThe Tree Council of Ireland's survey recorded it on 15 October 2009, filed it under trees with character and put it at 200 to 300 years old. That is a band judged on the day, not a count. Yews are slow, often hollow and famously hard to date, so a range this wide is honest rather than vague. Even the low end puts the tree in the ground around the start of the 1800s, and the high end takes it back to the early 1700s.\n\nThe abbey is a National Monument on the edge of the village and free to walk into. No ticket stands between you and this yew, which makes it a tree to visit on a whim when you are passing through.\n\nThe register records no girth, no height and no story behind the tree, and our pin comes from a 100-metre grid square. In grounds like these, the cluster of stems is your best guide. If you know how big the yew is round, or what Cong says about it, tell us.",
+  "how_to_recognise": "You can recognise it by its several stems rising together, with the dark, flat needles of a yew. It stands in the grounds of Cong Abbey, on the edge of the village."
+ }
+]

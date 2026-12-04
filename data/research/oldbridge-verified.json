@@ -1,0 +1,28 @@
+[
+ {
+  "id": "obd_001",
+  "name": "The Oldbridge Yews",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Oldbridge, Battle of the Boyne Visitor Centre, Co. Meath",
+   "latitude": 53.72128,
+   "longitude": -6.42319,
+   "neighbourhood": "Drogheda"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Oldbridge estate, OPW Battle of the Boyne Visitor Centre: paid entry, open daily.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "These six yews grow on the ground of the Battle of the Boyne, but if Ireland's heritage tree survey has their age right, none of them saw it. The battle was fought here in 1690. The survey, in August 2009, gave the yews 200 to 300 years, which puts their beginnings somewhere between about 1709 and 1809, after the armies had gone.\n\nThat comes with a caveat the size of a century. Yews are among the hardest trees to age, because they grow slowly and hollow out, and the survey's bands are judged by eye. A yew that looks 300 can be older. So the honest version is that the register thinks they came after the battle, and nobody has shown otherwise.\n\nWhat makes them worth the stop is the group. All six have several stems rather than one trunk, and they stand within about 60 metres of each other on the Oldbridge estate, which the survey filed among its arboricultural curiosities. One cluster of multi-stemmed yews is easier to find than one tree, and more interesting to stand among.\n\nOldbridge is the home of the Battle of the Boyne Visitor Centre, run by the Office of Public Works, open daily with paid entry. The lime on the green at Duleek, tied by one online account to 1690, is a short drive south.",
+  "how_to_recognise": "You can recognise them as a group of six yews, each with several stems instead of one trunk, all within about 60 metres of each other on the Oldbridge estate."
+ }
+]

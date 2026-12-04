@@ -1,0 +1,72 @@
+{
+  "city": "Dun A Ri",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Dun A Ri Forest Park, once the Cabra Estate, is Coillte woodland about 2 km from Kingscourt in County Cavan, open to walkers. Among its trees is a horse chestnut that Ireland's heritage tree survey recorded on 7 October 2009, filed as an arboricultural curiosity without saying why, and put at 150 to 200 years. Horse chestnut comes from the mountains of the Balkans and was planted on Irish estates for show. In May its crown lifts upright white candles.",
+  "meta_description": "A horse chestnut of 150 to 200 years on Ireland's heritage tree register, in Dun A Ri Forest Park near Kingscourt, Co. Cavan.",
+  "hero_tree_id": "dar_001",
+  "oldest_tree_id": "dar_001",
+  "question_meta": "The horse chestnut in Dun A Ri Forest Park near Kingscourt, Co. Cavan, put at 150 to 200 years, and how to find it.",
+  "question_answer": "The oldest tree we know of in Dun A Ri Forest Park is a horse chestnut that Ireland's heritage tree survey put at 150 to 200 years in 2009. It grows in the Coillte forest park about 2 km from Kingscourt, which is open to walkers.",
+  "question_context": "The survey recorded it as a maiden, a single trunk never cut back. Its age band was judged on the day rather than counted from rings, and if it is right, the tree started growing somewhere between the early and the middle 1800s, on what was then the Cabra Estate. The register filed it as a curiosity and does not say what makes it curious. Horse chestnut is not native to Ireland. It was planted on estates for its spreading crown and its spring flowers, upright white candles in May, and in autumn its conkers come down in spiny cases. The register gives no girth or height. Our pin comes from a 100-metre grid square, so it puts you in the right part of the park rather than at the trunk. The forest park is run by Coillte, about 2 km from Kingscourt, and open to walkers. The car park takes card payment.",
+  "faq": [
+    {
+      "q": "How old is the Dun A Ri horse chestnut?",
+      "a": "About 150 to 200 years by Ireland's heritage tree survey of 2009, an estimate judged on the day."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In Dun A Ri Forest Park, the former Cabra Estate, about 2 km from Kingscourt in County Cavan."
+    },
+    {
+      "q": "When is it at its best?",
+      "a": "In May, when it flowers, and in autumn, when the conkers fall."
+    },
+    {
+      "q": "Why is it called a curiosity?",
+      "a": "The register does not say. If you know, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dar_001",
+      "name": "The Dun A Ri Horse Chestnut",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "roughly 150 to 200 years",
+      "age_min": 167,
+      "age_max": 217,
+      "location": {
+        "address": "Dun A Ri Forest Park, Kingscourt, Co. Cavan",
+        "latitude": 53.92038,
+        "longitude": -6.80057,
+        "neighbourhood": "Kingscourt"
+      },
+      "story": "Dun A Ri Forest Park was once the Cabra Estate, and among its trees is a horse chestnut that Ireland's national heritage register filed as a curiosity.\n\nThe register does not say what makes it curious. The Tree Council of Ireland's survey recorded it on 7 October 2009 as a maiden, a single trunk never cut back, and put it at 150 to 200 years old. That is a band judged on the day rather than counted from rings, and it places the tree's start somewhere between the early and the middle 1800s if the band is right.\n\nHorse chestnut is not native to Ireland. It comes from the mountains of the Balkans and was planted on Irish estates for show, for its spreading crown and its spring flowers. In May it lifts upright white candles all over the crown, and in autumn the conkers come down in their spiny cases.\n\nThe forest park is run by Coillte, about 2 km from Kingscourt, and open to walkers; the car park takes card payment. The register gives no girth or height, and our pin comes from a 100-metre grid square, so it puts you in the right part of the park rather than at the trunk. If you know what made the register call it curious, tell us.",
+      "how_to_recognise": "You can recognise it by its big leaves of five to seven leaflets spread like a hand, white flower candles in May and conkers in autumn, on a single trunk. It stands in Dun A Ri Forest Park, near our pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/dun-a-ri-forest-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Dun A Ri Forest Park (Coillte), about 2 km from Kingscourt, open to walkers; car park now takes card payment (coillte.ie fetched).",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "May, when the white flower candles stand up across the crown"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

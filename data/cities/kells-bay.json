@@ -1,0 +1,61 @@
+{
+  "city": "Kells Bay",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Kells Bay House and Gardens sit on the Kerry coast at Kells, with paid entry and daily opening. Ireland's register of heritage trees is mostly oaks, yews and beeches, and here it lists a palm from Chile. The Tree Council's survey recorded this Chilean wine palm in October 2009, filed it among its arboricultural curiosities and put it at 50 to 100 years. It grows on a single trunk, and it is the one tree we map at Kells Bay.",
+  "meta_description": "A Chilean wine palm on Ireland's heritage tree register, in the gardens of Kells Bay House on the Kerry coast.",
+  "hero_tree_id": "kbg_001",
+  "oldest_tree_id": "kbg_001",
+  "question_meta": "The Chilean wine palm at Kells Bay House and Gardens in Kerry, on Ireland's heritage tree register: its age and how to see it.",
+  "question_answer": "The tree to see at Kells Bay is a Chilean wine palm that Ireland's heritage tree survey put at 50 to 100 years in 2009. It grows in the gardens of Kells Bay House on the Kerry coast, which charge for entry and open daily.",
+  "question_context": "The Tree Council of Ireland's surveyor, Aubrey Fennell, recorded the palm on 1 October 2009 and filed it among his arboricultural curiosities, a rare entry for a palm in a register made mostly of oaks, yews and beeches. His age of 50 to 100 years is an estimate rather than a measurement, given in 2009. The Chilean wine palm grows slowly, so a specimen of any size on an Irish coast has been growing for decades. In the central valleys of Chile it was long tapped for its sugary sap, fermented into palm wine or boiled down into palm honey, which gave the tree its name. This one grows as a single trunk. The register gives no girth or height, and nobody has published who planted it or when. The pin is good to about a hundred metres, though a palm of this kind is hard to mistake. Kells Bay House and Gardens charge for entry and open daily.",
+  "faq": [
+    {
+      "q": "How old is the Kells Bay palm?",
+      "a": "Ireland's heritage tree survey put it at 50 to 100 years in 2009. That is an estimate, and for a palm that grows this slowly even the low end means decades."
+    },
+    {
+      "q": "Why is it called a wine palm?",
+      "a": "In Chile its sugary sap was long tapped and fermented into palm wine or boiled down into palm honey."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. It grows in the gardens of Kells Bay House on the Kerry coast, which charge for entry and open daily."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kbg_001",
+      "name": "The Kells Bay Chilean Wine Palm",
+      "species": "Chilean Wine Palm (Jubaea chilensis)",
+      "age_estimate": "roughly 50 to 100 years",
+      "age_min": 67,
+      "age_max": 117,
+      "location": {
+        "address": "Kells Bay House and Gardens, Co. Kerry",
+        "latitude": 52.02277,
+        "longitude": -10.09949,
+        "neighbourhood": "Kells"
+      },
+      "story": "Ireland's register of heritage trees is mostly oaks, yews and beeches. Then, on the Kerry coast at Kells Bay, it lists a palm from Chile. The Tree Council's surveyor, Aubrey Fennell, recorded this Chilean wine palm on 1 October 2009 and filed it, fairly enough, among his \"arboricultural curiosities\". He put its age at 50 to 100 years. That is an estimate rather than a measurement, and it was given in 2009, so add the years since. For this species the number matters more than it seems. The Chilean wine palm grows slowly, and a specimen that has reached any size on an Irish coast has been at it for decades. In its home country, the central valleys of Chile, it was long tapped for its sugary sap, fermented into palm wine or boiled down into palm honey, which is where the name comes from. This one grows as a single trunk in the gardens of Kells Bay House, which charge for entry and open daily. The register gives no girth or height, and nobody has published who planted it or when. The pin is good to about a hundred metres, though a palm of this kind is not easy to mistake. If you know its story, tell us.",
+      "how_to_recognise": "You can recognise it as a palm on a single thick grey trunk, crowned with long feathered fronds, an unusual sight among Irish trees. It stands in the gardens of Kells Bay House.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Kells Bay House and Gardens, paid entry, open daily.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "paid_entry": true
+    }
+  ]
+}

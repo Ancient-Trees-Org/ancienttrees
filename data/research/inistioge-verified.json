@@ -1,73 +1,107 @@
 [
-  {
-    "id": "wds_001",
-    "name": "The Woodstock Giant Sequoia",
-    "species": "Giant Sequoia (Sequoiadendron giganteum)",
-    "age_estimate": "roughly 150 to 215 years",
-    "age_min": 150,
-    "age_max": 215,
-    "girth_cm": 765,
-    "height_m": 41.5,
-    "location": {
-      "address": "Woodstock Gardens & Arboretum, Inistioge, Co. Kilkenny (arboretum, near the edge of the woods)",
-      "latitude": 52.47351,
-      "longitude": -7.05903,
-      "neighbourhood": "Inistioge"
-    },
-    "verified_sources": [
-      "https://www.irishtimes.com/news/ancient-and-exotic-trees-found-during-the-restoration-of-victorian-gardens-1.227406",
-      "https://www.woodstock.ie/we-are-the-champions/",
-      "https://www.woodstock.ie/giant-redwood-sequoiadendron-giganteum/",
-      "https://www.woodstock.ie/about-the-gardens/"
-    ],
-    "official_register": {
-      "name": "Heritage Trees of Ireland (Tree Council of Ireland, NBDC dataset 27), record 554",
-      "url": "https://www.woodstock.ie/about-the-gardens/"
-    },
-    "access": "Paid entry: EUR 5 per car (woodstock.ie, fetched), open daily, summer (April to September) 9am to 7.30pm, winter (October to March) 10am to 4pm; closed in yellow, orange or red wind/weather warnings. Run by Kilkenny County Council; car park about 750 m from the main gates.",
-    "transport": "Inistioge village about 1.5 km; Kilkenny city about 30 minutes by car. No public transport verified.",
-    "location_precision": "approximate",
-    "curation_status": "flagged",
-    "verify_notes": "Irish Times, Dick Grogan, 15 Sep 1999 (fetched): during restoration, 'two stately Wellingtonias, almost 40 metres tall' on the edge of the woods; 'nearby is an ancient gnarled sequoia, the tallest tree in the park at 41.5 metres', 'the widest girth of any tree in Ireland, being 7.65 metres in circumference at its base'. That is a 1999 newspaper claim; the estate's own page gives the largest recorded Irish giant redwood as 51 m and 8.6 m girth (so the 'widest in Ireland' claim cannot be repeated as a fact; say 'reported in 1999'). Heritage Trees register: Sequoiadendron record 554, 'Exceptional specimen trees', maiden form, 150-200 years in 2009, pin 52.47351,-7.05903 (Irish Grid conversion, about 100 m). It is the only Sequoiadendron in the Woodstock rows, so the match to the Irish Times tree is probable not proved. Age derived: register band plus 17 years; species only reached Ireland in the 1850s, so no older. Do not use the redwoodworld 1869 planting caption (not fetched). Girth is circumference at base, 1999, so not breast height. Alive: lifecheck RECENT 2026-08-30 at the neighbouring coast redwood pin (iNaturalist, same garden); this specific tree not seen after 1999. Flagged: tree-level pin unknown. Recognition line candidate: a massive, deeply fluted, red-brown gnarled trunk, taller than everything around it, at the edge of the arboretum woods.",
-    "age_basis": "derived",
-    "story": "In 1999 the Irish Times called this gnarled sequoia the widest tree in Ireland, 7.65 metres round at its base. Woodstock's own website now quietly contradicts that, giving Ireland's largest recorded giant redwood as 8.6 metres round and 51 metres tall. So the crown has moved on. The tree has not.\n\nThe newspaper found it while the Victorian gardens at Woodstock were being restored. Two stately Wellingtonias stood almost 40 metres tall at the edge of the woods, and nearby was this one, older looking and twisted, the tallest tree in the park at 41.5 metres. Those figures are from 1999, and the girth was taken at the base rather than at chest height, which flatters any sequoia.\n\nThe age is an estimate, worked out rather than recorded. The national heritage tree register put Woodstock's giant sequoia at 150 to 200 years in 2009, and it is the only one of its kind in Woodstock's entries, so it is very probably this tree. The species only reached Ireland in the 1850s, which caps how old it can be. That gives roughly 150 to 215 years today.\n\nNo newer measurement has been published since 1999. If you know a newer figure, tell us.\n\nWoodstock is run by Kilkenny County Council. Entry is five euro per car, and the gardens close when a weather warning is in force, which for a 40-metre tree is a reasonable policy.",
-    "how_to_recognise": "You can recognise it by the massive, deeply fluted, gnarled red-brown trunk, taller than everything around it. It stands at the edge of the arboretum woods, near two other tall giant sequoias.",
-    "photo": {
-      "status": "missing"
-    }
+ {
+  "id": "wds_001",
+  "name": "The Woodstock Giant Sequoia",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "roughly 150 to 215 years",
+  "age_min": 150,
+  "age_max": 215,
+  "girth_cm": 765,
+  "height_m": 41.5,
+  "location": {
+   "address": "Woodstock Gardens & Arboretum, Inistioge, Co. Kilkenny (arboretum, near the edge of the woods)",
+   "latitude": 52.47351,
+   "longitude": -7.05903,
+   "neighbourhood": "Inistioge"
   },
-  {
-    "id": "wds_002",
-    "name": "The Woodstock Champion Coast Redwood",
-    "species": "Coast Redwood (Sequoia sempervirens)",
-    "age_estimate": "roughly 150 to 215 years",
-    "age_min": 150,
-    "age_max": 215,
-    "location": {
-      "address": "Woodstock Gardens & Arboretum, Inistioge, Co. Kilkenny (arboretum)",
-      "latitude": 52.47407,
-      "longitude": -7.059255,
-      "neighbourhood": "Inistioge"
-    },
-    "verified_sources": [
-      "https://www.woodstock.ie/we-are-the-champions/",
-      "https://www.woodstock.ie/about-the-gardens/",
-      "https://www.irishtimes.com/news/ancient-and-exotic-trees-found-during-the-restoration-of-victorian-gardens-1.227406"
-    ],
-    "official_register": {
-      "name": "Heritage Trees of Ireland (Tree Council of Ireland, NBDC dataset 27), records 546 and 547",
-      "url": "https://www.woodstock.ie/we-are-the-champions/"
-    },
-    "access": "Paid entry: EUR 5 per car (woodstock.ie, fetched), open daily, summer (April to September) 9am to 7.30pm, winter (October to March) 10am to 4pm; closed in yellow, orange or red wind/weather warnings.",
-    "transport": "Inistioge village about 1.5 km; Kilkenny city about 30 minutes by car. No public transport verified.",
-    "location_precision": "approximate",
-    "curation_status": "flagged",
-    "verify_notes": "Owner (Kilkenny County Council, woodstock.ie 'We are the Champions', 2015): 'our Champion Coast redwood'; it is named among the champions beside the tallest silver fir in Ireland and the Bentham cypress. No height or girth is published for it; do not invent any. Register has TWO coast redwoods, records 546 (52.47377,-7.05919) and 547 (52.47437,-7.05932), both 'Exceptional specimen trees', maiden, 150-200 years in 2009, about 67 m apart; folded here, pin is the midpoint (Irish Grid conversions, about 100 m each), so which one is the estate's champion is unknown. Age derived from the register band plus 17 years. Alive: lifecheck RECENT 2026-08-30 at record 546 (iNaturalist observation in the garden), not necessarily this tree. Single owner source plus register: flagged, pin approximate. Recognition line candidate: a very tall, straight, deeply red-brown fibrous-barked trunk with soft feathery foliage, in the arboretum near the sequoia.",
-    "age_basis": "derived",
-    "story": "Woodstock calls this its Champion Coast redwood and then, unusually for a champion, publishes no number at all. No height, no girth. The estate's 2015 page names it alongside the tallest silver fir in Ireland and a Bentham cypress, and leaves the redwood's size to your own eyes.\n\nChampion is the title tree recorders give to the biggest known tree of its kind in a given area. Woodstock does not say which area or by which measure, so the title stands here as the estate's own.\n\nThere is a second puzzle. The national heritage tree register lists two coast redwoods in the arboretum, about 67 metres apart, both recorded as exceptional specimens and both put at 150 to 200 years old in 2009. Which of the pair is the champion is not stated anywhere. They are treated as one stop here, with the pin set between them, and the register's age carried forward to roughly 150 to 215 years today. Stand between them and you can judge the contest yourself.\n\nThe species is native to the California coast. These two share the arboretum with Woodstock's old giant sequoia.\n\nWoodstock is run by Kilkenny County Council. Entry is five euro per car, and the gardens close whenever a yellow, orange or red weather warning is in force. If you know which redwood holds the title, or have a measurement for either, tell us.",
-    "how_to_recognise": "You can recognise it by the tall, straight trunk with soft, fibrous red-brown bark and feathery foliage. It is one of two coast redwoods about 67 metres apart in the arboretum, near the giant sequoia.",
-    "photo": {
-      "status": "missing"
-    }
+  "verified_sources": [
+   "https://www.irishtimes.com/news/ancient-and-exotic-trees-found-during-the-restoration-of-victorian-gardens-1.227406",
+   "https://www.woodstock.ie/we-are-the-champions/",
+   "https://www.woodstock.ie/giant-redwood-sequoiadendron-giganteum/",
+   "https://www.woodstock.ie/about-the-gardens/"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland, NBDC dataset 27), record 554",
+   "url": "https://www.woodstock.ie/about-the-gardens/"
+  },
+  "access": "Paid entry: EUR 5 per car (woodstock.ie, fetched), open daily, summer (April to September) 9am to 7.30pm, winter (October to March) 10am to 4pm; closed in yellow, orange or red wind/weather warnings. Run by Kilkenny County Council; car park about 750 m from the main gates.",
+  "transport": "Inistioge village about 1.5 km; Kilkenny city about 30 minutes by car. No public transport verified.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Irish Times, Dick Grogan, 15 Sep 1999 (fetched): during restoration, 'two stately Wellingtonias, almost 40 metres tall' on the edge of the woods; 'nearby is an ancient gnarled sequoia, the tallest tree in the park at 41.5 metres', 'the widest girth of any tree in Ireland, being 7.65 metres in circumference at its base'. That is a 1999 newspaper claim; the estate's own page gives the largest recorded Irish giant redwood as 51 m and 8.6 m girth (so the 'widest in Ireland' claim cannot be repeated as a fact; say 'reported in 1999'). Heritage Trees register: Sequoiadendron record 554, 'Exceptional specimen trees', maiden form, 150-200 years in 2009, pin 52.47351,-7.05903 (Irish Grid conversion, about 100 m). It is the only Sequoiadendron in the Woodstock rows, so the match to the Irish Times tree is probable not proved. Age derived: register band plus 17 years; species only reached Ireland in the 1850s, so no older. Do not use the redwoodworld 1869 planting caption (not fetched). Girth is circumference at base, 1999, so not breast height. Alive: lifecheck RECENT 2026-08-30 at the neighbouring coast redwood pin (iNaturalist, same garden); this specific tree not seen after 1999. Flagged: tree-level pin unknown. Recognition line candidate: a massive, deeply fluted, red-brown gnarled trunk, taller than everything around it, at the edge of the arboretum woods.",
+  "age_basis": "derived",
+  "story": "In 1999 the Irish Times called this gnarled sequoia the widest tree in Ireland, 7.65 metres round at its base. Woodstock's own website now quietly contradicts that, giving Ireland's largest recorded giant redwood as 8.6 metres round and 51 metres tall. So the crown has moved on. The tree has not.\n\nThe newspaper found it while the Victorian gardens at Woodstock were being restored. Two stately Wellingtonias stood almost 40 metres tall at the edge of the woods, and nearby was this one, older looking and twisted, the tallest tree in the park at 41.5 metres. Those figures are from 1999, and the girth was taken at the base rather than at chest height, which flatters any sequoia.\n\nThe age is an estimate, worked out rather than recorded. The national heritage tree register put Woodstock's giant sequoia at 150 to 200 years in 2009, and it is the only one of its kind in Woodstock's entries, so it is very probably this tree. The species only reached Ireland in the 1850s, which caps how old it can be. That gives roughly 150 to 215 years today.\n\nNo newer measurement has been published since 1999. If you know a newer figure, tell us.\n\nWoodstock is run by Kilkenny County Council. Entry is five euro per car, and the gardens close when a weather warning is in force, which for a 40-metre tree is a reasonable policy.",
+  "how_to_recognise": "You can recognise it by the massive, deeply fluted, gnarled red-brown trunk, taller than everything around it. It stands at the edge of the arboretum woods, near two other tall giant sequoias.",
+  "photo": {
+   "status": "missing"
   }
+ },
+ {
+  "id": "wds_002",
+  "name": "The Woodstock Champion Coast Redwood",
+  "species": "Coast Redwood (Sequoia sempervirens)",
+  "age_estimate": "roughly 150 to 215 years",
+  "age_min": 150,
+  "age_max": 215,
+  "location": {
+   "address": "Woodstock Gardens & Arboretum, Inistioge, Co. Kilkenny (arboretum)",
+   "latitude": 52.47407,
+   "longitude": -7.059255,
+   "neighbourhood": "Inistioge"
+  },
+  "verified_sources": [
+   "https://www.woodstock.ie/we-are-the-champions/",
+   "https://www.woodstock.ie/about-the-gardens/",
+   "https://www.irishtimes.com/news/ancient-and-exotic-trees-found-during-the-restoration-of-victorian-gardens-1.227406"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland, NBDC dataset 27), records 546 and 547",
+   "url": "https://www.woodstock.ie/we-are-the-champions/"
+  },
+  "access": "Paid entry: EUR 5 per car (woodstock.ie, fetched), open daily, summer (April to September) 9am to 7.30pm, winter (October to March) 10am to 4pm; closed in yellow, orange or red wind/weather warnings.",
+  "transport": "Inistioge village about 1.5 km; Kilkenny city about 30 minutes by car. No public transport verified.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Owner (Kilkenny County Council, woodstock.ie 'We are the Champions', 2015): 'our Champion Coast redwood'; it is named among the champions beside the tallest silver fir in Ireland and the Bentham cypress. No height or girth is published for it; do not invent any. Register has TWO coast redwoods, records 546 (52.47377,-7.05919) and 547 (52.47437,-7.05932), both 'Exceptional specimen trees', maiden, 150-200 years in 2009, about 67 m apart; folded here, pin is the midpoint (Irish Grid conversions, about 100 m each), so which one is the estate's champion is unknown. Age derived from the register band plus 17 years. Alive: lifecheck RECENT 2026-08-30 at record 546 (iNaturalist observation in the garden), not necessarily this tree. Single owner source plus register: flagged, pin approximate. Recognition line candidate: a very tall, straight, deeply red-brown fibrous-barked trunk with soft feathery foliage, in the arboretum near the sequoia.",
+  "age_basis": "derived",
+  "story": "Woodstock calls this its Champion Coast redwood and then, unusually for a champion, publishes no number at all. No height, no girth. The estate's 2015 page names it alongside the tallest silver fir in Ireland and a Bentham cypress, and leaves the redwood's size to your own eyes.\n\nChampion is the title tree recorders give to the biggest known tree of its kind in a given area. Woodstock does not say which area or by which measure, so the title stands here as the estate's own.\n\nThere is a second puzzle. The national heritage tree register lists two coast redwoods in the arboretum, about 67 metres apart, both recorded as exceptional specimens and both put at 150 to 200 years old in 2009. Which of the pair is the champion is not stated anywhere. They are treated as one stop here, with the pin set between them, and the register's age carried forward to roughly 150 to 215 years today. Stand between them and you can judge the contest yourself.\n\nThe species is native to the California coast. These two share the arboretum with Woodstock's old giant sequoia.\n\nWoodstock is run by Kilkenny County Council. Entry is five euro per car, and the gardens close whenever a yellow, orange or red weather warning is in force. If you know which redwood holds the title, or have a measurement for either, tell us.",
+  "how_to_recognise": "You can recognise it by the tall, straight trunk with soft, fibrous red-brown bark and feathery foliage. It is one of two coast redwoods about 67 metres apart in the arboretum, near the giant sequoia.",
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "id": "wds_003",
+  "name": "The Woodstock Larch",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Woodstock Demesne, Inistioge, Co. Kilkenny",
+   "latitude": 52.47613,
+   "longitude": -7.06046,
+   "neighbourhood": "Inistioge"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Woodstock Gardens and Arboretum, public park, open daily (earlier inistioge pass).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Larch is not native to Ireland, every one here was planted, and few planted larches on the island reach the 200 to 300 years the register gives this one. Ireland's Heritage Trees survey recorded it at Woodstock, outside Inistioge, on 24 July 2009 and called it an exceptional specimen, a maiden European larch grown on a single trunk and never cut back. The age deserves the usual caution. It is the surveyor's estimate rather than a measurement, and it was given in 2009, so add the years since. Taken at its word, the band means this tree was planted somewhere between the early 1700s and the early 1800s, and has watched the estate around it change ever since, from private demesne to the public gardens and arboretum that stand here now. Larch is the odd conifer out. It drops its needles every autumn, turning gold first, and stands bare all winter, which makes an old one easy to spot among Woodstock's evergreens. The gardens are a public park, open daily. The register gives no girth or height, and the pin is good to about a hundred metres. If you know when it was planted, tell us.",
+  "how_to_recognise": "You can recognise it as the conifer that goes gold in autumn and stands bare in winter, a European larch on a single uncut trunk. It stands in Woodstock Gardens at Inistioge.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "late October into November, when the larch needles turn golden before they fall"
+  }
+ }
 ]

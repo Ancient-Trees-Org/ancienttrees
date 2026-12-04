@@ -1,0 +1,64 @@
+[
+ {
+  "id": "cfn_001",
+  "name": "The Clonfert Cathedral Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 300 to 500 years",
+  "age_min": 317,
+  "location": {
+   "address": "Clonfert Cathedral, Clonfert, Co. Galway",
+   "latitude": 53.24056,
+   "longitude": -8.05977,
+   "neighbourhood": "Clonfert"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27",
+   "https://www.ancient-yew.org/yew_trees/clonfert-2932/"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Clonfert Cathedral and its grounds are open to visitors (Discover Ireland lists the cathedral as a public site).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 517,
+  "location_site": {
+   "name": "Clonfert Cathedral grounds",
+   "radius_m": 50
+  },
+  "story": "Ireland's national heritage register lists this yew at Clonfert Cathedral among its named trees, and then leaves the name out of the data.\n\nWhat the register does keep is an age. The Tree Council of Ireland's survey stood here on 17 September 2009 and put the yew at 300 to 500 years old. Read that as a band, not a measurement. Yews are notoriously hard to date. They hollow out, lose their oldest wood and keep growing, so there are often no rings left to count. Even the low end puts this one in the ground by the early 1700s.\n\nIt grows as a maiden, a single trunk never cut back. On the same day in 2009, the Tree Register of Ireland measured a yew by the ruined palace nearby at 4.07 metres round and 11 metres tall. That record cannot be tied to this tree, so we do not borrow its numbers.\n\nA second register yew stands about 200 metres off. The cathedral grounds are open to visitors, and our pin comes from a 100-metre grid square, so look around the grounds rather than at one spot. The register is all that vouches for this tree since 2009. If you have seen it lately, or know the name the register meant, tell us.",
+  "how_to_recognise": "You can recognise it as a yew by its dark, flat needles and its single, uncut trunk. It stands in the Clonfert Cathedral grounds, about 200 metres from the second yew on the register."
+ },
+ {
+  "id": "cfn_002",
+  "name": "The Clonfert Palace Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Clonfert Cathedral grounds, Clonfert, Co. Galway",
+   "latitude": 53.242,
+   "longitude": -8.058,
+   "neighbourhood": "Clonfert"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27",
+   "https://www.ancient-yew.org/yew_trees/clonfert-2932/"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Clonfert Cathedral grounds, open to visitors.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "Clonfert Cathedral grounds",
+   "radius_m": 50
+  },
+  "story": "Clonfert has two yews on Ireland's national heritage register, and this is the younger one by the register's reckoning, which still makes it two or three centuries old.\n\nThe Tree Council of Ireland's survey recorded it on 17 September 2009, filed it under trees with character and put it at 200 to 300 years. That band is an estimate made on the day. Yews keep their secrets well, growing on through hollow trunks, so their rings rarely survive to be counted, and a band this wide is the honest answer.\n\nOn the same day, the Tree Register of Ireland measured a yew it described as one of several by the ruined palace here, at 4.07 metres round and 11 metres tall. It may be this tree. Nobody has shown that it is, so the numbers belong to the site, not to this trunk, until someone stands at it with a tape.\n\nIt grows as a maiden, a single trunk never cut back, about 200 metres from the older register yew near the cathedral. The cathedral grounds are open to visitors. Our pin comes from a 100-metre grid square, and no recent photograph places the tree, so the register of 2009 is what vouches for it. If you have walked here lately and can tell us which yew this is, or how big it is round, tell us.",
+  "how_to_recognise": "You can recognise it as a yew by its dark, flat needles and its single, uncut trunk. It stands in the Clonfert Cathedral grounds, about 200 metres from the older register yew."
+ }
+]

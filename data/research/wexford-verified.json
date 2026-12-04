@@ -1,0 +1,27 @@
+[
+ {
+  "id": "wxf_001",
+  "name": "The Wexford Main Street Pollard Lime",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "roughly 100 to 150 years",
+  "age_min": 117,
+  "location": {
+   "address": "Main Street, Wexford, Co. Wexford",
+   "latitude": 52.65504,
+   "longitude": -6.65198,
+   "neighbourhood": "Wexford"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Street tree on Main Street, visible from the public pavement.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "County Wexford. Heritage Trees of Ireland record(s) 700 (survey 08/10/2009, recorder Aubrey Fennell, 100 m grid precision). Age is a register band at the 2009 survey (100 - 150 years) with 17 years added for age_min/age_max; the register age is not a measurement. Register: \"Unusual location\", pollard lime, 100-150 years at 2009. Pin converted from Irish Grid (no datum shift), approximate. Access: Street tree on Main Street, visible from the public pavement. Access wording comes from the owner category or pages named in sources; where no page is listed it was not fetched. FLAG: Register only; street tree. Life check (scripts/lifecheck.py, 150 m radius, 2026-12-04): RECENT, newest dated record (datetime.date(2024, 3, 20), 'https://www.inaturalist.org/observations/206838744'). Shows something was observed nearby, not that this exact trunk stands.",
+  "age_max": 167
+ }
+]

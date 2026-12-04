@@ -1,0 +1,98 @@
+{
+  "city": "Johnstown Castle",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Johnstown Castle is an estate a few kilometres south-west of Wexford town, run by the Irish Heritage Trust and open daily for a charge. Ireland's heritage tree survey listed two of its trees in October 2009. One is a Japanese cedar of the Elegans kind, which keeps the soft, feathery foliage of a seedling all its life and turns bronze in the cold months. The other is a Douglas fir about 300 metres to the north. The survey gave each 100 to 150 years.",
+  "meta_description": "A Japanese cedar that keeps its seedling foliage and a Douglas fir, both on Ireland's heritage tree register, at Johnstown Castle, Wexford.",
+  "hero_tree_id": "jhn_001",
+  "oldest_tree_id": "jhn_001",
+  "question_meta": "The Japanese cedar and Douglas fir at Johnstown Castle near Wexford: how old Ireland's register says they are and how to visit.",
+  "question_answer": "The oldest trees we map at Johnstown Castle are a Japanese cedar and a Douglas fir, each given 100 to 150 years by Ireland's heritage tree survey in 2009. They stand about 300 metres apart on the estate south-west of Wexford town, which is open daily for a charge.",
+  "question_context": "Both trees were recorded by Ireland's heritage tree survey in October 2009. The Japanese cedar belongs to the Elegans Group, forms of Cryptomeria that keep the soft foliage of a young seedling instead of the stiff, short needles of an adult tree. In the cold months that foliage turns bronze or purplish red, so the tree can look half dead to anyone who does not know it. The survey filed it among its arboricultural curiosities. Elegans forms grow broad and heavy rather than tall, so size is a weak guide to its age. The Douglas fir was listed as a tree with character. Its species comes from the Pacific north-west of North America and carries the name of David Douglas, the Scottish collector who sent its seed to Britain in the 1820s. The register gives no height or girth for either tree, and both ages are estimates by eye. The estate is run by the Irish Heritage Trust and open daily with paid entry.",
+  "faq": [
+    {
+      "q": "How old are the trees at Johnstown Castle?",
+      "a": "Ireland's heritage tree survey gave both the Japanese cedar and the Douglas fir 100 to 150 years in 2009. Both are estimates by eye, and no planting date has been published that we have found."
+    },
+    {
+      "q": "Why does the Japanese cedar look brown in winter?",
+      "a": "It is an Elegans form, which keeps its seedling foliage, and that foliage turns bronze or purplish red in the cold months."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "No. Johnstown Castle Estate is run by the Irish Heritage Trust and charges for entry. It is open daily."
+    },
+    {
+      "q": "Where are the trees?",
+      "a": "On the estate a few kilometres south-west of Wexford town, the cedar to the south and the Douglas fir about 300 metres to its north."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jhn_001",
+      "name": "The Johnstown Castle Japanese Cedar",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Johnstown Castle Estate, Co. Wexford",
+        "latitude": 52.29224,
+        "longitude": -6.50497,
+        "neighbourhood": "Wexford"
+      },
+      "story": "This Japanese cedar never grew up, at least not in its leaves. It belongs to the Elegans Group, forms of Cryptomeria that keep the soft, feathery foliage of a young seedling for their whole lives instead of the stiff, short needles of an adult tree. In the cold months that foliage turns a bronze or purplish red, so the tree looks half dead to anyone who does not know it.\n\nIreland's heritage tree survey listed it in October 2009 among its arboricultural curiosities, which seems fair, and gave it 100 to 150 years at the time. That band is a judgement by eye, not a ring count, and nobody has published a planting date for this tree that we have found. Elegans forms are known for growing broad and heavy rather than tall and tidy, so size alone is a weak guide to age here.\n\nThe tree stands at Johnstown Castle, a few kilometres south-west of Wexford town, on an estate run by the Irish Heritage Trust, open daily for a charge. A Douglas fir from the same survey grows about 300 metres to the north. If you know when this cedar went in, or have a photograph of it in its winter colour, tell us.",
+      "how_to_recognise": "You can recognise it by soft, feathery foliage that turns bronze-red in winter, unlike an ordinary Japanese cedar's stiff needles. It stands at Johnstown Castle, about 300 metres south of the Douglas fir.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Johnstown Castle Estate, paid entry, open daily (Irish Heritage Trust).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "paid_entry": true
+    },
+    {
+      "id": "jhn_002",
+      "name": "The Johnstown Castle Douglas Fir",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Johnstown Castle Estate, Co. Wexford",
+        "latitude": 52.29491,
+        "longitude": -6.5042,
+        "neighbourhood": "Wexford"
+      },
+      "story": "Powerscourt in Wicklow claims Ireland's tallest tree for one of its Douglas firs, and this one at Johnstown Castle is the same species, a Pacific giant growing in Wexford. Ireland's heritage tree survey listed it in October 2009 as one of its trees with character and gave it 100 to 150 years at the time.\n\nThe species comes from the Pacific north-west of North America and carries the name of David Douglas, the Scottish plant collector who sent its seed back to Britain in the 1820s. It grows fast and tall, and on the Pacific coast it is among the tallest trees in the world.\n\nWhat the register does not say is how tall or how wide this tree is, or why its character caught the surveyor's eye. Its age band is an estimate by eye, not a ring count. Read 100 to 150 years as of 2009 as a range, and treat anything sharper as a guess.\n\nJohnstown Castle is a few kilometres south-west of Wexford town, run by the Irish Heritage Trust and open daily for a charge. A Japanese cedar from the same survey stands about 300 metres to the south. If you have stood under this fir, tell us what made it a character.",
+      "how_to_recognise": "You can recognise it by its cones, with three-pointed bracts poking out between the scales, the mark of a Douglas fir. It stands at Johnstown Castle, about 300 metres north of the Japanese cedar.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Johnstown Castle Estate, paid entry, open daily.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "paid_entry": true
+    }
+  ]
+}

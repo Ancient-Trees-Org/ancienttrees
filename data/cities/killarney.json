@@ -70,6 +70,138 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "verify_notes": "Heritage Ireland (fetched, OPW, owner of the site): 'a yew tree still stands at the centre [of the cloister]; thought to be one of the oldest in Ireland, as it is likely up to 400 years old'; Charles Smith in 1756 called it one of the tallest yews he had seen, 'its spreading branches, like a great umbrella, overshadow the niches of the great cloister'. Ancient Yew Group (fetched, tree 2017, Tim Hills, visit 20 Jul 2005): male, girth 305 cm at the ground; Ben Simon (Belfast City Council) 1999: 3.30 m at 0.6 m, 3.11 m at 1.5 m; Lowe 1897 recorded 10 ft at ground; earliest mention 1776, Arthur Young's Tour of Ireland; 'red-barked and twisted bole' rising from the centre of the cloister, branching at about 14 ft, elder rooted in its platform. CONFLICT on age: Heritage Ireland up to 400 years; tradition (Irish Examiner, thinplacestour, not fetched in full) says as old as the friary (founded 1448, about 575 years), and an Irish Examiner columnist suggests older; age is not measurable in a hollow yew, so the range is broad and no tradition is stated as fact. Friary founded about 1448 by Donal McCarthy Mor for the Observant Franciscans (Heritage Ireland). Pin: OSM way 1144959847 'Muckross Abbey' ambulatory, bbox centre 52.02614,-9.49479; the sources put the tree at the centre of the cloister, so within about 5-10 m. Second fine yew outside the ruin, close to the entrance, in a circular stone wall: Ancient Yew tree 2018, male, 399 cm at 60 cm, Lowe 1897 10 ft at ground (folded here as a note, not a separate collectible). Alive: Heritage Ireland present tense, lifecheck RECENT 2026-08-19 (iNaturalist at the abbey). Recognition line candidate: the huge red-barked yew rising out of the middle of the ruined cloister, its crown filling the open courtyard."
+    },
+    {
+      "id": "kly_002",
+      "name": "The Innisfallen Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Innisfallen Island, Lough Leane, Killarney National Park, Co. Kerry",
+        "latitude": 52.04621,
+        "longitude": -9.55336,
+        "neighbourhood": "Killarney"
+      },
+      "story": "This yew is the young one on Innisfallen. The island in Lough Leane carries the ruins of an abbey said to have been founded by St Finian in the seventh century, and the tree growing among them is, by the register's estimate, a mere 200 to 300 years old. Ireland's Heritage Trees survey recorded it on 30 September 2009 as an exceptional specimen, a maiden yew grown on a single trunk and never cut back. The age is the surveyor's estimate rather than a measurement, and yews are notoriously hard to date, because they hollow as they age and lose their oldest rings. The band was given in 2009, so add the years since. Even at the top of that band, the abbey around it is said to be about a thousand years older. Getting there is part of it. Innisfallen is a public island in Killarney National Park, and boats cross from the pier by Ross Castle in about ten minutes, on tours that run in season, so check before you go. The register gives no girth or height, and the pin is good to about a hundred metres on a small island. If you land and find it, tell us how it looks.",
+      "how_to_recognise": "You can recognise it as a yew on one uncut trunk, dark evergreen needles all year. It stands on Innisfallen Island in Lough Leane, among the ruins of the abbey.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Public island in Killarney National Park (NPWS); reached by boat from Ross Castle (Reen pier), roughly 10 minutes crossing, seasonal tours.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "kly_003",
+      "name": "The Tomies Wood Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Tomies Wood, Killarney National Park, Co. Kerry",
+        "latitude": 52.03092,
+        "longitude": -9.56915,
+        "neighbourhood": "Killarney"
+      },
+      "story": "Ireland's register of heritage trees filed this oak among its \"named trees\", and then the name never made it into the published data. Somebody, somewhere, calls the old sessile oak in Tomies Wood something. The register does not say what. What it does say is this. The Tree Council's surveyor, Aubrey Fennell, recorded it on 30 September 2009 as a maiden sessile oak, grown on its own trunk and never cut back, and estimated its age at 200 to 300 years. That is a judgement, not a measurement, and it was given in 2009, so add the years since. Sessile oak is one of Ireland's two native oaks, and Tomies Wood is native oak and holly woodland on the western shore of Lough Leane, so this tree stands among its own kind. It is part of Killarney National Park, open to walkers, with no charge. The pin is good to about a hundred metres in woodland, so expect to look among its neighbours. The 2009 survey is still the latest firm record of this trunk. If you know its name, or walk past it, tell us.",
+      "how_to_recognise": "You can recognise it as a sessile oak on a single uncut trunk, its acorns sitting close to the twig without stalks. It stands in Tomies Wood, the oak and holly woodland on Lough Leane's western shore.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Tomies Wood is part of Killarney National Park (NPWS), open to walkers; no admission charge.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "kly_004",
+      "name": "The Muckross House Monterey Cypress",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Muckross House Gardens, Killarney National Park, Co. Kerry",
+        "latitude": 52.01404,
+        "longitude": -9.50733,
+        "neighbourhood": "Killarney"
+      },
+      "story": "In the wild, Monterey cypress grows on a short stretch of the California coast and almost nowhere else. In the gardens of Muckross House it has made itself at home well enough to become one of Ireland's registered heritage trees. The Tree Council's survey reached Killarney on 30 September 2009 and filed this one among its \"arboricultural curiosities\". It grows not on one trunk but several, a many-stemmed cypress, and the surveyor put its age at 100 to 150 years. That band is an estimate rather than a measurement, and it was given in 2009, so add the years since. Read literally, the band puts its start somewhere between the 1850s and the 1900s, though nobody has published who planted it or when. The gardens are free to walk within Killarney National Park, and only the house itself is ticketed, so the tree costs nothing but the stroll. The register gives no girth or height, and the pin is good to about a hundred metres. If you know its story, tell us.",
+      "how_to_recognise": "You can recognise it as a Monterey cypress on several stems rather than one, dense evergreen foliage all year. It stands in the gardens of Muckross House, which are free to walk.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Muckross House gardens are free to walk within Killarney National Park; the house interior is ticketed.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "kly_005",
+      "name": "The Wellingtonia of St Mary's Cathedral",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "roughly 50 to 100 years",
+      "age_min": 67,
+      "age_max": 117,
+      "location": {
+        "address": "St Mary's Cathedral, Killarney, Co. Kerry",
+        "latitude": 52.05923,
+        "longitude": -9.51836,
+        "neighbourhood": "Killarney"
+      },
+      "location_site": {
+        "name": "St Mary's Cathedral grounds",
+        "radius_m": 50
+      },
+      "story": "This is the youngest tree on the Killarney page, and it made Ireland's register of heritage trees by being tall, not old. The Tree Council's survey listed the giant sequoia at St Mary's Cathedral among its \"landmark trees\" on 30 September 2009, and gave it an age of only 50 to 100 years. Add the years since and it is somewhere around 65 to 115 today. In the place it comes from, the western slopes of California's Sierra Nevada, that would barely count as a teenager. Victorian Britain and Ireland called the species Wellingtonia, after the Duke of Wellington, and planted it wherever a skyline wanted a spike. This one is a maiden tree, grown on a single trunk, and it stands in the cathedral grounds in Killarney town, where it can be seen from the public paths. The age band is the surveyor's estimate rather than a measurement, and the register gives no height, which is a pity for a tree that got in on height. Nobody has published who planted it or when. If you know, or if you have a way to measure it, tell us.",
+      "how_to_recognise": "You can recognise it by the giant sequoia's spongy red-brown bark and narrow spire of a crown above the cathedral grounds. It stands in the grounds of St Mary's Cathedral in Killarney town.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Visible from the public grounds of the cathedral in Killarney town.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

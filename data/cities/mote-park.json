@@ -1,0 +1,127 @@
+{
+  "city": "Mote Park",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Mote Park is Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk. Ireland's heritage tree survey recorded its old oaks on one day in October 2009, and we map them as three stops. One is a named oak whose name was never published, put at 200 to 300 years. One is a pair of oaks about ten metres apart, given the same band. The oldest are three pollards, cut at head height for their wood again and again, which the register puts at 300 to 500 years.",
+  "meta_description": "Old oaks on Ireland's heritage tree register in Mote Park near Roscommon town, a named oak, a close pair and three old pollards.",
+  "hero_tree_id": "rcm_001",
+  "oldest_tree_id": "rcm_003",
+  "question_meta": "Old oaks in Mote Park near Roscommon town: a named oak, a close pair and three pollards of 300 to 500 years on Ireland's register.",
+  "question_answer": "The oldest trees we map in Mote Park are three pollard oaks that Ireland's heritage tree survey put at 300 to 500 years in 2009. They grow in Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk, with a named oak and a pair of oaks of 200 to 300 years nearby.",
+  "question_context": "The Tree Council of Ireland's survey recorded all of these oaks on 16 October 2009, listing the site as Mote Demesne. The three pollards had their tops lopped at head height again and again, a way of farming wood above the reach of grazing animals that tends to lengthen a tree's life, and it leaves a squat, swollen trunk with a crown springing from one level. Two stand about 20 metres apart and the third about 150 metres away. The named oak was left to grow whole, a maiden on one trunk, and the register files it under named trees with the name missing from its data. The pair stand about ten metres apart and were filed as arboricultural curiosities, without a word on why. Every age here is a band judged on the day. The register gives no girths or heights, no recent photograph places these trunks, and our pins come from 100-metre grid squares.",
+  "faq": [
+    {
+      "q": "How old are the oaks in Mote Park?",
+      "a": "Ireland's heritage tree survey put the three pollards at 300 to 500 years and the named oak and the pair at 200 to 300 years, all in 2009."
+    },
+    {
+      "q": "What is a pollard?",
+      "a": "A tree whose top was cut at head height again and again for its wood. It leaves a squat, swollen trunk with the crown springing from one level."
+    },
+    {
+      "q": "Can you visit them?",
+      "a": "Yes. Mote Park is Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rcm_001",
+      "name": "The Mote Park Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Mote Park, Roscommon, Co. Roscommon",
+        "latitude": 53.60234,
+        "longitude": -8.1434,
+        "neighbourhood": "Roscommon"
+      },
+      "story": "This oak in Mote Park has a name, or had one. Ireland's national heritage register files it under named trees, and the name is missing from the published data.\n\nThe Tree Council of Ireland's survey recorded it on 16 October 2009 as a pedunculate oak growing as a maiden, one trunk never cut back, and put it at 200 to 300 years old. That is a band judged on the day, not counted from rings. Even the low end puts it in the ground around 1800, and the high end in the early 1700s.\n\nIt is one of several old oaks the register found in Mote Park. A pair stands a short walk away, and a group of three pollards, cut at head height for their wood, is older still by the register's reckoning. This one was left to grow whole, which is what makes it a maiden and what sets it apart from the pollards.\n\nPedunculate oak hangs its acorns on long stalks, the peduncles that give it its name, while its leaves sit almost stalkless on the twig. Mote Park is Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk. No recent photograph places this trunk, so the register of 2009 vouches for it, and our pin comes from a 100-metre grid square. If you know the name, tell us.",
+      "how_to_recognise": "You can recognise it as a pedunculate oak by its acorns on long stalks and almost stalkless leaves, on a single uncut trunk. It stands in Mote Park, a short walk from the register's pair of oaks.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/mote-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Mote Park, Coillte, public parkland and woodland 4 km south-east of Roscommon town (coillte.ie fetched).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "rcm_002",
+      "name": "The Mote Park Twin Oaks",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Mote Park, Roscommon, Co. Roscommon",
+        "latitude": 53.60101,
+        "longitude": -8.14353,
+        "neighbourhood": "Roscommon"
+      },
+      "story": "Two oaks stand about ten metres apart in Mote Park, close enough that Ireland's national heritage register logged them one after the other and filed both as arboricultural curiosities.\n\nThe register does not say what makes them curious, and that is the honest place to start. The Tree Council of Ireland's survey recorded them on 16 October 2009 and put each at 200 to 300 years old, a band judged on the day rather than counted from rings. Two oaks of the same age growing this close may have been planted as a pair, or may have come up together. Nothing we have read settles which, so we show them as one stop.\n\nEven the low end of that band puts both in the ground around 1800. They share the park with a single named oak and a group of three pollards that the register reckons older still.\n\nMote Park is Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk. The register gives no girth or height, and our pin comes from a 100-metre grid square, so look for two big trunks close together rather than trusting the dot to the metre. If you know a local name for the pair, or what makes them curious, tell us.",
+      "how_to_recognise": "You can recognise them as two old oak trunks about ten metres apart, standing as a pair. They stand in Mote Park, a short walk from the register's single named oak.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/mote-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Mote Park, Coillte, public parkland.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "rcm_003",
+      "name": "The Mote Park Pollard Oaks",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Mote Park, Roscommon, Co. Roscommon",
+        "latitude": 53.602,
+        "longitude": -8.14952,
+        "neighbourhood": "Roscommon"
+      },
+      "story": "The oldest oaks the register found in Mote Park survived by being cut. All three are pollards, trees whose tops were lopped at head height again and again, and Ireland's national heritage register puts them at 300 to 500 years old.\n\nPollarding was a way of farming wood. Cut above the reach of grazing animals, an oak sends up a crown of new poles that can be harvested every few years, and the repeated cutting tends to lengthen a tree's life rather than shorten it. The result is a squat, swollen trunk with a crown that springs from one level, the shape you are looking for here.\n\nThe Tree Council of Ireland's survey recorded the three on 16 October 2009, listing the site as Mote Demesne. Two stand about 20 metres apart, and the third about 150 metres away, so we show them as one group. The age band was judged on the day, not counted, and it is wide on purpose. Even its low end puts these oaks in the ground by the early 1700s.\n\nMote Park is Coillte woodland and parkland about 4 km south-east of Roscommon town, open to walk. No recent photograph places these trunks, so the register of 2009 is what vouches for them, and our pin comes from a 100-metre grid square. If you find them, tell us which three they are.",
+      "how_to_recognise": "You can recognise them by their short, swollen trunks with crowns branching from one height, the mark of old pollards. Two stand about 20 metres apart in Mote Park, the third about 150 metres away.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/mote-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Mote Park, Coillte, public parkland.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

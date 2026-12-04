@@ -1,0 +1,28 @@
+[
+ {
+  "id": "lgr_001",
+  "name": "The Lough Gur Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Lough Gur, Co. Limerick",
+   "latitude": 52.52017,
+   "longitude": -8.52096,
+   "neighbourhood": "Holycross"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Lough Gur Heritage Centre area and lakeshore walks, open to the public.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Ireland's register of heritage trees decided this oak at Lough Gur had character, and left the rest for visitors to work out. Its surveyor, Aubrey Fennell, came to the lake on 2 October 2009 and listed it among his \"trees with character\", a maiden pedunculate oak, grown on its own trunk and never cut back, aged 200 to 300 years. That is the whole of the published record. There is no girth, no height and no note of what gave it the character. The age is his estimate rather than a measurement, and it was given in 2009, so add the years since. Taken at its word, the band means the oak was already growing by the lake before the Famine of the 1840s, and at its old end, around the time the eighteenth century began. It stands near the Lough Gur Heritage Centre and the lakeshore walks, which are open to the public. The pin is good to about a hundred metres. The 2009 survey is the latest record of it standing, so if you walk the shore and find it, tell us what the character is.",
+  "how_to_recognise": "You can recognise it as a pedunculate oak on one uncut trunk, its acorns hanging on long stalks. It stands near the Lough Gur Heritage Centre and the lakeshore walks."
+ }
+]

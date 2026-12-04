@@ -1,0 +1,98 @@
+{
+  "city": "Avondale",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Avondale Forest Park lies about a kilometre and a half south of Rathdrum in County Wicklow, on the old family estate of Charles Stewart Parnell. Coillte runs it as a forest park, open every day. Ireland's heritage tree survey of 2009 listed a yew and a silver fir here, each given 200 to 300 years, just under a kilometre apart.",
+  "meta_description": "A yew and a silver fir given 200 to 300 years by Ireland's heritage tree register, in Avondale Forest Park near Rathdrum, Co. Wicklow.",
+  "hero_tree_id": "avd_001",
+  "oldest_tree_id": "avd_001",
+  "question_meta": "The yew and silver fir in Avondale Forest Park near Rathdrum, each given 200 to 300 years, and how to walk between them.",
+  "question_answer": "The oldest trees we know of at Avondale are a yew and a silver fir, each given 200 to 300 years by Ireland's heritage tree survey in 2009. They stand just under a kilometre apart in Avondale Forest Park south of Rathdrum, which Coillte keeps open every day.",
+  "question_context": "Avondale was the family estate of Charles Stewart Parnell, and if the survey's bands hold, both trees were growing here during the Parnell years. The survey listed the yew among its arboricultural curiosities without saying why, and recorded the silver fir as an exceptional specimen tree. Both bands are a surveyor's judgement by eye rather than a ring count, and both were given in 2009, which makes the trees something like 220 to 320 years old now. Yews are notoriously hard to age, because they grow slowly and hollow out from the middle. Silver firs are mountain trees from central and southern Europe. Tell this one from the other conifers by its needles, flat and blunt or notched at the tip with two pale stripes underneath, and by cones that stand upright on the branches. No girth or height has been published for either tree. The park is open daily, and the car park keeps set hours and charges for parking.",
+  "faq": [
+    {
+      "q": "How old are the Avondale trees?",
+      "a": "Ireland's heritage tree survey gave the yew and the silver fir 200 to 300 years each in 2009, so roughly 220 to 320 now."
+    },
+    {
+      "q": "How far apart are they?",
+      "a": "Just under a kilometre, the fir to the south-east of the yew, which makes the pair a decent walk."
+    },
+    {
+      "q": "Is Avondale free?",
+      "a": "The forest park is open every day. The car park has set hours and a parking charge."
+    },
+    {
+      "q": "What makes the yew a curiosity?",
+      "a": "The register does not say. If you have stood under it and can tell, we would like to hear."
+    }
+  ],
+  "trees": [
+    {
+      "id": "avd_001",
+      "name": "The Avondale Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Avondale Forest Park, Rathdrum, Co. Wicklow",
+        "latitude": 52.91328,
+        "longitude": -6.22165,
+        "neighbourhood": "Rathdrum"
+      },
+      "story": "In 2009 Ireland's heritage tree survey came through Avondale, the family estate of Charles Stewart Parnell, and listed this yew among its arboricultural curiosities. That label is the register's own, and it is most of what the record holds. It names the species, places the tree to within about a hundred metres, and gives an age band of 200 to 300 years at the time of the survey, which makes it something like 220 to 320 today.\n\nRead that band as a judgement by eye, not a count of rings. Yews are notoriously hard to age. They grow slowly, they hollow out from the middle and carry on regardless, and a surveyor standing in front of one is making an educated guess. If the lower end holds, this tree has seen more than two centuries of the estate's life, the Parnell years among them.\n\nAvondale is now a forest park run by Coillte, about a kilometre and a half south of Rathdrum. It is open every day; the car park keeps set hours and charges for parking. A silver fir from the same survey stands just under a kilometre to the south-east, which makes the pair a decent walk.\n\nThe register does not say what made this yew a curiosity. If you have stood under it and can tell, we would like to hear what you saw.",
+      "how_to_recognise": "You can recognise it by its flat, dark evergreen needles and reddish, flaking bark, the marks of a yew. It stands within about 100 metres of the pin in Avondale Forest Park.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/avondale-forest-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Avondale Forest Park (Coillte), open daily; the car park has set hours and a parking charge (coillte.ie fetched).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "avd_002",
+      "name": "The Avondale Silver Fir",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Avondale Forest Park, Rathdrum, Co. Wicklow",
+        "latitude": 52.90601,
+        "longitude": -6.21464,
+        "neighbourhood": "Rathdrum"
+      },
+      "story": "Silver firs are mountain trees from central and southern Europe, and this one has spent something like two or three centuries in a Wicklow valley instead. Ireland's heritage tree survey recorded it in 2009 as an exceptional specimen tree and gave it 200 to 300 years at the time, so roughly 220 to 320 now.\n\nThat band is a surveyor's estimate rather than a ring count, and we have found no published girth or height to go with it. What the record does settle is the species and the place, in Avondale Forest Park south of Rathdrum, the old family estate of Charles Stewart Parnell. If the band is right, the tree was growing here while the Parnells held this ground.\n\nTelling it from the other conifers is easier than it sounds. A silver fir's needles are flat, blunt or notched at the tip, with two pale stripes along the underside, and its cones stand upright on the branches instead of hanging down like a spruce's. In an old tree they sit high in the crown, so the needles on fallen twigs are the better clue.\n\nCoillte runs the park, open every day, with set hours for the car park. A yew from the same survey stands just under a kilometre to the north-west. If you know when this fir went in, tell us.",
+      "how_to_recognise": "You can recognise it by its flat needles with two pale stripes underneath, notched at the tip, and upright cones, a silver fir. It stands within about 100 metres of the pin in Avondale Forest Park.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27",
+        "https://www.coillte.ie/site/avondale-forest-park/"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Avondale Forest Park (Coillte), open daily; parking has set hours (coillte.ie fetched).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

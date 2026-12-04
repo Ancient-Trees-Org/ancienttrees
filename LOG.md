@@ -12,10 +12,21 @@
 
 - Rebased onto main (two conflicts, both resolved toward main: the Fort Lauderdale fig photo entries keep the judged versions, LOG.md keeps both entries) and pushed. The only standing claim is Ireland (the RTÉ verify pass, another session's, 228 minutes left), so it was left alone. `leads.py --ready` is empty. The "awaiting a writer" shelf of 382 is stale files or duplicates within 50 m of live trees under other ids; the one real entry is a single Taiwan tree, below the six-candidate floor for a pass. Own research is paused, so no verify or scouting. The two ftl_017 photographs are already judged by the reader judge.
 
+## 2026-12-04 session: 62 Irish trees before the RTÉ interview
+
+- **What changed in the product.** 62 new trees in the Republic of Ireland, in 38 new places and 6 existing ones, across 20 counties. The Republic went from 48 trees to 110. Galway, Sligo, Mayo, Donegal, Clare, Limerick, Waterford, Wexford, Kerry, Roscommon, Meath and Cavan now each have trees where there were none or one. Why now: Hidde is interviewed on RTÉ Radio 1's Mooney Goes Wild on Sunday 12-06, and Irish listeners found almost nothing near them. Hidde lifted the own-research pause for Ireland only ("Yes, both"). It stays on everywhere else.
+- **Source.** The Heritage Trees of Ireland register (Tree Council / NBDC, CC BY 4.0): all 724 rows read, only public ground kept (OPW, NPWS, Coillte, council parks, paid gardens, churchyards), 646 rejected with a reason into data/leads/ireland.json. Every tree is flagged, has an approximate pin from a 100 m grid square, and has no photo yet. The stories give ages as the 2009 survey's bands and say when a band looks high. Merged by scripts/build_ireland_2026_12_04.py, with place headers written by two more passes.
+- **APP FIRST holds.** The new trees are in the app and show as pins on the web maps, but they get no tree pages until a reader adds to them, unless Hidde makes the UK-style exception.
+- **Held back.** wxf_001, the "Wexford Main Street" lime: its pin is in Bunclody, so the address is wrong. It waits for a bunclody slug. The Brian Boru Oak (Raheen, Clare) needs access settled.
+- **Fixed in passing.** The verify pass had written "paid entry" for Lough Key, Castlecomer Discovery Park and Oldbridge. Their own pages say the grounds are free (only parking or the exhibition is paid), so the text now says that. paid_entry is set on the 10 trees that really are ticketed.
+- **Cost.** About 780k agent tokens for the trees (~12.5k a tree), plus about 320k for the place headers. All in data/agent-costs.json.
+- **For Hidde:** the interview briefing is drafts/rte-mooney-prep-2026-12-06.md. Update its tree count from 48 to 110 in the Republic.
+
 ## 2026-12-04 reader judge: the root-carpet fig's crown is in its lead now
 
 - **New lead: The Fig on a Carpet of Roots** (fort-lauderdale/ftl_017). The same reader sent two more photographs. One, taken from a few steps back on the lawn, shows the whole tree: the root carpet, the orange-tan trunk and the full grey-limbed crown, which the previous lead cut off (b3f9c3e4). It now leads, and the previous lead moved to the gallery. The other shows the trunk foot and its full spread of braided roots running into the lawn, a wider frame than the gallery's roots close-up (91a7fe20). It went in the gallery, along with their further photo of the leaves against the sky. Pin and story are unchanged.
 - The 33 waiting leads in _sightings.json are still our own account's (`mine`). No open reports, note checks, reader edits, feedback or tips, and nothing over 24 hours. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-04 night run: nothing to fix, nothing published
 
 - Rung 1 belongs to the reader judge (two ftl_017 photographs wait, both already judged in its last run). Rung 2: the iOS failure of 15:29 is GitHub's, not the app's. Both jobs never got a macOS runner ("not acquired ... capacity constraints"), and the next run (18:04) was still running. Web errors show two new types on one page each (the pin dialog `moved.textContent` null, one parse error), under the 3-page bar, so only watched. Own research is paused and no draft batch needed sourcing, so no tree was added.

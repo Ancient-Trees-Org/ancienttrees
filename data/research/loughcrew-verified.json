@@ -1,0 +1,28 @@
+[
+ {
+  "id": "lcw_001",
+  "name": "The Loughcrew Gardens Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 300 to 500 years",
+  "age_min": 317,
+  "location": {
+   "address": "Loughcrew Historic Gardens, Oldcastle, Co. Meath",
+   "latitude": 53.7333,
+   "longitude": -7.1436,
+   "neighbourhood": "Oldcastle"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Loughcrew Historic Gardens, open to the public for paid entry in season.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 517,
+  "story": "This yew may have been growing at Loughcrew for half a millennium, or for three centuries. Ireland's heritage tree survey, which visited in September 2009, would not commit closer than 300 to 500 years, and for a yew that is the honest answer.\n\nYews do not make ageing easy. They grow slowly, hollow out from the middle as they get old and carry on regardless, so there are often no rings left to count, and a surveyor judges from girth and form. The register also calls this one a maiden, a tree never cut back for its wood, which means its shape is its own.\n\nIt grows in Loughcrew Historic Gardens near Oldcastle in north-west Meath, where the grounds also hold the ruin of a late-medieval church. The gardens open to the public for paid entry in season, so check before you travel in winter.\n\nOne caveat belongs here plainly. The newest record we have of this tree is the 2009 survey itself, with no later sighting of this particular trunk. Old yews are hard to kill, so it would be a surprise if it had gone, but a surprise is not a confirmation. If you visit, tell us it is there, and how big it looks to you.",
+  "how_to_recognise": "You can recognise it by the dark evergreen needles and the single uncut trunk of an old maiden yew. It stands in Loughcrew Historic Gardens, within about 100 metres of the pin."
+ }
+]

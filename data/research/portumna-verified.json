@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ptm_001",
+  "name": "The Portumna Castle Mulberry",
+  "species": "Black Mulberry (Morus nigra)",
+  "age_estimate": "roughly 100 to 150 years",
+  "age_min": 117,
+  "location": {
+   "address": "Portumna Castle, Portumna, Co. Galway",
+   "latitude": 53.08499,
+   "longitude": -8.21863,
+   "neighbourhood": "Portumna"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Portumna Castle and gardens, OPW, seasonal opening with admission (check opwheritageireland.ie).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 167,
+  "story": "Ireland's national heritage register has a category called unusual location, and it put this black mulberry at Portumna Castle in it.\n\nThe register does not spell out why. Black mulberry is a tree of south-west Asia, long grown around the Mediterranean for its fruit, and it ripens best on a warm wall in a long summer. On the Shannon in east Galway it is a long way from that kind of weather, which may be the point.\n\nThe Tree Council of Ireland's survey recorded it on 17 September 2009 and put it at 100 to 150 years old, a band judged on the day rather than counted. It grows as several stems. Mulberries are prone to that, slumping, splitting and rooting again as they age, so the shape tells you little about the years. Without a planting record, the band is the best answer anyone has.\n\nIn late summer the fruit turns from red to almost black, soft and staining, which is the moment to come if the tree still crops. Portumna Castle and its gardens are run by the Office of Public Works, open in season, with an admission charge. Our pin comes from a 100-metre grid square, so it puts you near the castle rather than at the trunk. If you know whether it still fruits, tell us.",
+  "how_to_recognise": "You can recognise it by its several stems and broad, rough, heart-shaped leaves, with dark berries in late summer. It stands in the grounds of Portumna Castle, within about 100 metres of our pin.",
+  "best_time": {
+   "months": [
+    8,
+    9
+   ],
+   "kind": "fruit",
+   "label": "late August into September, when the berries ripen from red to almost black"
+  }
+ },
+ {
+  "id": "ptm_002",
+  "name": "The Portumna Castle Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 150 to 200 years",
+  "age_min": 167,
+  "location": {
+   "address": "Portumna Castle, Portumna, Co. Galway",
+   "latitude": 53.08951,
+   "longitude": -8.22134,
+   "neighbourhood": "Portumna"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Portumna Castle and gardens, OPW, seasonal opening with admission.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 217,
+  "story": "A yew of 150 to 200 years is a young one by the standards of its species, which can live for many centuries. This one at Portumna Castle still made Ireland's national heritage register.\n\nThe Tree Council of Ireland's survey recorded it on 17 September 2009, the same day it logged the castle's black mulberry, and filed it as a maiden, a single trunk never cut back. The age is a band judged on the day rather than counted from rings, and yews make counting hard anyway, hollowing out as they age. Taken at face value, the tree went in somewhere between the early and the middle 1800s.\n\nYew is one of Ireland's few native conifers, dark and dense all year, and every part of it except the red flesh around the seed is poisonous. One explanation often given for old yews turning up around churches and big houses is that walled ground kept grazing cattle away from them.\n\nPortumna Castle and its grounds are run by the Office of Public Works, open in season with an admission charge. The register's two trees here stand about half a kilometre apart. Our pin comes from a 100-metre grid square, so look for a single dark trunk near it rather than at the dot. The register holds no girth or height. If you have measured it, tell us.",
+  "how_to_recognise": "You can recognise it by the dark, flat needles of a yew on a single uncut trunk. It stands in the Portumna Castle grounds, about half a kilometre north of the register's black mulberry."
+ }
+]

@@ -1,0 +1,68 @@
+{
+  "city": "Hollywood, County Wicklow",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Hollywood is a village on the western side of the Wicklow Mountains, and the tree to see there is a churchyard yew on Ireland's heritage register. The Tree Council of Ireland's survey visited in August 2009 and listed it as a landmark tree, a maiden yew grown on its own single trunk and given 200 to 300 years. The register's grid reference places it at St Kevin's Church, whose grounds are open to visitors. It is the one tree we map in Hollywood.",
+  "meta_description": "A landmark yew of 200 to 300 years by Ireland's register, in the grounds of St Kevin's Church in Hollywood, County Wicklow.",
+  "hero_tree_id": "hlw_001",
+  "oldest_tree_id": "hlw_001",
+  "question_meta": "The yew at St Kevin's Church in Hollywood, County Wicklow: how old Ireland's register thinks it is and how to find it.",
+  "question_answer": "The old tree to look for in Hollywood is the yew in the grounds of St Kevin's Church, which Ireland's heritage tree survey put at 200 to 300 years in 2009. The church grounds are open to visitors, though the match between the register's grid reference and the church comes from the map rather than a record that names the tree.",
+  "question_context": "Hollywood sits on the western side of the Wicklow Mountains, and the tree we map there is a yew on Ireland's heritage register. The Tree Council of Ireland's survey visited in August 2009 and listed it as a landmark tree. It called it a maiden, the survey's word for a tree never cut back to a stump to sprout again or lopped at head height for its wood. Many old yews have been cut and regrown at some point, so a maiden keeps one natural line from the ground to its crown. The age of 200 to 300 years is an estimate by eye, given in 2009. Yews are among the hardest trees to age, because they hollow out and carry on growing. Two things are not yet confirmed. The register's grid reference places the tree at St Kevin's Church, but no page we have found names the yew, and the survey itself is the last record of this trunk. The church grounds are open to visitors.",
+  "faq": [
+    {
+      "q": "How old is the Hollywood yew?",
+      "a": "Ireland's heritage tree survey put it at 200 to 300 years in 2009. That is an estimate by eye, and yews are among the hardest trees to age."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the grounds of St Kevin's Church in Hollywood, on the western side of the Wicklow Mountains, going by the register's grid reference."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. The church grounds are open to visitors."
+    },
+    {
+      "q": "Is it still standing?",
+      "a": "The 2009 survey is the latest record of this trunk we have found."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hlw_001",
+      "name": "The St Kevin's Church Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "St Kevin's Church, Hollywood, Co. Wicklow",
+        "latitude": 53.09093,
+        "longitude": -6.59482,
+        "neighbourhood": "Hollywood"
+      },
+      "location_site": {
+        "name": "St Kevin's Church grounds",
+        "radius_m": 40
+      },
+      "story": "Wicklow has its own Hollywood, a village on the western side of the mountains, and its star is a churchyard yew. Ireland's heritage tree survey visited in August 2009 and listed it as a landmark tree, a maiden yew of 200 to 300 years.\n\nMaiden is the survey's word for a tree that grew on its own terms, never cut back to a stump to sprout again or lopped at head height for its wood. For a yew that matters. Many old yews have been cut back at some point and regrown, and a maiden keeps one natural line from the ground to the crown.\n\nThe age band is an estimate by eye, and yews are among the hardest trees there are to age, because they hollow out and carry on. So read 200 to 300 years, as of 2009, as a range rather than a date.\n\nTwo things we cannot yet confirm. The register's grid reference places the tree at St Kevin's Church, but no page we have found names the yew, so the church is a match from the map. And the last record of this trunk is the survey itself. If you find it, or find it somewhere else in the village, tell us, and we will put the pin right.",
+      "how_to_recognise": "You can recognise it by the dark evergreen needles and a single natural trunk, a maiden yew. It stands in the grounds of St Kevin's Church in Hollywood, within about 100 metres of the pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Church grounds in the village, open to visitors.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

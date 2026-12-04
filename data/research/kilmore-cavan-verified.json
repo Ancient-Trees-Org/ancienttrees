@@ -1,0 +1,32 @@
+[
+ {
+  "id": "kmr_001",
+  "name": "The Kilmore Cathedral Sycamore",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "roughly 300 to 500 years",
+  "age_min": 317,
+  "location": {
+   "address": "Kilmore Cathedral, Co. Cavan",
+   "latitude": 53.98036,
+   "longitude": -7.41463,
+   "neighbourhood": "Kilmore"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Cathedral grounds (Church of Ireland), churchyard open to visitors.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 517,
+  "location_site": {
+   "name": "Kilmore Cathedral grounds",
+   "radius_m": 50
+  },
+  "story": "Ireland's national heritage register put this sycamore at Kilmore Cathedral at 300 to 500 years old. For a sycamore, that is a startling claim, and it deserves a second look before anyone repeats it.\n\nThe Tree Council of Ireland's survey recorded the tree on 30 July 2009 under named trees, a maiden with a single trunk never cut back, though the name itself is missing from the published data. The age is a band judged on the day, not a count of rings. Sycamores grow fast and put on girth quickly, which can make a big one look older than it is, and few are thought to live much beyond 400 years. So the upper end in particular looks high. If even the lower end holds, it is a very old sycamore.\n\nWhat is not in doubt is that the register thought this tree special enough to name and record in the cathedral grounds. The grounds belong to the Church of Ireland and the churchyard is open to visitors.\n\nNo recent photograph places this trunk, so the register of 2009 is what vouches for it, and our pin comes from a 100-metre grid square. If you know the name the register meant, or have measured the trunk, tell us. A girth would do more to settle its age than anything we can write.",
+  "how_to_recognise": "You can recognise it as a sycamore by its broad five-lobed leaves and paired winged seeds, on a single uncut trunk. It stands in the grounds of Kilmore Cathedral, County Cavan."
+ }
+]

@@ -1,0 +1,64 @@
+{
+  "city": "Cong",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Cong is a village in County Mayo, and Cong Abbey on its edge is a National Monument that is free to walk into. Among the abbey ruins grows a yew with several trunks where most trees manage one. Ireland's heritage tree survey recorded it on 15 October 2009, filed it among its trees with character and put it at 200 to 300 years. No ticket stands between you and it, which makes it a tree to visit on a whim when you are passing through.",
+  "meta_description": "A many-stemmed yew of 200 to 300 years on Ireland's heritage tree register, in the grounds of Cong Abbey, Co. Mayo.",
+  "hero_tree_id": "cng_001",
+  "oldest_tree_id": "cng_001",
+  "question_meta": "The many-stemmed yew in the grounds of Cong Abbey, Co. Mayo, put at 200 to 300 years, and how to find it among the ruins.",
+  "question_answer": "The oldest tree we know of at Cong is the many-stemmed yew among the ruins of Cong Abbey, which Ireland's heritage tree survey put at 200 to 300 years in 2009. The abbey is a National Monument on the edge of the village and free to walk into.",
+  "question_context": "The survey's band was judged on the day, not counted. Yews are slow, often hollow and famously hard to date, so a range this wide is honest rather than vague. Even the low end puts the tree in the ground around the start of the 1800s, and the high end takes it back to the early 1700s. What earned it a place on the register is its shape, several stems rising where most trees grow a single trunk. The register records no girth, no height and no story behind it. Its pin comes from a 100-metre grid square, so in the abbey grounds the cluster of stems is the best guide to which yew is the one. The grounds are open with no ticket, which makes the tree easy to fit into a walk around the village. Anyone who knows how big it is round, or what Cong says about it, can tell us.",
+  "faq": [
+    {
+      "q": "How old is the Cong Abbey yew?",
+      "a": "About 200 to 300 years by Ireland's heritage tree survey of 2009, an estimate judged on the day."
+    },
+    {
+      "q": "Is Cong Abbey free?",
+      "a": "Yes. It is a National Monument on the edge of the village and free to walk into."
+    },
+    {
+      "q": "How do you find the yew?",
+      "a": "Look for a yew with several stems among the abbey ruins. Our pin is good to about 100 metres."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cng_001",
+      "name": "The Cong Abbey Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Cong Abbey, Cong, Co. Mayo",
+        "latitude": 53.53981,
+        "longitude": -9.28728,
+        "neighbourhood": "Cong"
+      },
+      "location_site": {
+        "name": "Cong Abbey grounds",
+        "radius_m": 50
+      },
+      "story": "Among the ruins of Cong Abbey grows a yew with several trunks where most trees manage one, and Ireland's national heritage register thought it worth a line of its own.\n\nThe Tree Council of Ireland's survey recorded it on 15 October 2009, filed it under trees with character and put it at 200 to 300 years old. That is a band judged on the day, not a count. Yews are slow, often hollow and famously hard to date, so a range this wide is honest rather than vague. Even the low end puts the tree in the ground around the start of the 1800s, and the high end takes it back to the early 1700s.\n\nThe abbey is a National Monument on the edge of the village and free to walk into. No ticket stands between you and this yew, which makes it a tree to visit on a whim when you are passing through.\n\nThe register records no girth, no height and no story behind the tree, and our pin comes from a 100-metre grid square. In grounds like these, the cluster of stems is your best guide. If you know how big the yew is round, or what Cong says about it, tell us.",
+      "how_to_recognise": "You can recognise it by its several stems rising together, with the dark, flat needles of a yew. It stands in the grounds of Cong Abbey, on the edge of the village.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Cong Abbey is a public National Monument on the village edge; free to walk in.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

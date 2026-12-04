@@ -1,0 +1,54 @@
+[
+ {
+  "id": "skp_001",
+  "name": "The Strokestown Park Sweet Chestnut",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Strokestown Park, Co. Roscommon",
+   "latitude": 53.77869,
+   "longitude": -8.10066,
+   "neighbourhood": "Strokestown"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Strokestown Park house and gardens, paid entry, seasonal.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Ireland's national heritage register found this sweet chestnut at Strokestown Park curious enough to list, and then did not say why.\n\nIt filed the tree under arboricultural curiosities, a maiden with one trunk never cut back, and put it at 200 to 300 years old. The Tree Council of Ireland's survey judged that band on the day, 16 October 2009, without a ring count or a planting record. Even its low end puts the tree in the ground around 1800, and the high end in the early 1700s. On old sweet chestnuts the ridges of the bark often wind round the trunk in a slow spiral, which is one thing to look for, though the register does not say whether this one does.\n\nSweet chestnut is not native to Ireland. It comes from southern Europe and was planted on estates here for its timber and its looks, and in a good autumn it drops spiny cases with glossy brown nuts inside.\n\nThe register's oak at Strokestown stands a short walk away. The house and gardens charge for entry and open in season. No recent photograph places this trunk, so the register of 2009 vouches for it, and our pin comes from a 100-metre grid square. If you have seen it lately, tell us what makes it curious.",
+  "how_to_recognise": "You can recognise it as a sweet chestnut by its long, saw-edged leaves, spiny nut cases in autumn and ridged bark on a single trunk. It stands in Strokestown Park, a short walk from the register's oak."
+ },
+ {
+  "id": "skp_002",
+  "name": "The Strokestown Park Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "Strokestown Park, Co. Roscommon",
+   "latitude": 53.78004,
+   "longitude": -8.0996,
+   "neighbourhood": "Strokestown"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Strokestown Park house and gardens, paid entry, seasonal.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "story": "Strokestown Park has an oak that Ireland's national heritage register counted among its exceptional specimen trees, a single trunk that has never been cut back in two or three centuries.\n\nThe Tree Council of Ireland's survey recorded it on 16 October 2009 as a pedunculate oak growing as a maiden and put it at 200 to 300 years old. That band was judged on the day, not counted from rings, and we keep it as wide as the register gave it. Even the low end puts the oak in the ground around 1800. The high end takes it back to the early 1700s.\n\nA maiden oak of that age is a different thing from the cut and recut pollards of old wood pasture. Nobody lopped this one for poles or firewood, so its crown is the one it built for itself.\n\nPedunculate oak hangs its acorns on long stalks, which is what the name means, while the leaves sit almost stalkless on the twig. The register's sweet chestnut at Strokestown stands a short walk away. The house and gardens charge for entry and open in season. No recent photograph places this trunk, so the register of 2009 is what vouches for it, and our pin comes from a 100-metre grid square. If you have measured it, tell us.",
+  "how_to_recognise": "You can recognise it as a pedunculate oak by its acorns on long stalks and almost stalkless leaves, on a single uncut trunk. It stands in Strokestown Park, a short walk from the register's sweet chestnut."
+ }
+]

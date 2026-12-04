@@ -1,0 +1,60 @@
+{
+  "city": "Skibbereen",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Skibbereen is a town in West Cork, and one of its landmarks on Ireland's heritage tree register is a golden Monterey cypress at the old post office. The register names it as the Lutea form, whose foliage carries a yellow cast, and records it growing on several stems. The 2009 survey put it at 100 to 150 years. It stands on ground that is not public, so it is seen from the street. It is the one tree we map in Skibbereen.",
+  "meta_description": "A golden Monterey cypress at the old post office in Skibbereen, West Cork, a landmark on Ireland's heritage tree register.",
+  "hero_tree_id": "skb_001",
+  "oldest_tree_id": "skb_001",
+  "question_meta": "The golden Monterey cypress at the old post office in Skibbereen, West Cork: its age on Ireland's register and where to see it from.",
+  "question_answer": "The tree to see in Skibbereen is the golden Monterey cypress at the old post office, which Ireland's heritage tree survey put at 100 to 150 years in 2009. It stands on private ground and is seen from the public street.",
+  "question_context": "The Tree Council of Ireland's surveyor, Aubrey Fennell, recorded this cypress on 25 September 2009 and counted it among the register's landmark trees. He listed it as the Lutea form of Monterey cypress, the golden cultivar, whose foliage carries a yellow cast that sets it apart from the dark green of the ordinary tree, and noted that it grows on several stems. His age of 100 to 150 years is an estimate, given in 2009. Read literally, it puts the planting somewhere between the 1850s and the early 1900s, though nobody has published who planted it or when, or whether the post office came first. Monterey cypress grows wild on only a short stretch of the California coast. The register gives no girth or height, and the 2009 survey is the latest record of the tree standing. The ground it grows on is not public, so look from the street and stay off the property.",
+  "faq": [
+    {
+      "q": "How old is the Skibbereen cypress?",
+      "a": "Ireland's heritage tree survey put it at 100 to 150 years in 2009, an estimate rather than a measurement."
+    },
+    {
+      "q": "Why is it golden?",
+      "a": "It is the Lutea form of Monterey cypress, a cultivar whose foliage carries a yellow cast."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "You can see it from the public street at the old post office. The ground it stands on is not public."
+    }
+  ],
+  "trees": [
+    {
+      "id": "skb_001",
+      "name": "The Skibbereen Old Post Office Cypress",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Old Post Office, Skibbereen, Co. Cork",
+        "latitude": 51.54197,
+        "longitude": -9.34897,
+        "neighbourhood": "Skibbereen"
+      },
+      "story": "Ireland's register of heritage trees counts this cypress at Skibbereen's old post office among its \"landmark trees\", and it is not a plain one. The register names it as the Lutea form of Monterey cypress, the golden cultivar, whose foliage carries a yellow cast that sets it apart from the dark green of the ordinary tree. And it grows on several stems rather than one. The Tree Council's surveyor, Aubrey Fennell, recorded it on 25 September 2009 and put its age at 100 to 150 years. That band is his estimate rather than a measurement, and it was given in 2009, so add the years since. Read literally, it puts the planting somewhere between the 1850s and the early 1900s, though nobody has published who planted it or when, or whether the post office was there first. Monterey cypress grows wild on only a short stretch of the California coast, a long way from West Cork. The tree stands on ground that is not public, so look from the street and stay off the property. The register gives no girth or height. The 2009 survey is the latest record of it standing. If you pass through Skibbereen, tell us it is still there.",
+      "how_to_recognise": "You can recognise it by its golden-tinged foliage, the Lutea form of Monterey cypress, on several stems. It stands at the old post office in Skibbereen, seen from the street.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Seen from the public street at the old post office; do not enter private ground.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

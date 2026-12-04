@@ -1,0 +1,64 @@
+{
+  "city": "Courtown",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Courtown is a seaside village in north Wexford, and Courtown Woods near the harbour are free to walk. In them grows a holm oak, an evergreen oak from the Mediterranean, with several stems rising from one base. Ireland's heritage tree survey listed it in August 2009 as an exceptional specimen and put it at 300 to 500 years. Its leaves are dark and leathery above and grey underneath, and in January, when the native oaks are bare, this one is still green.",
+  "meta_description": "A many-stemmed holm oak given 300 to 500 years by Ireland's heritage tree register, in Courtown Woods near Courtown Harbour, Co. Wexford.",
+  "hero_tree_id": "cwn_001",
+  "oldest_tree_id": "cwn_001",
+  "question_meta": "The holm oak in Courtown Woods near Courtown Harbour, Co. Wexford, given 300 to 500 years, and how to find it.",
+  "question_answer": "The oldest tree we know of at Courtown is a many-stemmed holm oak in Courtown Woods, which Ireland's heritage tree survey put at 300 to 500 years in 2009. The woods lie close to Courtown Harbour and are free to walk.",
+  "question_context": "The survey listed this holm oak in August 2009 as an exceptional specimen, with several stems rising from one base. The band it gave is wide, and it was judged by eye. A tree with many stems is harder to age than one with a single trunk, because a broad spread of wood can come from several young stems as easily as from one old one. Holm oaks were being planted in these islands by the sixteenth century, so the top of the band is not impossible, but it is the top. The holm oak keeps its leaves all winter. They are dark and leathery above, grey and felted underneath, and on young shoots they can carry small spines like holly. That makes it easy to pick out among bare trees in winter. The last record of this tree is the 2009 survey, and the pin is good to about a hundred metres, so give yourself time to look.",
+  "faq": [
+    {
+      "q": "How old is the Courtown holm oak?",
+      "a": "Ireland's heritage tree survey put it at 300 to 500 years in 2009. The band is wide because its many stems make it hard to age."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In Courtown Woods, close to Courtown Harbour in north County Wexford."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The woods are public and free to walk."
+    },
+    {
+      "q": "How do you recognise a holm oak?",
+      "a": "It stays green all winter, with dark leathery leaves that are grey and felted underneath."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cwn_001",
+      "name": "The Courtown Holm Oak",
+      "species": "Holm Oak (Quercus ilex)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Courtown Woods, Gorey, Co. Wexford",
+        "latitude": 52.65258,
+        "longitude": -6.23152,
+        "neighbourhood": "Courtown"
+      },
+      "story": "An evergreen oak from the Mediterranean, given three to five centuries by Ireland's heritage tree survey, grows in the woods by a Wexford seaside village. The survey listed this holm oak at Courtown in August 2009 as an exceptional specimen tree, with several stems rising from one base, and put it at 300 to 500 years old at the time.\n\nThat is a wide band, and an honest one. It was judged by eye, and a tree with many stems is harder to age than one with a single trunk, because a broad spread of wood can come from several young stems as easily as from one old one. Holm oaks were being planted in these islands by the sixteenth century, so the top of the band is not impossible, but it is the top.\n\nThe holm oak keeps its leaves all winter. They are dark and leathery above, grey and felted underneath, and on young shoots they can carry small spines like holly. In January, when the oaks you grew up with are bare, this one is still green.\n\nCourtown Woods are free to walk, close to Courtown Harbour. The last record we have of this particular tree is the 2009 survey, and the pin is good to about a hundred metres. If you find it, tell us it still stands.",
+      "how_to_recognise": "You can recognise it by the dark, leathery evergreen leaves, grey underneath, and several stems from one base, a holm oak. It stands in Courtown Woods within about 100 metres of the pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Courtown Woods, public walks near Courtown Harbour, free (Courtown Estate record).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

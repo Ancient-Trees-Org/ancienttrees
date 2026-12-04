@@ -1,0 +1,135 @@
+{
+  "city": "Doneraile",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Doneraile Court and Park in north County Cork belong to the OPW and are open daily, free. On one day in September 2009 Ireland's heritage tree survey recorded three trees here, an oak and a yew each put at 300 to 500 years and a sweet chestnut it filed as a curiosity. Together they make a walk of about a kilometre and a half across the park.",
+  "meta_description": "Three heritage trees in Doneraile Park, Co. Cork, an oak and a yew of 300 to 500 years and a curious sweet chestnut, free to visit.",
+  "hero_tree_id": "dnr_001",
+  "oldest_tree_id": "dnr_001",
+  "question_meta": "The oak, yew and sweet chestnut in Doneraile Park, Co. Cork, two of them put at 300 to 500 years, and how to walk all three.",
+  "question_answer": "The oldest trees we know of in Doneraile Park are an oak and a yew, each put at 300 to 500 years by Ireland's heritage tree survey in 2009. A sweet chestnut of 200 to 300 years completes a walk of about a kilometre and a half across the park, which the OPW keeps open daily and free.",
+  "question_context": "Aubrey Fennell recorded all three trees for the Tree Council on 25 September 2009. The oak is a maiden pedunculate oak, grown on its own trunk and never cut back, and went in among his trees with character. So did the yew, also a maiden. At the old end of their band both were growing when the sixteenth century began, at the young end around 1700. A second yew stands about sixty metres from the dated one, entered in the same register with its age left blank. Fennell filed the sweet chestnut as an arboricultural curiosity without saying why. Sweet chestnut is not native to Ireland, so somebody planted it, and its bark splits into deep ridges that often twist around the trunk. All three ages are estimates given in 2009, and the register gives no girth or height. The pins are good to about a hundred metres, and the oak stands in wooded ground.",
+  "faq": [
+    {
+      "q": "How old are the Doneraile Park trees?",
+      "a": "The 2009 survey put the oak and the yew at 300 to 500 years and the sweet chestnut at 200 to 300. All three are estimates."
+    },
+    {
+      "q": "Is Doneraile Park free?",
+      "a": "Yes. Doneraile Court and Park belong to the OPW and are open daily, free."
+    },
+    {
+      "q": "Can you walk to all three?",
+      "a": "Yes. They make a walk of about a kilometre and a half across the park."
+    },
+    {
+      "q": "Which yew is the dated one?",
+      "a": "Two yews stand about sixty metres apart, and only one has an age in the register. If you know which is older, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dnr_001",
+      "name": "The Doneraile Park Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Doneraile Park, Doneraile, Co. Cork",
+        "latitude": 52.21356,
+        "longitude": -8.56908,
+        "neighbourhood": "Doneraile"
+      },
+      "story": "Ireland's register of heritage trees gives this oak in Doneraile Park somewhere between 300 and 500 years, a band wide enough to hold most of the island's modern history. At the old end it was growing when the sixteenth century began. At the young end, around the start of the eighteenth. The Tree Council's surveyor, Aubrey Fennell, recorded it on 25 September 2009 among his \"trees with character\", a maiden pedunculate oak grown on its own trunk and never cut back. The age is his estimate, not a measurement, and it was given in 2009, so add the years since. He found two more trees in the park the same day, a yew of the same band and a sweet chestnut he filed as a curiosity, and the three make a walk of about a kilometre and a half across the grounds. Doneraile Court and Park belong to the OPW and are open daily, free. The oak stands in wooded ground, and the register's pin is only good to about a hundred metres, so give yourself time to look. The register gives no girth or height. If you measure it, tell us.",
+      "how_to_recognise": "You can recognise it as a broad pedunculate oak on one uncut trunk, its acorns on long stalks. It stands in wooded ground in Doneraile Park, about 700 metres east of the park's register yew.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Doneraile Court and Park, OPW, public park open daily, free.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "dnr_002",
+      "name": "The Doneraile Park Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Doneraile Park, Doneraile, Co. Cork",
+        "latitude": 52.21447,
+        "longitude": -8.57942,
+        "neighbourhood": "Doneraile"
+      },
+      "story": "Two yews stand about sixty metres apart in Doneraile Park, and only one of them has an age on paper. This is that one. Ireland's register of heritage trees recorded it on 25 September 2009 as a maiden yew, a single trunk never cut back, and listed it among its \"trees with character\" with an age of 300 to 500 years. Its neighbour went into the same register with the age left blank. Even the dated one deserves some caution. Yews hollow out as they grow old and lose their oldest rings, so the figure is the surveyor's estimate rather than a measurement, and it was given in 2009, so add the years since. At the top of the band it was rooted here when Henry VIII came to the throne. At the bottom, around 1700. Either way it has kept its dark needles through every winter since. The park belongs to the OPW and is open daily, free, and the same survey found an old oak and a sweet chestnut here too, close enough to walk all three. The pin is good to about a hundred metres. If you know which of the two yews is the older, tell us.",
+      "how_to_recognise": "You can recognise it as a yew on a single uncut trunk, dark needles all year. It stands in Doneraile Park with a second register yew about 60 metres away, too close for the pin to choose between.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Doneraile Court and Park, OPW, public park open daily, free.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "dnr_003",
+      "name": "The Doneraile Park Sweet Chestnut",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Doneraile Park, Doneraile, Co. Cork",
+        "latitude": 52.21876,
+        "longitude": -8.57826,
+        "neighbourhood": "Doneraile"
+      },
+      "story": "Ireland's register of heritage trees filed this sweet chestnut in Doneraile Park as an \"arboricultural curiosity\" and left no note of what struck the surveyor as curious. Aubrey Fennell recorded it on 25 September 2009 as a maiden tree, grown on its own trunk and never cut back, and estimated it at 200 to 300 years. The estimate is his judgement, not a measurement, and it was given in 2009, so add the years since. Sweet chestnut is not native to Ireland. Every old one was planted, so this tree stands where somebody chose to put it, on ground that is now a public park. Nobody has published who planted it. Taken at its band, it was already here before the Famine and has dropped its spiny burs every October since. The bark of an old sweet chestnut splits into deep ridges that often twist around the trunk, which may or may not be the curiosity in question. The same survey found an oak and a yew in the park that day, both given 300 to 500 years, and the three make a walk across Doneraile's grounds. The park belongs to the OPW and is open daily, free. If you know what makes this one a curiosity, tell us.",
+      "how_to_recognise": "You can recognise it by the sweet chestnut's deep ridged bark on a single trunk, and spiny burs underfoot in autumn. It stands in Doneraile Park, about 500 metres north of the register yew.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Doneraile Court and Park, OPW, public park open daily, free.",
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "fruit",
+        "label": "October, when the chestnuts drop in their spiny burs"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

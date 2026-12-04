@@ -1,0 +1,64 @@
+{
+  "city": "Castlecomer",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Castlecomer Discovery Park in County Kilkenny stands on the old demesne of Castlecomer House, free to walk in and open daily; only parking and the activities are paid. Among its trees is a yew that grew on several stems instead of one trunk. Ireland's heritage tree survey recorded it on 21 August 2009 among its trees with character and put it at 300 to 500 years. At the top of that band the yew was a sapling as the sixteenth century opened, and at the bottom it began around 1700.",
+  "meta_description": "A many-stemmed yew of 300 to 500 years in Castlecomer Discovery Park, Co. Kilkenny, the old Castlecomer House demesne.",
+  "hero_tree_id": "cmr_001",
+  "oldest_tree_id": "cmr_001",
+  "question_meta": "The yew in Castlecomer Discovery Park, Co. Kilkenny, put at 300 to 500 years, and how to see it on the old demesne.",
+  "question_answer": "The oldest tree we know of at Castlecomer is a many-stemmed yew in Castlecomer Discovery Park, which Ireland's heritage tree survey put at 300 to 500 years in 2009. It grows on the old demesne of Castlecomer House, now a park that is free to walk in and opens daily.",
+  "question_context": "The survey recorded the yew on 21 August 2009 and filed it among its trees with character for its several stems. Hold the age band loosely. Yews are among the hardest trees to date, because they hollow as they grow old and lose the rings that would settle it, so the register's figure is the surveyor's estimate rather than a measurement. It was also given in 2009, so add the years since. Nobody has published who planted the yew, or whether it was planted at all. The ground was the demesne of Castlecomer House before it became Castlecomer Discovery Park. The register gives no girth or height, and the pin is good to about a hundred metres, so look for a yew on several stems rather than one trunk. The 2009 survey is the latest record of the tree standing, and anyone who visits can tell us how many stems it carries today.",
+  "faq": [
+    {
+      "q": "How old is the Castlecomer yew?",
+      "a": "Ireland's heritage tree survey put it at 300 to 500 years in 2009, a wide band because yews are so hard to date."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In Castlecomer Discovery Park, County Kilkenny, on the old Castlecomer House demesne."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The park is free to walk in and opens daily; parking and the activities are paid."
+    },
+    {
+      "q": "Who planted it?",
+      "a": "Nobody has published who planted it, or whether it was planted at all."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cmr_001",
+      "name": "The Castlecomer House Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Castlecomer Discovery Park, Co. Kilkenny",
+        "latitude": 52.80438,
+        "longitude": -7.20245,
+        "neighbourhood": "Castlecomer"
+      },
+      "story": "This yew at Castlecomer may be up to five hundred years old, and it never settled for a single trunk. Ireland's Heritage Trees survey recorded it on 21 August 2009 among its \"trees with character\", a yew on several stems, and put its age at 300 to 500 years. Hold that band loosely. Yews are among the hardest trees to date, because they hollow as they grow old and lose the rings that would settle it, and the register's figure is the surveyor's estimate rather than a measurement. It was also given in 2009, so add the years since. At the top of the band the tree was a sapling as the sixteenth century opened. At the bottom, around 1700. The ground was the demesne of Castlecomer House and is now Castlecomer Discovery Park, free to walk in and open daily; only parking and the activities are paid. Nobody has published who planted the yew, or whether it was planted at all. The register gives no girth or height, and the pin is good to about a hundred metres. The 2009 survey is the latest record of it standing. If you visit, tell us how many stems it carries today.",
+      "how_to_recognise": "You can recognise it by its several stems rising together under dark evergreen needles. It stands in Castlecomer Discovery Park, the old Castlecomer House demesne.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Free. Castlecomer Discovery Park (former Castlecomer House demesne) is free to walk in and open daily; the car park charges (first hour free) and activities are paid (discoverypark.ie FAQ).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

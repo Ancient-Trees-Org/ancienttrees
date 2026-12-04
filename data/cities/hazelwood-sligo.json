@@ -1,0 +1,72 @@
+{
+  "city": "Hazelwood",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Hazelwood is public woodland on the shore of Lough Gill near Sligo town, with free walks through the old demesne. Ireland's heritage tree survey recorded a strawberry tree here on 22 October 2009, a single stem never cut back, and put it at 100 to 150 years. The species' Irish home is the south-west, around Killarney and the Atlantic coast, so this one grows far north of it. It flowers and fruits at the same time, white bells beside red berries.",
+  "meta_description": "A strawberry tree on Ireland's heritage tree register in Hazelwood by Lough Gill, Sligo, flowering and fruiting at the same time.",
+  "hero_tree_id": "hzw_001",
+  "oldest_tree_id": "hzw_001",
+  "question_meta": "The strawberry tree in Hazelwood on Lough Gill near Sligo, put at 100 to 150 years, and how to find it in the woods.",
+  "question_answer": "The oldest tree we know of at Hazelwood is a strawberry tree on the shore of Lough Gill, which Ireland's heritage tree survey put at 100 to 150 years in 2009. It grows in the Hazelwood Demesne woodland near Sligo, which is free to walk.",
+  "question_context": "The register filed the tree under arboricultural curiosities and does not say why, though its distance from Kerry would be enough. The strawberry tree grows wild in Ireland's south-west and in Spain and Portugal, and very little of it grows wild anywhere else in northern Europe. The survey recorded this one as a maiden on a single stem. Strawberry trees are often shrubby and many-stemmed, so a single trunk of that age is a good one. Its band was judged on the day rather than counted. The tree carries white bell flowers and red, warty berries at the same time. The berries are edible but bland, which is said to be where the Latin name unedo, I eat one, comes from. Our pin comes from a 100-metre grid square, so look for reddish, peeling bark among the woodland trees. Hazelwood's walks on Lough Gill are free and open to the public.",
+  "faq": [
+    {
+      "q": "How old is the Hazelwood strawberry tree?",
+      "a": "About 100 to 150 years by Ireland's heritage tree survey of 2009."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In Hazelwood Demesne woodland on Lough Gill, near Sligo town. Look for reddish, peeling bark."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The woodland walks are free and open to the public."
+    },
+    {
+      "q": "Why is a strawberry tree in Sligo unusual?",
+      "a": "The species' Irish home is the south-west, around Killarney, so this one grows far north of it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hzw_001",
+      "name": "The Hazelwood Strawberry Tree",
+      "species": "Strawberry Tree (Arbutus unedo)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "Hazelwood Forest, Co. Sligo",
+        "latitude": 54.25047,
+        "longitude": -8.43578,
+        "neighbourhood": "Sligo"
+      },
+      "story": "The strawberry tree flowers and fruits at the same time, white bells beside red, warty berries, and this one does it on the shore of Lough Gill, far north of the species' Irish heartland.\n\nThat heartland is the south-west, the woods around Killarney and the Atlantic coast. The same tree grows wild in Spain and Portugal, and very little of it grows wild anywhere else in northern Europe. Ireland's national heritage register filed this Sligo tree under arboricultural curiosities. It does not say what made it curious, though the distance from Kerry would be enough.\n\nThe Tree Council of Ireland's survey recorded it on 22 October 2009 as a maiden, one stem never cut back, and put it at 100 to 150 years old, a band judged on the day rather than counted. Strawberry trees are often shrubby and many-stemmed, so a single trunk of that age is a good one.\n\nThe berries are edible but bland, which is said to be where the Latin name unedo comes from, \"I eat one\", and stop there. Hazelwood's woodland walks are free and open. Our pin comes from a 100-metre grid square, so look for the reddish, peeling bark among the woodland trees. If you know who planted it, or whether it seeds itself here, tell us.",
+      "how_to_recognise": "You can recognise it by its reddish-brown peeling bark, glossy leaves and, in autumn, white flowers hanging beside red berries. It stands in Hazelwood's woodland by Lough Gill, within about 100 metres of our pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Hazelwood Demesne woodland walks on Lough Gill, free public access.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "fruit",
+        "label": "October and November, when white flowers and red berries hang on the tree together"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "city": "Clonegal",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Clonegal is a County Carlow village close to the Wexford border, home to Huntington Castle, whose castle and gardens open to visitors for a charge, with guided tours. Ireland's heritage tree survey came here in July 2009 and listed two trees in the grounds about 200 metres apart. A yew went in among its trees with character, and a lime that stands apart from the castle's lime avenue went in among its landmark trees. The survey gave each 300 to 500 years.",
+  "meta_description": "A yew and a lime at Huntington Castle, Clonegal, each given 300 to 500 years by Ireland's heritage tree register.",
+  "hero_tree_id": "cgl_001",
+  "oldest_tree_id": "cgl_001",
+  "question_meta": "The yew and lime at Huntington Castle, Clonegal, each given 300 to 500 years by Ireland's heritage register, and how to visit.",
+  "question_answer": "The oldest trees we know of in Clonegal are a yew and a lime in the grounds of Huntington Castle, each given 300 to 500 years by Ireland's heritage tree survey in 2009. The castle and gardens open to visitors for a charge, and the two trees stand about 200 metres apart.",
+  "question_context": "If the survey has the yew right, it began growing somewhere between the early 1500s and the early 1700s. A two-hundred-year spread is not carelessness. Yews grow slowly and hollow out from the middle, which leaves nothing to count, so a surveyor judges by girth, form and setting. The register does not record what gave this yew its character. The lime is a maiden, never pollarded or coppiced, and stands apart from the avenue of limes Huntington is known for. Its band of 300 to 500 years is a big claim for a common lime in Ireland. It was judged by eye, without a ring count or a planting record, and limes can grow broad trunks and sprouting burrs that make them look older than they are. No girth or height has been published for either tree. The lime flowers in early summer, small, sweet-scented and full of bees. The castle and gardens open to visitors for a charge, with guided tours.",
+  "faq": [
+    {
+      "q": "How old are the Huntington Castle trees?",
+      "a": "Ireland's heritage tree survey gave the yew and the lime 300 to 500 years each in 2009. Both are estimates judged by eye."
+    },
+    {
+      "q": "Can you visit them?",
+      "a": "Yes. The castle and gardens open to visitors for a charge, with guided tours."
+    },
+    {
+      "q": "How far apart are they?",
+      "a": "About 200 metres, the yew to the south of the lime."
+    },
+    {
+      "q": "Is the lime part of the castle's lime avenue?",
+      "a": "No. Huntington is known for an avenue of limes, but this one stands apart from it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cgl_001",
+      "name": "The Huntington Castle Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Huntington Castle, Clonegal, Co. Carlow",
+        "latitude": 52.68987,
+        "longitude": -6.64739,
+        "neighbourhood": "Clonegal"
+      },
+      "story": "If Ireland's heritage tree survey has it right, this yew at Huntington Castle began growing somewhere between the early 1500s and the early 1700s. The survey came to Clonegal, a Carlow village close to the Wexford border, in July 2009, listed the yew among its trees with character and gave it 300 to 500 years at the time.\n\nA two-hundred-year spread is not carelessness. Yews are among the hardest trees to age, because they grow slowly, hollow out from the middle and carry on regardless, which leaves nothing to count. A surveyor judges by girth, form and setting, and the honest answer is a band. So this is a tree of three to five centuries by the register's estimate, and nobody has narrowed that since, as far as we know.\n\nThe register does not record what gave this one its character, and we have found no girth or height published for it. Huntington opens its castle and gardens to visitors for a charge, with guided tours, and the yew is in the grounds, a couple of hundred metres from a lime from the same survey that was given the same age.\n\nIf you have seen it and can tell us what makes it a character, a split trunk, a shape, a hollow, we would like to know.",
+      "how_to_recognise": "You can recognise it by the dark evergreen needles and reddish bark of a yew. It stands in the grounds of Huntington Castle, about 200 metres south of the lime from the same survey, within about 100 metres of the pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Huntington Castle and gardens, open to visitors for a charge (guided tours).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "cgl_002",
+      "name": "The Huntington Castle Lime",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Huntington Castle, Clonegal, Co. Carlow",
+        "latitude": 52.69158,
+        "longitude": -6.6459,
+        "neighbourhood": "Clonegal"
+      },
+      "story": "Huntington Castle is known for an avenue of limes, but this lime is not one of them. It stands apart, and Ireland's heritage tree survey ranked it among the landmark trees of the country when it visited Clonegal in July 2009.\n\nThe survey called it a maiden, meaning a tree never cut back for its wood, neither pollarded at head height nor coppiced to the ground. It gave it 300 to 500 years at the time. That is a big claim for a common lime in Ireland, and it deserves the same caution as any age in that register. It was judged by eye, without a ring count or a planting record, and limes can grow broad trunks and sprouting burrs that make them look older than they are. Read it as the register's estimate, not a date.\n\nThe common lime is a natural cross between the small-leaved and large-leaved limes, with heart-shaped leaves and small, sweet-scented flowers in early summer that hum with bees. Under it in July, you will know.\n\nThe castle and gardens open to visitors for a charge. A yew from the same survey, given the same age band, stands a couple of hundred metres to the south. If you know this lime's history, tell us.",
+      "how_to_recognise": "You can recognise it by the heart-shaped leaves and single uncut trunk of a common lime, standing on its own rather than in the lime avenue. It is about 200 metres north of the yew from the same survey.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Huntington Castle and gardens, open to visitors for a charge.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

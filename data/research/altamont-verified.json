@@ -1,0 +1,28 @@
+[
+ {
+  "id": "atm_001",
+  "name": "The Altamont Scots Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "roughly 150 to 200 years",
+  "age_min": 167,
+  "location": {
+   "address": "Altamont Gardens, Tullow, Co. Carlow",
+   "latitude": 52.73681,
+   "longitude": -6.71884,
+   "neighbourhood": "Tullow"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Altamont Gardens (OPW/Carlow), open to the public, free.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 217,
+  "story": "Scots pine is a native Irish tree that Ireland lost and planted back, and this one in Altamont Gardens made the national heritage register.\n\nThe Tree Council of Ireland's survey reached it on 22 July 2009 and put it at 150 to 200 years old. That is a band judged on the day, not a count of rings. If the upper end is right, the pine was already growing when the Great Famine struck in the 1840s.\n\nThe register files it as a maiden, the forester's word for a tree never cut back or coppiced, so the trunk you see is the one it grew from seed. The species has a strange history here. It spread across Ireland after the Ice Age, is generally held to have died out as a wild tree, and came back as a planted one. An old Scots pine in an Irish garden belongs to that second life.\n\nAltamont is a state garden and free to walk. What the register does not hold is a girth, a height or a planting date, and our pin comes from a 100-metre grid square, so it puts you in the right part of the garden rather than at the trunk. If you have measured this pine, or know who planted it, tell us.",
+  "how_to_recognise": "You can recognise it as a Scots pine by the bark, which turns flaky and orange-red high on the trunk, and by its single maiden stem. It stands in Altamont Gardens, within about 100 metres of our pin."
+ }
+]

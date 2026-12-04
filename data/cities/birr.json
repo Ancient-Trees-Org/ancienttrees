@@ -145,6 +145,39 @@
       "curation_status": "flagged",
       "verify_notes": "FLAGGED: owner's page does not locate or measure the tree; link between owner's sentence and register record is by species and age band only. Owner (birrcastle.com/?p=5219): the first Metasequoia discovered reached Birr as seed in the 1940s, and 'a fine tree from that period' still stands. Register record 355 (13 Aug 2009): Metasequoia glyptostroboides, maiden, 'Exceptional specimen trees', band 50-100 years, grid N052054 = 53.0995,-7.92109 (100 m precision). A 1940s seed would give about 80 years. Lifecheck NONE. No girth or height. A dawn redwood was only described to science in 1941-1948, so seed this early is plausible; the 'first discovered' wording is the owner's, kept as theirs. Worth the walk rather less than the oak: it is a notable specimen of a famous living fossil rather than a veteran. RECOGNITION CANDIDATE: a tall, feathery, fluted-trunk conifer that turns bronze in autumn and drops its needles in winter.",
       "paid_entry": true
+    },
+    {
+      "id": "bir_004",
+      "name": "The Birr Castle Black Locust",
+      "species": "Black Locust (Robinia pseudoacacia)",
+      "age_estimate": "roughly 150 to 200 years",
+      "age_min": 167,
+      "age_max": 217,
+      "location": {
+        "address": "Birr Castle Demesne, Birr, Co. Offaly",
+        "latitude": 53.0997,
+        "longitude": -7.91649,
+        "neighbourhood": "Birr"
+      },
+      "story": "Black locusts are better known for growing fast than for growing old, which makes this one at Birr Castle worth a look. Ireland's heritage tree survey listed it in August 2009 as one of its trees with character, noted that it was hollowing, and gave it 150 to 200 years at the time. That puts it somewhere around 170 to 220 today, a great age for its species.\n\nThe black locust comes from the eastern United States. It has leaves made of many small paired leaflets, deeply furrowed bark, and in early summer hanging clusters of white, scented flowers that look a little like wisteria. It was one of the first North American trees taken up in European gardens, and old ones turn up in parks and estates across the continent.\n\nHollowing is not a death notice. Many old trees go hollow at the heart and stand for generations afterwards, the living wood carried in an outer shell. The age band, as with every figure in that register, is a judgement by eye rather than a ring count, and we have found no planting record to sharpen it.\n\nThe tree grows in the demesne at Birr, open daily for paid entry, while the castle itself remains a private home. The Carroll Oak, the estate's oldest tree, is in the same grounds.",
+      "how_to_recognise": "You can recognise it by the deeply furrowed bark, the hollowing trunk the 2009 survey noted, and leaves of many small paired leaflets, a black locust. It stands in Birr Castle Demesne, within about 100 metres of the pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Paid entry to Birr Castle Demesne, open daily; the castle itself is a private home (per earlier birr pass).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "paid_entry": true
     }
   ]
 }

@@ -102,6 +102,46 @@
       "curation_status": "flagged",
       "verify_notes": "Owner (Kilkenny County Council, woodstock.ie 'We are the Champions', 2015): 'our Champion Coast redwood'; it is named among the champions beside the tallest silver fir in Ireland and the Bentham cypress. No height or girth is published for it; do not invent any. Register has TWO coast redwoods, records 546 (52.47377,-7.05919) and 547 (52.47437,-7.05932), both 'Exceptional specimen trees', maiden, 150-200 years in 2009, about 67 m apart; folded here, pin is the midpoint (Irish Grid conversions, about 100 m each), so which one is the estate's champion is unknown. Age derived from the register band plus 17 years. Alive: lifecheck RECENT 2026-08-30 at record 546 (iNaturalist observation in the garden), not necessarily this tree. Single owner source plus register: flagged, pin approximate. Recognition line candidate: a very tall, straight, deeply red-brown fibrous-barked trunk with soft feathery foliage, in the arboretum near the sequoia.",
       "paid_entry": true
+    },
+    {
+      "id": "wds_003",
+      "name": "The Woodstock Larch",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Woodstock Demesne, Inistioge, Co. Kilkenny",
+        "latitude": 52.47613,
+        "longitude": -7.06046,
+        "neighbourhood": "Inistioge"
+      },
+      "story": "Larch is not native to Ireland, every one here was planted, and few planted larches on the island reach the 200 to 300 years the register gives this one. Ireland's Heritage Trees survey recorded it at Woodstock, outside Inistioge, on 24 July 2009 and called it an exceptional specimen, a maiden European larch grown on a single trunk and never cut back. The age deserves the usual caution. It is the surveyor's estimate rather than a measurement, and it was given in 2009, so add the years since. Taken at its word, the band means this tree was planted somewhere between the early 1700s and the early 1800s, and has watched the estate around it change ever since, from private demesne to the public gardens and arboretum that stand here now. Larch is the odd conifer out. It drops its needles every autumn, turning gold first, and stands bare all winter, which makes an old one easy to spot among Woodstock's evergreens. The gardens are a public park, open daily. The register gives no girth or height, and the pin is good to about a hundred metres. If you know when it was planted, tell us.",
+      "how_to_recognise": "You can recognise it as the conifer that goes gold in autumn and stands bare in winter, a European larch on a single uncut trunk. It stands in Woodstock Gardens at Inistioge.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Woodstock Gardens and Arboretum, public park, open daily (earlier inistioge pass).",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October into November, when the larch needles turn golden before they fall"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

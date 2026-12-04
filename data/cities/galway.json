@@ -1,0 +1,72 @@
+{
+  "city": "Galway",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "On the University of Galway campus, which is open to walk in, grows a ginkgo from Ireland's heritage tree register. It belongs to a line of trees that grew alongside the dinosaurs, and it is the only species of that line still alive. The survey recorded it on 13 October 2009 as an exceptional specimen, a maiden on a single trunk, and put it at 100 to 150 years. Its fan-shaped leaves turn butter yellow in late October or November, then often drop within a few days.",
+  "meta_description": "A ginkgo of 100 to 150 years on Ireland's heritage tree register, on the University of Galway campus, gold in late autumn.",
+  "hero_tree_id": "nug_001",
+  "oldest_tree_id": "nug_001",
+  "question_meta": "The ginkgo on the University of Galway campus, put at 100 to 150 years and gold in late autumn, and how to find it.",
+  "question_answer": "The ginkgo on the University of Galway campus is on Ireland's heritage tree register, which put it at 100 to 150 years in 2009. The campus is open to walk in, and the tree stands around the quad.",
+  "question_context": "Ireland's heritage tree survey recorded the ginkgo on 13 October 2009 and filed it among its exceptional specimen trees, a maiden on a single trunk never cut back. Its band was judged on the day, not taken from a planting record. Taken at face value, the tree went in somewhere between the 1860s and the 1900s, though the register does not say by whose hand. Ginkgos are built to last. The species shrugs off pests, city air and drought, and in its native China there are temple trees many centuries old, so by ginkgo standards this one is still young. Its leaves are fans rather than blades, split down the middle, which makes it easy to tell from the trees around it. The best time to go is autumn, when the leaves turn a clear butter yellow before they fall, often within a few days. The register holds no girth or height. Our pin comes from a 100-metre grid square, so look for it around the campus quad.",
+  "faq": [
+    {
+      "q": "How old is the Galway ginkgo?",
+      "a": "About 100 to 150 years by Ireland's heritage tree survey of 2009, an estimate rather than a planting record."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. The University of Galway campus is open to walk in."
+    },
+    {
+      "q": "When does it turn yellow?",
+      "a": "In late October or November. The leaves often drop within a few days of turning."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nug_001",
+      "name": "The University of Galway Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "roughly 100 to 150 years",
+      "age_min": 117,
+      "age_max": 167,
+      "location": {
+        "address": "University of Galway, Galway, Co. Galway",
+        "latitude": 53.27701,
+        "longitude": -9.06156,
+        "neighbourhood": "Galway"
+      },
+      "location_site": {
+        "name": "University of Galway campus quad",
+        "radius_m": 50
+      },
+      "story": "The ginkgo on the University of Galway campus belongs to a line of trees that grew alongside the dinosaurs, and it is the only species of that line still alive.\n\nIreland's national heritage register recorded this one on 13 October 2009, filed it among its exceptional specimen trees and put it at 100 to 150 years old. That is a band judged on the day, not a planting record. Take it at face value and the tree went in somewhere between the 1860s and the 1900s, though the register does not say by whose hand.\n\nGinkgos are built to last. The species shrugs off pests, city air and drought, and in its native China there are temple trees many centuries old. This one is a maiden, a single trunk never cut back, and by ginkgo standards it is still young.\n\nThe tree earns its keep in autumn. Ginkgo leaves are fans rather than blades, split down the middle, and in late October or November they turn a clear butter yellow, then often drop within a few days. Our pin comes from a 100-metre grid square, so look for it around the campus quad. The register holds no girth or height, so if you have measured it, tell us.",
+      "how_to_recognise": "You can recognise it by its fan-shaped leaves, split down the middle, which turn butter yellow in late autumn, and by its single trunk. It stands on the University of Galway campus, by the quad.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "University campus, open to walk in.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October into November, when the fan-shaped leaves turn butter yellow"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

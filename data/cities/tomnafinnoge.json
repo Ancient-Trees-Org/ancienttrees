@@ -1,0 +1,60 @@
+{
+  "city": "Tomnafinnoge Wood",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Tomnafinnoge Wood near Tinahely in south Wicklow is a native oak wood with public walks, managed by Coillte, and often described as one of the largest surviving remnants of oak woodland in the east of Ireland. In August 2009 Ireland's heritage tree survey picked out one sessile oak here for its character, recorded it as a maiden never cut back, and gave it 200 to 300 years. The register places it only to within about a hundred metres. It is the one tree we map here.",
+  "meta_description": "A sessile oak of 200 to 300 years by Ireland's register, in the native oak wood at Tomnafinnoge near Tinahely, Co. Wicklow.",
+  "hero_tree_id": "tnw_001",
+  "oldest_tree_id": "tnw_001",
+  "question_meta": "The sessile oak the heritage register picked out in Tomnafinnoge Wood near Tinahely, County Wicklow: its age and how to find it.",
+  "question_answer": "The tree to look for in Tomnafinnoge Wood is a sessile oak that Ireland's heritage tree survey listed among its trees with character in 2009 and put at 200 to 300 years. It grows in the Coillte oak wood near Tinahely, open for public walks, and the register places it to within about a hundred metres.",
+  "question_context": "Ireland's heritage tree survey gave this oak its category of trees with character in August 2009. The sessile oak is the oak of Ireland's old western and upland woods, the native that holds on in steep and poorer ground, and in Tomnafinnoge it has company of its own kind all around it. The wood is often described as one of the largest surviving remnants of oak woodland in the east of the country, and Coillte manages it now, with public walks. The survey's age of 200 to 300 years is an estimate by eye, not a ring count. In a wood an oak grows taller and slimmer than one in open parkland, which makes it harder to judge. The survey also called it a maiden, a tree never cut back for its wood. The register places the tree only to within about a hundred metres, and among so many oaks that is a real search.",
+  "faq": [
+    {
+      "q": "How old is the Tomnafinnoge oak?",
+      "a": "Ireland's heritage tree survey gave it 200 to 300 years in 2009, an estimate by eye rather than a ring count."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. Tomnafinnoge Wood near Tinahely is managed by Coillte, with public walks through it."
+    },
+    {
+      "q": "How do I find it?",
+      "a": "The register places it only to within about a hundred metres, in a wood full of oaks, so expect to search."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tnw_001",
+      "name": "The Tomnafinnoge Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Tomnafinnoge Wood, Tinahely, Co. Wicklow",
+        "latitude": 52.77739,
+        "longitude": -6.48677,
+        "neighbourhood": "Tinahely"
+      },
+      "story": "In a wood made of oaks, Ireland's heritage tree survey singled out this one for its character. That is the register's own category, \"trees with character\", and it was given in August 2009 to a sessile oak in Tomnafinnoge Wood near Tinahely, in south Wicklow.\n\nThe sessile oak is the oak of Ireland's old western and upland woods, the native that holds on in steep and poorer ground. Tomnafinnoge is often described as one of the largest surviving remnants of oak woodland in the east of the country, so this tree has company of its own kind all around it. Coillte manages the wood now, with public walks through it.\n\nThe survey gave the tree 200 to 300 years at the time, which makes it roughly 220 to 320 today. That is an estimate by eye, not a ring count, and in a wood an oak grows taller and slimmer than one in open parkland, which makes it harder to judge. The survey also called it a maiden, a tree never cut back for its wood.\n\nOne honest warning. The register places it only to within about a hundred metres, and among oaks that is a real search. If you find it, a photograph and a note of where it stands would help the next person.",
+      "how_to_recognise": "You can recognise it as a sessile oak by its acorns sitting straight on the twig, without stalks, and a single uncut trunk. It stands within about 100 metres of the pin in Tomnafinnoge Wood.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Tomnafinnoge Wood, Coillte native oak wood with public walks.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

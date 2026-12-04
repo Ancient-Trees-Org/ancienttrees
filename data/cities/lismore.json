@@ -1,0 +1,61 @@
+{
+  "city": "Lismore",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Lismore is a town in County Waterford, and the gardens of Lismore Castle open to the public in season, with paid entry. They hold a yew avenue planted in 1707, by the Ancient Yew Group's record. About 250 metres from it stands a single yew that Ireland's heritage tree survey recorded in 2009 among its trees with character and put at 300 to 500 years. It may be two centuries older than the avenue, or about the same age. It is the one tree we map at Lismore.",
+  "meta_description": "A yew of 300 to 500 years in the gardens of Lismore Castle, Co. Waterford, standing apart from the yew avenue planted in 1707.",
+  "hero_tree_id": "lsm_001",
+  "oldest_tree_id": "lsm_001",
+  "question_meta": "The lone yew in Lismore Castle Gardens, County Waterford: its age on Ireland's register and how it compares with the 1707 yew avenue.",
+  "question_answer": "The tree we map at Lismore is a single yew in the Lismore Castle gardens, given 300 to 500 years by Ireland's heritage tree survey in 2009. It stands about 250 metres from the yew avenue planted in 1707, and the gardens open in season with paid entry.",
+  "question_context": "Ireland's heritage tree survey recorded the yew on 21 September 2009 among its trees with character, a maiden grown on a single trunk and never cut back. Its estimate of 300 to 500 years is the surveyor's judgement, not a measurement, given in 2009. Yews are among the hardest trees to age, because they hollow out as they grow old and lose the rings that would settle it. That band means the tree may be two centuries older than the castle's yew avenue, planted in 1707 by the Ancient Yew Group's record, or about the same age. The two are easy to confuse. The avenue is a planted walk of many yews, and this is one tree standing apart from it, which is how the register lists it. The register gives no girth or height, and the pin is good to about a hundred metres. The gardens open to the public in season with paid entry, so check the dates before you go.",
+  "faq": [
+    {
+      "q": "How old is the Lismore Castle yew?",
+      "a": "Ireland's heritage tree survey estimated 300 to 500 years in 2009. Yews are hard to age, so the band is wide on purpose."
+    },
+    {
+      "q": "Is it part of the yew avenue?",
+      "a": "No. The avenue, planted in 1707, is a walk of many yews. This is a single tree about 250 metres away from it."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes, in season. Lismore Castle's gardens open to the public with paid entry, so check the dates before you go."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lsm_001",
+      "name": "The Lismore Castle Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "roughly 300 to 500 years",
+      "age_min": 317,
+      "age_max": 517,
+      "location": {
+        "address": "Lismore Castle Gardens, Lismore, Co. Waterford",
+        "latitude": 52.13849,
+        "longitude": -7.93111,
+        "neighbourhood": "Lismore"
+      },
+      "story": "The yew avenue at Lismore Castle was planted in 1707, by the Ancient Yew Group's record. This yew, about 250 metres away, may be two centuries older than the whole avenue, or about the same age. It depends on which end of the register's band you believe. Ireland's Heritage Trees survey recorded it on 21 September 2009 among its \"trees with character\", a maiden yew grown on a single trunk and never cut back, and estimated its age at 300 to 500 years. That band is the surveyor's judgement, not a measurement, and yews are among the hardest trees to pin down, because they hollow as they age and lose the rings that would settle it. The figure was given in 2009, so add the years since. Do not confuse the two. The avenue is a planted walk of many yews, and this is a single tree standing apart from it, which is how the register lists it. Lismore Castle's gardens open to the public in season, with paid entry, so check the dates before you go. The register gives no girth or height, and the pin is good to about a hundred metres. If you find it, tell us how it compares with the avenue.",
+      "how_to_recognise": "You can recognise it as a lone yew on one uncut trunk, dark needles all year, standing apart from the planted yew avenue about 250 metres away. It stands in the gardens of Lismore Castle.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Lismore Castle gardens are open to the public for a paid entry in season (per earlier lismore pass).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "paid_entry": true
+    }
+  ]
+}

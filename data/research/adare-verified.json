@@ -1,0 +1,70 @@
+[
+ {
+  "id": "adr_001",
+  "name": "The Adare St Nicholas Beech",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "St Nicholas Church, Adare, Co. Limerick",
+   "latitude": 52.57046,
+   "longitude": -8.78113,
+   "neighbourhood": "Adare"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Church grounds in Adare village, visible from the public road.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "St Nicholas Church grounds",
+   "radius_m": 40
+  },
+  "story": "Ireland's register of heritage trees filed this beech under \"arboricultural curiosities\" and never wrote down what the curiosity is. It stands in the grounds of St Nicholas Church in Adare, and that one record is all anyone has published about it. Aubrey Fennell surveyed it for the Tree Council of Ireland on 12 October 2009. He noted a maiden beech, a tree grown on its own trunk and never cut back, and put its age somewhere between 200 and 300 years. That band is a surveyor's estimate, not a ring count, and it was given in 2009, so the tree is a little older now. Even the address wanders. The register calls the site \"St Nicholas Church, Limerick\", while its grid reference lands in Adare village, which is where the church is. If the band is right, this beech was already growing here through the Famine years of the 1840s and everything the village has seen since. It can be seen from the public road, and a many-stemmed yew from the same survey stands about 45 metres away in the same grounds. The 2009 survey is the most recent record of it standing. If you know what made it a curiosity, or you pass and see it, tell us.",
+  "how_to_recognise": "You can recognise it by the smooth grey bark of a beech on a single, uncut trunk. It stands in the grounds of St Nicholas Church in Adare, about 45 metres from the many-stemmed yew.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "late October into November, when the beech turns copper and russet"
+  }
+ },
+ {
+  "id": "adr_002",
+  "name": "The Adare St Nicholas Yew",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "roughly 200 to 300 years",
+  "age_min": 217,
+  "location": {
+   "address": "St Nicholas Church, Adare, Co. Limerick",
+   "latitude": 52.57004,
+   "longitude": -8.78118,
+   "neighbourhood": "Adare"
+  },
+  "verified_sources": [
+   "https://maps.biodiversityireland.ie/Dataset/27"
+  ],
+  "official_register": {
+   "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+   "url": "https://maps.biodiversityireland.ie/Dataset/27"
+  },
+  "access": "Church grounds in Adare village, visible from the public road.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "age_max": 317,
+  "location_site": {
+   "name": "St Nicholas Church grounds",
+   "radius_m": 40
+  },
+  "story": "Most yews settle for one trunk. This one, in the grounds of St Nicholas Church in Adare, grew several, and that is what put it in Ireland's register of heritage trees. The Tree Council's 2009 survey listed it among its \"trees with character\" as a multi-stemmed yew. Aubrey Fennell recorded it on 12 October 2009 and gave it an age of 200 to 300 years. Treat that band with some care. Yews are among the hardest trees in Europe to date, because their hearts tend to hollow with age and take the oldest rings with them, and the register's figure is an estimate rather than a measurement. It was also given at 2009, so add the years since. Taken at its word, the band means this yew was rooted here before the Famine, and has kept its dark needles through every winter since. It shares the church grounds with a beech the same survey called a curiosity, about 45 metres away, and both can be seen from the public road. The 2009 survey is the latest record of it standing. If you stop by, tell us how many stems it still carries.",
+  "how_to_recognise": "You can recognise it by its several stems rising together under dark evergreen needles. It stands in the grounds of St Nicholas Church in Adare, about 45 metres from the single-trunked beech."
+ }
+]

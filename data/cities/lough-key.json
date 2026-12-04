@@ -1,0 +1,71 @@
+{
+  "city": "Lough Key",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Lough Key Forest and Activity Park near Boyle in County Roscommon is run by Coillte and free to walk in; the car park charges on exit. Ireland's heritage tree survey recorded a horse chestnut here in October 2009, filed it among its exceptional specimen trees and put it at 200 to 300 years. The top of that band would put it close to the first generation of horse chestnuts planted on the island, and the lower end is the safer reading. It flowers in May and drops its conkers in autumn. It is the one tree we map here.",
+  "meta_description": "A horse chestnut put at 200 to 300 years on Ireland's heritage tree register, in Lough Key Forest Park near Boyle, Co. Roscommon.",
+  "hero_tree_id": "lkf_001",
+  "oldest_tree_id": "lkf_001",
+  "question_meta": "The horse chestnut in Lough Key Forest Park near Boyle: its age on Ireland's heritage register and when to see it at its best.",
+  "question_answer": "The tree to look for at Lough Key is a horse chestnut put at 200 to 300 years by Ireland's heritage tree survey in 2009, though the lower end is the safer reading. It grows in Lough Key Forest and Activity Park near Boyle, run by Coillte, free to walk in, with a car park that charges on exit.",
+  "question_context": "Horse chestnut is not native to Ireland. It comes from the mountains of the Balkans and reached these islands in the 1600s, so a tree of 300 years would be close to the first generation planted here. The Tree Council of Ireland's survey recorded this one on 22 October 2009 and judged its age on the day, without a ring count or a planting record. Horse chestnuts that pass two centuries are not common anywhere, so the lower end of its band is the safer reading, and still old. The register filed it among its exceptional specimen trees, a maiden with one trunk never cut back, and gives no girth or height. In May it puts up upright white candles of flowers, and in autumn the conkers fall, so it rewards a visit twice a year. Our pin comes from a 100-metre grid square, so it puts you in the right part of the park rather than at the trunk.",
+  "faq": [
+    {
+      "q": "How old is the Lough Key horse chestnut?",
+      "a": "Ireland's heritage tree survey put it at 200 to 300 years in 2009. The lower end is the safer reading for the species."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, on foot or by bike. The car park charges on exit, and activities in the park are paid separately."
+    },
+    {
+      "q": "When is it at its best?",
+      "a": "In May, when it flowers in upright white candles, and in autumn, when the conkers fall."
+    },
+    {
+      "q": "Where in the park is it?",
+      "a": "Our pin comes from a 100-metre grid square, so it puts you in the right part of the park rather than at the trunk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lkf_001",
+      "name": "The Lough Key Horse Chestnut",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "roughly 200 to 300 years",
+      "age_min": 217,
+      "age_max": 317,
+      "location": {
+        "address": "Lough Key Forest and Activity Park, Co. Roscommon",
+        "latitude": 53.98409,
+        "longitude": -8.23554,
+        "neighbourhood": "Boyle"
+      },
+      "story": "Ireland's national heritage register puts this horse chestnut at Lough Key at 200 to 300 years old, which would make it one of the older of its kind on the island.\n\nHorse chestnut is not native. It comes from the mountains of the Balkans and reached these islands in the 1600s, so a tree of 300 years would be close to the first generation planted here. Treat that upper end with care. The Tree Council of Ireland's survey recorded it on 22 October 2009 and judged the age on the day, without a ring count or a planting record, and horse chestnuts that pass two centuries are not common anywhere. The lower end is the safer reading, and still old.\n\nThe register filed it among its exceptional specimen trees, a maiden with one trunk never cut back, and gives no girth or height. That leaves its size to whoever goes and looks.\n\nIn May it puts up its upright white candles of flowers, and in autumn the conkers fall, so it rewards a visit twice a year. Lough Key Forest and Activity Park is run by Coillte and free to walk in, though the car park charges on exit. Our pin comes from a 100-metre grid square, so it puts you in the right part of the park rather than at the trunk. If you have measured it, tell us.",
+      "how_to_recognise": "You can recognise it by its big leaves of five to seven leaflets spread like a hand, white flower candles in May and conkers in autumn, on a single trunk. It stands in Lough Key Forest Park, near our pin.",
+      "verified_sources": [
+        "https://maps.biodiversityireland.ie/Dataset/27"
+      ],
+      "official_register": {
+        "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
+        "url": "https://maps.biodiversityireland.ie/Dataset/27"
+      },
+      "access": "Free on foot or by bike. Lough Key Forest and Activity Park (Coillte); the car park charges on exit, activities are paid (loughkey.ie).",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "May, when the white flower candles stand up across the crown"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}
