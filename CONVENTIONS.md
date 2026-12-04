@@ -2961,7 +2961,12 @@ the same day: "ik denk dat we beter conventies kunnen volgen", so the story
 and the access line arrive translated by themselves, Google Maps' and Airbnb's
 way, with "Vertaald door je telefoon · Toon origineel" under them. Somebody who
 wants the English sets the app to English in the system and sees no
-translation at all.
+translation at all. Built on both phones the same day: Apple's Translation
+framework on iPhone (Kit/ContentTranslation.swift), Google's ML Kit on Android
+(ui/ContentTranslation.kt), both on the device. Where the language is not on
+the phone yet the page offers "Translate" rather than a download question on
+opening a tree; Android fetches its model by itself on Wi-Fi, because ML Kit
+asks nothing (data/android-parity.json, tree).
 
 Read 2026-09-17:
 - https://support.alltrails.com/hc/en-us/articles/360028396712-How-to-change-your-AllTrails-language-settings

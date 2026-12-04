@@ -62,4 +62,9 @@
     <string name="map_know_an_old_tree">Ken je hier een oude boom? Voeg de eerste toe.</string>
     <string name="worth_the_visit">Een bezoek waard</string>
     <string name="own_unnamed_photographed">Een boom die je fotografeerde</string>
+    <string name="translated_by_phone">Vertaald door je telefoon</string>
+    <string name="translate_show_original">Toon origineel</string>
+    <string name="translate_show_translation">Toon vertaling</string>
+    <string name="translate_offer">Vertaal</string>
+    <string name="translate_working">Bezig met vertalen</string>
 </resources>

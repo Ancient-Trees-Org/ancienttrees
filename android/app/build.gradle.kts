@@ -147,6 +147,9 @@ dependencies {
     implementation("org.maplibre.gl:android-sdk:13.7.1")
     // Google Play's in-app review card (ui/ReviewAsk.kt; Hidde, 2026-11-10: "prima doe dat").
     implementation("com.google.android.play:review:2.0.2")
+    // Tree stories in the app's language, translated on the phone (ui/ContentTranslation.kt;
+    // Hidde, 2026-12-04: "Ja, bouw het"). Google's own on-device translator, the platform's standard.
+    implementation("com.google.mlkit:translate:17.0.3")
     // Crash reports into the PostHog project the app already measures into
     // (account/CrashReporter.kt; Hidde, 2026-11-16: "laten we dat pad volgen
     // zet het in de volgende build en ook android"). Only its crash handler is on.

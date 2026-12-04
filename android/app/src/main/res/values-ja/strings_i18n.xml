@@ -58,4 +58,9 @@
     <string name="map_know_an_old_tree">ここに古い木をご存じですか？最初の1本を追加しましょう。</string>
     <string name="worth_the_visit">訪れる価値あり</string>
     <string name="own_unnamed_photographed">あなたが撮影した木</string>
+    <string name="translated_by_phone">端末で翻訳</string>
+    <string name="translate_show_original">原文を表示</string>
+    <string name="translate_show_translation">翻訳を表示</string>
+    <string name="translate_offer">翻訳</string>
+    <string name="translate_working">翻訳中</string>
 </resources>

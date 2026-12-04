@@ -62,4 +62,9 @@
     <string name="map_know_an_old_tree">Conosci un albero antico qui? Aggiungi il primo.</string>
     <string name="worth_the_visit">Vale la visita</string>
     <string name="own_unnamed_photographed">Un albero che hai fotografato</string>
+    <string name="translated_by_phone">Tradotto dal tuo telefono</string>
+    <string name="translate_show_original">Mostra originale</string>
+    <string name="translate_show_translation">Mostra traduzione</string>
+    <string name="translate_offer">Traduci</string>
+    <string name="translate_working">Traduzione in corso</string>
 </resources>

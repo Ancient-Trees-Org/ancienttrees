@@ -263,8 +263,57 @@ fun TreeDetail(
     openPhotoAtStart: Boolean = false,
     openCollectAtStart: Boolean = false,
 ) {
+    // The story and the lines under Getting there in the app's language, on the
+    // phone (ContentTranslation.kt; Hidde, 2026-12-04).
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val translation = remember(tree.id) { ContentTranslation(ctx) }
+    LaunchedEffect(tree.id) { translation.prepare(listOf(tree.story, tree.howToRecognise, tree.access, tree.transport)) }
+    androidx.compose.runtime.CompositionLocalProvider(LocalTranslation provides translation) {
     PlainText { TreeDetailInner(tree = tree, account = account, signedIn = signedIn, fix = fix, hearted = hearted, collected = collected, votes = votes, counts = counts, actions = actions, openPhotoAtStart = openPhotoAtStart, openCollectAtStart = openCollectAtStart) }
+    }
 }
+
+private val LocalTranslation = androidx.compose.runtime.staticCompositionLocalOf<ContentTranslation?> { null }
+
+/** The line Google Maps draws under a translated review: who translated it, and the way back. */
+@Composable
+private fun TranslationLine() {
+    val tr = LocalTranslation.current ?: return
+    val brand = Brand.colors
+    val scope = rememberCoroutineScope()
+    when (tr.state) {
+        ContentTranslation.State.Done -> Row(
+            Modifier.testTag("tree-translated"),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(Sym.Translate, null, tint = brand.inkSoft, modifier = Modifier.size(15.dp))
+            Text(stringResource(R.string.translated_by_phone), fontSize = 13.sp, color = brand.inkSoft)
+            Text("·", fontSize = 13.sp, color = brand.inkSoft)
+            Text(
+                stringResource(if (tr.showOriginal) R.string.translate_show_translation else R.string.translate_show_original),
+                fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.moss,
+                modifier = Modifier.testTag("translate-toggle").clickable { tr.showOriginal = !tr.showOriginal },
+            )
+        }
+        ContentTranslation.State.Offer -> Row(
+            Modifier.testTag("translate-offer").clickable { scope.launch { tr.requestDownload() } },
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(Sym.Translate, null, tint = brand.moss, modifier = Modifier.size(15.dp))
+            Text(stringResource(R.string.translate_offer), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+        }
+        ContentTranslation.State.Working -> Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(Sym.Translate, null, tint = brand.inkSoft, modifier = Modifier.size(15.dp))
+            Text(stringResource(R.string.translate_working), fontSize = 13.sp, color = brand.inkSoft)
+        }
+        ContentTranslation.State.Off -> Unit
+    }
+}
+
+@Composable
+private fun translated(text: String): String = LocalTranslation.current?.shown(text) ?: text
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -419,11 +468,15 @@ private fun TreeDetailInner(
                 }
                 SeasonsRow(tree, onOpen = { viewerAt = it }, onAdd = { startAddPhoto() })
                 YourPhotos(tree, actions) { ownViewerAt = it }
-                ExpandableText(
-                    storyText(tree),
-                    lines = 6,
-                    style = TextStyle(fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink),
-                )
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    val tr = LocalTranslation.current
+                    ExpandableText(
+                        if (tr?.showing == true) AnnotatedString(tr.shown(tree.story)) else storyText(tree),
+                        lines = 6,
+                        style = TextStyle(fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink),
+                    )
+                    TranslationLine()
+                }
                 NotesSection(tree, account, signedIn, actions)
                 GettingThere(tree)
                 WorthItView(tree, account, signedIn, votes, actions)
@@ -1191,7 +1244,7 @@ private fun TicketBand(tree: Tree) {
             Icon(Sym.ConfirmationNumberFill, null, tint = TicketBlue, modifier = Modifier.padding(top = 1.dp).size(16.dp))
             Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(stringResource(R.string.ticket_needed), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-                if (tree.access.isNotEmpty()) Text(tree.access, fontSize = 13.sp, color = brand.ink)
+                if (tree.access.isNotEmpty()) Text(translated(tree.access), fontSize = 13.sp, color = brand.ink)
             }
         }
     }
@@ -1575,9 +1628,9 @@ private fun NoteButton(onGrey: Boolean, edit: Boolean, onClick: () -> Unit) {
 private fun GettingThere(tree: Tree) {
     val brand = Brand.colors
     val rows = listOfNotNull(
-        tree.howToRecognise.trim().ifEmpty { null }?.let { it to Sym.Visibility },
-        tree.access.trim().takeIf { it.isNotEmpty() && !tree.paidEntry && !Tree.accessPlainFree(it) }?.let { it to Sym.DirectionsWalk },
-        tree.transport.trim().ifEmpty { null }?.let { it to Sym.Tram },
+        tree.howToRecognise.trim().ifEmpty { null }?.let { translated(tree.howToRecognise).trim() to Sym.Visibility },
+        tree.access.trim().takeIf { it.isNotEmpty() && !tree.paidEntry && !Tree.accessPlainFree(it) }?.let { translated(tree.access).trim() to Sym.DirectionsWalk },
+        tree.transport.trim().ifEmpty { null }?.let { translated(tree.transport).trim() to Sym.Tram },
     )
     if (rows.isEmpty()) return
     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {

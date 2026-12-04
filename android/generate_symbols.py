@@ -138,6 +138,7 @@ GLYPHS = {
     "Cancel": ("cancel", False, 400, False),  # xmark.circle
     "CancelFill": ("cancel", True, 400, False),  # xmark.circle.fill
     "Tram": ("tram", False, 400, False),  # tram
+    "Translate": ("translate", False, 400, False),  # translate (the line under a translated story, 2026-12-04)
     "OpenInFull": ("open_in_full", False, 400, False),  # arrow.up.left.and.arrow.down.right
     "MailFill": ("mail", True, 400, False),  # envelope.fill
     "DirectionsWalk": ("directions_walk", False, 400, True),  # figure.walk

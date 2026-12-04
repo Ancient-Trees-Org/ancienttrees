@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 session: tree stories arrive translated on both phones
+
+What changed in the product: on an iPhone or Android phone set to Dutch, German, French, Spanish, Italian, Portuguese or Japanese, a tree's story and its Getting there lines now show in that language, translated on the phone itself, with "Vertaald door je telefoon · Toon origineel" under the story (the Google Maps and Airbnb way, Hidde: "Ja, bouw het"). iPhone uses Apple's translation (only automatic when the language is already on the phone, else a "Vertaal" link, because Apple asks before downloading); Android uses Google's ML Kit (fetches the ~30 MB model by itself on Wi-Fi, a "Vertaal" link on mobile data). Names and species stay as they are. Nothing leaves the phone and nothing is kept. The privacy page says so and names ML Kit under Google.
+
+Checked: Android emulator in Dutch translated the Santo Amaro olive story for real (drafts/design-2026-12-04-translate/android-real-nl.png); the iPhone Simulator has no translation model, so the iPhone was checked with -fake-translate for the line and the toggle only, and real Apple translation waits for a phone. 316 iOS unit tests and the Android unit tests green. Worth knowing: machine translation drops a word now and then (the Dutch lost "outlived" in the first sentence), which is why "Toon origineel" sits right under it.
+
 ## 2026-12-04 session: the Feed's people go beside the grid on a computer
 
 - What changed: on /feed from 1100 wide, People you may know is a column to the right of the photographs in the grid too, not a row across them (Hidde chose it from three mockups). On a phone the row comes where the app puts it: after five to eight rows of trees where the columns end level, or after the eighth post one by one.

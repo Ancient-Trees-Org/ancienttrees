@@ -9,6 +9,7 @@
 import SwiftUI
 import MapKit
 import CoreLocation
+import Translation
 
 struct TreeDetail: View {
     let tree: Tree
@@ -135,6 +136,9 @@ struct TreeDetail: View {
     @State private var noteSaving = false
     @State private var noteFailed = false
     @State private var noteSignIn = false
+    /// The story and access lines in the app's language, on the phone
+    /// (Kit/ContentTranslation.swift; Hidde, 2026-12-04).
+    @State private var translation = ContentTranslation()
     @Environment(Profiles.self) private var profiles
 
     /// The live record, so a draft that is saved on this page turns into a
@@ -1801,7 +1805,7 @@ struct TreeDetail: View {
                 Text("You need a ticket to see this tree")
                     .font(.footnote.weight(.semibold))
                 if !tree.access.isEmpty {
-                    Text(tree.access).font(.footnote)
+                    Text(translation.shown(tree.access)).font(.footnote)
                 }
             }
         } icon: {
@@ -2030,8 +2034,65 @@ struct TreeDetail: View {
                 // practical rows before the long text. A short story never gets
                 // the button: the cut is by length, not by the view.
                 // The App Store's "more" (ExpandableText, 2026-10-30).
-                ExpandableText(text: tree.storyText, lines: 6)
+                VStack(alignment: .leading, spacing: 10) {
+                    ExpandableText(
+                        text: translation.showing
+                            ? AttributedString(translation.shown(tree.story)) : tree.storyText,
+                        lines: 6)
+                    translationLine
+                }
             }
+        }
+        // Here rather than on the page's body, which is at the compiler's limit.
+        .task(id: tree.id) { await translation.prepare(translatedTexts) }
+        .translationTask(translation.config) { session in
+            await translation.run(session, translatedTexts)
+        }
+    }
+
+    /// What a page translates: the story and the lines under Getting there.
+    private var translatedTexts: [String] {
+        [tree.story, tree.howToRecognise, tree.access, tree.transport]
+    }
+
+    /// The line Google Maps draws under a translated review: who translated
+    /// it, and the way back to the words as written.
+    @ViewBuilder private var translationLine: some View {
+        switch translation.state {
+        case .done:
+            HStack(spacing: 6) {
+                Image(systemName: "translate")
+                Text("Translated by your phone")
+                Text(verbatim: "·")
+                Button {
+                    translation.showOriginal.toggle()
+                } label: {
+                    Text(translation.showOriginal ? "Show translation" : "Show original")
+                        .fontWeight(.semibold)
+                        .foregroundStyle(Brand.moss)
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("translate-toggle")
+            }
+            .font(.footnote)
+            .foregroundStyle(Brand.inkSoft)
+            .accessibilityIdentifier("tree-translated")
+        case .offer:
+            Button {
+                translation.requestDownload()
+            } label: {
+                Label("Translate", systemImage: "translate")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Brand.moss)
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("translate-offer")
+        case .working:
+            Label("Translating", systemImage: "translate")
+                .font(.footnote)
+                .foregroundStyle(Brand.inkSoft)
+        case .off, .failed:
+            EmptyView()
         }
     }
 
@@ -2261,9 +2322,9 @@ struct TreeDetail: View {
             // lines started their text two points apart. Nobody can name that
             // and everybody can see it, which is the whole reason the drift
             // check exists.
-            accessLine(tree.howToRecognise, "eye")
-            if showsAccess { accessLine(tree.access, "figure.walk") }
-            accessLine(tree.transport, "tram.fill")
+            accessLine(translation.shown(tree.howToRecognise), "eye")
+            if showsAccess { accessLine(translation.shown(tree.access), "figure.walk") }
+            accessLine(translation.shown(tree.transport), "tram.fill")
         }
         .font(.subheadline)
         .accessibilityIdentifier("tree-getting-there")
