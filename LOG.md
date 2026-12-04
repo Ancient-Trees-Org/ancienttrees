@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 reader judge: the root-carpet fig gets a whole-tree lead
+
+- **New lead: The Fig on a Carpet of Roots** (fort-lauderdale/ftl_017). The reader who found it sent a frame with the whole tree in it: the orange-tan trunk, its braided pale roots and the spreading grey limbs, all in one shot (a06eb6e2). It now leads the page. The view up from below and the roots close-up moved into the gallery, along with a new close-up of its bark (bd942252).
+- **Gallery: Plantation Woods Senegal mahogany** (ftl_007). The same reader photographed the foot of its trunk: mossy, blocky bark flaring into surface roots beside the park path (b597c6dd). Their bark close-up (119fecd3) is the same file as the gallery's extra 3, so it was rejected as a duplicate. Pins and leads are unchanged.
+- Again, the 33 waiting leads in _sightings.json are all our own, so none was judged. No open reports, note checks, reader edits or feedback. The reader's photo-live mail follows the weekly bundling rule.
+
 ## 2026-12-04 reader judge: a second photograph of the Plantation Woods mahogany
 
 - **Gallery: Plantation Woods Senegal mahogany** (fort-lauderdale/ftl_007). The reader who sent its lead this afternoon photographed it again from another side (sighting b9b1f951). It is the same trunk, lawn, fence and pale-limbed neighbour as in the lead, so it went in the gallery and the lead stayed. Their bark close-up went in too. The photograph's GPS fix moved the pin 155 m from the reader's earlier hand-moved spot, and it is now confirmed (by our rule, a photo's GPS beats a pin moved by hand).

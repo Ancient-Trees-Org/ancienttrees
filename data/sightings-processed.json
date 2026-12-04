@@ -9762,6 +9762,48 @@
    "date": "2026-12-04",
    "tree_id": "ftl_007",
    "reason": "duplicate: byte-identical to extra 2 of sighting b9b1f951 (same reader, same tree visit), judged there"
+  },
+  "119fecd3-00a3-44a3-9fac-a6d47198a777": {
+   "outcome": "rejected",
+   "date": "2026-12-04",
+   "tree_id": "ftl_007",
+   "reason": "Duplicate: the same bark close-up, pixel for pixel, is already in this tree's gallery as the reader's further photograph 3 (ftl_007 ...-b9b1f951-x3.jpg)."
+  },
+  "b597c6dd-efd6-40a3-a687-37d35ecdb944": {
+   "outcome": "added",
+   "date": "2026-12-04",
+   "tree_id": "ftl_007",
+   "city_slug": "fort-lauderdale",
+   "file": "ftl_007-plantation-woods-senegal-mahogany-b597c6dd.jpg",
+   "reason": "The foot of the mahogany: a thick straight trunk of dark blocky bark with green moss flaring into surface roots over mulch, a brick path top left and park lawn behind, daylight. A new view of the trunk the page does not have; it goes in the gallery behind the two whole-tree frames. Species seen: dar",
+   "lat": 26.1282,
+   "lon": -80.225864,
+   "extras": 0,
+   "pin_checked": "2026-12-04"
+  },
+  "bd942252-e3b4-4566-a69e-1d74ab6ee354": {
+   "outcome": "added",
+   "date": "2026-12-04",
+   "tree_id": "ftl_017",
+   "city_slug": "fort-lauderdale",
+   "file": "ftl_017-the-fig-on-a-carpet-of-roots-bd942252.jpg",
+   "reason": "Close-up of the fig's trunk: smooth bark shading from grey to orange-tan, pitted with dark scars, two thin aerial roots running down the right side, daylight. A close-up, so it goes in the gallery, never the lead. Species seen: smooth grey to orange-tan fig bark with dark pits and thin aerial roots.",
+   "lat": 26.129269751668,
+   "lon": -80.2243655165605,
+   "extras": 0,
+   "pin_checked": "2026-12-04"
+  },
+  "a06eb6e2-1a0f-402d-b475-118aff85fede": {
+   "outcome": "added",
+   "date": "2026-12-04",
+   "tree_id": "ftl_017",
+   "city_slug": "fort-lauderdale",
+   "file": "ftl_017-the-fig-on-a-carpet-of-roots-a06eb6e2.jpg",
+   "reason": "The whole fig in one frame, in daylight: the smooth orange-tan trunk rising from its carpet of pale braided roots and pennywort, splitting into spreading grey limbs under a light crown, palms and the wooden fence behind. It shows trunk, roots and crown together, which neither the view up from below ",
+   "lat": 26.129269751668,
+   "lon": -80.2243655165605,
+   "extras": 0,
+   "pin_checked": "2026-12-04"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

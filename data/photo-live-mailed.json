@@ -4024,6 +4024,33 @@
      "city_slug": "fort-lauderdale",
      "display_name": null,
      "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "b597c6dd-efd6-40a3-a687-37d35ecdb944",
+     "tree_id": "ftl_007",
+     "tree_name": "Plantation Woods Senegal mahogany",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "bd942252-e3b4-4566-a69e-1d74ab6ee354",
+     "tree_id": "ftl_017",
+     "tree_name": "The Fig on a Carpet of Roots",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "a06eb6e2-1a0f-402d-b475-118aff85fede",
+     "tree_id": "ftl_017",
+     "tree_name": "The Fig on a Carpet of Roots",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
     }
    ],
    "sent": []

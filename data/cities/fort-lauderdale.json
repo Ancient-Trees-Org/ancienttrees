@@ -346,6 +346,19 @@
           "contributor_user_id": "p_ca474e91be243db9beb540be",
           "sighting_id": "b9b1f951-6871-48a1-bf96-8fda02604809-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ftl_007-plantation-woods-senegal-mahogany-b597c6dd.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "b597c6dd-efd6-40a3-a687-37d35ecdb944",
+          "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: The foot of the mahogany: a thick straight trunk of dark blocky bark with green moss flaring into surface roots over mulch, a brick path top left and park lawn behind, daylight. A new view of the trunk the page does not have; it goes in the gallery behind the two whole-tree frames. Species seen: dark, blocky, pale-flaking bark with moss on a straight buttressed trunk. Fits the description: a single heavy trunk on a mulched bed beside a brick park path and lawn, the setting of the lead photographs.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -719,22 +732,35 @@
       },
       "verify_notes": "2026-12-04 reader judge: sent by a reader through the app (sighting 4de08174-116d-4e18-8191-542676a45e2b), named 'A tree in Fort Lauderdale', no species, age, girth or note; location_kind device. Photographs viewed: the base of a fig, its smooth orange-tan trunk rising out of a wide carpet of pale surface roots that twist and braid over the ground among pennywort, park lawn and wooden fences behind, daylight, colour. A second photograph shows the whole tree from below: the trunk splitting into many grey limbs under a light evergreen crown against a blue sky. The GPS point falls inside the OpenStreetMap park polygon 'Kennedy Park' (leisure=park, source City of Plantation GIS Dept.), between Palm Tree Road and Oakwood Road, 191 m from ftl_007 (Plantation Woods mahogany, 5555 Palm Tree Rd); whether the city calls this part Plantation Woods or Kennedy Park is not settled, so the page names neither as fact. No register entry within 100 m (corroborate.py). Species left as Ficus sp. (small elliptic leaves, surface roots; readers asked). Published under the closed list for a reader's tree (Hidde, 2026-11-17): somewhat special, the root mat is the spectacle.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-4de08174-x1.jpg",
+        "url": "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-a06eb6e2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 12,
         "source": "contributor",
         "contributor_user_id": "p_ca474e91be243db9beb540be",
-        "sighting_id": "4de08174-116d-4e18-8191-542676a45e2b-extra-1",
-        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
-        "lead_since": {
-          "date": "2026-12-04",
-          "why": "the gallery photo shows the whole tree from trunk to crown; the lead was a close-up of the base and its roots"
-        }
+        "sighting_id": "a06eb6e2-1a0f-402d-b475-118aff85fede",
+        "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: The whole fig in one frame, in daylight: the smooth orange-tan trunk rising from its carpet of pale braided roots and pennywort, splitting into spreading grey limbs under a light crown, palms and the wooden fence behind. It shows trunk, roots and crown together, which neither the view up from below nor the roots close-up does, so it leads. Species seen: smooth orange-tan trunk, grey spreading limbs, pale surface roots braided over the ground, small leathery leaves. Fits the description: the orange-tan trunk in a bed of bare earth with pale roots spreading in a tangled mat, wooden garden fences behind, exactly as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-4de08174-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "4de08174-116d-4e18-8191-542676a45e2b-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "lead_since": {
+            "date": "2026-12-04",
+            "why": "the gallery photo shows the whole tree from trunk to crown; the lead was a close-up of the base and its roots"
+          }
+        },
         {
           "url": "https://ancienttrees.app/photos/ftl_017-fig-on-a-carpet-of-roots.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -748,6 +774,19 @@
           "contributor_user_id": "p_ca474e91be243db9beb540be",
           "sighting_id": "4de08174-116d-4e18-8191-542676a45e2b",
           "note": "Photographed by a reader and sent through the app (2026-12-04); viewed and approved on 2026-12-04: the base of a fig, its smooth orange-tan trunk rising out of a wide carpet of pale surface roots that twist and braid over the ground among pennywort, park lawn and wooden fences behind, daylight, colour. A second photograph shows the whole tree from below: the trunk splitting into many grey limbs under a light evergreen crown against a blue sky. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-bd942252.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "bd942252-e3b4-4566-a69e-1d74ab6ee354",
+          "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: Close-up of the fig's trunk: smooth bark shading from grey to orange-tan, pitted with dark scars, two thin aerial roots running down the right side, daylight. A close-up, so it goes in the gallery, never the lead. Species seen: smooth grey to orange-tan fig bark with dark pits and thin aerial roots. Fits the description: the smooth orange-tan trunk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

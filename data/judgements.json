@@ -943,6 +943,94 @@
    "agreed": null
   },
   {
+   "id": "sight:119fecd3-00a3-44a3-9fac-a6d47198a777",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "African Mahogany (Khaya senegalensis)",
+   "photo": "out/sightings/119fecd3-00a3-44a3-9fac-a6d47198a777.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 155,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about African Mahogany (Khaya senegalensis)"
+   },
+   "verdict": "hold",
+   "reason": "Rejected as a duplicate: the same bark close-up is already in the mahogany's gallery (further photograph 3 of b9b1f951).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b597c6dd-efd6-40a3-a687-37d35ecdb944",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "African Mahogany (Khaya senegalensis)",
+   "photo": "out/sightings/b597c6dd-efd6-40a3-a687-37d35ecdb944.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 155,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about African Mahogany (Khaya senegalensis)"
+   },
+   "verdict": "publish",
+   "reason": "In the mahogany's gallery: the foot of its trunk, dark blocky mossy bark flaring into surface roots beside the park path.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:bd942252-e3b4-4566-a69e-1d74ab6ee354",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/bd942252-e3b4-4566-a69e-1d74ab6ee354.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "In the fig's gallery: a close-up of its smooth grey to orange-tan bark with thin aerial roots.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a06eb6e2-1a0f-402d-b475-118aff85fede",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/a06eb6e2-1a0f-402d-b475-118aff85fede.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Now the fig's lead: the whole tree in one frame, orange-tan trunk on its carpet of braided roots under spreading grey limbs; the earlier frames move to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",
