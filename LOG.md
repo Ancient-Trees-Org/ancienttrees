@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 reader judge: the mahogany's pin goes back to the reader's spot
+
+- What changed: the night run below published the same photograph a minute before this run did. The photograph stays, but the pin is back on the reader's hand-moved spot (report 1000186), marked `approximate`. The coordinate that "confirmed" it was exactly our old register pin, which the reader's report had replaced earlier today. It was an echo, not a GPS fix. `move_pin()` in sightings_publish.py spots an echo only against the pin as it stands now, not one we have moved since. The processed record has `pin_checked`, so the catch-up leaves it alone. For a session: `move_pin()` should also refuse a coordinate equal to an earlier pin of that tree.
+- Feedback: Plus answer 32 (wants the old tagged trees in their town on the map) is filed under PRODUCT_TODO "Ideas from readers" and closed `handled`.
+- Nothing else waited: no reader trees, open reports, note checks, edits, further photographs or unquoted reader words.
+
 ## 2026-12-04 night run: the Plantation Woods mahogany gets its first photograph
 
 - What changed: the Plantation Woods Senegal mahogany (Fort Lauderdale, ftl_007) has a photograph, a reader's: the whole tree in daylight on a lawn. Their GPS fix moved the pin 70 m and it is now confirmed. Judgement stub added by hand because publishing had already cleared the queue row (a verdict before the stub is what preflight refuses; run `judgement.py --scan` before `sightings_publish.py`).
