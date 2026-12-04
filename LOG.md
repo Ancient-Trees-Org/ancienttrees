@@ -12,6 +12,8 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 fifteenth attempt: same state as the fourteenth (no claims, READY 0, health rung 2 clear, reader backlog empty, enrich and recognise nothing, reader_words 0, own research paused). Nothing left that a run may do; the 111-minute remainder has no workable item. No change to the product.
+
 ## 2026-12-04 fourteenth attempt: no claims, READY 0, health rung 2 clear (web errors orange, single-page types), reader backlog empty, enrich nothing to do, recognise empty, reader_words 0, no open code-audit rows, own research paused. No change to the product.
 
 ## 2026-12-04 thirteenth attempt: no claims, READY 0, health rung 2 clear (web errors orange, 2 single-page types), reader backlog empty, pending write files are all stale or id clashes with live trees (hand check, not a write pass), own research paused. No change to the product.
