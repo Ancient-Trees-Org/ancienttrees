@@ -16082,6 +16082,116 @@
    "seen": "2026-12-04",
    "judged": "2026-12-04",
    "published_as": "fort-lauderdale/ftl_017"
+  },
+  {
+   "sighting_id": "f0f0f0f0-0000-4000-8000-000000000703",
+   "user_id": "p_97a728f6903571f5015c79ae",
+   "mine": false,
+   "name": "Deans Oak",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": 1200,
+   "girth_hugs": null,
+   "note": "The Majesty Oak (also known as the Fredville Oak or Deans Oak) is the largest known maiden (unpollarded) oak tree in the United Kingdom. Believed to be close to 1000 years old.",
+   "latitude": 51.215188,
+   "longitude": 1.230469,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_97a728f6903571f5015c79ae/5622b9e5-3966-439c-9551-d3b8443470cd.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "duplicate",
+   "why": "A second copy of website tip 703 (same note and photograph), held 2026-11-15 as tip-703; that verdict stands.",
+   "seen": "2026-12-04",
+   "judged": "2026-12-04"
+  },
+  {
+   "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
+   "user_id": "p_00478ec21fe14f47b109bdd1",
+   "mine": false,
+   "name": "1577 in Belton Park",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "Huge old Oak",
+   "latitude": 52.9357116666667,
+   "longitude": -0.606283333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_00478ec21fe14f47b109bdd1/C79D68FA-B761-4EA7-AF30-E20FE329BC12.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/c79d68fa-b761-4ea7-af30-e20fe329bc12-extra-1.jpg",
+    "out/sightings/c79d68fa-b761-4ea7-af30-e20fe329bc12-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-04: looking up the trunk into a wide crown of crooked limbs with a few brown leaves left, overcast daylight; a second frame shows the whole tree, a broad straight moss-green trunk flaring at the foot beside a post-and-rail fence with open grassland behind; a third shows a round metal tag stamped 1577 pinned into the bark. Live as belton/btn_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-04",
+   "judged": "2026-12-04",
+   "published_as": "belton/btn_001"
+  },
+  {
+   "sighting_id": "9599741c-39bd-4976-b695-3390424a14b2",
+   "user_id": "p_00478ec21fe14f47b109bdd1",
+   "mine": false,
+   "name": "1577",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "Lovely old Oak in Belton park",
+   "latitude": 52.9357116666667,
+   "longitude": -0.606283333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_00478ec21fe14f47b109bdd1/9599741C-39BD-4976-B695-3390424A14B2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/9599741c-39bd-4976-b695-3390424a14b2-extra-1.jpg",
+    "out/sightings/9599741c-39bd-4976-b695-3390424a14b2-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "duplicate",
+   "why": "The same reader sent this oak twice: same three photographs and pin as sighting c79d68fa, live as belton/btn_001.",
+   "seen": "2026-12-04",
+   "judged": "2026-12-04",
+   "published_as": "belton/btn_001"
   }
  ]
 }

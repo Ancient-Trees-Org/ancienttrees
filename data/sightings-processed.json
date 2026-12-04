@@ -9726,6 +9726,17 @@
    "outcome": "form_tip",
    "tip": 1115,
    "date": "2026-12-04"
+  },
+  "c79d68fa-b761-4ea7-af30-e20fe329bc12": {
+   "outcome": "published",
+   "date": "2026-12-04",
+   "tree_id": "btn_001"
+  },
+  "9599741c-39bd-4976-b695-3390424a14b2": {
+   "outcome": "duplicate",
+   "date": "2026-12-04",
+   "of": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
+   "tree_id": "btn_001"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

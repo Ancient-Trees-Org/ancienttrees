@@ -1,0 +1,108 @@
+{
+  "city": "Belton",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Belton is a village just north of Grantham in Lincolnshire, beside Belton House and the deer park that rolls away from it. A reader sent us one of the park's oaks: a tall tree with a broad, straight, moss-green trunk, carrying a small metal tag stamped 1577, which is the name we give it. We do not yet know its age or which oak it is, and we would like to.",
+  "meta_description": "Oak No. 1577 in Belton Park near Grantham, Lincolnshire: a tall parkland oak a reader photographed, where it stands and how to find it.",
+  "hero_tree_id": "btn_001",
+  "oldest_tree_id": "btn_001",
+  "trees": [
+    {
+      "id": "btn_001",
+      "name": "Oak No. 1577 of Belton Park",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Belton Park, near Londonthorpe, Grantham, Lincolnshire",
+        "latitude": 52.9357116666667,
+        "longitude": -0.606283333333333,
+        "neighbourhood": "Belton Park"
+      },
+      "story": "\"Huge old Oak,\" wrote the reader who sent us this tree from Belton Park, the deer park that rolls away from Belton House just outside Grantham in Lincolnshire. They sent it a second time with a second note, \"Lovely old Oak in Belton park\", and their photographs show why.\n\nThe best of them stands back from the trunk on a grey December day. A broad, dark, moss-green bole flares out where it meets the leaf litter and climbs straight and unbroken for a long way, studded with old knots, before great limbs leave it on every side and spread into a high, wide crown. A few brown leaves still hang on into winter. Behind it runs a timber post-and-rail fence, then open grass to a far line of trees.\n\nPinned into the bark is a small round metal tag stamped 1577, the kind of number parks use to keep track of each tree they survey. The reader named the oak after it, and so do we.\n\nThey put its girth at 350 centimetres; that is their measure, not one from a register. Which oak it is, pedunculate or sessile, and how old, we do not know yet. If you know the park's records, tell us here.\n\nLook for the numbered tag on the trunk.",
+      "how_to_recognise": "A tall oak beside a post-and-rail fence at the edge of open grass: a broad, straight, moss-green trunk flaring at the foot, with a small round metal tag stamped 1577 pinned into the bark.",
+      "access": "In Belton Park, the parkland of Belton House, about 80 metres from a path open to the house's paying visitors. We have not confirmed which walk passes the trunk; check the opening times before you go.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/943390515 (OpenStreetMap: a footpath for paying visitors through Belton Park, about 80 m from the tree; the tree stands outside the Belton Park Golf Club course, way 117094813)",
+        "Tree tag at the trunk stamped '1577', photographed by a reader 2026-12-04"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
+        "date": "2026-12-04"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
+        "moved_m": 0,
+        "date": "2026-12-04",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-04 reader judge: sent by a reader through the app (sighting c79d68fa-b761-4ea7-af30-e20fe329bc12, location from the photograph), and again as sighting 9599741c-39bd-4976-b695-3390424a14b2 with the same photographs and pin (filed as a duplicate). Photographs viewed: looking up the trunk into a wide crown of crooked limbs with a few brown leaves left, overcast daylight; a second frame shows the whole tree, a broad straight moss-green trunk flaring at the foot beside a post-and-rail fence with open grassland behind; a third shows a round metal tag stamped 1577 pinned into the bark. Tag at the trunk reads '1577' (no other text). OpenStreetMap: outside the Belton Park Golf Club course (nearest edge ~250 m), beside a fence, ~80 m from a path tagged foot=customers. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name '1577 in Belton Park', species 'Oak', girth 350 cm; stated as theirs. Species left as the genus.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/btn_001-oak-no-1577-of-belton-park-c79d68fa-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_00478ec21fe14f47b109bdd1",
+        "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-04",
+          "why": "the whole tree from trunk foot to crown beside the fence; the first photo only looks up into the crown"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/btn_001-oak-no-1577-of-belton-park.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_00478ec21fe14f47b109bdd1",
+          "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-04, through the app); viewed and approved on 2026-12-04: looking up the trunk into the crown, overcast daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/btn_001-oak-no-1577-of-belton-park-c79d68fa-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_00478ec21fe14f47b109bdd1",
+          "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "Oak No. 1577 in Belton Park near Grantham: where the tagged oak stands, how to recognise it, and what we still want to know.",
+  "question_answer": "Oak No. 1577 grows in Belton Park, the parkland of Belton House just outside Grantham in Lincolnshire, beside a fence at the edge of open grass, about 80 metres from a path open to the house's paying visitors.",
+  "question_context": "A reader who walked in Belton Park, the deer park of Belton House just outside Grantham in Lincolnshire, sent us this oak twice, calling it a huge old oak and a lovely old oak. Their photographs, taken on a grey December day, show a broad, dark, moss-green trunk that flares out at the foot and climbs straight and unbroken for a long way, studded with old knots, before great limbs spread into a high, wide crown with a few brown leaves still on it. A timber post-and-rail fence runs behind it, with open grass beyond. Pinned into the bark is a small round metal tag stamped 1577, the kind of number parks use to keep track of each tree they survey, and the reader named the oak after it. They put its girth at 350 centimetres; that figure is theirs, not one from a register. Which oak it is, pedunculate or sessile, and how old it is, we do not know yet. The tree stands about 80 metres from a path open to the house's paying visitors, outside the golf course that shares the park.",
+  "faq": [
+    {
+      "q": "Where is Oak No. 1577?",
+      "a": "In Belton Park, the parkland of Belton House just outside Grantham in Lincolnshire, beside a fence at the edge of open grass, about 80 metres from a path for the house's visitors."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "Look for a tall oak with a broad, straight, moss-green trunk flaring at the foot, and a small round metal tag stamped 1577 pinned into the bark."
+    },
+    {
+      "q": "How old is Oak No. 1577?",
+      "a": "We do not know yet. The reader who sent it puts its girth at 350 centimetres; if you know the park's records, tell us on the tree's page."
+    }
+  ]
+}

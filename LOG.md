@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-04 reader judge: an oak in Belton Park live
+
+- **Live: Oak No. 1577 of Belton Park** (belton/btn_001, new one-tree place near Grantham). A reader's app tree with its location taken from the photograph. Their whole-tree frame leads, and the view up into the crown and the trunk's survey tag "1577" are in the gallery. The pin is outside the Belton Park Golf Club course, about 80 m from an OpenStreetMap path for the house's paying visitors. Their 350 cm girth is stated as theirs, and the species is left as the genus. The same reader sent it twice (9599741c), so that copy is filed as a duplicate. The congratulation mail follows the deploy (tell-readers.yml).
+- The intake had queued the 27 website trees that form_trees.py just moved onto readers' accounts (`f0f0f0f0-…-<tip id>`) as new photographs: 26 photos of trees we map and one held lead (tip 703, Deans Oak). I checked each one against its page: same pixels as the `tip-<n>` photo, or a frame reader_extras had already left out. Nothing was republished. On the rebase their `form_tip` entries replace my `duplicate` ones in sightings-processed.json. Their verdicts in judgements.json say "duplicate of tip-<n>", and their four notes are closed in reader-words-done.
+- tip:2071 is the app's submissions row for Hidde's Baarn test (lead:106ca84b), held as a duplicate.
+- No open reports, note checks, reader edits or feedback.
+
 ## 2026-12-04 session: trees sent on the website now live on the reader's account (Bruce, Melbourne)
 
 - **What changed in the product.** A tree sent through the website form now becomes a tree on the sender's account, the same as one added in the app: it shows in My trees with its photograph and the ⋯ (Edit tree), and its page offers the owner's ⋯ too. 30 older form trees moved (27 live, 3 still waiting); `scripts/form_trees.py --apply` does it, now in the knock and the reader judge. On My trees the ⋯ sits on top of the tile's photograph, as in the app. Hidde's "bouw het" on the design in drafts/design-2026-12-04-edit-own-tree.

@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "belton/btn_001 Oak No. 1577 of Belton Park",
+   "city": null,
+   "species": "Oak (Quercus sp.)",
+   "photo": "p_00478ec21fe14f47b109bdd1/C79D68FA-B761-4EA7-AF30-E20FE329BC12.jpg",
+   "reader_note": "Huge old Oak",
+   "reader_girth_cm": 350,
+   "coords": [
+    52.9357116666667,
+    -0.606283333333333
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The reader's own tree, published as belton/btn_001: their whole-tree frame leads (broad straight moss-green trunk by a fence, wide crown, overcast daylight); the view up into the crown and the tag 1577 are in the gallery."
+  },
+  {
    "id": "sight:69a93d0a-35bf-40f1-8d49-89e93e89278a",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",
@@ -173,6 +195,684 @@
    },
    "verdict": "publish",
    "reason": "The whole champion mahogany alone on the park lawn, pinnate crown and dark trunk fit Khaya; first photograph of ftl_007, now its lead. Pin left on the reader's hand-moved spot: the sighting carried our old register pin, not a fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000748",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Oriental Plane of Emmanuel College",
+   "city": "Cambridge",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000748.jpg",
+   "reader_note": "Huge plane tree tree in Emmanuel College Fellows' Garden with a ring where the branches have reached down to the ground and taken root. Probably planted in either 1802 or 1836. Performances sometimes held under the tree. There is a book about it available on the college website: https://apps.emma.ca",
+   "reader_girth_cm": 478,
+   "match": "distance",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-748: the same photograph(s), already on cam_011 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000668",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak of Villa Salina",
+   "city": "Bologna",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000668.jpg",
+   "reader_note": "In the grounds of Villa Salina, a 16th-century villa in Castel Maggiore once owned by the renowned scientist Marcello Malpighi, stands a magnificent ancient pedunculate oak (Quercus robur). The garden, designed in the mid-19th century by botanists from the University of Bologna, has this tree as its",
+   "reader_girth_cm": 580,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": 1.48,
+    "via": "girth",
+    "note": "148% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-668: the same photograph(s), already on bol_013 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000709",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Sequoia of Lyons Farm",
+   "city": "Worthing",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000709.jpg",
+   "reader_note": "Huge redwood in the middle of an urban park, planted in the gardens of a former house in its grounds.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-709: the same photograph(s), already on wor_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000717",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Çınar Sokak",
+   "city": "Isparta",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000717.jpg",
+   "reader_note": "Dates at up to 800 years old",
+   "reader_girth_cm": 400,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-717: the same photograph(s), already on isp_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000751",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Mariam Dearit",
+   "city": "Keren",
+   "species": "Baobab (Adansonia digitata)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000751.jpg",
+   "reader_note": "Beautiful huge baobab? With a large split and open interior that has become a monastery attracting pilgrims. During ww2 Italian soldiers took refuge in the tree which was struck by a bomb. The bomb landed among them but did not explode enhancing the tree’s reputation as a holy place.",
+   "reader_girth_cm": 700,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Baobab (Adansonia digitata)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-751: the same photograph(s), already on krn_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000763",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Weeping Beech of Magistratsparken",
+   "city": "Malmö",
+   "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000763.jpg",
+   "reader_note": "Majestic Hängbok, (Fagus sylvatica 'Pendula'), Magistratsparken, Malmö, Sweden.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Weeping Beech (Fagus sylvatica 'Pendula')"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-763: the same photograph(s), already on mlm_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000839",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Arbour Oak of Wollaton Park",
+   "city": "Nottingham",
+   "species": "Hybrid Oak (Quercus x rosacea)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000839.jpg",
+   "reader_note": "The Arbour Oak on Arbour Hill in Wollaton Park is a magnificent Oak tree with a girth of nearly 7 meters and a spread of 40 meters. It is estimated to be over 550 years old, making it the oldest tree in the park. \n\nIt is a hybrid between an English Oak and Sessile Oak (Quercus x rosacea), the RHS us",
+   "reader_girth_cm": 700,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hybrid Oak (Quercus x rosacea)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-839: the same photograph(s), already on ntm_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000875",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak of Molinazzo",
+   "city": "Poggio Renatico",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000875.jpg",
+   "reader_note": "La quercia di Molinazzo è una monumentale farnia (Quercus robur L.) situata a Poggio Renatico (provincia di Ferrara), in via Molinazzo (località Possessione Malvasta - Strada Provinciale 50, km 8,500).\nDimensioni e caratteristiche: Censita storicamente con una circonferenza del fusto di circa 461 cm",
+   "reader_girth_cm": 461,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": 1.176,
+    "via": "girth",
+    "note": "118% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-875: the same photograph(s), already on pgr_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000908",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Tōtara of Montgomery Park",
+   "city": "Akaroa",
+   "species": "Tōtara (Podocarpus totara)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000908.jpg",
+   "reader_note": "2,000 years old, with a massive measuring around 8.5 meters",
+   "reader_girth_cm": 819,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tōtara (Podocarpus totara)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-908: the same photograph(s), already on akr_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000928",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Mastrinka, the Olive of Kaštel Štafilić",
+   "city": "Kaštela",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000928.jpg",
+   "reader_note": "Over 1500 years old, huge olive tree (Olea europaea), majestic, maybe planted by Romans",
+   "reader_girth_cm": 600,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-928: the same photograph(s), already on cdl_003 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000947",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Tassili Cypress",
+   "city": "Djanet",
+   "species": "Saharan Cypress (Cupressus dupreziana)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000947.jpg",
+   "reader_note": "There are maybe 200 of these Sahara cypress left. None have been known to geminate in recent years",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saharan Cypress (Cupressus dupreziana)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-947: the same photograph(s), already on djn_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000990",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak of Parco Massari",
+   "city": "Ferrara",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000990.jpg",
+   "reader_note": "Albero monumentale protetto dalla Regione Emilia-Romagna. Ha un'età stimata di circa 150 anni e una circonferenza del tronco di 480 cm.\nE' maestosa e forte, ma stare sotto le sue fronde dà anche un senso di ospitalità e protezione.\n\nhttps://www.facebook.com/ilregistrodeglialberi/posts/una-bella-farn",
+   "reader_girth_cm": 480,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": 1.224,
+    "via": "girth",
+    "note": "122% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-990: the same photograph(s), already on fer_006 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000993",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Balmerino Abbey Chestnut",
+   "city": "Balmerino",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000993.jpg",
+   "reader_note": "Ancient tree, 500 years old, may mark the remains of Quern Ermengarde of Scotland",
+   "reader_girth_cm": 500,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-993: the same photograph(s), already on blm_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000000995",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Three-Hundred-Year Poplar of Lagoverde",
+   "city": "Bologna",
+   "species": "White Poplar (Populus alba)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000000995.jpg",
+   "reader_note": "Questo albero ha una circonferenza del tronco di circa 300 cm e un'età stimata di circa 300 anni. E' chiamato infatti \"pioppo trecentenario\".\nSi trova nell'Oasi del Lagoverde, su un percorso in mezzo alla natura nel quale vengono organizzate anche attività che prevedono l'abbraccio dell'albero per a",
+   "reader_girth_cm": 300,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Poplar (Populus alba)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-995: the same photograph(s), already on bol_014 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001111",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Low-Armed Chestnut of Sofienbergparken",
+   "city": "Oslo",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001111.jpg",
+   "reader_note": "150-168 years old, beautiful low slung branches reaching just above the ground.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut (Aesculus hippocastanum)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1111: the same photograph(s), already on osl_005 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001284",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Zetland Hill's Fig",
+   "city": "Sydney",
+   "species": "Hill's Fig (Ficus microcarpa var. hillii)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001284.jpg",
+   "reader_note": "A very old Hills Fig that was probably planted at a time when this area was a major industrial area, south of Sydney's CBD. These days, it lies amongst high residential towers.",
+   "reader_girth_cm": 1000,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hill's Fig (Ficus microcarpa var. hillii)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1284: the same photograph(s), already on syd_009 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001340",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Cedar of Parc Chambrun",
+   "city": "Nice",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001340.jpg",
+   "reader_note": "This great colossus is said to have been planted during the XVIIIth century. It towers over the whole park, you can't miss it, even if you are just walking on the neighborhood. I grew up next to it and I am always in awe of it whenever I go home.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1340: the same photograph(s), already on nce_011 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001387",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane Tree of Place Saint-Seurin",
+   "city": "Le Porge",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001387.jpg",
+   "reader_note": "Planted in the late 19th century, this ~145-year-old plane tree on Place Saint Seurin—recognized as a Remarkable Tree of France in 2003—is prized for its shade and flaking bark, and stands as a lasting symbol of local natural heritage.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1387: the same photograph(s), already on lpo_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001487",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Mesquite of North 4th Street",
+   "city": "Patagonia",
+   "species": "Mesquite (Prosopis sp.)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001487.jpg",
+   "reader_note": "Enormous gnarly old mesquite on town lot, currently undeveloped. Approximately 14 meters tall and 18 meters wide",
+   "reader_girth_cm": 300,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mesquite (Prosopis sp.)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1487: the same photograph(s), already on pag_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001490",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar of Piazza Indipendenza",
+   "city": "Verona",
+   "species": "Cedar (Cedrus sp.)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001490.jpg",
+   "reader_note": "Old, very very beautiful",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar (Cedrus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1490: the same photograph(s), already on ver_010 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001598",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Zelkova of Kanayama",
+   "city": "Ota",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001598.jpg",
+   "reader_note": "800 years old, has a name (金山の大ケヤキ) and a sign.",
+   "reader_girth_cm": 680,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saw-leaf Zelkova (Zelkova serrata)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1598: the same photograph(s), already on otg_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001700",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Tall Araucaria of Palheiro Gardens",
+   "city": "Madeira",
+   "species": "Norfolk Island Pine (Araucaria heterophylla)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001700.jpg",
+   "reader_note": "At 48 m, this is one of the tallest trees recorded in Madeira. It is listed as a monumental tree in Árvores Monumentais e Emblemáticas da Madeira (Regional Forestry Directorate, 2008). Palheiro Gardens, first planted as woodland by the 1st Count of Carvalhal in the early 19th century, has the highes",
+   "reader_girth_cm": 572,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Norfolk Island Pine (Araucaria heterophylla)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1700: the same photograph(s), already on mdr_013 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001994",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Algerian Oak of the Botanic Gardens",
+   "city": "Melbourne",
+   "species": "Algerian Oak (Quercus canariensis)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001994.jpg",
+   "reader_note": "Planted 1895.",
+   "reader_girth_cm": 500,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Algerian Oak (Quercus canariensis)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1994: the same photograph(s), already on mel_022 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001995",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Bunya Pine by the Garden Road",
+   "city": "Melbourne",
+   "species": "Bunya Pine (Araucaria bidwillii)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001995.jpg",
+   "reader_note": "Famous indigenous food source in Queensland",
+   "reader_girth_cm": 400,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bunya Pine (Araucaria bidwillii)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1995: the same photograph(s), already on mel_023 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000001999",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Moreton Bay Fig Hung with Roots",
+   "city": "Melbourne",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000001999.jpg",
+   "reader_note": "Normally smooth trunked, this huge tree is festooned with hanging aerial roots.",
+   "reader_girth_cm": 1500,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-1999: the same photograph(s), already on mel_024 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000002001",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Bunya Pine with Branches to the Ground",
+   "city": "Melbourne",
+   "species": "Bunya Pine (Araucaria bidwillii)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000002001.jpg",
+   "reader_note": "Famous indigenous Queensland food tree, planted 1879. Usually with a bare trunk, this one has branches down on the ground.",
+   "reader_girth_cm": 400,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bunya Pine (Araucaria bidwillii)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-2001: the same photograph(s), already on mel_025 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0f0f0f0-0000-4000-8000-000000002058",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Redwood of the Domiko Reservoir",
+   "city": "Lesaka",
+   "species": "Coast Redwood (Sequoia sempervirens)",
+   "photo": "out/sightings/f0f0f0f0-0000-4000-8000-000000002058.jpg",
+   "reader_note": "Highest tree in Navarra / El árbol más alto de Navarra",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Redwood (Sequoia sempervirens)"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of tip-2058: the same photograph(s), already on les_001 since that tip went live; nothing new to put up",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f0f0f0f0-0000-4000-8000-000000000703",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "Deans Oak",
+   "city": null,
+   "species": null,
+   "photo": "p_97a728f6903571f5015c79ae/5622b9e5-3966-439c-9551-d3b8443470cd.jpg",
+   "reader_note": "The Majesty Oak (also known as the Fredville Oak or Deans Oak) is the largest known maiden (unpollarded) oak tree in the United Kingdom. Believed to be close to 1000 years old.",
+   "reader_girth_cm": 1200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "duplicate of tip-703 (same note and photograph); the 2026-11-15 hold stands",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c79d68fa-b761-4ea7-af30-e20fe329bc12",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "1577 in Belton Park",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_00478ec21fe14f47b109bdd1/C79D68FA-B761-4EA7-AF30-E20FE329BC12.jpg",
+   "reader_note": "Huge old Oak",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "a tall parkland oak in Belton Park (whole-tree frame, crown, and its tag 1577), location from the photograph, near a path for the house's visitors: live as belton/btn_001",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:9599741c-39bd-4976-b695-3390424a14b2",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "1577",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_00478ec21fe14f47b109bdd1/9599741C-39BD-4976-B695-3390424A14B2.jpg",
+   "reader_note": "Lovely old Oak in Belton park",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "duplicate of sighting c79d68fa (same reader, same photographs and pin): live as belton/btn_001",
    "hidde": null,
    "agreed": null
   },
@@ -785,6 +1485,21 @@
    "shown": [
     "2026-12-04"
    ]
+  },
+  {
+   "id": "tip:2071",
+   "seen": "2026-12-03",
+   "kind": "a tip without a photograph",
+   "tree": "106CA84B-97B8-4142-9103-CA781DE91748",
+   "city": "Baarn",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "hold",
+   "reason": "the submissions row the app wrote for sighting 106ca84b, already judged as lead:106ca84b (wrong_subject, Hidde's own test in Baarn); nothing more to do, a duplicate",
+   "hidde": null,
+   "agreed": null
   },
   {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
