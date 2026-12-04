@@ -12,6 +12,8 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 seventh attempt: claims none, READY 0, no open code-audit rows, reader_words and recognise empty, web errors below threshold (1 page), own research paused; no change to the product
+
 ## 2026-12-04 sixth attempt: no claims standing, leads.py --ready 0, pending write files all stale or duplicates of live trees, no change to the product
 
 Own research is paused and prepare.py names only depth lanes already empty. Nothing shipped.
