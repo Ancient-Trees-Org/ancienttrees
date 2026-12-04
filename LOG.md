@@ -6,6 +6,7 @@
 - Rung 2: health.py exits 1 only because the Smoke test shows "skipped". The skipped run was a LOG-only push (cancelled or skipped by concurrency). Build and deploy are green, so this is not a broken site. Web errors: one orange type (`null has no property 'textContent'`, 1 page), under the red threshold. No open BUG rows in code-audit.json, crashes all answered.
 - Rungs 5 to 9: own research is paused and 0 leads are ready to write. `enrich.py --next` says nothing to do, `recognise.py --stuck` is empty, `reader_words.py` has no note to quote (3 mail sentences wait for the sender's yes). The 382 trees "awaiting a writer" are held or stale shelf files that preflight refuses without a photo or pin.
 - Nothing merged. Nothing refused in the shell.
+- Second attempt, same window: no claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only stale files and id or 50 m collisions with live trees (none safe to write), smoke "skipped" confirmed as concurrency cancels (deploy green). Nothing shipped.
 
 ## 2026-12-03 reader judge: one indoor photo held, nothing else waiting
 
