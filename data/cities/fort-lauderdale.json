@@ -281,11 +281,17 @@
       "height_m": 28.0,
       "location": {
         "address": "Plantation Woods Park, 5555 Palm Tree Rd, Plantation, FL 33317",
-        "latitude": 26.1282,
-        "longitude": -80.225864,
+        "latitude": 26.12881,
+        "longitude": -80.22569,
         "neighbourhood": "Plantation"
       },
-      "pin_source": "reader report 1000186, hand-moved pin on the map (their second move, 4 minutes after a first one 251 m north-east)",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
+        "moved_m": 70,
+        "date": "2026-12-04",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "verified_sources": [
         "https://services3.arcgis.com/XYg2eF8UuxZVuVmF/arcgis/rest/services/Florida_Champion_Trees_Public_View/FeatureServer/0/701",
         "https://ffs.fdacs.gov/ChampionTrees/home.mvc/Detail/1287",
@@ -296,14 +302,21 @@
         "url": "https://ffs.fdacs.gov/ChampionTrees/home.mvc/Detail/1287"
       },
       "access": "Free. Plantation Woods is a city park open 8:00 AM to dusk, closed Wednesdays until noon (City of Plantation page; confirm with 954-452-2510).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "paid_entry": false,
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ftl_007-plantation-woods-senegal-mahogany.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1450,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_ca474e91be243db9beb540be",
+        "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
+        "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: Whole tree fills the frame in daylight and colour, a single large rounded crown on a lawn in a park; tree has no photograph yet. Species seen: dense rounded evergreen crown of pinnate glossy leaves with pale new flush, thick dark furrowed trunk; consistent with Senegal mahogany. Fits the description: single large specimen standing alone on a lawn beside a brick path, matching a park mahogany.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "verify_notes": "Register: Florida Champion, circumference 164 in = 417 cm, height 92 ft = 28 m, crown 126x109 ft (a very wide spreading crown), measured 2024-06-06 (field 1717687709000), so the register is recent. Register location text: next to the restrooms in Plantation Woods Park. Native to West Africa; planted here, no planting date found. No age. Approximate pin on register coordinate, but the restrooms landmark helps the walker. Register only, one source, measured 2024 so alive evidence is recent; flagged 'one source'.",
       "story": "This mahogany is wider than it is tall. Its crown spreads 38 metres one way and 33 the other over a tree that stands 28 metres high, and it grows next to the restrooms of a suburban park in Plantation.\n\nThe Florida Forest Service measured it in June 2024 and lists it as the state champion of its species: 4.17 metres round the trunk, 28 metres tall, and a crown that covers more ground than the tree has height. The register scores a tree on its girth, its height and a quarter of its average crown spread, so here the spread does real work in the sum.\n\nAfrican mahogany is native to West Africa, and this one was planted here, an ocean away from its range. Nobody has published when. The register gives no planting date and neither does the park's own page, so the tree has no age here. A trunk of just over four metres says something about size, not years.\n\nThe measurement is recent, which matters in hurricane country. As of June 2024 this one was standing and spreading.\n\nPlantation Woods is a free city park, open from eight in the morning until dusk and closed on Wednesday mornings. No ticket, no tour, only a walk to the restrooms and a look up. If you know when it was planted, tell us.",

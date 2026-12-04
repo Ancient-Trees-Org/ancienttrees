@@ -155,6 +155,25 @@
    "agreed": null
   },
   {
+   "id": "sight:906d8667-b0b7-4501-9426-5201e8869c24",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "Senegal mahogany",
+   "photo": "out/sightings/906d8667-b0b7-4501-9426-5201e8869c24.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": null,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Whole tree in daylight and colour, matches the Senegal mahogany record; reader GPS fix confirmed the pin",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",

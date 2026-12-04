@@ -1,52 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-04",
- "queue": [
-  {
-   "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
-   "user_id": "p_ca474e91be243db9beb540be",
-   "tree_id": "ftl_007",
-   "city_slug": "fort-lauderdale",
-   "city": "Fort Lauderdale",
-   "tree_name": "Plantation Woods Senegal mahogany",
-   "match": "app",
-   "distance_m": 70,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "African Mahogany (Khaya senegalensis)",
-   "recognise": "You can recognise it by the crown, about 38 metres across and wider than the tree is tall. It stands next to the restrooms in Plantation Woods Park.",
-   "tree_girth_cm": 417,
-   "tree_height_m": 28.0,
-   "story": "This mahogany is wider than it is tall. Its crown spreads 38 metres one way and 33 the other over a tree that stands 28 metres high, and it grows next to the restrooms of a suburban park in Plantation.\n\nThe Florida Forest Service measured it in June 2024 and lists it as the state champion of its species: 4.17 metres round the trunk, 28 metres tall, and a crown that covers more ground than the tree has height. The register scores a tree on its girth, its height and a quarter of its average crown spread, so here the spread does real work in the sum.\n\nAfrican mahogany is native to West Africa, and this one was planted here, an ocean away from its range. Nobody has published when. The register g",
-   "name": "Plantation Woods Senegal mahogany",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-04",
-   "photo_path": "p_ca474e91be243db9beb540be/906D8667-B0B7-4501-9426-5201E8869C24.jpg",
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 26.12881,
-   "longitude": -80.22569,
-   "file": "out/sightings/906d8667-b0b7-4501-9426-5201e8869c24.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 159.0,
-    "contrast": 67.6,
-    "colour": 0.24,
-    "blown": 0.0,
-    "dark": 0.01,
-    "subject": 158.9,
-    "subject_colour": 0.24
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }
