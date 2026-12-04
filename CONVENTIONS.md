@@ -2950,6 +2950,14 @@ its locales (`generateLocaleConfig`). That is the setting AllTrails points to
 on Android and the reason neither reference builds its own picker. Built that
 way on both phones 2026-12-04.
 
+**A Translate link on content (looked up 2026-12-04, for the stories).** Google
+Maps translates reviews by itself and marks them "(Translated by Google)" with
+the original reachable; Airbnb translates listings and reviews by default and
+puts "show original" behind its globe; neither AllTrails nor komoot was found
+translating trail text or highlight tips at all. Mocked for Hidde as a link
+under the story, "Vertaal naar Nederlands", turning into "Vertaald op je
+telefoon · Toon origineel" (drafts/design-2026-12-04-translate/).
+
 Read 2026-09-17:
 - https://support.alltrails.com/hc/en-us/articles/360028396712-How-to-change-your-AllTrails-language-settings
 - https://support.komoot.com/hc/en-us/articles/10272835126426-Changing-Language-Settings-on-the-komoot-App (via search summary; the domain is blocked by this sandbox's egress proxy)
