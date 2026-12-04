@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run, fifth attempt: nothing to ship
+
+- Shipped nothing. No claims, `leads.py --ready` 0, own research paused, nothing for the shelf.
+- iOS run 47365419779 failed because GitHub never acquired a macOS runner ("not acquired by Runner of type hosted", capacity constraints). No test ran, so the app code is not at fault. The run before it was cancelled and the one before that is green. A re-run when capacity returns is the fix.
+- Web errors still orange: 3 new types at 1 to 2 reports each, under the red threshold. The `moved.textContent` guard in tree-page-js.ts still needs a map-parity row.
+
 ## 2026-12-04 reader judge: one mail reply, nothing else waiting
 
 - Nothing to judge: no photographs waiting, no unmapped sightings, no open reports, no note checks, no reader edits, no unjudged tips. `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes).
