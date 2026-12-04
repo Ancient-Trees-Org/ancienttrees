@@ -12,6 +12,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 reader judge: one mail reply, nothing else waiting
+
+- No photographs, readers' trees, reports, note checks or edits waiting; nothing late in reader_backlog.
+- Mail reply 2095 answers our photo question on the Lesaka redwood (les_001, live on Navarre's register): his wife took the photo. That names the photographer but not her yes, so the photo stays off. Closed `needs_hidde`, with a suggested reply asking whether she agrees in drafts/reply-reader-2095-2026-12-04.md. On a yes, the photo goes up the same run.
+- For Hidde: drafts/reply-reader-2095-2026-12-04.md (one short question to the Lesaka redwood reader).
+- Five new tree notes (Fortingall, New Orleans, Lesaka, two in Pamplona) are left for the night run's rung 1. None is on the hide list; the two Pamplona notes look like text pasted from a book and the city's site.
+
 ## 2026-12-04 session (app languages, Hidde: "doe")
 
 - **Both apps speak eight languages** (en, nl, de, fr, es, it, pt, ja), following the phone, as AllTrails and komoot do. iPhone: a String Catalog of 698 strings plus the permission texts; about 520 came straight from Android's translations so both apps use the same words, the rest were translated new. Android: the English-only filter of 2026-11-17 is off now that the last ~70 typed strings are resources. Somebody who prefers English on a Dutch phone picks English for this app alone in the system (iOS Settings › Ancient Trees › Language; Android 13+ App languages). Looked at in Dutch, German, Portuguese and Japanese on the SE and in Dutch on the Android emulator; 316 iOS unit tests and the Android unit tests green.
