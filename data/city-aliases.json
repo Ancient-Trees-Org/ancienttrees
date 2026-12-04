@@ -91,6 +91,9 @@
       "Castelo de Achnacarry",
       "Achadh na Cairidh"
     ],
+    "adare": [
+      "Áth Dara"
+    ],
     "adelaide": [
       "Adelaida",
       "Adelaidopolis",
@@ -402,6 +405,9 @@
       "ma tomo Osin",
       "Ēastūnburh"
     ],
+    "avondale": [
+      "Avondale House"
+    ],
     "ayutthaya": [
       "Historisch Park Ayutthaya",
       "Geschichtspark Ayutthaya",
@@ -446,6 +452,10 @@
       "Propinsi Bali",
       "Provinsi Bali",
       "ma Pali"
+    ],
+    "ballyseedy-wood": [
+      "Ballyseedy",
+      "Bailte Ó Síoda"
     ],
     "balmerino": [
       "Baile Meireanach",
@@ -931,6 +941,9 @@
     "bulat-pestivien": [
       "Bulad-Pestivien"
     ],
+    "bunratty": [
+      "Bun Raite"
+    ],
     "busan": [
       "Pusan",
       "Puszan",
@@ -1099,6 +1112,9 @@
       "Howard Kalesi",
       "Howard gaztelua"
     ],
+    "castlecomer": [
+      "Caisleán an Chomair"
+    ],
     "castlepollard": [
       "Baile na gCros"
     ],
@@ -1227,6 +1243,13 @@
       "Klevlando",
       "Klivlend",
       "Tóntsxaahílį́"
+    ],
+    "clonegal": [
+      "Cluain na nGall"
+    ],
+    "clonfert": [
+      "Cluain Fearta",
+      "Clonfertia"
     ],
     "coeur-dalene": [
       "Ker d'Alenas",
@@ -1358,6 +1381,9 @@
       "Korkig",
       "Kuorks"
     ],
+    "courtown": [
+      "Cuan Bhaile na Cúirte"
+    ],
     "crecy-en-ponthieu": [
       "Kresčak",
       "Creciacum",
@@ -1488,6 +1514,9 @@
       "Digouona",
       "Divon-le-Ben"
     ],
+    "doneraile": [
+      "Dún ar Aill"
+    ],
     "dordrecht": [
       "Dordrechtas",
       "Dordrehta",
@@ -1552,6 +1581,10 @@
       "Dujiangyanin kastelujärjestelmä",
       "System irygacyjny Dujiangyan",
       "Tuťiangjenský zavlažovací systém"
+    ],
+    "duleek": [
+      "Damhliag",
+      "Dulecum"
     ],
     "dunkeld": [
       "Dùn Chailleann"
@@ -1843,6 +1876,14 @@
       "Fulufjälletin kansallispuisto",
       "Park Narodowy Fulufjället"
     ],
+    "galway": [
+      "Golvėjus",
+      "Golveja",
+      "Gaillimh",
+      "Galvia",
+      "Galivo",
+      "Galliu"
+    ],
     "garmen": [
       "Gyrmen",
       "Gŭrmen"
@@ -1999,6 +2040,18 @@
     ],
     "glen-ellen": [
       "Qlen-Ellen"
+    ],
+    "glenveagh": [
+      "Nationaal Park Glenveagh",
+      "Glenveagh-Nationalpark",
+      "Parc national de Glenveagh",
+      "Glenveagh National Park",
+      "Glenveagh’n kansallispuisto",
+      "Park Narodowy Glenveagh",
+      "Glenvego nacionalinis parkas",
+      "Glenvejas nacionālais parks",
+      "Glenveagh' rahvuspark",
+      "Páirc Náisiúnta Ghleann Bheatha"
     ],
     "goliad": [
       "Goliad",
@@ -2364,6 +2417,10 @@
     "hokuto": [
       "Hokuto-chhī",
       "Hokuto-shi"
+    ],
+    "hollywood-wicklow": [
+      "Hollywood",
+      "Cillín Chaoimhín"
     ],
     "hong-kong": [
       "Hongkong",
@@ -3088,6 +3145,9 @@
       "Liszkowo",
       "Lėškiava"
     ],
+    "lismore": [
+      "Lios Mór"
+    ],
     "liverpool": [
       "Liverpulis",
       "Liverpūle",
@@ -3172,6 +3232,17 @@
       "Las Anjiliiz",
       "Los Anceles",
       "Los Andželes"
+    ],
+    "lough-gur": [
+      "Loch Goir",
+      "Gur aintzira"
+    ],
+    "lough-key": [
+      "Loch Cé",
+      "Key aintzira"
+    ],
+    "loughcrew": [
+      "Loch Craobh"
     ],
     "lucca": [
       "Lucques",
@@ -3574,6 +3645,9 @@
     "motosu": [
       "Motosu",
       "Motosu-chhī"
+    ],
+    "mountrath": [
+      "Maighean Rátha"
     ],
     "mumbai": [
       "Bombay",
@@ -4269,6 +4343,9 @@
       "Portus Cale",
       "Oportu"
     ],
+    "portumna": [
+      "Port Omna"
+    ],
     "potsdam": [
       "Poczdam",
       "Postupim",
@@ -4945,6 +5022,9 @@
       "Gemeente Sittard-Geleen",
       "Zittert-Gelaen"
     ],
+    "skibbereen": [
+      "An Sciobairín"
+    ],
     "sliven": [
       "Sliwen",
       "Szliven",
@@ -5104,6 +5184,9 @@
       "Stretforda pie Eivonas",
       "Stratford mbi Avon",
       "Stratfordia super Avonam"
+    ],
+    "strokestown": [
+      "Béal na mBuillí"
     ],
     "stuttgart": [
       "Stoccarda",
@@ -5703,6 +5786,14 @@
       "Distrito de Columbia",
       "Huà-sêng-dáung Dĕk-kṳ̆"
     ],
+    "waterford": [
+      "Voterfordas",
+      "Voterforda",
+      "Port Láirge",
+      "Vaterfordium",
+      "County Waterford",
+      "Purt Largey"
+    ],
     "westerlo": [
       "Vesterlas"
     ],
@@ -5936,6 +6027,7 @@
     "aarhus": "Aarhus",
     "aberford": "Aberford",
     "achnacarry": "Achnacarry",
+    "adare": "Adare",
     "adelaide": "Adelaide",
     "adlestrop": "Adlestrop",
     "aga": "Aga, Niigata",
@@ -5994,6 +6086,7 @@
     "aubers": "Aubers",
     "auckland": "Auckland",
     "austin": "Austin, Texas",
+    "avondale": "Avondale House",
     "ayutthaya": "Ayutthaya Historical Park",
     "azeitao": "Azeitão (São Lourenço e São Simão)",
     "baarn": "Baarn",
@@ -6003,6 +6096,7 @@
     "bagnolo-san-vito": "Bagnolo San Vito",
     "balfron": "Balfron",
     "bali": "Bali",
+    "ballyseedy-wood": "Ballyseedy",
     "balmerino": "Balmerino",
     "baltimore": "Baltimore",
     "bamberg": "Bamberg",
@@ -6077,6 +6171,7 @@
     "buenos-aires": "Buenos Aires",
     "buffalo": "Buffalo, New York",
     "bulat-pestivien": "Bulat-Pestivien",
+    "bunratty": "Bunratty",
     "busan": "Busan",
     "cabeza-del-buey": "Cabeza del Buey",
     "cadiz": "Cádiz",
@@ -6104,6 +6199,7 @@
     "castelbuono": "Castelbuono",
     "castellammare-di-stabia": "Castellammare di Stabia",
     "castle-howard": "Castle Howard",
+    "castlecomer": "Castlecomer",
     "castlemaine": "Castlemaine, Victoria",
     "castlemorton": "Castlemorton",
     "castlepollard": "Castlepollard",
@@ -6131,6 +6227,8 @@
     "cincinnati": "Cincinnati",
     "cinovec": "Dubí",
     "cleveland": "Cleveland",
+    "clonegal": "Clonegal",
+    "clonfert": "Clonfert",
     "coeur-dalene": "Coeur d'Alene, Idaho",
     "cofton-hackett": "Cofton Hackett",
     "coimbra": "Coimbra",
@@ -6158,12 +6256,14 @@
     "corigliano-d-otranto": "Corigliano d'Otranto",
     "cork": "Cork (city)",
     "coromandel-forest-park": "Coromandel Forest Park",
+    "courtown": "Courtown",
     "craigends": "Craigends",
     "crecy-en-ponthieu": "Crécy-en-Ponthieu",
     "cremines": "Crémines",
     "crete": "Crete",
     "curacao": "Curaçao",
     "curinga": "Curinga",
+    "curraghchase": "Curraghchase Forest Park",
     "cusop": "Cusop",
     "cyprus": "Cyprus",
     "daintree": "Daintree Rainforest",
@@ -6185,6 +6285,7 @@
     "dinder": "Dinder",
     "divonne-les-bains": "Divonne-les-Bains",
     "djanet": "Djanet",
+    "doneraile": "Doneraile",
     "doornenburg": "Doornenburg",
     "dordrecht": "Dordrecht",
     "dorking": "Dorking",
@@ -6195,6 +6296,7 @@
     "dublin": "Dublin",
     "dubrovnik": "Dubrovnik",
     "dujiangyan": "Dujiangyan",
+    "duleek": "Duleek",
     "dunkeld": "Dunkeld",
     "dunsfold": "Dunsfold",
     "eagle-wisconsin": "Eagle, Wisconsin",
@@ -6251,6 +6353,7 @@
     "fukutsu": "Fukutsu",
     "fulufjallet": "Fulufjället National Park",
     "galenbeck": "Galenbeck",
+    "galway": "Galway",
     "garmen": "Garmen",
     "gavardo": "Gavardo",
     "gdansk": "Gdańsk",
@@ -6274,6 +6377,7 @@
     "glen-affric": "Glen Affric",
     "glen-ellen": "Glen Ellen, California",
     "glenmoore": "Glenmoore, Pennsylvania",
+    "glenveagh": "Glenveagh",
     "gliniak": "Gliniak",
     "goliad": "Goliad, Texas",
     "goll-woods": "Goll Woods State Nature Preserve",
@@ -6313,6 +6417,7 @@
     "hasselt": "Hasselt",
     "hatley": "Hatley, Cambridgeshire",
     "hawling": "Hawling",
+    "hazelwood-sligo": "Hazelwood, County Sligo",
     "heede": "Emsland",
     "heerlen": "Heerlen",
     "heidelberg": "Heidelberg",
@@ -6340,6 +6445,7 @@
     "hochosterwitz": "Hochosterwitz Castle",
     "hoi-an": "Hội An (city)",
     "hokuto": "Hokuto, Yamanashi",
+    "hollywood-wicklow": "Hollywood, County Wicklow",
     "hong-kong": "Hong Kong",
     "hoorn": "Hoorn",
     "horaiji": "Hōrai-ji",
@@ -6383,6 +6489,7 @@
     "jauze": "Jauzé",
     "jericoacoara": "Jijoca de Jericoacoara",
     "jihlava": "Jihlava",
+    "johnstown-castle": "Johnstown Castle",
     "jurgaiciai": "Jurgaičiai",
     "kaga": "Kaga, Ishikawa",
     "kagoshima": "Kagoshima",
@@ -6407,6 +6514,7 @@
     "key-west": "Key West",
     "khao-yai": "Khao Yai National Park",
     "killarney": "Killarney",
+    "kilmacurragh": "National Botanic Gardens, Kilmacurragh",
     "kimotsuki": "Kimotsuki, Kagoshima",
     "kingley-vale": "Kingley Vale National Nature Reserve",
     "kings-canyon-national-park": "Kings Canyon National Park",
@@ -6483,6 +6591,7 @@
     "lipany": "Lipany",
     "lisbon": "Lisbon",
     "liskiava": "Liškiava",
+    "lismore": "Lismore, County Waterford",
     "liverpool": "Liverpool",
     "livorno": "Livorno",
     "ljubljana": "Ljubljana",
@@ -6499,6 +6608,9 @@
     "long-beach-mississippi": "Long Beach, Mississippi",
     "longwood": "Longwood, Florida",
     "los-angeles": "Los Angeles",
+    "lough-gur": "Lough Gur",
+    "lough-key": "Lough Key",
+    "loughcrew": "Loughcrew",
     "lozorno": "Lozorno",
     "lucca": "Lucca",
     "lue": "Luë",
@@ -6582,6 +6694,7 @@
     "moss-vale": "Moss Vale",
     "motosu": "Motosu, Gifu",
     "mottisfont": "Mottisfont",
+    "mountrath": "Mountrath",
     "mouriscas": "Mouriscas",
     "msecke-zehrovice": "Mšecké Žehrovice",
     "mumbai": "Mumbai",
@@ -6644,6 +6757,7 @@
     "okinawa": "Okinawa Island",
     "oklahoma-city": "Oklahoma City",
     "okuizumo": "Okuizumo",
+    "oldbridge": "Oldbridge",
     "omishima": "Ōmishima Island",
     "ondategi": "Ondategi",
     "oostkapelle": "Oostkapelle",
@@ -6704,6 +6818,7 @@
     "portici": "Portici",
     "portland": "Portland, Oregon",
     "porto": "Porto",
+    "portumna": "Portumna",
     "potsdam": "Potsdam",
     "powelltown": "Powelltown",
     "poynette": "Poynette, Wisconsin",
@@ -6827,6 +6942,7 @@
     "sintra": "Sintra",
     "siquijor": "Siquijor",
     "sittard-geleen": "Sittard-Geleen",
+    "skibbereen": "Skibbereen",
     "sliven": "Sliven",
     "smolyan": "Smolyan",
     "sofia": "Sofia",
@@ -6856,6 +6972,7 @@
     "strata-florida": "Strata Florida Abbey",
     "stratfield-saye": "Stratfield Saye",
     "stratford-upon-avon": "Stratford-upon-Avon",
+    "strokestown": "Strokestown",
     "stuttgart": "Stuttgart",
     "sukhothai": "Sukhothai (city)",
     "sulechow": "Sulechów",
@@ -6973,6 +7090,7 @@
     "warlingham": "Warlingham",
     "warsaw": "Warsaw",
     "washington-dc": "Washington, D.C.",
+    "waterford": "Waterford",
     "wellfleet": "Wellfleet, Massachusetts",
     "wessobrunn": "Wessobrunn",
     "westerham": "Westerham",
@@ -7068,6 +7186,7 @@
     "craigends": "Craigends",
     "cremines": "Crémines",
     "curinga": "Curinga",
+    "curraghchase": "Curraghchase Forest Park",
     "cusop": "Cusop",
     "daintree": "Daintree Rainforest",
     "dartington": "Dartington",
@@ -7104,6 +7223,7 @@
     "gwytherin": "Gwytherin",
     "hatley": "Hatley, Cambridgeshire",
     "hawling": "Hawling",
+    "hazelwood-sligo": "Hazelwood, County Sligo",
     "hervey-bay": "Hervey Bay",
     "hethersett": "Hethersett",
     "hniszow": "Hniszów",
@@ -7116,12 +7236,14 @@
     "jachymov": "Jáchymov",
     "jarvselja": "Järvselja",
     "jauze": "Jauzé",
+    "johnstown-castle": "Johnstown Castle",
     "jurgaiciai": "Jurgaičiai",
     "kanagi": "Kanagi, Aomori",
     "kanker": "Kanker, Chhattisgarh",
     "katikati": "Katikati",
     "kawatana": "Kawatana-Onsen Station",
     "kemble": "Kemble, Gloucestershire",
+    "kilmacurragh": "National Botanic Gardens, Kilmacurragh",
     "kingston-st-mary": "Kingston St Mary",
     "kisantu": "Kisantu",
     "kozaki": "Kōzaki",
@@ -7171,6 +7293,7 @@
     "niedenstein": "Niedenstein",
     "nova-ves-pod-plesi": "Nová Ves pod Pleší",
     "nuenen": "Nuenen",
+    "oldbridge": "Oldbridge",
     "ormond-beach": "Ormond Beach, Florida",
     "otari-wiltons-bush": "Ōtari-Wilton's Bush",
     "painswick": "Painswick",
@@ -7262,6 +7385,8 @@
   "unresolved_names": {
     "albertshausen": "no article within 40 km, tried Albertshausen; Albertshausen, Germany; search: Raccoon; search: Bad Wildungen; search: Bad Kissingen (Bad Kissingen, title does not match)",
     "alkai": "no article within 40 km, tried Alkai; Alkai, Lithuania; search: Lithuanian mythology; search: Romuva (religion); search: Lithuanian grammar",
+    "altamont": "no article within 40 km, tried Altamont Gardens; Altamont Gardens, Ireland; search: Killing of Meredith Hunter; search: Peter Browne, 2nd Earl of Altamont; search: List of Ireland-related topics",
+    "ards": "no article within 40 km, tried Ards (Ards, no coordinates, disambiguation page); Ards, Ireland; search: Newtownards; search: High King of Ireland; search: Ards Peninsula",
     "azores": "no article within 40 km, tried Azores (Azores, 233 km away); Azores, Portugal (Azores, 233 km away); search: Azores; search: List of cities in Portugal; search: Horta, Azores",
     "baldenhain": "no article within 40 km, tried Baldenhain; Baldenhain, Germany; search: Wismut (company)",
     "belton": "no article within 40 km, tried Belton (Belton, no coordinates, disambiguation page); Belton, United Kingdom; search: Nocebo (film); search: Kingdom of Sardinia (1720–1861); search: ChatGPT",
@@ -7274,10 +7399,12 @@
     "brzoza": "no article within 40 km, tried Brzoza (Brzoza, no coordinates, disambiguation page); Brzoza, Poland; search: Invasion of Poland; search: History of Poland; search: Communist Party of Poland",
     "casta": "no article within 40 km, tried Časta; Časta, Slovakia; search: List of castles in Slovakia; search: List of Lepidoptera of Slovakia; search: Slovak heraldry",
     "castleboro": "no article within 40 km, tried Castleboro; Castleboro, Ireland; search: List of historic houses in the Republic of Ireland; search: County Wexford (County Wexford, title does not match); search: Patrick Kennedy (folklorist)",
+    "castletown": "no article within 40 km, tried Castletown (Castletown, no coordinates, disambiguation page); Castletown, Ireland; search: Castletown-Kinneigh; search: Cork (city); search: Ireland",
     "chattahoochee-national-forest": "no article within 40 km, tried Chattahoochee National Forest (Chattahoochee–Oconee National Forest, 42 km away); Chattahoochee National Forest, United States; search: Chattahoochee–Oconee National Forest; search: List of national forests of the United States; search: List of national fish hatcheries in the United States",
     "cheile-cibinului": "no article within 40 km, tried Cheile Cibinului; Cheile Cibinului, Romania",
     "chishang": "no article within 40 km, tried Chishang (Chishang, no coordinates, disambiguation page); Chishang, Taiwan; search: List of cities in Taiwan; search: Agriculture in Taiwan; search: List of townships/cities and districts in Taiwan",
     "cieletniki": "no article within 40 km, tried Cielętniki (Cielętniki, no coordinates, disambiguation page); Cielętniki, Poland; search: Timeline of the 1939 invasion of Poland; search: German war crimes",
+    "cong": "no article within 40 km, tried Cong (Cong, no coordinates, disambiguation page); Cong, Ireland; search: List of canals in Ireland; search: Ireland; search: Benjamin Guinness",
     "cooper-creek": "no article within 40 km, tried Cooper Creek (Cooper Creek, 344 km away); Cooper Creek, Australia; search: Cooper Creek; search: Cooper; search: Division of Cooper",
     "crom": "no article within 40 km, tried Crom (Crom, no coordinates, disambiguation page); Crom, United Kingdom; search: List of country houses in the United Kingdom; search: List of United Kingdom locations: Croe-Cros; search: Mexican Revolution",
     "crowhurst": "no article within 40 km, tried Crowhurst (Crowhurst, no coordinates, disambiguation page); Crowhurst, United Kingdom; search: Political make-up of local councils in the United Kingdom; search: Sport in the United Kingdom; search: The Mercy",
@@ -7286,6 +7413,7 @@
     "debina": "no article within 40 km, tried Dębina (Dębina, no coordinates, disambiguation page); Dębina, Poland; search: Poznań Dębina railway station; search: Hel, Poland; search: Sopot",
     "degsne": "no reliable article: Wikipedia matched the forest-stand name to the nearby city of Alytus (within 40km, wrong place), caught and reverted 2026-09-05 rather than shipped as a false alias",
     "discoed": "no article within 40 km, tried Discoed; Discoed, United Kingdom; search: History of disco; search: New York City; search: Together, Together",
+    "dun-a-ri": "no article within 40 km, tried Dun A Ri; Dun A Ri, Ireland; search: Kingscourt (Kingscourt, title does not match); search: Dun (fortification); search: Bruree",
     "earlysville": "no article within 40 km, tried Earlysville; Earlysville, United States; search: Michie Tavern (Michie Tavern, title does not match); search: List of United States tornadoes from August to September 2020; search: Albemarle County, Virginia (Albemarle County, Virginia, title does not match)",
     "east-hampton": "no article within 40 km, tried East Hampton (East Hampton, no coordinates, disambiguation page); East Hampton, United States; search: East Hampton; search: The Hamptons (The Hamptons, title does not match); search: List of United States cities by population",
     "eisolzried": "no article within 40 km, tried Eisolzried; Eisolzried, Germany",
@@ -7313,6 +7441,10 @@
     "jerceni": "no article within 40 km, tried Jērcēni; Jērcēni, Latvia; search: Administrative divisions of Latvia; search: Administrative divisions of Latvia (2009–2021); search: Strenči Municipality (Strenči Municipality, title does not match)",
     "kantharpura": "no article within 40 km, tried Kantharpura; Kantharpura, India",
     "kawago": "no article within 40 km, tried Kawago; Kawago, Japan; search: Nogizaka46",
+    "kells-bay": "no article within 40 km, tried Kells Bay; Kells Bay, Ireland; search: Kells and Connor; search: List of acts of the Parliament of Ireland, 1771–1780; search: Cartoon Saloon",
+    "kilbixy": "no article within 40 km, tried Kilbixy; Kilbixy, Ireland; search: Grange; search: List of monastic houses in Ireland; search: List of civil parishes of Ireland",
+    "killeighter": "no article within 40 km, tried Killeighter; Killeighter, Ireland",
+    "kilmore-cavan": "no article within 40 km, tried Kilmore (Kilmore, no coordinates, disambiguation page); Kilmore, Ireland; search: Kilmore, Victoria; search: Dublin; search: Kilmore Carols",
     "knappfors": "no article within 40 km, tried Knappfors; Knappfors, Sweden",
     "kybarciai": "no article within 40 km, tried Kybarciai; Kybarciai, Lithuania",
     "laumenai": "no article within 40 km, tried Laumenai; Laumenai, Lithuania; search: Šilalė District Municipality (Šilalė District Municipality, title does not match)",
@@ -7332,6 +7464,7 @@
     "milo": "no article within 40 km, tried Milo (Milo, no coordinates, disambiguation page); Milo, Italy (Milo, Catania, no coordinates); search: Tina and Milo; search: Milo Manara; search: Milo Ventimiglia",
     "moffat": "no article within 40 km, tried Moffat (Moffat, no coordinates, disambiguation page); Moffat, United Kingdom; search: Steven Moffat; search: Glasgow; search: List of postcode districts in the United Kingdom",
     "mokrice": "no article within 40 km, tried Mokrice (Mokrice, no coordinates, disambiguation page); Mokrice, Czech Republic; search: Slovenia; search: World Archery; search: European Archery Championships",
+    "mote-park": "no article within 40 km, tried Mote Park (Mote Park, 643 km away); Mote Park, Ireland; search: List of historic houses in the Republic of Ireland; search: City of London; search: City of London Corporation",
     "mountain-home-state-forest": "no article within 40 km, tried Mountain Home State Forest; Mountain Home State Forest, United States; search: Mountain states; search: United States Forest Service; search: October Mountain State Forest",
     "mrakotin": "no article within 40 km, tried Mrákotín (Mrákotín, no coordinates, disambiguation page); Mrákotín, Czech Republic; search: List of cities and towns in the Czech Republic; search: List of municipalities in the Czech Republic; search: List of German names for places in the Czech Republic",
     "murs": "no article within 40 km, tried Murs (Murs, no coordinates, disambiguation page); Murs, France; search: Mur Murs; search: Entre les murs (novel); search: Mur",
@@ -7368,6 +7501,7 @@
     "tamba": "city_names.py matched Tamba-Sasayama (formerly Sasayama), a DIFFERENT Hyogo municipality from Tamba City where tmb_001 actually stands (confirmed by reverse-geocoding the tree's own coordinate, 35.1297831, 135.0766079, to Tamba, Hyogo Prefecture, not Tamba-Sasayama). Removed the wrong match rather than keep it; left unresolved rather than guess.",
     "tha-maka": "no article within 40 km, tried Tha Maka; Tha Maka, Thailand; search: Kanchanaburi province (Kanchanaburi province, title does not match); search: Krung Thep Aphiwat Central Terminal; search: Ban Pong district (Ban Pong district, title does not match)",
     "timber-creek": "no article within 40 km, tried Timber Creek (Timber Creek, no coordinates, disambiguation page); Timber Creek, Australia; search: Breakfast Creek Hotel; search: Cedar Creek, Queensland (Logan & Gold Coast); search: Wellington Mill, Western Australia",
+    "tomnafinnoge": "no article within 40 km, tried Tomnafinnoge Wood; Tomnafinnoge Wood, Ireland; search: County Wicklow (County Wicklow, title does not match); search: Glendalough (Glendalough, title does not match); search: Wicklow Mountains National Park (Wicklow Mountains National Park, title does not match)",
     "trainiskis": "no article within 40 km, tried Trainiškis; Trainiškis, Lithuania",
     "udrycze-koniec": "no article within 40 km, tried Udrycze-Koniec; Udrycze-Koniec, Poland; Udryczekoniec",
     "vainiai": "no article within 40 km, tried Vainiai; Vainiai, Lithuania; search: Do Architects; search: Gilma Teodora Gylytė",
