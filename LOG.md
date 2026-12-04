@@ -12,6 +12,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 03:08 UTC window: nothing to do on any rung, no change to the product
+
+prepare.py: 0 ready to write, own research paused, enrich nothing to do. health.py: reader backlog clear; "smoke skipped" is only LOG-only pushes skipping the workflow (build and deploy green); one new web error type on a single page, below the 3-page threshold. No trees or fixes made. No tool call was refused.
+
 ## 2026-12-04 night run: nothing to do on any rung, no change to the product
 
 - Rung 1: no reader photographs, reports or notes waiting. 5 new tree notes read (Fortingall, New Orleans, Lesaka, Pamplona x2), none on the closed hide list, marked seen. Backlog over 24h: none.
