@@ -526,9 +526,9 @@
    "what": "Katikati ambassador said yes to Tauranga too; badge granted with ambassador.py --grant, no second mail (already had the ambassador mail)."
   },
   "2027": {
-   "date": "2026-12-02",
-   "status": "needs_hidde",
-   "what": "Fort Lauderdale ambassador says people around them ask whether there will be an Android app; when and how to answer about Android is his call. No draft written."
+   "date": "2026-12-04",
+   "status": "handled",
+   "what": "Hidde answered the Fort Lauderdale ambassador himself about the Android app (his word, 2026-12-04)"
   },
   "2028": {
    "date": "2026-12-02",
@@ -546,15 +546,14 @@
    "what": "yes to the keep-ask mail: Dresden ambassador badge kept (ambassador.py --keep)"
   },
   "2045": {
-   "date": "2026-12-03",
-   "status": "needs_hidde",
-   "what": "A reader asked how the map differs from the Woodland Trust's Ancient Tree Inventory; suggested answer in drafts/reply-reader-2045-2026-12-03.md"
+   "date": "2026-12-04",
+   "status": "handled",
+   "what": "Hidde answered by mail 2026-12-03 (how the map differs from the Woodland Trust ATI)"
   },
   "2047": {
-   "bug": "ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone",
-   "date": "2026-12-03",
-   "status": "bug",
-   "what": "upload worked once but showed no sign it went and the second photo never came; bug filed, reply drafted for Hidde about the Dropbox share"
+   "date": "2026-12-04",
+   "status": "handled",
+   "what": "Hidde answered by mail 2026-12-03 (the beech photos he could not upload in full size)"
   },
   "2057": {
    "date": "2026-12-03",

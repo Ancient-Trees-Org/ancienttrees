@@ -12,6 +12,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 session (digest with Hidde)
+
+- **The Santa Barbara fig has a reader's photograph as its lead.** Hidde overruled the hold ("Deze kan je uitknippen en live zetten"): the reader's 2018 Photos-app screenshot, phone frame cut off by hand, leads; the Commons photo moved to the gallery. The three other screenshots (plaque, two more of the roots) stay off as `screenshot`; the second sighting b8d2a531 stays held, he did not see it. drafts/ask-photo-yes-santa-barbara-fig-2026-12-03.md is no longer needed.
+- **Answered feedback closes itself.** Three mails Hidde had answered (Alastair 2045, Dave 2047, Fort Lauderdale 2027) still sat in "Open for you". `feedback.py --replied` now closes a needs_hidde or doubt row once the send log holds a reply to that sender on or after the day they wrote (a reply- batch, his own hand-sent mail via sent_drafts.py, a "(reply)" row; automatic mails never count); data-digest.yml runs it after sent_drafts.py and commits the ledger. Test: scripts/test_feedback_replied.py.
+- **The digest page reads our ledgers for a row's status.** The Atlanta ambassador request (2081) showed "open" although the reader judge had badged and mailed it at 01:41, three minutes after it came in; show_digest.py now says "badge and mail sent" for a request in ambassadors.json and "handled" for feedback the ledger closed.
+- Hidde's words filed: the Baarn tree was his own test; the Pamplona sequoia still waits for his word (a broadcast-style still, see below).
+
 ## 2026-12-04 fifteenth attempt: same state as the fourteenth (no claims, READY 0, health rung 2 clear, reader backlog empty, enrich and recognise nothing, reader_words 0, own research paused). Nothing left that a run may do; the 111-minute remainder has no workable item. No change to the product.
 
 ## 2026-12-04 fourteenth attempt: no claims, READY 0, health rung 2 clear (web errors orange, single-page types), reader backlog empty, enrich nothing to do, recognise empty, reader_words 0, no open code-audit rows, own research paused. No change to the product.

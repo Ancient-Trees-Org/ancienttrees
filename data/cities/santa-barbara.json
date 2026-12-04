@@ -56,17 +56,33 @@
       "transport": "Santa Barbara Amtrak station is beside it; MTD buses on State St; 5 min walk from State Street downtown",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "verify_notes": "Alive: iNaturalist observations by several users on 2026-09-30 (GPS accuracy 4 m, 34.41373,-119.69417), 2026-07-18, 2026-07-13, so alive and at the stated spot; Wikipedia lat/lon 34.4138,-119.6942 agrees. Sapling brought by an Australian sailor 1876, moved/planted on this corner about 1877 by Adeline Crabb (sbbeautiful: planted 1877; city: 1876; keep as c.1876-77). Landmark 1970, deeded to the City 1976 (Wikipedia, citing Days 1977; not independently re-fetched). Size: city parks page says trunk about 45 ft circumference (=1370 cm); Santa Barbara Beautiful: 75 ft tall (23 m), crown spread over 175 ft, widest of its kind in continental US though a Glendora fig has since surpassed it in height. Roots protected by a chain barrier around the canopy (Wikipedia citing Joyce 2005); a fenced perimeter is not mentioned by city page; current fence status not verified. Two sources: owner (city) plus Santa Barbara Beautiful, plus iNat life check. Plaque at its foot (bronze, set in concrete; read from a reader's photograph sent 2026-12-03): 'THE CHILDREN'S PEACE, LOVE AND UNDERSTANDING TREE. EL ARBOL DE PAZ, AMOR Y ENTENDIMIENTO DE LOS NINOS. TO CELEBRATE JOHN ONO LENNON'S BIRTHDAY OCT. 9TH AS THE INTERNATIONAL DAY OF PEACE. DIA INTERNACIONAL DE PAZ. PAZ FOR THE CHILDREN'. The photographs themselves are held (screenshots, maker's yes asked).",
+      "verify_notes": "Alive: iNaturalist observations by several users on 2026-09-30 (GPS accuracy 4 m, 34.41373,-119.69417), 2026-07-18, 2026-07-13, so alive and at the stated spot; Wikipedia lat/lon 34.4138,-119.6942 agrees. Sapling brought by an Australian sailor 1876, moved/planted on this corner about 1877 by Adeline Crabb (sbbeautiful: planted 1877; city: 1876; keep as c.1876-77). Landmark 1970, deeded to the City 1976 (Wikipedia, citing Days 1977; not independently re-fetched). Size: city parks page says trunk about 45 ft circumference (=1370 cm); Santa Barbara Beautiful: 75 ft tall (23 m), crown spread over 175 ft, widest of its kind in continental US though a Glendora fig has since surpassed it in height. Roots protected by a chain barrier around the canopy (Wikipedia citing Joyce 2005); a fenced perimeter is not mentioned by city page; current fence status not verified. Two sources: owner (city) plus Santa Barbara Beautiful, plus iNat life check. Plaque at its foot (bronze, set in concrete; read from a reader's photograph sent 2026-12-03): 'THE CHILDREN'S PEACE, LOVE AND UNDERSTANDING TREE. EL ARBOL DE PAZ, AMOR Y ENTENDIMIENTO DE LOS NINOS. TO CELEBRATE JOHN ONO LENNON'S BIRTHDAY OCT. 9TH AS THE INTERNATIONAL DAY OF PEACE. DIA INTERNACIONAL DE PAZ. PAZ FOR THE CHILDREN'. The photographs are screenshots of the reader's 2018 Photos app; the tree shot leads since 2026-12-04, phone frame cut off by hand, on Hidde's word ('Deze kan je uitknippen en live zetten'); the other three (plaque, two more of the roots) stay off.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Moreton_Bay_Fig_Tree%2C_Santa_Barbara%2C_CA_-_June_2022.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Marty Aligata",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Moreton_Bay_Fig_Tree,_Santa_Barbara,_CA_-_June_2022.jpg",
+        "url": "https://ancienttrees.app/photos/sbr_001-the-moreton-bay-fig-of-santa-barbara-4719535f.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3808,
-        "height": 2696,
-        "taken_month": 6
-      }
+        "width": 736,
+        "height": 972,
+        "taken_month": 5,
+        "taken_month_basis": "the Photos-app header in the screenshot reads May 18, 2018",
+        "source": "contributor",
+        "contributor_user_id": "p_397f7f0654d826236f8f1f8c",
+        "sighting_id": "4719535f-e707-4e21-b5ec-5ac6cc351db1",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-04: Hidde, 2026-12-04: 'Deze kan je uitknippen en live zetten'. Screenshot of the reader's own 2018 Photos-app picture, phone frame cut off by hand; the reader's note on the tree says they visited in 2018. Species seen: Moreton Bay fig: huge grey buttress roots snaking over the ground, smooth grey limbs, glossy dark evergreen leaves. Fits the description: the vast spreading fig with its buttress roots and a person standing among them for scale, the Chapala corner street sign at right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Moreton_Bay_Fig_Tree%2C_Santa_Barbara%2C_CA_-_June_2022.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Marty Aligata",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Moreton_Bay_Fig_Tree,_Santa_Barbara,_CA_-_June_2022.jpg",
+          "status": "approved",
+          "width": 3808,
+          "height": 2696,
+          "taken_month": 6
+        }
+      ]
     },
     {
       "id": "sbr_002",

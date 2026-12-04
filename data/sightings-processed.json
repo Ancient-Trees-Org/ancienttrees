@@ -9467,12 +9467,6 @@
    "date": "2026-12-03",
    "tree_id": "nav_001"
   },
-  "4719535f-e707-4e21-b5ec-5ac6cc351db1": {
-   "outcome": "held",
-   "date": "2026-12-03",
-   "tree_id": "sbr_001",
-   "reason": "doubt_photo: screenshots of the Photos app (May 18, 2018 header, phone UI around the frame), so the maker's yes is asked first; it is the fig (buttress roots, the Chapala corner sign), plaque read into verify_notes"
-  },
   "b8d2a531-3e63-466c-8d51-92e64a1fbe57": {
    "outcome": "held",
    "date": "2026-12-03",
@@ -9522,6 +9516,18 @@
   "106ca84b-97b8-4142-9103-ca781de91748": {
    "outcome": "held",
    "date": "2026-12-03"
+  },
+  "4719535f-e707-4e21-b5ec-5ac6cc351db1": {
+   "outcome": "added",
+   "date": "2026-12-04",
+   "tree_id": "sbr_001",
+   "city_slug": "santa-barbara",
+   "file": "sbr_001-the-moreton-bay-fig-of-santa-barbara-4719535f.jpg",
+   "reason": "Hidde, 2026-12-04: 'Deze kan je uitknippen en live zetten'. Screenshot of the reader's own 2018 Photos-app picture, phone frame cut off by hand; the reader's note on the tree says they visited in 2018. Species seen: Moreton Bay fig: huge grey buttress roots snaking over the ground, smooth grey limbs",
+   "lat": 34.41373,
+   "lon": -119.69417,
+   "extras": 3,
+   "pin_checked": "2026-12-04"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

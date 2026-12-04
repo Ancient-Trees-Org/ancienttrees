@@ -156,6 +156,15 @@ jobs:
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
         run: python3 scripts/sent_drafts.py --quiet
 
+      # A reply that went out closes the feedback it answered, so "Open for
+      # you" never asks again (Hidde, 2026-12-04: "hoe houden we goed dit bij
+      # zodat we dit niet elke keer hoeven bespreken").
+      - name: Close feedback that a sent reply answered
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python3 scripts/feedback.py --replied
+
       - name: Build the digest entry
         env:
           GSC_CLIENT_ID: ${{ secrets.GSC_CLIENT_ID }}
@@ -328,7 +337,8 @@ jobs:
             data/cities data/backlinks.json data/photo-autumn.json \
             data/city-coords.json data/research/*-register-candidates.json data/noindex.json data/noindex.md \
             data/store-builds.json data/tree-saves.json data/tree-notes-live.json data/mail-yield.json \
-            data/species-names.json data/research/wikidata-species-names.json data/tagged-still-shown.json data/earned-back.json 2>/dev/null || \
+            data/species-names.json data/research/wikidata-species-names.json data/tagged-still-shown.json data/earned-back.json \
+            data/feedback-ledger.json 2>/dev/null || \
             git add DATA.md data/city-queue.json data/city-list.json CITY_QUEUE.md LEDGER.html data/copy-tests.json data/city-coords.json data/backlinks.json
           if git diff --cached --quiet; then
             echo "No new entry today."

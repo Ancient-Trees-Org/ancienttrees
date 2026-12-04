@@ -170,6 +170,17 @@ def readers_in_full(day):
     # "why is this still showing up in the daily digest double").
     by_sighting = {}
     try:
+        amb = json.load(open(os.path.join(ROOT, "data", "ambassadors.json"), encoding="utf-8"))
+        answered_requests = {str(q.get("row")) for q in amb.get("requested", []) if q.get("row")}
+    except (OSError, ValueError):
+        answered_requests = set()
+    try:
+        fl = json.load(open(os.path.join(ROOT, "data", "feedback-ledger.json"), encoding="utf-8"))
+        feedback_done = {k: {"handled": "handled", "bug": "bug filed"}[v["status"]]
+                         for k, v in fl.get("rows", {}).items() if v.get("status") in ("handled", "bug")}
+    except (OSError, ValueError):
+        feedback_done = {}
+    try:
         subs = inbox.get("/rest/v1/submissions?select=id,created_at,kind,city,tree,page,why,"
                          "location_hint,girth_cm,photo,outcome,reply_text,user_id"
                          "&created_at=gte.%s&order=created_at.asc" % since, key) or []
@@ -192,6 +203,13 @@ def readers_in_full(day):
             if r.get("reply_text"):
                 extra.append("our reply: “%s”" % r["reply_text"])
             label, status = r.get("tree") or r.get("city") or "-", r.get("outcome") or "open"
+            # What our own ledgers already say, so a row the reader judge or
+            # a sent reply settled does not read "open" (Hidde, 2026-12-04,
+            # the Atlanta request badged at 01:41 and three answered mails).
+            if status == "open" and str(r["id"]) in answered_requests:
+                status = "badge and mail sent"
+            elif status == "open" and str(r["id"]) in feedback_done:
+                status = feedback_done[str(r["id"])]
             sid = (r.get("tree") or "").lower()
             done = processed.get(sid) if sid else None
             if done:

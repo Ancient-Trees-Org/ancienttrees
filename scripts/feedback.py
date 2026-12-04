@@ -25,6 +25,7 @@ digest page).
     python3 scripts/feedback.py --close <id> handled|needs_hidde|doubt "what was done"
     python3 scripts/feedback.py --close <id> bug <code-audit BUG id> "what was done"
     python3 scripts/feedback.py --for-hidde       the rows that need him (digest)
+    python3 scripts/feedback.py --replied         close the rows a sent reply already answered
 
 Typed Plus answers are feedback too since 2026-11-27 (`plus:<id>`, see
 plus_ideas()): anonymous, so never a reply.
@@ -152,8 +153,71 @@ def for_hidde():
                   key=lambda kv: kv[1].get("date") or "")
 
 
+SENT_LOG = os.path.join(ROOT, "data", "outreach-sent.json")
+
+
+def is_reply(m):
+    """A mail somebody wrote to this person: a reply drafted and sent through
+    outreach_send (batch reply-...), one Hidde typed in his own mailbox
+    (sent_drafts.py logs it as "sent by hand"), or any "(reply)" row. The
+    automatic mails (photo live, bug fixed, ambassador) never count: they
+    answer nothing a person asked."""
+    batch, outlet = str(m.get("batch") or ""), str(m.get("outlet") or "")
+    return batch.startswith("reply-") or outlet == "sent by hand" or "(reply)" in outlet
+
+
+def replied():
+    """Close every needs_hidde or doubt row whose sender has had a reply since.
+
+    Hidde, 2026-12-04, on three mails the digest still showed as open after he
+    had answered them: "hoe houden we goed dit bij zodat we dit niet elke keer
+    hoeven bespreken". A reply went out (by a session, or by his own hand,
+    which sent_drafts.py records), the ledger never heard of it, and the
+    digest's "Open for you" asked him again. So the send log closes the row:
+    a reply to the sender's address on or after the day they wrote. Needs the
+    private send log (private_store.py pull) and the Supabase key for the
+    address; without either it changes nothing. Returns the ids it closed."""
+    try:
+        sent = json.load(open(SENT_LOG, encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if isinstance(sent, dict):
+        sent = next((v for v in sent.values() if isinstance(v, list) and v and isinstance(v[0], dict)), [])
+    last = {}
+    for m in sent:
+        to = str(m.get("to") or "").strip().lower()
+        if to and is_reply(m):
+            last[to] = max(last.get(to, ""), str(m.get("date") or ""))
+    doc = ledger()
+    want = [k for k, v in doc["rows"].items()
+            if v.get("status") in ("needs_hidde", "doubt") and k.isdigit()]
+    key = _key()
+    if not want or not key or not last:
+        return []
+    import inbox
+    rows = inbox.get("/rest/v1/submissions?select=id,email,created_at&id=in.(%s)" % ",".join(want), key) or []
+    closed = []
+    for r in rows:
+        to = str(r.get("email") or "").strip().lower()
+        day = last.get(to)
+        if day and day >= (r.get("created_at") or "")[:10]:
+            rid = str(r["id"])
+            doc["rows"][rid] = {"status": "handled", "date": datetime.date.today().isoformat(),
+                                "what": "answered by mail on %s (send log); was: %s"
+                                        % (day, doc["rows"][rid].get("what") or "")}
+            closed.append(rid)
+    if closed:
+        save(doc)
+    return closed
+
+
 def main():
     a = sys.argv[1:]
+    if "--replied" in a:
+        closed = replied()
+        print("feedback --replied: %d row(s) closed by a reply in the send log%s"
+              % (len(closed), (": " + ", ".join(closed)) if closed else ""))
+        return 0
     if "--close" in a:
         i = a.index("--close")
         rid, status, what = a[i + 1], a[i + 2], " ".join(a[i + 3:])

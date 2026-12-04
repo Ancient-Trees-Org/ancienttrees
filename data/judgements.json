@@ -459,8 +459,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the fig itself, buttresses and the Chapala corner, but sent as screenshots of the phone's Photos app (2018 header and controls in frame), so the photographer's yes comes first; the plaque in the third picture is read into the tree's notes",
-   "hidde": null,
-   "agreed": null
+   "hidde": "Deze kan je uitknippen en live zetten",
+   "agreed": false,
+   "shown": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "sight:b8d2a531-3e63-466c-8d51-92e64a1fbe57",
@@ -504,7 +507,10 @@
    "verdict": "hold",
    "reason": "doubt_photo: this sequoia, but a broadcast-style still with no camera data; waits for its maker's yes",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "sight:61f9c945-cf35-4905-a8b2-4d31183c2048",
@@ -615,8 +621,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "wrong_subject: an indoor shot of a living room, no tree in frame; same account and spot as the 11-30 indoor shot",
-   "hidde": null,
-   "agreed": null
+   "hidde": "tree in baarn was me testing",
+   "agreed": true,
+   "shown": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "sight:f8ceac36-3884-471c-b104-95ccb4027a3d",
