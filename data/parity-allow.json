@@ -55,6 +55,11 @@
       "text": "Add a photograph",
       "surface": "app",
       "reason": "The app's accessibility label on a photo-less tree's camera reads 'Add a photograph of this tree'. The website's collect sheet stopped saying 'Add a photograph' on 2026-10-10 because both surfaces now offer 'Take a photograph' and 'Choose from your photos' (a laptop: 'Choose a photograph'); the match is the label containing the old button's words, not a button left behind."
+    },
+    {
+      "text": "Nearby trees",
+      "surface": "web",
+      "reason": "The tree page's list of trees close by, the 'walk past a few' of the north star. Web only on purpose: in the apps it is to be worked out as part of Plus (Hidde, 2026-12-04: 'dit is expres ga ik uitwerken voor plus'). A platform audit should not report it as a gap."
     }
   ]
 }
