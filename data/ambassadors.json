@@ -3183,6 +3183,40 @@
         "The Chestnut above Cortine"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_9ba2fe2890d0fba37865bf67",
+      "place_slug": "catania",
+      "place_name": "Catania",
+      "date": "2026-12-04",
+      "trees": [
+        "The Larger Bunya Pine of Villa Bellini"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_57c98e1ef3e54e44a10e0ab7",
+      "place_slug": "key-west",
+      "place_name": "Key West",
+      "date": "2026-12-04",
+      "trees": [
+        "The Kapok Tree",
+        "The Cosgrove House Banyan",
+        "The Elephant-Foot Kapok",
+        "The White Street Kapoks"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_8e81b8648dbc14a87b1c569f",
+      "place_slug": "varese",
+      "place_name": "Varese",
+      "date": "2026-12-04",
+      "trees": [
+        "The Great Cedar of Varese",
+        "The Ginkgo of Varese"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -3722,7 +3756,11 @@
         "cop_050",
         "cop_051",
         "cop_052",
-        "cop_053"
+        "cop_053",
+        "cop_054",
+        "cop_055",
+        "cop_056",
+        "cop_057"
       ],
       "since": "2026-10-06",
       "mailed": [
@@ -3738,6 +3776,15 @@
             "cop_051",
             "cop_052",
             "cop_053"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "trees": [
+            "cop_054",
+            "cop_055",
+            "cop_056",
+            "cop_057"
           ]
         }
       ]
@@ -4826,10 +4873,18 @@
         "gla_007",
         "gla_009",
         "gla_010",
-        "gla_011"
+        "gla_011",
+        "gla_012"
       ],
       "since": "2026-11-24",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-04",
+          "trees": [
+            "gla_012"
+          ]
+        }
+      ]
     },
     "girona": {
       "trees": [
@@ -5384,7 +5439,7 @@
       "user_id": "p_f127bf781505453e3305184d",
       "place_slug": "new-forest",
       "place_name": "New Forest",
-      "asked": null,
+      "asked": "2026-12-04",
       "kept": null,
       "removed": null
     },
@@ -5392,7 +5447,7 @@
       "user_id": "p_dabd74bef1d935f48a2bb1d7",
       "place_slug": "hobart",
       "place_name": "Hobart",
-      "asked": null,
+      "asked": "2026-12-04",
       "kept": null,
       "removed": null
     },

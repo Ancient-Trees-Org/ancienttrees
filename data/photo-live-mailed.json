@@ -3499,23 +3499,18 @@
    ]
   },
   "p_9ba2fe2890d0fba37865bf67": {
-   "last": "2026-11-27",
-   "pending": [
-    {
-     "sighting_id": "aeef3c90-878d-4e12-8ea2-cd40d09dc161",
-     "tree_id": "cat_002",
-     "tree_name": "The Larger Bunya Pine of Villa Bellini",
-     "city": "Catania",
-     "city_slug": "catania",
-     "display_name": null,
-     "live": "2026-11-27"
-    }
-   ],
+   "last": "2026-12-04",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "929beb72-30d0-4d9d-beaf-4e6ef5c88d6a",
      "tree_id": "cat_001",
      "mailed": "2026-11-27"
+    },
+    {
+     "sighting_id": "aeef3c90-878d-4e12-8ea2-cd40d09dc161",
+     "tree_id": "cat_002",
+     "mailed": "2026-12-04"
     }
    ]
   },
@@ -3919,58 +3914,42 @@
    ]
   },
   "p_99937a46dea700f64376d240": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "7482f05f-0c6e-4020-a7b4-a7216b9507a4",
      "tree_id": "sca_001",
-     "tree_name": "The Raincliffe Woods Beech",
-     "city": "Scarborough",
-     "city_slug": "scarborough",
-     "display_name": null,
-     "live": "2026-12-03"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_593cc4c238824ef5cf0bb96c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "b98afdc9-9076-4d66-8e87-e4f4d45bc1be",
      "tree_id": "par_071",
-     "tree_name": "The Wingnut of the Ranelagh Garden",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-12-03"
+     "mailed": "2026-12-04"
     },
     {
      "sighting_id": "de3c707e-c309-45fb-974a-1f67bd74b651",
      "tree_id": "par_071",
-     "tree_name": "The Wingnut of the Ranelagh Garden",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-12-03"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_b1c2adb628ba9e82109fb468": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a1fa02b6-d3f6-4935-8e93-c50f000550da",
      "tree_id": "pam_023",
-     "tree_name": "The Giant Sequoia of the Taconera",
-     "city": "Pamplona",
-     "city_slug": "pamplona",
-     "display_name": null,
-     "live": "2026-12-03"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_82e83785d717321d4934dd0e": {
    "last": "2026-12-03",
