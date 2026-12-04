@@ -12,6 +12,8 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 twelfth attempt (07:04 window): health.py rung 2 clear (web errors orange, 2 single-page types, under threshold), reader backlog empty, READY 0, own research paused, reader_words 0 (3 mail sentences wait for the sender's yes), recognise empty. pagegaps lists Arnold Arboretum (data/parks/arnold-arboretum-boston.json exists, so the gap looks like a name mismatch in pagegaps.py, worth a look), Royal Botanic Gardens Victoria and Jephson Gardens (parks, under the strict cut, no new page types). No change to the product.
+
 ## 2026-12-04 eleventh attempt: no claims, READY 0, every unpublished verified file is a duplicate of a live tree or an id clash (needs a hand check, not a write pass), reader_words 0; own research paused; no change to the product
 
 ## 2026-12-04 tenth attempt: no claims, READY 0, reader_words/recognise/pagegaps empty of workable items (species and park gaps sit under the strict cut), no open code-audit rows. quality.py shows Web Live red on photographs (photos-live.yml); photocheck.py --live needs playwright, absent in this runner, so a session with a browser must run it. No change to the product.
