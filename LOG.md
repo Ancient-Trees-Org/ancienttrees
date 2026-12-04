@@ -8,6 +8,7 @@
 - Nothing merged. Nothing refused in the shell.
 - Second attempt, same window: no claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only stale files and id or 50 m collisions with live trees (none safe to write), smoke "skipped" confirmed as concurrency cancels (deploy green). Nothing shipped.
 - Third attempt: same state again. No claims, 0 READY, no open code-audit rows, enrich/recognise/reader_words empty, web error still under threshold. Nothing to dispatch while own research is paused.
+- Fourth attempt: re-checked claims (none), READY (0), pending files (stale or collisions), pagegaps (3 species and 3 park gaps, all behind the strict cut, no value), recognise empty, reader_words empty. Smoke "skipped" is the same concurrency skip. Nothing shipped.
 
 ## 2026-12-03 reader judge: one indoor photo held, nothing else waiting
 
