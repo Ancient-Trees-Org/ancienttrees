@@ -1825,24 +1825,39 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://ancienttrees.app/photos/bcn_037-the-japanese-cheesewood-of-the-ciutadella.jpg",
+        "url": "https://ancienttrees.app/photos/bcn_037-the-japanese-cheesewood-of-the-ciutadella-69a93d0a.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
-        "height": 1201,
-        "taken_month": 11,
+        "height": 1200,
+        "taken_month": 12,
         "source": "contributor",
-        "contributor_user_id": "p_2b760ccfef19d83856c999e0",
-        "sighting_id": "01e5144b-547f-43c7-96f2-618233ad2a7d",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The Ciutadella cheesewood itself: a low dome of dense glossy evergreen leaves far wider than tall, a short stout trunk under it, roped off on a bed of bark, in park lawn, in daylight; taken 10 m from our pin. The tree had no photograph. Species seen: dense whorls of narrow, leathery, glossy obovate leaves, rounded billowing crown on a short single trunk: Pittosporum tobira. Fits the description: a single trunk under a crown about six metres wide, grown far past hedge size, standing alone on a park lawn in the Ciutadella.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_6323086e62be498275a713e8",
+        "sighting_id": "69a93d0a-35bf-40f1-8d49-89e93e89278a",
+        "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-04: The Ciutadella cheesewood itself in daylight, the whole tree in frame: a broad low dome far wider than tall on one short stout trunk, inside the ring of rope and wooden posts on the lawn; taken 23 m from our pin. It shows the whole crown and the trunk more fully than the current lead (cropped at the top and left), so it leads and the earlier reader photo moves to the gallery. Species seen: dense whorls of narrow, leathery, glossy obovate leaves on a rounded billowing crown over a single short trunk: Pittosporum tobira. Fits the description: a single trunk under a crown about six metres wide, grown far past hedge size, inside a ring of rope and wooden posts on a park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by a single trunk 1.55 metres round on a plant usually clipped into a waist high hedge, under a crown six metres wide, inside a ring of rope and wooden posts on the lawn.",
       "official_register": {
         "name": "Arbres d'interès local (Ajuntament de Barcelona), no. 99400638005",
         "url": null
       },
-      "verify_notes": " 2026-11-28 reader judge: reader report 1000163 said the bandstand is not near our pin and that an almost identical tree stands close to it. OSM puts the Glorieta (way 574334618) at 41.389141, 2.186080, 170 m north of our pin, which is the register's own coordinate and where a reader photographed this roped tree today (sighting 01e5144b, 10 m off). The pin stays; the register's 'in front of the Glorieta' wording came off the address, story and recognition line."
+      "verify_notes": " 2026-11-28 reader judge: reader report 1000163 said the bandstand is not near our pin and that an almost identical tree stands close to it. OSM puts the Glorieta (way 574334618) at 41.389141, 2.186080, 170 m north of our pin, which is the register's own coordinate and where a reader photographed this roped tree today (sighting 01e5144b, 10 m off). The pin stays; the register's 'in front of the Glorieta' wording came off the address, story and recognition line.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bcn_037-the-japanese-cheesewood-of-the-ciutadella.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1201,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_2b760ccfef19d83856c999e0",
+          "sighting_id": "01e5144b-547f-43c7-96f2-618233ad2a7d",
+          "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The Ciutadella cheesewood itself: a low dome of dense glossy evergreen leaves far wider than tall, a short stout trunk under it, roped off on a bed of bark, in park lawn, in daylight; taken 10 m from our pin. The tree had no photograph. Species seen: dense whorls of narrow, leathery, glossy obovate leaves, rounded billowing crown on a short single trunk: Pittosporum tobira. Fits the description: a single trunk under a crown about six metres wide, grown far past hedge size, standing alone on a park lawn in the Ciutadella.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "bcn_038",

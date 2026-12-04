@@ -12,6 +12,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 reader judge: a better photo leads the Barcelona cheesewood
+
+- A reader's new photograph of the Japanese Cheesewood of the Ciutadella (bcn_037, Barcelona) is live and now leads the page. It shows the whole dome and trunk inside the rope ring, 23 m from our pin, and species and description match. The earlier reader photo, which is cut off at the top and left, moved to the gallery. Sent with `--send`, so the photo-live mail goes on the usual weekly bundle rule.
+- Nothing else waited: no reports, note checks, reader edits, feedback, tips, further photographs or readers' words. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-04 reader judge: one mail reply, nothing else waiting
 
 - No photographs, readers' trees, reports, note checks or edits waiting; nothing late in reader_backlog.

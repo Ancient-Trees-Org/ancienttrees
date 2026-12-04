@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:69a93d0a-35bf-40f1-8d49-89e93e89278a",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Japanese Cheesewood of the Ciutadella",
+   "city": "Barcelona",
+   "species": "Japanese Cheesewood (Pittosporum tobira)",
+   "photo": "out/sightings/69a93d0a-35bf-40f1-8d49-89e93e89278a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 23,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Cheesewood (Pittosporum tobira)"
+   },
+   "verdict": "publish",
+   "reason": "The Ciutadella cheesewood whole in daylight, inside its rope ring, 23 m from the pin; species and description match. Added and leads now, as it shows the whole crown and trunk; the earlier reader photo moved to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",
