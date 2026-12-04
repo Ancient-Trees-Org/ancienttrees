@@ -358,6 +358,11 @@ private fun MyTreesInner(
             scrollTop = scrollTop,
             state = sheet,
             cardFits = selected != null,
+            // A swipe up on the tapped tree's card opens it, as a tap does (2026-12-04).
+            cardOpen = selected?.let { t -> {
+                val own = ownAsTrees[t.id]
+                if (own != null) actions.openMine(own.id) else actions.openTree(t)
+            } },
             halfFits = !signedIn && selected == null,
             pageClose = { sheet.height = SheetHeight.HALF },
             header = {

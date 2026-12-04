@@ -467,6 +467,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "a web-only error guard (web_errors.py, 2026-12-04); nothing the phones draw or do differs"
+  },
+  {
+   "what": "A swipe up on a tapped pin's card opens the tree's page, as a tap on the card does",
+   "since": "2026-12-04",
+   "web": "the phone website keeps Airbnb's floating map card: a tap opens the tree, a swipe does nothing, as on Airbnb's mobile site; on a computer the card floats beside the pin",
+   "ios": "BottomSheet.swift: the fitted card gives a third of a swipe up (at most 40) and opens the tree past 56 points or a 125 a second flick (CardSwipe.opens), through PinSelection's open on the map tab, a city's map and My trees",
+   "android": "MapSheet.kt: the same give and the same numbers (CardSwipe.opens), cardOpen on MapTab.kt and MyTrees.kt",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "the phones carry Apple Maps' and Google Maps' sheet, where a place's card swipes up into its page; the phone website copies Airbnb's floating card, which opens on a tap (CONVENTIONS.md 'Swiping a tapped pin's card up')"
   }
  ]
 }

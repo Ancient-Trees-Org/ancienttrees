@@ -13,4 +13,12 @@ object CardSwipe {
 
     fun closes(dragDp: Float, velocityDp: Float): Boolean =
         dragDp > DRAG_TO_CLOSE_DP || velocityDp > FLICK_TO_CLOSE_DP
+
+    /**
+     * A swipe up on the card opens the tree (Hidde, 2026-12-04, "Ja, bouw het":
+     * somebody swiped a tapped pin's card up and nothing happened; Google Maps
+     * opens a place's page this way). The same numbers, mirrored. Negative is up.
+     */
+    fun opens(dragDp: Float, velocityDp: Float): Boolean =
+        dragDp < -DRAG_TO_CLOSE_DP || velocityDp < -FLICK_TO_CLOSE_DP
 }

@@ -29,4 +29,22 @@ struct CardSwipeTests {
     @Test func anUpwardDragNeverCloses() {
         #expect(!CardSwipe.closes(drag: -200, velocity: -900))
     }
+
+    // A swipe up on the card opens the tree (Hidde, 2026-12-04): the same
+    // numbers, mirrored.
+    @Test func aSixtyPointSwipeUpOpens() {
+        #expect(CardSwipe.opens(drag: -60, velocity: -20))
+    }
+
+    @Test func aLightFlickUpOpens() {
+        #expect(CardSwipe.opens(drag: -12, velocity: -300))
+    }
+
+    @Test func aNudgeUpStays() {
+        #expect(!CardSwipe.opens(drag: -30, velocity: -50))
+    }
+
+    @Test func aSwipeDownNeverOpens() {
+        #expect(!CardSwipe.opens(drag: 200, velocity: 900))
+    }
 }

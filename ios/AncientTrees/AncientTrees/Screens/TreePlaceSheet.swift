@@ -118,12 +118,15 @@ struct PlaceCircle: View {
 struct PinSelection: ViewModifier {
     @Binding var selected: Tree?
     @Binding var height: SheetHeight
+    /// The card's own open, which a swipe up on the card also does.
+    var open: ((Tree) -> Void)? = nil
     @State private var before: SheetHeight?
 
     func body(content: Content) -> some View {
         content
             // The card stop takes the tree's own height while one is chosen.
             .environment(\.sheetCardFits, selected != nil)
+            .environment(\.sheetCardOpen, selected.flatMap { t in open.map { o in { o(t) } } })
             .onChange(of: selected) { old, new in
                 if new != nil {
                     if old == nil { before = height }
@@ -154,8 +157,9 @@ struct PinSelection: ViewModifier {
 }
 
 extension View {
-    func pinSelection(_ selected: Binding<Tree?>, height: Binding<SheetHeight>) -> some View {
-        modifier(PinSelection(selected: selected, height: height))
+    func pinSelection(_ selected: Binding<Tree?>, height: Binding<SheetHeight>,
+                      open: ((Tree) -> Void)? = nil) -> some View {
+        modifier(PinSelection(selected: selected, height: height, open: open))
     }
 }
 

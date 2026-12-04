@@ -608,6 +608,12 @@ struct MapTab: View {
                 }
     }
 
+    /// A tapped tree's page, from its card: a tap, or a swipe up on it.
+    private func openPlace(_ t: Tree) {
+        if let m = mine(for: t) { navigator.push = .mine(m.id) }
+        else { TreeSource.mark("map/pin"); navigator.push = .tree(t.id) }
+    }
+
     /// The sheet's content, out of `body` for the type-checker (2026-11-26).
     @ViewBuilder private var sheetContent: some View {
                 // The arbitration between dragging the sheet and scrolling what
@@ -625,10 +631,7 @@ struct MapTab: View {
                     TreePlaceBody(tree: t,
                                   ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
                                   isOwn: mine(for: t) != nil,
-                                  onOpen: {
-                                      if let m = mine(for: t) { navigator.push = .mine(m.id) }
-                                      else { TreeSource.mark("map/pin"); navigator.push = .tree(t.id) }
-                                  })
+                                  onOpen: { openPlace(t) })
                 } else if let d = dropped {
                     DroppedPinBody(spot: d) {
                         // The add flow, its place map opening at the pin.
@@ -835,7 +838,7 @@ struct MapTab: View {
         .toolbar(.hidden, for: .navigationBar)
         // A tapped pin: TreePlaceSheet.swift's PinSelection, shared with a
         // city's map and My trees.
-        .pinSelection($selected, height: $sheetHeight)
+        .pinSelection($selected, height: $sheetHeight, open: openPlace)
         // TAPPING MAP WHILE ON IT: a chosen tree or pin goes, and the map comes
         // back to where you are, as its locate arrow does (Hidde, 2026-11-22).
         .onChange(of: navigator.scrollToTop?.token) { _, _ in

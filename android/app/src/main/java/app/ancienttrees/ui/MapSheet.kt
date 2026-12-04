@@ -115,6 +115,8 @@ fun MapSheet(
     modifier: Modifier = Modifier,
     fullInset: Float = 0f,
     cardFits: Boolean = false,
+    /** A swipe up on a tapped tree's card opens its page (BottomSheet.swift sheetCardOpen). */
+    cardOpen: (() -> Unit)? = null,
     /**
      * The half stop grows to show the whole content when that is short (signed-out
      * My trees on a small phone at big text put Sign in under the tab bar, round 2,
@@ -202,13 +204,27 @@ fun MapSheet(
 
         var dragging by remember { mutableStateOf(false) }
         var held by remember { mutableFloatStateOf(0f) }
+        // The finger's own travel since the drag began, negative up: a locked card
+        // only gives a third of it, so the swipe up is read from this.
+        var raw by remember { mutableFloatStateOf(0f) }
+        val openNow by rememberUpdatedState(cardOpen)
 
         fun settle(velocity: Float) {
             // No drag ever started (under the 18 points): nothing to settle.
             val wasDragging = dragging
+            val travelled = raw
             dragging = false
             held = 0f
+            raw = 0f
             if (!wasDragging) return
+            val open = openNow
+            if (cardFits && state.height == SheetHeight.CARD && open != null &&
+                CardSwipe.opens(dragDp = travelled / density.density, velocityDp = velocity / density.density)
+            ) {
+                scope.launch { anim.animateTo(latestTarget, SheetStops.motion) }
+                open()
+                return
+            }
             // Where the flick would end, not where the finger let go: SwiftUI's
             // predictedEndTranslation, a quarter of a second of the release speed.
             val now = anim.value
@@ -243,9 +259,15 @@ fun MapSheet(
                 by = held
                 held = 0f
             }
-            // Locked stops raising, never lowering.
+            raw += by
+            // Locked stops raising, never lowering; a card that opens its tree gives
+            // a third of a swipe up, at most 40, so the swipe is felt (BottomSheet.swift).
             var next = anim.value - by
-            if (isLocked) next = minOf(next, latestTarget)
+            if (isLocked) {
+                val give = if (cardFits && openNow != null && raw < 0)
+                    minOf(-raw / 3f, with(density) { 40.dp.toPx() }) else 0f
+                next = minOf(next, latestTarget + give)
+            }
             scope.launch { anim.snapTo(next.coerceIn(floor, page)) }
         }
 

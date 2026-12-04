@@ -295,6 +295,12 @@ struct CollectView: View {
 
     /// The sighting behind the selected pin when it is one of yours, and only
     /// while that same pin is still the one selected.
+    /// A tapped tree's page, from its card: a tap, or a swipe up on it.
+    private func openPlace(_ t: Tree) {
+        if let m = mine(for: t) { navigator.push = .mine(m.id) }
+        else { navigator.push = .tree(t.id) }
+    }
+
     private func mine(for t: Tree) -> Sightings.Sighting? {
         guard let id = selectedMine else { return nil }
         return sightings.all.first { $0.id == id && sightings.asTree($0).id == t.id }
@@ -321,10 +327,7 @@ struct CollectView: View {
                 TreePlaceBody(tree: t,
                                   ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
                                   isOwn: mine(for: t) != nil,
-                                  onOpen: {
-                                      if let m = mine(for: t) { navigator.push = .mine(m.id) }
-                                      else { navigator.push = .tree(t.id) }
-                                  })
+                                  onOpen: { openPlace(t) })
             } else {
                 sheetBody
             }
@@ -339,7 +342,7 @@ struct CollectView: View {
                 settingsButton
             }
         }
-        .pinSelection($selectedTree, height: $sheetHeight)
+        .pinSelection($selectedTree, height: $sheetHeight, open: openPlace)
         // TAPPING MY TREES WHILE ON IT scrolls the list back up (Hidde,
         // 2026-11-22, "3 makes sense"; Instagram's profile tab, Strava's You).
         .environment(\.sheetScrollTop, scrollTopToken)

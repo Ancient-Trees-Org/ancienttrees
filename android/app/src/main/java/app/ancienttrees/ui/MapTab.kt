@@ -513,6 +513,8 @@ fun MapTab(
             state = sheet,
             fullInset = if (searchBottom > 0) searchBottom + with(density) { 10.dp.toPx() } else 0f,
             cardFits = selected != null,
+            // A swipe up on the tapped tree's card opens it, as a tap does (2026-12-04).
+            cardOpen = selected?.let { t -> { TreeSource.mark("map/pin"); onOpen(t) } },
             // Airbnb's results list (Hidde, 2026-11-08, build 42; MapTab.swift sheetResults).
             results = true,
             header = {

@@ -46,6 +46,14 @@ enum CardSwipe {
     static func closes(drag: CGFloat, velocity: CGFloat) -> Bool {
         drag > dragToClose || velocity > flickToClose
     }
+
+    /// A SWIPE UP OPENS THE TREE (Hidde, 2026-12-04, "Ja, bouw het", after
+    /// watching somebody swipe a tapped pin's card up and get nothing): Google
+    /// Maps and Apple Maps open a place's full page when its card is swiped
+    /// up. The same numbers as closing, mirrored, so one rule reads both ways.
+    static func opens(drag: CGFloat, velocity: CGFloat) -> Bool {
+        drag < -dragToClose || velocity < -flickToClose
+    }
 }
 
 enum SheetHeight: CaseIterable {
@@ -370,6 +378,8 @@ struct BottomSheet<Header: View, Content: View>: View {
     @Environment(\.sheetFullInset) private var fullInset
     @Environment(\.sheetLocked) private var listLocked
     @Environment(\.sheetCardFits) private var cardFits
+    /// What a swipe up on a tapped tree's card does: open its page.
+    @Environment(\.sheetCardOpen) private var cardOpen
     /// A results list over a map, Airbnb's (sheetResults).
     @Environment(\.sheetResults) private var results
     /// ONE TAPPED TREE RAISES NO FURTHER (Hidde, 2026-11-06: "als ik een pin
@@ -757,7 +767,14 @@ struct BottomSheet<Header: View, Content: View>: View {
                         // raised over trees that then panned out of view must
                         // still come down.
                         if locked {
-                            drag = max(0, value.translation.height)
+                            // A tapped tree's card that opens its page gives a
+                            // little way upward, a third of the finger and at
+                            // most 40, so the swipe is felt before it opens.
+                            if cardFits, cardOpen != nil, value.translation.height < 0 {
+                                drag = max(value.translation.height / 3, -40)
+                            } else {
+                                drag = max(0, value.translation.height)
+                            }
                             return
                         }
                         if height != .full {
@@ -775,6 +792,13 @@ struct BottomSheet<Header: View, Content: View>: View {
                         clock.lastMove = Date()
                         defer { handingOff = false }
                         guard drag != 0 else { return }
+                        if cardFits, height == .card, let open = cardOpen,
+                           CardSwipe.opens(drag: value.translation.height,
+                                           velocity: value.velocity.height) {
+                            withAnimation(.spring(duration: 0.28)) { drag = 0 }
+                            open()
+                            return
+                        }
                         // WHERE THE FLICK WOULD END, not where the finger let
                         // go (Hidde, 2026-10-30: from half "gaat het net te
                         // lastig waardoor die altijd terugvalt"). Apple's rule
@@ -915,4 +939,6 @@ private struct SheetCardFitsKey: EnvironmentKey { static let defaultValue = fals
 extension EnvironmentValues {
     /// A token: when it changes, the sheet's list scrolls to its top.
     @Entry var sheetScrollTop: UUID? = nil
+    /// Opens the tapped tree's page; set by PinSelection while a tree is chosen.
+    @Entry var sheetCardOpen: (() -> Void)? = nil
 }
