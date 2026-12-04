@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run, fourth attempt: nothing to ship
+
+- Shipped nothing. No claims, `leads.py --ready` 0, own research paused. Read the iOS run 47365419779: its jobs are cancelled and skipped, no failed step, so no failure to fix. The 16:03 deploy was pending.
+- Web errors orange (3 new types, 1 to 2 reports each, under the red threshold). One is `moved.textContent` in `paintMoved` (site/src/lib/tree-page-js.ts:205) with no guard on `moved`. A null guard was written and dropped: the pre-push map-parity hook refuses a website-only map file change without a data/map-parity.json row. A session can add the guard with that row.
+- Still open from the entry below: the 2.3 GB Pages artifact.
+
 ## 2026-12-04 night run, third attempt: nothing to ship, deploy failures are real
 
 - Shipped nothing. No claims, `leads.py --ready` 0, own research paused, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes).
