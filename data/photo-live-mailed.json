@@ -3973,19 +3973,15 @@
    ]
   },
   "p_397f7f0654d826236f8f1f8c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-04",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4719535f-e707-4e21-b5ec-5ac6cc351db1",
      "tree_id": "sbr_001",
-     "tree_name": "The Moreton Bay Fig of Santa Barbara",
-     "city": "Santa Barbara",
-     "city_slug": "santa-barbara",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-04"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
