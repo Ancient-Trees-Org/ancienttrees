@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run, seventh attempt: nothing to ship
+
+- Shipped nothing. No claims, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes), no reader backlog.
+- "Awaiting a writer" (382) is stale research files and id clashes with live trees, nothing writable.
+- Web errors orange: the `moved.textContent` types are 1 to 2 pages each and predate the guard from the sixth attempt; below the red line, should fall after the next deploy. iOS red is still the missing macOS runner.
+
 ## 2026-12-04 night run, sixth attempt: one small web fix, no trees
 
 - Shipped no trees. No claims, `leads.py --ready` 0, own research paused; the "awaiting a writer" list is stale files and id clashes with live trees, nothing writable.
