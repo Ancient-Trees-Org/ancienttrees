@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, twelfth attempt: re-checked, nothing writable
+
+- No claims, leads.py --ready 0, the pending files hold only duplicates or id collisions with live trees (not writable without hand checks), reader_words 0, enrich nothing, recognise --stuck empty, no open app crashes. The red iOS run is again one simulator launch timeout (AmbassadorAskWalk). For Hidde: build 48 exit rate is 3 of 148 phones; during a phased release pausing is his call in App Store Connect. Nothing shipped.
+
 ## 2026-12-04 night run, eleventh attempt: same state, nothing writable
 
 - No claims, leads.py --ready 0, passcheck --pending holds only 2 unwritten trees (Taiwan 1, Wexford 1; under the six-tree minimum, own research paused), reader_words 0, enrich nothing, recognise --stuck empty. The red iOS run (47393881325) is one simulator launch timeout in AmbassadorAskWalk ("Timed out while launching application via Xcode") with the log ending in TEST SUCCEEDED: infrastructure, not an assertion. Build 48 exit rate 3 of 148 phones: app_crashes --open lists no crash, so there is no trace to fix from. Nothing shipped.
