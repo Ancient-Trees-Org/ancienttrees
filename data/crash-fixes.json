@@ -200,6 +200,16 @@
       "what": "Build 48's first crash, 2026-12-04 14:57, one phone on iOS 27.2.1: four pins tapped in a row in Berlin (ber_025, ber_017, ber_020 opened; ber_018 tapped, never opened), then SwiftUI's fatal error 'No Observable object of type Account found' three seconds later, no frame of ours but main. A pushed page evaluated without the stack's environment during quick push and pop. Fixed for build 49: every navigationDestination gets the stores itself (.appObjects(self) in ContentView.stack). 1 crash on 153 phones with build 48.",
       "first_fixed_build": "49",
       "answered_at": "2026-12-04"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after tree_opened",
+      "builds": [
+        "48"
+      ],
+      "what": "Build 48, 2026-12-04 19:09, iOS 27: five tree opens from pin taps in Ottawa inside two minutes (ott_005, ott_006, ott_005, ott_001), then the process gone and app_open nine seconds later. Same shape as the 14:57 crash (quick push and pop of tree pages, pins tapped in a row), so read as the missing-Account environment crash that build 49 fixes (.appObjects(self) on every navigationDestination). No report or trace to prove it; a repeat on build 49 rings again.",
+      "first_fixed_build": "49",
+      "answered_at": "2026-12-04"
     }
   ]
 }
