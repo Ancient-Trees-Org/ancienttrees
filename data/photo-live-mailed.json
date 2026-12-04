@@ -4015,6 +4015,15 @@
      "city_slug": "fort-lauderdale",
      "display_name": null,
      "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "b9b1f951-6871-48a1-bf96-8fda02604809",
+     "tree_id": "ftl_007",
+     "tree_name": "Plantation Woods Senegal mahogany",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
     }
    ],
    "sent": []

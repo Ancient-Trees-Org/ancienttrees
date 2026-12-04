@@ -877,6 +877,72 @@
    "agreed": null
   },
   {
+   "id": "sight:b9b1f951-6871-48a1-bf96-8fda02604809",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "African Mahogany (Khaya senegalensis)",
+   "photo": "out/sightings/b9b1f951-6871-48a1-bf96-8fda02604809.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 155,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about African Mahogany (Khaya senegalensis)"
+   },
+   "verdict": "publish",
+   "reason": "The same mahogany as its lead from another side, whole tree in daylight; added to the gallery with its bark close-up. Its fruit and leaf close-ups show a sapodilla and stayed off. Pin moved 155 m to the photograph's GPS fix, now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f15b8fd0-e278-4902-89e7-e02801e581d6",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "African Mahogany (Khaya senegalensis)",
+   "photo": "out/sightings/f15b8fd0-e278-4902-89e7-e02801e581d6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about African Mahogany (Khaya senegalensis)"
+   },
+   "verdict": "hold",
+   "reason": "Duplicate: byte-identical to the fruit close-up sent with b9b1f951 (a sapodilla, not the mahogany); judged there and left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ba3afc09-626f-453a-8168-77031eb922a6",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "Plantation Woods Senegal mahogany",
+   "city": "Fort Lauderdale",
+   "species": "African Mahogany (Khaya senegalensis)",
+   "photo": "out/sightings/ba3afc09-626f-453a-8168-77031eb922a6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about African Mahogany (Khaya senegalensis)"
+   },
+   "verdict": "hold",
+   "reason": "Duplicate: byte-identical to the leaf close-up sent with b9b1f951 (a sapodilla's leaves, not the mahogany's); judged there and left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",

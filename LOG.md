@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-04 reader judge: a second photograph of the Plantation Woods mahogany
+
+- **Gallery: Plantation Woods Senegal mahogany** (fort-lauderdale/ftl_007). The reader who sent its lead this afternoon photographed it again from another side (sighting b9b1f951). It is the same trunk, lawn, fence and pale-limbed neighbour as in the lead, so it went in the gallery and the lead stayed. Their bark close-up went in too. The photograph's GPS fix moved the pin 155 m from the reader's earlier hand-moved spot, and it is now confirmed (by our rule, a photo's GPS beats a pin moved by hand).
+- Their fruit and leaf close-ups show a **sapodilla** (simple leaves clustered at the twig tips, round brown fruit), not a mahogany, so they stayed off as `other_tree`. Neither shows a tree to place, so no lead was made. The app also sent both as sightings of their own (f15b8fd0, ba3afc09), byte-identical to the extras, and those were rejected as duplicates.
+- **Worth a later look (rung 3):** the register gives this champion a 38 m crown on a 28 m tree. The tree in both reader photographs looks narrower than that, and the reader also met a sapodilla beside it. The species on the page stays as the Florida register has it, since the whole-tree photos and the bark fit Khaya. If a second signal arrives (a note or another photo), check that the reader's tree really is the register's champion.
+- The 33 waiting leads in _sightings.json are all our own (`mine`) or the retired Nara set, so none was judged. No open reports, note checks, reader edits or feedback.
+
 ## 2026-12-04 reader judge: an oak in Belton Park live
 
 - **Live: Oak No. 1577 of Belton Park** (belton/btn_001, new one-tree place near Grantham). A reader's app tree with its location taken from the photograph. Their whole-tree frame leads, and the view up into the crown and the trunk's survey tag "1577" are in the gallery. The pin is outside the Belton Park Golf Club course, about 80 m from an OpenStreetMap path for the house's paying visitors. Their 350 cm girth is stated as theirs, and the species is left as the genus. The same reader sent it twice (9599741c), so that copy is filed as a duplicate. The congratulation mail follows the deploy (tell-readers.yml).
