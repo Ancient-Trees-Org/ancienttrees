@@ -3235,6 +3235,16 @@
         "The Ginkgo of Varese"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_b1c2adb628ba9e82109fb468",
+      "place_slug": "lesaka",
+      "place_name": "Lesaka",
+      "date": "2026-12-04",
+      "trees": [
+        "The Redwood of the Domiko Reservoir"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
