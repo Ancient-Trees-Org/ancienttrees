@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 reader judge: a fig on a carpet of roots in Plantation goes live
+
+- What changed: a new reader's tree in Fort Lauderdale, the Fig on a Carpet of Roots (ftl_017), in a City of Plantation park off Palm Tree Road, 191 m from the Plantation Woods mahogany. It is a fig with a smooth orange-tan trunk standing on a tangle of pale surface roots that run for metres over the ground. Its pin is the reader's own GPS fix, which lands inside the park polygon on OpenStreetMap, so it is confirmed and free to visit. The reader sent two photographs and both are up. The whole-tree view from below leads and the root close-up sits in the gallery (`lead_photo.py --swap`). Species is left as Ficus sp., and the page asks readers which fig it is.
+- Nothing else waited: no photographs of our trees, no open reports, no note checks, no edits to readers' own trees, no feedback without a verdict, no reader words unquoted.
+
 ## 2026-12-04 session: inbox read; the Domiko redwood gets its reader's photo
 
 - **Changed on the site**: the Redwood of the Domiko Reservoir (lesaka/les_001) has its first photograph, the reader's own: the whole tree in autumn. It was held as a possible screenshot; the sender wrote back that his wife took it and sent it to his phone, and Hidde: "steve's antwoord kun je gewoon als ja nemen". BRIEF_READER_JUDGE.md now says a partner's or family member's photo passed on by the sender is the yes. No "it is on the page" mail went; the next knock's photo-live mail can carry it.

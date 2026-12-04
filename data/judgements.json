@@ -110,6 +110,51 @@
    "agreed": null
   },
   {
+   "id": "sight:tip-2058",
+   "seen": "2026-12-04",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-2058.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-04: the whole redwood from its white-ringed foot into the crown, autumn bracken, daylight, colour; lead photo of les_001. Held 12-03 as doubt_photo; the sender replied that his wife took it.",
+   "hidde": "steve's antwoord kun je gewoon als ja nemen",
+   "agreed": true
+  },
+  {
+   "id": "lead:4de08174-116d-4e18-8191-542676a45e2b",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Fort Lauderdale",
+   "city": null,
+   "species": null,
+   "photo": "p_ca474e91be243db9beb540be/4DE08174-116D-4E18-8191-542676A45E2B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as fort-lauderdale/ftl_017: a fig standing on a wide mat of pale surface roots, plus a whole-tree photo from below, daylight, colour. GPS fix inside a City of Plantation park off Palm Tree Road. The root mat is the spectacle; somewhat special under the closed list.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:4de08174-116d-4e18-8191-542676a45e2b",
+   "seen": "2026-12-04",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/4de08174-116d-4e18-8191-542676a45e2b.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-04 (reader judge): the fig's orange-tan trunk on a wide carpet of pale surface roots, park lawn and fences behind, daylight, colour; in the gallery of fort-lauderdale/ftl_017, whose lead is the same reader's whole-tree photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",
@@ -36829,16 +36874,6 @@
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
    "hidde": null,
    "agreed": null
-  },
-  {
-   "id": "sight:tip-2058",
-   "seen": "2026-12-04",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/tip-2058.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-04: the whole redwood from its white-ringed foot into the crown, autumn bracken, daylight, colour; lead photo of les_001. Held 12-03 as doubt_photo; the sender replied that his wife took it.",
-   "hidde": "steve's antwoord kun je gewoon als ja nemen",
-   "agreed": true
   }
  ]
 }
