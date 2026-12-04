@@ -9730,7 +9730,8 @@
   "c79d68fa-b761-4ea7-af30-e20fe329bc12": {
    "outcome": "published",
    "date": "2026-12-04",
-   "tree_id": "btn_001"
+   "tree_id": "btn_001",
+   "pin_checked": "2026-12-04"
   },
   "9599741c-39bd-4976-b695-3390424a14b2": {
    "outcome": "duplicate",

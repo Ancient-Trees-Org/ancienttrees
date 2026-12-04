@@ -4111,6 +4111,24 @@
     "species": "Oak"
    }
   },
+  "c79d68fa-b761-4ea7-af30-e20fe329bc12": {
+   "seen_at": "2026-12-04T18:26:58",
+   "tree": "belton/btn_001",
+   "values": {
+    "age": null,
+    "girth_cm": 350,
+    "lat": 52.935712,
+    "lng": -0.606283,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "1577 in Belton Park",
+    "note": "851f1aa08778b3c4",
+    "species": "Oak"
+   }
+  },
   "c7dca666-5183-4987-b585-0f10639b5cb3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_005",
