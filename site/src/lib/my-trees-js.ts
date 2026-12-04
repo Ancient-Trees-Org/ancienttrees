@@ -406,8 +406,11 @@ export const MY_TREES_JS = `
       var isTicked = {};
       visitedIds.forEach(function(id) { isTicked[id] = true; });
       var photographed = [], addedAt = {};
+      // A tree you added without a photograph that we put on the map is
+      // yours too (Bruce's cypress, 2026-12-04: live, and nowhere in his My
+      // trees to open and add the picture he forgot).
       linked.forEach(function(row) {
-        if (!row.photo || isTicked[row.tree_id] || photographed.indexOf(row.tree_id) !== -1) return;
+        if (isTicked[row.tree_id] || photographed.indexOf(row.tree_id) !== -1) return;
         photographed.push(row.tree_id);
         addedAt[row.tree_id] = added(row);
       });
