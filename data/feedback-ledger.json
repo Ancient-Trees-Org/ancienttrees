@@ -575,6 +575,11 @@
    "status": "needs_hidde",
    "what": "Reply to our photo question on the Lesaka redwood: the photo was taken by another person in the household, so the photographer's yes is still missing; draft asks for it"
   },
+  "2096": {
+   "date": "2026-12-04",
+   "status": "handled",
+   "what": "reader confirms the location fix works in the new app version; nothing to do"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
