@@ -1031,6 +1031,50 @@
    "agreed": null
   },
   {
+   "id": "sight:b3f9c3e4-ed04-4f75-8b22-8507345a569d",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/b3f9c3e4-ed04-4f75-8b22-8507345a569d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "On The Fig on a Carpet of Roots (ftl_017): the whole fig from the lawn, root carpet, trunk and full crown in one daylight frame; it now leads, the earlier whole-tree frame (crown cut off) moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:91a7fe20-c09e-4fae-b02b-6f2f675adc61",
+   "seen": "2026-12-04",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/91a7fe20-c09e-4fae-b02b-6f2f675adc61.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "On The Fig on a Carpet of Roots (ftl_017), in the gallery: the trunk foot and its whole spread of braided surface roots, plus a further photo of its leaves against the sky.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",

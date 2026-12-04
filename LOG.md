@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 reader judge: the root-carpet fig's crown is in its lead now
+
+- **New lead: The Fig on a Carpet of Roots** (fort-lauderdale/ftl_017). The same reader sent two more photographs. One, taken from a few steps back on the lawn, shows the whole tree: the root carpet, the orange-tan trunk and the full grey-limbed crown, which the previous lead cut off (b3f9c3e4). It now leads, and the previous lead moved to the gallery. The other shows the trunk foot and its full spread of braided roots running into the lawn, a wider frame than the gallery's roots close-up (91a7fe20). It went in the gallery, along with their further photo of the leaves against the sky. Pin and story are unchanged.
+- The 33 waiting leads in _sightings.json are still our own account's (`mine`). No open reports, note checks, reader edits, feedback or tips, and nothing over 24 hours. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-04 reader judge: the root-carpet fig gets a whole-tree lead
 
 - **New lead: The Fig on a Carpet of Roots** (fort-lauderdale/ftl_017). The reader who found it sent a frame with the whole tree in it: the orange-tan trunk, its braided pale roots and the spreading grey limbs, all in one shot (a06eb6e2). It now leads the page. The view up from below and the roots close-up moved into the gallery, along with a new close-up of its bark (bd942252).

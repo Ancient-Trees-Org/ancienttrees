@@ -4051,6 +4051,24 @@
      "city_slug": "fort-lauderdale",
      "display_name": null,
      "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "b3f9c3e4-ed04-4f75-8b22-8507345a569d",
+     "tree_id": "ftl_017",
+     "tree_name": "The Fig on a Carpet of Roots",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
+    },
+    {
+     "sighting_id": "91a7fe20-c09e-4fae-b02b-6f2f675adc61",
+     "tree_id": "ftl_017",
+     "tree_name": "The Fig on a Carpet of Roots",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-04"
     }
    ],
    "sent": []
