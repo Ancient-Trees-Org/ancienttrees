@@ -93,16 +93,21 @@ export const MY_TREES_JS = `
   }
 
   var ET_MORE = ${JSON.stringify(ET_MORE)};
+  // When a row reached the account, as near as the table knows.
+  function added(row) { return row.created_at || row.updated_at || row.taken_at; }
   function card(row) {
     var meta = [row.species, when(row.taken_at)].filter(Boolean).join(' \\u00b7 ');
     // Yours until it makes the map, and nothing said in between (Hidde,
     // 2026-10-08: no pending message; MineCard.swift draws the same two).
     var label = row.status === 'published' ? LABEL.published : 'Your tree';
+    // The tile opens the tree, as Collect.swift's tile does: its own page
+    // while only you have it (an unshared one has none, so no link).
+    var named = row.shared === false ? esc(titleOf(row))
+      : '<a href="/t/' + encodeURIComponent(row.id) + '">' + esc(titleOf(row)) + '</a>';
     return '<article class="tree-card tree-card-nonum mine-card" data-id="' + esc(row.id) + '">'
       + '<div class="tree-card-photo mine-photo"' + (row.photo ? '' : ' hidden') + '>'
         + '<img alt="' + esc(titleOf(row)) + '" loading="lazy"></div>'
-      + '<div class="tree-card-top"><h3 class="tree-name">' + esc(titleOf(row)) + '</h3>'
-        + ET_MORE.replace('{sid}', esc(row.id)) + '</div>'
+      + '<div class="tree-card-top"><h3 class="tree-name">' + named + '</h3></div>'
       + (meta ? '<p class="tree-meta">' + esc(meta) + '</p>' : '')
       + '<p class="mine-state"><span class="mine-dot"></span>' + esc(label) + '</p>'
       + '</article>';
@@ -234,6 +239,15 @@ export const MY_TREES_JS = `
     return best;
   }
 
+  // The account row a form tree becomes: "f0f0f0f0-0000-4000-8000-" and the
+  // submission's number in twelve digits. One rule, written in
+  // scripts/form_trees.py's form_sighting() too.
+  function formSighting(id) {
+    var n = String(id);
+    while (n.length < 12) n = '0' + n;
+    return 'f0f0f0f0-0000-4000-8000-' + n;
+  }
+
   function sentCard(g) {
     var r = g.newest;
     // A city tip has no tree name, so the city becomes the heading and must
@@ -278,26 +292,39 @@ export const MY_TREES_JS = `
     // would put every photographed tree on this lane twice, which is the
     // exact duplication the 2026-09-11 fix took out. "page" starting with
     // app is the same discriminator contributor_reply.py uses.
-    fetch(SB + '/rest/v1/submissions'
+    var hdr = { headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token } };
+    // A tree sent through the form becomes a tree on your account
+    // (scripts/form_trees.py, 2026-12-04), with the id formSighting() gives
+    // it; from then on it is a tile with its photograph and its ⋯ above, and
+    // this lane leaves its form row out rather than show the tree twice.
+    var ownIds = fetch(SB + '/rest/v1/sightings?select=id', hdr)
+      .then(function(r) { return r.ok ? r.json() : []; })
+      .then(function(rows) { var m = {}; (rows || []).forEach(function(x) { m[x.id] = true; }); return m; })
+      .catch(function() { return {}; });
+    var subs = fetch(SB + '/rest/v1/submissions'
           + '?select=id,kind,city,tree,outcome,reply_text,created_at,page'
-          + '&kind=in.(tree,city)&order=created_at.desc',
-      { headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token } })
-      .then(function(r) { return r.ok ? r.json() : null; })
-      .then(function(rows) {
+          + '&kind=in.(tree,city)&order=created_at.desc', hdr)
+      .then(function(r) { return r.ok ? r.json() : null; });
+    Promise.all([subs, ownIds])
+      .then(function(got) {
+        var rows = got[0], onAccount = got[1] || {};
         if (!rows) return;
         var order = [], byKey = {};
         rows.forEach(function(r) {
           if ((r.page || '').indexOf('app') === 0) return;
           var key = ((r.tree || '') + '|' + (r.city || ''))
             .toLowerCase().replace(/[^a-z0-9|]/g, '');
-          if (!byKey[key]) { byKey[key] = { newest: r, count: 0 }; order.push(key); }
+          if (!byKey[key]) { byKey[key] = { newest: r, count: 0, onAccount: false }; order.push(key); }
           byKey[key].count += 1;
+          // One of them is a tree on your account now: the tile shows it.
+          if (onAccount[formSighting(r.id)]) byKey[key].onAccount = true;
           // The newest row carries the best version of what they typed, and
           // the only outcome we ever set is on one of them, so an answered
           // tip keeps its answer whichever row we answered.
           if (r.outcome && !byKey[key].newest.outcome) byKey[key].newest = r;
         });
-        var groups = order.map(function(k) { return byKey[k]; });
+        var groups = order.map(function(k) { return byKey[k]; })
+          .filter(function(g) { return !g.onAccount; });
         if (window.atSentCounted) window.atSentCounted(groups.length);
         if (!groups.length) { sentList.innerHTML = ''; sentList.hidden = true; return; }
         sentList.innerHTML = groups.map(function(g) {
@@ -313,10 +340,15 @@ export const MY_TREES_JS = `
     loadSent(token);
     var cards = window.atCollection ? window.atCollection.catalogue()
                                     : Promise.resolve({});
-    var rows = fetch(SB + '/rest/v1/sightings?select=id,tree_id,name,species,status,photo,lat,lng,shared,taken_at,created_at'
-                     // Newest UPLOAD first, as the app (2026-11-26): a photograph
+    // sightings HAS NO created_at (supabase/sightings.sql). Asking for it made
+    // the database refuse the whole read from 2026-12-03 to 12-04, and My
+    // trees showed none of your trees (found through Bruce's report). The
+    // row's updated_at is the nearest it has to when it reached the account;
+    // qa's check_the_web_reads_columns_that_exist() holds it.
+    var rows = fetch(SB + '/rest/v1/sightings?select=id,tree_id,name,species,status,photo,lat,lng,shared,taken_at,updated_at'
+                     // Newest upload first, as the app (2026-11-26): a photograph
                      // from the camera roll can be years older than its upload.
-                     + '&order=created_at.desc',
+                     + '&order=updated_at.desc',
       { headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token } })
       .then(function(r) { return r.ok ? r.json() : null; })
       .catch(function() { return null; });
@@ -377,7 +409,7 @@ export const MY_TREES_JS = `
       linked.forEach(function(row) {
         if (!row.photo || isTicked[row.tree_id] || photographed.indexOf(row.tree_id) !== -1) return;
         photographed.push(row.tree_id);
-        addedAt[row.tree_id] = row.created_at;
+        addedAt[row.tree_id] = added(row);
       });
       var ours = photographed.map(function(id) {
         return '<li' + cityAttr(known[id] && known[id].c) + ord(addedAt[id]) + '>' + window.atCollection.card(id, known[id], false, false) + '</li>';
@@ -386,7 +418,15 @@ export const MY_TREES_JS = `
       if (window.atPhotographedCounted) window.atPhotographedCounted(ours.length);
       if (!own.length && !ours.length) { list.innerHTML = ''; list.hidden = true; return; }
       list.innerHTML = ours.join('')
-        + own.map(function(row) { return '<li' + cityAttr(nearestCity(row, known)) + ord(row.created_at) + '>' + card(row) + '</li>'; }).join('');
+        + own.map(function(row) {
+          // THE ⋯ ON THE TILE, NOT IN THE CARD (Bruce, Melbourne, 2026-12-04:
+          // "there are no dots"): inside the card the photograph lay over it
+          // and the card's rounded corners cut its menu off, so a tile with a
+          // photo had no way into Edit tree. On the tile it is the white disc
+          // of data/save-on-photo.json, top right, and its menu is free.
+          return '<li' + cityAttr(nearestCity(row, known)) + ord(added(row)) + '>' + card(row)
+            + ET_MORE.replace('{sid}', esc(row.id)) + '</li>';
+        }).join('');
       list.hidden = false;
       paintYours();
       if (window.atPaintSaves) window.atPaintSaves();

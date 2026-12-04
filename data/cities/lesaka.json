@@ -70,6 +70,7 @@
       },
       "found_by_reader": {
         "sighting_id": "tip-2058",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000002058",
         "date": "2026-12-03"
       },
       "verify_notes": "2026-12-03 reader judge: sent through the website (tip 2058) with one photograph, the note 'Highest tree in Navarra / El árbol más alto de Navarra' and directions from Lesaka along the NA-4000. The coordinate they typed sits 11 m from Navarre's register entry 'Sequoya del embalse de Domiko' (Sequoia sempervirens, Lesaka, declared 2009), so the tree is settled on the register. Photograph viewed: a big redwood trunk with a white paint ring at its foot, up into its crown, autumn bracken and birches, daylight, colour; it fits. It carries no camera data and is a 724x1086 exported frame, so under the screenshot rule (2026-11-26) it is held as doubt_photo and the reader is asked whether they took it (hold_reply.py 2058 doubt_photo_live). The tallest claim is stated as the reader's and Noticias de Navarra's; no height or girth is published. 2026-12-04: the sender replied by mail that his wife took the photograph and sent it to his phone; Hidde: take that as a yes. The photograph is the lead now."

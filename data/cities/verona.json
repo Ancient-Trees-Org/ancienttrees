@@ -449,6 +449,7 @@
       "location_precision": "approximate",
       "found_by_reader": {
         "sighting_id": "tip-1490",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000001490",
         "date": "2026-11-22"
       },
       "pin_source": {

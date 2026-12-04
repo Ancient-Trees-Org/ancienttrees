@@ -247,6 +247,7 @@
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "tip-1111",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000001111",
         "date": "2026-11-17"
       },
       "location_precision": "approximate",

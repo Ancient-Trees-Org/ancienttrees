@@ -1,0 +1,132 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je eigen boom aanpassen, ook vanaf de website</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700;800&display=swap">
+<style>
+:root { --bg: #F7F6F1; --fg: #1F2A18; --soft: #5E6656; --line: #DEDCD2; --card: #FFFFFF; --moss: #4A6B2A; --red: #B3261E;
+  --display: 'Gabarito', system-ui, sans-serif; --text: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--text); line-height: 1.5; padding: 32px 16px 72px; }
+.wrap { max-width: 1180px; margin: 0 auto; display: grid; gap: 52px; }
+h1 { font-family: var(--display); font-size: 34px; line-height: 1.1; margin: 0; }
+h2 { font-family: var(--display); font-size: 24px; margin: 0; }
+.lead { max-width: 74ch; color: var(--soft); margin: 10px 0 0; }
+section { display: grid; gap: 18px; }
+.quote { border-left: 3px solid var(--moss); padding: 4px 0 4px 14px; margin: 14px 0 0; max-width: 74ch; }
+.quote small { display: block; color: var(--soft); font-size: 13px; }
+.tag { display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--soft); }
+.tag.new { background: var(--moss); border-color: var(--moss); color: #fff; }
+.tag.bug { border-color: var(--red); color: var(--red); }
+.row { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+figure { margin: 0; width: 250px; display: grid; gap: 10px; align-content: start; }
+.phone { width: 250px; aspect-ratio: 390 / 844; border-radius: 28px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 10px 28px rgba(0,0,0,.12); background: #fff; }
+.phone img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: top; }
+figcaption { font-size: 13px; color: var(--soft); }
+figcaption b { display: block; color: var(--fg); font-size: 14.5px; margin: 4px 0 2px; }
+.step { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--moss); color: #fff; font-size: 12px; font-weight: 700; margin-right: 6px; }
+.note-real { font-size: 13px; color: var(--soft); max-width: 74ch; margin: -6px 0 0; }
+.tablewrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); }
+td:first-child { font-weight: 600; white-space: nowrap; }
+.ok { color: var(--moss); font-weight: 600; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.note h3 { margin: 0 0 6px; font-size: 15px; }
+.note p, .note li { margin: 0; font-size: 14px; color: var(--soft); }
+.note ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.num { font-family: var(--display); font-size: 30px; font-weight: 700; color: var(--fg); line-height: 1; margin-bottom: 6px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Je eigen boom aanpassen, ook als je hem op de website toevoegde</h1>
+    <p class="lead">Ontwerp, nog niet gebouwd. Bruce in Melbourne heeft Android en voegde daarom vijf bomen toe via het formulier op de website. Op de website ziet hij geen foto's van die bomen en geen ⋯, dus hij kan niets aanpassen. Het voorstel: het formulier bewaart een boom op je account, net zoals de app. Dan werkt alles wat er al is voor app-bomen ook voor hem.</p>
+    <div class="quote">"I tried the link but there is no access via three dots. In fact there are no dots. And some of the trees don't have an image."<small>Bruce, mail van 4 december</small></div>
+    <p class="lead" style="font-size:13px">Elk scherm hieronder is de live website op een telefoon (390 breed), ingelogd als Bruce, met zijn eigen vijf bomen en foto's. De code van de site tekent alles zelf. Bij "straks" is alleen de data anders: zijn bomen staan dan op zijn account, zoals na de verhuizing. Alle klikken (⋯, Edit tree, Save) zijn echt uitgevoerd, er is niets weggeschreven.</p>
+  </header>
+
+  <section>
+    <h2>Nu</h2>
+    <div class="row">
+      <figure>
+        <div class="phone"><img src="shots/t2-account-up.png" alt=""></div>
+        <figcaption><span class="tag">Nu</span><b>Mijn bomen: grijze tegels, kaart leeg</b>Zijn bomen staan er alleen als tekst, zonder zijn foto's. Aantikken doet niets en er is geen ⋯. De kaart erboven weet niet waar ze staan. Zijn twee Bunya Pines zijn ook nog samengevoegd tot één tegel, omdat het formulier op naam groepeert. Daarom ziet hij er vier in plaats van vijf.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/t3-tree.png" alt=""></div>
+        <figcaption><span class="tag">Nu</span><b>Zijn boom op de kaart: geen ⋯</b>Delen en melden, maar geen Edit tree. Voor de site is hij hier gewoon een bezoeker: de pagina weet niet dat deze boom van zijn account komt.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Straks</h2>
+    <div class="row">
+      <figure>
+        <div class="phone"><img src="shots/a2-account-up.png" alt=""></div>
+        <figcaption><span class="step">1</span><b>Mijn bomen: zijn foto's, zijn kaart</b>Vijf tegels met zijn eigen foto's. Tik je erop, dan open je de boompagina. De kaart staat op Melbourne met zijn pinnen. De cipres staat nog niet live, dus die tegel heeft geen foto en wel een ⋯.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/a4-menu.png" alt=""></div>
+        <figcaption><span class="step">2</span><b>Zijn boompagina: ⋯ Edit tree</b>De ⋯ staat naast delen en melden. Alleen hij ziet die. Onder de foto staat nu "Your photo is on this page · See it in My trees".</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/a5-edit-top.png" alt=""></div>
+        <figcaption><span class="step">3</span><b>Edit tree</b>Het scherm dat sinds 30 november live staat. Bovenaan foto's: hier kan hij de foto toevoegen die hij vergat. Daaronder waar de boom staat, met Move the pin.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/a6-edit-bottom.png" alt=""></div>
+        <figcaption><span class="step">4</span><b>Hij vult de omtrek in: 4.6</b>Daarna naam, soort, leeftijd, omtrek en zijn eigen woorden. Onderaan staat "Remove this tree".</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/a7-pending.png" alt=""></div>
+        <figcaption><span class="step">5</span><b>Save: "Your changes are pending"</b>De pagina laat meteen zien dat zijn wijziging binnen is en nog bekeken wordt. Na de check en de volgende deploy verdwijnt het blok en staat de omtrek op de pagina.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Wat gebeurt er met wat hij aanpast? Niet blind overgenomen</h2>
+    <p class="note-real">Na Save verandert alleen zijn eigen rij op zijn account. Onze boompagina verandert pas als de reader judge de wijziging heeft bekeken. Die kijkt binnen ongeveer een kwartier (reader_edits.py meldt het). Na 24 uur kleurt het rood als laat. Zo staat het in BRIEF_READER_JUDGE.md, "Edits to a reader's own tree":</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Wat</th><th>Wat de judge doet</th><th>Wanneer het niet doorgaat</th></tr></thead>
+      <tbody>
+        <tr><td>Foto erbij</td><td>Kijkt naar de foto en zet hem daarna in de galerij van de boom. Wordt alleen hoofdfoto als hij beter is (de Cadiz-norm).</td><td>Geen boom erop, een dubbele foto, een herkenbaar persoon of een screenshot. Hij krijgt te horen waarom.</td></tr>
+        <tr><td>Naam, soort, leeftijd, omtrek</td><td><span class="ok">"Their tree, their word":</span> gaat op de pagina, in elke taal. De soort onder onze vaste naam, de leeftijd als "by a reader's estimate". Een zin in het verhaal die daardoor niet meer klopt, wordt herschreven.</td><td>Alleen een feit dat duidelijk niet klopt (een plataan van 4.000 jaar). Dan wacht het, en we vragen het hem.</td></tr>
+        <tr><td>Pin</td><td>Binnen 300 meter gaat de pin mee.</td><td>Verder weg: eerst de GPS van zijn foto's bekijken. Klopt het niet, dan wacht het en we vragen waar de boom staat.</td></tr>
+        <tr><td>Zijn eigen tekst</td><td>Wordt zijn notitie op de pagina, met zijn profielnaam. Het verhaal blijft het onze.</td><td>Alleen de gesloten lijst voor notities (naam of adres van een ander, schade aan de boom, spam).</td></tr>
+        <tr><td>Remove this tree</td><td>Verdwijnt uit zijn bomen.</td><td>Een boom die live staat blijft op de kaart (de foto's zijn van ons). Alleen een herkenbaar persoon gaat eraf.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-real">Kort gezegd: het is zijn boom, dus zijn woord telt, maar er kijkt altijd iemand naar voordat het op onze pagina staat. Een boom die nog niet live staat (zijn cipres) is nog helemaal van hem. Wat hij daar aanpast, zien wij bij het beoordelen.</p>
+  </section>
+
+  <section>
+    <h2>Onderweg gevonden</h2>
+    <div class="cols">
+      <div class="note"><h3><span class="tag bug">Bug</span></h3><p style="margin-top:8px">De ⋯ op een tegel in Mijn bomen is onzichtbaar zodra de tegel een foto heeft: de foto ligt eroverheen. In screen 1 zie je hem alleen bij de cipres, die geen foto heeft. Op een tegel van een boom die nog niet live staat, met foto, kan niemand dus Edit tree bereiken. Oplossing: dezelfde witte knop met ⋯ op de foto als de opslaan-knop op foto's (data/save-on-photo.json).</p></div>
+      <div class="note"><h3><span class="tag bug">Bug</span></h3><p style="margin-top:8px">Formulierbomen met dezelfde naam worden in Mijn bomen één tegel ("sent 2 times"). Bruce zijn twee verschillende Bunya Pines tellen daardoor als één. Dit verdwijnt vanzelf met het voorstel.</p></div>
+      <div class="note"><h3>Valt op, apart</h3><p style="margin-top:8px">Op zijn eikenpagina staat bij Age "see the story", terwijl hij 130 jaar opgaf. Dat komt doordat de leeftijd als een hele zin is opgeslagen. Dit is een datafout, los van dit voorstel. Ik pak hem mee.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Wat het raakt</h2>
+    <div class="cols">
+      <div class="note"><div class="num">30</div><p>bomen verhuisd naar het account van de lezer die ze stuurde (88 formulierrijen, maar veel waren dubbel verstuurd, een correctie op een bestaande boom of zonder plek). 27 staan live, 3 wachten nog.</p></div>
+      <div class="note"><h3>Wat er verandert</h3><ul>
+        <li>Het formulier bewaart de boom op je account, zoals de app. Daarnaast komt er een postbus-regel, zodat de reader judge niets merkt.</li>
+        <li>De 30 oude bomen zijn verhuisd, met hun foto's.</li>
+        <li>Een check die faalt als het formulier weer een boom zonder eigenaar bewaart.</li>
+        <li>Op iPhone en Android (zodra die uit is) verschijnen deze bomen dan ook in Mijn bomen.</li>
+      </ul></div>
+      <div class="note"><h3>Niet hierin</h3><ul>
+        <li>"Gebruik mijn locatie" op het formulier (PRODUCT_TODO punt 23, Bruce zijn eerste mail).</li>
+        <li>De cipres zet ik vandaag al live. Daarna kan hij er via "Add a photo" zijn foto bij zetten.</li>
+      </ul></div>
+    </div>
+  </section>
+</div>

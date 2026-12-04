@@ -4382,10 +4382,16 @@ dialog.at-sheet.et-photo { text-align: left; }
 .et-menu button:hover { background: var(--surface); }
 .et-menu svg { width: 18px; height: 18px; color: var(--moss); }
 .mine-card .tree-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-.mine-more .et-more { width: 36px; height: 36px; flex: none; border: 0; border-radius: 50%; background: none; cursor: pointer;
-  display: inline-flex; align-items: center; justify-content: center; }
-.mine-more .et-more:hover { background: var(--surface); }
-.mine-more .et-menu { top: 40px; }
+/* The ⋯ on your own tile in My trees (2026-12-04, Bruce: "there are no
+   dots"): beside the card, above its photograph, the white disc of
+   data/save-on-photo.json (32 disc, 16 glyph, 8 from the corner, 44 to tap). */
+.acct-lanes .saved-list > li > .mine-more { position: absolute; top: 2px; right: 2px; z-index: 4; }
+.mine-more .et-more { position: relative; width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%;
+  background: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.mine-more .et-more::before { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.18); }
+.mine-more .et-more svg.ic { position: relative; width: 16px; height: 16px; color: #26301E; }
+.mine-more .et-menu { top: 44px; }
 /* Suggest an edit, the first line of the report menu. */
 .worthit-flag .et-suggest { display: flex; align-items: center; min-height: 40px; padding: 0.3rem 0.65rem; margin-bottom: 0.2rem;
   border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--moss-light); color: var(--ink);

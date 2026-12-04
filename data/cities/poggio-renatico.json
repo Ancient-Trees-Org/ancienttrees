@@ -33,6 +33,7 @@
       },
       "found_by_reader": {
         "sighting_id": "tip-875",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000000875",
         "date": "2026-11-16"
       },
       "verify_notes": "2026-11-16 session (Hidde asked for the open reader inbox): a reader's website tip (tip-875) with a photograph and a note naming the register entry, no coordinate. MASAF's national register (data/registers/italy-masaf.json, sheet 01/G768/FE/08): Poggio Renatico, Molinazzo - Possessione Malvasta - SP 50 km 8500, Quercus robur, 461 cm, 23 m, the coordinate used for the pin (approximate, register point). The reader's figures match. Life check: the reader's photograph shows it in leaf (the same reader sent the Villa Salina oak, bol_013). The regional monitoring is the reader's statement. No age in the register; none given. 2026-11-17 session: the same reader's tree note (2026-11-16, Italian) repeats the register's 461 cm and 23 m and adds the monitoring (instrumental stability and tomography at the collar, dead-wood pruning, root-zone protection) and the history of Molinazzo as a rural hamlet with an oratory later destroyed, citing the Comune's historical documents. Both stated in the story as theirs.",

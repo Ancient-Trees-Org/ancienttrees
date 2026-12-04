@@ -372,6 +372,12 @@ jobs:
           python3 scripts/ambassador.py --sync
           # And every reader sighting points at the tree it became, so the
           # app never shows one tree as two cards (2026-10-02).
+          # A tree sent through the website form becomes a tree on the
+          # sender's account, so it is in their My trees with its ⋯ (Bruce,
+          # 2026-12-04: his five trees were nowhere to edit). Before the link,
+          # which then reads the new rows too.
+          python3 scripts/form_trees.py --apply || true
+          python3 scripts/reader_edits.py --scan || true
           python3 scripts/sightings_link.py
           # The small copy for the tiles (2026-11-13, Supabase egress): made for
           # every new share, and gone with its original on the same run.
@@ -381,11 +387,11 @@ jobs:
           # A bare `git diff --quiet` would see any unrelated change the run
           # had left in the tree, stage none of it, and then fail on "nothing
           # to commit" under bash -e.
-          if ! git diff --quiet -- data/cities data/photo-manifest.json site/public/photos data/ambassadors.json; then
+          if ! git diff --quiet -- data/cities data/photo-manifest.json site/public/photos data/ambassadors.json data/sightings-processed.json data/reader-extras.json data/reader-edits-seen.json; then
             git config user.name "claude[bot]"
             git config user.email "41898282+claude[bot]@users.noreply.github.com"
-            git add -A data/cities data/photo-manifest.json site/public/photos data/ambassadors.json
-            git commit -m "A reader deleted their account: their photograph stays, unlinked; their badge came off"
+            git add -A data/cities data/photo-manifest.json site/public/photos data/ambassadors.json data/sightings-processed.json data/reader-extras.json data/reader-edits-seen.json
+            git commit -m "Readers' accounts: deleted ones unlinked, form trees moved onto their senders' accounts"
             git push
           fi
 

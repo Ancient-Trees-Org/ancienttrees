@@ -191,6 +191,10 @@ jobs:
           python3 scripts/note_checks.py --scan || true
           # A reader who changed a tree they added after it went live: the
           # edit waits for the judge (scripts/reader_edits.py, Hidde 2026-11-30).
+          # A tree sent through the website form becomes a tree on the
+          # sender's account first, so the scan below watches it too
+          # (scripts/form_trees.py, Bruce 2026-12-04).
+          python3 scripts/form_trees.py --apply || true
           python3 scripts/reader_edits.py --scan || true
           # A reader's GPS fix moves an approximate pin of ours (move_pin,
           # 2026-10-05) in the same minutes, not at the next knock (Hidde,
@@ -198,11 +202,11 @@ jobs:
           # Arithmetic, no agent: committed here so it lands even when nothing
           # else waits.
           python3 scripts/sightings_publish.py --pins || true
-          if ! git diff --quiet -- data/cities data/note-checks.json data/reader-edits-seen.json || [ -n "$(git status --porcelain -- data/note-checks.json data/reader-edits-seen.json)" ]; then
+          if ! git diff --quiet -- data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/reader-extras.json || [ -n "$(git status --porcelain -- data/note-checks.json data/reader-edits-seen.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/cities data/note-checks.json data/reader-edits-seen.json
-            git commit -q -m "reader judge: pins moved to readers' GPS fixes, doubting notes and readers' edits opened"
+            git add data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/reader-extras.json
+            git commit -q -m "reader judge: pins moved to readers' GPS fixes, doubting notes and readers' edits opened, form trees onto accounts"
             git pull -q --rebase --autostash origin main && git push -q || true
           fi
 

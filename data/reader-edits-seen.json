@@ -4943,6 +4943,442 @@
     "species": "Copper Beech"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000000668": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "bologna/bol_013",
+   "values": {
+    "age": "200 to 300 years by a reader's estimate",
+    "girth_cm": 580,
+    "lat": 44.555333,
+    "lng": 11.352806,
+    "months": [
+     11
+    ],
+    "name": "The Oak of Villa Salina",
+    "note": "839c4357720a05f6",
+    "species": "Pedunculate Oak (Quercus robur)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000709": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "worthing/wor_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.831109,
+    "lng": -0.366376,
+    "months": [
+     11
+    ],
+    "name": "The Giant Sequoia of Lyons Farm",
+    "note": "2e3129ebac023248",
+    "species": "Giant Sequoia (Sequoiadendron giganteum)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000717": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "isparta/isp_001",
+   "values": {
+    "age": "800 years by the municipality's plaque",
+    "girth_cm": 400,
+    "lat": 37.757915,
+    "lng": 30.556699,
+    "months": [
+     11
+    ],
+    "name": "The Plane of Çınar Sokak",
+    "note": "d768f9a5f7491bd4",
+    "species": "Oriental Plane (Platanus orientalis)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000751": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "keren/krn_001",
+   "values": {
+    "age": null,
+    "girth_cm": 700,
+    "lat": 15.794497,
+    "lng": 38.468467,
+    "months": [
+     11
+    ],
+    "name": "Mariam Dearit",
+    "note": "e3b25474c727cb23",
+    "species": "Baobab (Adansonia digitata)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000763": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "malmo/mlm_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.596008,
+    "lng": 12.997885,
+    "months": [
+     11
+    ],
+    "name": "The Weeping Beech of Magistratsparken",
+    "note": "fdc0b4433a2c4816",
+    "species": "Weeping Beech (Fagus sylvatica 'Pendula')"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000839": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "nottingham/ntm_001",
+   "values": {
+    "age": "thought to date from the 1460s",
+    "girth_cm": 700,
+    "lat": 52.943362,
+    "lng": -1.203791,
+    "months": [
+     11
+    ],
+    "name": "The Arbour Oak of Wollaton Park",
+    "note": "37a8a64f549a52d7",
+    "species": "Hybrid Oak (Quercus x rosacea)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000875": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "poggio-renatico/pgr_001",
+   "values": {
+    "age": null,
+    "girth_cm": 461,
+    "lat": 44.777344,
+    "lng": 11.487478,
+    "months": [
+     11
+    ],
+    "name": "The Oak of Molinazzo",
+    "note": "7f510f85cdc6102b",
+    "species": "Pedunculate Oak (Quercus robur)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000908": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "akaroa/akr_001",
+   "values": {
+    "age": "may be 2,000 years old (Department of Conservation)",
+    "girth_cm": 819,
+    "lat": -43.745989,
+    "lng": 172.870124,
+    "months": [
+     11
+    ],
+    "name": "The Giant Tōtara of Montgomery Park",
+    "note": "d7596d5b98e4d66c",
+    "species": "Tōtara (Podocarpus totara)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000928": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "kastela/cdl_003",
+   "values": {
+    "age": "more than 1,500 years (Kaštela tourist board)",
+    "girth_cm": 600,
+    "lat": 43.55055,
+    "lng": 16.335669,
+    "months": [
+     11
+    ],
+    "name": "Mastrinka, the Olive of Kaštel Štafilić",
+    "note": "64e9ffd7edba3967",
+    "species": "Olive (Olea europaea)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000947": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "djanet/djn_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 25.35,
+    "lng": 9.3,
+    "months": [
+     11
+    ],
+    "name": "The Tassili Cypress",
+    "note": "3d98a99a3668f779",
+    "species": "Saharan Cypress (Cupressus dupreziana)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000990": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "ferrara/fer_006",
+   "values": {
+    "age": "about 150 years, by a reader's estimate",
+    "girth_cm": 480,
+    "lat": 44.843556,
+    "lng": 11.623726,
+    "months": [
+     11
+    ],
+    "name": "The Oak of Parco Massari",
+    "note": "c124589de34f85b2",
+    "species": "Pedunculate Oak (Quercus robur)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000993": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "balmerino/blm_001",
+   "values": {
+    "age": "400 to 450 years; 500 by a reader's estimate",
+    "girth_cm": 500,
+    "lat": 56.409894,
+    "lng": -3.041289,
+    "months": [
+     11
+    ],
+    "name": "The Balmerino Abbey Chestnut",
+    "note": "7a1ae3635300c46c",
+    "species": "Sweet Chestnut (Castanea sativa)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000000995": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "bologna/bol_014",
+   "values": {
+    "age": "about 300 years, by a reader's estimate",
+    "girth_cm": 300,
+    "lat": 44.5448,
+    "lng": 11.348321,
+    "months": [
+     11
+    ],
+    "name": "The Three-Hundred-Year Poplar of Lagoverde",
+    "note": "ba25b26b2ab4d105",
+    "species": "White Poplar (Populus alba)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001111": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "oslo/osl_005",
+   "values": {
+    "age": "150 to 168 years, by a reader's estimate",
+    "girth_cm": null,
+    "lat": 59.92278,
+    "lng": 10.76417,
+    "months": [
+     11
+    ],
+    "name": "The Low-Armed Chestnut of Sofienbergparken",
+    "note": "22f0e1f15566e86d",
+    "species": "Horse Chestnut (Aesculus hippocastanum)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001284": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "sydney/syd_009",
+   "values": {
+    "age": null,
+    "girth_cm": 1000,
+    "lat": -33.9067,
+    "lng": 151.2097,
+    "months": [
+     11
+    ],
+    "name": "The Zetland Hill's Fig",
+    "note": "bb8cd8b60c436b59",
+    "species": "Hill's Fig (Ficus microcarpa var. hillii)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001340": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "nice/nce_011",
+   "values": {
+    "age": "planted at the end of the 18th century, per the City of Nice",
+    "girth_cm": null,
+    "lat": 43.72294,
+    "lng": 7.262548,
+    "months": [
+     11,
+     11
+    ],
+    "name": "The Great Cedar of Parc Chambrun",
+    "note": "67b193a2dc41c452",
+    "species": "Cedar of Lebanon (Cedrus libani)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001387": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "le-porge/lpo_001",
+   "values": {
+    "age": "about 145 years, by a reader's estimate",
+    "girth_cm": null,
+    "lat": 44.872888,
+    "lng": -1.093262,
+    "months": [
+     11
+    ],
+    "name": "The Plane Tree of Place Saint-Seurin",
+    "note": "906bc984fd413673",
+    "species": "London Plane (Platanus x acerifolia)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001487": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "patagonia-arizona/pag_001",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 31.540454,
+    "lng": -110.756788,
+    "months": [
+     11
+    ],
+    "name": "The Old Mesquite of North 4th Street",
+    "note": "eecf9854ba74c779",
+    "species": "Mesquite (Prosopis sp.)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001490": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "verona/ver_010",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.4429,
+    "lng": 10.9998,
+    "months": [
+     11,
+     11
+    ],
+    "name": "The Cedar of Piazza Indipendenza",
+    "note": "18d493d2513bcd7f",
+    "species": "Cedar (Cedrus sp.)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001598": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "ota/otg_001",
+   "values": {
+    "age": "about 800 years, by tradition",
+    "girth_cm": 680,
+    "lat": 36.317611,
+    "lng": 139.377778,
+    "months": [
+     11
+    ],
+    "name": "The Great Zelkova of Kanayama",
+    "note": "66e83ee66fe8772e",
+    "species": "Saw-leaf Zelkova (Zelkova serrata)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001700": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "madeira/mdr_013",
+   "values": {
+    "age": null,
+    "girth_cm": 572,
+    "lat": 32.6593,
+    "lng": -16.86698,
+    "months": [
+     11
+    ],
+    "name": "The Tall Araucaria of Palheiro Gardens",
+    "note": "93cf6689911d589d",
+    "species": "Norfolk Island Pine (Araucaria heterophylla)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001994": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "melbourne/mel_022",
+   "values": {
+    "age": "about 130 years, planted in 1895 by a reader's account",
+    "girth_cm": 500,
+    "lat": -37.828167,
+    "lng": 144.978783,
+    "months": [
+     12
+    ],
+    "name": "The Algerian Oak of the Botanic Gardens",
+    "note": "5f281b30716c6dab",
+    "species": "Algerian Oak (Quercus canariensis)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001995": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "melbourne/mel_023",
+   "values": {
+    "age": null,
+    "girth_cm": 400,
+    "lat": -37.829431,
+    "lng": 144.979411,
+    "months": [
+     12
+    ],
+    "name": "The Bunya Pine by the Garden Road",
+    "note": "e89ea63d5fbedd78",
+    "species": "Bunya Pine (Araucaria bidwillii)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000001999": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "melbourne/mel_024",
+   "values": {
+    "age": null,
+    "girth_cm": 1500,
+    "lat": -37.83126,
+    "lng": 144.98324,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Moreton Bay Fig Hung with Roots",
+    "note": "65cfc5c59e8468b5",
+    "species": "Moreton Bay Fig (Ficus macrophylla)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002000": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "melbourne/mel_027",
+   "values": {
+    "age": null,
+    "girth_cm": 622,
+    "lat": -37.83066,
+    "lng": 144.980384,
+    "months": [
+     12
+    ],
+    "name": "The Montezuma Cypress of Fern Gully",
+    "note": "6daa81d5d913ad98",
+    "species": "Montezuma Cypress (Taxodium mucronatum)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002001": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "melbourne/mel_025",
+   "values": {
+    "age": "about 147 years: planted in 1879, by a reader's account",
+    "girth_cm": 400,
+    "lat": -37.830718,
+    "lng": 144.97953,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Bunya Pine with Branches to the Ground",
+    "note": "4be575bd748f9c5c",
+    "species": "Bunya Pine (Araucaria bidwillii)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002058": {
+   "seen_at": "2026-12-04T18:01:35",
+   "tree": "lesaka/les_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 43.24942,
+    "lng": -1.76429,
+    "months": [
+     12
+    ],
+    "name": "The Redwood of the Domiko Reservoir",
+    "note": "e4293d647a5f3933",
+    "species": "Coast Redwood (Sequoia sempervirens)"
+   }
+  },
   "f1118a64-24a1-4de4-95b9-8641a4ddbe43": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bengaluru/ben_002",

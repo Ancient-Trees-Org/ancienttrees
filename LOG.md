@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-04 session: trees sent on the website now live on the reader's account (Bruce, Melbourne)
+
+- **What changed in the product.** A tree sent through the website form now becomes a tree on the sender's account, the same as one added in the app: it shows in My trees with its photograph and the ⋯ (Edit tree), and its page offers the owner's ⋯ too. 30 older form trees moved (27 live, 3 still waiting); `scripts/form_trees.py --apply` does it, now in the knock and the reader judge. On My trees the ⋯ sits on top of the tile's photograph, as in the app. Hidde's "bouw het" on the design in drafts/design-2026-12-04-edit-own-tree.
+- **Breakage found and fixed.** Since 12-03 web My trees showed nobody any tree they had added: it asked `sightings` for `created_at`, a column the table never had, and the database refused the whole read. Now `updated_at`; qa `check_the_web_reads_columns_that_exist()` (pre-push too) refuses a select of a column our SQL never made. Tests: scripts/test_form_trees.py.
+- **Bruce's cypress live**: mel_027, the Montezuma cypress at the top of Fern Gully (National Trust: tallest and largest recorded tree in the Gardens). It was held on 12-01 because his typed pin had lost its minus sign; form_trees.py now mends a dropped minus near the named place. mel_022's age read "see the story"; it now says 131 years (planted 1895, his account).
+- For Hidde: a reply to Bruce waits in drafts/reply-bruce-melbourne-2026-12-04.md.
+
 ## 2026-12-04 night run, eighth attempt: nothing to ship
 
 - Shipped nothing. No claims, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 waiting, no open rows in data/code-audit.json, reader backlog clear.

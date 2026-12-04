@@ -553,7 +553,7 @@ export const EDIT_TREE_JS = `
     if (m2) m2.hidden = true;
     var sid = t.dataset.sid;
     var opts = {};
-    if (t.closest('.mine-card')) {
+    if (t.closest('.mine-card, .mine-more')) {
       opts.onSaved = opts.onRemoved = function() {
         var s = session();
         if (s && window.atLoadMine) window.atLoadMine(s.access_token);

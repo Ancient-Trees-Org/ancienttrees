@@ -67,9 +67,11 @@ def reader_trees():
             continue
         slug = os.path.basename(fp)[:-5]
         for t in c.get("trees", []):
-            sid = ((t.get("found_by_reader") or {}).get("sighting_id") or "").lower()
-            if sid:
-                out[sid] = "%s/%s" % (slug, t.get("id"))
+            f = t.get("found_by_reader") or {}
+            # The app's sighting, or the row a form tip became (form_trees.py).
+            for sid in (str(f.get("sighting_id") or "").lower(), str(f.get("account_row") or "").lower()):
+                if sid:
+                    out[sid] = "%s/%s" % (slug, t.get("id"))
     return out
 
 

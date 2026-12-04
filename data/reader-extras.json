@@ -4072,6 +4072,129 @@
     }
    },
    "tree": "balmerino/blm_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000668": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "reason": "not_theirs",
+     "verdict": "left_out",
+     "what": "an old engraving"
+    },
+    "2": {
+     "date": "2026-11-26",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "a painted ceiling"
+    },
+    "3": {
+     "date": "2026-11-26",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "a gate pillar and statue"
+    }
+   },
+   "tree": "bologna/bol_013"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000875": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "pgr_001-the-oak-of-molinazzo-c42df403.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-11-26",
+     "file": "pgr_001-the-oak-of-molinazzo-tip-875-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "poggio-renatico/pgr_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000928": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "cdl_003-mastrinka-the-olive-of-ka-tel-tafili-tip-928-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "kastela/cdl_003"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000947": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "djn_001-the-tassili-cypress-tip-947-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "djanet/djn_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000993": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "blm_001-the-balmerino-abbey-chestnut-tip-993-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "balmerino/blm_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000001340": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "nce_011-great-cedar-of-parc-chambrun.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "nice/nce_011"
+  },
+  "f0f0f0f0-0000-4000-8000-000000001490": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "ver_010-cedar-of-piazza-indipendenza.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "verona/ver_010"
+  },
+  "f0f0f0f0-0000-4000-8000-000000001999": {
+   "extras": {
+    "1": {
+     "date": "2026-12-02",
+     "file": "mel_024-the-moreton-bay-fig-hung-with-roots-tip-1999-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "melbourne/mel_024"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002001": {
+   "extras": {
+    "1": {
+     "date": "2026-12-02",
+     "file": "mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "melbourne/mel_025"
+  },
+  "f0f0f0f0-0000-4000-8000-000000000748": {
+   "extras": {
+    "1": {
+     "date": "2026-11-26",
+     "file": "cam_011-the-great-oriental-plane-of-emmanuel-college-tip-748-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-11-26",
+     "file": "cam_011-the-great-oriental-plane-of-emmanuel-college-tip-748-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "cambridge/cam_011"
   }
  }
 }

@@ -548,6 +548,7 @@
       "height_m": 36,
       "found_by_reader": {
         "sighting_id": "tip-668",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000000668",
         "date": "2026-11-13"
       },
       "verify_notes": "2026-11-14: published on Hidde's yes from a reader's website submission (tip 668, account p_64aded5e0bdd8d60b3e78790) with a photograph and a long note. Existence, species, girth and height from the 2023 list of 25 new Alberi Monumentali d'Italia for Emilia-Romagna (Via Galliera 2, Quercus robur, 580 cm, 36 m), matching the reader's figures; the July 2023 regional annex lists the same tree at Primo Maggio (Villa Salina) as 615 cm and over 35 m, with the coordinate used for the pin (approximate, register point, not a GPS fix at the trunk). Age 200 to 300 years is the reader's, from unnamed historical sources. Malpighi bought the villa in 1682 (Bologna Welcome); the engraving link and the schoolchildren's visits are the reader's and the story says so. Access: the park opens for events and for the Comune's guided walks (A spasso nel parco, booked by email); bookable visits count as public (rule 10). The reader's three further photographs (the 1675 engraving, the loggia ceiling, the gate sphinx) are not of the tree and are not published.",
@@ -597,6 +598,7 @@
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "tip-995",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000000995",
         "date": "2026-11-17"
       },
       "location_precision": "approximate",

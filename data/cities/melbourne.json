@@ -993,7 +993,7 @@
       "id": "mel_022",
       "name": "The Algerian Oak of the Botanic Gardens",
       "species": "Algerian Oak (Quercus canariensis)",
-      "age_estimate": "about 130 years: planted in 1895, by a reader's account",
+      "age_estimate": "about 130 years, planted in 1895 by a reader's account",
       "location": {
         "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
         "latitude": -37.828167,
@@ -1010,6 +1010,7 @@
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "tip-1994",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000001994",
         "date": "2026-12-02"
       },
       "location_precision": "approximate",
@@ -1034,7 +1035,9 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: standing under the oak: a short, massive trunk breaking into a crown of many upright rust-barked limbs, a garden bench on the left, lawn beyond, dappled daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
-      }
+      },
+      "age_min": 131,
+      "age_max": 131
     },
     {
       "id": "mel_023",
@@ -1055,6 +1058,7 @@
       ],
       "found_by_reader": {
         "sighting_id": "tip-1995",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000001995",
         "date": "2026-12-02"
       },
       "location_precision": "approximate",
@@ -1100,6 +1104,7 @@
       ],
       "found_by_reader": {
         "sighting_id": "tip-1999",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000001999",
         "date": "2026-12-02"
       },
       "location_precision": "approximate",
@@ -1163,6 +1168,7 @@
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "tip-2001",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000002001",
         "date": "2026-12-02"
       },
       "location_precision": "approximate",
@@ -1249,6 +1255,56 @@
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-03 session, finishing a reader's tip (feedback 1991). Existence, species, place and age: National Trust register page (two-metre diameter, 15 m in 1982, condition 'Poor', significance Aboriginal association and remnant; map marker gives the coordinate and 'State') and the 2024 TWiSK report (Parks Victoria quoted on Bunurong significance; storm of 28 August 2024, two boughs lost, surviving). Heights differ: 15 m (Trust, 1982) against about 20 m (TWiSK 2024); the page uses the measured 15 m from 1982. Weekend Notes refused the fetch (403). Alive as of September 2024; no later report of loss found. Pin from the Trust's map marker, kept approximate. The Burnley Oval Corroboree Tree the same reader named is a stump and stays blocked."
+    },
+    {
+      "id": "mel_027",
+      "name": "The Montezuma Cypress of Fern Gully",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "about 170 years, by the National Trust's estimate; 143 years when the Victorian Heritage Database measured it in 2003",
+      "age_min": 160,
+      "age_max": 180,
+      "age_basis": "source",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, the northern end of Fern Gully, off Birdwood Avenue, South Yarra",
+        "latitude": -37.83066,
+        "longitude": 144.980384,
+        "neighbourhood": "South Yarra"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinates",
+        "sighting_id": "tip-2000",
+        "date": "2026-12-04",
+        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree. The National Trust's map marker for this tree (-37.8307980, 144.9803978) lies about 15 m south of it."
+      },
+      "how_to_recognise": "The giant at the northern end of Fern Gully: a broad, fluted trunk flaring into ridges at its foot, reddish-brown stringy bark, and soft feathery sprays of short needles hanging from the branches like a fringe, the crown rising well above everything around it.",
+      "access": "Free. Melbourne Gardens is open every day of the year, 7:30am to 7:30pm; the National Trust records access as unrestricted.",
+      "story": "The National Trust of Australia calls this Montezuma cypress the tallest and largest recorded tree in Melbourne's Royal Botanic Gardens. The reader who sent it to us put it more simply, in their words, \"The tallest tree in Melbourne Botanic Gardens.\"\n\nIt stands at the northern end of Fern Gully, and the Trust describes it as a major feature of the Gardens. When it was measured in June 2003 it rose 44 metres, its crown spreading about 28 metres each way, and the heritage record of that year put its age at 143 years. The Trust now gives about 170, which places its planting around the middle of the nineteenth century. The reader measured the trunk at about five metres round; the Trust's own figure is a diameter of two metres.\n\nTaxodium mucronatum comes from Mexico, where it is called the ahuehuete and is the national tree. One of its kind, at Santa María del Tule in Oaxaca, has one of the stoutest trunks of any tree on earth. In Melbourne's mild winters this one keeps much of its foliage, soft, feathery sprays of short needles that hang from the branches like a fringe. Lower down, the trunk is broad and fluted, flaring into ridges where it meets the ground.\n\nWalk to the top of Fern Gully, stand back from the trunk and follow it up through the hanging sprays. It takes a while to reach the top.",
+      "verified_sources": [
+        "Reader's tip, sent to Ancient Trees 2026-12-01 through the website (tip-2000): Montezuma Cypress, Taxodium mucronatum, Royal Botanic Gardens Victoria, Melbourne Gardens; girth 500 cm; 'The tallest tree in Melbourne Botanic Gardens.'",
+        "National Trust of Australia, Trust Trees register: Montezuma Cypress (Taxodium mucronatum), Royal Botanic Gardens, Birdwood Avenue, Melbourne (specimen; State significance; age approx. 170, diameter 2 m, height 44 m, measured 1 June 2003; classified 9 March 2015; condition good; access unrestricted; 'Located at the northern end of Fern Gully ... the tallest and largest recorded tree in the Botanic Gardens') https://trusttrees.org.au/tree/VIC/Melbourne/Royal_Botanic_Gardens_Birdwood_Avenue_5",
+        "Victorian Heritage Database, place 71373 (State level): measured 06/2003, spread 28 m E-W and N-S, girth 6.22 m, height 44 m, estimated age 143, condition good; 1990: height 40.5 m, girth 6.03 m, spread 23 m (read through search excerpts; the site refused a direct fetch) https://vhd.heritagecouncil.vic.gov.au/places/71373",
+        "Royal Botanic Gardens Victoria, opening hours (daily 7:30am to 7:30pm, open every day of the year) https://www.rbg.vic.gov.au/"
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria) significant tree register",
+        "url": "https://trusttrees.org.au/tree/VIC/Melbourne/Royal_Botanic_Gardens_Birdwood_Avenue_5"
+      },
+      "height_m": 44,
+      "girth_cm": 622,
+      "found_by_reader": {
+        "sighting_id": "tip-2000",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000002000",
+        "date": "2026-12-04"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-04 session, a reader's tip wrongly held (tip-2000, 2026-12-01, through the website; no photograph). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Montezuma Cypress, Taxodium mucronatum', location typed '37.830660,144.980384' (minus restored), girth 500 cm, note 'The tallest tree in Melbourne Botanic Gardens.' Confirmed by the National Trust register (fetched 2026-12-04; map marker -37.8307980, 144.9803978, about 15 m from the reader's point, inside the public gardens at the northern end of Fern Gully) and by the Victorian Heritage Database (State level; 403 on direct fetch, figures from search excerpts). Girth differs: the reader's 500 cm against 6.22 m (VHD 2003) and a 2 m diameter (Trust); girth_cm takes the register's 622 (VHD 2003), the story gives the reader's five metres as theirs. Ages differ: 143 in 2003 (VHD) against about 170 (Trust); the page gives both. No planting date or planter found; the RBG living-collection census (data.rbg.vic.gov.au) timed out. Alive and in good condition at the 2003 measurement and the 2015 classification; no later report of loss found."
     }
   ]
 }

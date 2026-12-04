@@ -2324,8 +2324,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": 500,
-   "verdict": "lead",
-   "reason": "Montezuma cypress named the tallest in the Botanic Gardens, no photograph and no source yet; recorded in data/leads/melbourne.json.",
+   "verdict": "publish",
+   "reason": "Montezuma cypress at the north end of Fern Gully, Royal Botanic Gardens Victoria: the National Trust calls it the tallest and largest recorded tree in the Gardens (44 m, 2003). Held by mistake on 12-01 for a missing minus in the typed pin; live as mel_027, pin approximate from the reader's coordinates, 15 m from the Trust's marker.",
    "hidde": null,
    "agreed": null
   },

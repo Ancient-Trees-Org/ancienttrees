@@ -117,6 +117,18 @@ def published_trees():
     for sid, d in load(PROCESSED, {"done": {}}).get("done", {}).items():
         if d.get("outcome") in ("published", "added") and d.get("city_slug") and d.get("tree_id"):
             out.setdefault(sid, (d["city_slug"], d["tree_id"], None))
+    # A form tip's tree on its finder's account (scripts/form_trees.py): a
+    # photograph they add there later through Edit tree reaches the gallery
+    # like an app tree's. The tip's own photographs carry their verdicts over.
+    for fp in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        try:
+            c = json.load(open(fp, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for t in c.get("trees") or []:
+            row = (t.get("found_by_reader") or {}).get("account_row")
+            if row:
+                out.setdefault(row, (os.path.basename(fp)[:-5], t["id"], None))
     return out
 
 
@@ -254,7 +266,8 @@ def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
     # photo taken down (a face, a hold, a takedown) takes its further ones too.
     own = [b for b in [t.get("photo") or {}] + list(t.get("photos") or [])
            if str((b or {}).get("sighting_id") or "").lower().startswith(sid.lower())]
-    if not own and (t.get("found_by_reader") or {}).get("sighting_id") != sid:
+    found = t.get("found_by_reader") or {}
+    if not own and sid not in (found.get("sighting_id"), found.get("account_row")):
         record(led, sid, city, tid, n, "skipped", why="their main photograph is not on the page")
         return "main_off_page"
     if user and sp.withheld({"user_id": user}):

@@ -4217,6 +4217,51 @@ def check_the_save_on_a_photo_is_one_look():
     return problems
 
 
+def check_the_web_reads_columns_that_exist():
+    """Every column the website asks of `sightings` or `submissions` is one our
+    SQL files create. A PostgREST read naming a column the table lacks is
+    refused whole: from 2026-12-03 to 12-04 My trees asked sightings for
+    created_at, which it never had, and showed nobody any tree they had added
+    (found through Bruce's report, ESC-2026-12-04). Reads the selects in
+    site/src and the columns in supabase/*.sql.
+
+    Removing this needs Hidde."""
+    import re as _re
+    tables = {"sightings": set(), "submissions": set()}
+    for f in sorted((ROOT / "supabase").glob("*.sql")):
+        sql = f.read_text(encoding="utf-8", errors="replace")
+        sql = _re.sub(r"--[^\n]*", "", sql)
+        for name in tables:
+            m = _re.search(r"create table if not exists public\.%s\s*\((.*?)\n\);" % name, sql, _re.S)
+            if m:
+                for line in m.group(1).split("\n"):
+                    w = line.strip().split()
+                    if w and _re.match(r"^[a-z_]+$", w[0]) and w[0] not in ("primary", "unique", "constraint", "check"):
+                        tables[name].add(w[0])
+            for col in _re.findall(r"alter table (?:public\.)?%s\s+add column if not exists ([a-z_]+)" % name, sql):
+                tables[name].add(col)
+    # Columns Supabase or an earlier paste made that no file in supabase/ names.
+    tables["submissions"] |= {"id", "kind", "city", "tree", "location_hint", "why", "page", "email",
+                              "user_id", "created_at", "outcome", "reply_text", "replied_at",
+                              "thanked_at", "name", "girth_cm"}
+    tables["sightings"] |= {"girth_cm", "taken_basis", "added"}
+    problems = []
+    src = ROOT / "site" / "src"
+    for f in sorted(list(src.rglob("*.ts")) + list(src.rglob("*.astro"))):
+        text = f.read_text(encoding="utf-8", errors="replace")
+        for name, cols in tables.items():
+            for m in _re.finditer(r"/rest/v1/%s\?select=([a-z_,*]+)" % name, text):
+                for col in m.group(1).split(","):
+                    if col and col != "*" and col not in cols:
+                        problems.append("%s asks %s for %s, which no file in supabase/ creates: "
+                                        "the database refuses the whole read" % (f.relative_to(ROOT), name, col))
+            for m in _re.finditer(r"/rest/v1/%s\?[^'\"`]*?order=([a-z_]+)\." % name, text):
+                if m.group(1) not in cols:
+                    problems.append("%s orders %s by %s, which no file in supabase/ creates"
+                                    % (f.relative_to(ROOT), name, m.group(1)))
+    return problems
+
+
 def check_one_tree_card():
     """The tree card is one function, treeCardHtml() in site/src/lib/tree-card.ts:
     TreeCard.astro renders through it and every script that draws a tree's
@@ -5383,6 +5428,8 @@ def main():
         # through, and every deploy failed on it for over an hour).
         check_no_reader_traces_in_the_repo,
         check_no_daily_cap_on_reader_mail,
+        # Bruce, 2026-12-04: one wrong column emptied My trees for a day.
+        check_the_web_reads_columns_that_exist,
         check_every_supabase_read_pages,
         check_a_website_tree_says_approved_on_my_trees,
         check_one_mail_route_rule,
@@ -5506,6 +5553,7 @@ def main():
     failures += check_sheet_integrity()
     failures += check_inline_scripts_parse()
     failures += check_one_tree_card()
+    failures += check_the_web_reads_columns_that_exist()
     failures += check_one_owner_per_event()
     failures += check_a_state_class_dies_without_an_actor_hop()
     failures += check_no_owner_name()

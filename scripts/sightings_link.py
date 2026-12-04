@@ -56,14 +56,26 @@ def wanted():
             # 2026-11-16: an archive print we did not use, so the row kept
             # tree_id null, showed beside the tree as his own and never got
             # Approved on his profile).
-            found = sighting_row_id((t.get("found_by_reader") or {}).get("sighting_id"))
-            if found:
+            for found in reader_rows(t):
                 out.setdefault(found, t["id"])
             shots = [t.get("photo") or {}] + [p for p in (t.get("photos") or []) if p]
             for p in shots:
                 sid = sighting_row_id(p.get("sighting_id"))
                 if p.get("source") == "contributor" and sid:
                     out.setdefault(sid, t["id"])
+    return out
+
+
+def reader_rows(t):
+    """The rows on its finder's account a reader-found tree grew from: the app's
+    sighting, and the row a website form tip became (`account_row`, written by
+    scripts/form_trees.py since 2026-12-04, Bruce: "there are no dots")."""
+    f = t.get("found_by_reader") or {}
+    out = []
+    for v in (f.get("sighting_id"), f.get("account_row")):
+        sid = sighting_row_id(v)
+        if sid and sid not in out:
+            out.append(sid)
     return out
 
 
@@ -181,9 +193,7 @@ def mark_added(dry):
     for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
         with open(path, encoding="utf-8") as fh:
             for t in json.load(fh).get("trees") or []:
-                sid = (t.get("found_by_reader") or {}).get("sighting_id")
-                if sid and not str(sid).startswith("tip-"):
-                    ids.add(str(sid).lower())
+                ids.update(reader_rows(t))
     if not ids:
         return
     try:
