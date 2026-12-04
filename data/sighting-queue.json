@@ -1,55 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-04",
- "queue": [
-  {
-   "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
-   "user_id": "p_64c558cfea32eeed57eb5a1b",
-   "tree_id": "lon_051",
-   "city_slug": "london",
-   "city": "London",
-   "tree_name": "The Master Oak",
-   "match": "distance",
-   "distance_m": 0,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Pedunculate Oak (Quercus robur)",
-   "recognise": "A huge pedunculate oak more than seven metres round near Summerhouse Lake in Bentley Priory Nature Reserve.",
-   "tree_girth_cm": 728,
-   "tree_height_m": null,
-   "story": "Two local writers call this the oldest tree in old Middlesex, and a reader sent it to us under that title, with the story that it was an acorn in the reign of Henry VIII. Nobody has counted its rings. One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. That is a very big oak by any British s",
-   "name": "The Master Oak",
-   "species": "Pedunculate Oak",
-   "girth_cm": 600,
-   "girth_hugs": null,
-   "note": "The Master Oak",
-   "taken_at": "2026-12-03",
-   "photo_path": "p_64c558cfea32eeed57eb5a1b/E9916415-757B-4D0C-A276-76DF57F500A3.jpg",
-   "age": "450 Years Approx",
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [
-    "out/sightings/e9916415-757b-4d0c-a276-76df57f500a3-extra-1.jpg",
-    "out/sightings/e9916415-757b-4d0c-a276-76df57f500a3-extra-2.jpg"
-   ],
-   "extra_months": null,
-   "latitude": 51.620339484393,
-   "longitude": -0.33271613110813,
-   "file": "out/sightings/e9916415-757b-4d0c-a276-76df57f500a3.jpg",
-   "light": {
-    "verdict": "WEAK: usable, but the light is working against it",
-    "brightness": 114.8,
-    "contrast": 70.8,
-    "colour": 0.15,
-    "blown": 0.01,
-    "dark": 0.01,
-    "subject": 113.9,
-    "subject_colour": 0.15
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }

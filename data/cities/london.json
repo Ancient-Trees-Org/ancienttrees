@@ -2565,23 +2565,31 @@
         "longitude": -0.332716,
         "neighbourhood": "Stanmore, Harrow"
       },
-      "story": "Two local writers call this the oldest tree in old Middlesex, and a reader sent it to us under that title, with the story that it was an acorn in the reign of Henry VIII. Nobody has counted its rings. One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. That is a very big oak by any British standard, and it is the reason to make the walk.\n\nIt stands in Bentley Priory Nature Reserve on the Stanmore side of Harrow, close to Summerhouse Lake, on ground the inventory records as open to the public. We have no photograph of it yet. If you go, one taken from the path would give it a face here.",
-      "how_to_recognise": "A huge pedunculate oak more than seven metres round near Summerhouse Lake in Bentley Priory Nature Reserve.",
+      "story": "Two local writers call this the oldest tree in old Middlesex, and the board the Friends of Bentley Priory Nature Reserve put up beside it in 2014 says the same, adding that Henry VIII was very likely king when it was a tiny acorn. Nobody has counted its rings, and the board itself opens with \"Nobody knows the age of this ancient oak\". One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. The board reads its shape as a pollard, cut back when young, probably for firewood. It also offers a theory that several acorns from a squirrel's forgotten stash grew together into this one great tree.\n\nIt stands in Bentley Priory Nature Reserve on the Stanmore side of Harrow, inside a ring of iron railings close to Summerhouse Lake. The same board says Walter Scott wrote his poem Marmion in 1807 in a summerhouse that once stood on the island in the lake, about seventy-five metres away.",
+      "how_to_recognise": "A huge pedunculate oak more than seven metres round, inside a ring of black iron railings near Summerhouse Lake in Bentley Priory Nature Reserve, with a board titled The Master Oak beside it.",
       "verified_sources": [
         "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=12849",
         "https://stephenliddell.co.uk/2020/05/18/the-master-oak-the-greatest-and-oldest-tree-in-middlesex/",
-        "https://www.theunfinishedcity.co.uk/2025/04/master-oak-oldest-tree-in-middlesex.html"
+        "https://www.theunfinishedcity.co.uk/2025/04/master-oak-oldest-tree-in-middlesex.html",
+        "Board at the tree by the Friends of Bentley Priory Nature Reserve (2014), photographed by a reader 2026-12-03"
       ],
       "found_by_reader": {
         "tip": "website, 2026-11-15"
       },
-      "verify_notes": "2026-11-15 session: a reader's website tip (submission 685): 'The oldest tree in Middlesex, thought to date back to Henry VIII', pointing to stephenliddell.co.uk. Ancient Tree Inventory record 12849: Pedunculate oak, ancient, TNSI, girth 7.28 m at 0.90 m, grid reference TQ15499260 (converted to WGS84 with pyproj), public open access, last visited 2013-08-15. Blogs place it in Bentley Priory Nature Reserve near Summerhouse Lake. Age unmeasured; the Minchenden Oak (Southgate) is a rival claimant for oldest in Middlesex. No photograph. Pin approximate: the inventory point, not a fix at the trunk.",
+      "verify_notes": "2026-11-15 session: a reader's website tip (submission 685): 'The oldest tree in Middlesex, thought to date back to Henry VIII', pointing to stephenliddell.co.uk. Ancient Tree Inventory record 12849: Pedunculate oak, ancient, TNSI, girth 7.28 m at 0.90 m, grid reference TQ15499260 (converted to WGS84 with pyproj), public open access, last visited 2013-08-15. Blogs place it in Bentley Priory Nature Reserve near Summerhouse Lake. Age unmeasured; the Minchenden Oak (Southgate) is a rival claimant for oldest in Middlesex. No photograph. Pin approximate: the inventory point, not a fix at the trunk. 2026-12-04 reader judge: a reader's app photographs (sighting e9916415, 2026-12-03, GPS fix at the tree) show the railed oak and the board beside it, read in full. Board 'The Master Oak', a project by The Friends of Bentley Priory Nature Reserve, 2014, with City & Country and Barratt London: 'Nobody knows the age of this ancient oak, known as the Master and said to be the oldest tree in Middlesex. Very likely, when it was still a tiny acorn, Henry VIII was King of England.' 'The Master's shape shows that it was pollarded when young, probably for firewood. One theory is that several buried acorns grew together, from a squirrel's forgotten stash, and joined to form this one great tree.' 'The Master was growing strong in the 17th century' (Dryden's Palamon and Arcite quoted). 'Just seventy-five metres from here, in a summerhouse that once stood on the island in the lake, Scott penned his epic poem Marmion in 1807.' The developers' generosity paid for the protective fences. No girth or height on the board. The 'No photograph' above no longer holds.",
       "access": "Free, on footpaths in Bentley Priory Nature Reserve.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lon_051-the-master-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-04: The whole oak in its winter frame from the path: a short massive bole inside a ring of black iron railings behind a wooden fence, the crown breaking into many heavy limbs as an old pollard does, last yellow leaves. The reader's second photograph shows the railed trunk close and the third the Friends of Bentley Priory Nature Reserve board titled The Master Oak. Species seen: oak: rugged ridged dark bark, lobed leaves turning yellow-brown, broad spreading crown of crooked limbs. Fits the description: a huge old oak in woodland scrub, fenced and railed, with the reserve's own Master Oak board beside it; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -2596,7 +2604,33 @@
         "moved_m": 28,
         "date": "2026-12-04",
         "note": "A reader stood at the tree in the app and named it The Master Oak; their fix replaces the register's grid point. They gave about 450 years and a girth of about 5 m by their own measure; the register's 7.28 m stays."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_051-the-master-oak-e9916415-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_051-the-master-oak-e9916415-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "lon_052",
