@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run (second attempt, same window): nothing shipped
+
+No claims stood and READY leads are 0. Of the 382 trees "awaiting a writer", the ones I read in passcheck --pending are stale files, duplicates within 50 m of live trees, or ids that collide with live trees. Only taiwan has one real unwritten tree, and own research is paused, so I wrote nothing. reader_words has 0 notes to place (3 mail sentences wait for the sender's yes). The deploy has recovered: 47323793218 succeeded after the 10:23 timeout, and 47324477733 was still running. The artifact is still 2.3 GB against a 1 GB limit, so it may fail again. The new web errors are below the red threshold (2 pages, 3 reports). The iOS app red and the stale postbox and livecheck runs (dispatch is refused with 403) are untouched.
+
 ## 2026-12-04 night run (11:29 UTC window): rung 2, nothing merged
 
 Picked rung 2. health.py is red: the deploy has failed since 12-03 because the Pages artifact is 2.3 GB (limit 1 GB) and "syncing_files" timed out after 10 minutes (run 47315492203, 10:23 UTC). That is infrastructure, not a content bug, so I changed nothing. Two newer deploys (47323793218, 47324477733) were still running at 11:35 UTC. The iOS app has been red since 12-03 (not read, needs a session). Web errors are ORANGE: "null has no property 'textContent'" in an inline script. `gh workflow run postbox.yml` and `livecheck.yml` were refused with HTTP 403 (the token cannot dispatch), so those two stay 27h stale. No trees written: own research is paused and there are 0 READY leads. For Hidde: the site artifact needs to get under 1 GB or Pages will keep timing out.
