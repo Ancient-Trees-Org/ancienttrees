@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run: the Plantation Woods mahogany gets its first photograph
+
+- What changed: the Plantation Woods Senegal mahogany (Fort Lauderdale, ftl_007) has a photograph, a reader's: the whole tree in daylight on a lawn. Their GPS fix moved the pin 70 m and it is now confirmed. Judgement stub added by hand because publishing had already cleared the queue row (a verdict before the stub is what preflight refuses; run `judgement.py --scan` before `sightings_publish.py`).
+- Rung 2 looked at, nothing to fix: the red "Build and deploy" and "iOS app" lights are cancelled deploys (concurrency) and GitHub failing to supply a macOS runner ("job was not acquired by Runner of type hosted"), not code. Web errors orange: three new types on 1 to 2 pages each, under the red threshold.
+- Nothing else waited on rungs 1 to 3. Own research is paused and the shelf has 0 ready leads, so no write or verify pass.
+
 ## 2026-12-04 reader judge: a fig on a carpet of roots in Plantation goes live
 
 - What changed: a new reader's tree in Fort Lauderdale, the Fig on a Carpet of Roots (ftl_017), in a City of Plantation park off Palm Tree Road, 191 m from the Plantation Woods mahogany. It is a fig with a smooth orange-tan trunk standing on a tangle of pale surface roots that run for metres over the ground. Its pin is the reader's own GPS fix, which lands inside the park polygon on OpenStreetMap, so it is confirmed and free to visit. The reader sent two photographs and both are up. The whole-tree view from below leads and the root close-up sits in the gallery (`lead_photo.py --swap`). Species is left as Ficus sp., and the page asks readers which fig it is.
