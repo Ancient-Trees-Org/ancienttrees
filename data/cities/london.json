@@ -2555,14 +2555,14 @@
       "id": "lon_051",
       "name": "The Master Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "at least 350 years by a local account; legend says an acorn under Henry VIII",
+      "age_estimate": "at least 350 years by a local account, about 450 by a reader's estimate; legend says an acorn under Henry VIII",
       "age_min": 350,
       "age_max": null,
       "age_basis": "source",
       "location": {
         "address": "Bentley Priory Nature Reserve, near Summerhouse Lake, Stanmore, Harrow HA7",
-        "latitude": 51.6204265,
-        "longitude": -0.3331037,
+        "latitude": 51.620339,
+        "longitude": -0.332716,
         "neighbourhood": "Stanmore, Harrow"
       },
       "story": "Two local writers call this the oldest tree in old Middlesex, and a reader sent it to us under that title, with the story that it was an acorn in the reign of Henry VIII. Nobody has counted its rings. One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. That is a very big oak by any British standard, and it is the reason to make the walk.\n\nIt stands in Bentley Priory Nature Reserve on the Stanmore side of Harrow, close to Summerhouse Lake, on ground the inventory records as open to the public. We have no photograph of it yet. If you go, one taken from the path would give it a face here.",
@@ -2584,16 +2584,18 @@
         "status": "missing"
       },
       "curation_status": "ai_generated",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "girth_cm": 728,
       "official_register": {
         "name": "Ancient Tree Inventory (Woodland Trust), no. 12849",
         "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=12849"
       },
       "pin_source": {
-        "kind": "register",
-        "date": "2026-11-15",
-        "note": "Ancient Tree Inventory grid reference TQ15499260, converted to WGS84."
+        "kind": "reader GPS fix",
+        "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
+        "moved_m": 28,
+        "date": "2026-12-04",
+        "note": "A reader stood at the tree in the app and named it The Master Oak; their fix replaces the register's grid point. They gave about 450 years and a girth of about 5 m by their own measure; the register's 7.28 m stays."
       }
     },
     {

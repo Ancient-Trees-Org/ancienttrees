@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run (13:29 window): two London trees sent without a photograph judged, deploy timed out
+
+Rung 1 and 2. Two app trees from the same reader sat over 24 hours with no verdict (submissions 2040 and 2041, health's reader backlog). The app sent no photograph for either, only a GPS fix, so the intake never queued them. The Master Oak (2040) is our lon_051 at Bentley Priory: the reader's fix, 28 m from the register's grid point, is now its confirmed pin, and their age of about 450 years sits beside the sourced one as a reader's estimate (the register's 7.28 m girth stays; they gave about 5 m). The two yews beside it (2041, 1.5 m round, about 200 years by their guess, no photograph) are held `not_special`, no mail; a photograph or a story would settle it again. Both are recorded in data/leads/_sightings.json, so reader_backlog.py is quiet. Why the judge missed them: a tree sent with no photograph has no queue row and no judgement stub, so only the backlog alarm sees it. Worth a session looking at whether `judgement.py --scan` or the intake should stub photo-less app trees.
+
+Breakage: Build and deploy of 23242b88 failed because GitHub Pages timed out syncing a 2.3 GB artifact (the log warns it exceeds the 1 GB limit); the previous run of the same size passed. Not a code error. I could not redispatch it from here (workflow dispatch returned HTTP 403), so the next push or the end-of-window deploy has to carry it. The artifact size is the thing to watch.
+
 ## 2026-12-04 reader judge: first photograph of the Azeitao olives
 
 A reader sent three photographs of The Millennial Olives of Azeitao (aze_001) from the EN10 roadside, 7 m from our confirmed pin. The page had no photograph until now. The best frame leads: the hollow, twisted trunks with the crowns above and the road beside them. The other two are in the gallery, filed under December. No other trees, reports, note checks, reader edits, tips or feedback were waiting.

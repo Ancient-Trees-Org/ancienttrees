@@ -16014,6 +16014,40 @@
    "seen": "2026-12-03",
    "hold": "wrong_subject",
    "judged": "2026-12-03"
+  },
+  {
+   "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
+   "name": "Pedunculate Oak near London",
+   "species": "Pedunculate Oak",
+   "age": "450 Years Approx",
+   "note": "The Master Oak",
+   "latitude": 51.620339484393,
+   "longitude": -0.33271613110813,
+   "location_kind": "device",
+   "photo": null,
+   "nearest_published_m": 28,
+   "status": "published",
+   "published_as": "london/lon_051",
+   "judged": "2026-12-04",
+   "why": "No photograph came with it. Named The Master Oak, with a GPS fix 28 m from our lon_051 (Ancient Tree Inventory 12849): the same tree. Fix became the confirmed pin, their age (about 450) sits beside the sourced one as a reader's estimate; their girth of 5 m is below the register's 7.28 m, which stays.",
+   "seen": "2026-12-04"
+  },
+  {
+   "sighting_id": "fdf8fb9e-0feb-4326-98bf-699bd2300e8c",
+   "name": "Too Me, Two Yew (Trees)",
+   "species": "European Yew",
+   "age": "200 Years Old Approx",
+   "note": "Bentley Priory Nature Reserve, Harrow.",
+   "latitude": 51.6209153715832,
+   "longitude": -0.330997008065836,
+   "location_kind": "device",
+   "photo": null,
+   "nearest_published_m": null,
+   "status": "held",
+   "hold": "not_special",
+   "judged": "2026-12-04",
+   "why": "No photograph. Two yews, about 200 years by the reader's own guess and 1.5 m round, in a nature reserve: ordinary yews by size and age, nothing in the words that makes them worth a walk. Held not_special; a photograph or a story would settle it again.",
+   "seen": "2026-12-04"
   }
  ]
 }
