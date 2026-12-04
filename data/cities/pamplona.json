@@ -58,10 +58,16 @@
       "access": "Free to see from the street; the garden of the Palacio de Navarra is enclosed and not normally open, so this is a view rather than a visit",
       "transport": "On Avenida Carlos III in the middle of Pamplona, a few minutes on foot from the Plaza del Castillo",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/pam_001-the-sequoia-of-the-palacio-de-navarra.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "source": "contributor",
+        "contributor_user_id": "p_b1c2adb628ba9e82109fb468",
+        "sighting_id": "e582164a-d1eb-4a3e-8350-f5a3fca27b86",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-04: Hidde, 2026-12-04: 'De boom staat op de achtergrond het is niet de beste foto maar als we geen hebben beter dan niks'. Our hold was doubt_photo (a broadcast-style still with no camera data); he overruled it, the tree had no photograph. Species seen: giant sequoia: thick, deeply furrowed red-brown fibrous trunk flaring at the base, drooping evergreen branches. Fits the description: the big sequoia trunk in the Palacio de Navarra garden behind a nativity scene, the palace wings around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

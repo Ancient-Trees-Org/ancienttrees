@@ -506,8 +506,8 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: this sequoia, but a broadcast-style still with no camera data; waits for its maker's yes",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "De boom staat op de achtergrond het is niet de beste foto maar als we geen hebben beter dan niks",
+   "agreed": false,
    "shown": [
     "2026-12-04"
    ]

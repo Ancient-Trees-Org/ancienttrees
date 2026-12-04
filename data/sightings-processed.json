@@ -9473,12 +9473,6 @@
    "tree_id": "sbr_001",
    "reason": "doubt_photo: screenshots of the Photos app from the same visit as 4719535f (same reader), the maker's yes is asked first"
   },
-  "e582164a-d1eb-4a3e-8350-f5a3fca27b86": {
-   "outcome": "held",
-   "date": "2026-12-03",
-   "tree_id": "pam_001",
-   "reason": "doubt_photo: a 1600x900 broadcast-style still (nativity scene under the sequoia in the Palacio de Navarra garden) with no camera data; it is this tree, but we cannot tell who took it, so it waits for its maker's yes"
-  },
   "61f9c945-cf35-4905-a8b2-4d31183c2048": {
    "outcome": "held",
    "date": "2026-12-03",
@@ -9527,6 +9521,18 @@
    "lat": 34.41373,
    "lon": -119.69417,
    "extras": 3,
+   "pin_checked": "2026-12-04"
+  },
+  "e582164a-d1eb-4a3e-8350-f5a3fca27b86": {
+   "outcome": "published",
+   "date": "2026-12-04",
+   "tree_id": "pam_001",
+   "city_slug": "pamplona",
+   "file": "pam_001-the-sequoia-of-the-palacio-de-navarra.jpg",
+   "reason": "Hidde, 2026-12-04: 'De boom staat op de achtergrond het is niet de beste foto maar als we geen hebben beter dan niks'. Our hold was doubt_photo (a broadcast-style still with no camera data); he overruled it, the tree had no photograph. Species seen: giant sequoia: thick, deeply furrowed red-brown fi",
+   "lat": 42.81549,
+   "lon": -1.642982,
+   "extras": 0,
    "pin_checked": "2026-12-04"
   }
  },
