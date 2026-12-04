@@ -15976,11 +15976,10 @@
    "nearest_published_m": null,
    "register": null,
    "status": "published",
-   "why": "Photograph viewed 2026-12-03: a big redwood trunk with a white paint ring at its foot, into its crown, autumn bracken, daylight, colour. The typed coordinate is 11 m from Navarre's Natural Monument 'Sequoya del embalse de Domiko', so the tree is live as lesaka/les_001 on the register. The photo has no camera data (724x1086 exported frame) and waits for the reader's yes (doubt_photo_live).",
+   "why": "Photograph viewed 2026-12-03: a big redwood trunk with a white paint ring at its foot, into its crown, autumn bracken, daylight, colour. The typed coordinate is 11 m from Navarre's Natural Monument 'Sequoya del embalse de Domiko', so the tree is live as lesaka/les_001 on the register. The photo has no camera data (724x1086 exported frame) and waits for the reader's yes (doubt_photo_live). 2026-12-04: the sender said his wife took it; Hidde took that as the yes, so the photo is on les_001.",
    "seen": "2026-12-03",
    "judged": "2026-12-03",
-   "published_as": "lesaka/les_001",
-   "photo_hold": "doubt_photo"
+   "published_as": "lesaka/les_001"
   },
   {
    "sighting_id": "106ca84b-97b8-4142-9103-ca781de91748",

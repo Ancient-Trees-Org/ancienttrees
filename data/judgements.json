@@ -666,8 +666,8 @@
    "measure": null,
    "verdict": "publish",
    "reason": "Coast redwood at the Domiko reservoir, Lesaka: the typed coordinate is 11 m from Navarre's Natural Monument 'Sequoya del embalse de Domiko' (declared 2009), so live as lesaka/les_001 on the register; the photograph fits but has no camera data (724x1086 exported frame) and waits for the reader's yes (doubt_photo_live mail).",
-   "hidde": null,
-   "agreed": null
+   "hidde": "steve's antwoord kun je gewoon als ja nemen (photo by his wife: yes, photo now on les_001)",
+   "agreed": true
   },
   {
    "id": "sight:642eb112-fea0-41de-84e6-c89c2023fdaf",
@@ -36829,6 +36829,16 @@
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
    "hidde": null,
    "agreed": null
+  },
+  {
+   "id": "sight:tip-2058",
+   "seen": "2026-12-04",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/tip-2058.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-04: the whole redwood from its white-ringed foot into the crown, autumn bracken, daylight, colour; lead photo of les_001. Held 12-03 as doubt_photo; the sender replied that his wife took it.",
+   "hidde": "steve's antwoord kun je gewoon als ja nemen",
+   "agreed": true
   }
  ]
 }

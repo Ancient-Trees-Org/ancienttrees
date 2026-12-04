@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 session: inbox read; the Domiko redwood gets its reader's photo
+
+- **Changed on the site**: the Redwood of the Domiko Reservoir (lesaka/les_001) has its first photograph, the reader's own: the whole tree in autumn. It was held as a possible screenshot; the sender wrote back that his wife took it and sent it to his phone, and Hidde: "steve's antwoord kun je gewoon als ja nemen". BRIEF_READER_JUDGE.md now says a partner's or family member's photo passed on by the sender is the yes. No "it is on the page" mail went; the next knock's photo-live mail can carry it.
+- Inbox since 12-01 read (read-only, one login): every thread answered except Bruce (Melbourne, 12-04: no three dots on his trees, wants to add a photo; our 12-03 mail sent him to /account, but Edit tree sits on the tree's own page, only once his tree is live) and Dave (Raincliffe beech, a Dropbox share that needs an account, Hidde's call; draft drafts/reply-dave-dropbox-account-2026-12-04.md waits for the photo).
+
 ## 2026-12-04 reader judge: the Plantation Woods mahogany pin follows a reader
 
 - What changed: the Plantation Woods Senegal mahogany (Fort Lauderdale, ftl_007) moved 70 m to where a reader put it (report 1000186); still approximate, as it is a hand-placed pin. Their first move four minutes earlier (1000185, 251 m north-east) was superseded by the second and closed `holds`, so they got one pin thank-you, not two.
