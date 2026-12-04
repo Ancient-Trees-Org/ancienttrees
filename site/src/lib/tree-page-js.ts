@@ -199,7 +199,7 @@ if (pinDlg) {
   var acct = pinDlg.querySelector('.pin-acct');
   var metres = 0;
   function paintMoved() {
-    if (!pinMap) return;
+    if (!pinMap || !moved || !sendBtn) return;
     var c = pinMap.getCenter();
     metres = metresFrom([LNG, LAT], [c.lng, c.lat]);
     moved.textContent = metres < 5 ? pinDlg.dataset.zoom : pinDlg.dataset.moved.replace('{m}', metres);

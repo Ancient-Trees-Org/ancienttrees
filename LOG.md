@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run, sixth attempt: one small web fix, no trees
+
+- Shipped no trees. No claims, `leads.py --ready` 0, own research paused; the "awaiting a writer" list is stale files and id clashes with live trees, nothing writable.
+- Guarded `paintMoved()` in site/src/lib/tree-page-js.ts against a missing `.pin-moved` or `.pin-send` element (the orange `moved.textContent` web error). Not built or qa-run here (no dist); the deploy's page check covers it.
+- iOS failure is still the missing macOS runner, not the code.
+
 ## 2026-12-04 night run, fifth attempt: nothing to ship
 
 - Shipped nothing. No claims, `leads.py --ready` 0, own research paused, nothing for the shelf.
