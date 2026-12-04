@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 night run, third attempt: nothing to ship, deploy failures are real
+
+- Shipped nothing. No claims, `leads.py --ready` 0, own research paused, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes).
+- Correction to the entry below: the deploy failures are not only cancelled builds. Four runs today (10:23, 12:34, 13:43, 15:05) failed in "Deploy to GitHub Pages": `Timeout reached` while status sat at `syncing_files`, with the warning "Uploaded artifact size of 2311517669 bytes exceeds the allowed size of 1 GB". The 14:50 deploy that succeeded had the same 2.3 GB artifact, so it is a size problem that fails on some runs, not a new break. A deploy was queued at 16:01. For a session: shrink the built site (what makes 2.3 GB?) before the next failure streak. The iOS run was not read.
+
 ## 2026-12-04 night run, second attempt: nothing to ship
 
 - Shipped nothing. No claims standing, `leads.py --ready` is 0, and `passcheck.py --pending` lists only stale files, id clashes and duplicates of live trees (Cyprus, Croatia, Cardiff, Bristol, Denver). They need a decision on ids, not a write pass. Own research is paused, so no verify pass.
