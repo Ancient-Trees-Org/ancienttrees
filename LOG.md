@@ -12,6 +12,8 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 tenth attempt: no claims, READY 0, reader_words/recognise/pagegaps empty of workable items (species and park gaps sit under the strict cut), no open code-audit rows. quality.py shows Web Live red on photographs (photos-live.yml); photocheck.py --live needs playwright, absent in this runner, so a session with a browser must run it. No change to the product.
+
 ## 2026-12-04 ninth attempt: no claims, READY 0, reader backlog empty, smoke "skipped" is only the path filter on LOG-only pushes (deploy green), web errors are single-page types under threshold, own research paused; no change to the product
 
 ## 2026-12-04 eighth attempt (05:09 window): prepare.py shows READY 0, enrich nothing to do, own research paused; reader backlog empty; health.py's only rung-2 line is the smoke test showing "skipped" while the 0.7h-old build and deploy succeeded; web errors are single-page types, under the 3-page threshold. No change to the product.
