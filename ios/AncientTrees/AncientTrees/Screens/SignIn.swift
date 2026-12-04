@@ -205,7 +205,7 @@ struct SignInSheet: View {
                 // mark at the leading edge it was the one out of line (Hidde,
                 // 2026-10-09). The request underneath is unchanged.
                 Button { apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) }) } label: {
-                    SignInPill(title: "Continue with Apple", loud: true) {
+                    SignInPill(title: String(localized: "Continue with Apple"), loud: true) {
                         Image(systemName: "apple.logo")
                             .font(.system(size: 17, weight: .medium))
                     }
@@ -265,7 +265,7 @@ struct SignInSheet: View {
             } label: {
                 // The website's quiet pill with no mark, as the website draws
                 // it (Hidde, 2026-10-09: "skip the mail logo anyways").
-                SignInPill(title: "Continue with email", loud: false)
+                SignInPill(title: String(localized: "Continue with email"), loud: false)
             }
             .buttonStyle(.plain)
             .accessibilityIdentifier("signin-email")
@@ -284,7 +284,7 @@ struct SignInSheet: View {
             // "Did you mean ...?", the corrected address the tap target, in
             // the website's words and weight (signin-suggest).
             if let s = shownSuggestion {
-                (Text("Did you mean ") + Text(s).bold().underline() + Text("?"))
+                Text("Did you mean \(Text(s).bold().underline())?")
                     .font(.footnote).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .frame(maxWidth: .infinity)
@@ -349,8 +349,8 @@ struct SignInSheet: View {
                 // THE WHOLE ADDRESS (2026-11-16, CONVENTIONS.md "A mistyped
                 // email address"): a typo before the @ no list can catch, but
                 // the person can, if the step names where the link went.
-                (Text(Launch.emailCode ? "We sent a sign-in code to " : "We sent a sign-in link to ")
-                 + Text(to).bold() + Text("."))
+                (Launch.emailCode ? Text("We sent a sign-in code to \(Text(to).bold()).")
+                                  : Text("We sent a sign-in link to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                 // Where a link that is not in the inbox usually is (Hidde,

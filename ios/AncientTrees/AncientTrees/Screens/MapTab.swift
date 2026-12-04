@@ -1079,10 +1079,10 @@ struct MapTab: View {
     /// the map".
     private var countStrip: some View {
         Text(inReach == 0
-             ? "No trees in view"
+             ? String(localized: "No trees in view")
              // Just the count (Hidde, 2026-10-13, chose "6 trees" over
              // "6 trees you can see"), komoot's "511 routes".
-             : "\(inReach) \(inReach == 1 ? "tree" : "trees")")
+             : (inReach == 1 ? String(localized: "\(inReach) tree") : String(localized: "\(inReach) trees")))
             // AIRBNB'S WEIGHT AND INK (Hidde, 2026-11-30, with Airbnb's "371
             // woningen" beside it: "maak ook de tekst niet zo dik"): medium,
             // dark, not bold grey.
@@ -1153,7 +1153,7 @@ struct MapTab: View {
                     // At once, with Undo, as on the tree page (2026-10-10).
                     let when = saved.collected.first(where: { $0.treeId == t.id })?.visitedAt ?? Date()
                     saved.toggleVisited(t.id)
-                    navigator.snack = .init(text: "Removed from collected", symbol: "checkmark.seal",
+                    navigator.snack = .init(text: String(localized: "Removed from collected"), symbol: "checkmark.seal",
                                             undo: .recollect(t.id, when))
                     return
                 }
@@ -1227,7 +1227,7 @@ struct MapTab: View {
             .sorted { ($0.tree.highlightRank ?? Int.max) < ($1.tree.highlightRank ?? Int.max) }
             .prefix(10))
         if !highlights.isEmpty {
-            SheetSectionHead(title: "Highlights")
+            SheetSectionHead(title: String(localized: "Highlights", comment: "heading above featured trees on the map sheet"))
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 12) {
                     ForEach(highlights, id: \.tree.id) { hit in
@@ -1258,7 +1258,7 @@ struct MapTab: View {
         // below too, with their tag; this is a way in, not a move.
         let collected = Array(listedHere.filter { saved.isVisited($0.tree.id) }.prefix(10))
         if !minesInView.isEmpty || !collected.isEmpty {
-            SheetSectionHead(title: "Collected")
+            SheetSectionHead(title: String(localized: "Collected", comment: "My trees lane: trees you collected"))
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 12) {
                     ForEach(minesInView) { s in
@@ -1298,8 +1298,8 @@ struct MapTab: View {
             // Everything in view, up to the sixty nearest (listed) plus the
             // searched place's own; past that it says so.
             SheetSectionHead(title: inReach > listedHere.count
-                             ? "The \(listedHere.count) nearest"
-                             : (listedHere.count == 1 ? "The one tree" : "All \(listedHere.count) trees"))
+                             ? String(localized: "The \(listedHere.count) nearest")
+                             : (listedHere.count == 1 ? String(localized: "The one tree") : String(localized: "All \(listedHere.count) trees")))
             LazyVStack(spacing: 0) {
                 ForEach(listedHere, id: \.tree.id) { hit in
                     SheetLink(route: .tree(hit.tree.id)) { TreeRow(tree: hit.tree) }
@@ -1341,9 +1341,9 @@ struct MapTab: View {
                 } else if listedHere.isEmpty && minesInView.isEmpty {
                     Text(query.isEmpty
                          ? (lookingAtYou
-                            ? "No tree of ours within fifty kilometres."
-                            : "No tree of ours in view. Try moving the map.")
-                         : "Nothing matches “\(query)”.")
+                            ? String(localized: "No tree of ours within fifty kilometres.")
+                            : String(localized: "No tree of ours in view. Try moving the map."))
+                         : String(localized: "Nothing matches “\(query)”."))
                         .font(.footnote).foregroundStyle(.secondary).padding(.top, 30)
                 }
             }
@@ -1459,7 +1459,7 @@ struct MapTab: View {
                 // switches on once the account is in, the same continuation
                 // the heart and the Seen tick use, rather than landing them
                 // back on an unfiltered map having been asked for nothing.
-                FilterChip(label: "Want to visit", icon: "bookmark",
+                FilterChip(label: String(localized: "Want to visit"), icon: "bookmark",
                            on: filters.favouritesOnly) {
                     // THE CHIPS ADD UP (Hidde, 2026-11-04: "build this"):
                     // each one changes only itself, as Google Maps', Airbnb's
@@ -1473,7 +1473,7 @@ struct MapTab: View {
                 .accessibilityIdentifier("filter-favourites")
                 // "My trees" here too, so the map and the page agree about
                 // what the word means (Hidde, 2026-08-26). One root, one word.
-                FilterChip(label: "Collected", icon: "checkmark.seal",
+                FilterChip(label: String(localized: "Collected", comment: "map filter chip: trees I have collected"), icon: "checkmark.seal",
                            on: filters.collectedOnly) {
                     guard account.isSignedIn else {
                         nudge.require(.general) { filters.collectedOnly = true }
@@ -1495,20 +1495,20 @@ struct MapTab: View {
                         pickingSpecies = true
                     }
                 } label: {
-                    FilterChipLabel(label: filters.species ?? "Species",
+                    FilterChipLabel(label: filters.species ?? String(localized: "Species", comment: "map filter chip: choose a species"),
                                     icon: "leaf", on: filters.species != nil)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(filters.species == nil
-                                    ? "Filter by species"
-                                    : "Species: \(filters.species!). Tap to clear")
+                                    ? String(localized: "Filter by species")
+                                    : String(localized: "Species: \(filters.species!). Tap to clear"))
 
                 // LAST in the row, on Hidde's own word for the website's
                 // copy of it (2026-09-12: "zet free to visit maar als
                 // laatst"), so the three that were here keep their order and
                 // the new one follows them. The website's row is the same
                 // four in the same order.
-                FilterChip(label: "Free to visit", icon: "ticket",
+                FilterChip(label: String(localized: "Free to visit"), icon: "ticket",
                            on: filters.freeOnly) {
                     filters.freeOnly.toggle()
                 }

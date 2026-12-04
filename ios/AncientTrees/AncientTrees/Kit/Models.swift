@@ -291,7 +291,7 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
         public let km: Int
         public let dir: String
         /// "Jaegersborg Dyrehave, 12 km north", the website's own words.
-        public var line: String { "\(place), \(km) km \(dir)" }
+        public var line: String { String(localized: "\(place), \(km) km \(dir)") }
     }
 
     enum CodingKeys: String, CodingKey {
@@ -610,4 +610,4 @@ public struct VersionInfo: Codable, Sendable {
 /// and one of them forgot it (REVIEW.md 2026-09-10 and 2026-09-12, Home.swift
 /// and MapSearch.swift): a stranger reading a single-tree place's own header
 /// notices the grammar first. One place to get it right instead of three.
-public func treesLabel(_ n: Int) -> String { n == 1 ? "1 tree" : "\(n) trees" }
+public func treesLabel(_ n: Int) -> String { n == 1 ? String(localized: "1 tree") : String(localized: "\(n) trees") }

@@ -56,7 +56,7 @@ struct AmbassadorBadge: View {
             .padding(.leading, 7).padding(.trailing, 9)
             .background(Brand.moss.opacity(0.12), in: .capsule)
             .accessibilityElement(children: .combine)
-            .accessibilityLabel(compact ? "\(label) ambassador" : label)
+            .accessibilityLabel(compact ? String(localized: "\(label) ambassador") : label)
             .accessibilityIdentifier("ambassador-badge")
         }
     }
@@ -66,13 +66,13 @@ struct AmbassadorBadge: View {
     private var label: String {
         let names = places.map(\.place_name)
         if compact {
-            return names.count == 1 ? names[0] : "\(names[0]) and \(names.count - 1) more"
+            return names.count == 1 ? names[0] : String(localized: "\(names[0]) and \(names.count - 1) more")
         }
         switch names.count {
         case 0: return ""
-        case 1: return "\(names[0]) ambassador"
-        case 2: return "\(names[0]) and \(names[1]) ambassador"
-        default: return "\(names[0]), \(names[1]) and \(names.count - 2) more, ambassador"
+        case 1: return String(localized: "\(names[0]) ambassador")
+        case 2: return String(localized: "\(names[0]) and \(names[1]) ambassador")
+        default: return String(localized: "\(names[0]), \(names[1]) and \(names.count - 2) more, ambassador")
         }
     }
 }
@@ -151,9 +151,9 @@ struct EarlyAdopterSheet: View {
     var body: some View {
         BrandSheet(
             icon: "sparkle",
-            title: "You're an early adopter",
-            message: "This badge is only for the first people to use Ancient Trees, and you are one of them.",
-            buttons: [.primary("Done", id: "early-adopter-done") { dismiss() }],
+            title: String(localized: "You're an early adopter"),
+            message: String(localized: "This badge is only for the first people to use Ancient Trees, and you are one of them."),
+            buttons: [.primary(String(localized: "Done", comment: "button: close the sheet"), id: "early-adopter-done") { dismiss() }],
             tint: .gold)
             // One container with a name, as the sign-in sheet carries, so the
             // layout sweep measures the sheet on its own and not against the
@@ -203,7 +203,7 @@ struct AmbassadorRow: View {
                 Text(name)
                     .font(.system(size: 14, weight: .bold))
                     .foregroundStyle(Brand.ink)
-                Text(affiliation.map { "\(place) ambassador · \($0)" } ?? "\(place) ambassador")
+                Text(affiliation.map { String(localized: "\(place) ambassador · \($0)") } ?? String(localized: "\(place) ambassador"))
                     .font(.system(size: 12))
                     .foregroundStyle(Brand.inkSoft)
             }
@@ -358,7 +358,7 @@ struct AmbassadorWantedRow: View {
                 .font(.system(size: 15, weight: .semibold))
                 .foregroundStyle(Brand.moss)
                 .frame(width: 18)
-            Text(asked ? "Request sent." : (seated ? "Become a \(place) ambassador" : "Become the \(place) ambassador"))
+            Text(asked ? String(localized: "Request sent.") : (seated ? String(localized: "Become a \(place) ambassador") : String(localized: "Become the \(place) ambassador")))
                 .font(.brand(15, .medium))
                 .foregroundStyle(Brand.ink)
                 .lineLimit(2)
@@ -447,7 +447,7 @@ struct AmbassadorWantedRow: View {
     }
 
     private var writeTo: String {
-        account.email.map { " We will write to \($0)." } ?? ""
+        account.email.map { " " + String(localized: "We will write to \($0).") } ?? ""
     }
 
     private func tap() {
@@ -471,7 +471,7 @@ struct AmbassadorWantedRow: View {
                 // No signal is not a sign-out (Account.apply): signed in, it failed; only a real sign-out asks (2026-11-17).
                 if account.isSignedIn {
                     confirming = false
-                    navigator.snack = .init(text: "Your request did not send. Please try again in a moment.",
+                    navigator.snack = .init(text: String(localized: "Your request did not send. Please try again in a moment."),
                                             symbol: "exclamationmark.circle")
                 } else {
                     signingIn = true
@@ -485,7 +485,7 @@ struct AmbassadorWantedRow: View {
                 sent = true
             } else {
                 confirming = false
-                navigator.snack = .init(text: "Your request did not send. Please try again in a moment.",
+                navigator.snack = .init(text: String(localized: "Your request did not send. Please try again in a moment."),
                                         symbol: "exclamationmark.circle")
             }
         }
@@ -510,20 +510,20 @@ struct AmbassadorApplySheet: View {
         if sent {
             BrandSheet(
                 icon: "checkmark",
-                title: "Request sent",
-                message: "We will email you soon with a few questions about the list." + writeTo,
-                buttons: [.primary("Done", id: "ambassador-done") { dismiss() }])
+                title: String(localized: "Request sent"),
+                message: String(localized: "We will email you soon with a few questions about the list.") + writeTo,
+                buttons: [.primary(String(localized: "Done", comment: "button: close the sheet"), id: "ambassador-done") { dismiss() }])
         } else {
             BrandSheet(
                 icon: "checkmark.seal",
-                title: seated ? "Become an ambassador for \(place)" : "Become the ambassador for \(place)",
-                message: "An ambassador helps us get the trees of this place right.",
-                points: ["Add photographs of the trees",
-                         "Check the facts and tell us which trees are missing",
-                         "Help put together walks past them"],
+                title: seated ? String(localized: "Become an ambassador for \(place)") : String(localized: "Become the ambassador for \(place)"),
+                message: String(localized: "An ambassador helps us get the trees of this place right."),
+                points: [String(localized: "Add photographs of the trees"),
+                         String(localized: "Check the facts and tell us which trees are missing"),
+                         String(localized: "Help put together walks past them")],
                 buttons: [
-                    .primary(sending ? "Sending" : "Apply", id: "ambassador-apply") { if !sending { apply() } },
-                    .quiet("Not now") { dismiss() },
+                    .primary(sending ? String(localized: "Sending", comment: "button label while the request is sent") : String(localized: "Apply", comment: "button: apply to become an ambassador"), id: "ambassador-apply") { if !sending { apply() } },
+                    .quiet(String(localized: "Not now", comment: "button: dismiss the question")) { dismiss() },
                 ])
             // No address on this step (Hidde, 2026-10-10: "dont say we will
             // contact email - just only do it at the second overlay once

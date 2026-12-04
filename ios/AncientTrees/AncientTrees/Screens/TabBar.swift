@@ -43,6 +43,17 @@ struct TabBar: View {
     struct Item {
         /// Empty on the action, which carries no word: see `items`.
         let title: String
+        /// The English word behind the identifier ("tab-map"), so the UI tests
+        /// find a tab whatever language the phone reads.
+        var key: String {
+            switch tag {
+            case 0: "map"
+            case 1: "discover"
+            case 2: "my-trees"
+            case 4: "feed"
+            default: ""
+            }
+        }
         let symbol: String
         /// The TabView tag this item selects. Not its position: the Feed came
         /// in third on 2026-11-26 with tag 4, so My trees stays 2 and the
@@ -98,10 +109,10 @@ struct TabBar: View {
     /// as a template image (Assets.xcassets/Symbols, Apache 2.0,
     /// ICONS-LICENSE-APACHE.txt): outlined, filled when chosen.
     static let items = [
-        Item(title: "Map", symbol: "map", tag: 0),
-        Item(title: "Discover", symbol: "magnifyingglass", tag: 1),
-        Item(title: "Feed", symbol: "feed.group", tag: 4, asset: true),
-        Item(title: "My trees", symbol: "leaf", tag: 2),
+        Item(title: String(localized: "Map", comment: "tab bar: the map"), symbol: "map", tag: 0),
+        Item(title: String(localized: "Discover", comment: "tab bar: browse places and trees"), symbol: "magnifyingglass", tag: 1),
+        Item(title: String(localized: "Feed", comment: "tab bar: posts from other people"), symbol: "feed.group", tag: 4, asset: true),
+        Item(title: String(localized: "tab.my-trees", defaultValue: "My trees", comment: "tab bar, short: the trees you collected and saved"), symbol: "leaf", tag: 2),
     ]
 
     /// The tag the camera carries in the TabView, intercepted rather than
@@ -185,6 +196,10 @@ struct TabBar: View {
                                 .font(.system(size: Self.style.label,
                                               weight: i == selected ? Self.style.weightOn : Self.style.weightOff))
                                 .lineLimit(1)
+                                // "Meine Bäume" and "As minhas árvores" are wider
+                                // than the SE's slot: shrink a little before the
+                                // word is cut, as the system tab bar does.
+                                .minimumScaleFactor(0.75)
                         }
                         // MONOCHROME, and that is the reference rather than a
                         // preference (Hidde, 2026-08-26: "flikker op met dat
@@ -220,7 +235,7 @@ struct TabBar: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(item.title)
-                    .accessibilityIdentifier("tab-\(item.title.lowercased().replacingOccurrences(of: " ", with: "-"))")
+                    .accessibilityIdentifier("tab-\(item.key)")
                     .accessibilityAddTraits(i == selected ? [.isSelected, .isButton] : .isButton)
                 }
             }

@@ -143,33 +143,33 @@ struct EditTree: View {
         .sheet(item: $refused) { which in PermissionRecovery(permission: which, onDecline: nil) }
         .sheet(item: $viewing) { ref in photoSheet(ref) }
         .sheet(isPresented: $confirmingDiscard) {
-            BrandSheet(title: "Discard your changes?",
+            BrandSheet(title: String(localized: "Discard your changes?"),
                        buttons: [
-                        .destructive("Discard", id: "edit-tree-discard") {
+                        .destructive(String(localized: "Discard", comment: "button: throw away edits"), id: "edit-tree-discard") {
                             confirmingDiscard = false
                             dismiss()
                         },
-                        .secondary("Keep editing") { confirmingDiscard = false },
+                        .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
                        ])
         }
         .sheet(isPresented: $confirmingRemove) {
             BrandSheet(
-                title: "Remove \(Sightings.oneLine(sighting.name)) from your trees?",
-                message: "Your photograph goes with it. Anything you already sent us stays with us.",
+                title: String(localized: "Remove \(Sightings.oneLine(sighting.name)) from your trees?"),
+                message: String(localized: "Your photograph goes with it. Anything you already sent us stays with us."),
                 buttons: [
-                    .destructive("Remove", id: "edit-tree-remove-confirm") {
+                    .destructive(String(localized: "Remove", comment: "button: remove the tree from your trees"), id: "edit-tree-remove-confirm") {
                         confirmingRemove = false
                         dismiss()
                         onRemove()
                     },
-                    .secondary("Keep it") { confirmingRemove = false },
+                    .secondary(String(localized: "Keep it")) { confirmingRemove = false },
                 ])
         }
     }
 
     // MARK: - sections
 
-    private func heading(_ text: String) -> some View {
+    private func heading(_ text: LocalizedStringKey) -> some View {
         Text(text).font(.brand(20, .bold)).foregroundStyle(Brand.ink)
     }
 
@@ -189,7 +189,7 @@ struct EditTree: View {
                                 Label("Choose from your photos", systemImage: "photo.on.rectangle")
                             }
                         } label: {
-                            tile(caption: "Add") {
+                            tile(caption: String(localized: "Add", comment: "label under the add-photo tile")) {
                                 Image(systemName: "plus")
                                     .font(.system(size: 26, weight: .regular))
                                     .foregroundStyle(Brand.moss)
@@ -246,7 +246,7 @@ struct EditTree: View {
             heading("Where it stands")
             editMap(lat: lat, lng: lng)
             HStack {
-                Text(live.place.flatMap { $0.isEmpty ? nil : $0 } ?? "Your pin")
+                Text(live.place.flatMap { $0.isEmpty ? nil : $0 } ?? String(localized: "Your pin"))
                     .font(.subheadline)
                     .foregroundStyle(Brand.ink)
                 Spacer()
@@ -274,7 +274,7 @@ struct EditTree: View {
                 Button { choosingSpecies = true } label: {
                     field("Species") {
                         HStack {
-                            Text(species.isEmpty ? "Not sure yet" : Tree.commonName(of: species))
+                            Text(species.isEmpty ? String(localized: "Not sure yet") : Tree.commonName(of: species))
                                 .foregroundStyle(species.isEmpty ? Brand.inkSoft : Brand.ink)
                             Spacer()
                             Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
@@ -312,7 +312,7 @@ struct EditTree: View {
         }
     }
 
-    private func field<V: View>(_ label: String, @ViewBuilder _ content: () -> V) -> some View {
+    private func field<V: View>(_ label: LocalizedStringKey, @ViewBuilder _ content: () -> V) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(label).font(.footnote).foregroundStyle(Brand.inkSoft)
             content().font(.body).foregroundStyle(Brand.ink)
@@ -460,7 +460,7 @@ struct SuggestEdit: View {
                             Button { choosingSpecies = true } label: {
                                 editField("Species") {
                                     HStack {
-                                        Text(species.isEmpty ? "Not sure yet" : Tree.commonName(of: species))
+                                        Text(species.isEmpty ? String(localized: "Not sure yet") : Tree.commonName(of: species))
                                             .foregroundStyle(species.isEmpty ? Brand.inkSoft : Brand.ink)
                                         Spacer()
                                         Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
@@ -531,13 +531,13 @@ struct SuggestEdit: View {
                 .environment(account)
         }
         .sheet(isPresented: $confirmingDiscard) {
-            BrandSheet(title: "Discard your changes?",
+            BrandSheet(title: String(localized: "Discard your changes?"),
                        buttons: [
-                        .destructive("Discard", id: "suggest-discard") {
+                        .destructive(String(localized: "Discard", comment: "button: throw away edits"), id: "suggest-discard") {
                             confirmingDiscard = false
                             dismiss()
                         },
-                        .secondary("Keep editing") { confirmingDiscard = false },
+                        .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
                        ])
         }
     }
@@ -578,11 +578,11 @@ struct SuggestEdit: View {
 
 // The shared parts of Edit tree and Suggest an edit, so the two screens cannot
 // drift apart.
-func editHeading(_ text: String) -> some View {
+func editHeading(_ text: LocalizedStringKey) -> some View {
     Text(text).font(.brand(20, .bold)).foregroundStyle(Brand.ink)
 }
 
-func editField<V: View>(_ label: String, @ViewBuilder _ content: () -> V) -> some View {
+func editField<V: View>(_ label: LocalizedStringKey, @ViewBuilder _ content: () -> V) -> some View {
     VStack(alignment: .leading, spacing: 2) {
         Text(label).font(.footnote).foregroundStyle(Brand.inkSoft)
         content().font(.body).foregroundStyle(Brand.ink)
@@ -669,15 +669,15 @@ struct EditPhotoSheet: View {
         .sheet(isPresented: $confirmingDelete) {
             // The same words as the photo viewer's own sheet.
             BrandSheet(
-                title: "Delete this photo?",
-                message: "It leaves your trees. If it is already on the tree's page, it stays there.",
+                title: String(localized: "Delete this photo?"),
+                message: String(localized: "It leaves your trees. If it is already on the tree's page, it stays there."),
                 buttons: [
-                    .destructive("Delete photo", id: "edit-photo-delete-confirm") {
+                    .destructive(String(localized: "Delete photo"), id: "edit-photo-delete-confirm") {
                         confirmingDelete = false
                         if let n = ref.extra { sightings.removeExtra(sighting.id, at: n) }
                         onClose()
                     },
-                    .secondary("Cancel") { confirmingDelete = false },
+                    .secondary(String(localized: "Cancel")) { confirmingDelete = false },
                 ])
         }
     }

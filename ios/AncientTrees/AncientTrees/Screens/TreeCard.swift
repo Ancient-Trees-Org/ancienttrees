@@ -221,8 +221,8 @@ struct TreeCard: View {
         // rule below is the fallback for a feed that predates the field.
         if let short = tree.ageShort, !short.isEmpty { return short }
         if let lo = tree.ageMin, lo > 0 {
-            if let hi = tree.ageMax, hi > lo { return "\(lo)-\(hi) years" }
-            return "\(lo) years"
+            if let hi = tree.ageMax, hi > lo { return String(localized: "\(lo)-\(hi) years") }
+            return String(localized: "\(lo) years")
         }
         // No number: trim the sentence back to its first clause and drop the
         // opening hedge, so at least something readable survives.
@@ -236,7 +236,7 @@ struct TreeCard: View {
     }
 
     private func fmt(_ km: Double) -> String {
-        km < 1 ? "\(Int((km * 1000).rounded())) m" : String(format: "%.1f km", km)
+        km < 1 ? String(localized: "\(Int((km * 1000).rounded())) m") : String(format: String(localized: "%.1f km"), km)
     }
 }
 

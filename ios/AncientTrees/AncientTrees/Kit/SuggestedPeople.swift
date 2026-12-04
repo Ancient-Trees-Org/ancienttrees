@@ -36,10 +36,10 @@ public enum SuggestedPeople {
     }
 
     public static func reason(photographed n: Int, in place: String) -> String {
-        n == 1 ? "Photographed 1 tree in \(place)" : "Photographed \(n) trees in \(place)"
+        n == 1 ? String(localized: "Photographed 1 tree in \(place)") : String(localized: "Photographed \(n) trees in \(place)")
     }
 
-    public static func reason(ambassadorOf place: String) -> String { "\(place) ambassador" }
+    public static func reason(ambassadorOf place: String) -> String { String(localized: "\(place) ambassador") }
 
     /// Below the first rows, Suggested keeps going (Hidde, 2026-11-25, "Ja,
     /// bouw het"; Instagram's suggested people load more as you scroll): the
@@ -48,7 +48,7 @@ public enum SuggestedPeople {
     public static let page = 20
 
     public static func reason(photographedAnywhere n: Int) -> String {
-        n == 1 ? "Photographed 1 tree" : "Photographed \(n) trees"
+        n == 1 ? String(localized: "Photographed 1 tree") : String(localized: "Photographed \(n) trees")
     }
 
     /// The next page, appended under `shown`: one row per person, never you,

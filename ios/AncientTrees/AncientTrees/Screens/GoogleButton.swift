@@ -54,7 +54,7 @@ struct GoogleMark: View {
 }
 
 struct GoogleSignInButton: View {
-    var title = "Continue with Google"
+    var title = String(localized: "Continue with Google")
     let action: () -> Void
 
     var body: some View {

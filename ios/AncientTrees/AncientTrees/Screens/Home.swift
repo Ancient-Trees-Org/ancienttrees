@@ -179,7 +179,7 @@ struct HomeView: View {
         // claiming 200 to 800 years does not outrank one dated at 900.
         if let t = catalogue.trees.filter({ $0.photo != nil && ($0.ageMin ?? 0) > 0 })
             .max(by: { ($0.ageMin ?? 0) < ($1.ageMin ?? 0) }) {
-            s.records.append((t.ageShort.map { "Oldest · \($0)" } ?? "Oldest", t, .index(.oldest)))
+            s.records.append((t.ageShort.map { String(localized: "Oldest · \($0)") } ?? String(localized: "Oldest", comment: "tile: the oldest trees"), t, .index(.oldest)))
         }
         func first(_ slug: String) -> (TreeCollection, Tree)? {
             guard let c = catalogue.collections.first(where: { $0.slug == slug }),
@@ -190,11 +190,12 @@ struct HomeView: View {
             let (c, t) = r
             let label = t.girthCm.map { g -> String in
                 let m = Double(g) / 100
-                return "Thickest · " + (m >= 10 ? String(format: "%.0f m", m) : String(format: "%.1f m", m))
-            } ?? "Thickest"
+                let size = m >= 10 ? String(format: String(localized: "%.0f m"), m) : String(format: String(localized: "%.1f m"), m)
+                return String(localized: "Thickest · \(size)")
+            } ?? String(localized: "Thickest", comment: "tile: the thickest trees")
             s.records.append((label, t, .collection(c.slug)))
         }
-        if let r = first("tallest-trees") { s.records.append(("Tallest", r.1, .collection(r.0.slug))) }
+        if let r = first("tallest-trees") { s.records.append((String(localized: "Tallest", comment: "tile: the tallest trees"), r.1, .collection(r.0.slug))) }
 
         // LISTS WITH AN OPINION: the hand-made collections, the ones in season
         // first. The generated rankings are already The records.
@@ -411,7 +412,7 @@ struct HomeView: View {
             let columns = stride(from: 0, to: trending.count, by: 3).map {
                 Array(trending.enumerated())[$0..<min($0 + 3, trending.count)]
             }
-            section("Trending this month") {
+            section(String(localized: "Trending this month")) {
                 ScrollView(.horizontal, showsIndicators: false) {
                     LazyHStack(alignment: .top, spacing: 16) {
                         ForEach(columns.indices, id: \.self) { c in
@@ -445,7 +446,7 @@ struct HomeView: View {
         } else if !trendingLoaded {
             // Its final shape while the server answers: three rows of photo
             // and two lines, in the column the real rows take.
-            section("Trending this month") {
+            section(String(localized: "Trending this month")) {
                 VStack(alignment: .leading, spacing: 12) {
                     ForEach(0..<3, id: \.self) { i in
                         HStack(spacing: 12) {
@@ -500,7 +501,7 @@ struct HomeView: View {
             .buttonStyle(.plain)
             .opensTree(from: "discover/trending")
             .accessibilityElement(children: .combine)
-            .accessibilityLabel("\(rank). \(t.name), \(t.city)")
+            .accessibilityLabel(String(localized: "\(rank). \(t.name), \(t.city)"))
             Menu {
                 Button {
                     if account.isSignedIn { saved.toggleSaved(t.id) } else { nudge.require(.general) }
@@ -522,7 +523,7 @@ struct HomeView: View {
                     .contentShape(.rect)
             }
             .padding(.trailing, -20)
-            .accessibilityLabel("More for \(t.name)")
+            .accessibilityLabel(String(localized: "More for \(t.name)"))
         }
     }
 
@@ -631,7 +632,7 @@ struct HomeView: View {
         // where the person chose them (build 45 pass 3: this line alone said
         // "0.4 km" and ignored the setting).
         return "\(t.city) · " + (d < 10 ? units.short(km: d)
-                : units.unit == .metric ? "\(Int(d.rounded())) km" : "\(Int((d * 0.621371).rounded())) mi")
+                : units.unit == .metric ? String(localized: "\(Int(d.rounded())) km") : String(localized: "\(Int((d * 0.621371).rounded())) mi"))
     }
 
     private static let visitorLineRoom: CGFloat = 28
@@ -735,7 +736,7 @@ struct HomeView: View {
         let mine = wantTrees
         if !mine.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
-                ShelfHeader(title: "Want to visit", seeAll: {
+                ShelfHeader(title: String(localized: "Want to visit"), seeAll: {
                     navigator.openWantToVisit = true
                     navigator.selectTab = 2
                 })
@@ -761,7 +762,7 @@ struct HomeView: View {
     @ViewBuilder private var wantToVisitEmpty: some View {
         if wantTrees.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
-                ShelfHeader(title: "Want to visit")
+                ShelfHeader(title: String(localized: "Want to visit"))
                 shelf {
                     ForEach(0..<3, id: \.self) { i in
                         Brand.surfaceMuted
@@ -878,7 +879,7 @@ struct HomeView: View {
     /// "Discover after the Feed tab".
     @ViewBuilder private var shelves: some View {
         if deck.best.count >= 3 {
-            section("At their best now") { tileShelf(deck.best, from: "discover/best") }
+            section(String(localized: "At their best now")) { tileShelf(deck.best, from: "discover/best") }
         }
 
         // TRENDING THIS MONTH after the first shelf, where Polarsteps puts it.
@@ -895,7 +896,7 @@ struct HomeView: View {
             // See all is the Feed tab (2026-11-26), its root, as the App
             // Store's links to a tab do: never a second copy pushed here.
             VStack(alignment: .leading, spacing: 12) {
-                ShelfHeader(title: "New from visitors", seeAll: { navigator.selectTab = FeedView.tag })
+                ShelfHeader(title: String(localized: "New from visitors"), seeAll: { navigator.selectTab = FeedView.tag })
                 shelf {
                     ForEach(fresh, id: \.row.id) { f in
                         VStack(alignment: .leading, spacing: 7) {
@@ -933,7 +934,7 @@ struct HomeView: View {
             // Its final shape while the server answers: tiles at their size,
             // the name and the person line under each.
             VStack(alignment: .leading, spacing: 12) {
-                ShelfHeader(title: "New from visitors", seeAll: { navigator.selectTab = FeedView.tag })
+                ShelfHeader(title: String(localized: "New from visitors"), seeAll: { navigator.selectTab = FeedView.tag })
                 // The real row's own shelf, so the margins and the next tile's
                 // peek are the same; nothing to scroll yet.
                 shelf {
@@ -975,7 +976,7 @@ struct HomeView: View {
         let islandFace = deck.islands.count >= 3
             ? deck.islands.lazy.compactMap { catalogue.face(city: $0.slug) }.first : nil
         if deck.records.count + deck.lists.count + (islandFace == nil ? 0 : 1) >= 3 {
-            section("Lists with an opinion") {
+            section(String(localized: "Lists with an opinion")) {
                 shelf {
                     ForEach(deck.records, id: \.label) { r in tile(r.tree, r.label, to: r.route).countsDiscoverTap("records") }
                     ForEach(deck.lists, id: \.collection.slug) { l in
@@ -993,7 +994,7 @@ struct HomeView: View {
         wantToVisitEmpty.id("discover-want")
 
         if !deck.countries.isEmpty {
-            section("Tree countries", more: .index(.countries)) {
+            section(String(localized: "Tree countries"), more: .index(.countries)) {
                 placeRow(Array(deck.countries.prefix(14)), id: \.name) { c in
                     PlaceLink(route: .country(c.name)) {
                         placeCard(c.name, treesLabel(c.count), cover: c.photo)
@@ -1005,7 +1006,7 @@ struct HomeView: View {
         }
 
         if !deck.species.isEmpty {
-            section("By species", more: .index(.species)) { speciesRows }
+            section(String(localized: "By species"), more: .index(.species)) { speciesRows }
                 .id("discover-species")
         }
     }
@@ -1023,7 +1024,7 @@ struct HomeView: View {
             // going, nearest first. LazyVGrid draws only what is on screen, so
             // every photographed tree can be in it.
             VStack(alignment: .leading, spacing: 12) {
-                ShelfHeader(title: location.known ? "More trees near you" : "More trees",
+                ShelfHeader(title: location.known ? String(localized: "More trees near you") : String(localized: "More trees"),
                             seeAll: { navigator.selectTab = 0 })
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 3), spacing: 6) {
                     ForEach(deck.tail) { t in
@@ -1058,7 +1059,7 @@ struct HomeView: View {
     /// The website's own homepage shelf, which this screen was missing: the
     /// places, with a photograph, rather than a list of names and counts.
     private var cityShelf: some View {
-        section("Our favourite tree cities", more: .index(.cities)) {
+        section(String(localized: "Our favourite tree cities"), more: .index(.cities)) {
             placeRow(Array(cities.prefix(14)), id: \.slug) { c in
                 PlaceLink(route: .city(c.slug)) {
                     placeCard(c.name, treesLabel(c.count), cover: catalogue.face(city: c.slug))

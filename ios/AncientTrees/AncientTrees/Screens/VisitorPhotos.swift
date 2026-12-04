@@ -277,7 +277,7 @@ struct VisitorLine: View {
 
     var body: some View {
         let real = row.author_name
-        let name = real ?? "A visitor"
+        let name = real ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
         let line = HStack(spacing: 5) {
             VisitorFace(name: name, avatar: row.author_avatar)
             Text(name)

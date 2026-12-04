@@ -197,7 +197,7 @@ struct PhotoHeart: View {
                 // and appfit called it CLIPPED on every phone. 16 is the margin,
                 // so the tap area ends on the screen's edge and no further.
                 .padding(.trailing, -16)
-                .accessibilityLabel(s.count == 1 ? "1 heart. See who gave a heart" : "\(s.count) hearts. See who gave a heart")
+                .accessibilityLabel(s.count == 1 ? String(localized: "1 heart. See who gave a heart") : String(localized: "\(s.count) hearts. See who gave a heart"))
                 .accessibilityIdentifier("photo-like-count")
             }
         }
@@ -206,7 +206,7 @@ struct PhotoHeart: View {
         }
         .sheet(isPresented: $showingLikers) {
             // The one sheet (BrandSheet), the list as its extra.
-            BrandSheet(title: s.count == 1 ? "1 heart" : "\(s.count) hearts", buttons: []) {
+            BrandSheet(title: s.count == 1 ? String(localized: "1 heart") : String(localized: "\(s.count) hearts"), buttons: []) {
                 PhotoLikersList(photoId: photoId)
             }
         }
@@ -236,8 +236,8 @@ struct PhotoLikersList: View {
     /// for anyone else, else "A visitor". Instagram's likers list says "You"
     /// the same way.
     static func label(_ r: Row, me: String?) -> String {
-        if let id = r.user_id, let me, id.lowercased() == me.lowercased() { return "You" }
-        return r.display_name ?? "A visitor"
+        if let id = r.user_id, let me, id.lowercased() == me.lowercased() { return String(localized: "You", comment: "label for your own heart in the list of people who liked a photo") }
+        return r.display_name ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
     }
     @State private var rows: [Row] = []
 

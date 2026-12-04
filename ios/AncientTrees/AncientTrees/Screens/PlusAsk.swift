@@ -87,30 +87,30 @@ struct PlusQuestionSheet: View {
         switch step {
         case .idea:
             BrandSheet(icon: "sparkles", title: "Ancient Trees Plus",
-                       message: "We're working on Plus to make Ancient Trees a sustainable platform. What would you like it to do that it doesn't do yet?",
+                       message: String(localized: "We're working on Plus to make Ancient Trees a sustainable platform. What would you like it to do that it doesn't do yet?"),
                        // Skip while the field is empty, so leaving it is plainly
                        // allowed (Hidde, 2026-11-05: "ik zou hier wel op vastlopen"),
                        // as the quiet way out; green only once there is
                        // something to send on.
                        buttons: [idea.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-                                 ? .quiet("Skip", id: "plus-next") { step = .choice }
-                                 : .primary("Next", id: "plus-next") { step = .choice }],
+                                 ? .quiet(String(localized: "Skip"), id: "plus-next") { step = .choice }
+                                 : .primary(String(localized: "Next"), id: "plus-next") { step = .choice }],
                        extra: { ideaField })
                 .accessibilityIdentifier("plus-sheet")
         case .choice:
-            BrandSheet(title: "Which would you want most?", message: "Pick up to two.",
-                       buttons: [.primary("Send", id: "plus-send") { send() }],
+            BrandSheet(title: String(localized: "Which would you want most?"), message: String(localized: "Pick up to two."),
+                       buttons: [.primary(String(localized: "Send"), id: "plus-send") { send() }],
                        extra: { options })
                 .accessibilityIdentifier("plus-sheet")
         case .thanks:
-            BrandSheet(icon: "checkmark", title: "Thank you",
-                       message: "Want us to tell you when it's here?",
-                       buttons: [.primary(joining ? "Sending" : "Tell me", id: "plus-tellme") { tellMe() },
-                                 .secondary("No thanks", id: "plus-nothanks") { dismiss() }])
+            BrandSheet(icon: "checkmark", title: String(localized: "Thank you"),
+                       message: String(localized: "Want us to tell you when it's here?"),
+                       buttons: [.primary(joining ? String(localized: "Sending") : String(localized: "Tell me"), id: "plus-tellme") { tellMe() },
+                                 .secondary(String(localized: "No thanks"), id: "plus-nothanks") { dismiss() }])
                 .accessibilityIdentifier("plus-sheet")
         case .listed:
-            BrandSheet(icon: "checkmark", title: "You're on the list",
-                       buttons: [.primary("Done", id: "plus-done") { dismiss() }])
+            BrandSheet(icon: "checkmark", title: String(localized: "You're on the list"),
+                       buttons: [.primary(String(localized: "Done"), id: "plus-done") { dismiss() }])
                 .accessibilityIdentifier("plus-sheet")
         }
     }
@@ -143,7 +143,7 @@ struct PlusQuestionSheet: View {
             // something else en dat iemand dan kan gaan typen"): a survey's
             // "Other, please specify", as Google Forms draws it; the field
             // appears only once it is ticked. It counts as one of the two.
-            optionRow("other", "Something else")
+            optionRow("other", String(localized: "Something else"))
             if choices.contains("other") {
                 TextField("What would you want?", text: $otherText, axis: .vertical)
                     .font(.system(size: 16))

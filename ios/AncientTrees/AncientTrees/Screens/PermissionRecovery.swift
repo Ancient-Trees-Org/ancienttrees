@@ -45,9 +45,9 @@ enum Permission: String, Identifiable {
     /// What the app cannot do well. Never the name of the permission.
     var title: String {
         switch self {
-        case .location: return "Ancient Trees works best with your location turned on"
-        case .camera:   return "Ancient Trees needs the camera to photograph a tree"
-        case .photos:   return "Ancient Trees needs your photos to place a tree on the map"
+        case .location: return String(localized: "Ancient Trees works best with your location turned on")
+        case .camera:   return String(localized: "Ancient Trees needs the camera to photograph a tree")
+        case .photos:   return String(localized: "Ancient Trees needs your photos to place a tree on the map")
         }
     }
 
@@ -55,11 +55,11 @@ enum Permission: String, Identifiable {
     var body: String {
         switch self {
         case .location:
-            return "You will see the old trees nearest you and how far each one is, and the map opens where you are standing."
+            return String(localized: "You will see the old trees nearest you and how far each one is, and the map opens where you are standing.")
         case .camera:
-            return "You can photograph the tree in front of you and add it to your collection. You can still pick a photograph you already took."
+            return String(localized: "You can photograph the tree in front of you and add it to your collection. You can still pick a photograph you already took.")
         case .photos:
-            return "We can read where and when a photograph was taken, so the tree lands in the right place. You can still place the pin yourself."
+            return String(localized: "We can read where and when a photograph was taken, so the tree lands in the right place. You can still place the pin yourself.")
         }
     }
 
@@ -73,18 +73,18 @@ enum Permission: String, Identifiable {
     /// refusal.
     var decline: String {
         switch self {
-        case .location: return "Keep location off"
-        case .camera:   return "Choose a photo instead"
-        case .photos:   return "Keep photos off"
+        case .location: return String(localized: "Keep location off")
+        case .camera:   return String(localized: "Choose a photo instead")
+        case .photos:   return String(localized: "Keep photos off")
         }
     }
 
     /// The row to look for once Settings opens.
     var path: String {
         switch self {
-        case .location: return "Settings › Apps › Ancient Trees › Location"
-        case .camera:   return "Settings › Apps › Ancient Trees › Camera"
-        case .photos:   return "Settings › Apps › Ancient Trees › Photos"
+        case .location: return String(localized: "Settings › Apps › Ancient Trees › Location")
+        case .camera:   return String(localized: "Settings › Apps › Ancient Trees › Camera")
+        case .photos:   return String(localized: "Settings › Apps › Ancient Trees › Photos")
         }
     }
 
@@ -120,7 +120,7 @@ struct PermissionRecovery: View {
             title: permission.title,
             message: permission.body,
             buttons: [
-                .primary("Open Settings", id: "permission-open-settings") {
+                .primary(String(localized: "Open Settings"), id: "permission-open-settings") {
                     if let u = URL(string: UIApplication.openSettingsURLString) {
                         UIApplication.shared.open(u)
                     }

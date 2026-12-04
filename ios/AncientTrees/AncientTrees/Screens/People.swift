@@ -83,7 +83,7 @@ struct PeopleView: View {
     @State private var editingName = false
     @State private var sharing: SharedURL?
     struct SharedURL: Identifiable { let url: URL; var id: String { url.absoluteString } }
-    static let shareLine = "See the trees I have collected on Ancient Trees."
+    static let shareLine = String(localized: "See the trees I have collected on Ancient Trees.")
 
     private var shareRow: some View {
         HStack(spacing: 12) {
@@ -143,8 +143,8 @@ struct PeopleView: View {
     /// so every row said Follow on every open and a tap in your own Following
     /// list unfollowed the person while the button turned to Following.
     private func followLabel(_ p: Profiles.Profile) -> String {
-        if followingIds.contains(p.user_id) { return "Following" }
-        return source == .followers && isMine ? "Follow back" : "Follow"
+        if followingIds.contains(p.user_id) { return String(localized: "Following", comment: "button: you follow this person") }
+        return source == .followers && isMine ? String(localized: "Follow back") : String(localized: "Follow")
     }
 
     private func loadFollowing() async {
@@ -225,21 +225,21 @@ struct PeopleView: View {
     /// Hidde, 2026-10-29).
     private var emptyLine: String? {
         switch source {
-        case .search: account.session == nil ? "Sign in to find people."
+        case .search: account.session == nil ? String(localized: "Sign in to find people.")
                       : query.isEmpty ? nil
-                                      : "Couldn't find that person."
-        case .followers: typing ? "Couldn't find that person."
-                         : isMine ? "Nobody follows you yet." : "Nobody follows them yet."
-        case .following: typing ? "Couldn't find that person."
-                         : isMine ? "You do not follow anybody yet." : "They do not follow anybody yet."
+                                      : String(localized: "Couldn't find that person.")
+        case .followers: typing ? String(localized: "Couldn't find that person.")
+                         : isMine ? String(localized: "Nobody follows you yet.") : String(localized: "Nobody follows them yet.")
+        case .following: typing ? String(localized: "Couldn't find that person.")
+                         : isMine ? String(localized: "You do not follow anybody yet.") : String(localized: "They do not follow anybody yet.")
         }
     }
 
     /// Pushed, all three (the two lists since 2026-11-04, Route.followList).
     var body: some View {
         page
-            .navigationTitle(source == .search ? "Find people"
-                             : source == .followers ? "Followers" : "Following")
+            .navigationTitle(source == .search ? String(localized: "Find people")
+                             : source == .followers ? String(localized: "Followers") : String(localized: "Following", comment: "title: the people you follow"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar(.visible, for: .navigationBar)
             // ADD PEOPLE FROM YOUR OWN FOLLOWING LIST (Hidde, 2026-11-30: "moet
@@ -379,17 +379,17 @@ struct PeopleView: View {
                 if let uid = account.session?.userId {
                     BrandSheet(
                         icon: "globe.europe.africa",
-                        title: "Make your profile public?",
-                        message: "Anyone can then open it, with or without an account.",
-                        points: ["Your name and picture",
-                                 "The trees you collected and want to visit",
-                                 "Your badges"],
+                        title: String(localized: "Make your profile public?"),
+                        message: String(localized: "Anyone can then open it, with or without an account."),
+                        points: [String(localized: "Your name and picture"),
+                                 String(localized: "The trees you collected and want to visit"),
+                                 String(localized: "Your badges")],
                         buttons: [
-                            .primary("Make public", id: "public-yes") {
+                            .primary(String(localized: "Make public"), id: "public-yes") {
                                 makePublic(uid, then: Feed.base.appending(path: "profile")
                                     .appending(queryItems: [URLQueryItem(name: "u", value: uid)]))
                             },
-                            .quiet("Not now", id: "public-no") { askingPublic = false },
+                            .quiet(String(localized: "Not now"), id: "public-no") { askingPublic = false },
                         ])
                 }
             }
@@ -524,7 +524,7 @@ struct PeopleView: View {
             // Said rather than filled in: a placeholder name would
             // be the one thing this project does not do.
             VStack(alignment: .leading, spacing: 3) {
-                Text(p.display_name.isEmpty ? "No name yet" : p.display_name)
+                Text(p.display_name.isEmpty ? String(localized: "No name yet") : p.display_name)
                     .font(.callout)
                     .foregroundStyle(p.display_name.isEmpty ? Brand.inkSoft : Brand.ink)
                     .foregroundStyle(moderation.hides(p.user_id) ? Brand.inkSoft : Brand.ink)
@@ -696,15 +696,15 @@ struct PersonActions: ViewModifier {
                 let hidden = moderation.hides(p.user_id)
                 BrandSheet(
                     title: p.display_name,
-                    message: "Blocking hides them from you, and neither of you follows the other any more.",
+                    message: String(localized: "Blocking hides them from you, and neither of you follows the other any more."),
                     buttons: [
-                        .secondary("Report this person", id: "person-report") {
+                        .secondary(String(localized: "Report this person"), id: "person-report") {
                             pendingReport = p
                             acting = nil
                         },
                         hidden
-                            ? .secondary("Unblock this person", id: "person-block") { block(p); acting = nil }
-                            : .destructive("Block this person", id: "person-block") { block(p); acting = nil },
+                            ? .secondary(String(localized: "Unblock this person"), id: "person-block") { block(p); acting = nil }
+                            : .destructive(String(localized: "Block this person"), id: "person-block") { block(p); acting = nil },
                     ])
             }
         }
@@ -716,14 +716,14 @@ struct PersonActions: ViewModifier {
             if reported {
                 BrandSheet(
                     icon: "checkmark",
-                    title: "Thank you",
-                    message: "We look at every report. If you would rather not see this person at all, block them too.",
-                    buttons: [.primary("Done", id: "report-thanks-done") { reporting = nil }])
+                    title: String(localized: "Thank you"),
+                    message: String(localized: "We look at every report. If you would rather not see this person at all, block them too."),
+                    buttons: [.primary(String(localized: "Done"), id: "report-thanks-done") { reporting = nil }])
             } else {
                 BrandSheet(
-                    title: "Why are you reporting this?",
+                    title: String(localized: "Why are you reporting this?"),
                     buttons: Moderation.Reason.allCases.map { r in
-                        .secondary(r.rawValue) { send(r) }
+                        .secondary(r.label) { send(r) }
                     })
             }
         }

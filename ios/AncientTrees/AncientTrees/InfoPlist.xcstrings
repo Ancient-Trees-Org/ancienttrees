@@ -1,0 +1,193 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "shouldTranslate": false
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um den Baum zu fotografieren, vor dem du stehst. Deine Fotos bleiben auf diesem Telefon; wenn du dich anmeldest, werden sie mit deinem eigenen Konto synchronisiert, damit du sie bei einem neuen Telefon behältst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para fotografiar el árbol que tienes delante. Tus fotos se quedan en este teléfono; si inicias sesión, se sincronizan con tu propia cuenta para que las conserves cuando cambies de teléfono."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour photographier l'arbre devant lequel tu te trouves. Tes photos restent sur ce téléphone ; si tu te connectes, elles se synchronisent avec ton compte, pour les garder quand tu changes de téléphone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per fotografare l'albero davanti a cui ti trovi. Le tue foto restano su questo telefono; se accedi, si sincronizzano con il tuo account, così le conservi quando cambi telefono."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目の前の木を撮影するために使います。写真はこの端末に保存されます。サインインすると自分のアカウントに同期され、端末を替えても残ります。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Om de boom te fotograferen waar je voor staat. Je foto's blijven op deze telefoon; als je inlogt, gaan ze naar je eigen account, zodat je ze houdt als je een andere telefoon neemt."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para fotografar a árvore à tua frente. As tuas fotografias ficam neste telemóvel; se iniciares sessão, são sincronizadas com a tua conta, para as manteres quando mudares de telemóvel."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damit die Karte bei den bemerkenswerten alten Bäumen in deiner Nähe öffnet. Die Orientierung geschieht auf dem Telefon; ein Standort wird nur gesendet, wenn du selbst einen Baum erfasst, und mit diesem Eintrag gespeichert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que el mapa se abra en los árboles antiguos notables más cercanos a ti. Orientarte ocurre en el teléfono; solo se envía una posición cuando registras tú un árbol, guardada con ese registro."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour que la carte s'ouvre sur les vieux arbres remarquables les plus proches de toi. L'orientation se fait sur le téléphone ; une position n'est envoyée que lorsque tu enregistres toi-même un arbre, avec cet enregistrement."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perché la mappa si apra sugli alberi antichi straordinari più vicini a te. L'orientamento avviene sul telefono; una posizione viene inviata solo quando registri tu un albero, salvata con quella registrazione."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近くにある見事な古木から地図を開くために使います。道案内は端末の中で行われ、位置情報は自分で木を記録したときだけ、その記録と一緒に送信されます。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zodat de kaart opent bij de bijzondere oude bomen het dichtst bij jou. De weg vinden gebeurt op de telefoon; een positie wordt alleen verstuurd als je zelf een boom vastlegt, en wordt bij die boom bewaard."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que o mapa abra nas árvores antigas notáveis mais perto de ti. A orientação acontece no telemóvel; uma posição só é enviada quando registas tu uma árvore, guardada com esse registo."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damit jedes Foto, das du in der App von einem Baum machst, auch in deinen eigenen Fotos ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que cada foto que hagas de un árbol en la app también esté en tus Fotos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour que chaque photo d'arbre prise dans l'app se retrouve aussi dans tes Photos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perché ogni foto di un albero scattata nell'app sia anche nelle tue Foto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリで撮った木の写真を、自分の「写真」にも保存するために使います。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zodat elke foto die je in de app van een boom maakt ook in je eigen Foto's staat."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que cada fotografia de uma árvore tirada na app fique também nas tuas Fotografias."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damit du einen Baum mit einem Foto sammeln kannst, das du schon gemacht hast, und um zu lesen, wo und wann es aufgenommen wurde, damit der Baum an der richtigen Stelle auf deiner Karte landet. Wenn du das nicht möchtest, kannst du das Foto trotzdem auswählen und die Stecknadel selbst setzen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que puedas coleccionar un árbol con una foto que ya hiciste, y leer dónde y cuándo se hizo para que el árbol quede en el lugar correcto de tu mapa. Si prefieres que no, puedes elegir la foto y poner el pin tú mismo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour collectionner un arbre à partir d'une photo déjà prise, et lire où et quand elle a été prise afin que l'arbre arrive au bon endroit sur ta carte. Si tu préfères, tu peux toujours choisir la photo et placer l'épingle toi-même."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per collezionare un albero da una foto che hai già scattato, e leggere dove e quando è stata scattata, così l'albero finisce nel posto giusto sulla tua mappa. Se preferisci di no, puoi comunque scegliere la foto e mettere tu il segnaposto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撮影済みの写真から木をコレクションし、撮影の場所と日時を読み取って地図の正しい位置に置くために使います。許可しない場合も、写真を選んで自分でピンを置けます。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zodat je een boom kunt verzamelen met een foto die je al hebt gemaakt, en om te lezen waar en wanneer die is gemaakt, zodat de boom op de goede plek op je kaart komt. Liever niet? Dan kun je de foto nog steeds kiezen en de pin zelf neerzetten."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para colecionares uma árvore a partir de uma fotografia que já tiraste, e ler onde e quando foi tirada, para que a árvore fique no sítio certo do teu mapa. Se preferires que não, podes escolher a fotografia e colocar tu o pin."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

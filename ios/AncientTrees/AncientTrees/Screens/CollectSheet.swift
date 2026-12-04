@@ -437,14 +437,14 @@ struct CollectSheet: View {
         // given, so for some people the photograph exists nowhere else.
         .sheet(isPresented: $confirmingDiscard) {
             BrandSheet(
-                title: "Discard this tree?",
-                message: "You will lose the photograph and what you have filled in.",
+                title: String(localized: "Discard this tree?"),
+                message: String(localized: "You will lose the photograph and what you have filled in."),
                 buttons: [
-                    .destructive("Discard", id: "discard-confirm") {
+                    .destructive(String(localized: "Discard", comment: "button: throw away the tree being added"), id: "discard-confirm") {
                         confirmingDiscard = false
                         dismiss()
                     },
-                    .secondary("Keep editing") { confirmingDiscard = false },
+                    .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
                 ])
         }
         // A photograph the tree page already has: straight to what it shows.
@@ -756,7 +756,7 @@ struct CollectSheet: View {
     /// is a number to read, "1.7 km" is a distance. The far list below is the
     /// first place a candidate can be more than 400 m away.
     static func distance(_ metres: Int) -> String {
-        metres < 1000 ? "\(metres) m" : String(format: "%.1f km", Double(metres) / 1000)
+        metres < 1000 ? String(localized: "\(metres) m") : String(localized: "\((Double(metres) / 1000).formatted(.number.precision(.fractionLength(1)))) km")
     }
 
     /// Eight compass points, in words.
@@ -775,8 +775,10 @@ struct CollectSheet: View {
         if abs(dLat) < 1e-7 && abs(dLng) < 1e-7 { return "" }
         let deg = (atan2(dLng, dLat) * 180 / .pi + 360)
             .truncatingRemainder(dividingBy: 360)
-        let points = ["north", "north-east", "east", "south-east",
-                      "south", "south-west", "west", "north-west"]
+        let points = [String(localized: "north", comment: "compass direction"), String(localized: "north-east", comment: "compass direction"),
+                      String(localized: "east", comment: "compass direction"), String(localized: "south-east", comment: "compass direction"),
+                      String(localized: "south", comment: "compass direction"), String(localized: "south-west", comment: "compass direction"),
+                      String(localized: "west", comment: "compass direction"), String(localized: "north-west", comment: "compass direction")]
         return points[Int((deg + 22.5) / 45) % 8]
     }
 
@@ -784,8 +786,8 @@ struct CollectSheet: View {
     /// testable on a machine with no photo library to refuse.
     static func placeReason(libraryRefused: Bool) -> String {
         libraryRefused
-            ? "We cannot read where your photograph was taken, so search an address or drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you."
-            : "Your photograph does not say where it was taken, so search an address or drag the map until the pin sits on the tree."
+            ? String(localized: "We cannot read where your photograph was taken, so search an address or drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you.")
+            : String(localized: "Your photograph does not say where it was taken, so search an address or drag the map until the pin sits on the tree.")
     }
 
     private func openCamera(forSign: Bool = false) {
@@ -1149,13 +1151,13 @@ struct CollectSheet: View {
     private var unsureState: some View {
         VStack(spacing: 0) {
             SheetIconTile(symbol: "paperplane.fill").padding(.bottom, 16)
-            sheetTitle("Thank you, that helps")
-            sheetMessage("We will work out which tree it is from your photograph, and your log will show it once we know.")
+            sheetTitle(String(localized: "Thank you, that helps"))
+            sheetMessage(String(localized: "We will work out which tree it is from your photograph, and your log will show it once we know."))
             Button("Done") { dismiss() }
                 .buttonStyle(SheetButtonStyle(kind: .primary))
                 .accessibilityIdentifier("collect-unsure-done")
                 .padding(.top, 22)
-            sheetFootnote("Trees standing close together catch us out too, so just say if you are not sure.")
+            sheetFootnote(String(localized: "Trees standing close together catch us out too, so just say if you are not sure."))
         }
     }
 
@@ -1241,7 +1243,7 @@ struct CollectSheet: View {
                 // The second look the far list promised: it costs one tap and
                 // stops a photograph landing on a tree two kilometres away
                 // because the name was close.
-                sheetFootnote("Our pin is \(Self.distance(Int(Geo.km(at ?? origin, (t.lat, t.lng)) * 1000))) from where you took this photo. If it is this tree, your photo shows us where it really stands.")
+                sheetFootnote(String(localized: "Our pin is \(Self.distance(Int(Geo.km(at ?? origin, (t.lat, t.lng)) * 1000))) from where you took this photo. If it is this tree, your photo shows us where it really stands."))
             }
 
             Button("This is the one") {
@@ -1262,8 +1264,8 @@ struct CollectSheet: View {
             if t.precision == .approximate {
                 // The honest empty state, and the reason the 551 matter.
                 sheetFootnote(t.photo == nil && t.howToRecognise.isEmpty
-                    ? "We have no photograph or description of this one and only a rough pin, so we cannot help you be sure."
-                    : "Our pin for this one is rough: it marks the place, not the trunk.")
+                    ? String(localized: "We have no photograph or description of this one and only a rough pin, so we cannot help you be sure.")
+                    : String(localized: "Our pin for this one is rough: it marks the place, not the trunk."))
             }
         }
     }
@@ -1276,19 +1278,19 @@ struct CollectSheet: View {
     /// their failure into our honesty, which is what it actually is.
     private var pickerBlurb: String {
         if candidates.isEmpty && !ownNear.isEmpty {
-            return "You added a tree right here before. If this is the same one, your photo goes with it."
+            return String(localized: "You added a tree right here before. If this is the same one, your photo goes with it.")
         }
         if nothingNear {
             return query.trimmingCharacters(in: .whitespaces).isEmpty
-                ? "None of our trees is pinned near your photo. These are the closest on our map. If it is one of them, our pin is off and your photo helps us fix it."
-                : "None of our trees is pinned near your photo. If it is one of ours, our pin is off and your photo helps us fix it."
+                ? String(localized: "None of our trees is pinned near your photo. These are the closest on our map. If it is one of them, our pin is off and your photo helps us fix it.")
+                : String(localized: "None of our trees is pinned near your photo. If it is one of ours, our pin is off and your photo helps us fix it.")
         }
         if candidates.contains(where: { $0.precision == .approximate }) {
-            return "Our pin is rough for some of these, so we cannot tell you which is which. Pick one if you know, or say you are not sure."
+            return String(localized: "Our pin is rough for some of these, so we cannot tell you which is which. Pick one if you know, or say you are not sure.")
         }
         return fix == .device
-            ? "You are standing among trees we map. Pick the one in your photograph."
-            : "Your photograph was taken near these trees. Pick the one you photographed, or say it is none of them."
+            ? String(localized: "You are standing among trees we map. Pick the one in your photograph.")
+            : String(localized: "Your photograph was taken near these trees. Pick the one you photographed, or say it is none of them.")
     }
 
     /// A tree you added, in the same card as ours: your photograph, its name,
@@ -1309,7 +1311,7 @@ struct CollectSheet: View {
                     .font(.brand(16, .bold))
                     .foregroundStyle(Brand.ink)
                     .multilineTextAlignment(.leading)
-                Text("Your tree · " + Self.distance(Int(Geo.km(at ?? origin, (s.lat, s.lng)) * 1000)))
+                Text(String(localized: "Your tree · \(Self.distance(Int(Geo.km(at ?? origin, (s.lat, s.lng)) * 1000)))"))
                     .font(.footnote)
                     .foregroundStyle(Brand.inkSoft)
             }
@@ -1421,14 +1423,14 @@ struct CollectSheet: View {
             SheetIconTile(symbol: newFind ? "checkmark.seal.fill" : "photo.fill").padding(.bottom, 16)
             // A tree already in your trees is not found again: the photo is
             // the news, so the title says that and nothing celebrates.
-            sheetTitle(newFind ? "You found \(Self.midSentence(t.name))"
+            sheetTitle(newFind ? String(localized: "You found \(Self.midSentence(t.name))")
                        : Self.addedTitle(count: sentPhotos.count, name: t.name))
             sheetMessage(subtitle(t))
             if let claimedId, !sentPhotos.isEmpty {
                 sendRow(claimedId)
             }
             if pinReported {
-                sheetFootnote("Thank you for the location. We will check it and move our pin.")
+                sheetFootnote(String(localized: "Thank you for the location. We will check it and move our pin."))
             }
             // No milestone line ("first tree in your collection", "first
             // photo"): Hidde, 2026-10-25, "leave such a line out. less is more".
@@ -1484,8 +1486,8 @@ struct CollectSheet: View {
     }
 
     nonisolated static func addedTitle(count: Int, name: String) -> String {
-        count > 1 ? "\(count) photos added to \(midSentence(name))"
-                  : "Photo added to \(midSentence(name))"
+        count > 1 ? String(localized: "\(count) photos added to \(midSentence(name))")
+                  : String(localized: "Photo added to \(midSentence(name))")
     }
 
     /// EACH PHOTOGRAPH, AND WHETHER IT HAS GONE (Hidde, 2026-12-03, after a
@@ -1535,11 +1537,11 @@ struct CollectSheet: View {
 
     nonisolated static func sendLine(_ state: Sightings.SendState, count: Int) -> String {
         switch state {
-        case .sending: return "Sending…"
-        case .sent: return "Sent"
+        case .sending: return String(localized: "Sending…")
+        case .sent: return String(localized: "Sent", comment: "status of a photograph that has been uploaded")
         case .waiting: return count > 1
-            ? "Waiting for a connection. We'll send them automatically."
-            : "Waiting for a connection. We'll send it automatically."
+            ? String(localized: "Waiting for a connection. We'll send them automatically.")
+            : String(localized: "Waiting for a connection. We'll send it automatically.")
         }
     }
 
@@ -1559,7 +1561,7 @@ struct CollectSheet: View {
         guard let a = age?.trimmingCharacters(in: .whitespaces), !a.isEmpty else { return nil }
         let lower = a.lowercased()
         if lower.contains("old") || a.contains(",") { return a }
-        return "\(a) old"
+        return String(localized: "\(a) old")
     }
 
     // MARK: - A tree we do not have
@@ -1720,11 +1722,11 @@ private struct HugRow: View {
     }
 
     static let options = [
-        Option(id: "<1", label: "Less than 1"),
-        Option(id: "1", label: "1 hug"),
-        Option(id: "2", label: "2 hugs"),
-        Option(id: "3", label: "3 hugs"),
-        Option(id: "4+", label: "4+ hugs"),
+        Option(id: "<1", label: String(localized: "Less than 1", comment: "number of hugs around the trunk")),
+        Option(id: "1", label: String(localized: "1 hug")),
+        Option(id: "2", label: String(localized: "2 hugs")),
+        Option(id: "3", label: String(localized: "3 hugs")),
+        Option(id: "4+", label: String(localized: "4+ hugs")),
     ]
 
     var body: some View {

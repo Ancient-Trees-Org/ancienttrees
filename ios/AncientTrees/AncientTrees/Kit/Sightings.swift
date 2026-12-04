@@ -57,11 +57,11 @@ final class Sightings {
 
         var label: String {
             switch self {
-            case .mine: "Yours"
-            case .sent: "Sent to us"
-            case .checking: "Being checked"
-            case .published: "First find"
-            case .declined: "Not this time"
+            case .mine: String(localized: "Yours")
+            case .sent: String(localized: "Sent to us")
+            case .checking: String(localized: "Being checked")
+            case .published: String(localized: "First find", comment: "label on a tree you found first")
+            case .declined: String(localized: "Not this time")
             }
         }
     }
@@ -229,7 +229,7 @@ final class Sightings {
             guard treeId != nil, photo != nil else { return nil }
             switch status {
             case .published:
-                return onItsPage ? "Your photo is on this page" : "Your photo is on the tree's page"
+                return onItsPage ? String(localized: "Your photo is on this page") : String(localized: "Your photo is on the tree's page")
             case .declined:
                 return nil
             case .mine, .sent, .checking:

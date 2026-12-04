@@ -118,7 +118,7 @@ public final class CatalogueStore {
 
         guard let trees = read("trees", bundle?.trees),
               let walks = read("walks", bundle?.walks) else {
-            return .failed("the bundled catalogue is missing from the app")
+            return .failed(String(localized: "the bundled catalogue is missing from the app"))
         }
         do {
             return .ok(try decode(trees: trees,
@@ -144,7 +144,7 @@ public final class CatalogueStore {
                                           species: bundle.species.flatMap { try? Data(contentsOf: $0) },
                                           browse: bundle.browse.flatMap { try? Data(contentsOf: $0) })
             else {
-                return .failed("the catalogue would not decode: \(error)")
+                return .failed(String(localized: "the catalogue would not decode: \(String(describing: error))"))
             }
             return .fellBackToTheBundle(fresh)
         }

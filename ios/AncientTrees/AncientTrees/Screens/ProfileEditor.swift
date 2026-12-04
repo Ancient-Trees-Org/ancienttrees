@@ -60,7 +60,7 @@ struct ProfileEditor: View {
 
                         PhotosPicker(selection: $picked, matching: .images) {
                             Text(preview == nil && profiles.me?.avatar_url == nil
-                                 ? "Choose a photo" : "Change photo")
+                                 ? String(localized: "Choose a photo") : String(localized: "Change photo"))
                                 .frame(minHeight: 44)
                                 .contentShape(.rect)
                         }
@@ -159,7 +159,7 @@ struct ProfileEditor: View {
             guard let token = await account.freshToken() else {
                 // The commonest cause by far, and the one that was silent: a
                 // token that has expired and could not be renewed.
-                reason = "your sign-in has expired"
+                reason = String(localized: "your sign-in has expired")
                 saving = false; failed = true; return
             }
             var url = profiles.me?.avatar_url
@@ -177,8 +177,8 @@ struct ProfileEditor: View {
             }
             saving = false
             if ok { dismiss() } else {
-                reason = countryFailed ? "your country would not save"
-                    : Avatars.lastFailure.map { "\($0) would not upload" } ?? "the server refused it"
+                reason = countryFailed ? String(localized: "your country would not save")
+                    : Avatars.lastFailure.map { String(localized: "\($0) would not upload") } ?? String(localized: "the server refused it")
                 failed = true
             }
         }
@@ -186,7 +186,7 @@ struct ProfileEditor: View {
 
     /// What the Country row shows: the flag and name, or "Don't show".
     private var countryShown: String {
-        country.flatMap { code in Self.countries.first { $0.code == code } }.map(Self.row) ?? "Don't show"
+        country.flatMap { code in Self.countries.first { $0.code == code } }.map(Self.row) ?? String(localized: "Don't show", comment: "country row: show no country")
     }
 
     /// A picker row: the flag, then the country's name.
@@ -225,13 +225,13 @@ struct CountryList: View {
     var body: some View {
         ScrollViewReader { reader in
             List {
-                if query.isEmpty { pickRow(nil, "Don't show") }
+                if query.isEmpty { pickRow(nil, String(localized: "Don't show", comment: "country row: show no country")) }
                 ForEach(Self.matching(query), id: \.code) { c in
                     pickRow(c.code, ProfileEditor.row(c))
                 }
             }
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
-                        prompt: "Search countries")
+                        prompt: String(localized: "Search countries"))
             .navigationTitle("Country")
             .navigationBarTitleDisplayMode(.inline)
             .onAppear { if let country { reader.scrollTo(country, anchor: .center) } }
@@ -276,7 +276,7 @@ enum Avatars {
             // WHY, not just no. A failure that says nothing is a failure nobody
             // can fix, and this one cost an afternoon of guessing between an
             // expired token, a bucket policy and a size limit (2026-08-27).
-            lastFailure = "the picture"
+            lastFailure = String(localized: "the picture")
             return nil
         }
         _ = body

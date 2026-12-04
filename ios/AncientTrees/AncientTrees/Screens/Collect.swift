@@ -261,7 +261,7 @@ struct CollectView: View {
         if countries.count > 1 {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
-                    FilterChip(label: "All \(total)", icon: nil,
+                    FilterChip(label: String(localized: "All \(total)", comment: "filter chip: every country, with the number of trees"), icon: nil,
                                on: country == nil) { country = nil }
                     ForEach(countries, id: \.name) { c in
                         FilterChip(label: "\(c.name) \(c.count)", icon: nil,
@@ -679,8 +679,8 @@ struct CollectView: View {
         // Still pinned as the section header, for the reason given above:
         // the control must not move while the list under it is rebuilt.
         HStack(spacing: 24) {
-            laneTab("Collected", .seen, id: "lane-collected")
-            laneTab("Want to visit", .want, id: "lane-want")
+            laneTab(String(localized: "Collected", comment: "My trees lane: trees you collected"), .seen, id: "lane-collected")
+            laneTab(String(localized: "Want to visit"), .want, id: "lane-want")
             Spacer(minLength: 0)
         }
         .overlay(alignment: .bottom) {
@@ -1036,8 +1036,8 @@ struct CollectView: View {
                     Text(editable
                          ? (profiles.me?.display_name
                             ?? account.email?.split(separator: "@").first.map(String.init)
-                            ?? "Your trees")
-                         : "Your trees")
+                            ?? String(localized: "Your trees"))
+                         : String(localized: "Your trees"))
                         .font(.brand(22, .bold, relativeTo: .title3))
                         .foregroundStyle(Brand.ink)
                         .lineLimit(2).truncationMode(.tail)
@@ -1114,8 +1114,9 @@ struct CollectView: View {
                             // it does not fake one.
                             // Taps, not Buttons: this header is the sheet's
                             // handle (BottomSheet sheetTap, 2026-11-05).
-                            (Text("\(profiles.followers)").fontWeight(.semibold).foregroundStyle(Brand.ink)
-                                + Text(profiles.followers == 1 ? " follower" : " followers"))
+                            (profiles.followers == 1
+                                ? Text("\(Text("1").fontWeight(.semibold).foregroundStyle(Brand.ink)) follower")
+                                : Text("\(Text("\(profiles.followers)").fontWeight(.semibold).foregroundStyle(Brand.ink)) followers"))
                                 // The 44 INSIDE the control, so it is 44 tall
                                 // (appfit measured 20 when the frame sat outside).
                                 .frame(minHeight: 44)
@@ -1204,7 +1205,7 @@ struct CollectView: View {
 
     private func distanceLabel(_ t: Tree) -> String {
         let km = t.distanceKm(from: origin.lat, origin.lng)
-        return km < 1 ? "\(Int(km * 1000)) m" : String(format: "%.1f km", km)
+        return km < 1 ? String(localized: "\(Int(km * 1000)) m") : String(localized: "\(km.formatted(.number.precision(.fractionLength(1)))) km")
     }
 
     /// The headline, which used to state a number it could not know.
@@ -1213,8 +1214,8 @@ struct CollectView: View {
     /// anything. The known one is unchanged; the unknown one drops the distance
     /// rather than softening it, because a hedge is still a claim.
     static func missionTitle(locationKnown: Bool, distance: String) -> String {
-        locationKnown ? "Your first tree is \(distance) away"
-                      : "Start with this tree"
+        locationKnown ? String(localized: "Your first tree is \(distance) away")
+                      : String(localized: "Start with this tree")
     }
 
     /// Hands the photograph from the empty state's pair to the add flow,

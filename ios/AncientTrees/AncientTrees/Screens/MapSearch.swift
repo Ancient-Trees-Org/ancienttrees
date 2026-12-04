@@ -52,11 +52,11 @@ struct MapSearch: View {
         var id: String { rawValue }
         var label: String {
             switch self {
-            case .top: "Top results"
-            case .places: "Places"
-            case .species: "Species"
-            case .trees: "Trees"
-            case .people: "People"
+            case .top: String(localized: "Top results")
+            case .places: String(localized: "Places")
+            case .species: String(localized: "Species")
+            case .trees: String(localized: "Trees")
+            case .people: String(localized: "People")
             }
         }
     }
@@ -397,7 +397,7 @@ struct MapSearch: View {
         ForEach([top] + realPlaces.filter { $0 != top }) { p in
             Button { pick(.place(name: p.name, lat: p.lat, lng: p.lng)) } label: {
                 EmptyPlaceRow(name: p.name,
-                              sub: p.country.isEmpty ? "Show on the map" : "\(p.country) · show on the map",
+                              sub: p.country.isEmpty ? String(localized: "Show on the map") : String(localized: "\(p.country) · show on the map"),
                               icon: "mappin.and.ellipse")
             }
             .buttonStyle(.plain)
@@ -407,7 +407,7 @@ struct MapSearch: View {
             head("Nearest tree")
             Button { pick(.tree(n.tree)) } label: {
                 EmptyPlaceRow(name: n.tree.name,
-                              sub: "\(EmptyPlace.distance(n.km, units.unit)) from \(top.name) · \(n.tree.city)",
+                              sub: String(localized: "\(EmptyPlace.distance(n.km, units.unit)) from \(top.name) · \(n.tree.city)"),
                               icon: "tree")
             }
             .buttonStyle(.plain)
@@ -445,7 +445,7 @@ struct MapSearch: View {
         var places: [Place] = []
         for c in countries where Self.fold(c.name).hasPrefix(q) {
             places.append(Place(id: "k:" + c.name, name: c.name,
-                                sub: "\(treesLabel(c.count)) in \(c.cities) \(c.cities == 1 ? "place" : "places")",
+                                sub: countrySub(c),
                                 icon: "globe.europe.africa", hit: .country(c.name)))
         }
         for c in biggestCities {
@@ -532,7 +532,8 @@ struct MapSearch: View {
     }
 
     private func countrySub(_ c: (name: String, count: Int, cities: Int)) -> String {
-        "\(treesLabel(c.count)) in \(c.cities) \(c.cities == 1 ? "place" : "places")"
+        c.cities == 1 ? String(localized: "\(treesLabel(c.count)) in 1 place")
+                      : String(localized: "\(treesLabel(c.count)) in \(c.cities) places")
     }
 
     private struct RecentRow {
@@ -565,7 +566,7 @@ struct MapSearch: View {
             case "place":
                 let p = e.ref.split(separator: ",").compactMap { Double($0) }
                 guard p.count == 2 else { return nil }
-                return RecentRow(entry: e, name: e.label, sub: Text(e.sub.isEmpty ? "Show on the map" : e.sub),
+                return RecentRow(entry: e, name: e.label, sub: Text(e.sub.isEmpty || e.sub == "Show on the map" ? String(localized: "Show on the map") : e.sub),
                                  hit: .place(name: e.label, lat: p[0], lng: p[1]))
             default:
                 return nil
@@ -658,7 +659,7 @@ struct MapSearch: View {
 
     // MARK: - the pieces
 
-    private func head(_ t: String) -> some View {
+    private func head(_ t: LocalizedStringKey) -> some View {
         Text(t)
             .font(.eyebrow).textCase(.uppercase).tracking(0.8)
             .foregroundStyle(Brand.inkSoft)

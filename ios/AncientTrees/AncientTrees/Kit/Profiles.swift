@@ -139,7 +139,7 @@ public final class Profiles {
             if let n = name?.trimmingCharacters(in: .whitespaces), !n.isEmpty { return n }
             let common = (species ?? "").split(separator: "(").first
                 .map { $0.trimmingCharacters(in: .whitespaces) } ?? ""
-            return common.isEmpty ? "A tree" : common
+            return common.isEmpty ? String(localized: "A tree") : common
         }
         /// The shared copy, the only photograph a visitor may load.
         public var photoURL: URL? {

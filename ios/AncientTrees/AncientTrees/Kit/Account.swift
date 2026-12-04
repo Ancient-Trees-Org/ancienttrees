@@ -400,7 +400,7 @@ public final class Account {
     public func sendCode(to address: String) async {
         let clean = address.trimmingCharacters(in: .whitespacesAndNewlines)
         guard clean.contains("@"), clean.count > 3 else {
-            problem = "That does not look like an email address."
+            problem = String(localized: "That does not look like an email address.")
             return
         }
         state = .working
@@ -434,7 +434,7 @@ public final class Account {
         guard let (_, resp) = try? await Net.data(for: r),
               let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             state = .signedOut
-            problem = "We could not send that just now. Try again in a minute."
+            problem = String(localized: "We could not send that just now. Try again in a minute.")
             return
         }
         state = .codeSent(email: clean)
@@ -456,7 +456,7 @@ public final class Account {
     public func verify(code: String, email: String) async {
         let clean = code.filter(\.isNumber)
         guard clean.count >= Self.codeLength else {
-            problem = "That code is \(Self.codeLength) digits."
+            problem = String(localized: "That code is \(Self.codeLength) digits.")
             return
         }
         state = .working
@@ -465,7 +465,7 @@ public final class Account {
                              body: ["email": email, "token": clean, "type": "email"])
         guard let parsed = await Self.send(r) else {
             state = .codeSent(email: email)
-            problem = "That code did not work. Check it, or ask for a new one."
+            problem = String(localized: "That code did not work. Check it, or ask for a new one.")
             return
         }
         store(parsed)
@@ -501,7 +501,7 @@ public final class Account {
                              body: ["refresh_token": refresh])
         guard let parsed = await Self.send(r) else {
             state = .signedOut
-            problem = "That sign-in link has already been used, or it has expired. Ask for a new one."
+            problem = String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one.")
             return false
         }
         store(parsed)
@@ -522,7 +522,7 @@ public final class Account {
                              body: ["provider": "apple", "id_token": idToken, "nonce": nonce])
         guard var parsed = await Self.send(r) else {
             state = .signedOut
-            problem = "Apple sign-in is not switched on yet. Use your email for now."
+            problem = String(localized: "Apple sign-in is not switched on yet. Use your email for now.")
             return
         }
         if let name, !name.trimmingCharacters(in: .whitespaces).isEmpty { parsed.providerName = name }
@@ -544,7 +544,7 @@ public final class Account {
         guard let access = f["access_token"], let refresh = f["refresh_token"] else {
             state = .signedOut
             problem = f["error_description"]?.replacingOccurrences(of: "+", with: " ")
-                ?? "Google sign-in is not switched on yet. Use your email for now."
+                ?? String(localized: "Google sign-in is not switched on yet. Use your email for now.")
             return
         }
         let expires = Double(f["expires_in"] ?? "3600") ?? 3600
@@ -674,7 +674,7 @@ public enum SignInReason: Equatable, Identifiable {
     /// once because it was written three times and they had already drifted
     /// into two different sentences, both of them about our plumbing rather
     /// than about what a person gets (Hidde, 2026-08-29).
-    public static let prompt = "Register and sign in to add and save trees."
+    public static let prompt = String(localized: "Register and sign in to add and save trees.")
 
 
     public var id: String { headline }
@@ -714,31 +714,31 @@ public enum SignInReason: Equatable, Identifiable {
         // The website's heading, word for word (Hidde, 2026-10-08: "the copy
         // on the login overlay in app is really poor, is the website better?").
         // It was: it says what you get rather than what to do.
-        case .general: "Keep your trees on every device"
+        case .general: String(localized: "Keep your trees on every device")
         // Short on purpose. An earlier version put the tree's name in the
         // headline and "Keep The Last Elm of Stationsplein" ran the full width
         // of the phone at title size, which is a layout that only holds for the
         // short names.
-        case .keepTree: "Sign in to keep this one"
-        case .feedback: "Sign in to have your say"
-        case .ambassador: "Sign in to apply"
-        case .follow(let name): "Sign in to follow \(name)"
-        case .addTree: "Sign in to add a tree"
+        case .keepTree: String(localized: "Sign in to keep this one")
+        case .feedback: String(localized: "Sign in to have your say")
+        case .ambassador: String(localized: "Sign in to apply")
+        case .follow(let name): String(localized: "Sign in to follow \(name)")
+        case .addTree: String(localized: "Sign in to add a tree")
         }
     }
 
     var detail: String {
         switch self {
         case .general, .keepTree:
-            "An account keeps what you collect and save."
+            String(localized: "An account keeps what you collect and save.")
         case .feedback:
-            "We check every vote, correction and tip, and your account lets us tell you what came of it."
+            String(localized: "We check every vote, correction and tip, and your account lets us tell you what came of it.")
         case .ambassador:
-            "We use your account to write to you about the list."
+            String(localized: "We use your account to write to you about the list.")
         case .follow:
-            "An account keeps who you follow, on every device."
+            String(localized: "An account keeps who you follow, on every device.")
         case .addTree:
-            "You can use your camera or your photos."
+            String(localized: "You can use your camera or your photos.")
         }
     }
 }

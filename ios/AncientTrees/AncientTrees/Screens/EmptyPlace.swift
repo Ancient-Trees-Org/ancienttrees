@@ -98,8 +98,8 @@ enum EmptyPlace {
     /// meaning anything, in the reader's own unit.
     static func distance(_ km: Double, _ unit: DistanceUnit) -> String {
         let v = unit == .metric ? km : km * 0.621371
-        let u = unit == .metric ? "km" : "mi"
-        return v < 10 ? String(format: "%.1f %@", v, u) : "\(Int(v.rounded())) \(u)"
+        let u = unit == .metric ? String(localized: "km", comment: "unit: kilometres") : String(localized: "mi", comment: "unit: miles")
+        return v < 10 ? String(localized: "\(v, specifier: "%.1f") \(u)") : String(localized: "\(Int(v.rounded())) \(u)")
     }
 }
 
@@ -116,7 +116,7 @@ struct EmptyPlaceCard: View {
                     .font(.system(size: 22, weight: .medium))
                     .foregroundStyle(Brand.inkSoft.opacity(0.6))
                     .accessibilityHidden(true)
-                Text(place.map { "No trees mapped in \($0) yet" } ?? "No trees mapped here yet")
+                Text(place.map { String(localized: "No trees mapped in \($0) yet") } ?? String(localized: "No trees mapped here yet"))
                     .font(.system(size: 16, weight: .semibold))
                     .foregroundStyle(Brand.ink)
                     .fixedSize(horizontal: false, vertical: true)

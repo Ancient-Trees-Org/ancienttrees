@@ -62,17 +62,17 @@ struct PrivacySettingsView: View {
         .sheet(isPresented: $confirmingPublic) {
             BrandSheet(
                 icon: "globe.europe.africa",
-                title: "Make your profile public?",
-                message: "Anyone can then open it, with or without an account.",
-                points: ["Your name and picture",
-                         "The trees you collected and want to visit",
-                         "Your badges"],
+                title: String(localized: "Make your profile public?"),
+                message: String(localized: "Anyone can then open it, with or without an account."),
+                points: [String(localized: "Your name and picture"),
+                         String(localized: "The trees you collected and want to visit"),
+                         String(localized: "Your badges")],
                 buttons: [
-                    .primary("Make public", id: "public-yes") {
+                    .primary(String(localized: "Make public"), id: "public-yes") {
                         confirmingPublic = false
                         setPublic(true)
                     },
-                    .quiet("Not now", id: "public-no") { confirmingPublic = false },
+                    .quiet(String(localized: "Not now", comment: "button: dismiss the question"), id: "public-no") { confirmingPublic = false },
                 ])
         }
         .sheet(isPresented: $editingProfile) { ProfileEditor() }

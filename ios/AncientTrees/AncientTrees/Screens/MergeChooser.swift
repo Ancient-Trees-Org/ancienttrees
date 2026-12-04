@@ -80,15 +80,15 @@ struct MergeChooser: View {
             .sheet(item: $confirming) { t in
                 BrandSheet(
                     icon: "arrow.triangle.merge",
-                    title: "Merge into \(t.name)?",
-                    message: "Your photos move to its page, and this copy leaves your trees.",
+                    title: String(localized: "Merge into \(t.name)?"),
+                    message: String(localized: "Your photos move to its page, and this copy leaves your trees."),
                     buttons: [
-                        .primary("Merge trees", id: "merge-confirm") {
+                        .primary(String(localized: "Merge trees"), id: "merge-confirm") {
                             confirming = nil
                             onMerge(t)
                             dismiss()
                         },
-                        .quiet("Cancel") { confirming = nil },
+                        .quiet(String(localized: "Cancel", comment: "button: dismiss the sheet")) { confirming = nil },
                     ])
             }
         }

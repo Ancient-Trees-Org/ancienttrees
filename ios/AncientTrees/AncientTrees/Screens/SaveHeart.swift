@@ -45,8 +45,8 @@ struct SaveHeart: View {
         Button(action: tap) { glyph }
             .buttonStyle(.plain)
             .accessibilityIdentifier("save-heart")
-            .accessibilityLabel(isSaved ? "Saved \(tree.name). Tap to remove"
-                                        : "Save \(tree.name)")
+            .accessibilityLabel(isSaved ? String(localized: "Saved \(tree.name). Tap to remove")
+                                        : String(localized: "Save \(tree.name)", comment: "VoiceOver label: save this tree to Want to visit"))
             .sensoryFeedback(.selection, trigger: isSaved)
     }
 
@@ -64,7 +64,7 @@ struct SaveHeart: View {
             // AT ONCE, WITH UNDO (Hidde, 2026-10-10: "your suggestion sounds
             // ok"): a save you can put back is not a question.
             saved.toggleSaved(tree.id)
-            navigator.snack = .init(text: "Removed from Want to visit", undo: .resave(tree.id))
+            navigator.snack = .init(text: String(localized: "Removed from Want to visit"), undo: .resave(tree.id))
         } else {
             saved.toggleSaved(tree.id)
             confirmAdded()
@@ -73,7 +73,7 @@ struct SaveHeart: View {
 
     private func confirmAdded() {
         withAnimation(.easeOut(duration: 0.2)) {
-            navigator.snack = .init(text: "Added to Want to visit", viewWantToVisit: true)
+            navigator.snack = .init(text: String(localized: "Added to Want to visit"), viewWantToVisit: true)
         }
     }
 

@@ -122,5 +122,14 @@ public final class Moderation {
         case spam = "Spam or advertising"
         case other = "Something else"
         public var id: String { rawValue }
+        /// What a person reads. The rawValue is what the report row stores, so it stays English.
+        public var label: String {
+            switch self {
+            case .offensive: String(localized: "An offensive name or picture")
+            case .impersonation: String(localized: "Pretending to be somebody else")
+            case .spam: String(localized: "Spam or advertising")
+            case .other: String(localized: "Something else")
+            }
+        }
     }
 }

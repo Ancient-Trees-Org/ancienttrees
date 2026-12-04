@@ -392,15 +392,15 @@ struct TreeDetail: View {
                 // and drops the cancel button with it.
                 .sheet(isPresented: $confirmingDiscard) {
                     BrandSheet(
-                        title: "Discard this tree?",
-                        message: "You will lose the photograph and what you have filled in.",
+                        title: String(localized: "Discard this tree?"),
+                        message: String(localized: "You will lose the photograph and what you have filled in."),
                         buttons: [
-                            .destructive("Discard", id: "discard-confirm") {
+                            .destructive(String(localized: "Discard"), id: "discard-confirm") {
                                 confirmingDiscard = false
                                 if let m = live { sightings.remove(m.id) }
                                 dismiss()
                             },
-                            .secondary("Keep editing") { confirmingDiscard = false },
+                            .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
                         ])
                 }
         }
@@ -461,7 +461,7 @@ struct TreeDetail: View {
                     ShareTo(url: URL(string: "https://ancienttrees.app" + tree.url)!,
                         subject: tree.name,
                         message: "\(tree.name), \(tree.city).",
-                        label: "Share this tree", from: "tree")
+                        label: String(localized: "Share this tree"), from: "tree")
                 // THE SAME ELLIPSIS ON OUR TREES (Hidde, 2026-08-26: "we hadden
                 // daar rechtsboven drie puntjes bedacht waar je eigenlijk alle
                 // feedback kon geven... goed om die ook te herhalen op de
@@ -598,9 +598,9 @@ struct TreeDetail: View {
                 // is "A tree in Amsterdam", and "You added A tree in
                 // Amsterdam" reads wrong. No "with your photograph": a tree
                 // can be saved without one.
-                title: "Added to your trees",
+                title: String(localized: "Added to your trees"),
                 message: savedName,
-                buttons: [.primary("Done", id: "saved-done") { savedName = nil }])
+                buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil }])
         }
         .fullScreenCover(isPresented: $showingPhoto) {
             if let p = tree.photo {
@@ -623,7 +623,7 @@ struct TreeDetail: View {
                         // its photograph is the tree. The tick stays either way.
                         onDelete: s.id == mine?.id ? nil : {
                             sightings.remove(s.id)
-                            navigator.snack = .init(text: "Photo deleted", symbol: "trash")
+                            navigator.snack = .init(text: String(localized: "Photo deleted"), symbol: "trash")
                         })
         }
         .sheet(isPresented: $sharing) { ShareSheet(items: shareItems) }
@@ -637,22 +637,22 @@ struct TreeDetail: View {
         .onChange(of: shareFailed) { _, failed in
             guard failed else { return }
             shareFailed = false
-            navigator.snack = .init(text: "That did not send. Try the link again when you have signal.",
+            navigator.snack = .init(text: String(localized: "That did not send. Try the link again when you have signal."),
                                     symbol: "wifi.exclamationmark")
         }
         .sheet(isPresented: $removing) {
             BrandSheet(
-                title: "Remove \(tree.name) from your trees?",
-                message: "Your photograph goes with it. Anything you already sent us stays with us.",
+                title: String(localized: "Remove \(tree.name) from your trees?"),
+                message: String(localized: "Your photograph goes with it. Anything you already sent us stays with us."),
                 buttons: [
-                    .destructive("Remove", id: "remove-mine-confirm") {
+                    .destructive(String(localized: "Remove"), id: "remove-mine-confirm") {
                         removing = false
                         if let m = mine {
                             sightings.remove(m.id)
                             dismiss()
                         }
                     },
-                    .secondary("Keep it") { removing = false },
+                    .secondary(String(localized: "Keep it")) { removing = false },
                 ])
         }
         // Suggest an edit's screen, sign-in and Pending check, hung on a background
@@ -1179,7 +1179,7 @@ struct TreeDetail: View {
         let shots = yourShots
         if !shots.isEmpty {
             VStack(alignment: .leading, spacing: 10) {
-                Text(shots.count == 1 ? "Your photograph" : "Your photographs")
+                Text(shots.count == 1 ? String(localized: "Your photograph") : String(localized: "Your photographs"))
                     .font(.shelfTitle).foregroundStyle(Brand.ink)
                 if let state = shots.first?.photoState(onItsPage: true) {
                     Text(state)
@@ -1435,9 +1435,9 @@ struct TreeDetail: View {
     /// comma is provenance, and provenance belongs in the story, which has
     /// room for a sentence.
     private var shortAge: String {
-        guard let raw = tree.age else { return mine != nil ? "Add" : "not recorded" }
+        guard let raw = tree.age else { return mine != nil ? String(localized: "Add", comment: "button: add the missing value") : String(localized: "not recorded", comment: "age field when nothing is known") }
         let first = Tree.firstAgeClause(of: raw)
-        return first.isEmpty ? raw : (first.count > 24 ? "see the story" : first)
+        return first.isEmpty ? raw : (first.count > 24 ? String(localized: "see the story") : first)
     }
 
     /// One sheet for every blank, because four sheets that differ by a
@@ -1481,10 +1481,10 @@ struct TreeDetail: View {
 
         var prompt: String {
             switch self {
-            case .name: "What do you call it?"
-            case .age: "How old is it, roughly?"
-            case .girth: "How far round is the trunk?"
-            case .story: "What makes this tree special?"
+            case .name: String(localized: "What do you call it?")
+            case .age: String(localized: "How old is it, roughly?")
+            case .girth: String(localized: "How far round is the trunk?")
+            case .story: String(localized: "What makes this tree special?")
             }
         }
 
@@ -1493,12 +1493,12 @@ struct TreeDetail: View {
         /// standing there without a tape (CONVENTIONS.md, 2026-09-11).
         var hint: String? {
             switch self {
-            case .girth: "In metres, at chest height. One hug is about 1.5 m."
+            case .girth: String(localized: "In metres, at chest height. One hug is about 1.5 m.")
             // Said where it is typed (Hidde, 2026-11-15: "zeg dus ook dat het
             // openbaar wordt"): once the tree is live these words become your
             // note on its page (scripts/reader_text_notes.py; CONVENTIONS.md,
             // "The words somebody types with a photograph").
-            case .story: "Shows on the tree's page with your profile name."
+            case .story: String(localized: "Shows on the tree's page with your profile name.")
             default: nil
             }
         }
@@ -1602,7 +1602,7 @@ struct TreeDetail: View {
 
     @ViewBuilder private var ageColumn: some View {
         if mine != nil, tree.age == nil {
-            column("Age") {
+            column(String(localized: "Age", comment: "facts column heading: the tree's age")) {
                 Button { editingTree = true } label: { addValue }
                     .buttonStyle(.plain)
                     .frame(minHeight: 44, alignment: .topLeading)
@@ -1610,7 +1610,7 @@ struct TreeDetail: View {
                     .accessibilityLabel("Add the age")
             }
         } else {
-            column(ageNumber != nil ? "Years old" : "Age") {
+            column(ageNumber != nil ? String(localized: "Years old", comment: "facts column heading above a number of years") : String(localized: "Age", comment: "facts column heading: the tree's age")) {
                 Text(ageNumber ?? shortAge)
                     .font(.brand(19, .bold, relativeTo: .headline))
                     .foregroundStyle(Brand.ink)
@@ -1648,7 +1648,7 @@ struct TreeDetail: View {
                 navigator.push = .species(tree.commonName)
             }
         } label: {
-            column("Species") {
+            column(String(localized: "Species", comment: "facts column heading")) {
                 if mine != nil, tree.species.isEmpty {
                     addValue
                 } else {
@@ -1673,8 +1673,8 @@ struct TreeDetail: View {
         .buttonStyle(.plain)
         .accessibilityIdentifier("tree-species-fact")
         .accessibilityLabel(mine != nil && tree.species.isEmpty
-                            ? "Add the species"
-                            : "\(tree.commonName), see every one of them")
+                            ? String(localized: "Add the species")
+                            : String(localized: "\(tree.commonName), see every one of them"))
     }
 
     /// "Add", never "Add it": Apple's writing guidance drops unnecessary words
@@ -1770,7 +1770,7 @@ struct TreeDetail: View {
     /// the menu. "Around the trunk" read as a sentence pretending to be a label
     /// (Hidde, 2026-09-11: "around the trunk als title wtf").
     private var girthColumn: some View {
-        column("Girth") {
+        column(String(localized: "Girth", comment: "facts column heading: trunk circumference")) {
             if let cm = tree.girthCm {
                 Text("\(Sightings.metres(cm)) m")
                     .font(.brand(19, .bold, relativeTo: .headline))
@@ -1885,7 +1885,12 @@ struct TreeDetail: View {
     }
 
     @ViewBuilder private func seasonTile(key: String, at: Int?, count: Int, lead: Bool) -> some View {
-        let name = key.prefix(1).uppercased() + key.dropFirst()
+        let name: String = switch key {
+        case "spring": String(localized: "Spring")
+        case "summer": String(localized: "Summer")
+        case "autumn": String(localized: "Autumn")
+        default: String(localized: "Winter")
+        }
         if let at {
             Button { photoAt = at; showingPhoto = true } label: {
                 VStack(spacing: 6) {
@@ -1948,7 +1953,7 @@ struct TreeDetail: View {
                 .contentShape(.rect)
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Add a photo taken in \(key)")
+            .accessibilityLabel("Add a photo taken in \(name.lowercased())")
             .accessibilityIdentifier("season-\(key)-add")
         }
     }
@@ -2017,7 +2022,7 @@ struct TreeDetail: View {
             // WHY GO is gone from both surfaces (2026-09-12). It printed a
             // compression of the story's own opening directly above the story.
             if tree.story.isEmpty, mine != nil {
-                blank("What makes this tree special?", .story)
+                blank(String(localized: "What makes this tree special?"), .story)
             } else {
                 // FOLDED TO ABOUT SIX LINES (Hidde, 2026-10-24: "look at the
                 // page holistically", lifting 2026-09-27's full text). AllTrails
@@ -2105,7 +2110,7 @@ struct TreeDetail: View {
             .fullScreenCover(isPresented: $suggesting) {
                 SuggestEdit(tree: tree, catalogue: catalogue, nearbySpecies: nearbySpecies) {
                     suggestionPending = true
-                    navigator.snack = .init(text: "Thanks, we will take a look.", symbol: "checkmark.circle")
+                    navigator.snack = .init(text: String(localized: "Thanks, we will take a look."), symbol: "checkmark.circle")
                 }
                 .environment(account)
             }
@@ -2177,33 +2182,33 @@ struct TreeDetail: View {
         }
         if !saved.isVisited(t.id) { saved.toggleVisited(t.id) }
         sightings.fold(m.id, into: t)
-        navigator.snack = .init(text: "Trees merged", symbol: "checkmark.seal")
+        navigator.snack = .init(text: String(localized: "Trees merged"), symbol: "checkmark.seal")
     }
 
     private func headline(for status: Sightings.Status) -> String {
         switch status {
-        case .published: "First find"
-        case .declined: "Yours only"
-        default: "Added to your trees"
+        case .published: String(localized: "First find")
+        case .declined: String(localized: "Yours only")
+        default: String(localized: "Added to your trees")
         }
     }
 
     private func sentence(for status: Sightings.Status) -> String {
         switch status {
         case .published:
-            "You put this tree on the map, so everybody can find it."
+            String(localized: "You put this tree on the map, so everybody can find it.")
         case .declined:
             // Honest, and it never was before: a declined tree carried the
             // sentence about us still looking at it, which is a promise we had
             // already broken by the time it was drawn.
-            "We could not add this one to our own map. It stays here, in your trees."
+            String(localized: "We could not add this one to our own map. It stays here, in your trees.")
         default:
             // His own sentence, verbatim (2026-08-25). What it replaced said
             // "This tree is yours. We have it too", which reads as a boast
             // about our own database at the moment somebody has just given us
             // something, and it never said what happens next. The reader is the
             // subject here and the next step is named.
-            "You've added this tree. We'll check it and then add it to our map."
+            String(localized: "You've added this tree. We'll check it and then add it to our map.")
         }
     }
 
@@ -2303,12 +2308,12 @@ struct TreeDetail: View {
                     .foregroundStyle(Brand.ink)
                 let here = notes.here(tree.id)
                 if let m = notes.mine {
-                    noteCard(body: m.body, date: m.date, name: "Your note",
+                    noteCard(body: m.body, date: m.date, name: String(localized: "Your note", comment: "label on the person's own note"),
                              avatar: profiles.me?.avatar_url, initial: profiles.me?.display_name.first,
                              mine: true)
                 }
                 ForEach(here) { n in
-                    noteCard(body: n.body, date: n.date, name: n.author_name ?? "A visitor",
+                    noteCard(body: n.body, date: n.date, name: n.author_name ?? String(localized: "A visitor", comment: "name for a person whose profile is private"),
                              avatar: n.author_avatar, initial: n.author_name?.first, mine: false,
                              onName: n.author_name == nil ? nil : { openNoteAuthor(n) })
                 }
@@ -2356,9 +2361,9 @@ struct TreeDetail: View {
                 await notes.load(tree: tree.id, near: [], token: await account.freshToken())
             }
             .sheet(isPresented: $writingNote) {
-                BrandSheet(title: "A note for the next visitor", message: tree.name,
+                BrandSheet(title: String(localized: "A note for the next visitor"), message: tree.name,
                            buttons: noteSheetButtons,
-                           footnote: noteFailed ? "That did not go through. Try again in a moment." : nil,
+                           footnote: noteFailed ? String(localized: "That did not go through. Try again in a moment.") : nil,
                            extra: { noteFields })
             }
             .sheet(isPresented: $noteSignIn, onDismiss: { if account.isSignedIn { openNote() } }) {
@@ -2438,7 +2443,7 @@ struct TreeDetail: View {
     /// inside the sheet.
     private func noteButton(onGrey: Bool) -> some View {
         Button { openNote() } label: {
-            Label(notes.mine == nil ? "Write a note" : "Edit your note",
+            Label(notes.mine == nil ? String(localized: "Write a note") : String(localized: "Edit your note"),
                   systemImage: "square.and.pencil")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Brand.ink)
@@ -2469,12 +2474,12 @@ struct TreeDetail: View {
     /// note reopens it prefilled with Save and Delete.
     private var noteSheetButtons: [SheetButton] {
         var b: [SheetButton] = [
-            .primary(notes.mine == nil ? "Add note" : "Save note", id: "tree-note-send") { submitNote() },
+            .primary(notes.mine == nil ? String(localized: "Add note") : String(localized: "Save note"), id: "tree-note-send") { submitNote() },
         ]
         if notes.mine != nil {
-            b.append(.destructiveQuiet("Delete note", id: "tree-note-delete") { deleteNote() })
+            b.append(.destructiveQuiet(String(localized: "Delete note"), id: "tree-note-delete") { deleteNote() })
         }
-        b.append(.quiet("Cancel") { writingNote = false })
+        b.append(.quiet(String(localized: "Cancel")) { writingNote = false })
         return b
     }
 
@@ -2500,8 +2505,8 @@ struct TreeDetail: View {
             Text("For example: \u{201C}Best seen from the north side around four, when the sun comes through.\u{201D} Or: \u{201C}There was a church on this square until 1755.\u{201D}")
                 .font(.footnote).foregroundStyle(Brand.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)
-            Text(named.map { "Shown as \($0)." }
-                 ?? "Shown as \u{201C}A visitor\u{201D}.")
+            Text(named.map { String(localized: "Shown as \($0).") }
+                 ?? String(localized: "Shown as \u{201C}A visitor\u{201D}."))
                 .font(.footnote).foregroundStyle(Brand.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -2543,7 +2548,7 @@ struct TreeDetail: View {
             if ok {
                 writingNote = false
                 guard !body.isEmpty else { return }
-                navigator.snack = .init(text: "Note deleted", symbol: "trash", undoAction: { [notes, account] in
+                navigator.snack = .init(text: String(localized: "Note deleted"), symbol: "trash", undoAction: { [notes, account] in
                     Task {
                         guard let t = await account.freshToken() else { return }
                         _ = await notes.save(tree: treeId, body: body, token: t)
@@ -2819,17 +2824,20 @@ struct TreeDetail: View {
     }
 
     private var takeMeThereLabel: String {
-        guard let d = kmAway else { return "Take me there" }
-        let far = d < 1 ? "\(Int((d * 1000 / 50).rounded() * 50)) m"
-            : d < 10 ? String(format: "%.1f km", d) : "\(Int(d.rounded())) km"
-        return "Take me there · " + far
+        guard let d = kmAway else { return String(localized: "Take me there") }
+        if d < 1 {
+            return String(localized: "Take me there · \(Int((d * 1000 / 50).rounded() * 50)) m")
+        } else if d < 10 {
+            return String(localized: "Take me there · \(String(format: "%.1f", d)) km")
+        }
+        return String(localized: "Take me there · \(Int(d.rounded())) km")
     }
 
     private var collected: Bool { saved.isVisited(tree.id) }
 
     private var collectedOn: String? {
         guard let d = saved.collected.first(where: { $0.treeId == tree.id })?.visitedAt else { return nil }
-        return "On " + d.formatted(.dateTime.day().month(.wide).year()) + "."
+        return String(localized: "On \(d.formatted(.dateTime.day().month(.wide).year())).", comment: "collected on a date, e.g. On 3 December 2026.")
     }
 
     /// SIGN IN FIRST, THEN THE OVERLAY (Hidde, 2026-10-12: "make sure you do
@@ -2889,13 +2897,13 @@ struct TreeDetail: View {
     @ViewBuilder private var collectChoice: some View {
         BrandSheet(
                 icon: collected ? "checkmark.seal" : "camera",
-                title: collected ? "You collected \(tree.name)" : "Collect \(tree.name)",
-                message: collected ? collectedOn : "Take a photograph to add it to your trees.",
+                title: collected ? String(localized: "You collected \(tree.name)") : String(localized: "Collect \(tree.name)"),
+                message: collected ? collectedOn : String(localized: "Take a photograph to add it to your trees."),
                 buttons: [
-                    .primary("Take a photograph", "camera", id: "collect-with-photo") { startPhoto(.camera) },
-                    .secondary("Choose from your photos", "photo.on.rectangle", id: "collect-from-library") { startPhoto(.library) },
+                    .primary(String(localized: "Take a photograph"), "camera", id: "collect-with-photo") { startPhoto(.camera) },
+                    .secondary(String(localized: "Choose from your photos"), "photo.on.rectangle", id: "collect-from-library") { startPhoto(.library) },
                 ] + (collected
-                    ? [.destructiveQuiet("Remove from collected", id: "uncollect") { uncollectWithUndo() }]
+                    ? [.destructiveQuiet(String(localized: "Remove from collected"), id: "uncollect") { uncollectWithUndo() }]
                     // NO "Collect without a photograph" since 2026-10-14 (Hidde:
                     // "it makes it more special to collect them and forces
                     // people to participate and make photos"). Trees collected
@@ -2913,7 +2921,7 @@ struct TreeDetail: View {
         let when = saved.collected.first(where: { $0.treeId == tree.id })?.visitedAt ?? Date()
         afterChoice = {
             if saved.isVisited(tree.id) { saved.toggleVisited(tree.id) }
-            navigator.snack = .init(text: "Removed from collected", symbol: "checkmark.seal",
+            navigator.snack = .init(text: String(localized: "Removed from collected"), symbol: "checkmark.seal",
                                     undo: .recollect(tree.id, when))
         }
         choosingCollect = false
@@ -3040,7 +3048,7 @@ struct TreeDetail: View {
                 // me there sends you out of the app).
                 if standingHere {
                     Button { openCollectChoice() } label: {
-                        Label(collected ? "Collected" : "Collect this tree",
+                        Label(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"),
                               systemImage: collected ? "checkmark.seal.fill" : "camera")
                             .lineLimit(1)
                     }
@@ -3087,7 +3095,7 @@ struct TreeDetail: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("tree-add-photo-bar")
-                    .accessibilityLabel(collected ? "Collected" : "Collect this tree")
+                    .accessibilityLabel(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"))
                 }
             }
             // NOT ON YOUR OWN TREE: a tree you added is in your collection

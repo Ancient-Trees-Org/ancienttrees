@@ -84,7 +84,7 @@ struct PersonProfileView: View {
                     } label: {
                         Image(systemName: "ellipsis")
                     }
-                    .accessibilityLabel("More about \(profile?.display_name ?? knownName ?? "this person")")
+                    .accessibilityLabel("More about \(profile?.display_name ?? knownName ?? String(localized: "this person"))")
                     .accessibilityIdentifier("person-profile-more")
                 }
             }
@@ -122,7 +122,7 @@ struct PersonProfileView: View {
     }
 
     @ViewBuilder private var counts: some View {
-        countButton("**\(followers)** \(followers == 1 ? "follower" : "followers")", id: "person-followers") {
+        countButton(followers == 1 ? "**\(followers)** follower" : "**\(followers)** followers", id: "person-followers") {
             openList(followers: true)
         }
         countButton("**\(profile?.following ?? 0)** following", id: "person-following") {
@@ -234,8 +234,8 @@ struct PersonProfileView: View {
 
     private var lanePicker: some View {
         HStack(spacing: 24) {
-            laneTab("Collected", .seen, id: "person-lane-collected")
-            laneTab("Want to visit", .want, id: "person-lane-want")
+            laneTab(String(localized: "Collected", comment: "My trees lane: trees you collected"), .seen, id: "person-lane-collected")
+            laneTab(String(localized: "Want to visit"), .want, id: "person-lane-want")
             Spacer(minLength: 0)
         }
         .overlay(alignment: .bottom) { Rectangle().fill(Brand.hairline).frame(height: 1) }

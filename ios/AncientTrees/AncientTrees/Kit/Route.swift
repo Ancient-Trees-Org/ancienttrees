@@ -87,11 +87,11 @@ public enum Route: Hashable {
         case cities, countries, species, oldest, islands
         public var title: String {
             switch self {
-            case .cities: "Tree cities"
-            case .countries: "Tree countries"
-            case .species: "Species"
-            case .oldest: "The oldest trees we map"
-            case .islands: "Tree islands"
+            case .cities: String(localized: "Tree cities")
+            case .countries: String(localized: "Tree countries")
+            case .species: String(localized: "Species")
+            case .oldest: String(localized: "The oldest trees we map")
+            case .islands: String(localized: "Tree islands")
             }
         }
     }

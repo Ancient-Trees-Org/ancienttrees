@@ -112,8 +112,8 @@ struct ActivityView: View {
                 // would make the line false. Instagram's Notifications has none.
                 let fresh = store.rows.filter(\.is_new)
                 let old = store.rows.filter { !$0.is_new }
-                if !fresh.isEmpty { section("New", fresh) }
-                if !old.isEmpty { section("Earlier", old) }
+                if !fresh.isEmpty { section(String(localized: "New", comment: "Activity heading: notifications not yet seen"), fresh) }
+                if !old.isEmpty { section(String(localized: "Earlier", comment: "Activity heading: older notifications"), old) }
                 if store.loaded && store.rows.isEmpty {
                     Text("Nothing yet. When someone gives one of your photographs a heart or follows you, it shows here.")
                         .font(.callout).foregroundStyle(Brand.inkSoft)
@@ -153,7 +153,7 @@ struct ActivityView: View {
     /// "X started following you.", and Follow back or Following at the end,
     /// the pill Find people draws. The face and words open their profile.
     @ViewBuilder private func followRow(_ r: ActivityStore.Row) -> some View {
-        let name = r.names?.first ?? "A visitor"
+        let name = r.names?.first ?? String(localized: "A visitor", comment: "name for a person whose profile is private")
         let on = r.following ?? false
         HStack(spacing: 12) {
             Button {
@@ -162,7 +162,7 @@ struct ActivityView: View {
                 HStack(spacing: 12) {
                     ActivityFace(name: name, avatar: r.avatars?.first.flatMap { $0.isEmpty ? nil : $0 })
                         .frame(width: 44, height: 40)
-                    (Text((try? AttributedString(markdown: "**\(name)** started following you.")) ?? AttributedString(name))
+                    (Text((try? AttributedString(markdown: String(localized: "**\(name)** started following you."))) ?? AttributedString(name))
                      + Text("  " + (SentAgo.short(r.latest_at) ?? "")).foregroundColor(Brand.inkSoft))
                         .font(.system(size: 14))
                         .foregroundStyle(Brand.ink)
@@ -217,7 +217,7 @@ struct ActivityView: View {
         } label: {
             HStack(spacing: 12) {
                 faces(r)
-                (Text(words(r, tree?.name ?? "a tree")) + Text("  " + (SentAgo.short(r.latest_at) ?? "")).foregroundColor(Brand.inkSoft))
+                (Text(words(r, tree?.name ?? String(localized: "a tree", comment: "fallback for a tree name in a sentence"))) + Text("  " + (SentAgo.short(r.latest_at) ?? "")).foregroundColor(Brand.inkSoft))
                     .font(.system(size: 14))
                     .foregroundStyle(Brand.ink)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -238,11 +238,11 @@ struct ActivityView: View {
 
     private func words(_ r: ActivityStore.Row, _ tree: String) -> AttributedString {
         let names = r.names ?? []
-        let a = names.first ?? "A visitor"
+        let a = names.first ?? String(localized: "A visitor", comment: "name for a person whose profile is private")
         var s: String
-        if r.hearts <= 1 { s = "**\(a)** gave your photograph of **\(tree)** a heart." }
-        else if r.hearts == 2, names.count > 1 { s = "**\(a)** and **\(names[1])** gave your photograph of **\(tree)** a heart." }
-        else { s = "**\(a)** and **\(r.hearts - 1) others** gave your photograph of **\(tree)** a heart." }
+        if r.hearts <= 1 { s = String(localized: "**\(a)** gave your photograph of **\(tree)** a heart.") }
+        else if r.hearts == 2, names.count > 1 { s = String(localized: "**\(a)** and **\(names[1])** gave your photograph of **\(tree)** a heart.") }
+        else { s = String(localized: "**\(a)** and **\(r.hearts - 1) others** gave your photograph of **\(tree)** a heart.") }
         return (try? AttributedString(markdown: s)) ?? AttributedString(s)
     }
 
@@ -252,7 +252,7 @@ struct ActivityView: View {
         let n = max(1, min(2, names.count))
         return ZStack(alignment: .topLeading) {
             ForEach(0..<n, id: \.self) { i in
-                let name = i < names.count ? names[i] : "A visitor"
+                let name = i < names.count ? names[i] : String(localized: "A visitor", comment: "name for a person whose profile is private")
                 let av = i < avs.count && !avs[i].isEmpty ? avs[i] : nil
                 ActivityFace(name: name, avatar: av)
                     .offset(x: CGFloat(i) * 14, y: n == 1 ? 5 : CGFloat(i) * 10)

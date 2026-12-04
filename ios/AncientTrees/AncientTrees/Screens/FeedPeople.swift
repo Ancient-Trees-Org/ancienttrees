@@ -46,7 +46,7 @@ struct FeedPeopleRow: View {
                 // up with the rows above and below, and the cards scroll to
                 // the screen's edge (Discover's shelves do the same).
                 VStack(alignment: .leading, spacing: 12) {
-                    ShelfHeader(title: "People you may know", seeAll: { navigator.push = .findPeople })
+                    ShelfHeader(title: String(localized: "People you may know"), seeAll: { navigator.push = .findPeople })
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 12) {
                             ForEach(shown, id: \.profile.user_id) { card($0) }
@@ -66,7 +66,7 @@ struct FeedPeopleRow: View {
                 // frame, its cards as pulsing blocks (LoadingBlock, Airbnb's way;
                 // CONVENTIONS.md "A row that loads from the server").
                 VStack(alignment: .leading, spacing: 12) {
-                    ShelfHeader(title: "People you may know")
+                    ShelfHeader(title: String(localized: "People you may know"))
                     HStack(spacing: 12) {
                         ForEach(0..<3, id: \.self) { i in
                             card(DemoPeople.suggestions[0]).hidden()

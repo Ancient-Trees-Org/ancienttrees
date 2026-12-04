@@ -111,7 +111,7 @@ struct PinPicker: View {
                 Divider().overlay(Brand.hairline)
                 Button { go(to: c) } label: {
                     EmptyPlaceRow(name: String(format: "%.5f, %.5f", c.latitude, c.longitude),
-                                  sub: "Coordinates", icon: "scope", inset: 12)
+                                  sub: String(localized: "Coordinates", comment: "row subtitle under a latitude, longitude pair"), icon: "scope", inset: 12)
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("pin-address-coordinates")

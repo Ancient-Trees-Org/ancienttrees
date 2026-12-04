@@ -2445,7 +2445,7 @@ final class RecentreButton: UIButton {
         // 2.5:1 on the near-black button this control wears in the dark.
         tintColor = UIColor(Brand.moss)
         setImage(UIImage(systemName: "location.fill"), for: .normal)
-        accessibilityLabel = "Back to my location"
+        accessibilityLabel = String(localized: "Back to my location")
         accessibilityIdentifier = "map-recentre"
         addTarget(self, action: #selector(recentre), for: .touchUpInside)
     }

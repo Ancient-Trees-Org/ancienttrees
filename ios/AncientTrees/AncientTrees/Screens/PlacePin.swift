@@ -111,10 +111,10 @@ struct PlacePin: View {
                     Text("Drag the map until the pin sits on the tree.")
                         .font(.subheadline).foregroundStyle(Brand.ink)
                     Text(onPlaced != nil
-                         ? (movedMetres < 5 ? "Zoom in as far as you like, then move the map to your tree."
-                                            : "That is \(movedMetres) m from where the pin was.")
-                         : (movedMetres < 5 ? "Zoom in as far as you like. You can send once you have moved the pin."
-                                            : "That is \(movedMetres) m from where we have it."))
+                         ? (movedMetres < 5 ? String(localized: "Zoom in as far as you like, then move the map to your tree.")
+                                            : String(localized: "That is \(movedMetres) m from where the pin was."))
+                         : (movedMetres < 5 ? String(localized: "Zoom in as far as you like. You can send once you have moved the pin.")
+                                            : String(localized: "That is \(movedMetres) m from where we have it.")))
                         .font(.caption).foregroundStyle(Brand.inkSoft)
                     Button {
                         if let onPlaced { onPlaced(here); dismiss(); return }

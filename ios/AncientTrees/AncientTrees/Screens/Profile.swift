@@ -189,7 +189,7 @@ struct ProfileView: View {
                     // to carry live on My trees.
                     Text(profiles.me?.display_name
                          ?? account.email?.split(separator: "@").first.map(String.init)
-                         ?? "Signed in")
+                         ?? String(localized: "Signed in"))
                         .font(.brand(19, .bold, relativeTo: .headline))
                         .foregroundStyle(Brand.ink).lineLimit(1)
                     if let e = account.email {
@@ -251,7 +251,7 @@ struct ProfileView: View {
                         ForEach(DistanceUnit.allCases) { u in Text(u.label).tag(u) }
                     }
                 } label: {
-                    PrefRow(symbol: "ruler", title: "Distances", value: units.unit.label)
+                    PrefRow(symbol: "ruler", title: String(localized: "Distances", comment: "settings row: miles or kilometers"), value: units.unit.label)
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -267,7 +267,7 @@ struct ProfileView: View {
                         ForEach(AppTheme.allCases) { t in Text(t.label).tag(t) }
                     }
                 } label: {
-                    PrefRow(symbol: "circle.lefthalf.filled", title: "Dark mode", value: appearance.theme.label)
+                    PrefRow(symbol: "circle.lefthalf.filled", title: String(localized: "Dark mode"), value: appearance.theme.label)
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -296,8 +296,8 @@ struct ProfileView: View {
                         }
                     }
                 } label: {
-                    PrefRow(symbol: "arrow.turn.up.right", title: "Directions",
-                            value: Directions.MapsApp(rawValue: directionsApp)?.label ?? "Ask each time")
+                    PrefRow(symbol: "arrow.turn.up.right", title: String(localized: "Directions", comment: "settings row: which maps app opens for directions"),
+                            value: Directions.MapsApp(rawValue: directionsApp)?.label ?? String(localized: "Ask each time"))
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
@@ -433,9 +433,9 @@ struct ProfileView: View {
                 // The reason to tap is the row's subtitle, as Apple's own
                 // Settings rows carry one (Hidde, 2026-11-04: "als
                 // ondertitel van rate the app"; his line, word for word).
-                link("Rate the app", "star",
+                link(String(localized: "Rate the app"), "star",
                      "https://apps.apple.com/app/id6806177833?action=write-review",
-                     subtitle: "A good rating helps others find Ancient Trees.")
+                     subtitle: String(localized: "A good rating helps others find Ancient Trees."))
             }
             .brandCard()
         }
@@ -451,9 +451,9 @@ struct ProfileView: View {
                 // under them sits at 16, which appfit reads as a drift and a
                 // reader reads as sloppy without being able to name it.
             VStack(spacing: 0) {
-                link("Privacy", "lock", "https://ancienttrees.app/privacy")
+                link(String(localized: "Privacy", comment: "link to the privacy policy"), "lock", "https://ancienttrees.app/privacy")
                 Divider().padding(.leading, 48)
-                link("Terms", "doc", "https://ancienttrees.app/terms")
+                link(String(localized: "Terms", comment: "link to the terms of use"), "doc", "https://ancienttrees.app/terms")
                 Divider().padding(.leading, 48)
                 // The map credit lives one level down now (Hidde, 2026-08-25:
                 // "zet het in de legal rij zo ver mogelijk weg"). It used to
@@ -567,7 +567,7 @@ struct ProfileView: View {
         let info = Bundle.main.infoDictionary
         let v = info?["CFBundleShortVersionString"] as? String ?? "?"
         let b = info?["CFBundleVersion"] as? String ?? "?"
-        return "Version \(v) (\(b))"
+        return String(localized: "Version \(v) (\(b))")
     }
 
     private var version: some View {
@@ -602,7 +602,7 @@ struct ProfileView: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text("You are signed in as")
                     .font(.footnote).foregroundStyle(Brand.inkSoft)
-                Text(account.email ?? "Signed in")
+                Text(account.email ?? String(localized: "Signed in"))
                     .font(.brand(20, .bold)).foregroundStyle(Brand.ink)
                 Text("We keep your collection under this address. Sign in on ancienttrees.app with the same one and it is there too.")
                     .font(.footnote).foregroundStyle(Brand.inkSoft)
@@ -623,7 +623,7 @@ struct ProfileView: View {
                 Spacer()
                 Text("Type DELETE to confirm")
                     .font(.footnote).foregroundStyle(Brand.inkSoft)
-                TextField("DELETE", text: $typedToConfirm)
+                TextField(String("DELETE"), text: $typedToConfirm)
                     .textInputAutocapitalization(.characters)
                     .autocorrectionDisabled()
                     // RETURN PUTS THE KEYBOARD AWAY, and it is not a nicety.
@@ -657,14 +657,14 @@ struct ProfileView: View {
             // the Settings screen, which cannot present over its own sheet.
             .sheet(isPresented: $confirmingDelete) {
                 BrandSheet(
-                    title: "Delete your account?",
-                    message: "We will delete your email address and your collection. You cannot undo this.",
+                    title: String(localized: "Delete your account?"),
+                    message: String(localized: "We will delete your email address and your collection. You cannot undo this."),
                     buttons: [
-                        .destructive("Delete", id: "delete-final") {
+                        .destructive(String(localized: "Delete", comment: "button: delete the account"), id: "delete-final") {
                             confirmingDelete = false
                             Task { deleteFailed = !(await account.deleteAccount()) }
                         },
-                        .secondary("Cancel", id: "delete-cancel") { confirmingDelete = false },
+                        .secondary(String(localized: "Cancel"), id: "delete-cancel") { confirmingDelete = false },
                     ])
             }
             // NAMED FOR WHAT IT IS. It was "Account" while the row into it
@@ -781,14 +781,14 @@ struct ProfileView: View {
             .launchSheet("-signoutask", isPresented: $confirmingSignOut)
             .sheet(isPresented: $confirmingSignOut) {
                 BrandSheet(
-                    title: "Sign out?",
-                    message: "Your collection stays in your account. Sign in again on any phone and it comes back.",
+                    title: String(localized: "Sign out?"),
+                    message: String(localized: "Your collection stays in your account. Sign in again on any phone and it comes back."),
                     buttons: [
-                        .destructive("Sign out", id: "signout-confirm") {
+                        .destructive(String(localized: "Sign out", comment: "button: sign out"), id: "signout-confirm") {
                             confirmingSignOut = false
                             signOutNow()
                         },
-                        .secondary("Cancel", id: "signout-cancel") { confirmingSignOut = false },
+                        .secondary(String(localized: "Cancel"), id: "signout-cancel") { confirmingSignOut = false },
                     ])
             }
         }

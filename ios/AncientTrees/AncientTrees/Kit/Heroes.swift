@@ -64,7 +64,7 @@ public enum Heroes {
     /// The credit a licence obliges us to show, per photograph; nil where the
     /// licence asks for none (our own, Unsplash).
     public static let credits: [String: String] = [
-        "hero-3": "Photo: Eric Kilby, CC BY-SA 2.0",
+        "hero-3": String(localized: "Photo: Eric Kilby, CC BY-SA 2.0"),
     ]
     public static var credit: String? { credits[current] }
 

@@ -39,7 +39,7 @@ struct NearbyBanner: View {
                             .foregroundStyle(Brand.ink)
                             .lineLimit(2)
                             .multilineTextAlignment(.leading)
-                        Text(onItsPage ? "Tap here to collect it" : "You can open it to collect it")
+                        Text(onItsPage ? String(localized: "Tap here to collect it") : String(localized: "You can open it to collect it"))
                             .font(.footnote)
                             .foregroundStyle(Brand.inkSoft)
                     }

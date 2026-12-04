@@ -30,7 +30,7 @@ struct IndexView: View {
         .brandGround()
         .navigationTitle(kind.title)
         .navigationBarTitleDisplayMode(.inline)
-        .searchable(text: $search, prompt: "Search")
+        .searchable(text: $search, prompt: String(localized: "Search", comment: "search field placeholder"))
     }
 
     private func matches(_ s: String) -> Bool {
@@ -80,7 +80,7 @@ struct IndexView: View {
             .sorted { $0.count > $1.count }
         return ForEach(all, id: \.name) { c in
             PlaceLink(route: .country(c.name)) {
-                row(c.name, "\(c.cities) \(c.cities == 1 ? "place" : "places")", c.count)
+                row(c.name, c.cities == 1 ? String(localized: "\(c.cities) place") : String(localized: "\(c.cities) places"), c.count)
             }
             .buttonStyle(.plain)
         }

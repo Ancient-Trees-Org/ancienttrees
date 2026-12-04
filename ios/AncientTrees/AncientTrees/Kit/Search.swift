@@ -8,5 +8,5 @@
 import Foundation
 
 enum Search {
-    static let placeholder = "Search a place, a tree or a species"
+    static let placeholder = String(localized: "Search a place, a tree or a species")
 }

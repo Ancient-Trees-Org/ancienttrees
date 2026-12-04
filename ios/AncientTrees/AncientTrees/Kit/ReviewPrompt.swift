@@ -273,13 +273,13 @@ struct ReviewAsk: ViewModifier {
             }) {
                 BrandSheet(
                     icon: "heart",
-                    title: "Are you enjoying Ancient Trees?",
+                    title: String(localized: "Are you enjoying Ancient Trees?"),
                     // Why a rating matters (Hidde, 2026-10-14). Allowed: 5.6.1
                     // forbids rewarding or requiring a review, not explaining it.
-                    message: "A rating helps other tree lovers find the app.",
+                    message: String(localized: "A rating helps other tree lovers find the app."),
                     buttons: [
-                        .primary("Yes", id: "review-yes") { prompt.answeredYes(); wantsReview = true; asking = false },
-                        .secondary("Not really", id: "review-no") { wantsFeedback = true; asking = false },
+                        .primary(String(localized: "Yes", comment: "answer to: are you enjoying Ancient Trees?"), id: "review-yes") { prompt.answeredYes(); wantsReview = true; asking = false },
+                        .secondary(String(localized: "Not really", comment: "answer to: are you enjoying Ancient Trees?"), id: "review-no") { wantsFeedback = true; asking = false },
                     ])
                 .onAppear { shown = true }
             }

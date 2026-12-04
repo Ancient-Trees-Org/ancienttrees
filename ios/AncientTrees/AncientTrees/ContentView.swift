@@ -745,7 +745,7 @@ struct ContentView: View {
         .onChange(of: account.isSignedIn) { was, now in
             if !was && now {
                 withAnimation(.easeOut(duration: 0.2)) {
-                    navigator.snack = .init(text: "You are signed in", symbol: "checkmark.circle.fill")
+                    navigator.snack = .init(text: String(localized: "You are signed in"), symbol: "checkmark.circle.fill")
                 }
             }
         }
@@ -921,8 +921,8 @@ struct ContentView: View {
             // choices, so every button is grey; the cross and a swipe
             // are the cancel.
             BrandSheet(
-                title: "Open directions in",
-                message: "You can change this in Settings.",
+                title: String(localized: "Open directions in"),
+                message: String(localized: "You can change this in Settings."),
                 buttons: Directions.MapsApp.allCases.map { app in
                     .secondary(app.label, id: "directions-\(app.rawValue)") { directionsAsk.answer(app) }
                 })
@@ -1185,7 +1185,7 @@ struct ContentView: View {
             if args.contains("-snack") {
                 Task { @MainActor in
                     try? await Task.sleep(for: .seconds(6))
-                    navigator.snack = .init(text: "Added to Want to visit", viewWantToVisit: true)
+                    navigator.snack = .init(text: String(localized: "Added to Want to visit"), viewWantToVisit: true)
                 }
             }
             if args.contains("-signin-add") {

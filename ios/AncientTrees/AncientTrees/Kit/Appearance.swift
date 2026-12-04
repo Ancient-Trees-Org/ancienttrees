@@ -18,9 +18,9 @@ enum AppTheme: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .system: return "System"
-        case .light: return "Light"
-        case .dark: return "Dark"
+        case .system: return String(localized: "System", comment: "appearance option: follow the system light/dark setting")
+        case .light: return String(localized: "Light", comment: "appearance option")
+        case .dark: return String(localized: "Dark", comment: "appearance option")
         }
     }
     var style: UIUserInterfaceStyle {

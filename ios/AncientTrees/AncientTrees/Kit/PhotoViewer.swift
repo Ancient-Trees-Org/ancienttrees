@@ -239,15 +239,15 @@ struct PhotoViewer: View {
         // The same words as the website's sheet (UIStrings photoDelete*).
         .sheet(isPresented: $confirmingDelete) {
             BrandSheet(
-                title: "Delete this photo?",
-                message: "It leaves your trees. If it is already on the tree's page, it stays there.",
+                title: String(localized: "Delete this photo?"),
+                message: String(localized: "It leaves your trees. If it is already on the tree's page, it stays there."),
                 buttons: [
-                    .destructive("Delete photo", id: "photo-delete-confirm") {
+                    .destructive(String(localized: "Delete photo"), id: "photo-delete-confirm") {
                         confirmingDelete = false
                         onDelete?()
                         isPresented = false
                     },
-                    .secondary("Cancel") { confirmingDelete = false },
+                    .secondary(String(localized: "Cancel", comment: "button: dismiss the sheet")) { confirmingDelete = false },
                 ])
         }
     }

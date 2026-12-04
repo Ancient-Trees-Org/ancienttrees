@@ -101,7 +101,7 @@ struct PlaceAmbassadors: View {
                     .font(.brand(14, .semibold))
                     .foregroundStyle(Brand.ink)
                 HStack(spacing: 0) {
-                    Text(last ? "\(title) ambassador · " : "\(title) ambassador")
+                    Text(last ? String(localized: "\(title) ambassador · ") : String(localized: "\(title) ambassador"))
                         .font(.brand(12, .regular))
                         .foregroundStyle(Brand.inkSoft)
                     if last {

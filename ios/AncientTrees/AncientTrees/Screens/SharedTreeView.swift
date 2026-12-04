@@ -96,14 +96,14 @@ struct SharedTreeView: View {
 
     private var displayTitle: String {
         if case .found(let name, _, _, _, _, _) = state { return name }
-        return "A tree"
+        return String(localized: "A tree", comment: "title of a shared tree before its name is known")
     }
 
     private func load() async {
         // One tree by its link's id (shared_tree, 2026-10-19), never the list.
         let rows = await Supa.rows("/rest/v1/rpc/shared_tree?tid=" + id.uuidString.lowercased())
         guard let row = rows.first else { state = .missing; return }
-        let name = (row["name"] as? String) ?? "A tree"
+        let name = (row["name"] as? String) ?? String(localized: "A tree", comment: "name of a shared tree with no name")
         // The file name comes from the server: encode it, and no photo beats a crash.
         let photo = (row["photo"] as? String).flatMap { file -> URL? in
             let safe = file.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? file

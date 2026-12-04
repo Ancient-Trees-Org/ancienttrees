@@ -64,9 +64,9 @@ public enum FeedPosts {
         case everyone, following, near
         var label: String {
             switch self {
-            case .everyone: "Everyone"
-            case .following: "Following"
-            case .near: "Near you"
+            case .everyone: String(localized: "Everyone", comment: "feed filter: all people")
+            case .following: String(localized: "Following", comment: "feed filter: people you follow")
+            case .near: String(localized: "Near you", comment: "feed filter: posts near you")
             }
         }
     }
@@ -147,8 +147,8 @@ public enum FeedPosts {
     /// "added a new tree", "photographed a tree", or "just shared a tree"
     /// before the check (no claim yet that it is new or which tree it is).
     static func deed(_ p: Post) -> String {
-        if !p.isChecked { return "just shared a tree" }
-        return p.isNewTree ? "added a new tree" : "photographed a tree"
+        if !p.isChecked { return String(localized: "just shared a tree", comment: "feed post, after the person's name") }
+        return p.isNewTree ? String(localized: "added a new tree", comment: "feed post, after the person's name") : String(localized: "photographed a tree", comment: "feed post, after the person's name")
     }
 
     /// The story's first sentence, for the two lines under the name. Cut at the

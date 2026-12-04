@@ -10,10 +10,10 @@ import Foundation
 public enum PlusAnswers {
     /// The four options, keyed as the database stores them.
     public static let options: [(key: String, label: String)] = [
-        ("walks", "Recommended tree walks for a city trip"),
-        ("offline", "Download offline maps"),
-        ("season", "Seasonal alerts when trees are at their best"),
-        ("log", "A richer log of every tree you've collected"),
+        ("walks", String(localized: "Recommended tree walks for a city trip")),
+        ("offline", String(localized: "Download offline maps")),
+        ("season", String(localized: "Seasonal alerts when trees are at their best")),
+        ("log", String(localized: "A richer log of every tree you've collected")),
     ]
 
     /// One answer, without an account. Fire and forget: a lost answer to a

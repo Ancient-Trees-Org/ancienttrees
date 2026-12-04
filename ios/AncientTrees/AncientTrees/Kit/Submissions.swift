@@ -20,10 +20,10 @@ public enum Submission {
         public var id: String { rawValue }
         public var label: String {
             switch self {
-            case .tree: "A tree we are missing"
-            case .city: "A place we should map"
-            case .correction: "Report a problem"
-            case .feedback: "An idea for the app"
+            case .tree: String(localized: "A tree we are missing")
+            case .city: String(localized: "A place we should map")
+            case .correction: String(localized: "Report a problem")
+            case .feedback: String(localized: "An idea for the app")
             }
         }
     }

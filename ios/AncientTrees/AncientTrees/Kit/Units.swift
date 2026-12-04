@@ -22,7 +22,7 @@ enum DistanceUnit: String, CaseIterable, Identifiable {
     ///
     /// The corpus stays British; that is prose about trees. A settings value is
     /// not prose.
-    var label: String { self == .metric ? "Kilometers" : "Miles" }
+    var label: String { self == .metric ? String(localized: "Kilometers") : String(localized: "Miles") }
 }
 
 /// Main-actor isolated, like every store the root holds. See Account.swift for
@@ -60,15 +60,15 @@ final class Units {
     func short(km: Double) -> String {
         switch unit {
         case .metric:
-            return km < 1 ? "\(Int((km * 1000).rounded())) m"
-                          : String(format: "%.1f km", km)
+            return km < 1 ? String(localized: "\(Int((km * 1000).rounded())) m")
+                          : String(localized: "\(km.formatted(.number.precision(.fractionLength(1)))) km")
         case .imperial:
             let miles = km * 0.621371
-            return miles < 0.2 ? "\(Int((miles * 5280).rounded())) ft"
-                               : String(format: "%.1f mi", miles)
+            return miles < 0.2 ? String(localized: "\(Int((miles * 5280).rounded())) ft")
+                               : String(localized: "\(miles.formatted(.number.precision(.fractionLength(1)))) mi")
         }
     }
 
     /// The same thing said in full, for a line that has room.
-    func away(km: Double) -> String { short(km: km) + " away" }
+    func away(km: Double) -> String { String(localized: "\(short(km: km)) away") }
 }

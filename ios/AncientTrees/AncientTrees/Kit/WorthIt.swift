@@ -236,21 +236,21 @@ struct WorthItView: View {
     /// (Hidde, 2026-08-21: "i want them to tell us which of the two elms it
     /// is"). Asked inline, never by sending people to the form.
     private static let asks: [String: (String, String)] = [
-        "dead or gone": ("What did you find there? (optional)",
-                         "A stump, a fallen trunk, or nothing at all, and when you were there"),
-        "wrong location": ("Where is it really? (optional)",
-                           "A street corner, a landmark, or a maps pin"),
-        "could not tell which tree": ("Which one did you look at? (optional)",
-                                      "The thicker trunk, the one nearest the path, by the bench"),
-        "could not reach it": ("What stopped you? (optional)",
-                               "A locked gate, a fence, opening hours, private land"),
+        "dead or gone": (String(localized: "What did you find there? (optional)"),
+                         String(localized: "A stump, a fallen trunk, or nothing at all, and when you were there")),
+        "wrong location": (String(localized: "Where is it really? (optional)"),
+                           String(localized: "A street corner, a landmark, or a maps pin")),
+        "could not tell which tree": (String(localized: "Which one did you look at? (optional)"),
+                                      String(localized: "The thicker trunk, the one nearest the path, by the bench")),
+        "could not reach it": (String(localized: "What stopped you? (optional)"),
+                               String(localized: "A locked gate, a fence, opening hours, private land")),
         // A duplicate is reported, never merged by the reader (Hidde,
         // 2026-10-19: they report, we review). Google Maps' "Place is a
         // duplicate" sits in its report menu the same way.
-        "on the map twice": ("Which other tree is it? (optional)",
-                             "Its name, or where the other pin is"),
-        "something else": ("Tell us in a line.",
-                           "What we got wrong, or what we are missing"),
+        "on the map twice": (String(localized: "Which other tree is it? (optional)"),
+                             String(localized: "Its name, or where the other pin is")),
+        "something else": (String(localized: "Tell us in a line."),
+                           String(localized: "What we got wrong, or what we are missing")),
     ]
 
     /// Only the report entry lives here now. The vote is the compact thumb
@@ -289,7 +289,7 @@ struct WorthItView: View {
                 chipRow
             }
             if reported && !whyOpen {
-                Text(detailSent ? "Thanks, that helps." : "Thanks, we'll check it.")
+                Text(detailSent ? String(localized: "Thanks, that helps.") : String(localized: "Thanks, we'll check it."))
                     .font(.footnote).foregroundStyle(.secondary)
                 if !detailSent, let ask = Self.asks[reason] {
                     Text(ask.0).font(.footnote.weight(.semibold))
@@ -315,12 +315,12 @@ struct WorthItView: View {
 
     private var chipRow: some View {
         FlowChips {
-            chip("It's dead or gone", "dead or gone")
-            chip("Wrong location", "wrong location")
-            chip("Couldn't tell which tree", "could not tell which tree")
-            chip("Couldn't reach it", "could not reach it")
-            chip("It's on the map twice", "on the map twice")
-            chip("Something else", "something else")
+            chip(String(localized: "It's dead or gone", comment: "report chip: what is wrong with this tree"), "dead or gone")
+            chip(String(localized: "Wrong location", comment: "report chip: what is wrong with this tree"), "wrong location")
+            chip(String(localized: "Couldn't tell which tree", comment: "report chip: what is wrong with this tree"), "could not tell which tree")
+            chip(String(localized: "Couldn't reach it", comment: "report chip: what is wrong with this tree"), "could not reach it")
+            chip(String(localized: "It's on the map twice", comment: "report chip: what is wrong with this tree"), "on the map twice")
+            chip(String(localized: "Something else", comment: "report chip: what is wrong with this tree"), "something else")
         }
     }
 
@@ -425,8 +425,8 @@ struct WorthItButton: View {
         .buttonStyle(.plain)
         .accessibilityIdentifier(compact ? "worthit-count" : "worthit-button")
         .accessibilityLabel(cast
-            ? "You found \(tree.name) worth the visit. Tap to undo"
-            : "Yes, \(tree.name) was worth the visit")
+            ? String(localized: "You found \(tree.name) worth the visit. Tap to undo")
+            : String(localized: "Yes, \(tree.name) was worth the visit"))
         .accessibilityAddTraits(cast ? .isSelected : [])
         .sheet(isPresented: $signingIn) {
             SignInSheet(reason: .feedback)
@@ -554,8 +554,8 @@ struct WorthTheTripAsk: View {
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Brand.ink)
             HStack(spacing: 10) {
-                thumb("hand.thumbsup", "up", "Yes, worth the trip")
-                thumb("hand.thumbsdown", "down", "No, not worth the trip")
+                thumb("hand.thumbsup", "up", String(localized: "Yes, worth the trip"))
+                thumb("hand.thumbsdown", "down", String(localized: "No, not worth the trip"))
             }
         }
         .accessibilityIdentifier("worth-the-trip")

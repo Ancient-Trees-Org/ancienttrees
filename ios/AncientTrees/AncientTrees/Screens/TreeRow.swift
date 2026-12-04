@@ -14,8 +14,8 @@ func cardAge(_ tree: Tree) -> String? {
     if let s = tree.ageShort?.trimmingCharacters(in: .whitespaces), !s.isEmpty,
        s.rangeOfCharacter(from: .decimalDigits) != nil { return s }
     if let lo = tree.ageMin, lo > 0 {
-        if let hi = tree.ageMax, hi > lo { return "\(lo)-\(hi) years" }
-        return "\(lo) years"
+        if let hi = tree.ageMax, hi > lo { return String(localized: "\(lo)-\(hi) years") }
+        return String(localized: "\(lo) years")
     }
     return nil
 }

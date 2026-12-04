@@ -32,7 +32,7 @@ struct TreePlaceHeader: View {
         if let short = tree.ageShort, !short.isEmpty {
             parts.append(short)
         } else if let lo = tree.ageMin, lo > 0 {
-            parts.append(tree.ageMax.map { $0 > lo ? "\(lo)-\($0) years" : "\(lo) years" } ?? "\(lo) years")
+            parts.append(tree.ageMax.map { $0 > lo ? String(localized: "\(lo)-\($0) years") : String(localized: "\(lo) years") } ?? String(localized: "\(lo) years"))
         }
         return parts.filter { !$0.isEmpty }.joined(separator: " · ")
     }

@@ -340,7 +340,7 @@ struct FeedView: View {
         let known = p.tree_id.flatMap { catalogue.tree($0) }
         let route: Route = if let shared = p.sharedId { .shared(shared) }
             else if let k = known { .tree(k.id) } else { .feedPost(p) }
-        let name = p.author_name ?? "A visitor"
+        let name = p.author_name ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
         return VStack(alignment: .leading, spacing: 6) {
             NavigationLink(value: route) {
                 TreePhoto(url: p.photo) { Brand.surfaceMuted }
@@ -489,7 +489,7 @@ struct FeedView: View {
     /// signed in, asking for a sign-in signed out), "A visitor" for a private
     /// one, which opens nothing (VisitorLine's rules, 2026-11-06/07).
     private func byline(_ p: FeedPosts.Post, prev: FeedPosts.Post?) -> some View {
-        let name = p.author_name ?? "A visitor"
+        let name = p.author_name ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
         let when = SentAgo.short(p.published_at)
         let line = HStack(spacing: 10) {
             FeedFace(name: name, avatar: p.author_avatar, known: p.author_name != nil)
@@ -524,7 +524,7 @@ struct FeedView: View {
 
     @ViewBuilder private func footer(_ empty: Bool) -> some View {
         if done || failed {
-            Text(empty ? emptyLine : "You have seen everything so far.")
+            Text(empty ? emptyLine : String(localized: "You have seen everything so far."))
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
@@ -537,13 +537,13 @@ struct FeedView: View {
     }
 
     private var emptyLine: String {
-        if failed { return "The feed did not load. Pull down to try again." }
+        if failed { return String(localized: "The feed did not load. Pull down to try again.") }
         switch filter {
-        case .everyone: return "Nothing new yet."
+        case .everyone: return String(localized: "Nothing new yet.")
         case .following: return following.isEmpty
-            ? "Follow people to see the trees they add here."
-            : "Nobody you follow has added anything yet."
-        case .near: return located ? "Nothing new within 100 km of you yet." : ""
+            ? String(localized: "Follow people to see the trees they add here.")
+            : String(localized: "Nobody you follow has added anything yet.")
+        case .near: return located ? String(localized: "Nothing new within 100 km of you yet.") : ""
         }
     }
 
