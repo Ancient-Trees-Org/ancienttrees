@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-04 night run, eighth attempt: nothing to ship
+
+- Shipped nothing. No claims, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 waiting, no open rows in data/code-audit.json, reader backlog clear.
+- `pagegaps.py` lists 3 species and 3 park pages; left alone, since the strict cut keeps them out of Google and recovery mode says depth, not new pages.
+- Still red: iOS (missing macOS runner), web errors orange (same `textContent` types as the seventh attempt, should fall after the deploy).
+
 ## 2026-12-04 night run, seventh attempt: nothing to ship
 
 - Shipped nothing. No claims, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes), no reader backlog.
