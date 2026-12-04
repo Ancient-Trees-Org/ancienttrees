@@ -12,6 +12,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-04 session (app languages, Hidde: "doe")
+
+- **Both apps speak eight languages** (en, nl, de, fr, es, it, pt, ja), following the phone, as AllTrails and komoot do. iPhone: a String Catalog of 698 strings plus the permission texts; about 520 came straight from Android's translations so both apps use the same words, the rest were translated new. Android: the English-only filter of 2026-11-17 is off now that the last ~70 typed strings are resources. Somebody who prefers English on a Dutch phone picks English for this app alone in the system (iOS Settings › Ancient Trees › Language; Android 13+ App languages). Looked at in Dutch, German, Portuguese and Japanese on the SE and in Dutch on the Android emulator; 316 iOS unit tests and the Android unit tests green.
+- Ships with the next build of each app. Tree stories, tree names and city names stay English (data from the feed). Next, on his word: a "Translate" button on stories (on-device, original one tap away, the Google Maps way).
+- Stays English on purpose: what goes to the server or is compared (report reasons, reviewer notes, stored fallback names like "A tree I found"), and the word DELETE typed to remove an account.
+
 ## 2026-12-04 session (digest with Hidde)
 
 - **The Santa Barbara fig has a reader's photograph as its lead.** Hidde overruled the hold ("Deze kan je uitknippen en live zetten"): the reader's 2018 Photos-app screenshot, phone frame cut off by hand, leads; the Commons photo moved to the gallery. The three other screenshots (plaque, two more of the roots) stay off as `screenshot`; the second sighting b8d2a531 stays held, he did not see it. drafts/ask-photo-yes-santa-barbara-fig-2026-12-03.md is no longer needed.
