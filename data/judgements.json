@@ -62,6 +62,54 @@
    "agreed": null
   },
   {
+   "id": "lead:e9916415-757b-4d0c-a276-76df57f500a3",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak near London",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": null,
+   "reader_note": "The Master Oak",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as lon_051, the Master Oak (Ancient Tree Inventory 12849), 28 m from the reader's GPS fix: the fix became its confirmed pin and their age of about 450 years sits on the page as a reader's estimate. No photograph came with it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fdf8fb9e-0feb-4326-98bf-699bd2300e8c",
+   "seen": "2026-12-04",
+   "kind": "a tree we do not map",
+   "tree": "Too Me, Two Yew (Trees)",
+   "city": null,
+   "species": "European Yew",
+   "photo": null,
+   "reader_note": "Bentley Priory Nature Reserve, Harrow.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "hold",
+   "reason": "not_special: two yews in Bentley Priory Nature Reserve, about 200 years and 1.5 m round by the reader's own guess, sent without a photograph; nothing in the words marks them out. A photograph or story would reopen it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:69bddb6f-a241-4800-8d2d-a5259a57c2a7",
    "seen": "2026-12-03",
    "kind": "photo of a tree we map",

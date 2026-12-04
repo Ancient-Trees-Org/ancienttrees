@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 reader judge: nothing new waiting; two verdicts written down
+
+Every queue was empty: no photographs in the sighting queue, no waiting leads, no open reports, note checks or edits by readers to their own trees, no new tips, no unanswered feedback, no reader words or further photographs. The night run had judged the Master Oak (merged into lon_051) and the two Bentley Priory yews (held `not_special`) but left their stubs in data/judgements.json without a verdict. Those verdicts are now written, so the digest and `--unjudged` agree with the leads file. Nothing to deploy.
+
 ## 2026-12-04 night run (third attempt): nothing shipped, same state
 
 No claims, 0 READY leads, enrich nothing to do, reader_words 0, recognise --stuck empty. The deploy failure (run 47335442527) is the Pages "syncing_files" timeout, not a code fault; `gh workflow run deploy.yml` is 403 from here, so it needs a session or a human-pushed commit. Postbox and livecheck dispatches are 403 the same way.
