@@ -19,6 +19,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **The digest page reads our ledgers for a row's status.** The Atlanta ambassador request (2081) showed "open" although the reader judge had badged and mailed it at 01:41, three minutes after it came in; show_digest.py now says "badge and mail sent" for a request in ambassadors.json and "handled" for feedback the ledger closed.
 - Hidde's words filed: the Baarn tree was his own test. **The Pamplona sequoia (pam_001) has its first photograph**: we held it as a broadcast-style still with no camera data, he overruled ("niet de beste foto maar als we geen hebben beter dan niks"). The reader's second photo of it (61f9c945) stays held; he did not see it.
 
+## 2026-12-04 sixteenth attempt (09:09 window): prepare.py shelf stocked, READY 0, health rung 2 clear (web errors orange, two new types on one page each, under the 3-page threshold), reader backlog empty, pagegaps only strict-cut species and parks, recognise nothing, own research paused, outreach sourcing paused while batches are open. Nothing a run may do; no change to the product.
+
 ## 2026-12-04 fifteenth attempt: same state as the fourteenth (no claims, READY 0, health rung 2 clear, reader backlog empty, enrich and recognise nothing, reader_words 0, own research paused). Nothing left that a run may do; the 111-minute remainder has no workable item. No change to the product.
 
 ## 2026-12-04 fourteenth attempt: no claims, READY 0, health rung 2 clear (web errors orange, single-page types), reader backlog empty, enrich nothing to do, recognise empty, reader_words 0, no open code-audit rows, own research paused. No change to the product.
