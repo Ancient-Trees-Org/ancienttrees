@@ -4456,7 +4456,13 @@ dialog.at-sheet.et-photo { text-align: left; }
 .nfv-av.is-initial, .fd-face.is-initial, .fd-pface.is-initial, .fd-rface.is-initial {
   background: var(--moss-light); color: var(--moss); font-weight: 800; display: inline-grid; place-items: center; }
 .nfv-av.is-initial { font-size: 9px; }
-button.nfv-who.fd-ask, button.fd-by { background: none; border: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
+/* The tile's name keeps .nfv-who's own size and weight: a font: inherit here
+   made it the page's 16px regular, bigger than the tree's name (Hidde,
+   2026-12-04: "the font size of the profile names seems off its better on app"). */
+/* The feed's grid tile reads as the app's Feed tile (Feed.swift: 13 medium, 18 face). */
+.fd-grid .nfv-who { font-size: 13px; }
+.fd-grid .nfv-av { width: 18px; height: 18px; }
+button.fd-by { background: none; border: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
 
 /* One post big. The app's post: face and who above, the photograph at 4:5, the
    tree's name under it; save on the photograph, heart at the end of the line. */
