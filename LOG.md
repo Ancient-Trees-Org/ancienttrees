@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, fifth attempt (20:50 window): two answers recorded, nothing to publish
+
+- Rung 1: 10 new tree notes read, none doubts a tree or meets the hide list, marked seen. The one waiting photograph (lon_051) belongs to the reader judge, and nothing a reader sent is over 24 hours old. Rung 2: the red iOS app is runner infrastructure, not the app. One run never got a macOS runner (capacity), and the next lost the simulator launch ("Timed out while launching application", AmbassadorAskWalk, no failed assertion). Recorded with `health.py --answer`. The build 48 phone exit after `tree_opened` (Ottawa, five quick tree opens) is answered in data/crash-fixes.json as the same family as the 14:57 Account crash that build 49 fixes; no trace exists to prove it, and a repeat on build 49 rings again. Web errors are two single-page reports, under the red threshold. Open code-audit rows: none. Own research paused, `leads.py --ready` 0, sourcing paused while mail batches are open, and the remaining PRODUCT_TODO items all need a design shown to Hidde first, so nothing was dispatched.
+
 ## 2026-12-04 reader judge: a reader's photo now leads the Big Tree at the Alamo
 
 - A reader's photograph of the Big Tree at the Alamo (san_002, San Antonio), taken 7 m from our pin, is now the lead photo. It shows the whole spreading live-oak crown in daylight. The stock frame moved to the gallery and the reader got the photo-live mail. No open reports, note checks, reader edits, feedback or tips. The 33 leads still marked `lead` with no hold are older entries from September and October (our own account, or already looked at), so they were left alone this run. qa, preflight and i18ncheck are clean.
