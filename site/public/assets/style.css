@@ -3658,6 +3658,10 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
 .acct-lanes .saved-list .heart-card, .acct-lanes .saved-list .tag-row,
 .acct-lanes .saved-list .mine-reply { display: none; }
 .acct-lanes .saved-list .mine-state { display: none; }
+/* A tree of ours with no photograph yet: its name and "No photograph" sit
+   above the place pill at the foot of the tile, never under it (Bruce's
+   cypress, 2026-12-04). */
+.acct-lanes .saved-list .tree-card-tile-art { padding: 0 10px 36px; }
 /* The city on every tile (2026-10-09), in place of the "Your tree" label. */
 .acct-lanes .saved-list > li { position: relative; }
 .acct-lanes .saved-list > li[data-city]::after { content: attr(data-city); position: absolute; left: 6px; bottom: 6px;
