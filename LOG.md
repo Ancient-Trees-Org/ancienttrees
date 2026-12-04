@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, fourth attempt: same finding, nothing published
+
+- No claims standing, `leads.py --ready` 0, `enrich.py --next` nothing, `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for senders' yes). The write shelf is stale or duplicates of live trees under other ids. iOS run 47393881325 is in progress (the 15:29 failure was the earlier push); the new web error `moved.textContent` is on one page, below the threshold. Own research stays paused, so nothing was dispatched.
+
 ## 2026-12-04 night run, third attempt: nothing to publish, one stale claim released
 
 - Released the Ireland verify claim: own research is paused and nothing was running on it. `leads.py --ready` is empty, the reader backlog is clear, the reader judge is green. The iOS app failure (15:29) left no failed-step log and a newer run is in progress; the web errors are two single-occurrence types, below the rung-2 threshold. Nothing published.
