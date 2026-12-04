@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 session: one more Android tester invited
+
+- **Sent on Hidde's "Ja, verstuur"**: one address Hidde named added to Play's "Android testers" list (1,058 to 1,059, saved, his Chrome), then the wave 9 invitation without its "thanks for signing up" line, through Resend (batch drafts/batches/android-test-invite-jidzenga-2026-12-04.json, private). On the tester score as `invited`.
+
 ## 2026-12-04 reader judge: nothing new waiting; two verdicts written down
 
 Every queue was empty: no photographs in the sighting queue, no waiting leads, no open reports, note checks or edits by readers to their own trees, no new tips, no unanswered feedback, no reader words or further photographs. The night run had judged the Master Oak (merged into lon_051) and the two Bentley Priory yews (held `not_special`) but left their stubs in data/judgements.json without a verdict. Those verdicts are now written, so the digest and `--unjudged` agree with the leads file. Nothing to deploy.
