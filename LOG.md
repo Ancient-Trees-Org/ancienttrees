@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run (fourth attempt, same window): nothing shipped
+
+Followed the restart list: no claims, 0 READY leads, every "awaiting a writer" file is stale, a duplicate within 50 m of a live tree, or an id collision (taiwan's one real tree is also flagged duplicate). Own research is paused, so there is nothing to verify or write. The iOS red is the same three UI walks (BackKeepsPlaceWalk, CountryStaysWalk). They started with the iOS String Catalog commit 9f2dee899 and need a Mac session. postbox.yml and livecheck.yml are still stale and dispatch is refused with 403.
+
 ## 2026-12-04 night run (third attempt, same window): nothing shipped
 
 Same picture as the second attempt: no claims, 0 READY leads, the "awaiting a writer" shelf is stale or duplicate files, own research paused. I read the iOS red this time (run 47313352943, Map parity push): three UI tests fail on the simulator, BackKeepsPlaceWalk (Back button not found; the Feed tile moved from 103 to 5.5 after Back) and CountryStaysWalk (the list did not go back to the editor). They need a Mac simulator to reproduce, so I changed no app code. postbox.yml and livecheck.yml dispatch is still refused with 403. For Hidde: the two walks above, and the 2.3 GB Pages artifact.
