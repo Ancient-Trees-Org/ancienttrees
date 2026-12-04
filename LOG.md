@@ -4,6 +4,9 @@
 
 - **New lead: The Fig on a Carpet of Roots** (fort-lauderdale/ftl_017). The same reader sent two more photographs. One, taken from a few steps back on the lawn, shows the whole tree: the root carpet, the orange-tan trunk and the full grey-limbed crown, which the previous lead cut off (b3f9c3e4). It now leads, and the previous lead moved to the gallery. The other shows the trunk foot and its full spread of braided roots running into the lawn, a wider frame than the gallery's roots close-up (91a7fe20). It went in the gallery, along with their further photo of the leaves against the sky. Pin and story are unchanged.
 - The 33 waiting leads in _sightings.json are still our own account's (`mine`). No open reports, note checks, reader edits, feedback or tips, and nothing over 24 hours. qa source checks, preflight (0 problems) and i18ncheck are clean.
+## 2026-12-04 night run: nothing to fix, nothing published
+
+- Rung 1 belongs to the reader judge (two ftl_017 photographs wait, both already judged in its last run). Rung 2: the iOS failure of 15:29 is GitHub's, not the app's. Both jobs never got a macOS runner ("not acquired ... capacity constraints"), and the next run (18:04) was still running. Web errors show two new types on one page each (the pin dialog `moved.textContent` null, one parse error), under the 3-page bar, so only watched. Own research is paused and no draft batch needed sourcing, so no tree was added.
 
 ## 2026-12-04 reader judge: the root-carpet fig gets a whole-tree lead
 
