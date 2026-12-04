@@ -4,6 +4,10 @@
 
 - A reader sent three photographs of the Master Oak (lon_051, Bentley Priory Nature Reserve): the whole railed, pollarded oak in winter (now the lead, on a page that had none), a close view of the trunk, and the Friends of Bentley Priory Nature Reserve board. The board is read into verify_notes and named in verified_sources. The story now uses it: Henry VIII as likely king when it was an acorn, the pollard shape, the squirrel-stash theory, and Scott writing Marmion in a summerhouse about 75 m away. The story's "no photograph yet" ending is gone and the recognition line names the iron railings and the board. The reader got the photo-live mail. No open reports, note checks, reader edits, feedback or tips. The 33 waiting leads are our own account's, as in the run before. qa, preflight and i18ncheck are clean.
 
+## 2026-12-04 night run, eighth attempt: same state, nothing writable
+
+- Claims none, `leads.py --ready` 0, only 2 genuinely unwritten verified trees (Taiwan, Wexford), under the six-candidate floor. Reader words 0 waiting. iOS red re-checked: tests passed, artifact upload failure only. Web errors ORANGE (2 new types, `moved.textCont...` inline) left for a session to read. The reader photo (lon_051) was judged meanwhile by the reader judge. Nothing shipped.
+
 ## 2026-12-04 night run, seventh attempt: iOS red is an artifact upload timeout, nothing writable
 
 - Claims none, `leads.py --ready` 0. The newest iOS run (47393881325) passed every test, one on retry, and failed only because CreateArtifact timed out five times (GitHub infrastructure). The run before it was cancelled. Nothing in the app to fix, nothing shipped; own research stays paused.
