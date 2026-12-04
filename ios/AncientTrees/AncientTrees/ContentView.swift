@@ -455,6 +455,16 @@ struct ContentView: View {
                         // And anything on it that reserves room for the bar,
                         // which is the sheet, is told there is none.
                         .environment(\.floatingBarDepth, 0)
+                        // EVERY STORE, HANDED TO THE PUSHED PAGE ITSELF
+                        // (2026-12-04, build 48's first crash: "No Observable
+                        // object of type Account found" three seconds after a
+                        // fourth pin tap in a row, iOS 27.2.1, with no frame of
+                        // ours but main). A destination normally inherits the
+                        // stack's environment, but a page pushed or popped in
+                        // quick succession was evaluated without it. Handing
+                        // the stores to the destination directly costs nothing
+                        // and cannot be one short.
+                        .appObjects(self)
                 }
         }
     }

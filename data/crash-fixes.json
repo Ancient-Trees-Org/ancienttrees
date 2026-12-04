@@ -180,6 +180,26 @@
       "what": "Phone 310EF417, which already had the build 47 tree page crash twice: a pin tap on wdc_016 relaunched the app at once, then a save of that tree from its page and another relaunch. The same TreeDetail.body stack overflow (no trace of its own; the page was open). Fixed by the AnyView sections in build 48 (1.0.6), released to all on 2026-12-03; 0 crashes on 89 phones with build 48.",
       "first_fixed_build": "48",
       "answered_at": "2026-12-03"
+    },
+    {
+      "platform": "ios",
+      "signature": "Fatal error @ main (AncientTreesApp.swift:0)",
+      "builds": [
+        "48"
+      ],
+      "what": "Build 48's first crash, 2026-12-04 14:57, one phone on iOS 27.2.1: four pins tapped in a row in Berlin (ber_025, ber_017, ber_020 opened; ber_018 tapped, never opened), then SwiftUI's fatal error 'No Observable object of type Account found' three seconds later, no frame of ours but main. A pushed page evaluated without the stack's environment during quick push and pop. Fixed for build 49: every navigationDestination gets the stores itself (.appObjects(self) in ContentView.stack). 1 crash on 153 phones with build 48.",
+      "first_fixed_build": "49",
+      "answered_at": "2026-12-04"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after pin_tapped",
+      "builds": [
+        "48"
+      ],
+      "what": "Build 48's first crash, 2026-12-04 14:57, one phone on iOS 27.2.1: four pins tapped in a row in Berlin (ber_025, ber_017, ber_020 opened; ber_018 tapped, never opened), then SwiftUI's fatal error 'No Observable object of type Account found' three seconds later, no frame of ours but main. A pushed page evaluated without the stack's environment during quick push and pop. Fixed for build 49: every navigationDestination gets the stores itself (.appObjects(self) in ContentView.stack). 1 crash on 153 phones with build 48.",
+      "first_fixed_build": "49",
+      "answered_at": "2026-12-04"
     }
   ]
 }
