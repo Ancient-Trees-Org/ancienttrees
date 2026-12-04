@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run (third attempt): nothing shipped, same state
+
+No claims, 0 READY leads, enrich nothing to do, reader_words 0, recognise --stuck empty. The deploy failure (run 47335442527) is the Pages "syncing_files" timeout, not a code fault; `gh workflow run deploy.yml` is 403 from here, so it needs a session or a human-pushed commit. Postbox and livecheck dispatches are 403 the same way.
+
 ## 2026-12-04 night run (second attempt, 13:45): nothing shipped, nothing to write
 
 No claims standing. `leads.py --ready` lists 0. `passcheck.py --pending` holds only stale files (already published) and entries that duplicate or share an id with live trees; none is safe to write without a hand check, so no write pass was dispatched. Own research is paused, so no verify pass either. Rung 2: the failed deploy is the Pages sync timeout already logged above; workflow dispatch is 403 here (deploy, postbox, livecheck), so the postbox and live sign-in checks (29h, threshold 26h) and the deploy need a session or the next non-bot push. Web errors ORANGE: two new types, first "null has no property 'textContent'" in an inline script, not looked into this attempt.
