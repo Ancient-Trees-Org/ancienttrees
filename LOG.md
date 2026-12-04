@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, seventh attempt: iOS red is an artifact upload timeout, nothing writable
+
+- Claims none, `leads.py --ready` 0. The newest iOS run (47393881325) passed every test, one on retry, and failed only because CreateArtifact timed out five times (GitHub infrastructure). The run before it was cancelled. Nothing in the app to fix, nothing shipped; own research stays paused.
+
 ## 2026-12-04 night run, sixth attempt: same state, nothing writable
 
 - Claims: none standing. `leads.py --ready` 0. `passcheck.py --pending` lists only stale files and entries that duplicate live trees under other ids (Cardiff, Cyprus, Croatia, Granada, Coimbra, Bristol id clashes); none is safe to write without a hand check, and own research is paused. The red iOS run (47393881325) is again a simulator launch timeout in AmbassadorAskWalk, not an assertion. Nothing shipped.
