@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-04 night run, sixth attempt: same state, nothing writable
+
+- Claims: none standing. `leads.py --ready` 0. `passcheck.py --pending` lists only stale files and entries that duplicate live trees under other ids (Cardiff, Cyprus, Croatia, Granada, Coimbra, Bristol id clashes); none is safe to write without a hand check, and own research is paused. The red iOS run (47393881325) is again a simulator launch timeout in AmbassadorAskWalk, not an assertion. Nothing shipped.
+
 ## 2026-12-04 night run, fifth attempt (20:50 window): two answers recorded, nothing to publish
 
 - Rung 1: 10 new tree notes read, none doubts a tree or meets the hide list, marked seen. The one waiting photograph (lon_051) belongs to the reader judge, and nothing a reader sent is over 24 hours old. Rung 2: the red iOS app is runner infrastructure, not the app. One run never got a macOS runner (capacity), and the next lost the simulator launch ("Timed out while launching application", AmbassadorAskWalk, no failed assertion). Recorded with `health.py --answer`. The build 48 phone exit after `tree_opened` (Ottawa, five quick tree opens) is answered in data/crash-fixes.json as the same family as the 14:57 Account crash that build 49 fixes; no trace exists to prove it, and a repeat on build 49 rings again. Web errors are two single-page reports, under the red threshold. Open code-audit rows: none. Own research paused, `leads.py --ready` 0, sourcing paused while mail batches are open, and the remaining PRODUCT_TODO items all need a design shown to Hidde first, so nothing was dispatched.
