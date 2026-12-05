@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (retry of the 18:29 window): nothing to take, checked again
+
+Nothing changed in the product. No claims stood. `leads.py --ready` lists 0. The 384 "awaiting a writer" trees are stale research files (already published) or sit within 50 m of a live tree under another id, so there was nothing to write. The only two real unpublished entries are taiwan (1) and wexford (1), under the six-candidate floor. Health is green, reader backlog is empty, reader_words has 0 notes (3 mail sentences wait for the sender's yes), recognise --stuck is empty, enrich says nothing to do, and no code-audit row is open. The page gaps (4 species, 3 parks) sit under the strict cut, so none was written. Own research is paused.
+
 ## 2026-12-05 night run (window 18:29): one crash answered, nothing else to take
 
 Nothing changed in the product. Health was green and no reader backlog stood. The one iPhone report left unanswered (build 48, iOS 27 beta, an exit after five idle minutes, no trace) is now answered in data/crash-fixes.json, with no cause found. Notes, reader words, recognition lines and the code-audit rows had nothing open. Own research is paused and no verified tree is ready to write. Outreach sourcing is paused while mail batches wait. Smallest-step product work from PRODUCT_TODO.md was not started.
