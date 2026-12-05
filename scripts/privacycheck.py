@@ -64,7 +64,31 @@ def problems():
     for phrase, why in m.get("musts", {}).items():
         if phrase.lower() not in page:
             out.append("the privacy page lacks \"%s\" (%s)" % (phrase, why))
+    out += _date_problems()
     return out
+
+
+def _date_problems():
+    """The page promises its date moves when it changes: refuse a page whose
+    last commit is newer than its 'Last updated' line."""
+    import datetime
+    import subprocess
+    try:
+        raw = open(PAGE, encoding="utf-8").read()
+        m = re.search(r"Last updated:\s*(\d{1,2} \w+ \d{4})", raw)
+        if not m:
+            return ["the privacy page has no 'Last updated: D Month YYYY' line"]
+        shown = datetime.datetime.strptime(m.group(1), "%d %B %Y").date()
+        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", PAGE], cwd=ROOT,
+                           capture_output=True, text=True, timeout=20)
+        last = r.stdout.strip()
+        if not last:
+            return []
+        if datetime.date.fromisoformat(last) > shown:
+            return ["the privacy page changed on %s but says 'Last updated: %s': move the date" % (last, m.group(1))]
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return []
+    return []
 
 
 def light():
