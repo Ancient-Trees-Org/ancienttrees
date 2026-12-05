@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (seventh attempt): nothing to ship, same findings
+
+- Shipped 0 trees. No claims, 0 READY leads, only 2 verified trees await a story (below the six minimum), enrich, recognise and reader_words empty. health.py: only rung-2 item is the data digest 26h late; `gh workflow run` is refused here (HTTP 403), so a session or the knock must dispatch it. Own research paused, nothing dispatched.
+
 ## 2026-12-05 night run (sixth attempt): nothing to ship, same findings
 
 - Shipped 0 trees. No claims, 0 READY leads, enrich and recognise empty, reader_words 0 (3 mail sentences await a yes), health.py clear (one orange web error, 1 report), no open rows in code-audit.json. pagegaps shows 4 species and 3 park pages, left alone: the trim and strict cut make new pages crawl cost for no index gain. Own research paused, nothing dispatched.
