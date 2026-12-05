@@ -454,6 +454,46 @@
    "agreed": null
   },
   {
+   "id": "sight:667e8095-0716-4ad9-8d36-c8347a571195",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "The Strangler Fig of Peucang Island",
+   "photo": "p_7601923f5b3b059c850f335c/667E8095-0716-4AD9-8D36-C8347A571195.jpg",
+   "reader_note": "This tree is located in Peucang Island under Ujung Kulon National Park. This tree, also called a “strangler banyan” is the biggest among other figs and is believed to have survived the 1883 Krakatoa tsunami.",
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole strangler fig on Peucang Island, its cone of fused roots and visitors at its foot; lead photo of pcg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:667e8095-0716-4ad9-8d36-c8347a571195",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "Fig in Pandegelang",
+   "city": null,
+   "species": "Fig",
+   "photo": "p_7601923f5b3b059c850f335c/667E8095-0716-4AD9-8D36-C8347A571195.jpg",
+   "reader_note": "This tree is located in Peucang Island under Ujung Kulon National Park. This tree, also called a “strangler banyan” is the biggest among other figs and is believed to have survived the 1883 Krakatoa tsunami.",
+   "reader_girth_cm": 2000,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig"
+   },
+   "verdict": "publish",
+   "reason": "A giant strangler fig on Peucang Island, Ujung Kulon NP, Java: a cone of fused roots into a trunk above the canopy, visitors at its foot for scale, photo GPS at the tree. Plainly special, public (park trail). Live as peucang-island/pcg_001; reader's age, girth and tsunami story stated as theirs, species left Ficus sp.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",

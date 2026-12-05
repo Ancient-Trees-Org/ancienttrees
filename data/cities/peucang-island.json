@@ -1,0 +1,75 @@
+{
+  "city": "Peucang Island",
+  "country": "Indonesia",
+  "status": "needs_curation",
+  "intro": "Peucang Island lies off the western tip of Java, inside Ujung Kulon National Park, a World Heritage forest best known for the last Javan rhinos. Boats bring visitors to its jetty, and from there a forest trail leads to a giant strangler fig, a cone of fused roots rising into a trunk above the canopy. A reader sent us its photograph.",
+  "meta_description": "The giant strangler fig on Peucang Island in Ujung Kulon National Park, Java, sent by a reader: what it looks like and how to find it.",
+  "hero_tree_id": "pcg_001",
+  "oldest_tree_id": "pcg_001",
+  "trees": [
+    {
+      "id": "pcg_001",
+      "name": "The Strangler Fig of Peucang Island",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Forest trail on Peucang Island, Ujung Kulon National Park, Pandeglang, Banten",
+        "latitude": -6.74503859029049,
+        "longitude": 105.257809576312,
+        "neighbourhood": "Ujung Kulon"
+      },
+      "story": "\"This tree, also called a 'strangler banyan', is the biggest among other figs and is believed to have survived the 1883 Krakatoa tsunami,\" wrote the reader who sent us this photograph from Peucang Island, off the western tip of Java inside Ujung Kulon National Park.\n\nThe photograph shows why a whole group stopped beneath it. A strangler fig begins life as a seed high in another tree and lets its roots down to the ground, where they thicken and fuse until the host is gone and the fig stands on its own. Here that work is laid bare: hundreds of pale roots braided into a broad cone as tall as a house, rising into one smooth trunk that keeps climbing past the surrounding trees until its crown sits above the forest. The visitors at its foot come up to about the first knot of roots.\n\nThe reader puts it at about 150 years old and its girth at some twenty metres. Those are their figures, not a measurement we have seen, and the tsunami story is theirs too. Which fig it is we would like a reader to confirm.\n\nWalk all the way round the base and look up through the gaps in the roots.",
+      "how_to_recognise": "In the forest on the island: a cone of hundreds of fused pale roots, taller than a person many times over, rising into one smooth trunk above the canopy, with a small green board on a post at its foot.",
+      "access": "Inside Ujung Kulon National Park, reached by boat; visitors walk to it on the island's forest trail. The park charges an entry fee.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "667e8095-0716-4ad9-8d36-c8347a571195",
+        "date": "2026-12-05"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "667e8095-0716-4ad9-8d36-c8347a571195",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-05 reader judge: sent by a reader through the app (667e8095-0716-4ad9-8d36-c8347a571195) with the photograph's own location on Peucang Island. Photograph viewed: the whole strangler fig from its foot, a cone of hundreds of fused pale roots rising into a tall smooth trunk and a crown above the forest canopy, a group of visitors looking up at its base, a small green board on a post at its foot, daylight, colour. The green board at its foot is too small in the photograph to read; nothing is taken from it. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Fig in Pandegelang', species 'Fig', age '150', girth 2000 cm, note quoted in the story. A web search found travel and fig pages saying Peucang's tall forest holds giant figs (borneoficus.info names Ficus nervosa there), but none naming this trunk, so the species stays Ficus sp. and nothing is cited. Indonesia is not on the out-of-focus list; a reader's tree is never held for focus anyway.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pcg_001-strangler-fig-of-peucang-island.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7601923f5b3b059c850f335c",
+        "sighting_id": "667e8095-0716-4ad9-8d36-c8347a571195",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-05); viewed and approved on 2026-12-05: the whole strangler fig from its foot, a cone of hundreds of fused pale roots rising into a tall smooth trunk and a crown above the forest canopy, a group of visitors looking up at its base, a small green board on a post at its foot, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The giant strangler fig on Peucang Island in Ujung Kulon National Park, Java: where it grows and what we know about it.",
+  "question_answer": "The Strangler Fig of Peucang Island grows in the forest on Peucang Island, inside Ujung Kulon National Park in western Java. Visitors reach it on foot from the island's jetty.",
+  "question_context": "Peucang Island is a small forested island off the western tip of Java, part of Ujung Kulon National Park in Banten province. A reader who walked its forest trail sent us a photograph of a giant strangler fig and wrote that it is the biggest among the island's figs and is believed to have survived the 1883 Krakatoa tsunami. A strangler fig begins as a seed high in another tree and lets its roots down to the ground, where they thicken and fuse until the fig stands on its own. In the photograph hundreds of pale roots are braided into a broad cone far taller than the visitors standing at its foot, rising into one smooth trunk whose crown sits above the forest. The reader puts it at about 150 years old and its girth at some twenty metres. Those are their figures, not a measurement we have seen, and the tsunami story is theirs too. The park is reached by boat and charges an entry fee, and the tree stands beside a trail with a small green board at its foot.",
+  "faq": [
+    {
+      "q": "Can I visit The Strangler Fig of Peucang Island?",
+      "a": "Yes. It stands beside a forest trail on Peucang Island, inside Ujung Kulon National Park, which charges an entry fee."
+    },
+    {
+      "q": "How do I get to Peucang Island?",
+      "a": "By boat. Peucang lies off the western tip of Java in Ujung Kulon National Park, and visitors land at its jetty and walk into the forest."
+    },
+    {
+      "q": "How old is the strangler fig on Peucang Island?",
+      "a": "A reader puts it at about 150 years and says it is believed to have survived the 1883 Krakatoa tsunami. We have no measured age; if you know one, tell us on its page."
+    }
+  ]
+}

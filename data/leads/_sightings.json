@@ -16397,6 +16397,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "new-york/nyc_145"
+  },
+  {
+   "sighting_id": "667e8095-0716-4ad9-8d36-c8347a571195",
+   "user_id": "p_7601923f5b3b059c850f335c",
+   "mine": false,
+   "name": "Fig in Pandegelang",
+   "unsure_among": null,
+   "species": "Fig",
+   "age": "150",
+   "girth_cm": 2000,
+   "girth_hugs": null,
+   "note": "This tree is located in Peucang Island under Ujung Kulon National Park. This tree, also called a “strangler banyan” is the biggest among other figs and is believed to have survived the 1883 Krakatoa tsunami.",
+   "latitude": -6.74503859029049,
+   "longitude": 105.257809576312,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_7601923f5b3b059c850f335c/667E8095-0716-4AD9-8D36-C8347A571195.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole strangler fig from its foot, a cone of hundreds of fused pale roots rising into a tall smooth trunk and a crown above the forest canopy, a group of visitors looking up at its base, a small green board on a post at its foot, daylight, colour. Live as peucang-island/pcg_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "peucang-island/pcg_001"
   }
  ]
 }

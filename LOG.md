@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: a giant strangler fig on Peucang Island, Java, is live
+
+- New tree: The Strangler Fig of Peucang Island (peucang-island/pcg_001, Indonesia), sent through the app with the photograph's own location. I looked at the photo: a cone of hundreds of fused pale roots rising into a trunk above the forest canopy, with a group of visitors at its foot for scale, in daylight. It is plainly special and stands on a trail in Ujung Kulon National Park, so it went live with a confirmed pin. The reader's note is quoted in the story. Their age (about 150 years), girth (about 20 m) and the belief that it survived the 1883 Krakatoa tsunami are stated as theirs. The species stays "Fig (Ficus sp.)". A web search found pages saying Peucang's forest holds giant figs, but none naming this trunk, so the page cites no source. The small green board at its foot is too small in the photo to read. Photo filed under November (its own date). Peucang Island is a one-tree place, so it has no place page. Wikipedia has no article for it (city_names.py left it unresolved). The congratulation mail goes with the deploy as usual.
+- Nothing else waited: 0 photographs for our trees, 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 readers' words, no further photographs. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: the Alexandria sweet gum's pin moved to the reader's spot
 
 - A reader moved the pin of the Alexandria Bicentennial Sweet Gum (Washington DC, wdc_040) 58 m north-west of ours (report 1000190, no words of their own). Our pin was the cemetery flagpole from OpenStreetMap, never the trunk, so their spot replaces it: `pin_source` records the report, the pin stays `approximate` (placed by hand, no GPS fix) and `verify_notes` has the move. The standard pin thank-you went out.
