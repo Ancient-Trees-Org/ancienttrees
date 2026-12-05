@@ -819,6 +819,22 @@
     "species": "Oak"
    }
   },
+  "27fa75d2-ba3e-4062-a2ad-764a0eb49a90": {
+   "seen_at": "2026-12-05T05:15:10",
+   "tree": "kochi/koc_001",
+   "values": {
+    "age": "50",
+    "girth_cm": 600,
+    "lat": 9.971163,
+    "lng": 76.307547,
+    "months": [
+     12
+    ],
+    "name": "Rain Tree",
+    "note": null,
+    "species": "Rain Tree"
+   }
+  },
   "281ca01f-f9a1-494b-89b1-416875b0be42": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "guidonia-montecelio/gdm_001",
