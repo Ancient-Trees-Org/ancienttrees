@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (13:49 window): nothing left for it
+
+- Nothing changed in the product. Rung 1: the one waiting reader photograph (pgi_006, Holm Oaks of Giardini del Frontone) belongs to the reader judge and is not late, so the run left it. Notes on trees: none new. Rung 2: health.py exits clean; the only orange is one new web error type (`moved.textCont...` TypeError, 1 report), under the 3-page threshold. Rung 4: sourcing is paused while mail batches are open. Rungs 5 to 6: own research is paused and 0 leads are ready to write. Rung 7: no photo-less city has queued candidates. Rung 8: no recognition gaps. Rung 9: pagegaps lists 4 species and 3 parks, all on noindexed page types, so not worth a window.
+
 ## 2026-12-05 reader judge: Lyon has an ambassador
 
 - Lyon has an ambassador. A reader we had invited earlier today, after their photographs of two Lyon plane trees went live, wrote back by mail that they would like to look after Lyon. That is the yes, so the badge is granted (`ambassador.py --grant`). This machine has no mail credentials, so the "Looking after Lyon" welcome goes out in the workflow's `--welcome-missing --send` step. Feedback row 2164 is closed as handled.
