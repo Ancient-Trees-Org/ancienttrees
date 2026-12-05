@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: a third Bengaluru rain tree, on the Palace Grounds
+
+- New tree live: Bengaluru, ben_003 The Rain Tree of the Palace Grounds (sighting 4228c0e1). The reader was not sure whether it was our NGMA rain tree (ben_001), but their GPS point at the tree is 1,070 m from it, so it is a tree of its own. The photograph shows a vast short trunk splitting into five or six great limbs, one snapped off mid-crown, in the paved forecourt of an event hall. Pin confirmed (the app's report gave "GPS, standing at the tree"), photo filed in December (its own date), species named from the photograph and asked on the page, no age or girth. The access line says the halls open for events and that we have not confirmed other times. Bengaluru's intro and meta now say three trees. No register entry or article nearby.
+- Report 1000188 ("could not tell which tree", the app's collect flow for the same photograph) closed `holds`: ben_001 is unchanged, and the new tree answers the report. It sends no mail; the congratulation mail comes from tree_approved.py.
+- Nothing else waited: 0 note checks, 0 reader edits, 0 feedback, 0 further photographs, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: a second reader's Maits Rest myrtle beech goes in its gallery
 
 - Apollo Bay, apb_001 The Myrtle Beech of Maits Rest: a second reader's photograph (sighting 5fdff9fc) looks up at the whole fused tree behind its green Heritage Tree disc. Same tree, species and description match; it went into the gallery (`strip`) because the disc covers the base and the current lead shows the trunk and fern-lined limb better. The disc's text ("over 200 years old and made-up of two or three trees which have grown together", National Trust register) is copied into `verify_notes`. It agrees with the register we already cite.

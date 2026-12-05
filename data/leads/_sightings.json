@@ -16262,6 +16262,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "london/lon_057"
+  },
+  {
+   "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
+   "user_id": "p_7718288e6ee7dead61e46a5d",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Rain Tree of the National Gallery of Modern Art (ben_001)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 12.9958675582811,
+   "longitude": 77.5953364090376,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7718288e6ee7dead61e46a5d/4228C0E1-FA01-4812-884C-0FA4AAD14640.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1070,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole lower tree from close by: a vast trunk splitting into five or six great limbs, one snapped off high up, scaly grey-brown bark, fine feathery leaves overhead, a paved forecourt with event-hall walls behind, daylight, colour. 1,070 m from ben_001, which the reader wondered about, so a tree of its own. Live as bengaluru/ben_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "bengaluru/ben_003"
   }
  ]
 }

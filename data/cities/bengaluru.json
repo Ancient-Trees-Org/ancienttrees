@@ -2,8 +2,8 @@
   "city": "Bengaluru",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Readers have sent us two of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn in a crown as wide as the building beside it, and one in a small garden in Cooke Town whose huge limbs bend low over the path.",
-  "meta_description": "Two great rain trees in Bengaluru sent by readers, at the National Gallery of Modern Art and in a Cooke Town garden: where they stand and what we know.",
+  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Readers have sent us three of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn, one in a small garden in Cooke Town whose huge limbs bend low over the path, and a broken-crowned giant among the event halls of the Palace Grounds.",
+  "meta_description": "Three great rain trees in Bengaluru sent by readers: at the National Gallery of Modern Art, in Cooke Town and on the Palace Grounds.",
   "hero_tree_id": "ben_001",
   "oldest_tree_id": "ben_001",
   "trees": [
@@ -122,6 +122,49 @@
         "contributor_user_id": "p_222d03c41c0146a3003004ee",
         "sighting_id": "f1118a64-24a1-4de4-95b9-8641a4ddbe43",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-28, through the app); viewed and approved on 2026-11-28: the lower trunk and the great bending limbs of a rain tree in a small planted garden, a stone bench at its foot, palms and a building behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "ben_003",
+      "name": "The Rain Tree of the Palace Grounds",
+      "species": "Rain Tree (Samanea saman)",
+      "location": {
+        "address": "Palace Grounds, Bengaluru (forecourt of an event hall)",
+        "latitude": 12.9958675582811,
+        "longitude": 77.5953364090376,
+        "neighbourhood": "Palace Grounds"
+      },
+      "how_to_recognise": "In a paved forecourt between event halls: a squat, enormous trunk with scaly grey-brown bark that splits low down into five or six great limbs, one of them broken off short in the middle of the crown, a bed of lilies at its foot.",
+      "access": "In the paved forecourt of an event hall on the Palace Grounds, where the reader photographed it. The halls open for events; we have not confirmed when else the forecourt can be entered.",
+      "story": "A reader at the Palace Grounds in Bengaluru, the old royal estate around Bangalore Palace that now hosts the city's weddings, fairs and concerts, sent us this tree from the paved forecourt of one of its event halls. They were not sure whether it was the rain tree we already map at the National Gallery of Modern Art, but that one stands about a kilometre to the south, so this is a second giant.\n\nThe photograph is taken from close in, and the trunk fills it. It is short and enormous, its grey-brown bark broken into small scaly plates, and barely a man's height up it gives way to five or six great limbs, each as thick as a tree, leaning out in every direction like the fingers of a hand. The middle one has snapped off long ago and stands as a jagged stump, while the others carry a high roof of fine, feathery leaves. A bed of lilies grows at its foot, and the walls of the halls stand close around it.\n\nThe shape and the leaves look like a rain tree, the shade tree that made Bengaluru the garden city; if you know it to be another, tell us. We have no age or girth for it yet.\n\nStand at the foot and look up through the broken middle into the crown.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
+        "date": "2026-12-05"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree (the app's report 1000188: 'GPS, standing at the tree'); the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-05 reader judge: sent by a reader (4228c0e1-fa01-4812-884c-0fa4aad14640, 2026-12-05, through the app) who was not sure whether it was ben_001; it stands 1,070 m from ben_001, so it is a tree of its own. Photograph viewed: the whole lower tree from close by: a vast trunk splitting into five or six great limbs, one snapped off high up, scaly grey-brown bark, fine feathery leaves overhead, a paved forecourt with event-hall walls behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Species named from the photograph (bipinnate fine leaves, scaly plated bark, low spreading limbs), asked on the page. Pin: the app's GPS at the tree (report 1000188), confirmed. 'Palace Grounds' is the area at the pin; the hall itself is not named. The reader gave no name, species, age or girth. No sign in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ben_003-rain-tree-of-the-palace-grounds.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7718288e6ee7dead61e46a5d",
+        "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-05, through the app); viewed and approved on 2026-12-05: the whole lower tree from close by: a vast trunk splitting into five or six great limbs, one snapped off high up, scaly grey-brown bark, fine feathery leaves overhead, a paved forecourt with event-hall walls behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
