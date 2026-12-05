@@ -1287,6 +1287,22 @@
     "species": "Kauri"
    }
   },
+  "4228c0e1-fa01-4812-884c-0fa4aad14640": {
+   "seen_at": "2026-12-05T11:18:54",
+   "tree": "bengaluru/ben_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.995868,
+    "lng": 77.595336,
+    "months": [
+     12
+    ],
+    "name": "The Rain Tree of the National Gallery of Modern Art",
+    "note": null,
+    "species": null
+   }
+  },
   "42f66634-36d7-46df-8a02-739114680321": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tokyo/tok_024",
