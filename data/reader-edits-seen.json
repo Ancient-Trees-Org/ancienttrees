@@ -3020,6 +3020,22 @@
     "species": "Dragon Tree"
    }
   },
+  "9b46a891-edd7-4d57-a5b4-bc81442857cc": {
+   "seen_at": "2026-12-05T13:06:41",
+   "tree": "vilafant/vlf_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 42.243825,
+    "lng": 2.93481,
+    "months": [
+     12
+    ],
+    "name": "Holm Oak near Girona",
+    "note": "0e8a1b27a105612b",
+    "species": "Holm Oak"
+   }
+  },
   "9c8d024b-96ba-4a22-abea-504a5d5e4a34": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "kumamoto/kmm_001",
