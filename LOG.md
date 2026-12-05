@@ -1,5 +1,18 @@
 # LOG
 
+<!-- archive-index -->
+
+**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
+
+- [2026-12](archive/LOG-2026-12.md)
+- [2026-11](archive/LOG-2026-11.md)
+- [2026-10](archive/LOG-2026-10.md)
+- [2026-09](archive/LOG-2026-09.md)
+- [2026-08](archive/LOG-2026-08.md)
+- [2026-07](archive/LOG-2026-07.md)
+
+So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+<!-- archive-index -->
 ## 2026-12-05 reader judge: the Mélykút Judas tree has its first photographs
 
 - A reader sent four photographs of the Judas Tree of Mélykút Church Hill (mly_001), taken 43 m from our pin: a many-stemmed trunk, round yellow autumn leaves, frost on the grass. Approved. All four are on the page. The whole-tree view with the bench leads (`lead_photo.py --swap`), and the closer frame they sent first is in the gallery. All are filed under December. The pin was already confirmed and stays. The reader's photo-live mail follows the weekly bundling rule.
@@ -314,18 +327,6 @@ No claims stood and READY leads are 0. Of the 382 trees "awaiting a writer", the
 
 Picked rung 2. health.py is red: the deploy has failed since 12-03 because the Pages artifact is 2.3 GB (limit 1 GB) and "syncing_files" timed out after 10 minutes (run 47315492203, 10:23 UTC). That is infrastructure, not a content bug, so I changed nothing. Two newer deploys (47323793218, 47324477733) were still running at 11:35 UTC. The iOS app has been red since 12-03 (not read, needs a session). Web errors are ORANGE: "null has no property 'textContent'" in an inline script. `gh workflow run postbox.yml` and `livecheck.yml` were refused with HTTP 403 (the token cannot dispatch), so those two stay 27h stale. No trees written: own research is paused and there are 0 READY leads. For Hidde: the site artifact needs to get under 1 GB or Pages will keep timing out.
 
-<!-- archive-index -->
-
-**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
-
-- [2026-11](archive/LOG-2026-11.md)
-- [2026-10](archive/LOG-2026-10.md)
-- [2026-09](archive/LOG-2026-09.md)
-- [2026-08](archive/LOG-2026-08.md)
-- [2026-07](archive/LOG-2026-07.md)
-
-So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-<!-- archive-index -->
 ## 2026-12-04 reader judge: one mail reply, nothing else waiting
 
 - Mail reply 2096 (Bentivoglio reader): after the new app version and turning on location, the problem looks solved; they will say more after adding another tree. No ask, nothing to answer: closed `handled`, and its reader_words row closed too (it is about the app, not the tree).
@@ -898,188 +899,3 @@ What each attempt said as it stopped, in its own words (secrets scrubbed):
 
 - Attempt 1: You've hit your weekly limit · resets Dec 3, 5am (UTC)
 
-## 2026-12-01 - Night run 2026-12-01 20:29 UTC ended without saying anything
-
-Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
-
-This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
-
-What each attempt said as it stopped, in its own words (secrets scrubbed):
-
-- Attempt 1: You've hit your weekly limit · resets Dec 3, 5am (UTC)
-
-## 2026-12-01 - Night run 2026-12-01 18:29 UTC ended without saying anything
-
-Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
-
-This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
-
-What each attempt said as it stopped, in its own words (secrets scrubbed):
-
-- Attempt 1: You've hit your weekly limit · resets Dec 3, 5am (UTC)
-
-## 2026-12-01 - Night run 2026-12-01 13:49 UTC ended without saying anything
-
-Written by the workflow's Run health step, not by the run. 0.0 minutes of its 120 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
-
-This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
-
-What each attempt said as it stopped, in its own words (secrets scrubbed):
-
-- Attempt 1: You've hit your weekly limit · resets Dec 3, 5am (UTC)
-
-## 2026-12-01 reader judge: two more Goll Woods trees, and the white oak's sign read
-
-- **Live**: two app trees from the reader who sent Goll Woods' first two oaks (Ohio), both on their GPS fix. `goll-woods/gol_003` is a rock elm with a preserve sign at its foot reading "State Champ Rock Elm". `goll-woods/gol_004` is a bur oak whose Ohio DNR sign says a 2017 core sample found its earliest ring at 1692. That makes it the place's oldest tree. Both signs are copied into `verify_notes` and named in `verified_sources`. Every further photograph went up (`reader_extras.py`, 4).
-- **Sign read on a live tree**: the white oak (`gol_002`) had a photo of its ODNR sign from 2026-11-25 that nobody had read. The sign says a core sample shows the oak was about 4 feet tall in 1805, with a diameter of over 52 inches in 2017. Both facts are now on the page as the sign's (age over 220 years, `age_basis` source). Goll Woods now has four trees, and its intro, meta, question texts and FAQ were rewritten to match. It has no kept translation.
-- Nothing else waited: no reports, note checks, reader edits, tips or feedback. reader_words: feedback 1947 (a mail declining the ambassador ask) closed as not about the tree.
-
-## 2026-12-01 session: the URGENT build 47 crash is the tree-page crash build 48 fixes
-
-- **Broken on readers' phones**: build 47 (1.0.5) crashes when a tree page opens, on 5 of the 40 phones that opened it since 11-29 (iOS 18 and 26), one iPhone SE five times in three minutes. Every report is a main-thread stack overflow in TreeDetail.body: the same crash b52273926 fixed (page sections in AnyView). Build 48 carries it and is with Apple (WAITING_FOR_REVIEW). No server-side cause; an older build cannot be offered again in the App Store.
-- **Recorded**: data/crash-fixes.json answers the MetricKit "(no AncientTrees frame)" signature and the "exit on screen after discover_tap / tab" rows with first_fixed_build 48, so health.py stops ringing for them.
-- **Changed**: crashes.py no longer calls a crash URGENT "needs a new build" once the build carrying its fix is with Apple (in review, pending release); it waits and says so (Hidde: "onthou ook als we het oppakken"). Test in scripts/test_crash_single.py.
-- **Why the test line missed it**: the simulator gives the app an 8 MB main stack, a phone 1 MB, so no test or walk could overflow it. Open escaped bug ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag until a test opens a tree page on a phone-sized stack.
-- For Hidde: if not done yet, ask for expedited review of build 48 (developer.apple.com/contact/app-store/?topic=expedite).
-
-## 2026-12-01 session: the ambassador ask rides in the photo mail
-
-- **Changed** (Hidde, "Yes, build it", after seeing the mail): the "your photo(s) are on the page" mail that takes a reader to two photographed trees in one place with an open seat ends with the P.S. "<place> is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.", the congratulation mail's own words. That P.S. is recorded as their invitation (ambassadors.json `invited`), so `--invite-scan` skips the place; a yes by reply is `--grant --send` (BRIEF_READER_JUDGE.md). `AMBASSADOR_PS` in scripts/sightings_publish.py; False leaves the ask to --invite-scan. Tests: scripts/test_photo_mail_ps.py.
-- Why: the Bilbao reader photographed two Bilbao trees by 11-16 and got the invitation on 12-01. Our mails of 11-16, 11-17 and 11-23 each restarted the week's rest, and the invitation waited behind them. Now the ask comes with the mail that celebrates the photos, and it's one mail fewer.
-- Also answered: the Bilbao photos are in the feed (posts 617 to 620 of 857, dated 11-16), and the feed carries photos on existing trees (509 posts) beside new trees (348).
-
-## 2026-12-01 session: the Dreyfous Oak from the City Park tour, and the New Orleans ambassador answered
-
-- **New Orleans**: the Dreyfous Oak (nol_010) now tells its own story from City Park's 1999 walking tour, which our ambassador (Bill) sent on 11-26 and named as the source on 11-30. It is tour no. 65, named for Felix Jonathan Dreyfous, who wrote the charter of the City Park Improvement Association and was board president from 1929 to 1946. Girth 574 cm and height 15.2 m are from the tour. The pin moved about 50 m to where the tour map draws it, between the McDonogh and Anseman oaks on the avenue side, and stays approximate because the map is a sketch.
-- **Mail sent** on Hidde's "Yes, send it", after the page was live: reply_text on submission 1932 (drafts/reply-bill-guion-dreyfous-2026-12-01.md). It says the burled close-up is on the Anseman page and its wrong pin is gone (the reader judge did that on 11-30), points him to the Dreyfous page, and asks whether the pin is in the right spot.
-
-## 2026-12-01 session: ambassadors checked in on, the digest on Supabase's clock
-
-- **Every ambassador who said yes gets a check-in** in Hidde's words ("How are things in <place>?", their favourite tree, anything they'd like in the app). 20 sent today through Resend; 23 still in their week's rest go from the night run as their week passes. Pamplona and Porto wait for a Spanish and Portuguese version. Of the 40 app ambassadors who said yes, 22 sent something since their badge (55%); seven people send most of it.
-- **Fixed: an approved batch could close before it reached everyone.** outreach_continue.py read "SENT" only at the start of a line (outreach_send indents it) and did not count an address in its week's rest as waiting, so a batch was marked sent_complete on the first night with nothing left but rest-week addresses. Test: scripts/test_outreach_continue.py.
-- **The daily digest starts from Supabase's clock** (supabase/digest-clock.sql, FOR HIDDE to paste): GitHub delivered the first morning cron at 07:40 to 10:00 UTC most days since 11-22. Four knocks 00:25 to 03:25 UTC; a knock skips when the entry exists. The job's limit is 35 minutes (it was cut off mid-push at 20 today).
-- **Leamington pine**: Joanna asked where it stands; it goes live with her answer.
-
-## 2026-12-01 reader judge: a root-curtain fig in Mangaluru
-
-- **New tree, Mangaluru/mlr_003, "The Root Curtain Banyan of Bolar"**: the reader behind our two Bolar rain trees sent a photo marked "not sure which" between them. It shows neither tree. It is a fig whose trunk is hidden inside hanging and fused aerial roots, with more root columns running along a bank. It went live at the photo's own location (confirmed pin, 123 m from mlr_001). The species is left at the genus, *Fig (Ficus sp.)*, and the story gives banyan as our reading and asks readers. The place's intro, meta, question texts and FAQ now say three trees. No kept translation for Mangaluru.
-- Report 1000176 (the collect flow's "could not tell which tree" for this sighting) is settled by the new tree and closed `holds`, so no templated mail goes. The tree's congratulation comes through tree_approved.py.
-- Nothing else waited: no queue photos, no note checks, no reader edits, no feedback, no unjudged tips, no further photos.
-
-## 2026-12-01 session: Android, "Which one is it?" redesigned; large text; freezes name their line
-
-- **Which one is it?** (Hidde's design and copy, drafts/design-2026-12-01-which-tree): close button on the title's line, your photo as a labelled strip, search always. Within 80 m of one of ours the list leads ("Which one is it?"), further it asks "A new tree?"; a green "Add new tree" at the foot in both. "I'm not sure which" no longer ends: it opens the tree page with the shortlist, the facts and "Anything that tells it apart?", then Send and the thanks; no tick, no new tree. All eight languages. Walked on the emulator; convention in CONVENTIONS.md. Comes with build 10. Handed to the iOS session for the iPhone.
-- **Large text on Android** (the iPhone's build 45 walk 2): Feed chips, Settings rows, Trending names; plus the tab bar and photo tags, which also cut. Build 10.
-- **A freeze names its line**: the Bucharest build 9 freeze was not reproduced; from build 10 an ANR sends the frozen main thread's lines.
-
-**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
-
-- [2026-11](archive/LOG-2026-11.md)
-- [2026-10](archive/LOG-2026-10.md)
-- [2026-09](archive/LOG-2026-09.md)
-- [2026-08](archive/LOG-2026-08.md)
-- [2026-07](archive/LOG-2026-07.md)
-
-So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-## 2026-12-01 session: Google has not visited the new reader pages
-
-- Asked Search Console (URL Inspection) about 60 open tree pages: 40 reader-found pages live since 11-15 and 20 older pages with reader content. Of the 40 new ones Google crawled none: 33 "URL is unknown to Google", 7 "Discovered, currently not indexed", although all 40 are in sitemap.xml, which Google read on 11-30. Of the 20 older ones 7 are indexed, 4 were last crawled while they still carried the noindex, the rest unknown or discovered. Newest crawl anywhere in the sample: 11-09. Answers in data/research/gsc-inspection-2026-12-01-paths.json.
-- Counted: 4,581 tree pages on the web, 814 open to Google, every one with reader content (438 unique lead photo, 356 reader-found, 16 reader photo in the strip, 2 notes, 2 earned back). The reader cut does what it says; the bottleneck is that Google does not crawl what it lets in.
-- Corrected: the December 2026 core update was only preannounced on 11-24 and had not started on 12-01 (status.search.google.com). The "13 December" waiting date rested on reading it as started 11-24.
-- Crawl stats (Hidde's paste, 90 days to 11-29): 14.8K requests, a normal day 50 to 150 before and after 09-28 (no fall at the demotion), peaks ~550 around 10-06 and ~1,200 on 11-15 to 11-17 (the Guardian week), back to 50 to 100 by 11-29. 82% refresh, 18% discovery; 6% "moved (other)" are our own meta-refresh stubs (one-tree places, walks, question pages). In 30 examples Google fetched 3 pages, 2 of them noindexed (a kept /it/ translation, a Barcelona tree), no reader page. Low crawl is a young site with few links, separate from the demotion; press brings Google as well as people.
-- Fixed: `site/public/app-ads.txt` (IAB placeholder, no ads), which Google kept fetching as a 404.
-- Not changed: the 64 translation pairs on data/translations-kept.json are built and carry the googlebot tag by Hidde's 11-05 design (kept because Google still showed them). Whether to keep building them goes into the mid-December question below.
-- **For Hidde, mid-December** (he agreed 2026-12-01 to get it then): re-run the reader-page sample, then put the one decision to him: stop building the pages Google may not show (~3,700 tree pages, the kept translations), so its few dozen visits a day go to reader pages. Downside: those trees leave the web as pages and stay in the app and on the maps.
-- Nothing else changed in the product. Re-run the same sample in two weeks to see whether Google picks the reader pages up: `python3 scripts/gsc_inspect.py --paths "<contents of data/research/gsc-reader-sample-2026-12-01.txt>"` (first 40 new, last 20 older) with ~/.ancienttrees-gsc.env loaded.
-
-## 2026-12-01 session: ambassadors are asked, never given a badge unasked
-
-- **The invitation asks now** (Hidde, "Ja, ombouwen", after reading the mail that had made 19 people ambassador unasked: "Dit is heel raar"): "Your <place> trees" thanks them and asks "Would you like to be our ambassador for <place>?"; a yes by reply is `--grant --send` by the reader judge, with the "Looking after" mail.
-- **The 19 are asked after all** (Hidde, "Ja, verstuur", his own words): "Your <place> badge", keep it with a reply, off after 14 quiet days. Paris answered the invitation with a tip and counts as yes; 18 on `keep_ask` in data/ambassadors.json. Dresden sent today; the other 17 had a mail from us this week and go out from the knock (`ambassador.py --keep-ask --send`) as their week's rest ends. A yes is `--keep <account> <place>`; replies to the new subject are filed (reader_mail_replies.py).
-- Breakage caught: the first send run loaded a stale Supabase key from the mail env, matched nobody and marked all 18 "badge already gone" (no mail, no revoke); reset, and `--keep-ask` now refuses when the key cannot read accounts and never marks a miss as gone.
-
-## 2026-12-01 reader judge: the Black Walnut of Đardin in Split has its first photograph
-
-- A reader's app photograph of spl_004, looking up its dark furrowed trunk into pinnate leaves turning yellow, with the garden's golden ginkgo beside it: species and setting match, so it is the tree's lead photograph (`sightings_publish.py`, approve; the tree had none). Pin not moved: the coordinate sent was our own pin, not a GPS fix.
-- Nothing else waited: no open reports, note checks, reader edits, tips, feedback, further photographs or readers' words. The 33 leads in _sightings.json without a hold are all Hidde's own account (`mine`), never auto-published, so left as they are.
-
-## 2026-12-01 reader judge: the Silver Maple of Jazdów in Warsaw is felled and off the map
-
-- A reader reported war_038 "Tree got cut down" (report 1000175) and the same day sent an app photograph taken 6 m from our pin: the cut stump and sawn trunk sections on gravel beside the Na Rozdrozu cafe pavilion. Report plus photograph settle it, so the tree is retired (`retire.py`, moved to data/leads/warsaw.json, redirect added). Warsaw now has 38: the FAQ ("33 of the 38" public) and question_meta follow, and the sentence about the Jazdów tree left the silver maple species intro.
-- The photograph is `reject` (no living tree in frame), verdict recorded in judgements.json and sightings-processed.json.
-- The standard dead thank-you was refused because the report carries a line of its own, so it closed `holds` and a suggested reply waits in drafts/reply-reader-1000175-2026-12-01.md. For Hidde: send it if you want to.
-- Nothing else waited: no leads, tips, feedback, note checks, reader edits or unquoted notes.
-
-## 2026-12-01 reader judge: two reader photographs in the Australian galleries
-
-- The Ada Tree (Powelltown): a reader's misty shot from the viewing platform, railing in frame, went into the gallery behind the sunlit lead (`strip`); right tree, softer frame.
-- The Myrtle Beech of Maits Rest (Apollo Bay): the fused trunks and mossy limb in sun, into the gallery behind the lead, which shows the limb better.
-- Nothing else waiting: no open reports, note checks, edits, feedback, tips or further photographs. The 33 `lead` rows without a hold in data/leads/_sightings.json are all Hidde's own account (`mine`, never auto-published, no files on the runner), so not reader work.
-- sightings_publish could not read coordinates for its pin catch-up (HTTPError); both trees' pins are untouched and neither needed a move.
-
-## 2026-12-01 eleventh night attempt: nothing shipped, shelf still empty
-
-Product: no change. No claims, READY 0, pending files all stale, duplicate or id clash, reader_words nothing waiting. The two open Android BUG rows still need a server table with Hidde's yes and a render; left alone. Own research stays paused, so there is nothing to dispatch.
-
-## 2026-12-01 tenth night attempt: nothing shipped, shelf still empty
-
-Product: no change. No claims, READY 0, reader backlog clear, reader_words nothing waiting, recognise has nothing stuck, enrich has nothing. Only page gap is a possible Arnold Arboretum park page (9 trees keyed "Arnold Arboretum" versus the existing data/parks file keyed "Arnold Arboretum of Harvard University"): looks like a key mismatch, not a missing page, and I did not touch it. Next run: check that key in site/src/lib/parks.ts before writing anything.
-
-## 2026-12-01 ninth night attempt: nothing shipped, nothing writable
-
-Product: no change. No claims, READY 0, every verified file in `passcheck.py --pending` is stale, a duplicate or an id clash. reader_words has nothing waiting. Health is red only on the two Android BUG rows (draft on the account needs a server table and Hidde's yes; the empty-species sheet needs a render) and one orange web TypeError. Left all three.
-
-## 2026-12-01 07:30 night window: iOS SIGBUS answered, nothing writable
-
-Rung 2. prepare.py: nothing writable (READY 0, own research paused, enrich has nothing). Health was red on one iOS crash: build 47 SIGBUS at a stack address after a pin tap on glz_001. This runner has no symbols, so no line is named. I recorded the answer in data/crash-fixes.json and with health.py --answer. The two open BUG rows are Android items (a draft on the account, a sheet under the tab bar) that need a device, so I left them. No reader work waiting. For Hidde: a symbolicated trace of 0x13ab0 would settle the SIGBUS if it repeats.
-
-## 2026-12-01 night run, eighth attempt: nothing shipped, nothing writable
-
-Product: no change. No claims, READY leads 0, `prepare.py --status` has 382 trees "awaiting a writer" but `passcheck.py --pending` shows only stale, duplicate or id-clash files, so there is nothing to brief. Own research stays paused. The Android empty-species line (MapTab.kt:581) is a layout fix I could not render here, so I left it. The draft-on-account row needs a server table and Hidde's yes. health.py is red only on those two rows, plus an orange web TypeError.
-
-## 2026-12-01 night run, seventh attempt: nothing shipped, nothing writable
-
-Product: no change. No claims standing, `leads.py --ready` 0, `prepare.py --status` ready 0 with own research paused, `passcheck.py --pending` only stale files, near-duplicates and id clashes, `reader_words.py` 0, `recognise.py --stuck` 0. Health: the same two open Android BUG rows (draft-on-account needs a server table and Hidde's yes; the empty-species line under the tab bar needs a rendered Android check), one orange web error (new TypeError in an inline script), and the iOS scheduled run failing twice, though it was green 4.7 hours ago.
-
-## 2026-12-01 night run, sixth attempt: nothing shipped, nothing writable
-
-No claims standing. READY leads 0. Own research is paused, so no verify pass. `passcheck.py --pending` holds only stale, duplicate-of-live or id-clash files, plus one Taiwan entry within 50 m of a live tree. `reader_words.py` has 0 notes waiting; 4 mail sentences wait for the sender's yes. `recognise.py --stuck` has 0. `pagegaps.py` names only an Arnold Arboretum park page, a new page type, so it waits.
-
-Rung 2: health.py shows 2 open APP BUG rows, and I fixed neither.
-- Android draft-on-account needs a server table for unsent trees. That is a new personal-data table and needs Hidde's yes.
-- `CA-2026-11-29-walk1-species-empty` (MapTab.kt:584, empty-state line under the tab bar at peek height) needs a rendered Android screenshot to fix. I can't render Android here, and the header already says "No trees in view".
-
-## 2026-12-01 night run, fifth attempt (03:09 window): nothing shipped
-
-Product: no change. Read two new tree notes (Split ginkgo, New York elm): neither is on the closed hide list, both marked seen. Reader backlog clear, `prepare.py` ready 0 with own research paused. Health: one orange web error (new TypeError on an inline script) and the same two open Android BUG rows. Draft-on-account needs a server table (Hidde's yes); the empty-species text sits under the tab bar and I cannot render Android here.
-
-## 2026-12-01 night run, fourth attempt: nothing shipped
-
-Product: no change. Same state as the earlier attempts: no claims, `leads.py --ready` 0, `prepare.py --status` ready 0 with own research paused, `passcheck.py --pending` only stale files, near-duplicates and id clashes, `reader_words.py` 0. Health shows only the two open Android BUG rows. The draft-on-account row needs a new server table, which needs Hidde's yes (hard list 1). The empty-species text row is a visible change I cannot check without an emulator.
-
-## 2026-12-01 night run, third attempt: nothing shipped
-
-Product: no change. Re-checked in order: no claims, `leads.py --ready` 0, `prepare.py --status` ready 0 and own research paused, `reader_words.py` 0 notes waiting (4 mail sentences wait for the sender's yes), health green except the same two Android BUG rows. Tried a padding change for the empty-species text (MapTab.kt:584), reverted it: no emulator here to see it, so still open.
-
-## 2026-12-01 night run, second attempt: nothing shipped, shelf empty
-
-Product: no change. No claims standing; `leads.py --ready` 0; `passcheck.py --pending` holds only stale files, twins of live trees under other ids, or id clashes with live trees (alpujarras, bristol, cardiff, coimbra, cordoba, croatia, cyprus), so no verified tree is writable; own research is paused (no verify pass); `enrich.py --next`, `recognise.py --stuck`, `reader_words.py` empty; reader backlog clear; health green except two open Android BUG rows in data/code-audit.json.
-Left open: `ESC-2026-11-26-android-a-tree-being-added...` needs a server draft table (no local storage rule), too big for a window; `CA-2026-11-29-walk1-species-empty` (empty-state text under the tab bar, MapTab.kt:581) needs an Android render to check and this runner has none, so no blind layout change.
-Next: clean the stale and duplicate files in data/research/ by hand (fold the 0 m twins into leads marked duplicate).
-
-## 2026-12-01 night window (started 00:48 UTC)
-
-Rung 2 (health exit 1). Reader backlog empty, so rung 1 had nothing. Two app crash reports sat unanswered: an Android build 9 ANR (input dispatch timeout after app_open) and an iPhone build 47 abnormal exit after app_open. Neither has a trace or a line of ours. I recorded both as answered in data/crash-fixes.json (no cause found, a repeat rings again). `app_crashes.py --open` is now clear. Two open app BUG rows stay open: the Android draft tree on the account (needs a server table and Hidde's privacy yes) and the empty-species text under the tab bar (a visible layout change I can't render here). Own research is paused and the shelf has 0 ready leads, so no tree work. No commands were refused.
-
-**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
-
-- [2026-11](archive/LOG-2026-11.md)
-- [2026-10](archive/LOG-2026-10.md)
-- [2026-09](archive/LOG-2026-09.md)
-- [2026-08](archive/LOG-2026-08.md)
-- [2026-07](archive/LOG-2026-07.md)
-
-So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-## 2026-12-01 reader judge: Maits Rest myrtle beech pin moved onto the walk
-
-Product: the Myrtle Beech of Maits Rest (apollo-bay/apb_001) now has its pin on the Maits Rest rainforest walk. Report 1000174 ("collected far") came from a second reader. Their GPS fix, taken standing at the tree, is about 240 m up the walk from the car park (OSM), which matches the National Trust register's "200 m along the walking track". Our old pin was the first reader's hand-placed one, about 480 m south of the car park and off the walk. The pin moved 724 m and is now confirmed, because a GPS fix at the tree counts as confirmed (preflight enforces this). The collect's photograph is not in the sightings table, so nobody looked at it. The report is closed with the standard pin thank-you. Nothing else was waiting: the sighting queue, the leads (33 with no hold, all our own and marked `mine`), note checks, reader edits, feedback and unjudged tips are all empty, and reader_words has 0 notes.

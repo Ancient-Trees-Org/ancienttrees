@@ -15245,6 +15245,19 @@
    }
   },
   {
+   "common": "Tree Rhododendron",
+   "latin": "Rhododendron arboreum",
+   "names": {
+    "en": [
+     "burans",
+     "gurans"
+    ],
+    "ja": [
+     "ロードデンドロン・アルボレウム"
+    ]
+   }
+  },
+  {
    "common": "Tree Yucca",
    "latin": "Yucca filifera",
    "names": {

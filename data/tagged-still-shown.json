@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-03",
- "tagged_pages_shown": 1024,
- "impressions": 4381,
+ "google_data_through": "2026-12-04",
+ "tagged_pages_shown": 1027,
+ "impressions": 4388,
  "clicks": 87,
  "pages": [
   {
@@ -1821,6 +1821,22 @@
    "last_day": "2026-11-26"
   },
   {
+   "path": "/es/pamplona/oak-of-orkin",
+   "impressions": 12,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-26",
+    "2026-12-03"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-03"
+  },
+  {
    "path": "/fukuoka/flying-plum-of-dazaifu-tenmangu",
    "impressions": 12,
    "clicks": 0,
@@ -1940,21 +1956,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/es/pamplona/oak-of-orkin",
-   "impressions": 11,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-26"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-26"
   },
   {
    "path": "/it/palermo/ficus-of-piazza-marina",
@@ -4546,6 +4547,18 @@
    "last_day": "2026-12-01"
   },
   {
+   "path": "/seville/grapefruit-of-the-cartuja-monastery",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-12-03"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-03"
+  },
+  {
    "path": "/singapore/nemesu-of-the-rainforest",
    "impressions": 4,
    "clicks": 0,
@@ -5041,6 +5054,18 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/es/pamplona/oak-of-eltzaburu",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-26",
+    "2026-12-04"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-04"
   },
   {
    "path": "/es/seville/centennial-hackberries-of-maria-luisa",
@@ -5561,17 +5586,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/seville/grapefruit-of-the-cartuja-monastery",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-02"
   },
   {
    "path": "/shokawa",
@@ -6481,17 +6495,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/es/pamplona/oak-of-eltzaburu",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-26"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-26"
-  },
-  {
    "path": "/es/valencia/norfolk-pine-of-vila-de-sant-josep",
    "impressions": 2,
    "clicks": 0,
@@ -7249,6 +7252,17 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/nl/amsterdam/cycad-of-the-hortus",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-04"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-04"
   },
   {
    "path": "/nl/amsterdam/leaning-poplar-of-the-weteringschans",
@@ -10287,16 +10301,6 @@
    "last_day": "2026-11-02"
   },
   {
-   "path": "/nl/amsterdam/cycad-of-the-hortus",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-02"
-  },
-  {
    "path": "/nl/amsterdam/oudemanhuispoort-elm",
    "impressions": 1,
    "clicks": 0,
@@ -10645,6 +10649,16 @@
    ],
    "first_day": "2026-11-25",
    "last_day": "2026-11-25"
+  },
+  {
+   "path": "/priekule/kliosai-park-beech",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-04"
+   ],
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-04"
   },
   {
    "path": "/pt/lisbon/belas-sombras-of-jardim-antonio-feijo",
@@ -11187,6 +11201,16 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/species/southern-live-oak",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-04"
+   ],
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-04"
+  },
+  {
    "path": "/species/spanish-fir",
    "impressions": 1,
    "clicks": 0,
@@ -11595,6 +11619,16 @@
    ],
    "first_day": "2026-11-10",
    "last_day": "2026-11-10"
+  },
+  {
+   "path": "/york/small-leaved-lime",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-04"
+   ],
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-04"
   },
   {
    "path": "/zilina/plane-tree-of-budatin-park",
