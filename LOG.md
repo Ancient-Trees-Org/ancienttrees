@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (third attempt): nothing to take, same as the second
+
+Pulled, no claims standing, 0 READY leads. The only genuinely unwritten verified trees are 1 in taiwan and 1 in wexford, under the six a write pass needs, so no dispatch; every other pending file is stale, a duplicate of a live tree or reuses a live id. Health green, reader backlog 0, reader_words 0 (3 mail sentences wait for the sender's yes), recognise --stuck empty, enrich nothing to do. Own research paused, so no verify or scouting. Shipped 0 trees.
+
 ## 2026-12-05 night run (second attempt, 20:00 window): nothing to take
 
 Re-ran the ladder after the early stop. No claims standing, 0 READY leads (every `passcheck --pending` entry is stale, a duplicate of a live tree, or reuses a live id), health green, no reader photographs or notes waiting, reader_words 0, recognise --stuck empty, enrich nothing to do, no open code-audit row, pagegaps shows only noindexed species and park intros. Own research is paused and mail batches are open, so no sourcing. Shipped 0 trees.
