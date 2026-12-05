@@ -1,0 +1,77 @@
+{
+  "city": "Kochi",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Kochi, on the Kerala coast of southern India, is a city of backwaters, old port quarters and the busy mainland district of Ernakulam. A reader sent us a rain tree from Ponnurunni, on the eastern side of Ernakulam: a wide umbrella crown on long dark arching limbs, rising above an overgrown, marshy plot by a residential lane. We would like to know more about it.",
+  "meta_description": "A wide rain tree in Ponnurunni, Kochi, sent by a reader: seen across a marshy plot from Panchavati Colony Road, and what we know of it.",
+  "hero_tree_id": "koc_001",
+  "oldest_tree_id": "koc_001",
+  "trees": [
+    {
+      "id": "koc_001",
+      "name": "The Rain Tree of Ponnurunni",
+      "species": "Rain Tree (Samanea saman)",
+      "age_estimate": "about 50 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Seen from Panchavati Colony Road, Ponnurunni, Ernakulam, Kochi",
+        "latitude": 9.97116333333333,
+        "longitude": 76.3075466666667,
+        "neighbourhood": "Ponnurunni"
+      },
+      "story": "A reader in Kochi sent us this rain tree from Ponnurunni, on the eastern side of Ernakulam, photographed across an overgrown, marshy plot from the lane beside it.\n\nEven from a distance it is easy to pick out. Above a tangle of younger trees and green water plants, a set of long dark limbs swings out sideways from the trunk, kinks, and climbs again, and the whole crown opens into the flat, wide umbrella of fine feathery leaves that gives the species its look. Rain trees, Samanea saman, came to India from tropical America in the nineteenth century and were planted along roads and in compounds across Kerala for the shade they cast; their small leaflets fold up in the evening and before rain, which is said to be how they got their name.\n\nThe reader puts this one at about 50 years old and six metres round. Those figures are theirs, not a measurement we have seen, and rain trees grow fast in a warm, wet climate like Kochi's.\n\nWe do not know who owns the ground it stands on. If you know this tree, its age or its story, tell us here and we will add it.\n\nLook for it from the lane in the clear light of a morning, when the leaves are open.",
+      "how_to_recognise": "Across an overgrown, marshy plot by Panchavati Colony Road: the widest crown in view, long dark limbs arching out sideways under a flat umbrella of fine feathery leaves.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/992478325 (OpenStreetMap: Panchavati Colony Road, Ponnurunni, Ernakulam, the lane beside the spot where the reader stood)"
+      ],
+      "access": "Seen from Panchavati Colony Road, across the plot where the reader stood to photograph it. We do not know who owns the ground the tree stands on; look from the lane.",
+      "found_by_reader": {
+        "sighting_id": "27fa75d2-ba3e-4062-a2ad-764a0eb49a90",
+        "date": "2026-12-05"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "27fa75d2-ba3e-4062-a2ad-764a0eb49a90",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree, on the lane across the plot from it; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-05 reader judge: sent by a reader (27fa75d2-ba3e-4062-a2ad-764a0eb49a90, 2026-12-05, through the app). Photograph viewed: a wide rain tree seen across an overgrown, marshy plot, its dark arching limbs spreading into a broad umbrella of fine leaves above the surrounding trees, garden shrubs and a palm stem in the foreground, clear daylight, colour. The photograph's own coordinate lies about 20 m from Panchavati Colony Road (OpenStreetMap reverse lookup), so the tree is seen from the lane; the ground it stands on looks like a private, overgrown plot, so access says look from the lane (view-only, hard rule 10). Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article within 300 m. The reader's own figures: name 'Rain Tree', species 'Rain Tree', age '50', girth 600 cm. Every figure on the page is stated as theirs. India is out of focus for our own research only, never for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/koc_001-rain-tree-of-ponnurunni.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_222d03c41c0146a3003004ee",
+        "sighting_id": "27fa75d2-ba3e-4062-a2ad-764a0eb49a90",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-05, through the app); viewed and approved on 2026-12-05: a wide rain tree seen across an overgrown, marshy plot, its dark arching limbs spreading into a broad umbrella of fine leaves above the surrounding trees, garden shrubs and a palm stem in the foreground, clear daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    }
+  ],
+  "question_meta": "The rain tree in Ponnurunni, Kochi, sent by a reader: where to see it and what we know.",
+  "question_answer": "The Rain Tree of Ponnurunni stands in an overgrown plot by Panchavati Colony Road in Ponnurunni, Ernakulam, Kochi. It is seen from the lane.",
+  "question_context": "A reader in Kochi sent us this rain tree from Ponnurunni, on the eastern side of Ernakulam, photographed across an overgrown, marshy plot from the lane beside it. Above a tangle of younger trees and green water plants, its long dark limbs swing out sideways from the trunk and climb again, and the crown opens into the flat, wide umbrella of fine feathery leaves typical of the species. Rain trees, Samanea saman, came to India from tropical America in the nineteenth century and were planted along roads and in compounds across Kerala for their shade; their small leaflets fold up in the evening and before rain. The reader puts this one at about 50 years old and six metres round, figures that are theirs and not a measurement we have seen. We do not know who owns the ground it stands on, so the way to see it is from Panchavati Colony Road, where the reader stood.",
+  "faq": [
+    {
+      "q": "Can I visit The Rain Tree of Ponnurunni?",
+      "a": "You can see it from Panchavati Colony Road in Ponnurunni, across the plot where it stands. We do not know who owns that ground, so look from the lane."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "A rain tree, Samanea saman, a tropical American species planted across Kerala for its wide shade. The species is the reader's name for it, and the photograph fits."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 50 years, by the reader's estimate. We have found no record of its planting; if you know it, tell us on the page."
+    }
+  ]
+}

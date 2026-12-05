@@ -16192,6 +16192,39 @@
    "seen": "2026-12-04",
    "judged": "2026-12-04",
    "published_as": "belton/btn_001"
+  },
+  {
+   "sighting_id": "27fa75d2-ba3e-4062-a2ad-764a0eb49a90",
+   "user_id": "p_222d03c41c0146a3003004ee",
+   "mine": false,
+   "name": "Rain Tree",
+   "unsure_among": null,
+   "species": "Rain Tree",
+   "age": "50",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 9.97116333333333,
+   "longitude": 76.3075466666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_222d03c41c0146a3003004ee/27FA75D2-BA3E-4062-A2AD-764A0EB49A90.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: a wide rain tree seen across an overgrown, marshy plot, its dark arching limbs spreading into a broad umbrella of fine leaves above the surrounding trees, garden shrubs and a palm stem in the foreground, clear daylight, colour. Live as kochi/koc_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "kochi/koc_001"
   }
  ]
 }
