@@ -3296,6 +3296,16 @@
         "The Rain Tree of the Palace Grounds"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a0ca4efe2792b635c57e8944",
+      "place_slug": "vilafant",
+      "place_name": "Vilafant",
+      "date": "2026-12-05",
+      "trees": [
+        "The Holm Oak of the Can Massanet Spring"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
