@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (third attempt, same window)
+
+Shipped nothing. Cleared the orange web error: the `moved.textContent` TypeError comes from a page built before the guard in a4df31b04 (live 2026-12-04 16:45); one report on one page, answered with `health.py --answer`. Ready leads 0, claims none, `enrich.py --next` and `recognise.py --stuck` empty, `reader_words.py` 0, every SPEED row in data/code-audit.json already fixed. Health's "Smoke test skipped" is a skipped trigger, the deploy itself succeeded 0.4h ago.
+
 ## 2026-12-05 night run (later attempt, same window)
 
 Shipped nothing; no claims stood, nothing to release. `leads.py --ready` is 0. `passcheck.py --pending` shows only 2 genuinely unpublished verified trees (taiwan, wexford: under six, no pass), the rest are stale files or ids that collide with live trees (bristol, cardiff, cyprus-troodos, denver, wolverhampton, others need an id reassignment by hand, not a write pass). Own research is paused. Reader backlog empty, reader_words 0 (3 mail sentences wait for the sender's yes), recognise `--stuck` empty, health clear apart from the orange web error `moved.textContent` still open for a session.

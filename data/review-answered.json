@@ -160,6 +160,10 @@
     "2026-11-27": {
       "note": "iOS run 46024472034 failed only because no macOS runner was acquired (capacity); no test ran, no code fault. Next run decides.",
       "at": "2026-11-27T22:13:38+00:00"
+    },
+    "2026-12-05": {
+      "note": "Web error moved.textContent: guard already live since a4df31b04 (2026-12-04 16:45); one report from one page, a cached older build",
+      "at": "2026-12-05T09:58:28+00:00"
     }
   }
 }
