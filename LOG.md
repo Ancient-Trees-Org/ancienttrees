@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: Chiang Mai bodhi tree taken off on its finder's report
+
+- Report 1000187 ("dead or gone", no words) on cnx_003, The Bodhi Tree at Sunset, came from the same reader who sent the tree on 2026-11-17, its only witness; their photograph was taken 2025-08. Took their word: standard dead thank-you (`--thank dead`), then retire.py (lead kept in data/leads/chiang-mai.json, redirect added). Chiang Mai now has 2 trees. Undo: re-publish from the lead if a new photo shows it standing.
+- Nothing else waiting: 0 queue photographs, 0 reader leads (the 33 open leads in _sightings.json are our own `mine` photographs), 0 note checks, 0 edits, 0 feedback, 0 tips, 0 reader words. preflight 0 problems, i18ncheck clean, qa source clean.
+
 ## 2026-12-05 night run, sixteenth attempt: same state, nothing writable
 
 - No claims, leads.py --ready 0, own research paused. The iOS failure is the same AmbassadorAskWalk launch timeout (infrastructure); a newer run is going. health.py also shows an orange web error ("moved.textCont..." TypeError, 2 new types), not yet looked into. Nothing shipped.
