@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: a first photograph for the Mesdag Garden Oak, The Hague, and its page corrected
+
+- The Mesdag Garden Oak (The Hague, hag_013) had no photograph and now has two. A reader's app photograph is the lead: both oaks of the same age side by side (the register's "tweede evenoude eik"), bare crowns in grey December daylight, the museum sign at the gate, 29 m from the register pin. A second view of the trunk against the museum front is in the gallery; a third, a near-duplicate of the lead, stays off as `duplicate`. Both are filed under December. The usual "on the page" mail goes through sightings_publish `--send`.
+- Fixed on the page: the photograph shows the oaks in the FRONT garden, behind the street railings, where you can see them from the pavement. Our access line, recognition line and one story sentence (EN and NL) said they stood behind the house and you had to go through the museum. All three are corrected, the register pin stays, and the change is in `verify_notes`.
+- Nothing else waited: 0 reader leads (the 33 open `lead` rows in _sightings.json are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 readers' words, nothing over 24 hours. The pins step could not read Supabase coordinates again (HTTPError); it did not matter this time because the pin was already confirmed. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: a first photograph for the Frontone holm oaks, Perugia
 
 - The Holm Oaks of Giardini del Frontone (Perugia, pgi_006) had no photograph and now has one. A reader's app photograph is the lead: a big holm oak in daylight, the whole tree in frame, beside the gravel avenue with more holm oaks along it. The pin was approximate, so it moved 61 m to the reader's GPS fix and is now confirmed. The photo is filed under December. The usual "on the page" mail goes through sightings_publish `--send`. This machine could not read Supabase coordinates for the pins step (HTTPError), so the next knock picks that up.

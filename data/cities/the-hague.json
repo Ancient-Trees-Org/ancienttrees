@@ -374,19 +374,26 @@
         "longitude": 4.297932,
         "neighbourhood": "Centrum"
       },
-      "story": "Hendrik Willem Mesdag painted the largest painting in the Netherlands, and this oak was already forty or fifty years old when he did it. The Panorama Mesdag, finished in 1881, is a cylindrical view of the Scheveningen beach fourteen metres high and a hundred and twenty round, and Mesdag lived a short walk from it, at Laan van Meerdervoort 7, in the house that is now a museum of the collection he built. The garden came with the house. The register dates this oak to the 1830s, which puts it a little under two centuries old, and notes a second oak of exactly the same age standing next to it, two trees side by side. Mesdag bought paintings the way other people buy furniture, filling the house with Barbizon and Hague School canvases until it needed a purpose built gallery bolted onto the back to hold them. The oaks were the view from all of it, and they were here before the collection, before the panorama and before the street reached this far. You reach them through De Mesdag Collectie in his old house. It is the only tree on this list that comes with a room full of Corots.",
+      "story": "Hendrik Willem Mesdag painted the largest painting in the Netherlands, and this oak was already forty or fifty years old when he did it. The Panorama Mesdag, finished in 1881, is a cylindrical view of the Scheveningen beach fourteen metres high and a hundred and twenty round, and Mesdag lived a short walk from it, at Laan van Meerdervoort 7, in the house that is now a museum of the collection he built. The garden came with the house. The register dates this oak to the 1830s, which puts it a little under two centuries old, and notes a second oak of exactly the same age standing next to it, two trees side by side. Mesdag bought paintings the way other people buy furniture, filling the house with Barbizon and Hague School canvases until it needed a purpose built gallery bolted onto the back to hold them. The oaks were the view from all of it, and they were here before the collection, before the panorama and before the street reached this far. They stand in the front garden of his old house, now De Mesdag Collectie, and you see them over the railings from the pavement. It is the only tree on this list that comes with a room full of Corots.",
       "verified_sources": [
         "Landelijk Register Monumentale Bomen v2024 (Bomenstichting), register nr 1684633: Zomereik, V. Mesdagmuseum, Laan v. Meerdervoort 7F, 's Gravenhage, planting band 1830-1840, reason for protection 'monumentaal', owner overige staat, recorded as visitable; the register's history note reads 'Tuin voormalig huis schilder H.W. Mesdag. Er staat een tweede evenoude eik naast (P518)'",
         "Bomenstichting Den Haag, 2026-08-18: the local branch pointed us at the national register as the source for The Hague's monumental trees; register data used with written permission.",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1"
       ],
-      "access": "In the garden of De Mesdag Collectie at Laan van Meerdervoort 7, reached through the museum during its opening hours",
+      "access": "In the front garden of De Mesdag Collectie at Laan van Meerdervoort 7, seen over the railings from the pavement at any hour",
       "transport": "Tram along the Laan van Meerdervoort, or a 25 minute walk from Den Haag Centraal",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/hag_013-the-mesdag-garden-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_b38b50ca6904809673b2c029",
+        "sighting_id": "c2c03601-acf1-414b-b296-278ec1b46c4b",
+        "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-05: Two oaks of the same age side by side in the front garden of De Mesdag Collectie, the museum sign at the gate, 29 m from our register pin; the register notes the second oak beside it. Bare winter crown in grey daylight, the whole tree in frame. First photograph this tree has. Species seen: oak: rugged furrowed bark, lobed brown oak leaves still hanging in the neighbour's crown, broad open oak branching. Fits the description: a big old oak with a second oak of the same size beside it, in the garden of De Mesdag Collectie at Laan van Meerdervoort 7.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -398,13 +405,30 @@
         "label": "September to October: acorns drop, and a good mast year buries the ground in them",
         "kind": "fruit"
       },
-      "how_to_recognise": "You can recognise it as one of two oaks of the same age standing side by side in the garden. It stands behind De Mesdag Collectie at Laan van Meerdervoort 7, reached through the museum.",
+      "how_to_recognise": "You can recognise it as one of two oaks of the same age standing side by side in the front garden of De Mesdag Collectie at Laan van Meerdervoort 7, behind the railings beside the museum's gate.",
+      "verify_notes": "2026-12-05 reader judge: a reader's photograph (sighting c2c03601, 29 m from the register pin) shows both equal-age oaks in the FRONT garden, behind the street railings at the museum gate on Laan van Meerdervoort. Access, recognition line and the story's last-but-one sentence (EN and NL) corrected from 'behind the house, reached through the museum'. Register pin kept.",
       "girth_cm": 320,
       "height_m": 23,
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1684633",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hag_013-the-mesdag-garden-oak-c2c03601-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b38b50ca6904809673b2c029",
+          "sighting_id": "c2c03601-acf1-414b-b296-278ec1b46c4b-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "hag_014",

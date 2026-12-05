@@ -388,6 +388,28 @@
    "agreed": null
   },
   {
+   "id": "sight:c2c03601-acf1-414b-b296-278ec1b46c4b",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Mesdag Garden Oak",
+   "city": "The Hague",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/c2c03601-acf1-414b-b296-278ec1b46c4b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 29,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: both equal-age oaks in the front garden of De Mesdag Collectie, 29 m from the register pin; first photograph of hag_013, now its lead, plus a trunk-and-facade view in the gallery (one near-duplicate left off). Access and recognition corrected to the front garden, seen from the pavement.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",

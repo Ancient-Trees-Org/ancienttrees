@@ -3123,6 +3123,22 @@
    },
    "tree": "chadds-ford/cdf_001"
   },
+  "c2c03601-acf1-414b-b296-278ec1b46c4b": {
+   "extras": {
+    "1": {
+     "date": "2026-12-05",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same front view of both oaks as the lead, taken a step to the side"
+    },
+    "2": {
+     "date": "2026-12-05",
+     "file": "hag_013-the-mesdag-garden-oak-c2c03601-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "the-hague/hag_013"
+  },
   "c3ef540c-ec5e-417e-bdc0-56886dab62d4": {
    "extras": {
     "1": {
