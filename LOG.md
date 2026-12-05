@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 session: the Irish trees get their pages
+
+- **What changed in the product.** 63 app-only trees in the Republic of Ireland now get their own web pages: the 62 added last night plus the Powerscourt Douglas fir. They are in data/app-first-released.json, the same one-off route as the 122 UK trees before the Guardian. Why: Hidde's interview on RTÉ Radio 1's Mooney Goes Wild on Sunday ("Yes, give them pages"). The pages carry the googlebot noindex of the reader cut like any page without reader content, so Google's index does not grow. A place with one tree still has no place page and redirects to its tree. APP FIRST and the pace hold for every other tree.
+
 ## 2026-12-05 reader judge: a third Bengaluru rain tree, on the Palace Grounds
 
 - New tree live: Bengaluru, ben_003 The Rain Tree of the Palace Grounds (sighting 4228c0e1). The reader was not sure whether it was our NGMA rain tree (ben_001), but their GPS point at the tree is 1,070 m from it, so it is a tree of its own. The photograph shows a vast short trunk splitting into five or six great limbs, one snapped off mid-crown, in the paved forecourt of an event hall. Pin confirmed (the app's report gave "GPS, standing at the tree"), photo filed in December (its own date), species named from the photograph and asked on the page, no age or girth. The access line says the halls open for events and that we have not confirmed other times. Bengaluru's intro and meta now say three trees. No register entry or article nearby.
