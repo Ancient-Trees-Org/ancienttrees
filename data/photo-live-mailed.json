@@ -284,27 +284,8 @@
    ]
   },
   "p_9f7b25dda38d08dabcad19bf": {
-   "last": "2026-11-28",
-   "pending": [
-    {
-     "sighting_id": "c16ad28d-0da3-4fe1-92e5-25373f1b5359",
-     "tree_id": "mnu_006",
-     "tree_name": "The Ginkgo by the Castle Church",
-     "city": "Mainau",
-     "city_slug": "mainau",
-     "display_name": null,
-     "live": "2026-12-02"
-    },
-    {
-     "sighting_id": "50b071cf-55ea-48c1-a0f4-1c288a809dca",
-     "tree_id": "mnu_005",
-     "tree_name": "The Victoria Lime",
-     "city": "Mainau",
-     "city_slug": "mainau",
-     "display_name": null,
-     "live": "2026-12-02"
-    }
-   ],
+   "last": "2026-12-05",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ca9fc102-0921-422a-ab13-5d1712d2e630",
@@ -330,6 +311,16 @@
      "sighting_id": "f17b77f9-8fa0-4fe2-af81-b92804eb0d11",
      "tree_id": "kyo_019",
      "mailed": "2026-11-28"
+    },
+    {
+     "sighting_id": "c16ad28d-0da3-4fe1-92e5-25373f1b5359",
+     "tree_id": "mnu_006",
+     "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "50b071cf-55ea-48c1-a0f4-1c288a809dca",
+     "tree_id": "mnu_005",
+     "mailed": "2026-12-05"
     }
    ]
   },
@@ -2587,18 +2578,8 @@
    ]
   },
   "p_230ca0c6269992f101ed0a8d": {
-   "last": "2026-11-28",
-   "pending": [
-    {
-     "sighting_id": "dbc6ce41-aa74-438b-961f-4b8756f0339c",
-     "tree_id": "vie_038",
-     "tree_name": "The Waldmüllerpark Wingnuts",
-     "city": "Vienna",
-     "city_slug": "vienna",
-     "display_name": null,
-     "live": "2026-11-28"
-    }
-   ],
+   "last": "2026-12-05",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "869c8d36-3764-40a1-a159-da4f7c51e5d2",
@@ -2614,40 +2595,17 @@
      "sighting_id": "4491f36f-c569-42f1-a84c-a9bab33dab9a",
      "tree_id": "vie_037",
      "mailed": "2026-11-28"
+    },
+    {
+     "sighting_id": "dbc6ce41-aa74-438b-961f-4b8756f0339c",
+     "tree_id": "vie_038",
+     "mailed": "2026-12-05"
     }
    ]
   },
   "p_b411fdc6cd3d1a6d15f76de6": {
-   "last": "2026-11-28",
-   "pending": [
-    {
-     "sighting_id": "0087d142-8af3-447e-a6aa-d312ee0d8f7b",
-     "tree_id": "sar_002",
-     "tree_name": "The Second Olivastro of Santu Baltolu",
-     "city": "Sardinia",
-     "city_slug": "sardinia",
-     "display_name": null,
-     "live": "2026-11-28"
-    },
-    {
-     "sighting_id": "d1b53020-ea20-47be-bc44-d11137edbc64",
-     "tree_id": "pal_001",
-     "tree_name": "The Ficus of Piazza Marina",
-     "city": "Palermo",
-     "city_slug": "palermo",
-     "display_name": null,
-     "live": "2026-11-28"
-    },
-    {
-     "sighting_id": "0e44b1c0-1978-4748-b067-eee5350e04c0",
-     "tree_id": "zaf_001",
-     "tree_name": "Ilice di Carrinu",
-     "city": "Zafferana Etnea",
-     "city_slug": "zafferana-etnea",
-     "display_name": null,
-     "live": "2026-11-28"
-    }
-   ],
+   "last": "2026-12-05",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "08d9dca8-6910-4532-9104-3882784466f6",
@@ -2663,6 +2621,21 @@
      "sighting_id": "6dfe189c-04f4-4ecf-a862-0b7964af5391",
      "tree_id": "rom_001",
      "mailed": "2026-11-28"
+    },
+    {
+     "sighting_id": "0087d142-8af3-447e-a6aa-d312ee0d8f7b",
+     "tree_id": "sar_002",
+     "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "d1b53020-ea20-47be-bc44-d11137edbc64",
+     "tree_id": "pal_001",
+     "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "0e44b1c0-1978-4748-b067-eee5350e04c0",
+     "tree_id": "zaf_001",
+     "mailed": "2026-12-05"
     }
    ]
   },
@@ -4005,73 +3978,45 @@
    ]
   },
   "p_ca474e91be243db9beb540be": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-05",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
      "tree_id": "ftl_007",
-     "tree_name": "Plantation Woods Senegal mahogany",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "b9b1f951-6871-48a1-bf96-8fda02604809",
      "tree_id": "ftl_007",
-     "tree_name": "Plantation Woods Senegal mahogany",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "b597c6dd-efd6-40a3-a687-37d35ecdb944",
      "tree_id": "ftl_007",
-     "tree_name": "Plantation Woods Senegal mahogany",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "bd942252-e3b4-4566-a69e-1d74ab6ee354",
      "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "a06eb6e2-1a0f-402d-b475-118aff85fede",
      "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "b3f9c3e4-ed04-4f75-8b22-8507345a569d",
      "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     },
     {
      "sighting_id": "91a7fe20-c09e-4fae-b02b-6f2f675adc61",
      "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_5f5d89af98d0abaca591cc20": {
    "last": "2026-12-04",
@@ -4085,19 +4030,15 @@
    ]
   },
   "p_64c558cfea32eeed57eb5a1b": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-05",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
      "tree_id": "lon_051",
-     "tree_name": "The Master Oak",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-04"
+     "mailed": "2026-12-05"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

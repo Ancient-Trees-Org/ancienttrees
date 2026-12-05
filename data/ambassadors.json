@@ -3255,6 +3255,27 @@
         "Oak No. 1577 of Belton Park"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_230ca0c6269992f101ed0a8d",
+      "place_slug": "vienna",
+      "place_name": "Vienna",
+      "date": "2026-12-05",
+      "trees": [
+        "The Waldmüllerpark Wingnuts"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_632f911006e6a6d1beaf2da5",
+      "place_slug": "lyon",
+      "place_name": "Lyon",
+      "date": "2026-12-05",
+      "trees": [
+        "The Plane Tree of Place Antoine-Rivoire",
+        "The Plane of Montée Saint-Sébastien"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -4595,10 +4616,20 @@
         "yor_003",
         "yor_004",
         "yor_005",
-        "yor_006"
+        "yor_006",
+        "yor_007",
+        "yor_008"
       ],
       "since": "2026-11-19",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-05",
+          "trees": [
+            "yor_007",
+            "yor_008"
+          ]
+        }
+      ]
     },
     "reno-valdieu": {
       "trees": [
@@ -5561,7 +5592,7 @@
       "user_id": "p_301957e27a3ccd7b6fb69a01",
       "place_slug": "new-york",
       "place_name": "New York",
-      "asked": null,
+      "asked": "2026-12-05",
       "kept": null,
       "removed": null
     },
