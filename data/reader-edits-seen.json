@@ -3164,6 +3164,22 @@
     "species": "Japanese Cedar"
    }
   },
+  "a5269f21-5a21-4268-8504-5a3ef7a250c1": {
+   "seen_at": "2026-12-05T12:25:39",
+   "tree": "bengaluru/ben_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.995526,
+    "lng": 77.595389,
+    "months": [
+     12
+    ],
+    "name": "The Rain Tree of the Palace Grounds",
+    "note": null,
+    "species": null
+   }
+  },
   "a57aae3b-b4f6-4cb6-ba60-eb4c2c5deb6c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "siliqua/slq_001",
