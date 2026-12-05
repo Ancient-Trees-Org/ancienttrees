@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (05:29 window): nothing to do, said plainly
+
+- Did nothing useful to the product. Rung 1: reader backlog clear, 10 new tree notes read and none on the closed list, all marked seen. Rung 2: health.py clear (one orange web-error type, below the red threshold). Rungs 4 to 10: mail batches still open, so sourcing stays paused; 0 ready leads; enrichment, recognition lines and reader words have nothing to do; no open rows in data/code-audit.json. Own research is paused, so nothing was claimed or dispatched. No tool call was refused.
+
 ## 2026-12-05 reader judge: a rain tree in Kochi goes live
 
 - **New tree: kochi/koc_001, The Rain Tree of Ponnurunni** (sighting 27fa75d2, the same reader who sent the Cooke Town rain tree in Bengaluru). The photograph shows a wide rain tree, its dark arching limbs under a flat umbrella crown, seen across an overgrown, marshy plot. The photo's GPS is about 20 m from Panchavati Colony Road (OpenStreetMap), so it went live as a tree you see from the lane: the pin is the viewing spot, and the access line says the ground looks private and to look from the lane. The reader's 50 years and 600 cm are given on the page as theirs. Kochi is a new one-tree place, so it gets no place page (`PLACE_PAGE_MIN_TREES`). The photo was dated December and kept that month. No further photographs. Undo: `retire.py kochi koc_001`.
