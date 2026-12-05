@@ -66,7 +66,7 @@
         ]
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-19 reader judge: sent by a reader through the app (sighting 7bf536d3-50d1-49f7-8ded-90a84364ac92) with a GPS fix. Photograph viewed: the great reddish, furrowed trunk of a myrtle beech rising out of a bed of ferns, a mossy limb carrying epiphytic ferns, a second trunk beside it, tree ferns behind, daylight, colour; further frames show two or three fused trunks and the green Heritage Tree disc at the boardwalk ('over 200 years old', 'listed on the Register of Significant Trees with the National Trust of Australia'). The fix sits on the Maits Rest Rainforest Walk; the reader's own photograph of the Heritage Tree disc names the National Trust register, and trusttrees.org.au lists the Maits Rest myrtle beech (about 200 years, 30 m, possibly 2 or 3 trees grown together). One official register plus a reader's photograph of the living tree today (life check). The reader's own entry: name 'Myrtle Beech near Weeaproinah', species 'Myrtle Beech', age '200 years', no girth. 13 km from wee_001 (the same reader's fern-lined beech near the Otway Fly), a different tree. 2026-12-01 reader judge: report 1000174 (collected far) put a reader's GPS fix 722 m from our hand-placed pin; the fix sits on the walk about 240 m from the car park, as the register describes, so the pin moved there and is confirmed.",
+      "verify_notes": "2026-11-19 reader judge: sent by a reader through the app (sighting 7bf536d3-50d1-49f7-8ded-90a84364ac92) with a GPS fix. Photograph viewed: the great reddish, furrowed trunk of a myrtle beech rising out of a bed of ferns, a mossy limb carrying epiphytic ferns, a second trunk beside it, tree ferns behind, daylight, colour; further frames show two or three fused trunks and the green Heritage Tree disc at the boardwalk ('over 200 years old', 'listed on the Register of Significant Trees with the National Trust of Australia'). The fix sits on the Maits Rest Rainforest Walk; the reader's own photograph of the Heritage Tree disc names the National Trust register, and trusttrees.org.au lists the Maits Rest myrtle beech (about 200 years, 30 m, possibly 2 or 3 trees grown together). One official register plus a reader's photograph of the living tree today (life check). The reader's own entry: name 'Myrtle Beech near Weeaproinah', species 'Myrtle Beech', age '200 years', no girth. 13 km from wee_001 (the same reader's fern-lined beech near the Otway Fly), a different tree. 2026-12-01 reader judge: report 1000174 (collected far) put a reader's GPS fix 722 m from our hand-placed pin; the fix sits on the walk about 240 m from the car park, as the register describes, so the pin moved there and is confirmed. Heritage Tree disc on the boardwalk rail, photographed by a reader 2026-12-01 (sighting 5fdff9fc): 'HERITAGE TREE. This Myrtle Beech tree is over 200 years old and made-up of two or three trees which have grown together. It is so unusual that it is listed on the Register of Significant Trees with the National Trust of Australia. LOOK UP'. Agrees with the register entry already cited.",
       "photo": {
         "url": "https://ancienttrees.app/photos/apb_001-myrtle-beech-of-maits-rest.jpg",
         "taken_month_basis": "evergreen rainforest and tree ferns, no season shown (season pass, 2026-11-19)",
@@ -129,6 +129,19 @@
           "contributor_user_id": "p_d775fd982ae19352b9e88d8c",
           "sighting_id": "3279a50c-43dc-4336-b022-537128799087",
           "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-01: The fused Maits Rest beech trunks with the heavy mossy limb to the left, in sun; the lead shows the limb better, so this joins the gallery Species seen: red-brown flaky bark, small dark evergreen leaves, epiphytic ferns on the trunks. Fits the description: two or three fused trunks rising from one base among tree ferns, a mossy side limb.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/apb_001-the-myrtle-beech-of-maits-rest-5fdff9fc.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_376f50f11885a8f77d2c0f12",
+          "sighting_id": "5fdff9fc-d3f0-4d32-9cad-584828deeeb2",
+          "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-05: The same Maits Rest myrtle beech, looking up at the whole fused tree in daylight with the green Heritage Tree disc in front of its base. The disc covers the lower trunk, so the current lead (trunk and the fern-lined limb) stays first and this goes in the gallery. Species seen: red-brown fibrous beech trunks, fine small-leaved evergreen crown among tree ferns, fits Nothofagus cunninghamii. Fits the description: two or three fused trunks from one fern-filled base, the heavy mossy limb on the left, the green Heritage Tree disc on the boardwalk rail reading 'This Myrtle Beech tree is over 200 years old and made-up of two or three trees which have grown together'.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

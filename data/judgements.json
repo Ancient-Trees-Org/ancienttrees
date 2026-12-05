@@ -2,6 +2,22 @@
  "_note": "One verdict per reader submission. See DECISIONS.md 2026-09-23.",
  "judgements": [
   {
+   "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
+   "seen": "before 2026-09-23",
+   "kind": "photo of a tree we map",
+   "tree": "The Twisted Muku of Omiya Gate, Kyoto Gyoen",
+   "city": "Kyoto",
+   "species": "Muku Tree (Aphananthe aspera)",
+   "photo": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Recorded retroactively on 2026-09-23: approved by a viewing pass; reason in the photo note",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
@@ -48,22 +64,6 @@
    "photo": "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3.jpg",
    "verdict": "publish",
    "reason": "Viewed 2026-12-05 (reader judge): the three yews leaning over the Summerhouse Lake path, daylight, colour; the lead of london/lon_057.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
-   "seen": "before 2026-09-23",
-   "kind": "photo of a tree we map",
-   "tree": "The Twisted Muku of Omiya Gate, Kyoto Gyoen",
-   "city": "Kyoto",
-   "species": "Muku Tree (Aphananthe aspera)",
-   "photo": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen.jpg",
-   "reader_note": "",
-   "reader_girth_cm": null,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "Recorded retroactively on 2026-09-23: approved by a viewing pass; reason in the photo note",
    "hidde": null,
    "agreed": null
   },
@@ -186,6 +186,28 @@
    },
    "verdict": "publish",
    "reason": "Three old yews leaning over the Summerhouse Lake path in Bentley Priory reserve, photographed in daylight with three further views and a survey tag; somewhat special in its setting and placeable by the reader's pin. Live as london/lon_057, reader's age and girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5fdff9fc-d3f0-4d32-9cad-584828deeeb2",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Myrtle Beech of Maits Rest",
+   "city": "Apollo Bay",
+   "species": "Myrtle Beech (Nothofagus cunninghamii)",
+   "photo": "out/sightings/5fdff9fc-d3f0-4d32-9cad-584828deeeb2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 30,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Myrtle Beech (Nothofagus cunninghamii)"
+   },
+   "verdict": "publish",
+   "reason": "Same Maits Rest myrtle beech, whole fused tree behind its Heritage Tree disc; in the gallery behind the current lead, which shows the trunk and fern-lined limb better. Disc text copied into verify_notes.",
    "hidde": null,
    "agreed": null
   },

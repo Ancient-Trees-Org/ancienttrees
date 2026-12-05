@@ -4050,6 +4050,21 @@
      "mailed": "2026-12-05"
     }
    ]
+  },
+  "p_376f50f11885a8f77d2c0f12": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "5fdff9fc-d3f0-4d32-9cad-584828deeeb2",
+     "tree_id": "apb_001",
+     "tree_name": "The Myrtle Beech of Maits Rest",
+     "city": "Apollo Bay",
+     "city_slug": "apollo-bay",
+     "display_name": null,
+     "live": "2026-12-05"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

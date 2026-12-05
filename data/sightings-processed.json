@@ -9883,6 +9883,18 @@
    "date": "2026-12-05",
    "tree_id": "lon_051",
    "reason": "duplicate: the same frame as the Master Oak's lead photograph, sent by the same reader on 2026-12-03 (sighting e9916415)"
+  },
+  "5fdff9fc-d3f0-4d32-9cad-584828deeeb2": {
+   "outcome": "added",
+   "date": "2026-12-05",
+   "tree_id": "apb_001",
+   "city_slug": "apollo-bay",
+   "file": "apb_001-the-myrtle-beech-of-maits-rest-5fdff9fc.jpg",
+   "reason": "The same Maits Rest myrtle beech, looking up at the whole fused tree in daylight with the green Heritage Tree disc in front of its base. The disc covers the lower trunk, so the current lead (trunk and the fern-lined limb) stays first and this goes in the gallery. Species seen: red-brown fibrous beec",
+   "lat": -38.7539393463321,
+   "lon": 143.555330466598,
+   "extras": 0,
+   "pin_checked": "2026-12-05"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

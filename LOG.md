@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: a second reader's Maits Rest myrtle beech goes in its gallery
+
+- Apollo Bay, apb_001 The Myrtle Beech of Maits Rest: a second reader's photograph (sighting 5fdff9fc) looks up at the whole fused tree behind its green Heritage Tree disc. Same tree, species and description match; it went into the gallery (`strip`) because the disc covers the base and the current lead shows the trunk and fern-lined limb better. The disc's text ("over 200 years old and made-up of two or three trees which have grown together", National Trust register) is copied into `verify_notes`. It agrees with the register we already cite.
+- Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 further photographs, 0 readers' words, nothing over 24 hours. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 night run (third attempt, same window)
 
 Shipped nothing. Cleared the orange web error: the `moved.textContent` TypeError comes from a page built before the guard in a4df31b04 (live 2026-12-04 16:45); one report on one page, answered with `health.py --answer`. Ready leads 0, claims none, `enrich.py --next` and `recognise.py --stuck` empty, `reader_words.py` 0, every SPEED row in data/code-audit.json already fixed. Health's "Smoke test skipped" is a skipped trigger, the deploy itself succeeded 0.4h ago.
