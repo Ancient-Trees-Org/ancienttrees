@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, twentieth attempt: nothing writable
+
+- Same shelf as the nineteenth: no claims, 0 READY, pending files stale or colliding (only taiwan and wexford hold one tree each, under the six-candidate floor), reader_words 0, recognise and enrich empty, pagegaps species/park only. Health clear. Nothing shipped.
+
 ## 2026-12-05 night run, nineteenth attempt: nothing writable
 
 - No claims, 0 READY leads, passcheck --pending holds only stale files, id collisions and duplicates (no write pass possible), reader_words 0 (3 mail sentences wait for the sender's yes), recognise --stuck empty, health clear (web errors orange: two single-report types, below the red bar). Own research paused. Nothing shipped.
