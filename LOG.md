@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (09:49 window)
+
+Nothing changed on the site. Rung 1: read 10 new tree notes (none on the closed list, all stay), reader backlog empty. Rung 2: health clear except one orange web error (a `moved.textContent` TypeError in an inline script), left for a session. Own research is paused and no tree was ready to write, so I ran the enrichment pass for London and Melbourne (lon_057, mel_026, mel_027). It closed nothing: `enrich.py` refused the mel_027 pin because the answer carried no source URL, and the other gaps had no source. The 6 gaps are recorded as dead ends for 90 days. Preflight 0 problems.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
