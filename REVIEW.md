@@ -26,6 +26,11 @@ Web half: the last 24 hours were reader-judge, log and run-health commits plus o
 - WARN site/dist/contribute.html "verified against independent sources" (false since 2026-10-12, good reader input is the source).
 - WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2; about 1,860 pins are approximate). Reaches the iPhone app's collection screen too.
 
+App half (iPhone SE: explore, feed, feedback, map-bar, map-full, map-pin): looked at all six. Explore, feed, feedback and map-bar read cleanly and agree with their screens (sign-in sheet promise "we check every vote, correction and tip" matches the judge flow).
+
+- NOTE APP map-pin.png: the tree sheet title for Łódź runs to three lines ("Dąb Fabrykant (the Factory Owner's Oak, also called Jagosz)") and pushes the photograph below the fold on an SE; a session to judge whether the name field should carry only the first name and move the aliases into the story. No rule broken.
+- NOTE APP map-full.png: the floating "Map" pill sits over the "Copper Beech" subtitle row in the list; a scroll moment, not a fault, unless it is meant to stay clear of rows.
+
 ## 2026-12-04
 
 Web half: the last 24 hours were data, log and run-health commits plus 11 vendored photographs (Ise, Eagle Street, Navacerrada, Nol, Ranelagh); no template or copy changed. No em dashes in site/dist. The WARNs of 2026-12-03 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
