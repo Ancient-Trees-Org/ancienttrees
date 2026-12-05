@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (second attempt, 20:00 window): nothing to take
+
+Re-ran the ladder after the early stop. No claims standing, 0 READY leads (every `passcheck --pending` entry is stale, a duplicate of a live tree, or reuses a live id), health green, no reader photographs or notes waiting, reader_words 0, recognise --stuck empty, enrich nothing to do, no open code-audit row, pagegaps shows only noindexed species and park intros. Own research is paused and mail batches are open, so no sourcing. Shipped 0 trees.
+
 ## 2026-12-05 night run (19:46 window): privacy page date fixed and now guarded
 
 Product: the privacy page said "Last updated: 10 November 2026" while its text had changed since (last on 12-04). It now says 5 December 2026. `privacycheck.py` now fails a push when the page's last commit is newer than that line (qa and pre-push run it), so the date cannot go stale again. Both open compliance rows are closed: the date one, and the mail-route sentence, which has been true since 11-24 when every script mail moved to Resend.
