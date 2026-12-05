@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, eighteenth attempt: nothing writable
+
+- No claims standing, 0 READY leads (the 384 'awaiting a writer' are id collisions or stale files, not writable), reader_words 0, recognise --stuck empty, enrich nothing to do, pagegaps only species/park pages (strict cut, no value now). Own research paused. Nothing shipped.
+
 ## 2026-12-05 reader judge: Chiang Mai bodhi tree taken off on its finder's report
 
 - Report 1000187 ("dead or gone", no words) on cnx_003, The Bodhi Tree at Sunset, came from the same reader who sent the tree on 2026-11-17, its only witness; their photograph was taken 2025-08. Took their word: standard dead thank-you (`--thank dead`), then retire.py (lead kept in data/leads/chiang-mai.json, redirect added). Chiang Mai now has 2 trees. Undo: re-publish from the lead if a new photo shows it standing.
