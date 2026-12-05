@@ -16361,6 +16361,42 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "vilafant/vlf_001"
+  },
+  {
+   "sighting_id": "f104bd47-5f3a-47df-b794-3fa042f14dd3",
+   "user_id": "p_a94e34ccafeeffaec7bf9e05",
+   "mine": false,
+   "name": "American Elm in New York",
+   "unsure_among": null,
+   "species": "American Elm",
+   "age": "Over 100 years old",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "It’s age and size",
+   "latitude": 40.793124039316,
+   "longitude": -73.9577449442154,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a94e34ccafeeffaec7bf9e05/F104BD47-5F3A-47DF-B794-3FA042F14DD3.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f104bd47-5f3a-47df-b794-3fa042f14dd3-extra-1.jpg",
+    "out/sightings/f104bd47-5f3a-47df-b794-3fa042f14dd3-extra-2.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 422,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole elm from the open grass of the North Meadow, its short thick trunk behind a ballfield's chain-link fence breaking into heavy twisting limbs under a broad bare crown, a soccer goal and an infield in front, buildings beyond the park, daylight, colour. Live as new-york/nyc_145 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "new-york/nyc_145"
   }
  ]
 }
