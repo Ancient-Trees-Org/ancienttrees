@@ -103,6 +103,15 @@
     },
     {
       "platform": "ios",
+      "signature": "exit on screen after nothing measured",
+      "builds": [
+        "48"
+      ],
+      "answered_at": "2026-12-05",
+      "what": "One abnormal exit (2026-12-05 17:53 UTC, iOS 27 beta, build 48): six minutes of normal use (a tree opened, five pins tapped, brq_008 opened at 17:48:15), then five minutes with nothing measured, then app_open at 17:53 reporting the earlier process gone. The gap with no events points to the app sitting idle or in the background and the system ending the process (memory pressure on an OS beta), not a crash on a screen: no MetricKit report, no $exception, no trace, and the tree views it touched (vie_*, brq_008) are ordinary trees, not the TreeDetail stack overflow. Looked into 2026-12-05 from the report alone, no cause found; a repeat on a release OS rings again."
+    },
+    {
+      "platform": "ios",
       "signature": "SIGBUS @ AncientTrees+0x13ab0",
       "builds": [
         "47"
