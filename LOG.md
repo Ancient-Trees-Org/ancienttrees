@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (third attempt, same window): nothing to take
+
+Nothing changed in the product. Re-checked after a stop-early nudge. No claims stood, `leads.py --ready` lists 0, and `passcheck.py --pending` holds only stale or duplicate-id files plus taiwan (1) and wexford (1), under the six-candidate floor. reader_words has 0 notes to place. Own research is paused, so no verify or scouting pass was dispatched. Shipped 0 trees.
+
 ## 2026-12-05 night run (retry of the 18:29 window): nothing to take, checked again
 
 Nothing changed in the product. No claims stood. `leads.py --ready` lists 0. The 384 "awaiting a writer" trees are stale research files (already published) or sit within 50 m of a live tree under another id, so there was nothing to write. The only two real unpublished entries are taiwan (1) and wexford (1), under the six-candidate floor. Health is green, reader backlog is empty, reader_words has 0 notes (3 mail sentences wait for the sender's yes), recognise --stuck is empty, enrich says nothing to do, and no code-audit row is open. The page gaps (4 species, 3 parks) sit under the strict cut, so none was written. Own research is paused.
