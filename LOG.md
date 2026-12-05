@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, fifteenth attempt: same state, nothing writable
+
+- Pulled, no claims standing, leads.py --ready 0 (own research paused), health rung 2 only the iOS run, again the AmbassadorAskWalk launch timeout (infrastructure, newer run in progress). Nothing shipped.
+
 ## 2026-12-05 night run, fourteenth attempt: same state, nothing writable
 
 - No claims, leads.py --ready 0, pending files only duplicates or id collisions, own research paused. Red iOS run 47393881325 is again one simulator launch timeout (AmbassadorAskWalk, "Timed out while launching application via Xcode"), infrastructure not the app; a newer scheduled run was in progress. Web errors orange, below threshold. Nothing shipped.
