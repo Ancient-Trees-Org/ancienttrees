@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (fifth attempt, 07:50 window): nothing to ship
+
+- Shipped 0 trees. Rung 1: read 10 new tree notes, none on the closed list, marked seen; reader backlog empty. Rung 2: health.py clear; the one orange web error (`moved.textContent`, 1 report on 1 page, below the 3-page bar) sits in code that already guards `moved`, so left. reader_words, recognise --stuck, 0 ready leads: nothing. Own research paused, nothing dispatched.
+
 ## 2026-12-05 night run (fourth attempt, same window): nothing to ship, same findings
 
 - Shipped 0 trees. Claims none; leads.py --ready 0; pending only taiwan and wexford (1 each, under the six floor), the rest stale or colliding with live ids; enrich, recognise, reader_words (3 mail sentences await the sender's yes) empty; health.py clear (one orange web error, 1 report). Own research is paused, so nothing was dispatched.
