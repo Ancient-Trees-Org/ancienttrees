@@ -2,27 +2,27 @@
   "city": "Tauranga",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand. A reader sent us one tree here: a bald cypress, a swamp conifer from the southern United States, growing in damp ground east of the main entrance to Faulkner Park. The reader puts it at about 30 metres tall and 80 years old. Its soft green crown rises far above the tree ferns around it.",
-  "meta_description": "A tall bald cypress in Faulkner Park, Tauranga, sent by a reader: a swamp conifer from America rising above the tree ferns, and how to find it.",
-  "question_meta": "The tall bald cypress of Faulkner Park in Tauranga: what it is, how tall a reader says it is, and where it grows.",
-  "question_answer": "The tree we map in Tauranga is a bald cypress, Taxodium distichum, in Faulkner Park, growing in swampy ground east of the park's main entrance. A reader who sent us its photograph puts it at about 30 metres tall, about 80 years old and 394 centimetres round. Those are the reader's figures; no published measurement exists that we know of. It is free to see in a public park.",
-  "question_context": "Bald cypress is a conifer from the swamps and river bottoms of the southern United States, the tree that stands in the water of Louisiana's bayous. It was planted widely in parks and gardens far from home, including New Zealand, where it grows well in wet ground. Unusually for a conifer it is deciduous: in autumn its soft, feathery needles turn rust-brown and fall, and the tree stands bare through the winter before turning bright green again in spring. In Faulkner Park the reader found it in a swampy patch east of the main entrance, surrounded by native tree ferns, puriri and kawakawa, with its crown rising well clear of them. The reader also tells us the park is named after a former mayor of Tauranga. We have not seen a measurement of the tree beyond the reader's own figures, or a planting date, and would be glad to hear from anyone who knows its history.",
+  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand. Readers have sent us two trees here, about three kilometres apart. In Faulkner Park a bald cypress, a swamp conifer from the southern United States, rises above the tree ferns east of the main entrance. In Tutarawānanga, Yatton Park, the city's arboretum, a tall Queensland kauri stands right behind the park's sign, which its reader calls the largest of its kind in New Zealand.",
+  "meta_description": "Two trees in Tauranga from readers: a tall Queensland kauri in Yatton Park and a bald cypress above the tree ferns of Faulkner Park, and how to find both.",
+  "question_meta": "The oldest trees we map in Tauranga: a Queensland kauri in Yatton Park and a bald cypress in Faulkner Park, by readers' estimates.",
+  "question_answer": "The oldest tree we map in Tauranga is a Queensland kauri, Agathis robusta, in Tutarawānanga, Yatton Park, the city's arboretum. The reader who sent it to us puts it at about 160 years old and thinks it may be one of the park's first plantings. The other tree we map, a bald cypress in Faulkner Park, is about 80 years old by its reader's estimate. Both ages are readers' figures, not published records. Both trees are free to see in public parks.",
+  "question_context": "Both trees in Tauranga came to us from readers, with photographs, and neither has a published measurement or planting date that we know of. The Queensland kauri stands in Yatton Park, an arboretum whose Māori name, Tutarawānanga, is on the blue council sign directly in front of the tree. It is a cousin of New Zealand's own kauri, in the same genus, Agathis, but it comes from the rainforests of Queensland in Australia. Its trunk is smooth and pale and rises straight to a fan of limbs high above the path. Its reader puts it at about 160 years old and calls it the largest known in New Zealand; we state that as theirs. About three kilometres north, in Faulkner Park, a bald cypress from the swamps of the southern United States grows in damp ground east of the main entrance among tree ferns, puriri and kawakawa. Its reader puts it at about 30 metres tall and 80 years old. Unusually for a conifer it drops its needles in autumn, after turning rust-brown. We would be glad to hear from anyone who knows the history of either tree.",
   "faq": [
+    {
+      "q": "Where is the Queensland kauri in Yatton Park?",
+      "a": "Directly behind the blue Tutarawānanga - Yatton Park sign on the path: the tall, smooth, pale-grey trunk rising to a fan of pale limbs."
+    },
     {
       "q": "Where is the bald cypress in Faulkner Park?",
       "a": "In swampy ground east of the park's main entrance, among tree ferns. Its feathery green crown stands well above the trees around it."
     },
     {
-      "q": "How tall is it?",
-      "a": "About 30 metres by the estimate of the reader who sent it to us. No published measurement exists that we know of."
-    },
-    {
-      "q": "When does it change colour?",
+      "q": "When does the bald cypress change colour?",
       "a": "In autumn, roughly April and May in New Zealand, when its needles turn rust-brown before they fall. Bald cypress is one of the few conifers that loses its leaves."
     }
   ],
   "hero_tree_id": "tgr_001",
-  "oldest_tree_id": "tgr_001",
+  "oldest_tree_id": "tgr_002",
   "trees": [
     {
       "id": "tgr_001",
@@ -86,6 +86,54 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "tgr_002",
+      "name": "The Queensland Kauri of Yatton Park",
+      "species": "Queensland Kauri (Agathis robusta)",
+      "age_estimate": "about 160 years, by a reader's estimate",
+      "location": {
+        "address": "Tutarawānanga - Yatton Park, Tauranga",
+        "latitude": -37.7248166666667,
+        "longitude": 176.1465,
+        "neighbourhood": "Tauranga"
+      },
+      "how_to_recognise": "The tall, smooth, pale-grey trunk directly behind the blue Tutarawānanga - Yatton Park sign on the path, opening high up into a fan of pale limbs under a dense dark-green crown.",
+      "access": "Free, in a public park.",
+      "story": "\"Largest known specimen in New Zealand,\" wrote the reader who sent us this Queensland kauri from Tutarawānanga, Yatton Park, the arboretum in Tauranga, and they think it may be one of the trees planted when the park was first laid out. We have not found a measurement to set beside theirs, but their photograph makes the case on its own.\n\nThe trunk rises pale grey and straight as a column, smooth-barked in the way of every kauri, before it opens high up into a fan of pale limbs. Above them sits a dense crown of small leathery leaves, standing clear above the other big trees of the park. The park's blue name sign stands on the path right in front of it.\n\nQueensland kauri, Agathis robusta, is a cousin of New Zealand's own kauri, Agathis australis, in the same genus. It comes from the rainforests of Queensland in Australia, and here it grows a long way from home.\n\nThe reader puts this one at about 160 years old and gives its girth as 190 centimetres. Those are their figures, not a published record, and we would be glad to hear from anyone who knows when the arboretum was planted.\n\nWalk in from the entrance where the park's sign stands; the kauri is the tall pale trunk directly behind it.",
+      "verified_sources": [
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-05, through the app (acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b): Tutarawānanga - Yatton Park, Tauranga",
+        "Tauranga City Council park sign 'Tutarawānanga - Yatton Park' in the reader's photograph, on the path in front of the tree"
+      ],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
+        "date": "2026-12-05"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-05 reader judge: sent by a reader (acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b, 2026-12-05, through the app). Photograph viewed: the whole tall kauri from the park path, its smooth pale-grey trunk rising straight to a fan of pale limbs under a dense dark-green crown that stands above the trees around it, the council's blue 'Tutarawānanga - Yatton Park' sign on the path in front, daylight, colour. Two small plaques at the foot of the trunk are too small in the frame to read. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Queensland Kauri', species 'Queensland Kauri', age '160', girth 190 cm, note 'In Yatton Park an arboretum in Tauranga. Possibly one of the original trees planted. Largest known specimen in New Zealand'. Every figure on the page that is not in verified_sources is stated as theirs; the 'largest known specimen in New Zealand' is quoted as their claim, not ours. Sign in the photo: 'Tutarawānanga - Yatton Park' with the Tauranga council mark; the plaques at the trunk's foot are unread (too small).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgr_002-queensland-kauri-of-yatton-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_1c875fc7428555803f828453",
+        "sighting_id": "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-05, through the app); viewed and approved on 2026-12-05: the whole tall kauri from the park path, its smooth pale-grey trunk rising straight to a fan of pale limbs under a dense dark-green crown that stands above the trees around it, the council's blue 'Tutarawānanga - Yatton Park' sign on the path in front, daylight, colour. Two small plaques at the foot of the trunk are too small in the frame to read. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: a Queensland kauri in Tauranga goes live
+
+New on the map: **The Queensland Kauri of Yatton Park** (tauranga/tgr_002), a reader's app tree (acb5ff2d). Their photograph shows the whole tall, smooth-trunked kauri right behind the council's "Tutarawānanga - Yatton Park" sign. It has the photo's own GPS fix, so the pin is confirmed. Their figures (about 160 years, girth 190 cm, "largest known specimen in New Zealand") are on the page as theirs. Two small plaques at its foot are too small in the frame to read. Tauranga now has two trees, so its intro, meta, question texts and FAQ were rewritten for both, and the kauri is the oldest tree. The congratulation mail goes on the next knock.
+
+Nothing else was waiting: no queue photographs, no reports, no note checks, no reader edits, no feedback, no tips, no reader words. The 33 other `lead` rows without a hold are Hidde's own test photos (`mine`), already looked at and parked.
+
 ## 2026-12-05 night run (fourth attempt, same window): nothing to take
 
 Nothing changed in the product. Same state as the third attempt: no claims, 0 READY leads, only taiwan (1) and wexford (1) unpublished and under the six-candidate floor, reader backlog empty, reader_words 0, recognise --stuck empty, no open code-audit row. Own research paused. Shipped 0 trees.

@@ -16430,6 +16430,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "peucang-island/pcg_001"
+  },
+  {
+   "sighting_id": "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
+   "user_id": "p_1c875fc7428555803f828453",
+   "mine": false,
+   "name": "Queensland Kauri",
+   "unsure_among": null,
+   "species": "Queensland Kauri",
+   "age": "160",
+   "girth_cm": 190,
+   "girth_hugs": null,
+   "note": "In Yatton Park an arboretum in Tauranga. Possibly one of the original trees planted. Largest known specimen in New Zealand ",
+   "latitude": -37.7248166666667,
+   "longitude": 176.1465,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_1c875fc7428555803f828453/ACB5FF2D-7C18-4736-8F6C-CE8E2A91F04B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole tall kauri from the park path, its smooth pale-grey trunk rising straight to a fan of pale limbs under a dense dark-green crown that stands above the trees around it, the council's blue 'Tutarawānanga - Yatton Park' sign on the path in front, daylight, colour. Two small plaques at the foot of the trunk are too small in the frame to read. Live as tauranga/tgr_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "tauranga/tgr_002"
   }
  ]
 }
