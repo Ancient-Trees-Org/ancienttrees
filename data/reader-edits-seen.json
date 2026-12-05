@@ -2456,6 +2456,22 @@
     "species": null
    }
   },
+  "7dfcce1e-c915-4665-904a-437ae50a19e3": {
+   "seen_at": "2026-12-05T09:47:15",
+   "tree": "london/lon_057",
+   "values": {
+    "age": "250 Years Old",
+    "girth_cm": 150,
+    "lat": 51.620646,
+    "lng": -0.331388,
+    "months": [
+     12
+    ],
+    "name": "European Yew in London",
+    "note": "be97d162350fd173",
+    "species": "European Yew"
+   }
+  },
   "7f0038ba-2d3c-4bf4-a206-135905bff0f3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "chiang-mai/cnx_003",
