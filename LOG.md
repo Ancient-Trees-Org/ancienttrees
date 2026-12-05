@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 night run (later attempt, same window)
+
+Shipped nothing; no claims stood, nothing to release. `leads.py --ready` is 0. `passcheck.py --pending` shows only 2 genuinely unpublished verified trees (taiwan, wexford: under six, no pass), the rest are stale files or ids that collide with live trees (bristol, cardiff, cyprus-troodos, denver, wolverhampton, others need an id reassignment by hand, not a write pass). Own research is paused. Reader backlog empty, reader_words 0 (3 mail sentences wait for the sender's yes), recognise `--stuck` empty, health clear apart from the orange web error `moved.textContent` still open for a session.
+
+<!-- -->
+
 ## 2026-12-05 night run (09:49 window)
 
 Nothing changed on the site. Rung 1: read 10 new tree notes (none on the closed list, all stay), reader backlog empty. Rung 2: health clear except one orange web error (a `moved.textContent` TypeError in an inline script), left for a session. Own research is paused and no tree was ready to write, so I ran the enrichment pass for London and Melbourne (lon_057, mel_026, mel_027). It closed nothing: `enrich.py` refused the mel_027 pin because the answer carried no source URL, and the other gaps had no source. The 6 gaps are recorded as dead ends for 90 days. Preflight 0 problems.
