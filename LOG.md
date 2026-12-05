@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: the Alexandria sweet gum's pin moved to the reader's spot
+
+- A reader moved the pin of the Alexandria Bicentennial Sweet Gum (Washington DC, wdc_040) 58 m north-west of ours (report 1000190, no words of their own). Our pin was the cemetery flagpole from OpenStreetMap, never the trunk, so their spot replaces it: `pin_source` records the report, the pin stays `approximate` (placed by hand, no GPS fix) and `verify_notes` has the move. The standard pin thank-you went out.
+- Nothing else waited: 0 photographs, 0 reader leads, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: two Manaccan photographs held, at the sender's own request
 
 - Two app photographs came in for Manaccan's trees: the fig growing out of the church wall (mnc_002) and the Monterey cypress over the creek (mnc_001). I looked at both and both plainly show our trees. sightings_publish refused them because the sender is on data/photos-withheld.json: on 2026-11-22 (feedback 1419) they asked for none of their photographs on the site. Both are now `hold` with that reason. No mail went out, and the pages keep their current photographs, which are another reader's.
