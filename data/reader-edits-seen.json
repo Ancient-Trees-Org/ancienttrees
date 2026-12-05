@@ -3356,6 +3356,22 @@
     "species": "European Beech"
    }
   },
+  "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b": {
+   "seen_at": "2026-12-05T19:42:02",
+   "tree": "tauranga/tgr_002",
+   "values": {
+    "age": "160",
+    "girth_cm": 190,
+    "lat": -37.724817,
+    "lng": 176.1465,
+    "months": [
+     12
+    ],
+    "name": "Queensland Kauri",
+    "note": "a045fa32be8a3d84",
+    "species": "Queensland Kauri"
+   }
+  },
   "ad8664d1-e182-4244-9fa2-a6f3ab7cca1e": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "fulltofta/flt_001",
