@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (sixth attempt): nothing to ship, same findings
+
+- Shipped 0 trees. No claims, 0 READY leads, enrich and recognise empty, reader_words 0 (3 mail sentences await a yes), health.py clear (one orange web error, 1 report), no open rows in code-audit.json. pagegaps shows 4 species and 3 park pages, left alone: the trim and strict cut make new pages crawl cost for no index gain. Own research paused, nothing dispatched.
+
 ## 2026-12-05 night run (fifth attempt, 07:50 window): nothing to ship
 
 - Shipped 0 trees. Rung 1: read 10 new tree notes, none on the closed list, marked seen; reader backlog empty. Rung 2: health.py clear; the one orange web error (`moved.textContent`, 1 report on 1 page, below the 3-page bar) sits in code that already guards `moved`, so left. reader_words, recognise --stuck, 0 ready leads: nothing. Own research paused, nothing dispatched.
