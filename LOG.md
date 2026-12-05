@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: two Manaccan photographs held, at the sender's own request
+
+- Two app photographs came in for Manaccan's trees: the fig growing out of the church wall (mnc_002) and the Monterey cypress over the creek (mnc_001). I looked at both and both plainly show our trees. sightings_publish refused them because the sender is on data/photos-withheld.json: on 2026-11-22 (feedback 1419) they asked for none of their photographs on the site. Both are now `hold` with that reason. No mail went out, and the pages keep their current photographs, which are another reader's.
+- For Hidde: the same reader is sending photographs through the app again, two weeks after asking for all of theirs to come down. Sending is not their yes, so nothing went up. If they want back in, the row in photos-withheld.json comes out on their own word, and these two would go in the gallery (the photos already leading are better frames).
+- Nothing else waited: 0 reader leads (the 33 open `lead` rows are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 readers' words. The pins step still cannot read Supabase coordinates (HTTPError). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: a first photograph for the Mesdag Garden Oak, The Hague, and its page corrected
 
 - The Mesdag Garden Oak (The Hague, hag_013) had no photograph and now has two. A reader's app photograph is the lead: both oaks of the same age side by side (the register's "tweede evenoude eik"), bare crowns in grey December daylight, the museum sign at the gate, 29 m from the register pin. A second view of the trunk against the museum front is in the gallery; a third, a near-duplicate of the lead, stays off as `duplicate`. Both are filed under December. The usual "on the page" mail goes through sightings_publish `--send`.

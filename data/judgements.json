@@ -410,6 +410,50 @@
    "agreed": null
   },
   {
+   "id": "sight:4f9824f5-73c8-4186-acf2-aec0e9cab52b",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig in Manaccan Church Wall",
+   "city": "Manaccan",
+   "species": "Common Fig (Ficus carica)",
+   "photo": "out/sightings/4f9824f5-73c8-4186-acf2-aec0e9cab52b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 41,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Common Fig (Ficus carica)"
+   },
+   "verdict": "hold",
+   "reason": "Looked at: the church-wall fig itself, near-bare. Held because the sender asked on 2026-11-22 for none of their photographs on the site (photos-withheld); it goes up only on their own new yes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Monterey Cypress over the Creek",
+   "city": "Manaccan",
+   "species": "Monterey Cypress (Cupressus macrocarpa)",
+   "photo": "out/sightings/40d3a422-6fb7-4b47-b99e-8bae19a8aa28.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 19,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monterey Cypress (Cupressus macrocarpa)"
+   },
+   "verdict": "hold",
+   "reason": "Looked at: the Monterey cypress over the creek, plainly this tree. Held because the sender asked on 2026-11-22 for none of their photographs on the site (photos-withheld); it goes up only on their own new yes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",

@@ -9935,6 +9935,18 @@
    "lon": 4.29814666666667,
    "extras": 2,
    "pin_checked": "2026-12-05"
+  },
+  "4f9824f5-73c8-4186-acf2-aec0e9cab52b": {
+   "outcome": "held",
+   "date": "2026-12-05",
+   "tree_id": "mnc_002",
+   "reason": "withheld: the sender asked on 2026-11-22 for none of their photographs on the site (data/photos-withheld.json). Looked at: it is the Manaccan church-wall fig, near-bare, a good second view; it goes up only on their own new yes."
+  },
+  "40d3a422-6fb7-4b47-b99e-8bae19a8aa28": {
+   "outcome": "held",
+   "date": "2026-12-05",
+   "tree_id": "mnc_001",
+   "reason": "withheld: the sender asked on 2026-11-22 for none of their photographs on the site (data/photos-withheld.json). Looked at: it is the Monterey cypress over the creek on a grey day, clearly this tree; it goes up only on their own new yes."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
