@@ -68,6 +68,28 @@
    "reason": "The reader's own tree, published as kochi/koc_001: their photograph leads (the wide rain tree's arching limbs and umbrella crown across a marshy plot, clear daylight)."
   },
   {
+   "id": "sight:9dbd2f11-f823-466b-98a8-35194543795d",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Judas Tree of Mélykút Church Hill",
+   "city": "Mélykút",
+   "species": "Judas Tree (Cercis siliquastrum)",
+   "photo": "out/sightings/9dbd2f11-f823-466b-98a8-35194543795d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 43,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Judas Tree (Cercis siliquastrum)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's four photographs of the Judas tree on Mélykút's church hill, 43 m from our pin: the many-stemmed trunk and round yellow autumn leaves match the species and the story. The tree's first photographs; the whole-tree view with the bench leads, the other three are in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",

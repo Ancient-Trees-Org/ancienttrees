@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: the Mélykút Judas tree has its first photographs
+
+- A reader sent four photographs of the Judas Tree of Mélykút Church Hill (mly_001), taken 43 m from our pin: a many-stemmed trunk, round yellow autumn leaves, frost on the grass. Approved. All four are on the page. The whole-tree view with the bench leads (`lead_photo.py --swap`), and the closer frame they sent first is in the gallery. All are filed under December. The pin was already confirmed and stays. The reader's photo-live mail follows the weekly bundling rule.
+- Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 readers' words, nothing over 24 hours. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 night run (eighth attempt): nothing to ship, same findings
 
 - Shipped 0 trees. Claims none, 0 READY leads, only taiwan and wexford (1 each) await a story, reader_words 0, health.py rung 2 is only the late data digest (gh dispatch refused here). Own research paused, nothing dispatched.
