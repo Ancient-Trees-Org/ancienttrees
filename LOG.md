@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, nineteenth attempt: nothing writable
+
+- No claims, 0 READY leads, passcheck --pending holds only stale files, id collisions and duplicates (no write pass possible), reader_words 0 (3 mail sentences wait for the sender's yes), recognise --stuck empty, health clear (web errors orange: two single-report types, below the red bar). Own research paused. Nothing shipped.
+
 ## 2026-12-05 night run, eighteenth attempt: nothing writable
 
 - No claims standing, 0 READY leads (the 384 'awaiting a writer' are id collisions or stale files, not writable), reader_words 0, recognise --stuck empty, enrich nothing to do, pagegaps only species/park pages (strict cut, no value now). Own research paused. Nothing shipped.
