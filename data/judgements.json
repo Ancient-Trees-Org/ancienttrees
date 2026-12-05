@@ -366,6 +366,28 @@
    "agreed": null
   },
   {
+   "id": "sight:b0b7492e-bcf6-4cae-bdd5-e56089006be9",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Holm Oaks of Giardini del Frontone",
+   "city": "Perugia",
+   "species": "Holm Oak (Quercus ilex)",
+   "photo": "out/sightings/b0b7492e-bcf6-4cae-bdd5-e56089006be9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 61,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Holm Oak (Quercus ilex)"
+   },
+   "verdict": "publish",
+   "reason": "Approved as the lead photograph of pgi_006: a big holm oak, whole tree in daylight, on the gravel avenues of the Frontone gardens 61 m from our pin; the tree had no photograph. Pin moved to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",

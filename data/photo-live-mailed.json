@@ -4065,6 +4065,21 @@
     }
    ],
    "sent": []
+  },
+  "p_c1badccba6a413718edf2faa": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "b0b7492e-bcf6-4cae-bdd5-e56089006be9",
+     "tree_id": "pgi_006",
+     "tree_name": "The Holm Oaks of Giardini del Frontone",
+     "city": "Perugia",
+     "city_slug": "perugia",
+     "display_name": null,
+     "live": "2026-12-05"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

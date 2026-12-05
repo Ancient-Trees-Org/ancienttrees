@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: a first photograph for the Frontone holm oaks, Perugia
+
+- The Holm Oaks of Giardini del Frontone (Perugia, pgi_006) had no photograph and now has one. A reader's app photograph is the lead: a big holm oak in daylight, the whole tree in frame, beside the gravel avenue with more holm oaks along it. The pin was approximate, so it moved 61 m to the reader's GPS fix and is now confirmed. The photo is filed under December. The usual "on the page" mail goes through sightings_publish `--send`. This machine could not read Supabase coordinates for the pins step (HTTPError), so the next knock picks that up.
+- Nothing else waited: 0 reader leads (the 33 open `lead` rows in _sightings.json are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 further photographs, 0 readers' words, nothing over 24 hours. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 night run (third attempt): ladder still empty
 
 - Nothing changed in the product. Same findings as the second attempt: no claims, 0 READY leads, shelf files are stale or duplicates, reader_words, recognise and enrich all empty, health clean. Nothing dispatched, since own research is paused.

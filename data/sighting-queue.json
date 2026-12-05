@@ -1,52 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-05",
- "queue": [
-  {
-   "sighting_id": "b0b7492e-bcf6-4cae-bdd5-e56089006be9",
-   "user_id": "p_c1badccba6a413718edf2faa",
-   "tree_id": "pgi_006",
-   "city_slug": "perugia",
-   "city": "Perugia",
-   "tree_name": "The Holm Oaks of Giardini del Frontone",
-   "match": "app",
-   "distance_m": 61,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Holm Oak (Quercus ilex)",
-   "recognise": "You are looking for the avenues rather than one tree, holm oaks that stay dark and leafy all year. The two the register lists, 3.50 and 3.42 metres round, stand about 70 metres apart along them.",
-   "tree_girth_cm": 350,
-   "tree_height_m": 15.5,
-   "story": "On 20 June 1859 papal Swiss Guards and the Antibes Legion came up the hill and sacked Perugia, and these oaks were already old. A local history piece in 2025 put the question directly, asking what the secular holm oaks of the Frontone saw that day, the last serious violence in the city before Italian unification. The gardens are older still. They were laid out from 1707 for the Accademia degli Arcadi, a literary society that wanted somewhere to hold its summer gatherings, on ground used for military drill since the 1400s and, long before that, as an Etruscan necropolis. The avenues of holm oak went in with the garden and were finished through the 1800s, along with the pool, the statues and t",
-   "name": "The Holm Oaks of Giardini del Frontone",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-05",
-   "photo_path": "p_c1badccba6a413718edf2faa/B0B7492E-BCF6-4CAE-BDD5-E56089006BE9.jpg",
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 43.1005666556735,
-   "longitude": 12.3951660574653,
-   "file": "out/sightings/b0b7492e-bcf6-4cae-bdd5-e56089006be9.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 90.0,
-    "contrast": 46.7,
-    "colour": 0.25,
-    "blown": 0.0,
-    "dark": 0.0,
-    "subject": 90.0,
-    "subject_colour": 0.25
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }
