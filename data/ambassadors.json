@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-04T18:50Z",
+  "synced": "2026-12-05T13:34Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -311,21 +311,21 @@
       "profile_public": true
     },
     {
-      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
-      "place_slug": "chiang-mai",
-      "place_name": "Chiang Mai",
-      "public": true,
-      "since": "2026-11-22",
-      "display_name": "Jonardon G.",
-      "profile_public": true
-    },
-    {
       "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
       "place_slug": "horn-bremen",
       "place_name": "Horn-Lehe",
       "public": true,
       "since": "2026-11-22",
       "display_name": "ElleP",
+      "profile_public": true
+    },
+    {
+      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
+      "place_slug": "chiang-mai",
+      "place_name": "Chiang Mai",
+      "public": true,
+      "since": "2026-11-22",
+      "display_name": "Jonardon G.",
       "profile_public": true
     },
     {
@@ -617,6 +617,15 @@
       "public": true,
       "since": "2026-12-04",
       "display_name": "Sarieke B.",
+      "profile_public": true
+    },
+    {
+      "user_id": "40b31534-9c8c-4375-974f-651d6c26c3e0",
+      "place_slug": "lyon",
+      "place_name": "Lyon",
+      "public": true,
+      "since": "2026-12-05",
+      "display_name": "Rooted Pine 0518",
       "profile_public": true
     },
     {

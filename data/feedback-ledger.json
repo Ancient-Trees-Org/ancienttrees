@@ -590,6 +590,11 @@
    "status": "needs_hidde",
    "what": "Asks which fig their Fort Lauderdale tree is; not identifiable from their photos, draft asks for a leaf close-up"
   },
+  "2164": {
+   "date": "2026-12-05",
+   "status": "handled",
+   "what": "yes to the Lyon ambassador invitation; badge granted, the welcome mail goes with the workflow's welcome-missing step"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

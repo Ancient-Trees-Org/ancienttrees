@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: Lyon has an ambassador
+
+- Lyon has an ambassador. A reader we had invited earlier today, after their photographs of two Lyon plane trees went live, wrote back by mail that they would like to look after Lyon. That is the yes, so the badge is granted (`ambassador.py --grant`). This machine has no mail credentials, so the "Looking after Lyon" welcome goes out in the workflow's `--welcome-missing --send` step. Feedback row 2164 is closed as handled.
+- Nothing else waited: 0 queued photographs, 0 reader leads (the 33 open `lead` rows in _sightings.json are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 tips, 0 further photographs, 0 readers' words, nothing over 24 hours. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: an American elm on Central Park's North Meadow, New York
 
 - New tree live: New York, nyc_145 The Elm by the North Meadow Ballfields (sighting f104bd47). The reader's photo shows the whole bare elm standing just behind a ballfield backstop. Its short trunk breaks into heavy, twisting limbs under a broad dome. Their note was "It’s age and size". Two more photos of the same crown went up in its gallery (one at dusk, one of the limbs); the daylight photo of the whole tree stays the lead. The reader placed the pin by hand, so it is approximate. The age (over 100 years) is theirs. The photo is filed in December, its own date. It is not our Great Tree nyc_018: that elm stands about 150 m inside the East 97th Street entrance, and this one is about 420 m west of Fifth Avenue among the North Meadow ballfields, which the photo shows. The Central Park park page now counts eight trees and names the new elm. New York's meta and question meta counts are updated.
