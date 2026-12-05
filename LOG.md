@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (fourth attempt, same window): nothing to take
+
+Nothing changed in the product. Same state as the third attempt: no claims, 0 READY leads, only taiwan (1) and wexford (1) unpublished and under the six-candidate floor, reader backlog empty, reader_words 0, recognise --stuck empty, no open code-audit row. Own research paused. Shipped 0 trees.
+
 ## 2026-12-05 night run (third attempt, same window): nothing to take
 
 Nothing changed in the product. Re-checked after a stop-early nudge. No claims stood, `leads.py --ready` lists 0, and `passcheck.py --pending` holds only stale or duplicate-id files plus taiwan (1) and wexford (1), under the six-candidate floor. reader_words has 0 notes to place. Own research is paused, so no verify or scouting pass was dispatched. Shipped 0 trees.
