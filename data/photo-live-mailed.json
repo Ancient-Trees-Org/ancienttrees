@@ -4041,19 +4041,15 @@
    ]
   },
   "p_6ca1c8795002ac53b255d3e3": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-05",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "9dbd2f11-f823-466b-98a8-35194543795d",
      "tree_id": "mly_001",
-     "tree_name": "The Judas Tree of Mélykút Church Hill",
-     "city": "Mélykút",
-     "city_slug": "melykut",
-     "display_name": null,
-     "live": "2026-12-05"
+     "mailed": "2026-12-05"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
