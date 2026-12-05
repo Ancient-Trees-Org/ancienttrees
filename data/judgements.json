@@ -237,6 +237,55 @@
    "agreed": null
   },
   {
+   "id": "sight:4228c0e1-fa01-4812-884c-0fa4aad14640",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "The Rain Tree of the Palace Grounds",
+   "photo": "p_7718288e6ee7dead61e46a5d/4228C0E1-FA01-4812-884C-0FA4AAD14640.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed: a vast many-limbed rain tree in an event-hall forecourt on the Palace Grounds; lead photo of ben_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a5269f21-5a21-4268-8504-5a3ef7a250c1",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "The Leaning Rain Tree of the Palace Grounds",
+   "photo": "p_7718288e6ee7dead61e46a5d/A5269F21-5A21-4268-8504-5A3EF7A250C1.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed: a leaning rain tree with one long crooked limb in a paved yard on the Palace Grounds, 38 m from ben_003 and a different trunk; lead photo of ben_004.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a5269f21-5a21-4268-8504-5a3ef7a250c1",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_7718288e6ee7dead61e46a5d/A5269F21-5A21-4268-8504-5A3EF7A250C1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as bengaluru/ben_004, The Leaning Rain Tree of the Palace Grounds. Sent as 'not sure which tree' among ben_003; the photograph shows a different trunk 38 m away (a single leaning trunk with one long low limb curling back, not ben_003's squat five-limbed trunk). Whole tree in frame, evening daylight, colour; GPS at the tree, pin confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",
@@ -5893,18 +5942,6 @@
    "reader_note": "",
    "verdict": "publish",
    "reason": "Photographs viewed: a leaning pedunculate oak on the Birkerød Skole path; lead photo of cop_056, two more in its strip.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:4228c0e1-fa01-4812-884c-0fa4aad14640",
-   "seen": "2026-12-05",
-   "kind": "a tree we do not map",
-   "tree": "The Rain Tree of the Palace Grounds",
-   "photo": "p_7718288e6ee7dead61e46a5d/4228C0E1-FA01-4812-884C-0FA4AAD14640.jpg",
-   "reader_note": "",
-   "verdict": "publish",
-   "reason": "Photograph viewed: a vast many-limbed rain tree in an event-hall forecourt on the Palace Grounds; lead photo of ben_003.",
    "hidde": null,
    "agreed": null
   },

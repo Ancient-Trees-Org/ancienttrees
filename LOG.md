@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: a fourth Bengaluru rain tree, a leaning one on the Palace Grounds
+
+- New tree live: Bengaluru, ben_004 The Leaning Rain Tree of the Palace Grounds (sighting a5269f21). It came from the same reader as ben_003, sent as "not sure which tree". Their GPS point is 38 m from ben_003, but it is a different trunk. ben_003 is squat and splits low into five or six limbs with a broken middle one. This one is a single leaning trunk with one long low limb that curls back, in a paved yard by a boundary wall with railway wires behind. Pin confirmed (report 1000189 gave "GPS, standing at the tree"). The photo is filed in December, its own date. The species is named from the photograph and asked on the page; there is no age or girth. Bengaluru's intro and meta now say four trees. No register entry or article nearby.
+- Report 1000189 ("could not tell which tree", the app's collect flow for the same photograph) closed `holds`: ben_003 is unchanged, and the new tree answers the report. No mail; the congratulation comes from tree_approved.py.
+- Nothing else waited: 0 note checks, 0 reader edits, 0 feedback, 0 tips, 0 further photographs, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 session: the Irish trees get their pages
 
 - **What changed in the product.** 63 app-only trees in the Republic of Ireland now get their own web pages: the 62 added last night plus the Powerscourt Douglas fir. They are in data/app-first-released.json, the same one-off route as the 122 UK trees before the Guardian. Why: Hidde's interview on RTÉ Radio 1's Mooney Goes Wild on Sunday ("Yes, give them pages"). The pages carry the googlebot noindex of the reader cut like any page without reader content, so Google's index does not grow. A place with one tree still has no place page and redirects to its tree. APP FIRST and the pace hold for every other tree.

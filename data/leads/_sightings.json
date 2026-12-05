@@ -16295,6 +16295,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "bengaluru/ben_003"
+  },
+  {
+   "sighting_id": "a5269f21-5a21-4268-8504-5a3ef7a250c1",
+   "user_id": "p_7718288e6ee7dead61e46a5d",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Rain Tree of the Palace Grounds (ben_003)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 12.9955258525858,
+   "longitude": 77.5953894376566,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7718288e6ee7dead61e46a5d/A5269F21-5A21-4268-8504-5A3EF7A250C1.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 38,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole tree from its foot to its crown: a single trunk leaning to the right, one long limb sweeping out low to the left and curving back, a wide flat crown of fine feathery leaves, a paved yard with a small planted bed at its foot and a concrete boundary wall with overhead railway wires behind, evening daylight, colour. Not ben_003 (38 m away, a squat trunk splitting low into five or six limbs); a tree of its own. Live as bengaluru/ben_004 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "bengaluru/ben_004"
   }
  ]
 }

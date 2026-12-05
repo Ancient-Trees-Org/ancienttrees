@@ -2,8 +2,8 @@
   "city": "Bengaluru",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Readers have sent us three of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn, one in a small garden in Cooke Town whose huge limbs bend low over the path, and a broken-crowned giant among the event halls of the Palace Grounds.",
-  "meta_description": "Three great rain trees in Bengaluru sent by readers: at the National Gallery of Modern Art, in Cooke Town and on the Palace Grounds.",
+  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Readers have sent us four of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn, one in a small garden in Cooke Town whose huge limbs bend low over the path, and two on the Palace Grounds, a broken-crowned giant among the event halls and a leaning one with a crooked limb a few steps away.",
+  "meta_description": "Four great rain trees in Bengaluru sent by readers: at the National Gallery of Modern Art, in Cooke Town and two on the Palace Grounds.",
   "hero_tree_id": "ben_001",
   "oldest_tree_id": "ben_001",
   "trees": [
@@ -165,6 +165,49 @@
         "contributor_user_id": "p_7718288e6ee7dead61e46a5d",
         "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-05, through the app); viewed and approved on 2026-12-05: the whole lower tree from close by: a vast trunk splitting into five or six great limbs, one snapped off high up, scaly grey-brown bark, fine feathery leaves overhead, a paved forecourt with event-hall walls behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "ben_004",
+      "name": "The Leaning Rain Tree of the Palace Grounds",
+      "species": "Rain Tree (Samanea saman)",
+      "location": {
+        "address": "Palace Grounds, Bengaluru (paved yard by the boundary wall)",
+        "latitude": 12.9955258525858,
+        "longitude": 77.5953894376566,
+        "neighbourhood": "Palace Grounds"
+      },
+      "how_to_recognise": "In a paved yard by a concrete boundary wall, a few steps from the broken-crowned rain tree: a single dark trunk leaning to one side, with one long limb sweeping out low and curling back like a crooked arm, a small planted bed at its foot.",
+      "access": "In a paved yard on the Palace Grounds, where the reader photographed it. The grounds open for events; we have not confirmed when else the yard can be entered.",
+      "story": "A reader on the Palace Grounds in Bengaluru, the old royal estate around Bangalore Palace that now hosts the city's weddings, fairs and concerts, sent us this tree a few steps from the broken-crowned rain tree they had sent us the same day. They were not sure it was a different one, but the photographs settle it. That tree is squat and splits into a hand of limbs; this one is all lean and reach.\n\nIts single dark trunk rises out of a small planted bed in a paved yard and tilts to one side as it climbs. Low down one limb leaves it and sweeps out sideways, long and level, then curls back on itself like an arm crooked at the elbow, holding a curtain of leaves a little above head height. Higher up the trunk divides into a fan of branches and spreads into a broad, flat crown of fine, feathery leaves, far wider than the tree is tall. Behind it runs a concrete boundary wall, and beyond the wall the wires of a railway.\n\nThe leaves and the umbrella crown look like a rain tree, the shade tree that made Bengaluru the garden city; if you know it to be another, tell us. We have no age or girth for it yet.\n\nStand back across the yard at evening, as the reader did, to see the crooked limb against the sky.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "a5269f21-5a21-4268-8504-5a3ef7a250c1",
+        "date": "2026-12-05"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a5269f21-5a21-4268-8504-5a3ef7a250c1",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree (the app's report 1000189: 'GPS, standing at the tree'); the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-05 reader judge: sent by a reader (a5269f21-5a21-4268-8504-5a3ef7a250c1, 2026-12-05, through the app) as 'not sure which tree', among ben_003 (report 1000189). It stands 38 m from ben_003's pin and is a different trunk: ben_003 is squat and splits low into five or six limbs with a broken middle one; this is a single leaning trunk with one long low limb curling back, against a boundary wall with railway wires, no event halls. Photograph viewed: the whole tree from its foot to its crown: a single trunk leaning to the right, one long limb sweeping out low to the left and curving back, a wide flat crown of fine feathery leaves, a paved yard with a small planted bed at its foot and a concrete boundary wall with overhead railway wires behind, evening daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Species named from the photograph (fine bipinnate leaves, umbrella crown), asked on the page. The reader gave no name, species, age or girth. No sign in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ben_004-leaning-rain-tree-of-the-palace-grounds.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7718288e6ee7dead61e46a5d",
+        "sighting_id": "a5269f21-5a21-4268-8504-5a3ef7a250c1",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-05, through the app); viewed and approved on 2026-12-05: the whole tree from its foot to its crown: a single trunk leaning to the right, one long limb sweeping out low to the left and curving back, a wide flat crown of fine feathery leaves, a paved yard with a small planted bed at its foot and a concrete boundary wall with overhead railway wires behind, evening daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
