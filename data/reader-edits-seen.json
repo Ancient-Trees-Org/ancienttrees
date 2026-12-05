@@ -2120,6 +2120,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "667e8095-0716-4ad9-8d36-c8347a571195": {
+   "seen_at": "2026-12-05T18:23:53",
+   "tree": "peucang-island/pcg_001",
+   "values": {
+    "age": "150",
+    "girth_cm": 2000,
+    "lat": -6.745039,
+    "lng": 105.25781,
+    "months": [
+     11
+    ],
+    "name": "Fig in Pandegelang",
+    "note": "2d48ea567a67c391",
+    "species": "Fig"
+   }
+  },
   "68515bbd-0bdc-475a-bb16-5e8e324db9c9": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "jelasnica/jls_001",
