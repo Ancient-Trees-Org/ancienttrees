@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (eighth attempt): nothing to ship, same findings
+
+- Shipped 0 trees. Claims none, 0 READY leads, only taiwan and wexford (1 each) await a story, reader_words 0, health.py rung 2 is only the late data digest (gh dispatch refused here). Own research paused, nothing dispatched.
+
 ## 2026-12-05 night run (seventh attempt): nothing to ship, same findings
 
 - Shipped 0 trees. No claims, 0 READY leads, only 2 verified trees await a story (below the six minimum), enrich, recognise and reader_words empty. health.py: only rung-2 item is the data digest 26h late; `gh workflow run` is refused here (HTTP 403), so a session or the knock must dispatch it. Own research paused, nothing dispatched.
