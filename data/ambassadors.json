@@ -3811,6 +3811,14 @@
       "place_slug": "utrecht",
       "place_name": "Utrecht",
       "date": "2026-12-04"
+    },
+    {
+      "row": null,
+      "user_id": "p_632f911006e6a6d1beaf2da5",
+      "place_slug": "lyon",
+      "place_name": "Lyon",
+      "date": "2026-12-05",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
