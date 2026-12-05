@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (second attempt, same window): nothing to ship, said plainly
+
+- Shipped 0 trees. No claims standing; `leads.py --ready` 0; only 2 verified trees (taiwan, wexford) await a story, under the six-candidate floor; `enrich.py --next`, `recognise.py --stuck`, `reader_words.py` (3 mail sentences wait for the sender's yes) and `reader_backlog.py` all empty; no open rows in data/code-audit.json. Own research is paused, so nothing was dispatched. The one orange web error (moved.textContent, 1 report) is below the red threshold.
+
 ## 2026-12-05 night run (05:29 window): nothing to do, said plainly
 
 - Did nothing useful to the product. Rung 1: reader backlog clear, 10 new tree notes read and none on the closed list, all marked seen. Rung 2: health.py clear (one orange web-error type, below the red threshold). Rungs 4 to 10: mail batches still open, so sourcing stays paused; 0 ready leads; enrichment, recognition lines and reader words have nothing to do; no open rows in data/code-audit.json. Own research is paused, so nothing was claimed or dispatched. No tool call was refused.
