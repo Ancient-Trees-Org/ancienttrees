@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (third attempt): ladder still empty
+
+- Nothing changed in the product. Same findings as the second attempt: no claims, 0 READY leads, shelf files are stale or duplicates, reader_words, recognise and enrich all empty, health clean. Nothing dispatched, since own research is paused.
+
 ## 2026-12-05 night run (second attempt, same window): still nothing to do
 
 - Nothing changed in the product. Re-walked the ladder after the early stop: no standing claims, 0 leads ready to write (the 384 "awaiting a writer" are stale files or duplicates of live trees, only taiwan and wexford hold one unwritten tree each), reader_words 0 notes, recognise --stuck 0, enrich --next nothing, health clean bar the same one-report web error. Own research is paused, so no verify pass was dispatched.
