@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-05 reader judge: one mail reply, nothing else waiting
+
+- Queues empty: 0 photographs, 0 reader trees (the 33 `lead` rows without a hold in _sightings.json are all `mine`, our own), 0 reports, 0 note checks, 0 edits, 0 tips.
+- Feedback 2145 (mail reply from the reader who sent the Fort Lauderdale root-mat fig, ftl_017): asks which fig it is. Their two photos do not settle the species (stays Ficus sp.). Closed `needs_hidde`; reader_words row marked done (a question, nothing to quote).
+- **For Hidde:** draft reply in drafts/reply-reader-2145-2026-12-05.md, asking for a leaf and fig close-up if they walk past again. Not sent.
+
 ## 2026-12-05 night run, twentieth attempt: nothing writable
 
 - Same shelf as the nineteenth: no claims, 0 READY, pending files stale or colliding (only taiwan and wexford hold one tree each, under the six-candidate floor), reader_words 0, recognise and enrich empty, pagegaps species/park only. Health clear. Nothing shipped.
