@@ -16328,6 +16328,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "bengaluru/ben_004"
+  },
+  {
+   "sighting_id": "9b46a891-edd7-4d57-a5b4-bc81442857cc",
+   "user_id": "p_a0ca4efe2792b635c57e8944",
+   "mine": false,
+   "name": "Holm Oak near Girona",
+   "unsure_among": null,
+   "species": "Holm Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A spring from under the trunk",
+   "latitude": 42.2438248099837,
+   "longitude": 2.93481003289769,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a0ca4efe2792b635c57e8944/9B46A891-EDD7-4D57-A5B4-BC81442857CC.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-05: the whole holm oak from beside a sandy lane, a short leaning trunk opening into a vast low dome of crooked limbs, a wooden rail along the bank, stone houses of the village behind, daylight, colour. The Generalitat-listed Alzina de la Font de Can Massanet (OSM node 8 m away, Wikidata Q24055170). Live as vilafant/vlf_001 under the closed list.",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "vilafant/vlf_001"
   }
  ]
 }

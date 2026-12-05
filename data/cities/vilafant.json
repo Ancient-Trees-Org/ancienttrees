@@ -1,0 +1,81 @@
+{
+  "city": "Vilafant",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Vilafant is a village just west of Figueres in the Alt Empordà, in Catalonia. On a shady lane running down from its old centre to the river Manol grows a holm oak listed by the Generalitat as a monumental tree, with a spring rising at its foot that once supplied part of Figueres. A reader sent us its photograph from the lane.",
+  "meta_description": "The monumental holm oak of the Can Massanet spring in Vilafant, by Figueres: 18 metres tall, a spring at its foot, and how to find it.",
+  "hero_tree_id": "vlf_001",
+  "oldest_tree_id": "vlf_001",
+  "trees": [
+    {
+      "id": "vlf_001",
+      "name": "The Holm Oak of the Can Massanet Spring",
+      "species": "Holm Oak (Quercus ilex)",
+      "age_estimate": "over 100 years; known since the early twentieth century",
+      "age_min": 100,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Carrer de Puig Massanet, on the lane down to the river Manol, Vilafant, Alt Empordà",
+        "latitude": 42.2438248099837,
+        "longitude": 2.93481003289769,
+        "neighbourhood": "Palol Sabaldòria"
+      },
+      "story": "\"A spring from under the trunk,\" wrote the reader who sent us this holm oak from Vilafant, the village just west of Figueres in the Alt Empordà. That spring is the Font de Can Massanet, and the tree has been named after it for as long as anyone has written about either.\n\nThe water rises at the oak's foot from the groundwater of the Can Massanet estate, and between 1917 and 1971 it supplied part of Figueres. Today it is no longer safe to drink, but the spot kept its pull: villagers came here for picnics on holidays, and in 1952 the composer Manuel Bertran i Pujol gave it a sardana, La font de Can Massanet, first danced at Vilafant's festa major.\n\nThe Generalitat de Catalunya has listed it as a monumental tree since 1991. It stands 18 metres tall with a crown about 23 metres across, and its trunk is 3.46 metres round. The reader's photograph shows how that crown behaves: from a short, leaning trunk gripping the bank with half-bare roots, crooked limbs spread low and wide over the lane, so you walk beneath it rather than past it. Its exact age is unknown; it has been written about since the early twentieth century.\n\nFollow the shady lane down from the old village towards the river Manol, past the vegetable plots.",
+      "how_to_recognise": "On the bank of a shady sandy lane below the old village: a holm oak whose short, leaning trunk grips the bank with half-bare roots, a spring rising at its foot and a low dome of crooked limbs reaching right over the lane.",
+      "access": "Free. Beside a public lane from Vilafant's old village down to the river Manol, open at all hours.",
+      "height_m": 18,
+      "girth_cm": 346,
+      "verified_sources": [
+        "https://ca.wikipedia.org/wiki/Alzina_de_la_Font_de_Can_Massanet (Viquipèdia: Quercus ilex in Vilafant, catalogued as a monumental tree by the Generalitat de Catalunya since 1991; height 18 m, crown 23.2 m, girth 3.46 m; the spring at its foot supplied part of Figueres 1917 to 1971; the 1952 sardana)",
+        "https://www.wikidata.org/wiki/Q24055170 (Wikidata: Alzina de la Font de Can Massanet, at 42.2445, 2.9351)",
+        "https://www.openstreetmap.org/node/2294050536 (OpenStreetMap: Quercus ilex, natural monument, Alzina de la Font de Can Massanet, 8 m from the reader's photograph point)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "9b46a891-edd7-4d57-a5b4-bc81442857cc",
+        "date": "2026-12-05"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9b46a891-edd7-4d57-a5b4-bc81442857cc",
+        "moved_m": 0,
+        "date": "2026-12-05",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. OpenStreetMap's node for the tree stands 8 m away."
+      },
+      "verify_notes": "2026-12-05 reader judge: sent by a reader through the app (sighting 9b46a891-edd7-4d57-a5b4-bc81442857cc), named 'Holm Oak near Girona' (the app's guess of a place), species Holm Oak, note 'A spring from under the trunk', device location. Photograph viewed: the whole holm oak from beside a sandy lane, a short leaning trunk opening into a vast low dome of crooked limbs, a wooden rail along the bank, stone houses of the village behind, daylight, colour. The location falls 8 m from OpenStreetMap node 2294050536, 'Alzina de la Font de Can Massanet' (Quercus ilex, denotation natural_monument, wikidata Q24055170), and the reader's spring is the font of its name. Facts (Generalitat monumental tree since 1991, 18 m, crown 23.2 m, girth 3.46 m, spring supplying Figueres 1917 to 1971, the 1952 sardana) from Catalan Wikipedia. Not in our imported registers (corroborate.py: unlisted).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vlf_001-holm-oak-of-the-can-massanet-spring.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_a0ca4efe2792b635c57e8944",
+        "sighting_id": "9b46a891-edd7-4d57-a5b4-bc81442857cc",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-05); viewed and approved on 2026-12-05: the whole holm oak from beside a sandy lane, a short leaning trunk opening into a vast low dome of crooked limbs, a wooden rail along the bank, stone houses of the village behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The holm oak of the Can Massanet spring in Vilafant, by Figueres: a Catalan monumental tree with a spring at its foot, and how to walk to it.",
+  "question_answer": "The Holm Oak of the Can Massanet Spring stands beside a public lane from Vilafant's old village down to the river Manol, free to visit at any hour.",
+  "question_context": "Vilafant's best-known tree is the holm oak of the Font de Can Massanet, the spring that rises at its foot from the groundwater of the Can Massanet estate. Between 1917 and 1971 that water supplied part of Figueres; today it is not fit to drink. The Generalitat de Catalunya has listed the oak as a monumental tree since 1991. It stands 18 metres tall, its crown spreads about 23 metres and its trunk is 3.46 metres round. The trunk leans slightly and holds the bank of the lane with big roots that lie partly bare, and the limbs spread low enough that the lane passes under the crown. Its exact age is unknown, but it has been written about since the early twentieth century. Villagers used to come here for picnics on holidays, and in 1952 the composer Manuel Bertran i Pujol wrote a sardana named after the spring, first played at Vilafant's festa major. A reader photographed it and sent it to us. Walk down from the old village towards the river, past the vegetable plots.",
+  "faq": [
+    {
+      "q": "Can I visit The Holm Oak of the Can Massanet Spring?",
+      "a": "Yes. It stands beside a public lane from Vilafant's old village down to the river Manol, free and open at all hours."
+    },
+    {
+      "q": "How big is the holm oak of Can Massanet?",
+      "a": "18 metres tall, with a crown about 23 metres across and a trunk 3.46 metres round, by the figures behind its listing as a Catalan monumental tree."
+    },
+    {
+      "q": "Can I drink from the Can Massanet spring?",
+      "a": "No. The spring once supplied part of Figueres, from 1917 to 1971, but its water is no longer fit to drink."
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: a Catalan monumental holm oak with a spring at its foot, Vilafant
+
+- New tree live, in a new one-tree place: Vilafant (Alt Empordà, just west of Figueres), vlf_001 The Holm Oak of the Can Massanet Spring (sighting 9b46a891). The reader's photo shows the whole oak arching over a sandy lane. Their note was "A spring from under the trunk". Their device fix is 8 m from OpenStreetMap's node for the Alzina de la Font de Can Massanet, a natural monument (Wikidata Q24055170). Catalan Wikipedia gives the facts: listed as a monumental tree by the Generalitat since 1991, 18 m tall, crown 23.2 m, girth 3.46 m. It also says the spring supplied part of Figueres from 1917 to 1971 and gave its name to a 1952 sardana. Pin confirmed, height and girth from the listing, photo filed in December (its own date). The app had named it "near Girona", its guess, not the reader's. With one tree, Vilafant redirects to the tree page.
+- Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 further photographs, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: a fourth Bengaluru rain tree, a leaning one on the Palace Grounds
 
 - New tree live: Bengaluru, ben_004 The Leaning Rain Tree of the Palace Grounds (sighting a5269f21). It came from the same reader as ben_003, sent as "not sure which tree". Their GPS point is 38 m from ben_003, but it is a different trunk. ben_003 is squat and splits low into five or six limbs with a broken middle one. This one is a single leaning trunk with one long low limb that curls back, in a paved yard by a boundary wall with railway wires behind. Pin confirmed (report 1000189 gave "GPS, standing at the tree"). The photo is filed in December, its own date. The species is named from the photograph and asked on the page; there is no age or girth. Bengaluru's intro and meta now say four trees. No register entry or article nearby.
