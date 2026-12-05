@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, fourteenth attempt: same state, nothing writable
+
+- No claims, leads.py --ready 0, pending files only duplicates or id collisions, own research paused. Red iOS run 47393881325 is again one simulator launch timeout (AmbassadorAskWalk, "Timed out while launching application via Xcode"), infrastructure not the app; a newer scheduled run was in progress. Web errors orange, below threshold. Nothing shipped.
+
 ## 2026-12-05 night run, thirteenth attempt: re-checked, nothing writable
 
 - Reader backlog empty, leads.py --ready 0, own research paused, reader_words 0 (3 mail sentences wait for the sender's yes), enrich nothing, recognise --stuck empty, no open BUG rows in code-audit. The red iOS run (47393881325) is a simulator launch timeout (AmbassadorAskWalk, retry passed); a newer run was in progress. Web errors orange but each new type is on one page, under the threshold. Nothing shipped.
