@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, sixteenth attempt: same state, nothing writable
+
+- No claims, leads.py --ready 0, own research paused. The iOS failure is the same AmbassadorAskWalk launch timeout (infrastructure); a newer run is going. health.py also shows an orange web error ("moved.textCont..." TypeError, 2 new types), not yet looked into. Nothing shipped.
+
 ## 2026-12-05 night run, fifteenth attempt: same state, nothing writable
 
 - Pulled, no claims standing, leads.py --ready 0 (own research paused), health rung 2 only the iOS run, again the AmbassadorAskWalk launch timeout (infrastructure, newer run in progress). Nothing shipped.
