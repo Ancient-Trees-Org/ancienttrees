@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (window 18:29): one crash answered, nothing else to take
+
+Nothing changed in the product. Health was green and no reader backlog stood. The one iPhone report left unanswered (build 48, iOS 27 beta, an exit after five idle minutes, no trace) is now answered in data/crash-fixes.json, with no cause found. Notes, reader words, recognition lines and the code-audit rows had nothing open. Own research is paused and no verified tree is ready to write. Outreach sourcing is paused while mail batches wait. Smallest-step product work from PRODUCT_TODO.md was not started.
+
 ## 2026-12-05 reader judge: a giant strangler fig on Peucang Island, Java, is live
 
 - New tree: The Strangler Fig of Peucang Island (peucang-island/pcg_001, Indonesia), sent through the app with the photograph's own location. I looked at the photo: a cone of hundreds of fused pale roots rising into a trunk above the forest canopy, with a group of visitors at its foot for scale, in daylight. It is plainly special and stands on a trail in Ujung Kulon National Park, so it went live with a confirmed pin. The reader's note is quoted in the story. Their age (about 150 years), girth (about 20 m) and the belief that it survived the 1883 Krakatoa tsunami are stated as theirs. The species stays "Fig (Ficus sp.)". A web search found pages saying Peucang's forest holds giant figs, but none naming this trunk, so the page cites no source. The small green board at its foot is too small in the photo to read. Photo filed under November (its own date). Peucang Island is a one-tree place, so it has no place page. Wikipedia has no article for it (city_names.py left it unresolved). The congratulation mail goes with the deploy as usual.
