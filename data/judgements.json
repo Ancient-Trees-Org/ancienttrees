@@ -522,6 +522,16 @@
    "agreed": null
   },
   {
+   "id": "sight:acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
+   "seen": "2026-12-05",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): the reader's own photograph of the tree it is on; lead photo of tauranga/tgr_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:c79d68fa-b761-4ea7-af30-e20fe329bc12",
    "seen": "2026-12-04",
    "kind": "photo of a tree we map",
@@ -38356,16 +38366,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b",
-   "seen": "2026-12-05",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-05 (reader judge): the reader's own photograph of the tree it is on; lead photo of tauranga/tgr_002.",
    "hidde": null,
    "agreed": null
   }

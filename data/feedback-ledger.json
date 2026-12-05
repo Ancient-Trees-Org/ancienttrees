@@ -595,6 +595,11 @@
    "status": "handled",
    "what": "yes to the Lyon ambassador invitation; badge granted, the welcome mail goes with the workflow's welcome-missing step"
   },
+  "2180": {
+   "date": "2026-12-05",
+   "status": "handled",
+   "what": "Mail reply on the Alexandria sweet gum pin: their stream detail recorded in verify_notes; pin stays approximate, nothing on the page changes"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

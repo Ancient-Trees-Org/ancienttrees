@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-05 reader judge: the Alexandria reader's mail reply filed
+
+- The reader who moved the Alexandria Bicentennial Sweet Gum's pin (wdc_040) wrote back to the thank-you (feedback 2180): they had not meant to send a pin, and the tree they saw stood close to a stream in the cemetery. Their spot lies west of the flagpole, toward Hooffs Run, so it fits. It is not enough to call it another trunk, so the pin stays as it is, approximate. Their detail is in `verify_notes` and the row is closed `handled`. Nothing changes on the page and no mail goes out. Their words reach Hidde whole in the digest.
+- Nothing else waited: 0 queue photographs, 0 reader leads (the 33 open `lead` rows are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 tips, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 night run (fourth attempt): nothing to take, ladder re-walked
 
 Pulled, no claims standing, 0 READY leads, health green, reader backlog 0, reader_words 0, recognise --stuck and enrich empty, no open BUG, SPEED or CODE row in data/code-audit.json (only declined UX rows and two not_a_bug). pagegaps lists only species and park intros for pages Google never sees (strict cut), so no writing there. Own research paused, so no verify or scouting; mail batches still open, so no sourcing. Shipped 0 trees.
