@@ -1935,6 +1935,26 @@
    },
    "tree": "copenhagen/cop_052"
   },
+  "7dfcce1e-c915-4665-904a-437ae50a19e3": {
+   "extras": {
+    "1": {
+     "date": "2026-12-05",
+     "file": "lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-05",
+     "file": "lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-05",
+     "file": "lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "london/lon_057"
+  },
   "7ff97b69-76b5-4905-80c2-7c7e901c31c0": {
    "extras": {
     "1": {
@@ -3793,6 +3813,11 @@
     "2": {
      "date": "2026-12-04",
      "file": "lon_051-the-master-oak-e9916415-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-05",
+     "file": "lon_051-the-master-oak-e9916415-x3.jpg",
      "verdict": "published"
     }
    },

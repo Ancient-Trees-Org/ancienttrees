@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-05 reader judge: three yews by Summerhouse Lake are live in London
+
+- New tree: **The Yews by Summerhouse Lake** (london/lon_057), in Bentley Priory Nature Reserve about 100 m from the Master Oak. A reader sent it through the app with four photographs: three dark yews leaning over the lake path, one trunk leaning across the path, a twisting forked trunk, and a metal survey tag stamped 0021. All four are on the page and the whole group view leads. Their age (about 250 years) and girth (about 150 cm) are stated as theirs. No register entry stands within 100 m. The pin is the reader's app pin with no GPS fix recorded, so it is `approximate`. The photo is filed under December. The congratulation mail goes once the tree is in the live feed after the deploy.
+- The same reader's new Master Oak photograph (lon_051) is the same frame as its lead photograph from 2026-12-03. It was rejected as a duplicate. Their fourth photograph from 2026-12-03, the trunk inside its railings, had no verdict yet. It went into the oak's gallery.
+- Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-05 reader judge: the Mélykút Judas tree has its first photographs
 
 - A reader sent four photographs of the Judas Tree of Mélykút Church Hill (mly_001), taken 43 m from our pin: a many-stemmed trunk, round yellow autumn leaves, frost on the grass. Approved. All four are on the page. The whole-tree view with the bench leads (`lead_photo.py --swap`), and the closer frame they sent first is in the gallery. All are filed under December. The pin was already confirmed and stays. The reader's photo-live mail follows the weekly bundling rule.

@@ -2,6 +2,56 @@
  "_note": "One verdict per reader submission. See DECISIONS.md 2026-09-23.",
  "judgements": [
   {
+   "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "photo": "out/sightings/e9916415-757b-4d0c-a276-76df57f500a3-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): the Master Oak's trunk inside its iron railings, the same reader's fourth photograph of 2026-12-03; in the gallery of london/lon_051.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7dfcce1e-c915-4665-904a-437ae50a19e3-extra-3",
+   "seen": "2026-12-05",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): a twisting forked red yew trunk above the lake; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7dfcce1e-c915-4665-904a-437ae50a19e3-extra-2",
+   "seen": "2026-12-05",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): one yew trunk leaning almost sideways across the path; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7dfcce1e-c915-4665-904a-437ae50a19e3-extra-1",
+   "seen": "2026-12-05",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): the numbered metal tag 0021 on one of the yew trunks; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7dfcce1e-c915-4665-904a-437ae50a19e3",
+   "seen": "2026-12-05",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-05 (reader judge): the three yews leaning over the Summerhouse Lake path, daylight, colour; the lead of london/lon_057.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
    "seen": "before 2026-09-23",
    "kind": "photo of a tree we map",
@@ -86,6 +136,56 @@
    },
    "verdict": "publish",
    "reason": "A reader's four photographs of the Judas tree on Mélykút's church hill, 43 m from our pin: the many-stemmed trunk and round yellow autumn leaves match the species and the story. The tree's first photographs; the whole-tree view with the bench leads, the other three are in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:61f2e774-1dd4-4d53-81ec-6715c78aa74b",
+   "seen": "2026-12-05",
+   "kind": "photo of a tree we map",
+   "tree": "The Master Oak",
+   "city": "London",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/61f2e774-1dd4-4d53-81ec-6715c78aa74b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "hold",
+   "reason": "Duplicate: the same frame as the Master Oak's lead photograph the same reader sent on 2026-12-03; rejected, nothing to add.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7dfcce1e-c915-4665-904a-437ae50a19e3",
+   "seen": "2026-12-05",
+   "kind": "a tree we do not map",
+   "tree": "European Yew in London",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_64c558cfea32eeed57eb5a1b/7DFCCE1E-C915-4665-904A-437AE50A19E3.jpg",
+   "reader_note": "One of Three Yew Trees by Bentley Priory Summerhouse Lake, Harrow",
+   "reader_girth_cm": 150,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Three old yews leaning over the Summerhouse Lake path in Bentley Priory reserve, photographed in daylight with three further views and a survey tag; somewhat special in its setting and placeable by the reader's pin. Live as london/lon_057, reader's age and girth stated as theirs.",
    "hidde": null,
    "agreed": null
   },

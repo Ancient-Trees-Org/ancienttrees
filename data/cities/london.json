@@ -2629,6 +2629,18 @@
           "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
           "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_051-the-master-oak-e9916415-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     },
@@ -2921,6 +2933,90 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
       "height_m": 9
+    },
+    {
+      "id": "lon_057",
+      "name": "The Yews by Summerhouse Lake",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Bentley Priory Nature Reserve, path by Summerhouse Lake, Stanmore, Harrow HA7",
+        "latitude": 51.6206458762261,
+        "longitude": -0.331387648262284,
+        "neighbourhood": "Stanmore, Harrow"
+      },
+      "how_to_recognise": "Three dark yews leaning together over the path that curves round Summerhouse Lake, a low brick wall beside it; one red trunk leans almost sideways across the path, and a small metal tag stamped 0021 is nailed into the bark.",
+      "access": "Free, on footpaths in Bentley Priory Nature Reserve.",
+      "story": "\"One of three yew trees by Bentley Priory Summerhouse Lake,\" wrote the reader who sent us this tree from the nature reserve on the Stanmore side of Harrow, and the photograph shows all three, leaning together over the path that curves round the water.\n\nThey are European yews, dark and evergreen in a wood that is bare by December. One trunk sets off almost sideways, red-brown and polished by weather, and props its crown across the path before turning upwards; another twists and forks a little above the ground into limbs that wander out over the slope. A low brick wall runs beside the path at their feet. On one trunk a small round metal tag is nailed into the bark, stamped 0021, the kind of number a tree survey leaves behind.\n\nThe reader puts this yew at about 250 years old and its trunk at about 150 centimetres round. Those figures are theirs; we have not seen a measurement or a record of who planted the three.\n\nThe reserve's most famous tree, the Master Oak, stands about a hundred metres away inside its iron railings, so the two make one short walk. Come in winter, when the yews are the only green along the lake.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3",
+        "date": "2026-12-05"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3",
+        "date": "2026-12-05",
+        "note": "The reader's pin from the app, origin not recorded as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-05 reader judge: sent by a reader through the app (7dfcce1e-c915-4665-904a-437ae50a19e3). Photographs viewed: three dark yews leaning together over a curving path with a low brick wall, the lake and bare woodland behind, overcast winter daylight, colour. The further photographs show one leaning red trunk propped across the path, a twisting forked trunk, and a small metal tag numbered 0021 on the bark. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'European Yew in London', species 'European Yew', age '250 Years Old', girth 150 cm; all stated as theirs. The tag reads 0021; who fixed it is not known, so the story names no owner.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_057-yews-by-summerhouse-lake.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3",
+        "note": "Photographed by a reader and sent through the app (2026-12-05); viewed and approved on 2026-12-05: three dark yews leaning together over a curving path with a low brick wall, the lake and bare woodland behind, overcast winter daylight, colour. The further photographs show one leaning red trunk propped across the path, a twisting forked trunk, and a small metal tag numbered 0021 on the bark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_057-the-yews-by-summerhouse-lake-7dfcce1e-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

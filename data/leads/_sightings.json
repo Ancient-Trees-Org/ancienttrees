@@ -16225,6 +16225,43 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "kochi/koc_001"
+  },
+  {
+   "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3",
+   "user_id": "p_64c558cfea32eeed57eb5a1b",
+   "mine": false,
+   "name": "European Yew in London",
+   "unsure_among": null,
+   "species": "European Yew",
+   "age": "250 Years Old",
+   "girth_cm": 150,
+   "girth_hugs": null,
+   "note": "One of Three Yew Trees by Bentley Priory Summerhouse Lake, Harrow",
+   "latitude": 51.6206458762261,
+   "longitude": -0.331387648262284,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_64c558cfea32eeed57eb5a1b/7DFCCE1E-C915-4665-904A-437AE50A19E3.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-1.jpg",
+    "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-2.jpg",
+    "out/sightings/7dfcce1e-c915-4665-904a-437ae50a19e3-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 98,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-05: three dark yews leaning together over a curving path with a low brick wall, the lake and bare woodland behind, overcast winter daylight, colour. The further photographs show one leaning red trunk propped across the path, a twisting forked trunk, and a small metal tag numbered 0021 on the bark. Live as london/lon_057 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-05",
+   "judged": "2026-12-05",
+   "published_as": "london/lon_057"
   }
  ]
 }

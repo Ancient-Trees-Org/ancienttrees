@@ -9874,8 +9874,15 @@
    "date": "2026-12-05"
   },
   "7dfcce1e-c915-4665-904a-437ae50a19e3": {
-   "outcome": "lead",
-   "date": "2026-12-05"
+   "outcome": "published",
+   "date": "2026-12-05",
+   "published_as": "london/lon_057"
+  },
+  "61f2e774-1dd4-4d53-81ec-6715c78aa74b": {
+   "outcome": "rejected",
+   "date": "2026-12-05",
+   "tree_id": "lon_051",
+   "reason": "duplicate: the same frame as the Master Oak's lead photograph, sent by the same reader on 2026-12-03 (sighting e9916415)"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
