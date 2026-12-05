@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (fourth attempt): nothing to take, ladder re-walked
+
+Pulled, no claims standing, 0 READY leads, health green, reader backlog 0, reader_words 0, recognise --stuck and enrich empty, no open BUG, SPEED or CODE row in data/code-audit.json (only declined UX rows and two not_a_bug). pagegaps lists only species and park intros for pages Google never sees (strict cut), so no writing there. Own research paused, so no verify or scouting; mail batches still open, so no sourcing. Shipped 0 trees.
+
 ## 2026-12-05 night run (third attempt): nothing to take, same as the second
 
 Pulled, no claims standing, 0 READY leads. The only genuinely unwritten verified trees are 1 in taiwan and 1 in wexford, under the six a write pass needs, so no dispatch; every other pending file is stale, a duplicate of a live tree or reuses a live id. Health green, reader backlog 0, reader_words 0 (3 mail sentences wait for the sender's yes), recognise --stuck empty, enrich nothing to do. Own research paused, so no verify or scouting. Shipped 0 trees.
