@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run (fourth attempt, same window): nothing to ship, same findings
+
+- Shipped 0 trees. Claims none; leads.py --ready 0; pending only taiwan and wexford (1 each, under the six floor), the rest stale or colliding with live ids; enrich, recognise, reader_words (3 mail sentences await the sender's yes) empty; health.py clear (one orange web error, 1 report). Own research is paused, so nothing was dispatched.
+
 ## 2026-12-05 night run (third attempt, same window): nothing to ship, same findings
 
 - Shipped 0 trees. No claims; 0 ready leads; the "awaiting a writer" shelf is stale files or ids and pins that collide with live trees (nothing safe to write), apart from taiwan and wexford (1 each, under the six floor); health.py clear; enrich, recognise, reader_words and the code-audit rows have nothing open. pagegaps lists 4 species and 3 park pages, but those are cut from Google (STRICT_CUT), so they were left. Own research is paused; nothing dispatched.
