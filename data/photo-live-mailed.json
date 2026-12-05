@@ -4078,19 +4078,15 @@
    ]
   },
   "p_b38b50ca6904809673b2c029": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-05",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c2c03601-acf1-414b-b296-278ec1b46c4b",
      "tree_id": "hag_013",
-     "tree_name": "The Mesdag Garden Oak",
-     "city": "The Hague",
-     "city_slug": "the-hague",
-     "display_name": null,
-     "live": "2026-12-05"
+     "mailed": "2026-12-05"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
