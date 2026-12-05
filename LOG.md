@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-05 night run, thirteenth attempt: re-checked, nothing writable
+
+- Reader backlog empty, leads.py --ready 0, own research paused, reader_words 0 (3 mail sentences wait for the sender's yes), enrich nothing, recognise --stuck empty, no open BUG rows in code-audit. The red iOS run (47393881325) is a simulator launch timeout (AmbassadorAskWalk, retry passed); a newer run was in progress. Web errors orange but each new type is on one page, under the threshold. Nothing shipped.
+
 ## 2026-12-04 night run, twelfth attempt: re-checked, nothing writable
 
 - No claims, leads.py --ready 0, the pending files hold only duplicates or id collisions with live trees (not writable without hand checks), reader_words 0, enrich nothing, recognise --stuck empty, no open app crashes. The red iOS run is again one simulator launch timeout (AmbassadorAskWalk). For Hidde: build 48 exit rate is 3 of 148 phones; during a phased release pausing is his call in App Store Connect. Nothing shipped.
