@@ -52,13 +52,10 @@
       "transport": "Hamlet in the Blackmore Vale, Dorset, between Blandford Forum and Sturminster Newton; no practical public transport found. Drive.",
       "how_to_recognise": "You can recognise it by the sheer bulk of the trunk, over nine metres round near the ground. It stands south of the small 1855 church in Woolland churchyard.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/geophotos/04/53/24/4532427_f7b6c815.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Maurice D Budden",
-        "attribution_url": "https://www.geograph.org.uk/photo/4532427",
-        "status": "approved",
-        "width": 640,
-        "height": 480
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",

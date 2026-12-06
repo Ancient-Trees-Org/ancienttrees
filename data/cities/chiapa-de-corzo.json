@@ -54,13 +54,10 @@
       "access": "Free, standing in the open in the Parque Ángel Albino Corzo, the town's main plaza.",
       "transport": "In the historic centre of Chiapa de Corzo, on foot; about 15 minutes by road or combi from Tuxtla Gutiérrez.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chiapa_de_Corzo_-_1000j%C3%A4hriger_Ceiba-Baum_2.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Wolfgang Sauber, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2560,
-        "height": 1920,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "how_to_recognise": "The single huge ceiba filling the main plaza, its canopy shading most of the square in front of the arcaded municipal buildings; nothing else in Chiapa de Corzo's centre comes close to its size.",

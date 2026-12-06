@@ -51,12 +51,10 @@
       "access": "Visible from the public road (Rue du Grand Tilleul); stands in a grazed field behind a stock fence/electric wire, so the trunk itself is not walked up to, but the tree is unmistakable from the roadside",
       "transport": "Rural village; no station, reached by road from Anhee/Bioul",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bioul_AR1aJPG.jpg",
-        "license": "CC BY 2.5",
-        "attribution": "Jean-Pol GRANDMONT, Wikimedia Commons",
-        "status": "approved",
-        "width": 1650,
-        "height": 1100
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

@@ -119,13 +119,10 @@
       "access": "Free, public street, open at any time",
       "transport": "Tram or bus to Ochota, then a short walk, roughly 15-20 minutes from the centre",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Topola_obro%C5%84c%C3%B3w_zima.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3344,
-        "height": 2728,
-        "taken_month": 12
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -902,13 +899,10 @@
         "kind": "fruit"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pomnikowy_d%C4%85b_na_rogu_opaczewskiej_i_bia%C5%82obrzeskiej.JPG",
-        "license": "CC BY-SA 3.0 pl",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2912,
-        "height": 3488,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3143",
@@ -979,13 +973,10 @@
       "story": "Nearly five metres round, in a park with a playground and a pond. The white poplar at the southern end of Park im. Zaslawa Malickiego measures 498 centimetres at the trunk and runs 32 metres up, and it was made a natural monument on 30 December 1987, a quarter of a century before either of the two protected trees standing with it here.\n\nThose three are what makes this corner of Rakowiec worth the walk, with a wych elm and a silver maple within about 150 metres of the poplar, three separate designations inside one ordinary neighbourhood park. Nothing about the place announces itself. Benches, a sports field, the local cultural centre, summer events for the people in the blocks around it, and then a tree the width of a small room.\n\nThe poplar is the easiest of the three to name from across the grass. The undersides of white poplar leaves are felted white, so the whole crown turns and flickers silver whenever wind crosses the park, and the bark stays pale, marked with dark diamond shapes rather than furrowing the way the elm's does.\n\nNobody has dated it. The register records the size and the protection and stops there, so if you have seen a planting record for this park, tell us.",
       "how_to_recognise": "You can recognise it by the leaves, felted white underneath so the crown flickers silver in wind, above a trunk 498 centimetres round and 32 metres tall. It stands at the southern end of the park, near the sports field.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pomnikowa_topola_park_malickiego.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1654,
-        "height": 1922,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3290",
@@ -1289,14 +1280,10 @@
         "label": "July, when it flowers weeks after Warsaw's common limes and the crown fills with bees"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wawa_pomnik_przyr_350_3.JPG",
-        "license": "CC BY-SA 3.0 pl",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "held",
-        "note": "Shows a magnolia and a deciduous conifer, not a silver lime.",
-        "width": 3088,
-        "height": 4256,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
@@ -1458,14 +1445,10 @@
         "label": "June, when the white flower bunches hang and the scent carries down the street"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wawa_pomnik_przyr_350_3.JPG",
-        "license": "CC BY-SA 3.0 pl",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "held",
-        "note": "Shows a magnolia and a deciduous conifer, not a black locust.",
-        "width": 3088,
-        "height": 4256,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
@@ -1541,13 +1524,10 @@
         "label": "May, when the new leaves open translucent red before darkening"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wawa_pomnik_przyr_43_2.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Panek, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3328,
-        "height": 4432,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3025",

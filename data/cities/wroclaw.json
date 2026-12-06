@@ -134,12 +134,10 @@
       ],
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/D%C4%85b_W%C5%82asta.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Siliesiac, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3096,
-        "height": 2290
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "best_time": {
         "months": [

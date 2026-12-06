@@ -54,13 +54,10 @@
       "paid_entry": false,
       "how_to_recognise": "The big lime on Zlata Koruna's village square, in front of house no. 26, its lower trunk packed with stone and its upper trunk bound with metal bands.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Zlat%C3%A1_Koruna_-_l%C3%ADpa_na_n%C3%A1vsi.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Xth-Floor, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1550,
-        "height": 2250,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Památné stromy (AOPK ČR, Ústřední seznam ochrany přírody), no. 103092",

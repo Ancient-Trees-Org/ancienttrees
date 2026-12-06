@@ -50,25 +50,11 @@
       "access": "Free, standing in open forest reached by a public forest road; no gate, ticket or permission needed.",
       "transport": "By car to the village of Bakovac Kosinjski, in Perušić municipality, Lika, then a roughly two-kilometre walk along a forest road.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jela_car.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Fraxinus Croat, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3648,
-        "height": 2736,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Jela_car_-_panoramio.jpg",
-          "license": "CC BY 3.0",
-          "attribution": "Dragan Zeba, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3968,
-          "height": 2976,
-          "taken_month": 1
-        }
-      ],
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "how_to_recognise": "You can recognise it by its sheer size against every other fir around it, its spread buttressed roots and a trunk over five metres round. A wooden sign marks it beside the forest path above Bakovac Kosinjski.",

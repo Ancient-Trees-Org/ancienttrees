@@ -355,13 +355,10 @@
       "access": "Paid entry (Tierpark Berlin zoo ticket required)",
       "transport": "2 min walk from Tierpark U-Bahn station (U5)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Treskow-Platane_2014-3_Berlin-Frf_1474-1354-120.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Lotse, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2736,
-        "height": 3648,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal since 2 March 1993 for regional historical significance, with additional protection for distinctive character added 20 May 2021. Common name standardized to 'London Plane' per project convention for Platanus x acerifolia/x hispanica. Coordinates from the German Wikipedia infobox.",
@@ -451,13 +448,10 @@
         "label": "late October, when every leaf turns gold and drops within days"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/F%C3%A4cherblattbaum_Gutspark_Britz_1.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Barfisch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2976,
-        "height": 3968,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Planting window (1880-1890) and 'oldest and tallest ginkgo in Berlin' claim confirmed by two independent sources (the palace's own history page and a Berlin.de tourism article). Location upgraded to confirmed: OpenStreetMap carries a single Ginkgo biloba node in the park tagged with the estate's own inventory reference (ref:schlossgutshofbritz=7), the same reference scheme used on neighbouring catalogued trees in the same park, about 120m from the previous palace-address estimate, corroborated independently by Wikidata's coordinates for the same tree's Naturdenkmal designation (ND-8-2/B), about 110m away. Photo is from a dedicated Commons category for this exact tree; viewed directly, shows a tall mature tree with characteristic ginkgo fan-shaped leaves and a monument information sign on site. Approved.",
@@ -490,13 +484,10 @@
       "access": "Free, public park",
       "transport": "10 min walk from Bellevue S-Bahn station, inside the Tiergarten's Englischer Garten section",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Riesenmammutbaum_Berlin_Gr_Tiergarten.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Miriam Guterland, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3864,
-        "height": 5152,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal 1-41/B. Planting year (1891) confirmed by the district's own Naturdenkmale page; species arrival in Europe (1853 seed import) is well-established botanical history, cited independently. Coordinates from the Wikipedia natural monuments list entry for this specific tree.",
@@ -1783,15 +1774,10 @@
       "story": "This oak was planted to mark a battle, one year to the day after it was fought. On 2 September 1871, the first anniversary of the Prussian victory at Sedan, a young pedunculate oak went into the ground at Zehlendorf's village crossroads and called it a Friedenseiche, a peace oak, for the end of the Franco-Prussian War. A bronze plaque on the south side of the trunk still says so.\n\nThat makes it one of the few trees on this map with a birthday. It is about 155 years old, and it has had a busy junction for company the whole time. Beside it stand the old village church and the Heimatmuseum Zehlendorf; around it the village became a suburb, the suburb became part of Greater Berlin, and after 1945 it ended up in the American sector of a divided city. Berlin made the oak Naturdenkmal 6-31/B in 1993.\n\nTraffic has been the hard part. In June 2020 a heavy limb broke off and came down in the middle of the rush hour. The response was to give the roots more room. The sealed ground around the trunk was to be opened up, and the bench that used to circle it was taken away.\n\nSo do not expect to sit under it any more. Stand at the corner of Potsdamer Strasse and Berliner Strasse instead, and read the plaque.",
       "how_to_recognise": "You can recognise it by the bronze plaque on the south side of the trunk. It stands on its own at the junction of Clayallee, Potsdamer Strasse and Berliner Strasse, beside the old village church and the Heimatmuseum.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Berlin_Zehlendorf_Friedenseiche.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Kvikk, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-16",
-        "width": 2928,
-        "height": 2168,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Naturdenkmal Berlin (Verordnung zum Schutz von Naturdenkmalen, Land Berlin register, DL-DE-Zero 2.0), no. 6-31/B",

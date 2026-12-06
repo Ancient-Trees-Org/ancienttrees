@@ -50,14 +50,10 @@
       "curation_status": "flagged",
       "verify_notes": "FLAGGED: one-source-level US bar (tourism board listing, an on-site historical marker, Waymarking). Species Southern live oak: Waymarking titles it Quercus virginiana and the pictured tree has live-oak form with Spanish moss and a sabal palm growing in the crown. AGE: the on-site marker (seen in the 2010 and 2023 Commons photographs, partly legible) and Visit St. Augustine say 'well over 600 years' / 'more than 600 years'; a tourism blog says about 650; the marker links it to Ponce de Leon's 1513 landing and says it stands about 600 feet from the Fountain of Youth. No dating method is given anywhere; a live oak of this size is more likely a few hundred years. Never sharpened: stated only as 'reputed'. SIZE: Waymarking gives height 70 and girth 8 with unclear units (girth by arm reach); an Omeka item gives '21 feet long and 56 feet high' from a sign text of the 1556 hotel lot; a magazine gives 56 ft height. These do not reconcile, so no girth_cm or height_m recorded. LOCATION: pin = geotag of the 2010 Commons photograph taken at the fenced trunk (29.906083,-81.317765); Waymarking coordinate 29.906183,-81.317617 is about 15 m away; the 2023 Commons photo geotag 29.905872,-81.318436 is a camera position about 60 m west. Trunk fenced with black iron railing and marker, so individually placeable: confirmed. LIFE: scripts/lifecheck.py gives RECENT (iNaturalist observation 2026-06-28, https://www.inaturalist.org/observations/377153114); Waymarking visit logs dated 2018, 2019, 2022 and 2023; Commons photograph January 2023. Local lore (not fact): couples who kiss beneath it stay together; its longevity is credited to the nearby Fountain of Youth; a palm grows from the crown. Sources that 403d: theclio.com, hmdb.org, atlasobscura.com. Hosts blocked to fetch: none new.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%22The_Old_Senator%22_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "nsandin88",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:%22The_Old_Senator%22_-_panoramio.jpg",
-        "status": "approved",
-        "width": 1936,
-        "height": 2592,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

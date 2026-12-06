@@ -57,13 +57,10 @@
       "access": "Free, public square, open daily",
       "transport": "Saint-Michel Notre-Dame (RER B/C, Metro 4), 3 min walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Paris_-_Square_Ren%C3%A9_Viviani_-_robinier_-_1601.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Ordifana75, Wikimedia Commons",
-        "status": "approved",
-        "width": 768,
-        "height": 1024,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",

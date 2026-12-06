@@ -92,12 +92,10 @@
       "access": "Free, open access, Royal National City Park (Djurgarden), open at all times",
       "transport": "Bus toward Norra Djurgarden or a walk/cycle from Ostermalm via Djurgardsbrunnsviken",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lyells_ek_Norra_Djurg%C3%A5rden_2011b.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Holger.Ellgaard, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3018,
-        "height": 2187
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "The 1835 Lyell measurement, the postglacial-rebound research context, and the successive circumference measurements (1835, 1926, 2011) are documented on Swedish Wikipedia's 'famous trees in Stockholm' page, consistent with the tree's genuine historical role. No second fully independent source found describing the scientific episode itself, though the tree's existence, location, and measurements are corroborated by Stockholm's own environmental monitoring pages.",
@@ -169,12 +167,10 @@
       "access": "Free, open access, Royal National City Park (Djurgarden), open at all times",
       "transport": "Tram 7 (Djurgardslinjen) to Waldemarsudde, short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Prins_Eugens_ek_h%C3%B6st.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Holger.Ellgaard, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1920,
-        "height": 2560
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Measurements (21m height, 9.2m circumference, 45m3 volume, 2006), age range and three-stemmed origin confirmed by Royal Djurgarden's own official visitor page and cross-checked against Swedish Wikipedia's list of famous Stockholm trees, which agree without contradiction.",
@@ -300,14 +296,10 @@
       "access": "Free. Stands on open public ground outside the Hasselbacken restaurant on Sodra Djurgarden, right beside the Bellman statue; reachable at any time.",
       "transport": "Tram 7 or bus 69 to Grona Lund/Liljevalchs, then about 5 minutes on foot.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bellmanseken_2011a.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Holger.Ellgaard, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-18",
-        "width": 3068,
-        "height": 2280
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

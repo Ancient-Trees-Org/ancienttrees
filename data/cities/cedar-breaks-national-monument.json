@@ -61,14 +61,10 @@
       "access": "Cedar Breaks National Monument entrance fee: $25 per private vehicle (7 days) or $15 per person without a car, card only; free on national fee-free days. The Spectra Point trail runs along the rim from the visitor center, about a mile each way, above 10,000 feet. Utah 148 closes to cars in winter, on average mid-November to mid-May; check the park's current conditions.",
       "transport": "By car only, on Utah 148 in summer or Utah 143, which stays open almost year-round; no public transport.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/1600-year-old_Joshua_Tree_in_Cedar_Breaks%2C_dyeclan.com_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "The Dye Clan, Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:1600-year-old_Joshua_Tree_in_Cedar_Breaks,_dyeclan.com_-_panoramio.jpg",
-        "status": "approved",
-        "width": 3000,
-        "height": 4000,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

@@ -53,13 +53,10 @@
       "transport": "Remote hilltop village west of Wellington, Somerset; no railway, no regular bus found (check). Drive.",
       "how_to_recognise": "You can recognise it by the grassy mound it grows on, about 15 metres across, with a few headstones round its edge. It stands south-east of the church of St John the Baptist.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/photos/11/97/119778_9ebc66dd.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Martin Bodman",
-        "attribution_url": "https://www.geograph.org.uk/photo/119778",
-        "status": "approved",
-        "width": 640,
-        "height": 427
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "confirmed",
       "curation_status": "ai_generated",

@@ -1713,6 +1713,29 @@ def check_an_old_cc_photo_keeps_its_credit():
     return out
 
 
+def check_no_old_cc_photo():
+    """No photograph under CC BY 1.0 to 3.0 anywhere on a tree, lead or gallery, any status.
+
+    Hidde, 2026-12-06, after the photo-rights review: "ik heb geen zin in het
+    gezeik zullen we gewoon al deze 400 fotos van ons platform verwijderen".
+    Those versions give no time to fix a missing credit, the app shows the
+    licence without its link, and place cards, the homepage rows and share
+    previews show the picture without a credit at all. 403 came off that day;
+    photo_hunt.py's licence_ok() no longer proposes them. Use a CC 4.0, CC0 or
+    reader's photograph instead. Removing this check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for path in sorted((root / "data" / "cities").glob("*.json")):
+        city = json.loads(path.read_text(encoding="utf-8"))
+        for t in city.get("trees") or []:
+            for p in [t.get("photo") or {}] + [x for x in (t.get("photos") or []) if x]:
+                if p.get("url") and OLD_CC.search(p.get("license") or ""):
+                    out.append("%s/%s: a %s photo; no CC 1.0 to 3.0 photographs on the platform "
+                               "(Hidde, 2026-12-06). Use CC 4.0, CC0 or a reader's photo"
+                               % (path.stem, t.get("id"), p.get("license")))
+    return out
+
+
 MAKER_SINCE = "2026-12-07"  # a yes recorded from this day names the photographer
 
 
@@ -5688,6 +5711,7 @@ def main():
         check_a_given_photo_records_the_yes,
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,
+        check_no_old_cc_photo,
         check_a_reader_photo_is_filed_by_season,
         check_autumn_months_never_file_as_winter,
         check_no_gps_in_public_copy,
@@ -5937,6 +5961,7 @@ def main():
     failures += check_a_given_photo_records_the_yes()
     failures += check_the_copyright_route_holds()
     failures += check_an_old_cc_photo_keeps_its_credit()
+    failures += check_no_old_cc_photo()
     failures += check_a_reader_photo_is_filed_by_season()
     failures += check_autumn_months_never_file_as_winter()
     failures += check_no_gps_in_public_copy()

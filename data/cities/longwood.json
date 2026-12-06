@@ -59,14 +59,10 @@
       "access": "Free. Big Tree Park, a Seminole County park, open daily from 8 a.m. until sunset (the county also gives 6 p.m.). A short boardwalk leads to the fenced tree; restrooms in the park.",
       "transport": "By car, or by bike: the park is a trailhead on the Cross Seminole Trail.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Longwood_Senator_Park_Lady01.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Ebyabe, Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/User:Ebyabe",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",

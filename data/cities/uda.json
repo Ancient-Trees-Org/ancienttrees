@@ -90,13 +90,10 @@
       "paid_entry": true,
       "transport": "Kintetsu Osaka Line to Haibara Station, then Nara Kotsu bus to Takaishita stop (about 16 min), then roughly 40 minutes / 2.2km on foot; or about 5 minutes by car from the Takaigosaki intersection on Route 369.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E4%BB%8F%E9%9A%86%E5%AF%BA%E3%81%AE%E3%80%8C%E5%8D%83%E5%B9%B4%E6%A1%9C%E3%80%8D_Sen-nen-zakura%2C_1000-year-old_cherry_tree_in_Butsury%C5%ABji_2013.4.13_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Nankou Oronain (as36…, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4928,
-        "height": 3264,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

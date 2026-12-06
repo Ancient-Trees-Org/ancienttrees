@@ -52,13 +52,10 @@
       "transport": "In the centre of Painswick village; the Cotswold Way passes through. Stagecoach buses from Stroud (about 20 minutes); nearest station Stroud, about 6 km.",
       "how_to_recognise": "You can recognise it by the clipped yews, about a hundred of them, trimmed into rounded and pom-pom shapes along the paths among the chest tombs. They line the path to the tower of St Mary's.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/photos/59/26/592654_cdd9b221.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Derek Harper",
-        "attribution_url": "https://www.geograph.org.uk/photo/592654",
-        "status": "approved",
-        "width": 480,
-        "height": 640
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",

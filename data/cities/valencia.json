@@ -48,13 +48,10 @@
       "access": "Free, public garden",
       "transport": "5 min walk from Xativa / Estacio del Nord (metro/train)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/El_Parterre%2C_Val%C3%A8ncia%2C_ficus.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Joanbanjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4511,
-        "height": 3071,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Measurements (12.95m trunk perimeter, 22.70m height, 35m+ canopy) and the 2020 petrol station removal are corroborated across both sources; the 380,000 euro valuation figure comes from valenciabonita.es only. Photo viewed directly: shows a massive, spectacular ficus with huge buttress roots and a wide multi-trunk canopy in a paved plaza. Approved. Pin corrected ~400m via the Generalitat Valenciana's own Catálogo de Árboles Monumentales y Singulares (ArcGIS layer), which lists this exact tree by name, 'Ficus del Parterre' (IPA 512), with a 13.82m trunk measurement matching this entry's own figure almost exactly.",

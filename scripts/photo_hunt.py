@@ -98,10 +98,16 @@ def failed(where, e):
     print(f"    {where} failed: {e}", file=sys.stderr)
 
 
+# CC 1.0 to 3.0 give no time to fix a missing credit, which is what copyleft
+# claims invoice for; Hidde took all 403 such photos off on 2026-12-06 ("ik heb
+# geen zin in het gezeik"), and qa's check_no_old_cc_photo() refuses them.
+OLD_CC = re.compile(r"\bcc[ -]?by(?:[ -](?:sa|nd|nc))*[ -]?(?:1\.0|2\.0|2\.5|3\.0)\b", re.I)
+
+
 def licence_ok(short):
-    """Open licences only; any NC or ND variant disqualifies outright."""
+    """Open licences only; any NC or ND variant, or a CC version before 4.0, disqualifies outright."""
     s = (short or "").lower()
-    if any(b in s for b in BAD_LICENCE):
+    if any(b in s for b in BAD_LICENCE) or OLD_CC.search(s):
         return False
     return any(g in s for g in OK_LICENCE)
 
@@ -479,6 +485,8 @@ def openverse_candidates(tree, city, places):
                 and any(mentions(hay, t) for t in plant)):
             continue
         lic = (it.get("license") or "").upper()
+        if not licence_ok(f"CC {lic} {it.get('license_version') or ''}"):
+            continue  # Flickr's CC licences are mostly 2.0
         out.append({
             "title": f"Openverse: {it.get('title') or it.get('id')}",
             "thumb": it.get("thumbnail") or it.get("url"),

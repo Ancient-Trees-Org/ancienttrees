@@ -48,13 +48,10 @@
       "access": "Paid entry, Historic Environment Scotland site. Visits are booked online for a date and time; Historic Scotland members and Explorer Pass holders enter free, and Scots aged 7 to 25 with a Young Scot or National Entitlement Card pay GBP 1.",
       "transport": "Bus from city centre to Craigmillar Castle Road, short walk to entrance",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Craigmillar_inner_court.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Jonathan Oldenbuck, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1200,
-        "height": 1600,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Age genuinely disputed: Historic Environment Scotland's own cautious figure is 300+ years; the Mary Queen of Scots planting legend requires 450+. Presented as a range, legend labelled as tradition rather than fact. Photo verified directly against its Commons file page: CC BY-SA 3.0 / GFDL, captioned as showing large yew trees in the inner courtyard, categorised under Taxus baccata in Scotland. Location corrected 2026-07-28: the stored coordinate had been about 2.2km from the actual castle, caught by a systematic geocode audit and confirmed independently two ways, Nominatim's own geocode of \"Craigmillar Castle Road, Bingham, Craigmillar\" (which resolves to this exact postcode, EH16 4SY, already cited in this entry's own address) and Wikipedia's stated coordinate for Craigmillar Castle (55.9259, -3.1406), agreeing within 40m of each other. Pin now sits on the castle itself; still approximate since it isn't a survey of the courtyard specifically.",
@@ -99,13 +96,10 @@
       "access": "Free garden entry, open daily from 10am (closes 5pm February to October, 4pm November and January, 3.30pm December; closed 25 December and 1 January). The glasshouses are ticketed separately.",
       "transport": "Bus to Inverleith Row, or 25 min walk from Princes Street",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sweet_Chestnut_at_the_Royal_Botanic_Garden_Edinburgh_-_geograph.org.uk_-_7080129.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "M J Richardson, via Geograph Britain and Ireland / Wikimedia Commons",
-        "status": "approved",
-        "width": 5184,
-        "height": 3888,
-        "taken_month": 1
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "No source gives a specific planting date, only that it predates the garden's 1820 move to Inverleith. Age range is an estimate, not a measurement. Location corrected 2026-07-23: RBGE's own story page (stories.rbge.org.uk/archives/15890) places this tree on the Pond Lawn, not the Rock Garden as previously written here; fixed in address and story. Photo verified directly on Commons: CC BY-SA 2.0, captioned simply 'Sweet Chestnut at the Royal Botanic Garden Edinburgh', matched to this specific tree via RBGE's own description of a 200+ year old sweet chestnut in decline that received crown reduction, which lines up with the Geograph photo's own description.",
@@ -403,13 +397,10 @@
       "access": "Free, public nature reserve",
       "transport": "Bus to Braid Road or Comiston Road, Morningside",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Footpath_through_beech_trees_-_geograph.org.uk_-_1065352.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Callum Black, via Geograph Britain and Ireland / Wikimedia Commons",
-        "status": "approved",
-        "width": 640,
-        "height": 480,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "This is an ensemble claim about the reserve's tree cover generally, not one dated individual specimen; presented and pinned as such. Photo re-verified 2026-07-23: filed on Commons under Category:Hermitage of Braid, captioned 'Footpath through beech trees, one of many footpaths in the Hermitage of Braid', coordinates match the reserve. It illustrates the ensemble tree cover the entry describes rather than proving the specific '130 feet' height claim, which is an acceptable match for a claim about the reserve's beech generally, so approved.",
@@ -445,14 +436,10 @@
       "access": "Free, open churchyard",
       "transport": "Bus to Corstorphine High Street, 2 min walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Corstorphine_Sycamore_in_the_Royal_Botanic_Garden_Edinburgh_-_geograph.org.uk_-_3449468.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "M J Richardson <span class=, via Wikimedia Commons",
-        "status": "held",
-        "note": "Hidde: good photograph, but it shows the Corstorphine sycamore clone in the Royal Botanic Garden, not the churchyard tree",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "A candidate photo exists (Geograph, M J Richardson, CC BY-SA 2.0) but its own caption places it 'in the Royal Botanic Garden', a different corstorphinense specimen RBGE grows for conservation, not the churchyard replacement tree itself. Not used, to avoid the same misidentification error flagged in other cities' runs (e.g. Rome's Villa Torlonia, Amsterdam's Kirstenbosch photo). Exact replanting year of the current cutting not found in any source; age range is an estimate based on the 2005 death date. Pin tightened 2026-07-28 to the church's own OSM/Nominatim geocode (~110-150m from the earlier estimate), cross-checked against Historic Environment Scotland's listing for the same building; still a building point rather than a tree-specific one, so precision stays approximate.",
@@ -829,14 +816,10 @@
       "curation_status": "ai_generated",
       "verify_notes": "Council and Ancient Yew Group both: the four clipped yews, known as the Four Disciples, are thought nearly 400 years old; eight similar trees (twelve originally, 'the apostles') were felled in 1961. Other sources (search results only, not fetched) give the name as Four Apostles/Evangelists and say they were planted with the hedge in the early 17th century to mark the Union (1603 or 1707 unclear, not verified). Ensemble with one place to stand; clipping needs a hydraulic lift in alternate years (search summary only, unverified). No girth in any source. Commons photo geotag 55.885306,-3.337944, about 100 m from the database point; the pin is garden level. Photo status needs a pixel check. Photo (writing pass 2026-11-03): approved after viewing the pixels; the clipped yews fill the left two thirds in summer daylight and colour, unmistakably this ensemble; heavily saturated processing, but the subject is clear and a centre crop keeps the yews.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Malleny_Gardens_Yew_Trees.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "the yes man, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Malleny_Gardens_Yew_Trees.jpg",
-        "status": "approved",
-        "width": 3456,
-        "height": 2304,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "paid_entry": true
     },

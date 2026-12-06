@@ -48,13 +48,10 @@
       "access": "Free, year-round, sunrise to sunset. A small conservation area (a single-tree park, basically) run by the Niagara Peninsula Conservation Authority, with parking on site. No gate, no fee, no permission needed.",
       "transport": "Rural site off Metler Road near Fenwick/North Pelham; no transit stop nearby, reached by car. Roughly 1.5 hours' drive from Toronto or 20-25 minutes from St. Catharines/Welland.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Comfort_Maple_00.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Mac Armstrong, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2816,
-        "height": 2112,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

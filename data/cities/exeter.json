@@ -52,13 +52,10 @@
       "transport": "Heavitree is about 2 km east of Exeter city centre; exact bus stop not verified.",
       "how_to_recognise": "You can recognise it as the yew beside the church door of St Michael and All Angels, one of several yews here. It stands in the churchyard off Church Street, Heavitree.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/geophotos/07/67/55/7675569_18d66302.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "A J Paxton",
-        "attribution_url": "https://www.geograph.org.uk/photo/7675569",
-        "status": "approved",
-        "width": 640,
-        "height": 640
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -96,13 +93,10 @@
       "transport": "Kenn is about 9 km south-west of Exeter city centre by road; bus service and walk time not verified, so day-trip fit unconfirmed.",
       "how_to_recognise": "You can recognise it by the huge hollow trunk, over ten metres round at the ground, and by the notice board that names it among the oldest in England. It stands in St Andrew's churchyard, Kenn.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/geophotos/01/73/19/1731901_2dfc04a4.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "David Gearing",
-        "attribution_url": "https://www.geograph.org.uk/photo/1731901",
-        "status": "approved",
-        "width": 640,
-        "height": 480
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",

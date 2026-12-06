@@ -265,13 +265,10 @@
       "access": "Paid entry, Hortus Botanicus ticket required",
       "transport": "Tram 14, Artis stop, directly outside",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cycad_%40_De_Hortus_Botanicus_%40_Amsterdam_%2821679155561%29.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "Guilhem Vellut, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3968,
-        "height": 2976,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Age estimate is sourced from the Hortus's own garden records and plant database; independent third-party confirmation was not found. Coordinates corrected 2026-07-26 from a general Hortus street geocode to the Palmenkas (Palm House) building itself, located via OpenStreetMap building data (52.3663, 4.9081); this is the specific greenhouse the story places the cycad in, though the Palm House holds more than one Encephalartos specimen so the pin cannot distinguish which one inside the glasshouse. Photo downloaded and viewed directly 2026-07-27: shows two large barrel-potted cycads facing each other inside a Victorian-style glasshouse, one with an interpretive placard, matching the story's own detail that the 300-year male cycad and a roughly 200-year female cycad grow opposite each other in this exact Palm House. Cannot distinguish which specimen in frame is which, but the paired composition itself corroborates the described planting, so approved as an illustration of the pair rather than a single confirmed specimen.",

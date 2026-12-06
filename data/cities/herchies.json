@@ -50,13 +50,10 @@
       "access": "Free, along a public footpath (Sentier des Chats) set back from the village; a tourism-board listed point of interest",
       "transport": "Rural, no station nearby; reached on foot or by car from Jurbise/Herchies village centre",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/0_Herchies_-_Chapelle_St-Antoine_de_Padoue_et_ch%C3%AAne_%C3%A0_clous.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Jean-Pol GRANDMONT, Wikimedia Commons",
-        "status": "approved",
-        "width": 3352,
-        "height": 2240,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

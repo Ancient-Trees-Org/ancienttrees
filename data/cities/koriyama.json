@@ -94,14 +94,10 @@
         "url": "https://www.pref.fukushima.lg.jp/site/shinrinkankyouzei/kyoboku-kencyu.html"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tate-no-Omayumi_%288112790876%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "M Murakami from Fukushima, Japan",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tate-no-Omayumi_(8112790876).jpg",
-        "width": 4352,
-        "height": 3264,
-        "status": "approved",
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "id": "kna_002",

@@ -73,14 +73,10 @@
       "curation_status": "flagged",
       "verify_notes": "Ensemble entry, one place to stand (the avenue); alive trees only. Wikipedia: planted around 1775 by the Stuart family along the entrance road to Gracehill House (built by James Stuart); about 150 originally; about 90 by 2016; a 2023 survey counted 86 with 11 in poor condition and 6 felled for safety (Irish Times 20 Nov 2023, search listing); Wikipedia lead says 'around 75' remain as of 2026 and does not reconcile with the 86. Irish News (Jan 2024): Storm Isha felled three, the Dark Hedges Preservation Trust chair Mervyn Storey; article cites roughly 150 originally; trees on privately owned land near Stranocum. STORM LOSSES per Wikipedia: Gertrude Jan 2016 (2 destroyed, 1 damaged), Doris Feb 2017 (1), Hector Jun 2018 (1), unnamed Jan 2019 (1), Arwen 27 Nov 2021 (2), Isha Jan 2024 (3), Eowyn 24 Jan 2025 (2). Tree preservation order 2004; Dark Hedges Preservation Trust founded 2009. Irish Times Aug 2016: planted in the 18th century by the Stuarts; Department for Infrastructure proposed the ban after the 2016 storm losses and heavy traffic. Age basis: planting c.1775 per Wikipedia only (documented for the avenue, not per specimen); standing trees are survivors of that planting, so about 250 years, broad. Count is unsettled, state 'roughly 75 to 90 remain' or avoid a number; do not say 150 remain. Game of Thrones King's Road location, heavy visitor numbers. Hosts: Irish Times and Irish News fetched ok; Wikipedia fetched; wikidata API rate limited.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bregagh_Rd_%28The_Dark_Hedges%29_-_geograph.org.uk_-_7069550.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "N Chadwick",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Bregagh_Rd_(The_Dark_Hedges)_-_geograph.org.uk_-_7069550.jpg",
-        "status": "approved",
-        "width": 1024,
-        "height": 684,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

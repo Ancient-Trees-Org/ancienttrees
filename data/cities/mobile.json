@@ -43,14 +43,10 @@
       "curation_status": "flagged",
       "story": "Charles Boyington swore an oak would grow from his heart to prove he was innocent. He was hanged in Mobile on 20 February 1835, and there is an oak.\n\nBoyington was a printer, convicted of murdering Nathaniel Frost the year before. He was buried in the potter's field corner of the Church Street Graveyard, and by the story Mobile has told ever since, the live oak that grew there is the one he promised. Nobody has dated the tree with a ring count, and no age for it is on the record we could check, so the legend is doing the dating here. That is worth saying plainly. The oak and the hanging are both real, and the link between them is folklore.\n\nMobile has embraced it anyway. When the cemetery wall was moved back after 1900, the tree ended up on the outside, so today it stands at the edge of Bayou Street, free to see at any hour from the public pavement. In May 2025 Mobile held its sixth annual Boyington Oak Festival, with a trolley ride out to the tree, and a local station reported it still standing almost 200 years after the execution. Ghost stories come with it.\n\nThe graveyard itself runs free walking tours from its Scott Street gate. If you know how old the oak really is, tell us.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Boyington_Oak_in_Mobile.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Altairisfar",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Boyington_Oak_in_Mobile.jpg",
-        "status": "approved",
-        "width": 2299,
-        "height": 3066,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it as the live oak outside the wall of the Church Street Graveyard rather than inside it. It stands on the edge of Bayou Street, just beyond the cemetery wall."
     },
@@ -81,27 +77,11 @@
       "curation_status": "flagged",
       "verify_notes": "Recognised as Mobile's oldest living landmark. Wikipedia (from Mobile Bay Magazine 2011, Native Tree Society Live Oak Project): about 300 years old, girth 30 ft 11 in (9.42 m), height 48 ft (15 m), limb spread 126 ft (38 m); coordinates 30.68608,-88.06202. The Mobile Tree Commission brochure (seen only as a search snippet, not fetched) gives a lower figure: 25 ft circumference, 120 ft spread, 50 ft tall, and names the mayor George C. Duffie; Wikipedia says George A. Duffee. Conflict in girth recorded: 25 ft (about 762 cm) vs 30 ft 11 in (942 cm); girth_cm uses the 9.42 m figure (Native Tree Society measurement per Wikipedia); the brochure's 25 ft is 762 cm, quote both. Age is a scholars' estimate repeated vaguely, no dated basis. Earlier called the Seven Sisters Oak for its large limbs. Recognised by the National Arborist Association in 1977 and as an Alabama Famous and Historic Tree in 2003 (Alabama Forestry Commission, per Wikipedia). Neighbours reportedly stopped developers from cutting it (search summary only). Pin: OSM natural=tree node 11724772287 named Duffie Oak at 30.6861152,-88.0620273; Commons photo geotag 30.686233,-88.061944 within 15 m. Alive: Commons photo 2023-09-20 (CC BY-SA 3.0, Chris Pruitt) and lifecheck RECENT. One credible source only in the fetched record (Wikipedia plus OSM); flagged one source. Hosts: richard-holmes squarespace 404, onlyinyourstate 403, mobilebaymag 403, hmdb 403 to WebFetch.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Duffie_Oak_Sept_2023.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Chris Pruitt, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/User:Spyder_Monkey",
-        "status": "approved",
-        "width": 4032,
-        "height": 3024,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Duffie_Oak_in_Mobile_Alabama.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Altairisfar, via Wikimedia Commons",
-          "attribution_url": "https://commons.wikimedia.org/wiki/User:Altairisfar",
-          "status": "approved",
-          "width": 2718,
-          "height": 2141,
-          "taken_month": 5
-        }
-      ],
       "story": "Mobile's oldest living landmark grows on a private lot, and the city gets to enjoy it anyway, because the limbs come to you. They reach out over Caroline Avenue in the Oakleigh Garden District, far enough that part of the street runs under the crown.\n\nThe usual figure for its age is about 300 years. That is an estimate repeated from source to source rather than a count of rings, so read it as a rough band. The measurements disagree too. The Native Tree Society's figures, as Wikipedia reports them, put the trunk at 9.42 metres round, the height at about 15 metres and the spread at 38 metres. The Mobile Tree Commission gives a slimmer 25 feet, about 7.6 metres, with a similar height and spread. Both cannot be right, and nobody has published a fresh tape measure to settle it.\n\nThe name is disputed in a smaller way. It honours a mayor of Mobile, spelled George A. Duffee in one account and George C. Duffie in another. Before that it was called the Seven Sisters Oak, for its great limbs. The National Arborist Association recognised it in 1977, and in 2003 Alabama listed it among its Famous and Historic Trees. By one account, neighbours once stood between it and developers who wanted it gone.\n\nIt is a stop on the city's Tree Trail. Look from the pavement on Caroline Avenue and leave the lot alone, since the ground under the trunk is private.",
       "how_to_recognise": "You can recognise it by the limbs reaching out over Caroline Avenue near Georgia Avenue, a crown about 38 metres across. It stands on a private lot beside the street, so look from the pavement."
     },

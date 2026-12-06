@@ -58,14 +58,10 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yew_tree_in_Betws_Newydd_churchyard_-_geograph.org.uk_-_3364824.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Jeremy Bolwell",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_tree_in_Betws_Newydd_churchyard_-_geograph.org.uk_-_3364824.jpg",
-        "status": "approved",
-        "width": 640,
-        "height": 480,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

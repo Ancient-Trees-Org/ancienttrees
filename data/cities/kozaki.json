@@ -59,15 +59,10 @@
       },
       "height_m": 25,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NanjyaMonjya-tree%2CKozaki-town%2CJapan.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "katorisi, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-14",
-        "width": 2592,
-        "height": 3872,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

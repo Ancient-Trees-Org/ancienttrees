@@ -164,13 +164,10 @@
       "access": "Free, public park (Kampa Park), open at all times",
       "transport": "3 min walk from Malostranska tram and metro stop, via the steps down to Kampa near Charles Bridge",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Park_Kampa%2C_pam%C3%A1tn%C3%BD_platan_javorolist%C3%BD_a_Lichten%C5%A1tejnsk%C3%BD_pal%C3%A1c.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "SJu, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom (registry 104322/11122), protected since 8 October 1998. Planting year (1813) and planter (Barbora Kolowratova-Krakovska) are documented and consistent across both sources, unusually precise for a Prague memorial tree.",
@@ -210,13 +207,10 @@
       "access": "Free, public nature reserve (Obora Hvezda)",
       "transport": "10 min walk from the Obora Hvezda or Vypich tram and bus stops",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Praha%2C_obora_Hv%C4%9Bzda%2C_pam%C3%A1tn%C3%BD_buk_v_jihov%C3%BDchodn%C3%AD_%C4%8D%C3%A1sti.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Sefjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3072,
-        "height": 4608,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Registered natural monument (registry 104290), protected since 22 August 2001. Girth (507-508 cm) and height (45 m) confirmed by two independent sources. Age estimates range from 210 to 250 years across two assessments (2016 and 2019); midpoint of roughly 230 used as the headline estimate with the full range preserved in age_min/age_max.",
@@ -302,13 +296,10 @@
       "access": "Free, public riverside path on Cisarsky ostrov",
       "transport": "Bus 112 to the Kovarna stop, then a short walk along the island embankment; or cross the footbridge from Stromovka",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Praha%2C_Velk%C3%BD_dub_na_C%C3%ADsa%C5%99sk%C3%A9m_ostrov%C4%9B.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Sefjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3072,
-        "height": 4608,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Registered as Prague's first pamatny dub (memorial oak), protected since 26 October 1994 (registry 104336/11136). Girth (457 cm, 2013 measurement) and the 190-200 year age estimate are consistent across both sources.",
@@ -342,13 +333,10 @@
       "access": "Free, public garden (Velka strahovska zahrada), the only part of the Strahov Monastery grounds open to visitors",
       "transport": "10 min walk from the Pohorelec tram stop (lines 22, 23)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Praha%2C_Hrad%C4%8Dany%2C_Velk%C3%A1_strahovsk%C3%A1_zahrada%2C_pam%C3%A1tn%C3%BD_jasan.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Sefjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3072,
-        "height": 4608,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom (registry 105072/12762), protected since 13 October 2007. Girth (510-513 cm across 2007 and 2013 measurements) and height (37 m) are consistent across both sources.",
@@ -381,12 +369,10 @@
       "access": "Free, public garden (Seminarska zahrada)",
       "transport": "3 min walk from the Nebozizek funicular stop",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Babyka_v_Seminarske_zahrade.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Limojoe, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1836,
-        "height": 3264
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Registered pamatny strom (registry 105426/13166), protected since 19 June 2009. Girth (278-285 cm across 2008 and 2013 measurements), height (24 m) and the 2009 registration date are confirmed on the Czech Wikipedia article; the Wikidata entry corroborates the same registry numbers and species identification, but no independent narrative source was found beyond these two closely linked records, so this is flagged as thinner sourcing than the rest of the list despite the consistent data. Pin upgraded to confirmed 2026-07-27: this entry's own already-cited Wikidata item (Q26790033, specifically about this one tree) carries an individual P625 coordinate claim (50.083939, 14.399024) essentially identical to the stored pin, so the existing position is independently verified rather than a park-level estimate.",
@@ -481,13 +467,10 @@
       "access": "Free, public park (Dienzenhoferovy sady), open at all times",
       "transport": "2 min walk from the Zborovska tram stop (lines 4, 5, 12, 15, 20), at the Jirasek Bridge end of the gardens",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Praha_5%2C_Smichov_-_Dienzenhoferovy_sady_3.jpg",
-        "license": "CC BY-SA 2.5",
-        "attribution": "Matej Batha, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1350,
-        "height": 1800,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom (registry 104828/12507), protected 17 February 2005. Two independent sources: the USOP-derived record (girth 350 cm in 2004, 375 in 2009, 378 in 2013; height 20 m; crown 23 m; age about 155 years as of 2018) and prazskestromy.cz, the Agentura Koniklec register (girth 378 cm in 2013, age about 160). The 2017 Koniklec printed map gives 393 cm, which is the figure used in the story as the most recent. The botanical-garden claim is the register's own and is stated as such rather than as established fact; the street name V Botanice corroborates that a garden stood here, nothing found dates it. Photo viewed at full size before approval: bright winter daylight, blue sky, the oak fills the frame with trunk and the whole spreading crown readable, and it holds the centre band of a wide card crop. It is leafless, which the Cadiz standard permits (only night shots and black-and-white are excluded) and which suits a tree whose low sideways limbs are the point. This is the same file the Czech Wikipedia article on this tree uses, so the identification is not a guess.",
@@ -569,13 +552,10 @@
       "access": "Free, the outdoor garden of the university botanical garden is open daily with seasonal closing times; the greenhouses beside the tree are ticketed, the tree itself is not",
       "transport": "5 min walk from the Botanicka zahrada tram stop (lines 6, 18, 24), or 10 min south from Karlovo namesti metro (Line B)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ginkgo_biloba_in_botanical_garden_Na_slupi_%281%29.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "Huhulenik, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3132,
-        "height": 2048,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Vyznamny strom number 5, registered 2013, not a pamatny strom. Two independent sources: prazskestromy.cz (Agentura Koniklec) gives 340 cm measured at 80 cm above ground in 2015 and an age of about 150, and the Prague 2 district encyclopedia gives 343 cm at 1 m, a height of only 5 m, a planting date of about 1860 to 1870 and an age of 155 to 160 as of 2021. A third figure of about 130 years circulates and is the outlier, hence the range used here. Flagged on the Foglar attribution, which both sources treat as a tradition rather than a documented fact and which the district encyclopedia explicitly offers alongside a rival candidate, the older ginkgo in Riegrovy sady; the story keeps that hedge rather than dropping it. The pin is the OpenStreetMap node named for this individual tree with its cultivar, 'Jinan dvoulalocny Praga', which agrees with the register's description of the position by the greenhouse entrance. Note this is Prague's second ginkgo on the page, the first being prg_006 in Stromovka, 4.5 km north; no size or age comparison between the two is made because neither source ranks them.",
@@ -725,13 +705,10 @@
       ],
       "verify_notes": "2026-08-30: reader submission #54 flagged that this tree has no photograph, which the page already shows as an honest gap. The submitter also filled in the form's location field with our own published address, which is not independent confirmation of the pin and must not be read as one. Nothing about the location changed. Outcome: holds; asked whether they have a photograph. Submitter's name deliberately not recorded here, per the standing rule that no sender is ever named in the data.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Platan_javorolist%C3%BD_u_klimentsk%C3%A9ho_kostela_%281%29.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Jan Polák, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3072,
-        "height": 2304,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "transport": "Petrska ctvrt, Nove Mesto; tram 3, 8 or 24 to Prazska trznice or Revolucni, short walk",
       "girth_cm": 342,
@@ -929,13 +906,10 @@
       "story": "A crack runs up to eight metres down one side of this oak, and the conservation register still lists it as standing.\n\nPrague's database has carried the tree since June 2007 and refreshed the entry in August 2024, hollow and vertical split and all. It went in around 1820, when the Cibulka estate above Kosire was being laid out as a landscape park. The estate house is a ruin today. The park outlived it and was made the Kosire-Motol nature park in 1991, which is how an oak planted for one family's private view ended up on public ground.\n\nNeighbouring trees shade it and it has grown accordingly, upward rather than outward, with a long straight trunk that forks into three branches high overhead and carries a narrow crown to 24 metres. Round the trunk it measures 408 centimetres, which is a serious oak anywhere else and the slimmer of the two here. Its registered neighbour 90 metres away, planted at about the same time, reaches 525.\n\nThe numbers say the crack has not finished it. A tape put round the trunk in 2011 read 394 centimetres; the register's 2024 update reads 408. Fourteen centimetres in thirteen years is a tree still laying down wood. Nobody has cored it, so the age is not a measurement. The register dates the planting to about 1820, which puts the tree near two centuries.",
       "how_to_recognise": "You can recognise it by the long straight trunk, 408 centimetres round and split by a long vertical crack, forking into three branches high overhead. It stands south of the path; the oak 90 metres away is barrel-shaped and much wider.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Praha%2C_Ko%C5%A1%C3%AD%C5%99e%2C_Cibulka%2C_pam%C3%A1tn%C3%BD_dub_letn%C3%AD.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Sefjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4608,
-        "height": 3072,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "best_time": {
         "months": [
@@ -971,13 +945,10 @@
       "story": "Czech conservation law has an official name for this tree, and the name is the oak with the bizarre trunk.\n\nIt earns it. The trunk swells like a barrel, 525 centimetres round, then tapers and breaks into a crown so modest that the whole tree stops at 17 metres. Oaks that thick are usually far taller. This one put its two centuries into width.\n\nIt went into the ground around 1815, in the landscape park laid out at the Cibulka estate, and it has outlasted what it was planted for. The house above it is a ruin. The wood around it became the Kosire-Motol nature park in 1991, and Prague's register of protected trees added the oak itself in March 2008.\n\nA survey in 2016 taped the trunk at 525 centimetres and the register's 2024 refresh carries the same number to the centimetre. That survey called the tree's condition deteriorated, which on an oak of this age describes a stage rather than an ending; the register still lists it as standing. Nobody has counted its rings, so the two centuries come from that planting date and should be read loosely.\n\nNinety metres away stands the park's other registered oak, taller, slimmer and cracked down one side. Seeing them within five minutes of each other is the argument for coming out to Kosire at all: same park, same decade, two completely different animals.",
       "how_to_recognise": "You can recognise it by the barrel-shaped trunk, 525 centimetres round, tapering into a small crown only 17 metres up. It stands at the Y-shaped fork in the forest paths, west of the housing estate across the stream.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Praha%2C_Ko%C5%A1%C3%AD%C5%99e%2C_Cibulka%2C_strom_II.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Aktron, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1440,
-        "height": 2160,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "best_time": {
         "months": [
@@ -1014,13 +985,10 @@
       "how_to_recognise": "You can recognise it by the heavy buttressed root flare under a trunk 386 centimetres round, and by its height, 34 metres, among the tallest here. It stands 50 metres inside the Brevnovska gate, beside the main path.",
       "notes": "AOPK register kod 104291 (isop_id 52750), protected since 22 August 2001, last register update 2024-08-22 (still listed alive/publishable). One of the oldest beeches planted when the game reserve was restored and replanted with beech, oak and hornbeam sometime after 1763, following the destruction of the original stock first by French troops in the War of the Austrian Succession and then by Prussian troops in the Seven Years' War. Estimated age 210 to 250 years as of a 2016 assessment, revised to about 230 years in 2019; the same range this project already uses for prg_005 (The Twin Beech of Hvezda), a different, separately registered tree about 230 metres away near the same gate. Girth 373 cm (2009), 380 cm (2013), 386 cm per the register's 2024 update. Height 34 m in 2009, crown width 26 m, one of the tallest trees in the reserve. Health assessed very good in 2009 with no major visible damage; maintenance note recommends a safety/health pruning because it stands right beside the main path. Prominent buttressed root flare typical of old beeches. Stands about 50 metres inside the reserve from the Brevnovska gate, on the main path to the star-shaped Hvezda summer palace.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Praha%2C_Liboc%2C_Obora_Hv%C4%9Bzda%2C_pam%C3%A1tn%C3%BD_strom_na_podzim.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "Aktron, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3096,
-        "height": 4704,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "best_time": {
         "months": [
@@ -1056,13 +1024,10 @@
       "story": "Prague's own conservation register cannot decide what this tree is. It has been listed since 2002 as a pedunculate oak, Quercus robur, but a 2015 update to the same register filed its data under Quercus petraea, the sessile oak, and the leaf photographs the register itself attaches are petiolate: stalked at the base, the sessile oak's diagnostic feature, not the pedunculate's near-stalkless leaf. Oak makes up 57 percent of the trees in the Hvezda reserve, nearly all of it pedunculate, and if the register's own photographs are read correctly, this crooked, gnarled specimen is the reserve's only individually registered sessile oak among them.\n\nWhichever species it is, it has grown steadily since a formal survey first measured it in 2001, when its trunk read 345 centimetres round. By 2009 that had reached 352, and by 2013, 356, the figure the register still carries today. Assessors call its health excellent apart from a few dry branches and note it is actively maintained, which for an eighteen-metre tree with a sixteen-metre crown standing beside the reserve's busiest path is not surprising.\n\nNobody has cored it, so 175 years is an estimate rather than a count, and the register put it near 165 in 2016. It has been protected since October 2002 and stands right of the main path from the Libocka gate toward the star-shaped Hvezda summer palace, past a stand of registered horse chestnuts and just before the reserve's playground.",
       "how_to_recognise": "You can recognise it by its crooked, gnarled branches and stalked leaves, unlike the reserve's other oaks, and a trunk 356 centimetres round. It stands right of the main path from the Libocka gate, past the horse chestnuts.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Praha%2C_Liboc%2C_Obora_Hv%C4%9Bzda%2C_pam%C3%A1tn%C3%BD_strom_%28Pet%C5%99insk%C3%A1_strana_II%29.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Aktron, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1440,
-        "height": 2160,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Památné stromy (AOPK ČR, Ústřední seznam ochrany přírody), no. 104283",
@@ -1110,13 +1075,10 @@
         "kind": "fruit"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Praha%2C_Liboc%2C_pam%C3%A1tn%C3%BD_strom_u_Libock%C3%A9ho_rybn%C3%ADka.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Sefjo, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3072,
-        "height": 4608,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "official_register": {
         "name": "Památné stromy (AOPK ČR, Ústřední seznam ochrany přírody), no. 104832",
@@ -1261,13 +1223,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Quercus_robur_in_Prague-Kobylisy_%283%29.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Jan Polák, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2304,
-        "height": 3072,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "best_time": {
         "months": [

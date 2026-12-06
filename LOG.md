@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-06 session: every CC 1.0 to 3.0 photo off the platform (Hidde: "ik heb geen zin in het gezeik zullen we gewoon al deze 400 fotos van ons platform verwijderen")
+
+- **Gone**: the remaining 403 photographs under CC BY or BY-SA 1.0 to 3.0 (399 leads, 4 gallery), on top of the 70 removed earlier today. 398 trees are photo-less now, back to the drawing and noindexed as every photo-less tree is. Canterbury cbt_001 now leads with its CC 4.0 photo. Our 375 resized copies and 374 card copies are deleted, and the manifest is clean.
+- **Why**: those versions give no cure period. The app shows the licence without a link, and place cards, homepage rows and share previews show the picture with no credit at all. Google loses nothing: a Commons photo has not put a page in Google since the reader cut.
+- **Guarded**: qa `check_no_old_cc_photo()` refuses any CC 1.0 to 3.0 photo on a tree, and photo_hunt's `licence_ok()` skips them, Openverse/Flickr included. CLAUDE.md Photos says CC 4.0 or CC0 only.
+- **Left**: ~880 CC 4.0 / CC0 / public-domain photos and the readers' and given ones. Every reader photo of one of the 398 trees becomes its lead again by the usual route.
+
 ## 2026-12-06 third retry (8 min stop, 112 min unspent): shelf empty, nothing shipped
 
 - Same state as the two entries below: no claims, READY 0, enrich, recognise and reader_words empty, own research paused. health.py exits 1 only on the iOS red (run 47659829510) and a skipped smoke run. `--log-failed` for that run is cut off before the test names, so the failing test is still unnamed. The next scheduled iOS run decides whether it is flaky.

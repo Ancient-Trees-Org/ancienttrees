@@ -53,13 +53,10 @@
       "transport": "Village near Street, Somerset; bus services from Street and Somerton run through Compton Dundon (check current timetable). No railway.",
       "how_to_recognise": "You can recognise it by the big hollow trunk standing inside a low wall. It is south-south-east of St Andrew's church, in the churchyard.",
       "photo": {
-        "url": "https://s3.geograph.org.uk/geophotos/05/30/57/5305743_ee951814.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Roger Cornfoot",
-        "attribution_url": "https://www.geograph.org.uk/photo/5305743",
-        "status": "approved",
-        "width": 640,
-        "height": 480
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "ai_generated",

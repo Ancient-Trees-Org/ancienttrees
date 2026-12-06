@@ -58,14 +58,10 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Yew_Tree%2C_St_Mary%27s_Overton-on-Dee_-_geograph.org.uk_-_566977.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Eirian Evans",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_Tree,_St_Mary%27s_Overton-on-Dee_-_geograph.org.uk_-_566977.jpg",
-        "width": 480,
-        "height": 640,
-        "taken_month": 9,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

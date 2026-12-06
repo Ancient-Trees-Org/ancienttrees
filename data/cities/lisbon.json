@@ -134,13 +134,10 @@
       "access": "Free, public garden",
       "transport": "Short walk from Rato station (Metro Yellow Line)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Cipres_Portugues_%28Jard%C3%ADn_Principe_Real%2C_Lisboa%29.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Alatryste, Wikimedia Commons",
-        "status": "approved",
-        "width": 800,
-        "height": 533,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Portuguese press and heritage sources converge on approximately 150 years, tied to its 1940 classification. monumentaltrees.com states it was planted around 1740, implying roughly 285 years. The discrepancy is unresolved; the more heavily corroborated 150 year figure is used as the primary estimate, per monumentaltrees being used for verification only.",
@@ -175,13 +172,10 @@
       "access": "Free, public square",
       "transport": "4 min walk from Portas do Sol tram stop (12E/28E)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/BelaSombra%40R.Limoeiro%282015%29.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "kenward, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 6000,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Most sources cite 100 years; a local history blog notes the tree already appears as a mature adult in Lisbon Municipal Archive photographs from 1910, which would put its real age closer to 115 years.",

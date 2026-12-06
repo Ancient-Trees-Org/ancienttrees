@@ -235,13 +235,10 @@
       "access": "Paid entry to the Torre Guinigi, 8 euro, 230 steps and no lift; not accessible to visitors with reduced mobility. Booking is recommended on weekdays and required at weekends and on public holidays. The city's tourism page lists winter hours of Monday to Friday 10:00 to 16:00 and Saturday and Sunday 10:00 to 17:00, and hours change with the season, so check the tower's page before going.",
       "transport": "In the middle of the old town, at Via Sant'Andrea and Via Guinigi",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Top_of_Torre_Guinigi_%28Lucca%29_-_Tuscany%2C_Italy.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "Graeme Maclean, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3456,
-        "height": 2304,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register 25/E715/LU/09 lists this as an insieme omogeneo of Quercus ilex at Via Guinigi and Via Sant'Andrea, with altitude 44 m, which is the tower roof and not the street. It passes the collectible-point test as an ensemble: it is compact, it is famous for being exactly this, and there is one obvious place to stand. Flagged on age: no source dates the living trees and the range given is deliberately wide. The pin is the tower, so the trunks are 44 m above it.",

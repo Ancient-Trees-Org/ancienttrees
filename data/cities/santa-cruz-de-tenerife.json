@@ -107,14 +107,10 @@
       "transport": "Pedestrian city centre, about 5 minutes (300 m) on foot from Plaza de la Candelaria.",
       "how_to_recognise": "You can recognise them as four big figs in a row, about 20 metres apart, with buttressed trunks and hanging aerial roots over a patch of artificial lawn. They stand beside the Iglesia de San Francisco.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Santa_Cruz_de_Tenerife%2C_Spain_-_panoramio_%2849%29.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "karel291",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_de_Tenerife,_Spain_-_panoramio_(49).jpg",
-        "status": "approved",
-        "width": 4608,
-        "height": 2592,
-        "taken_month": 1
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "ai_generated",

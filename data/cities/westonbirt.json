@@ -48,13 +48,10 @@
       "transport": "Westonbirt is about 3 miles (4.8 km) south-west of Tetbury, off the A433, postcode GL8 8QS. Closest rail stations are Kemble (about 12 km) and Tetbury has no station; a car or taxi is the realistic route. Discounted entry for those arriving by bus, train or bike.",
       "how_to_recognise": "You can recognise it as a ring of about 60 coppice stems rising from one huge stool, not a single trunk. It stands in Silk Wood beside the community planting area.",
       "photo": {
-        "url": "https://s0.geograph.org.uk/geophotos/02/11/35/2113560_3a955ce7.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Brian Robert Marshall",
-        "attribution_url": "https://www.geograph.org.uk/photo/2113560",
-        "status": "approved",
-        "width": 640,
-        "height": 480
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",

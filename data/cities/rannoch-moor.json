@@ -33,14 +33,10 @@
       "location_precision": "approximate",
       "pin_source": "Geograph 7619434 subject grid reference NN 3089 4662 (10 m precision), placed by the photographer",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rannoch_Rowan_Tree_-_geograph.org.uk_-_7619434.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Brian Deegan, via Geograph Britain and Ireland / Wikimedia Commons",
-        "attribution_url": "https://www.geograph.org.uk/photo/7619434",
-        "status": "approved",
-        "width": 2000,
-        "height": 1334,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ],

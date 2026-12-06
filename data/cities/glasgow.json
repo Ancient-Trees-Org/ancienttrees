@@ -327,14 +327,10 @@
       "story": "Nobody agrees whether the Wallace Yew is seven centuries old or closer to three. Elderslie's legend says William Wallace planted it, or that it grew up alongside him, which would make it about 700 years old. Scotland's Yew Tree Heritage Initiative reports that expert investigation points instead to a planting about 300 years ago, perhaps in the 1760s, when the Wallace estate passed to the Speirs family. Then it argues the other way. Parish records of the 1700s already called it \"this ancient tree\", and the Statistical Account of Scotland in 1845 thought it \"co-eval with, some say older than\" the village's Wallace Oak, which fell in a storm in 1856. A 1977 guidebook muddied things further, saying the yew by the house was seeded from an older tree known as Wallace's Yew. Nobody has ever recorded its girth.\n\nWhat it has survived is less disputed. It was set on fire in 1978. On 12 January 2005 a storm ripped away half the trunk almost to the ground. Since about 2008 a Ganoderma fungus has been at the wood, and the tree is reported to be in decline, regrowing from what is left. Renfrewshire Council took twelve cuttings that year; six rooted, to be planted nearby as clones.\n\nIt stands fenced in the grass beside the ruins of Wallace's house in Elderslie, about 11 kilometres west of central Glasgow: roughly a quarter of an hour by train from Glasgow Central to Johnstone, then about 11 minutes on foot.",
       "how_to_recognise": "You can recognise it by the iron fence ringing it: a lone yew regrowing from what a 2005 storm left of its trunk. It stands in the grass beside the ruins of Wallace's house, by the Wallace Monument.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_Wallace_Yew_%28geograph_7720934%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Richard Sutcliffe, via Geograph Britain and Ireland / Wikimedia Commons",
-        "attribution_url": "https://www.geograph.org.uk/photo/7720934",
-        "status": "approved",
-        "width": 1600,
-        "height": 1067,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {
@@ -368,14 +364,10 @@
       "curation_status": "flagged",
       "verify_notes": "ENSEMBLE, one place to stand: the ancient oak pasture of the Hamilton High Parks, a medieval hunting park (Cadzow Forest). Historic Environment Scotland (GDL00101): ancient pollarded oaks so old they are difficult to date, one dated to c.1440; Hamilton High Parks is an SSSI for the oaks; some trees lost to 20th-century intensive farming. Parks and Gardens UK repeats the c.1440 date and the SSSI. A South Lanarkshire leaflet and Geograph captions say 'over 500 years' (caption only, not a source). A 2014 blog claims up to 700-900 years via dendro; treat as unverified and DO NOT use. Girth not recorded in any source I could fetch (the Woodland Trust ATI holds girths but is off limits). Species given as Pedunculate Oak by the Commons file description (Rosser1954); the blog says sessile, so species is unsettled: write 'oak (Quercus robur)' with caution or use 'Oak (Quercus sp.)'. Alive: lifecheck RECENT, iNaturalist observation 2026-09-06 at the site; Geograph photos 2007 to 2021. No individual named tree; I could not pin one trunk, so the point is the pasture beside the castle earthworks. Geotags of Geograph photos cluster at 55.7575-55.7584, -4.0189 to -4.0196. Scotsman article 'Oaks rooted in 700 years of Scots history' exists but is Cloudflare-blocked (not read). The Cadzow oaks also held Scotland's famous wild white cattle herd (not verified here). Walk: the park path network is the walk; the Avon Gorge is the same park. Writing pass 2026-11-03: species set to Oak (Quercus sp.) as these notes advise (sources disagree pedunculate/sessile). Photo approved after viewing the pixels: one Cadzow oak fills the frame in summer daylight, in leaf, titled as one of the Cadzow Oaks; two small unrecognisable figures at the right edge, outside the centre crop.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/One_of_the_Cadzow_Oaks_at_Chatelherault_-_geograph.org.uk_-_3040231.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "M J Richardson, via Geograph/Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:One_of_the_Cadzow_Oaks_at_Chatelherault_-_geograph.org.uk_-_3040231.jpg",
-        "status": "approved",
-        "width": 3264,
-        "height": 2448,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {
@@ -402,14 +394,10 @@
       "curation_status": "flagged",
       "verify_notes": "Council (North Lanarkshire, owner of the ground): near the main house, 'probably the oldest living thing in North Lanarkshire'; age and weather damage, work done to preserve it. Heritage World article: August 2008 heavy rain tore a wound in the main stem when one of three major scaffold limbs collapsed; open crack from ground to about 2 m; Aboretum Internationale (Perth) fitted emergency bracing that autumn, then a longer-term system of two steel cable braces with nylon slings and two steel props bolted into concrete pads. Walking blog (post dated 2020, updated Oct 2022) places it on the route from the Japanese Garden to the mansion, a few hundred yards, calls it a 'mighty tree', so alive as of 2020-22. lifecheck at Dalzell House: RECENT, iNaturalist 2024-01-13 (nearby, not the oak). Pin is the house, tree within a few hundred metres, approximate. Species, girth and numeric age: the only figures I saw (sessile oak, 6.7 m girth, over 800 years, royal deer park of David I) came up in search results from the Woodland Trust Ancient Tree Inventory, which is off limits, so NOT used; the Covenanter story (open-air worship under the oak during 17th century persecution, the Hamilton family hosting) appears in search summaries only and has not been seen on a fetched page: do not state it without a source. No photograph on Commons; Geograph is behind Cloudflare. Photo pass 2026-11-04 (approved): Commons file titled Covenanters' Oak (Geograph import), the propped, hollowed oak fills the frame inside its railing, daylight, in leaf. Camera 116 m from our pin, so the pin is not upgraded.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Covenanters%27_Oak_-_geograph.org.uk_-_1849231.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Elliott Simpson",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Covenanters%27_Oak_-_geograph.org.uk_-_1849231.jpg",
-        "status": "approved",
-        "width": 481,
-        "height": 640,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

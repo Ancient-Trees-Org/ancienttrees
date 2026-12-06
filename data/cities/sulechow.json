@@ -57,13 +57,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sosna_Walig%C3%B3ra.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Paweł Borkowski (user:99kerob), via Wikimedia Commons",
-        "status": "approved",
-        "width": 2832,
-        "height": 4000,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its trunk, fatter at chest height than at the ground, dividing into eight bent limbs held with steel cables behind a low fence. It stands off national road 32, east of Sulechów."
     },

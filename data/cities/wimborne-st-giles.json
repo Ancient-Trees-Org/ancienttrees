@@ -52,14 +52,10 @@
       "transport": "Village north of Wimborne Minster, Dorset; Wilts and Dorset bus in the area (check). Drive.",
       "how_to_recognise": "You can recognise it by the trunk splitting into six big limbs round a central branch at about eight feet. It stands east-south-east of St Giles church; the slim columnar yew to the south-east is a younger one.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yew_tree%2C_St_Giles_Church_-_geograph.org.uk_-_2787867.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Maigheach-gheal",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_tree,_St_Giles_Church_-_geograph.org.uk_-_2787867.jpg",
-        "status": "approved",
-        "width": 640,
-        "height": 480,
-        "taken_month": 1
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "approximate",
       "curation_status": "flagged",

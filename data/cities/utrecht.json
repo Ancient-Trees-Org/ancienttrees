@@ -217,13 +217,10 @@
       "access": "Free, public street at any time",
       "transport": "Central Binnenstad, walkable from Utrecht Centraal, roughly 15 minutes",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Utrecht_-_vanaf_Quintijnsbrug_2.jpg",
-        "license": "CC BY-SA 3.0 NL",
-        "attribution": "Basvb, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3264,
-        "height": 2448,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -566,13 +563,10 @@
       "verify_notes": "A named 'bevrijdingsbeuk' (liberation beech), planted as a living memorial to the Netherlands' liberation from German occupation, May 1945. Register band is 1940-1950 and reason code is herdenkingsboom (memorial tree); the independent blog source (photo dated 2014) confirms species (bruine beuk/copper beech), location (Servaasbolwerk) and the liberation-memorial purpose, but does not give an exact planting year, so age here is kept as the register's band rather than sharpened to 1945 specifically, even though a liberation tree of this kind is very likely planted at or shortly after VE-day 1945. Owner_category gemeente, visitable ja, visible ja. No girth recorded. This is a different, younger tree from the two other Servaasbolwerk-area beeches and planes verified in this pass; it stands out for the story (a living WWII liberation memorial) rather than for sheer age. Alive and inspected 2015-03-06: the Bomenstichting's own inspector rated its condition 'redelijk' (LRMB inspection layer, entry nr 1684533).",
       "story": "This copper beech was planted to be looked at and remembered, not simply grown. Bevrijdingsbomen, liberation trees, went into the ground across the Netherlands after May 1945 as living memorials to the country's liberation from German occupation, and the Dutch national monumental tree register marks this one at Servaasbolwerk with exactly that designation, a herdenkingsboom, a memorial tree, from the same decade as the liberation itself.\n\nFagus sylvatica f. purpurea, the copper or purple beech, is a straightforward garden variety chosen for its colour rather than any rarity, dark reddish purple leaves through the growing season rather than the species' usual green. An independent record from 2015, a local history blog that photographed the tree and named it directly as a bevrijdingsbeuk, confirms both the species and the memorial purpose without giving an exact planting year, so the age here rests on the register's decade band rather than a specific date tied to the liberation itself.\n\nAt around eighty years old it is the youngest tree on this list by some margin, a reminder planted deliberately rather than grown accidentally into significance, standing on the same historic bastion parkland as the older planes nearby. Free, public, in the heart of the old city.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bevrijdingsboom_Servaasbolwerk_Utrecht.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "Kattenkruid, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3000,
-        "height": 4000,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it as the youngest tree on this walk, a copper beech planted as a liberation memorial after May 1945. It stands on Servaasbolwerk, near number 15.",
       "height_m": 11,

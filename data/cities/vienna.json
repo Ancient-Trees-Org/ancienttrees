@@ -48,13 +48,10 @@
       "access": "Free, via the public Blutgasse-Fähnrichhof passage; the glass door is usually open during the day but can occasionally be locked",
       "transport": "3 min walk from Stephansplatz U-Bahn station (U1/U3), via the Blutgasse passage",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Naturdenkmal_726_GuentherZ_2011-08-29_3165_Wien01_Singerstrasse11_Platane.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1331,
-        "height": 1800,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal Nr. 726, protected since 20 October 1987. Age figure is the 1987 survey's '>250 years' projected forward to 2026; no more recent measurement has surfaced. Location upgraded to confirmed: the approved photo's own Commons geolocation data (48°12'27.15\"N 16°22'27.82\"E, added by the photographer, Vienna monument specialist GuentherZ) places the tree itself, about 80m from the previous courtyard estimate.",
@@ -93,13 +90,10 @@
         "label": "November, when it turns the same uniform gold as Schönbrunn's ginkgo across town"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/GuentherZ_Naturdenkmal_569_2010-02-27_0152_Wien01_Stadtpark_Ginkgo.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1800,
-        "height": 1205,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Replaces the dead Stock im Eisen relic on 2026-07-27 per Hidde's 'we doen niet aan dode bomen' rule (CLAUDE.md Step 1); id vie_002 reused so the existing URL keeps resolving, same precedent as Barcelona's bcn_008 swap. Naturdenkmal Nr. 569, protected since 3 July 1973 (Vienna's own Naturdenkmal list). The circa-1900 planting date and Heinrich Braun attribution are corroborated across independent secondary sources (cityabc.at's Stadtpark walking-route page and general web search) but not yet traced to a primary municipal record, so flagged. Photo resolved 2026-07-28: a prior pass found only GuentherZ's companion photo of the tree's Naturdenkmal plaque and left the entry honestly missing rather than use a plaque photo to stand in for the tree; a wider same-photographer search this pass found the tree photo itself from the same 2010-02-27 shoot (three sequential files: 0152/0153 the tree, 0155 the plaque), CC BY 3.0. Viewed both directly: 0152 shows a mature bare-winter tree above Stadtpark's grand facades, and 0155 shows the plaque itself nailed to the bark reading \"WIENER NATURDENKMAL NR: 569 GINKGO BILOBA\" plus a second plaque \"FACHERBLATTERBAUM Ginkgo biloba\", the exact German nickname this entry's own story already quotes, taken minutes apart in the same sequence, about as strong an identity match as a citizen photo can carry. Approved on 0152 as the representative tree photo. Pin upgraded to confirmed 2026-07-28: German Wikipedia's own Liste der Naturdenkmäler in Wien/Innere Stadt carries this exact tree's own surveyed coordinate (Breitengrad/Längengrad 48.206070/16.380028, Grundstücksnummer 1343/1) read directly from the article's raw wikitext template rather than a rendered summary, replacing the Schubert-monument landmark anchor previously used. The same table row's own photo field cites GuentherZ's file 0153 from the same 2010-02-27 sequence as this entry's approved photo, independently corroborating that photo as the correct tree.",
@@ -192,13 +186,10 @@
         "label": "late October into November, when every leaf turns gold and falls within days"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ginkgo_biloba_%28Sch%C3%B6nbrunn%29_natural_monument_%28male_tree_with_female_branch%2C_imported_in_1781%29_2008.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Wolfgang H. Wögerer, Wien, Austria, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1800,
-        "height": 1200,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal Nr. 110, protected since 4 February 1939. Pin and location corrected 2026-07-27: the stored coordinates and \"near the Wagenburg, Hietzinger Allee\" description (originally cross-checked only against monumentaltrees.com, used for verification not as a source) were about 700m from the tree's actual position. Vienna's own Naturdenkmal register, published as a table on German Wikipedia's List of Natural Monuments in Hietzing, gives this specific entry (Nr. 110, Ginkgo biloba, imported 1781, oldest in Austria, protected since 4 February 1939, an exact match on every fact) individual coordinates placing it in Schönbrunn's Botanical Garden, not near the Wagenburg. Moved to that point and corrected the story/transport text to match.",
@@ -272,13 +263,10 @@
       "access": "Free, public park",
       "transport": "2 min walk from the Rathaus tram stop (Tram 1/2/71) or Rathausplatz/Burgtheater U-Bahn (U2)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Naturdenkmal_564_GuentherZ_2010-08-25_0128_Wien01_Rathauspark_Platane.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1205,
-        "height": 1800,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "One of three plane trees in Rathauspark individually registered as natural monuments (Nr. 564, 566, 567), protected since 3 July 1973; this entry covers the specific tree identified by the park's own registry as the oldest, tree catalogue number 252. Location upgraded to confirmed: the approved photo's own Commons geolocation data (48°12'36.34\"N 16°21'33.07\"E, added by the photographer, Vienna monument specialist GuentherZ) places the tree itself, about 150m from the previous park-address estimate.",
@@ -436,13 +424,10 @@
       "access": "Free, public park",
       "transport": "5 min walk from the Pötzleinsdorf tram terminus (Tram 41)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sequoiadendron_Poetzleinsdorf_Vienna_Austria_1680x1125.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "ZavosBrachides, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1680,
-        "height": 1125,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Part of Naturdenkmal Nr. 62 (Pötzleinsdorfer Schlosspark's protected trees and tree groups). No individual girth or planting-year record found for this pair; age range is bounded only by the species' known arrival in Europe (1853), not by a measurement or record specific to these trees. Coordinates from the geotag on the source photo, which names Naturdenkmal 62 directly.",
@@ -477,13 +462,10 @@
       "access": "Free, public park (Sternwartepark)",
       "transport": "10 min walk from Nussdorfer Straße U-Bahn station (U6), or tram 40/41 toward Sternwarte",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wiener_Naturdenkmal_817_-_Ginko%2C_Mammutbaum_%28W%C3%A4hring%29_b.JPG",
-        "license": "CC BY-SA 3.0 AT",
-        "attribution": "Michael Kranewitter, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 6000,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal Nr. 817, protected since 25 January 2010, covering both the ginkgo and the giant sequoia at this address as a single designation. Ginkgo age ('around 100 years') is as stated at the time of the 2010 survey; no updated measurement has surfaced, so current age is an estimate projected forward.",
@@ -604,13 +586,10 @@
         "kind": "bare silhouette"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Wiener_Naturdenkmal_562_-_Geschlitztbl%C3%A4ttrige_Rotbuche_%28Innere_Stadt%29_d.JPG",
-        "license": "CC BY-SA 3.0 AT",
-        "attribution": "Michael Kranewitter, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 6000,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal Nr. 562, protected 3 July 1973 (Vienna monument register, register_id 3257648, 48.210209/16.359763). Baumkataster BAUM_ID 146749 at 48.2101646/16.3598198, 6.5 m away: PFLANZJAHR 1873, girth 600 cm, height class 5 (21-25 m), crown class 8 (>21 m). The 'thickest trunk in the park' claim is checked, not asserted: a query of all 449 Baumkataster records with OBJEKT_STRASSE '01., Rathauspark' returns 600 cm here against 597, 534 and 526 for the three protected planes, so it is the maximum. It does not conflict with vie_006's claim to be the park's OLDEST tree, which is a different superlative, but see data/research/vienna-extra.md: the Baumkataster dates vie_006 to 1876, not the 1783 that entry's story asserts, and that needs re-checking separately. Species string uses the corpus's existing common name 'Fern-leaved Beech' (Cordoba carries a Fagus sylvatica f. asplenifolia under it) with the cultivar name the Vienna registers actually use. Photo viewed directly at 960x1440 before approval: daylight, colour, the tree fills the frame, the buttressed base and the limb structure both readable, the Naturdenkmal plaque visible on a limb at upper right, and the centre band of the frame is trunk, so it survives the wide card crop.",
@@ -651,13 +630,10 @@
         "kind": "autumn colour"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Schmerlingplatz_Persische_Parrotie.jpg",
-        "license": "CC BY-SA 3.0 AT",
-        "attribution": "Thomas Ledl, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3551,
-        "height": 2377,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal Nr. 477, protected 5 November 1956 'aufgrund ihrer Seltenheit' (Vienna monument register, register_id 3257543, listed under the address Schmerlingplatz, 48.206851/16.359083). Baumkataster BAUM_ID 225310 at 48.20679769/16.35896258, 10.7 m away, the widest offset of any match in this pass: PFLANZJAHR 1940, girth 460 cm, height class 2 (6-10 m), crown class 6 (16-18 m). AGE IS FLAGGED, and this is the one place in this batch where the two departments do not sit comfortably together: a tree planted in 1940 would have been sixteen years old when the city declared it a natural monument in 1956. That is not impossible, since the decree's stated ground is the species' rarity rather than the tree's age, but 460 cm of fused base in 86 years is fast even for a multi-stemmed parrotia, so the age range here is deliberately open at the top and no precise figure is claimed. The girth is a base measurement across fused stems, not a single trunk, which the story says in plain words rather than in a number. Photo viewed directly at 960x643 before approval: daylight, colour, correctly exposed, the tree fills the frame with crown and base both readable, centre band is tree. Overhead tram wires cross the upper third, which is honest to the place.",
@@ -1098,13 +1074,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Naturdenkmal_567_GuentherZ_2010-08-25_0129_Wien01_Rathauspark_Platane.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1234,
-        "height": 1800,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by the trunk, 5.97 metres round, a mottled grey column splitting into heavy limbs. It stands at the north end of the park, away from the famous plane at the front with the 1783 date.",
       "verify_notes": "Naturdenkmal 567 (GuentherZ photo geotagged 11 m from this pin, 55 m from vie_029s pin, which is ND 566), settled by a 2026-09-13 photo-judge pass. Photo approved from the ND 567 file."
@@ -1133,13 +1106,10 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Platane_Wien_H%C3%BCgelgasse_7.jpg",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "HeinzLW, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1600,
-        "height": 2597,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by the crown, 16 metres across on an 18 metre frame, covering the road and both pavements, on a trunk of only 2.2 metres. It stands on the pavement in front of Hügelgasse 7."
     },
@@ -1200,13 +1170,10 @@
       "verify_notes": "This completes the set: Rathauspark has exactly three individually protected planes (Naturdenkmal Nr. 564, 566, 567, all designated 3 July 1973). vie_006 is Nr. 564 (the 'Founding Plane', catalogue no. 252, register_id 3257649) and vie_026 is one of the other two (register_id 3257651, girth 597 cm). This tree is register_id 3257650, the remaining one, standing 55 m from vie_026 (baum_id 147511 vs 147537, girth 526 cm vs 597 cm, genuinely distinct trees, not the same specimen mismeasured). An earlier verify pass held this one back on a padding concern ('three planes in one park'); it is not padding, it is the third and final member of a designation that already exists as a set of three, same as the other two already published. Age: the city's own tree register gives 1873 to every protected tree in this park (the year the park was laid out around the new Rathaus), which is what a register writes when a whole park is planted at once, so treat 1873 as documented-but-blanket rather than a ring count, same caveat as vie_006 and vie_026. Girth 526 cm is the smallest of the park's three protected planes (526 vs 534 vs 597 vs the beech's 600, per the Baumkataster query already run for vie_013), still a substantial trunk. No dispute, no access issue: same public park as three already-published trees. A 2026-09-13 photo-judge pass settled which Naturdenkmal number this is by geotag: this tree is ND 566 (GuentherZ photo geotagged 23 m from this pin, 37 m from vie_026s), and vie_026 is ND 567 (11 m from its own pin). Photo approved from the ND 566 file.",
       "story": "Rathauspark's plane trees carry three separate protection orders, all granted the same day in 1973, and this is the last of the set to make it onto this page. The first two already here, one with a six-metre trunk and a rumoured planting year of 1783, the other just under six metres round, get the story so far. This one is smaller, 526 centimetres, but belongs to exactly the same legal designation and stands only 55 metres from the second, close enough that a single stop in the park now takes in all three.\n\nVienna's own tree register gives every protected tree in Rathauspark the same planting year, 1873, the year the park itself was laid out around the new town hall. That is a blanket date rather than a measurement, the kind a register writes when a whole park goes in at once, so read the resulting age, around a century and a half, as an estimate rather than a count of rings.\n\nIt stands a three-minute walk from the Rathaus U-Bahn stop, free and open at any time, on the same lawn as its two sibling planes and the park's fern-leaved beech, which between them make Rathauspark one of the densest single stops on this whole page.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Naturdenkmal_566_GuentherZ_2010-08-25_0130_Wien01_Rathauspark_Platane.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1359,
-        "height": 1800,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by the trunk, 5.26 metres round, the smallest of the park's three protected planes. It stands 55 metres from the second one, on the same lawn as the fern-leaved beech."
     },
@@ -1290,13 +1257,10 @@
       "verify_notes": "A large sessile oak on public land in the Prater, well away from the Hauptallee chestnut avenue already published as vie_003 (about 1.8 km away), so this is a separate stop rather than an extension of that walk; label it honestly as a distinct part of the Prater rather than implying it is on the same path. Girth 4.50 m at 1 m height and a crown around 29 m wide are both from the German Wikipedia Leopoldstadt Naturdenkmal list (Nr. 818), which also gives the protection date (8 Feb 2009) and explicitly reads as public park land, unlike several other Prater-area candidates checked this pass and rejected: the four Meiereistrasse 3 planes (register_ids 3257979-3257982, same Leopoldstadt Wikipedia list, explicitly noted as standing on a sculptor's studio site, 'Bildhaueratelier' grounds, i.e. private, and recorded as blocked below) and the Prater yew group (Nr. 806, a 9-tree group designation, excluded under the standing group-designation rule regardless of access). No age figure found in any source; girth alone was not used to derive one this pass given uncertainty about growth conditions in parkland versus open floodplain forest (this part of the Prater is remnant floodplain forest per Wikipedia's Wiener Prater article), so age_estimate is left as not documented rather than guessed. Species Quercus petraea agrees between the register and the Wikipedia list; no conflicting identification found. Exact coordinates are the register's own tree-level point.",
       "story": "This sessile oak stands on Belvedereallee, a quieter stretch of the Prater than the chestnut-lined Hauptallee that gets all the postcards, in what is left of the floodplain forest that covered this ground before Emperor Ferdinand I ordered the first avenue cut through it in 1538. Vienna protected the tree as a natural monument in 2009, recording a trunk 4.5 metres round at chest height and a crown spreading close to 29 metres, big enough that Naturdenkmal Nr. 818 reads more like a description of a small wood than a single specimen.\n\nNobody has published an age for it, and this pass has not guessed one: sessile oaks growing wild in a remnant floodplain forest do not follow the growth-rate tables a planted park tree does, so a girth-based estimate here would be a guess dressed as a number rather than the honest gap it actually is.\n\nIt stands roughly 1.8 kilometres from the Hauptallee chestnuts, deep enough into the Prater that reaching it means committing to the park rather than passing through it, a 45-minute walk from Praterstern or a shorter bus ride to the Freudenau or Lusthaus stops nearby. Free, open at all times, no ticket and no gate.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Naturdenkmal_818_2014-03-20_%2812%29_Wien02_Belvedereallee_Traubeneiche_GuentherZ.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 6000,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by the trunk, 4.5 metres round at chest height, under a crown spreading close to 29 metres. It stands on Belvedereallee, about 1.8 kilometres from the Hauptallee chestnuts.",
       "best_time": {
@@ -1725,14 +1689,10 @@
       "story": "The city's own description calls this one of the mightiest planes in Vienna, and the numbers back it: 5.1 metres round the trunk, about 26 metres tall, a crown a good 25 metres across. It is Natural Monument 457, an oriental plane on the Max-Patat-Weg, the lane running off Döblinger Hauptstraße beside the Emil-Reich-Hof.\n\nThe complication is that it does not stand alone. The city's tree cadastre records three big old trees within thirty metres of the register's point: two planes, one 4.28 metres round and one 6.67 metres round, and a small-leaved lime. A second protected group, Natural Monument 620, a sycamore maple, a lime and another plane, stands about 25 metres away. So this corner of Döbling holds a small stand of veteran planes, and the register's coordinates do not settle which trunk carries number 457. The thickest of them, at 6.67 metres, is named as a monument by no source we have found.\n\nNobody has published an age for the protected tree, so we give none. What you can do is stand in the lane and look up at all of them. If you know which plane is number 457, or have a tape measure, tell us. The Wertheimsteinpark and its four monuments are about 300 metres away.",
       "how_to_recognise": "You can recognise the spot by a group of very large old planes at the Max-Patat-Weg off Döblinger Hauptstraße 87 to 93; which trunk is No. 457 is not settled; the register gives it as 5.1 metres round.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Naturdenkmal_457_2011-09-23_P9230007_Wien19_Max-Patat-Weg_Platane_GuentherZ.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "held",
-        "note": "filename names ND 457 Platane, but at 1520 px the leaves cannot be seen and the bark is in shade; species not confirmed by eye",
-        "width": 1520,
-        "height": 1800,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "official_register": {
@@ -1842,15 +1802,10 @@
       "how_to_recognise": "You can recognise them by the leaves, white and felted underneath, on two big poplars about 55 metres apart in the Freiligrathpark. The thicker one, 4.43 metres round, is where the pin sits.",
       "age_basis": "source",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Naturdenkmal_782_sl2.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Stefan.lefnaer, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-16",
-        "width": 3096,
-        "height": 4128,
-        "taken_month": 12
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "official_register": {
@@ -2262,15 +2217,10 @@
       },
       "height_m": 18,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Naturdenkmal_808_2014-05-10_%2851%29_Wien10_Hintere_Liesingbachstrasse1_Rosskastanie.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-18",
-        "width": 6000,
-        "height": 4000,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {
@@ -2332,15 +2282,10 @@
       "story": "This oak's crown spreads about 20 metres, roughly as wide as the tree is tall.\n\nThe city's tree inventory puts the crown in the 19 to 21 metre class and the height at 16 to 20 metres, on a trunk 2.90 metres round. That is an unusually broad spread for a trunk of that size, and the oak has the room to show it. It is the only tree within about 15 metres, standing beside the road at Strassergasse 2 in Grinzing.\n\nVienna made it Natural Monument 671 on 2 May 1979 and wrote down three reasons: its size, the form of its crown, and its standing as a historic remnant of the Grinzing village scene. A city does not often protect a tree for the street it belongs to as much as for the tree itself. This one got both.\n\nWalk 80 to 100 metres north up the same street and you reach three more protected trees at Strassergasse 8 to 12, a yew, a giant sequoia and a Nordmann fir, all listed in 1941. A broadleaf oak and a Californian conifer within a short stroll of each other make an odd and pleasing pair.\n\nNobody has dated the oak. The newest dated photographs we know of were taken in July 2012, and the city's inventory still carries it. If you pass, tell us how it looks, and if you know when it was planted, tell us that too.",
       "how_to_recognise": "You can recognise it by the crown, about 20 metres across on a trunk 2.9 metres round, with no other tree within about 15 metres. It stands beside the road at Strassergasse 2, some 80 metres south of the yew and sequoia group.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Naturdenkmal_671_2012-07-31_0003_Wien19_Strassergasse_Stieleiche_GuentherZ.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "GuentherZ, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-18",
-        "width": 1714,
-        "height": 1800,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

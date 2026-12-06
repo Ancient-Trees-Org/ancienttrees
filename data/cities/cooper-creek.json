@@ -54,13 +54,10 @@
       "access": "Fenced memorial reserve run as a visitor site; a conservation fee of $20 per vehicle (valid six months) is paid by QR code, online booking or the honesty box at the entrance (per the site's October 2025 report). Opening days and hours are not published. Unsealed Adventure Way roads, about 44 km from Innamincka SA or 377 km from Thargomindah QLD; can be cut off after rain.",
       "transport": "No public transport; self-drive only, on outback dirt roads. Nearest fuel/services at Innamincka, SA (~44km) or Thargomindah, QLD (~377km).",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Burke_and_Wills_dig_tree_2.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Peterdownunder, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1280,
-        "height": 960,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

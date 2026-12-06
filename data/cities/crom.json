@@ -65,14 +65,10 @@
       "verify_notes": "Ancient Yew Group (citing Tree Register of Ireland 2000): two yews at Crom Castle. ID 2084 larger: girth 474 cm at 10 cm above ground, height 10.8 m, earliest mention 1837 (J.C. Loudon), category 'Ancient 4-5 m'; ID 2085 the lesser-girthed: 430 cm at 10 cm, height 14 m. Wikipedia Crom Estate: old castle built 1611 in the Plantation of Ulster, burnt early 1760s; estate given to National Trust by 6th Earl of Erne 1987; some trees so ancient physical access is restricted. AGE: only unsourced claims. Lord Erne is said to claim 800 years; National Trust says debate for many years and (per a search summary, unseen) trail guide gives 400 to 1,000 years; leave age_min/max empty. Search summary also says the pair were named among Britain's 50 greatest trees (Woodland Trust/NT, unconfirmed on a seen page). Conjoined/layered branches: AYG photos show layered rooted branches. The brief called them 'conjoined'; not confirmed on a seen page. Flagged: register-only (2000 measurement, no recent measurement), life check weak (iNaturalist observations in the estate 2026-11-01, not of the tree). Hosts: nationaltrust.org.uk (Radware), remarkabletrees.org (403). Two yews fold into one entry because they stand together.",
       "paid_entry": true,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ancient_Yew_trees%2C_Crom_-_geograph.org.uk_-_2857141.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Kenneth Allen",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ancient_Yew_trees,_Crom_-_geograph.org.uk_-_2857141.jpg",
-        "status": "approved",
-        "width": 640,
-        "height": 480,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

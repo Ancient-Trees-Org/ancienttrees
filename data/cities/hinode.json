@@ -59,13 +59,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sajigami_shrines_Shidare-Akashide_A.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "Sakaori (talk), via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 3000,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its weeping, drooping branches, the only wild example of this form ever found, fenced off from touch and only about six metres tall. It stands beside the approach path to Sajigami-jinja.",
       "fame": {

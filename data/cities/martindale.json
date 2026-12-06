@@ -59,14 +59,10 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/The_ancient_yew_tree_in_St_Martin%27s_Churchyard%2C_Martindale_-_geograph.org.uk_-_5899353.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Marathon",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:The_ancient_yew_tree_in_St_Martin%27s_Churchyard,_Martindale_-_geograph.org.uk_-_5899353.jpg",
-        "width": 4000,
-        "height": 3000,
-        "taken_month": 8,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

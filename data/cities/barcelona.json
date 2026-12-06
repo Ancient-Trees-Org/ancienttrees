@@ -361,13 +361,10 @@
       "access": "Free, public garden",
       "transport": "Les Corts (Metro L3), 6 min walk",
       "photo": {
-        "url": "https://live.staticflickr.com/65535/52138342190_bb26b506ee_b.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Josep Trepat Font",
-        "status": "approved",
-        "width": 768,
-        "height": 1024,
-        "attribution_url": "https://www.flickr.com/photos/pep_tf/52138342190/"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "No precise planting date found in either source; both describe the tree only as 'centenaria' (100+ years). Age range left wide to reflect that honestly rather than implying precision that doesn't exist.",
@@ -831,13 +828,10 @@
       "access": "Paid entry, Park Guell requires a ticket for the whole park (since 2020, no free zone)",
       "transport": "Lesseps (Metro L3), 15 min walk uphill, or bus 24 to Carretera del Carmel",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ullastre_del_Parc_G%C3%BCell_P1500841.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Pere Lopez Brosa (pere prlpz), via Wikimedia Commons",
-        "status": "approved",
-        "width": 2304,
-        "height": 3072,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "MERGE BLOCKER, do not publish without a decision. The register's planting year of 1771 (register_id 99400454989, catalogue number 0117-06-96, catalogued 1996) makes this tree 255 years old, older than the 250-year holm oak that barcelona.json's intro, question_answer, question_context and first FAQ all present as the oldest tree in Barcelona. The two claims cannot both stand unqualified on the same site. The distinction the story draws is real and defensible: the oak was ring-dated by dendrochronologists, the olive carries an unsupported register estimate. But merging this tree means either rewording the oldest-tree copy to say 'the oldest tree in Barcelona whose age has actually been measured', or holding the tree back. That is a human call, not a run's. FLAGGED for the age, which is single-sourced and unmeasured; hence the deliberately wide age_min. Species field uses the canonical 'Olive (Olea europaea)' per hard rule 9 so it groups with the other 13 olives on the site; the register records it as Olea europaea var. sylvestris and the story says it is the wild form. Dimensions differ between the register (17 m, girth 2.9 m, crown 21 m) and bcnsostenible (14 m, girth 1.6 m, crown 13 m), a very wide disagreement inside one catalogue, so ranges are used and the girth is left out. Pin confirmed three ways: register 41.414909/2.154906, OSM node 4618688164, and the EXIF GPS of the Commons photograph at 41.414910/2.154910. Photo viewed directly before approval: full olive crown above a Park Guell stone wall, daylight, colour, two people in frame for scale, tree occupies the centre band.",
@@ -880,13 +874,10 @@
       "access": "Free, public garden. Open 08.00 to 21.00 from 1 April to 31 October and 08.00 to 19.00 from 1 November to 31 March. Closed to the public entirely from 15 June to 7 August for the Grec festival.",
       "transport": "Poble Sec (Metro L3), 10 min walk uphill, or Espanya (Metro L1/L3) and the Montjuic escalators",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Lagunaria_del_teatre_grec_P1250863.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Pere Lopez Brosa (pere prlpz), via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Municipal register (catalogue number 0010-03-93, catalogued 1993, planting year 1923) plus catacultural.com, which is independent of the city and places the tree precisely inside the garden ('a l'esquerra de l'amfiteatre, a sota del restaurant') and gives the pica-pica name and the reason for it. Pin confirmed: the register coordinate and OSM node 4492855030, which carries the same catalogue as a surveyed node tagged Lagunaria patersonia, are the same point. Dimensions differ between the two municipal renderings, 18 m tall / girth 2.4 m / crown 20 m in the register against 15 m / 2.02 m / crown 10 m on bcnsostenible; the story uses only the girth, which is the closer of the two pairs. The two renderings also give different addresses for the same tree, Passatge de Martras 26 and Passeig de Santa Madrona 38; both are entrances to the same garden. Species spelling: the register writes patersonia, the corpus canonical name is Lagunaria patersonii, used here per hard rule 9. best_time is June only, deliberately, because the flowering runs into July and the garden is shut from 15 June; a badge that lights up while the gate is locked would be a broken promise. Photo viewed directly before approval: full tree in daylight, colour, trunk and crown both readable, tree fills the frame and holds the centre band, people on a bench at the left edge for scale.",
@@ -962,13 +953,10 @@
       "access": "Free. The tree stands on the public path linking the Teatre Grec gardens to the Laribal gardens. The Teatre Grec gardens themselves close from 15 June to 7 August for the festival; the Laribal side stays open.",
       "transport": "Poble Sec (Metro L3), 12 min walk uphill, or Espanya (Metro L1/L3) and the Montjuic escalators",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Erythrina_corallodendron_als_jardins_del_Teatre_Grec_P1250860.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Pere Lopez Brosa (pere prlpz), via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "FLAGGED for the species, which is the point of the story rather than a hidden weakness. Three sources give three names: barcelona.cat and bcnsostenible (two renderings of the municipal record, catalogue number 0023-03-93, catalogued 1993) say Erythrina corallodendron; our import of the city's open data file says Erythrina falcata; OSM node 4492857600 says Erythrina lysistemon. The Commons category created for this tree is filed under corallodendron too. The species field follows the municipal record and the Commons category, which is the majority and the only one carrying a descriptive assessment, and the story states the disagreement out loud rather than picking quietly. Existence, position and age are not in doubt. Second source independent of the city: catacultural.com, which describes 'un exemplar de grans dimensions al cami que comunica els Jardins del Teatre Grec amb els Jardins Laribal' and confirms its protected status. Pin approximate: the register gives 41.36928/2.15860, OSM node 4492857600 gives 41.36939/2.15861 (12 m), bcnsostenible gives 41.36953/2.15909 (about 50 m from the register). The OSM node is used because it is the surveyed one, but three municipal-derived positions spread over 50 m is not a confirmed pin. Dimensions differ too: 20 m tall and girth 2.7 m in the register against 15 m and 2.6 m on bcnsostenible. The Forestier attribution is from the municipal assessment text. No best_time set: with the species unresolved, the flowering month cannot be stated honestly. Photo viewed directly before approval: the low wide crown over the path, trunk and main limbs readable, daylight, colour, tree fills the frame and holds the centre band. Slightly backlit but not dark.",

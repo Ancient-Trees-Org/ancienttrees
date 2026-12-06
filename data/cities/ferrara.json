@@ -141,13 +141,10 @@
         "label": "November, when the fan-shaped leaves turn a uniform hard gold"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Alberi_di_Ginkgo_biloba_nel_Parco_Massari.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Nicola Quirico, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2896,
-        "height": 1944,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "height_m": 25.0,
       "verify_notes": "Height 25.0 m from the italy-masaf register, matched on our own pin (0 m away). Register number from Elenco degli alberi monumentali d'Italia (MASAF) no. 17/D548/FE/08 (data/registers/italy-masaf.json), matched on our pin at 0 m (register_match.py, 2026-10-12).",

@@ -56,14 +56,10 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ancient_yew_at_All_Saints%27%2C_Gresford_-_geograph.org.uk_-_1464989.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "John S Turner",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ancient_yew_at_All_Saints%27,_Gresford_-_geograph.org.uk_-_1464989.jpg",
-        "status": "approved",
-        "width": 480,
-        "height": 640,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

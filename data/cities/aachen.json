@@ -50,13 +50,10 @@
       "access": "Free. Stands on a public street (Forster Linde) in the Aachen-Forst district, beside a church and a former courthouse; fenced for root protection but visible and reachable on foot, no ticket or appointment needed.",
       "transport": "Aachen-Forst, roughly 15-20 minutes by bus from Aachen Hauptbahnhof (exact stop not verified).",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Naturdenkmal_Forster_Linde%2C_Aachen.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "ArthurMcGill, via Wikimedia Commons, CC BY 3.0",
-        "status": "approved",
-        "width": 3436,
-        "height": 3143,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

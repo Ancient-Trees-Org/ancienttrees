@@ -136,12 +136,10 @@
       "access": "Free, public park",
       "transport": "Metro to Maelbeek or Schuman, short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Parc_L%C3%A9opold-Bruxelles_%2Cplatane_d%27OrientP5070020.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Ben2~commonswiki, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1920,
-        "height": 2560
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "notes": "Circumference and 2024 legal inventory listing corroborated by the official heritage inventory; monumentaltrees.com used for cross-check only, per hard rule 1, not copied. Photo verified on Commons, captioned in French as this exact tree: 'notable tree, bicentennial oriental plane, Parc Leopold, Brussels'.",

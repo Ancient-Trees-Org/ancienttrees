@@ -111,13 +111,10 @@
       "access": "Free, open access, Villa Borghese",
       "transport": "10 min walk from Metro A Spagna, entering via Via Pinciana",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Platano_secolare_Villa_Borghese_Roma.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Patafisik, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1712,
-        "height": 2288,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Coordinates now come from Italy's national monumental tree registry (MASAF), which lists a single individually-catalogued Platanus orientalis at this exact site (Villa Borghese, Valle dei Platani), matching Adonis's description as the grove's one officially registered specimen; moved from a park-wide estimate to this registry point, about 290m away. The registry's own growth-based estimate gives 407 years against the 425 cited elsewhere, the same order of disagreement already carried openly on rom_005 and rom_006, so the age range here is left as is rather than resolved. Photo (2009, Patafisik) downloaded and viewed directly 2026-07-27: shows a large oriental plane with a prominent hollow cavity in its trunk, standing among several similarly aged planes in a grassy grove, an unusually strong match to Adonis's own described hollow trunk and grove setting. The file's own caption does not name Adonis specifically among the grove's nine survivors, so approved as an honest illustration of the tree and its grove rather than a certain single-specimen match, the same standard used elsewhere on this project for ensemble scenes.",

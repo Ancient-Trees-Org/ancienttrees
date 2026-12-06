@@ -99,13 +99,10 @@
       "access": "Free, public street",
       "transport": "Malaga Centro-Alameda tram/metro station, or 5 min walk from Plaza de la Marina",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Alameda_principal_Malaga.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "rosemarydukelow, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1996,
-        "height": 1464,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Ensemble entry describing the avenue's tree cover rather than one dated individual specimen, the same bar used for other cities' avenue/grove entries. 1876 planting date and the 2018-19 metro-works root protection are corroborated across both sources. Photo verified directly: shows the Alameda's large ficus canopy over the street, matching the description exactly.",
@@ -218,12 +215,10 @@
       "access": "Free, public garden",
       "transport": "10 min walk from Malaga Centro-Alameda station",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Jardines_de_Picasso.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Lilange, via Wikimedia Commons",
-        "status": "approved",
-        "width": 640,
-        "height": 480
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "The 'among the largest in Europe' claim is softened per hard rule 8; sourced to the garden's own promotional description rather than an independent measurement. 25m height and centenarian status corroborated by the TreeTags coverage and the city's own park page. Photo found 2026-07-28 via a Wiki Loves Monuments-style Commons search (a lead never tried before in this project for Spain): the file's own description reads 'Sculpture near remarkable tree in Jardines de Picasso', and the image was viewed directly, showing the bronze interlocking-figures sculpture (matching the story's description of Ortiz Berrocal's 'Siextasis', puzzle-like bronzes separating into interlocking pieces) standing directly beside a large Ficus macrophylla with massive descending aerial roots thickened into secondary trunks, an unambiguous match to this entry and its named sculpture-and-fig pairing. Location confirmed 2026-07-27 via an OpenStreetMap node for the Ortiz Berrocal sculpture 'Siextasis' (installed 30 October 1977, matching independent press coverage of the same installation date), which two independent sources describe as standing between this tree and its twin.",

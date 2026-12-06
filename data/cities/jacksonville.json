@@ -54,14 +54,10 @@
       "curation_status": "flagged",
       "verify_notes": "ALIVE: lifecheck RECENT, iNaturalist observation 2026-11-01 within the park (https://www.inaturalist.org/observations/412730486). SPECIES: Southern live oak, all sources. SIZE: UF/IFAS Duval County Urban Forestry fact sheet (Larry Figart): at its last measurement 70 ft tall, diameter 8 ft, crown spread 147 ft; not the largest live oak in Florida. Wikipedia (citing the downtown Jacksonville directory) and the waymark: trunk over 25 ft in circumference (= 762 cm; consistent with the 8 ft diameter), height 70 ft (21.3 m), crown 145 ft, shaded area about 190 ft across. AGE: Visit Jacksonville and the City of Jacksonville (via Wikipedia, Times-Union 2006) say estimated 250 years; the waymark says less than 200; Wikipedia says it may predate the 1820s founding of the city by Isaiah Hart. Nobody cored it; age is an estimate only, held broad. Arborists quoted in 2006 (Times-Union via Wikipedia) said it could live another 400 years. HISTORY (facts for the writer): first called the Giant Oak; in the 1930s Times-Union reporter Pat Moran wrote a treaty with native people had been signed under it to save it from developers, which gave the name Treaty Oak; sources describe the treaty story as invented. Land was Dixieland Amusement Park from 1907 (the tree was strung with lights; Babe Ruth and John Philip Sousa are said to have appeared there per Wikipedia citing a memory website, not independently checked). Garden Club and Jessie Ball duPont bought the land about 1934 (waymark); duPont trust donated to the city in 1964 with the condition that it stay a public park whose purpose includes preserving the oak; park named for her 1971 (waymark). Cables and lightning protection installed in a 1995 project. JEA has grown seedlings from its acorns since 1986 and given them out through Greenscape (Wikipedia). UF/IFAS lists the large Jacksonville oaks that once stood: Timucuan Oak (NAS Jax), Episcopal Oak, Bartram Oak, Cummer Oak, of which only the Cummer Oak and Treaty Oak remain. PIN: waymark GPS position 30.316967, -81.658033 and Wikipedia coordinate 30.3170, -81.6581 agree within about 10 m; one single-crown tree in an open lawn, so confirmed. Wikimedia photo geotag checked: none on the file. A modest alternate age figure (800 years) on route1views.com is an outlier, rejected.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Treaty_Oak%2C_Jacksonville_Florida_%2826709370248%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Lorie Shaull",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Treaty_Oak,_Jacksonville_Florida_(26709370248).jpg",
-        "status": "approved",
-        "width": 6000,
-        "height": 4000,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {
@@ -97,14 +93,10 @@
       "curation_status": "flagged",
       "verify_notes": "FLAGGED: age sources conflict and the pin is the camera position. ALIVE: lifecheck RECENT 2026-06-26 (iNaturalist observation within the gardens, https://www.inaturalist.org/observations/376870716, not proven to be this trunk); the Cultural Landscape Foundation Every Tree page and the museum's own gardens text describe it as standing; UF/IFAS Duval Extension fact sheet names the Cummer Oak as one of only two of Jacksonville's five great oaks that remain (with the Treaty Oak). SIZE (TCLF Every Tree): 80 ft tall, 138 ft crown span, circumference 21 ft at breast height (= 640 cm; the museum blog is said to give 23 to 25 ft but that page returned 403 and is NOT used). AGE: Visit Jacksonville, quoting the Cummer Gardens text: estimated to be 175 to 200 years old. TCLF gives no number but says the tree already was majestic when the Cummer family arrived in the late 1890s (so more than about 125 years). Two web pages (not fetched, not used) claim 400 to 450 years; unsupported. Held broad. HISTORY: Cummer family moved from the Midwest to the property in the late 1890s; landscape architect O.C. Simonds shaped the grounds in 1903 and enhanced the existing live oaks; Thomas Meehan and Sons designed an English Garden in 1910; Olmsted Brothers later work; Ellen Shipman's 1931 Italian Garden lies in the oak's shade; gardens listed in the National Register of Historic Places in 2010. TCLF names its greatest threats as its age and tropical storms; the museum galleries stand on pilings to protect its roots. PIN: a Wikimedia Commons photo (Cummer Museum Live Oak 1, geotag 30.315442, -81.676189) was taken from the garden terrace looking at the river with the oak's limb in the frame; the trunk stands some metres from the camera, so approximate. Small site: the Italian Garden, a walled formal garden taken in at one glance; the oak is the big one with a plaque at its base.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/CummerGardenOak.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Bubba73",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:CummerGardenOak.jpg",
-        "status": "approved",
-        "width": 2000,
-        "height": 3008,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

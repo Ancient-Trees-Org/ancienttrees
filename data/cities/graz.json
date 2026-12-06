@@ -98,13 +98,10 @@
       "access": "Free, public park (4.6 ha), open on all sides, no entry fee",
       "transport": "Short walk from Graz Hauptbahnhof (about 1km)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Eiche_Volksgarten_Graz_1269_%281%29.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Gerdsch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2506,
-        "height": 1670,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register (id 117) and Wikipedia geocode within 2m; Volksgarten's own Wikipedia article independently confirms the park holds several Naturdenkmal trees. The park's oak-row age (70-100 years) is NOT applied to this specific tree since no source confirms it belongs to that row (bridge-claim avoided). No girth or planting date found.",
@@ -146,13 +143,10 @@
       "access": "Free, public park, open on all sides",
       "transport": "Short walk from Graz Hauptbahnhof (about 1km)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Platane_Volksgarten_Graz_1290_%284%29.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Gerdsch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1670,
-        "height": 2506,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register (id 119) and Wikipedia geocode within 3m. Register and Wikipedia use slightly different Latin binomials for the same London Plane hybrid (Platanus x hispanica / Platanus x acerifolia); recorded here as Platanus x acerifolia to match this project's existing canonical name for the species (hard rule 9). A dated Commons photo filed under Naturdenkmal 1290 independently corroborates the tree stands in the Volksgarten itself. No age or girth found. Part of a three-tree Volksgarten cluster with grz_002 and grz_004.",
@@ -185,13 +179,10 @@
       "access": "Free, public park, open on all sides",
       "transport": "Short walk from Graz Hauptbahnhof (about 1km), enter via the Volksgartenstrasse side",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Platane_Volksgarten_Graz_1291_%281%29.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Gerdsch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1670,
-        "height": 2506,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register (id 120) and Wikipedia geocode within 3m. Confirmed as a separately registered tree on a different cadastral plot (742/6) from the Muhlgasse pair (742/2), not a duplicate registration. No age or girth found.",
@@ -262,13 +253,10 @@
       "access": "Free, on Schillerplatz, a public city square, open at all times",
       "transport": "Tram or bus to the Schillerplatz stop, directly on the square",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/2014-05-02_Platane_Schillerplatz_Graz_%282%29.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Gerdsch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1670,
-        "height": 2506,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register (id 89) and Wikipedia geocode within 2m. A dated 2014 Commons photo, filed under the Naturdenkmal 1138 category, independently shows the tree standing at that date. No age or girth found in any source checked.",
@@ -434,13 +422,10 @@
       "access": "Paid entry: stands inside Schlosspark Eggenberg (park ticket 3 EUR for adults, 20 EUR annual pass). Park open daily all year, 8:00 to 19:00 from 15 March to 31 October and 8:00 to 17:00 in winter, closed 25 December. About 57 metres from the Eggenberg Weymouth Pine.",
       "transport": "Graz public transport toward the Eggenberg district; Eggenberger Allee 90 is the palace's signposted main entrance",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Blutbuche_Graz%2C_Eggenberger_Allee_90_02.jpg",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Kulac, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2848,
-        "height": 4288,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Flagged for two narrow reasons, not existence: (1) absent from the City of Graz's own live municipal GIS layer (checked directly; the other nine Eggenberg trees all appear in it, this one does not), so the two-source bar rests on Austria's national register (via Wikipedia) plus a dated, geo-tagged Commons photo rather than two independent GIS layers. (2) Alive-now evidence is a single 2014 photograph, 12 years old, no more recent sighting found. Location itself is solid: register coordinates and photo GPS agree to six decimal places.",
@@ -482,13 +467,10 @@
       "access": "Free, on publicly owned ground per the city register (owner: oeffentlich/public)",
       "transport": "Walkable from Graz city centre along Elisabethstrasse; tram/bus lines serve the street",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Platane_Elisabethstra%C3%9Fe_Graz_1000_%282%29.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Gerdsch, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1670,
-        "height": 2506,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Register (id 27) and Wikipedia's independent Naturdenkmal list agree on coordinates within 4.5m. A dated Commons photo (Platane Elisabethstrasse 48.JPG, taken 14 May 2014, GPS-tagged at the exact register coordinate) independently shows the tree alive at that date; no more recent sighting found. Register lists species as Platanus x hispanica; recorded here as Platanus x acerifolia to match this project's existing canonical name for the species (hard rule 9). Reverse-geocoding the coordinate (Nominatim) returns a bridge feature (man_made=bridge) on Elisabethstrasse at this exact point, independent corroboration of a streamside public setting rather than a claim joining separate sources. No age or girth found.",
@@ -603,13 +585,10 @@
       "story": "A storm once snapped the top off this chestnut, and it carried on regardless. The only dated picture of it, taken in May 2014, shows the damage plainly: a very thick trunk, deeply furrowed, a splintered end where the leader used to rise, and a set of younger limbs climbing past the break.\n\nIt stands at the edge of a public car park on Waltendorfer Hauptstrasse, at the foot of the Lustbühel, the hill on the eastern side of Graz that is kept under landscape protection. A fence runs behind it, so the trunk may sit on the boundary of a field. You look at it from the car park side, which is close enough to take in the girth.\n\nStyria lists it as Naturdenkmal 1121, which protects it by law, and that is very nearly all the record says: the species, a public owner, a point on the map. No age, no girth, no height, no planting date. The 2014 photograph was taken within a metre of the register's own point, so there is no doubt which tree this is.\n\nWhat nobody has written down since 2014 is how it is doing, and a tree that has already lost its top is the kind worth checking on. If you have stood in front of it recently, tell us how it looks, and if you have a tape measure, how far it is round the trunk.",
       "how_to_recognise": "You can recognise it by the very thick, deeply furrowed trunk with a broken top and younger limbs rising past the break. It stands at the edge of the car park on Waltendorfer Hauptstrasse, a fence behind it.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Graz_Castanea_sativa_ID1121.JPG",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Christian Pirkl, via Wikimedia Commons",
-        "status": "found_needs_check",
-        "width": 1600,
-        "height": 2400,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "notes": "Graz Naturdenkmale register id 69 (Styrian Naturdenkmal 1121), owner public, species only. Geotagged Commons photo (Christian Pirkl, 2014-05-08) within about 1 m of the register point. No age, girth, height or recent alive evidence; the 2014 photo shows a storm-snapped top, so the page asks readers how it looks now.",
@@ -697,15 +676,10 @@
       "story": "Graz protects eighteen plane trees as natural monuments, and the register records only one of them as an Oriental plane. This is it, standing beside a roadside car park on Münzgrabenstraße.\n\nThe other seventeen are London planes, the hybrid that shades the Volksgarten and Schillerplatz. Platanus orientalis is one of that hybrid's two parent species, and in a central European street it is far rarer than its offspring.\n\nIt was listed as Naturdenkmal 1014 on 1 July 1981, on a parcel of about 117 square metres, little more than a square of ground around the trunk. The city's register gives the owner as public.\n\nThat is close to everything on record. Nobody has published its age, its girth or its height, and the most recent photograph we know of was taken for Wiki Loves Earth in May 2014. The tree is still on the official list with no note of removal, but we have seen nothing newer that shows it standing. If you pass it, tell us, and if you have a tape measure, a girth would let us put an age on it.\n\nIt is a detour of its own rather than part of a walk: about three kilometres south-east of the Hauptplatz in Jakomini, and nearly two kilometres from the nearest of the city's other protected trees, the Schillerplatz plane.",
       "how_to_recognise": "You can recognise it as the plane tree beside the roadside car park on Münzgrabenstraße in Jakomini, the only Oriental plane among Graz's protected planes. It is Naturdenkmal 1014.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Platane_M%C3%BCnzgrabenstra%C3%9Fe.jpg",
-        "license": "CC BY-SA 3.0 at",
-        "attribution": "Karin Kraus, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-19",
-        "width": 5747,
-        "height": 4204,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "notes": "Graz Naturdenkmale register id 44 (object 95), Styrian Naturdenkmal 1014, protected 1981-07-01, owner public, recorded as Platanus orientalis. Commons photo 'Platane Münzgrabenstraße.jpg' (Karin Kraus, CC BY-SA 3.0 at, 2014-05-05, tagged ND 1014) not yet looked at. No age, girth or height; last alive evidence that 2014 photo.",

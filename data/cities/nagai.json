@@ -66,13 +66,10 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E4%BC%8A%E4%BD%90%E6%B2%A2%E3%81%AE%E4%B9%85%E4%BF%9D%E6%A1%9C_Kubo-zakura_Cherry_Blossom_of_Isazawa_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Tomofumi Sato, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1280,
-        "height": 850,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its crown reading as two trees fused at the base, after fire burned out two main limbs, now held up by more than sixty props. It stands beside Isazawa Elementary School in western Nagai.",
       "fame": {

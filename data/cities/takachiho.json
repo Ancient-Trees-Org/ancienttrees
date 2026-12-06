@@ -138,13 +138,10 @@
       "access": "Free; the shrine precinct is open 8:30 to 16:30 all year (town tourism page). The tree stands inside the fence beside the West Shrine's building, so it is viewed over the fence. Viewing the sacred cave across the river is a separate booked visit and not needed for the tree.",
       "transport": "About 6 km east of Takachiho town centre; local bus or taxi from Takachiho Bus Centre (timetable not verified).",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E5%A4%A9%E5%B2%A9%E6%88%B8%E7%A5%9E%E7%A4%BE%E3%81%AE%E6%8B%9B%E9%9C%8A%E3%81%AE%E6%9C%A8_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "sk01, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4896,
-        "height": 3264,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

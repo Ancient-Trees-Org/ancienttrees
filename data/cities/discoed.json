@@ -56,14 +56,10 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Discoed_church_and_ancient_yew_-_geograph-2444805.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Peter Evans",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Discoed_church_and_ancient_yew_-_geograph-2444805.jpg",
-        "width": 1280,
-        "height": 960,
-        "taken_month": 6,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

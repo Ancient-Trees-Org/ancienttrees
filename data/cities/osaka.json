@@ -141,13 +141,10 @@
       "access": "Free, shrine grounds open daily",
       "transport": "5 min walk from Shinsaibashi Station (Osaka Metro Midosuji Line)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nanba-jinjya_Kusunoki.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Yanajin33, Wikimedia Commons",
-        "status": "approved",
-        "width": 3096,
-        "height": 4128,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",

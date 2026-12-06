@@ -51,14 +51,10 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Baobab_Tree_%2846674496915%29.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "David Stanley, via Wikimedia Commons",
-        "attribution_url": "https://www.flickr.com/photos/davidstanleytravel/46674496915/",
-        "status": "approved",
-        "width": 1024,
-        "height": 768,
-        "taken_month": 12
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its enormous grey, folded trunk with a small white 'Baobab Tree' sign at its foot, on the lawn beside the children's playground in Queen's Park.",
       "verify_notes": "Verify pass 2026-11-01 (Caribbean, Hidde's ask). Tourism and park-owner sources, one cluster, flagged. Age: sign 'over 1,000 years' (Waymarking), one guide 250; left empty. Girth conflicts (sign 81 ft / 25 m, Wikipedia ~18 m, Loop 2012 ~17 m), not recorded. Pin from Waymarking (N13 05.935 W59 36.555), approximate. Alive: Waymarking visitor log 28 Mar 2025; Commons photo geotagged 13.09909,-59.60929 (Dec 2018) shows the tree with its sign, a few tens of metres from the pin. Photo: David Stanley, Flickr via Commons, CC BY 2.0; pixels viewed 2026-11-01, photo_light OK. The Flickr caption's '1738' is not a source and is not used."

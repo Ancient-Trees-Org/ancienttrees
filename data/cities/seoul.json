@@ -91,13 +91,10 @@
       "access": "Paid entry, general Changdeokgung Palace admission (around KRW 3,000); included on the standard palace route.",
       "transport": "Anguk Station (Line 3), Exit 3, about a 5 minute walk to the palace entrance.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Korea-Seoul-Changdeokgung-Chinese_Juniper-01.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "karendotcom127, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1536,
-        "height": 2048,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -130,13 +127,10 @@
       "access": "Free, viewable from the roadside; a low fence protects the root area so visitors view it from just outside rather than at the trunk.",
       "transport": "Ssangmun Station (Line 4), then bus 130 to the Yeonsangun-myo stop, 6 minute walk.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Banghakdongginkotree.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Mechurii, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1024,
-        "height": 1024,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",

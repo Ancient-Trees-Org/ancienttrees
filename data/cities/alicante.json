@@ -215,13 +215,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arbre_d%27alicante_-_panoramio.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "via Wikimedia Commons (panoramio)",
-        "status": "approved",
-        "width": 3000,
-        "height": 4000,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "girth_cm": 1159,
       "official_register": {

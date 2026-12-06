@@ -64,14 +64,10 @@
       "curation_status": "flagged",
       "verify_notes": "Two sources: MASAF row (girth 520 cm, 20.5 m) and the Umbrian regional sheet at Patriarchi Verdi (regional list code 71, Cedrus libani, girth 6.3 m, height 23 m, crown 30 m, health good by eye, 'secolare'). CONFLICT: girth 520 cm (MASAF) vs 630 cm (regional sheet); height 20.5 vs 23 m. Writer should give the register figure and state the other, or say 'over five metres round'. The park text calls the cedar 'over 200 years old, about 20 m' (APGI, Comune); age is a source's vague figure, not a measurement. Alive: no dated recent source for this specific tree; Commons photos 2013 show it healthy; an iNaturalist observation inside the park dated 2026-04-19 proves the park is open and visited. lifecheck NONE. Flagged on liveness. Park pinned at register coordinate, approximate; if findable-by-site is needed, the tree is one of the 'most precious specimens' of a 2 ha public park, the biggest conifer behind the Tempietto. monumentaltrees.com not consulted.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Villa_Redenta%2C_cedro_del_Libano._Spoleto.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Manuelarosi, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Villa_Redenta,_cedro_del_Libano._Spoleto.jpg",
-        "status": "approved",
-        "width": 3264,
-        "height": 2448,
-        "taken_month": 12
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

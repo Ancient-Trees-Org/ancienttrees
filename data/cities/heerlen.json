@@ -206,13 +206,10 @@
       ],
       "access": "Free, roadside tree on public land, always visible.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Old_plane_tree_Terworm_-_panoramio.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Rene Bongard, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2816,
-        "height": 2112,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

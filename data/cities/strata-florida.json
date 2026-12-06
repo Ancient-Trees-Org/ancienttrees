@@ -58,14 +58,10 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Yew_tree_at_Strata_Florida_-_geograph.org.uk_-_6903020.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Philip Halling",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_tree_at_Strata_Florida_-_geograph.org.uk_-_6903020.jpg",
-        "width": 1200,
-        "height": 1600,
-        "taken_month": 7,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

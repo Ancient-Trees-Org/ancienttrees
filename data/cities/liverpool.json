@@ -146,13 +146,10 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://s1.geograph.org.uk/geophotos/03/96/79/3967925_3d5fc486.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Ian Greig",
-        "attribution_url": "https://www.geograph.org.uk/photo/3967925",
-        "status": "approved",
-        "width": 640,
-        "height": 433
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "paid_entry": true,
       "official_register": {

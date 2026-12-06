@@ -148,7 +148,7 @@ The floor is a reason somebody standing there can see: big, tall or old for its 
 
 ## Photos
 
-- Open licence only (CC0, CC BY, CC BY-SA, Unsplash), attribution recorded. Never monumentaltrees.com, Google Maps, or AI imagery presented as a photo. Visible credit only where the licence requires it.
+- Open licence only (CC0, CC BY, CC BY-SA, Unsplash), attribution recorded. **Never CC 1.0 to 3.0** (Hidde, 2026-12-06, "ik heb geen zin in het gezeik": no cure period, so a missing credit is an invoice; all 403 came off): CC 4.0 or CC0 only; photo_hunt's `licence_ok()` skips them, qa `check_no_old_cc_photo()`. Never monumentaltrees.com, Google Maps, or AI imagery presented as a photo. Visible credit only where the licence requires it.
 - **The Cadiz standard**: the tree fills the frame, neither distant nor a bark close-up, in leaf beats bare (tiebreaker only), daylight and colour (`python3 scripts/photo_light.py`; POOR ends a stock candidate), survives the centre card crop. **Look at the pixels before approving.** Possibly the wrong trunk: `held`. Better nothing than a random tree.
 - **The best photograph leads** (Hidde, 2026-12-03, the Mainau sequoia): of a tree's photographs, the one that best meets the Cadiz standard is the lead, never simply the first sent; close-ups of bark, a plaque or leaves go in the gallery. Among unique photos only: a reader's is never swapped for a stock one. `python3 scripts/lead_photo.py --list|--swap` (BRIEF_READER_JUDGE.md).
 - A photograph a person sent is never refused on the light score: if it is this tree, in daylight and colour, it ships.

@@ -62,14 +62,10 @@
       "curation_status": "ai_generated",
       "verify_notes": "- Planted 1872 by Judge William Waldo from seed on his property then outside city limits (OTE, Wikipedia, MarionTalk agree). Waldo sold the property to the city on condition the tree be kept. City Council declared the plot a city park 1936-06-15 after American War Mothers lobbied; roughly 0.005 acre, called Salem's smallest park. Summer Street was narrowed to make room for the tree.\n- 1957: decay destroyed the top and several limbs; a truckload of dead wood removed; the crown regrew (MarionTalk, Jan 2026).\n- Size: OTE gives about 85 ft and 22 ft circumference (671 cm; OTE measurement date unknown); MarionTalk 2026 about 85 ft; Wikipedia 82 ft. OSM node carries height 85'.\n- Pin: OSM tree node 11825809707 sits on the one-tree park; Wikipedia coordinate 44.94363,-123.02791 agrees within ~10 m. Confirmed.\n- Alive: lifecheck.py returned RECENT 2026-09-26 (iNaturalist observation 404928547) and MarionTalk Jan 2026 says living.\n- Tell-apart: the only large tree on a tiny fenced-free corner plot with two benches, bed of ivy at the base, at Union and Summer; a conifer towering over downtown houses.\n- Age basis is a documented planting date for this specimen. Photo pass 2026-11-04 (approved): Commons file titled Waldo Park redwood tree near car Salem Oregon; the sequoia fills the portrait frame on its street-corner lot, daylight.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Waldo_Park_redwood_tree_near_car_Salem_Oregon.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Andrew Parodi",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Waldo_Park_redwood_tree_near_car_Salem_Oregon.JPG",
-        "status": "approved",
-        "width": 1536,
-        "height": 2048,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

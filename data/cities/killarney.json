@@ -58,14 +58,10 @@
       "transport": "About 4 km south-east of Killarney town centre; no public bus verified, jaunting car, bike or walk from town or Muckross House.",
       "how_to_recognise": "You can recognise it by the red, twisting trunk rising from the middle of the cloister, its crown filling the open courtyard. A second old yew stands outside, near the entrance, inside a circular stone wall.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Yew_tree_in_the_Cloisters_at_Muckross_Abbey_-_geograph.org.uk_-_7874141.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Marathon, via Wikimedia Commons (Geograph)",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_tree_in_the_Cloisters_at_Muckross_Abbey_-_geograph.org.uk_-_7874141.jpg",
-        "status": "approved",
-        "width": 2329,
-        "height": 3105,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "location_precision": "confirmed",
       "curation_status": "ai_generated",

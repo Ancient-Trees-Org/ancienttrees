@@ -245,13 +245,10 @@
       "access": "Visible from Karl-Tauchnitz-Strasse, behind the fence of a former villa (a University of Leipzig clinic building); the grounds are not open to casual visitors",
       "transport": "Karl-Heine-Strasse tram (lines 3/N3) or S-Bahn Leipzig MDR, then a short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Leipzig_Naturdenkmal_Schlitzbl%C3%A4ttrige_Rotbuche_Karl-Tauchnitz-Str_25_Nr_52.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Edlerin, via Wikimedia Commons",
-        "status": "found_needs_check",
-        "width": 1000,
-        "height": 1333,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal ND 52, resolution 601/96 (1996), protected root zone 25m diameter. Two sources: Leipzig's own published list and Wikidata/Commons. Address is Villa Lieberoth-Leden, converted to a University of Leipzig psychotherapy clinic in 1959; current use not confirmed, but the grounds are fenced with a fire-lane gate rather than open frontage. The pin is approximate, marking the property behind the fence rather than a point the tree itself can be reached from.",
@@ -289,13 +286,10 @@
       "access": "Visible from Kaethe-Kollwitz-Strasse, behind a villa garden wall; public access to the grounds is not confirmed",
       "transport": "Karl-Heine-Strasse tram (lines 3/N3) or S-Bahn Leipzig MDR, then a short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Leipzig_Naturdenkmal_Stieleiche_K-Kollwitz-Str_62_Nr_67.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Edlerin, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1000,
-        "height": 1333,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal ND 67, resolution 601/96 (1996), protected root zone 23m diameter. Two sources: Leipzig's own published list and Wikidata/Commons. Kaethe-Kollwitz-Strasse is a villa district (Waldstrassenviertel); the specific building's current use was not confirmed this pass, and its own published photo shows a garden wall between the pavement and the trunk. The pin is approximate for the same reason.",
@@ -381,13 +375,10 @@
       "access": "Free; the oak stands beside the Pleissemuehlgraben canal and its public footpath (Commons photo from the path railing, 2014).",
       "transport": "Zentrum-Sued, about 1.5 km south of the Markt; stops not verified",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Stieleiche_Lzg._Dufourstr._6-8.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Martin Geisler, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal ND 46 in the city list; protected zone 33 m across, the joint widest in the list; the photo shows a broad crown filling the gap between two apartment blocks above the canal. No girth, height or age in the register. Pin is the Wikipedia list coordinate (5 decimals), not independently confirmed; the photo shows the tree beside the canal footpath, consistent. Alive: Commons photo 2014 only; lifecheck NONE, so register-only and old photo: flagged. Age and girth unknown: let the page ask the reader.",
@@ -600,13 +591,10 @@
       "access": "Free; a street tree on the public pavement of the inner ring road.",
       "transport": "Inner city, a few hundred metres from the Markt; stops not verified",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Traubeneiche_Lzg._M.-Luther-R.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Martin Geisler, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Listed first (ND 1) among the city Naturdenkmale, protected zone 14 m. Register species is the unusual cultivar Quercus petraea Mespilifolia (leaves like a medlar); the Commons photo shows a tall tree on the kerb but the cultivar cannot be judged from it, so species is as the register states. Register coordinate 51.33549,12.37067. Alive: Commons photo Aug 2014 only; lifecheck NONE. Flagged: register only, old photo, cultivar unverified from the photo.",
@@ -928,15 +916,10 @@
         "label": "August, when the crown carries cream flowers and almost nothing else is in bloom"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jap._Schnurbaum_Lzg._Flo%C3%9Fpl.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Geisler Martin, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-18",
-        "width": 2000,
-        "height": 2300,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

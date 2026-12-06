@@ -53,13 +53,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Il_Re_Leone_%2C_albero_monumentale_della_Val_di_Fiemme_di_600_anni_circonferenza_alla_base_7%2C10_m_-_panoramio.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "Maurizio Ceol, Wikimedia Commons",
-        "status": "approved",
-        "width": 3000,
-        "height": 4000,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its thick, twisted trunk and heavy limbs raised skyward, with a smaller heir pine growing beside it, roots intertwined. It stands off the trail below Passo Manghen, in the Lagorai high country."
     }

@@ -54,12 +54,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2068AostaTiglioSOrso.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Geobia, Wikimedia Commons",
-        "status": "approved",
-        "width": 800,
-        "height": 600
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by the metal braces holding its hollow crown together, in a raised planter bed beside the church. It stands beside the Collegiata dei Santi Pietro e Orso, in Aosta's historic Borgo Sant'Orso.",
       "fame": {

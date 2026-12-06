@@ -57,13 +57,10 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Taxus_Bolko_P01.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Pnapora, via Wikimedia Commons",
-        "status": "approved",
-        "width": 5184,
-        "height": 3456,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "You can recognise it by its badly damaged trunk and thin crown, standing inside a wooden fence with metal scaffolding carrying part of its weight. It stands beside the Pelcznica stream gorge in Ksiaz Landscape Park.",
       "best_time": {

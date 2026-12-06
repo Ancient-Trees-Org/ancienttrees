@@ -57,14 +57,10 @@
       "verify_notes": "Sources: Wikipedia (Florence Court Yew; custodian National Trust; date seeded 1767; two seedlings, one died, this one survives; heavy cutting and shade from ash and sycamore; 'stable' as of 2010 with moss slowing growth); BSBI Fermanagh account (original plants collected as juveniles before 1767, possibly as early as 1740; found by George Willis, farmer at Aghatirourke, Killesher parish, on the NE slopes of Cuilcagh at Carraig-na-madadh, 'The Rock of the Dog'; gave the second plant to his landlord Lord Mountflorence, later Earl of Enniskillen; the tree 'survives rather than thrives', scraggy, overgrown with lichens; clearing and pruning in 1980 helped; grows beside a small stream in a glade sheltered by laurels, on land BSBI says is managed by NI Forest Service). Dates conflict by source: 1740 / 1760 / 1764 / 1767 / 1780 appear; BSBI first record at Florencecourt by J.T. Mackay 1825. All Irish yews are said to descend from cuttings of this tree (Wikipedia: oldest Irish yew alive). Age: tree is a clone of a wild seedling taken before 1767; the planted tree is therefore at least about 250 years old, wild seedling older. Height 7.5 m is from search-summary only, NOT a seen figure; do not use. Girth not found. Flagged: single dated condition report is 2010 (Wikipedia); a search summary says the tree was selected for the Queen's Green Canopy in 2022 (Fermanagh Herald, page 403 to us, unseen). iNaturalist observation within 100 m region 2025-10-12 (weak area-level life check). Hosts: nationaltrust.org.uk (Radware challenge), fermanaghherald.com (403).",
       "paid_entry": true,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Yewspread1.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "AWA Ferguson (Blacktav)",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yewspread1.jpg",
-        "status": "approved",
-        "width": 3048,
-        "height": 2736,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

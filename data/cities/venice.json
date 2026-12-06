@@ -48,13 +48,10 @@
       "access": "Free, public gardens; the Biennale exhibition areas require a ticket during the Art and Architecture Biennale seasons",
       "transport": "5 min walk from Giardini vaporetto stop (lines 1, 4.1, 4.2)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Giardini_della_Biennale%2C_Venice_001.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Moonik, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4288,
-        "height": 2559,
-        "taken_month": 7
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Presented as an ensemble: the garden's 1810 founding and mid-19th-century redesign are well documented, but no source dates or measures any individual tree. Age range spans the redesign era to the founding date. Photo viewed directly: shows a brick footbridge over a canal flanked by mature pines and broadleaf trees, with people relaxing on benches along the waterfront, a genuine match for the garden's own avenues and groves. Approved.",
@@ -82,13 +79,10 @@
       "access": "Free, open daily (hours vary by season, typically morning to early evening)",
       "transport": "Cimitero vaporetto stop (lines 4.1, 4.2, 5.1, 5.2)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cimeti%C3%A8re_ile_san_michele_vu_du_vaporetto.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "zedecoh, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2288,
-        "height": 2056,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Presented as an ensemble: the cemetery's 1813-1839 construction is well documented, but no source dates any individual cypress. Two earlier candidates (File:Cimitero_san_michele_venezia_10.jpg, File:Isola di San Michele (50444433737).jpg) were rejected for showing grave sections or a cloister courtyard instead. 2026-07-29: a new candidate found via Commons category search, File:Cimetiere ile san michele vu du vaporetto.jpg (CC BY 2.0, zedecoh/Flickr, 2008), described on its own Commons page as the island's brick perimeter wall seen from the water with cypress trees rising above it, exactly this entry's own framing. 2026-07-29 (later session): downloaded and personally viewed the file. Shows the cemetery's brick perimeter wall and chapel facade seen from the water, with dark cypress spires rising behind, matching this entry's ensemble framing exactly. Approved. Pin tightened 2026-07-28 to the cemetery's own mapped OSM polygon centroid (~65m from the earlier estimate); still ensemble-level, since no source dates or locates any individual cypress.",
@@ -330,13 +324,10 @@
       "access": "Free when open; the garden hosts temporary exhibitions and events, check the current schedule before visiting",
       "transport": "10 min walk from Ca' Rezzonico vaporetto stop, via Campo Santa Margherita",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ca_zenobio_giardini.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Abxbay, Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 3000,
-        "taken_month": 12
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Photo viewed directly: shows the garden's gravel path flanked by cypresses, a palm and statuary leading to the palazzo, a representative view of the garden ensemble this entry describes rather than a single named tree. Approved. Pin nudged 2026-07-28 to the garden/building's own OSM relation centroid (~30m from the earlier street-address estimate).",

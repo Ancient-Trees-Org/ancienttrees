@@ -59,14 +59,10 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Yew_tree_at_St_Mary_-_geograph.org.uk_-_3710020.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Bill Nicholls",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yew_tree_at_St_Mary_-_geograph.org.uk_-_3710020.jpg",
-        "width": 450,
-        "height": 600,
-        "taken_month": 9,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

@@ -56,27 +56,19 @@
       "transport": "About 5 minutes' walk from Canterbury West station; 8 minutes from Canterbury East.",
       "how_to_recognise": "You can recognise it by the trunk, swollen like a barrel and the biggest of the knobbly planes here, with a sign on the ground naming it an Oriental Plane. It stands beside Tower House at the river end of Westgate Gardens.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ancient_tree_by_Tower_House_-_geograph.org.uk_-_2908424.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Oast House Archive",
-        "attribution_url": "https://www.geograph.org.uk/profile/10354",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Platanus_orientalis_by_Tower_House%2C_Canterbury_2024-12-29.jpg",
+        "license": "CC0",
+        "attribution": "Andy Li",
+        "attribution_url": "https://commons.wikimedia.org/wiki/User:Onthewings",
         "status": "approved",
-        "width": 640,
-        "height": 480,
-        "taken_month": 4
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Platanus_orientalis_by_Tower_House%2C_Canterbury_2024-12-29.jpg",
-          "license": "CC0",
-          "attribution": "Andy Li",
-          "attribution_url": "https://commons.wikimedia.org/wiki/User:Onthewings",
-          "status": "approved",
-          "width": 8160,
-          "height": 6144,
-          "taken_month": 12
+        "width": 8160,
+        "height": 6144,
+        "taken_month": 12,
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 lead removed; the next photograph leads (Hidde, 2026-12-06)"
         }
-      ],
+      },
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Alive: OSM natural=tree node 11951524381 with species=Platanus orientalis and survey:date 2024-06-01 (lat/lon above, placed on the trunk); Commons photos dated 2024-12-29; Visit Canterbury and CHAS describe it as standing. Age: Visit Canterbury and Parks & Gardens say about 200 years ('over 200'); the Westgate Gardens trust tree trail calls it the largest and believed oldest of its kind in the UK (a local claim, no champion register seen, do not claim UK oldest as fact). Girth: Parks & Gardens gives a 7.6 m (25 ft) wide trunk; a Commons caption (PastorP56, 2017) says circumference about 10 m; recorded 760 cm as the cited figure, conflict stated. Species naming is contested: CHAS calls it Oriental Plane, plaque at the Cathedral says Oriental plane; the Natural History Museum identification service (via the Baobab Planes blog) calls it a 'baobab plane', a London plane form with swollen trunk, possibly viral; KentOnline says planted as London planes. Kept as Oriental Plane (Commons/OSM/CHAS). Local theory (KentOnline, Sadie Palmer, enthusiast report) that it is the parent of the seven baobab planes in the city, and that nurseryman William Masters (1796-1874) planted them; unproven. Folklore: trunk rumoured to have swallowed a bench. Single-cluster partner of cbt_002 to cbt_005. SPECIES DISPUTED: CHAS (Feb 2014 update) quotes the Natural History Museum identification service concluding the Canterbury baobab planes are a clone of the London Plane (Platanus x hispanica) with a viral infection; OSM node and Commons category say Platanus orientalis; Cathedral plaque says Oriental plane. Recorded as London Plane per NHM; flagged for the species conflict only, existence/pin/life are solid. SPECIES DISPUTED: CHAS (Feb 2014 update) quotes the Natural History Museum identification service concluding the Canterbury baobab planes are a clone of the London Plane (Platanus x hispanica) with a viral infection; OSM node and Commons category say Platanus orientalis; Cathedral plaque says Oriental plane. Recorded as London Plane per NHM; flagged for the species conflict only, existence, pin and life are solid."

@@ -51,12 +51,10 @@
       "access": "Free and publicly accessible; local signage points the way to the tree in the former estate park, and the village's annual festival is held beneath it.",
       "transport": "In the village of Galenbeck, Friedland municipality, Mecklenburg Lake District; reached by road, no rail station in the village.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tanzlinde.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Lutz Maertens, via Wikimedia Commons, CC BY-SA 3.0",
-        "status": "approved",
-        "width": 800,
-        "height": 533
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

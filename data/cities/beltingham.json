@@ -58,14 +58,10 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ancient_yew_tree%2C_Beltingham_Churchyard_-_geograph.org.uk_-_2129027.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Oliver Dixon",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ancient_yew_tree,_Beltingham_Churchyard_-_geograph.org.uk_-_2129027.jpg",
-        "width": 480,
-        "height": 640,
-        "taken_month": 10,
-        "status": "approved"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

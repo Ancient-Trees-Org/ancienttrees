@@ -59,14 +59,10 @@
       "curation_status": "ai_generated",
       "verify_notes": "Wych elm on the rocky outflow of a mountain stream with almost no soil under the moss (Wikipedia). Girth 3.8 m at 1.5 m height (Wikipedia only; links Woodland Trust inventory, which this pass does not use). Age uncertain, 'hundreds of years' (FLS blog 16 Apr 2024). Probably the last survivor of an ancient forest; isolation many miles from the next elm has kept it free of Dutch elm disease. Scotland's Tree of the Year 2019, one of six finalists, public online vote, nominated by Giles Brockman of FLS. Nicknamed after Tolkien's Ents. April 2024: 35 young wych elms from the Royal Botanic Garden Edinburgh planted beside it, first of about 200 over two years, inside a deer fence (FLS). Alive as of April 2024 per FLS. Pin: Wikidata P625 57.22138, -5.1064 at 1e-5 precision, matches Wikipedia 57 13 17 N 5 06 23 W; treated as the trunk. No storm-fell report found. Press: Scotsman, Press and Journal on the 2019 award (not fetched). Two independent reads: FLS (landowner) plus Wikipedia citing the Woodland Trust award.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Wych_elm%2C_Gleann_na_C%C3%ACche_%28geograph_7210938%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Craig Wallace",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Wych_elm,_Gleann_na_C%C3%ACche_(geograph_7210938).jpg",
-        "status": "approved",
-        "width": 3200,
-        "height": 2386,
-        "taken_month": 6
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

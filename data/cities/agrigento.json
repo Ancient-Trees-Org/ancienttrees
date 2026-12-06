@@ -58,14 +58,10 @@
       "curation_status": "flagged",
       "verify_notes": "Named 'Olivo del Tempio di Giunone' by the Italian Botanical Heritage guide (est. age 500 years, about 5 m tall, trunk 12 m round at the stump base and 4.20 m at 1.30 m, trunk spiralling clockwise, crown reshaped by rejuvenation pruning, one root grows toward the Temple of Juno uphill and another toward the Temple of Concordia downhill: that page is dated 2015-2017). Register sheet 03: girth 420 cm, height 5 m, matches the 4.20 m at 1.30 m and 5 m on the page. Pin: OpenStreetMap node 1506501844 carries name, ref:masaf 003/A089/AG/19, circumference 4.2 and height 5, 'natural_monument' (surveyed, regional GIS origin); it lies about 9 m from the MASAF coordinate. Alive: no tree-specific dated sighting found; iNaturalist records in the same stretch of path run to 2026-11-01 (a cypress), so the path is walked, and the Commons photos are 2009. Flagged: register plus one guide, tree itself not seen alive since 2009 photos. The 'millennial' labels in blogs have no source; use only the 500-year estimate and say whose it is. Girth quoted in two ways (12 m at the stump base is a spread root mass, do not use as girth). Recognise: the old olive with a clockwise-spiralled trunk and big exposed roots beside the path between the temples of Juno and Concordia; one root runs toward each temple.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Olive_in_the_Valley_of_the_Temples._Agrigento.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Ввласенко, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3796,
-        "height": 2848,
-        "taken_month": 10,
-        "note": "Looked at the pixels 2026-11-02 (session 9b29504f): the spiralling olive fills the frame on its stone ring, Temple of Juno behind; geotag 8 m from the named OSM node; daylight, colour (photo_light OK)"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "paid_entry": true
     },

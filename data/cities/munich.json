@@ -428,13 +428,10 @@
       "access": "Free, public street planting",
       "transport": "5 min walk from Karlsplatz (Stachus) or Königsplatz U-Bahn stations",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Acht_Zuergelbaeume_Oskar-von-Miller-Ring_Muenchen-2.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Rufus46, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4680,
-        "height": 3400,
-        "taken_month": 10
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "Presented as an ensemble of eight trees per the city's own register entry; no individual age or planting date documented for any of the eight. Photo found via the city's own Naturdenkmal list, whose Commons category and filename explicitly name this exact group. Viewed directly: shows a dense cluster of mature trees on a grass strip beside a road, with a Siemens-branded office building behind them, matching the story's own description exactly. Approved. Pin corrected 2026-07-27, about 415m, using German Wikipedia's Naturdenkmäler list coordinates (see muc_002 for the cross-check that validated this table).",
@@ -839,14 +836,10 @@
         "https://www.lfu.bayern.de/gdi/wfs/natur/schutzgebiete?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&typeNames=natur_wfsschutzgebiete%3Anaturdenkmal_punktfoermig (Bayern LfU Naturdenkmal register point ND-07044, 1 Sommerlinde, Gmk. Schwabing; about 155 m from our pin)"
       ],
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Englischer_Garten_Winter_Muenchen-5.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Rufus46, via Wikimedia Commons",
-        "status": "held",
-        "note": "Weeping willows by a stream, not a lime.",
-        "width": 4495,
-        "height": 3605,
-        "taken_month": 1
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "transport": "",
       "verify_notes": "2026-09-08: source field was empty while the story already quoted Munich's Verordnung ueber Naturdenkmaeler. Checked the ordinance directly; both entries are in it verbatim. Single source, so flagged.",
@@ -2112,13 +2105,10 @@
         "label": "June, when the lime flowers over the square and the scent carries"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Verfassungslinde_Gruenwald-1.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Rufus46, via Wikimedia Commons",
-        "status": "approved",
-        "width": 907,
-        "height": 1200,
-        "taken_month": 4
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": [],
       "official_register": {
@@ -2497,12 +2487,10 @@
       "how_to_recognise": "You can recognise it by its shape: limes clipped and trained into a covered arbour walk, not free-standing crowns. It stands in the Hofgarten of Schloss Dachau, on the hill above the old town.",
       "written": true,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dachauer_Schlossgarten_Lindenalle.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Richard Huber, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2703,
-        "height": 3570
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "photos": []
     },

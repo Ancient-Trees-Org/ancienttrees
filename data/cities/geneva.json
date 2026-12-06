@@ -93,12 +93,10 @@
       "access": "Free, open park at any time, partially wheelchair accessible",
       "transport": "Short walk from Gare Cornavin (main train station)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/C%C3%A8dres_du_Parc_Beaulieu-IMG_9877.JPG",
-        "license": "CC BY-SA 2.0 FR",
-        "attribution": "Rama, via Wikimedia Commons",
-        "status": "approved",
-        "width": 5184,
-        "height": 3456
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
@@ -317,13 +315,10 @@
       "access": "Free, open garden during opening hours",
       "transport": "Tram to Nations or the botanical garden stop, then a short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ch%C3%AAne_p%C3%A9doncul%C3%A9_-_Jardin_Botanique_-_Gen%C3%A8ve_-_panoramio_%281%29.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "apollo13, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1728,
-        "height": 2304,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "A fenced quiet zone is drawn around it to keep feet off the roots, which no other tree in the garden has. Nearest way in is the Avenue de la Paix gate.",
       "curation_status": "flagged",

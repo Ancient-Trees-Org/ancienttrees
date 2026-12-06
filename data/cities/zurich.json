@@ -180,25 +180,11 @@
       "access": "Free, in a public forest (Abistwald). The local museum's own visitor page says the path there crosses the FC Ellikon/Marthalen football pitch, and jokingly advises bringing a football along; no gate, ticket or restriction is mentioned.",
       "transport": "Marthalen railway station (Zurich-Schaffhausen line, roughly 25-30 min from Zurich HB) then on foot into the Abistwald, direction and distance not independently verified by us.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Alte_Eiche_in_Marthalen_-_panoramio_%282%29.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "Kurt Spalinger-Røes, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2332,
-        "height": 4992,
-        "taken_month": 9
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Alte_Eiche_in_Marthalen_-_panoramio_%281%29.jpg",
-          "license": "CC BY 3.0",
-          "attribution": "Kurt Spalinger-Røes, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3264,
-          "height": 2448,
-          "taken_month": 9
-        }
-      ],
       "height_m": 34,
       "curation_status": "flagged",
       "location_precision": "confirmed",

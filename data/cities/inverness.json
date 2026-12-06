@@ -58,14 +58,10 @@
       "curation_status": "flagged",
       "verify_notes": "Nominated for Scotland's Tree of the Year 2020 by Laura McNally of Forestry and Land Scotland, hailed one of the most impressive in Scotland (Ross-shire Journal, 27 Aug 2020, fetched). Planted around 1855, said to be after the stone seat used by Duncan Forbes, Lord Culloden (1685-1747, Lord President of the Court of Session) and his wife had to be moved for the Highland railway (Ross-shire Journal 2020; Highland HER MHG30100 gives the stone moved in 1855 for the railway and the Moray Firth view story from the FLS car park board). The planting date is therefore a claim from a news nomination, not a documented record; age is derived and broad, 'roughly 170 years'. Species is not named in the articles I fetched, only 'oak': ask the reader. Girth and height not published in anything fetched. Pin: Highland HER grid reference NH 7216 4557 for the stone converted to WGS84 (57.48229, -4.13389), 4 m by 4 m; the tree stands at the stone, so a small named site, but the oak itself is not mapped: approximate. ALIVE: Inverness Courier walk piece of 1 April 2024 describes a boulder 'below an old tree' just south of the railway (does not name the tree as an oak); no storm loss found. FLS visit page 404 and the P&J article 403. Flagged: single-source planting story, species unnamed. A candidate for a reader-confirmed species and girth. Not a veteran: it is a 19th-century planting, worth the walk for the story (Culloden estate, Forbes, Tree of the Year nominee) and for the Culloden Wood walk, which also passes the Prisoners' Stone and St Mary's clootie well.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_Lord_President_Seat_-_geograph.org.uk_-_1747776.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Richard Dorrell",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:The_Lord_President_Seat_-_geograph.org.uk_-_1747776.jpg",
-        "status": "approved",
-        "width": 768,
-        "height": 1024,
-        "taken_month": 3
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]

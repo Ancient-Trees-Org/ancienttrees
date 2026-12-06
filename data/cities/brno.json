@@ -143,13 +143,10 @@
       "access": "Free, public park",
       "transport": "Roughly 12 minutes on foot from Brno hlavní nádraží (the main train station); adjacent to the Janáček Theatre",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/J%C3%ADrovec_ma%C4%8Fal_na_Roosveltov%C4%9B_ulici_v_Brn%C4%9B.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Michal Klajban, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2669,
-        "height": 3383,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -179,13 +176,10 @@
       "access": "Free, public park. Honest caveat: the small terrace immediately around the tree is closed to visitors in winter, open in the tourist season",
       "transport": "Roughly 10 minutes on foot from Brno hlavní nádraží (the main train station); inside Denisovy sady, near Zelný trh (the Cabbage Market)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Platan_javorolist%C3%BD_na_Petrov%C4%9B%2C_Brno.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Michal Klajban, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2459,
-        "height": 2992,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -216,15 +210,10 @@
       "access": "On the grounds of St Anne's University Hospital, a public teaching hospital, not a private clinic. Enter through the gate on the south side off Hybešova; the campus is open on foot during the day and nobody asks your business, but this is hospital ground rather than a park",
       "transport": "Roughly 15-20 minutes on foot from Brno hlavní nádraží (the main train station), or a short walk from the Mendlovo náměstí tram and bus interchange",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Platan_u_svat%C3%A9_Anny%2C_Brno.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Michal Klajban, via Wikimedia Commons",
-        "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-14",
-        "width": 2991,
-        "height": 3771,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -253,13 +242,10 @@
       "access": "Free, public street corner and pavement",
       "transport": "Roughly 5 minutes on foot from Brno hlavní nádraží (the main train station)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Platan_javorolist%C3%BD_na_Divadeln%C3%AD%2C_Brno.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Michal Klajban, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3000,
-        "height": 3601,
-        "taken_month": 2
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -289,13 +275,10 @@
       "access": "Free, public street corner",
       "transport": "Roughly 15 minutes on foot from Brno hlavní nádraží, or a short tram ride toward Veveří",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Brno%2C_st%C5%99ed%2C_pam%C3%A1tn%C3%BD_platan_javorolist%C3%BD_%28Platanus_hispanica%29.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Michal Klajban, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2767,
-        "height": 2942,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

@@ -58,13 +58,10 @@
       "access": "Free, public. Stands on the open forecourt of St.-Lucas-Kirche in the town centre, no gate or ticket.",
       "transport": "Scheessel town centre, walkable from the train station (Scheessel is on the Bremen-Hamburg line).",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2015-05_ND-Gerichtslinde-Scheessel_Niedersachsen_01.jpg",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Yvonne Bentele, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2102,
-        "height": 2500,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

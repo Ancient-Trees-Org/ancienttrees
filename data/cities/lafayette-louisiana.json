@@ -100,13 +100,10 @@
       "curation_status": "flagged",
       "verify_notes": "The most famous oak in Louisiana; not especially old or large (Lafayette Travel Sept 2025 and 100oaks both say so). Reason to go: the legend. State plaque by the tree (readtheplaque, plaque submitted 2021-08-02) links the oak to Emmeline Labiche and Louis Arceneaux, the real-life counterparts of Longfellow's Evangeline and Gabriel; Judge Felix Voorhies' 1907 'Acadian Reminiscences' set their reunion under an oak over Bayou Teche; Longfellow's poem itself does not place it here. Lafayette Travel notes that, by some accounts, this is the third oak in the area designated as the legendary one. Live Oak Society membership is not verified from a fetched page (only a search summary): do not state it. No girth or age found in any fetched page: age left empty. Alive: city page calls it 'an ancient live oak'; fig-vine strangling reported 2019 (arborist Jim Foret and LSU AgCenter told the city council), vines removed and finished within months in 2022 per Daily Iberian (search summary, article not fetched); no 2024/2025 health report seen, so alive is thin and the entry is flagged. Position: plaque coordinate 30.12113, -91.82766 (from the readtheplaque nearby-link URL), plaque stands at the tree; park-level, approximate. Wikipedia coordinate for the neighbouring state site is not this tree. Old Castillo B&B stands next to it. Commons has CC BY 2.0 photos: 'Evangeline Oak, St. Martinville, LA 2013 01-05.jpg' (Flickr user Maren) and 'Evangeline Oak, Bayou Teche, Louisiana (3654941519).jpg' (OSU Special Collections). Not approved, seen only in search results.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Evangeline_Oak%2C_St._Martinville%2C_LA_2013_01.jpg",
-        "license": "CC BY 2.0",
-        "attribution": "Maren, via Wikimedia Commons",
-        "status": "approved",
-        "width": 1936,
-        "height": 2560,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     },
     {

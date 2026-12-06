@@ -106,13 +106,10 @@
       "access": "Free, stands at a public street corner",
       "transport": "Central Tallinn, Tatari neighbourhood, walkable from the city centre",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/H%C3%B5lmikpuu_1.jpg",
-        "license": "CC BY-SA 3.0 ee",
-        "attribution": "03jansa, via Wikimedia Commons",
-        "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "how_to_recognise": "The only ginkgo on the corner, and the fan-shaped leaves give it away at any time of year it has them.",
       "curation_status": "flagged",

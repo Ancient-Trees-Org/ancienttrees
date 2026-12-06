@@ -155,13 +155,10 @@
       "access": "Paid entry to Kenrokuen: 320 yen for adults, 100 yen for ages 6 to 17. Open every day, 7:00 to 18:00 from 1 March to 15 October and 8:00 to 17:00 from 16 October to the end of February; last entry 30 minutes before closing.",
       "transport": "Bus to Kenrokuen-shita, then into the garden; the tree is on the shore of Kasumigaike",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E5%94%90%E5%B4%8E%E6%9D%BE_Karasaki_Pine_-_panoramio_%281%29.jpg",
-        "license": "CC BY 3.0",
-        "attribution": "lienyuan lee, via Wikimedia Commons",
-        "status": "approved",
-        "width": 4000,
-        "height": 3000,
-        "taken_month": 5
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
