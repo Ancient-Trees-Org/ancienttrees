@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (fifth attempt, same window): nothing useful to do
+
+Nothing changed in the product. Pulled, no claims standing, 0 READY leads. The 384 trees "awaiting a writer" are stale or duplicate research files (same trees live under other ids), not work. Health clear, no reader backlog. `reader_words.py`, `recognise.py --stuck` and `enrich.py --next` are empty. `pagegaps.py` shows only species and park pages, which sit under the strict cut and need Hidde's yes for new page types. Own research is paused, so no verify pass. No trees added.
+
 ## 2026-12-06 night run (07:49 UTC window): nothing useful to do
 
 Nothing changed in the product. Health was clear, with no reader backlog, no open bugs and no crashes. One new tree note (the Alexandria sweet gum, wdc_040) was flagged as doubting the species, but it doubts nothing, so I left it up and marked it read. `reader_words.py`, `recognise.py --stuck` and enrich all came back empty. Own research is paused, there are 0 leads ready to write, and data/code-audit.json has no open rows. No claims made, no trees added.
