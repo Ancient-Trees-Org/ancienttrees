@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (second retry): nothing on the shelf, no trees shipped
+
+- Pulled; `passcheck.py --claims` empty; `leads.py --ready` 0; `prepare.py --status` shows own research paused and "enrich: nothing to do anywhere"; `reader_words.py` 0 notes (3 mail sentences wait for the senders' yes); `recognise.py --stuck` empty; reader backlog empty. The only red in health.py is still the iOS ScreenDepthTests crash logged below (needs a session with `workflows` permission to edit ios.yml). Nothing could honestly be shipped.
+
 ## 2026-12-06 night run (retry, 3 min): nothing to do, nothing claimed
 
 - Pulled, `passcheck.py --claims` empty, `leads.py --ready` 0, `--pending` shows only stale or id-colliding files plus 2 trees (taiwan, wexford) that need a story, not worth a pass. Own research is paused, reader backlog empty, health.py's only red is the iOS ScreenDepthTests crash already logged below (needs a session to edit ios.yml or re-calibrate). No trees shipped.
