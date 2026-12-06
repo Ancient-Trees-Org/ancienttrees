@@ -1,6 +1,6 @@
 # Copyright claims: the playbook
 
-Hidde, 2026-12-06, after a warning from a former story-platform founder: agencies (Permission Machine / Visual Rights Group, Copytrack, PicRights, Pixsy) scan the web for photographs, wait instead of asking for removal, and send a bill. "Je verschuilen achter UGC werkt niet." Research and the benchmark: drafts/photo-rights-benchmark-2026-12-06.md. Not legal advice; for a real court case, a lawyer.
+Hidde, 2026-12-06, after a warning from a former story-platform founder: agencies (Permission Machine / Visual Rights Group, Copytrack, PicRights, Pixsy) scan the web for photographs, wait instead of asking for removal, and send a bill. "Je verschuilen achter UGC werkt niet." Research and the benchmark: data/research/photo-rights-benchmark-2026-12-06.md. Not legal advice; for a real court case, a lawyer.
 
 ## How a notice reaches us
 
