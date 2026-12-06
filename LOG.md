@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run, retry after a one-minute stop: nothing to write, iOS red unchanged
+
+- No claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only duplicate or id-clash files plus two single-tree files (taiwan, wexford; taiwan's is within 50 m of a live tree). Enrich, recognise and reader words have nothing. Health: only iOS red; the 14:16 run failed after 1h43m with `** TEST FAILED **` but no XCTest assertion line, so it looks like the same infra failure as before and needs a Mac to read the xcresult. Nothing shipped.
+
 ## 2026-12-06 night run, 18:30 window: shelf empty, iOS red unchanged
 
 - prepare.py: shelf stocked, 0 ready to write, own research paused, enrich has nothing to do. Reader backlog empty. Health: only iOS red (its last scheduled run, 14:16, failed after 1h43m; earlier attempts today traced it to the artifact upload, not a test). Rung 2 shows no other red. Nothing shipped.
