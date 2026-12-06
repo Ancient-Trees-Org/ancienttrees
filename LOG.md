@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run, 18:30 window: shelf empty, iOS red unchanged
+
+- prepare.py: shelf stocked, 0 ready to write, own research paused, enrich has nothing to do. Reader backlog empty. Health: only iOS red (its last scheduled run, 14:16, failed after 1h43m; earlier attempts today traced it to the artifact upload, not a test). Rung 2 shows no other red. Nothing shipped.
+
 ## 2026-12-06 reader judge: a reader's photograph now leads the Camperdown Elm
 
 - New York nyc_003, the Camperdown Elm in Prospect Park: a reader's app photograph is now the lead (d9b79849). It shows the whole tree: hollow trunk, contorted limbs on their wooden prop, the park label and the fence. Its GPS is 10 m from our confirmed pin. The Commons photograph moved to the gallery. The month is December, from the photo. They sent the same frame four times, so the other three (16219d3b, 7f04dcd0, 2c2ded9d) are rejected as duplicates. The "on the page" mail went with `--send`. The pin catch-up could not read coordinates (HTTPError); the pin is confirmed anyway, so nothing depends on it.
