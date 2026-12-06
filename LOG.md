@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 late window retry: shelf still empty, nothing shipped
+
+- No claims standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files (all entries already published) and files whose ids or pins clash with live trees. Those clashes (bri_013, bri_017, car_001, tro_001 to 003, dnv_001, and others) need a hand check before anyone writes them. Own research is paused, readers' words are all on pages, and `recognise.py --stuck` finds nothing.
+- Only pagegaps remains (5 species, 3 parks). Those pages sit under the strict cut and Google never sees them, so I left them. iOS red is unchanged.
+
 ## 2026-12-06 session: Nashville arborist answered, and made ambassador
 
 - **Sent** (Hidde's yes on the text): reply to Kenny, president of Tree Masters of Tennessee and ISA arborist, whose crews stand under old trees across Middle Tennessee. He offered measured data, condition notes, fact-checking, owners' stories, and to be Nashville's ambassador. The mail says yes to all of it and answers his five private-land questions inline. A call is offered, no time set, and we asked for his view on the app.
