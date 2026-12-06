@@ -291,6 +291,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ams_024-the-rijksmuseum-poplar.jpg": {
+   "base": "ams_024-the-rijksmuseum-poplar",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ams_032-the-last-elm-of-stationsplein.jpg": {
    "base": "ams_032-the-last-elm-of-stationsplein",
    "widths": [
@@ -856,6 +862,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/579287042/medium.jpg": {
    "base": "bli_004-giant-ficus-tree-bali-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/blc_001-oak-of-balloch-castle-park.jpg": {
+   "base": "blc_001-oak-of-balloch-castle-park",
    "widths": [
     500
    ]
@@ -3023,6 +3035,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cnx_003-bodhi-tree-of-wat-jet-yod.jpg": {
+   "base": "cnx_003-bodhi-tree-of-wat-jet-yod",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x1.jpg": {
+   "base": "cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x2.jpg": {
+   "base": "cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chiapa_de_Corzo_-_1000j%C3%A4hriger_Ceiba-Baum_2.jpg": {
    "base": "cdc_001-la-pochota",
    "widths": [
@@ -3049,6 +3079,18 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/270650516/medium.jpg": {
    "base": "chc_002-the-albert-edward-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmd_001-black-poplar-of-san-michele-di-piave.jpg": {
+   "base": "cmd_001-black-poplar-of-san-michele-di-piave",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmd_001-the-black-poplar-of-san-michele-di-piave-18d7c2a5.jpg": {
+   "base": "cmd_001-the-black-poplar-of-san-michele-di-piave-18d7c2a5",
    "widths": [
     500
    ]
@@ -3165,6 +3207,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/ba/Arbre_remarquable_de_mille_ans_%2C_le_ch%C3%AAne_%C3%A0_Guillotin_%28mars_2011%29_-_panoramio.jpg": {
    "base": "gth_001-the-guillotin-oak-ch-ne-guillotin",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pin_001-pine-island-derryclare-lough-reader.jpg": {
+   "base": "pin_001-pine-island-derryclare-lough-reader",
    "widths": [
     500
    ]
@@ -4686,6 +4734,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew-a1073290.jpg": {
+   "base": "frn_001-waverley-abbey-yew-a1073290",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew.jpg": {
    "base": "frn_001-waverley-abbey-yew",
    "widths": [
@@ -4988,6 +5042,12 @@
   },
   "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-91a7fe20-x1.jpg": {
    "base": "ftl_017-the-fig-on-a-carpet-of-roots-91a7fe20-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-a206ab1c.jpg": {
+   "base": "ftl_017-the-fig-on-a-carpet-of-roots-a206ab1c",
    "widths": [
     500
    ]
@@ -6447,6 +6507,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hkg_022-mountain-fig-of-victoria-park.jpg": {
+   "base": "hkg_022-mountain-fig-of-victoria-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x1.jpg": {
+   "base": "hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x2.jpg": {
+   "base": "hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4a/Horner_Kirche_-_Linde_jh.jpg": {
    "base": "hrn_001-horner-linde",
    "widths": [
@@ -6671,6 +6749,18 @@
   },
   "https://ancienttrees.app/photos/isp_001-plane-of-cinar-street.jpg": {
    "base": "isp_001-plane-of-cinar-street",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ist_001-the-oldest-plane-of-bah-ek-y.jpg": {
+   "base": "ist_001-the-oldest-plane-of-bah-ek-y",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ist_002-the-ahtapot-nar.jpg": {
+   "base": "ist_002-the-ahtapot-nar",
    "widths": [
     500
    ]
@@ -7625,6 +7715,12 @@
   },
   "https://ancienttrees.app/photos/lsp_002-redwood-at-the-gate-of-victoria-park.jpg": {
    "base": "lsp_002-redwood-at-the-gate-of-victoria-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lsp_003-the-japanese-oak-in-jephson-gardens.jpg": {
+   "base": "lsp_003-the-japanese-oak-in-jephson-gardens",
    "widths": [
     500
    ]
@@ -8735,6 +8831,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lon_052-the-gnarled-beech-of-hampstead-heath-fc82fe90.jpg": {
+   "base": "lon_052-the-gnarled-beech-of-hampstead-heath-fc82fe90",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/lon_053-the-twisted-sweet-chestnut-of-greenwich-park-ca9231c6.jpg": {
    "base": "lon_053-the-twisted-sweet-chestnut-of-greenwich-park-ca9231c6",
    "widths": [
@@ -8995,6 +9097,12 @@
   },
   "https://ancienttrees.app/photos/lyt_001-the-lytham-sweet-chestnut.jpg": {
    "base": "lyt_001-the-lytham-sweet-chestnut",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/maa_010-the-tulip-trees-of-nolenspark.jpg": {
+   "base": "maa_010-the-tulip-trees-of-nolenspark",
    "widths": [
     500
    ]
@@ -9395,6 +9503,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mnc_001-the-monterey-cypress-over-the-creek-40d3a422.jpg": {
+   "base": "mnc_001-the-monterey-cypress-over-the-creek-40d3a422",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-crown.jpg": {
    "base": "mnc_002-the-fig-in-manaccan-church-wall-crown",
    "widths": [
@@ -9415,6 +9529,12 @@
   },
   "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-base.jpg": {
    "base": "mnc_002-the-fig-in-manaccan-church-wall-base",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-4f9824f5.jpg": {
+   "base": "mnc_002-the-fig-in-manaccan-church-wall-4f9824f5",
    "widths": [
     500
    ]
@@ -9699,6 +9819,12 @@
   },
   "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg": {
    "base": "mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg": {
+   "base": "mel_028-english-oak-of-the-abbotsford-convent",
    "widths": [
     500
    ]
@@ -11975,6 +12101,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pgi_006-the-holm-oaks-of-giardini-del-frontone.jpg": {
+   "base": "pgi_006-the-holm-oaks-of-giardini-del-frontone",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/67/Villa_Colle_del_Cardinale_-_Pianta_secolare.jpg": {
    "base": "pgi_013-the-cedar-of-villa-del-colle-del-cardinale",
    "widths": [
@@ -12007,6 +12139,12 @@
   },
   "https://ancienttrees.app/photos/pbo_001-the-giant-sequoia-of-the-orton-hall-avenue-b57c3977-x3.jpg": {
    "base": "pbo_001-the-giant-sequoia-of-the-orton-hall-avenue-b57c3977-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pcg_001-strangler-fig-of-peucang-island.jpg": {
+   "base": "pcg_001-strangler-fig-of-peucang-island",
    "widths": [
     500
    ]
@@ -13990,6 +14128,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/stg_005-the-old-plane-of-quai-de-la-bruche-403858eb.jpg": {
+   "base": "stg_005-the-old-plane-of-quai-de-la-bruche-403858eb",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/228427600/medium.jpeg": {
    "base": "stg_005-the-old-plane-of-quai-de-la-bruche",
    "widths": [
@@ -14080,6 +14224,12 @@
   },
   "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa-x3.jpg": {
    "base": "snd_001-the-sunderland-buttonball-tree-9689a5aa-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/swd_001-buttressed-giant-of-radhanagar-beach.jpg": {
+   "base": "swd_001-buttressed-giant-of-radhanagar-beach",
    "widths": [
     500
    ]
@@ -14333,6 +14483,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tgr_002-queensland-kauri-of-yatton-park.jpg": {
+   "base": "tgr_002-queensland-kauri-of-yatton-park",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1b/Oliveira_Bi-milenar_-_Pedras_Del_Rei_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2854843185074%29.jpg": {
    "base": "tav_001-oliveira-real-of-pedras-d-el-rei",
    "widths": [
@@ -14427,6 +14583,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/00/20191025_DenHaagPostzegelboom.jpg": {
    "base": "hag_004-the-postzegelboom",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hag_013-the-mesdag-garden-oak.jpg": {
+   "base": "hag_013-the-mesdag-garden-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hag_013-the-mesdag-garden-oak-c2c03601-x2.jpg": {
+   "base": "hag_013-the-mesdag-garden-oak-c2c03601-x2",
    "widths": [
     500
    ]
@@ -16045,6 +16213,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2a/Japanese_White_Pine_%27Hiroshima_Survivor%27%2C_30_April_2012.JPG": {
    "base": "wdc_025-the-yamaki-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum.jpg": {
+   "base": "wdc_040-alexandria-bicentennial-sweet-gum",
    "widths": [
     500
    ]
