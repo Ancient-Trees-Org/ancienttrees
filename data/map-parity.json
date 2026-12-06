@@ -1,482 +1,492 @@
 {
- "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
- "rows": [
-  {
-   "what": "A tapped tree's card header at the largest text: the name wraps to three lines and the species to two, instead of being cut between the share and close circles",
-   "since": "2026-11-30",
-   "web": "map-card-js.ts: the card's title is ordinary wrapping text in a card that grows, so nothing is cut; nothing owed",
-   "ios": "TreePlaceSheet.swift TreePlaceHeader: lineLimit 3 and 2, the header stops growing at accessibility2",
-   "android": "MapTab.kt TreePlaceHeader: maxLines 3 and 2, centred",
-   "status": "done",
-   "owed": ""
-  },
-  {
-   "what": "The map's filter chips stop growing at the largest text",
-   "since": "2026-11-30",
-   "web": "the browser's own zoom scales the whole page; there is no separate text size to cap",
-   "ios": "MapTab.swift map-filters-shelf: dynamicTypeSize up to accessibility1 (one chip had taken the screen's width at AX5)",
-   "android": "chips scale with the font scale as Compose does; Android's largest font scale is 2.0, well under iOS AX5, and the shelf scrolls",
-   "status": "one-sided",
-   "owed": "",
-   "why": "Each platform's own text-size range: iOS AX5 is far beyond Android's 2.0 font scale and the web's page zoom, so only the iPhone needed a cap"
-  },
-  {
-   "what": "The small maps (tree page corner and strip, Edit tree's Where it stands) follow light and dark and wear our own style, with the dot ring in the slate ground",
-   "since": "2026-11-30",
-   "web": "the website's maps stay light: no dark map style is served to the web (none of site/src names map-style-dark), as AllTrails' website stays light with the phone on dark (CONVENTIONS.md)",
-   "ios": "MapInset.swift: dark from the view's colorScheme (not UITraitCollection.current in a task), redrawn when it changes; EditTree.editMap uses MapInset, no longer MapKit; ring 0x222528",
-   "android": "MapInset.kt already used Brand.dark and our styles in Edit tree; ring 0xFF222528",
-   "status": "one-sided",
-   "owed": "",
-   "why": "The website's maps have no dark style (a page, light like AllTrails' site); the phones follow the app's light or dark"
-  },
-  {
-   "what": "The map's search shows at most two public people under the trees and places; a tap opens the profile",
-   "since": "2026-11-30",
-   "web": "search-form.ts peopleAsk/peopleHtml: three letters, word start, two rows under People, signed in only, a link to /profile; the map stays as it was",
-   "ios": "MapSearch.swift peopleShown and personRow, plus a People lane; MapTab.take pushes .person and leaves the map as it was",
-   "android": "MapSearch.kt PersonResultRow and Lane.PEOPLE; MapTab.take opens the person and leaves the map as it was; -peopledemo as on the iPhone (screenshots side by side 2026-11-30, drafts/design-2026-11-30-search-people)",
-   "status": "done",
-   "owed": ""
-  },
-  {
-   "what": "The locate arrow, faded out under a high sheet or a tree card, takes no tap",
-   "since": "2026-11-27",
-   "web": "to check: whether the explore and city maps' locate control can be tapped while a sheet covers it",
-   "ios": "TreeMap.swift: view.isUserInteractionEnabled = place.alpha > 0.05",
-   "android": "MapTab.kt: the controls leave the tree once recentrePlacement's alpha is 0.01 or less (ButtonWalk map-full, map-pin)",
-   "status": "open",
-   "owed": "web: check the locate control under a covering sheet"
-  },
-  {
-   "what": "A chosen tree's card dragged down closes back to the list and the tab bar stays",
-   "since": "2026-11-26",
-   "web": "no tab bar on the website, so nothing steps away; the web sheet's card closes with its cross or a tap on the map",
-   "ios": "PinSelection in TreePlaceSheet.swift: peek or bar with a tree chosen lets it go, bar becomes peek; MapTab mapTakesScreen only with no tree (TreeCardDragWalk)",
-   "android": "MapTab.kt LaunchedEffect(sheet.height): BAR with a tree chosen lets it go and settles on PEEK",
-   "status": "one-sided",
-   "why": "the tab bar this guards exists only in the apps"
-  },
-  {
-   "what": "A filter that hides the chosen tree closes its card; a My trees lane switch frames that lane's trees; the location-off chip shortens at large text",
-   "since": "2026-11-26",
-   "web": "to check: the explore map's filter chips and the profile map's lanes do the same (map-card-js.ts, tree-pins-js.ts)",
-   "ios": "MapTab .onChange(of: filters) with MapFilters.keepsCard; CollectView.laneRegion through TreeMap.moveTo; whereChip ViewThatFits (WalkFindingsTests)",
-   "android": "MapTab.kt LaunchedEffect(filters) closes the card when MapFilters.keeps says no; MyTrees.kt laneBox through moveTo on a lane switch; LocationOffChip FitsOrElse, clear of the locate arrow (WalkFindingsTest, 2026-11-26)",
-   "status": "open",
-   "owed": "web: check the explore filter chips and profile lanes"
-  },
-  {
-   "what": "The trees come back on the map after a light/dark switch while it is open",
-   "since": "2026-11-25",
-   "web": "nothing to fix: the website map does not swap its style when the phone changes theme",
-   "ios": "TreeMap.DrawnTrees.forget() on a style reload clears everything that decides a redraw (MapStyleReloadTests); before, the pins stayed away until a pan",
-   "android": "nothing to fix: TreeMapView.kt sets the tree layers in every setStyle callback and keeps no drawn memo across it",
-   "status": "one-sided",
-   "why": "a bug in the iPhone's own redraw memo; the other platforms never had that memo"
-  },
-  {
-   "what": "A tapped pin's card lets go with a short swipe down: 56 of drag or a 125/s flick (Material 3's sheet thresholds)",
-   "since": "2026-11-24",
-   "web": "on a phone the card floats over the map (Airbnb's mobile site) and a tap on the map lets it go; it has no sheet to swipe",
-   "ios": "BottomSheet.swift onEnded, from the card stop; the numbers in CardSwipe (CardSwipeTests, 2026-11-26)",
-   "android": "MapSheet.kt settle, from the card stop; the numbers in CardSwipe.kt (CardSwipeTest, 2026-11-26)",
-   "status": "one-sided",
-   "why": "the phones hold the tree in their sheet, the web's phone map uses Airbnb's floating card (CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\"), so there is no swipe to tune"
-  },
-  {
-   "what": "The map itself: zoom buttons, one locate button, the place kept in the address, the trees, the card, the list that lights a pin",
-   "since": "2026-11-20",
-   "web": "one component, atTreeMap (tree-map-js.ts), on the city map, /explore, the country and state maps and the profile map; the fullscreen button (city map only) and the city map's own locate button are gone; the state pages' map stays an embedded box (no scroll zoom, no locate)",
-   "ios": "one map, TreeMap.swift, on every map screen",
-   "android": "one map, TreeMapView.kt, as iOS",
-   "status": "one-sided",
-   "why": "the same map on each platform; the controls follow the platform (MapLibre's buttons on the web, the app's own recentre button over the sheet, CONVENTIONS.md \"A my-location control over a bottom sheet\")"
-  },
-  {
-   "what": "The profile map follows the tab: Collected shows the trees you collected (and your own), Want to visit the trees you saved",
-   "since": "2026-11-20",
-   "web": "myTreesMapScript (map.ts) filters on the tab; frame made once, kept on a tab switch",
-   "ios": "Collect.swift coverMap follows `lane`; frame made once",
-   "android": "MyTrees.kt TreeMapView follows `lane`, as iOS; frame made once",
-   "status": "done",
-   "decided": "Hidde, 2026-11-20: \"bouw dit overal\" (before: the web showed both lanes at once, the apps only Collected)"
-  },
-  {
-   "what": "The one tree pin: moss disc, white ring, species in white, 1.5x when chosen, moss dots",
-   "since": "2026-11-20",
-   "web": "tree-pins-js.ts from PIN_SPEC (lib/map.ts)",
-   "ios": "TreeMap.swift pin(colour:...), the source of the numbers; qa pin_spec_problems() holds the web to it",
-   "android": "TreeMapView.kt pinBitmap(), PinRules; qa android_pin_problems() holds it to PIN_SPEC",
-   "status": "done"
-  },
-  {
-   "what": "A dot only where it stands clear of every pin and every other dot (Airbnb's mini-pins); the rest wait for a zoom",
-   "since": "2026-11-20",
-   "web": "tree-pins-js.ts place(): dots filtered to those that clear the full pins",
-   "ios": "TreeMap.swift: dots and minis a symbol layer that may not overlap, under the pins (2026-11-20, in the next build)",
-   "android": "TreeMapView.kt: the same symbol layers (2026-11-20, in the next build)",
-   "status": "done"
-  },
-  {
-   "what": "Pointing at a tree, in the list or on the map, lights its pin",
-   "since": "2026-11-20",
-   "web": "atPinsFollowList and the pin's and dot's own hover (tree-pins-js.ts) on every map: the pin turns full and chosen-looking over the rest and moves no other pin; the card waits for a click (Airbnb)",
-   "ios": "none",
-   "android": "none",
-   "status": "one-sided",
-   "why": "a phone has no pointer to hover with; Airbnb's apps have none either"
-  },
-  {
-   "what": "A tapped pin's card",
-   "since": "2026-10-24",
-   "web": "Airbnb's card floats on the map (map-card-js.ts): beside the pin, or above or below it where the map is too narrow for either side (2026-11-20), never over its own pin; its photograph loads at once",
-   "ios": "the tree's own card rises in the sheet (Apple Maps)",
-   "android": "as iOS",
-   "status": "one-sided",
-   "why": "Hidde chose both, CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\" (2026-10-19, 2026-10-24)"
-  },
-  {
-   "what": "A tree chosen at launch (-select) while it is a dot",
-   "since": "2026-11-20",
-   "web": "the chosen tree is always a full pin (tree-pins-js.ts)",
-   "ios": "not seen (the 2026-11-20 check opened Baarn without a choice)",
-   "android": "TreeMapView.kt: the chosen tree's small pin and dot step aside while its big pin is drawn (singlePins(without), the dots filter), as iOS pinPredicate(without:) does (2026-11-28)",
-   "status": "done"
-  },
-  {
-   "what": "The nearest tree, when no tree is in view",
-   "since": "2026-11-20",
-   "web": "/explore: the one place card (browse-card.ts placeCardHtml), no photograph, name, km and city",
-   "ios": "MapTab.swift emptyHere: EmptyPlaceRow, tree icon, name, distance in the reader's units and city",
-   "android": "MapTab.kt: the same row as iOS",
-   "status": "open",
-   "owed": "web: the distance in the reader's units (a .dist span for units-js.ts), as the apps say miles where the reader reads miles; it says km always"
-  },
-  {
-   "what": "Zoomed out, the list turns to the cities in view",
-   "since": "2026-11-01",
-   "web": "none since 2026-11-20: the city map's list stays its own trees at every zoom, the other places stay pins; /explore lists the trees in view",
-   "ios": "none: the map's list is always the trees in view",
-   "android": "none, as iOS",
-   "status": "done",
-   "decided": "Hidde, 2026-11-20, both shown side by side: \"B, bomen in beeld\""
-  },
-  {
-   "what": "The map search field: the whole field takes a tap, a grey clear cross at its end",
-   "since": "2026-11-22",
-   "web": "fixed 2026-11-22: the explore field was only as wide as its text and showed the browser's blue cross halfway; now it fills the pill with our grey cross; on a desktop the bar's field is the map's search and the panel has none (AllTrails' /explore, Hidde 2026-11-22), on a phone the sheet keeps its field",
-   "ios": "the system search field: whole field tappable, grey clear cross",
-   "android": "as iOS",
-   "status": "one-sided",
-   "why": "a web layout fault only; the phones already behave this way"
-  },
-  {
-   "what": "A city picked in the search on the big map",
-   "since": "2026-11-22",
-   "web": "opens the city's own page (/<city>), from /explore as from every other field; a country still frames /explore",
-   "ios": "frames the city on the one map, under the city's header",
-   "android": "as iOS",
-   "status": "one-sided",
-   "why": "the app has one map and no second Zurich; the website had two (the /explore panel and the city page) and Hidde wants one, the city page (2026-11-22)"
-  },
-  {
-   "what": "Touch and hold (right-click on a computer) drops a pin: Dropped pin, its coordinates, Add a tree here, Directions",
-   "since": "2026-11-22",
-   "web": "tree-map-js.ts on every full map (not the small maps inside a page): right-click or a half-second hold, MapLibre's marker in red, a card at the pin; Add a tree here fills the contribute form's Where with the coordinates",
-   "ios": "TreeMap onLongPress on the Map tab: a red SF Symbols pin above the trees, the card in the sheet (DroppedPin.swift); Add a tree here opens the add flow, its place map at the pin when the photo has no location",
-   "android": "TreeMapView onLongPress on the Map tab: MapLibre's red marker, the card in the sheet, back takes it away",
-   "status": "done",
-   "decided": "Hidde, 2026-11-22: \"1 sounds cool but the interactio is quite specific and delecat can you build it exactly as them?\""
-  },
-  {
-   "what": "No crash when a tree pin layer's name is drawn twice (build 41 crash, 2026-11-20)",
-   "since": "2026-11-24",
-   "web": "nothing to change: maplibre-gl adds its tree layers once per map and updates the source in place",
-   "ios": "TreeMap.swift swaps a new source and new layers on every redraw; names carry the style state's seq (MapLayers.layerID) and every tree layer goes through addFresh",
-   "android": "nothing to change: TreeMapView.kt installLayers adds fixed-name layers once per style and updates the one source with setGeoJson",
-   "status": "one-sided",
-   "why": "only the iPhone renames its layers on every redraw, so only it could meet a name twice"
-  },
-  {
-   "what": "No error when a tapped pin's card closes while it opens on a phone-width web map (web_errors, 2026-11-25)",
-   "since": "2026-11-25",
-   "web": "map-card-js.ts reads the card's position for the phone ease only while the card is still up",
-   "ios": "nothing to change: the card is a SwiftUI view, never read after it is gone",
-   "android": "nothing to change: the card is a Compose view, never read after it is gone",
-   "status": "one-sided",
-   "why": "a script reading a removed DOM element is a web-only fault; the card behaves the same everywhere"
-  },
-  {
-   "what": "A desktop web map with no room beside, above or below a pin moves the pin aside so its card never covers it (2026-11-26, the California state map's walk)",
-   "since": "2026-11-26",
-   "web": "map-card-js.ts place(): when no side fits, panBy sideways (pin to 40 px from the left) or down below the card, then places again",
-   "ios": "nothing to change: the phone card stands at the bottom and the map eases the pin above it",
-   "android": "nothing to change: same bottom card as iOS",
-   "status": "one-sided",
-   "why": "only a desktop web map puts the card beside the pin; the phones already move the map to keep the pin clear"
-  },
-  {
-   "what": "Your own trees' photo pins are added to the map on the main thread",
-   "since": "2026-11-26",
-   "web": "nothing to do: MapLibre GL JS runs in the page's one thread",
-   "ios": "nothing to do: MapKit annotations are set from the main actor (TreeMap.swift)",
-   "android": "TreeMapView.kt: style.addImage for your photo pins in Dispatchers.Main.immediate (SignedInRoundTrip)",
-   "status": "one-sided",
-   "why": "A thread rule of MapLibre Native on Android; the other platforms have no worker thread on this path."
-  },
-  {
-   "what": "MapTab.body split into screen, mapLayer, sheetHeader and sheetContent so CI's type-checker finishes (2026-11-26); nothing a person sees changes",
-   "since": "2026-11-26",
-   "web": "nothing to change: no web code involved",
-   "ios": "MapTab.swift: the same views and modifiers, moved into four properties",
-   "android": "nothing to change: Compose has no such limit and the map behaves the same",
-   "status": "one-sided",
-   "why": "a Swift compiler limit, not map behaviour"
-  },
-  {
-   "what": "The website's map panels share one place head and intro (PlaceHead.astro, PlaceIntro.astro): /explore gets the city page's crumbs, title, share circle, intro with Read more and the ambassador box above Highlights; a searched country retitles the head (2026-11-26)",
-   "since": "2026-11-26",
-   "web": "ExploreMap.astro, [city].astro, [country].astro, TranslatedCityPage.astro through PlaceHead and PlaceIntro; map.ts _headFor",
-   "ios": "nothing to change: the map tab's sheet already draws one place header for every place (MapTab.swift sheetHeader)",
-   "android": "nothing to change: the map tab's TreePlaceHeader is already one header",
-   "status": "one-sided",
-   "why": "it brings the website's panels together; the phones already draw one header"
-  },
-  {
-   "what": "One map on the website, step 1 (Hidde, 2026-11-26): /explore's trees-in-view list moved word for word into site/src/lib/view-list-js.ts so the city map can use it; nothing a person sees changes",
-   "since": "2026-11-26",
-   "web": "map.ts exploreMapScript includes viewListJs(); the list, its count, Highlights, Collected, rows and empty state are unchanged",
-   "ios": "nothing to change: the app's map tab is already one map with one list (MapTab.swift)",
-   "android": "nothing to change: the map tab is already one map with one list",
-   "status": "one-sided",
-   "why": "the website catching up with the phones, which already have one map"
-  },
-  {
-   "what": "One map on the website, step 2 (Hidde, 2026-11-26), Tokyo first (lib/one-map.ts ONE_MAP_CITIES): a city page's cross beside share, or moving the map off the city, turns the panel into the map's trees in view and the address into /explore#map=...; Back brings the city's panel back",
-   "since": "2026-11-26",
-   "web": "city-view-js.ts in cityMapScript, the list from view-list-js.ts, its data from /api/map-view/<lang>.json; PlaceHead's close",
-   "ios": "the map tab already shows a place's header and list and drops them when you move the map yourself (MapTab onUserMove); nothing to change",
-   "android": "the map tab does the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones, which already have one map"
-  },
-  {
-   "what": "One map on the website, step 3 (Hidde, 2026-11-26: \"A, fly and fade\"): a city picked in the search on /explore or on a one-map city page flies the map there, then opens the city's page at that view behind the browser's cross-page fade",
-   "since": "2026-11-26",
-   "web": "fly-to-city-js.ts atFlyToCity from map.ts atMapPlace and city-view-js.ts atMapPlace; Base.astro pageswap/pagereveal and style.css @view-transition",
-   "ios": "MapSearch already frames a picked city on the same map with no new screen; nothing to change",
-   "android": "the map search does the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones, which already stay on one map"
-  },
-  {
-   "what": "One map on the website, step 4 (Hidde, 2026-11-26): a link to a tree on the map (#tree=<id>: a tree page's bigger map, a visitor card's app-only tree, a tree picked in a map's search) flies to the tree and opens its card, on every city page and on /explore",
-   "since": "2026-11-26",
-   "web": "city-map-script.ts openOnTree and _searchTree, map.ts _openTree and #tree=, search-form.ts tree rows carry data-pk tree, TreeDetail.astro expandUrl",
-   "ios": "the tree page's full-map button and a searched tree already open the map on the tree with it chosen; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones"
-  },
-  {
-   "what": "One map, amended (Hidde, 2026-11-27: \"ja maak gewoon airbnb na\"): on a one-map city page the first drag or zoom by hand turns the city's panel into the trees in view, Airbnb's way; the cross beside share is gone",
-   "since": "2026-11-27",
-   "web": "city-view-js.ts moveend after a move of your own (drag, or a zoom by wheel, pinch, double click or + and -, read on the map itself since a wheel zoom carries no originalEvent; map.ts ends /explore's search the same way); PlaceHead.astro without the close button",
-   "ios": "MapTab onUserMove already drops a place's header and list on the first move by hand; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones"
-  },
-  {
-   "what": "One map on country pages (Hidde, 2026-11-27: \"Eerst landpagina's\"): the country map draws the other countries' trees too, and a drag or zoom of your own turns its panel into the map's trees in view at /explore#map=...",
-   "since": "2026-11-27",
-   "web": "map.ts countryMapScript opts.oneMap: NEARBY from /api/pins.json and cityViewJs; [country].astro passes the words",
-   "ios": "the map tab already shows a country's header and list and drops them on a move by hand; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones"
-  },
-  {
-   "what": "One map, no reload (Hidde, 2026-11-27: \"ok bouw optie 2\", after the fly and fade showed Lisbon twice): a city picked in the search on any web map flies there, then that city's page is swapped in where the map landed, without a page load, Airbnb's way; the address becomes /<city>#map=...",
-   "since": "2026-11-27",
-   "web": "soft-nav-js.ts in Base.astro's head (listener record, page swap, history entries per page), fly-to-city-js.ts hands over to it; tree-map-js.ts window.atMainMap; the cross-page fade is gone",
-   "ios": "MapSearch frames a picked city on the same map with no new screen; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones, which never load a screen for this"
-  },
-  {
-   "what": "Where a tree was opened from (Hidde, 2026-11-27: \"op alle paginas ... waar mensen klikken op bomen\"): a pin's card on the map names its tap \"map/pin\" for tree_opened's `from`",
-   "since": "2026-11-27",
-   "web": "nothing to change: the website has no tree_opened; a tree page's visit already carries the page it came from in Google Analytics (the referrer)",
-   "ios": "MapTab.swift: TreePlaceBody's onOpen calls TreeSource.mark(\"map/pin\") (Kit/TreeSource.swift)",
-   "android": "MapTab.kt: TreePlaceBody's onOpen calls TreeSource.mark(\"map/pin\") (ui/TreeSource.kt)",
-   "status": "one-sided",
-   "why": "app measurement only; the website measures where a page was reached from with GA's own referrer"
-  },
-  {
-   "what": "A tapped pin stays where the finger put it (Hidde, 2026-11-27: \"dan verspringt de hele kaart\"): the card rising or falling no longer slides the map; only a pin the card would cover is brought up",
-   "since": "2026-11-27",
-   "web": "nothing to change: the website's card opens beside its pin and the map does not move (map-card-js.ts)",
-   "ios": "TreeMap.swift: settle() keeps the coordinate under the inset's middle when the inset changes for a chosen or released tree; pinNeedsMove/pinHidden decide when it is brought in (TreeMapPinTapTests); a tap ends an earlier flight (lastMove), so the first tap after launch or a pan holds still too (build 45 walk 1); a pin on screen but in the card's strip slides only as far as it must (TreeMap.nudge, build 45 pass 3)",
-   "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest); a tap ends an earlier flight (holder.lastMove), as on iOS; a pin on screen but in the card's strip slides only as far as it must (PinTap.shift and nudge(), PinTapTest, build 45 pass 3)",
-   "status": "done"
-  },
-  {
-   "what": "One map on US state pages (Hidde, 2026-11-27: \"Ja, staatpagina's\"): the state page takes the country page's skeleton (sheet over or beside a full map, filter row), draws the neighbours' trees, and a drag or zoom of your own turns the panel into the map's trees in view",
-   "since": "2026-11-27",
-   "web": "united-states/[state].astro on [country].astro's skeleton, countryMapScript with sheet and oneMap",
-   "ios": "the app has no state screen; a state is a place on the one map; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website catching up with the phones"
-  },
-  {
-   "what": "One map, Back and languages (Hidde, 2026-11-29: \"1 en 2 en 3 klinken goed\"): Back after leaving a place's panel by a drag or zoom flies the map home to where the place's panel stood; on a translated page a city picked in the search goes to its page in that language where one is built (flown to and swapped in place), else to its English page by an ordinary load",
-   "since": "2026-11-29",
-   "web": "city-view-js.ts (_placeHash, popstate easeTo), fly-to-city-js.ts (flyToCityJs(lang), atFlyToCityPage)",
-   "ios": "the app's map has no browser Back and one language per phone; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "browser history and per-language URLs exist only on the web"
-  },
-  {
-   "what": "The map's dark style follows the app's own Appearance setting, not only the phone's (walk 1 on Android build 8: Settings > Dark mode > Dark left the map light)",
-   "since": "2026-11-29",
-   "web": "nothing to change: the website has no Appearance setting of its own; its map follows the page's colour scheme",
-   "ios": "TreeMap.swift MapWithControls: registerForTraitChanges on userInterfaceStyle, which the app's Appearance overrides, swaps the style URL",
-   "android": "TreeMapView.kt: reads Brand.dark (Theme.kt LocalDark, Settings' Appearance over the phone) and swaps the style when it changes (applyStyle); MapInset thumbnails follow it too",
-   "status": "done"
-  },
-  {
-   "what": "The pin map for your own tree moves it on your account, and opens on a country when its start is only the no-fix guess (ESC-2026-11-28, a reader in Ferrara)",
-   "since": "2026-11-29",
-   "web": "nothing to change: the website adds no trees with a pin map of its own",
-   "ios": "owed: PlacePin only sends a correction, and the place step opens on 400 m at the Dam-square guess (CA-2026-11-29-ios-own-pin)",
-   "android": "PlacePin onPlaced, PinStart.span, MyTrees.update(at =) (2026-11-29)",
-   "status": "open",
-   "owed": "ios: copy PinStart and the own-tree Move the pin from Android (CA-2026-11-29-ios-own-pin)"
-  },
-  {
-   "what": "One place head on every web map (Hidde, 2026-11-29: \"de titel etc moet zo worden als de stadspagina\"): the map's own head (/explore, and a place's panel once you move the map) is a place head, \"The ancient tree <em>map</em>\" with the world's tree count above, written by the one function placeTitleHtml (place-head.ts) that PlaceHead.astro and every map script use",
-   "since": "2026-11-29",
-   "web": "place-head.ts (placeTitleHtml, placeCrumbsHtml, placeHeadJs, worldHead, oneMapView); map.ts _headFor and city-view-js.ts _viewHead retitle through atPlaceTitle",
-   "ios": "the app's map has no panel head of this kind; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "a web panel head; the phones' map screen has none"
-  },
-  {
-   "what": "One map page script, step 2 (Hidde, 2026-11-29: \"dit is de hele reden dat ik naar 1 kaartscript wil\"): the country and state maps run the city map's script (map-page-script.ts mapPageScript) as place views; countryMapScript is gone. Every place now frames the same way (fitHome: above a phone's sheet, below the filter row, refit on resize until you move the map), and a #tree= link or a tree search opens on country and state maps too",
-   "since": "2026-11-29",
-   "web": "map-page-script.ts (mapPageScript, areaMapScript); city-map-script.ts cityMapScript is a thin place view; city-view-js.ts calls fitHome",
-   "ios": "the app has one map screen already; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website's scripts catching up with the phones' one map"
-  },
-  {
-   "what": "One map page script, step 3 (Hidde, 2026-11-29): /explore is the one map's world view (map-page-script.ts with world-js.ts); exploreMapScript is gone. Its list, pins, filters, search and leave logic are the place maps' own; what only the world view does (timezone start, #near, #@town, #country, a searched country holding the map, the register layer) is one module",
-   "since": "2026-11-29",
-   "web": "map-page-script.ts (world: true, inline map-view body), world-js.ts, city-view-js.ts (WORLD, _viewApply), map-view-body.ts shared with /api/map-view",
-   "ios": "the app's map is one screen already; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website's scripts catching up with the phones' one map"
-  },
-  {
-   "what": "One map page script, steps 4 and 5 (Hidde, 2026-11-29: \"zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel\"): the tree page's small map and its \"show us where it is\" map are atTreeMap embedded (no zoom buttons on the inset, no card); the profile and account map is map-page-script.ts's mine view; qa check_one_map_script() refuses a MapLibre map or an atTreeMap call anywhere else",
-   "since": "2026-11-29",
-   "web": "tree-page-js.ts (atTreeMap embedded, controls false, card false), tree-map-js.ts (controls, card, scrollZoom options), map-page-script.ts myTreesMapScript, qa check_one_map_script",
-   "ios": "the app's tree screen inset and profile map are its one TreeMap already; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website's scripts catching up with the phones' one map"
-  },
-  {
-   "what": "With no location fix a pin map (where does it stand, move the pin) opens on your country, not a street at Dam square: the profile's country, then the phone's region, else Western Europe (Hidde, 2026-11-29: \"Yes, build it\")",
-   "since": "2026-11-29",
-   "web": "nothing to change: the website has no pin picker; the contribute form takes words and a photo's own location",
-   "ios": "Kit/PinStart.swift opening(); CollectSheet.opening() for the place step and PlacePin for your own tree (PinStartTests)",
-   "android": "ui/PinStart.kt opening(); CollectSheet place step, DraftTree and OwnTree PlacePin startAt (PinStartOpeningTest)",
-   "status": "one-sided",
-   "why": "a phone-only screen; the website has no map to place a pin on"
-  },
-  {
-   "what": "One map page script, step 6 (Hidde, 2026-11-29: \"maak af\"): the tree page's small map and the profile and account map are views of mapPageScript itself ({kind: \"tree\"}, {kind: \"mine\"}), so every web map goes through one script; the map's head counts the trees the map draws (its pins), not only those with a page; the deploy check walks the tree view (pins around it, no buttons, a tap opens the city map on the tree) and runs /account",
-   "since": "2026-11-29",
-   "web": "map-page-script.ts (MapView: place, world, tree, mine; mineViewJs), tree-page-js.ts treeViewJs, place-head.ts worldHead counts viewListData features, pagecheck.py walk_tree_view and /account, qa check_one_map_script refuses mapScript() outside mapPageScript",
-   "ios": "the app's map is one TreeMap already; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "the website's scripts catching up with the phones' one map"
-  },
-  {
-   "what": "The tree page's small map carries the trees around it in the page (within 3 km, at most 120, written at build) instead of fetching every pin on the map (/api/pins.json about 80 KB over the wire plus the species file) to draw three or four",
-   "since": "2026-11-30",
-   "web": "site/src/lib/pins-around.ts pinsAround(); tree-page-js.ts treeViewJs(around); [city]/[tree].astro and TranslatedTreePage.astro pass it",
-   "ios": "the app's tree screen reads its trees from the feed it already holds; nothing to change",
-   "android": "the same as iOS; nothing to change",
-   "status": "one-sided",
-   "why": "a web page weight fix; the apps hold the feed already"
-  },
-  {
-   "what": "At night the map is neutral slate (land #222528, lighter roads, blue water, green only in parks) instead of olive near black, and the back-to-me button wears Brand.raised (#2C2C2E at night) instead of pure black",
-   "since": "2026-11-30",
-   "web": "the website has no dark map; it keeps the light style in every appearance",
-   "ios": "TreeMap.swift MapStyle.dark reads site/public/assets/map-style-dark.json (scripts/map_style_dark.py); RecentreButton on Brand.raised",
-   "android": "TreeMapView.kt STYLE_DARK reads the same file; MapTab.kt's back-to-me button on brand.raised",
-   "status": "one-sided",
-   "why": "only the phones follow dark mode; the style is one file both phones fetch, so they cannot differ"
-  },
-  {
-   "what": "The map tab's collapsed list (the bar stop, tab bar stepped away) is Airbnb's lip, measured on Hidde's phone: 96 points high, the handle's middle 18 below its top, the count's middle 49, the count in medium weight and dark ink",
-   "since": "2026-11-30",
-   "web": "the website's map pages have no tab bar that steps away and no bar stop; their list sheet keeps its own stops",
-   "ios": "BottomSheet.swift: gripRow 24 at a results sheet's .bar, handle top 16, bar stop 24 + header - 7; MapTab.swift countStrip .brand(16, .medium), Brand.ink, top 16 and bottom 2 at .bar",
-   "android": "MapSheet.kt: the same grip row, handle and stop at BAR; MapTab.kt CountStrip FontWeight.Medium, ink, the same paddings",
-   "status": "one-sided",
-   "why": "only the phones have the full-map state where the tab bar steps away (Hidde, 2026-11-30: 'deze vorm is bedoelt als het menu onderin weg is')"
-  },
-  {
-   "what": "The map tab with a species filter and none of that species near: under the header \"No trees in view\", Android adds \"No tree of ours within fifty kilometres.\"; the iPhone shows the header alone (simulator, Amsterdam, Moreton Bay Fig, 2026-12-03)",
-   "since": "2026-12-03",
-   "web": "the website's map pages have no tab bar over the list sheet; their empty state is their own",
-   "ios": "MapTab.swift draws the same Text with .padding(.top, 30), but in this state it does not show at all: only the header",
-   "android": "MapTab.kt: the line moved from 30 to 8 below the header, so at peek it clears the tab bar instead of hiding half under it (CA-2026-11-29-walk1-species-empty, seen on the emulator before and after)",
-   "status": "open",
-   "owed": "decide which is right: Android drops the line as the iPhone does, or the iPhone gets it back; until then Android's line is at least readable"
-  },
-  {
-   "what": "The words on the map tab and map search (filter chips, sheet headings, empty states, distance labels) in the phone's own language, eight languages",
-   "since": "2026-12-04",
-   "web": "the website's maps already speak eight languages through UIStrings (site/src/lib/i18n.ts), per URL rather than per phone",
-   "ios": "MapTab.swift strings through String(localized:) and Localizable.xcstrings; no change to what the map draws or does",
-   "android": "MapTab.kt and MapSearch.kt strings moved to res/values*/strings_i18n.xml; localeFilters no longer English only; no change to what the map draws or does",
-   "status": "one-sided",
-   "owed": "nothing",
-   "why": "words only, the same on both phones; the website speaks the same eight languages per URL instead of per phone, by design (CONVENTIONS.md 'Translating an APP')"
-  },
-  {
-   "what": "The tree page's 'suggest a better pin' dialog no longer throws when its distance label or send button is missing from the markup",
-   "since": "2026-12-04",
-   "web": "tree-page-js.ts paintMoved() returns early without .pin-moved or .pin-send; the map and what it draws are unchanged",
-   "ios": "no change: the app moves a pin in its own edit screen",
-   "android": "no change: the app moves a pin in its own edit screen",
-   "status": "one-sided",
-   "owed": "nothing",
-   "why": "a web-only error guard (web_errors.py, 2026-12-04); nothing the phones draw or do differs"
-  },
-  {
-   "what": "A swipe up on a tapped pin's card opens the tree's page, as a tap on the card does",
-   "since": "2026-12-04",
-   "web": "the phone website keeps Airbnb's floating map card: a tap opens the tree, a swipe does nothing, as on Airbnb's mobile site; on a computer the card floats beside the pin",
-   "ios": "BottomSheet.swift: the fitted card gives a third of a swipe up (at most 40) and opens the tree past 56 points or a 125 a second flick (CardSwipe.opens), through PinSelection's open on the map tab, a city's map and My trees",
-   "android": "MapSheet.kt: the same give and the same numbers (CardSwipe.opens), cardOpen on MapTab.kt and MyTrees.kt",
-   "status": "one-sided",
-   "owed": "nothing",
-   "why": "the phones carry Apple Maps' and Google Maps' sheet, where a place's card swipes up into its page; the phone website copies Airbnb's floating card, which opens on a tap (CONVENTIONS.md 'Swiping a tapped pin's card up')"
-  }
- ]
+  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
+  "rows": [
+    {
+      "what": "A tapped tree's card header at the largest text: the name wraps to three lines and the species to two, instead of being cut between the share and close circles",
+      "since": "2026-11-30",
+      "web": "map-card-js.ts: the card's title is ordinary wrapping text in a card that grows, so nothing is cut; nothing owed",
+      "ios": "TreePlaceSheet.swift TreePlaceHeader: lineLimit 3 and 2, the header stops growing at accessibility2",
+      "android": "MapTab.kt TreePlaceHeader: maxLines 3 and 2, centred",
+      "status": "done",
+      "owed": ""
+    },
+    {
+      "what": "The map's filter chips stop growing at the largest text",
+      "since": "2026-11-30",
+      "web": "the browser's own zoom scales the whole page; there is no separate text size to cap",
+      "ios": "MapTab.swift map-filters-shelf: dynamicTypeSize up to accessibility1 (one chip had taken the screen's width at AX5)",
+      "android": "chips scale with the font scale as Compose does; Android's largest font scale is 2.0, well under iOS AX5, and the shelf scrolls",
+      "status": "one-sided",
+      "owed": "",
+      "why": "Each platform's own text-size range: iOS AX5 is far beyond Android's 2.0 font scale and the web's page zoom, so only the iPhone needed a cap"
+    },
+    {
+      "what": "The small maps (tree page corner and strip, Edit tree's Where it stands) follow light and dark and wear our own style, with the dot ring in the slate ground",
+      "since": "2026-11-30",
+      "web": "the website's maps stay light: no dark map style is served to the web (none of site/src names map-style-dark), as AllTrails' website stays light with the phone on dark (CONVENTIONS.md)",
+      "ios": "MapInset.swift: dark from the view's colorScheme (not UITraitCollection.current in a task), redrawn when it changes; EditTree.editMap uses MapInset, no longer MapKit; ring 0x222528",
+      "android": "MapInset.kt already used Brand.dark and our styles in Edit tree; ring 0xFF222528",
+      "status": "one-sided",
+      "owed": "",
+      "why": "The website's maps have no dark style (a page, light like AllTrails' site); the phones follow the app's light or dark"
+    },
+    {
+      "what": "The map's search shows at most two public people under the trees and places; a tap opens the profile",
+      "since": "2026-11-30",
+      "web": "search-form.ts peopleAsk/peopleHtml: three letters, word start, two rows under People, signed in only, a link to /profile; the map stays as it was",
+      "ios": "MapSearch.swift peopleShown and personRow, plus a People lane; MapTab.take pushes .person and leaves the map as it was",
+      "android": "MapSearch.kt PersonResultRow and Lane.PEOPLE; MapTab.take opens the person and leaves the map as it was; -peopledemo as on the iPhone (screenshots side by side 2026-11-30, drafts/design-2026-11-30-search-people)",
+      "status": "done",
+      "owed": ""
+    },
+    {
+      "what": "The locate arrow, faded out under a high sheet or a tree card, takes no tap",
+      "since": "2026-11-27",
+      "web": "to check: whether the explore and city maps' locate control can be tapped while a sheet covers it",
+      "ios": "TreeMap.swift: view.isUserInteractionEnabled = place.alpha > 0.05",
+      "android": "MapTab.kt: the controls leave the tree once recentrePlacement's alpha is 0.01 or less (ButtonWalk map-full, map-pin)",
+      "status": "open",
+      "owed": "web: check the locate control under a covering sheet"
+    },
+    {
+      "what": "A chosen tree's card dragged down closes back to the list and the tab bar stays",
+      "since": "2026-11-26",
+      "web": "no tab bar on the website, so nothing steps away; the web sheet's card closes with its cross or a tap on the map",
+      "ios": "PinSelection in TreePlaceSheet.swift: peek or bar with a tree chosen lets it go, bar becomes peek; MapTab mapTakesScreen only with no tree (TreeCardDragWalk)",
+      "android": "MapTab.kt LaunchedEffect(sheet.height): BAR with a tree chosen lets it go and settles on PEEK",
+      "status": "one-sided",
+      "why": "the tab bar this guards exists only in the apps"
+    },
+    {
+      "what": "A filter that hides the chosen tree closes its card; a My trees lane switch frames that lane's trees; the location-off chip shortens at large text",
+      "since": "2026-11-26",
+      "web": "to check: the explore map's filter chips and the profile map's lanes do the same (map-card-js.ts, tree-pins-js.ts)",
+      "ios": "MapTab .onChange(of: filters) with MapFilters.keepsCard; CollectView.laneRegion through TreeMap.moveTo; whereChip ViewThatFits (WalkFindingsTests)",
+      "android": "MapTab.kt LaunchedEffect(filters) closes the card when MapFilters.keeps says no; MyTrees.kt laneBox through moveTo on a lane switch; LocationOffChip FitsOrElse, clear of the locate arrow (WalkFindingsTest, 2026-11-26)",
+      "status": "open",
+      "owed": "web: check the explore filter chips and profile lanes"
+    },
+    {
+      "what": "The trees come back on the map after a light/dark switch while it is open",
+      "since": "2026-11-25",
+      "web": "nothing to fix: the website map does not swap its style when the phone changes theme",
+      "ios": "TreeMap.DrawnTrees.forget() on a style reload clears everything that decides a redraw (MapStyleReloadTests); before, the pins stayed away until a pan",
+      "android": "nothing to fix: TreeMapView.kt sets the tree layers in every setStyle callback and keeps no drawn memo across it",
+      "status": "one-sided",
+      "why": "a bug in the iPhone's own redraw memo; the other platforms never had that memo"
+    },
+    {
+      "what": "A tapped pin's card lets go with a short swipe down: 56 of drag or a 125/s flick (Material 3's sheet thresholds)",
+      "since": "2026-11-24",
+      "web": "on a phone the card floats over the map (Airbnb's mobile site) and a tap on the map lets it go; it has no sheet to swipe",
+      "ios": "BottomSheet.swift onEnded, from the card stop; the numbers in CardSwipe (CardSwipeTests, 2026-11-26)",
+      "android": "MapSheet.kt settle, from the card stop; the numbers in CardSwipe.kt (CardSwipeTest, 2026-11-26)",
+      "status": "one-sided",
+      "why": "the phones hold the tree in their sheet, the web's phone map uses Airbnb's floating card (CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\"), so there is no swipe to tune"
+    },
+    {
+      "what": "The map itself: zoom buttons, one locate button, the place kept in the address, the trees, the card, the list that lights a pin",
+      "since": "2026-11-20",
+      "web": "one component, atTreeMap (tree-map-js.ts), on the city map, /explore, the country and state maps and the profile map; the fullscreen button (city map only) and the city map's own locate button are gone; the state pages' map stays an embedded box (no scroll zoom, no locate)",
+      "ios": "one map, TreeMap.swift, on every map screen",
+      "android": "one map, TreeMapView.kt, as iOS",
+      "status": "one-sided",
+      "why": "the same map on each platform; the controls follow the platform (MapLibre's buttons on the web, the app's own recentre button over the sheet, CONVENTIONS.md \"A my-location control over a bottom sheet\")"
+    },
+    {
+      "what": "The profile map follows the tab: Collected shows the trees you collected (and your own), Want to visit the trees you saved",
+      "since": "2026-11-20",
+      "web": "myTreesMapScript (map.ts) filters on the tab; frame made once, kept on a tab switch",
+      "ios": "Collect.swift coverMap follows `lane`; frame made once",
+      "android": "MyTrees.kt TreeMapView follows `lane`, as iOS; frame made once",
+      "status": "done",
+      "decided": "Hidde, 2026-11-20: \"bouw dit overal\" (before: the web showed both lanes at once, the apps only Collected)"
+    },
+    {
+      "what": "The one tree pin: moss disc, white ring, species in white, 1.5x when chosen, moss dots",
+      "since": "2026-11-20",
+      "web": "tree-pins-js.ts from PIN_SPEC (lib/map.ts)",
+      "ios": "TreeMap.swift pin(colour:...), the source of the numbers; qa pin_spec_problems() holds the web to it",
+      "android": "TreeMapView.kt pinBitmap(), PinRules; qa android_pin_problems() holds it to PIN_SPEC",
+      "status": "done"
+    },
+    {
+      "what": "A dot only where it stands clear of every pin and every other dot (Airbnb's mini-pins); the rest wait for a zoom",
+      "since": "2026-11-20",
+      "web": "tree-pins-js.ts place(): dots filtered to those that clear the full pins",
+      "ios": "TreeMap.swift: dots and minis a symbol layer that may not overlap, under the pins (2026-11-20, in the next build)",
+      "android": "TreeMapView.kt: the same symbol layers (2026-11-20, in the next build)",
+      "status": "done"
+    },
+    {
+      "what": "Pointing at a tree, in the list or on the map, lights its pin",
+      "since": "2026-11-20",
+      "web": "atPinsFollowList and the pin's and dot's own hover (tree-pins-js.ts) on every map: the pin turns full and chosen-looking over the rest and moves no other pin; the card waits for a click (Airbnb)",
+      "ios": "none",
+      "android": "none",
+      "status": "one-sided",
+      "why": "a phone has no pointer to hover with; Airbnb's apps have none either"
+    },
+    {
+      "what": "A tapped pin's card",
+      "since": "2026-10-24",
+      "web": "Airbnb's card floats on the map (map-card-js.ts): beside the pin, or above or below it where the map is too narrow for either side (2026-11-20), never over its own pin; its photograph loads at once",
+      "ios": "the tree's own card rises in the sheet (Apple Maps)",
+      "android": "as iOS",
+      "status": "one-sided",
+      "why": "Hidde chose both, CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\" (2026-10-19, 2026-10-24)"
+    },
+    {
+      "what": "A tree chosen at launch (-select) while it is a dot",
+      "since": "2026-11-20",
+      "web": "the chosen tree is always a full pin (tree-pins-js.ts)",
+      "ios": "not seen (the 2026-11-20 check opened Baarn without a choice)",
+      "android": "TreeMapView.kt: the chosen tree's small pin and dot step aside while its big pin is drawn (singlePins(without), the dots filter), as iOS pinPredicate(without:) does (2026-11-28)",
+      "status": "done"
+    },
+    {
+      "what": "The nearest tree, when no tree is in view",
+      "since": "2026-11-20",
+      "web": "/explore: the one place card (browse-card.ts placeCardHtml), no photograph, name, km and city",
+      "ios": "MapTab.swift emptyHere: EmptyPlaceRow, tree icon, name, distance in the reader's units and city",
+      "android": "MapTab.kt: the same row as iOS",
+      "status": "open",
+      "owed": "web: the distance in the reader's units (a .dist span for units-js.ts), as the apps say miles where the reader reads miles; it says km always"
+    },
+    {
+      "what": "Zoomed out, the list turns to the cities in view",
+      "since": "2026-11-01",
+      "web": "none since 2026-11-20: the city map's list stays its own trees at every zoom, the other places stay pins; /explore lists the trees in view",
+      "ios": "none: the map's list is always the trees in view",
+      "android": "none, as iOS",
+      "status": "done",
+      "decided": "Hidde, 2026-11-20, both shown side by side: \"B, bomen in beeld\""
+    },
+    {
+      "what": "The map search field: the whole field takes a tap, a grey clear cross at its end",
+      "since": "2026-11-22",
+      "web": "fixed 2026-11-22: the explore field was only as wide as its text and showed the browser's blue cross halfway; now it fills the pill with our grey cross; on a desktop the bar's field is the map's search and the panel has none (AllTrails' /explore, Hidde 2026-11-22), on a phone the sheet keeps its field",
+      "ios": "the system search field: whole field tappable, grey clear cross",
+      "android": "as iOS",
+      "status": "one-sided",
+      "why": "a web layout fault only; the phones already behave this way"
+    },
+    {
+      "what": "A city picked in the search on the big map",
+      "since": "2026-11-22",
+      "web": "opens the city's own page (/<city>), from /explore as from every other field; a country still frames /explore",
+      "ios": "frames the city on the one map, under the city's header",
+      "android": "as iOS",
+      "status": "one-sided",
+      "why": "the app has one map and no second Zurich; the website had two (the /explore panel and the city page) and Hidde wants one, the city page (2026-11-22)"
+    },
+    {
+      "what": "Touch and hold (right-click on a computer) drops a pin: Dropped pin, its coordinates, Add a tree here, Directions",
+      "since": "2026-11-22",
+      "web": "tree-map-js.ts on every full map (not the small maps inside a page): right-click or a half-second hold, MapLibre's marker in red, a card at the pin; Add a tree here fills the contribute form's Where with the coordinates",
+      "ios": "TreeMap onLongPress on the Map tab: a red SF Symbols pin above the trees, the card in the sheet (DroppedPin.swift); Add a tree here opens the add flow, its place map at the pin when the photo has no location",
+      "android": "TreeMapView onLongPress on the Map tab: MapLibre's red marker, the card in the sheet, back takes it away",
+      "status": "done",
+      "decided": "Hidde, 2026-11-22: \"1 sounds cool but the interactio is quite specific and delecat can you build it exactly as them?\""
+    },
+    {
+      "what": "No crash when a tree pin layer's name is drawn twice (build 41 crash, 2026-11-20)",
+      "since": "2026-11-24",
+      "web": "nothing to change: maplibre-gl adds its tree layers once per map and updates the source in place",
+      "ios": "TreeMap.swift swaps a new source and new layers on every redraw; names carry the style state's seq (MapLayers.layerID) and every tree layer goes through addFresh",
+      "android": "nothing to change: TreeMapView.kt installLayers adds fixed-name layers once per style and updates the one source with setGeoJson",
+      "status": "one-sided",
+      "why": "only the iPhone renames its layers on every redraw, so only it could meet a name twice"
+    },
+    {
+      "what": "No error when a tapped pin's card closes while it opens on a phone-width web map (web_errors, 2026-11-25)",
+      "since": "2026-11-25",
+      "web": "map-card-js.ts reads the card's position for the phone ease only while the card is still up",
+      "ios": "nothing to change: the card is a SwiftUI view, never read after it is gone",
+      "android": "nothing to change: the card is a Compose view, never read after it is gone",
+      "status": "one-sided",
+      "why": "a script reading a removed DOM element is a web-only fault; the card behaves the same everywhere"
+    },
+    {
+      "what": "A desktop web map with no room beside, above or below a pin moves the pin aside so its card never covers it (2026-11-26, the California state map's walk)",
+      "since": "2026-11-26",
+      "web": "map-card-js.ts place(): when no side fits, panBy sideways (pin to 40 px from the left) or down below the card, then places again",
+      "ios": "nothing to change: the phone card stands at the bottom and the map eases the pin above it",
+      "android": "nothing to change: same bottom card as iOS",
+      "status": "one-sided",
+      "why": "only a desktop web map puts the card beside the pin; the phones already move the map to keep the pin clear"
+    },
+    {
+      "what": "Your own trees' photo pins are added to the map on the main thread",
+      "since": "2026-11-26",
+      "web": "nothing to do: MapLibre GL JS runs in the page's one thread",
+      "ios": "nothing to do: MapKit annotations are set from the main actor (TreeMap.swift)",
+      "android": "TreeMapView.kt: style.addImage for your photo pins in Dispatchers.Main.immediate (SignedInRoundTrip)",
+      "status": "one-sided",
+      "why": "A thread rule of MapLibre Native on Android; the other platforms have no worker thread on this path."
+    },
+    {
+      "what": "MapTab.body split into screen, mapLayer, sheetHeader and sheetContent so CI's type-checker finishes (2026-11-26); nothing a person sees changes",
+      "since": "2026-11-26",
+      "web": "nothing to change: no web code involved",
+      "ios": "MapTab.swift: the same views and modifiers, moved into four properties",
+      "android": "nothing to change: Compose has no such limit and the map behaves the same",
+      "status": "one-sided",
+      "why": "a Swift compiler limit, not map behaviour"
+    },
+    {
+      "what": "The website's map panels share one place head and intro (PlaceHead.astro, PlaceIntro.astro): /explore gets the city page's crumbs, title, share circle, intro with Read more and the ambassador box above Highlights; a searched country retitles the head (2026-11-26)",
+      "since": "2026-11-26",
+      "web": "ExploreMap.astro, [city].astro, [country].astro, TranslatedCityPage.astro through PlaceHead and PlaceIntro; map.ts _headFor",
+      "ios": "nothing to change: the map tab's sheet already draws one place header for every place (MapTab.swift sheetHeader)",
+      "android": "nothing to change: the map tab's TreePlaceHeader is already one header",
+      "status": "one-sided",
+      "why": "it brings the website's panels together; the phones already draw one header"
+    },
+    {
+      "what": "One map on the website, step 1 (Hidde, 2026-11-26): /explore's trees-in-view list moved word for word into site/src/lib/view-list-js.ts so the city map can use it; nothing a person sees changes",
+      "since": "2026-11-26",
+      "web": "map.ts exploreMapScript includes viewListJs(); the list, its count, Highlights, Collected, rows and empty state are unchanged",
+      "ios": "nothing to change: the app's map tab is already one map with one list (MapTab.swift)",
+      "android": "nothing to change: the map tab is already one map with one list",
+      "status": "one-sided",
+      "why": "the website catching up with the phones, which already have one map"
+    },
+    {
+      "what": "One map on the website, step 2 (Hidde, 2026-11-26), Tokyo first (lib/one-map.ts ONE_MAP_CITIES): a city page's cross beside share, or moving the map off the city, turns the panel into the map's trees in view and the address into /explore#map=...; Back brings the city's panel back",
+      "since": "2026-11-26",
+      "web": "city-view-js.ts in cityMapScript, the list from view-list-js.ts, its data from /api/map-view/<lang>.json; PlaceHead's close",
+      "ios": "the map tab already shows a place's header and list and drops them when you move the map yourself (MapTab onUserMove); nothing to change",
+      "android": "the map tab does the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones, which already have one map"
+    },
+    {
+      "what": "One map on the website, step 3 (Hidde, 2026-11-26: \"A, fly and fade\"): a city picked in the search on /explore or on a one-map city page flies the map there, then opens the city's page at that view behind the browser's cross-page fade",
+      "since": "2026-11-26",
+      "web": "fly-to-city-js.ts atFlyToCity from map.ts atMapPlace and city-view-js.ts atMapPlace; Base.astro pageswap/pagereveal and style.css @view-transition",
+      "ios": "MapSearch already frames a picked city on the same map with no new screen; nothing to change",
+      "android": "the map search does the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones, which already stay on one map"
+    },
+    {
+      "what": "One map on the website, step 4 (Hidde, 2026-11-26): a link to a tree on the map (#tree=<id>: a tree page's bigger map, a visitor card's app-only tree, a tree picked in a map's search) flies to the tree and opens its card, on every city page and on /explore",
+      "since": "2026-11-26",
+      "web": "city-map-script.ts openOnTree and _searchTree, map.ts _openTree and #tree=, search-form.ts tree rows carry data-pk tree, TreeDetail.astro expandUrl",
+      "ios": "the tree page's full-map button and a searched tree already open the map on the tree with it chosen; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones"
+    },
+    {
+      "what": "One map, amended (Hidde, 2026-11-27: \"ja maak gewoon airbnb na\"): on a one-map city page the first drag or zoom by hand turns the city's panel into the trees in view, Airbnb's way; the cross beside share is gone",
+      "since": "2026-11-27",
+      "web": "city-view-js.ts moveend after a move of your own (drag, or a zoom by wheel, pinch, double click or + and -, read on the map itself since a wheel zoom carries no originalEvent; map.ts ends /explore's search the same way); PlaceHead.astro without the close button",
+      "ios": "MapTab onUserMove already drops a place's header and list on the first move by hand; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones"
+    },
+    {
+      "what": "One map on country pages (Hidde, 2026-11-27: \"Eerst landpagina's\"): the country map draws the other countries' trees too, and a drag or zoom of your own turns its panel into the map's trees in view at /explore#map=...",
+      "since": "2026-11-27",
+      "web": "map.ts countryMapScript opts.oneMap: NEARBY from /api/pins.json and cityViewJs; [country].astro passes the words",
+      "ios": "the map tab already shows a country's header and list and drops them on a move by hand; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones"
+    },
+    {
+      "what": "One map, no reload (Hidde, 2026-11-27: \"ok bouw optie 2\", after the fly and fade showed Lisbon twice): a city picked in the search on any web map flies there, then that city's page is swapped in where the map landed, without a page load, Airbnb's way; the address becomes /<city>#map=...",
+      "since": "2026-11-27",
+      "web": "soft-nav-js.ts in Base.astro's head (listener record, page swap, history entries per page), fly-to-city-js.ts hands over to it; tree-map-js.ts window.atMainMap; the cross-page fade is gone",
+      "ios": "MapSearch frames a picked city on the same map with no new screen; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones, which never load a screen for this"
+    },
+    {
+      "what": "Where a tree was opened from (Hidde, 2026-11-27: \"op alle paginas ... waar mensen klikken op bomen\"): a pin's card on the map names its tap \"map/pin\" for tree_opened's `from`",
+      "since": "2026-11-27",
+      "web": "nothing to change: the website has no tree_opened; a tree page's visit already carries the page it came from in Google Analytics (the referrer)",
+      "ios": "MapTab.swift: TreePlaceBody's onOpen calls TreeSource.mark(\"map/pin\") (Kit/TreeSource.swift)",
+      "android": "MapTab.kt: TreePlaceBody's onOpen calls TreeSource.mark(\"map/pin\") (ui/TreeSource.kt)",
+      "status": "one-sided",
+      "why": "app measurement only; the website measures where a page was reached from with GA's own referrer"
+    },
+    {
+      "what": "A tapped pin stays where the finger put it (Hidde, 2026-11-27: \"dan verspringt de hele kaart\"): the card rising or falling no longer slides the map; only a pin the card would cover is brought up",
+      "since": "2026-11-27",
+      "web": "nothing to change: the website's card opens beside its pin and the map does not move (map-card-js.ts)",
+      "ios": "TreeMap.swift: settle() keeps the coordinate under the inset's middle when the inset changes for a chosen or released tree; pinNeedsMove/pinHidden decide when it is brought in (TreeMapPinTapTests); a tap ends an earlier flight (lastMove), so the first tap after launch or a pan holds still too (build 45 walk 1); a pin on screen but in the card's strip slides only as far as it must (TreeMap.nudge, build 45 pass 3)",
+      "android": "map/TreeMapView.kt: the selection moves the camera only when PinTap.needsMove says so; the padding effect keeps the coordinate under the new middle for a chosen or just-released tree and brings up only a pin the card covers (PinTapTest); a tap ends an earlier flight (holder.lastMove), as on iOS; a pin on screen but in the card's strip slides only as far as it must (PinTap.shift and nudge(), PinTapTest, build 45 pass 3)",
+      "status": "done"
+    },
+    {
+      "what": "One map on US state pages (Hidde, 2026-11-27: \"Ja, staatpagina's\"): the state page takes the country page's skeleton (sheet over or beside a full map, filter row), draws the neighbours' trees, and a drag or zoom of your own turns the panel into the map's trees in view",
+      "since": "2026-11-27",
+      "web": "united-states/[state].astro on [country].astro's skeleton, countryMapScript with sheet and oneMap",
+      "ios": "the app has no state screen; a state is a place on the one map; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website catching up with the phones"
+    },
+    {
+      "what": "One map, Back and languages (Hidde, 2026-11-29: \"1 en 2 en 3 klinken goed\"): Back after leaving a place's panel by a drag or zoom flies the map home to where the place's panel stood; on a translated page a city picked in the search goes to its page in that language where one is built (flown to and swapped in place), else to its English page by an ordinary load",
+      "since": "2026-11-29",
+      "web": "city-view-js.ts (_placeHash, popstate easeTo), fly-to-city-js.ts (flyToCityJs(lang), atFlyToCityPage)",
+      "ios": "the app's map has no browser Back and one language per phone; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "browser history and per-language URLs exist only on the web"
+    },
+    {
+      "what": "The map's dark style follows the app's own Appearance setting, not only the phone's (walk 1 on Android build 8: Settings > Dark mode > Dark left the map light)",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website has no Appearance setting of its own; its map follows the page's colour scheme",
+      "ios": "TreeMap.swift MapWithControls: registerForTraitChanges on userInterfaceStyle, which the app's Appearance overrides, swaps the style URL",
+      "android": "TreeMapView.kt: reads Brand.dark (Theme.kt LocalDark, Settings' Appearance over the phone) and swaps the style when it changes (applyStyle); MapInset thumbnails follow it too",
+      "status": "done"
+    },
+    {
+      "what": "The pin map for your own tree moves it on your account, and opens on a country when its start is only the no-fix guess (ESC-2026-11-28, a reader in Ferrara)",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website adds no trees with a pin map of its own",
+      "ios": "owed: PlacePin only sends a correction, and the place step opens on 400 m at the Dam-square guess (CA-2026-11-29-ios-own-pin)",
+      "android": "PlacePin onPlaced, PinStart.span, MyTrees.update(at =) (2026-11-29)",
+      "status": "open",
+      "owed": "ios: copy PinStart and the own-tree Move the pin from Android (CA-2026-11-29-ios-own-pin)"
+    },
+    {
+      "what": "One place head on every web map (Hidde, 2026-11-29: \"de titel etc moet zo worden als de stadspagina\"): the map's own head (/explore, and a place's panel once you move the map) is a place head, \"The ancient tree <em>map</em>\" with the world's tree count above, written by the one function placeTitleHtml (place-head.ts) that PlaceHead.astro and every map script use",
+      "since": "2026-11-29",
+      "web": "place-head.ts (placeTitleHtml, placeCrumbsHtml, placeHeadJs, worldHead, oneMapView); map.ts _headFor and city-view-js.ts _viewHead retitle through atPlaceTitle",
+      "ios": "the app's map has no panel head of this kind; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "a web panel head; the phones' map screen has none"
+    },
+    {
+      "what": "One map page script, step 2 (Hidde, 2026-11-29: \"dit is de hele reden dat ik naar 1 kaartscript wil\"): the country and state maps run the city map's script (map-page-script.ts mapPageScript) as place views; countryMapScript is gone. Every place now frames the same way (fitHome: above a phone's sheet, below the filter row, refit on resize until you move the map), and a #tree= link or a tree search opens on country and state maps too",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (mapPageScript, areaMapScript); city-map-script.ts cityMapScript is a thin place view; city-view-js.ts calls fitHome",
+      "ios": "the app has one map screen already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "One map page script, step 3 (Hidde, 2026-11-29): /explore is the one map's world view (map-page-script.ts with world-js.ts); exploreMapScript is gone. Its list, pins, filters, search and leave logic are the place maps' own; what only the world view does (timezone start, #near, #@town, #country, a searched country holding the map, the register layer) is one module",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (world: true, inline map-view body), world-js.ts, city-view-js.ts (WORLD, _viewApply), map-view-body.ts shared with /api/map-view",
+      "ios": "the app's map is one screen already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "One map page script, steps 4 and 5 (Hidde, 2026-11-29: \"zelfs voor de kleine kaart op de detail pagina en de kaart op je profiel\"): the tree page's small map and its \"show us where it is\" map are atTreeMap embedded (no zoom buttons on the inset, no card); the profile and account map is map-page-script.ts's mine view; qa check_one_map_script() refuses a MapLibre map or an atTreeMap call anywhere else",
+      "since": "2026-11-29",
+      "web": "tree-page-js.ts (atTreeMap embedded, controls false, card false), tree-map-js.ts (controls, card, scrollZoom options), map-page-script.ts myTreesMapScript, qa check_one_map_script",
+      "ios": "the app's tree screen inset and profile map are its one TreeMap already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "With no location fix a pin map (where does it stand, move the pin) opens on your country, not a street at Dam square: the profile's country, then the phone's region, else Western Europe (Hidde, 2026-11-29: \"Yes, build it\")",
+      "since": "2026-11-29",
+      "web": "nothing to change: the website has no pin picker; the contribute form takes words and a photo's own location",
+      "ios": "Kit/PinStart.swift opening(); CollectSheet.opening() for the place step and PlacePin for your own tree (PinStartTests)",
+      "android": "ui/PinStart.kt opening(); CollectSheet place step, DraftTree and OwnTree PlacePin startAt (PinStartOpeningTest)",
+      "status": "one-sided",
+      "why": "a phone-only screen; the website has no map to place a pin on"
+    },
+    {
+      "what": "One map page script, step 6 (Hidde, 2026-11-29: \"maak af\"): the tree page's small map and the profile and account map are views of mapPageScript itself ({kind: \"tree\"}, {kind: \"mine\"}), so every web map goes through one script; the map's head counts the trees the map draws (its pins), not only those with a page; the deploy check walks the tree view (pins around it, no buttons, a tap opens the city map on the tree) and runs /account",
+      "since": "2026-11-29",
+      "web": "map-page-script.ts (MapView: place, world, tree, mine; mineViewJs), tree-page-js.ts treeViewJs, place-head.ts worldHead counts viewListData features, pagecheck.py walk_tree_view and /account, qa check_one_map_script refuses mapScript() outside mapPageScript",
+      "ios": "the app's map is one TreeMap already; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "the website's scripts catching up with the phones' one map"
+    },
+    {
+      "what": "The tree page's small map carries the trees around it in the page (within 3 km, at most 120, written at build) instead of fetching every pin on the map (/api/pins.json about 80 KB over the wire plus the species file) to draw three or four",
+      "since": "2026-11-30",
+      "web": "site/src/lib/pins-around.ts pinsAround(); tree-page-js.ts treeViewJs(around); [city]/[tree].astro and TranslatedTreePage.astro pass it",
+      "ios": "the app's tree screen reads its trees from the feed it already holds; nothing to change",
+      "android": "the same as iOS; nothing to change",
+      "status": "one-sided",
+      "why": "a web page weight fix; the apps hold the feed already"
+    },
+    {
+      "what": "At night the map is neutral slate (land #222528, lighter roads, blue water, green only in parks) instead of olive near black, and the back-to-me button wears Brand.raised (#2C2C2E at night) instead of pure black",
+      "since": "2026-11-30",
+      "web": "the website has no dark map; it keeps the light style in every appearance",
+      "ios": "TreeMap.swift MapStyle.dark reads site/public/assets/map-style-dark.json (scripts/map_style_dark.py); RecentreButton on Brand.raised",
+      "android": "TreeMapView.kt STYLE_DARK reads the same file; MapTab.kt's back-to-me button on brand.raised",
+      "status": "one-sided",
+      "why": "only the phones follow dark mode; the style is one file both phones fetch, so they cannot differ"
+    },
+    {
+      "what": "The map tab's collapsed list (the bar stop, tab bar stepped away) is Airbnb's lip, measured on Hidde's phone: 96 points high, the handle's middle 18 below its top, the count's middle 49, the count in medium weight and dark ink",
+      "since": "2026-11-30",
+      "web": "the website's map pages have no tab bar that steps away and no bar stop; their list sheet keeps its own stops",
+      "ios": "BottomSheet.swift: gripRow 24 at a results sheet's .bar, handle top 16, bar stop 24 + header - 7; MapTab.swift countStrip .brand(16, .medium), Brand.ink, top 16 and bottom 2 at .bar",
+      "android": "MapSheet.kt: the same grip row, handle and stop at BAR; MapTab.kt CountStrip FontWeight.Medium, ink, the same paddings",
+      "status": "one-sided",
+      "why": "only the phones have the full-map state where the tab bar steps away (Hidde, 2026-11-30: 'deze vorm is bedoelt als het menu onderin weg is')"
+    },
+    {
+      "what": "The map tab with a species filter and none of that species near: under the header \"No trees in view\", Android adds \"No tree of ours within fifty kilometres.\"; the iPhone shows the header alone (simulator, Amsterdam, Moreton Bay Fig, 2026-12-03)",
+      "since": "2026-12-03",
+      "web": "the website's map pages have no tab bar over the list sheet; their empty state is their own",
+      "ios": "MapTab.swift draws the same Text with .padding(.top, 30), but in this state it does not show at all: only the header",
+      "android": "MapTab.kt: the line moved from 30 to 8 below the header, so at peek it clears the tab bar instead of hiding half under it (CA-2026-11-29-walk1-species-empty, seen on the emulator before and after)",
+      "status": "open",
+      "owed": "decide which is right: Android drops the line as the iPhone does, or the iPhone gets it back; until then Android's line is at least readable"
+    },
+    {
+      "what": "The words on the map tab and map search (filter chips, sheet headings, empty states, distance labels) in the phone's own language, eight languages",
+      "since": "2026-12-04",
+      "web": "the website's maps already speak eight languages through UIStrings (site/src/lib/i18n.ts), per URL rather than per phone",
+      "ios": "MapTab.swift strings through String(localized:) and Localizable.xcstrings; no change to what the map draws or does",
+      "android": "MapTab.kt and MapSearch.kt strings moved to res/values*/strings_i18n.xml; localeFilters no longer English only; no change to what the map draws or does",
+      "status": "one-sided",
+      "owed": "nothing",
+      "why": "words only, the same on both phones; the website speaks the same eight languages per URL instead of per phone, by design (CONVENTIONS.md 'Translating an APP')"
+    },
+    {
+      "what": "The tree page's 'suggest a better pin' dialog no longer throws when its distance label or send button is missing from the markup",
+      "since": "2026-12-04",
+      "web": "tree-page-js.ts paintMoved() returns early without .pin-moved or .pin-send; the map and what it draws are unchanged",
+      "ios": "no change: the app moves a pin in its own edit screen",
+      "android": "no change: the app moves a pin in its own edit screen",
+      "status": "one-sided",
+      "owed": "nothing",
+      "why": "a web-only error guard (web_errors.py, 2026-12-04); nothing the phones draw or do differs"
+    },
+    {
+      "what": "A swipe up on a tapped pin's card opens the tree's page, as a tap on the card does",
+      "since": "2026-12-04",
+      "web": "the phone website keeps Airbnb's floating map card: a tap opens the tree, a swipe does nothing, as on Airbnb's mobile site; on a computer the card floats beside the pin",
+      "ios": "BottomSheet.swift: the fitted card gives a third of a swipe up (at most 40) and opens the tree past 56 points or a 125 a second flick (CardSwipe.opens), through PinSelection's open on the map tab, a city's map and My trees",
+      "android": "MapSheet.kt: the same give and the same numbers (CardSwipe.opens), cardOpen on MapTab.kt and MyTrees.kt",
+      "status": "one-sided",
+      "owed": "nothing",
+      "why": "the phones carry Apple Maps' and Google Maps' sheet, where a place's card swipes up into its page; the phone website copies Airbnb's floating card, which opens on a tap (CONVENTIONS.md 'Swiping a tapped pin's card up')"
+    },
+    {
+      "what": "Edit tree's two maps (where it stands, Move the pin) on the page of a tree you added",
+      "since": "2026-12-06",
+      "web": "/t?id= loads only the edit form's maps (editMapScript in map-page-script.ts, window.atEditMap): the same small map and Move the pin as on our tree pages and /account; the page itself shows no map, as the app's own-tree page",
+      "ios": "EditTree.swift's map and PlacePin, already on the own-tree page",
+      "android": "EditTree.kt's map and PlacePin, already on the own-tree page",
+      "status": "done",
+      "owed": "nothing",
+      "why": "the website catches up with the phones: the own-tree page and its Edit tree existed there since 2026-11-30"
+    }
+  ]
 }
