@@ -10,7 +10,7 @@ The rules for a reply already exist; this skill only makes sure they are all rea
 ## 1. Read before writing
 
 - `drafts/HIS_VOICE.md`, whole file. "THE SHAPE OF A REPLY" and the calibrations at the bottom are the target.
-- The thread itself: `source ~/.ancienttrees-mail.env`, then `python3 scripts/outreach_inbox.py --list` (subjects only), then `--read`. Reader submissions: `python3 scripts/inbox.py`.
+- The thread itself, ALWAYS, before the first word of a draft, never from an earlier draft or a session's notes (Hidde, 2026-12-06: "can you read conversations in mailbox before drafting and remember to do this", after a draft repeated what he had already told Nick): `source ~/.ancienttrees-mail.env`, then `python3 scripts/outreach_inbox.py --read --from <address>`, plus what we sent (data/outreach-sent.json, and the quoted history under their latest mail, which carries what Hidde typed himself). The notes get `thread-read: <date>, <what our last mail said>`; mailcheck's THREAD NOT READ refuses a reply draft without it. Reader submissions: `python3 scripts/inbox.py`.
 - What we already sent this address: data/outreach-sent.json (after `python3 scripts/private_store.py sync`). If a tree ask already went out in this thread, this reply does not ask again.
 - Every tree they name: look it up in data/cities/ and data/leads/. Know whether it is live, at which URL, and what it lacks to go live.
 

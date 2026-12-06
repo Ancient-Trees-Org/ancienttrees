@@ -614,6 +614,30 @@ def check_intro_to_someone_who_wrote_first(path, text, body):
              "are (then 'intro-asked: <their words>' in the notes).")]
 
 
+def check_thread_read_first(path, text):
+    """A reply draft says, in its notes, that the whole thread was read in
+    the mailbox first, and what our last mail in it said (Hidde, 2026-12-06,
+    on the Nick Hobbs draft that apologised again for the Gmail block and
+    told him Lightroom cannot be connected, both already said that day: "we
+    already told him we cant connect to lightroom can you read conversations
+    in mailbox before drafting and remember to do this"). The notes carry a
+    line "thread-read: <date>, <what our last mail said>"; a reply through
+    the site or app with no thread says "thread-read: none, <why>". Reply
+    drafts dated from 2026-12-06 only."""
+    if not BODY_SPLIT.search(text):
+        return []
+    dated = re.search(r"reply-.*?(\d{4}-\d{2}-\d{2})", os.path.basename(str(path)))
+    if not dated or dated.group(1) < "2026-12-06":
+        return []
+    notes = BODY_SPLIT.split(text, maxsplit=1)[0]
+    if re.search(r"^\s*-?\s*thread-read:\s*\S", notes, re.M | re.I):
+        return []
+    return [("THREAD NOT READ", "no 'thread-read:' line in the notes",
+             "Hidde, 2026-12-06: read the whole conversation in the mailbox "
+             "(outreach_inbox.py --read --from <address>, and what we sent) "
+             "before drafting; note 'thread-read: <date>, <our last mail>'.")]
+
+
 ANDROID_TEST_LINK = "https://play.google.com/apps/testing/app.ancienttrees.map"
 
 
@@ -643,6 +667,7 @@ def check(path):
     hits = list(check_reply_length(path, body))
     hits += check_android_invite_has_link(path, body)
     hits += check_intro_to_someone_who_wrote_first(path, text, body)
+    hits += check_thread_read_first(path, text)
     hits += check_app_link(path, text, body)
     hits += check_link_on_its_own_line(path, text, body)
     hits += check_no_unshipped_feature(path, body)
