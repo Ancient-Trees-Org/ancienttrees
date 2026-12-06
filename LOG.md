@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: Istanbul's oldest plane gets its first photograph
+
+A reader's app photograph of The Oldest Plane of Bahçeköy (ist_001), taken 2026-09-05, is now the tree's lead photograph. It shows the whole hollow trunk in daylight, open right through with arches you can see through and one side charred, under a green plane crown, 13 m from our pin. The tree had no photograph before. The pin was already confirmed, so it stays put. The photo is filed under September (its own date). Because a reader's photograph makes the page indexable, preflight's colon-reveal check now covered its story, so I rewrote one sentence there and the matching line in the intro ("share the same forest, an octopus-shaped plane..."). There is no translation of Istanbul. The sightings_publish pin catch-up could not read coordinates (HTTPError), but that changes nothing for a confirmed pin. No further photographs. Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, and the 33 open `lead` rows are our own account's. tip:2200 (the Hong Kong banyan) still has no photograph on this machine, so the plan stands: if none arrives by 2026-12-07 06:01 UTC, record it as a lead and close it as `lead`.
+
 ## 2026-12-06 reader judge (fourth look): nothing new, the banyan's photograph still missing
 
 Nothing changed in the product. Nothing waited: 0 queue photographs, 0 waiting reader leads (the 33 open `lead` rows are still our own account's, with no files on this machine), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, and nothing over 24 hours. The photograph for tip:2200 (the Hong Kong banyan by the Pak Tai Temple) is still not in out/sightings/, so it stays unjudged. The plan stands: if it has not arrived by 2026-12-07 06:01 UTC, record it as a lead in data/leads/hong-kong.json and close tip:2200 as `lead`.

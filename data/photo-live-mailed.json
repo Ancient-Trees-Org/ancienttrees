@@ -4052,6 +4052,21 @@
      "mailed": "2026-12-05"
     }
    ]
+  },
+  "p_4f64496a1aa7d576bbdb483e": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "86228778-2184-4584-8f46-2a5170d94137",
+     "tree_id": "ist_001",
+     "tree_name": "The Oldest Plane of Bahçeköy",
+     "city": "Istanbul",
+     "city_slug": "istanbul",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -228,6 +228,28 @@
    "agreed": null
   },
   {
+   "id": "sight:86228778-2184-4584-8f46-2a5170d94137",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Oldest Plane of Bahçeköy",
+   "city": "Istanbul",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/86228778-2184-4584-8f46-2a5170d94137.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "The whole hollow veteran in daylight, plane leaves, 13 m from our confirmed pin; the tree's first photograph, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
