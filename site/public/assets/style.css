@@ -4469,33 +4469,45 @@ dialog.at-sheet.et-photo { text-align: left; }
 /* The tile's name keeps .nfv-who's own size and weight: a font: inherit here
    made it the page's 16px regular, bigger than the tree's name (Hidde,
    2026-12-04: "the font size of the profile names seems off its better on app"). */
-/* The feed's grid tile reads as the app's Feed tile (Feed.swift: 13 medium, 18 face). */
+/* The feed's grid tile reads as the app's Feed tile (Feed.swift grid: 12 corners,
+   6 from photograph to name, name 14 bold, byline 13 medium with an 18 face;
+   Hidde, 2026-12-06, "Yes, all of them"). Columns 12 apart and tiles 16 on a phone. */
+.fd-grid .shelf-ph { border-radius: 12px; margin-bottom: 6px; }
+.fd-grid .nfv-card b { font-size: 14px; font-weight: 700; }
 .fd-grid .nfv-who { font-size: 13px; }
 .fd-grid .nfv-av { width: 18px; height: 18px; }
 button.fd-by { background: none; border: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
 
 /* One post big. The app's post: face and who above, the photograph at 4:5, the
    tree's name under it; save on the photograph, heart at the end of the line. */
-.fd-post { margin: 0 0 2.25rem; }
+/* The app's numbers (Feed.swift post; Hidde, 2026-12-06): 20 between posts,
+   14 corners, the place pill 10 in, the save one look with every photograph's
+   (data/save-on-photo.json), the name 20 bold with the story's first sentence
+   under it, 15 and two lines, 10 below the photograph. */
+.fd-post { margin: 0 0 20px; }
 .fd-post-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .fd-by { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0; }
 .fd-face { flex: none; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; font-size: 16px; }
 .fd-face img, .fd-pface img, .fd-rface img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .fd-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
-.fd-who b { font-size: 15px; font-weight: 700; }
-.fd-who span { font-size: 13.5px; color: var(--ink-mid); }
+.fd-who b { font-size: 15px; font-weight: 600; }
+.fd-who span { font-size: 13px; color: var(--ink-mid); }
 .fd-by:hover .fd-who b { text-decoration: underline; }
 .fd-post-top .nfv-like { margin-left: auto; }
 .fd-ph-wrap { position: relative; }
-.fd-post .shelf-ph.fd-ph { aspect-ratio: 4 / 5; margin-bottom: 0; }
-.fd-post .fd-ph .nfv-tag { left: 12px; bottom: 12px; font-size: 12px; padding: 4px 9px; border-radius: 10px; }
+.fd-post .shelf-ph.fd-ph { aspect-ratio: 4 / 5; margin-bottom: 0; border-radius: 14px; }
+.fd-post .fd-ph .nfv-tag { left: 10px; bottom: 10px; font-size: 12px; padding: 5px 9px; border-radius: 999px; }
 .fd-post .fd-ph .fd-new { left: 12px; top: 12px; font-size: 12px; padding: 4px 10px 4px 7px; gap: 4px; }
 .fd-post .fd-ph .fd-new .ff-seal { width: 14px; height: 14px; }
-.fd-ph-wrap > .heart-card { position: absolute; z-index: 2; top: 12px; right: 12px; width: 40px; height: 40px; }
-.fd-ph-wrap > .heart-btn.heart-card .heart { width: 18px; height: 18px; }
-.fd-title { display: block; margin-top: 0.6rem; font-size: 1.2rem; font-weight: 800; line-height: 1.25;
-  color: var(--ink); text-decoration: none; }
-.fd-title:hover { text-decoration: underline; }
+.fd-ph-wrap > .heart-card { position: absolute; z-index: 2; top: 8px; right: 8px; width: 32px; height: 32px; }
+.fd-ph-wrap > .heart-btn.heart-card .heart { width: 16px; height: 16px; }
+.fd-title { display: block; margin-top: 10px; color: var(--ink); text-decoration: none; }
+.fd-title b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-size: 20px; font-weight: 700; line-height: 1.25; }
+.fd-title:hover b { text-decoration: underline; }
+.fd-line { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  margin-top: 4px; font-size: 15px; line-height: 1.35; color: var(--ink-mid); }
+.fd-line:empty { display: none; }
 
 /* People you may know between the photographs: the app's small cards on the
    surface tone, the profile's Follow button. */
@@ -4537,8 +4549,8 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
 .fd-join .fd-join-btn { display: inline-flex; align-items: center; text-decoration: none; }
 
 @media (max-width: 800px) {
-  .fd-post { margin-bottom: 1.75rem; }
   .fd-face { width: 36px; height: 36px; font-size: 15px; }
-  .fd-title { font-size: 1.1rem; }
+  .fd-grid.vp-grid { gap: 12px; }
+  .fd-grid .vp-col { gap: 16px; }
   .fd-person { flex-basis: 136px; }
 }

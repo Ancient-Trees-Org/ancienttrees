@@ -15,7 +15,7 @@ import { getCollection } from "astro:content";
 import { renderableTrees, mapTrees, cityIsOnMap, treeHasPage, treeSlugsForCity } from "./trees";
 import { usablePhoto, thumbUrl } from "./images";
 import { placeHasPage, exploreAt } from "./place-page";
-import { cityHref, languagesForCity } from "./i18n";
+import { cityHref, languagesForCity, cityTranslation } from "./i18n";
 
 export type VisitorCard = {
   n: string;
@@ -63,4 +63,46 @@ export async function visitorCards(lang: string): Promise<Record<string, Visitor
 /** The cards as a JSON script body, safe inside a <script> element. */
 export function cardsJson(cards: Record<string, VisitorCard>): string {
   return JSON.stringify(cards).replace(/</g, "\\u003c");
+}
+
+/** The story's first sentence, the app's FeedPosts.firstSentence ported as is:
+ *  cut at the first stop followed by a space and a capital (or a quote), so
+ *  "St. Peter" and "c. 1650" do not cut it short. */
+export function firstSentence(story: string): string {
+  const s = String(story ?? "").trim();
+  const ch = Array.from(s);
+  const quotes = new Set(['"', "”", "’"]);
+  const abbrev = new Set(["c", "ca", "St", "Mt", "Dr", "Mr", "Mrs", "approx"]);
+  for (let i = 0; i < ch.length; i++) {
+    if (ch[i] !== "." && ch[i] !== "!" && ch[i] !== "?") continue;
+    let j = i + 1;
+    while (j < ch.length && quotes.has(ch[j])) j++;
+    if (j >= ch.length) return s;
+    if (ch[j] === " " && j + 1 < ch.length) {
+      const next = ch[j + 1];
+      const prev = ch.slice(0, i).join("").split(" ").pop() ?? "";
+      const isAbbrev = (prev.length <= 2 && prev[0] !== undefined && prev[0] === prev[0].toUpperCase() && prev[0] !== prev[0].toLowerCase()) || abbrev.has(prev);
+      const capital = next === next.toUpperCase() && next !== next.toLowerCase();
+      if ((capital || next === '"' || next === "“") && !isAbbrev) return ch.slice(0, j).join("");
+    }
+  }
+  return s;
+}
+
+/** Tree id to its story's first sentence, in the page's language where the
+ *  place is translated, for the trees the feed can show (those carrying a
+ *  visitor's photograph): the line the app's Feed post prints under the tree's
+ *  name (Feed.swift, Hidde 2026-12-06: the website's one-by-one view lacked it). */
+export async function storyLines(lang: string): Promise<Record<string, string>> {
+  const out: Record<string, string> = {};
+  for (const c of (await getCollection("cities")).filter(cityIsOnMap)) {
+    const tr = lang !== "en" ? cityTranslation(lang, c.id) : null;
+    for (const t of mapTrees(c)) {
+      const all = [t.photo, ...((t as any).photos ?? [])];
+      if (!all.some((p: any) => p?.source === "contributor")) continue;
+      const story = tr?.trees?.[t.id]?.story || (t as any).story;
+      if (story) out[t.id] = firstSentence(story);
+    }
+  }
+  return out;
 }

@@ -4214,6 +4214,27 @@ def check_the_save_on_a_photo_is_one_look():
                        (".tree-card-photo .heart-card { top: %dpx; right: %dpx; }" % (inset, inset), "%d from the corner" % inset)):
         if need not in css:
             problems.append("style.css .heart-card: not %s" % what)
+    # Every other rule that sizes or places it too, not only the three above:
+    # the feed's one-by-one view drew a 40 disc with an 18 glyph 12 from the
+    # corner for a week unseen (found 2026-12-04, Hidde: "Yes, all of them").
+    # The map pop-up keeps its own 16 from the corner (the _note); a row's
+    # save sits in a line, not on a photograph (top: auto).
+    flat = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", flat):
+        sel, body = " ".join(m.group(1).split()), m.group(2)
+        if "heart-card" not in sel or "::after" in sel or "tree-row-save" in sel:
+            continue
+        is_glyph = ".heart-card .heart" in sel or sel.endswith("svg")
+        for prop, val in re.findall(r"(?<![-\w])(width|height|top|right)\s*:\s*(\d+)px", body):
+            if prop in ("top", "right"):
+                if ".map-pop" in sel:
+                    continue
+                want = inset
+            else:
+                want = glyph if is_glyph else disc
+            if int(val) != want:
+                problems.append("style.css `%s`: %s %spx, the save on a photograph is %dpx (data/save-on-photo.json)"
+                                % (sel[-80:], prop, val, want))
     return problems
 
 

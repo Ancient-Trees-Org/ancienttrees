@@ -111,8 +111,28 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       '<div class="fd-ph-wrap"><a class="shelf-ph fd-ph" href="' + esc(c.u) + '" data-ev="feed-one"' + (r.like ? ' data-dbl-heart="' + pid + '"' : '') + '>' +
         img(c, true) + badge(x) + (c.c ? '<span class="nfv-tag">' + esc(c.c) + '</span>' : '') + '</a>' +
         nfvSave(r.tree_id, c, esc) + '</div>' +
-      '<a class="fd-title" href="' + esc(c.u) + '">' + esc(c.n) + '</a>';
+      '<a class="fd-title" href="' + esc(c.u) + '"><b>' + esc(c.n) + '</b>' +
+        '<span class="fd-line" data-line="' + esc(r.tree_id) + '">' + esc(lineFor(r.tree_id)) + '</span></a>';
     return el;
+  }
+  // The story's first sentence under the tree's name, as the app's Feed post
+  // prints it (Feed.swift; /api/story-lines/<lang>.json, lib/visitor-cards.ts).
+  // Asked for once, the first time a post is drawn; posts drawn before it
+  // arrives are filled when it does. A tree without one shows nothing.
+  var LINES = null, linesAsked = false;
+  function lineFor(id) {
+    if (!linesAsked) {
+      linesAsked = true;
+      var lang = (document.documentElement.lang || 'en').slice(0, 2);
+      fetch('/api/story-lines/' + lang + '.json').then(function (r) { return r.ok ? r.json() : {}; }, function () { return {}; })
+        .then(function (m) {
+          LINES = m || {};
+          document.querySelectorAll('.fd-line[data-line]').forEach(function (s) {
+            if (!s.textContent) s.textContent = LINES[s.getAttribute('data-line')] || '';
+          });
+        });
+    }
+    return (LINES && LINES[id]) || '';
   }
 
   // ---- People you may know (signed in) ------------------------------------
