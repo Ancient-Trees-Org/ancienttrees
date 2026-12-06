@@ -893,7 +893,26 @@
   },
   "p_b4394ae41139d013921d623e": {
    "last": "2026-11-22",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "4f9824f5-73c8-4186-acf2-aec0e9cab52b",
+     "tree_id": "mnc_002",
+     "tree_name": "The Fig in Manaccan Church Wall",
+     "city": "Manaccan",
+     "city_slug": "manaccan",
+     "display_name": null,
+     "live": "2026-12-06"
+    },
+    {
+     "sighting_id": "40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
+     "tree_id": "mnc_001",
+     "tree_name": "The Monterey Cypress over the Creek",
+     "city": "Manaccan",
+     "city_slug": "manaccan",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "8335e815-9828-4129-a977-f7e5c1d4487c",

@@ -9940,18 +9940,6 @@
    "extras": 2,
    "pin_checked": "2026-12-05"
   },
-  "4f9824f5-73c8-4186-acf2-aec0e9cab52b": {
-   "outcome": "held",
-   "date": "2026-12-05",
-   "tree_id": "mnc_002",
-   "reason": "withheld: the sender asked on 2026-11-22 for none of their photographs on the site (data/photos-withheld.json). Looked at: it is the Manaccan church-wall fig, near-bare, a good second view; it goes up only on their own new yes."
-  },
-  "40d3a422-6fb7-4b47-b99e-8bae19a8aa28": {
-   "outcome": "held",
-   "date": "2026-12-05",
-   "tree_id": "mnc_001",
-   "reason": "withheld: the sender asked on 2026-11-22 for none of their photographs on the site (data/photos-withheld.json). Looked at: it is the Monterey cypress over the creek on a grey day, clearly this tree; it goes up only on their own new yes."
-  },
   "667e8095-0716-4ad9-8d36-c8347a571195": {
    "outcome": "published",
    "date": "2026-12-05"
@@ -10029,6 +10017,30 @@
    "reason": "The same reader's own poplar, 11 m from the pin, in April's first leaf: a view straight up the ivy-wrapped trunk into the crown, with bare grey limbs at the top and a clear sky behind them. It belongs on the page. The November photo shows the whole tree above the scrub, so that one stays the lead an",
    "lat": 45.7892133333333,
    "lon": 12.3444,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
+  },
+  "4f9824f5-73c8-4186-acf2-aec0e9cab52b": {
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "mnc_002",
+   "city_slug": "manaccan",
+   "file": "mnc_002-the-fig-in-manaccan-church-wall-4f9824f5.jpg",
+   "reason": "The church-wall fig seen from below with the tower behind, near-bare in late season. On the reader's yes of 2026-12-06 (feedback 2212). The leafy view leads; this goes in the gallery. Species seen: fig: multi-stemmed knotted base growing out of the stone wall, pale smooth stems, lobed leaves. Fits t",
+   "lat": 50.0831611666667,
+   "lon": -5.1271,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
+  },
+  "40d3a422-6fb7-4b47-b99e-8bae19a8aa28": {
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "mnc_001",
+   "city_slug": "manaccan",
+   "file": "mnc_001-the-monterey-cypress-over-the-creek-40d3a422.jpg",
+   "reason": "The Monterey cypress over the creek on a grey day, the same trunk and long horizontal limbs over the water as the lead. On the reader's yes of 2026-12-06 (feedback 2212). The sunlit view leads; this goes in the gallery. Species seen: Monterey cypress: dense dark-green sprays, fibrous ridged bark, ma",
+   "lat": 50.0845638333333,
+   "lon": -5.11063333333333,
    "extras": 0,
    "pin_checked": "2026-12-06"
   }

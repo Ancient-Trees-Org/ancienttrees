@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: the Manaccan reader said yes, both photos are up
+
+The reader of feedback 1419, asked this morning whether we may put up their two new Manaccan photos, answered "feel free to put those up" (feedback 2212, same account). They are off data/photos-withheld.json, and both photos are in the galleries, behind the leads already there, which are the better frames: the church-wall fig seen from below with the tower (mnc_002) and the Monterey cypress over the creek on a grey day (mnc_001). The cypress photo carries its own location, 19 m from the first reader's hand-placed pin, so the pin moved there and is now confirmed. The story line about the pin was rewritten to match. preflight's `check_a_hand_placed_pin_is_not_a_fix()` had flagged this as a hand-placed pin passed off as a GPS fix. It now lets a later, checked sighting's own fix through. Nothing else was waiting: no queue photos, reports, note checks, edits or tips. The 33 bare `lead` rows are still the owner account's own photographs.
+
 ## 2026-12-06 reader judge: a spring photograph of the Cimadolmo poplar
 
 The reader who sent the Black Poplar of San Michele di Piave (cimadolmo/cmd_001) today sent a second photograph of it, taken in April: a view straight up the ivy-wrapped trunk into the first spring leaf, with the bare grey limbs at the top. It went into the gallery (`strip`, taken_month 4). Their November photograph shows the whole tree above the scrub, so it stays the lead. No reports, note checks, reader edits, tips, extra photographs or feedback were waiting. The 33 `lead` rows in _sightings.json without a hold are all the owner account's own photographs (`mine`), which are never published automatically, so I left them alone.

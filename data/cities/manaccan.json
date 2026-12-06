@@ -15,11 +15,11 @@
       "age_basis": "derived",
       "location": {
         "address": "Creekside path near Carne, Manaccan, Helford River, Cornwall",
-        "latitude": 50.0843905,
-        "longitude": -5.1106077,
+        "latitude": 50.084564,
+        "longitude": -5.110633,
         "neighbourhood": "Carne"
       },
-      "story": "A reader walking a path above a tidal creek near Carne, on the Lizard side of the Helford River, called this \"a spectacular tree hanging over the creek\" and added that there is a lovely bench to sit and ponder. Both halves of that are easy to believe.\n\nThe trunk flares into deep, fluted buttresses at the base and rises in long vertical ridges of grey-brown bark. Several heavy limbs run out horizontally over the water, and a few of them end in old pruning cuts where the tree has been kept clear of the path. Above them the crown is dense and dark green.\n\nThe Monterey cypress comes from a pair of small groves on the California coast, yet in the mild, salt-laden air of Cornwall it grows fast and large and has become part of the creek-side landscape. We have no measurement or age for this one, so we do not guess at either. The photograph is a reader's, and the pin is where they marked it on the map.",
+      "story": "A reader walking a path above a tidal creek near Carne, on the Lizard side of the Helford River, called this \"a spectacular tree hanging over the creek\" and added that there is a lovely bench to sit and ponder. Both halves of that are easy to believe.\n\nThe trunk flares into deep, fluted buttresses at the base and rises in long vertical ridges of grey-brown bark. Several heavy limbs run out horizontally over the water, and a few of them end in old pruning cuts where the tree has been kept clear of the path. Above them the crown is dense and dark green.\n\nThe Monterey cypress comes from a pair of small groves on the California coast, yet in the mild, salt-laden air of Cornwall it grows fast and large and has become part of the creek-side landscape. We have no measurement or age for this one, so we do not guess at either. The photographs are readers', and the pin is where one of them stood to take theirs.",
       "how_to_recognise": "A big Monterey cypress with a fluted, buttressed trunk and long horizontal limbs reaching out over a tidal creek, a bench beside it.",
       "verified_sources": [
         "A reader's photographs and note through the app, 2026-11-15, with a GPS fix at the tree",
@@ -29,14 +29,16 @@
         "sighting_id": "b27e5e37-779c-4373-872e-6da86d1c3024",
         "date": "2026-11-15"
       },
-      "verify_notes": "2026-11-15: sent by a reader through the app, species given as Monterey Cypress, note 'Spectacular tree hanging over the creek, lovely bench to sit and ponder', no age or girth. Both photographs viewed: a large old Monterey cypress, fluted buttress base, heavy horizontal limbs with a few cut stubs over tidal water, daylight, whole tree. Place: OSM reverse geocode of the fix gives the hamlet of Carne in the parish of Manaccan, on the Lizard side of the Helford River; the creek itself is not named in any source we read. No register entry within 100 m (the Woodland Trust Ancient Tree Inventory's Falmouth-area Monterey cypress records are not at this spot). No age, no girth. Pin: reader's GPS fix, confirmed.",
+      "verify_notes": "2026-11-15: sent by a reader through the app, species given as Monterey Cypress, note 'Spectacular tree hanging over the creek, lovely bench to sit and ponder', no age or girth. Both photographs viewed: a large old Monterey cypress, fluted buttress base, heavy horizontal limbs with a few cut stubs over tidal water, daylight, whole tree. Place: OSM reverse geocode of the fix gives the hamlet of Carne in the parish of Manaccan, on the Lizard side of the Helford River; the creek itself is not named in any source we read. No register entry within 100 m (the Woodland Trust Ancient Tree Inventory's Falmouth-area Monterey cypress records are not at this spot). No age, no girth. Pin: the first reader placed it by hand (approximate); on 2026-12-06 a second reader's photograph of this tree (sight:40d3a422), with its own location 19 m away, confirmed it there.",
       "access": "Free, from a public creekside path near Carne; a bench stands beside it. Check the tide and keep to the path.",
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "date": "2026-11-15",
-        "note": "The reader placed this pin on the map by hand in the app (its submission says so); not a GPS fix, so approximate until a fix or a sighting confirms it (session 2026-11-20; it had been labelled a GPS fix)."
+        "kind": "reader GPS fix",
+        "sighting_id": "40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
+        "moved_m": 19,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "photo": {
         "url": "https://ancienttrees.app/photos/mnc_001-monterey-cypress-over-the-creek.jpg",
@@ -64,6 +66,19 @@
           "contributor_user_id": "p_071683a079961a9398789c42",
           "sighting_id": "b27e5e37-779c-4373-872e-6da86d1c3024-extra-1",
           "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-15: a second frame of the same trunk and limbs, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mnc_001-the-monterey-cypress-over-the-creek-40d3a422.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_b4394ae41139d013921d623e",
+          "sighting_id": "40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
+          "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-06: The Monterey cypress over the creek on a grey day, the same trunk and long horizontal limbs over the water as the lead. On the reader's yes of 2026-12-06 (feedback 2212). The sunlit view leads; this goes in the gallery. Species seen: Monterey cypress: dense dark-green sprays, fibrous ridged bark, massive buttressed trunk. Fits the description: a huge cypress on the bank with long limbs reaching out over the tidal creek.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -160,6 +175,19 @@
           "contributor_user_id": "p_071683a079961a9398789c42",
           "sighting_id": "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b",
           "note": "The same reader's close photograph of the base rooted in the masonry, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mnc_002-the-fig-in-manaccan-church-wall-4f9824f5.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_b4394ae41139d013921d623e",
+          "sighting_id": "4f9824f5-73c8-4186-acf2-aec0e9cab52b",
+          "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-06: The church-wall fig seen from below with the tower behind, near-bare in late season. On the reader's yes of 2026-12-06 (feedback 2212). The leafy view leads; this goes in the gallery. Species seen: fig: multi-stemmed knotted base growing out of the stone wall, pale smooth stems, lobed leaves. Fits the description: a fig bursting from the church's stone wall beside the stained-glass windows and the tower.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

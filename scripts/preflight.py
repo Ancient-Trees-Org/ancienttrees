@@ -297,6 +297,14 @@ def check_a_hand_placed_pin_is_not_a_fix():
             if kinds.get(sid) != "placed":
                 continue
             ps = t.get("pin_source") if isinstance(t.get("pin_source"), dict) else {}
+            # A LATER PHOTOGRAPH'S OWN FIX (2026-12-06, the Manaccan cypress):
+            # the pin was hand-placed when the tree was added, then another
+            # sighting of it, checked to show this tree, carried its own GPS and
+            # move_pin() set it there. That fix is not the hand-placed one.
+            later = str(ps.get("sighting_id") or "").lower()
+            if ps.get("kind") == "reader GPS fix" and later and later != sid \
+                    and kinds.get(later) != "placed":
+                continue
             if ps.get("kind") == "reader GPS fix" or (
                     t.get("location_precision") == "confirmed" and ps.get("kind") in (None, HAND_PLACED)):
                 out.append("%s: %s has a pin the reader placed by hand, but it is called %s / %s. "
