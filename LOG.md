@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge (third look, 06:26 UTC): still nothing new
+
+Nothing waited: 0 queue photographs, 0 waiting reader leads (the 33 open `lead` rows are our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, nothing over 24 hours. The photograph for tip:2200 (the Hong Kong banyan by the Pak Tai Temple) is still not on this machine, so it stays unjudged. The plan from the second look stands: if it has not arrived by 2026-12-07 06:01 UTC, record it as a lead in data/leads/hong-kong.json and close tip:2200 as `lead`.
+
 ## 2026-12-06 reader judge (second look): the Hong Kong banyan's photograph is still not on the server
 
 Nothing new waited: 0 queue photographs, 0 waiting reader leads (the 33 open `lead` rows are our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, nothing over 24 hours. tip:2200 (the banyan by the Pak Tai Temple, Wan Chai) is still open. Supabase has no sightings row with its id. The same reader's only sighting is the Victoria Park fig, which is already live as hkg_022. So the app sent the words but never uploaded the photograph. It may still be pending on their phone, or they deleted it. It was not judged blind. Since 11-20, 19 of 223 app tree submissions have no sightings row; the ones checked were duplicate sends whose sighting was cleared, so this is not called a bug yet. If no photograph arrives before it turns red (2026-12-07 06:01 UTC), the next run should record it as a lead in data/leads/hong-kong.json (missing: a photograph; its location comes from the photograph's own GPS) and close tip:2200 as `lead`.
