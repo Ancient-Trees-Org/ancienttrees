@@ -300,6 +300,43 @@
    "agreed": null
   },
   {
+   "id": "sight:d7f337ec-7408-4069-b3bf-1387c06ddb59",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "The Oak of Balloch Castle Park",
+   "photo": "p_6b4b8dadba09c4374cf4c5f8/D7F337EC-7408-4069-B3BF-1387C06DDB59.jpg",
+   "reader_note": "A lot of ancient giant trees in this park; worth a visit",
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall oak's straight furrowed trunk up into its crown on the Balloch Castle park lawn; lead photo of blc_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5b80331b-fc1a-4ce5-ac3b-fda8d7596c34",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Cimadolmo",
+   "city": null,
+   "species": null,
+   "photo": "p_e6433d003905deb21485153b/5B80331B-FC1A-4CE5-AC3B-FDA8D7596C34.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "Photograph viewed: the ivy-smothered, largely dead crown of a multi-stemmed tree rising out of scrub near Cimadolmo, no note, no name, no size cue. An ordinary dying hedgerow tree; held not_special.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
@@ -38648,18 +38685,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:d7f337ec-7408-4069-b3bf-1387c06ddb59",
-   "seen": "2026-12-06",
-   "kind": "a tree we do not map",
-   "tree": "The Oak of Balloch Castle Park",
-   "photo": "p_6b4b8dadba09c4374cf4c5f8/D7F337EC-7408-4069-B3BF-1387C06DDB59.jpg",
-   "reader_note": "A lot of ancient giant trees in this park; worth a visit",
-   "verdict": "publish",
-   "reason": "Photograph viewed: a tall oak's straight furrowed trunk up into its crown on the Balloch Castle park lawn; lead photo of blc_001.",
    "hidde": null,
    "agreed": null
   }
