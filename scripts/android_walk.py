@@ -181,6 +181,28 @@ def never_focused(got):
     return hit
 
 
+def test_clock_race(got):
+    """The Compose test rule's own clock, not the app (release check, 2026-12-06 22:56,
+    ButtonWalk map-full signed out): TestMonotonicFrameClock resumed a recomposition on a
+    DefaultDispatcher worker, Compose logged "Detected multithreaded access to
+    SnapshotStateObserver", and the main thread's next draw threw "performMeasureAndLayout
+    called during measure layout". On a phone the Recomposer runs on the main thread's
+    AndroidUiDispatcher and that clock does not exist, so the screen is walked once more."""
+    if "Process crashed" not in got and "INSTRUMENTATION_RESULT: shortMsg" not in got:
+        return False
+    try:
+        log = adb("logcat", "-d", "-t", "3000", timeout=60).stdout
+    except subprocess.TimeoutExpired:
+        return False
+    hit = "Detected multithreaded access to SnapshotStateObserver" in log and "TestMonotonicFrameClock" in log
+    if hit:
+        try:
+            adb("logcat", "-c", timeout=30)
+        except subprocess.TimeoutExpired:
+            pass
+    return hit
+
+
 def instrument(cmd, timeout):
     try:
         return adb(*cmd, timeout=timeout).stdout
@@ -219,9 +241,11 @@ def run_all(cmd, session, a):
             one = head + ["-e", "screens", screen, "-e", "class", "app.ancienttrees.ButtonWalk#" + t, RUNNER]
             got = instrument(one, PER_SCREEN)
             focus = never_focused(got)
-            if "keyDispatchingTimedOut" in got or REVIVED in got or focus:
+            clock = not focus and test_clock_race(got)
+            if "keyDispatchingTimedOut" in got or REVIVED in got or focus or clock:
                 why = ("the emulator was restarted" if REVIVED in got else
                        "Android never gave the window focus (emulator, app idle)" if focus else
+                       "the test rule's clock recomposed off the main thread (test, not app)" if clock else
                        "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 got = instrument(one, PER_SCREEN)

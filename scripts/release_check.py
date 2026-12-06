@@ -78,7 +78,11 @@ def py(*args):
 
 
 def gradle(*tasks):
-    return {"cmd": ["./gradlew", "--no-daemon", *tasks], "env": {"JAVA_HOME": JBR}, "cwd": "android"}
+    # A fresh worktree has no android/local.properties, so the SDK comes from the
+    # environment (the first night run, 2026-12-06, failed every stage on this).
+    return {"cmd": ["./gradlew", "--no-daemon", *tasks],
+            "env": {"JAVA_HOME": JBR, "ANDROID_HOME": str(pathlib.Path.home() / "Library" / "Android" / "sdk")},
+            "cwd": "android"}
 
 
 def stage(name, what, run, limit, catches=(), required=True):
@@ -161,7 +165,9 @@ def android_stages():
               py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk"), 60 * MIN,
               ["android:walk:FlowWalk"]),
         stage("android-buttons", "every button on the main screens answers",
-              py("scripts/android_walk.py", "--no-build", "--only", "ButtonWalk"), 60 * MIN),
+              # 16 screens, signed out and in, 1 to 12 minutes each: about 70 to 100 minutes
+              # on the medium phone (the first night run ran out of its hour, 2026-12-06).
+              py("scripts/android_walk.py", "--no-build", "--only", "ButtonWalk"), 180 * MIN),
         stage("android-feed-tiles", "the feed's tiles open what they show",
               py("scripts/android_walk.py", "--no-build", "--only", "FeedTileWalk"), 20 * MIN),
     ]
@@ -245,13 +251,23 @@ def monkey():
         print(inst.stdout[-500:], inst.stderr[-500:])
         if inst.returncode != 0:
             return 1
+        subprocess.run([ADB, "logcat", "-b", "crash", "-c"], capture_output=True, timeout=30)
+        # No flips, trackball or navigation keys: a phone has none, and on the API 37
+        # emulator a flip cannot be injected (/dev/input/event0 EACCES), which aborted
+        # the first night run at event 536 with no crash of ours (2026-12-06).
         cmd = [ADB, "shell", "monkey", "-p", "app.ancienttrees.map", "-s", "20261206",
                "--throttle", "120", "--pct-syskeys", "0", "--pct-appswitch", "0",
+               "--pct-flip", "0", "--pct-trackball", "0", "--pct-nav", "0", "--pct-majornav", "0",
                "--ignore-security-exceptions", "-v", "3000"]
         out = subprocess.run(cmd, capture_output=True, text=True, timeout=18 * MIN)
         print(out.stdout[-4000:])
         print(out.stderr[-2000:])
-        dead = "// CRASH" in out.stdout or "// NOT RESPONDING" in out.stdout or "Monkey aborted" in out.stdout
+        crash = subprocess.run([ADB, "logcat", "-d", "-b", "crash"], capture_output=True, text=True,
+                               timeout=60).stdout
+        ours = "Process: app.ancienttrees.map" in crash
+        if ours:
+            print("app crash during the monkey:\n" + crash[-4000:])
+        dead = ours or "// CRASH" in out.stdout or "// NOT RESPONDING" in out.stdout or "Monkey aborted" in out.stdout
         return 1 if dead or out.returncode != 0 else 0
 
 
