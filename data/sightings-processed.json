@@ -9993,8 +9993,20 @@
    "pin_checked": "2026-12-06"
   },
   "d7f337ec-7408-4069-b3bf-1387c06ddb59": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-06"
+  },
+  "5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09": {
+   "outcome": "published",
+   "date": "2026-12-06",
+   "tree_id": "ist_002",
+   "city_slug": "istanbul",
+   "file": "ist_002-the-ahtapot-nar.jpg",
+   "reason": "The Octopus plane itself: a massive moss-footed plane trunk with limbs lying along the ground and rising again, in daylight beside a forest path, 17 m from our pin. Species seen: plane: mottled flaking bark in grey and cream patches, palmate leaves in the crown and on the ground. Fits the descriptio",
+   "lat": 41.170325,
+   "lon": 29.0111583333333,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

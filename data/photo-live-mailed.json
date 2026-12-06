@@ -4064,6 +4064,15 @@
      "city_slug": "istanbul",
      "display_name": null,
      "live": "2026-12-06"
+    },
+    {
+     "sighting_id": "5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09",
+     "tree_id": "ist_002",
+     "tree_name": "The Ahtapot Çınar",
+     "city": "Istanbul",
+     "city_slug": "istanbul",
+     "display_name": null,
+     "live": "2026-12-06"
     }
    ],
    "sent": []

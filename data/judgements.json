@@ -250,6 +250,56 @@
    "agreed": null
   },
   {
+   "id": "sight:5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Ahtapot Çınar",
+   "city": "Istanbul",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "The Octopus plane itself: moss-footed plane trunk with limbs lying along the ground and rising again, at the forest road bend, 17 m from our pin. Now the lead photograph of ist_002, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d7f337ec-7408-4069-b3bf-1387c06ddb59",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Balloch Castle park",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_6b4b8dadba09c4374cf4c5f8/D7F337EC-7408-4069-B3BF-1387C06DDB59.jpg",
+   "reader_note": "A lot of ancient giant trees in this park; worth a visit",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "A tall oak with a long straight furrowed trunk and wide crooked limbs, standing out on the open parkland lawn of Balloch Castle Country Park; photograph has its own location. Live as balloch/blc_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
@@ -38598,6 +38648,18 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d7f337ec-7408-4069-b3bf-1387c06ddb59",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "The Oak of Balloch Castle Park",
+   "photo": "p_6b4b8dadba09c4374cf4c5f8/D7F337EC-7408-4069-B3BF-1387C06DDB59.jpg",
+   "reader_note": "A lot of ancient giant trees in this park; worth a visit",
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall oak's straight furrowed trunk up into its crown on the Balloch Castle park lawn; lead photo of blc_001.",
    "hidde": null,
    "agreed": null
   }

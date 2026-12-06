@@ -86,10 +86,17 @@
       "access": "Free; reachable via public Belgrad Forest walking trails from Bahçeköy",
       "transport": "No direct metro; bus from Sarıyer, or a taxi from Hacıosman station (M2 line)",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ist_002-the-ahtapot-nar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 9,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09",
+        "note": "Photographed by a reader and sent through the app (2026-09-05); a viewing pass approved it on 2026-12-06: The Octopus plane itself: a massive moss-footed plane trunk with limbs lying along the ground and rising again, in daylight beside a forest path, 17 m from our pin. Species seen: plane: mottled flaking bark in grey and cream patches, palmate leaves in the crown and on the ground. Fits the description: low spreading limbs lying on the ground and curling up again like separate trunks, the Octopus shape the recognition line names, at a bend of a forest road with a low stone wall.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Age is disputed: some sources give roughly 580 years (tying early growth to Suleiman the Magnificent's reign), others a more conservative 400. Presented as a range. Pin refined 2026-07-27: Turkey's national monumental-tree GIS layer (turkiye_anit_agaclari) carries an individual tree record 380m from the Oldest Plane of Bahçeköy's own registry point (ist_001), aged exactly 579 years, essentially an exact match to this entry's 'up to 580 years' figure, but the registry labels that record's species Platanus acerifolia rather than the Platanus orientalis this entry's Turkish sources describe, most likely a mislabeling given the extreme age, so kept approximate despite the strong age match. Upgraded to confirmed 2026-07-28: OpenStreetMap carries a separately mapped node (id 11816636713) named \"Yatık Çınar\", denotation=natural_monument, matching this entry's own already-cited source (dogadakiler.com's page is titled \"Yatik-Cinar-Anit-Agac\", Yatık Çınar being the tree's registry name and Ahtapot Çınar/Octopus Plane its popular nickname for the same specimen). About 47m from the prior pin, well within the same site. The node carries no survey/imagery provenance in its OSM edit history, so this rests on a name match across two independent sources rather than a government-surveyed coordinate; recorded honestly.",

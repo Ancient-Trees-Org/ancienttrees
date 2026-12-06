@@ -1,0 +1,74 @@
+{
+  "city": "Balloch",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Balloch is the village at the southern tip of Loch Lomond, in West Dunbartonshire. Above it lies Balloch Castle Country Park, old estate parkland that Glasgow Corporation bought in 1915 so the public could walk there, now part of Loch Lomond and The Trossachs National Park. A reader sent us a tall oak from its lawns, and wrote that the park is full of old giant trees.",
+  "meta_description": "A tall oak in Balloch Castle Country Park on Loch Lomond, sent by a reader: where it stands, the park's history and how to find it.",
+  "hero_tree_id": "blc_001",
+  "oldest_tree_id": "blc_001",
+  "trees": [
+    {
+      "id": "blc_001",
+      "name": "The Oak of Balloch Castle Park",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Balloch Castle Country Park, Balloch, West Dunbartonshire",
+        "latitude": 56.0096777833333,
+        "longitude": -4.57908333333333,
+        "neighbourhood": "Balloch Castle Country Park"
+      },
+      "story": "\"A lot of ancient giant trees in this park; worth a visit,\" wrote the reader who sent us this oak from Balloch Castle Country Park, at the southern tip of Loch Lomond.\n\nThe park is old estate ground. John Buchanan of Ardoch, a Glasgow merchant, bought the estate in 1800 and built the castellated house that still stands there in 1808 and 1809. Glasgow Corporation bought it in 1915 to give the public open space, it became a country park in 1980, and since 2002 it has been part of Loch Lomond and The Trossachs National Park.\n\nThis oak stands on the open parkland lawns. The reader's photograph looks up from its foot on a September afternoon, along a dark, straight trunk, ridged and furrowed, that rises a long way before it divides and sends long crooked limbs out sideways into a high, open crown. Around it the grass runs away to much younger trees, and hills show on the skyline. The reader knows it as a pedunculate oak.\n\nWe have no girth, age or planting date for it yet. If you have measured it, or know when the estate's oaks went in, tell us here and we will add it with your figures.\n\nThen walk on through the parkland, where the reader counted many more old giants.",
+      "how_to_recognise": "On the open parkland lawn: a tall oak with a straight, dark, deeply furrowed trunk that rises a long way before it divides, long crooked lower limbs reaching out sideways, a path lamp close by.",
+      "access": "Free. In Balloch Castle Country Park, a public park on the shore of Loch Lomond, open in daylight.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Balloch_Castle (Balloch Castle: house built 1808 to 1809 for John Buchanan of Ardoch, estate bought by Glasgow Corporation in 1915 as public open space, a country park since 1980, in Loch Lomond and The Trossachs National Park since 2002)",
+        "Photograph of the tree sent by a reader through the app, 2026-12-06"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d7f337ec-7408-4069-b3bf-1387c06ddb59",
+        "date": "2026-12-06"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d7f337ec-7408-4069-b3bf-1387c06ddb59",
+        "moved_m": 0,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-06 reader judge: sent by a reader through the app (sighting d7f337ec-7408-4069-b3bf-1387c06ddb59), named 'A tree in Balloch Castle park', species 'Pedunculate Oak' (theirs; the photograph shows lobed oak leaves, sessile and pedunculate not told apart from it), note 'A lot of ancient giant trees in this park; worth a visit', location from the photograph, taken September. Photograph viewed: looking up a tall oak from its foot: a dark, straight, furrowed trunk rising a long way before it divides, long crooked limbs reaching out into a high open crown of lobed oak leaves, open parkland lawn and younger trees around it, a path lamp at the right, hills in the distance, September daylight, colour. No register entry within 100 m (corroborate.py: unlisted). Published under the closed list for a reader's tree (Hidde, 2026-11-17). Park history from Wikipedia's Balloch Castle article.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/blc_001-oak-of-balloch-castle-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_6b4b8dadba09c4374cf4c5f8",
+        "sighting_id": "d7f337ec-7408-4069-b3bf-1387c06ddb59",
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); viewed and approved on 2026-12-06: looking up a tall oak from its foot: a dark, straight, furrowed trunk rising a long way before it divides, long crooked limbs reaching out into a high open crown of lobed oak leaves, open parkland lawn and younger trees around it, a path lamp at the right, hills in the distance, September daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The oak of Balloch Castle Country Park on Loch Lomond: a tall parkland oak a reader photographed, and how to walk to it.",
+  "question_answer": "The Oak of Balloch Castle Park stands on the open lawns of Balloch Castle Country Park, a free public park at the southern tip of Loch Lomond.",
+  "question_context": "Balloch Castle Country Park covers the old Balloch estate at the southern end of Loch Lomond. John Buchanan of Ardoch, a Glasgow merchant, bought the estate in 1800 and built the castellated house there in 1808 and 1809. Glasgow Corporation bought the estate in 1915 to provide open space the public could use, it was registered as a country park in 1980, and since 2002 it has been inside Loch Lomond and The Trossachs National Park. The grounds hold pleasure gardens, a walled garden and parkland running down to the loch shore. On those lawns stands the oak a reader photographed and sent to us in September: a tall tree with a straight, dark, furrowed trunk that rises a long way before it divides, and long crooked limbs reaching out into a high crown. The reader knows it as a pedunculate oak and wrote that the park holds a lot of ancient giant trees. We have no measurement or age for it yet, and would welcome one.",
+  "faq": [
+    {
+      "q": "Can I visit The Oak of Balloch Castle Park?",
+      "a": "Yes. It stands on the parkland lawns of Balloch Castle Country Park, a free public park at the southern tip of Loch Lomond."
+    },
+    {
+      "q": "How old is the oak in Balloch Castle Country Park?",
+      "a": "We do not know yet. The estate has been parkland since the early nineteenth century; if you know its age or girth, tell us on its page."
+    },
+    {
+      "q": "Who owns Balloch Castle Country Park?",
+      "a": "Glasgow City Council owns the estate, which it bought as Glasgow Corporation in 1915; West Dunbartonshire Council has run the park since 1975."
+    }
+  ]
+}

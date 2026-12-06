@@ -16592,6 +16592,39 @@
    "seen": "2026-12-06",
    "judged": "2026-12-06",
    "published_as": "melbourne/mel_028"
+  },
+  {
+   "sighting_id": "d7f337ec-7408-4069-b3bf-1387c06ddb59",
+   "user_id": "p_6b4b8dadba09c4374cf4c5f8",
+   "mine": false,
+   "name": "A tree in Balloch Castle park",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A lot of ancient giant trees in this park; worth a visit",
+   "latitude": 56.0096777833333,
+   "longitude": -4.57908333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_6b4b8dadba09c4374cf4c5f8/D7F337EC-7408-4069-B3BF-1387C06DDB59.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-06: looking up a tall oak from its foot: a dark, straight, furrowed trunk rising a long way before it divides, long crooked limbs reaching out into a high open crown of lobed oak leaves, open parkland lawn and younger trees around it, a path lamp at the right, hills in the distance, September daylight, colour. Live as balloch/blc_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-06",
+   "judged": "2026-12-06",
+   "published_as": "balloch/blc_001"
   }
  ]
 }
