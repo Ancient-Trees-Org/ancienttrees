@@ -1319,6 +1319,22 @@
     "species": null
    }
   },
+  "42bf3f13-eeda-46c9-a088-6009b81f758c": {
+   "seen_at": "2026-12-06T09:45:22",
+   "tree": "cimadolmo/cmd_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.78927,
+    "lng": 12.344287,
+    "months": [
+     11
+    ],
+    "name": "Populus nigra in Cimadolmo",
+    "note": null,
+    "species": "Populus nigra (Black poplar)"
+   }
+  },
   "42f66634-36d7-46df-8a02-739114680321": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tokyo/tok_024",
