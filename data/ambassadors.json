@@ -708,6 +708,18 @@
       "address_hmac": [
         "f79067ea92a5ccc609dfe1f3e70d7611d2dcc3a4d409179b12c2684943277c67"
       ]
+    },
+    {
+      "user_id": null,
+      "place_slug": "nashville",
+      "place_name": "Nashville",
+      "public": true,
+      "since": "2026-12-06",
+      "display_name": "Kenny R.",
+      "source": "mail, granted by Hidde",
+      "address_hmac": [
+        "ba67c7a6cee96fc864d20920bde9ffa4d8a1be92a08913861e03e50bf25d10ca"
+      ]
     }
   ],
   "invited": [

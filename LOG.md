@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 session: Nashville arborist answered, and made ambassador
+
+- **Sent** (Hidde's yes on the text): reply to Kenny, president of Tree Masters of Tennessee and ISA arborist, whose crews stand under old trees across Middle Tennessee. He offered measured data, condition notes, fact-checking, owners' stories, and to be Nashville's ambassador. The mail says yes to all of it and answers his five private-land questions inline. A call is offered, no time set, and we asked for his view on the app.
+- **Ambassador**: Kenny R. is the named ambassador of Nashville. There is no account under his address; the address is linked, so the badge reaches him the day he signs in with it.
+- **New rule** (CLAUDE.md "Selection"): a tree that should not be visited comes off the same day, when its owner asks or when an arborist or keeper says visitors harm it. Hidde's words in that mail: the goal is "getting people outside to visit and enjoy these trees, not being a complete database".
+
 ## 2026-12-06 session: 70 old-licence Commons photos off, readers' photos stay (Hidde: "haal allemaal maar weg en die hebben we niet meer nodig")
 
 - **Gone**: every CC 1.0 to 3.0 stock photograph on a tree that also has a reader's (or given) photograph. 60 sat in a gallery (New York nyc_003 came in with a reader photo while I worked); 10 led the page. Those 10 now lead with the reader's first photograph, which I looked at: Benmore bmr_001, Brisbane bne_006 (figs at night), Dresden dre_019, Gdańsk gda_010 (the natural-monument plaque on the trunk, the only one there), Nevern, Reelig Glen, General Sherman, Sunderland, Takayama, Vienna vie_007. The page for each of the 10 now has a unique lead photo. Why: CC 2.0/3.0 gives no time to fix a missing credit, and the app shows the licence without its link.
