@@ -149,6 +149,35 @@ struct TreeDetail: View {
     /// A tree still being added (Sightings.Sighting.draft): Save at the foot,
     /// no "added" status yet, and leaving asks first.
     private var isDraft: Bool { live?.draft == true }
+    /// "I'm not sure which" (Hidde, 2026-12-01: "dan moet je gewoon doorgaan met
+    /// de flow"): the draft page with the shortlist on top and Send at the foot.
+    private var isUnsure: Bool { isDraft && live?.isUnsure == true }
+    private var unsureAmong: [Tree] { (live?.unsureOf ?? []).compactMap { catalogue.tree($0) } }
+    @State private var sentUnsure = false
+
+    /// Send on the unsure page: the photograph and what was added go to your
+    /// log as before (no tree named, nothing ticked), and the "could not tell
+    /// which tree" report carries the shortlist and their line beside it, from
+    /// "app:collect-unsure" as it always came (Android's Collector.saveUnsure).
+    private func sendUnsure() {
+        guard let m = live, let s = sightings.commit(m.id) else { return }
+        let among = unsureAmong
+        let city = catalogue.nearest(to: s.lat, s.lng, limit: 1, withinKm: 30).first?.tree.city ?? ""
+        sentUnsure = true
+        Task {
+            var d = Submission.Draft()
+            d.kind = .correction
+            d.tree = s.id.uuidString
+            d.city = city
+            d.locationHint = String(format: "%.5f, %.5f (%@)", s.lat, s.lng, s.fixNote ?? "")
+            let apart = s.note.trimmingCharacters(in: .whitespacesAndNewlines)
+            d.why = "could not tell which tree: "
+                + among.map { "\($0.name) (\($0.id))" }.joined(separator: "; ")
+                + (apart.isEmpty ? "" : "\nTells it apart: \(apart)")
+            _ = await Submission.send(d, from: "app:collect-unsure",
+                                      token: await account.freshToken())
+        }
+    }
 
     private func saveDraft() {
         guard let m = live, let s = sightings.commit(m.id) else { return }
@@ -581,7 +610,7 @@ struct TreeDetail: View {
                         // its link down.
                         // Not on an approved tree, which is ours by then,
                         // nor on one already folded into ours.
-                        if let m = live, m.treeId == nil, m.status != .published {
+                        if let m = live, m.treeId == nil, m.status != .published, !isUnsure {
                             Button { merging = true } label: {
                                 Label("Merge with another tree", systemImage: "arrow.triangle.merge")
                             }
@@ -605,6 +634,15 @@ struct TreeDetail: View {
                 title: String(localized: "Added to your trees"),
                 message: savedName,
                 buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil }])
+        }
+        // AFTER SEND on the unsure page: the thank-you it always had, and Done
+        // closes the page (nothing was added to your trees as a tree of yours).
+        .sheet(isPresented: $sentUnsure, onDismiss: { dismiss() }) {
+            BrandSheet(
+                icon: "paperplane.fill",
+                title: String(localized: "Thank you, that helps"),
+                message: String(localized: "We will work out which tree it is from your photograph, and your log will show it once we know."),
+                buttons: [.primary(String(localized: "Done"), id: "collect-unsure-done") { sentUnsure = false }])
         }
         .fullScreenCover(isPresented: $showingPhoto) {
             if let p = tree.photo {
@@ -1235,11 +1273,51 @@ struct TreeDetail: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(tree.name)
+            // "I'M NOT SURE WHICH" (Hidde, 2026-12-01; Android's DraftTree): no
+            // name to give, so the title says what this is and the shortlist
+            // stands where the place line would.
+            Text(isUnsure ? String(localized: "Not sure which") : tree.name)
                 .font(.brand(30, .bold, relativeTo: .largeTitle))
                 .foregroundStyle(Brand.ink)
-            summaryLine
+            if isUnsure { unsureCard } else { summaryLine }
         }
+    }
+
+    /// "You weren't sure which of these it is": the trees from the list you came
+    /// from, each with its photo or its species mark. Nothing in it is a button:
+    /// which trunk it is, we work out (drafts/design-2026-12-01-which-tree, C).
+    private var unsureCard: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text("You weren't sure which of these it is")
+                .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
+            Text("We'll work it out from your photo.")
+                .font(.system(size: 14)).foregroundStyle(Brand.inkSoft)
+                .padding(.top, 2).padding(.bottom, 6)
+            ForEach(Array(unsureAmong.enumerated()), id: \.element.id) { i, t in
+                if i > 0 { Divider() }
+                HStack(spacing: 10) {
+                    Group {
+                        if let p = t.photo, let url = p.card {
+                            TreePhoto(url: url) { Brand.surfaceMuted }
+                        } else {
+                            SpeciesMark(species: t.commonName, color: Brand.moss)
+                        }
+                    }
+                    .frame(width: 36, height: 36)
+                    .background(Brand.surfaceMuted)
+                    .clipShape(.rect(cornerRadius: 8))
+                    Text(t.name)
+                        .font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                        .lineLimit(2)
+                }
+                .frame(minHeight: 48)
+            }
+        }
+        .padding(.horizontal, 16).padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline, lineWidth: 1))
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("unsure-card")
     }
 
     /// ONE SMALL LINE OF LINKS under the name, which is how AllTrails opens a
@@ -2026,7 +2104,8 @@ struct TreeDetail: View {
             // WHY GO is gone from both surfaces (2026-09-12). It printed a
             // compression of the story's own opening directly above the story.
             if tree.story.isEmpty, mine != nil {
-                blank(String(localized: "What makes this tree special?"), .story)
+                blank(isUnsure ? String(localized: "Anything that tells it apart?")
+                               : String(localized: "What makes this tree special?"), .story)
             } else {
                 // FOLDED TO ABOUT SIX LINES (Hidde, 2026-10-24: "look at the
                 // page holistically", lifting 2026-09-27's full text). AllTrails
@@ -3040,7 +3119,16 @@ struct TreeDetail: View {
             // which is what Apple Maps does on a place with several actions and
             // no single primary one. See CONVENTIONS.md, "Landing after you
             // have added something".
-            if isDraft {
+            if isUnsure {
+                // SEND, when you were not sure which of ours it is: nothing is
+                // added to your trees, so the act is sending it to us.
+                Button { sendUnsure() } label: {
+                    Label("Send", systemImage: "paperplane.fill")
+                        .lineLimit(1)
+                }
+                .buttonStyle(BrandButtonStyle())
+                .accessibilityIdentifier("draft-save")
+            } else if isDraft {
                 // SAVE, on a tree still being added (Hidde, 2026-09-26: the
                 // form before this page asked the same things, so the page is
                 // the form). After it the page stays and this becomes Share.

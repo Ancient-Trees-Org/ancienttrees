@@ -50,7 +50,7 @@ final class SweepFrames: XCTestCase {
         ("collect-intro", ["-collect"], "spot-sheet"),
         ("collect-away", ["-collect", "-at=52.03,5.91"], "spot-sheet"),
         ("collect-place", ["-collect", "-collect-place"], "collect-place"),
-        ("collect-identify", ["-collect", "-collect-identify"], "collect-not-sure"),
+        ("collect-identify", ["-collect", "-collect-identify", "-at=52.3666,4.9084"], "collect-not-sure"),
         ("collect-ticked", ["-collect", "-collect-ticked"], "collect-done"),
         ("collect-send-waiting", ["-collect", "-collect-ticked", "-collect-send=waiting"], "collect-send-state"),
         ("collect-voted", ["-collect", "-collect-ticked", "-collect-voted"], "collect-note-field"),

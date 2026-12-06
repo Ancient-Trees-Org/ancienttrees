@@ -189,7 +189,9 @@ final class FlowWalk: XCTestCase {
             // cannot tell. Every step has to leave a way out, which is the one
             // thing a machine can be sure of here.
             Flow(name: "which-one-is-it",
-                 args: ["-collect", "-collect-identify"] + signedIn, steps: [
+                 // Beside the Hortus and Wertheimpark: four of ours within 80 m,
+                 // so the list leads and "I'm not sure which" is there.
+                 args: ["-collect", "-collect-identify", "-at=52.3666,4.9084"] + signedIn, steps: [
                 Step(name: "compare-a-candidate") { Self.tap($0, "collect-compare-0") },
                 Step(name: "back-to-the-list") { Self.tap($0, "Back to the list") },
                 Step(name: "compare-it-again") { Self.tap($0, "collect-compare-0") },
@@ -216,7 +218,9 @@ final class FlowWalk: XCTestCase {
             // tapped it on 2026-10-15 and landed on "Thank you, that helps":
             // it has to end on the new tree's draft page, near and far.
             Flow(name: "add-new-tree-from-the-list",
-                 args: ["-collect", "-collect-identify"] + signedIn, steps: [
+                 // Beside the Hortus and Wertheimpark: four of ours within 80 m,
+                 // so the list leads and "I'm not sure which" is there.
+                 args: ["-collect", "-collect-identify", "-at=52.3666,4.9084"] + signedIn, steps: [
                 Step(name: "it-is-none-of-these") { Self.tap($0, "collect-none-of-these") },
                 Step(name: "the-draft-page") { Self.tap($0, "draft-save") },
             ]),
@@ -238,8 +242,13 @@ final class FlowWalk: XCTestCase {
 
             // The honest exit, and the one that must never lose a photograph.
             Flow(name: "not-sure-which",
-                 args: ["-collect", "-collect-identify"] + signedIn, steps: [
+                 // Beside the Hortus and Wertheimpark: four of ours within 80 m,
+                 // so the list leads and "I'm not sure which" is there.
+                 args: ["-collect", "-collect-identify", "-at=52.3666,4.9084"] + signedIn, steps: [
                 Step(name: "say-you-cannot-tell") { Self.tap($0, "collect-not-sure") },
+                // It goes on to the page now (Hidde, 2026-12-01: "gewoon
+                // doorgaan met de flow"), with Send at the foot.
+                Step(name: "send-from-the-page") { Self.tap($0, "draft-save") },
                 Step(name: "done") { Self.tap($0, "collect-unsure-done") },
             ]),
 
@@ -424,7 +433,10 @@ final class FlowWalk: XCTestCase {
         let out = FileManager.default.temporaryDirectory.appendingPathComponent(Self.folder)
         try? FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
 
-        for flow in Self.flows {
+        // One flow alone when asked (TEST_RUNNER_FLOW_ONLY=<name> on xcodebuild),
+        // so a change to one screen is walked without the whole hour.
+        let only = ProcessInfo.processInfo.environment["FLOW_ONLY"]
+        for flow in Self.flows where only == nil || flow.name == only {
             let app = XCUIApplication()
             // Amsterdam unless the flow names its own place: the app reads the
             // FIRST -at=, so a flow's own would otherwise be ignored.

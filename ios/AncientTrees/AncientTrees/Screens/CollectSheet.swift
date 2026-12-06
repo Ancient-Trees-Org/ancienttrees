@@ -305,14 +305,43 @@ struct CollectSheet: View {
         Self.nearby(origin: at ?? origin, trees: catalogue.trees).isEmpty
     }
 
+    /// THE SEARCH IS ALWAYS THERE (Hidde, 2026-12-01: search "moet altijd er
+    /// zijn"): a name typed wins over the list, near or far.
     private var candidates: [Tree] {
         let here = at ?? origin
-        if nothingNear {
-            return query.trimmingCharacters(in: .whitespaces).isEmpty
-                ? Self.closest(origin: here, trees: catalogue.trees)
-                : Self.search(query, origin: here, trees: catalogue.trees)
+        if !query.trimmingCharacters(in: .whitespaces).isEmpty {
+            return Self.search(query, origin: here, trees: catalogue.trees)
         }
-        return Self.nearby(origin: here, trees: catalogue.trees)
+        return shortlist
+    }
+
+    /// The trees near you whatever is typed: what the screen's line talks about
+    /// and what "I'm not sure which" sends (Android's CollectSheet `shortlist`).
+    private var shortlist: [Tree] {
+        let here = at ?? origin
+        return nothingNear ? Self.closest(origin: here, trees: catalogue.trees)
+                           : Self.nearby(origin: here, trees: catalogue.trees)
+    }
+
+    /// THE DISTANCE DECIDES WHAT LEADS (Hidde, 2026-12-01: "als alle bomen 500
+    /// m wegstaan, moet de meest duidelijke knop Add a new tree zijn"). Within
+    /// this many metres of one of ours the list leads ("Which one is it?");
+    /// further, "A new tree?". The distance a tree is ticked off at without
+    /// asking (Android CollectRules.LIST_LEADS_METRES).
+    static let listLeadsMetres = 80.0
+
+    static func listLeads(origin: (lat: Double, lng: Double),
+                          near: [(lat: Double, lng: Double)]) -> Bool {
+        near.contains { Geo.km(origin, $0) * 1000 <= listLeadsMetres }
+    }
+
+    /// The radius the line names: the furthest tree of the list, up to the
+    /// next 10 m ("Three of our trees stand within 40 m of it"), as Android's
+    /// CollectRules.withinMetres.
+    static func withinMetres(origin: (lat: Double, lng: Double),
+                             near: [(lat: Double, lng: Double)]) -> Int {
+        let far = near.map { Geo.km(origin, $0) * 1000 }.max() ?? 0
+        return max(10, (Int(far) + 9) / 10 * 10)
     }
 
     /// Further than `nearby` reaches, so picking it says our pin is wrong.
@@ -322,7 +351,7 @@ struct CollectSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            if stage != .intro && !fits { closeRow }
+            if stage == .place { closeRow }
             if stage == .intro {
                 // The intro FILLS the sheet so its one action sits where a
                 // thumb already is, which is what Airbnb does with any sheet
@@ -376,13 +405,16 @@ struct CollectSheet: View {
                 .modifier(BrandSheetFit())
                 .overlay(alignment: .topTrailing) { SheetCloseButton { closeTapped() } }
             } else {
+                identifyTitle
                 ScrollView {
-                    VStack(alignment: .leading, spacing: 20) {
+                    VStack(alignment: .leading, spacing: 14) {
                         identifyState
                     }
-                    .padding(.horizontal, 20).padding(.bottom, 32)
+                    .padding(.horizontal, 20).padding(.top, 12).padding(.bottom, 16)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .scrollDismissesKeyboard(.interactively)
+                identifyFoot
             }
         }
         .brandGround()
@@ -960,46 +992,107 @@ struct CollectSheet: View {
     /// Not an error state and not a fallback. Two trees ten metres apart is
     /// the ordinary case in a park, and being asked which one you are looking
     /// at is also the moment we learn something we could not know.
+    /// What the screen asks, by distance (CONVENTIONS.md "Which one is it: the
+    /// distance decides what leads", 2026-12-01): within 80 m of one of ours
+    /// the list leads, further it is probably a new tree.
+    private var leads: Bool {
+        let near = nothingNear ? [] : shortlist
+        return Self.listLeads(origin: at ?? origin, near: near.map { ($0.lat, $0.lng) })
+    }
+
+    /// The line under the photo, in his words (drafts/design-2026-12-01-which-tree).
+    private var identifyIntro: String? {
+        let here = at ?? origin
+        if candidates.isEmpty && !ownNear.isEmpty {
+            return String(localized: "You added a tree right here before. If this is the same one, your photo goes with it.")
+        }
+        let near = nothingNear ? [] : shortlist
+        let d = Self.distance(Self.withinMetres(origin: here, near: near.map { ($0.lat, $0.lng) }))
+        if leads && near.count == 1 {
+            return String(localized: "One of our trees stands within \(d) of it. Is it the tree below? Or is it a new tree?")
+        }
+        if leads {
+            let words = [String(localized: "Two"), String(localized: "Three"),
+                         String(localized: "Four"), String(localized: "Five")]
+            let n = words[min(max(near.count - 2, 0), 3)]
+            return String(localized: "\(n) of our trees stand within \(d) of it. Is it one of the trees below? Or is it a new tree?")
+        }
+        let nearest = catalogue.trees
+            .map { Geo.km(here, ($0.lat, $0.lng)) }
+            .filter { $0 <= 3 }
+            .min()
+        return nearest.map {
+            String(localized: "The nearest tree in our database is \(Self.distance(Int($0 * 1000))) from it, so this is probably a new tree.")
+        }
+    }
+
+    /// THE CLOSE BUTTON ON THE TITLE'S LINE (Hidde, 2026-12-01: the close
+    /// "niet helemaal lekker in die overlay"), as Apple's and Google's map
+    /// sheets carry it.
+    private var identifyTitle: some View {
+        HStack(alignment: .center) {
+            Text(leads || (candidates.isEmpty && !ownNear.isEmpty)
+                 ? String(localized: "Which one is it?") : String(localized: "A new tree?"))
+                .font(.brand(26, .heavy)).foregroundStyle(Brand.ink)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader)
+            Spacer(minLength: 8)
+            closeButton
+        }
+        .padding(.leading, 20).padding(.trailing, 10).padding(.top, 18)
+    }
+
+    /// WHICH ONE IS IT, REDESIGNED (Hidde, 2026-12-01; Android build 10 first,
+    /// CollectSheet.kt IdentifyStep). Your own photograph as a wide strip with
+    /// its own label, never a tile like the trees, so it is something to compare
+    /// with and not a fourth choice (it matters most for a photo from your
+    /// library, taken days before); the line by distance; the search always; and
+    /// under it the trees. Two trees ten metres apart is the ordinary case in a
+    /// park, and being asked which one is the moment we learn something.
     private var identifyState: some View {
         Group {
-            Text("Which one is it?")
-                .font(.brand(24, .heavy)).foregroundStyle(Brand.ink)
-            Text(pickerBlurb)
-                .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                .fixedSize(horizontal: false, vertical: true)
-            // Said once here rather than repeated on every row: the rows are
-            // already carrying a name, a species, a distance, a direction and
-            // sometimes four lines telling the tree from its neighbours.
-            if !candidates.isEmpty {
-                Text("Not sure which? Tap \(Image(systemName: "info.circle")) to compare.")
-                    .font(.footnote).foregroundStyle(Brand.inkSoft)
+            // Not the test hook's one-pixel stand-in (Android: size > 1).
+            if let shot, shot.size.width > 1 {
+                Color.clear
+                    .frame(height: 128)
+                    .frame(maxWidth: .infinity)
+                    .overlay { Image(uiImage: shot).resizable().aspectRatio(contentMode: .fill) }
+                    .clipShape(.rect(cornerRadius: 16))
+                    .overlay(alignment: .bottomLeading) {
+                        HStack(spacing: 4) {
+                            Image(systemName: "camera.fill").font(.system(size: 12))
+                            Text("Your photo").font(.system(size: 12, weight: .semibold))
+                        }
+                        .foregroundStyle(Brand.moss)
+                        .padding(.horizontal, 9).padding(.vertical, 5)
+                        .background(Brand.surface, in: .capsule)
+                        .padding(10)
+                    }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityIdentifier("collect-your-photo")
+            }
+            if let identifyIntro {
+                Text(identifyIntro)
+                    .font(.system(size: 15)).foregroundStyle(Brand.inkSoft)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             ForEach(Array(ownNear.enumerated()), id: \.element.id) { i, s in
                 Button { addToYours(s) } label: { ownRow(s) }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("collect-yours-\(i)")
             }
-            if nothingNear { searchField }
-            // Tapping a candidate OPENS it rather than claiming it (Hidde,
-            // 2026-09-07, sketching the flow he wanted: "dan als je op de boom
-            // klikt dan krijg je uitleg of foto of een exacte pin om te
-            // confirmen, en dan kan je zeggen this is the one").
-            //
-            // It is Merlin's flow, which CONVENTIONS.md recorded this morning:
-            // a short list, then you decide by COMPARING against the example
-            // photographs and species details, and only then tap "This is my
-            // bird!". A list whose rows commit on touch skips the comparing,
-            // which is the only part that makes the answer worth anything.
+            searchField
+            if !leads && !candidates.isEmpty && query.trimmingCharacters(in: .whitespaces).isEmpty {
+                Text("Or is it one of ours?")
+                    .font(.system(size: 13, weight: .semibold)).foregroundStyle(Brand.inkSoft)
+                    .padding(.top, 4)
+            }
             ForEach(Array(candidates.enumerated()), id: \.element.id) { i, t in
-                // TAPPING A ROW PICKS IT (Hidde, 2026-10-12: "only go
-                // through the is this the tree flow if you're unsure yourself
-                // ... allow the user to start it but dont force me through
-                // it"). This reverses the 2026-09-07 Merlin flow, where every
-                // row opened the comparison first. The comparison is the
-                // info button on the row, for whoever is not sure.
-                // Two sibling buttons rather than one inside the other: a
-                // button laid over a button is folded into it by iOS, and the
-                // compare control could not be reached (FlowWalk caught it).
+                // TAPPING A ROW PICKS IT (Hidde, 2026-10-12: "only go through the
+                // is this the tree flow if you're unsure yourself"); the
+                // comparison is the info button on the row. Two sibling buttons
+                // rather than one inside the other: a button laid over a button
+                // is folded into it by iOS (FlowWalk caught it).
                 ZStack(alignment: .topTrailing) {
                     Button {
                         // A far tree is asked about once more, on the compare
@@ -1011,9 +1104,6 @@ struct CollectSheet: View {
                         }
                     } label: { row(t) }
                         .buttonStyle(.plain)
-                        // Indexed rather than named: a UI test runs in its own
-                        // process and cannot know which trees are near the
-                        // simulator's fixed location.
                         .accessibilityIdentifier("collect-candidate-\(i)")
                     Button { withAnimation(.snappy) { stage = .compare(t.id) } } label: {
                         Image(systemName: "info.circle")
@@ -1027,45 +1117,30 @@ struct CollectSheet: View {
                     .accessibilityIdentifier("collect-compare-\(i)")
                 }
             }
-            Divider().padding(.vertical, 4)
+        }
+    }
+
+    /// THE FOOT, always in reach: one green "Add new tree" (his call: green in
+    /// both states), and the quiet "I'm not sure which" while one of ours stands
+    /// close enough to be unsure between.
+    private var identifyFoot: some View {
+        VStack(spacing: 4) {
+            Divider()
             Button { startDraft() } label: {
-                HStack(spacing: 10) {
-                    Image(systemName: "plus.circle.fill")
-                        .font(.system(size: 22)).foregroundStyle(Brand.moss)
-                    VStack(alignment: .leading, spacing: 2) {
-                        // The act, not the absence (Hidde, 2026-10-14: "should
-                        // the title be none of these or add a new tree"); a
-                        // button says what it does, the condition goes under.
-                        Text("Add a new tree")
-                            .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
-                        Text("It is none of these")
-                            .font(.footnote).foregroundStyle(Brand.inkSoft)
-                    }
-                }
-                .frame(minHeight: 44)
-                .contentShape(.rect)
+                Label("Add new tree", systemImage: "plus")
             }
-            .buttonStyle(.plain)
+            .buttonStyle(SheetButtonStyle(kind: .primary))
             .accessibilityIdentifier("collect-none-of-these")
-            if !candidates.isEmpty {
-            Button { notSure() } label: {
-                HStack(spacing: 10) {
-                    Image(systemName: "questionmark.circle.fill")
-                        .font(.system(size: 22)).foregroundStyle(Brand.inkSoft)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("I am not sure which")
-                            .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
-                        Text("We will work it out from your photograph")
-                            .font(.footnote).foregroundStyle(Brand.inkSoft)
-                    }
-                }
-                .frame(minHeight: 44)
-                .contentShape(.rect)
-            }
-            .buttonStyle(.plain)
-            .accessibilityIdentifier("collect-not-sure")
+            .padding(.horizontal, 20).padding(.top, 10)
+            if leads {
+                Button("I'm not sure which") { notSure() }
+                    .buttonStyle(SheetButtonStyle(kind: .quiet))
+                    .accessibilityIdentifier("collect-not-sure")
+                    .padding(.horizontal, 20)
             }
         }
+        .padding(.bottom, 8)
+        .background(Brand.ground)
     }
 
     /// The far list's search: live results under the field, a tap goes to the
@@ -1111,39 +1186,27 @@ struct CollectSheet: View {
             nudge.require(.general)
             return
         }
+        // GOES ON (Hidde, 2026-12-01: "dan moet je gewoon doorgaan met de flow,
+        // net zoals bij de rest"): to the page a new tree opens on, the
+        // shortlist on top and Send at the foot (TreeDetail's unsure page,
+        // `sendUnsure`, which files the "could not tell which tree" report the
+        // web's worth-it chip also files). Still no tick and no new tree; the
+        // shortlist is the trees near you, whatever was typed into the search.
         let here = at ?? origin
-        let picks = candidates
+        let picks = shortlist
         let s = sightings.record(treeId: nil,
-                                 name: picks.first?.name ?? "A tree I could not place",
+                                 name: picks.first?.name ?? String(localized: "A tree I could not place"),
                                  lat: here.lat, lng: here.lng, image: shot,
                                  date: dated.date,
-                                 unsureOf: picks.map(\.id), extras: extras,
+                                 unsureOf: picks.map(\.id),
+                                 draft: true, fixNote: fix.note, extras: extras,
                                  extraMonths: extraMonths, dateBasis: dated.basis,
                          photoFrom: photoFrom)
         extras = []
         extraMonths = []
         shot = nil
-        withAnimation(.snappy) { stage = .unsure }
-        Task { await reportUnsure(sighting: s.id, among: picks, at: here) }
-    }
-
-    /// Reaches us in the same words the website already uses for this, so one
-    /// pipeline reads both surfaces: the web's worth-it control has had a
-    /// "could not tell which tree" chip since 2026-08-21, and three of the
-    /// first four real reports we ever got were exactly that. The shortlist
-    /// rides in the text, so whoever looks at the photograph starts from three
-    /// named trees rather than from a coordinate.
-    private func reportUnsure(sighting: UUID, among picks: [Tree],
-                              at here: (lat: Double, lng: Double)) async {
-        var d = Submission.Draft()
-        d.kind = .correction
-        d.tree = sighting.uuidString
-        d.city = nearbyCityName ?? ""
-        d.locationHint = String(format: "%.5f, %.5f (%@)", here.lat, here.lng, fix.note)
-        d.why = "could not tell which tree: "
-            + picks.map { "\($0.name) (\($0.id))" }.joined(separator: "; ")
-        _ = await Submission.send(d, from: "app:collect-unsure",
-                                  token: await account.freshToken())
+        dismiss()
+        navigator.push = .mine(s.id)
     }
 
     /// Same shape as the other two payoffs, and deliberately not a checkmark:
@@ -1268,29 +1331,6 @@ struct CollectSheet: View {
                     : String(localized: "Our pin for this one is rough: it marks the place, not the trunk."))
             }
         }
-    }
-
-    /// What we say above the list, and it depends on how good OUR pins are.
-    ///
-    /// When one of the candidates is on an approximate pin, "pick the one in
-    /// your photograph" is asking somebody to be certain about something we
-    /// were not certain about first. Saying so turns "I am not sure" from
-    /// their failure into our honesty, which is what it actually is.
-    private var pickerBlurb: String {
-        if candidates.isEmpty && !ownNear.isEmpty {
-            return String(localized: "You added a tree right here before. If this is the same one, your photo goes with it.")
-        }
-        if nothingNear {
-            return query.trimmingCharacters(in: .whitespaces).isEmpty
-                ? String(localized: "None of our trees is pinned near your photo. These are the closest on our map. If it is one of them, our pin is off and your photo helps us fix it.")
-                : String(localized: "None of our trees is pinned near your photo. If it is one of ours, our pin is off and your photo helps us fix it.")
-        }
-        if candidates.contains(where: { $0.precision == .approximate }) {
-            return String(localized: "Our pin is rough for some of these, so we cannot tell you which is which. Pick one if you know, or say you are not sure.")
-        }
-        return fix == .device
-            ? String(localized: "You are standing among trees we map. Pick the one in your photograph.")
-            : String(localized: "Your photograph was taken near these trees. Pick the one you photographed, or say it is none of them.")
     }
 
     /// A tree you added, in the same card as ours: your photograph, its name,
