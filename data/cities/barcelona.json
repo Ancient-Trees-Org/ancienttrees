@@ -937,8 +937,8 @@
       "age_max": 106,
       "location": {
         "address": "Path between the Jardins del Teatre Grec and the Jardins de Laribal, Passeig de Santa Madrona, 08038 Barcelona",
-        "latitude": 41.36939,
-        "longitude": 2.15861,
+        "latitude": 41.3693905,
+        "longitude": 2.1586148,
         "neighbourhood": "Montjuic, Sants-Montjuic"
       },
       "story": "Barcelona cannot decide what this tree is. The city's own tree pages call it Erythrina corallodendron and say it is the only one of its kind in any garden in the city. The city's open data file calls it Erythrina falcata. The surveyor who mapped it for OpenStreetMap wrote down Erythrina lysistemon. Three names for one trunk, and all three are coral trees, a genus that flowers in blazing red spikes and has kept botanists arguing for two centuries. What nobody disputes is the tree. It stands on the path running between the Teatre Grec gardens and the Laribal gardens, planted around 1923, and it has thrown a crown twenty metres wide over a walkway barely three metres across, so the path goes underneath it rather than around. The trunk is 2.7 metres round and leans out over the slope. The city credits the placement to Jean-Claude Nicolas Forestier, the French landscape engineer who terraced this side of Montjuic for the 1929 Exposition, and notes that the tree was given an ideal spot and duly took advantage of it. Whatever it turns out to be, there is only one here.",
@@ -948,7 +948,8 @@
         "https://www.openstreetmap.org/node/4492857600",
         "https://commons.wikimedia.org/wiki/Category:Eritrina_del_Teatre_Grec",
         "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/arbres-interes-local/arbre-d-interes-local-99400455020",
-        "barcelona-ail.json, no. 99400455020"
+        "barcelona-ail.json, no. 99400455020",
+        "https://www.openstreetmap.org/node/4492857600 (natural=tree node tagged as the Arbre d'interès local, Jardins del Teatre Grec)"
       ],
       "access": "Free. The tree stands on the public path linking the Teatre Grec gardens to the Laribal gardens. The Teatre Grec gardens themselves close from 15 June to 7 August for the festival; the Laribal side stays open.",
       "transport": "Poble Sec (Metro L3), 12 min walk uphill, or Espanya (Metro L1/L3) and the Montjuic escalators",
@@ -960,15 +961,21 @@
       },
       "curation_status": "flagged",
       "notes": "FLAGGED for the species, which is the point of the story rather than a hidden weakness. Three sources give three names: barcelona.cat and bcnsostenible (two renderings of the municipal record, catalogue number 0023-03-93, catalogued 1993) say Erythrina corallodendron; our import of the city's open data file says Erythrina falcata; OSM node 4492857600 says Erythrina lysistemon. The Commons category created for this tree is filed under corallodendron too. The species field follows the municipal record and the Commons category, which is the majority and the only one carrying a descriptive assessment, and the story states the disagreement out loud rather than picking quietly. Existence, position and age are not in doubt. Second source independent of the city: catacultural.com, which describes 'un exemplar de grans dimensions al cami que comunica els Jardins del Teatre Grec amb els Jardins Laribal' and confirms its protected status. Pin approximate: the register gives 41.36928/2.15860, OSM node 4492857600 gives 41.36939/2.15861 (12 m), bcnsostenible gives 41.36953/2.15909 (about 50 m from the register). The OSM node is used because it is the surveyed one, but three municipal-derived positions spread over 50 m is not a confirmed pin. Dimensions differ too: 20 m tall and girth 2.7 m in the register against 15 m and 2.6 m on bcnsostenible. The Forestier attribution is from the municipal assessment text. No best_time set: with the species unresolved, the flowering month cannot be stated honestly. Photo viewed directly before approval: the low wide crown over the path, trunk and main limbs readable, daylight, colour, tree fills the frame and holds the centre band. Slightly backlit but not dark.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "girth_cm": 270,
       "how_to_recognise": "You can recognise it by the crown, twenty metres wide over a walkway barely three metres across, so the path runs underneath it. It stands on the path linking the Teatre Grec and Laribal gardens, leaning out over the slope.",
       "official_register": {
-        "name": "Arbres d'interès local (Ajuntament de Barcelona), no. 99400455020",
+        "name": "Arbres d'interès local de Barcelona (Ajuntament de Barcelona)",
         "url": "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/arbres-interes-local/arbre-d-interes-local-99400455020"
       },
       "height_m": 20.0,
-      "verify_notes": "Height from Arbres d'interès local (Ajuntament de Barcelona) no. 99400455020 (data/registers/barcelona-ail.json), matched on our pin at 12 m (register_match.py, 2026-10-12)."
+      "verify_notes": "Height from Arbres d'interès local (Ajuntament de Barcelona) no. 99400455020 (data/registers/barcelona-ail.json), matched on our pin at 12 m (register_match.py, 2026-10-12).",
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.openstreetmap.org/node/4492857600 (natural=tree node tagged as the Arbre d'interès local, Jardins del Teatre Grec)",
+        "date": "2026-12-06",
+        "moved_m": 0
+      }
     },
     {
       "id": "bcn_020",

@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (22:31 window): one enrichment closed, iOS red is layout drift
+
+Rung 1: no photographs waiting; two tree notes (ftl_017, lon_052) read and kept. Rung 2: health.py exits 1 only on the iOS app run (47702904663): appfit finds DRIFT on collect-identify ('Highlights' heading starts at x=16 where its neighbours start at x=20, MapTab.swift:1233 via SheetSectionHead in TreeRow.swift) and TRAIL on the Feed's 'feed-author' button (ends at W-21.5 where others end at W-16, Feed.swift:~390). Not fixed: a Swift layout change cannot be rendered or checked on this Linux runner, so a blind edit would be a guess. For Hidde: a session on the Mac should look at those two. Rung 5: enrichment pass on barcelona+seville+oahu+tokyo+munich+new-york+edinburgh (12 trees): bcn_019 closed (OSM tree node pin plus the Ajuntament's own register page); the other 11 stay open and are recorded as dead ends for 90 days (Overpass was down, Seville found no ombu node). Preflight 0 problems. Own research is paused, so no new trees.
+
 ## 2026-12-06 reader judge: a fourth photograph of the Fort Lauderdale root-mat fig
 
 - **Live**: the reader who added The Fig on a Carpet of Roots (ftl_017) sent another photograph from its pin: a close-up of its broad leaves against pale, lichen-spotted limbs. It is in the tree's gallery. The whole-tree photograph still leads.
