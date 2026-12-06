@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run, third retry: nothing to ship, iOS red named
+
+- No claims, READY 0, enrich and recognise empty, reader words 0, reader backlog clear, own research paused. Pagegaps lists only noindexed species and park intros (no traction). The iOS failure is not infra: the 14:16 run's log says `FAILED: testEveryScreenBuildsOnASmallStack() - Test crashed with signal bus` (383 passed, 1 failed), the new ScreenDepthTests. Needs a Mac or a session with workflow permission (skip it in ios.yml's main job, or recalibrate the 96 KB limit on iOS 26). Nothing shipped.
+
 ## 2026-12-06 night run, second retry: nothing to write, iOS red unchanged
 
 - Claims none, READY 0, pending files are stale or id clashes, reader backlog empty, reader words 0 (3 mail sentences wait for the sender's yes). Health: only iOS red, same infra failure as the earlier entries. Nothing shipped.
