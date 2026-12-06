@@ -4138,19 +4138,15 @@
    ]
   },
   "p_475f151b890134c700cd1178": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-06",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "fc82fe90-7941-442d-845c-f938a4160742",
      "tree_id": "lon_052",
-     "tree_name": "The Gnarled Beech of Hampstead Heath",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-06"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
