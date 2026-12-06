@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run: nothing to do, said plainly
+
+Rung 1: no photographs waiting, nothing over 24 hours in reader_backlog. One new note on wdc_040 (praise, not a doubt), marked read. Rung 2: health.py clear, no BLOCKER, no open bug rows. Own research is paused, 0 leads are ready to write, and `enrich.py --next`, `recognise.py --stuck` and `reader_words.py` all found nothing. No code-audit rows are open. No trees were added and nothing was changed except this entry.
+
 ## 2026-12-06 reader judge: the Alexandria Bicentennial Sweet Gum, Washington DC, has its first photograph
 
 A reader sent the Alexandria Bicentennial Sweet Gum (washington-dc/wdc_040) through the app, at its own pin. The page had no photograph until now. Their picture shows the whole tree in daylight: a tall grey furrowed trunk under a wide crown, standing at the edge of the rows of white headstones in Alexandria National Cemetery, with the last red-purple leaves still on it and star-shaped leaves on the road. It is now the lead photo, filed under December. The pin stays as it was, because the reader's coordinate was our own pin, not a GPS fix. The same reader left a note under the tree ("not a flashy tree", "quiet dignity"). note_checks flagged it, but it is praise with no doubt in it, so the check is closed holds. No reports, reader edits, tips, feedback or further photographs waiting. The 33 older leads in _sightings.json are our own account's photos (`mine`) or the retired Nara set, and were left as they were.
