@@ -3,7 +3,7 @@
 ## 2026-12-06 session: the daily digest lands again
 
 - **Fixed** (data-digest.yml): the 07:48 and 08:55 runs built the entry, then lost it at the push. The log trim had clashed with another run's LOG.md line, and the retry loop kept pulling on top of a half-finished rebase. A clash now undoes that day's trim of LOG/CURATION/REVIEW (it runs again tomorrow) and the digest still lands. A dispatched run went green with it.
-- **Why it was late**: GitHub delivers the overnight crons 7 to 9 hours late (first at 07:48 and 08:01 UTC on 12-05 and 12-06), and no knock from supabase/digest-clock.sql arrived, so that clock is not running. FOR HIDDE: paste supabase/digest-clock.sql in the SQL editor.
+- **Why it was late**: GitHub delivers the overnight crons 7 to 9 hours late (first at 07:48 and 08:01 UTC on 12-05 and 12-06), and no knock from supabase/digest-clock.sql arrived, so that clock is not running. Instead nightly.yml, which Supabase's knock-clock starts on time, now asks for the digest on every knock between 00:00 and 08:00 UTC (the gate makes repeats a no-op). Nothing for Hidde to paste.
 
 ## 2026-12-06 session: Pine Island leads with its reader's photograph, and a check so a reader's photo is never left off
 
