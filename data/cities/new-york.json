@@ -150,17 +150,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=8"
       },
       "girth_cm": 375,
-      "height_m": 6.2,
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Camperdown_Elm_Prospect_Park_Brooklyn.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Garry R. Osgood, Wikimedia Commons",
-          "status": "approved",
-          "width": 1150,
-          "height": 710
-        }
-      ]
+      "height_m": 6.2
     },
     {
       "id": "nyc_004",
