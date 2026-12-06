@@ -12,6 +12,10 @@ Pulled, no claims stand, 0 READY leads. health.py is green (reader backlog clear
 
 Resolved a LOG.md rebase conflict (kept both entries) and pushed. No claims stand, 0 READY leads, `prepare.py --status` has no enrichment and own research is paused. Shipped nothing; the 384 awaiting a writer stay stale or held. Did not re-run health.py or the code-audit check; relied on the earlier run having both clear.
 
+## 2026-12-06 session: the keep-the-badge ask reaches the last five; Rome badge off
+
+**Ambassadors**: the "Your <place> badge" ask (to the 18 made ambassador unasked between 11-02 and 12-01) had reached 13; five (Kyoto, Waipoua Forest, Groningen, Warsaw, Munich) were held night after night by the week's rest, because their photo-live mails kept restarting it. Sent today on Hidde's word ("Stuur ze gewoon een mail"), and `ambassador.py --keep-ask` now passes `recent_ok` so it is never held again. Silence still takes a badge off after 14 days (the first, 12-02's, on 12-16). Bilbao's row is closed: Chris declined by mail on 12-01 (a visitor on a cycling tour) and the badge came off then. The Glasgow ambassador had also asked for Rome one minute after Glasgow; every action of theirs is in Glasgow, so Rome is revoked on Hidde's word (one person, one place) and Glasgow stays. No mail about it.
+
 ## 2026-12-06 session: Nick Hobbs (Istanbul) is asked for his photo archive
 
 **Istanbul**: Nick, our Istanbul ambassador, wrote on 2026-11-23 that he leads a hiking group through the threatened green land around the city, knows its venerable trees (along deep stream courses, and the one old tree a village has kept), and has 13 years of geotagged photos. The mail sat unanswered behind the Gmail block. Hidde's reply went today: may we use your photos, we pick the best ones, or tell us which trees you would add. When he says yes, that reply is the permission for every photo of his (`permission.words` quotes our ask and his yes, licence "Provided by Nick Hobbs"); the trees are reader tips, so their verify pass is allowed while own research is paused. All 14 Istanbul trees now are in the city; none in the forests he walks.

@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-05T13:34Z",
+  "synced": "2026-12-06T10:04Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -311,21 +311,21 @@
       "profile_public": true
     },
     {
-      "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
-      "place_slug": "horn-bremen",
-      "place_name": "Horn-Lehe",
-      "public": true,
-      "since": "2026-11-22",
-      "display_name": "ElleP",
-      "profile_public": true
-    },
-    {
       "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
       "place_slug": "chiang-mai",
       "place_name": "Chiang Mai",
       "public": true,
       "since": "2026-11-22",
       "display_name": "Jonardon G.",
+      "profile_public": true
+    },
+    {
+      "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
+      "place_slug": "horn-bremen",
+      "place_name": "Horn-Lehe",
+      "public": true,
+      "since": "2026-11-22",
+      "display_name": "ElleP",
       "profile_public": true
     },
     {
@@ -388,13 +388,6 @@
       "since": "2026-11-24",
       "display_name": "Ged R.",
       "profile_public": true
-    },
-    {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
-      "place_slug": "rome",
-      "place_name": "Rome",
-      "public": false,
-      "since": "2026-11-24"
     },
     {
       "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
@@ -3727,7 +3720,8 @@
       "user_id": "p_0ddef0e98eb66d46e84f8d2c",
       "place_slug": "rome",
       "place_name": "Rome",
-      "date": "2026-11-24"
+      "date": "2026-11-24",
+      "note": "Rome badge revoked 2026-12-06 on Hidde's word: one person, one place; all their activity is in Glasgow, which they keep"
     },
     {
       "row": 1624,
@@ -5717,7 +5711,7 @@
       "user_id": "p_9f7b25dda38d08dabcad19bf",
       "place_slug": "kyoto",
       "place_name": "Kyoto",
-      "asked": null,
+      "asked": "2026-12-06",
       "kept": null,
       "removed": null
     },
@@ -5741,7 +5735,7 @@
       "user_id": "p_5a515e0f132d13f33cc32d58",
       "place_slug": "waipoua-forest",
       "place_name": "Waipoua Forest",
-      "asked": null,
+      "asked": "2026-12-06",
       "kept": null,
       "removed": null
     },
@@ -5749,7 +5743,7 @@
       "user_id": "p_c7a4ca5cb6b3ec857ef912cc",
       "place_slug": "groningen",
       "place_name": "Groningen",
-      "asked": null,
+      "asked": "2026-12-06",
       "kept": null,
       "removed": null
     },
@@ -5757,7 +5751,7 @@
       "user_id": "p_3ede14c55de0e0de9b87562a",
       "place_slug": "warsaw",
       "place_name": "Warsaw",
-      "asked": null,
+      "asked": "2026-12-06",
       "kept": null,
       "removed": null
     },
@@ -5765,7 +5759,7 @@
       "user_id": "p_33b43ae363d99d9b3112f7f6",
       "place_slug": "munich",
       "place_name": "Munich",
-      "asked": null,
+      "asked": "2026-12-06",
       "kept": null,
       "removed": null
     },
@@ -5775,7 +5769,8 @@
       "place_name": "Bilbao",
       "asked": null,
       "kept": null,
-      "removed": null
+      "removed": "2026-12-03",
+      "note": "declined by mail (feedback 1991, a visitor on a cycling tour); badge revoked then"
     }
   ]
 }

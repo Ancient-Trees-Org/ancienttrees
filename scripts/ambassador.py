@@ -756,6 +756,7 @@ KEEP_ASK_BODY = (
     "Hidde\nAncient Trees\n"
 )
 KEEP_ASK_DAYS = 14
+KEEP_ASK_RECENT_OK = "one-off badge ask for our own mistake, Hidde 2026-12-06"
 
 
 def keep_ask_seed(skip=()):
@@ -841,8 +842,11 @@ def keep_ask(send):
         msg["From"], msg["To"], msg["Subject"] = creds["FROM"], addr, subject
         msg.set_content(body)
         try:
+            # Not held by the week's rest (Hidde, 2026-12-06: "Je hebt geblokkeerd.
+            # Stuur ze gewoon een mail."): the most active ambassadors get a
+            # photo-live mail every week, so the rest kept this one ask waiting.
             with mailer.connect(creds, timeout=60, kind=mailer.EXPECTED) as server:
-                server.send_message(msg)
+                server.send_message(msg, recent_ok=KEEP_ASK_RECENT_OK)
         except Exception as ex:
             print(f"keep-ask {e['user_id']} / {e['place_slug']}: not now ({ex.__class__.__name__})")
             continue
