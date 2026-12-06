@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: a spring photograph of the Cimadolmo poplar
+
+The reader who sent the Black Poplar of San Michele di Piave (cimadolmo/cmd_001) today sent a second photograph of it, taken in April: a view straight up the ivy-wrapped trunk into the first spring leaf, with the bare grey limbs at the top. It went into the gallery (`strip`, taken_month 4). Their November photograph shows the whole tree above the scrub, so it stays the lead. No reports, note checks, reader edits, tips, extra photographs or feedback were waiting. The 33 `lead` rows in _sightings.json without a hold are all the owner account's own photographs (`mine`), which are never published automatically, so I left them alone.
+
 ## 2026-12-06 session: three Android testers who waited over two weeks are answered
 
 Martin (22 Nov), Simon (23 Nov, blank screen) and Chris (23 Nov, Pixel 9 Pro) had written that the old test link failed; their mails sat in the blocked Gmail. Each got a sorry with the reason told as good news (so many people signed up that Google blocked the old account for the spike), the new test link (app.ancienttrees.map), and the choice to wait for Play next week. Sent on Hidde's "Yes, add and send", batch drafts/batches/reply-android-sorry-2026-12-06.json. Simon's Google address is on Play's Android testers list now (1,060 to 1,061, his Chrome); Chris's was already there. The voice lesson is in drafts/HIS_VOICE.md (2026-12-06). `outreach_inbox.py --from` now takes several addresses at once (one mailbox login instead of one each). Their November mails are not in the Workspace inbox, so Martin's and Simon's replies thread onto their last mail on file and Chris's goes as a plain "Re:".

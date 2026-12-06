@@ -381,6 +381,44 @@
    "agreed": null
   },
   {
+   "id": "sight:tip-1463",
+   "seen": "2026-12-06",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Buttressed Giant of Radhanagar Beach",
+   "city": "Swaraj Dweep",
+   "species": null,
+   "photo": "out/sightings/tip-1463.jpg",
+   "reader_note": "Old Huge , high, Big trunk",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of swaraj-dweep/swd_001: a huge buttressed rainforest trunk, a walker beside it for scale, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Black Poplar of San Michele di Piave",
+   "city": "Cimadolmo",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/sightings/18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "distance",
+   "distance_m": 11,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar (Populus nigra)"
+   },
+   "verdict": "publish",
+   "reason": "Into the gallery of cimadolmo/cmd_001: the same poplar in April's first leaf, looking straight up the ivy-wrapped trunk to the bare grey limbs at the top. The November photo, which shows the whole tree, stays the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
@@ -38729,22 +38767,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-1463",
-   "seen": "2026-12-06",
-   "kind": "photo on a reader's new tree",
-   "tree": "The Buttressed Giant of Radhanagar Beach",
-   "city": "Swaraj Dweep",
-   "species": null,
-   "photo": "out/sightings/tip-1463.jpg",
-   "reader_note": "Old Huge , high, Big trunk",
-   "reader_girth_cm": null,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "Lead photograph of swaraj-dweep/swd_001: a huge buttressed rainforest trunk, a walker beside it for scale, daylight, colour.",
    "hidde": null,
    "agreed": null
   }

@@ -4076,6 +4076,21 @@
     }
    ],
    "sent": []
+  },
+  "p_e6433d003905deb21485153b": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7",
+     "tree_id": "cmd_001",
+     "tree_name": "The Black Poplar of San Michele di Piave",
+     "city": "Cimadolmo",
+     "city_slug": "cimadolmo",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

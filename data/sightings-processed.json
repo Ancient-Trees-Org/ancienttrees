@@ -10019,6 +10019,18 @@
   "42bf3f13-eeda-46c9-a088-6009b81f758c": {
    "outcome": "published",
    "date": "2026-12-06"
+  },
+  "18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7": {
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "cmd_001",
+   "city_slug": "cimadolmo",
+   "file": "cmd_001-the-black-poplar-of-san-michele-di-piave-18d7c2a5.jpg",
+   "reason": "The same reader's own poplar, 11 m from the pin, in April's first leaf: a view straight up the ivy-wrapped trunk into the crown, with bare grey limbs at the top and a clear sky behind them. It belongs on the page. The November photo shows the whole tree above the scrub, so that one stays the lead an",
+   "lat": 45.7892133333333,
+   "lon": 12.3444,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

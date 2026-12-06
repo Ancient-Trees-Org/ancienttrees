@@ -48,7 +48,22 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app (2026-12-06); viewed and approved on 2026-12-06: a tall multi-stemmed black poplar standing above low scrub beside a grassy track, its stems in ivy, its crown of heart-shaped leaves turned gold, bare grey limbs at the top, clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cmd_001-the-black-poplar-of-san-michele-di-piave-18d7c2a5.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 4,
+          "source": "contributor",
+          "contributor_user_id": "p_e6433d003905deb21485153b",
+          "sighting_id": "18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7",
+          "note": "Photographed by a reader and sent through the app (2026-04-05); a viewing pass approved it on 2026-12-06: The same reader's own poplar, 11 m from the pin, in April's first leaf: a view straight up the ivy-wrapped trunk into the crown, with bare grey limbs at the top and a clear sky behind them. It belongs on the page. The November photo shows the whole tree above the scrub, so that one stays the lead and this goes in the gallery as the spring view. Species seen: young heart-shaped, finely toothed poplar leaves, pale spring green; furrowed grey bark on the limbs; the main stems smothered in ivy. Fits the description: the main stem wrapped in ivy, a wide ragged crown, and bare grey dead limbs sticking out of the top, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
   "question_meta": "A black poplar at San Michele di Piave, Cimadolmo, in the province of Treviso, sent by a reader: where it stands and what we know so far.",
