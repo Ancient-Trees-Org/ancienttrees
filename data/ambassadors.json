@@ -3348,6 +3348,16 @@
         "The Oak of Balloch Castle Park"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_fc3f7e1848340d7730f9be1b",
+      "place_slug": "swaraj-dweep",
+      "place_name": "Swaraj Dweep",
+      "date": "2026-12-06",
+      "trees": [
+        "The Buttressed Giant of Radhanagar Beach"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
