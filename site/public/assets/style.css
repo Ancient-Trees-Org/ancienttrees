@@ -2103,6 +2103,10 @@ footer { border-top: 1px solid var(--cream-dark); }
 .suggest-form input, .suggest-form select, .suggest-form textarea { font-family: var(--sans); font-size: 14px; padding: 0.65rem 0.85rem; border: 1px solid var(--cream-dark); border-radius: 10px; background: #fff; }
 .suggest-form input:focus, .suggest-form select:focus, .suggest-form textarea:focus { outline: 2px solid var(--moss); outline-offset: 1px; }
 .suggest-form .go-btn { align-self: flex-start; cursor: pointer; border: none; font-family: inherit; }
+/* The copyright notice's good-faith statement: a checkbox beside its sentence,
+   the way a terms checkbox sits on any form. */
+.suggest-form label.sg-check { flex-direction: row; align-items: flex-start; gap: 0.6rem; font-weight: 400; font-size: 13.5px; line-height: 1.45; }
+.suggest-form label.sg-check input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; padding: 0; accent-color: var(--moss); }
 /* The photo row, which has to read as one of the form's fields rather than as
    loose text with a system button under it. Same shape as .suggest-form label,
    which it cannot be, because a label wrapping a hidden input is not clickable

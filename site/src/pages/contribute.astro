@@ -77,8 +77,20 @@ const headExtra = ldScript(graph);
         script below hides the tree fields, drops the required city, and asks
         for an address to answer when nobody is signed in: an anonymous request
         we cannot answer is a promise on /privacy we cannot keep. */}
+    {/* A COPYRIGHT NOTICE (Hidde, 2026-12-06) asks what DSA art. 16 asks of
+        a notice: which photograph, why it is theirs, a name, an address, and a
+        good-faith statement. The same message shape as a privacy request, so
+        it may be sent without an account; the name lives in the message only,
+        never in a column or the repository. */}
+    <label id="sg-name-row" hidden>Your name <span class="sg-hint">Or the name of the person you act for.</span>
+      <input type="text" id="sg-name" autocomplete="name">
+    </label>
     <label id="sg-email-row" hidden>Your email address <span class="sg-hint">So we can answer you.</span>
       <input type="email" id="sg-email" placeholder="you@example.com">
+    </label>
+    <label id="sg-faith-row" class="sg-check" hidden>
+      <input type="checkbox" id="sg-faith">
+      <span>I believe in good faith that this photograph is mine, or belongs to the person I act for, and that what I wrote here is correct.</span>
     </label>
     <label>How far round is the trunk? <span class="sg-hint">Optional. In metres, at chest height. One hug is about 1.5 m.</span>
       <input type="text" inputmode="decimal" id="sg-girth" placeholder="4.2">
@@ -173,7 +185,7 @@ const headExtra = ldScript(graph);
   }
   function drawGate() {
     var signedIn = !!session() || renewing();
-    var priv = document.getElementById('sg-kind').value === 'privacy';
+    var priv = ['privacy', 'copyright'].indexOf(document.getElementById('sg-kind').value) >= 0;
     // A privacy request may always be anonymous, so telling that person to
     // sign in would be wrong as well as unwelcoming.
     var gated = !signedIn && !priv;
@@ -200,12 +212,13 @@ const headExtra = ldScript(graph);
 
   var params = new URLSearchParams(location.search);
   var kind = params.get('kind');
-  var map = {tree: 'tree', city: 'city', home: 'city', correction: 'correction', privacy: 'privacy'};
+  var map = {tree: 'tree', city: 'city', home: 'city', correction: 'correction', privacy: 'privacy', copyright: 'copyright'};
   if (kind && map[kind]) { document.getElementById('sg-kind').value = map[kind]; }
   // The dropdown is gone, so a deep link that is not about sending a tree has
   // to say so in words, or a privacy request looks like a tree form.
   var kindNote = {correction: 'Sending a correction. Tell us what is wrong and where.',
-                  privacy: 'Sending a privacy request. Say what you would like removed.'};
+                  privacy: 'Sending a privacy request. Say what you would like removed.',
+                  copyright: 'Is a photograph on this site yours? Tell us which one. It comes off the site within a day while we look at it, and we write to you with what we decided.'};
   var kn = kindNote[document.getElementById('sg-kind').value];
   if (kn) { var el = document.getElementById('sg-kindnote'); el.textContent = kn; el.hidden = false; }
   if (document.getElementById('sg-kind').value === 'privacy') {
@@ -220,6 +233,34 @@ const headExtra = ldScript(graph);
     document.getElementById('sg-why').placeholder = '';
     document.getElementById('sg-why').required = true;
     document.getElementById('sg-email-row').hidden = !!session();
+  }
+  if (document.getElementById('sg-kind').value === 'copyright') {
+    ['sg-tree', 'sg-city', 'sg-girth'].forEach(function(id) {
+      var inp = document.getElementById(id);
+      inp.required = false;
+      inp.closest('label').hidden = true;
+    });
+    document.querySelector('.sg-photo').hidden = true;
+    // The page they came from is usually the one with the photograph: the
+    // footer link sits on every page.
+    var whereRow = document.getElementById('sg-where').closest('label');
+    whereRow.firstChild.textContent = 'Link to the page with the photograph ';
+    whereRow.querySelector('.sg-hint').textContent = 'And which photograph, when the page has more than one.';
+    var whereIn = document.getElementById('sg-where');
+    whereIn.placeholder = 'https://ancienttrees.app/...';
+    whereIn.required = true;
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.hostname === location.hostname && ref.pathname.indexOf('/contribute') !== 0) whereIn.value = ref.href;
+    } catch (e) {}
+    document.getElementById('sg-why-q').textContent = 'Why is it yours?';
+    document.getElementById('sg-why-hint').textContent = 'For example where you published it first, or that you took it.';
+    document.getElementById('sg-why').placeholder = '';
+    document.getElementById('sg-why').required = true;
+    ['sg-name-row', 'sg-email-row', 'sg-faith-row'].forEach(function(id) { document.getElementById(id).hidden = false; });
+    document.getElementById('sg-name').required = true;
+    document.getElementById('sg-email').required = true;
+    document.getElementById('sg-faith').required = true;
   }
   // the page the reader came from already knows the city and the tree
   if (params.get('city')) { document.getElementById('sg-city').value = params.get('city'); }
@@ -363,13 +404,15 @@ const headExtra = ldScript(graph);
     if (inFlight) return;
     var city = document.getElementById('sg-city').value.trim();
     var kindNow = document.getElementById('sg-kind').value;
-    if (!city && kindNow !== 'privacy') return;
+    var message = kindNow === 'privacy' || kindNow === 'copyright';
+    if (!city && !message) return;
     var s = session();
     // The gate (Hidde, 2026-08-21, the Google Maps convention): anyone can
     // see and fill the form, sending needs the account that lets us answer.
     // A privacy request is the one exception: asking for your data back can
-    // never require creating an account first.
-    if (!s && kindNow !== 'privacy') {
+    // never require creating an account first. A copyright notice is the
+    // second: the photographer has no reason to have an account.
+    if (!s && !message) {
       var draft = {};
       FIELDS.forEach(function(id) { draft[id] = document.getElementById(id).value; });
       try { localStorage.setItem('at_contribute_draft', JSON.stringify(draft)); } catch (e) {}
@@ -398,6 +441,21 @@ const headExtra = ldScript(graph);
     if (girth) body.girth_cm = girth;
     var email = document.getElementById('sg-email').value.trim();
     if (kindNow === 'privacy' && !s && email) body.email = email;
+    // A copyright notice travels as a privacy-kind message, the one kind the
+    // database takes without an account (supabase/postbox-needs-an-account.sql),
+    // marked by its first line; scripts/copyright_claims.py reads it from there
+    // and contributor_reply.py never mails that kind.
+    if (kindNow === 'copyright') {
+      body.kind = 'privacy';
+      body.city = '';
+      body.tree = '';
+      if (email) body.email = email;
+      body.why = 'Copyright notice\\n'
+        + 'Name: ' + document.getElementById('sg-name').value.trim() + '\\n'
+        + 'Page: ' + body.location_hint + '\\n'
+        + 'Good faith statement: confirmed\\n\\n'
+        + body.why;
+    }
 
     // THE PICTURE FIRST, then the row, so a row never points at a file that
     // failed to arrive. And the tip goes either way: if the upload fails, or
@@ -472,7 +530,9 @@ const headExtra = ldScript(graph);
         // the iNaturalist and Google Maps pattern: you land on the list that
         // holds the thing you just made (CONVENTIONS.md, "Landing after you
         // have added something").
-        done.innerHTML = kindNow === 'privacy'
+        done.innerHTML = kindNow === 'copyright'
+          ? 'Received. The photograph comes off the site within a day, and we write to you with what we decided.'
+          : kindNow === 'privacy'
           ? 'Received. It reaches the people who run this site.'
           : 'Thank you. We look at every tree before it goes live. '
             + 'You can follow this one on '

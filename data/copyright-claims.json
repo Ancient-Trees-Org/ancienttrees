@@ -1,0 +1,80 @@
+{
+  "_note": "Copyright notices and what we did (scripts/copyright_claims.py). No claimant's name, address or words: those stay in Supabase.",
+  "claims": [
+    {
+      "id": "cc-001",
+      "submission": "own-audit-2026-12-06",
+      "taken_down": "2026-12-06",
+      "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive-b730acca-x1.jpg",
+      "trees": [
+        "adelaide/ads_003"
+      ],
+      "removed": [
+        {
+          "city": "adelaide",
+          "tree": "ads_003",
+          "where": "strip",
+          "block": {
+            "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive-b730acca-x1.jpg",
+            "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+            "attribution": null,
+            "status": "approved",
+            "width": 445,
+            "height": 297,
+            "source": "contributor",
+            "contributor_user_id": "p_9707e15060547d5c0035ab20",
+            "sighting_id": "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac-extra-1",
+            "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          }
+        }
+      ],
+      "sightings": [
+        "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac-extra-1"
+      ],
+      "accounts": [
+        "p_9707e15060547d5c0035ab20"
+      ],
+      "status": "asked",
+      "decided": "2026-12-06",
+      "why": "own audit 2026-12-06: press-style photo, 445 px, the tree was in the Guardian in March 2025; reader asked whether they took it"
+    },
+    {
+      "id": "cc-002",
+      "submission": "own-audit-2026-12-06",
+      "taken_down": "2026-12-06",
+      "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive.jpg",
+      "trees": [
+        "adelaide/ads_003"
+      ],
+      "removed": [
+        {
+          "city": "adelaide",
+          "tree": "ads_003",
+          "where": "lead",
+          "block": {
+            "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive.jpg",
+            "taken_month_basis": "evergreen gum crown at dusk, no season shown (season pass, 2026-11-19)",
+            "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+            "attribution": null,
+            "status": "approved",
+            "width": 700,
+            "height": 1050,
+            "source": "contributor",
+            "contributor_user_id": "p_9707e15060547d5c0035ab20",
+            "sighting_id": "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac",
+            "note": "Photographed by a reader and sent through the app; looked at 2026-11-17: The red gum in the middle of Overbury Drive at sunset, whole crown in frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it. Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          }
+        }
+      ],
+      "sightings": [
+        "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac"
+      ],
+      "accounts": [
+        "p_9707e15060547d5c0035ab20"
+      ],
+      "status": "asked",
+      "decided": "2026-12-06",
+      "why": "own audit 2026-12-06: same press-style shoot as cc-001, 700 px, people posing; reader asked whether they took it"
+    }
+  ]
+}

@@ -93,6 +93,14 @@ def late():
                     out.append("feedback without a verdict: %s" % r["id"])
         except Exception as e:  # noqa: BLE001
             out.append("feedback unreadable (%s)" % str(e)[:60])
+        # A copyright notice is promised a take-down within a day (terms,
+        # /contribute?kind=copyright; Hidde, 2026-12-06), so one older than
+        # that is late like a reader's tree, and red in health.py.
+        try:
+            import copyright_claims
+            out.extend(copyright_claims.late(copyright_claims.notices(key), copyright_claims.ledger()))
+        except Exception as e:  # noqa: BLE001
+            out.append("copyright notices unreadable (%s)" % str(e)[:60])
     return out
 
 

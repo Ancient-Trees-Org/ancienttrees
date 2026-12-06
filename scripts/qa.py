@@ -1623,6 +1623,48 @@ def check_one_email_domain_list():
     return out
 
 
+def check_the_copyright_route_holds():
+    """Somebody whose photograph is on the site can tell us, without an
+    account, from every page, and the notice is acted on within a day.
+
+    Hidde, 2026-12-06, after a former story-platform founder warned about
+    photo-claim agencies: "timmer dit traject echt helemaal goed dicht", then
+    "maar ga dit allemaal doen!". EU hosting protection (DSA art. 6) holds only
+    while a host acts fast once it knows, and art. 16 asks for an easy notice
+    route; every reference product has one (CONVENTIONS.md "A photograph
+    somebody says is theirs"). The chain: the footer link on every page, the
+    form at /contribute?kind=copyright marking its message "Copyright notice",
+    the terms saying so, the judge woken by it (reader_poll.py), late after a
+    day (reader_backlog.py), and scripts/copyright_claims.py reading the same
+    mark. Removing this check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+
+    def has(rel, *needles):
+        try:
+            text = (root / rel).read_text(encoding="utf-8")
+        except OSError:
+            out.append("%s is missing (the copyright notice route)" % rel)
+            return
+        for n in needles:
+            if n not in text:
+                out.append("%s no longer carries %r: the copyright notice route is broken "
+                           "(Hidde, 2026-12-06)" % (rel, n))
+
+    has("site/src/layouts/Base.astro", '/contribute?kind=copyright', "t.copyright")
+    has("site/src/pages/contribute.astro", "copyright: 'copyright'", "'Copyright notice", "sg-faith")
+    has("site/src/pages/terms.astro", "/contribute?kind=copyright")
+    has("site/src/pages/privacy.astro", "A copyright notice")
+    has("scripts/copyright_claims.py", 'MARK = "Copyright notice"')
+    has("scripts/reader_poll.py", "Copyright notice")
+    has("scripts/reader_backlog.py", "copyright_claims.late(")
+    has("BRIEF_READER_JUDGE.md", "copyright_claims.py --open")
+    return out
+
+
+MAKER_SINCE = "2026-12-07"  # a yes recorded from this day names the photographer
+
+
 def check_a_given_photo_records_the_yes():
     """A photograph somebody gave us by mail goes up only with their yes on file.
 
@@ -1652,13 +1694,25 @@ def check_a_given_photo_records_the_yes():
                 lic = (ph.get("license") or "").lower()
                 if not ph.get("url") or ph["url"] in base or not any(g in lic for g in gift):
                     continue
-                if ph.get("source") == "contributor" or "ancient trees app" in lic:
+                # A photograph from the app carries its account code; a mailed
+                # one marked "contributor" with `unlinked` does not, and is a
+                # gift like any other (photo rights audit 2026-12-06: eight
+                # mailed photos had slipped past this check that way).
+                if (ph.get("source") == "contributor" and ph.get("contributor_user_id")) \
+                        or "ancient trees app" in lic:
                     continue
                 perm = ph.get("permission") or {}
                 if not ((perm.get("words") or "").strip() and perm.get("date")):
                     out.append("%s/%s: a photograph given to us carries no `permission` "
                                "{words, date}; put the sender's own yes on it, or take it "
                                "down until they say yes (compliance, 2026-11-10)" % (p.stem, t.get("id")))
+                elif str(perm.get("date")) >= MAKER_SINCE and not (perm.get("maker") or "").strip():
+                    # A society or a park may give only what its photographer
+                    # let it give (Hidde, 2026-12-06, the photo rights work):
+                    # the yes names who took it ("the sender" when they did).
+                    out.append("%s/%s: a given photograph's `permission` names no `maker`; "
+                               "write who took it (\"the sender\" when they did) and, for an "
+                               "organisation, that its photographer agreed" % (p.stem, t.get("id")))
     return out
 
 
@@ -5562,6 +5616,7 @@ def main():
         check_fixed_bugs_reach_the_digest,
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
+        check_the_copyright_route_holds,
         check_a_reader_photo_is_filed_by_season,
         check_autumn_months_never_file_as_winter,
         check_no_gps_in_public_copy,
@@ -5808,6 +5863,7 @@ def main():
     failures += check_fixed_bugs_reach_the_digest()
     failures += check_the_privacy_page_names_what_we_store()
     failures += check_a_given_photo_records_the_yes()
+    failures += check_the_copyright_route_holds()
     failures += check_a_reader_photo_is_filed_by_season()
     failures += check_autumn_months_never_file_as_winter()
     failures += check_no_gps_in_public_copy()

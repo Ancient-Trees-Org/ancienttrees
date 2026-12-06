@@ -453,6 +453,13 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       <a href="/privacy">{t.privacy}</a>
       <a href="/privacy#cookies" data-consent-open>{t.cookies}</a>
       <a href="/terms">{t.terms}</a>
+      {/* THE COPYRIGHT NOTICE ROUTE (Hidde, 2026-12-06, after a warning about
+          photo-claim agencies: "timmer dit traject echt helemaal goed dicht").
+          Every reference has one (AllTrails, Tripadvisor, Google, iNaturalist:
+          CONVENTIONS.md "A photograph somebody says is theirs"), and DSA art. 16
+          asks it to be easy to find: a photographer lands on a tree page from an
+          image search, so the link sits on every page. */}
+      <a href="/contribute?kind=copyright">{t.copyright}</a>
       <a href="/sources">{t.sources}</a>
     </div>
     <LanguagePicker current={lang} enPath={enPath} />

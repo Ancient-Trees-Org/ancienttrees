@@ -126,17 +126,11 @@
       "verify_notes": "2026-11-17 night run: a reader's app photograph with a GPS fix in Clarence Park, showing a red gum in the middle of the road. Press coverage (University of Adelaide news, a Guardian story syndicated by inkl, a news summary) agrees on Overbury Drive, about 200 years, more than 20 m, and the City of Unley's water bollards. A report of legal protection under a 1943 will came from a single aggregator and is not used. Pin is the reader's GPS fix: confirmed.",
       "access": "Free, on a public street; look from the pavement because cars pass either side.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive.jpg",
-        "taken_month_basis": "evergreen gum crown at dusk, no season shown (season pass, 2026-11-19)",
-        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-        "attribution": null,
-        "status": "approved",
-        "width": 700,
-        "height": 1050,
-        "source": "contributor",
-        "contributor_user_id": "p_9707e15060547d5c0035ab20",
-        "sighting_id": "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac",
-        "note": "Photographed by a reader and sent through the app; looked at 2026-11-17: The red gum in the middle of Overbury Drive at sunset, whole crown in frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it. Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "url": "",
+        "license": "",
+        "attribution": "",
+        "status": "missing",
+        "note": "taken down 2026-12-06, we asked the sender whether they took it (data/copyright-claims.json)"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -145,21 +139,7 @@
         "source": "a reader's app photograph",
         "date": "2026-11-17",
         "note": "The reader placed this pin on the map by hand in the app (its submission says so); not a GPS fix, so approximate until a fix or a sighting confirms it (session 2026-11-20; it had been labelled a GPS fix)."
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/ads_003-the-red-gum-of-overbury-drive-b730acca-x1.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 445,
-          "height": 297,
-          "source": "contributor",
-          "contributor_user_id": "p_9707e15060547d5c0035ab20",
-          "sighting_id": "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        }
-      ]
+      }
     }
   ],
   "question_meta": "A River Red Gum in Rostrevor, Adelaide, about 200 years old by a reader's estimate. Where it stands and how to see it.",

@@ -64,6 +64,10 @@ def main():
         rows = get("/rest/v1/sightings?select=id&shared=eq.true&photo=not.is.null&updated_at=gte." + since, key)
         n += len([r for r in rows if r["id"] not in done])
         n += len(get("/rest/v1/submissions?select=id&kind=in.(tree,city,ambassador)&created_at=gte." + since, key))
+        # A copyright notice wakes the judge at once: the photograph is promised
+        # off the site within a day (Hidde, 2026-12-06; scripts/copyright_claims.py).
+        priv = get("/rest/v1/submissions?select=why&kind=eq.privacy&created_at=gte." + since, key)
+        n += len([r for r in priv if (r.get("why") or "").lstrip().startswith("Copyright notice")])
         # General feedback too (Hidde, 2026-11-17), but never a one-tap vote:
         # "worth it" arrives as feedback dozens of times a day and needs
         # nothing ("worth it hoeven we in principe niks mee").

@@ -83,16 +83,18 @@ REPLIES = {
     # gevaarlijk toch"): no camera data, so we cannot tell who took it, and a
     # photo goes up only with its maker's yes. Asked kindly, never accused.
     "doubt_photo": (
-        "Thanks for your photo of {name}! It looks like a screenshot, so we can't tell "
-        "who took it, and we only put a photo on the map with the photographer's "
-        "permission.\n\n"
+        # Widened 2026-12-06 from "It looks like a screenshot": the same question
+        # now covers a watermark, text over the image or a very small file
+        # (BRIEF_READER_JUDGE.md "A photograph that may not be theirs").
+        "Thanks for your photo of {name}! We can't tell from the photo who took it, "
+        "and we only put a photo on the map with the photographer's permission.\n\n"
         "Did you take it yourself? Just reply to this mail and let us know. And if you're "
         "ever passing by, a photo of your own with the camera button in the app works too.\n\n"
         "Thanks again,\nAncient Trees\n"),
     # The tree went live on other sources and only the photo waits for the answer.
     "doubt_photo_live": (
         "Thanks for {name}! It's on the map now. We left your photo off for the moment: "
-        "it looks like a screenshot, so we can't tell who took it, and we only put a photo "
+        "we can't tell from the photo who took it, and we only put a photo "
         "on the map with the photographer's permission.\n\n"
         "Did you take it yourself? Just reply to this mail and let us know, and we'll add it.\n\n"
         "Thanks again,\nAncient Trees\n"),

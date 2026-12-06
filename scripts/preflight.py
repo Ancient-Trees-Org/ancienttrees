@@ -2404,6 +2404,11 @@ def check_a_readers_new_tree_carries_their_photograph():
         sid = str(l["sighting_id"]).lower()
         if ours.is_ours(l.get("user_id")):
             continue
+        # A photograph left off for a named reason (`photo_unused`, the same
+        # closed list check_a_published_readers_photo_is_on_the_page reads),
+        # such as one taken down after a copyright notice, 2026-12-06.
+        if l.get("photo_unused"):
+            continue
         j = judged.get("sight:" + sid) or {}
         if j.get("verdict") != "publish":
             continue
