@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 session: three Android testers who waited over two weeks are answered
+
+Martin (22 Nov), Simon (23 Nov, blank screen) and Chris (23 Nov, Pixel 9 Pro) had written that the old test link failed; their mails sat in the blocked Gmail. Each got a sorry with the reason told as good news (so many people signed up that Google blocked the old account for the spike), the new test link (app.ancienttrees.map), and the choice to wait for Play next week. Sent on Hidde's "Yes, add and send", batch drafts/batches/reply-android-sorry-2026-12-06.json. Simon's Google address is on Play's Android testers list now (1,060 to 1,061, his Chrome); Chris's was already there. The voice lesson is in drafts/HIS_VOICE.md (2026-12-06). `outreach_inbox.py --from` now takes several addresses at once (one mailbox login instead of one each). Their November mails are not in the Workspace inbox, so Martin's and Simon's replies thread onto their last mail on file and Chris's goes as a plain "Re:".
+
 ## 2026-12-06 session: reader mail goes out from one queue, so nobody gets it twice
 
 **Breakage found**: some readers got the same automatic mail twice. Confirmed in the run logs for 2026-11-26: tell-readers.yml (10:17) and the knock (10:19) each sent "Fixed, thanks to you" to the same three readers (feedback 1488, 1491, 1686). Both pulled the send log before the other pushed, and these mails carry `recent_ok`, so the week's rest did not stop the second copy. The send log holds 38 doubled lines since September, all in mails more than one workflow sends: 12 photo/tree-live, 7 ambassador-request answers, 4 contributor replies, 3 bug-fixed and others. The 2026-11-28 Horn-Lehe welcome is doubled too; it came from a session, not a workflow (the stale-key day whose guard is in `welcome_missing()`).

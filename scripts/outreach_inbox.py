@@ -410,7 +410,7 @@ def main():
             print(f"  {date}  {subj[:70]}")
         print()
     for i, frm, subj, date in matched:
-        if only_from and frm != only_from:
+        if only_from and frm not in only_from.split(","):
             continue
         where = "  (IN SPAM: mark it Not spam)" if i[0] == SPAM else ""
         print(f"--- {date}{where}\n    from: {frm}\n    subj: {subj}")
