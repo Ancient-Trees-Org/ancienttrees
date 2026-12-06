@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 reader judge: the Fort Lauderdale fig's reader wrote back, nothing to change
+
+- Feedback 2213, a mail reply from the reader who sent the Fort Lauderdale root-mat fig (ftl_017): they say they posted a photo of the leaves that may be too dark, and offer to go back for a better one. That leaf photo went into the tree's gallery earlier today, so the row is closed `handled`. reader_words row marked done: it is about their photo and has nothing about the tree to quote.
+- Nothing else was waiting: no queue photographs, reports, note checks, reader edits, tips or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photographs (`mine`).
+- qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 reader judge: a reader's photograph now leads the Strasbourg quay plane, and a Fort Lauderdale fig gets a leaf shot
 
 - **Strasbourg, The Old Plane of Quai de la Bruche (stg_005)**: a reader's app photograph, taken 21 m from our confirmed pin, shows the whole plane from its foot. The great trunk forks into a wide crown in brown December leaf, by the railed quay, with the Barrage Vauban and the Petite France buildings behind. Species and description fit. It now leads, filed under December, and the old 500 px iNaturalist photograph moves to the gallery.
