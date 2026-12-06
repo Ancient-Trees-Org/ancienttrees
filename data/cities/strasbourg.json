@@ -202,12 +202,17 @@
       "curation_status": "flagged",
       "story": "Postcards and travel listings will tell you this plane tree was planted in 1667. It was not, and the reason is botanical rather than archival. The London plane is a hybrid of the oriental and American planes that only appeared in Europe during the 18th century. In 1667 the tree did not exist as a kind of tree anywhere on the continent. Something old did stand here, though. The quay was called the Wasserzoll until the Revolution, after the water toll charged on goods entering Strasbourg by river, and that toll was collected, in the register's own phrasing, in the shade of the ancient tree still standing on the spot. A local history of the quay identifies the older tree as an enormous walnut that failed to survive the hard winter of 1704 and had to be felled. The plane, it says, is its authentic successor. So the honest version is this. An ancient tree marked this corner of the Petite France by the 1660s, and today's plane, roughly 450 centimetres in girth and one of the oldest street trees in Strasbourg, is very probably the replacement rather than the survivor. Even the city's register hedges, saying only that this is perhaps that tree. It now shades a cafe terrace on the quay, which is a demotion from tax collection and a considerable improvement.",
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228427600/medium.jpeg",
-        "license": "CC BY-SA",
-        "attribution": "Micha Baum, via iNaturalist",
+        "url": "https://ancienttrees.app/photos/stg_005-the-old-plane-of-quai-de-la-bruche-403858eb.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 500,
-        "height": 331
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_89cf78fed4c3053e09338caf",
+        "sighting_id": "403858eb-50cf-46cd-bf1e-2eb44af32f0f",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The whole plane from its foot, the massive single trunk forking into a wide crown in brown December leaf, on the railed quay with the Barrage Vauban arches and the old stone building of the Petite France behind. Overcast but in colour, the whole tree in frame: a better lead than the 500 px stock photo, which moves to the gallery. Species seen: mottled flaking plane bark on the upper limbs, broad palmate leaves turned brown, wide spreading crown. Fits the description: a big single trunk on the quayside by the river railing, terrace furniture at its foot, Petite France buildings and the Barrage Vauban behind; 21 m from our confirmed pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its trunk, about 4.5 metres round, shading a cafe terrace on the quay. It stands on the Quai de la Bruche, Petite France.",
       "official_register": {
@@ -215,7 +220,17 @@
         "url": "https://www.strasbourg.eu/lieu/-/entity/id/684100/platane-commun-quai-de-la-bruche"
       },
       "girth_cm": 450,
-      "height_m": 31
+      "height_m": 31,
+      "photos": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228427600/medium.jpeg",
+          "license": "CC BY-SA",
+          "attribution": "Micha Baum, via iNaturalist",
+          "status": "approved",
+          "width": 500,
+          "height": 331
+        }
+      ]
     },
     {
       "id": "stg_006",

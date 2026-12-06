@@ -3977,7 +3977,17 @@
   },
   "p_ca474e91be243db9beb540be": {
    "last": "2026-12-05",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "a206ab1c-7201-44b6-bffb-fa582b693cf9",
+     "tree_id": "ftl_017",
+     "tree_name": "The Fig on a Carpet of Roots",
+     "city": "Fort Lauderdale",
+     "city_slug": "fort-lauderdale",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
@@ -4115,6 +4125,21 @@
      "tree_name": "The Black Poplar of San Michele di Piave",
      "city": "Cimadolmo",
      "city_slug": "cimadolmo",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
+   "sent": []
+  },
+  "p_89cf78fed4c3053e09338caf": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "403858eb-50cf-46cd-bf1e-2eb44af32f0f",
+     "tree_id": "stg_005",
+     "tree_name": "The Old Plane of Quai de la Bruche",
+     "city": "Strasbourg",
+     "city_slug": "strasbourg",
      "display_name": null,
      "live": "2026-12-06"
     }

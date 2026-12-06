@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-06 reader judge: a reader's photograph now leads the Strasbourg quay plane, and a Fort Lauderdale fig gets a leaf shot
+
+- **Strasbourg, The Old Plane of Quai de la Bruche (stg_005)**: a reader's app photograph, taken 21 m from our confirmed pin, shows the whole plane from its foot. The great trunk forks into a wide crown in brown December leaf, by the railed quay, with the Barrage Vauban and the Petite France buildings behind. Species and description fit. It now leads, filed under December, and the old 500 px iNaturalist photograph moves to the gallery.
+- **Fort Lauderdale, The Fig on a Carpet of Roots (ftl_017)**: the same reader who sent this tree added a branch close-up from the tree's own pin, showing glossy leaves and small figs against blue sky. It goes in the gallery behind their whole-tree lead.
+- The pins step still cannot read Supabase coordinates (HTTPError). Both pins were already confirmed.
+- Nothing else was waiting: no further photographs, reports, note checks, reader edits, feedback, tips or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photographs.
+- qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 reader judge: the Rijksmuseum Poplar gets its first photograph
 
 A reader sent the app's photograph of the Rijksmuseum Poplar in Amsterdam (ams_024), taken 12 m from our pin. It shows the great burred, fluted trunk against the brick and stone gate pier it was planted to frame, with the Jan Luijkenstraat houses behind the railings and the last yellow leaves of autumn. Species and description both fit. The tree had no photograph, so this one now leads, filed under December. The pin was already confirmed. The pins step still cannot read Supabase coordinates (HTTPError). Nothing else was waiting: no further photos, reports, note checks, reader edits, feedback, tips or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photographs. The photo for tip:2200 (the Hong Kong banyan) is still not on this machine, and the plan in the earlier entry stands. qa source, preflight (0 problems) and i18ncheck are clean.

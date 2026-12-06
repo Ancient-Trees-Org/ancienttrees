@@ -441,6 +441,50 @@
    "agreed": null
   },
   {
+   "id": "sight:403858eb-50cf-46cd-bf1e-2eb44af32f0f",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Plane of Quai de la Bruche",
+   "city": "Strasbourg",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/403858eb-50cf-46cd-bf1e-2eb44af32f0f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Whole plane from its foot on the quay, Barrage Vauban behind; leads the page, the iNaturalist photo moves to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a206ab1c-7201-44b6-bffb-fa582b693cf9",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/a206ab1c-7201-44b6-bffb-fa582b693cf9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Leaf and fig close-up at the pin; into the gallery behind the reader's whole-tree lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

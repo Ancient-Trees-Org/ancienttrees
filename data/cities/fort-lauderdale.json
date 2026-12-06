@@ -825,6 +825,19 @@
           "contributor_user_id": "p_ca474e91be243db9beb540be",
           "sighting_id": "91a7fe20-c09e-4fae-b02b-6f2f675adc61-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ftl_017-the-fig-on-a-carpet-of-roots-a206ab1c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "a206ab1c-7201-44b6-bffb-fa582b693cf9",
+          "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-06: A branch of the fig against blue sky: glossy elliptic leaves and small figs on the twigs. Taken at our pin (0 m). A leaf close-up, so it goes in the gallery behind the reader's whole-tree lead, never in place of it. Species seen: glossy, leathery elliptic leaves with small round figs in the axils, pale smooth twigs. Fits the description: only the canopy against the sky; sent from the app at the tree's exact pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }
