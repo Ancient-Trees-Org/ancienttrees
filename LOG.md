@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-06 session: build 49 carries "Which one is it?" on the iPhone (Hidde: "Ja, zo doen")
+
+- **What changed in the app (iPhone, next build)**: Android's redesign of 2026-12-01 is now on the iPhone too. Within 80 m of one of our trees the list leads ("Which one is it?"); further away the screen says "A new tree?" and offers the closest trees under "Or is it one of ours?". The search is always there, and the green "Add new tree" button sits at the foot. "I'm not sure which" no longer ends the flow: it goes to the tree page with the shortlist, "Anything that tells it apart?" and Send, then the old thank-you.
+- **Checked**: WhichOneTests (7) green. FlowWalk walked "not-sure-which" at the Hortus, every button found. Screens looked at on the small iPhone, both near and far.
+- **Build 49 now holds**: the Account crash fix (4 crashes on 385 phones with build 48, about 1%), the Followers "+", swipe-up on a pin's card, and this. It cannot be archived while the iOS CI run is red; another session is fixing that.
+- For Hidde: build 49 can be made once iOS CI is green.
+
 ## 2026-12-06 session: every CC 1.0 to 3.0 photo off the platform (Hidde: "ik heb geen zin in het gezeik zullen we gewoon al deze 400 fotos van ons platform verwijderen")
 
 - **Gone**: the remaining 403 photographs under CC BY or BY-SA 1.0 to 3.0 (399 leads, 4 gallery), on top of the 70 removed earlier today. 398 trees are photo-less now, back to the drawing and noindexed as every photo-less tree is. Canterbury cbt_001 now leads with its CC 4.0 photo. Our 375 resized copies and 374 card copies are deleted, and the manifest is clean.
