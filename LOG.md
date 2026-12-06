@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 session: a reader's buttressed giant on Swaraj Dweep goes live
+
+**Swaraj Dweep (Havelock Island), Andamans, The Buttressed Giant of Radhanagar Beach (swd_001)**: a website tip of 2026-11-22 (submission 1463), one photograph of a huge buttressed rainforest trunk with a walker for scale, held `no_location` because it said only "Andaman Island". The reader answered our standard ask by mail on 2026-11-23: towards the end of Radhanagar Beach, in a whole grove of the same trees of similar size. The reply sat 13 days unread by any run until Hidde pasted it. Live now with their photograph as lead, species not established, and an approximate pin on the beach (OpenStreetMap's beach outline): they did not say which end, so the story says the pin marks the beach and asks the next visitor which end and which species. One-tree place, so no place page. The congratulation mail goes on the next knock.
+
 ## 2026-12-06 reader judge: the Hong Kong banyan tip becomes a lead; nothing else waited
 
 **tip:2200 (banyan by Pak Tai Temple, Wan Chai)**: settled as `lead` instead of waiting until 12-07 as the run before planned. The app sighting behind it (906aa288) no longer exists in Supabase, and the submission row has no photograph, so no picture is coming. Nothing of ours stands within 400 m. The nearest register entry is HYD WCH/2, a Ficus virens on Kennedy Street (Alive), 34 m from where the photo was taken. The reader guessed Ficus microcarpa, so that entry may or may not be their tree. It is filed at the top of data/leads/hong-kong.json with what would settle it. No reply: the reader withdrew the sighting. Nothing else waited: 0 queued photographs, 0 open leads, 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, and nothing late in reader_backlog. The intake pass logged HTTP 400 on two photographs of tips that were judged earlier (f73e92aa…, 122e4e27…).
@@ -7,6 +11,7 @@
 ## 2026-12-06 reader judge: a golden black poplar at Cimadolmo goes live
 
 **New place, Cimadolmo (cmd_001, The Black Poplar of San Michele di Piave)**: the reader who sent the Cimadolmo tree held earlier today sent a second one through the app, about 700 m north-west of it. The photo has its own GPS and was taken in November. I viewed it: a tall black poplar with several stems standing above low scrub beside a grassy track off Via San Michele. The stems are wrapped in ivy, the crown has turned gold, and bare grey limbs stick out at the top. A big tree blazing in autumn colour above its setting is special under Hidde's 2026-11-24 line ("when you hesitate, it goes live"), so it ships. The pin is confirmed and the photo is filed under November. Access is honest: it is seen from the track, and we have not confirmed who owns the land. No register entry stands within 100 m and no encyclopaedia article within 300 m. OpenStreetMap places the pin at San Michele di Piave. The species is the app's Populus nigra, and the photo agrees. Cimadolmo is a one-tree place, so it gets no place page. city_names.py added its names. The earlier tree (5b80331b, a largely dead crown) stays held as `not_special`. There were no further photographs. Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words. tip:2200 (the Hong Kong banyan) still has no photograph on this machine, so the plan stands: if none arrives by 2026-12-07 06:01 UTC, record it as a lead and close it as `lead`.
+
 
 ## 2026-12-06 session: the daily digest lands again
 

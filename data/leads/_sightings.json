@@ -10038,11 +10038,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "why": "Photograph viewed 2026-11-22: a huge buttressed rainforest trunk, its roots flaring out in great plates over leaf litter, a walker beside it for scale, tall straight trunks of the forest behind; daylight, colour. Worth a page, but the only place given is 'Andaman Island' and the photograph carries no location, so it cannot be placed honestly. The standard reply asks where it stands.",
+   "status": "published",
+   "why": "Photograph viewed 2026-11-22 and again 2026-12-06: a huge buttressed rainforest trunk, its roots flaring out in great plates over leaf litter, a walker beside it for scale, tall straight trunks of the forest behind, daylight, colour. Held no_location until the reader's mail reply of 2026-11-23 placed it towards the end of Radhanagar Beach on Swaraj Dweep, in a grove of the same trees. Live as swaraj-dweep/swd_001 with an approximate pin on the beach.",
    "seen": "2026-11-22",
-   "hold": "no_location",
-   "judged": "2026-11-22"
+   "judged": "2026-12-06",
+   "published_as": "swaraj-dweep/swd_001"
   },
   {
    "sighting_id": "2f66b206-9ece-4aff-9bb8-0ae799968efb",

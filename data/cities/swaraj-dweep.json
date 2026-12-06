@@ -1,0 +1,69 @@
+{
+  "city": "Swaraj Dweep",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Swaraj Dweep, long known as Havelock Island, lies in the Andaman Sea east of Port Blair. Radhanagar Beach on its west coast is backed by tall tropical forest, and a reader sent us one of its trees: a giant grey trunk on board-like buttress roots taller than a person, in a grove of trees like it towards the end of the beach. We do not know its species or age yet, and we would like to.",
+  "meta_description": "A giant buttressed tree in the forest behind Radhanagar Beach on Swaraj Dweep, sent by a reader: where it stands and how to find it.",
+  "hero_tree_id": "swd_001",
+  "oldest_tree_id": "swd_001",
+  "question_meta": "A giant buttressed tree in the forest behind Radhanagar Beach on Swaraj Dweep, sent by a reader: where it stands and how to find it.",
+  "question_answer": "The Buttressed Giant of Radhanagar Beach stands in the forest behind the sand, towards the end of Radhanagar Beach on Swaraj Dweep (Havelock Island) in the Andamans. The beach is public and free.",
+  "question_context": "Swaraj Dweep, called Havelock Island until 2018, is one of the Andaman Islands, reached by ferry from Port Blair. Radhanagar Beach runs for about two kilometres along its west coast, and behind the sand stands a strip of tall tropical forest. A reader sent us a photograph of one of its trees: a grey trunk rising from great plates of buttress root, thin as boards and taller than the walker passing beside them, among the straight pale trunks of the forest. When we asked where it stands, the reader told us it is towards the end of Radhanagar Beach, in a whole grove of trees of the same kind and a similar size. They did not say which end, so our pin marks the beach rather than the trunk. We do not know the species, the height or the age; buttress roots like these belong to many tall trees of tropical forest and do not name one. The beach is public and free, and the grove is reached on foot along the sand.",
+  "faq": [
+    {
+      "q": "Where is the big tree at Radhanagar Beach?",
+      "a": "In the forest behind the sand, towards the end of Radhanagar Beach on Swaraj Dweep, a reader tells us, in a grove of trees like it. Our pin marks the beach, not the trunk."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "We do not know yet. If you have stood under it and know its name, tell us on its page and we will add it."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. Radhanagar Beach is a public beach, and the grove is reached on foot along the sand."
+    }
+  ],
+  "trees": [
+    {
+      "id": "swd_001",
+      "name": "The Buttressed Giant of Radhanagar Beach",
+      "species": "species not established",
+      "location": {
+        "address": "Beach forest towards the end of Radhanagar Beach, Swaraj Dweep (Havelock Island), Andaman Islands",
+        "latitude": 11.98353,
+        "longitude": 92.95453,
+        "neighbourhood": "Radhanagar Beach"
+      },
+      "story": "A reader sent us this tree from Swaraj Dweep, the island in the Andamans long known as Havelock, with four words of their own: old, huge, high, big trunk. The photograph says the rest.\n\nThe trunk does not so much stand on the ground as spill over it. Great plates of root run out from its foot in every direction, thin as boards and taller than the walker passing beside them, and between them the wood folds into deep hollows and ridges before it gathers into one grey column climbing out of the frame. These are buttress roots, the way many tall trees of tropical forest brace themselves in thin soil. Around it the forest is all straight pale trunks, and none of them comes close.\n\nWhen we asked where it stands, the reader told us: towards the end of Radhanagar Beach, in a grove of trees of the same kind and a similar size. So this is less a single tree than a stand of giants in the strip of forest behind one of the best-known beaches in India.\n\nWe do not know its species, its height or its age, and our pin marks the beach, not the trunk. If you walk the sand to its end and find the grove, tell us which end it was and what the trees are, and we will add your answer here.",
+      "how_to_recognise": "In the forest behind Radhanagar Beach, towards its end: a grey trunk standing on great board-like buttress roots taller than a person, among pale straight trunks, one of a grove of trees like it.",
+      "verified_sources": [
+        "A reader's website tip with a photograph, 2026-11-22, and their mail reply of 2026-11-23 placing it towards the end of Radhanagar Beach",
+        "https://www.openstreetmap.org/relation/6047179"
+      ],
+      "found_by_reader": {
+        "tip": "website, 2026-11-22"
+      },
+      "verify_notes": "2026-12-06 session: a reader's website tip (submission 1463, 2026-11-22) with one photograph, near 'Andaman Island', note 'Old Huge , high, Big trunk', no location in the file; held no_location on 2026-11-22 and the standard reply asked where it stands. Their mail reply of 2026-11-23: on Swaraj Dweep, towards the end of Radhanagar Beach, in a whole grove of the same trees of similar size. Photograph viewed: a huge buttressed rainforest trunk, its roots flaring out in great plates over leaf litter, a walker beside it for scale, tall straight trunks of the forest behind, daylight, colour. Pin: a point on the Radhanagar Beach outline in OpenStreetMap (relation 6047179, Nominatim), near the beach's road end; the reader did not say which end, so the pin marks the beach and is approximate. Species not established from one trunk photograph. India is out of focus for our own research only, never for a reader's tree.",
+      "access": "Free. Radhanagar Beach is a public beach; the grove stands in the forest behind the sand, towards one end of it.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap",
+        "date": "2026-12-06",
+        "note": "A point on the Radhanagar Beach outline (OSM relation 6047179); the reader places the tree towards the end of the beach without saying which end."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/swd_001-buttressed-giant-of-radhanagar-beach.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1280,
+        "height": 853,
+        "source": "contributor",
+        "contributor_user_id": "p_fc3f7e1848340d7730f9be1b",
+        "sighting_id": "tip-1463",
+        "note": "Photographed by a reader and sent through the website (2026-11-22); viewed and approved on 2026-12-06: a huge buttressed rainforest trunk, its roots flaring out in great plates over leaf litter, a walker beside it for scale, tall straight trunks of the forest behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}
