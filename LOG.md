@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 night run (14:00 UTC window): nothing to publish, smoke red was a one-off
+
+- Rung 2: smoke failed at 13:21 on the signed-in save check at /aarhus/black-locust-on-moesgards-mound.html (4 checks, all signed-in). The next scheduled run (13:50) passed, so the failure was one failed session, not the page. Not a change to the test. If it comes back, it is the page's fault until reproduced.
+- Rung 1 had nothing waiting (0 photographs in the inbox, reader backlog empty). Rung 4 sourcing is paused while batches are still open. Own research is paused, nothing is ready to write (0 READY leads), and enrichment has nothing to do. pagegaps shows only 5 species and 3 park pages just over the threshold, all under the strict cut, so I wrote none. No trees added.
+
 ## 2026-12-06 reader judge: first photograph of Maastricht's tulip trees, Waverley yew led by a whole-tree view
 
 - **Live**: a reader's photograph of The Tulip Trees of Nolenspark (maa_010, Maastricht) is now its lead photo, the first it has had. It shows the pair of tall bare trunks side by side by the park path in grey winter daylight, 9 m from our pin.
