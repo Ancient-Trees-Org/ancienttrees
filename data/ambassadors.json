@@ -3358,6 +3358,16 @@
         "The Buttressed Giant of Radhanagar Beach"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_7e1250f63d130d176a598704",
+      "place_slug": "sarcedo",
+      "place_name": "Sarcedo",
+      "date": "2026-12-06",
+      "trees": [
+        "The Plane of Via Costa"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
