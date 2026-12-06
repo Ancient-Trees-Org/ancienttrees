@@ -24,6 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 os.chdir(ROOT)
 sys.path.insert(0, HERE)
+import photo_size  # noqa: E402
 
 LEADS = "data/leads/_sightings.json"
 OUT = os.path.join("out", "sightings")
@@ -65,7 +66,9 @@ def main():
         dest = os.path.join(OUT, sid + ".jpg")
         ok = si.fetch_photo(l["photo"], dest)
         got += 1 if ok else 0
-        print("%s  %s  %s" % ("ok  " if ok else "MISS", dest, l.get("name")))
+        # A small file is flagged before anyone judges it (photo_size.py, 2026-12-06).
+        flag = photo_size.mark(dest) if ok else ""
+        print("%s  %s  %s%s" % ("ok  " if ok else "MISS", dest, l.get("name"), ("  " + flag) if flag else ""))
     print("fetch_waiting_photos: %d of %d waiting photograph(s) on disk" % (got, len(rows)))
     return 0
 

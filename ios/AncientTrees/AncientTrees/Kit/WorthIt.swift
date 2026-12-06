@@ -222,6 +222,7 @@ final class MyVotes {
 struct WorthItView: View {
     let tree: Tree
 
+    @Environment(\.openURL) private var openURL
     @Environment(Account.self) private var account
     @Environment(VoteCounts.self) private var counts
     @Environment(MyVotes.self) private var votes
@@ -321,7 +322,24 @@ struct WorthItView: View {
             chip(String(localized: "Couldn't reach it", comment: "report chip: what is wrong with this tree"), "could not reach it")
             chip(String(localized: "It's on the map twice", comment: "report chip: what is wrong with this tree"), "on the map twice")
             chip(String(localized: "Something else", comment: "report chip: what is wrong with this tree"), "something else")
+            // A PHOTOGRAPHER LOOKS HERE (Hidde, 2026-12-06, "bouw 1-3"; Google
+            // Maps puts the legal report on the photo's report menu). Not a
+            // report row: the copyright notice needs a name, an email and a
+            // good-faith line and no account, so it opens the website's form
+            // with this tree's page as the link. Same chip on the web
+            // (WorthIt.astro .worthit-mine) and Android (TreeDetail.kt).
+            Button(String(localized: "A photo here is mine", comment: "report chip: opens the copyright notice form for a photo on this tree")) {
+                openURL(Self.copyrightForm(tree))
+            }
+            .buttonStyle(.bordered).controlSize(.small)
         }
+    }
+
+    static func copyrightForm(_ tree: Tree) -> URL {
+        var c = URLComponents(string: "https://ancienttrees.app/contribute")!
+        c.queryItems = [URLQueryItem(name: "kind", value: "copyright"),
+                        URLQueryItem(name: "where", value: "https://ancienttrees.app" + tree.url)]
+        return c.url!
     }
 
     private var reason: String { votes.reason(tree.id) }

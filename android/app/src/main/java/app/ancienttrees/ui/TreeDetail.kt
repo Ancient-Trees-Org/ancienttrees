@@ -1696,6 +1696,17 @@ private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: 
                         }
                     }
                 }
+                // WorthIt.swift copyrightForm (2026-12-06): "A photo here is mine" opens the
+                // website's copyright notice form with this tree's page as the link. No account.
+                val uri = androidx.compose.ui.platform.LocalUriHandler.current
+                SmallBordered(stringResource(R.string.report_photo_mine)) {
+                    uri.openUri(
+                        android.net.Uri.parse("https://ancienttrees.app/contribute").buildUpon()
+                            .appendQueryParameter("kind", "copyright")
+                            .appendQueryParameter("where", "https://ancienttrees.app" + tree.url)
+                            .build().toString(),
+                    )
+                }
             }
         }
         if (votes.hasReported(tree.id) && !open) {

@@ -53,6 +53,7 @@ import people  # noqa: E402  account ids as codes in public files (2026-10-19)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corroborate  # noqa: E402
 import ours  # noqa: E402
+import photo_size  # noqa: E402  small files flagged for a look at who took them (2026-12-06)
 import supa_page  # noqa: E402  every table read pages past the 1,000 cap (2026-11-30)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1046,6 +1047,9 @@ def main():
             # Coded like the lead file's paths (2026-11-20 audit: this file is
             # public too); fetch_photo turns a code back when it downloads.
             "taken_at": (photo_taken_at(row) or "")[:10] or None, "photo_path": coded_path(row["photo"]),
+            # Long edge in pixels, measured from the file (photo_size.py,
+            # 2026-12-06): under 1000 is flagged for a look at who took it.
+            "long_edge": photo_size.long_edge(dest),
             # The reader's own age for the tree, kept as the lead does (it
             # was dropped here; an age a reader gives is a basis, CLAUDE.md
             # "Verify", 2026-10-15).

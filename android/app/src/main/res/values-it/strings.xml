@@ -201,6 +201,7 @@
     <string name="report_which">Non ho capito quale albero</string>
     <string name="report_reach">Non sono riuscito ad arrivarci</string>
     <string name="report_twice">È due volte sulla mappa</string>
+    <string name="report_photo_mine">Una foto qui è mia</string>
     <string name="report_else">Altro</string>
     <string name="report_thanks">Grazie, controlleremo.</string>
     <string name="report_thanks_more">Grazie, ci è utile.</string>

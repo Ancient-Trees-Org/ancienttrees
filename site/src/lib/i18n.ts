@@ -457,6 +457,8 @@ export interface UIStrings {
   worthTwiceQ: string;
   worthTwicePh: string;
   worthSomethingElse: string;
+  /** Report menu: opens the copyright notice form (2026-12-06, Google Maps' photo report). */
+  worthMine: string;
   worthSomethingElseQ: string;
   worthSomethingElsePh: string;
   worthThanks: string;
@@ -998,6 +1000,7 @@ const EN: UIStrings = {
   worthTwiceQ: "Which other tree is it? (optional)",
   worthTwicePh: "Its name, or where the other pin is",
   worthSomethingElse: "Something else",
+  worthMine: "A photo here is mine",
   worthSomethingElseQ: "Tell us in a line.",
   worthSomethingElsePh: "What we got wrong, or what we are missing",
   worthThanks: "Thanks, we'll check it.",
@@ -1495,6 +1498,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "¿Cuál es el otro árbol? (opcional)",
     worthTwicePh: "Su nombre, o dónde está el otro marcador",
     worthSomethingElse: "Otra cosa",
+    worthMine: "Una foto de aquí es mía",
     worthSomethingElseQ: "Cuéntanoslo en una línea.",
     worthSomethingElsePh: "En qué nos equivocamos, o qué nos falta",
     worthThanks: "Gracias, lo comprobamos.",
@@ -1954,6 +1958,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "Quale altro albero è? (facoltativo)",
     worthTwicePh: "Il suo nome, o dove si trova l'altro segnaposto",
     worthSomethingElse: "Altro",
+    worthMine: "Una foto qui è mia",
     worthSomethingElseQ: "Raccontacelo in una riga.",
     worthSomethingElsePh: "Che cosa abbiamo sbagliato, o che cosa ci manca",
     worthThanks: "Grazie, controlliamo.",
@@ -2413,6 +2418,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "Welke andere boom is het? (optioneel)",
     worthTwicePh: "De naam, of waar de andere pin staat",
     worthSomethingElse: "Iets anders",
+    worthMine: "Een foto hier is van mij",
     worthSomethingElseQ: "Vertel het ons in één regel.",
     worthSomethingElsePh: "Wat we fout hebben, of wat we missen",
     worthThanks: "Dank je, we kijken ernaar.",
@@ -2872,6 +2878,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "Welcher andere Baum ist das? (optional)",
     worthTwicePh: "Sein Name, oder wo die andere Markierung ist",
     worthSomethingElse: "Etwas anderes",
+    worthMine: "Ein Foto hier ist von mir",
     worthSomethingElseQ: "Sag es uns in einer Zeile.",
     worthSomethingElsePh: "Was wir falsch haben, oder was uns fehlt",
     worthThanks: "Danke, wir sehen es uns an.",
@@ -3331,6 +3338,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "Que outra árvore é? (opcional)",
     worthTwicePh: "O nome, ou onde está o outro marcador",
     worthSomethingElse: "Outra coisa",
+    worthMine: "Uma foto aqui é minha",
     worthSomethingElseQ: "Conte-nos numa linha.",
     worthSomethingElsePh: "Aquilo em que erramos, ou o que nos falta",
     worthThanks: "Obrigado, vamos verificar.",
@@ -3790,6 +3798,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "Quel autre arbre est-ce ? (facultatif)",
     worthTwicePh: "Son nom, ou l'emplacement de l'autre repère",
     worthSomethingElse: "Autre chose",
+    worthMine: "Une photo ici est à moi",
     worthSomethingElseQ: "Dites-le-nous en une ligne.",
     worthSomethingElsePh: "Ce que nous avons faux, ou ce qui nous manque",
     worthThanks: "Merci, nous allons vérifier.",
@@ -4248,6 +4257,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     worthTwiceQ: "どの木と同じですか（任意）",
     worthTwicePh: "その木の名前、またはもう一つのピンの場所",
     worthSomethingElse: "その他",
+    worthMine: "ここの写真は私が撮ったものです",
     worthSomethingElseQ: "一行で教えてください",
     worthSomethingElsePh: "こちらの誤り、または足りないこと",
     worthThanks: "ありがとうございます。確認します。",

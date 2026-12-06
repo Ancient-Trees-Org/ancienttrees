@@ -2440,6 +2440,9 @@ footer { border-top: 1px solid var(--cream-dark); }
 .worthit-thanks[hidden], .worthit-report[hidden] { display: none; }
 .worthit-chip { font-family: inherit; font-size: 12.5px; padding: 0.3rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--cream); cursor: pointer; color: var(--ink); }
 .worthit-chip:hover { border-color: var(--moss); }
+/* "A photo here is mine": a link to the copyright form, drawn as one more chip (2026-12-06). */
+.worthit-mine { display: inline-block; font-size: 12.5px; padding: 0.3rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--cream); color: var(--ink); text-decoration: none; }
+.worthit-mine:hover { border-color: var(--moss); }
 .worthit-detail { display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; width: 100%; max-width: 34rem; }
 .worthit-detail[hidden] { display: none; }
 .worthit-detail textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; padding: 0.5rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 10px; background: #fff; color: var(--ink); resize: vertical; }
@@ -3191,7 +3194,7 @@ main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); paddin
   background: #fff; border-radius: 14px; padding: 0.75rem;
   box-shadow: 0 8px 28px rgba(26,32,18,0.18); }
 .worthit-flag .worthit-why { display: flex; flex-direction: column; align-items: stretch; gap: 0.35rem; }
-.worthit-flag .worthit-chip { text-align: left; }
+.worthit-flag .worthit-chip, .worthit-flag .worthit-mine { text-align: left; }
 .worthit-flag .worthit-thanks { display: block; font-size: 14px; }
 
 /* The hero. The stage is the photograph; everything on it is positioned

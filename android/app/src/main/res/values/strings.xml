@@ -202,6 +202,7 @@
     <string name="report_which">Couldn\'t tell which tree</string>
     <string name="report_reach">Couldn\'t reach it</string>
     <string name="report_twice">It\'s on the map twice</string>
+    <string name="report_photo_mine">A photo here is mine</string>
     <string name="report_else">Something else</string>
     <string name="report_thanks">Thanks, we\'ll check it.</string>
     <string name="report_thanks_more">Thanks, that helps.</string>

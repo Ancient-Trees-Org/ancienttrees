@@ -147,6 +147,12 @@ const thumbs = icon("thumbs-up", "bold", "thumb th-off") + icon("thumbs-up", "fi
         {REASONS.map((r) => (
           <button type="button" class="worthit-chip" data-reason={r.reason} data-q={r.q} data-ph={r.ph}>{r.label}</button>
         ))}
+        {/* A PHOTOGRAPHER LOOKS HERE, NOT IN THE FOOTER (Hidde, 2026-12-06,
+            "bouw 1-3"; Google Maps puts the legal report on the photo's own
+            report menu). A link, not a chip: the copyright notice needs a
+            name, an email and a good-faith line, and no account, so it is the
+            /contribute form, with this page as the link it asks for. */}
+        <a class="worthit-mine" href={`/contribute?kind=copyright&where=${encodeURIComponent("https://ancienttrees.app" + Astro.url.pathname)}`}>{U.worthMine}</a>
       </div>
       <span class="worthit-thanks" hidden>{U.worthThanks}</span>
       <form class="worthit-detail" hidden>

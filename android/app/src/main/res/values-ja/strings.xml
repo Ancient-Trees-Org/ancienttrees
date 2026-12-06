@@ -200,6 +200,7 @@
     <string name="report_which">どの木かわからなかった</string>
     <string name="report_reach">たどり着けなかった</string>
     <string name="report_twice">地図に二重に載っている</string>
+    <string name="report_photo_mine">ここの写真は私が撮ったものです</string>
     <string name="report_else">その他</string>
     <string name="report_thanks">ありがとうございます。確認します。</string>
     <string name="report_thanks_more">ありがとうございます。助かります。</string>

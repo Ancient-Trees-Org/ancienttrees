@@ -1659,6 +1659,57 @@ def check_the_copyright_route_holds():
     has("scripts/reader_poll.py", "Copyright notice")
     has("scripts/reader_backlog.py", "copyright_claims.late(")
     has("BRIEF_READER_JUDGE.md", "copyright_claims.py --open")
+    # The same route from the tree's own report menu, on every surface
+    # (Hidde, 2026-12-06, "bouw 1-3"): a photographer looks there first.
+    has("site/src/components/WorthIt.astro", "worthit-mine", "kind=copyright")
+    has("ios/AncientTrees/AncientTrees/Kit/WorthIt.swift", "copyrightForm(tree)", '"copyright"')
+    has("android/app/src/main/java/app/ancienttrees/ui/TreeDetail.kt", "report_photo_mine", '"copyright"')
+    # A small reader photograph is flagged before anyone judges it.
+    has("scripts/fetch_waiting_photos.py", "photo_size.mark(")
+    has("scripts/sightings_inbox.py", "photo_size.long_edge(")
+    has("BRIEF_READER_JUDGE.md", "photo_size.py --small")
+    return out
+
+
+# The licences that give no 30 days to fix a missing credit (CC 4.0 does).
+OLD_CC = re.compile(r"\bCC[ -]BY(?:[ -](?:SA|ND|NC))*[ -]?(?:1\.0|2\.0|2\.5|3\.0)\b", re.I)
+# Hosts whose file address names its source page: the same three
+# photoSourceUrl() in site/src/lib/images.ts works the link out from.
+SOURCE_FROM_URL = re.compile(r"https://(upload\.wikimedia\.org/wikipedia/commons/"
+                             r"|inaturalist-open-data\.s3\.amazonaws\.com/photos/\d+/"
+                             r"|s\d\.geograph\.org\.uk/)")
+
+
+def check_an_old_cc_photo_keeps_its_credit():
+    """Every photograph under CC BY 1.0 to 3.0 names its maker and links its source.
+
+    Hidde, 2026-12-06 ("bouw 1-3"), after the photo-rights warning: those
+    versions give no grace period, so one missing credit is what a copyleft
+    claim invoices for. The page credits the name, links it to the source and
+    links the licence deed (creditPieces in site/src/lib/images.ts); that
+    needs `attribution`, and `attribution_url` or a file address the source
+    can be worked out from (a Commons, iNaturalist or Geograph file). A photo
+    copied onto our own host loses that address, so it must carry
+    attribution_url. 473 such photos on 2026-12-06, none short. Removing this
+    check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for path in sorted((root / "data" / "cities").glob("*.json")):
+        city = json.loads(path.read_text(encoding="utf-8"))
+        for t in city.get("trees") or []:
+            shots = [t.get("photo") or {}] + [p for p in (t.get("photos") or []) if p]
+            for p in shots:
+                if not p.get("url") or not OLD_CC.search(p.get("license") or ""):
+                    continue
+                gaps = []
+                if not (p.get("attribution") or "").strip():
+                    gaps.append("no maker's name (attribution)")
+                if not (p.get("attribution_url") or SOURCE_FROM_URL.match(p["url"])):
+                    gaps.append("no source link (attribution_url)")
+                if gaps:
+                    out.append("%s/%s: a %s photo with %s; CC 2.0/3.0 gives no time to fix a "
+                               "missing credit (Hidde, 2026-12-06)"
+                               % (path.stem, t.get("id"), p.get("license"), " and ".join(gaps)))
     return out
 
 
@@ -5636,6 +5687,7 @@ def main():
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
         check_the_copyright_route_holds,
+        check_an_old_cc_photo_keeps_its_credit,
         check_a_reader_photo_is_filed_by_season,
         check_autumn_months_never_file_as_winter,
         check_no_gps_in_public_copy,
@@ -5884,6 +5936,7 @@ def main():
     failures += check_the_privacy_page_names_what_we_store()
     failures += check_a_given_photo_records_the_yes()
     failures += check_the_copyright_route_holds()
+    failures += check_an_old_cc_photo_keeps_its_credit()
     failures += check_a_reader_photo_is_filed_by_season()
     failures += check_autumn_months_never_file_as_winter()
     failures += check_no_gps_in_public_copy()

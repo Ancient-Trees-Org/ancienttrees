@@ -6,6 +6,14 @@
 - **Report 1000193** (pin moved 16 m by hand on lsp_003): the photo's GPS fix stays. The photo was taken close to the tree, not from far off. Closed with the standard pin thank-you.
 - No copyright notices, note checks, reader edits, tips or feedback waiting; no further photographs, and no reader words left to quote. The 33 `lead` rows in data/leads/_sightings.json with no hold are September and October rows (owner-account test photos and retired Nara trees) that reader_backlog.py does not count; I left them alone.
 
+## 2026-12-06 session: photo rights, three more holes closed (Hidde: "bouw 1-3")
+
+- **A small photograph is measured, not eyeballed**: scripts/photo_size.py reads the long edge from the file (no Pillow needed). fetch_waiting_photos.py marks SMALL, a queue entry carries `long_edge`, and `photo_size.py --small` lists every small one on disk. The brief: every SMALL photo gets a look for the other signs and a verdict saying why it is theirs, or `doubt_photo`. Small alone is never the verdict.
+- **"A photo here is mine" in the report menu** ("Something's wrong", last option) on web, iPhone and Android, eight languages. It opens the copyright form with the tree's page filled in, as Google Maps does on its photos. iPhone and Android carry it from their next build.
+- **A check that the 473 photos under CC 2.0/3.0 keep their credit**: qa `check_an_old_cc_photo_keeps_its_credit()` requires the maker's name and a source link on each (attribution_url, or a Commons, iNaturalist or Geograph address). All 473 pass today. Those licence versions give no time to repair a missing credit.
+- The Malta and Richard Bong questions went to the readers through Resend on his "Ja, verstuur ze".
+- For Hidde: the size scan found three more small live reader photos my audit missed: Nottingham ntm_001 lead (640 px, sent through the website, whose form keeps 1600), Akaroa akr_001 lead (667 px, same route) and Palermo pal_001 gallery d8741ffa (833 px, already marked "small file"). Santa Barbara (972) and the other Palermo photo (960) he already approved himself. Should we ask these three readers too?
+
 ## 2026-12-06 session: the release check (releasekeuring), on Hidde's word, overnight
 
 Hidde: "voordat ik iets release een test systeem aan kunnen zetten ... in de nacht ... zonder dat ik nog iets hoef te doen zodat volgende ochtend alles klaar is", after builds 47 and 48 each shipped a crash. Not every night, only when he asks.
