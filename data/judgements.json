@@ -624,6 +624,31 @@
    "agreed": null
   },
   {
+   "id": "lead:e59c1ae6-94d2-4918-901d-33503380df39",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Cahuzac-sur-Vère",
+   "city": null,
+   "species": null,
+   "photo": "p_b1071ff35e84e907481d907d/E59C1AE6-94D2-4918-901D-33503380DF39.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "gnarled old bole in scrub at a meadow edge, hand-placed pin, no path in frame: not_public until the reader says it is seen from a path; asked",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

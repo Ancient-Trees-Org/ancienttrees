@@ -16738,6 +16738,39 @@
    "seen": "2026-12-06",
    "judged": "2026-12-06",
    "published_as": "sarcedo/scd_001"
+  },
+  {
+   "sighting_id": "e59c1ae6-94d2-4918-901d-33503380df39",
+   "user_id": "p_b1071ff35e84e907481d907d",
+   "mine": false,
+   "name": "A tree in Cahuzac-sur-Vère",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 43.9834732341281,
+   "longitude": 1.89778362114232,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b1071ff35e84e907481d907d/E59C1AE6-94D2-4918-901D-33503380DF39.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "a squat, ivy-hung old bole with a swollen burr, standing in scrub at a meadow's edge; worth the walk, but the pin was placed by hand and the photo shows no path or road, so we cannot tell it is seen from public ground. Asked the reader (submission 2222) whether a path passes it.",
+   "seen": "2026-12-06",
+   "hold": "not_public",
+   "judged": "2026-12-06"
   }
  ]
 }

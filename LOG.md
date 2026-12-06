@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 reader judge: a gnarled tree near Cahuzac-sur-Vère held, the reader asked
+
+- **Held, `not_public`**: an app tree near Cahuzac-sur-Vère (Tarn) with no name, species or note. The photograph shows a squat old bole with a swollen burr, hung with ivy, in scrub at the edge of a meadow. The tree would be worth the walk, but the pin was placed by hand and no path or road shows in the photo, so we cannot tell whether it can be seen from public ground. The standard mail asks whether a path or street passes it (submission 2222, goes at the next knock); a yes puts it live with the pin at that spot. No register entry or article within reach (corroborate.py), and Overpass timed out, so the map around the pin went unchecked.
+- No copyright notices, reports, note checks, reader edits, tips or feedback waiting.
+
 ## 2026-12-06 reader judge: a lone plane at Sarcedo (Vicenza), a stump photographed for a Paris chestnut
 
 - **Live**: The Plane of Via Costa (sarcedo/scd_001), a new one-tree place. The reader's photograph shows a broad plane alone in a mown meadow below Via Costa in Camerine, Sarcedo, with its round crown rust-brown in December. They put it at about 200 years old, and the page gives that as their estimate. Their phone's fix is on the public lane, so the pin marks the viewing spot and `access` says the meadow looks private. The girth they gave (30 cm) cannot fit this tree, so it stays off the page and is noted in verify_notes. The app had named the tree after the reader, so it carries a name of ours instead. The congratulation mail goes once the deploy puts it in the feed.
