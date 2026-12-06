@@ -225,6 +225,26 @@ def keep_copy(msg):
                 print(f"mailer: sent, but no copy in Gmail's Sent folder ({type(e).__name__})")
 
 
+# A COPY OF EVERY REPLY IN HIS INBOX THREAD (Hidde, 2026-12-06: "ik niet in mn
+# gmail kan zien of emails beantwoord zijn", "het staat niet onder de mail dus
+# moet ik ze bij elkaar gaan zoeken"; "ja"): a reply in a thread that goes
+# through Resend carries a Bcc to this address. To Google it is incoming mail,
+# no login and nothing sent through Google, and its In-Reply-To and References
+# put it under the mail it answers. His Gmail filter on this address skips the
+# inbox and labels it. Replies only; "" turns it off.
+THREAD_COPY = "info+verstuurd@ancienttrees.app"
+
+
+def add_thread_copy(msg):
+    """Bcc THREAD_COPY on a reply (In-Reply-To set). smtplib takes Bcc into the
+    envelope and leaves the header out of what goes over the wire."""
+    if not THREAD_COPY or not msg["In-Reply-To"] or msg["Bcc"]:
+        return
+    if parseaddr(msg["To"] or "")[1].lower().endswith("@ancienttrees.app"):
+        return
+    msg["Bcc"] = THREAD_COPY
+
+
 def _gmail_route(creds):
     """The old route (OUTREACH_SMTP_*), or None when this machine has none."""
     if not creds or not creds.get("SMTP_HOST") or not creds.get("SMTP_PASS"):
@@ -296,6 +316,8 @@ class _Server:
         return self._open_smtp[name]
 
     def _send(self, name, msg):
+        if name == "resend":
+            add_thread_copy(msg)
         self._conn(name).send_message(msg)
         if name == "resend":
             keep_copy(msg)  # Gmail files its own mail in Sent

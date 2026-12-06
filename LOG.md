@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 session: replies sent through Resend show up under the mail they answer in Gmail
+
+Hidde could not see in Gmail which mails had been answered, because replies go through Resend and the copy in Sent is off (no Google logins). Now every reply in a thread (In-Reply-To set) that goes through Resend carries a Bcc to info+verstuurd@ancienttrees.app. Google only receives it, so there is no login and nothing is sent through Google, and the copy lands in the original thread. First mails and automatic reader mails get no copy. `THREAD_COPY` in scripts/mailer.py ("" switches it off), test scripts/test_thread_copy.py.
+For Hidde: one Gmail filter, to:info+verstuurd@ancienttrees.app → skip the inbox, mark as read, label "Beantwoord".
+Not checked yet: whether the first copy really lands in the thread and not in spam. Check after the next reply that goes out.
+
 ## 2026-12-06 session: four more ways a reader got the same mail twice, closed
 
 After the one-queue fix, a look through the whole send log (Hidde: "Ja, zet ze dicht") found four more holes:
