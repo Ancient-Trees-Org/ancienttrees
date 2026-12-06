@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 second night attempt: nothing to do, said plainly
+
+A retry in the same window. Rungs 1 and 2 are clear (backlog empty, health green, no claims standing). 0 leads are ready to write. The verified-but-unpublished shelf is stale files, duplicates of live trees under other ids, and id clashes. None of them can be written as they are, and sorting them out is housekeeping, not new coverage. `enrich.py --next` and `recognise.py --stuck` found nothing. The only page gaps are 4 noindexed species and 3 parks, so I left them. Contact sourcing stays paused while batches are open. No trees were added.
+
 ## 2026-12-06 night run: nothing to do, said plainly
 
 Rung 1: no photographs waiting, nothing over 24 hours in reader_backlog. One new note on wdc_040 (praise, not a doubt), marked read. Rung 2: health.py clear, no BLOCKER, no open bug rows. Own research is paused, 0 leads are ready to write, and `enrich.py --next`, `recognise.py --stuck` and `reader_words.py` all found nothing. No code-audit rows are open. No trees were added and nothing was changed except this entry.
