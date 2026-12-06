@@ -37,21 +37,6 @@
    "trees": 60
   },
   {
-   "city": "Bologna",
-   "country": "Italy",
-   "slug": "bologna",
-   "status": "published",
-   "demand_views_90d": 146161,
-   "trees": 16
-  },
-  {
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "slug": "amsterdam",
-   "status": "published",
-   "trees": 28
-  },
-  {
    "city": "Rome",
    "country": "Italy",
    "slug": "rome",
@@ -59,18 +44,12 @@
    "trees": 32
   },
   {
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "slug": "copenhagen",
+   "city": "Bologna",
+   "country": "Italy",
+   "slug": "bologna",
    "status": "published",
-   "trees": 57
-  },
-  {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
+   "demand_views_90d": 146161,
+   "trees": 16
   },
   {
    "city": "Cadiz",
@@ -81,18 +60,32 @@
    "trees": 5
   },
   {
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "slug": "copenhagen",
+   "status": "published",
+   "trees": 57
+  },
+  {
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "slug": "amsterdam",
+   "status": "published",
+   "trees": 28
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
+   "status": "published",
+   "trees": 63
+  },
+  {
    "city": "Munich",
    "country": "Germany",
    "slug": "munich",
    "status": "published",
    "trees": 63
-  },
-  {
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "slug": "edinburgh",
-   "status": "published",
-   "trees": 22
   },
   {
    "city": "Ljubljana",
@@ -107,7 +100,7 @@
    "country": "United States",
    "slug": "new-york",
    "status": "published",
-   "trees": 99
+   "trees": 100
   },
   {
    "city": "Venice",
@@ -159,6 +152,21 @@
    "trees": 19
   },
   {
+   "city": "Singapore",
+   "country": "Singapore",
+   "slug": "singapore",
+   "status": "published",
+   "demand_views_90d": 967821,
+   "trees": 34
+  },
+  {
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "slug": "edinburgh",
+   "status": "published",
+   "trees": 22
+  },
+  {
    "city": "Vilnius",
    "country": "Lithuania",
    "slug": "vilnius",
@@ -179,7 +187,7 @@
    "country": "United Kingdom",
    "slug": "london",
    "status": "published",
-   "trees": 55
+   "trees": 56
   },
   {
    "city": "Santiago de Compostela",
@@ -188,14 +196,6 @@
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
-  },
-  {
-   "city": "Seoul",
-   "country": "South Korea",
-   "slug": "seoul",
-   "status": "published",
-   "demand_views_90d": 206265,
-   "trees": 8
   },
   {
    "city": "Prague",
@@ -237,6 +237,30 @@
    "trees": 0
   },
   {
+   "city": "Houston",
+   "country": "United States",
+   "slug": "houston",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 12
+  },
+  {
+   "city": "Toronto",
+   "country": "Canada",
+   "slug": "toronto",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 9
+  },
+  {
+   "city": "San Francisco",
+   "country": "United States",
+   "slug": "san-francisco",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 12
+  },
+  {
    "city": "Barcelona",
    "country": "Spain",
    "slug": "barcelona",
@@ -267,46 +291,6 @@
    "trees": 30
   },
   {
-   "city": "Nijmegen",
-   "country": "Netherlands",
-   "slug": "nijmegen",
-   "status": "published",
-   "demand_views_90d": 42338,
-   "trees": 20
-  },
-  {
-   "city": "Porto",
-   "country": "Portugal",
-   "slug": "porto",
-   "status": "published",
-   "demand_views_90d": 120415,
-   "trees": 32
-  },
-  {
-   "city": "Houston",
-   "country": "United States",
-   "slug": "houston",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 12
-  },
-  {
-   "city": "Toronto",
-   "country": "Canada",
-   "slug": "toronto",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 9
-  },
-  {
-   "city": "San Francisco",
-   "country": "United States",
-   "slug": "san-francisco",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 12
-  },
-  {
    "city": "Vienna",
    "country": "Austria",
    "slug": "vienna",
@@ -321,23 +305,6 @@
    "trees": 55
   },
   {
-   "city": "Tokyo",
-   "country": "Japan",
-   "slug": "tokyo",
-   "status": "published",
-   "demand_views_90d": 394702,
-   "trees": 24
-  },
-  {
-   "city": "Galway",
-   "country": "Ireland",
-   "slug": "galway",
-   "status": "published",
-   "note": "Hidde, 2026-08-02: publish it (\"wat mij betreft mag je galway gewoon online zetten we hebben ze toch\"). The run held it back because Coole Park is 50-70 min by bus, outside the ~30 min day-trip boundary; he widened the boundary for this case. Ship with the true travel time stated in transport, never rounded down. Prior research is in CURATION.md 2026-07-30 and the 2026-08-02 run entry.",
-   "demand_views_90d": null,
-   "trees": 1
-  },
-  {
    "city": "Phuket",
    "country": "Thailand",
    "slug": "phuket",
@@ -346,20 +313,20 @@
    "trees": 0
   },
   {
+   "city": "Tokyo",
+   "country": "Japan",
+   "slug": "tokyo",
+   "status": "published",
+   "demand_views_90d": 394702,
+   "trees": 24
+  },
+  {
    "city": "Kansas City",
    "country": "United States",
    "slug": "kansas-city",
    "status": "published",
    "demand_views_90d": null,
    "trees": 5
-  },
-  {
-   "city": "Palma de Mallorca",
-   "country": "Spain",
-   "slug": "palma-de-mallorca",
-   "status": "published",
-   "demand_views_90d": 84075,
-   "trees": 6
   },
   {
    "city": "Kobe",
@@ -378,11 +345,19 @@
    "trees": 9
   },
   {
-   "city": "Osaka",
-   "country": "Japan",
-   "slug": "osaka",
+   "city": "Verona",
+   "country": "Italy",
+   "slug": "verona",
    "status": "published",
-   "demand_views_90d": 163112,
+   "demand_views_90d": 77646,
+   "trees": 12
+  },
+  {
+   "city": "Palma de Mallorca",
+   "country": "Spain",
+   "slug": "palma-de-mallorca",
+   "status": "published",
+   "demand_views_90d": 84075,
    "trees": 6
   },
   {
@@ -400,6 +375,14 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 1
+  },
+  {
+   "city": "Osaka",
+   "country": "Japan",
+   "slug": "osaka",
+   "status": "published",
+   "demand_views_90d": 163112,
+   "trees": 6
   },
   {
    "city": "Okinawa",
@@ -437,14 +420,6 @@
    "slug": "salzburg",
    "status": "published",
    "trees": 21
-  },
-  {
-   "city": "Singapore",
-   "country": "Singapore",
-   "slug": "singapore",
-   "status": "published",
-   "demand_views_90d": 967821,
-   "trees": 34
   },
   {
    "city": "Warsaw",
@@ -567,7 +542,7 @@
    "slug": "melbourne",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 27
+   "trees": 28
   },
   {
    "city": "Rotterdam",
@@ -578,20 +553,20 @@
    "trees": 17
   },
   {
-   "city": "Oslo",
-   "country": "Norway",
-   "slug": "oslo",
-   "status": "published",
-   "demand_views_90d": 181113,
-   "trees": 6
-  },
-  {
    "city": "Stockholm",
    "country": "Sweden",
    "slug": "stockholm",
    "status": "published",
    "demand_views_90d": 188184,
    "trees": 8
+  },
+  {
+   "city": "Oslo",
+   "country": "Norway",
+   "slug": "oslo",
+   "status": "published",
+   "demand_views_90d": 181113,
+   "trees": 6
   },
   {
    "city": "Girona",
@@ -625,18 +600,19 @@
    "trees": 31
   },
   {
+   "city": "Seoul",
+   "country": "South Korea",
+   "slug": "seoul",
+   "status": "published",
+   "demand_views_90d": 206265,
+   "trees": 8
+  },
+  {
    "city": "Madrid",
    "country": "Spain",
    "slug": "madrid",
    "status": "published",
    "trees": 19
-  },
-  {
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "status": "published",
-   "trees": 13
   },
   {
    "city": "Krakow",
@@ -647,20 +623,19 @@
    "trees": 38
   },
   {
-   "city": "York",
-   "country": "United Kingdom",
-   "slug": "york",
-   "status": "published",
-   "demand_views_90d": 118066,
-   "trees": 8
-  },
-  {
    "city": "Miami",
    "country": "United States",
    "slug": "miami",
    "status": "published",
    "demand_views_90d": null,
    "trees": 19
+  },
+  {
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
+   "status": "published",
+   "trees": 13
   },
   {
    "city": "The Hague",
@@ -680,12 +655,20 @@
    "trees": 12
   },
   {
+   "city": "York",
+   "country": "United Kingdom",
+   "slug": "york",
+   "status": "published",
+   "demand_views_90d": 118066,
+   "trees": 8
+  },
+  {
    "city": "Chiang Mai",
    "country": "Thailand",
    "slug": "chiang-mai",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 2
+   "trees": 3
   },
   {
    "city": "Bilbao",
@@ -800,6 +783,14 @@
    "trees": 11
   },
   {
+   "city": "Porto",
+   "country": "Portugal",
+   "slug": "porto",
+   "status": "published",
+   "demand_views_90d": 120415,
+   "trees": 32
+  },
+  {
    "city": "Tallinn",
    "country": "Estonia",
    "slug": "tallinn",
@@ -877,6 +868,14 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 3
+  },
+  {
+   "city": "Nijmegen",
+   "country": "Netherlands",
+   "slug": "nijmegen",
+   "status": "published",
+   "demand_views_90d": 42338,
+   "trees": 20
   },
   {
    "city": "Cairo",
@@ -997,12 +996,12 @@
    "trees": 4
   },
   {
-   "city": "Beijing",
-   "country": "China",
-   "slug": "beijing",
+   "city": "Quebec City",
+   "country": "Canada",
+   "slug": "quebec-city",
    "status": "published",
-   "demand_views_90d": null,
-   "trees": 7
+   "demand_views_90d": 124358,
+   "trees": 6
   },
   {
    "city": "Rio de Janeiro",
@@ -1010,14 +1009,6 @@
    "slug": "rio-de-janeiro",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 6
-  },
-  {
-   "city": "Quebec City",
-   "country": "Canada",
-   "slug": "quebec-city",
-   "status": "published",
-   "demand_views_90d": 124358,
    "trees": 6
   },
   {
@@ -1045,6 +1036,14 @@
    "trees": 5
   },
   {
+   "city": "Beijing",
+   "country": "China",
+   "slug": "beijing",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 7
+  },
+  {
    "city": "Dordrecht",
    "country": "Netherlands",
    "slug": "dordrecht",
@@ -1058,6 +1057,15 @@
    "status": "published",
    "demand_views_90d": 180145,
    "trees": 4
+  },
+  {
+   "city": "Galway",
+   "country": "Ireland",
+   "slug": "galway",
+   "status": "published",
+   "note": "Hidde, 2026-08-02: publish it (\"wat mij betreft mag je galway gewoon online zetten we hebben ze toch\"). The run held it back because Coole Park is 50-70 min by bus, outside the ~30 min day-trip boundary; he widened the boundary for this case. Ship with the true travel time stated in transport, never rounded down. Prior research is in CURATION.md 2026-07-30 and the 2026-08-02 run entry.",
+   "demand_views_90d": null,
+   "trees": 1
   },
   {
    "city": "Alicante",
@@ -1244,14 +1252,6 @@
    "trees": 5
   },
   {
-   "city": "Verona",
-   "country": "Italy",
-   "slug": "verona",
-   "status": "published",
-   "demand_views_90d": 77646,
-   "trees": 12
-  },
-  {
    "city": "Bath",
    "country": "United Kingdom",
    "slug": "bath",
@@ -1404,7 +1404,7 @@
    "slug": "hong-kong",
    "status": "published",
    "demand_views_90d": 689212,
-   "trees": 21
+   "trees": 22
   },
   {
    "city": "Ferrara",
