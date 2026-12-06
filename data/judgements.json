@@ -419,6 +419,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0bda01b4-d80e-4729-a956-cdee5fabf954",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Rijksmuseum Poplar",
+   "city": "Amsterdam",
+   "species": "Lombardy Poplar (Populus nigra 'Italica')",
+   "photo": "out/sightings/0bda01b4-d80e-4729-a956-cdee5fabf954.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lombardy Poplar (Populus nigra 'Italica')"
+   },
+   "verdict": "publish",
+   "reason": "The poplar's huge burred trunk beside the gate pier it frames, Jan Luijkenstraat houses behind, 12 m from our pin; the tree's first photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

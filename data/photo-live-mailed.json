@@ -1582,7 +1582,17 @@
   },
   "p_1905608b536eabc2b3f4b749": {
    "last": "2026-11-17",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0bda01b4-d80e-4729-a956-cdee5fabf954",
+     "tree_id": "ams_024",
+     "tree_name": "The Rijksmuseum Poplar",
+     "city": "Amsterdam",
+     "city_slug": "amsterdam",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "a477d312-0d76-4189-9217-ef167b0b1bc7",

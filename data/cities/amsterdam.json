@@ -858,10 +858,17 @@
       "access": "Free, the Rijksmuseum garden, open daily.",
       "transport": "Tram 2 or 12 to Rijksmuseum, about 3 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ams_024-the-rijksmuseum-poplar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_1905608b536eabc2b3f4b749",
+        "sighting_id": "0bda01b4-d80e-4729-a956-cdee5fabf954",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The poplar's massive fluted, burred trunk fills the frame beside the brick and stone gate pier it was planted to frame, the Jan Luijkenstraat houses and railings behind; taken 12 m from our pin, daylight, last yellow leaves of autumn. The tree had no photograph. Species seen: deeply furrowed grey poplar bark with heavy burrs, several upright leaders, small yellow triangular poplar leaves. Fits the description: a very large trunk (about five metres round fits) right against one of the salvaged gateways on the Jan Luijkenstraat side of the Rijksmuseum garden.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

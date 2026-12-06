@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: the Rijksmuseum Poplar gets its first photograph
+
+A reader sent the app's photograph of the Rijksmuseum Poplar in Amsterdam (ams_024), taken 12 m from our pin. It shows the great burred, fluted trunk against the brick and stone gate pier it was planted to frame, with the Jan Luijkenstraat houses behind the railings and the last yellow leaves of autumn. Species and description both fit. The tree had no photograph, so this one now leads, filed under December. The pin was already confirmed. The pins step still cannot read Supabase coordinates (HTTPError). Nothing else was waiting: no further photos, reports, note checks, reader edits, feedback, tips or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photographs. The photo for tip:2200 (the Hong Kong banyan) is still not on this machine, and the plan in the earlier entry stands. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 session: the two website-publishing updates from Dependabot, done by hand
 
 Nothing changes for visitors. GitHub's publishing steps go to their newer versions (upload-pages-artifact 3 to 5, deploy-pages 4 to 5) in deploy.yml and rollback.yml. Dependabot's own version (pull requests 6 and 7, open since 11-04) would have left the .well-known folder off the live site, because since version 4 that step drops dot-folders unless told otherwise; that folder holds the two files that make ancienttrees.app links open in the iPhone and Android apps. So the bump carries `include-hidden-files: true`, and both pull requests are closed. The merged supabase-js branch was already gone on GitHub; the stale local reference is pruned.
