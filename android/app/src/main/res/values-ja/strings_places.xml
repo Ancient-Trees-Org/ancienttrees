@@ -20,7 +20,7 @@
     <string name="pp_sending">送信中</string>
     <string name="pp_sent">確認してピンを移動します。</string>
     <string name="pp_failed">送信できませんでした。しばらくしてからもう一度お試しください。</string>
-    <string name="pp_account">送信にはアカウントが必要です。あなたの修正で何が変わったかをお伝えするためです。</string>
+    <string name="pp_account">アカウントがあれば送信でき、あなたの修正で何が変わったかも確認できます。</string>
 
     <string name="amb_become_the">%1$sのアンバサダーになる</string>
     <string name="amb_become_a">%1$sのアンバサダーになる</string>

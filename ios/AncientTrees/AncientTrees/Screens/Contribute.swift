@@ -52,8 +52,8 @@ struct ContributeView: View {
                             // The feedback form says its own reason (release
                             // walk 2026-11-26, pass 3: it borrowed the tree one).
                             Text(feedbackMode
-                                 ? String(localized: "You need an account to send feedback, so we can answer you.")
-                                 : String(localized: "You need an account to send a tree, so you can see what happened to each one you sent."))
+                                 ? String(localized: "With an account you can send feedback and hear back from us.")
+                                 : String(localized: "With an account you can send a tree and follow what happens to it."))
                                 .font(.footnote).foregroundStyle(Brand.inkSoft)
                             Button("Sign in") { signingIn = true }
                                 .font(.callout.weight(.semibold))

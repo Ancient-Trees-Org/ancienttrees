@@ -243,7 +243,7 @@
     <string name="thank_you">ありがとうございます</string>
     <string name="we_read_every_tip">すべての情報に目を通しています。</string>
     <string name="done">完了</string>
-    <string name="report_needs_account">木を送るにはアカウントが必要です。送った木がそれぞれどうなったか確認できます。</string>
+    <string name="report_needs_account">アカウントがあれば木を送れて、その後どうなったかも確認できます。</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">行きたいに追加しました</string>

@@ -22,7 +22,7 @@
     <string name="pp_sending">Sending</string>
     <string name="pp_sent">We will check it and move the pin.</string>
     <string name="pp_failed">That did not go through. Try again in a moment.</string>
-    <string name="pp_account">You need an account to send this, so we can tell you what your correction changed.</string>
+    <string name="pp_account">With an account you can send this and see what your correction changed.</string>
 
     <string name="amb_become_the">Become the %1$s ambassador</string>
     <string name="amb_become_a">Become a %1$s ambassador</string>

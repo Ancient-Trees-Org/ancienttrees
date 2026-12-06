@@ -20,7 +20,7 @@
     <string name="pp_sending">Versturen</string>
     <string name="pp_sent">We controleren het en verplaatsen de pin.</string>
     <string name="pp_failed">Dat is niet gelukt. Probeer het zo nog eens.</string>
-    <string name="pp_account">Je hebt een account nodig om dit te versturen, zodat we je kunnen vertellen wat jouw correctie heeft veranderd.</string>
+    <string name="pp_account">Met een account kun je dit versturen en zien wat je correctie heeft veranderd.</string>
 
     <string name="amb_become_the">Word de ambassadeur van %1$s</string>
     <string name="amb_become_a">Word ambassadeur van %1$s</string>

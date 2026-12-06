@@ -244,7 +244,7 @@
     <string name="thank_you">Gracias</string>
     <string name="we_read_every_tip">Leemos cada aviso.</string>
     <string name="done">Listo</string>
-    <string name="report_needs_account">Necesitas una cuenta para enviar un árbol, así puedes ver qué pasó con cada uno.</string>
+    <string name="report_needs_account">Con una cuenta puedes enviar un árbol y seguir qué pasa con él.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Añadido a Quiero visitar</string>

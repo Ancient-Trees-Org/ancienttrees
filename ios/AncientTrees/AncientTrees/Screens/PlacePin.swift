@@ -138,7 +138,7 @@ struct PlacePin: View {
                             .font(.caption).foregroundStyle(.red)
                     }
                     if !account.isSignedIn && onPlaced == nil {
-                        Text("You need an account to send this, so we can tell you what your correction changed.")
+                        Text("With an account you can send this and see what your correction changed.")
                             .font(.caption2).foregroundStyle(Brand.inkSoft)
                     }
                 }

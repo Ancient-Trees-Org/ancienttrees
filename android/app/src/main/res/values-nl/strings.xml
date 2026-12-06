@@ -244,7 +244,7 @@
     <string name="thank_you">Dank je</string>
     <string name="we_read_every_tip">We lezen elke tip.</string>
     <string name="done">Klaar</string>
-    <string name="report_needs_account">Je hebt een account nodig om een boom te sturen, zodat je kunt zien wat er met elke boom is gebeurd.</string>
+    <string name="report_needs_account">Met een account kun je een boom sturen en volgen wat ermee gebeurt.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Toegevoegd aan Wil ik bezoeken</string>

@@ -20,7 +20,7 @@
     <string name="pp_sending">Invio in corso</string>
     <string name="pp_sent">Lo controlleremo e sposteremo il segnaposto.</string>
     <string name="pp_failed">Non è andata a buon fine. Riprova tra un momento.</string>
-    <string name="pp_account">Ti serve un account per inviarlo, così possiamo dirti cosa ha cambiato la tua correzione.</string>
+    <string name="pp_account">Con un account puoi inviarlo e vedere cosa ha cambiato la tua correzione.</string>
 
     <string name="amb_become_the">Diventa l\'ambasciatore di %1$s</string>
     <string name="amb_become_a">Diventa ambasciatore di %1$s</string>

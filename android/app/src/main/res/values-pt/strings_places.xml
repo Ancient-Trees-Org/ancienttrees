@@ -20,7 +20,7 @@
     <string name="pp_sending">A enviar</string>
     <string name="pp_sent">Vamos verificar e mover o pin.</string>
     <string name="pp_failed">Não foi possível enviar. Tenta de novo daqui a pouco.</string>
-    <string name="pp_account">Precisas de uma conta para enviar isto, para podermos dizer-te o que a tua correção mudou.</string>
+    <string name="pp_account">Com uma conta podes enviar isto e ver o que a tua correção mudou.</string>
 
     <string name="amb_become_the">Sê o embaixador de %1$s</string>
     <string name="amb_become_a">Sê embaixador de %1$s</string>

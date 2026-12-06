@@ -28941,140 +28941,140 @@
         }
       }
     },
-    "You need an account to send a tree, so you can see what happened to each one you sent.": {
+    "With an account you can send a tree and follow what happens to it.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du brauchst ein Konto, um einen Baum zu schicken, damit du sehen kannst, was aus jedem geworden ist."
+            "value": "Mit einem Konto kannst du einen Baum schicken und verfolgen, was aus ihm wird."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Necesitas una cuenta para enviar un árbol, así puedes ver qué pasó con cada uno."
+            "value": "Con una cuenta puedes enviar un árbol y seguir qué pasa con él."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il faut un compte pour envoyer un arbre, pour que vous puissiez voir ce que chacun est devenu."
+            "value": "Avec un compte, vous pouvez envoyer un arbre et suivre ce qu'il devient."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti serve un account per inviare un albero, così puoi vedere cosa è successo a ognuno."
+            "value": "Con un account puoi inviare un albero e seguire che fine fa."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "木を送るにはアカウントが必要です。送った木がそれぞれどうなったか確認できます。"
+            "value": "アカウントがあれば木を送れて、その後どうなったかも確認できます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je hebt een account nodig om een boom te sturen, zodat je kunt zien wat er met elke boom is gebeurd."
+            "value": "Met een account kun je een boom sturen en volgen wat ermee gebeurt."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precisa de uma conta para enviar uma árvore, para poder ver o que aconteceu a cada uma."
+            "value": "Com uma conta pode enviar uma árvore e acompanhar o que lhe acontece."
           }
         }
       }
     },
-    "You need an account to send feedback, so we can answer you.": {
+    "With an account you can send feedback and hear back from us.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du brauchst ein Konto, um Feedback zu senden, damit wir dir antworten können."
+            "value": "Mit einem Konto kannst du Feedback senden und bekommst eine Antwort von uns."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Necesitas una cuenta para enviar comentarios, así podemos responderte."
+            "value": "Con una cuenta puedes enviar comentarios y recibir nuestra respuesta."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il faut un compte pour envoyer un avis, pour que nous puissions te répondre."
+            "value": "Avec un compte, tu peux envoyer un avis et recevoir notre réponse."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti serve un account per inviare un commento, così possiamo risponderti."
+            "value": "Con un account puoi inviare un commento e ricevere la nostra risposta."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "返信できるように、フィードバックの送信にはアカウントが必要です。"
+            "value": "アカウントがあればフィードバックを送れて、私たちからの返信も届きます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je hebt een account nodig om feedback te sturen, zodat we je kunnen antwoorden."
+            "value": "Met een account kun je feedback sturen en krijg je antwoord van ons."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precisas de uma conta para enviar feedback, para podermos responder-te."
+            "value": "Com uma conta podes enviar feedback e receber a nossa resposta."
           }
         }
       }
     },
-    "You need an account to send this, so we can tell you what your correction changed.": {
+    "With an account you can send this and see what your correction changed.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zum Senden brauchst du ein Konto, damit wir dir sagen können, was deine Korrektur verändert hat."
+            "value": "Mit einem Konto kannst du das senden und sehen, was deine Korrektur verändert hat."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Necesitas una cuenta para enviar esto, así podemos contarte qué cambió tu corrección."
+            "value": "Con una cuenta puedes enviarlo y ver qué ha cambiado tu corrección."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il vous faut un compte pour envoyer ceci, afin que nous puissions vous dire ce que votre correction a changé."
+            "value": "Avec un compte, vous pouvez l'envoyer et voir ce que votre correction a changé."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti serve un account per inviarlo, così possiamo dirti cosa ha cambiato la tua correzione."
+            "value": "Con un account puoi inviarlo e vedere cosa ha cambiato la tua correzione."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "送信にはアカウントが必要です。あなたの修正で何が変わったかをお伝えするためです。"
+            "value": "アカウントがあれば送信でき、あなたの修正で何が変わったかも確認できます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je hebt een account nodig om dit te versturen, zodat we je kunnen vertellen wat jouw correctie heeft veranderd."
+            "value": "Met een account kun je dit versturen en zien wat je correctie heeft veranderd."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Precisas de uma conta para enviar isto, para podermos dizer-te o que a tua correção mudou."
+            "value": "Com uma conta podes enviar isto e ver o que a tua correção mudou."
           }
         }
       }

@@ -1,5 +1,25 @@
 # LOG
 
+## 2026-12-06 session: the conditions say what you can do, not what you cannot
+
+Hidde passed on feedback that the texts that set conditions read negative, while the same condition can be said positively ("echt goed dat iemand dat inziet"; "Ja, doorvoeren").
+- **Sign-in lines, web, iPhone and Android, all eight languages**: "You need an account to send a tree / feedback / this…" now reads "With an account you can send a tree and follow what happens to it", "…send feedback and hear back from us", "…send this and see what your correction changed".
+- **/contribute**: the photo hint is "up to four photos you took yourself", "We can publish photos you took yourself or that carry an open licence", the intro starts with "The trees that matter most are often the ones only locals know", and the sign-in note is "Sign in to send it. What you typed stays here." Two sentences that were no longer true are gone: "every submission is verified against independent sources" (the meta description and the thank-you). A reader's photo with GPS is a source of its own now.
+- **/terms**: the lines start with what you can do (read, walk and share; ask us first to copy the site; show up as yourself; send the photographs you took yourself). "What we do not promise" is now "Trees change". These keep their hard wording: zero tolerance for abuse (Apple asks for it), the privacy promises, and the photo licence. The licence reads "lasts for good once given", which means the same as before.
+- **Explore map**: "What is not on it, and why" is now "What is on it", which says every tree stands where you can walk up to it or see it from public ground. That is also truer than the old line about private land since the 11-17 ruling on trees you can see from the street.
+- The rule and its pairs are in PRODUCT_COPY.md, "A condition says what is possible, not what is forbidden". copycheck is clean. No local build (no Node), so the deploy's pagecheck covers rendering. The app lines ship with the next builds.
+
+## 2026-12-06 session: a tree you added has its own page on the web, with the ⋯ there; Merge on the web and Android
+
+Hidde was unhappy with the ⋯ that went on the My trees tiles on the web on 12-04 ("ugly", it pushed the bookmarks out). He also found that none of his own trees opened a page. Design first, all four platforms side by side (drafts/design-2026-12-06-own-tree-page/index.html: real iPhone and Android screens, the web with his own account). He approved it and added "Ja, Merge erbij". Built to the approved Edit tree design of 11-30 (drafts/design-2026-11-30-edit-tree/SPEC.md).
+- **Web**: the ⋯ is off the tiles. Want to visit shows the white bookmark disc top right, as the apps have since 11-29 (the web never got it). The moss ring a saved bookmark wore on photos is gone.
+- **Web, your own tree's page**: `/t?id=` is now the app's own-tree page for its owner. It has your photo with back, share and ⋯ (Edit tree, plus Merge with another tree while it is not on our map), then name, place, Age, Girth and Species with Add, your words, and Share this tree, which turns the link on first. Anybody else still gets the shared read-only page. Every link to your own tree used `/t/<id>`, which was a 404 for all 29 of Hidde's. They all go to `/t?id=` now.
+- **Merge on the web**: nearest twenty trees, search by name, then confirm. It writes `tree_id` and `name` on your row (Sightings.fold), ticks our tree, sends the pin correction past 400 m, then opens our page.
+- **Android**: Merge with another tree is back in your own tree's ⋮ menu (MyTrees.fold). A merged tree opens as our tree's page, as on the iPhone.
+- Checked: the Android build, the menu and the chooser on the emulator; the page scripts' syntax; qa source. The web is verified live after the deploy (see below).
+- Bruce's reply (drafts/reply-bruce-melbourne-2026-12-04.md) still matches and still waits for Hidde's yes.
+- Not done: data/android-parity.json line "Merge ... is not in it yet" still says Merge is missing. The file carries another session's uncommitted changes, so it was left alone.
+
 ## 2026-12-06 session: replies sent through Resend show up under the mail they answer in Gmail
 
 Hidde could not see in Gmail which mails had been answered, because replies go through Resend and the copy in Sent is off (no Google logins). Now every reply in a thread (In-Reply-To set) that goes through Resend carries a Bcc to info+verstuurd@ancienttrees.app. Google only receives it, so there is no login and nothing is sent through Google, and the copy lands in the original thread. First mails and automatic reader mails get no copy. `THREAD_COPY` in scripts/mailer.py ("" switches it off), test scripts/test_thread_copy.py.

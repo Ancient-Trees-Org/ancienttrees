@@ -14,7 +14,7 @@ import { DOWNSIZE_JS } from "../lib/image-downsize-js";
 const canonical = `${BASE_URL}/contribute`;
 const title = fitTitle(["Become Your City's Tree Guide", "Map Your City's Ancient Trees"], canonical);
 const description =
-  "Know the remarkable old trees of your city? Put them on the map. Every submission is verified against independent sources before it goes live.";
+  "Know the remarkable old trees of your city? Put them on the map. We check every tree, and its location above all, before it goes live.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Suggest a tree", null]];
 
 const allCities = (await getCollection("cities")).filter(cityIsRenderable);
@@ -27,7 +27,7 @@ const headExtra = ldScript(graph);
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
   <h1>Become your city's tree guide</h1>
-  <p class="answer-first">This map is missing far more cities than it has, and the trees that matter most are the ones locals already know about. If you know your city's remarkable old trees, you can put them on the map.</p>
+  <p class="answer-first">The trees that matter most are often the ones only locals know. If you know your city's remarkable old trees, you can put them on the map.</p>
   <div class="prose-block">
     <p>You know the trees we miss: the one on the corner everyone in the neighbourhood walks past, the one with a story only people who live there know.</p>
     <p>We check every tree you send, and the location above all, because a wrong pin is worse than a missing tree. What you write about it shows on its page with your profile name, like a note.</p>
@@ -46,7 +46,7 @@ const headExtra = ldScript(graph);
       our own 2026-08-21 ruling chose, the form visible and fillable to
       anybody, and move the SENTENCE to where they meet it first. */}
   <p class="sg-gate" id="sg-gate" hidden>
-    <span>You need an account to send a tree, so you can see what happened to each one you sent.</span>
+    <span>With an account you can send a tree and follow what happens to it.</span>
     <button type="button" id="sg-gate-btn" class="sg-gate-btn">Sign in</button>
   </p>
 
@@ -97,7 +97,7 @@ const headExtra = ldScript(graph);
         app does the same on the tree's own page. */}
     <div class="sg-photo">
       <span class="sg-photo-label">Photos you took yourself</span>
-      <span class="sg-hint">Optional, up to four, and they have to be your own. They're shared on the tree's page. A photo of the sign helps: it often names the tree, the species and its age.</span>
+      <span class="sg-hint">Optional: up to four photos you took yourself. They're shared on the tree's page. A photo of the sign helps: it often names the tree, the species and its age.</span>
       <button type="button" id="sg-pic-btn" class="sg-pic-btn">Choose photos</button>
       <input id="sg-pic" type="file" accept="image/*" multiple hidden />
       <span id="sg-pic-name" class="sg-hint"></span>
@@ -118,7 +118,7 @@ const headExtra = ldScript(graph);
     <li><strong>Why it is remarkable.</strong> Old, enormous, strange, or tied to a local story.</li>
     <li><strong>How thick the trunk is.</strong> You can measure it by putting your arms around it, and one adult hug is about a metre and a half.</li>
     <li><strong>How you know.</strong> A link, a book, a plaque, or just that you grew up next to it.</li>
-    <li><strong>A photo you took yourself,</strong> if you have one. We can only publish photos that are yours to share or openly licensed.</li>
+    <li><strong>A photo you took yourself,</strong> if you have one. We can publish photos you took yourself or that carry an open licence.</li>
   </ul>
 
   <h2>Or fix something</h2>
@@ -373,7 +373,7 @@ const headExtra = ldScript(graph);
       var draft = {};
       FIELDS.forEach(function(id) { draft[id] = document.getElementById(id).value; });
       try { localStorage.setItem('at_contribute_draft', JSON.stringify(draft)); } catch (e) {}
-      note.textContent = 'Sending needs an account. Sign in and press send again; what you typed is kept.';
+      note.textContent = 'Sign in to send it. What you typed stays here.';
       if (window.atOpenSignIn) window.atOpenSignIn(null, 'feedback');
       return;
     }
@@ -474,8 +474,8 @@ const headExtra = ldScript(graph);
         // have added something").
         done.innerHTML = kindNow === 'privacy'
           ? 'Received. It reaches the people who run this site.'
-          : 'Thank you. We check every tip against independent sources before '
-            + 'anything goes live. You can follow this one on '
+          : 'Thank you. We look at every tree before it goes live. '
+            + 'You can follow this one on '
             + '<a href="/account">your account</a>, and we will let you know '
             + 'when it changes something.';
         done.hidden = false;

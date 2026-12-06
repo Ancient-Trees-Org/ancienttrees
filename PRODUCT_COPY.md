@@ -110,6 +110,18 @@ Hidde, 2026-11-22, on "Photograph a tree and add it to your collection. Everyone
 
 The verb "share" says it is public inside the one sentence, the way Google Maps and Instagram do.
 
+## A condition says what is possible, not what is forbidden
+
+Feedback Hidde passed on, 2026-12-06 ("echt goed dat iemand dat inziet"): the texts that set conditions on use read negative, while the same condition can usually be said positively. "You need an account to...", "Do not...", "they have to be your own", "we cannot promise" all lead with the wall.
+
+> bad **You need an account to send a tree, so you can see what happened to each one you sent.**
+> good **With an account you can send a tree and follow what happens to it.**
+
+> bad **Send only what is yours to send. A photograph you took yourself is fine; one you found somewhere is not.**
+> good **Send the photographs you took yourself: those are yours to share.**
+
+Lead with what the reader can do, and let the limit follow from it. Keep a plain "never" where it is a promise that protects them (we never publish your email address) and where a store or the law asks for the hard wording (zero tolerance for abuse).
+
 ## An option in a choice is a label, not a pitch
 
 Hidde, 2026-11-04, on the Plus question where each option carried a sentence ("City guides: only a weekend in a city? The three walks that take you past its best trees."): "je omschrijving is echt veel te fucking lang ... gaat hij dit allemaal lezen?"

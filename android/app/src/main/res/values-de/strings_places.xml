@@ -20,7 +20,7 @@
     <string name="pp_sending">Wird gesendet</string>
     <string name="pp_sent">Wir prüfen es und versetzen die Nadel.</string>
     <string name="pp_failed">Das hat nicht geklappt. Versuch es gleich noch einmal.</string>
-    <string name="pp_account">Zum Senden brauchst du ein Konto, damit wir dir sagen können, was deine Korrektur verändert hat.</string>
+    <string name="pp_account">Mit einem Konto kannst du das senden und sehen, was deine Korrektur verändert hat.</string>
 
     <string name="amb_become_the">Werde der Botschafter für %1$s</string>
     <string name="amb_become_a">Werde Botschafter für %1$s</string>
