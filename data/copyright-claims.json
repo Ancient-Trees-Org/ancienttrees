@@ -113,9 +113,9 @@
       "accounts": [
         "p_216cd518521fbdf73dfba32c"
       ],
-      "status": "asked",
+      "status": "restored",
       "decided": "2026-12-06",
-      "why": "own audit 2026-12-06: 194 px extra photo beside the same reader's phone photo; reader asked"
+      "why": "own audit doubt answered: the reader confirmed by mail (feedback 2225) that they took it; back up the same run"
     },
     {
       "id": "cc-004",

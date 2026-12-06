@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 reader judge: the Daintree strangler fig gets its photograph back
+
+- **Live again**: the reader who sent the Strangler Fig of the Daintree Discovery Centre (daintree/dtr_001) wrote back "Yes, I took it" (feedback 2225). That answers this afternoon's own-audit ask on their small 194x260 photo (cc-003). It is back as the tree's lead: a clean view of the root lattice, which is why the 12-03 best-photo pass chose it over the frame with a man posing. The phone photo stays in the gallery. Recorded with `copyright_claims.py --decide cc-003 rejected` (our own doubt, with no outside claimant) and `--restore`. The file came back from git. `photo_unused` is cleared on the lead. Feedback closed `handled`. To undo: retake it with `copyright_claims.py --take-down`.
+- Nothing else waited: no notices, queue photographs, reports, note checks, reader edits, tips or readers' words. The 33 bare `lead` rows are still the owner account's own photos. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 reader judge: a gnarled tree near Cahuzac-sur-Vère held, the reader asked
 
 - **Held, `not_public`**: an app tree near Cahuzac-sur-Vère (Tarn) with no name, species or note. The photograph shows a squat old bole with a swollen burr, hung with ivy, in scrub at the edge of a meadow. The tree would be worth the walk, but the pin was placed by hand and no path or road shows in the photo, so we cannot tell whether it can be seen from public ground. The standard mail asks whether a path or street passes it (submission 2222, goes at the next knock); a yes puts it live with the pin at that spot. No register entry or article within reach (corroborate.py), and Overpass timed out, so the map around the pin went unchecked.
