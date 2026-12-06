@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 session: Nick Hobbs (Istanbul) is asked for his photo archive
+
+**Istanbul**: Nick, our Istanbul ambassador, wrote on 2026-11-23 that he leads a hiking group through the threatened green land around the city, knows its venerable trees (along deep stream courses, and the one old tree a village has kept), and has 13 years of geotagged photos. The mail sat unanswered behind the Gmail block. Hidde's reply went today: may we use your photos, we pick the best ones, or tell us which trees you would add. When he says yes, that reply is the permission for every photo of his (`permission.words` quotes our ask and his yes, licence "Provided by Nick Hobbs"); the trees are reader tips, so their verify pass is allowed while own research is paused. All 14 Istanbul trees now are in the city; none in the forests he walks.
+
 ## 2026-12-06 session: a reader's buttressed giant on Swaraj Dweep goes live
 
 **Swaraj Dweep (Havelock Island), Andamans, The Buttressed Giant of Radhanagar Beach (swd_001)**: a website tip of 2026-11-22 (submission 1463), one photograph of a huge buttressed rainforest trunk with a walker for scale, held `no_location` because it said only "Andaman Island". The reader answered our standard ask by mail on 2026-11-23: towards the end of Radhanagar Beach, in a whole grove of the same trees of similar size. The reply sat 13 days unread by any run until Hidde pasted it. Live now with their photograph as lead, species not established, and an approximate pin on the beach (OpenStreetMap's beach outline): they did not say which end, so the story says the pin marks the beach and asks the next visitor which end and which species. One-tree place, so no place page. The congratulation mail goes on the next knock.
