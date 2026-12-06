@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (fourth attempt): ladder empty again
+
+Same finding as the earlier attempts: no claims, READY 0, health green, reader words 0, enrich and recognise empty, every SPEED and CODE row fixed. Page gaps are species and park pages Google would not see under the strict cut. Own research is paused. Shipped 0 trees; nothing broken.
+
 ## 2026-12-06 night run (third attempt): same walk, same answer
 
 Pulled, no claims standing, READY 0, backlog and health green, reader_words 0, enrich and recognise empty, no open code-audit rows. pagegaps shows only 4 species and 3 park intros, and Google sees neither while the strict cut holds, so I left them. The real unpublished entries are still taiwan (1) and wexford (1). Own research is paused and mail batches are open, so no sourcing either. Shipped 0 trees; nothing is broken.
