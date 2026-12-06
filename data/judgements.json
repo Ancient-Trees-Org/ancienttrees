@@ -485,6 +485,28 @@
    "agreed": null
   },
   {
+   "id": "sight:fc82fe90-7941-442d-845c-f938a4160742",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Gnarled Beech of Hampstead Heath",
+   "city": "London",
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "out/sightings/fc82fe90-7941-442d-845c-f938a4160742.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech (Fagus sylvatica)"
+   },
+   "verdict": "publish",
+   "reason": "The same beech in early winter: hollow base, fluted trunk, rope fence, 25 m from our GPS pin. In the gallery behind the autumn lead, which shows the hollow better.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

@@ -62,6 +62,9 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
 // A tree that gets renamed keeps its old URL resolving.
 // Mirrors RENAMED_TREE_SLUGS, build_site.py:5276.
 const RENAMED_TREE_SLUGS: [string, string, string][] = [
+  // lon_052 (2026-12-06): a reader's suggested edit; Heath Hands names it the
+  // Hollow Beech, near the Vale of Health.
+  ["london", "gnarled-beech-of-hampstead-heath", "lon_052"],
   // nol_010 (2026-11-30): the ambassador named it the Dreyfous Oak (1999 tour).
   ["new-orleans", "long-limbed-oak-of-the-old-grove", "nol_010"],
   // bcn_061 (2026-11-09): "Historic" added, a local expert pointed out the

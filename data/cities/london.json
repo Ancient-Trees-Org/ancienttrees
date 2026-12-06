@@ -2646,7 +2646,7 @@
     },
     {
       "id": "lon_052",
-      "name": "The Gnarled Beech of Hampstead Heath",
+      "name": "The Hollow Beech of Hampstead Heath",
       "species": "European Beech (Fagus sylvatica)",
       "location": {
         "address": "Hampstead Heath, London NW3",
@@ -2654,16 +2654,17 @@
         "longitude": -0.17213,
         "neighbourhood": "Hampstead"
       },
-      "story": "The base of this beech has split open into a dark hollow you could crouch inside, and above it the trunk rises fluted and buttressed into a fan of heavy limbs. A reader standing at it on Hampstead Heath in autumn sent it to us with three words: \"Amazing gnarley trunk\". The photograph backs them up.\n\nOld beeches age like this. Their bark stays smooth but the wood inside rots away, the base opens up, and the tree carries on as a shell, often for a long time. This one still has a full crown turning gold, and the ground around it is deep in its own leaves.\n\nWe have no name for it, no age and no measurement, and no register we checked lists it. The Heath has many veteran beeches, so look for the hollow at the foot and the low rope fence around it, at the point on the map where the reader stood. The Heath is free and open every day. If you know this tree's story, or have put a tape round it, tell us.",
+      "story": "The base of this beech has rotted into a hollow so wide that, by the count of the volunteers who care for the Heath, fifteen people once fitted inside it at the same time. It is the Hollow Beech, which Heath Hands calls perhaps the most famous tree on Hampstead Heath, hailed as the Queen of the Woods and as one of the Great Trees of London.\n\nBacteria and fungi did the work over roughly a century. Old beeches age like this. The bark stays smooth and grey while the heartwood rots away, the base opens up, and the tree carries on as a living shell. From the right angle you can see straight through the trunk. Above the hollow it still rises fluted and buttressed into a fan of heavy limbs, gold in autumn and bare against the sky in winter.\n\nSo many visitors crowded round it that their feet packed the soil over its roots, and a low rope fence now keeps people at a respectful distance. A reader sent it to us with three words: \"Amazing gnarley trunk\".\n\nIt stands in the woodland near the Vale of Health. Look for the hollow at the foot and the rope fence around it. The Heath is free and open every day. We have no age or measurement for it; if you have put a tape round it, tell us.",
       "how_to_recognise": "A veteran beech in woodland on Hampstead Heath with a large dark hollow split open at its base, a fluted grey trunk and a low rope fence around it.",
       "verified_sources": [
-        "A reader's photograph through the app, 2026-11-15, with a GPS fix standing at the tree"
+        "A reader's photograph through the app, 2026-11-15, with a GPS fix standing at the tree",
+        "Heath Hands, 'Top Trees on the Heath': the Hollow Beech near the Vale of Health, https://www.heath-hands.org.uk/blog/top-trees-on-the-heath"
       ],
       "found_by_reader": {
         "sighting_id": "cfd86b34-8abd-47e1-b301-a3501dfa4a31",
         "date": "2026-11-15"
       },
-      "verify_notes": "2026-11-15: sent by a reader through the app (submission 733) as 'European Beech in London', note 'Amazing gnarley trunk', GPS standing at the tree on Hampstead Heath. No register entry within 100 m. Published on the 2026-10-21 rule.",
+      "verify_notes": "2026-11-15: sent by a reader through the app (submission 733) as 'European Beech in London', note 'Amazing gnarley trunk', GPS standing at the tree on Hampstead Heath. No register entry within 100 m. Published on the 2026-10-21 rule. 2026-12-06: a reader suggested the name 'The Hollow Tree of Hampstead Heath' (report 1000192). Heath Hands names the Hollow Beech near the Vale of Health: hollowed by bacteria and fungi over about a century, see-through from the right angle, 15 people inside on record, a rope fence against soil compaction, 'The Queen of the Woods', one of the Great Trees of London. Our pin stands about 300 m from the Vale of Health, our photographs show a hollow beech in a rope fence: the same tree. Renamed to the Hollow Beech (the name the source uses), old slug redirects. A VoiceMap Heath walk lists a 'Hollow Tree' stop (page refused our fetch, 403).",
       "access": "Free, on Hampstead Heath, open every day.",
       "photo": {
         "url": "https://ancienttrees.app/photos/lon_052-the-gnarled-beech-of-hampstead-heath-ac011137.jpg",
@@ -2700,6 +2701,19 @@
           "contributor_user_id": "p_ba79d4e725f3f8a59bf76f41",
           "sighting_id": "cfd86b34-8abd-47e1-b301-a3501dfa4a31",
           "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole beech with its hollow base in autumn colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_052-the-gnarled-beech-of-hampstead-heath-fc82fe90.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_475f151b890134c700cd1178",
+          "sighting_id": "fc82fe90-7941-442d-845c-f938a4160742",
+          "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The same beech in early winter, bare crown, grey sky: fluted buttressed trunk, the dark hollow in its base and the low rope fence around it, 25 m from our GPS pin. Good photo of the tree, but the lead (autumn colour, the hollow plainly in frame) shows it better, so this goes in the gallery. Species seen: smooth grey fluted beech bark, beech leaf litter, a few copper leaves still hanging. Fits the description: veteran beech in Heath woodland with a hollow split base, fluted grey trunk and a low rope fence around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },

@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-06 reader judge: the Hampstead Heath beech has its real name, and a second reader's photo
+
+- **lon_052 is the Hollow Beech of Hampstead Heath** (was "The Gnarled Beech"). A reader suggested "The Hollow Tree of Hampstead Heath" (report 1000192). Heath Hands' "Top Trees on the Heath" names the Hollow Beech near the Vale of Health: hollowed by fungi over about a century, a rope fence around it, "the Queen of the Woods", one of the Great Trees of London. Our pin is about 300 m from the Vale and our photos show a hollow beech inside a rope fence, so it is the same tree. It now carries the name the source uses, and the story was rewritten around it (it used to say "we have no name for it"). Heath Hands is added as a source, and the old URL redirects (RENAMED_TREE_SLUGS).
+- **A second reader's photo of the same beech** (sighting fc82fe90), bare in December, 25 m from the pin, is now in the gallery behind the autumn lead, which shows the hollow better.
+- Report 1000192 is closed `holds`, with no mail. The brief says to close a suggested edit `changed`, but `tree_reports.py --close` refuses `changed`, and a bare `changed` row would make contributor_reply.py mail "on the site now". The brief and the script disagree, so one of them needs a fix.
+- No note checks, no reader edits and no open feedback. 33 old leads in _sightings.json still say `lead` with no hold (September to October). They are the owner's own test photos (`mine`) and the retired Nara rows, not readers waiting, so I left them.
+
 ## 2026-12-06 session: photo rights closed down: a copyright notice route, a take-down within a day, and an audit of what is live
 
 A former story-platform founder warned Hidde about photo-claim agencies that wait and then bill ("je verschuilen achter UGC werkt niet"). Hidde: "timmer dit traject echt helemaal goed dicht", then "maar ga dit allemaal doen!". Benchmark of AllTrails, komoot, Polarsteps, Google Maps, Tripadvisor and iNaturalist plus Dutch claim practice: data/research/photo-rights-benchmark-2026-12-06.md, CONVENTIONS.md "A photograph somebody says is theirs".
@@ -10,7 +17,6 @@ A former story-platform founder warned Hidde about photo-claim agencies that wai
 - **The audit of live photos** (2,842 shown): no photographer from the known copyleft-troll list; 447 under CC 2.0/3.0, credited and linked on the web; Barcelona bcn_007 got its missing Flickr source link (licence and name checked on the page). **Adelaide ads_003, both reader photos taken off**: the style of a press shoot (golden hour, people posing, 700 and 445 px), and the tree was in the Guardian in March 2025. The reader is asked whether they took them (`hold_reply doubt_photo`, submission 1045); their yes puts them back with `copyright_claims.py --restore` (claims cc-001, cc-002, status asked).
 - Not built locally (no Node): the form, footer and terms are checked on the live site after the deploy.
 For Hidde: three more reader photos look like someone else's (Daintree dtr_001 194 px, Malta mlt_001 365 px, Richard Bong bng_001 425 px with HDR polish); say whether to ask those readers too.
-
 ## 2026-12-06 session: the conditions say what you can do, not what you cannot
 
 Hidde passed on feedback that the texts that set conditions read negative, while the same condition can be said positively ("echt goed dat iemand dat inziet"; "Ja, doorvoeren").
