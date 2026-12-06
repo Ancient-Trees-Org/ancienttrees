@@ -147,18 +147,8 @@
    ]
   },
   "p_f7e53d17b9a7a7c4a1afc72f": {
-   "last": "2026-11-29",
-   "pending": [
-    {
-     "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
-     "tree_id": "gla_012",
-     "tree_name": "The Red Conifer by the Pond",
-     "city": "Glasgow",
-     "city_slug": "glasgow",
-     "display_name": null,
-     "live": "2026-11-29"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "c62d8c77-f078-478f-babf-1c12d2426ef4",
@@ -194,6 +184,11 @@
      "sighting_id": "b12fba60-dc21-4955-a825-1a348df83dfa",
      "tree_id": "gla_002",
      "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
+     "tree_id": "gla_012",
+     "mailed": "2026-12-06"
     }
    ]
   },
@@ -3525,23 +3520,18 @@
    ]
   },
   "p_2448241466ccb6b6bfbed516": {
-   "last": "2026-11-29",
-   "pending": [
-    {
-     "sighting_id": "f26aeeeb-0827-490a-9584-44680a40ee97",
-     "tree_id": "cop_046",
-     "tree_name": "The Plane Tree of Gråbrødre Torv",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "434147d1-e084-405b-b971-962a54c021e8",
      "tree_id": "cop_007",
      "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "f26aeeeb-0827-490a-9584-44680a40ee97",
+     "tree_id": "cop_046",
+     "mailed": "2026-12-06"
     }
    ]
   },
@@ -3562,36 +3552,8 @@
    ]
   },
   "p_2b760ccfef19d83856c999e0": {
-   "last": "2026-11-29",
-   "pending": [
-    {
-     "sighting_id": "0cc2df25-f0dc-4cdc-9ab3-926cde77988d",
-     "tree_id": "bcn_041",
-     "tree_name": "The Pepper Tree of Carrer Joaquim Blume",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-29"
-    },
-    {
-     "sighting_id": "74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
-     "tree_id": "bcn_052",
-     "tree_name": "The Japanese Pagoda Tree of Carrer de la Guardia Urbana",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-30"
-    },
-    {
-     "sighting_id": "fb6fb166-8ed8-4362-b048-6b7104aadce4",
-     "tree_id": "bcn_042",
-     "tree_name": "The Osage Orange of Carrer Maria Montessori",
-     "city": "Barcelona",
-     "city_slug": "barcelona",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "3d6a6a78-0674-4c6c-814c-6fa5bf2364a3",
@@ -3632,6 +3594,21 @@
      "sighting_id": "3eff6d97-f1ab-4b92-9cea-f2d3064fe273",
      "tree_id": "bcn_011",
      "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "0cc2df25-f0dc-4cdc-9ab3-926cde77988d",
+     "tree_id": "bcn_041",
+     "mailed": "2026-12-06"
+    },
+    {
+     "sighting_id": "74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
+     "tree_id": "bcn_052",
+     "mailed": "2026-12-06"
+    },
+    {
+     "sighting_id": "fb6fb166-8ed8-4362-b048-6b7104aadce4",
+     "tree_id": "bcn_042",
+     "mailed": "2026-12-06"
     }
    ]
   },
@@ -3702,57 +3679,24 @@
    ]
   },
   "p_c571dc455621f9521a0fc1f6": {
-   "last": "2026-11-29",
-   "pending": [
-    {
-     "sighting_id": "a561474f-57f2-4ca1-a22a-bee974198578",
-     "tree_id": "lsp_004",
-     "tree_name": "The Caucasian Oak in Jephson Gardens",
-     "city": "Royal Leamington Spa",
-     "city_slug": "leamington-spa",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",
      "tree_id": "lsp_005",
      "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "a561474f-57f2-4ca1-a22a-bee974198578",
+     "tree_id": "lsp_004",
+     "mailed": "2026-12-06"
     }
    ]
   },
   "p_08293df73d646dc2b1163407": {
-   "last": "2026-11-29",
-   "pending": [
-    {
-     "sighting_id": "1cb671e6-a07a-4e94-a512-a348c094edcf",
-     "tree_id": "bos_020",
-     "tree_name": "The Sedum Path Himalayan Pine",
-     "city": "Boston",
-     "city_slug": "boston",
-     "display_name": null,
-     "live": "2026-11-30"
-    },
-    {
-     "sighting_id": "7f295d18-b737-4e50-8069-ed7c1c823109",
-     "tree_id": "bos_018",
-     "tree_name": "The Anemone Path Zelkova",
-     "city": "Boston",
-     "city_slug": "boston",
-     "display_name": null,
-     "live": "2026-11-30"
-    },
-    {
-     "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
-     "tree_id": "bos_015",
-     "tree_name": "The Moss Path Scarlet Oak",
-     "city": "Boston",
-     "city_slug": "boston",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "fbd22ea4-4570-46a8-a4ce-51adcbd45d45",
@@ -3763,6 +3707,21 @@
      "sighting_id": "cd496438-d44a-48b9-9e11-bb4c037f1057",
      "tree_id": "bos_019",
      "mailed": "2026-11-29"
+    },
+    {
+     "sighting_id": "1cb671e6-a07a-4e94-a512-a348c094edcf",
+     "tree_id": "bos_020",
+     "mailed": "2026-12-06"
+    },
+    {
+     "sighting_id": "7f295d18-b737-4e50-8069-ed7c1c823109",
+     "tree_id": "bos_018",
+     "mailed": "2026-12-06"
+    },
+    {
+     "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
+     "tree_id": "bos_015",
+     "mailed": "2026-12-06"
     }
    ]
   },
@@ -4052,19 +4011,15 @@
    ]
   },
   "p_376f50f11885a8f77d2c0f12": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-06",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "5fdff9fc-d3f0-4d32-9cad-584828deeeb2",
      "tree_id": "apb_001",
-     "tree_name": "The Myrtle Beech of Maits Rest",
-     "city": "Apollo Bay",
-     "city_slug": "apollo-bay",
-     "display_name": null,
-     "live": "2026-12-05"
+     "mailed": "2026-12-06"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_c1badccba6a413718edf2faa": {
    "last": "2026-12-05",
