@@ -32,14 +32,16 @@
       "verify_notes": "2026-11-15: tipped by a reader in the app (tip-749, 'The picture card perfect pines in Connamara', 'Picturesque setting and mature trees'). An ensemble: the island of pines is the destination and there is one place to stand, the shore by the N59. connemara.ie: Scots pines, one of the most photographed islands in Ireland, OSI label Man's Island, Twelve Bens backdrop, photo stop on the N59. Ballynahinch Castle page title calls it Ireland's most photographed spot. No source gives age, planting or measurements, so none stated. Pin: the viewing place on the N59 shore, where two independent Commons geotags agree within 20 m (geograph 6122199, 2019: 53.463084,-9.796393; JoachimKohler-HB 2014: 53.463063,-9.796108); it marks where you stand, not the trees (across the water), so approximate. The reader's attached photograph (1400x927, no EXIF, a wide landscape where the island fills a small part of the frame) is not used; a Commons photograph is the lead.",
       "access": "Free, seen from the lakeshore beside the N59; the island itself is across the water. Soft, boggy ground between road and shore.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Gareth James, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
+        "url": "https://ancienttrees.app/photos/pin_001-pine-island-derryclare-lough-reader.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5053,
-        "height": 3789,
-        "taken_month": 4
+        "width": 1400,
+        "height": 927,
+        "source": "contributor",
+        "contributor_user_id": "p_347edd6d240a141462bb5d4a",
+        "sighting_id": "tip-749",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-06: Hidde 2026-12-06 on seeing it: 'thats a beautiful photo!!!!'. The island of Scots pines in Derryclare Lough with the Twelve Bens behind, from the shore, daylight: the view the page sends people to. Species seen: flat-topped pines with orange-red upper trunks, Scots pine crowns. Fits the description: the pine island in the lough seen from the shore, mountains behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
@@ -47,7 +49,19 @@
         "kind": "Wikimedia Commons",
         "date": "2026-11-15",
         "note": "The viewing place on the N59 shore, where two Commons photographs of the island were taken (geotags within 20 m of each other); the trees stand across the water."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "Gareth James, via Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
+          "status": "approved",
+          "width": 5053,
+          "height": 3789,
+          "taken_month": 4
+        }
+      ]
     }
   ],
   "question_meta": "Pine Island on Derryclare Lough in Connemara: what the trees are and where to see them from.",

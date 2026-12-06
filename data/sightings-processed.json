@@ -1232,8 +1232,12 @@
    "date": "2026-11-15"
   },
   "tip-749": {
-   "outcome": "lead",
-   "date": "2026-11-15"
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "pin_001",
+   "city_slug": "connemara",
+   "file": "pin_001-pine-island-derryclare-lough-reader.jpg",
+   "reason": "Hidde 2026-12-06 on seeing it: 'thats a beautiful photo!!!!'. Reader's photo leads, Commons in the gallery."
   },
   "tip-751": {
    "outcome": "published",

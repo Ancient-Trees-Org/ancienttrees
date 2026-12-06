@@ -1526,7 +1526,8 @@
    },
    "status": "published",
    "why": "published 2026-11-15 as ads_002 in Adelaide: council and big-tree register sources, GPS fix; the archival print is not used",
-   "seen": "2026-11-15"
+   "seen": "2026-11-15",
+   "photo_unused": "not_a_photograph"
   },
   {
    "sighting_id": "tip-680",
@@ -2183,7 +2184,8 @@
    "register": null,
    "status": "published",
    "why": "published 2026-11-15 as okb_001 in Mistley with a Commons photograph (Chris Holifield, CC BY-SA 2.0); the reader's attachments are gallery screenshots, not shipped as theirs",
-   "seen": "2026-11-15"
+   "seen": "2026-11-15",
+   "photo_unused": "not_a_photograph"
   },
   {
    "sighting_id": "tip-740",
@@ -2255,7 +2257,7 @@
    "nearest_published_m": null,
    "register": null,
    "status": "published",
-   "why": "published 2026-11-15 as pin_001 in Connemara: ensemble seen from the N59 shore, pin on the viewing place, approximate; Commons photograph (Gareth James, CC BY-SA 2.0); reader's image not used (no EXIF, island small in frame)",
+   "why": "published 2026-11-15 as pin_001 in Connemara: ensemble seen from the N59 shore, pin on the viewing place, approximate; Commons photograph (Gareth James, CC BY-SA 2.0); reader's image not used (no EXIF, island small in frame); 2026-12-06: the reader's photograph now leads (Hidde: 'thats a beautiful photo!!!!'), Commons in the gallery",
    "seen": "2026-11-15"
   },
   {
@@ -4498,7 +4500,8 @@
    "seen": "2026-11-16",
    "species_basis": "genus read from the tree's own name; ask the reader which species",
    "judged": "2026-11-16",
-   "published_as": "kvam/kvm_001"
+   "published_as": "kvam/kvm_001",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "tip-959",
@@ -4524,7 +4527,8 @@
    "seen": "2026-11-16",
    "species_basis": "genus read from the tree's own name; ask the reader which species",
    "judged": "2026-11-16",
-   "published_as": "vigeois/vgs_001"
+   "published_as": "vigeois/vgs_001",
+   "photo_unused": "waits_for_their_yes"
   },
   {
    "sighting_id": "c5a1fd34-70e8-4a81-9496-4e32edb80964",
@@ -4580,7 +4584,8 @@
    "seen": "2026-11-16",
    "species_basis": "genus read from the tree's own name; ask the reader which species",
    "judged": "2026-11-16",
-   "published_as": "verona/ver_009"
+   "published_as": "verona/ver_009",
+   "photo_unused": "not_theirs"
   },
   {
    "sighting_id": "f254c136-8a64-4005-8939-29db9a7d38fa",
@@ -4734,7 +4739,8 @@
    "why": "Photograph viewed 2026-11-18: the whole crown of a tall, round-topped tree in silhouette against a sunset sky, the sun shining through the leaves, a phone mast and a roof to the left, colour. Live as chiang-mai/cnx_003 under the closed list (Hidde, 2026-11-17).",
    "seen": "2026-11-17",
    "judged": "2026-11-18",
-   "published_as": "chiang-mai/cnx_003"
+   "published_as": "chiang-mai/cnx_003",
+   "photo_unused": "retired"
   },
   {
    "sighting_id": "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462",
@@ -5646,7 +5652,8 @@
    "why": "Photograph viewed 2026-11-17: long pale mottled limbs of a sycamore snaking along the grass, touching down and rising again, under a green crown, a farm building and a second great trunk behind, daylight, colour. Live as valley-forge/vfg_001 under the closed list.",
    "seen": "2026-11-17",
    "judged": "2026-11-17",
-   "published_as": "valley-forge/vfg_001"
+   "published_as": "valley-forge/vfg_001",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "5234d132-b7d8-4fd2-a888-a8888b8e7459",
@@ -6126,7 +6133,8 @@
    "why": "Photograph viewed 2026-11-17: a row of old apple trees along the edge of a paved path, grey split and hollowed trunks all leaning out towards the path, green crowns, one branch reaching over the grass in the foreground; daylight, colour. Live as milton-keynes/mkn_003 under the closed list (Hidde, 2026-11-17); the same photograph sent twice, folded into one entry.",
    "seen": "2026-11-17",
    "judged": "2026-11-17",
-   "published_as": "milton-keynes/mkn_003"
+   "published_as": "milton-keynes/mkn_003",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "4ea907d1-6637-4070-aa8a-9a9d66a71f91",
@@ -9634,7 +9642,8 @@
    "why": "Photograph viewed 2026-11-22: the same Moreton Bay fig and the same picture as sighting 5b3f2cb0, which now leads rgs_001 (register entry 3 m away). One of ours, not a new tree.",
    "seen": "2026-11-22",
    "judged": "2026-11-22",
-   "published_as": "ragusa/rgs_001"
+   "published_as": "ragusa/rgs_001",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "404ad610-9009-4c3c-824e-8f05e6ab60e8",
@@ -12491,7 +12500,8 @@
    "why": "Same photograph as 8ae07f75 (same pixels, GPS and account), sent twice; that one is live as ames/amw_001.",
    "seen": "2026-11-25",
    "judged": "2026-11-25",
-   "published_as": "ames/amw_001"
+   "published_as": "ames/amw_001",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "ba5e165e-4669-4825-b637-62b75c608652",
@@ -14423,7 +14433,8 @@
    "why": "2026-11-29, looked at: not a photograph but a designed poster ('The Bruce Pit Giant') with a title, quick facts (age 220-280, circumference 381 cm, height 'to be confirmed'), a timeline, a location map giving 45.322434, -75.798856 in Bruce Pit (NCC Greenbelt), Ottawa, and a recommendation to the NCC. Layout and text read as AI-made and its tree pictures may be too; we cannot tell who made them. No register entry within 100 m, no article within 300 m. Held until the sender's own photographs (drafts/reply-reader-1885-2026-11-29.md asks for the originals); with them it goes live at that coordinate, approximate, their girth stated as theirs, the poster's age and timeline left off. 2026-11-30: live on Hidde's word without a photograph, the poster's figures stated as the reader's; mail asks for the spot and their own photos.",
    "seen": "2026-11-29",
    "judged": "2026-11-29",
-   "published_as": "ottawa/ott_027"
+   "published_as": "ottawa/ott_027",
+   "photo_unused": "not_a_photograph"
   },
   {
    "sighting_id": "4b676396-10f3-421a-b7e2-ff3138c7de2f",
@@ -15368,7 +15379,8 @@
    "why": "The same photograph and tree as 98d3e6ae, sent twice a few minutes apart; live as glenmoore/gle_001.",
    "seen": "2026-12-02",
    "judged": "2026-12-02",
-   "published_as": "glenmoore/gle_001"
+   "published_as": "glenmoore/gle_001",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c",

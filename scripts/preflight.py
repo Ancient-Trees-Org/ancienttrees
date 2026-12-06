@@ -1909,6 +1909,50 @@ def check_a_reader_lead_names_a_closed_reason():
     return out
 
 
+READER_PHOTO_UNUSED_REASONS = ("duplicate", "not_theirs", "not_a_photograph", "wrong_subject",
+                               "retired", "waits_for_their_yes")
+
+
+def check_a_published_readers_photo_is_on_the_page():
+    """A reader's tree that went live carries the photograph they sent.
+
+    Hidde, 2026-12-06, on Pine Island (tip-749): its reader's photograph had
+    been left off on 2026-11-15 for "no EXIF, island small in frame" and a
+    Commons photo led instead; seeing it he said "thats a beautiful photo!!!!".
+    A wide view of the place is the tree's photograph when the place is the
+    destination, and a photo picked from a phone's gallery carries no EXIF
+    as a matter of course: neither is a reason. So a published lead in
+    data/leads/_sightings.json whose photograph is on no page names why in
+    `photo_unused`, one of READER_PHOTO_UNUSED_REASONS; a weaker frame than
+    the lead goes in the gallery, never nowhere.
+    """
+    import glob
+    import ours
+    used = set()
+    for f in glob.glob("data/cities/*.json"):
+        with open(f, encoding="utf-8") as fh:
+            for t in json.load(fh).get("trees", []):
+                for p in [t.get("photo") or {}] + (t.get("photos") or []):
+                    if p.get("sighting_id"):
+                        used.add(p["sighting_id"])
+    with open("data/leads/_sightings.json", encoding="utf-8") as fh:
+        leads = json.load(fh).get("leads", [])
+    out = []
+    for r in leads:
+        if r.get("mine") or r.get("status") != "published" or not r.get("photo"):
+            continue
+        if ours.is_ours((r.get("photo") or "").split("/")[0]):
+            continue
+        sid = r.get("sighting_id") or ""
+        if sid in used or r.get("photo_unused") in READER_PHOTO_UNUSED_REASONS:
+            continue
+        out.append("sighting %s (%s) went live without the reader's own photograph. Put it on the page "
+                   "(lead or gallery, scripts/sightings_publish.py), or set `photo_unused` to one of %s "
+                   "(Hidde, 2026-12-06, Pine Island: small in frame or no EXIF is never a reason)."
+                   % (sid[:12], r.get("name"), ", ".join(READER_PHOTO_UNUSED_REASONS)))
+    return out
+
+
 def check_a_new_tree_has_a_photograph():
     """A new tree of our own ships only with an approved photograph.
 
@@ -2464,6 +2508,9 @@ def check_every_submission_got_a_verdict():
                 # in data/reader-extras.json (check_every_further_photo_has_a_verdict).
                 base = re.sub(r"-extra-\d+$", "", str(sid))
                 j = judged.get("sight:" + str(sid)) or judged.get("sight:" + base)
+                # A tip that became a tree is judged as a lead (lead:<id>);
+                # its photograph is the same submission (Pine Island, 2026-12-06).
+                j = j or judged.get("lead:" + base)
                 if not j or not j.get("verdict"):
                     # Live first, then checked (2026-10-24): a photo the knock put
                     # in the strip waits for its look inside the grace, as a NOTE.
@@ -4140,6 +4187,7 @@ def main():
                 + check_a_new_tree_is_rich_or_a_readers()
                 + check_a_new_tree_has_a_photograph()
                 + check_a_reader_lead_names_a_closed_reason()
+                + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
                 + check_own_supply_is_paused()
                 + check_story_length()
