@@ -150,7 +150,7 @@
       "location": {
         "address": "Jephson Gardens, Newbold Terrace / The Parade, Royal Leamington Spa",
         "latitude": 52.28794,
-        "longitude": -1.53082,
+        "longitude": -1.530673,
         "neighbourhood": "Sydenham"
       },
       "story": "Warwick District Council, which looks after Jephson Gardens, says this may be one of the finest Japanese oaks in the country. Quercus acuta is not the oak most people picture. It keeps its leaves all winter, narrow, glossy and dark green, and its acorns are tiny. Its hard wood is used for martial-arts practice weapons, the council's record notes.\n\nThe gardens around it were laid out in the 1830s and 1840s beside the River Leam. The first plan lined the central walk with an avenue of twenty-eight holm oaks, the evergreen oak of the Mediterranean. Today the gardens hold more than 140 kinds of tree from Europe, Asia, the Americas and further, according to the council's tree walk leaflet. This oak came from the far end of that range, from Japan, and the council does not say when it was planted.\n\nWe have no measurement of its trunk or its height yet, and no record of its age, so the page leaves those empty rather than guess.\n\nThe council's advice for seeing it is precise: stand at the bottom of the steps and look up. In winter, when most of the garden is bare, its dark crown is easy to pick out.",
@@ -163,17 +163,26 @@
       "access": "Free, in Jephson Gardens, a public park run by the council; entrances on Newbold Terrace and The Parade.",
       "verify_notes": "Council record (owner of the ground, Warwick District Council \"Trees at Jephson's\" project): Quercus acuta, native to Japan; says it \"may be one of the finest Japanese oaks in the country\" and is best looked at from the bottom of the steps. Evergreen, slow-growing, very small acorns visible in autumn; its wood is used for martial-arts practice weapons (record says so). Leaflet numbers it 91, a single specimen on the map, east of the Jephson Memorial toward the Davis Clock Tower. No girth, height or planting date in any source seen; age left empty. Alive: council directory and 2024 leaflet list it as present, no dated photo of this tree found; flagged. Pin read off the numbered species map in the 2024 tree-walk leaflet (Royal Leamington Spa Town Council, Leamington in Bloom, Warwick District Council), calibrated against OSM/Commons positions of the Hitchman Fountain, Willes Obelisk, Jephson Memorial, Davis Clock Tower and Aviary (residual 3 to 8 m); expect 10 to 20 m error. Approximate, not a GPS fix. Recognition: stand at the foot of the steps and look up for a dark, glossy evergreen oak with narrow, toothed leaves (unlike the holm oaks nearby). Steps location is from the council text, not mapped by me. 2026-11-22: pointed to these council records by a reader, the Leamington ambassador.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lsp_003-the-japanese-oak-in-jephson-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1215,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_c571dc455621f9521a0fc1f6",
+        "sighting_id": "d06e1584-46c0-4fa8-ba5d-02d4cbdfb1bd",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The whole tree in daylight: a broad evergreen oak on the rockery bank, low twisting limbs and exposed roots, iron railings and the steps beside it. Closes the gap: the tree had no photograph. Species seen: glossy, narrow, dark green evergreen leaves in full leaf in December, a few bronze ones, smooth grey bark on a short buttressed trunk: an evergreen oak, fits Quercus acuta. Fits the description: a dark, glossy evergreen oak green in winter, standing above the steps in Jephson Gardens with railings and a path at its foot.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "council tree walk leaflet map",
-        "date": "2026-11-22",
-        "note": "Read off the numbered species map in the 2024 Jephson Gardens tree walk leaflet, calibrated against five landmarks; about 10 to 20 m."
+        "kind": "reader GPS fix",
+        "sighting_id": "d06e1584-46c0-4fa8-ba5d-02d4cbdfb1bd",
+        "moved_m": 10,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 reader judge: Leamington's Japanese Oak has its first photograph
+
+- **Live**: a reader's photograph of The Japanese Oak in Jephson Gardens (lsp_003, Royal Leamington Spa) is now its lead photo. It shows the whole evergreen oak in daylight on the bank above the steps, glossy leaves green in December; species and description match. The tree had no photograph before. Its approximate pin moved 10 m to the photo's GPS fix and is now confirmed; filed under December.
+- **Report 1000193** (pin moved 16 m by hand on lsp_003): the photo's GPS fix stays. The photo was taken close to the tree, not from far off. Closed with the standard pin thank-you.
+- No copyright notices, note checks, reader edits, tips or feedback waiting; no further photographs, and no reader words left to quote. The 33 `lead` rows in data/leads/_sightings.json with no hold are September and October rows (owner-account test photos and retired Nara trees) that reader_backlog.py does not count; I left them alone.
+
 ## 2026-12-06 session: the release check (releasekeuring), on Hidde's word, overnight
 
 Hidde: "voordat ik iets release een test systeem aan kunnen zetten ... in de nacht ... zonder dat ik nog iets hoef te doen zodat volgende ochtend alles klaar is", after builds 47 and 48 each shipped a crash. Not every night, only when he asks.

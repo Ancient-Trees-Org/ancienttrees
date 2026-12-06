@@ -3704,7 +3704,17 @@
   },
   "p_c571dc455621f9521a0fc1f6": {
    "last": "2026-12-06",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "d06e1584-46c0-4fa8-ba5d-02d4cbdfb1bd",
+     "tree_id": "lsp_003",
+     "tree_name": "The Japanese Oak in Jephson Gardens",
+     "city": "Royal Leamington Spa",
+     "city_slug": "leamington-spa",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4925c996-712c-4618-828e-1d5cec621f3c",

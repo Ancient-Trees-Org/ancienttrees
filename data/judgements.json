@@ -507,6 +507,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d06e1584-46c0-4fa8-ba5d-02d4cbdfb1bd",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Japanese Oak in Jephson Gardens",
+   "city": "Royal Leamington Spa",
+   "species": "Japanese Evergreen Oak (Quercus acuta)",
+   "photo": "out/sightings/d06e1584-46c0-4fa8-ba5d-02d4cbdfb1bd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Evergreen Oak (Quercus acuta)"
+   },
+   "verdict": "publish",
+   "reason": "Whole evergreen oak in daylight on the bank above the steps in Jephson Gardens, glossy leaves green in December; first photograph of lsp_003, now its lead, pin moved 10 m to the photo's GPS fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
