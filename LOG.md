@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (third retry window): nothing to ship
+
+Pulled, no claims stand, 0 READY leads, `enrich.py --next` and `recognise.py --stuck` empty, reader_words 0 waiting. `pagegaps.py` shows only species and park pages, which the strict cut keeps from Google, so skipped. Own research stays paused. The earlier "shipped 1 tree" was a reader's tree; nothing else on the ladder is workable.
+
 ## 2026-12-06 night run (second retry window): nothing to ship
 
 Pulled, no claims stand, 0 READY leads. health.py is green (reader backlog clear, no crashes, no BLOCKER). reader_words.py has 0 notes waiting; 3 mail sentences wait for the sender's yes. passcheck.py --pending: the "awaiting a writer" files are stale (already published) or sit within 50 m of a live tree under another id, so there is no write pass to dispatch. Own research is paused, so no verify pass. Open for a session: those duplicate-flagged research files (alpujarras-rediam, ronda-rediam, santa-cruz-de-tenerife and others) need folding into leads by hand.
