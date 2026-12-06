@@ -281,10 +281,12 @@ jobs:
             echo "healthy"
           fi
 
-      # The contributor reply loop's transport (spec 2026-08-21): thank-yous
-      # and run-composed answers to readers who left an email. Absent SMTP
-      # secrets = the script prints a dry run and sends nothing, never broken.
-      - name: Thank and answer contributors
+      # The contributor replies left this step on 2026-12-06: they go out only
+      # from the night run's reader-mail job, in the one mail queue
+      # (reader-live-mail). The night run starts this digest, so the two
+      # sent the same replies minutes apart from two send-log copies; four
+      # "About what you sent us" lines were doubled. Only the yield read stays.
+      - name: Read which outreach answers
         # Belt as well as braces: the script swallows mail failures itself
         # since 2026-08-22, and this makes sure a future one cannot abort the
         # job before the numbers are committed either.
@@ -300,7 +302,6 @@ jobs:
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
         run: |
           python3 scripts/private_store.py pull
-          python3 scripts/contributor_reply.py --send
           # Which outreach group answers and links (Hidde, 2026-10-30): reads
           # the mailbox headers, writes counts only to data/mail-yield.json
           # for the weekly analysis, logs new answers in the private replies file.

@@ -210,39 +210,6 @@ jobs:
             git pull -q --rebase --autostash origin main && git push -q || true
           fi
 
-      # Somebody who pressed "Become the ambassador" gets the mail with the
-      # questions and the badge in the same minutes (Hidde, 2026-11-17: "binnen
-      # een kwartier mailen in plaats van in de nightrun"). The same script and
-      # guards as the knock (one week's rest, mailcheck, send log); the knock
-      # still runs it as the safety net and finds nothing left. No agent.
-      - name: Answer ambassador requests
-        if: steps.poll.outputs.new == 'yes'
-        continue-on-error: true
-        env:
-          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
-          OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
-          OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
-          OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
-          RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
-          RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
-          OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
-        run: |
-          python3 scripts/private_store.py pull
-          python3 scripts/ambassador.py --requests --send
-          # A badge granted on a machine without mail credentials (a session
-          # by hand, 2026-12-02 Denver) gets its standard welcome here; it
-          # never mails anyone who already had an ambassador mail.
-          python3 scripts/ambassador.py --welcome-missing --send
-          python3 scripts/private_store.py push
-          if ! git diff --quiet -- data/ambassadors.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/ambassadors.json
-            git commit -q -m "reader judge: ambassador requests answered and badged"
-            git pull -q --rebase --autostash origin main && git push -q || true
-          fi
-
       - name: Is anything waiting
         id: work
         if: steps.poll.outputs.new == 'yes'
@@ -380,3 +347,55 @@ jobs:
         run: |
           echo "::error::The judge agent failed; readers' trees wait unjudged and block the deploy at preflight. Read this run's Judge and publish step."
           exit 1
+
+  # ONE MAIL QUEUE (2026-12-06): the ambassador mail goes out from its own job
+  # in the group reader-live-mail, shared with tell-readers.yml and the night
+  # run's reader-mail job, so two of them never send at once (2026-11-26: two
+  # runs two minutes apart each sent "Fixed, thanks to you" to the same three
+  # readers). It runs beside the judge job on every run, not behind its poll
+  # or its agent, so a request is still answered within the quarter hour;
+  # with nothing open both scripts send nothing. Checkout is main as it is
+  # when the job starts, after the queue. qa check_reader_mail_runs_in_one_queue().
+  ambassador-mail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: reader-live-mail
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Somebody who pressed "Become the ambassador" gets the mail with the
+      # questions and the badge in the same minutes (Hidde, 2026-11-17: "binnen
+      # een kwartier mailen in plaats van in de nightrun"). The same script and
+      # guards as the knock (one week's rest, mailcheck, send log); the knock
+      # still runs it as the safety net and finds nothing left. No agent.
+      - name: Answer ambassador requests
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
+          OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
+          OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
+          OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
+          RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
+          RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
+          OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+        run: |
+          python3 scripts/private_store.py pull
+          python3 scripts/ambassador.py --requests --send
+          # A badge granted on a machine without mail credentials (a session
+          # by hand, 2026-12-02 Denver) gets its standard welcome here; it
+          # never mails anyone who already had an ambassador mail.
+          python3 scripts/ambassador.py --welcome-missing --send
+          python3 scripts/private_store.py push
+          if ! git diff --quiet -- data/ambassadors.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ambassadors.json
+            git commit -q -m "reader judge: ambassador requests answered and badged"
+            git pull -q --rebase --autostash origin main && git push -q || true
+          fi

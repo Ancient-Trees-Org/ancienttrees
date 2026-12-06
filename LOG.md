@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 session: reader mail goes out from one queue, so nobody gets it twice
+
+**Breakage found**: some readers got the same automatic mail twice. Confirmed in the run logs for 2026-11-26: tell-readers.yml (10:17) and the knock (10:19) each sent "Fixed, thanks to you" to the same three readers (feedback 1488, 1491, 1686). Both pulled the send log before the other pushed, and these mails carry `recent_ok`, so the week's rest did not stop the second copy. The send log holds 38 doubled lines since September, all in mails more than one workflow sends: 12 photo/tree-live, 7 ambassador-request answers, 4 contributor replies, 3 bug-fixed and others. The 2026-11-28 Horn-Lehe welcome is doubled too; it came from a session, not a workflow (the stale-key day whose guard is in `welcome_missing()`).
+
+**Fix** (Hidde: "Ja, doe het"): every job that sends reader mail now sits in one GitHub concurrency group, `reader-live-mail`, and checks out main when it starts, so they run one after the other and each sees what the last one sent. The night run's mail step is its own job `reader-mail` (research waits for it, and runs even if it fails). The reader judge's ambassador answers are a job `ambassador-mail` that runs beside the judge on every run. tell-readers.yml waits ten minutes in a separate `prepare` job, so the mail queue isn't held during the wait. data-digest.yml no longer sends contributor replies (the night run starts the digest, so the two sent them minutes apart); its outreach-yield read stays. Guarded by qa `check_reader_mail_runs_in_one_queue()` (red on the old workflows, green now; scripts/test_reader_mail_queue.py). Nothing is mailed to the readers about it.
+
 ## 2026-12-06 night run (third retry window): nothing to ship
 
 Pulled, no claims stand, 0 READY leads, `enrich.py --next` and `recognise.py --stuck` empty, reader_words 0 waiting. `pagegaps.py` shows only species and park pages, which the strict cut keeps from Google, so skipped. Own research stays paused. The earlier "shipped 1 tree" was a reader's tree; nothing else on the ladder is workable.

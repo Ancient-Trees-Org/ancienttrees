@@ -402,6 +402,58 @@ def check_no_strategy_in_workflows():
     return out
 
 
+READER_MAIL_SENDER = re.compile(
+    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call)\.py[^\n]*--send"
+    r"|sightings_publish\.py[^\n]*--flush-mail")
+READER_MAIL_QUEUE = "group: reader-live-mail"
+
+
+def check_reader_mail_runs_in_one_queue(wf=None):
+    """Every workflow job that sends reader mail sits in the one queue.
+
+    2026-12-06 (Hidde: "Ja, doe het"): tell-readers.yml at 10:17 and the
+    knock at 10:19 on 2026-11-26 each pulled the send log before the other
+    pushed, and three readers got "Fixed, thanks to you" twice; 38 doubled
+    lines in the send log came the same way. These mails carry recent_ok, so
+    the week's rest does not stop a second copy: only running one after the
+    other does. A job that runs one of these senders with --send carries
+    concurrency group reader-live-mail and checks out ref main. Outreach
+    batches (outreach_send, outreach_continue) keep the week's rest and are
+    not in this list.
+    """
+    out = []
+    wf = Path(wf) if wf else Path(__file__).resolve().parent.parent / ".github" / "workflows"
+    if not wf.is_dir():
+        return out
+    for path in sorted(wf.glob("*.yml")):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        try:
+            start = lines.index("jobs:")
+        except ValueError:
+            continue
+        jobs, name = {}, None
+        for line in lines[start + 1:]:
+            m = re.match(r"^  ([A-Za-z0-9_-]+):\s*$", line)
+            if m:
+                name = m.group(1)
+                jobs[name] = []
+            elif name and (line.startswith("   ") or not line.strip()):
+                jobs[name].append(line)
+            elif line and not line.startswith(" "):
+                name = None
+        for job, body in jobs.items():
+            code = "\n".join(l for l in body if not l.strip().startswith("#"))
+            hit = READER_MAIL_SENDER.search(code)
+            if not hit:
+                continue
+            if READER_MAIL_QUEUE not in code or "ref: main" not in code:
+                out.append(f".github/workflows/{path.name} job {job}: sends reader mail "
+                           f"({hit.group(0).split('.py')[0]}.py) outside the one mail queue; give the job "
+                           "concurrency group reader-live-mail and checkout ref main (two runs "
+                           "minutes apart mailed three readers twice, 2026-11-26)")
+    return out
+
+
 def check_the_pages_run_before_they_go_live():
     """A real Chrome opens the pages before the upload, every hour after it,
     and a good build can be put back in minutes.
@@ -5464,6 +5516,7 @@ def main():
         check_workflows_carry_no_empty_expression,
         check_scripts_are_valid_python,
         check_no_strategy_in_workflows,
+        check_reader_mail_runs_in_one_queue,
         check_the_pages_run_before_they_go_live,
         check_the_digest_never_shows_bots,
         check_the_headline_never_judges_take_me_there,
@@ -5708,6 +5761,7 @@ def main():
         failures.append(f"{page.relative_to(DIST)}: orphan, no page on the site links to it")
 
     failures += check_no_strategy_in_workflows()
+    failures += check_reader_mail_runs_in_one_queue()
     failures += check_the_pages_run_before_they_go_live()
     failures += check_the_digest_never_shows_bots()
     failures += check_the_headline_never_judges_take_me_there()
