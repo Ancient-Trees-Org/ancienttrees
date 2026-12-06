@@ -251,9 +251,15 @@ def pull():
     print(f"private_store: pulled {len(r)} file(s)")
 
 
-def push():
+def push(only=None):
+    """Push what changed here. `only` limits it to those paths: a send pushes
+    the send log right after the mail (scripts/sent_once.py, 2026-12-06)."""
     mine, snap = local(), _snapshot()
-    if snap is None:
+    if only is not None:
+        mine = {p: c for p, c in mine.items() if p in set(only)}
+    if snap is None and only is not None:
+        theirs = remote(mine.keys()) if mine else {}
+    elif snap is None:
         theirs = remote()
     else:
         # Only what changed on disk since the last pull can need writing.

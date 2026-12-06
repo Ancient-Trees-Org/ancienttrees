@@ -673,6 +673,14 @@ def welcome(uid, slug, send, why):
     if "burgmans.hidde" in creds["FROM"].lower():
         print("REFUSED: a mail would go out under a personal address")
         return False
+    # ONE MAIL, ONCE (2026-12-06): the Horn-Lehe welcome went twice on
+    # 2026-11-28, a run and a session each reading an old send log.
+    import sent_once
+    seen = sent_once.check(addr, subject)
+    if seen != "send":
+        print(f"welcome {uid[:8]} / {slug}: " + ("send log unreadable, nothing sent" if seen == "blind"
+                                                else "this mail went already (send log), not again"))
+        return False
     msg = EmailMessage()
     msg["From"], msg["To"], msg["Subject"] = creds["FROM"], addr, subject
     msg.set_content(body)
@@ -688,17 +696,8 @@ def welcome(uid, slug, send, why):
     with open(FILE, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    try:
-        log_path = os.path.join(ROOT, "data", "outreach-sent.json")
-        with open(log_path, encoding="utf-8") as fh:
-            log = json.load(fh)
-        log.setdefault("sent", []).append({"date": today, "to": addr, "outlet": "ambassador editor mail",
-                                           "subject": subject, "batch": "ambassador-welcome"})
-        with open(log_path, "w", encoding="utf-8") as fh:
-            json.dump(log, fh, indent=2, ensure_ascii=False)
-            fh.write("\n")
-    except Exception:
-        pass
+    sent_once.record({"date": today, "to": addr, "outlet": "ambassador editor mail",
+                      "subject": subject, "batch": "ambassador-welcome"})
     print(f"welcome {uid[:8]} / {slug}: editor mail sent")
     return True
 
@@ -979,6 +978,22 @@ def requests_scan(send):
         if "burgmans.hidde" in creds["FROM"].lower():
             print("REFUSED: a reply would go out under a personal address")
             continue
+        # ONE MAIL, ONCE (2026-12-06): seven request answers were doubled in
+        # the send log, two routes reading an old copy of it.
+        import sent_once
+        seen = sent_once.check(addr, subject)
+        if seen == "blind":
+            print(f"request {rid} / {slug}: send log unreadable, nothing sent")
+            continue
+        if seen == "sent":
+            print(f"request {rid} / {slug}: this mail went already (send log), recorded, not again")
+            requested.append({"row": rid, "user_id": people.ref(uid), "place_slug": slug, "place_name": place,
+                              "date": datetime.date.today().isoformat(), "note": "found in the send log"})
+            asked.add((people.ref(uid), slug))
+            # the run that sent it granted the badge; a lost push loses that too
+            if _grant_row(uid, slug):
+                granted += 1
+            continue
         msg = EmailMessage()
         msg["From"], msg["To"], msg["Subject"] = creds["FROM"], addr, subject
         msg.set_content(body)
@@ -998,18 +1013,9 @@ def requests_scan(send):
         # Into the one send log too, so every other route sees this mail and
         # waits its week (mailer.py, Hidde 2026-10-25). Until then the editor
         # mail was the one send no other script could see.
-        try:
-            log_path = os.path.join(ROOT, "data", "outreach-sent.json")
-            with open(log_path, encoding="utf-8") as fh:
-                log = json.load(fh)
-            log.setdefault("sent", []).append({"date": datetime.date.today().isoformat(), "to": addr,
-                                               "outlet": "ambassador editor mail", "subject": subject,
-                                               "batch": "ambassador-request"})
-            with open(log_path, "w", encoding="utf-8") as fh:
-                json.dump(log, fh, indent=2, ensure_ascii=False)
-                fh.write("\n")
-        except Exception:
-            pass
+        sent_once.record({"date": datetime.date.today().isoformat(), "to": addr,
+                          "outlet": "ambassador editor mail", "subject": subject,
+                          "batch": "ambassador-request"})
         asked.add((people.ref(uid), slug))
         n += 1
         print(f"request {rid} / {slug}: editor mail sent")

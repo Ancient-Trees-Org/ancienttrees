@@ -454,6 +454,36 @@ def check_reader_mail_runs_in_one_queue(wf=None):
     return out
 
 
+def check_reader_mail_asks_the_send_log_first():
+    """The reader mails that went twice ask the live send log before sending.
+
+    2026-12-06 (Hidde: "Ja, zet ze dicht"): sightings_publish.send_mail (the
+    congratulation, the photo-live mail, the bug-fixed mail) and the two
+    ambassador editor mails call sent_once.check() before the mail and
+    sent_once.record() after it; the photo-live mail leaves out a new tree's
+    own sighting; the "on the site now" template yields to the
+    congratulation. Tests: scripts/test_sent_once.py."""
+    out = []
+    s = Path(__file__).resolve().parent
+    need = {
+        "sightings_publish.py": ["sent_once.check(", "sent_once.record(", "new_tree_sightings()"],
+        "ambassador.py": ["sent_once.check(addr, subject)", "sent_once.record("],
+        "contributor_reply.py": ["congratulated_elsewhere(r)"],
+    }
+    for name, parts in need.items():
+        text = (s / name).read_text(encoding="utf-8") if (s / name).exists() else ""
+        for part in parts:
+            if part not in text:
+                out.append(f"scripts/{name} no longer has {part!r}: a reader mail can go twice again "
+                           "(2026-12-06, scripts/sent_once.py)")
+    if "ambassador.py" in need and (s / "ambassador.py").exists():
+        n = (s / "ambassador.py").read_text(encoding="utf-8").count("sent_once.check(addr, subject)")
+        if n < 2:
+            out.append("scripts/ambassador.py: the welcome and the request answer must both ask "
+                       "sent_once.check (2026-12-06)")
+    return out
+
+
 def check_the_pages_run_before_they_go_live():
     """A real Chrome opens the pages before the upload, every hour after it,
     and a good build can be put back in minutes.
@@ -5517,6 +5547,7 @@ def main():
         check_scripts_are_valid_python,
         check_no_strategy_in_workflows,
         check_reader_mail_runs_in_one_queue,
+        check_reader_mail_asks_the_send_log_first,
         check_the_pages_run_before_they_go_live,
         check_the_digest_never_shows_bots,
         check_the_headline_never_judges_take_me_there,
@@ -5762,6 +5793,7 @@ def main():
 
     failures += check_no_strategy_in_workflows()
     failures += check_reader_mail_runs_in_one_queue()
+    failures += check_reader_mail_asks_the_send_log_first()
     failures += check_the_pages_run_before_they_go_live()
     failures += check_the_digest_never_shows_bots()
     failures += check_the_headline_never_judges_take_me_there()

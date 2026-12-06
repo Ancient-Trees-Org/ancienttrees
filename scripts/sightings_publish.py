@@ -759,11 +759,30 @@ def still_on_the_page(p):
     return False
 
 
+def new_tree_sightings():
+    """Sighting ids that became a tree we did not have: tree_approved.py
+    congratulates those, so the photo-live mail leaves them out."""
+    try:
+        import tree_approved
+        return tree_approved.lead_sightings()
+    except Exception as e:
+        print(f"  photo mail: new-tree sightings unreadable ({e.__class__.__name__}), nothing sent")
+        return None
+
+
 def flush_mail(really, today):
     """Send what is due: a first mail at once, a bundle once the gap has passed."""
     doc = load(MAILED, {"readers": {}})
+    # A TREE THE READER ADDED GETS ONE MAIL, THE CONGRATULATION (2026-12-06).
+    # Its photograph is that same sighting, and it was mailed a second time
+    # the next day as "Your photo is on the page of ..." (six readers, last
+    # The Master Oak on 12-04 and 12-05). tree_approved.py owns those.
+    congratulated = new_tree_sightings()
+    if congratulated is None:
+        return
     for r in doc["readers"].values():
-        r["pending"] = [p for p in r["pending"] if still_on_the_page(p)]
+        r["pending"] = [p for p in r["pending"] if still_on_the_page(p)
+                        and str(p.get("sighting_id") or "").lower() not in congratulated]
     # ONE MAIL A DAY FROM US, WHATEVER THE ROUTE (2026-11-15, the Guardian
     # day: readers who had a congratulation, a reply or an ambassador answer
     # that afternoon were about to get this one as well). Somebody in the send
@@ -1031,6 +1050,18 @@ def send_mail(addr, subject, body, really, sighting_id,
     if "burgmans.hidde" in creds["FROM"].lower():
         print("  REFUSED: mail would go out under a personal address")
         return False
+    # ONE MAIL, ONCE (2026-12-06): the send log as the private store holds it
+    # now, not the copy this run pulled. A run whose ledger push failed, or a
+    # session on the Mac, would otherwise send the same mail again. "sent"
+    # returns True so the caller marks it done: it reached them already.
+    import sent_once
+    seen = sent_once.check(addr, subject, ref=sighting_id)
+    if seen == "blind":
+        print(f"  mail to {addr}: send log unreadable, nothing sent this knock")
+        return False
+    if seen == "sent":
+        print(f"  mail to {addr}: '{subject}' went already (send log), not again")
+        return True
     msg = EmailMessage()
     msg["From"], msg["To"], msg["Subject"] = creds["FROM"], addr, subject
     msg.set_content(body)
@@ -1045,10 +1076,9 @@ def send_mail(addr, subject, body, really, sighting_id,
     except Exception as e:
         print(f"  mail to {addr}: transport failed ({e.__class__.__name__})")
         return False
-    sent_log.setdefault("sent", []).append({
+    sent_once.record({
         "date": datetime.date.today().isoformat(), "to": addr, "outlet": "reader (app)",
         "subject": subject, "batch": batch, "sighting_id": sighting_id})
-    save(SENT_PATH, sent_log)
     print(f"  SENT {addr}: {subject}")
     return True
 

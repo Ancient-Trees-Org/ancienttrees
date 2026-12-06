@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-06 session: four more ways a reader got the same mail twice, closed
+
+After the one-queue fix, a look through the whole send log (Hidde: "Ja, zet ze dicht") found four more holes:
+1. **A session on the Mac sat outside the queue**: the Horn-Lehe welcome went twice on 11-28. The send log only went back to the private store at the end of a whole step, so the check `tree_approved.py` added on 11-29 was reading an old copy.
+2. **A lost ledger sent again the next day**: when a run's git push failed, its record of who was mailed was lost. Two readers got the same photo mail on 11-23 and 11-24, and on 11-28 and 11-29.
+3. **One new tree, two mails**: "Your tree is on Ancient Trees", then a day later "Your photo is on the page of …" for the same submission. Six readers, the last one The Master Oak on 12-04 and 12-05.
+4. **A website tree, two mails**: the "What you sent us is on the site now" template and the congratulation, for the same tree.
+
+**Fix**: new `scripts/sent_once.py`. Just before a mail it reads the send log from the private store as it is at that moment, and refuses a mail that address already got (same subject, same sighting). If the store can't be read, nothing is sent. Straight after the mail it writes the row and pushes that one file (`private_store.push(only=...)`). This is used by `sightings_publish.send_mail` (congratulations, photo-live mails, bug-fixed mails) and by both ambassador editor mails. The photo-live mail now leaves out a new tree's own sighting, because the congratulation covers it. The "on the site now" template is stamped as answered without a mail when the congratulation covers that tree. Tests: `scripts/test_sent_once.py`, which replays the real doubles of 11-24, 11-28 and 11-29 against the log and refuses each one. qa `check_reader_mail_asks_the_send_log_first()`. Not touched: the 802 "sent by hand" rows that sent_drafts.py copied from the Sent folder. They make the log look busier but are not double mails.
+
 ## 2026-12-06 reader judge: the Fort Lauderdale fig's reader wrote back, nothing to change
 
 - Feedback 2213, a mail reply from the reader who sent the Fort Lauderdale root-mat fig (ftl_017): they say they posted a photo of the leaves that may be too dark, and offer to go back for a better one. That leaf photo went into the tree's gallery earlier today, so the row is closed `handled`. reader_words row marked done: it is about their photo and has nothing about the tree to quote.

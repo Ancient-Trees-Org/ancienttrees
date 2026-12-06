@@ -315,6 +315,35 @@ def uses_the_app(uid, key):
     return bool(rows)
 
 
+_CONGRATULATED = None
+
+
+def congratulated_elsewhere(row, covered=None):
+    """True when tree_approved.py congratulates (or did) the tree this row added.
+
+    A tree sent through the website is sighting "tip-<submission id>"; one sent
+    from the app carries the sighting's id in `tree`. Covered are the trees
+    already congratulated (data/tree-approved-mailed.json) and the reader-added
+    trees live with an account to mail, which tree_approved.py will reach."""
+    global _CONGRATULATED
+    if row.get("kind") != "tree":
+        return False
+    if covered is None:
+        if _CONGRATULATED is None:
+            import tree_approved
+            done = tree_approved.load(tree_approved.MAILED, {"mailed": {}}).get("mailed", {})
+            live = {sid for sid, uid, _, _, _ in tree_approved.approved_trees() if uid}
+            _CONGRATULATED = {str(s).lower() for s in done} | live
+        covered = _CONGRATULATED
+    ids = set()
+    if (row.get("_table") or "submissions") == "submissions":
+        ids.add("tip-%s" % row.get("id"))
+    thing = (row.get("tree") or "").strip().lower()
+    if re.fullmatch(r"[0-9a-f-]{36}", thing):
+        ids.add(thing)
+    return bool(ids & covered)
+
+
 def mailcheck_ok(text, app_user=False):
     """Run mailcheck.py on the draft; nonzero exit means hold it.
 
@@ -485,6 +514,18 @@ def main():
                 and r.get("kind") not in ("tree", "city")):
             print("HOLD row %s: outcome changed on a %s with no reply_text; "
                   "write one" % (r["id"], r.get("kind") or "row"))
+            continue
+        if (r.get("outcome") == "changed" and not r.get("reply_text")
+                and not r.get("replied_at") and congratulated_elsewhere(r)):
+            # ONE MAIL PER ADDED TREE (2026-12-06): tree_approved.py sends the
+            # congratulation with the tree's page for this same tree, so the
+            # template "What you sent us is on the site now" would be the
+            # second mail about it (twelve days in the send log had both).
+            # Stamped as answered, nothing sent.
+            if really:
+                supa(tree_reports.path(r), key, "PATCH",
+                     {"replied_at": datetime.datetime.now(datetime.timezone.utc).isoformat()})
+            print("ROW %s: its tree gets the congratulation (tree_approved.py), no second mail" % r["id"])
             continue
         if (r.get("outcome") == "changed" and not r.get("reply_text")
                 and not r.get("replied_at")):
