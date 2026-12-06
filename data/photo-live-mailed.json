@@ -1581,23 +1581,18 @@
    ]
   },
   "p_1905608b536eabc2b3f4b749": {
-   "last": "2026-11-17",
-   "pending": [
-    {
-     "sighting_id": "0bda01b4-d80e-4729-a956-cdee5fabf954",
-     "tree_id": "ams_024",
-     "tree_name": "The Rijksmuseum Poplar",
-     "city": "Amsterdam",
-     "city_slug": "amsterdam",
-     "display_name": null,
-     "live": "2026-12-06"
-    }
-   ],
+   "last": "2026-12-06",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "a477d312-0d76-4189-9217-ef167b0b1bc7",
      "tree_id": "okb_001",
      "mailed": "2026-11-17"
+    },
+    {
+     "sighting_id": "0bda01b4-d80e-4729-a956-cdee5fabf954",
+     "tree_id": "ams_024",
+     "mailed": "2026-12-06"
     }
    ]
   },
@@ -4132,19 +4127,15 @@
    "sent": []
   },
   "p_89cf78fed4c3053e09338caf": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-06",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "403858eb-50cf-46cd-bf1e-2eb44af32f0f",
      "tree_id": "stg_005",
-     "tree_name": "The Old Plane of Quai de la Bruche",
-     "city": "Strasbourg",
-     "city_slug": "strasbourg",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-06"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
