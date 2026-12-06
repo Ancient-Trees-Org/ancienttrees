@@ -26,7 +26,7 @@ const headExtra = ldScript(graph);
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra}>
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
-  <h1>Become your city's tree guide</h1>
+  <h1 id="sg-h1">Become your city's tree guide</h1>
   <p class="answer-first">The trees that matter most are often the ones only locals know. If you know your city's remarkable old trees, you can put them on the map.</p>
   <div class="prose-block">
     <p>You know the trees we miss: the one on the corner everyone in the neighbourhood walks past, the one with a story only people who live there know.</p>
@@ -218,7 +218,7 @@ const headExtra = ldScript(graph);
   // to say so in words, or a privacy request looks like a tree form.
   var kindNote = {correction: 'Sending a correction. Tell us what is wrong and where.',
                   privacy: 'Sending a privacy request. Say what you would like removed.',
-                  copyright: 'Is a photograph on this site yours? Tell us which one. It comes off the site within a day while we look at it, and we write to you with what we decided.'};
+                  copyright: 'Tell us which one. It comes off the site within a day while we look at it, and we write to you with what we decided. No account needed.'};
   var kn = kindNote[document.getElementById('sg-kind').value];
   if (kn) { var el = document.getElementById('sg-kindnote'); el.textContent = kn; el.hidden = false; }
   if (document.getElementById('sg-kind').value === 'privacy') {
@@ -235,6 +235,12 @@ const headExtra = ldScript(graph);
     document.getElementById('sg-email-row').hidden = !!session();
   }
   if (document.getElementById('sg-kind').value === 'copyright') {
+    // A photographer who followed the footer link lands on a page about
+    // them, not on the invitation to send trees (live check, 2026-12-06).
+    document.getElementById('sg-h1').textContent = 'Is a photograph here yours?';
+    document.title = 'Copyright notice | Ancient Trees';
+    document.querySelectorAll('main > .answer-first, main > .prose-block, main > h2, main > .link-list, main > .sg-fine')
+      .forEach(function(el) { el.hidden = true; });
     ['sg-tree', 'sg-city', 'sg-girth'].forEach(function(id) {
       var inp = document.getElementById(id);
       inp.required = false;
