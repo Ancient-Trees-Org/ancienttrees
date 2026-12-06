@@ -20,6 +20,8 @@ If they corrected us or gave us a tree, change the site first and reply "it is o
 
 Their own sentences about a tree go on its page as a quote, unnamed, never retold (Hidde, 2026-10-25: "shouldnt we use her literal words so that google loves us more than ai?"). Copy them into data/outreach-words.json (private; format in scripts/reader_words.py) before writing the reply, then quote them; `python3 scripts/reader_words.py` lists any still missing. Only their own words: a book they quote is named, not copied.
 
+A reply that makes somebody ambassador (or says yes to their ask) first checks whether their mail address has an account; when it has none, the same reply asks which account in the app is theirs or which address they signed in with, so the badge can reach them (Hidde, 2026-12-06, Kenny in Nashville needed a second mail: "vergeet dit volgende keer niet te vragen gelijk"). `python3 scripts/account_for_address.py <address>`.
+
 A mail that offers the Android test group, or a person's yes to it, goes on the score in the same step it is sent: `python3 scripts/android_testers.py --add "<name>" <email> asked|yes "<their words or ours>" "<thread>"` (or `--set <email> yes`), then `private_store.py push` (Hidde, 2026-11-16).
 
 ## 3. The shape (four to six lines, under 150 words)
