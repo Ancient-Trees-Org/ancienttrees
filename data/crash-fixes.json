@@ -75,6 +75,13 @@
       "what": "One hang of 2 sec (2026-11-21, iPhone 12, iOS 18.7.8), under HANG_LONG_SECS and not repeated. Main thread: our only frame is main(); below it a MetalKit draw from the map view (MapLibre) waiting in Metal on an XPC reply from the shader compiler, the first-draw pipeline build of the map on that phone. No line of ours runs during it. Looked into 2026-11-26; a repeat or a hang of 5 sec rings again."
     },
     {
+      "signature": "AncientTrees+0x47c3e7",
+      "kind": "hang",
+      "build": "48",
+      "answered_at": "2026-12-06",
+      "what": "Two hangs of 2.0 s on one phone in the same minute (2026-12-05 20:51, store build 1.0.6 (48)), under HANG_LONG_SECS. Our only frame is main(), the same shape as the build 41 hang of 2026-11-21 (map first draw waiting in Metal for the shader compiler); the runner has no symbolication, so the deeper frames were not read this time (raw signature AncientTrees+0x47c3e7). No server data row is involved and no line of ours runs during a main() frame. Looked into 2026-12-06 from the report alone, no cause found, no code fix; a hang of 5 s or a second phone rings again. A session on the Mac can symbolicate 0x47c3e7 to confirm it is the same MapLibre draw."
+    },
+    {
       "platform": "android",
       "signature": "no trace (anr)",
       "builds": [

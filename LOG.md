@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run: one hang answered, nothing else to take
+
+Rung 2 rang for one iPhone hang on store build 48 (two hangs of 2.0 s, one phone, 2026-12-05 20:51, frame AncientTrees+0x47c3e7). Same shape as the build 41 hang of 2026-11-21: only main() is ours, no line of ours runs. The runner cannot symbolicate, so it is recorded in data/crash-fixes.json as looked into, no cause found, no code fix; a 5 s hang or a second phone rings again. Hidde or a Mac session could symbolicate 0x47c3e7 to confirm it is the MapLibre first draw. Health green after. Reader backlog 0, 0 READY leads, own research paused, mail batches open so no sourcing. Shipped 0 trees.
+
 ## 2026-12-05 reader judge: the Alexandria reader's mail reply filed
 
 - The reader who moved the Alexandria Bicentennial Sweet Gum's pin (wdc_040) wrote back to the thank-you (feedback 2180): they had not meant to send a pin, and the tree they saw stood close to a stream in the cemetery. Their spot lies west of the flagpole, toward Hooffs Run, so it fits. It is not enough to call it another trunk, so the pin stays as it is, approximate. Their detail is in `verify_notes` and the row is closed `handled`. Nothing changes on the page and no mail goes out. Their words reach Hidde whole in the digest.
