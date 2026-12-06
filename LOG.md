@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 third retry (8 min stop, 112 min unspent): shelf empty, nothing shipped
+
+- Same state as the two entries below: no claims, READY 0, enrich, recognise and reader_words empty, own research paused. health.py exits 1 only on the iOS red (run 47659829510) and a skipped smoke run. `--log-failed` for that run is cut off before the test names, so the failing test is still unnamed. The next scheduled iOS run decides whether it is flaky.
+
 ## 2026-12-06 second late retry: still nothing to ship
 
 - No claims, READY 0, enrich and recognise empty, reader_words 0 (3 mail sentences wait for the sender's yes). Own research is paused, so the shelf stays empty.
