@@ -16496,6 +16496,55 @@
    "seen": "2026-12-06",
    "judged": "2026-12-06",
    "published_as": "chiang-mai/cnx_003"
+  },
+  {
+   "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
+   "user_id": "p_83b252f779cc6037a8bb01c4",
+   "mine": false,
+   "name": "Mountain Fig / Figus altissima in Victoria Park in Hong Kong",
+   "unsure_among": null,
+   "species": "Figus altissima",
+   "age": "1998",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Figus altissima\nSee the old plate next to. \n\nI anledning af Hongkongs træplantningsdag i 1998 plantede Hongkongs regeringschef, hr. Tung Chee-hwa, personligt dette træ.\nDenne sten er rejst til evigt minde om begivenheden.\nOrganisationskomitéen for Hongkongs træplantningsdag.￼\n",
+   "latitude": 22.2830131044819,
+   "longitude": 114.188494412335,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_83b252f779cc6037a8bb01c4/D41E52DF-B380-4248-9B69-23C41BC49A23.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d41e52df-b380-4248-9b69-23c41bc49a23-extra-1.jpg",
+    "out/sightings/d41e52df-b380-4248-9b69-23c41bc49a23-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (hongkong-ovt): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 22.283042,
+      "lng": 114.188392,
+      "source": "hongkong-ovt",
+      "designation": "Old and Valuable Tree (OVT, government criteria: DBH >= 1.0m, OR height >= 25m, OR crown spread >= 25m, OR rarity, OR estimated age > 100 years, OR outstanding cultural/historical/social value) and Stonewall Tree (SWT, Ficus growing out of historic masonry retaining walls, a Hong Kong-specific designation). Type field records OVT, SWT, or OVT & SWT.",
+      "name": "",
+      "species": "Ficus altissima",
+      "girth_cm": null,
+      "height_m": 15.2,
+      "distance_m": 11.0
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-06"
   }
  ]
 }
