@@ -1174,6 +1174,22 @@
     "species": "Black Poplar"
    }
   },
+  "3c8435e1-77da-4c8d-9cb9-96184d5364fe": {
+   "seen_at": "2026-12-06T04:43:43",
+   "tree": "melbourne/mel_028",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.802804,
+    "lng": 145.002501,
+    "months": [
+     12
+    ],
+    "name": "The English Elm of Darling Gardens",
+    "note": null,
+    "species": null
+   }
+  },
   "3d93957a-f9bc-4e6a-945d-80943ef691f1": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "trate/trt_001",

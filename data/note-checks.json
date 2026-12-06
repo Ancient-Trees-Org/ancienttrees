@@ -236,6 +236,16 @@
    "outcome": "holds",
    "what": "El Sargento's page already says it died in 1969; the note agrees.",
    "closed": "2026-11-29"
+  },
+  "p_82e83785d717321d4934dd0e|wdc_040": {
+   "tree_id": "wdc_040",
+   "city": "washington-dc",
+   "kinds": [
+    "species"
+   ],
+   "updated_at": "2026-12-06T04:33:15+00:00",
+   "flagged": "2026-12-06T04:43:41",
+   "status": "open"
   }
  }
 }
