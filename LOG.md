@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (retry window): rebased, nothing to ship
+
+Resolved a LOG.md rebase conflict (kept both entries) and pushed. No claims stand, 0 READY leads, `prepare.py --status` has no enrichment and own research is paused. Shipped nothing; the 384 awaiting a writer stay stale or held. Did not re-run health.py or the code-audit check; relied on the earlier run having both clear.
+
 ## 2026-12-06 session: Nick Hobbs (Istanbul) is asked for his photo archive
 
 **Istanbul**: Nick, our Istanbul ambassador, wrote on 2026-11-23 that he leads a hiking group through the threatened green land around the city, knows its venerable trees (along deep stream courses, and the one old tree a village has kept), and has 13 years of geotagged photos. The mail sat unanswered behind the Gmail block. Hidde's reply went today: may we use your photos, we pick the best ones, or tell us which trees you would add. When he says yes, that reply is the permission for every photo of his (`permission.words` quotes our ask and his yes, licence "Provided by Nick Hobbs"); the trees are reader tips, so their verify pass is allowed while own research is paused. All 14 Istanbul trees now are in the city; none in the forests he walks.
