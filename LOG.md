@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (second retry window): nothing to ship
+
+Pulled, no claims stand, 0 READY leads. health.py is green (reader backlog clear, no crashes, no BLOCKER). reader_words.py has 0 notes waiting; 3 mail sentences wait for the sender's yes. passcheck.py --pending: the "awaiting a writer" files are stale (already published) or sit within 50 m of a live tree under another id, so there is no write pass to dispatch. Own research is paused, so no verify pass. Open for a session: those duplicate-flagged research files (alpujarras-rediam, ronda-rediam, santa-cruz-de-tenerife and others) need folding into leads by hand.
+
 ## 2026-12-06 night run (retry window): rebased, nothing to ship
 
 Resolved a LOG.md rebase conflict (kept both entries) and pushed. No claims stand, 0 READY leads, `prepare.py --status` has no enrichment and own research is paused. Shipped nothing; the 384 awaiting a writer stay stale or held. Did not re-run health.py or the code-audit check; relied on the earlier run having both clear.
