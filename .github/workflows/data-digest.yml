@@ -357,6 +357,20 @@ jobs:
                 break
               fi
               echo "push race, attempt $i; another workflow landed a commit in between"
+              # 2026-12-06: the log trim conflicted with a night run's LOG.md
+              # line, the rebase was left half done and every retry failed on
+              # it. Undo the rebase and drop the trim of the shared logs (it
+              # runs again tomorrow); the digest itself still lands.
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                git rebase --abort || true
+                git reset --soft HEAD~1
+                for f in LOG CURATION REVIEW; do
+                  git checkout HEAD -- "$f.md" 2>/dev/null || true
+                  git rm -q --cached --ignore-unmatch $(git diff --cached --name-only --diff-filter=A -- "archive/$f-*.md") 2>/dev/null || true
+                  git checkout HEAD -- $(git ls-files "archive/$f-*.md") 2>/dev/null || true
+                done
+                git commit -m "Daily data digest, and the queue re-ranked from it" || true
+              fi
               sleep $((i * 5))
             done
             [ "$pushed" = 1 ]
