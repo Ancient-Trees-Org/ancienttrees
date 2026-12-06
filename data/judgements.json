@@ -175,6 +175,44 @@
    "agreed": null
   },
   {
+   "id": "sight:3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The English Oak of the Abbotsford Convent",
+   "city": "Melbourne",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of the reader's own new tree mel_028; viewed 2026-12-06, the whole crown in daylight and colour, cropped at the bottom to keep the picnickers off the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:04cba529-82c1-46a7-91a2-89556056e691",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "Alexandria Bicentennial Sweet Gum",
+   "city": "Washington DC",
+   "species": "Sweet Gum (Liquidambar styraciflua)",
+   "photo": "out/sightings/04cba529-82c1-46a7-91a2-89556056e691.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Gum (Liquidambar styraciflua)"
+   },
+   "verdict": "publish",
+   "reason": "The whole sweet gum among the headstones of Alexandria National Cemetery, last red leaves in the crown; first photograph on wdc_040, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",
@@ -38523,22 +38561,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:3c8435e1-77da-4c8d-9cb9-96184d5364fe",
-   "seen": "2026-12-06",
-   "kind": "photo of a tree we map",
-   "tree": "The English Oak of the Abbotsford Convent",
-   "city": "Melbourne",
-   "species": "Pedunculate Oak (Quercus robur)",
-   "photo": "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg",
-   "reader_note": "",
-   "reader_girth_cm": null,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "Lead photograph of the reader's own new tree mel_028; viewed 2026-12-06, the whole crown in daylight and colour, cropped at the bottom to keep the picnickers off the page.",
    "hidde": null,
    "agreed": null
   }

@@ -245,7 +245,10 @@
    ],
    "updated_at": "2026-12-06T04:33:15+00:00",
    "flagged": "2026-12-06T04:43:41",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "no doubt in it: praise for the tree's quiet presence in the cemetery, nothing about species, place or life",
+   "closed": "2026-12-06"
   }
  }
 }

@@ -3905,7 +3905,17 @@
   },
   "p_82e83785d717321d4934dd0e": {
    "last": "2026-12-03",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "04cba529-82c1-46a7-91a2-89556056e691",
+     "tree_id": "wdc_040",
+     "tree_name": "Alexandria Bicentennial Sweet Gum",
+     "city": "Washington DC",
+     "city_slug": "washington-dc",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "642eb112-fea0-41de-84e6-c89c2023fdaf",
