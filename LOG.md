@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (third attempt): same walk, same answer
+
+Pulled, no claims standing, READY 0, backlog and health green, reader_words 0, enrich and recognise empty, no open code-audit rows. pagegaps shows only 4 species and 3 park intros, and Google sees neither while the strict cut holds, so I left them. The real unpublished entries are still taiwan (1) and wexford (1). Own research is paused and mail batches are open, so no sourcing either. Shipped 0 trees; nothing is broken.
+
 ## 2026-12-06 night run (later attempt): ladder re-walked, nothing to take
 
 Claims: none. READY leads: 0. The 384 "awaiting a writer" are stale or id collisions with live trees (bristol, cardiff, denver, new-york and others, hard rule 3: not merged); the only real unpublished entries are taiwan (1) and wexford (1), under the six-candidate floor. Reader words 0 (3 mail sentences wait for the sender's yes), enrich nothing to do, recognise nothing stuck, health green, no open code-audit rows. Own research paused, mail batches open so no sourcing. Shipped 0 trees.
