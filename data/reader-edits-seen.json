@@ -4433,6 +4433,24 @@
     "species": "Giant Chestnut"
    }
   },
+  "d41e52df-b380-4248-9b69-23c41bc49a23": {
+   "seen_at": "2026-12-06T03:46:03",
+   "tree": "hong-kong/hkg_022",
+   "values": {
+    "age": "1998",
+    "girth_cm": null,
+    "lat": 22.283013,
+    "lng": 114.188494,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Mountain Fig / Figus altissima in Victoria Park in Hong Kong",
+    "note": "6e5008a5b770e773",
+    "species": "Figus altissima"
+   }
+  },
   "d4f02aa3-8e55-4f95-833a-ee47c9394ba0": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "san-diego/sdg_014",
