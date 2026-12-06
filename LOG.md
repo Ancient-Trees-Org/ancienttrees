@@ -17,7 +17,8 @@ Hidde was unhappy with the ⋯ that went on the My trees tiles on the web on 12-
 - **Merge on the web**: nearest twenty trees, search by name, then confirm. It writes `tree_id` and `name` on your row (Sightings.fold), ticks our tree, sends the pin correction past 400 m, then opens our page.
 - **Android**: Merge with another tree is back in your own tree's ⋮ menu (MyTrees.fold). A merged tree opens as our tree's page, as on the iPhone.
 - Checked: the Android build, the menu and the chooser on the emulator; the page scripts' syntax; qa source. The web is verified live after the deploy (see below).
-- Bruce's reply (drafts/reply-bruce-melbourne-2026-12-04.md) still matches and still waits for Hidde's yes.
+- **Sent** (Hidde, "Yes, send it", after the full text in chat): the reply to Bruce, Melbourne, in his "Map coordinates" thread (drafts/reply-bruce-melbourne-2026-12-04.md, batch reply-bruce-melbourne-2026-12-06, Resend). It says his trees are in My trees, that a tap opens the tree's page with the ⋯ and Edit tree at the top, and gives the cypress link. All of that was already true live, because his trees are on our map.
+- The first web deploy failed QA: /t carried the map pages' bottom-sheet script without a map sheet. The script was removed (f3c4bda1c). The next deploy carried the same fault and was cancelled, so the fixed one runs sooner.
 - Not done: data/android-parity.json line "Merge ... is not in it yet" still says Merge is missing. The file carries another session's uncommitted changes, so it was left alone.
 
 ## 2026-12-06 session: replies sent through Resend show up under the mail they answer in Gmail
