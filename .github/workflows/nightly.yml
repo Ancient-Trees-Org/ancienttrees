@@ -235,6 +235,24 @@ jobs:
           mkdir -p out/tmp
           date -u +%Y-%m-%dT%H:%M:%S+00:00 > out/tmp/window-start.txt
 
+      # The daily digest rides the night run's knock (Hidde, 2026-12-06: "when
+      # I ask for it, it's ready like it used to be"). GitHub delivered the
+      # digest's own night crons 7 to 9 hours late on 12-05 and 12-06, while
+      # this run is knocked on time by Supabase (knock-clock.sql). Between
+      # 00:00 and 07:59 UTC every knock asks for the digest; its gate job makes
+      # the ask a no-op once the entry exists, so the cost is a few seconds.
+      - name: Start the daily digest if it is not there yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(date -u +%H)
+          if [ "$H" -lt 8 ]; then
+            gh workflow run data-digest.yml -R "${{ github.repository }}" -f knock=true \
+              && echo "digest asked for" || echo "digest dispatch failed; its own crons remain"
+          else
+            echo "daytime; the digest's own crons cover it"
+          fi
+
       # The contributor reply loop's transport (spec 2026-08-21): thank-yous
       # and run-composed answers to readers who left an email, before the run
       # so a thank-you lands within a couple of hours of any knock. Absent
