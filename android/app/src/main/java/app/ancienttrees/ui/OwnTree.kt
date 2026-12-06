@@ -90,6 +90,7 @@ import app.ancienttrees.account.OwnSighting
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.CollectRules
 import app.ancienttrees.feed.Geo
+import app.ancienttrees.feed.Tree
 import kotlinx.coroutines.launch
 
 /** TreeDetail.EditableField: a field on your own tree. */
@@ -111,8 +112,12 @@ fun OwnTree(
     catalogue: Catalogue,
     onBack: () -> Unit,
     onCity: (slug: String, name: String) -> Unit,
+    /** The signed-in account, for Merge with another tree (TreeDetail.merge). */
+    account: app.ancienttrees.account.Account? = null,
+    /** Merged into one of ours: the tick's haptic and "Trees merged" are the root's. */
+    onMerged: ((Tree) -> Unit)? = null,
 ) {
-    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity) }
+    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity, account, onMerged) }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -123,6 +128,8 @@ private fun OwnTreeInner(
     catalogue: Catalogue,
     onBack: () -> Unit,
     onCity: (slug: String, name: String) -> Unit,
+    account: app.ancienttrees.account.Account?,
+    onMerged: ((Tree) -> Unit)?,
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -143,6 +150,7 @@ private fun OwnTreeInner(
     var placing by remember { mutableStateOf(false) }
     // Edit tree (EditTree.kt), the one screen for everything on a tree you added.
     var editingTree by remember { mutableStateOf(false) }
+    var merging by remember { mutableStateOf(false) }
     var preparing by remember { mutableStateOf(false) }
     var shareFailed by remember { mutableStateOf(false) }
     val place = remember(s.lat, s.lng, catalogue) { minePlace(catalogue, s.lat, s.lng) }
@@ -258,6 +266,9 @@ private fun OwnTreeInner(
             glassState = ownGlass,
             onBack = onBack,
             onEditTree = { editingTree = true },
+            // The iPhone's second line: not on an approved tree, which is ours by
+            // then, nor on one already folded into ours (TreeDetail.swift, live).
+            onMerge = if (account != null && s.treeId == null && !s.published) ({ merging = true }) else null,
         )
 
         // ONE ACTION, AND IT IS SHARE (Hidde, 2026-09-01): the unlisted page, made on the tap.
@@ -376,6 +387,33 @@ private fun OwnTreeInner(
                 placing = false
                 kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.update(s.id, at = lat to lng) }
             },
+        )
+    }
+    // MERGE WITH ANOTHER TREE (TreeDetail.merge): instant, because it only changes the
+    // person's own tree (MyTrees.fold); the tick follows, and further than 400 m it is
+    // also the pin correction CollectSheet.reportPin sends.
+    if (merging && account != null) {
+        MergeChooser(
+            catalogue = catalogue,
+            lat = s.lat,
+            lng = s.lng,
+            onMerge = { t ->
+                kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
+                    val metres = (Geo.km(s.lat, s.lng, t.lat, t.lng) * 1000).toInt()
+                    if (metres > 400) {
+                        app.ancienttrees.account.Submission.correction(
+                            t.city, t.name,
+                            String.format(java.util.Locale.ROOT, "%.6f, %.6f (%s)", s.lat, s.lng, "where the person's own tree stands"),
+                            "A tree the person added, merged into this one $metres m from the published position. " +
+                                "Our pin was ${if (t.precision == app.ancienttrees.feed.Precision.CONFIRMED) "marked confirmed" else "marked approximate"}.",
+                            t.url, account.fresh()?.accessToken,
+                        )
+                    }
+                    app.ancienttrees.account.Collector.tick(account, t.id)
+                    if (mine.fold(s.id, t.id, t.name)) onMerged?.invoke(t)
+                }
+            },
+            onClose = { merging = false },
         )
     }
     if (editingTree) {
@@ -614,7 +652,7 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
 /** Back, and the ellipsis menu: the fields you can fill, then Remove, last and marked. */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEditTree: () -> Unit) {
+private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEditTree: () -> Unit, onMerge: (() -> Unit)? = null) {
     val brand = Brand.colors
     var menu by remember { mutableStateOf(false) }
     Row(
@@ -653,9 +691,10 @@ private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: ()
                         },
                     )
                 // ONE EDIT TREE (Hidde, 2026-11-30), as the iPhone's menu: the field lines
-                // and Remove moved into EditTree.kt. Merge is the iPhone's second line and
-                // is not on Android yet (data/android-parity.json).
+                // and Remove moved into EditTree.kt; Merge is its second line (2026-12-06,
+                // Hidde: "Ja, Merge erbij", one design on every platform).
                 item(R.string.et_menu, Sym.Edit) { onEditTree() }
+                if (onMerge != null) item(R.string.ot_merge, Sym.Merge) { onMerge() }
             }
         }
     }

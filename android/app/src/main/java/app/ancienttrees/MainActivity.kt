@@ -984,7 +984,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 is app.ancienttrees.ui.Page.TreePage -> cat.tree(p.id)?.let { tree -> TreePage(tree) }
                 // Known by now (a newer catalogue): the full page; else the post's own.
                 is app.ancienttrees.ui.Page.FeedTree -> TreePage(p.post.treeId?.let { cat.tree(it) } ?: app.ancienttrees.account.FeedPosts.stub(p.post))
-                is app.ancienttrees.ui.Page.Mine -> app.ancienttrees.ui.OwnTree(
+                // FOLDED INTO ONE OF OURS (ContentView .mine, Sightings.fold): the page
+                // becomes that tree's own page where it stands, rather than a copy of it.
+                is app.ancienttrees.ui.Page.Mine -> myTrees.byId(p.id)?.treeId?.let { cat.tree(it) }?.let { TreePage(it) }
+                    ?: app.ancienttrees.ui.OwnTree(
                     id = p.id,
                     mine = myTrees,
                     catalogue = cat,
@@ -992,6 +995,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     onCity = { slug, name ->
                         val t = cat.trees(slug).firstOrNull()
                         goOnMap(SearchHit.City(slug, name, t?.lat ?: 0.0, t?.lng ?: 0.0))
+                    },
+                    account = account.takeIf { signedIn },
+                    onMerged = { t ->
+                        if (t.id !in saves.collected) app.ancienttrees.ui.Haptics.success(view)
+                        saves.noteCollected(t.id)
+                        snack = app.ancienttrees.ui.Snack(mergedText, icon = Sym.Verified)
                     },
                 )
                 is app.ancienttrees.ui.Page.Species -> app.ancienttrees.ui.SpeciesScreen(

@@ -247,6 +247,28 @@ class MyTrees(private val account: Account) {
         return ok
     }
 
+    /**
+     * Sightings.fold: a tree you added that turns out to be one of ours becomes your
+     * photograph of that tree. Nothing is deleted: the row keeps its id, photographs,
+     * note and date, and only gains the tree it belongs to and that tree's name.
+     */
+    suspend fun fold(id: String, treeId: String, name: String): Boolean {
+        val was = byId(id) ?: return false
+        replace(was.copy(treeId = treeId, name = name))
+        if (demoSeeded) return true
+        val s = account.fresh() ?: run { replace(was); return false }
+        val body = JSONObject().put("updated_at", Collector.iso()).put("tree_id", treeId).put("name", name)
+        val ok = Supa.send(
+            "/rest/v1/sightings?user_id=eq.${s.userId}&id=eq.${enc(was.id)}",
+            method = "PATCH",
+            token = s.accessToken,
+            body = body.toString(),
+            prefer = "return=minimal",
+        ).ok
+        if (!ok) replace(was)
+        return ok
+    }
+
     /** SightingSync.remove: the files first, then the row. */
     suspend fun remove(id: String): Boolean {
         val was = byId(id) ?: return false
