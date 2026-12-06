@@ -4,7 +4,7 @@
   "status": "needs_curation",
   "intro": "Dutch elm disease never reached Australia, so Melbourne still has elms of a size and age Europe lost, and one of them anchors this page. Nine stand within about 1.7 kilometres of each other in the small parks of Carlton North, Fitzroy North and Clifton Hill, three kilometres north of the CBD. Others run from Burnley Gardens, a free university botanic garden on the Yarra, out along Yarra Boulevard and on to Madden Grove: eucalypts, a hoop pine, a peppercorn tree and the oldest dated tree in the city.",
   "meta_description": "Melbourne's old trees stand in the parks north of the CBD and in Burnley Gardens: a 135-year-old English elm, a fig on a filled quarry, three red gums.",
-  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-six more of the city's trees.",
+  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-seven more of the city's trees.",
   "question_answer": "The oldest tree in Melbourne that anyone has put a date on is the Osage Orange of Yarra Boulevard, in Yarra Bend Park at Burnley, dated to the 1860s and so around 160 years old. The Victorian Heritage Database's citation for the Boulevard Parklands records an Osage orange north-east of the point where Yarra Boulevard meets Swan Street and puts it in that decade; the City of Yarra's significant tree register lists one at the same spot, 27 metres tall and 169 centimetres of diameter at breast height, roughly 5.31 metres round. That is a claim about the best-dated tree rather than the oldest thing growing in the city: most of the trees on this page carry only the register's band of over a hundred years, with no year attached at all, and a 2015 account of Burnley Gardens describes a river red gum there believed to exceed 400 years without tying the claim to a particular trunk.",
   "question_context": "This page is built on the City of Yarra's significant tree register, walked in 2012, and two things about that source shape everything here. It publishes the diameter of a trunk at breast height rather than the circumference, so every girth quoted on this page is a conversion. And its age field is a set of bands rather than years: most of its trees here carry nothing more precise than over a hundred years. The dates that do exist come from elsewhere. The National Trust of Australia dated the English elm in Darling Gardens at about 120 years in February 2011, making it roughly 135 now, and the Victorian Heritage Database puts the Osage orange on Yarra Boulevard in the 1860s, which is why that tree carries the answer. One rival claim cannot be checked: a 2015 account of Burnley Gardens describes a river red gum believed to exceed 400 years, but nobody has matched it to a trunk. The Osage orange sits on the second of two walks here, nine trees from Burnley Gardens to Madden Grove; the other eight are three kilometres north of the CBD. See the full list on the Melbourne page.",
   "faq": [
@@ -14,11 +14,11 @@
     },
     {
       "q": "Are these trees free to visit?",
-      "a": "Yes, every one of them. They stand in public parks and public parkland with no gate and no ticket: Curtain Square, Edinburgh Gardens, Darling Gardens, the Boulevard Parklands along the Yarra, Madden Grove in Richmond Park, and Burnley Gardens, a botanic garden on the University of Melbourne's Burnley campus that anyone can walk into, and the Royal Botanic Gardens in South Yarra."
+      "a": "Yes, every one of them. They stand in public parks and public parkland with no gate and no ticket: Curtain Square, Edinburgh Gardens, Darling Gardens, the Boulevard Parklands along the Yarra, Madden Grove in Richmond Park, and Burnley Gardens, a botanic garden on the University of Melbourne's Burnley campus that anyone can walk into, the Royal Botanic Gardens in South Yarra, and the grounds of the Abbotsford Convent, where entry is free every day."
     },
     {
       "q": "Can I see them all in one walk?",
-      "a": "Not all twenty-seven, but most split into two walks of nine trees each, eight more stand in the Royal Botanic Gardens, and one in Albert Park. Curtain Square, Edinburgh Gardens and Darling Gardens run in a line through Carlton North, Fitzroy North and Clifton Hill, about 1.7 kilometres end to end and roughly three kilometres from the CBD. The second walk starts in Burnley Gardens, where four of the trees stand within a few hundred metres of each other, follows Yarra Boulevard out to the Osage orange and the river red gum in Yarra Bend Park, and continues on to the peppercorn and the lemon-scented gum in Madden Grove, Richmond, about 1.5 kilometres further."
+      "a": "Not all twenty-eight, but most split into two walks of nine trees each, eight more stand in the Royal Botanic Gardens, one in Albert Park, and one in the grounds of the Abbotsford Convent. Curtain Square, Edinburgh Gardens and Darling Gardens run in a line through Carlton North, Fitzroy North and Clifton Hill, about 1.7 kilometres end to end and roughly three kilometres from the CBD. The second walk starts in Burnley Gardens, where four of the trees stand within a few hundred metres of each other, follows Yarra Boulevard out to the Osage orange and the river red gum in Yarra Bend Park, and continues on to the peppercorn and the lemon-scented gum in Madden Grove, Richmond, about 1.5 kilometres further."
     },
     {
       "q": "Which has the thickest trunk?",
@@ -1305,6 +1305,63 @@
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-04 session, a reader's tip wrongly held (tip-2000, 2026-12-01, through the website; no photograph). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Montezuma Cypress, Taxodium mucronatum', location typed '37.830660,144.980384' (minus restored), girth 500 cm, note 'The tallest tree in Melbourne Botanic Gardens.' Confirmed by the National Trust register (fetched 2026-12-04; map marker -37.8307980, 144.9803978, about 15 m from the reader's point, inside the public gardens at the northern end of Fern Gully) and by the Victorian Heritage Database (State level; 403 on direct fetch, figures from search excerpts). Girth differs: the reader's 500 cm against 6.22 m (VHD 2003) and a 2 m diameter (Trust); girth_cm takes the register's 622 (VHD 2003), the story gives the reader's five metres as theirs. Ages differ: 143 in 2003 (VHD) against about 170 (Trust); the page gives both. No planting date or planter found; the RBG living-collection census (data.rbg.vic.gov.au) timed out. Alive and in good condition at the 2003 measurement and the 2015 classification; no later report of loss found."
+    },
+    {
+      "id": "mel_028",
+      "name": "The English Oak of the Abbotsford Convent",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 100 years, by the City of Yarra register",
+      "age_min": 100,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Abbotsford Convent grounds, 1 St Heliers Street, Abbotsford VIC 3067",
+        "latitude": -37.8028691794,
+        "longitude": 145.0022903983,
+        "neighbourhood": "Abbotsford"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "City of Yarra Significant Trees register, ref 76 (English oak, Q. robur)",
+        "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+        "date": "2026-12-06",
+        "note": "The register's point for this oak; a reader's GPS fix taken under the tree lies 20 m from it, and the photograph shows a broad oak of the register's size."
+      },
+      "how_to_recognise": "A broad English oak in the convent grounds whose short dark trunk splits low into great sideways limbs, its crown far wider than it is tall; the holm oak a few steps away is the evergreen one with small dark leaves.",
+      "access": "Free. The Abbotsford Convent grounds are open every day, 7.30am to 10pm by the convent's own page.",
+      "story": "On a warm afternoon in the grounds of the Abbotsford Convent, a reader stood under this oak among the picnic rugs and sent us a photograph looking straight up into it.\n\nThe City of Yarra lists it on its register of significant trees as an English oak, Quercus robur, and gives it more reasons than almost any tree on that list: historic value, aesthetic value, outstanding size, particularly old, and its place in the landscape. When the council measured it in 2012 the trunk was 174 centimetres across at chest height, roughly five and a half metres round, under a crown 16 metres tall. The register's age is a band, over a hundred years, and no planting date has reached us.\n\nIt is a tree that has grown out rather than up. The trunk is short and dark and splits low into several great limbs, and those limbs run sideways for metres before they turn, so the crown spreads far wider than it is tall and the shade beneath it is deep enough for a whole party on the grass. A holm oak on the same register stands a few steps away; this is the one with the lobed, deciduous leaves.\n\nCome on a summer afternoon, find a place on the grass, and look up through the limbs.",
+      "verified_sources": [
+        "City of Yarra Significant Trees register (data/registers/melbourne-yarra-significant-trees.json, ref 76), CC BY 4.0: English Oak, Q. robur, 3 St Heliers Street, Abbotsford; dbh 174 cm, height 16 m, '100+ years'; significance 'Historic Value, Aesthetic Value, Outstanding Size, Particularly Old, Location of Landscape Context'; updated 2012-09-17",
+        "A reader's photograph and GPS fix, sent to Ancient Trees through the app 2026-12-06 (sighting 3c8435e1)",
+        "Abbotsford Convent, Visit page: 'Entry to the Abbotsford Convent is free', grounds open Monday to Sunday 7.30am to 10pm https://abbotsfordconvent.com.au/visit/"
+      ],
+      "official_register": {
+        "name": "City of Yarra Significant Trees register, no. 76",
+        "url": null
+      },
+      "girth_cm": 547,
+      "height_m": 16,
+      "found_by_reader": {
+        "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+        "date": "2026-12-06"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-06 reader judge: sent by a reader through the app with 'not sure which tree' among mel_003, mel_004 and mel_013, all about 1.5 km away in Clifton Hill and Fitzroy North; the photograph shows none of them. Photograph viewed: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. The fix (-37.80280, 145.00250) stands 20 m from the City of Yarra register's English oak ref 76 and 22 m from its holm oak ref 77; the upper crown shows lobed deciduous oak leaves and a furrowed dark trunk, so ref 76. girth_cm 547 converted from the register's dbh of 174 cm (pi x d). Access from the convent's own Visit page (its footer says 10.30pm; the page body 10pm). Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1220,
+        "source": "contributor",
+        "contributor_user_id": "p_a901a8801cb80cba3182e6bc",
+        "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

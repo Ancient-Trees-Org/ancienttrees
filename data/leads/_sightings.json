@@ -16547,6 +16547,51 @@
    "seen": "2026-12-06",
    "judged": "2026-12-06",
    "published_as": "hong-kong/hkg_022"
+  },
+  {
+   "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+   "user_id": "p_a901a8801cb80cba3182e6bc",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The English Elm of Darling Gardens (mel_003); The Holm Oak of Darling Gardens (mel_004); The Southern Mahogany of Edinburgh Gardens (mel_013)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -37.8028038611816,
+   "longitude": 145.002500781405,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a901a8801cb80cba3182e6bc/3C8435E1-77DA-4C8D-9CB9-96184D5364FE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 20 m away (melbourne-yarra-significant-trees): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": -37.8028691794,
+      "lng": 145.0022903983,
+      "source": "melbourne-yarra-significant-trees",
+      "designation": "Trees within the City of Yarra municipality 'identified and assessed (against defined categories) as having scientific, social, historic and aesthetic value' (dataset description, verbatim)",
+      "name": "",
+      "species": "Q. robur",
+      "girth_cm": null,
+      "height_m": "16",
+      "distance_m": 19.9
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-06: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. Sent 'not sure which tree' among three of ours 1.5 km away; it is none of them but the City of Yarra register's English oak ref 76, 20 m from the fix. Live as melbourne/mel_028.",
+   "seen": "2026-12-06",
+   "judged": "2026-12-06",
+   "published_as": "melbourne/mel_028"
   }
  ]
 }
