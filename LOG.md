@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 reader judge: a reader's photograph now leads the Camperdown Elm
+
+- New York nyc_003, the Camperdown Elm in Prospect Park: a reader's app photograph is now the lead (d9b79849). It shows the whole tree: hollow trunk, contorted limbs on their wooden prop, the park label and the fence. Its GPS is 10 m from our confirmed pin. The Commons photograph moved to the gallery. The month is December, from the photo. They sent the same frame four times, so the other three (16219d3b, 7f04dcd0, 2c2ded9d) are rejected as duplicates. The "on the page" mail went with `--send`. The pin catch-up could not read coordinates (HTTPError); the pin is confirmed anyway, so nothing depends on it.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips, further photographs or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photos. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 reader judge: one thank-you filed, nothing else waiting
 
 - Feedback 2232, a mail reply from the Humboldt Redwoods State Park ambassador (badged since 12-03) thanking us. It needs nothing, so it is closed `handled`.

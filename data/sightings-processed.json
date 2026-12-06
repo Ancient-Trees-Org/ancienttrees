@@ -10141,6 +10141,36 @@
   "e59c1ae6-94d2-4918-901d-33503380df39": {
    "outcome": "held",
    "date": "2026-12-06"
+  },
+  "d9b79849-be87-4688-bdc1-28cb0a32a765": {
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "nyc_003",
+   "city_slug": "new-york",
+   "file": "nyc_003-the-camperdown-elm-d9b79849.jpg",
+   "reason": "The Camperdown Elm itself, whole spread: the massive hollowed trunk, contorted weeping limbs propped on a wooden post, the park label on the limb and the iron fence around it; photo GPS about 10 m from our confirmed pin. A reader's own photograph, so it leads. Species seen: elm: contorted, knotted w",
+   "lat": 40.6601967383956,
+   "lon": -73.9652275276933,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
+  },
+  "16219d3b-9fd1-46f3-af46-e0a252c049e4": {
+   "outcome": "rejected",
+   "date": "2026-12-06",
+   "tree_id": "nyc_003",
+   "reason": "duplicate: the same frame as d9b79849, sent again"
+  },
+  "7f04dcd0-81ad-4429-abe8-d4ae56473c30": {
+   "outcome": "rejected",
+   "date": "2026-12-06",
+   "tree_id": "nyc_003",
+   "reason": "duplicate: the same frame as d9b79849, sent again"
+  },
+  "2c2ded9d-9a63-4883-a6c1-41bd1617d175": {
+   "outcome": "rejected",
+   "date": "2026-12-06",
+   "tree_id": "nyc_003",
+   "reason": "duplicate: the same frame as d9b79849, sent again"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

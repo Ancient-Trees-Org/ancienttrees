@@ -129,12 +129,17 @@
       "access": "Free, public park",
       "transport": "Prospect Park (Metro B/Q/S), 10 min walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Camperdown_Elm_Prospect_Park_Brooklyn.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Garry R. Osgood, Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/nyc_003-the-camperdown-elm-d9b79849.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 1150,
-        "height": 710
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_7af8f9c0b8e7d515a93264f3",
+        "sighting_id": "d9b79849-be87-4688-bdc1-28cb0a32a765",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The Camperdown Elm itself, whole spread: the massive hollowed trunk, contorted weeping limbs propped on a wooden post, the park label on the limb and the iron fence around it; photo GPS about 10 m from our confirmed pin. A reader's own photograph, so it leads. Species seen: elm: contorted, knotted weeping limbs, last yellow elm leaves, rough furrowed bark. Fits the description: low twisted canopy propped by a post, inside the fence near the Boathouse lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Pin corrected 2026-07-27 (about 70m): OpenStreetMap carries a contributor-mapped, survey-sourced node named \"Camperdown Elm\" (species Ulmus glabra 'Camperdownii', planted 1872, matching this entry's own planting year exactly), replacing the previous Boathouse-area estimate. Photo URL fixed 2026-07-28: the stored thumb path (commons/thumb/e/e0/...) 404'd, caught by a site-wide hash-path check against Commons' API; the real current path is 2/20. Fetched and viewed directly to confirm it's still the same weeping, umbrella-canopied elm before swapping.",
@@ -145,7 +150,17 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=8"
       },
       "girth_cm": 375,
-      "height_m": 6.2
+      "height_m": 6.2,
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Camperdown_Elm_Prospect_Park_Brooklyn.jpg",
+          "license": "CC BY-SA 2.0",
+          "attribution": "Garry R. Osgood, Wikimedia Commons",
+          "status": "approved",
+          "width": 1150,
+          "height": 710
+        }
+      ]
     },
     {
       "id": "nyc_004",

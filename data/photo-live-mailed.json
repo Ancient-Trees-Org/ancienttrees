@@ -4187,6 +4187,21 @@
     }
    ],
    "sent": []
+  },
+  "p_7af8f9c0b8e7d515a93264f3": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "d9b79849-be87-4688-bdc1-28cb0a32a765",
+     "tree_id": "nyc_003",
+     "tree_name": "The Camperdown Elm",
+     "city": "New York",
+     "city_slug": "new-york",
+     "display_name": null,
+     "live": "2026-12-06"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
