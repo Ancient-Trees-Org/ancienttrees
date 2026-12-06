@@ -12,6 +12,10 @@
 - Our 52 resized copies and their card copies are deleted, and the manifest no longer lists them. Gdańsk's story lost a colon reveal that the indexing check now sees.
 - **Left**: 1,265 open-licence photos, 404 of them CC 2.0/3.0. Those trees have no reader photo yet. When a reader sends one, the old photo can go the same way. Also 102 CC 4.0 photos on trees that have a reader photo; 4.0 has a 30-day cure, so they stay.
 
+## 2026-12-06 night run, 20:31 window: shelf still empty, nothing shipped
+
+- prepare.py: READY 0, nothing staged that a claim allows, own research paused, enrich nothing. Reader inbox 0, reader backlog ok. Health: only iOS red (14:16 run, 1h43m, same failure as the earlier entries; needs a Mac to read the xcresult). Nothing changed, nothing committed.
+
 ## 2026-12-06 night run, third retry: nothing to ship, iOS red named
 
 - No claims, READY 0, enrich and recognise empty, reader words 0, reader backlog clear, own research paused. Pagegaps lists only noindexed species and park intros (no traction). The iOS failure is not infra: the 14:16 run's log says `FAILED: testEveryScreenBuildsOnASmallStack() - Test crashed with signal bus` (383 passed, 1 failed), the new ScreenDepthTests. Needs a Mac or a session with workflow permission (skip it in ios.yml's main job, or recalibrate the 96 KB limit on iOS 26). Nothing shipped.
