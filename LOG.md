@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (sixth attempt, same window): nothing useful to do
+
+Nothing changed in the product. Same picture as the fifth attempt: no claims, 0 READY leads, health clear, no reader backlog, `reader_words.py`, `recognise.py --stuck` and enrich empty, code-audit has no open rows. The only verified-unwritten files are 2 single entries (taiwan, wexford), under the six-candidate floor, and the rest of the 384 are stale or duplicates. Own research paused. No trees added.
+
 ## 2026-12-06 night run (fifth attempt, same window): nothing useful to do
 
 Nothing changed in the product. Pulled, no claims standing, 0 READY leads. The 384 trees "awaiting a writer" are stale or duplicate research files (same trees live under other ids), not work. Health clear, no reader backlog. `reader_words.py`, `recognise.py --stuck` and `enrich.py --next` are empty. `pagegaps.py` shows only species and park pages, which sit under the strict cut and need Hidde's yes for new page types. Own research is paused, so no verify pass. No trees added.
