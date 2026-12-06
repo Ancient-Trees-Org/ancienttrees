@@ -213,6 +213,21 @@
    "agreed": null
   },
   {
+   "id": "tip:2200",
+   "seen": "2026-12-06",
+   "kind": "a tip without a photograph",
+   "tree": "906AA288-77BA-41D3-8A2A-523401D251C1",
+   "city": "Hong Kong",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: a Hong Kong banyan waits for its photograph
+
+A reader sent a Chinese banyan from beside the Pak Tai Temple in Wan Chai, Hong Kong, through the app (submission 2200, 06:01). The row has a location from the photograph's own GPS, the reader's description, and the tag on the tree (T01). But the photograph has not reached the sightings table, and nothing is on this machine: the intake and fetch_waiting_photos both found nothing new. The brief says never to judge blind, so the tree is left for the next run. Its stub tip:2200 is in judgements.json with no verdict. The government register has no Old and Valuable Tree within 150 m, so the photograph is what will carry it. Nothing else waited: 0 queue photographs, 0 reader leads (the 33 open `lead` rows are still our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, nothing over 24 hours.
+
 ## 2026-12-06 fourth night attempt: nothing to do, same findings
 
 Pulled, no claims stand, 0 leads ready, health green, reader backlog empty, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). The pending shelf is still only stale files, duplicates and id clashes. Own research is paused and contact sourcing is paused while mail batches are open. No trees were added.
