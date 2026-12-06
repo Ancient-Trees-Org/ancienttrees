@@ -192,6 +192,9 @@ export const EDIT_TREE_JS = `
       .then(function(rows) {
         if (!rows || !rows[0]) return;
         row = rows[0];
+        // The place line under the map, "in Amsterdam" as the app's form says
+        // it (EditTree.swift), when the page knows it (your tree's page, /t).
+        if (ctx.place) row.place = ctx.place;
         fill(row);
         show('own');
         paintPhotos();
@@ -553,7 +556,10 @@ export const EDIT_TREE_JS = `
     if (m2) m2.hidden = true;
     var sid = t.dataset.sid;
     var opts = {};
-    if (t.closest('.mine-card, .mine-more')) {
+    if (window.atOwnTreeOpts && t.closest('.own-tree')) {
+      // Your tree's own page (/t): it redraws after Save and goes home after Remove.
+      opts = window.atOwnTreeOpts;
+    } else if (t.closest('.mine-card, .mine-more')) {
       opts.onSaved = opts.onRemoved = function() {
         var s = session();
         if (s && window.atLoadMine) window.atLoadMine(s.access_token);

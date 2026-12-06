@@ -342,7 +342,7 @@ html:not([data-signed-in="1"]) .nav-drop-menu .nav-yours { display: none; }
    padding, which left the icon 9px of the 36; .heart-btn .heart: 14px) no
    longer shrink the bookmark in the round button (Hidde, 2026-11-05:
    "het bookmark icoon in het rondje is wel heel klein"). */
-.heart-btn.heart-card { padding: 0; }
+.heart-btn.heart-card { padding: 0; border: none; }
 .heart-btn.heart-card .heart { width: 16px; height: 16px; flex: none; }
 .heart-card::after { left: 50%; right: auto; width: 44px; transform: translate(-50%, -50%); }
 /* One look with the apps (data/save-on-photo.json, qa): 32 white disc, 16 glyph, 8 in. */
@@ -3658,6 +3658,11 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
 .acct-lanes .saved-list .heart-card, .acct-lanes .saved-list .tag-row,
 .acct-lanes .saved-list .mine-reply { display: none; }
 .acct-lanes .saved-list .mine-state { display: none; }
+/* WANT TO VISIT keeps its bookmark, top right on the photograph (Hidde,
+   2026-11-29, "Ja, bouw optie 1", Collect.swift's SaveHeart .onPhoto; the web
+   had none until 2026-12-06: "We agreed that the bookmarks would be there").
+   One tap takes the tree off the list. Collected keeps none, as the app. */
+.acct-lanes #saved-list .tree-card-photo .heart-card { display: inline-flex; position: absolute; top: 8px; right: 8px; z-index: 4; }
 /* A tree of ours with no photograph yet: its name and "No photograph" sit
    above the place pill at the foot of the tile, never under it (Bruce's
    cypress, 2026-12-04). */
@@ -4386,16 +4391,6 @@ dialog.at-sheet.et-photo { text-align: left; }
 .et-menu button:hover { background: var(--surface); }
 .et-menu svg { width: 18px; height: 18px; color: var(--moss); }
 .mine-card .tree-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-/* The ⋯ on your own tile in My trees (2026-12-04, Bruce: "there are no
-   dots"): beside the card, above its photograph, the white disc of
-   data/save-on-photo.json (32 disc, 16 glyph, 8 from the corner, 44 to tap). */
-.acct-lanes .saved-list > li > .mine-more { position: absolute; top: 2px; right: 2px; z-index: 4; }
-.mine-more .et-more { position: relative; width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%;
-  background: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
-.mine-more .et-more::before { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: #FFFFFF;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.18); }
-.mine-more .et-more svg.ic { position: relative; width: 16px; height: 16px; color: #26301E; }
-.mine-more .et-menu { top: 44px; }
 /* Suggest an edit, the first line of the report menu. */
 .worthit-flag .et-suggest { display: flex; align-items: center; min-height: 40px; padding: 0.3rem 0.65rem; margin-bottom: 0.2rem;
   border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--moss-light); color: var(--ink);
@@ -4559,3 +4554,50 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
   .fd-grid .vp-col { gap: 16px; }
   .fd-person { flex-basis: 136px; }
 }
+
+/* YOUR OWN TREE'S PAGE (/t, 2026-12-06, drafts/design-2026-12-06-own-tree-page):
+   the tree page's own parts, as TreeDetail.swift draws a tree you added. Numbers
+   from the app: the facts card two columns over a species row, Add in moss,
+   the status card moss at 12 percent with 10 corners, Share this tree the
+   52-tall brand button. */
+.own-page .own-photo { cursor: default; min-height: 240px; background: var(--cream-dark); }
+.own-page .own-photo img { display: block; width: 100%; object-fit: cover; }
+.own-page .td-tools .et-owner { display: block; }
+.own-page .tree-place { margin: 0.35rem 0 0; }
+.own-status { display: flex; gap: 8px; align-items: flex-start; margin: 0.9rem 0 0; padding: 12px;
+  border-radius: 10px; background: rgba(74, 107, 42, 0.12); }
+.own-status[hidden] { display: none; }
+.own-status svg { flex: none; width: 18px; height: 18px; color: #C8962E; margin-top: 2px; }
+.own-status div { display: flex; flex-direction: column; gap: 3px; }
+.own-status b { font-size: 15px; color: var(--ink); }
+.own-status span { font-size: 13px; color: var(--ink-mid); }
+.own-block { margin-top: 1rem; }
+.own-block .tb-cols { display: grid; grid-template-columns: 1fr 1fr; }
+.own-block .tb-col + .tb-col { border-left: 1px solid var(--cream-dark); }
+.own-sp { display: flex; flex-direction: column; gap: 2px; margin: 0 1rem; padding: 0.7rem 0 0.8rem;
+  border-top: 1px solid var(--cream-dark); }
+.own-sp > span { font-size: 13px; color: var(--ink-mid); }
+.own-sp > b { font-weight: 700; color: var(--ink); }
+.own-add { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; padding: 0; border: 0;
+  background: none; font: inherit; font-weight: 700; color: var(--moss); cursor: pointer; }
+.own-add svg { width: 16px; height: 16px; }
+.own-share { margin: 1.4rem 0 2rem; }
+.own-share-btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 420px;
+  height: 52px; border: 0; border-radius: 26px; background: var(--moss); color: #fff; font: inherit;
+  font-size: 17px; font-weight: 700; cursor: pointer; }
+.own-share-btn svg { width: 18px; height: 18px; }
+.own-share-note { font-size: 14px; color: var(--ink-mid); }
+/* Merge with another tree: the species chooser's shape, nearest first, search by name. */
+.mg-search { flex: none; display: flex; align-items: center; gap: 8px; margin: 12px 16px 4px; padding: 0 12px;
+  height: 44px; border-radius: 12px; background: #fff; border: 1px solid var(--cream-dark); }
+.mg-search svg { width: 18px; height: 18px; color: var(--ink-mid); flex: none; }
+.mg-q { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 16px; color: var(--ink); outline: none; }
+.mg-list { flex: 1; min-height: 0; overflow-y: auto; list-style: none; margin: 8px 16px 16px; padding: 0;
+  background: #fff; border-radius: 14px; }
+.mg-list li + li { border-top: 1px solid var(--cream-dark); }
+.mg-row { display: flex; flex-direction: column; gap: 2px; width: 100%; padding: 12px 16px; border: 0; background: none;
+  font: inherit; text-align: left; cursor: pointer; }
+.mg-row b { font-weight: 400; font-size: 17px; color: var(--ink); }
+.mg-row span { font-size: 13px; color: var(--ink-mid); }
+.mg-row:hover { background: var(--surface); }
+.mg-none { margin: 0 16px; font-size: 14px; color: var(--ink-mid); }

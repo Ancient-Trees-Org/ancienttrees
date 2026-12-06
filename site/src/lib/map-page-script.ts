@@ -78,6 +78,12 @@ export interface TreeMapView { kind: "tree"; lat: number; lng: number; id: strin
 export interface MineMapView { kind: "mine" }
 export type MapView = PlaceMapView | TreeMapView | MineMapView;
 
+/** Only the Edit tree form's two maps (window.atEditMap), for a page with no
+ * map of its own: your own tree's page, /t (2026-12-06). */
+export function editMapScript(): string {
+  return mapScript(`${PILES_JS}${mapCardJs()}${treePinsJs()}${treeMapJs()}`);
+}
+
 export function mapPageScript(v: MapView): string {
   // The tree and mine views run on the same core (the one map, pin and
   // card); their bodies live beside it (tree-page-js.ts, mineViewJs).

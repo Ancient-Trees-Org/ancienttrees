@@ -45,17 +45,6 @@
 // A linked row whose tree we no longer map keeps a card of its own, because
 // the alternative is a photograph that silently disappears.
 import { SUPABASE_URL, SUPABASE_KEY } from "./site-config";
-import { icon } from "./icons";
-import { ui } from "./i18n";
-
-// EDIT TREE on your own card (Hidde, 2026-11-30; EditTreeSheet.astro): the
-// same ⋯ with one line as the app's tree page, opening the one edit form.
-const U = ui("en");
-const ET_MORE = '<div class="et-owner mine-more">'
-  + `<button type="button" class="et-more" aria-haspopup="menu" aria-expanded="false" aria-label="${U.etMore}" title="${U.etMore}">${icon("dots-three", "bold")}</button>`
-  + '<div class="et-menu" role="menu" hidden>'
-  + `<button type="button" role="menuitem" class="et-menu-edit" data-sid="{sid}">${icon("pencil-simple", "bold")}${U.etEdit}</button>`
-  + '</div></div>';
 
 export const MY_TREES_JS = `
 
@@ -92,7 +81,6 @@ export const MY_TREES_JS = `
     return sp || 'A tree you photographed';
   }
 
-  var ET_MORE = ${JSON.stringify(ET_MORE)};
   // When a row reached the account, as near as the table knows.
   function added(row) { return row.created_at || row.updated_at || row.taken_at; }
   function card(row) {
@@ -100,10 +88,10 @@ export const MY_TREES_JS = `
     // Yours until it makes the map, and nothing said in between (Hidde,
     // 2026-10-08: no pending message; MineCard.swift draws the same two).
     var label = row.status === 'published' ? LABEL.published : 'Your tree';
-    // The tile opens the tree, as Collect.swift's tile does: its own page
-    // while only you have it (an unshared one has none, so no link).
-    var named = row.shared === false ? esc(titleOf(row))
-      : '<a href="/t/' + encodeURIComponent(row.id) + '">' + esc(titleOf(row)) + '</a>';
+    // The tile opens the tree, as Collect.swift's tile does: its own page,
+    // where its ⋯ holds Edit tree (2026-12-06; /t?id=, never /t/<id>, which
+    // is no page). Shared or not, you see your own tree there.
+    var named = '<a href="/t?id=' + encodeURIComponent(row.id) + '">' + esc(titleOf(row)) + '</a>';
     return '<article class="tree-card tree-card-nonum mine-card" data-id="' + esc(row.id) + '">'
       + '<div class="tree-card-photo mine-photo"' + (row.photo ? '' : ' hidden') + '>'
         + '<img alt="' + esc(titleOf(row)) + '" loading="lazy"></div>'
@@ -390,11 +378,8 @@ export const MY_TREES_JS = `
                    geometry: { type: 'Point', coordinates: [row.lng, row.lat] },
                    properties: { id: 'own-' + row.id, name: titleOf(row),
                                  city: 'A tree only you have',
-                                 // Its own unlisted page, when there is one.
-                                 // A sighting somebody unshared has none, and
-                                 // the popup leaves the link off rather than
-                                 // pointing at a page that would 404.
-                                 url: row.shared === false ? '' : '/t/' + row.id,
+                                 // Its own page, where you see and edit it.
+                                 url: '/t?id=' + row.id,
                                  got: 1 } };
         }));
       }
@@ -422,13 +407,7 @@ export const MY_TREES_JS = `
       if (!own.length && !ours.length) { list.innerHTML = ''; list.hidden = true; return; }
       list.innerHTML = ours.join('')
         + own.map(function(row) {
-          // THE ⋯ ON THE TILE, NOT IN THE CARD (Bruce, Melbourne, 2026-12-04:
-          // "there are no dots"): inside the card the photograph lay over it
-          // and the card's rounded corners cut its menu off, so a tile with a
-          // photo had no way into Edit tree. On the tile it is the white disc
-          // of data/save-on-photo.json, top right, and its menu is free.
-          return '<li' + cityAttr(nearestCity(row, known)) + ord(added(row)) + '>' + card(row)
-            + ET_MORE.replace('{sid}', esc(row.id)) + '</li>';
+          return '<li' + cityAttr(nearestCity(row, known)) + ord(added(row)) + '>' + card(row) + '</li>';
         }).join('');
       list.hidden = false;
       paintYours();

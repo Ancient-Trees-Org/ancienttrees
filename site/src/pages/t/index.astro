@@ -1,34 +1,57 @@
 ---
-// A tree somebody added, on an unlisted page they can hand to anybody.
+// A tree somebody added: for them, its own page; for anybody they send the
+// link to, an unlisted read-only one.
 //
 // Hidde, 2026-09-02: "kunnen we niet een pagina maken van de boom die wel
-// deelbaar is?" This is that page, and unlisted rather than public was his
-// call: the address carries the sighting's own uuid, nothing links to it, and
-// it is noindex, so it exists for the people the person sends it to and for
-// nobody else. supabase/shared-sightings.sql carries the whole reasoning and
-// the view this reads.
+// deelbaar is?" That is the second half, and unlisted rather than public was
+// his call: the address carries the sighting's own uuid, nothing links to it,
+// and it is noindex, so it exists for the people the person sends it to and
+// for nobody else. supabase/shared-sightings.sql carries the whole reasoning
+// and the view it reads.
+//
+// YOUR OWN TREE'S PAGE (Hidde, 2026-12-06: "they should have a page, even if
+// they're not in the database", "the whole edit tree information should be
+// within the tree detail page"; design drafts/design-2026-12-06-own-tree-page,
+// "Ja, Merge erbij"). Signed in and the row is yours (RLS answers only your
+// own), the page is the app's own tree page (TreeDetail.swift with `mine`):
+// your photograph with back, share and the ⋯ holding Edit tree and, while it
+// is not on our map, Merge with another tree; the name, the place, Age, Girth
+// and Species with Add where one is missing, your words, Share this tree.
+// Every link to a tree you added comes here as /t?id=, never /t/<id>.
 //
 // It is rendered in the browser rather than at build time because the site is
 // a static build that deploys a few times a day, and a link that starts
 // working tomorrow is not a link somebody can share today.
 //
-// WHAT IT DOES NOT SHOW: where the tree is. Hard rule 10 exists because a tree
-// can be harmed by visitors and because somebody's garden is nobody's
-// destination, and a tree a person photographed may be either. They are
-// showing a tree, not sending strangers to it.
+// WHAT IT DOES NOT SHOW: where the tree is, to anybody but its owner. Hard
+// rule 10 exists because a tree can be harmed by visitors and because
+// somebody's garden is nobody's destination, and a tree a person photographed
+// may be either. They are showing a tree, not sending strangers to it.
 import Base from "../../layouts/Base.astro";
 import { BASE_URL } from "../../lib/schema";
 import { SUPABASE_URL, SUPABASE_KEY } from "../../lib/site-config";
 import AppGetter from "../../components/AppGetter.astro";
+import EditTreeSheet from "../../components/EditTreeSheet.astro";
+import Sheet from "../../components/Sheet.astro";
+import { icon } from "../../lib/icons";
+import { ui } from "../../lib/i18n";
+import { mapHead } from "../../lib/map";
+import { editMapScript } from "../../lib/map-page-script";
+import { EDIT_TREE_JS } from "../../lib/edit-tree-js";
+import { DOWNSIZE_JS } from "../../lib/image-downsize-js";
+import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
+import { SHEET_JS } from "../../lib/sheet-js";
 const canonical = `${BASE_URL}/t`;
+const U = ui("en");
+const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
 ---
 <Base
   title="A tree on Ancient Trees"
   description="A tree somebody photographed and added to the map."
   canonical={canonical}
-  headExtra='<meta name="robots" content="noindex, nofollow">'
+  headExtra={'<meta name="robots" content="noindex, nofollow">' + mapHead()}
 >
-  <main class="content-page shared-tree">
+  <main class="content-page shared-tree" id="t-main">
     <article id="shared" hidden>
       <div class="shared-photo" id="shared-photo" hidden><img id="shared-img" alt="" /></div>
       <p class="eyebrow">A tree someone found</p>
@@ -42,47 +65,335 @@ const canonical = `${BASE_URL}/t`;
         <p class="shared-foot">Every tree is free to explore on <a href="/explore">the map</a> too, no account needed.</p>
       </div>
     </article>
+
+    <div id="own" class="own-tree" hidden>
+      <div class="td-hero">
+        <figure class="tree-photo tree-hero">
+          <div class="photo-stage">
+            <div class="photo-track"><div class="photo-open own-photo"><img id="own-img" alt="" hidden /></div></div>
+            <a class="td-back" href="/account" aria-label={U.goBack} title={U.goBack}><Fragment set:html={icon("arrow-left")} /></a>
+            <div class="td-tools">
+              <button type="button" class="share-btn own-share-top" aria-label="Share" title="Share"><Fragment set:html={icon("export", "bold")} /></button>
+              <div class="et-owner own-more">
+                <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
+                <div class="et-menu" role="menu" hidden>
+                  <button type="button" role="menuitem" class="et-menu-edit" id="own-edit" data-sid=""><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button>
+                  <button type="button" role="menuitem" class="et-menu-merge" id="own-merge" hidden><Fragment set:html={icon("arrows-merge", "bold")} />Merge with another tree</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+      <div class="td-grid">
+        <div class="td-body">
+          <div class="td-group">
+            <h1 id="own-name">A tree</h1>
+            <p class="tree-place" id="own-place-row" hidden><span class="tree-place-district" id="own-place"></span></p>
+            <div class="own-status" id="own-found" hidden>
+              <Fragment set:html={icon("seal-check", "fill")} />
+              <div><b>First find</b><span>You put this tree on the map, so everybody can find it.</span></div>
+            </div>
+            <div class="tree-block own-block">
+              <div class="tb-cols">
+                <div class="tb-col"><span>Age</span><b id="own-age"></b></div>
+                <div class="tb-col"><span>Girth</span><b id="own-girth"></b></div>
+              </div>
+              <div class="own-sp"><span>Species</span><b id="own-species"></b></div>
+            </div>
+          </div>
+          <div class="td-story-wrap" id="own-note-wrap" hidden><div class="prose-block td-story"><p id="own-note"></p></div></div>
+          <div class="own-share">
+            <button type="button" class="own-share-btn"><Fragment set:html={icon("export", "bold")} />Share this tree</button>
+            <p class="own-share-note" role="status" hidden></p>
+          </div>
+        </div>
+      </div>
+      <template id="own-add"><Fragment set:html={add} /></template>
+    </div>
+
     <p id="shared-missing" hidden>This link does not lead to a tree. It may have been taken down by the person who shared it. <a href="/explore">Find a tree near you</a>.</p>
   </main>
-<Fragment slot="scripts" set:html={`
+
+  <EditTreeSheet lang="en" />
+
+  <Sheet lang="en" class="et-sheet mg-sheet" id="mg-sheet" aria-labelledby="mg-title">
+    <div class="et-form">
+      <header class="et-head">
+        <button type="button" class="et-cancel mg-cancel">{U.cancel}</button>
+        <h3 class="et-title" id="mg-title">Merge with</h3>
+        <span></span>
+      </header>
+      <div class="mg-search"><Fragment set:html={icon("magnifying-glass", "bold")} /><input type="search" class="mg-q" placeholder="Search trees by name" autocomplete="off" /></div>
+      <ul class="mg-list"></ul>
+      <p class="mg-none" hidden>No tree by that name near here.</p>
+    </div>
+  </Sheet>
+
+  <Sheet lang="en" class="mg-confirm" id="mg-confirm" aria-labelledby="mg-confirm-h">
+    <span class="at-sheet-tile" aria-hidden="true"><Fragment set:html={icon("arrows-merge", "bold")} /></span>
+    <h3 class="at-sheet-h" id="mg-confirm-h"></h3>
+    <p class="at-sheet-p">Your photos move to its page, and this copy leaves your trees.</p>
+    <div class="at-sheet-btns">
+      <button type="button" class="sheet-b sheet-b--primary" id="mg-yes">Merge trees</button>
+      <button type="button" class="sheet-b sheet-b--quiet" id="mg-no">{U.cancel}</button>
+    </div>
+  </Sheet>
+
+<Fragment slot="scripts" set:html={editMapScript() + TREE_ACTIONS_JS + DOWNSIZE_JS + SHEET_JS + EDIT_TREE_JS + `
 <script>
 (function() {
   var SB = "${SUPABASE_URL}", KEY = "${SUPABASE_KEY}";
   var id = new URLSearchParams(location.search).get('id') || '';
+  var main = document.getElementById('t-main');
   var box = document.getElementById('shared');
+  var own = document.getElementById('own');
   var gone = document.getElementById('shared-missing');
+  var C = window.atCollection;
   // A uuid or nothing: anything else never reaches the network.
   if (!/^[0-9a-f-]{36}$/i.test(id)) { gone.hidden = false; return; }
-  // One tree by its link's id (shared_tree, 2026-10-19), never the list.
-  fetch(SB + '/rest/v1/rpc/shared_tree?tid=' + encodeURIComponent(id), {
-    headers: { 'apikey': KEY } })
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .then(function(rows) {
-      var t = rows && rows[0];
-      if (!t) { gone.hidden = false; return; }
-      document.getElementById('shared-name').textContent = t.name || 'A tree';
-      var when = '';
-      var d = new Date(t.taken_at);
-      if (!isNaN(d)) when = d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
-      var chipsEl = document.getElementById('shared-chips');
-      [t.species, when].filter(Boolean).forEach(function (label) {
-        var span = document.createElement('span');
-        span.className = 'chip';
-        span.textContent = label;
-        chipsEl.appendChild(span);
-      });
-      if (chipsEl.children.length) chipsEl.hidden = false;
-      if (t.note) document.getElementById('shared-note').textContent = t.note;
-      if (t.photo) {
-        var img = document.getElementById('shared-img');
-        img.src = SB + '/storage/v1/object/public/shared-sightings/' + t.photo;
-        img.alt = t.name || 'A tree';
-        document.getElementById('shared-photo').hidden = false;
-      }
-      document.title = (t.name || 'A tree') + ' - Ancient Trees';
-      box.hidden = false;
-    })
-    .catch(function() { gone.hidden = false; });
+
+  function token() { var s = C && C.session && C.session(); return s && s.access_token; }
+  function headers(json) {
+    var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + token() };
+    if (json) { h['Content-Type'] = 'application/json'; h['Prefer'] = 'return=minimal'; }
+    return h;
+  }
+
+  // ---- Yours: RLS returns your own row and nobody else's -----------------
+  var row = null, cards = null;
+  function readOwn() {
+    if (!token()) return Promise.resolve(null);
+    return fetch(SB + '/rest/v1/sightings?select=id,tree_id,name,species,age,girth_cm,note,lat,lng,photo,status,shared'
+                 + '&id=eq.' + encodeURIComponent(id), { headers: headers() })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(rows) { return rows && rows[0] || null; })
+      .catch(function() { return null; });
+  }
+  function common(sp) { return String(sp || '').split('(')[0].trim(); }
+  function girth(cm) {
+    if (!cm) return '';
+    if (cm < 100) return cm + ' cm';
+    return String(Math.round(cm / 10) / 10).replace(/[.]0$/, '') + ' m';
+  }
+  // TreeDetail.minePlace: the place it stands IN, one of ours within 5 km.
+  function place(r, known) {
+    var best = '', bestD = 5;
+    Object.keys(known || {}).forEach(function(k) {
+      var c = known[k];
+      if (!c || typeof c.x !== 'number' || typeof c.y !== 'number') return;
+      var d = km(r.lat, r.lng, c.y, c.x);
+      if (d < bestD) { bestD = d; best = c.c || ''; }
+    });
+    return best;
+  }
+  function km(aLat, aLng, bLat, bLng) {
+    var dy = (bLat - aLat) * 111.2, dx = (bLng - aLng) * 111.2 * Math.cos(aLat * Math.PI / 180);
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+  var ADD = document.getElementById('own-add').innerHTML;
+  function fact(elId, text) {
+    var el = document.getElementById(elId);
+    if (text) { el.textContent = text; el.className = ''; return; }
+    el.innerHTML = '<button type="button" class="tb-add own-add">' + ADD + '</button>';
+  }
+  function paint() {
+    var name = row.name || common(row.species) || 'A tree';
+    document.getElementById('own-name').textContent = name;
+    document.title = name + ' - Ancient Trees';
+    fact('own-age', row.age);
+    fact('own-girth', girth(row.girth_cm));
+    fact('own-species', common(row.species));
+    var note = String(row.note || '').trim();
+    document.getElementById('own-note').textContent = note;
+    document.getElementById('own-note-wrap').hidden = !note;
+    document.getElementById('own-found').hidden = row.status !== 'published';
+    // Not on an approved tree, which is ours by then, nor on one folded into ours.
+    document.getElementById('own-merge').hidden = !!row.tree_id || row.status === 'published';
+    document.getElementById('own-edit').dataset.sid = row.id;
+    var p = place(row, cards);
+    document.getElementById('own-place').textContent = p;
+    document.getElementById('own-place-row').hidden = !p;
+    var img = document.getElementById('own-img');
+    if (row.photo) {
+      fetch(SB + '/storage/v1/object/sign/sightings/' + row.photo, {
+        method: 'POST', headers: headers(true), body: JSON.stringify({ expiresIn: 3600 }) })
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(j) {
+          if (!j || !j.signedURL) return;
+          img.src = j.signedURL.indexOf('http') === 0 ? j.signedURL : SB + '/storage/v1' + j.signedURL;
+          img.alt = name;
+          img.hidden = false;
+        }).catch(function() {});
+    }
+  }
+  function showOwn() {
+    // FOLDED INTO ONE OF OURS (ContentView .mine): the page is that tree's own.
+    var ours = row.tree_id && cards && cards[row.tree_id];
+    if (ours && ours.u) { location.replace(ours.u); return; }
+    main.className = 'content-page td-page own-page';
+    paint();
+    window.atOwnTreeOpts = opts();
+    own.hidden = false;
+  }
+  function reload() {
+    readOwn().then(function(r) { if (!r) { location.href = '/account'; return; } row = r; showOwn(); });
+  }
+
+  // Edit tree (the ⋯, through edit-tree-js's own listener) and Add on a
+  // missing fact open the one form; Save redraws this page, Remove goes home.
+  function opts() {
+    var p = place(row, cards);
+    return { place: p ? 'in ' + p : '', onSaved: reload, onRemoved: function() { location.href = '/account'; } };
+  }
+  window.atOwnTreeOpts = null;
+  own.addEventListener('click', function(e) {
+    var a = e.target.closest && e.target.closest('.own-add');
+    if (a && window.atEditTree) window.atEditTree.own(row.id, opts());
+  });
+
+  // ---- Share this tree: the link to this page, made public first ----------
+  // SightingSync.publish: sharing is what turns the link on (shared = true).
+  var note = own.querySelector('.own-share-note');
+  function share() {
+    var url = location.origin + '/t?id=' + row.id;
+    var go = function() {
+      if (navigator.share) { navigator.share({ title: row.name || 'A tree', url: url }).catch(function() {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function() {
+        if (window.atSnack) window.atSnack('Link copied');
+      }).catch(function() {});
+    };
+    if (row.shared) { go(); return; }
+    fetch(SB + '/rest/v1/sightings?id=eq.' + encodeURIComponent(row.id), {
+      method: 'PATCH', headers: headers(true), body: JSON.stringify({ shared: true }) })
+      .then(function(r) { if (!r.ok) throw new Error(r.status); row.shared = true; go(); })
+      .catch(function() { note.textContent = 'That did not go through. Try again in a moment.'; note.hidden = false; });
+  }
+  own.querySelector('.own-share-btn').addEventListener('click', share);
+  own.querySelector('.own-share-top').addEventListener('click', share);
+
+  // ---- Merge with another tree (MergeChooser.swift, TreeDetail.merge) -----
+  // Nearest twenty first, search by name; instant, because it only changes
+  // your own tree: the row gains our tree and its name (Sightings.fold), the
+  // tree is ticked, and past 400 m our pin gets the same correction the
+  // collect sheet sends. Then the page is ours.
+  var mg = document.getElementById('mg-sheet');
+  var mgList = mg.querySelector('.mg-list');
+  var mgQ = mg.querySelector('.mg-q');
+  var mgNone = mg.querySelector('.mg-none');
+  var confirmDlg = document.getElementById('mg-confirm');
+  var nearest = [], picked = null;
+  function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function fold(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, ''); }
+  function dist(m) { return m < 1000 ? m + ' m' : (Math.round(m / 100) / 10) + ' km'; }
+  function rows(list) {
+    mgList.innerHTML = list.map(function(t) {
+      return '<li><button type="button" class="mg-row" data-id="' + esc(t.id) + '"><b>' + esc(t.c.n) + '</b>'
+        + '<span>' + esc(common(t.c.sp)) + ' \\u00b7 ' + dist(t.m) + '</span></button></li>';
+    }).join('');
+  }
+  function all() {
+    return Object.keys(cards || {}).map(function(k) {
+      var c = cards[k];
+      if (!c || typeof c.x !== 'number') return null;
+      return { id: k, c: c, m: Math.round(km(row.lat, row.lng, c.y, c.x) * 1000) };
+    }).filter(Boolean);
+  }
+  document.getElementById('own-merge').addEventListener('click', function() {
+    own.querySelector('.et-menu').hidden = true;
+    nearest = all().sort(function(a, b) { return a.m - b.m; }).slice(0, 20);
+    mgQ.value = ''; mgNone.hidden = true;
+    rows(nearest);
+    mg.showModal();
+  });
+  mgQ.addEventListener('input', function() {
+    var q = fold(mgQ.value.trim());
+    if (q.length < 2) { mgNone.hidden = true; rows(nearest); return; }
+    var hits = all().filter(function(t) { return fold(t.c.n).indexOf(q) !== -1; })
+      .sort(function(a, b) { return a.m - b.m; }).slice(0, 8);
+    rows(hits);
+    mgNone.hidden = hits.length > 0;
+  });
+  mg.querySelector('.mg-cancel').addEventListener('click', function() { mg.close(); });
+  mgList.addEventListener('click', function(e) {
+    var b = e.target.closest && e.target.closest('.mg-row');
+    if (!b) return;
+    picked = all().filter(function(t) { return t.id === b.dataset.id; })[0];
+    if (!picked) return;
+    document.getElementById('mg-confirm-h').textContent = 'Merge into ' + picked.c.n + '?';
+    confirmDlg.showModal();
+  });
+  document.getElementById('mg-no').addEventListener('click', function() { confirmDlg.close(); });
+  document.getElementById('mg-yes').addEventListener('click', function() {
+    var t = picked;
+    confirmDlg.close();
+    if (!t) return;
+    var yes = this;
+    yes.disabled = true;
+    if (t.m > 400) {
+      fetch(SB + '/rest/v1/submissions', { method: 'POST', headers: headers(true), body: JSON.stringify({
+        kind: 'correction', city: t.c.c || '', tree: t.c.n,
+        location_hint: row.lat.toFixed(6) + ', ' + row.lng.toFixed(6) + " (where the person's own tree stands)",
+        why: 'A tree the person added, merged into this one ' + t.m + ' m from the published position.',
+        page: location.pathname }) }).catch(function() {});
+    }
+    var tick = C && C.visit ? C.visit(t.id, true) : Promise.resolve(true);
+    fetch(SB + '/rest/v1/sightings?id=eq.' + encodeURIComponent(row.id), {
+      method: 'PATCH', headers: headers(true),
+      body: JSON.stringify({ tree_id: t.id, name: t.c.n, updated_at: new Date().toISOString() }) })
+      .then(function(r) { if (!r.ok) throw new Error(r.status); return tick; })
+      .then(function() {
+        yes.disabled = false;
+        mg.close();
+        if (window.atSnack) window.atSnack('Trees merged');
+        setTimeout(function() { location.href = t.c.u || '/account'; }, 900);
+      })
+      .catch(function() { yes.disabled = false; if (window.atSnack) window.atSnack('That did not go through. Try again in a moment.'); });
+  });
+
+  // ---- Anybody else: the shared, read-only page ----------------------------
+  function showShared() {
+    // One tree by its link's id (shared_tree, 2026-10-19), never the list.
+    fetch(SB + '/rest/v1/rpc/shared_tree?tid=' + encodeURIComponent(id), {
+      headers: { 'apikey': KEY } })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(rows) {
+        var t = rows && rows[0];
+        if (!t) { gone.hidden = false; return; }
+        document.getElementById('shared-name').textContent = t.name || 'A tree';
+        var when = '';
+        var d = new Date(t.taken_at);
+        if (!isNaN(d)) when = d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+        var chipsEl = document.getElementById('shared-chips');
+        [t.species, when].filter(Boolean).forEach(function (label) {
+          var span = document.createElement('span');
+          span.className = 'chip';
+          span.textContent = label;
+          chipsEl.appendChild(span);
+        });
+        if (chipsEl.children.length) chipsEl.hidden = false;
+        if (t.note) document.getElementById('shared-note').textContent = t.note;
+        if (t.photo) {
+          var img = document.getElementById('shared-img');
+          img.src = SB + '/storage/v1/object/public/shared-sightings/' + t.photo;
+          img.alt = t.name || 'A tree';
+          document.getElementById('shared-photo').hidden = false;
+        }
+        document.title = (t.name || 'A tree') + ' - Ancient Trees';
+        box.hidden = false;
+      })
+      .catch(function() { gone.hidden = false; });
+  }
+
+  // The server decides who is signed in (hard rule 11): verify first.
+  var ready = C && C.verify ? Promise.resolve(C.verify()).catch(function() {}) : Promise.resolve();
+  ready.then(function() {
+    var cat = C && C.catalogue ? C.catalogue() : Promise.resolve({});
+    return Promise.all([readOwn(), cat]);
+  }).then(function(r) {
+    row = r[0]; cards = r[1] || {};
+    if (row) showOwn(); else showShared();
+  }).catch(showShared);
 })();
 </script>
 `} />
