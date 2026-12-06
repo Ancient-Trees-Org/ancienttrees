@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 night run (retry in the 14:00 UTC window): shelf checked again, nothing to write
+
+- No claims standing. 0 READY leads. `passcheck.py --pending`: only two verified trees still need a story (taiwan, wexford_001), under the 15-tree minimum for a write pass; every other file there is stale (already published) or duplicates/id clashes with live trees (alpujarras, bristol, cardiff, coimbra, cordoba, croatia, cyprus, denver, granada, wolverhampton) that need a by-hand fold, not a story. Own research stays paused, so no verify dispatch.
+- health.py clear, reader backlog empty, no reader words waiting (3 mail sentences wait for the sender's yes), recognise --stuck empty, enrich nothing to do. pagegaps: 3 park and 4 species intros, all behind the strict cut; left alone again.
+- Left for a session: the stale `*-verified.json` files and the id-clash/duplicate entries listed by `passcheck.py --pending` could be folded into leads and deleted.
+
 ## 2026-12-06 night run (14:00 UTC window): nothing to publish, smoke red was a one-off
 
 - Rung 2: smoke failed at 13:21 on the signed-in save check at /aarhus/black-locust-on-moesgards-mound.html (4 checks, all signed-in). The next scheduled run (13:50) passed, so the failure was one failed session, not the page. Not a change to the test. If it comes back, it is the page's fault until reproduced.
