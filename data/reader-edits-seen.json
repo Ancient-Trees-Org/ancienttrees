@@ -1607,6 +1607,22 @@
     "species": null
    }
   },
+  "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803": {
+   "seen_at": "2026-12-06T14:14:41",
+   "tree": "sarcedo/scd_001",
+   "values": {
+    "age": "200",
+    "girth_cm": 30,
+    "lat": 45.715086,
+    "lng": 11.53305,
+    "months": [
+     12
+    ],
+    "name": "Franco Antonio Battistello’s tree",
+    "note": null,
+    "species": "London Plane"
+   }
+  },
   "4b492b05-4ce4-46ec-8151-2c49e234334f": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "coeur-dalene/coe_002",
