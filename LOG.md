@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (fourth attempt, same window): nothing new
+
+- Same state as the earlier attempts: no claims, 0 READY leads, only taiwan and wexford_001 awaiting a story (under the write-pass minimum), enrich and recognise --stuck empty, reader words clear. Own research paused. No trees added, product unchanged.
+
 ## 2026-12-06 night run (third attempt, same window): same shelf, still nothing to write
 
 - Pulled, no claims standing, 0 READY leads, `passcheck.py --pending` unchanged (stale files and id clashes only). health.py clear, reader backlog empty, no open code-audit rows, enrich and recognise --stuck empty. Own research paused, so no verify dispatch. No trees added; nothing changed in the product.
