@@ -737,6 +737,28 @@
    "agreed": null
   },
   {
+   "id": "sight:7cef7950-82d8-4521-9eb6-01ea2fd7d532",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig on a Carpet of Roots",
+   "city": "Fort Lauderdale",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/7cef7950-82d8-4521-9eb6-01ea2fd7d532.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Leaf close-up of the fig from the reader who added it, at the pin; in the gallery behind the whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

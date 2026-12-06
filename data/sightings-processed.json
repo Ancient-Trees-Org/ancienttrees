@@ -10171,6 +10171,18 @@
    "date": "2026-12-06",
    "tree_id": "nyc_003",
    "reason": "duplicate: the same frame as d9b79849, sent again"
+  },
+  "7cef7950-82d8-4521-9eb6-01ea2fd7d532": {
+   "outcome": "added",
+   "date": "2026-12-06",
+   "tree_id": "ftl_017",
+   "city_slug": "fort-lauderdale",
+   "file": "ftl_017-the-fig-on-a-carpet-of-roots-7cef7950.jpg",
+   "reason": "Close-up of the fig's leaves against its pale lichen-spotted limbs, sent by the reader who added the tree, at its pin (0 m). Belongs in the gallery, not the lead: the lead shows the whole tree. Species seen: broad leathery oval Ficus leaves with pale midrib, smooth grey fig limbs. Fits the descripti",
+   "lat": 26.129269751668,
+   "lon": -80.2243655165605,
+   "extras": 0,
+   "pin_checked": "2026-12-06"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

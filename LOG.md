@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 reader judge: a fourth photograph of the Fort Lauderdale root-mat fig
+
+- **Live**: the reader who added The Fig on a Carpet of Roots (ftl_017) sent another photograph from its pin: a close-up of its broad leaves against pale, lichen-spotted limbs. It is in the tree's gallery. The whole-tree photograph still leads.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback, further photographs or readers' words, and nothing is over 24 hours. The 33 bare `lead` rows are still the owner account's own photos. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-06 session: build 49 carries "Which one is it?" on the iPhone (Hidde: "Ja, zo doen")
 
 - **What changed in the app (iPhone, next build)**: Android's redesign of 2026-12-01 is now on the iPhone too. Within 80 m of one of our trees the list leads ("Which one is it?"); further away the screen says "A new tree?" and offers the closest trees under "Or is it one of ours?". The search is always there, and the green "Add new tree" button sits at the foot. "I'm not sure which" no longer ends the flow: it goes to the tree page with the shortlist, "Anything that tells it apart?" and Send, then the old thank-you.
