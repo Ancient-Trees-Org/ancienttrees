@@ -529,6 +529,50 @@
    "agreed": null
   },
   {
+   "id": "sight:3d34fb7b-83d2-44eb-be9b-8b7aa38dd9c6",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Tulip Trees of Nolenspark",
+   "city": "Maastricht",
+   "species": "Tulip Tree (Liriodendron tulipifera)",
+   "photo": "out/sightings/3d34fb7b-83d2-44eb-be9b-8b7aa38dd9c6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tulip Tree (Liriodendron tulipifera)"
+   },
+   "verdict": "publish",
+   "reason": "The pair of bare tulip trees by the park path, 9 m from our pin; first photograph of maa_010",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a1073290-2bb6-4337-b8db-0732417b91ad",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "Waverley Abbey Yew",
+   "city": "Farnham",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/a1073290-2bb6-4337-b8db-0732417b91ad.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 74,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "The whole yew in one frame on the abbey lawn; leads frn_001, the earlier roots close-up moves to its gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

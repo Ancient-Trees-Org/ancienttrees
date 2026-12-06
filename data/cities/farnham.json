@@ -53,20 +53,35 @@
       "access": "Free. English Heritage manages Waverley Abbey and admits visitors at any reasonable time during daylight hours, no entrance fee. A roughly 350m walk across a field (uneven ground, a kissing gate, and grazing cattle) leads to the ruins where the yew stands; small on-site car park.",
       "transport": "About a 5 minute walk from the on-site car park; Farnham railway station is roughly 3km away, with the abbey otherwise reached by car or bus plus a short walk.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew.jpg",
+        "url": "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew-a1073290.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
-        "taken_month": 7,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
         "source": "contributor",
-        "contributor_user_id": "p_5329d52ff075fc126d002f6b",
-        "sighting_id": "5b6f9f17-f09e-4c50-abaa-a5126f6ffb76",
-        "note": "Photographed by a reader and sent through the app (2021-07-27); a viewing pass approved it on 2026-11-15: The Waverley Abbey Yew's base: many stems rising from a mound of roots arching over the ground, under the yew's crown. Daylight, colour, the tree is the whole subject. Species seen: Yew: flat dark-green needles in two ranks, reddish flaking bark on fluted stems and roots. Fits the description: Multi-stemmed yew with a spectacular skirt of raised roots spreading over the ground in open grassland, as described.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_fd89d7d99516a838ba581aef",
+        "sighting_id": "a1073290-2bb6-4337-b8db-0732417b91ad",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The whole yew in one frame: a vast dark dome on the abbey lawn, roots spreading at its foot, a fragment of the ruined stonework at right. Shows the tree better than the current lead (a close-up of the roots), so it leads and the roots photo moves into the gallery. Species seen: dense dark evergreen needle foliage in a broad low dome, short massive multi-stemmed base, typical old yew. Fits the description: a broad multi-stemmed yew on grass among the Waverley Abbey ruins, stonework beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "confirmed"
+      "location_precision": "confirmed",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 7,
+          "source": "contributor",
+          "contributor_user_id": "p_5329d52ff075fc126d002f6b",
+          "sighting_id": "5b6f9f17-f09e-4c50-abaa-a5126f6ffb76",
+          "note": "Photographed by a reader and sent through the app (2021-07-27); a viewing pass approved it on 2026-11-15: The Waverley Abbey Yew's base: many stems rising from a mound of roots arching over the ground, under the yew's crown. Daylight, colour, the tree is the whole subject. Species seen: Yew: flat dark-green needles in two ranks, reddish flaking bark on fluted stems and roots. Fits the description: Multi-stemmed yew with a spectacular skirt of raised roots spreading over the ground in open grassland, as described.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }

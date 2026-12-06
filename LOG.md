@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 reader judge: first photograph of Maastricht's tulip trees, Waverley yew led by a whole-tree view
+
+- **Live**: a reader's photograph of The Tulip Trees of Nolenspark (maa_010, Maastricht) is now its lead photo, the first it has had. It shows the pair of tall bare trunks side by side by the park path in grey winter daylight, 9 m from our pin.
+- **Live**: a reader's photograph of the Waverley Abbey Yew (frn_001, Farnham) shows the whole dark dome of the yew on the abbey lawn with ruined stonework beside it. It now leads the page. The earlier reader's close-up of the roots moves into the gallery (the best photo leads).
+- No copyright notices, reports, note checks, reader edits, tips or feedback waiting; no further photographs, and no reader words left to quote. The same 33 old `lead` rows (owner-account test photos, retired Nara trees) are still not counted by reader_backlog.py, so I left them alone.
+
 ## 2026-12-06 reader judge: Leamington's Japanese Oak has its first photograph
 
 - **Live**: a reader's photograph of The Japanese Oak in Jephson Gardens (lsp_003, Royal Leamington Spa) is now its lead photo. It shows the whole evergreen oak in daylight on the bank above the steps, glossy leaves green in December; species and description match. The tree had no photograph before. Its approximate pin moved 10 m to the photo's GPS fix and is now confirmed; filed under December.
