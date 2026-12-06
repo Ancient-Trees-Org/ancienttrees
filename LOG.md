@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 reader judge: one thank-you filed, nothing else waiting
+
+- A reader replied to one of our mails with thanks and a line of Rumi; nothing to act on, closed `handled` (the digest shows the words whole).
+- No copyright notices, queue photographs, reports, note checks, reader edits, tips, further photographs or readers' words; nothing over 24 hours. The 33 bare `lead` rows are still the owner account's own photos.
+
 ## 2026-12-06 night run (restart after early stop): nothing left that a run may do
 
 No claims standing. leads.py --ready is 0. health.py exits 1 only on the iOS app run, still the two layout findings logged below (collect-identify 'Highlights' DRIFT, feed-author TRAIL), which need a Mac session to render. reader_words 0 notes (3 mail sentences wait for the sender's yes), recognise --stuck empty, no open rows in data/code-audit.json, pagegaps only names noindexed species and park pages. Own research is paused, so no verify or write pass. Shipped 0 trees; nothing was changed.
