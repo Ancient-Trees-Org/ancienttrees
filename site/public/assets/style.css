@@ -4485,6 +4485,10 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
    (data/save-on-photo.json), the name 20 bold with the story's first sentence
    under it, 15 and two lines, 10 below the photograph. */
 .fd-post { margin: 0 0 20px; }
+/* Post, 20, a hairline, 20, as both phones draw it (Feed.swift, Feed.kt; Hidde
+   2026-11-30, "Yes, build B": a post ends on its story, so without it the next
+   name read as the last post's). Edge to edge on a phone. */
+.fd-post::after { content: ""; display: block; height: 1px; margin-top: 20px; background: var(--hairline, rgba(0,0,0,0.10)); }
 .fd-post-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .fd-by { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0; }
 .fd-face { flex: none; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; font-size: 16px; }
@@ -4550,6 +4554,7 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
 
 @media (max-width: 800px) {
   .fd-face { width: 36px; height: 36px; font-size: 15px; }
+  .fd-post::after { margin-left: calc(-1 * var(--page-pad)); margin-right: calc(-1 * var(--page-pad)); }
   .fd-grid.vp-grid { gap: 12px; }
   .fd-grid .vp-col { gap: 16px; }
   .fd-person { flex-basis: 136px; }
