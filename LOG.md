@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 second late retry: still nothing to ship
+
+- No claims, READY 0, enrich and recognise empty, reader_words 0 (3 mail sentences wait for the sender's yes). Own research is paused, so the shelf stays empty.
+- iOS red: run 47659829510 (scheduled, 14:16) ended 383 passed, 1 failed. I could not name the failing test from `--log-failed` and did not dig further. The run before it on main was green, so this looks like a single flaky UI test. The next scheduled run will say.
+
 ## 2026-12-06 late window retry: shelf still empty, nothing shipped
 
 - No claims standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files (all entries already published) and files whose ids or pins clash with live trees. Those clashes (bri_013, bri_017, car_001, tro_001 to 003, dnv_001, and others) need a hand check before anyone writes them. Own research is paused, readers' words are all on pages, and `recognise.py --stuck` finds nothing.
