@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: the bodhi tree of Wat Jet Yod, Chiang Mai, is live
+
+A reader sent a sacred fig from Wat Jet Yod through the app, photographed from below with the photo's own GPS: a broad trunk on a white plinth, long low limbs carried on dozens of gilded props, people praying at its foot. Plainly special in its setting; live as chiang-mai/cnx_003 (Chiang Mai now 3 trees), confirmed pin, age "about 200 years, by a reader's estimate", December on the photo. Their second photo (the shrine under its limbs) is in the gallery; the whole-tree shot leads. The blue signs on the props are too small to read in the photo, so nothing is taken from them. No reports, note checks, reader edits, feedback or reader words waiting.
+
 ## 2026-12-06 night run (eighth attempt): ladder still empty
 
 No claims standing, READY 0, pending-story files are all stale or duplicates of live trees, reader words 0 (3 mail sentences wait for the sender's yes), enrich nothing, own research paused. Shipped 0 trees; nothing broken.

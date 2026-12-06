@@ -18,6 +18,46 @@
    "agreed": null
   },
   {
+   "id": "lead:fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "Wat Jet Yod",
+   "city": null,
+   "species": "Bodhi Tree",
+   "photo": "p_729e302d7f04d07965d7a3fc/FA3EBD10-6ED5-4987-AC09-DD6C65B32F99.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bodhi Tree"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad bodhi tree at Wat Jet Yod on a white plinth, long low limbs on dozens of gilded props, people praying at its foot; striking in its temple setting, GPS fix from the photo. Live as chiang-mai/cnx_003, age 200 as the reader's estimate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "Wat Jet Yod",
+   "photo": "p_729e302d7f04d07965d7a3fc/FA3EBD10-6ED5-4987-AC09-DD6C65B32F99.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed 2026-12-06: the whole bodhi tree on its white plinth, long limbs on dozens of gilded props, daylight, colour. Lead photograph of chiang-mai/cnx_003 under the closed list (Hidde, 2026-11-17).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

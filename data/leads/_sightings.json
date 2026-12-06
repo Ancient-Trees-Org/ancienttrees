@@ -16463,6 +16463,39 @@
    "seen": "2026-12-05",
    "judged": "2026-12-05",
    "published_as": "tauranga/tgr_002"
+  },
+  {
+   "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+   "user_id": "p_729e302d7f04d07965d7a3fc",
+   "mine": false,
+   "name": "Wat Jet Yod",
+   "unsure_among": null,
+   "species": "Bodhi Tree",
+   "age": "200",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 18.809005,
+   "longitude": 98.9714966666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_729e302d7f04d07965d7a3fc/FA3EBD10-6ED5-4987-AC09-DD6C65B32F99.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-06: the whole bodhi tree from below, a short broad trunk on a white stepped plinth breaking into many long limbs, dozens of gilded props leaning in under them, blue signs on the props too small to read, people praying in front and a white Buddha image at the right, blue sky, daylight, colour. Live as chiang-mai/cnx_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-06",
+   "judged": "2026-12-06",
+   "published_as": "chiang-mai/cnx_003"
   }
  ]
 }

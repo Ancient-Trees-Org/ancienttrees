@@ -126,6 +126,69 @@
         "sighting_id": "c1046494-aeff-40b3-81da-d0f3fc7ac3e4",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: a pale fig trunk made of fused roots that have grown round rounded brown lumps like boulders, a web of surface roots running over the ground to the kerb of a park road, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "cnx_003",
+      "name": "The Bodhi Tree of Wat Jet Yod",
+      "species": "Bodhi Tree (Ficus religiosa)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Wat Jet Yod (Wat Chet Yot), Superhighway Road, Chang Phueak, Chiang Mai",
+        "latitude": 18.809005,
+        "longitude": 98.9714966666667,
+        "neighbourhood": "Chang Phueak"
+      },
+      "how_to_recognise": "In the temple grounds: a broad bodhi tree on a white stepped plinth, its long low limbs held up by dozens of gilded props, with a white Buddha image and offering tables beside it.",
+      "access": "In the grounds of Wat Jet Yod, a working temple open to visitors in daytime. Dress modestly, with shoulders and knees covered.",
+      "story": "A reader sent us this tree from Wat Jet Yod, the temple on Chiang Mai's Superhighway named for the seven spires on its great chedi, and they know it as the temple's bodhi tree.\n\nA bodhi tree is a sacred fig, Ficus religiosa, the kind of tree the Buddha is said to have sat beneath, and in Thailand one standing in a temple ground is honoured rather than simply admired. This one shows it. The trunk is short and broad and rises from a white stepped plinth, then breaks almost at once into a dozen long limbs that run out low over the paving in every direction before turning up into a high, airy crown of heart-shaped leaves. Under those limbs stand dozens of gilded props, leaning in like spokes, so many that the tree seems to rest in a golden cage. Small blue signs hang on some of them. In the reader's photograph people stand with flowers in their hands and kneel to pray at its foot, beside a white Buddha image.\n\nThe reader puts it at about 200 years old. That is their figure, not one we have seen in a source; if you know what the temple says about its age, tell us here.\n\nWalk all the way round the plinth, and look up through the props into the crown.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+        "date": "2026-12-06"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+        "moved_m": 0,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-06 reader judge: sent by a reader (fa3ebd10-6ed5-4987-ac09-dd6c65b32f99, through the app). Photograph viewed: the whole bodhi tree from below, a short broad trunk on a white stepped plinth breaking into many long limbs, dozens of gilded props leaning in under them, blue signs on the props too small to read, people praying in front and a white Buddha image at the right, blue sky, daylight, colour. The blue signs on the props are too small in the photograph to read, so nothing is taken from them. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Wat Jet Yod', species 'Bodhi Tree', age '200', girth None cm, note ''. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cnx_003-bodhi-tree-of-wat-jet-yod.jpg",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 987,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_729e302d7f04d07965d7a3fc",
+        "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: the whole bodhi tree from below, a short broad trunk on a white stepped plinth breaking into many long limbs, dozens of gilded props leaning in under them, blue signs on the props too small to read, people praying in front and a white Buddha image at the right, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 994,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_729e302d7f04d07965d7a3fc",
+          "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
