@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (fifth attempt): ladder empty, nothing taken
+
+prepare.py: READY 0, enrich nothing to do, own research paused. health.py green, reader backlog empty, no new tree notes, 63 mail drafts still open so no sourcing. Page gaps are the same 4 species and 3 park intros the strict cut hides from Google. Shipped 0 trees; nothing broken.
+
 ## 2026-12-06 night run (fourth attempt): ladder empty again
 
 Same finding as the earlier attempts: no claims, READY 0, health green, reader words 0, enrich and recognise empty, every SPEED and CODE row fixed. Page gaps are species and park pages Google would not see under the strict cut. Own research is paused. Shipped 0 trees; nothing broken.
