@@ -36,9 +36,17 @@ final class ScreenDepthTests: XCTestCase {
     /// for a calibration run.
     static let stack = Int(ProcessInfo.processInfo.environment["SCREEN_DEPTH_STACK"] ?? "") ?? 96 * 1024
 
+    /// The root view's allowance. ContentView is built once, at launch, when the
+    /// main thread's stack is nearly all free; the stack that ran out under build
+    /// 47's TreeDetail was what was left deep inside a navigation push. On iOS 26.5
+    /// (2026-12-06, iPhone SE simulator) ContentView needs between 112 and 128 KB
+    /// while build 47's TreeDetail needs between 96 and 112, so one limit for both
+    /// either misses the old crash or fails today's app. The root gets 256 KB.
+    static let rootStack = 256 * 1024
+
     private var names: [String] = []
 
-    private func check<V: View>(_ type: V.Type) {
+    private func check<V: View>(_ type: V.Type, stack: Int = ScreenDepthTests.stack) {
         let label = String(describing: type)
         // Said before the attempt: when the process dies, the log's last line
         // names the view that was too deep.
@@ -49,7 +57,7 @@ final class ScreenDepthTests: XCTestCase {
             described = String(reflecting: V.Body.self)
             done.signal()
         }
-        thread.stackSize = Self.stack
+        thread.stackSize = stack
         thread.start()
         XCTAssertEqual(done.wait(timeout: .now() + 30), .success, "\(label): building its body type did not finish")
         names.append("\(label) \(described.count)")
@@ -70,7 +78,7 @@ final class ScreenDepthTests: XCTestCase {
         check(CollectView.self)
         check(CollectedTile.self)
         check(CollectionView.self)
-        check(ContentView.self)
+        check(ContentView.self, stack: Self.rootStack)   // the root, built at launch
         check(ContributeView.self)
         check(CountryFlag.self)
         check(CountryList.self)

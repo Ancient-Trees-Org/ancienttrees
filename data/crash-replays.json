@@ -30,7 +30,7 @@
         {"signature": "exit on screen after tree_saved", "builds": ["47"]}
       ],
       "caught_by": ["ios:depth:ScreenDepthTests", "ios:source:test_treedetail_depth"],
-      "proven": "2026-12-06: ScreenDepthTests at 96 KB crashes on b52273926^ (build 47's TreeDetail, twice) and passes on main (all 102 screens); main's TreeDetail needs 80 to 96 KB, build 47's 96 to 128."
+      "proven": "2026-12-06: ScreenDepthTests at 96 KB crashes on b52273926^ (build 47's TreeDetail, twice) and passes on main (all 102 screens); main's TreeDetail needs 80 to 96 KB, build 47's 96 to 128. iOS 26.5 (2026-12-06): build 47's TreeDetail crashes at 96 and builds at 112; main's ContentView needs 112 to 128, so the root view (built at launch, stack nearly all free) gets its own 256 KB and every other screen passes at 96 on iOS 26.5 and 18.6."
     },
     {
       "id": "ios-pushed-page-without-account",
