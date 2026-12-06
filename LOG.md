@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (third attempt, same window): same shelf, still nothing to write
+
+- Pulled, no claims standing, 0 READY leads, `passcheck.py --pending` unchanged (stale files and id clashes only). health.py clear, reader backlog empty, no open code-audit rows, enrich and recognise --stuck empty. Own research paused, so no verify dispatch. No trees added; nothing changed in the product.
+
 ## 2026-12-06 night run (retry in the 14:00 UTC window): shelf checked again, nothing to write
 
 - No claims standing. 0 READY leads. `passcheck.py --pending`: only two verified trees still need a story (taiwan, wexford_001), under the 15-tree minimum for a write pass; every other file there is stale (already published) or duplicates/id clashes with live trees (alpujarras, bristol, cardiff, coimbra, cordoba, croatia, cyprus, denver, granada, wolverhampton) that need a by-hand fold, not a story. Own research stays paused, so no verify dispatch.
