@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (07:49 UTC window): nothing useful to do
+
+Nothing changed in the product. Health was clear, with no reader backlog, no open bugs and no crashes. One new tree note (the Alexandria sweet gum, wdc_040) was flagged as doubting the species, but it doubts nothing, so I left it up and marked it read. `reader_words.py`, `recognise.py --stuck` and enrich all came back empty. Own research is paused, there are 0 leads ready to write, and data/code-audit.json has no open rows. No claims made, no trees added.
+
 ## 2026-12-06 reader judge (third look, 06:26 UTC): still nothing new
 
 Nothing waited: 0 queue photographs, 0 waiting reader leads (the 33 open `lead` rows are our own account's), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, nothing over 24 hours. The photograph for tip:2200 (the Hong Kong banyan by the Pak Tai Temple) is still not on this machine, so it stays unjudged. The plan from the second look stands: if it has not arrived by 2026-12-07 06:01 UTC, record it as a lead in data/leads/hong-kong.json and close tip:2200 as `lead`.
