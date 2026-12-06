@@ -115,7 +115,7 @@
         "48"
       ],
       "answered_at": "2026-12-05",
-      "what": "One abnormal exit (2026-12-05 17:53 UTC, iOS 27 beta, build 48): six minutes of normal use (a tree opened, five pins tapped, brq_008 opened at 17:48:15), then five minutes with nothing measured, then app_open at 17:53 reporting the earlier process gone. The gap with no events points to the app sitting idle or in the background and the system ending the process (memory pressure on an OS beta), not a crash on a screen: no MetricKit report, no $exception, no trace, and the tree views it touched (vie_*, brq_008) are ordinary trees, not the TreeDetail stack overflow. Looked into 2026-12-05 from the report alone, no cause found; a repeat on a release OS rings again."
+      "what": "One abnormal exit (2026-12-05 17:53 UTC, iOS 27.2.1, build 48, Vienna): a tree opened, five pins tapped in quick succession, brq_008 opened at 17:48:15, then the process ended; the next app_open at 17:53 sent a $exception with the same trace as Berlin, Ottawa and the 12-04 22:36 phone: Fatal error No Observable object of type Account found @ main. So the fourth case of build 48's one crash after rapid pin taps and tree opens, not an idle kill (corrected 2026-12-06; the first reading missed the $exception sent at relaunch). Fixed for build 49 by .appObjects(self) on every navigationDestination in ContentView.stack()."
     },
     {
       "platform": "ios",
