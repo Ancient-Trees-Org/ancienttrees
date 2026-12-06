@@ -1,0 +1,75 @@
+{
+  "city": "Sarcedo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Sarcedo is a small comune at the foot of the hills north of Vicenza, in the Veneto, where the plain starts to rise towards the Asiago plateau. A reader sent us a plane tree from its hamlet of Camerine: a lone tree in a mown meadow below Via Costa, its round crown turned rust-brown in December, which they put at about 200 years old. We know neither its girth nor its story yet, and we would like to.",
+  "meta_description": "A lone plane tree below Via Costa in Camerine, Sarcedo, in the province of Vicenza, sent by a reader: where to see it and what we know so far.",
+  "hero_tree_id": "scd_001",
+  "oldest_tree_id": "scd_001",
+  "trees": [
+    {
+      "id": "scd_001",
+      "name": "The Plane of Via Costa",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Seen from Via Costa, Camerine, Sarcedo, Vicenza",
+        "latitude": 45.7150862273255,
+        "longitude": 11.5330496616769,
+        "neighbourhood": "Camerine"
+      },
+      "story": "A reader on Via Costa, a country lane in the hamlet of Camerine above Sarcedo, in the province of Vicenza, looked down the slope on a clear December morning and sent us this plane tree.\n\nIt stands alone in a mown meadow below the lane, and that is what makes it. Nothing crowds it, so it has grown the shape a plane takes when it is given a whole field, one trunk opening low into a great round dome of limbs nearly as wide as it is tall. In the reader's photograph the leaves have gone the colour of rust and are still hanging on, while the pale, flaking limbs show white through them, the patchwork bark that gives a plane away from far off. Behind it the ground runs on into a valley, with wooded hills and scattered houses on the far side.\n\nThe reader puts it at about 200 years old. That is their estimate; we have no measurement or record of its planting yet. If you know who planted it, or have put a tape round its trunk, tell us here and we will add your figures.\n\nCome on a clear morning in late autumn, as the reader did, and look down on it from the lane while the low sun lights the whole crown.",
+      "how_to_recognise": "A lone plane in a mown meadow just below Via Costa, its round crown nearly as wide as it is tall and its pale limbs showing white through the leaves, a row of old vines along the lane's edge.",
+      "access": "Seen from Via Costa, the lane above it, where the reader stood. The meadow looks private; we have not confirmed who owns it, so enjoy it from the lane.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
+        "date": "2026-12-06"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
+        "moved_m": 0,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood on Via Costa to photograph this tree from the lane; the tree stands in the meadow just below it. The photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-06 reader judge: sent by a reader through the app (sighting 4b2edbe1-5c4b-45d3-882d-1d2bf1f29803, photo taken December 2026, location from the phone's own fix). Photograph viewed: a broad lone plane in a mown meadow below a country lane, its round crown of rust-brown leaves still on the tree, pale flaking limbs showing white through them, old vines and a wire along the lane in front, a valley and wooded hills with houses behind, clear blue sky, daylight, colour. Named by the app after the reader's account, so the page carries a name of ours; the reader gave species 'London Plane', age '200' and girth 30 cm. The girth cannot be right for the tree in the photograph (it would be a sapling), so it is left off the page as a likely slip. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). OpenStreetMap puts the fix on Via Costa, Camerine, Sarcedo: a public lane, so the tree is seen from public ground (pin on the viewing spot, CLAUDE.md hard rule 10). Published under the closed list for a reader's tree (Hidde, 2026-11-17; 2026-11-24, a big tree in autumn colour alone on a lawn is special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/scd_001-plane-of-via-costa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7e1250f63d130d176a598704",
+        "sighting_id": "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); viewed and approved on 2026-12-06: a broad lone plane in a mown meadow below a country lane, its round crown of rust-brown leaves still on the tree, pale flaking limbs showing white through them, old vines and a wire along the lane in front, a valley and wooded hills with houses behind, clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A lone plane tree below Via Costa in Camerine, Sarcedo, in the province of Vicenza, sent by a reader: where to see it and what we know so far.",
+  "question_answer": "The Plane of Via Costa stands alone in a meadow just below Via Costa in Camerine, a hamlet of Sarcedo in the province of Vicenza. It is seen from the lane.",
+  "question_context": "A reader on Via Costa, a country lane in the hamlet of Camerine above Sarcedo, in the province of Vicenza, sent us this plane tree on a clear December morning. It stands alone in a mown meadow just below the lane, and because nothing crowds it, it has grown the shape a plane takes when it is given a whole field, one trunk opening low into a great round dome of limbs nearly as wide as it is tall. In the reader's photograph its leaves have turned the colour of rust and are still on the tree, while the pale, flaking limbs show white through them, the patchwork bark that gives a plane away from far off. The reader puts it at about 200 years old; that is their estimate, and we have no measurement or record of its planting yet. If you know its story or have measured its trunk, tell us on its page. It is seen from Via Costa, where the reader stood; the meadow looks private, so enjoy it from the lane. Late autumn, when the crown turns, is when it shows best.",
+  "faq": [
+    {
+      "q": "Where is the Plane of Via Costa?",
+      "a": "In a meadow just below Via Costa in Camerine, a hamlet of Sarcedo in the province of Vicenza, in the Veneto."
+    },
+    {
+      "q": "Can I visit the Plane of Via Costa?",
+      "a": "It is seen from Via Costa, the lane above it, where the reader who sent it stood. The meadow looks private, so enjoy it from the lane."
+    },
+    {
+      "q": "How old is the Plane of Via Costa?",
+      "a": "About 200 years, by the estimate of the reader who sent it. We have no measurement or planting record yet."
+    }
+  ]
+}

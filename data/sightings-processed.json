@@ -10129,8 +10129,14 @@
    "pin_checked": "2026-12-06"
   },
   "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-06"
+  },
+  "309768e5-4f6c-4cd2-960c-dd541166f8bc": {
+   "outcome": "rejected",
+   "date": "2026-12-06",
+   "tree_id": "par_030",
+   "reason": "No tree in frame: a large, recently cut stump in a mulched bed beside a lamp post, with the Sacre-Coeur and the Place Saint-Pierre carousel behind. It may be where a tree of the square was felled; the City of Paris tree-work programmes list fellings in Square Louise Michel in 2025 and May 2026 (a ro"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

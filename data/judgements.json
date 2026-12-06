@@ -573,6 +573,57 @@
    "agreed": null
   },
   {
+   "id": "sight:309768e5-4f6c-4cd2-960c-dd541166f8bc",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Horse Chestnut of Square Louise Michel",
+   "city": "Paris",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/309768e5-4f6c-4cd2-960c-dd541166f8bc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut (Aesculus hippocastanum)"
+   },
+   "verdict": "hold",
+   "reason": "Photograph viewed: no tree in frame, a large cut stump by the carousel below the Sacre-Coeur. Rejected as a photo. Paris felled other species in Square Louise Michel in 2025 and May 2026; the coordinate is our own pin, so the stump is not tied to par_030. Tree kept, noted in verify_notes; a second account retires it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "Franco Antonio Battistello’s tree",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_7e1250f63d130d176a598704/4B2EDBE1-5C4B-45D3-882D-1D2BF1F29803.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 30,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.059,
+    "via": "girth",
+    "note": "6% of the genus reference (512 cm, n=2, max 512)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad lone plane in a mown meadow below Via Costa, Camerine, Sarcedo, crown rust-brown in December, pale limbs, daylight, colour. Phone fix on the public lane; seen from public ground. A big tree alone in autumn colour is special. Live as sarcedo/scd_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

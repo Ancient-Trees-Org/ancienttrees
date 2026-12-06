@@ -16705,6 +16705,39 @@
    "seen": "2026-12-06",
    "judged": "2026-12-06",
    "published_as": "cimadolmo/cmd_001"
+  },
+  {
+   "sighting_id": "4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
+   "user_id": "p_7e1250f63d130d176a598704",
+   "mine": false,
+   "name": "Franco Antonio Battistello’s tree",
+   "unsure_among": null,
+   "species": "London Plane",
+   "age": "200",
+   "girth_cm": 30,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.7150862273255,
+   "longitude": 11.5330496616769,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7e1250f63d130d176a598704/4B2EDBE1-5C4B-45D3-882D-1D2BF1F29803.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-06: a broad lone plane in a mown meadow below a country lane, its round crown of rust-brown leaves still on the tree, pale flaking limbs showing white through them, old vines and a wire along the lane in front, a valley and wooded hills with houses behind, clear blue sky, daylight, colour. Seen from the public lane Via Costa. Live as sarcedo/scd_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-06",
+   "judged": "2026-12-06",
+   "published_as": "sarcedo/scd_001"
   }
  ]
 }

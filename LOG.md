@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 reader judge: a lone plane at Sarcedo (Vicenza), a stump photographed for a Paris chestnut
+
+- **Live**: The Plane of Via Costa (sarcedo/scd_001), a new one-tree place. The reader's photograph shows a broad plane alone in a mown meadow below Via Costa in Camerine, Sarcedo, with its round crown rust-brown in December. They put it at about 200 years old, and the page gives that as their estimate. Their phone's fix is on the public lane, so the pin marks the viewing spot and `access` says the meadow looks private. The girth they gave (30 cm) cannot fit this tree, so it stays off the page and is noted in verify_notes. The app had named the tree after the reader, so it carries a name of ours instead. The congratulation mail goes once the deploy puts it in the feed.
+- **Rejected photo, tree kept**: a reader's photograph sent for The Horse Chestnut of Square Louise Michel (par_030, Paris) shows no tree, only a large recently cut stump by the carousel below the Sacre-Coeur. Its coordinate is our own pin, not a fix. The City of Paris tree-work programmes list fellings in that square in 2025 and May 2026, all of other species (robinia, maple, willow, beech, fig, sophora), so the stump is not tied to our chestnut. The tree stays, with the doubt in its verify_notes. A second account, or a photograph of the empty spot where it stood, retires it the same day.
+- No copyright notices, reports, note checks, reader edits, tips, feedback or further photographs waiting; no reader words left to quote.
+
 ## 2026-12-06 night run (fourth attempt, same window): nothing new
 
 - Same state as the earlier attempts: no claims, 0 READY leads, only taiwan and wexford_001 awaiting a story (under the write-pass minimum), enrich and recognise --stuck empty, reader words clear. Own research paused. No trees added, product unchanged.

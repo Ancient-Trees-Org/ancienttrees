@@ -1270,7 +1270,7 @@
         "kind": "flowers"
       },
       "height_m": 21.0,
-      "verify_notes": "Height 21.0 m from the paris-arbres-remarquables register, matched on our own pin (0 m away).",
+      "verify_notes": "Height 21.0 m from the paris-arbres-remarquables register, matched on our own pin (0 m away). 2026-12-06 reader judge: a reader sent a photograph through the app for this tree (sighting 309768e5, coordinate = our own pin, no fix, no note) showing a large, recently cut stump in a mulched bed by a lamp post, the Sacre-Coeur and the Place Saint-Pierre carousel behind. Not tied to this tree: the City of Paris tree-work programmes list fellings in Square Louise Michel in April-May 2025 (a robinia and a maple) and May 2026 (a robinia, willow, beech, fig and sophora), no horse chestnut named. Unconfirmed; a second account or a photograph of the empty spot retires it the same day.",
       "official_register": {
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 112503",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/112503.pdf"
