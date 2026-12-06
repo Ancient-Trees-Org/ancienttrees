@@ -40,7 +40,6 @@ import { editMapScript } from "../../lib/map-page-script";
 import { EDIT_TREE_JS } from "../../lib/edit-tree-js";
 import { DOWNSIZE_JS } from "../../lib/image-downsize-js";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
-import { SHEET_JS } from "../../lib/sheet-js";
 const canonical = `${BASE_URL}/t`;
 const U = ui("en");
 const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
@@ -140,7 +139,7 @@ const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
     </div>
   </Sheet>
 
-<Fragment slot="scripts" set:html={editMapScript() + TREE_ACTIONS_JS + DOWNSIZE_JS + SHEET_JS + EDIT_TREE_JS + `
+<Fragment slot="scripts" set:html={editMapScript() + TREE_ACTIONS_JS + DOWNSIZE_JS + EDIT_TREE_JS + `
 <script>
 (function() {
   var SB = "${SUPABASE_URL}", KEY = "${SUPABASE_KEY}";
