@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-06 session: the daily digest lands again
+
+- **Fixed** (data-digest.yml): the 07:48 and 08:55 runs built the entry, then lost it at the push. The log trim had clashed with another run's LOG.md line, and the retry loop kept pulling on top of a half-finished rebase. A clash now undoes that day's trim of LOG/CURATION/REVIEW (it runs again tomorrow) and the digest still lands. A dispatched run went green with it.
+- **Why it was late**: GitHub delivers the overnight crons 7 to 9 hours late (first at 07:48 and 08:01 UTC on 12-05 and 12-06), and no knock from supabase/digest-clock.sql arrived, so that clock is not running. FOR HIDDE: paste supabase/digest-clock.sql in the SQL editor.
+
 ## 2026-12-06 session: Pine Island leads with its reader's photograph, and a check so a reader's photo is never left off
 
 **Connemara, Pine Island, Derryclare Lough (pin_001)**: the reader who tipped it on 2026-11-15 sent their own photograph of the island with the Twelve Bens behind. The judge left it off then ("no EXIF, island small in frame") and a Commons photo led. Hidde saw it today: "thats a beautiful photo!!!!". It now leads, and the Commons photo moved to the gallery. **Learned as a check**: preflight `check_a_published_readers_photo_is_on_the_page()` refuses a reader tree that went live without the reader's own photograph, unless the lead's `photo_unused` names a closed reason (duplicate, not_theirs, not_a_photograph, wrong_subject, retired, waits_for_their_yes). A sweep found 12 such trees: Pine Island was the only real miss, and the other 11 were tagged (duplicates, screenshots, a poster, Street View, an archival print, a retired tree, a yes still owed). BRIEF_READER_JUDGE.md says it in one line. Also for the RTE interview: drafts/rte-mooney-prep-2026-12-06.md was rewritten with the 62 new Irish trees and today's numbers (131 Irish phones).
