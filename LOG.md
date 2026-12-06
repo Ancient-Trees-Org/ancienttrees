@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 third night attempt: still nothing to do
+
+I pulled and checked claims first. None stand. `leads.py --ready` is 0, health is green and nothing a reader sent has waited over 24 hours. `passcheck.py --pending` lists only stale files, duplicates of live trees under other ids, and id clashes (Cyprus, Croatia, Cardiff, Bristol, Denver). Fixing those is housekeeping, so I left them. `pagegaps.py` shows 4 species and 3 parks, all under the strict cut, so I made no new pages. No trees were added.
+
 ## 2026-12-06 second night attempt: nothing to do, said plainly
 
 A retry in the same window. Rungs 1 and 2 are clear (backlog empty, health green, no claims standing). 0 leads are ready to write. The verified-but-unpublished shelf is stale files, duplicates of live trees under other ids, and id clashes. None of them can be written as they are, and sorting them out is housekeeping, not new coverage. `enrich.py --next` and `recognise.py --stuck` found nothing. The only page gaps are 4 noindexed species and 3 parks, so I left them. Contact sourcing stays paused while batches are open. No trees were added.
