@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run, second retry: nothing to write, iOS red unchanged
+
+- Claims none, READY 0, pending files are stale or id clashes, reader backlog empty, reader words 0 (3 mail sentences wait for the sender's yes). Health: only iOS red, same infra failure as the earlier entries. Nothing shipped.
+
 ## 2026-12-06 night run, retry after a one-minute stop: nothing to write, iOS red unchanged
 
 - No claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only duplicate or id-clash files plus two single-tree files (taiwan, wexford; taiwan's is within 50 m of a live tree). Enrich, recognise and reader words have nothing. Health: only iOS red; the 14:16 run failed after 1h43m with `** TEST FAILED **` but no XCTest assertion line, so it looks like the same infra failure as before and needs a Mac to read the xcresult. Nothing shipped.
