@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (seventh attempt, same window): nothing useful to do
+
+Nothing changed in the product. Pulled, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` again shows only taiwan (1) and wexford (1; its pin is in Bunclody, held for a bunclody slug) as real unwritten trees, under the six-candidate floor. The rest of the 384 are stale files, duplicates within 50 m of live trees, or ids that collide with live ones. Own research is paused. No trees added.
+
 ## 2026-12-06 night run (sixth attempt, same window): nothing useful to do
 
 Nothing changed in the product. Same picture as the fifth attempt: no claims, 0 READY leads, health clear, no reader backlog, `reader_words.py`, `recognise.py --stuck` and enrich empty, code-audit has no open rows. The only verified-unwritten files are 2 single entries (taiwan, wexford), under the six-candidate floor, and the rest of the 384 are stale or duplicates. Own research paused. No trees added.
