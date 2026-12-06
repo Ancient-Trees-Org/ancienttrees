@@ -130,13 +130,10 @@
       "access": "Free, in open country at L'Aulet",
       "transport": "Vidreres, about 20 km south of Girona",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Freixe_de_l%27Aulet.jpg",
-        "license": "Attribution",
-        "attribution": "Generalitat de Catalunya, Departament de Territori i Sostenibilitat, via Wikimedia Commons",
-        "status": "approved",
-        "width": 250,
-        "height": 333,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -168,13 +165,10 @@
       "access": "Free, beside a public road junction",
       "transport": "Torrent, about 25 km east of Girona toward Palafrugell",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Llentiscle_de_Torrent.jpg",
-        "license": "Attribution",
-        "attribution": "Generalitat de Catalunya, Departament de Territori i Sostenibilitat, via Wikimedia Commons",
-        "status": "approved",
-        "width": 350,
-        "height": 229,
-        "taken_month": 8
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
