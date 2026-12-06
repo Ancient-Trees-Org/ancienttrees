@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (retry, 3 min): nothing to do, nothing claimed
+
+- Pulled, `passcheck.py --claims` empty, `leads.py --ready` 0, `--pending` shows only stale or id-colliding files plus 2 trees (taiwan, wexford) that need a story, not worth a pass. Own research is paused, reader backlog empty, health.py's only red is the iOS ScreenDepthTests crash already logged below (needs a session to edit ios.yml or re-calibrate). No trees shipped.
+
 ## 2026-12-06 night run (16:30 window): two app breakages answered, no trees
 
 - **Rung 2, Android crash fixed**: build 5 on Android 9 crashed with `AbstractMethodError` on `LocationListener.onProviderDisabled`: the position listener in MainActivity.kt was a SAM lambda, and below Android 11 the other callbacks are abstract. It is now an object with all four. Answered in data/crash-fixes.json, its catch in data/crash-replays.json (`scripts/test_android_location_listener.py`, flags a lambda or a missing callback; I did not watch it go red on the old form). Needs the next Android build to ship. For Hidde: next Android build carries fix for AbstractMethodError @ LocationManager$ListenerTransport.
