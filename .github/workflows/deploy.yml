@@ -187,8 +187,11 @@ jobs:
         run: python3 scripts/pagecheck.py
 
       - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
+          # Since v4 dot-folders are left out unless asked; .well-known holds
+          # the files that open ancienttrees.app links in the iPhone and Android apps.
+          include-hidden-files: true
           path: site/dist
           # Seven days, not the default one, so rollback.yml can put back a
           # build from earlier in the week without rebuilding.
@@ -206,7 +209,7 @@ jobs:
       # deploy. Thirty minutes until the photographs are made lighter.
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         with:
           timeout: 1800000
 

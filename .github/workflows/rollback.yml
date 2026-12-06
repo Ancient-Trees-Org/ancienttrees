@@ -64,8 +64,11 @@ jobs:
           test -f site/index.html
 
       - name: Upload it again
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
+          # Since v4 dot-folders are left out unless asked; .well-known holds
+          # the files that open ancienttrees.app links in the iPhone and Android apps.
+          include-hidden-files: true
           path: site
           retention-days: 7
 
@@ -78,4 +81,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
