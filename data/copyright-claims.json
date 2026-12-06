@@ -75,6 +75,123 @@
       "status": "asked",
       "decided": "2026-12-06",
       "why": "own audit 2026-12-06: same press-style shoot as cc-001, 700 px, people posing; reader asked whether they took it"
+    },
+    {
+      "id": "cc-003",
+      "submission": "own-audit-2026-12-06",
+      "taken_down": "2026-12-06",
+      "url": "https://ancienttrees.app/photos/dtr_001-the-strangler-fig-of-the-daintree-discovery-centre-4fe1cb00-x1.jpg",
+      "trees": [
+        "daintree/dtr_001"
+      ],
+      "removed": [
+        {
+          "city": "daintree",
+          "tree": "dtr_001",
+          "where": "lead",
+          "block": {
+            "url": "https://ancienttrees.app/photos/dtr_001-the-strangler-fig-of-the-daintree-discovery-centre-4fe1cb00-x1.jpg",
+            "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+            "attribution": null,
+            "status": "approved",
+            "width": 194,
+            "height": 260,
+            "source": "contributor",
+            "contributor_user_id": "p_216cd518521fbdf73dfba32c",
+            "sighting_id": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1",
+            "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+            "lead_since": {
+              "date": "2026-12-03",
+              "why": "best-photo pass 2026-12-03: lead dominated by a posing man, subject unclear; 1 the strangler fig itself clean"
+            }
+          }
+        }
+      ],
+      "sightings": [
+        "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1"
+      ],
+      "accounts": [
+        "p_216cd518521fbdf73dfba32c"
+      ],
+      "status": "asked",
+      "decided": "2026-12-06",
+      "why": "own audit 2026-12-06: 194 px extra photo beside the same reader's phone photo; reader asked"
+    },
+    {
+      "id": "cc-004",
+      "submission": "own-audit-2026-12-06",
+      "taken_down": "2026-12-06",
+      "url": "https://ancienttrees.app/photos/mlt_001-xemxija-old-carob-tree.jpg",
+      "trees": [
+        "malta/mlt_001"
+      ],
+      "removed": [
+        {
+          "city": "malta",
+          "tree": "mlt_001",
+          "where": "lead",
+          "block": {
+            "url": "https://ancienttrees.app/photos/mlt_001-xemxija-old-carob-tree.jpg",
+            "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+            "attribution": null,
+            "status": "approved",
+            "width": 365,
+            "height": 547,
+            "taken_month": 11,
+            "source": "contributor",
+            "contributor_user_id": "p_f9a2c5e54ba586d5faf7f49b",
+            "sighting_id": "1bdff60c-6ea7-4323-9cf5-fe703f69a248",
+            "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Gnarled old carob behind a wall with the plaque, small file but the tree is plain. Species seen: old carob, twisted trunk, glossy leaves. Fits the description: old gnarled tree with plaque.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          }
+        }
+      ],
+      "sightings": [
+        "1bdff60c-6ea7-4323-9cf5-fe703f69a248"
+      ],
+      "accounts": [
+        "p_f9a2c5e54ba586d5faf7f49b"
+      ],
+      "status": "asked",
+      "decided": "2026-12-06",
+      "why": "own audit 2026-12-06: 365 px with a camera's polish on a photo of an existing tree; mail drafted for Hidde"
+    },
+    {
+      "id": "cc-005",
+      "submission": "own-audit-2026-12-06",
+      "taken_down": "2026-12-06",
+      "url": "https://ancienttrees.app/photos/bng_001-the-rhodes-bald-cypress.jpg",
+      "trees": [
+        "richard-bong-state-recreation-area/bng_001"
+      ],
+      "removed": [
+        {
+          "city": "richard-bong-state-recreation-area",
+          "tree": "bng_001",
+          "where": "strip",
+          "block": {
+            "url": "https://ancienttrees.app/photos/bng_001-the-rhodes-bald-cypress.jpg",
+            "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+            "attribution": null,
+            "status": "approved",
+            "width": 425,
+            "height": 567,
+            "taken_month": 11,
+            "source": "contributor",
+            "contributor_user_id": "p_4ef71b74f814d07e898bb5c1",
+            "sighting_id": "50567b0d-1b7c-437c-afea-03cbaf003531",
+            "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-16: Tall trunk with a carved Champion Bald Cypress sign, daylight, colour Species seen: Bald cypress, fluted trunk, feathery foliage. Fits the description: champion cypress with its sign.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          }
+        }
+      ],
+      "sightings": [
+        "50567b0d-1b7c-437c-afea-03cbaf003531"
+      ],
+      "accounts": [
+        "p_4ef71b74f814d07e898bb5c1"
+      ],
+      "status": "asked",
+      "decided": "2026-12-06",
+      "why": "own audit 2026-12-06: 425 px HDR shot of the sign and trunk; mail drafted for Hidde"
     }
   ]
 }
