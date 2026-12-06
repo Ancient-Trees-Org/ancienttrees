@@ -815,6 +815,93 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "hkg_022",
+      "name": "The Mountain Fig of Victoria Park",
+      "species": "Council Tree (Ficus altissima)",
+      "age_estimate": "planted on 22 March 1998, by the stone at its foot",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 452,
+      "height_m": 15.2,
+      "location": {
+        "address": "Victoria Park, near the fast food kiosk, Causeway Bay",
+        "latitude": 22.2830131044819,
+        "longitude": 114.188494412335,
+        "neighbourhood": "Causeway Bay"
+      },
+      "verified_sources": [
+        "Commemorative stone at the tree by the Hong Kong Tree Planting Day Organising Committee, dated 22 March 1998, photographed by a reader 2026-12-06",
+        "Tag on the trunk by the Leisure and Cultural Services Department (Old and Valuable Tree no. LCSD WCH/41, Ficus altissima, Mountain Fig), photographed by a reader 2026-12-06",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall (Register of Old and Valuable Trees: LCSD WCH/41, Ficus altissima, Victoria Park near the Fast Food Kiosk, DBH 1440 mm, height 15.2 m, crown spread 31 m, last inspected 1/2/2023, vigour high)"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD WCH/41",
+        "url": "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+      },
+      "access": "Free. Victoria Park is a public park run by the Leisure and Cultural Services Department; the tree stands on the lawn beside a path near the fast food kiosk.",
+      "how_to_recognise": "A fig standing in a ring of its own aerial roots grown into pillars, with a round green stone engraved in gold at its foot and a white tag reading LCSD WCH/41 wired round one trunk.",
+      "story": "In March 1998, less than a year after the handover, Hong Kong's first Chief Executive, Tung Chee-hwa, came to Victoria Park for the city's Tree Planting Day and planted this fig himself. A round green stone at its foot says so in gold characters, carved by the day's organising committee so that it would be remembered for ever and dated 22 March 1998. A reader sent us the tree, the stone and the tag on its trunk.\n\nIt is a council tree, Ficus altissima, which the tag on its trunk calls the mountain fig, and it has made the most of its years. From its spreading limbs it has dropped dozens of aerial roots that reached the ground and thickened into pillars, so the trunk now stands in a colonnade of its own making under a crown that covers the lawn around it. The government lists it among Hong Kong's Old and Valuable Trees, number LCSD WCH/41: 15.2 metres tall, its crown 31 metres across and its trunk 1.44 metres through, last inspected in 2023 and recorded in high vigour.\n\nThe register takes a tree for its age, its size, its rarity or its place in the city's story, and a crown more than 25 metres wide is enough on its own. This one also has a stone that names the man who planted it and the day.\n\nFind the stone among the roots, then step back to the path to take in the whole crown.",
+      "found_by_reader": {
+        "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
+        "date": "2026-12-06"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
+        "moved_m": 0,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. The register's own coordinate is 11 m away."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-06 reader judge: sent by a reader (d41e52df-b380-4248-9b69-23c41bc49a23, through the app). Photograph viewed: the whole fig from the lawn, its trunk standing among dozens of aerial roots grown into pillars, a wide crown overhead, the round stone at its foot and bilingual park signposts on the left, daylight, colour. Stone at its foot (Chinese, read from the reader's photograph): '一九九八年香港植樹日蒙 香港特別行政區行政長官 董建華先生親臨栽植此樹 爰泐貞珉以垂永紀 香港植樹日籌備委員會謹識 一九九八年三月二十二日' (on Hong Kong Tree Planting Day 1998 the Chief Executive of the HKSAR, Mr Tung Chee-hwa, planted this tree in person; engraved in stone as a lasting record; the Hong Kong Tree Planting Day Organising Committee, 22 March 1998). Tag on the trunk: '古樹名木 高山榕 Ficus altissima Mountain Fig 古樹名木編號 Old and Valuable Tree No.: LCSD WCH/41 護養部門 Maintenance Department: 康樂及文化事務署 Leisure and Cultural Services Department'. Register hongkong-ovt entry LCSD WCH/41 (tr_no LCSD/WC/00036) sits 11 m from the reader's fix: DBH 1440 mm (girth_cm 452 = pi x DBH), height 15.2 m, crown 31 m, registered 2004, last inspected 1/2/2023, vigour high. The reader's own note was a phone translation of the stone into Danish (not published) and 'See the old plate next to.'",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hkg_022-mountain-fig-of-victoria-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+        "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: the whole fig from the lawn, its trunk standing among dozens of aerial roots grown into pillars, a wide crown overhead, the round stone at its foot and bilingual park signposts on the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

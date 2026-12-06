@@ -2,6 +2,46 @@
  "_note": "One verdict per reader submission. See DECISIONS.md 2026-09-23.",
  "judgements": [
   {
+   "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
+   "seen": "2026-12-06",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d41e52df-b380-4248-9b69-23c41bc49a23.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-06 (reader judge): the whole mountain fig among its pillared aerial roots in Victoria Park; lead photograph of hong-kong/hkg_022.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23-extra-1",
+   "seen": "2026-12-06",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d41e52df-b380-4248-9b69-23c41bc49a23-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-06 (reader judge): the LCSD tag LCSD WCH/41 wired round the trunk, read into verify_notes; in the gallery of hong-kong/hkg_022.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23-extra-2",
+   "seen": "2026-12-06",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/d41e52df-b380-4248-9b69-23c41bc49a23-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-06 (reader judge): the 1998 planting stone among the roots, read into verify_notes; in the gallery of hong-kong/hkg_022.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fa3ebd10-6ed5-4987-ac09-dd6c65b32f99-extra-2",
+   "seen": "2026-12-06",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/fa3ebd10-6ed5-4987-ac09-dd6c65b32f99-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-06 (reader judge): the bodhi tree on its golden props beside the Wat Jet Yod chedi; in the gallery of chiang-mai/cnx_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
    "seen": "before 2026-09-23",
    "kind": "photo of a tree we map",
@@ -54,6 +94,46 @@
    "reader_note": "",
    "verdict": "publish",
    "reason": "Photograph viewed 2026-12-06: the whole bodhi tree on its white plinth, long limbs on dozens of gilded props, daylight, colour. Lead photograph of chiang-mai/cnx_003 under the closed list (Hidde, 2026-11-17).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d41e52df-b380-4248-9b69-23c41bc49a23",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "Mountain Fig / Figus altissima in Victoria Park in Hong Kong",
+   "city": null,
+   "species": "Figus altissima",
+   "photo": "p_83b252f779cc6037a8bb01c4/D41E52DF-B380-4248-9B69-23C41BC49A23.jpg",
+   "reader_note": "Figus altissima\nSee the old plate next to. \n\nI anledning af Hongkongs træplantningsdag i 1998 plantede Hongkongs regeringschef, hr. Tung Chee-hwa, personligt dette træ.\nDenne sten er rejst til evigt minde om begivenheden.\nOrganisationskomitéen for Hongkongs træplantningsdag.￼\n",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (hongkong-ovt): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 22.283042,
+      "lng": 114.188392,
+      "source": "hongkong-ovt",
+      "designation": "Old and Valuable Tree (OVT, government criteria: DBH >= 1.0m, OR height >= 25m, OR crown spread >= 25m, OR rarity, OR estimated age > 100 years, OR outstanding cultural/historical/social value) and Stonewall Tree (SWT, Ficus growing out of historic masonry retaining walls, a Hong Kong-specific designation). Type field records OVT, SWT, or OVT & SWT.",
+      "name": "",
+      "species": "Ficus altissima",
+      "girth_cm": null,
+      "height_m": 15.2,
+      "distance_m": 11.0
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Figus altissima"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a mountain fig standing in a ring of its own aerial roots under a crown over the lawn, daylight. Stone at its foot read: planted by Tung Chee-hwa on Tree Planting Day, 22 March 1998; tag and register LCSD WCH/41 (15.2 m, crown 31 m) 11 m from the reader's GPS fix. Live as hong-kong/hkg_022.",
    "hidde": null,
    "agreed": null
   },

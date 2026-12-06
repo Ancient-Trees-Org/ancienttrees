@@ -187,6 +187,20 @@
           "contributor_user_id": "p_729e302d7f04d07965d7a3fc",
           "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_729e302d7f04d07965d7a3fc",
+          "sighting_id": "fa3ebd10-6ed5-4987-ac09-dd6c65b32f99-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

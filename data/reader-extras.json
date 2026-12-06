@@ -3456,6 +3456,21 @@
    },
    "tree": "divonne-les-bains/dvn_001"
   },
+  "d41e52df-b380-4248-9b69-23c41bc49a23": {
+   "extras": {
+    "1": {
+     "date": "2026-12-06",
+     "file": "hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-06",
+     "file": "hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "hong-kong/hkg_022"
+  },
   "d6e19c81-357b-4bb8-a5a1-c3c3af4931f8": {
    "extras": {
     "1": {
@@ -4176,6 +4191,11 @@
     "1": {
      "date": "2026-12-06",
      "file": "cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-06",
+     "file": "cnx_003-the-bodhi-tree-of-wat-jet-yod-fa3ebd10-x2.jpg",
      "verdict": "published"
     }
    },
