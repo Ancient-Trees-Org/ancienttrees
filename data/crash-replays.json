@@ -64,6 +64,17 @@
       "not_reproducible": "A composable's cross-fade state with no unit seam; the fix is two clamped reads. The rapid tree-open walk opens photo viewers while lists change, but has not been shown to hit this exact race."
     },
     {
+      "id": "android-location-listener-lambda",
+      "platform": "android",
+      "what": "Build 5 on Android 9: LocationListener registered as a SAM lambda, so the system's onProviderDisabled call hit an abstract method.",
+      "signatures": [
+        {"signature": "AbstractMethodError @ LocationManager$ListenerTransport._handleMessage:384", "builds": ["5"]},
+        {"signature": "AbstractMethodError @ ", "builds": ["5"]}
+      ],
+      "caught_by": ["android:source:test_android_location_listener"],
+      "proven": "2026-12-06: scripts/test_android_location_listener.py flags a LocationListener lambda or an object missing a callback, and passes on main (the lambda form was not restored to watch it go red)."
+    },
+    {
       "id": "ios-unexplained-build-41",
       "platform": "ios",
       "what": "Build 41: one SIGSEGV while SwiftUI tore down a map closure, one empty-stack SIGTRAP, one 2 s map first-draw hang. Single reports, no line of ours.",

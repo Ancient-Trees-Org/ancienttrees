@@ -194,7 +194,16 @@ private fun rememberFix(on: Boolean): Here? {
     DisposableEffect(on) {
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
         if (!on || lm == null) return@DisposableEffect onDispose { }
-        val listener = LocationListener { l -> fix = Here(l.latitude, l.longitude) }
+        // An object, never a SAM lambda: before Android 11 LocationListener's
+        // other callbacks are abstract, and the system calls onProviderDisabled
+        // (AbstractMethodError on Android 9, build 5, 2026-12-05 and 12-06).
+        val listener = object : LocationListener {
+            override fun onLocationChanged(l: android.location.Location) { fix = Here(l.latitude, l.longitude) }
+            @Deprecated("Needed below Android 10")
+            override fun onStatusChanged(provider: String?, status: Int, extras: android.os.Bundle?) {}
+            override fun onProviderEnabled(provider: String) {}
+            override fun onProviderDisabled(provider: String) {}
+        }
         // FUSED TOO, where the phone has it (Android 12+): with network location
         // off and GPS slow indoors, the two old providers alone left a phone
         // with location on and no fix, and the add flow opened on Dam square

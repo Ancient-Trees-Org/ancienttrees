@@ -50,6 +50,26 @@
       "fixed_in": "PhotoViewer.kt index clamp"
     },
     {
+      "platform": "android",
+      "signature": "AbstractMethodError @ LocationManager$ListenerTransport._handleMessage:384",
+      "builds": [
+        "5"
+      ],
+      "answered_at": "2026-12-06",
+      "what": "Android 9 (API 28), 2026-12-05 and 12-06: rememberFix registered LocationListener as a Kotlin SAM lambda; below Android 11 the interface's onProviderDisabled, onProviderEnabled and onStatusChanged are abstract, and the system calls onProviderDisabled when location is switched off, so the lambda crashed. Fixed 2026-12-06 in MainActivity.kt: an object implementing all four callbacks. Needs a device build to ship. No unit test: the system service calls it; the object form is the whole fix.",
+      "fixed_in": "MainActivity.kt rememberFix listener object"
+    },
+    {
+      "platform": "android",
+      "signature": "AbstractMethodError @ ",
+      "builds": [
+        "5"
+      ],
+      "answered_at": "2026-12-06",
+      "what": "The same LocationListener.onProviderDisabled crash as above, reported without a frame (2026-12-05 13:45). Fixed with it.",
+      "fixed_in": "MainActivity.kt rememberFix listener object"
+    },
+    {
       "signature": "AncientTrees+0x35fccc",
       "build": "41",
       "what": "Crash during a pan (iOS 27.2.1, 2026-11-20): MapLibre threw from style.addLayer in MapLayers.addTreeLayers (TreeMap.swift:1749 on build 41), from redraw in regionDidChangeAnimated. Its only throw there is a layer name the style already holds. Layer names were base#generation, and the generation restarts at 0 when a style's StyleState is made again (states holds the style weakly) while the last set is still drawn. Names now carry the state's own seq (MapLayers.layerID) and every tree layer goes through addFresh, which removes a same-named layer first. Test: PinRuleTests.aStateMadeAgainNeverReusesALayerName.",
