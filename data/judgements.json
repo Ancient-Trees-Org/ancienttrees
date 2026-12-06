@@ -337,6 +337,50 @@
    "agreed": null
   },
   {
+   "id": "lead:42bf3f13-eeda-46c9-a088-6009b81f758c",
+   "seen": "2026-12-06",
+   "kind": "a tree we do not map",
+   "tree": "Populus nigra in Cimadolmo",
+   "city": null,
+   "species": "Populus nigra (Black poplar)",
+   "photo": "p_e6433d003905deb21485153b/42BF3F13-EEDA-46C9-A088-6009B81F758C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Populus nigra (Black poplar)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall multi-stemmed black poplar, ivy on its stems, crown blazing gold above riverside scrub at San Michele di Piave, photo GPS. Somewhat special (a big tree in autumn colour standing above its setting); live as cimadolmo/cmd_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:42bf3f13-eeda-46c9-a088-6009b81f758c",
+   "seen": "2026-12-06",
+   "kind": "photo of a tree we map",
+   "tree": "The Black Poplar of San Michele di Piave",
+   "city": "Cimadolmo",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/sightings/42bf3f13-eeda-46c9-a088-6009b81f758c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "this tree, its lead photograph (looked at the photograph, 2026-12-06)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
    "seen": "2026-12-05",
    "kind": "photo of a tree we map",

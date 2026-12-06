@@ -16670,6 +16670,39 @@
    "seen": "2026-12-06",
    "hold": "not_special",
    "judged": "2026-12-06"
+  },
+  {
+   "sighting_id": "42bf3f13-eeda-46c9-a088-6009b81f758c",
+   "user_id": "p_e6433d003905deb21485153b",
+   "mine": false,
+   "name": "Populus nigra in Cimadolmo",
+   "unsure_among": null,
+   "species": "Populus nigra (Black poplar)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.78927,
+   "longitude": 12.3442866666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_e6433d003905deb21485153b/42BF3F13-EEDA-46C9-A088-6009B81F758C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-06: a tall multi-stemmed black poplar standing above low scrub beside a grassy track, its stems in ivy, its crown of heart-shaped leaves turned gold, bare grey limbs at the top, clear blue sky, daylight, colour. A big tree blazing in autumn colour above the scrub, somewhat special (Hidde, 2026-11-24). Live as cimadolmo/cmd_001 under the closed list.",
+   "seen": "2026-12-06",
+   "judged": "2026-12-06",
+   "published_as": "cimadolmo/cmd_001"
   }
  ]
 }

@@ -1,0 +1,71 @@
+{
+  "city": "Cimadolmo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Cimadolmo is a small comune of farmland and villages in the province of Treviso, in the Veneto, on the right bank of the Piave. A reader sent us a black poplar from its hamlet of San Michele di Piave: several ivy-clad stems rising out of the scrub beside a grassy track, under a wide crown that turns gold in November. We know neither its girth nor its age yet, and we would like to.",
+  "meta_description": "A black poplar at San Michele di Piave, Cimadolmo, in the province of Treviso, sent by a reader: where it stands and what we know so far.",
+  "hero_tree_id": "cmd_001",
+  "oldest_tree_id": "cmd_001",
+  "trees": [
+    {
+      "id": "cmd_001",
+      "name": "The Black Poplar of San Michele di Piave",
+      "species": "Black Poplar (Populus nigra)",
+      "location": {
+        "address": "Beside a grassy track off Via San Michele, San Michele di Piave, Cimadolmo, Treviso",
+        "latitude": 45.78927,
+        "longitude": 12.3442866666667,
+        "neighbourhood": "San Michele di Piave"
+      },
+      "story": "A reader out in the fields at San Michele di Piave, a hamlet of Cimadolmo in the province of Treviso, stopped under this black poplar on a clear November day and sent us its photograph.\n\nBlack poplars are native to the gravel banks of rivers like the Piave, which flows close by, and they are the wild parent of the slim columns planted along so many roads in northern Italy. This one has grown the wild way. Several stems rise together out of the scrub, their bark hidden under a thick coat of ivy, and above them the crown breaks out wide and ragged against the sky, its heart-shaped leaves turned gold. Bare grey limbs stand out of the top on either side, the dead wood that old poplars carry, and the whole tree towers over the bushes around it.\n\nWe know neither its girth nor its age, and nobody has told us its story yet. If you know this tree, have measured it, or can tell us whether people here have a name for it, tell us here and we will add it with your figures.\n\nCome in late autumn, as the reader did, when the leaves go yellow and the low sun shines through the crown.",
+      "how_to_recognise": "A tall poplar standing well above the low scrub beside a grassy track, several stems wrapped in ivy, bare grey dead limbs sticking out of the top of its crown.",
+      "access": "Seen from a grassy track off Via San Michele, where the reader stood. We have not confirmed who owns the land around it.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "42bf3f13-eeda-46c9-a088-6009b81f758c",
+        "date": "2026-12-06"
+      },
+      "verify_notes": "2026-12-06 reader judge: sent by a reader through the app (sighting 42bf3f13-eeda-46c9-a088-6009b81f758c, photo taken November 2026, location from the photograph's own GPS). Photograph viewed: a tall multi-stemmed black poplar standing above low scrub beside a grassy track, its stems in ivy, its crown of heart-shaped leaves turned gold, bare grey limbs at the top, clear blue sky, daylight, colour. Named by the app 'Populus nigra in Cimadolmo'; no note, no age, no girth. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). OpenStreetMap places the pin by Via San Michele, San Michele di Piave, Cimadolmo. Published under the closed list for a reader's tree (Hidde, 2026-11-17; 2026-11-24, a big tree blazing in autumn colour is special; when you hesitate, it goes live). The same reader's other Cimadolmo tree (5b80331b, about 700 m south-east, a largely dead crown) stays held not_special.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "42bf3f13-eeda-46c9-a088-6009b81f758c",
+        "moved_m": 0,
+        "date": "2026-12-06",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cmd_001-black-poplar-of-san-michele-di-piave.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e6433d003905deb21485153b",
+        "sighting_id": "42bf3f13-eeda-46c9-a088-6009b81f758c",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); viewed and approved on 2026-12-06: a tall multi-stemmed black poplar standing above low scrub beside a grassy track, its stems in ivy, its crown of heart-shaped leaves turned gold, bare grey limbs at the top, clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A black poplar at San Michele di Piave, Cimadolmo, in the province of Treviso, sent by a reader: where it stands and what we know so far.",
+  "question_answer": "The Black Poplar of San Michele di Piave stands beside a grassy track off Via San Michele in Cimadolmo, in the province of Treviso. It is seen from the track.",
+  "question_context": "A reader sent us this black poplar from San Michele di Piave, a hamlet of Cimadolmo in the province of Treviso, photographed on a clear day in November. Black poplars are native to the gravel banks of rivers like the Piave, which flows close by, and they are the wild parent of the slim columns planted along roads across northern Italy. This one has grown the wild way. Several stems rise together out of the scrub beside a grassy track, their bark hidden under ivy, and above them a wide, ragged crown of heart-shaped leaves turns gold in autumn. Bare grey limbs stand out of the top on either side, the dead wood that old poplars carry, and the tree towers over the bushes around it. We know neither its girth nor its age, and nobody has told us its story yet, so if you know the tree or have measured it, tell us on its page. It is seen from the track; we have not confirmed who owns the land around it. Late autumn, when the leaves go yellow, is when it shows best.",
+  "faq": [
+    {
+      "q": "Where is the Black Poplar of San Michele di Piave?",
+      "a": "Beside a grassy track off Via San Michele in San Michele di Piave, a hamlet of Cimadolmo in the province of Treviso."
+    },
+    {
+      "q": "Can I visit the Black Poplar of San Michele di Piave?",
+      "a": "It is seen from the grassy track where the reader who sent it stood. We have not confirmed who owns the land around it."
+    },
+    {
+      "q": "When does the Black Poplar of San Michele di Piave look its best?",
+      "a": "In late autumn, when its leaves turn gold, as in the reader's November photograph."
+    }
+  ]
+}

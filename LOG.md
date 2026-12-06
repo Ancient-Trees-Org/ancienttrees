@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge: a golden black poplar at Cimadolmo goes live
+
+**New place, Cimadolmo (cmd_001, The Black Poplar of San Michele di Piave)**: the reader who sent the Cimadolmo tree held earlier today sent a second one through the app, about 700 m north-west of it. The photo has its own GPS and was taken in November. I viewed it: a tall black poplar with several stems standing above low scrub beside a grassy track off Via San Michele. The stems are wrapped in ivy, the crown has turned gold, and bare grey limbs stick out at the top. A big tree blazing in autumn colour above its setting is special under Hidde's 2026-11-24 line ("when you hesitate, it goes live"), so it ships. The pin is confirmed and the photo is filed under November. Access is honest: it is seen from the track, and we have not confirmed who owns the land. No register entry stands within 100 m and no encyclopaedia article within 300 m. OpenStreetMap places the pin at San Michele di Piave. The species is the app's Populus nigra, and the photo agrees. Cimadolmo is a one-tree place, so it gets no place page. city_names.py added its names. The earlier tree (5b80331b, a largely dead crown) stays held as `not_special`. There were no further photographs. Nothing else waited: 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words. tip:2200 (the Hong Kong banyan) still has no photograph on this machine, so the plan stands: if none arrives by 2026-12-07 06:01 UTC, record it as a lead and close it as `lead`.
+
 ## 2026-12-06 session: the daily digest lands again
 
 - **Fixed** (data-digest.yml): the 07:48 and 08:55 runs built the entry, then lost it at the push. The log trim had clashed with another run's LOG.md line, and the retry loop kept pulling on top of a half-finished rebase. A clash now undoes that day's trim of LOG/CURATION/REVIEW (it runs again tomorrow) and the digest still lands. A dispatched run went green with it.
