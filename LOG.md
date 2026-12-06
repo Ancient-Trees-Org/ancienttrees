@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (later attempt): ladder re-walked, nothing to take
+
+Claims: none. READY leads: 0. The 384 "awaiting a writer" are stale or id collisions with live trees (bristol, cardiff, denver, new-york and others, hard rule 3: not merged); the only real unpublished entries are taiwan (1) and wexford (1), under the six-candidate floor. Reader words 0 (3 mail sentences wait for the sender's yes), enrich nothing to do, recognise nothing stuck, health green, no open code-audit rows. Own research paused, mail batches open so no sourcing. Shipped 0 trees.
+
 ## 2026-12-06 night run: one hang answered, nothing else to take
 
 Rung 2 rang for one iPhone hang on store build 48 (two hangs of 2.0 s, one phone, 2026-12-05 20:51, frame AncientTrees+0x47c3e7). Same shape as the build 41 hang of 2026-11-21: only main() is ours, no line of ours runs. The runner cannot symbolicate, so it is recorded in data/crash-fixes.json as looked into, no cause found, no code fix; a 5 s hang or a second phone rings again. Hidde or a Mac session could symbolicate 0x47c3e7 to confirm it is the MapLibre first draw. Health green after. Reader backlog 0, 0 READY leads, own research paused, mail batches open so no sourcing. Shipped 0 trees.
