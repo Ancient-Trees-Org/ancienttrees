@@ -2,27 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-09-26T16:46:44+00:00",
-   "date": "2026-09-26",
-   "run_id": "36256656809",
-   "minutes": 67.9,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 393,
-   "denials": 22,
-   "denials_source": "permission_denials: Bash(cat ; ? ; ? ; ? ...), Bash(cd && git), Bash(cd && npm ; tail ; echo), Bash(cd && npm), Bash(cd ; python3 | tail ; for ...), Bash(curl ; Intel ; grep | head), Bash(curl ; Intel ; head), Bash(env | grep | sed), Bash(find | xargs ; cat), Bash(for ; do ; if ; then ...), Bash(for ; do ; python3 ; import ...), Bash(git || rm ; ls), Bash(if ; then ; else ; fi), Bash(if ; then ; fi ; cat), Bash(ls ; find), Bash(python3 ; import ; PHOTO_MISSING ; v ...), Bash(python3 ; import ; def ; return ...), Bash(rm), Bash(test && echo || echo), Bash(until ; do ; done ; echo), Bash(while ; do ; done | head)",
-   "ended": "success",
-   "tokens": 6066637,
-   "claims_held": [
-    "Redwood National Park"
-   ],
-   "commits": 4,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": false
-  },
-  {
    "started": "2026-09-26T17:56:43+00:00",
    "date": "2026-09-26",
    "run_id": "36259504454",
@@ -15607,6 +15586,25 @@
     }
    ],
    "trees": 1,
+   "logged": true
+  },
+  {
+   "started": "2026-12-06T13:51:17+00:00",
+   "date": "2026-12-06",
+   "run_id": "47657123122",
+   "minutes": 5.2,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 66,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 617500,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
    "logged": true
   }
  ],
