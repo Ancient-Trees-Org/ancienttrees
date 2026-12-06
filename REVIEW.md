@@ -18,6 +18,18 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-06
+
+Web half: the last 24 hours were reader-judge, log and run-health commits plus two new reader trees (Melbourne mel_028, English oak of the Abbotsford Convent; Alexandria Bicentennial Sweet Gum, wdc_040). Both built pages read honestly (register figures attributed, unknown age stated, no em dashes anywhere in site/dist). The WARNs of 2026-12-05 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
+
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process). Also in miami.gpx and key-west.gpx.
+- WARN site/dist/contribute.html "verified against independent sources" (false since 2026-10-12, good reader input is the source).
+- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2; about 1,860 pins are approximate). Also in api/trees.json and api/browse.json, so it reaches the iPhone app's collection screen.
+
+App half (iPhone SE: map, own-tree, people, photo-viewer, place-pin, profile-edit): looked at all six. Nothing a visitor would stumble on; the correction screen's "You need an account to send this, so we can tell you what your correction changed" matches the judge flow.
+
+- NOTE APP own-tree.png: a flat drawn tree stands in for the photograph on a tree with no photo; if this is the sweep's fixture it is fine, if it is what a reader sees on their own photo-less tree it reads as a placeholder bug. A session to confirm.
+
 ## 2026-12-05
 
 Web half: the last 24 hours were reader-judge, log and run-health commits plus one new reader tree (Kochi, koc_001, rain tree of Ponnurunni). Its built page reads honestly (a reader's tree, "we would like to know more about it", no em dashes). The WARNs of 2026-12-04 still stand in site/dist, replacements as in the 2026-11-21 entry:
