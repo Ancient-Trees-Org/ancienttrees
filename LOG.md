@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 night run (eighth attempt): ladder still empty
+
+No claims standing, READY 0, pending-story files are all stale or duplicates of live trees, reader words 0 (3 mail sentences wait for the sender's yes), enrich nothing, own research paused. Shipped 0 trees; nothing broken.
+
 ## 2026-12-06 night run (seventh attempt): ladder still empty
 
 Same finding as the sixth. No claims, READY 0, health green, reader backlog empty. Of the verified-but-unpublished files, only taiwan and wexford (1 tree) hold a real unpublished tree; every other entry is a duplicate of a live tree under a different id or a stale file. Own research is paused. Shipped 0 trees; nothing broken.
