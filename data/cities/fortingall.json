@@ -85,15 +85,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2011_Schotland_venijnboom_Fortingall_ommuurd_6-06-2011_18-43-30.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Paul Hermans, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4288,
-          "height": 2848,
-          "taken_month": 6
-        },
-        {
           "url": "https://ancienttrees.app/photos/for_001-the-fortingall-yew-7fb05e54.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

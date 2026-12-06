@@ -66,15 +66,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Die_Hammundeseiche_im_Seulingswald_%28Sommer_2009%29_-_panoramio.jpg",
-          "license": "CC BY 3.0",
-          "attribution": "Alexander Nowak, via Wikimedia Commons, CC BY 3.0",
-          "status": "approved",
-          "width": 800,
-          "height": 600,
-          "taken_month": 8
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hammundeseiche%2C_1.jpg",
           "license": "Public domain",
           "attribution": "Rainer Lippert, via Wikimedia Commons, public domain",

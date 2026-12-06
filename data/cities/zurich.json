@@ -255,20 +255,7 @@
         "source_name": "Linner Linde",
         "qid": "Q584921",
         "views": 789
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Linde_von_Linn_%28AG%2C_Schweiz%29%2C_M%C3%A4rz_2014.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Potentiam, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-13",
-          "width": 1024,
-          "height": 768,
-          "taken_month": 3
-        }
-      ]
+      }
     }
   ]
 }

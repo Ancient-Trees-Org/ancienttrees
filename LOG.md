@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-06 session: 69 old-licence Commons photos off, readers' photos stay (Hidde: "haal allemaal maar weg en die hebben we niet meer nodig")
+
+- **Gone**: every CC 1.0 to 3.0 stock photograph on a tree that also has a reader's (or given) photograph. 59 sat in a gallery; 10 led the page. Those 10 now lead with the reader's first photograph, which I looked at: Benmore bmr_001, Brisbane bne_006 (figs at night), Dresden dre_019, Gdańsk gda_010 (the natural-monument plaque on the trunk, the only one there), Nevern, Reelig Glen, General Sherman, Sunderland, Takayama, Vienna vie_007. The page for each of the 10 now has a unique lead photo. Why: CC 2.0/3.0 gives no time to fix a missing credit, and the app shows the licence without its link.
+- Our 51 resized copies and their card copies are deleted, and the manifest no longer lists them. Gdańsk's story lost a colon reveal that the indexing check now sees.
+- **Left**: 1,265 open-licence photos, 404 of them CC 2.0/3.0. Those trees have no reader photo yet. When a reader sends one, the old photo can go the same way. Also 102 CC 4.0 photos on trees that have a reader photo; 4.0 has a 30-day cure, so they stay.
+
 ## 2026-12-06 night run, third retry: nothing to ship, iOS red named
 
 - No claims, READY 0, enrich and recognise empty, reader words 0, reader backlog clear, own research paused. Pagegaps lists only noindexed species and park intros (no traction). The iOS failure is not infra: the 14:16 run's log says `FAILED: testEveryScreenBuildsOnASmallStack() - Test crashed with signal bus` (383 passed, 1 failed), the new ScreenDepthTests. Needs a Mac or a session with workflow permission (skip it in ios.yml's main job, or recalibrate the 96 KB limit on iOS 26). Nothing shipped.

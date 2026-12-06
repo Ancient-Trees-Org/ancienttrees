@@ -593,12 +593,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/c/cd/The_olive_tree_on_the_Acropolis_of_Athens%2C_28_April_2021.jpg": {
-   "base": "ath_001-the-sacred-olive-tree-of-the-acropolis",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/a/a5/%CE%95%CE%9B%CE%99%CE%91_%CE%A0%CE%95%CE%99%CE%A3%CE%99%CE%A3%CE%A4%CE%A1%CE%91%CE%A4%CE%9F%CE%A5.jpg": {
    "base": "ath_002-the-olive-tree-of-pisistratus",
    "widths": [
@@ -619,12 +613,6 @@
   },
   "https://ancienttrees.app/photos/ath_005-the-holm-oak-of-the-national-garden-61b034b0.jpg": {
    "base": "ath_005-the-holm-oak-of-the-national-garden-61b034b0",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/4/4e/Holm_Oak_in_the_National_Garden%2C_Athens_-_panoramio.jpg": {
-   "base": "ath_005-the-holm-oak-of-the-national-garden",
    "widths": [
     500
    ]
@@ -976,12 +964,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pterocarya_redheriana_al_jard%C3%AD_bot%C3%A0nic_vell_P1250816.jpg": {
-   "base": "bcn_005-the-wingnut-of-the-sot-de-l-estany",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/bcn_006-the-green-ash-of-the-sot-de-l-estany-amics.jpg": {
    "base": "bcn_006-the-green-ash-of-the-sot-de-l-estany-amics",
    "widths": [
@@ -990,12 +972,6 @@
   },
   "https://ancienttrees.app/photos/bcn_006-the-green-ash-of-the-sot-de-l-estany-with-wingnut.jpg": {
    "base": "bcn_006-the-green-ash-of-the-sot-de-l-estany-with-wingnut",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/0/08/Freixe_americ%C3%A0_del_Jard%C3%AD_Bot%C3%A0nic_Vell.JPG": {
-   "base": "bcn_006-the-green-ash-of-the-sot-de-l-estany",
    "widths": [
     500
    ]
@@ -1024,12 +1000,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/b/b3/Washingt%C3%B2nies_de_la_casa_de_la_Miseric%C3%B2rdia_P1510832.jpg": {
-   "base": "bcn_010-the-palms-of-casa-de-la-misericordia",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/bcn_011-the-casuarina-of-the-cascada-d692d0b9.jpg": {
    "base": "bcn_011-the-casuarina-of-the-cascada-d692d0b9",
    "widths": [
@@ -1042,20 +1012,8 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/f/f2/Casuarina_del_Parc_de_la_Ciutadella3.JPG": {
-   "base": "bcn_011-the-casuarina-of-the-cascada",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/bcn_012-the-mexican-oak-of-the-ciutadella-3c2e6b81.jpg": {
    "base": "bcn_012-the-mexican-oak-of-the-ciutadella-3c2e6b81",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/2/2f/Roure_-_Ciutadella_4.JPG": {
-   "base": "bcn_012-the-mexican-oak-of-the-ciutadella",
    "widths": [
     500
    ]
@@ -1374,12 +1332,6 @@
   },
   "https://ancienttrees.app/photos/ben_004-leaning-rain-tree-of-the-palace-grounds.jpg": {
    "base": "ben_004-leaning-rain-tree-of-the-palace-grounds",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/8/8f/An_Avenue_Of_Redwoods%2C_Benmore_Botanic_Gardens_-_geograph.org.uk_-_3199735.jpg": {
-   "base": "bmr_001-benmore-redwood-avenue",
    "widths": [
     500
    ]
@@ -2176,12 +2128,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/0/06/Mangrove_Tree_Roots_-_panoramio.jpg": {
-   "base": "bne_006-the-eagle-street-fig-trees",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/bne_006-the-eagle-street-fig-trees-6e645f81.jpg": {
    "base": "bne_006-the-eagle-street-fig-trees-6e645f81",
    "widths": [
@@ -2490,12 +2436,6 @@
   },
   "https://ancienttrees.app/photos/bai_001-the-gomero-de-la-recoleta-24e1a766.jpg": {
    "base": "bai_001-the-gomero-de-la-recoleta-24e1a766",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/d/de/A_tree_near_Necropolis_%28Recoleta%29.jpg": {
-   "base": "bai_001-the-gomero-de-la-recoleta",
    "widths": [
     500
    ]
@@ -2969,12 +2909,6 @@
     1000
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/8/87/Cedrus_libani_ssp._atlantica_%27Glauca_Pendula%27_02_by_Line1.jpg": {
-   "base": "cma_001-the-weeping-cedar-of-the-vall-e-aux-loups-c-dre-",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/cma_002-cedar-of-lebanon-of-the-vall-e-aux-loups.jpg": {
    "base": "cma_002-cedar-of-lebanon-of-the-vall-e-aux-loups",
    "widths": [
@@ -3217,12 +3151,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg": {
-   "base": "pin_001-pine-island-derryclare-lough",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c4/Burke_and_Wills_dig_tree_2.JPG": {
    "base": "cpc_001-the-dig-tree",
    "widths": [
@@ -3315,12 +3243,6 @@
   },
   "https://ancienttrees.app/photos/cop_014-skovfogedegen-660fa3e1.jpg": {
    "base": "cop_014-skovfogedegen-660fa3e1",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/e/e3/Skovfogedegen._-_panoramio.jpg": {
-   "base": "cop_014-skovfogedegen",
    "widths": [
     500
    ]
@@ -3835,12 +3757,6 @@
     500
    ]
   },
-  "https://s0.geograph.org.uk/geophotos/07/09/06/7090655_3efb94ce.jpg": {
-   "base": "dmr_001-wistman-s-wood",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/dmr_001-wistman-s-wood-9ddf843f-x1.jpg": {
    "base": "dmr_001-wistman-s-wood-9ddf843f-x1",
    "widths": [
@@ -4129,12 +4045,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/0/0d/Naturdenkmal_H%C3%A4ngebuchen_im_Helfenberger_Park_01.JPG": {
-   "base": "dre_019-the-weeping-beech-of-helfenberg-park",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-cfcad2b9.jpg": {
    "base": "dre_019-the-weeping-beech-of-helfenberg-park-cfcad2b9",
    "widths": [
@@ -4279,12 +4189,6 @@
   },
   "https://ancienttrees.app/photos/dnk_002-the-birnam-oak-885730b7.jpg": {
    "base": "dnk_002-the-birnam-oak-885730b7",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/4/44/The_Birnam_Oak_%28geograph_7532835%29.jpg": {
-   "base": "dnk_002-the-birnam-oak",
    "widths": [
     500
    ]
@@ -4484,12 +4388,6 @@
   },
   "https://ancienttrees.app/photos/edi_017-robert-louis-stevenson-s-yew-6a88ea1a.jpg": {
    "base": "edi_017-robert-louis-stevenson-s-yew-6a88ea1a",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/c/c3/Robert_Louis_Stevenson%27s_Tree%2C_Colinton_-_geograph.org.uk_-_1407534.jpg": {
-   "base": "edi_017-robert-louis-stevenson-s-yew",
    "widths": [
     500
    ]
@@ -5058,12 +4956,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/3/3d/2011_Schotland_venijnboom_Fortingall_ommuurd_6-06-2011_18-43-30.jpg": {
-   "base": "for_001-the-fortingall-yew",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/for_001-the-fortingall-yew-7fb05e54.jpg": {
    "base": "for_001-the-fortingall-yew-7fb05e54",
    "widths": [
@@ -5132,12 +5024,6 @@
   },
   "https://ancienttrees.app/photos/frk_001-the-eschersheimer-linde-hofele-crown.jpg": {
    "base": "frk_001-the-eschersheimer-linde-hofele-crown",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/c/c3/Frankfurt-Eschersheim_Lindenbaum.JPG": {
-   "base": "frk_001-the-eschersheimer-linde",
    "widths": [
     500
    ]
@@ -5633,12 +5519,6 @@
   },
   "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-161785ff.jpg": {
    "base": "gla_002-the-suffragette-oak-161785ff",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotlands_Tree_of_the_Year_2015_%28geograph_6057313%29.jpg": {
-   "base": "gla_002-the-suffragette-oak",
    "widths": [
     500
    ]
@@ -8255,12 +8135,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/b/b5/Llangernyw_yew.jpg": {
-   "base": "lgy_001-the-llangernyw-yew",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/lgy_001-the-llangernyw-yew-a1f47e20-x1.jpg": {
    "base": "lgy_001-the-llangernyw-yew-a1f47e20-x1",
    "widths": [
@@ -8299,12 +8173,6 @@
   },
   "https://ancienttrees.app/photos/lgc_001-jardine-juniper-af1c1d0b.jpg": {
    "base": "lgc_001-jardine-juniper-af1c1d0b",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/5/51/Jardine_Juniper.jpg": {
-   "base": "lgc_001-jardine-juniper",
    "widths": [
     500
    ]
@@ -8423,12 +8291,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mulberry_tree%2C_Sayes_Court_Park_-_geograph.org.uk_-_6124238.jpg": {
-   "base": "lon_010-the-evelyn-mulberry",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/lon_010-the-evelyn-mulberry-d7c735de.jpg": {
    "base": "lon_010-the-evelyn-mulberry-d7c735de",
    "widths": [
@@ -8479,12 +8341,6 @@
   },
   "https://ancienttrees.app/photos/lon_016-the-great-plane-of-brunswick-square-68f3ef55.jpg": {
    "base": "lon_016-the-great-plane-of-brunswick-square-68f3ef55",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Brunswick_Plane_2024-10-20.jpg": {
-   "base": "lon_016-the-great-plane-of-brunswick-square",
    "widths": [
     500
    ]
@@ -8653,12 +8509,6 @@
   },
   "https://ancienttrees.app/photos/lon_036-the-chiswick-house-cedars-0313e5e3.jpg": {
    "base": "lon_036-the-chiswick-house-cedars-0313e5e3",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/c/c5/Chiswick_House_103_cedars.JPG": {
-   "base": "lon_036-the-chiswick-house-cedars",
    "widths": [
     500
    ]
@@ -9660,12 +9510,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sequoiadendron_giganteum_Giant_Sequoia_Tyler_Arboretum_2000px.jpg": {
-   "base": "mdp_001-tyler-arboretum-giant-sequoia",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/mdp_001-tyler-arboretum-giant-sequoia-c85a9ca3.jpg": {
    "base": "mdp_001-tyler-arboretum-giant-sequoia-c85a9ca3",
    "widths": [
@@ -10063,12 +9907,6 @@
     500
    ]
   },
-  "https://s0.geograph.org.uk/geophotos/07/45/52/7455243_e84cee6f.jpg": {
-   "base": "mkn_001-linford-lime",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/mkn_003-leaning-apple-row-of-linford-wood.jpg": {
    "base": "mkn_003-leaning-apple-row-of-linford-wood",
    "widths": [
@@ -10095,12 +9933,6 @@
   },
   "https://ancienttrees.app/photos/okb_001-old-knobbley-a477d312.jpg": {
    "base": "okb_001-old-knobbley-a477d312",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/4/40/Old_Knobbley_-_geograph.org.uk_-_7535581.jpg": {
-   "base": "okb_001-old-knobbley",
    "widths": [
     500
    ]
@@ -10210,12 +10042,6 @@
   },
   "https://ancienttrees.app/photos/mtf_001-great-plane-of-mottisfont-b5a91a45.jpg": {
    "base": "mtf_001-great-plane-of-mottisfont-b5a91a45",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ancient_tree%2C_Mottisfont_Abbey_-_geograph.org.uk_-_3848338.jpg": {
-   "base": "mtf_001-great-plane-of-mottisfont",
    "widths": [
     500
    ]
@@ -10340,12 +10166,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nymphenburg_Blutbuche_Badenburg-1.jpg": {
-   "base": "muc_011-the-copper-beech-of-the-badenburg",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/2/22/Naturdenkmal_Sommerlinde_am_Badenburger_See_im_Winter.jpg": {
    "base": "muc_012-the-leaning-lime-of-the-badenburger-see",
    "widths": [
@@ -10366,12 +10186,6 @@
   },
   "https://ancienttrees.app/photos/muc_013-the-fern-leaved-beech-of-the-amalienburg-89d27221.jpg": {
    "base": "muc_013-the-fern-leaved-beech-of-the-amalienburg-89d27221",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/3/3c/Schlosspark_Nymphenburg_Naturdenkmal_Farnblaettrige_Buche-1.jpg": {
-   "base": "muc_013-the-fern-leaved-beech-of-the-amalienburg",
    "widths": [
     500
    ]
@@ -10714,12 +10528,6 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c5/Neuenrade-Gerichtslinde1-Bubo.JPG": {
    "base": "nrd_001-gerichtslinde-neuenrade",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/7/71/A_Bleeding_Yew%2C_Nevern_Churchyard_-_geograph.org.uk_-_7317434.jpg": {
-   "base": "nvn_001-bleeding-yew-of-nevern",
    "widths": [
     500
    ]
@@ -12693,12 +12501,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Specialist_group_beneath_Reelig_Glen%27s_tallest_Douglas_Firs_-_geograph.org.uk_-_7299631.jpg": {
-   "base": "rlg_001-dughall-mor-and-the-reelig-glen-giants",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/rlg_001-dughall-mor-and-the-reelig-glen-giants-691e83b3.jpg": {
    "base": "rlg_001-dughall-mor-and-the-reelig-glen-giants-691e83b3",
    "widths": [
@@ -13200,20 +13002,8 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/4/49/Huge_old_tree_in_the_Alamo._-_panoramio.jpg": {
-   "base": "san_002-the-big-tree-at-the-alamo",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/sdg_001-the-moreton-bay-fig-of-balboa-park-f074ff96.jpg": {
    "base": "sdg_001-the-moreton-bay-fig-of-balboa-park-f074ff96",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/3/33/Moreton_Bay_Fig%2C_Balboa_Park%2C_SD_1.JPG": {
-   "base": "sdg_001-the-moreton-bay-fig-of-balboa-park",
    "widths": [
     500
    ]
@@ -13292,12 +13082,6 @@
   },
   "https://ancienttrees.app/photos/tul_001-el-rbol-del-tule-664dff11.jpg": {
    "base": "tul_001-el-rbol-del-tule-664dff11",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/b/b7/2000_A%C3%91OS_TIENE_%2C%29_-_panoramio.jpg": {
-   "base": "tul_001-el-rbol-del-tule",
    "widths": [
     500
    ]
@@ -13580,12 +13364,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/1/10/General_Sherman_Tree_%2854071103986%29.jpg": {
-   "base": "seq_001-general-sherman-tree",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/seq_001-general-sherman-tree-b8d96d31.jpg": {
    "base": "seq_001-general-sherman-tree-b8d96d31",
    "widths": [
@@ -13654,12 +13432,6 @@
   },
   "https://ancienttrees.app/photos/stb_002-the-plane-of-largo-doutor-francisco-soveral-73aeb10a.jpg": {
    "base": "stb_002-the-plane-of-largo-doutor-francisco-soveral-73aeb10a",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/b/bc/Q98444729.jpg": {
-   "base": "stb_002-the-plane-of-largo-doutor-francisco-soveral",
    "widths": [
     500
    ]
@@ -14110,12 +13882,6 @@
     500
    ]
   },
-  "https://s0.geograph.org.uk/geophotos/05/25/68/5256872_d2ef516f.jpg": {
-   "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-w",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-0dc02495.jpg": {
    "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-0dc02495",
    "widths": [
@@ -14194,12 +13960,6 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sosna_Walig%C3%B3ra.jpg": {
    "base": "sul_001-sosna-walig-ra",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/5/53/Sunderland_Buttonball_01.JPG": {
-   "base": "snd_001-the-sunderland-buttonball-tree",
    "widths": [
     500
    ]
@@ -14331,12 +14091,6 @@
     1000
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E9%AB%98%E5%8D%83%E7%A9%82%E7%A5%9E%E7%A4%BE%E3%81%AE%E5%A4%A7%E6%9D%89_-_panoramio.jpg": {
-   "base": "tkc_001-chichibu-sugi-the-cedar-of-takachiho-shrine",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/tkc_002-meoto-sugi-the-wedded-cedars-of-takachiho-shrine.jpg": {
    "base": "tkc_002-meoto-sugi-the-wedded-cedars-of-takachiho-shrine",
    "widths": [
@@ -14352,12 +14106,6 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sugimori_Jinja_no_Ohatsuki_Icho_West_side_tree_A.jpg": {
    "base": "tka_001-sugimori-jinja-no-ohatsuki-icho",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_great_ginkgo_tree_of_Kokubun-ji_%2811273567806%29.jpg": {
-   "base": "tky_001-the-great-ginkgo-of-hida-kokubunji",
    "widths": [
     500
    ]
@@ -14515,12 +14263,6 @@
   },
   "https://ancienttrees.app/photos/tfe_001-el-drago-milenario-5576cb37.jpg": {
    "base": "tfe_001-el-drago-milenario-5576cb37",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/c/cb/Dragon%27s_blood_tree_%28%D0%94%D0%A0%D0%90%D0%9A%D0%9E%D0%9D%D0%9E%D0%92%D0%9E_%D0%94%D0%95%D0%A0%D0%95%D0%92%D0%9E%29_-_panoramio_%282%29.jpg": {
-   "base": "tfe_001-el-drago-milenario",
    "widths": [
     500
    ]
@@ -14715,12 +14457,6 @@
   },
   "https://ancienttrees.app/photos/tok_005-the-shiba-toshogu-ginkgo-12844fcf.jpg": {
    "base": "tok_005-the-shiba-toshogu-ginkgo-12844fcf",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/7/73/Shiba_Toshogu_03.jpg": {
-   "base": "tok_005-the-shiba-toshogu-ginkgo",
    "widths": [
     500
    ]
@@ -15705,20 +15441,8 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/e/e8/GuentherZ_Naturdenkmal_009_2010-02-26_0095_Wien03_Rennweg14_Mozartplatane.jpg": {
-   "base": "vie_005-the-mozart-platane",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/6/6c/Naturdenkmal_564_GuentherZ_2010-08-25_0128_Wien01_Rathauspark_Platane.JPG": {
    "base": "vie_006-the-founding-plane-of-rathauspark",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wiener_Naturdenkmal_376_-_Morgenl%C3%A4ndische_Platane_%28Innere_Stadt%29_o.JPG": {
-   "base": "vie_007-the-sisi-platane-of-volksgarten",
    "widths": [
     500
    ]
@@ -15773,12 +15497,6 @@
   },
   "https://ancienttrees.app/photos/vie_016-the-pagoda-tree-of-the-stadtpark-969cecfa.jpg": {
    "base": "vie_016-the-pagoda-tree-of-the-stadtpark-969cecfa",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/f/f2/Stadtpark_Japanischer_Schnurbaum.jpg": {
-   "base": "vie_016-the-pagoda-tree-of-the-stadtpark",
    "widths": [
     500
    ]
@@ -16211,12 +15929,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/2/2a/Japanese_White_Pine_%27Hiroshima_Survivor%27%2C_30_April_2012.JPG": {
-   "base": "wdc_025-the-yamaki-pine",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum.jpg": {
    "base": "wdc_040-alexandria-bicentennial-sweet-gum",
    "widths": [
@@ -16605,12 +16317,6 @@
     500
    ]
   },
-  "https://upload.wikimedia.org/wikipedia/commons/0/0f/A_tree_in_the_Museum_Gardens%2C_York_-_geograph.org.uk_-_8293960.jpg": {
-   "base": "yor_002-the-cut-leaved-hornbeam",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/yor_002-the-cut-leaved-hornbeam-b24fa509.jpg": {
    "base": "yor_002-the-cut-leaved-hornbeam-b24fa509",
    "widths": [
@@ -16631,12 +16337,6 @@
   },
   "https://ancienttrees.app/photos/yor_003-the-pear-barked-beech-701ab274.jpg": {
    "base": "yor_003-the-pear-barked-beech-701ab274",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/d/d8/Autumn_Tree%2C_Museum_Gardens%2C_York_%285137138362%29.jpg": {
-   "base": "yor_003-the-pear-barked-beech",
    "widths": [
     500
    ]
@@ -16775,12 +16475,6 @@
   },
   "https://ancienttrees.app/photos/boz_001-the-linden-of-linn-8e633401.jpg": {
    "base": "boz_001-the-linden-of-linn-8e633401",
-   "widths": [
-    500
-   ]
-  },
-  "https://upload.wikimedia.org/wikipedia/commons/d/d5/Linde_von_Linn_%28AG%2C_Schweiz%29%2C_M%C3%A4rz_2014.JPG": {
-   "base": "boz_001-the-linden-of-linn",
    "widths": [
     500
    ]

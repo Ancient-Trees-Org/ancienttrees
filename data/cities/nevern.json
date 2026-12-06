@@ -55,31 +55,23 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/A_Bleeding_Yew%2C_Nevern_Churchyard_-_geograph.org.uk_-_7317434.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Jeff Gogarty",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:A_Bleeding_Yew,_Nevern_Churchyard_-_geograph.org.uk_-_7317434.jpg",
+        "url": "https://ancienttrees.app/photos/nvn_001-bleeding-yew-of-nevern-09765ff6.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 1200,
+        "width": 914,
         "height": 1600,
-        "taken_month": 9
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/nvn_001-bleeding-yew-of-nevern-09765ff6.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 914,
-          "height": 1600,
-          "taken_month": 11,
-          "source": "contributor",
-          "contributor_user_id": "p_1b64dd9669d91ae1902a88ab",
-          "sighting_id": "09765ff6-b1e9-4d56-a98a-73c47709468b",
-          "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_1b64dd9669d91ae1902a88ab",
+        "sighting_id": "09765ff6-b1e9-4d56-a98a-73c47709468b",
+        "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
         }
-      ]
+      }
     }
   ]
 }

@@ -77,18 +77,7 @@
       "official_register": {
         "name": "Naturdenkmalbuch Landkreis Marburg-Biedenkopf (designated 29.12.1971), no. Lfd.-Nr. 534 443",
         "url": null
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Linde_Himmelsberg_%28Kirchhain%29.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Hydro, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2894,
-          "height": 4370,
-          "taken_month": 10
-        }
-      ]
+      }
     }
   ]
 }

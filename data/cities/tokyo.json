@@ -259,18 +259,7 @@
       "official_register": {
         "name": "東京都指定文化財 天然記念物 (Tokyo Metropolitan Cultural Properties List, open data), no. 0000000245",
         "url": null
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Shiba_Toshogu_03.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Reggaeman, Wikimedia Commons",
-          "status": "approved",
-          "width": 1944,
-          "height": 2592,
-          "taken_month": 12
-        }
-      ]
+      }
     },
     {
       "id": "tok_006",

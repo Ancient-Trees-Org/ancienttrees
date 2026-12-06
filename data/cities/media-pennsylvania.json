@@ -71,16 +71,6 @@
       "paid_entry": true,
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sequoiadendron_giganteum_Giant_Sequoia_Tyler_Arboretum_2000px.jpg",
-          "license": "CC BY-SA 2.5",
-          "attribution": "Derek Ramsey",
-          "attribution_url": "https://commons.wikimedia.org/wiki/File:Sequoiadendron_giganteum_Giant_Sequoia_Tyler_Arboretum_2000px.jpg",
-          "status": "approved",
-          "width": 2000,
-          "height": 3008,
-          "taken_month": 9
-        },
-        {
           "url": "https://ancienttrees.app/photos/mdp_001-tyler-arboretum-giant-sequoia-c85a9ca3.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

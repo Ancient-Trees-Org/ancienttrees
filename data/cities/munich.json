@@ -187,18 +187,7 @@
       "official_register": {
         "name": "Naturdenkmal (Landeshauptstadt München, LfU Bayern), no. ND-01972",
         "url": null
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Friedenseiche_Flaucheranlagen_Muenchen-1.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Rufus46, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3648,
-          "height": 5472,
-          "taken_month": 9
-        }
-      ]
+      }
     },
     {
       "id": "muc_004",
@@ -591,18 +580,7 @@
       "official_register": {
         "name": "Naturdenkmal (Landeshauptstadt München, LfU Bayern), no. ND-01978",
         "url": null
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nymphenburg_Blutbuche_Badenburg-1.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Rufus46, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2000,
-          "height": 1536,
-          "taken_month": 8
-        }
-      ]
+      }
     },
     {
       "id": "muc_012",
@@ -737,18 +715,7 @@
         ],
         "label": "October to November: copper and russet leaves",
         "kind": "colour"
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Schlosspark_Nymphenburg_Naturdenkmal_Farnblaettrige_Buche-1.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Rufus46, via Wikimedia Commons",
-          "status": "approved",
-          "width": 1650,
-          "height": 2200,
-          "taken_month": 8
-        }
-      ]
+      }
     },
     {
       "id": "muc_014",
@@ -2618,17 +2585,6 @@
           "date": "2026-10-10"
         }
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Puch_%28F%C3%BCrstenfeldbruck%29_Edignalinde_207.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "GFreihalter, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3187,
-          "height": 4780,
-          "taken_month": 9
-        }
-      ],
       "written": true,
       "official_register": {
         "name": "Naturdenkmal (Bayern LfU), no. ND-00702",

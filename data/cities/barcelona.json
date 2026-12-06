@@ -258,16 +258,6 @@
           "height": 1600,
           "note": "Same set, summer: the trunk with the hanging chains of winged fruit that give the tree its name. photo_light OK.",
           "taken_month": 7
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pterocarya_redheriana_al_jard%C3%AD_bot%C3%A0nic_vell_P1250816.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Pere López (Pere prlpz), via Wikimedia Commons",
-          "status": "approved",
-          "width": 2448,
-          "height": 3264,
-          "taken_month": 10,
-          "note": "Was the lead until 2026-11-03, moved to the strip when the Amics' own photograph arrived (unique_photo() reads the lead only)."
         }
       ],
       "verify_notes": "2026-11-03: paid_entry corrected to false, the museum's own hours page reads 'Entrada gratuita'; access line gained the Amics' first-Sunday guided walk (their mail of 2026-11-02). 2026-11-03: pin moved 62 m to the city register's coordinate for no. 99400637930 ('Sector de l'estany'), beside the other three tall trees; the OSM node it stood on put it toward the Sot de la Masia. Still approximate. 2026-11-09: the Amics del Jardí Botànic wrote by mail that the Sot de l'Estany is closed to the public after the July landslides, pending works, reopening unconfirmed for January 2028; the Sot de la Masia stays open. They named this tree. Remove the closure sentences from access when it reopens.",
@@ -339,16 +329,6 @@
           "height": 1600,
           "note": "Same set: the ash (right) and the wingnut (centre) together above the path at the bottom of the Sot de l'Estany, the filename names both. photo_light OK.",
           "taken_month": 7
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Freixe_americ%C3%A0_del_Jard%C3%AD_Bot%C3%A0nic_Vell.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "DagafeSQV, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3264,
-          "height": 4912,
-          "taken_month": 10,
-          "note": "Was the lead until 2026-11-03, moved to the strip when the Amics' own photograph arrived (unique_photo() reads the lead only)."
         }
       ]
     },
@@ -545,18 +525,7 @@
         "date": "2026-11-28",
         "moved_m": 82,
         "note": "Register 99400454978's coordinate; a reader's photo GPS (sighting 3d6a6a78, 2026-11-28) and the Commons photo's geotag both stand within about 25 m of it. The old pin at the Carrer d'Elisabets 24 street address was about 80 m off."
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Washingt%C3%B2nies_de_la_casa_de_la_Miseric%C3%B2rdia_P1510832.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Pere Lopez Brosa (Pere prlpz), via Wikimedia Commons",
-          "status": "approved",
-          "width": 2304,
-          "height": 3072,
-          "taken_month": 7
-        }
-      ]
+      }
     },
     {
       "id": "bcn_011",
@@ -624,15 +593,6 @@
           "contributor_user_id": "p_2b760ccfef19d83856c999e0",
           "sighting_id": "3eff6d97-f1ab-4b92-9cea-f2d3064fe273",
           "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The Cascada she-oak from the lawn: two trunks fused at the base splitting low, drooping grey green crown hung with cones, daylight; another view of the tree we map. Species seen: drooping grey green jointed twigs like pine needles, small round cones, fibrous furrowed bark. Fits the description: a huge she-oak whose two trunks are fused at the base and part about a metre up, on the park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Casuarina_del_Parc_de_la_Ciutadella3.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Herodotptlomeu, via Wikimedia Commons",
-          "status": "approved",
-          "width": 1536,
-          "height": 2048,
-          "taken_month": 7
         }
       ]
     },
@@ -689,18 +649,7 @@
         "date": "2026-11-28",
         "note": "reader report 1000162 moved our approximate pin 92 m, to 41.389049, 2.186355; the city's register entry stands 18 m from their spot, so the pin moved to the register's coordinate."
       },
-      "verify_notes": "2026-11-28 reader judge: a reader's pin report (1000162) put the oak 92 m from our pin, between the lake and the Cascada; Barcelona's AIL register (99400454956, planted 1887, girth 2.5 m, crown 11 m) agrees within 18 m. Pin moved to the register coordinate, still approximate. 2026-11-28 reader judge: a reader's app photograph (sighting 3c2e6b81) shows this oak from about ten metres, but its file carries no camera data and the app's coordinate stands 173 m from both the register and report 1000162, which agree within 18 m; the photograph went live, the pin stays on the register.",
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Roure_-_Ciutadella_4.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Herodotptlomeu, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2048,
-          "height": 1536,
-          "taken_month": 6
-        }
-      ]
+      "verify_notes": "2026-11-28 reader judge: a reader's pin report (1000162) put the oak 92 m from our pin, between the lake and the Cascada; Barcelona's AIL register (99400454956, planted 1887, girth 2.5 m, crown 11 m) agrees within 18 m. Pin moved to the register coordinate, still approximate. 2026-11-28 reader judge: a reader's app photograph (sighting 3c2e6b81) shows this oak from about ten metres, but its file carries no camera data and the app's coordinate stands 173 m from both the register and report 1000162, which agree within 18 m; the photograph went live, the pin stays on the register."
     },
     {
       "id": "bcn_013",

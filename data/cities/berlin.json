@@ -79,18 +79,7 @@
         "name": "Naturdenkmal (Land Berlin, Senatsverwaltung), no. 12-24/B",
         "url": null
       },
-      "girth_cm": 672,
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Dicke_Marie.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Maculata, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3135,
-          "height": 4250,
-          "taken_month": 5
-        }
-      ]
+      "girth_cm": 672
     },
     {
       "id": "ber_002",

@@ -58,30 +58,24 @@
       "verify_notes": "Compact famous ensemble with one place to stand: the avenue of giant sequoias lining the original drive to Benmore House, right at the entrance. Planted 1863 by James Piers Patrick (an American who bought the estate in 1862), RBGE says; seed brought to Britain by William Lobb (RBGE). Height now about 50 m (RBGE; other sources say over 40 m or over 45 m). Tree count not given by RBGE (a curator says 49; another site over 150: unresolved, do not state a number). Girth not given. Condition: RBGE appeal says crowns are thinning and lower branches defoliated, soil compacted; trees are 'merely existing rather than growing'; multi-year geo-injection and air-lancing since Feb 2021, and a drainage raft planned on the grassed length of the Avenue. Alive and maintained as of the appeal page (undated). Pin is the garden coordinate from Wikipedia (56 01 35 N 4 58 52 W), not the avenue itself; avenue is at the entrance so within about 100 m: approximate. Other Benmore trees on the RBGE collection page (leads, not delivered, no locations): Douglas fir planted 1870s, 57 m, tallest at Benmore, Glen Massan Arboretum; western hemlock planted 1870s over 51 m, possibly Britain's tallest; coastal redwood planted 1872, 43.5 m; Scots pines on Golden Gates Avenue since 1820. Nominatim returns nothing for the garden name.",
       "paid_entry": true,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/An_Avenue_Of_Redwoods%2C_Benmore_Botanic_Gardens_-_geograph.org.uk_-_3199735.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "James T M Towill",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:An_Avenue_Of_Redwoods,_Benmore_Botanic_Gardens_-_geograph.org.uk_-_3199735.jpg",
+        "url": "https://ancienttrees.app/photos/bmr_001-benmore-redwood-avenue-cdc0b82c.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3448,
-        "height": 4592,
-        "taken_month": 10
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_75f2386f77e8a808085eb1d3",
+        "sighting_id": "cdc0b82c-26f6-4691-94df-3d728924d039",
+        "note": "Photographed by a reader and sent through the app (2026-11-05); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
+        }
       },
       "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/bmr_001-benmore-redwood-avenue-cdc0b82c.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "source": "contributor",
-          "contributor_user_id": "p_75f2386f77e8a808085eb1d3",
-          "sighting_id": "cdc0b82c-26f6-4691-94df-3d728924d039",
-          "note": "Photographed by a reader and sent through the app (2026-11-05); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
-        },
         {
           "url": "https://ancienttrees.app/photos/bmr_001-benmore-redwood-avenue-4c161566.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

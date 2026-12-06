@@ -714,18 +714,6 @@
         "sighting_id": "6a88ea1a-0fb4-4db5-be70-0749b8b5c78f",
         "note": "Photographed by a reader and sent through the app (2026-04-25); a viewing pass approved it on 2026-11-15: The manse-garden yew beside Colinton Manse (white house, red door) in daylight; strip photograph beside the Commons lead. Species seen: dense dark yew foliage, reddish fluted trunk. Fits the description: broad old yew in the manse garden next to Colinton Parish Church.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Robert_Louis_Stevenson%27s_Tree%2C_Colinton_-_geograph.org.uk_-_1407534.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Kim Traynor, via Geograph/Wikimedia Commons",
-          "attribution_url": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson%27s_Tree,_Colinton_-_geograph.org.uk_-_1407534.jpg",
-          "status": "approved",
-          "width": 480,
-          "height": 640,
-          "taken_month": 7
-        }
-      ],
       "pin_source": {
         "kind": "reader moved the pin",
         "submission": 701,

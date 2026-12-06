@@ -439,7 +439,7 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by the three trunks splitting low out of one tree, 168, 189 and 158 centimetres round, carried up to 25 metres. It stands in the old dendrological corner of Park Oliwski.",
-      "story": "In October this tree smells of caramel. Katsura leaves give off a scent as they yellow and fall, variously described as burnt sugar, toffee or gingerbread, strong enough on a still afternoon that people look around for a bakery. It is one of the few trees you can find with your nose.\n\nThe rest of the year it is worth finding for its shape. A single katsura here has split into three trunks low down, measuring 168, 189 and 158 centimetres round, and carried all three to 25 metres. Poland registered it as a natural monument on 15 March 1992 under number 838, describing it in Polish as grujecznik japonski trojpienny: the three-trunked Japanese katsura. The register is not usually that literal, and in this case the description is all the recognition anybody needs.\n\nThere is a ceiling on how old it can be. Cercidiphyllum japonicum was unknown to Western collections until after 1865, so no katsura anywhere in Europe is much more than a century and a half old, whatever the trunks suggest. Nobody has dated this one and the register carries girths rather than birthdays. The smell, at least, arrives on schedule.",
+      "story": "In October this tree smells of caramel. Katsura leaves give off a scent as they yellow and fall, variously described as burnt sugar, toffee or gingerbread, strong enough on a still afternoon that people look around for a bakery. It is one of the few trees you can find with your nose.\n\nThe rest of the year it is worth finding for its shape. A single katsura here has split into three trunks low down, measuring 168, 189 and 158 centimetres round, and carried all three to 25 metres. Poland registered it as a natural monument on 15 March 1992 under number 838, describing it in Polish as grujecznik japonski trojpienny, the three-trunked Japanese katsura. The register is not usually that literal, and in this case the description is all the recognition anybody needs.\n\nThere is a ceiling on how old it can be. Cercidiphyllum japonicum was unknown to Western collections until after 1865, so no katsura anywhere in Europe is much more than a century and a half old, whatever the trunks suggest. Nobody has dated this one and the register carries girths rather than birthdays. The smell, at least, arrives on schedule.",
       "best_time": {
         "months": [
           10
@@ -448,30 +448,22 @@
         "label": "October, when the leaves turn and the fallen ones smell of burnt sugar"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cercidiphyllum_japonicum_Oliwa.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Crusier, via Wikimedia Commons",
-        "status": "held",
-        "note": "Same view as -2: katsura crown, trunks hidden, three-trunk form unconfirmed",
-        "width": 2904,
-        "height": 4356,
-        "taken_month": 8
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/gda_010-the-three-trunked-katsura-of-park-oliwski-9bee5d97.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1066,
-          "height": 1600,
-          "taken_month": 6,
-          "source": "contributor",
-          "contributor_user_id": "p_fdf05702bb8b7818e0c98b4d",
-          "sighting_id": "9bee5d97-c450-4950-8aa2-eaa439dec3bd",
-          "note": "Photographed by a reader and sent through the app (2026-06-02); a viewing pass approved it on 2026-11-19: Viewed 2026-11-19: the katsura's Pomnik Przyrody plaque and its botanic label (Cercidiphyllum japonicum, Grujecznik japonski); the tree's own sign, in the strip. Species seen: Cercidiphyllum japonicum (label). Fits the description: plaque and label on the bark.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "url": "https://ancienttrees.app/photos/gda_010-the-three-trunked-katsura-of-park-oliwski-9bee5d97.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1066,
+        "height": 1600,
+        "taken_month": 6,
+        "source": "contributor",
+        "contributor_user_id": "p_fdf05702bb8b7818e0c98b4d",
+        "sighting_id": "9bee5d97-c450-4950-8aa2-eaa439dec3bd",
+        "note": "Photographed by a reader and sent through the app (2026-06-02); a viewing pass approved it on 2026-11-19: Viewed 2026-11-19: the katsura's Pomnik Przyrody plaque and its botanic label (Cercidiphyllum japonicum, Grujecznik japonski); the tree's own sign, in the strip. Species seen: Cercidiphyllum japonicum (label). Fits the description: plaque and label on the bark.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
         }
-      ]
+      }
     },
     {
       "id": "gda_011",

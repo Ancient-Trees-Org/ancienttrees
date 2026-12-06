@@ -49,19 +49,7 @@
         "kind": "Wikimedia Commons",
         "date": "2026-11-15",
         "note": "The viewing place on the N59 shore, where two Commons photographs of the island were taken (geotags within 20 m of each other); the trees stand across the water."
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Gareth James, via Wikimedia Commons",
-          "attribution_url": "https://commons.wikimedia.org/wiki/File:Pines_Island_in_Derryclare_Lough_-_geograph.org.uk_-_6122199.jpg",
-          "status": "approved",
-          "width": 5053,
-          "height": 3789,
-          "taken_month": 4
-        }
-      ]
+      }
     }
   ],
   "question_meta": "Pine Island on Derryclare Lough in Connemara: what the trees are and where to see them from.",

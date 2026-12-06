@@ -60,13 +60,22 @@
         "label": "December and January, when the seed balls that give it its name hang on bare limbs"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sunderland_Buttonball_01.JPG",
-        "license": "CC BY 3.0",
-        "attribution": "Tman21901, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3000,
-        "height": 4000,
-        "taken_month": 10
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 3,
+        "source": "contributor",
+        "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
+        "sighting_id": "9689a5aa-c566-41e5-a674-f26dd189e7cc",
+        "note": "Photographed by a reader and sent through the app (2018-03-06); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-15",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
+        }
       },
       "how_to_recognise": "You can recognise it by the seed balls that hang on its bare limbs through winter, and the 1987 plaque at its foot. It stands on the verge of North Main Street in the middle of the village.",
       "fame": {
@@ -77,20 +86,6 @@
         "views": 1066
       },
       "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "taken_month": 3,
-          "source": "contributor",
-          "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
-          "sighting_id": "9689a5aa-c566-41e5-a674-f26dd189e7cc",
-          "note": "Photographed by a reader and sent through the app (2018-03-06); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
-        },
         {
           "url": "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

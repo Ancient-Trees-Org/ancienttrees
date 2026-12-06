@@ -78,18 +78,7 @@
         }
       },
       "paid_entry": true,
-      "how_to_recognise": "You can recognise it by its trunk walled inside a small stone enclosure of its own. It stands against the west side of the Erechtheion, in the Pandroseion.",
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/The_olive_tree_on_the_Acropolis_of_Athens%2C_28_April_2021.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "George E. Koronaios, via Wikimedia Commons",
-          "status": "approved",
-          "width": 6000,
-          "height": 4000,
-          "taken_month": 4
-        }
-      ]
+      "how_to_recognise": "You can recognise it by its trunk walled inside a small stone enclosure of its own. It stands against the west side of the Erechtheion, in the Pandroseion."
     },
     {
       "id": "ath_002",
@@ -268,15 +257,6 @@
           "contributor_user_id": "p_1d47e3a4246db671958cd9a8",
           "sighting_id": "61b034b0-f171-4340-bc4f-1df7ed9bdc2f",
           "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: Looking up into a broad, many-limbed evergreen oak in full leaf with a garden label on the trunk, 57 m from our pin in the National Garden; this is the holm oak. Species seen: small leathery evergreen leaves, finely chequered dark grey bark, low multi-stemmed crown: holm oak. Fits the description: a big old evergreen with a dense dark canopy in a park setting, a garden label on the trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Holm_Oak_in_the_National_Garden%2C_Athens_-_panoramio.jpg",
-          "license": "CC BY 3.0",
-          "attribution": "macrolepis, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2816,
-          "height": 2112,
-          "taken_month": 10
         }
       ],
       "pin_source": {

@@ -288,20 +288,7 @@
           "words": "Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link",
           "date": "2026-10-10"
         }
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/20230820_Platane_am_Spielhaus_-_6422.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Zinnmann, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-14",
-          "width": 2370,
-          "height": 3544,
-          "taken_month": 8
-        }
-      ]
+      }
     },
     {
       "id": "stu_008",

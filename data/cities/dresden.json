@@ -264,15 +264,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kaditzer_Linde_Hauptstamm.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "DynaMoToR, CC BY-SA 3.0, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3000,
-          "height": 4000,
-          "taken_month": 9
-        },
-        {
           "url": "https://ancienttrees.app/photos/dre_005-the-kaditzer-linde-90aa5d92.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -932,29 +923,24 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Naturdenkmal_H%C3%A4ngebuchen_im_Helfenberger_Park_01.JPG",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Dr. Bernd Gross, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-cfcad2b9.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4000,
-        "height": 3000,
-        "taken_month": 5
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "source": "contributor",
+        "contributor_user_id": "p_d00d72ab54e49aca19cb8386",
+        "sighting_id": "cfcad2b9-4ce3-49f8-bf53-a03f156c8794",
+        "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-15",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
+        }
       },
       "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-cfcad2b9.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "source": "contributor",
-          "contributor_user_id": "p_d00d72ab54e49aca19cb8386",
-          "sighting_id": "cfcad2b9-4ce3-49f8-bf53-a03f156c8794",
-          "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
-        },
         {
           "url": "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-cfcad2b9-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

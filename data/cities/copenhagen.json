@@ -764,18 +764,7 @@
       "official_register": {
         "name": "Dansk Traeregister (Dansk Dendrologisk Forening), no. 993",
         "url": "https://www.dendron.dk/dtr/detaljer.asp?Individual_id=993"
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Skovfogedegen._-_panoramio.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Niels Orbesen, via Wikimedia Commons",
-          "status": "approved",
-          "width": 990,
-          "height": 1060,
-          "taken_month": 3
-        }
-      ]
+      }
     },
     {
       "id": "cop_015",

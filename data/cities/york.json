@@ -117,15 +117,6 @@
       "height_m": 13,
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/A_tree_in_the_Museum_Gardens%2C_York_-_geograph.org.uk_-_8293960.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "habiloid, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2032,
-          "height": 2535,
-          "taken_month": 4
-        },
-        {
           "url": "https://ancienttrees.app/photos/yor_002-the-cut-leaved-hornbeam-b24fa509.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -230,15 +221,6 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Autumn_Tree%2C_Museum_Gardens%2C_York_%285137138362%29.jpg",
-          "license": "CC BY 2.0",
-          "attribution": "Tim Green, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2560,
-          "height": 1920,
-          "taken_month": 10
-        },
         {
           "url": "https://ancienttrees.app/photos/yor_003-the-pear-barked-beech-56342639.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

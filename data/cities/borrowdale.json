@@ -82,16 +82,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Borrowdale_-_geograph.org.uk_-_3492314.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Anne Burgess, via Wikimedia Commons",
-          "status": "held",
-          "note": "Hidde: good photograph of a tree; identity not settled (geotag 504 m from the pin; filename names only the place)",
-          "width": 640,
-          "height": 480,
-          "taken_month": 5
-        },
-        {
           "url": "https://ancienttrees.app/photos/bwd_001-the-borrowdale-yews-the-fraternal-four-b24f5c1e.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

@@ -78,20 +78,7 @@
         ],
         "label": "Scented pale yellow flowers in June, loud with bees",
         "kind": "flowers"
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tassilolinde_Wessobrunn_1.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Tanja Sammara, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-12",
-          "width": 1944,
-          "height": 2592,
-          "taken_month": 4
-        }
-      ]
+      }
     },
     {
       "id": "lnw_001",

@@ -118,15 +118,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotlands_Tree_of_the_Year_2015_%28geograph_6057313%29.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Thomas Nugent, via Geograph/Wikimedia Commons",
-          "status": "approved",
-          "width": 768,
-          "height": 1024,
-          "taken_month": 1
-        },
-        {
           "url": "https://ancienttrees.app/photos/gla_002-the-suffragette-oak-b12fba60.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

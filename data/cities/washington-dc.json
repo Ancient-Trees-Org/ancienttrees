@@ -933,19 +933,6 @@
         "sighting_id": "7941c650-7bfd-4e0d-8b0e-3eebde560748",
         "note": "Photographed by a reader and sent through the app (2026-11-07); a viewing pass approved it on 2026-11-27: The Yamaki Pine itself in its pot on the stone plinth at the Japanese Pavilion, the Fast Facts board behind it and a 'Please Do Not Touch' sign on the plinth; clear blue sky, daylight, colour. Species seen: five-needled blue-green pine in short dense tufts, layered flat pads, thick gnarled trunk: Japanese white pine. Fits the description: a bonsai pine in a pot, not in the ground, at the entrance to the Japanese Pavilion with its information board, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Japanese_White_Pine_%27Hiroshima_Survivor%27%2C_30_April_2012.JPG",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Sage Ross, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-22",
-          "width": 5184,
-          "height": 3456,
-          "taken_month": 4
-        }
-      ],
       "pin_source": {
         "kind": "reader GPS fix",
         "sighting_id": "7941c650-7bfd-4e0d-8b0e-3eebde560748",

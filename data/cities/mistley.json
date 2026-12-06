@@ -60,19 +60,7 @@
         "kind": "Wikimedia Commons",
         "date": "2026-11-15",
         "note": "The depicted-place coordinate of the geograph photograph 7535581 (camera geotag 30 m east, facing west)."
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
-          "license": "CC BY-SA 2.0",
-          "attribution": "Chris Holifield, via Wikimedia Commons",
-          "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Knobbley_-_geograph.org.uk_-_7535581.jpg",
-          "status": "approved",
-          "width": 4032,
-          "height": 3024,
-          "taken_month": 7
-        }
-      ]
+      }
     }
   ],
   "question_meta": "Old Knobbley in Mistley, Essex: how old the oak is, how big, and how to find it on Furze Hill.",

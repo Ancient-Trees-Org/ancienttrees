@@ -62,35 +62,28 @@
       "story": "In September 2021, with the KNP Complex Fire burning into the Giant Forest, park staff wrapped the base of this tree in aluminium foil. It worked. The fire came through the grove and the tree was unharmed.\n\nThat is roughly the class of trouble a sequoia is built for. This one holds about 1,487 cubic metres of trunk, which makes it the largest known living single-stem tree on Earth, and the number doing the work is girth rather than height. At 83.6 metres it is a fairly ordinary tall sequoia. At about 31 metres round the base it is not.\n\nIts age is genuinely unsettled. Most estimates land between 2,300 and 2,700 years, older ones ran as high as 3,200, and nobody is going to core it to settle the argument, so both figures stay on this page.\n\nIt stands on the Main Trail in the Giant Forest, about half a mile from the Sherman Tree parking lot. The walk down is short and part paved; the walk back is the uphill half, and a seasonal shuttle runs for anyone who would rather not. Sequoia National Park charges at the gate. Once you are through it, the most famous tree in the country costs nothing to stand in front of.",
       "paid_entry": true,
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/General_Sherman_Tree_%2854071103986%29.jpg",
-        "license": "CC BY-SA 2.0",
-        "attribution": "Eric Kilby from Somerville, MA, USA, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/seq_001-general-sherman-tree-b8d96d31.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5289,
-        "height": 7933,
-        "taken_month": 5
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 6,
+        "source": "contributor",
+        "contributor_user_id": "p_697eb4a0c77311e0508c5fb0",
+        "sighting_id": "b8d96d31-883d-496e-8607-a353a8acab01",
+        "note": "Photographed by a reader and sent through the app (2024-06-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-16",
+        "lead_since": {
+          "date": "2026-12-06",
+          "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
+        }
       },
       "how_to_recognise": "You can recognise it by its immense base, about 31 metres round, the largest trunk volume of any living tree on Earth. It stands on the Main Trail in the Giant Forest, near the Sherman Tree parking lot.",
       "official_register": {
         "name": "National Park Service, Sequoia & Kings Canyon: The General Sherman Tree",
         "url": "https://www.nps.gov/seki/learn/nature/sherman.htm"
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/seq_001-general-sherman-tree-b8d96d31.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 6,
-          "source": "contributor",
-          "contributor_user_id": "p_697eb4a0c77311e0508c5fb0",
-          "sighting_id": "b8d96d31-883d-496e-8607-a353a8acab01",
-          "note": "Photographed by a reader and sent through the app (2024-06-06); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-16"
-        }
-      ]
+      }
     },
     {
       "id": "seq_002",

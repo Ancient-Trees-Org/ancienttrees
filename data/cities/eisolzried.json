@@ -77,18 +77,7 @@
       "official_register": {
         "name": "Naturdenkmal (Untere Naturschutzbehoerde Landkreis Dachau, Verordnung vom 8. Juli 1997), no. 174.113-05",
         "url": null
-      },
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Schlosseiche_Eisolzried.jpg",
-          "license": "CC BY-SA 3.0",
-          "attribution": "Rainer Lippert, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3072,
-          "height": 2048,
-          "taken_month": 7
-        }
-      ]
+      }
     }
   ]
 }
