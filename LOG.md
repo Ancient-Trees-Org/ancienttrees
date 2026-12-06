@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-06 reader judge (fourth look): nothing new, the banyan's photograph still missing
+
+Nothing changed in the product. Nothing waited: 0 queue photographs, 0 waiting reader leads (the 33 open `lead` rows are still our own account's, with no files on this machine), 0 reports, 0 note checks, 0 reader edits, 0 feedback, 0 readers' words, and nothing over 24 hours. The photograph for tip:2200 (the Hong Kong banyan by the Pak Tai Temple) is still not in out/sightings/, so it stays unjudged. The plan stands: if it has not arrived by 2026-12-07 06:01 UTC, record it as a lead in data/leads/hong-kong.json and close tip:2200 as `lead`.
+
 ## 2026-12-06 night run (seventh attempt, same window): nothing useful to do
 
 Nothing changed in the product. Pulled, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` again shows only taiwan (1) and wexford (1; its pin is in Bunclody, held for a bunclody slug) as real unwritten trees, under the six-candidate floor. The rest of the 384 are stale files, duplicates within 50 m of live trees, or ids that collide with live ones. Own research is paused. No trees added.
