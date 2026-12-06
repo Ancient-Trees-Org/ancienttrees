@@ -1,0 +1,114 @@
+{
+  "_about": "Every crash a real person had (data/crash-fixes.json), grouped by cause, with the check that catches it again before a release. The release check (scripts/release_check.py) runs every check named here; scripts/crash_ledger.py --check fails when a crash in crash-fixes.json has no row here, so a new crash cannot be fixed without saying how it is caught next time. A check is '<platform>:<kind>:<name>' as release_check.py knows it. A cause with no machine seam says so in 'not_reproducible' and what keeps watching instead; that is an honest gap, never an empty field. Hidde, 2026-12-06: 'een teststraat die zorgt dat we niet nog een keer dezelfde crash fout krijgen'.",
+  "causes": [
+    {
+      "id": "ios-empty-feedback-tree",
+      "platform": "ios",
+      "what": "Build 20: general feedback with no tree crashed every launch (MyVotes.treeId took [0] of an empty split).",
+      "signatures": [{"signature": "AncientTrees+0xb8180", "builds": ["20"]}],
+      "caught_by": ["ios:unit:VotesTests"]
+    },
+    {
+      "id": "ios-layer-name-reused",
+      "platform": "ios",
+      "what": "Build 41: a map pan crashed when a style state was made again and a tree layer name was reused (MapLibre addLayer throws).",
+      "signatures": [{"signature": "AncientTrees+0x35fccc", "builds": ["41"]}],
+      "caught_by": ["ios:unit:MyTreesTests"]
+    },
+    {
+      "id": "ios-tree-page-too-deep",
+      "platform": "ios",
+      "what": "Build 47: opening a tree overflowed the main thread's stack while Swift built TreeDetail's huge body type; small old iPhones first, never in the simulator.",
+      "signatures": [
+        {"signature": "SIGBUS @ AncientTrees+0x13ab0", "builds": ["47"]},
+        {"signature": "SIGBUS @ __swift_instantiateConcreteTypeFromMangledNameV2", "builds": ["47"]},
+        {"signature": "(no AncientTrees frame)", "builds": ["47"]},
+        {"signature": "exit on screen after pin_tapped", "builds": ["47"]},
+        {"signature": "exit on screen after map_moved", "builds": ["47"]},
+        {"signature": "exit on screen after discover_tap", "builds": ["47"]},
+        {"signature": "exit on screen after tab", "builds": ["47"]},
+        {"signature": "exit on screen after tree_saved", "builds": ["47"]}
+      ],
+      "caught_by": ["ios:depth:ScreenDepthTests", "ios:source:test_treedetail_depth"],
+      "proven": "2026-12-06: ScreenDepthTests at 96 KB crashes on b52273926^ (build 47's TreeDetail, twice) and passes on main (all 102 screens); main's TreeDetail needs 80 to 96 KB, build 47's 96 to 128."
+    },
+    {
+      "id": "ios-pushed-page-without-account",
+      "platform": "ios",
+      "what": "Build 48: tree pages opened from pins in a row (push, back, push) sometimes built a pushed page without the stack's environment: SwiftUI fatal error 'No Observable object of type Account found'.",
+      "signatures": [
+        {"signature": "Fatal error @ main (AncientTreesApp.swift:0)", "builds": ["48"]},
+        {"signature": "exit on screen after pin_tapped", "builds": ["48"]},
+        {"signature": "exit on screen after tree_opened", "builds": ["48"]},
+        {"signature": "exit on screen after nothing measured", "builds": ["48"]}
+      ],
+      "caught_by": ["ios:source:test_pushed_pages_get_stores", "ios:walk:RapidTreeOpensWalk"],
+      "proven": "2026-12-06: scripts/test_pushed_pages_get_stores.py fails on 23b03299a^ (build 48: ContentView.swift:448, and Profile.swift:122's privacy page, fixed the same day) and passes on main. RapidTreeOpensWalk passed on build 48's code on iOS 18.6 and 26.5: every report came from iOS 27, which Xcode 26.6 cannot simulate, so the walk is the net for the iOS 27 runtime once Xcode has it, not the proof."
+    },
+    {
+      "id": "android-empty-species-section",
+      "platform": "android",
+      "what": "Build 4: the species picker with no rows read the first row of an empty section.",
+      "signatures": [{"signature": "IndexOutOfBoundsException @ Preconditions.outOfBounds:100", "builds": ["4"]}],
+      "caught_by": ["android:unit:GroupedSectionTest"]
+    },
+    {
+      "id": "android-photo-list-shrank",
+      "platform": "android",
+      "what": "Build 5: the photo viewer's page index pointed past a list that had just shrunk.",
+      "signatures": [
+        {"signature": "IndexOutOfBoundsException @ Preconditions.outOfBounds:100", "builds": ["5"]},
+        {"signature": "no trace (crash)", "builds": ["5"]}
+      ],
+      "caught_by": ["android:walk:rapidTreeOpens"],
+      "not_reproducible": "A composable's cross-fade state with no unit seam; the fix is two clamped reads. The rapid tree-open walk opens photo viewers while lists change, but has not been shown to hit this exact race."
+    },
+    {
+      "id": "ios-unexplained-build-41",
+      "platform": "ios",
+      "what": "Build 41: one SIGSEGV while SwiftUI tore down a map closure, one empty-stack SIGTRAP, one 2 s map first-draw hang. Single reports, no line of ours.",
+      "signatures": [
+        {"signature": "AncientTrees+0x2409a0", "builds": ["41"]},
+        {"signature": "(no AncientTrees frame)", "builds": ["41"]},
+        {"signature": "AncientTrees+0x376463", "builds": ["41"]}
+      ],
+      "caught_by": ["ios:walk:StressWalk", "ios:walk:RapidTreeOpensWalk"],
+      "not_reproducible": "No cause found from one report each. The stress walks are the net; a repeat in the field rings again (crashes.py)."
+    },
+    {
+      "id": "ios-map-first-draw-hang",
+      "platform": "ios",
+      "what": "Build 48: two 2 s hangs while the map's first draw waited on Metal's shader compiler.",
+      "signatures": [{"signature": "AncientTrees+0x47c3e7", "builds": ["48"]}],
+      "caught_by": [],
+      "not_reproducible": "The system's shader compiler on a real phone; a simulator compiles differently. Watched by the hang rule (5 s or a repeat rings)."
+    },
+    {
+      "id": "ios-unexplained-build-47-exits",
+      "platform": "ios",
+      "what": "Build 47: an exit right after two launches, and one on the first launch after the update with nothing measured.",
+      "signatures": [
+        {"signature": "exit on screen after app_open", "builds": ["47"]},
+        {"signature": "exit on screen after nothing measured", "builds": ["47"]}
+      ],
+      "caught_by": ["ios:walk:FlowWalk", "ios:upgrade:UpgradeTests"],
+      "not_reproducible": "No trace, no report; most likely the watchdog during the first launch after an update. UpgradeTests and the cold-start walk are the net."
+    },
+    {
+      "id": "android-unexplained-early-builds",
+      "platform": "android",
+      "what": "Builds 1 to 3 (old app): eleven Java crashes PostHog never delivered a trace for, signed in and collecting.",
+      "signatures": [{"signature": "no trace (crash)", "builds": ["?", "1", "2", "3"]}],
+      "caught_by": ["android:walk:FlowWalk", "android:walk:rapidTreeOpens"],
+      "not_reproducible": "No trace was delivered; 3,000 monkey taps did not reproduce it. Build 4 onward names its line (ExitWatch)."
+    },
+    {
+      "id": "android-first-launch-freeze",
+      "platform": "android",
+      "what": "Build 9: one first-launch freeze on Android 13 in Bucharest, about 37 s in, no trace.",
+      "signatures": [{"signature": "no trace (anr)", "builds": ["9"]}],
+      "caught_by": ["android:walk:coldStartTaps"],
+      "not_reproducible": "Not reproduced on the emulator (first pins at 1.3 s). Build 10 sends the frozen thread's lines (ExitWatch.mainThread)."
+    }
+  ]
+}

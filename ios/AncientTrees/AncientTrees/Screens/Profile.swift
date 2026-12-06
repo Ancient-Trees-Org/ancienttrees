@@ -119,7 +119,17 @@ struct ProfileView: View {
         .navigationTitle("Settings")
         .navigationBarTitleDisplayMode(.inline)
         .launchSheet("-privacy", isPresented: $showingPrivacy)
-        .navigationDestination(isPresented: $showingPrivacy) { PrivacySettingsView() }
+        // The pushed page gets the stores itself, as ContentView's destinations do
+        // since build 48's Account crash (a page pushed and popped quickly on iOS 27
+        // was built without the stack's environment). Found by the release check's
+        // source scan, scripts/test_pushed_pages_get_stores.py, 2026-12-06.
+        .navigationDestination(isPresented: $showingPrivacy) {
+            PrivacySettingsView()
+                .environment(saved).environment(account).environment(navigator)
+                .environment(units).environment(appearance).environment(moderation)
+                .environment(sightings).environment(profiles)
+                .environment(\.locationState, location)
+        }
         .launchSheet("-contribute", isPresented: $contributing)
         .sheet(isPresented: $contributing) { ContributeView() }
         .launchSheet("-feedback", isPresented: $givingFeedback)

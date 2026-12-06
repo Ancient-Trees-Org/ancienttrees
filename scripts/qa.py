@@ -1913,6 +1913,25 @@ def check_every_copy_is_its_photograph():
     return out
 
 
+def check_every_crash_names_its_catch():
+    """Every crash a person had names the check that catches it before the next release.
+
+    Hidde, 2026-12-06, after builds 47 and 48 each shipped a crash no test
+    knew about: "een teststraat die zorgt dat we niet nog een keer dezelfde
+    crash fout krijgen". data/crash-replays.json groups data/crash-fixes.json
+    by cause and names the release-check stage that would catch each again, or
+    plainly why none can (scripts/crash_ledger.py; RELEASE_CHECK.md).
+    Also: every top-level screen is in ScreenDepthTests
+    (scripts/screen_depth_list.py). Removing this check needs Hidde."""
+    here = Path(__file__).resolve().parent
+    out = []
+    for script in ("crash_ledger.py", "screen_depth_list.py", "test_pushed_pages_get_stores.py"):
+        r = subprocess.run([sys.executable, str(here / script)], capture_output=True, text=True)
+        if r.returncode != 0:
+            out += [l for l in (r.stdout + r.stderr).splitlines() if l.strip()][:10] or [script + " failed"]
+    return out
+
+
 def check_an_escaped_bug_has_a_test():
     """A bug a person found is closed only with the test that now catches it.
 
@@ -5661,6 +5680,7 @@ def main():
         check_one_place_head,
         check_one_map_script,
         check_readers_content_is_in_the_html,
+        check_every_crash_names_its_catch,
     ]
     if args.source_only:
         # The photo checks are left out on purpose: they read every image in
@@ -5874,6 +5894,7 @@ def main():
     failures += check_sightings_link_asks_only_for_real_rows()
     failures += check_a_sign_in_ends_where_the_tap_was_going()
     failures += check_an_escaped_bug_has_a_test()
+    failures += check_every_crash_names_its_catch()
     failures += check_the_contribute_form_never_drops_a_photo_silently()
     failures += check_every_reader_photo_reaches_hidde()
     failures += check_everything_sent_reaches_hidde()

@@ -1,0 +1,446 @@
+#!/usr/bin/env python3
+"""release_check.py - the release check: is this app build safe to put out?
+
+Hidde, 2026-12-06: "voordat ik iets release een test systeem aan kunnen zetten
+die zorgt dat we zo zeker mogelijk zijn dat de app veilig is te releasen en dat
+deze in de nacht kan runnen als ik m aanvraag zonder dat ik nog iets hoef te
+doen zodat volgende ochtend alles klaar is". Builds 47 and 48 each shipped one
+crash a real phone found in a day: a screen too deep for a small iPhone's stack,
+and trees opened in a row. Neither was tested for. This runs everything we have,
+plus the checks those two crashes taught, in one go, and writes one page that
+starts with yes or no.
+
+    python3 scripts/release_check.py --platform ios          # everything for iOS
+    python3 scripts/release_check.py --platform android
+    python3 scripts/release_check.py --platform both
+    python3 scripts/release_check.py --list --platform ios   # the stages
+    python3 scripts/release_check.py --run <dir> --stage ios-depth   # one stage again, same run
+    python3 scripts/release_check.py --run <dir> --failed    # every stage that did not pass, again
+    python3 scripts/release_check.py --run <dir> --report    # the page again
+
+A run lives in out/release-check/<stamp>/: one JSON and one log per stage,
+summary.json and report.html. Each stage has its own time limit, so one stuck
+simulator never eats the night (2026-11-27: one Gradle call sat two and a half
+hours). The stages run one at a time: one simulator or emulator, one heavy job
+(the Mac froze with two on 2026-11-27). Runs from a worktree under
+.claude/worktrees/ (the night prompt, RELEASE_CHECK.md, makes one off origin/main).
+
+What it never does: upload, submit, send mail, or touch Hidde's phone. The
+build it makes stays on the Mac; uploading is his button.
+
+Exit 0 when every required stage passed, 1 otherwise.
+"""
+import argparse
+import datetime
+import html
+import json
+import os
+import pathlib
+import subprocess
+import sys
+import time
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "out" / "release-check"
+HISTORY = ROOT / "data" / "release-checks.json"
+PROJECT = ROOT / "ios" / "AncientTrees" / "AncientTrees.xcodeproj"
+DERIVED = pathlib.Path.home() / "Library" / "Developer" / "Xcode" / "DerivedData" / "at-release-check"
+JBR = "/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+ADB = str(pathlib.Path.home() / "Library" / "Android" / "sdk" / "platform-tools" / "adb")
+PY = sys.executable
+
+# The two iPhones of the check. The small old one is where build 47 died (iPhone
+# SE, iOS 18); the big new one is what most people carry. Both are in
+# devices_tidy.py's fixed set, and neither is the simulator a session keeps
+# booted for Hidde.
+SMALL_OLD = ("iPhone SE (sweep) iOS 18.6", "38108FF1-DE62-47F0-AD6F-51D6FF04B614")
+BIG_NEW = ("iPhone 17 Pro iOS 26.5", "C3B37B9B-73D1-4F62-992B-CD3A2A233DE3")
+
+MIN = 60
+
+
+def xcode(action, device, only=None, skip=None, env=None):
+    cmd = ["xcodebuild", action, "-project", str(PROJECT), "-scheme", "AncientTrees",
+           "-destination", f"platform=iOS Simulator,id={device[1]}",
+           "-derivedDataPath", str(DERIVED), "CODE_SIGNING_ALLOWED=NO"]
+    if action != "build-for-testing":
+        # Clones of the simulator left one in "Invalid device state" after a crash (2026-12-06).
+        cmd += ["-parallel-testing-enabled", "NO"]
+    for o in only or []:
+        cmd.append(f"-only-testing:{o}")
+    for s in skip or []:
+        cmd.append(f"-skip-testing:{s}")
+    return {"cmd": cmd, "env": env or {}}
+
+
+def py(*args):
+    return {"cmd": [PY, *args], "env": {}}
+
+
+def gradle(*tasks):
+    return {"cmd": ["./gradlew", "--no-daemon", *tasks], "env": {"JAVA_HOME": JBR}, "cwd": "android"}
+
+
+def stage(name, what, run, limit, catches=(), required=True):
+    return {"name": name, "what": what, "run": run, "limit": limit,
+            "catches": list(catches), "required": required}
+
+
+def ios_stages():
+    unit = "AncientTreesTests"
+    ui = "AncientTreesUITests"
+    return [
+        stage("ios-ledger", "every crash a person had names the check that catches it",
+              py("scripts/crash_ledger.py", "--check"), 2 * MIN),
+        stage("ios-depth-list", "the screen-depth test builds every view of the app",
+              py("scripts/screen_depth_list.py"), 2 * MIN),
+        stage("ios-depth-source", "TreeDetail's sections stay type-erased (build 47)",
+              py("scripts/test_treedetail_depth.py"), 2 * MIN, ["ios:source:test_treedetail_depth"]),
+        stage("ios-pushed-stores", "every pushed page gets the app's stores itself (build 48's crash)",
+              py("scripts/test_pushed_pages_get_stores.py"), 2 * MIN, ["ios:source:test_pushed_pages_get_stores"]),
+        stage("ios-build","the app and its tests compile, small old iPhone",
+              xcode("build-for-testing", SMALL_OLD), 30 * MIN),
+        stage("ios-depth", "every screen builds on a stack smaller than an old iPhone leaves (build 47's crash)",
+              xcode("test-without-building", SMALL_OLD, only=[f"{unit}/ScreenDepthTests"]), 10 * MIN,
+              ["ios:depth:ScreenDepthTests"]),
+        stage("ios-unit", "every unit test, small old iPhone",
+              xcode("test-without-building", SMALL_OLD, only=[unit], skip=[f"{unit}/ScreenDepthTests"]), 25 * MIN,
+              ["ios:unit:VotesTests", "ios:unit:MyTreesTests", "ios:upgrade:UpgradeTests"]),
+        stage("ios-rapid-small", "trees opened one after another from the map (build 48's crash), small old iPhone",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/RapidTreeOpensWalk"]), 15 * MIN,
+              ["ios:walk:RapidTreeOpensWalk"]),
+        stage("ios-stress-small", "ninety random actions, small old iPhone",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/StressWalk"]), 20 * MIN,
+              ["ios:walk:StressWalk"]),
+        stage("ios-flows", "every flow walked with a finger, always a way back",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FlowWalk"]), 40 * MIN,
+              ["ios:walk:FlowWalk"]),
+        stage("ios-buttons", "every button on the main screens answers, signed out and in",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]), 40 * MIN),
+        stage("ios-signed-out", "signed out, every account control asks first",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/SignedOutWalk"]), 20 * MIN),
+        stage("ios-signed-in", "the real test account: save, read back, clean up",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/SignedInRoundTrip"],
+                    env={"RELEASE_CHECK_SESSION": "1"}), 20 * MIN),
+        stage("ios-faults", "offline, slow, server error, expired session, garbage feed",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FaultWalk", f"{ui}/RefusedWalk"]), 25 * MIN),
+        stage("ios-other-walks", "the walks each bug report left behind",
+              xcode("test-without-building", SMALL_OLD, only=[
+                  f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "CountryStaysWalk",
+                                        "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
+                                        "ShareProfileWalk", "TreeCardDragWalk", "UndoWalk",
+                                        "WantRemoveWalk", "AmbassadorAskWalk")]), 40 * MIN),
+        stage("ios-rapid-big", "trees opened in a row, big new iPhone",
+              xcode("test", BIG_NEW, only=[f"{ui}/RapidTreeOpensWalk"]), 30 * MIN,
+              ["ios:walk:RapidTreeOpensWalk"]),
+        stage("ios-fit-small", "nothing cut off or drifting at the left and right edges, small and large text",
+              py("scripts/appfit.py", "--device", "iPhone SE (sweep)"), 40 * MIN, required=False),
+    ]
+
+
+def android_stages():
+    return [
+        stage("android-ledger", "every crash a person had names the check that catches it",
+              py("scripts/crash_ledger.py", "--check"), 2 * MIN),
+        stage("android-unit", "every unit test, and the app and its tests compile",
+              gradle("assembleDebug", "assembleDebugAndroidTest", "testDebugUnitTest"), 30 * MIN,
+              ["android:unit:GroupedSectionTest"]),
+        stage("android-release-build", "the release bundle as Google Play takes it (R8 on)",
+              gradle("bundleRelease"), 25 * MIN),
+        stage("android-emulator", "one emulator running (the one already up, else the medium phone)",
+              py("scripts/release_check.py", "--emulator"), 10 * MIN),
+        stage("android-rapid", "trees opened one after another from the map",
+              py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk#rapidTreeOpens"), 15 * MIN,
+              ["android:walk:rapidTreeOpens"]),
+        stage("android-cold-start", "tapping through the first seconds of a cold start (build 9's freeze)",
+              py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk#coldStartTaps"), 10 * MIN,
+              ["android:walk:coldStartTaps"]),
+        stage("android-monkey", "3,000 random touches from Android's own monkey, fixed seed",
+              py("scripts/release_check.py", "--monkey"), 20 * MIN),
+        stage("android-flows", "every flow walked with a finger",
+              py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk"), 60 * MIN,
+              ["android:walk:FlowWalk"]),
+        stage("android-buttons", "every button on the main screens answers",
+              py("scripts/android_walk.py", "--no-build", "--only", "ButtonWalk"), 60 * MIN),
+        stage("android-feed-tiles", "the feed's tiles open what they show",
+              py("scripts/android_walk.py", "--no-build", "--only", "FeedTileWalk"), 20 * MIN),
+    ]
+
+
+def _test_session_env():
+    """The test account's session for SignedInRoundTrip (it reads AT_SESSION; xcodebuild strips
+    TEST_RUNNER_). The service key comes from ~/.ancienttrees-supabase.env as on every Mac script.
+    Without it the walk skips, and a skipped walk is not a pass: the stage then fails on purpose."""
+    env = dict(os.environ)
+    keyfile = pathlib.Path.home() / ".ancienttrees-supabase.env"
+    if keyfile.exists():
+        for line in keyfile.read_text().splitlines():
+            if line.startswith("SUPABASE_SERVICE_KEY="):
+                env["SUPABASE_SERVICE_KEY"] = line.split("=", 1)[1].strip().strip('"')
+    try:
+        out = subprocess.run([PY, "scripts/test_session.py"], cwd=ROOT, env=env, capture_output=True,
+                             text=True, timeout=60)
+        token = out.stdout.strip().splitlines()[-1] if out.returncode == 0 and out.stdout.strip() else ""
+    except Exception:
+        token = ""
+    return {"TEST_RUNNER_AT_SESSION": token} if token.count("|") >= 3 else {"RELEASE_CHECK_NO_SESSION": "1"}
+
+
+def stages_for(platform):
+    if platform == "ios":
+        return ios_stages()
+    if platform == "android":
+        return android_stages()
+    return ios_stages() + android_stages()
+
+
+# ---- the Android monkey, as a stage of its own -------------------------------
+
+AVD = "Medium_Phone_API_37.0"
+
+
+def answers():
+    try:
+        return subprocess.run([ADB, "shell", "echo", "ok"], capture_output=True, text=True,
+                              timeout=15).stdout.strip() == "ok"
+    except subprocess.TimeoutExpired:
+        return False
+
+
+def start_emulator():
+    """One emulator for the Android stages: the one already running, else the medium phone."""
+    # One heavy job: the check's own iPhones go down before an emulator comes up.
+    for _, udid in (SMALL_OLD, BIG_NEW):
+        subprocess.run(["xcrun", "simctl", "shutdown", udid], capture_output=True)
+    if answers():
+        print("an emulator is running")
+        return 0
+    emu = pathlib.Path.home() / "Library" / "Android" / "sdk" / "emulator" / "emulator"
+    subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-boot-anim"],
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
+                     cwd=str(emu.parent))
+    end = time.time() + 8 * MIN
+    while time.time() < end:
+        time.sleep(10)
+        try:
+            booted = subprocess.run([ADB, "shell", "getprop", "sys.boot_completed"], capture_output=True,
+                                    text=True, timeout=10).stdout.strip() == "1"
+        except subprocess.TimeoutExpired:
+            booted = False
+        if booted:
+            time.sleep(20)
+            print(f"{AVD} booted")
+            return 0
+    print(f"{AVD} did not boot in eight minutes")
+    return 1
+
+
+def monkey():
+    """Android's own monkey on the debug build: 3,000 events, fixed seed, no system keys."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from emulator_lock import emulator
+    apk = ROOT / "android" / "app" / "build" / "outputs" / "apk" / "debug" / "app-debug.apk"
+    with emulator("release_check monkey"):
+        inst = subprocess.run([ADB, "install", "-r", str(apk)], capture_output=True, text=True, timeout=5 * MIN)
+        print(inst.stdout[-500:], inst.stderr[-500:])
+        if inst.returncode != 0:
+            return 1
+        cmd = [ADB, "shell", "monkey", "-p", "app.ancienttrees.map", "-s", "20261206",
+               "--throttle", "120", "--pct-syskeys", "0", "--pct-appswitch", "0",
+               "--ignore-security-exceptions", "-v", "3000"]
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=18 * MIN)
+        print(out.stdout[-4000:])
+        print(out.stderr[-2000:])
+        dead = "// CRASH" in out.stdout or "// NOT RESPONDING" in out.stdout or "Monkey aborted" in out.stdout
+        return 1 if dead or out.returncode != 0 else 0
+
+
+# ---- running ---------------------------------------------------------------
+
+def run_stage(s, folder):
+    log = folder / f"{s['name']}.log"
+    started = time.time()
+    if s["run"].get("env", {}).get("RELEASE_CHECK_SESSION"):
+        s = dict(s, run=dict(s["run"], env=_test_session_env()))
+    if s["run"].get("env", {}).get("RELEASE_CHECK_NO_SESSION"):
+        log.write_text("no test-account session (scripts/test_session.py needs SUPABASE_SERVICE_KEY in "
+                       "~/.ancienttrees-supabase.env); the walk would skip, which is not a pass\n")
+        result = {"name": s["name"], "what": s["what"], "status": "fail", "required": s["required"],
+                  "seconds": 0, "catches": s["catches"],
+                  "finished": datetime.datetime.now().isoformat(timespec="seconds"), "tail": log.read_text()}
+        (folder / f"{s['name']}.json").write_text(json.dumps(result, indent=1))
+        print(f"FAIL     {s['name']}  (no test-account session)", flush=True)
+        return result
+    env = dict(os.environ, **s["run"].get("env", {}))
+    cwd = ROOT / s["run"].get("cwd", ".")
+    status = "fail"
+    try:
+        with open(log, "w") as f:
+            f.write("$ " + " ".join(s["run"]["cmd"]) + "\n\n")
+            f.flush()
+            rc = subprocess.run(s["run"]["cmd"], cwd=cwd, env=env, stdout=f, stderr=subprocess.STDOUT,
+                                timeout=s["limit"]).returncode
+        status = "pass" if rc == 0 else "fail"
+    except subprocess.TimeoutExpired:
+        status = "timeout"
+    except FileNotFoundError as e:
+        log.write_text(f"could not start: {e}\n")
+        status = "fail"
+    result = {"name": s["name"], "what": s["what"], "status": status, "required": s["required"],
+              "seconds": round(time.time() - started), "catches": s["catches"],
+              "finished": datetime.datetime.now().isoformat(timespec="seconds"),
+              "tail": tail(log)}
+    (folder / f"{s['name']}.json").write_text(json.dumps(result, indent=1))
+    print(f"{status.upper():8} {s['name']}  ({result['seconds']} s)", flush=True)
+    return result
+
+
+def tail(log, lines=40):
+    """The lines that say why: failures and the last lines of the log."""
+    try:
+        text = log.read_text(errors="replace").splitlines()
+    except FileNotFoundError:
+        return ""
+    keys = ("error:", "failed", "Failed", "FAIL", "crash", "Crash", "XCTAssert", "Exception",
+            "screen-depth", "AssertionError", "STOP", "** TEST", "** BUILD")
+    picked = [l for l in text if any(k in l for k in keys)][-25:]
+    return "\n".join(picked + ["..."] + text[-12:])[:6000]
+
+
+def results(folder):
+    out = {}
+    for f in sorted(folder.glob("*.json")):
+        if f.name in ("summary.json", "meta.json"):
+            continue
+        r = json.loads(f.read_text())
+        out[r["name"]] = r
+    return out
+
+
+def commit():
+    return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True,
+                          text=True).stdout.strip()
+
+
+def summarise(folder, platform):
+    meta = json.loads((folder / "meta.json").read_text())
+    rs = results(folder)
+    order = [s["name"] for s in stages_for(meta["platform"])]
+    missing = [n for n in order if n not in rs]
+    bad = [r for r in rs.values() if r["required"] and r["status"] != "pass"]
+    ready = not bad and not missing
+    summary = {"platform": meta["platform"], "started": meta["started"], "commit": commit(),
+               "ready": ready, "passed": sum(1 for r in rs.values() if r["status"] == "pass"),
+               "stages": len(order), "not_run": missing, "failed": [r["name"] for r in bad],
+               "finished": datetime.datetime.now().isoformat(timespec="seconds")}
+    (folder / "summary.json").write_text(json.dumps(summary, indent=1))
+    write_report(folder, summary, [rs.get(n) for n in order], order)
+    record(summary, folder)
+    return summary
+
+
+def record(summary, folder):
+    """One line per run in data/release-checks.json: the history of yes and no."""
+    try:
+        data = json.loads(HISTORY.read_text())
+    except FileNotFoundError:
+        data = {"_about": "Every release check (scripts/release_check.py): when, which platform, which commit, ready or not. Newest first.", "runs": []}
+    row = {"run": folder.name, "platform": summary["platform"], "commit": summary["commit"],
+           "ready": summary["ready"], "passed": summary["passed"], "stages": summary["stages"],
+           "failed": summary["failed"], "not_run": summary["not_run"], "finished": summary["finished"]}
+    data["runs"] = [row] + [r for r in data["runs"] if r["run"] != folder.name]
+    HISTORY.write_text(json.dumps(data, indent=1) + "\n")
+
+
+def write_report(folder, summary, rows, order):
+    notes = (folder / "notes.md").read_text() if (folder / "notes.md").exists() else ""
+    verdict = "Klaar om te releasen: ja" if summary["ready"] else "Klaar om te releasen: nee"
+    colour = "#2f6b2f" if summary["ready"] else "#a33"
+    trs = []
+    for name, r in zip(order, rows):
+        if r is None:
+            trs.append(f"<tr><td>{name}</td><td>not run</td><td></td><td></td></tr>")
+            continue
+        mark = {"pass": "&#10003; passed", "fail": "&#10007; failed", "timeout": "&#9201; ran out of time"}[r["status"]]
+        opt = "" if r["required"] else " <small>(advisory)</small>"
+        detail = "" if r["status"] == "pass" else f"<details><summary>why</summary><pre>{html.escape(r['tail'])}</pre></details>"
+        trs.append(f"<tr><td>{html.escape(r['what'])}{opt}<br><small>{name}</small></td><td>{mark}</td>"
+                   f"<td>{r['seconds'] // 60} min</td><td>{detail}</td></tr>")
+    ledger = subprocess.run([PY, "scripts/crash_ledger.py", "--table"], cwd=ROOT, capture_output=True,
+                            text=True).stdout
+    page = f"""<!doctype html><meta charset="utf-8"><title>Release check {summary['platform']}</title>
+<style>body{{font:15px/1.45 -apple-system,system-ui,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;color:#1d2a1d}}
+h1{{color:{colour}}} table{{border-collapse:collapse;width:100%}} td{{border-top:1px solid #ddd;padding:8px 6px;vertical-align:top}}
+pre{{white-space:pre-wrap;font-size:12px;background:#f6f6f2;padding:8px}} small{{color:#777}}</style>
+<h1>{verdict}</h1>
+<p>{html.escape(summary['platform'])}, commit {summary['commit']}, {summary['passed']} of {summary['stages']} stages passed.
+Started {summary['started']}, finished {summary['finished']}.</p>
+{"<h2>What the night did</h2><div>" + html.escape(notes).replace(chr(10), "<br>") + "</div>" if notes else ""}
+<h2>Stages</h2><table>{''.join(trs)}</table>
+<h2>Every crash a person had, and what catches it</h2><pre>{html.escape(ledger)}</pre>
+"""
+    (folder / "report.html").write_text(page)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--platform", choices=["ios", "android", "both"])
+    ap.add_argument("--run", help="an existing run folder to add to")
+    ap.add_argument("--stage", action="append", help="run only this stage (repeatable)")
+    ap.add_argument("--failed", action="store_true", help="run every stage of the run that did not pass")
+    ap.add_argument("--report", action="store_true", help="only write the page again")
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--monkey", action="store_true", help=argparse.SUPPRESS)
+    ap.add_argument("--emulator", action="store_true", help=argparse.SUPPRESS)
+    a = ap.parse_args()
+
+    if a.monkey:
+        return monkey()
+    if a.emulator:
+        return start_emulator()
+
+    if a.run:
+        folder = pathlib.Path(a.run)
+        if not folder.is_absolute():
+            folder = OUT / folder.name if (OUT / folder.name).exists() else ROOT / folder
+        platform = json.loads((folder / "meta.json").read_text())["platform"]
+    else:
+        if not a.platform:
+            ap.error("--platform or --run")
+        platform = a.platform
+        stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M") + "-" + platform
+        folder = OUT / stamp
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "meta.json").write_text(json.dumps(
+            {"platform": platform, "started": datetime.datetime.now().isoformat(timespec="seconds"),
+             "commit": commit()}))
+
+    all_stages = stages_for(platform)
+    if a.list:
+        for s in all_stages:
+            print(f"{s['name']:20} {s['limit'] // 60:3} min  {s['what']}")
+        return 0
+    if a.report:
+        s = summarise(folder, platform)
+        print(folder / "report.html")
+        return 0 if s["ready"] else 1
+
+    chosen = all_stages
+    if a.stage:
+        chosen = [s for s in all_stages if s["name"] in a.stage]
+    elif a.failed:
+        done = results(folder)
+        chosen = [s for s in all_stages if done.get(s["name"], {}).get("status") != "pass"]
+
+    print(f"release check {platform} -> {folder}", flush=True)
+    for s in chosen:
+        run_stage(s, folder)
+    summary = summarise(folder, platform)
+    print(("READY" if summary["ready"] else "NOT READY") + f": {summary['passed']} of {summary['stages']} passed; "
+          f"failed {summary['failed'] or 'none'}; not run {summary['not_run'] or 'none'}")
+    print(folder / "report.html")
+    return 0 if summary["ready"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

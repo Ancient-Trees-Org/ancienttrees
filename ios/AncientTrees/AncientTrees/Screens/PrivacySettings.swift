@@ -75,7 +75,8 @@ struct PrivacySettingsView: View {
                     .quiet(String(localized: "Not now", comment: "button: dismiss the question"), id: "public-no") { confirmingPublic = false },
                 ])
         }
-        .sheet(isPresented: $editingProfile) { ProfileEditor() }
+        // The stores the editor reads, handed over (appObjects' rule for presentations).
+        .sheet(isPresented: $editingProfile) { ProfileEditor().environment(account).environment(profiles) }
     }
 
     private func setPublic(_ on: Bool) {

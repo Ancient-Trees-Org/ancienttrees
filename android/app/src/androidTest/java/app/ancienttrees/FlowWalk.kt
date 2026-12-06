@@ -238,6 +238,53 @@ class FlowWalk {
         Step("back-to-the-map") { back() },
     )
 
+    // TREES OPENED IN A ROW (the release check, 2026-12-06; iOS build 48 crashed on
+    // the fifth or sixth tree opened from the map inside a minute, and every walk
+    // opened one). Open, back, the next, at a person's pace, quicker, then as fast
+    // as a thumb goes; after each step there is still a way back. The ledger row is
+    // android-photo-list-shrank in data/crash-replays.json.
+    @Test fun rapidTreeOpens() = walk("rapid-tree-opens", listOf("-tab=0", "-at=52.5200,13.4050") + signedIn,
+        Step("raise-the-list") {
+            tap("map-count")
+            Thread.sleep(1000)
+            drag(0.6f, 0.1f)
+            Thread.sleep(1000)
+            waitFor("tree-card")
+        },
+        Step("open-eighteen-trees") {
+            for (pause in listOf(1200L, 500L, 150L)) {
+                for (i in 0 until 6) {
+                    val cards = rule.onAllNodes(named("tree-card"))
+                    val n = cards.fetchSemanticsNodes().size
+                    if (n == 0) break
+                    cards[i % n].performClick()
+                    Thread.sleep(pause)
+                    back()
+                    Thread.sleep(pause)
+                    assertTrue("no way back after tree ${i + 1} at a $pause ms pace", hasAWayBack())
+                }
+            }
+        },
+    )
+
+    // TAPS DURING A COLD START (build 9: one first launch froze about 37 s in on
+    // Android 13, no trace). A person taps the map while it is still drawing; twelve
+    // seconds of taps from the first frame, then the app must answer as usual.
+    @Test fun coldStartTaps() {
+        start(listOf("-tab=0"))
+        val points = listOf(0.5f to 0.4f, 0.3f to 0.6f, 0.7f to 0.3f, 0.5f to 0.55f)
+        val ends = System.currentTimeMillis() + 12_000
+        var i = 0
+        while (System.currentTimeMillis() < ends) {
+            val (x, y) = points[i % points.size]
+            runCatching { walker.tapAt(x, y) }
+            Thread.sleep(250)
+            i++
+        }
+        rule.waitUntil(walker.slow) { walker.hasAWayBack() }
+        shoot("cold-start-taps", 1, "after-$i-taps")
+    }
+
     // THE LIST MOVES THE SHEET THE WAY THE FINGER GOES (Hidde on his Samsung,
     // 2026-11-17: up from half the list "scrollt niet mee"; the sheet fell to peek
     // instead, the scroll connection's sign was turned round). Up from half on the
