@@ -7,6 +7,15 @@
   ],
   "leads": [
     {
+      "ovt_no": null,
+      "species": "Banyan (Ficus sp.), beside Pak Tai Temple, Lung On Street, Wan Chai",
+      "latitude": 22.27306,
+      "longitude": 114.17405,
+      "location_precision": "approximate",
+      "found_by_reader": {"tip": "submission 2200"},
+      "reason": "2026-12-06 reader judge: a reader sent this banyan by the Pak Tai Temple (1862-63) in Wan Chai through the app, saying it carries a tag 'T01', with the coordinate of their photograph. By the time it was judged the app sighting behind it had been deleted and the submission holds no photograph, so nobody here has seen the tree. The nearest register entry is HYD WCH/2, a Ficus virens on Kennedy Street (dbh 1005 mm, Alive), 34 m from the photo's position; the reader's species was a guess ('likely Ficus microcarpa'), so it may be that trunk or another. Nothing of ours within 400 m. Lead until a photograph (or a check that HYD WCH/2 is the temple's tree) settles which trunk it is."
+    },
+    {
       "ovt_no": "LCSD YTM/41",
       "species": "Ficus microcarpa, Granville Square",
       "reason": "dbh 2200mm, height 23m, 1068m from hkg_001. A prominent Tsim Sha Tsui East shopping-district location, not chosen this pass in favour of the closer Nathan Road specimen (hkg_010, 502m) and Kowloon Park camphor (hkg_009); no known problem, just not needed to reach this pass's count of 4."

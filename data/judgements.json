@@ -222,8 +222,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "App sighting behind the tip was deleted before it was judged and the row holds no photograph; a banyan by Pak Tai Temple, Wan Chai, register HYD WCH/2 (Ficus virens) stands 34 m away; filed as a lead in data/leads/hong-kong.json",
    "hidde": null,
    "agreed": null
   },
