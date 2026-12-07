@@ -24,6 +24,7 @@
     {"script": "seo_diagnose.py", "kind": "api", "where": "seo-diagnose.yml, by hand only: Search Console read"},
     {"script": "page_speed.py", "kind": "api", "where": "page-speed.yml once a day: PageSpeed API, no account"},
     {"script": "pagespeed.py", "kind": "api", "where": "by hand: PageSpeed API, no account"},
-    {"script": "outreach_send.py", "kind": "api", "where": "names Gmail only to refuse it: batches go through Resend (google=False)"}
+    {"script": "outreach_send.py", "kind": "api", "where": "names Gmail only to refuse it: batches go through Resend (google=False)"},
+    {"script": "press_watch.py", "kind": "api", "where": "data-digest.yml once a day: Analytics read (OAuth, read-only) for new visitors per country, and one GET per Google Alerts RSS feed in data/press-alerts.json, no login (Hidde, 2026-12-07)"}
   ]
 }

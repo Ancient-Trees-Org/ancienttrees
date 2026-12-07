@@ -4884,6 +4884,17 @@ def main():
             blocks.insert(2, plus)
     except Exception as e:
         blocks.insert(2, "**Plus question**: failed today (%s)." % str(e)[:90])
+    # Were we published somewhere? A country far above its normal day, and
+    # Google Alerts (Hidde, 2026-12-07, "ja bouw stap 1 en 2 en 3", after VD's
+    # unannounced post gave Italy 111 phones). Nothing on a normal day; the
+    # source is searched on the Mac by the morning package (press_watch.py).
+    try:
+        import press_watch
+        press = press_watch.digest_section(today)
+        if press:
+            blocks.insert(0, press)
+    except Exception as e:
+        blocks.insert(0, "**Where did they come from?**: failed today (%s)." % str(e)[:90])
     # The north star, on top of his numbers (Hidde, 2026-11-12).
     try:
         star = north_star_line(today)

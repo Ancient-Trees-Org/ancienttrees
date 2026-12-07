@@ -615,6 +615,16 @@ def main():
         if extra:
             md = extra + " (computed now)\n\n" + md if extra.endswith("none.") else \
                 extra.replace("\n\n", " (computed now)\n\n", 1) + "\n\n" + md
+    # The spike block as it stands now: the morning package may have found the
+    # source after the digest was written (press_watch.py, Hidde 2026-12-07).
+    try:
+        import press_watch
+        fresh = press_watch.block(day)
+        if fresh:
+            pat = re.compile(r"^\*\*Where did they come from\?\*\*.*?(?=\n\n(?!- )|\Z)", re.S | re.M)
+            md = pat.sub(lambda _m: fresh, md, count=1) if pat.search(md) else fresh + "\n\n" + md
+    except Exception as e:
+        print("press block: %s" % str(e)[:120])
     md, shown, missing = readers_words(md, day)
     # Every reader photograph he has not seen, new tree or existing (Hidde,
     # 2026-10-25: "het is echt kwalijk als ik niet weet van ambassadeurs of

@@ -1,0 +1,4 @@
+{
+ "rule": "Google Alerts RSS feeds made by Hidde at google.com/alerts (Deliver to: RSS feed). Read once a day by press_watch.py --alerts, no login (data/google-touch.json).",
+ "feeds": []
+}
