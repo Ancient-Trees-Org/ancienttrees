@@ -1624,9 +1624,10 @@
    "file": "",
    "summary": "A sighting folded into a live tree (sent twice) kept status sent, so its /t page showed it as not added",
    "first_seen": "2026-12-07",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/test_sightings_link_folded.py"
+   "test": "scripts/test_sightings_link_folded.py",
+   "fixed_in": "a7217c9f8"
   }
  ]
 }
