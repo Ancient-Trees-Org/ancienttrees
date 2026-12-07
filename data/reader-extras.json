@@ -3704,6 +3704,26 @@
    },
    "tree": "alum-creek/acw_001"
   },
+  "dc652799-6a09-40ce-b457-02bfaec00c84": {
+   "extras": {
+    "1": {
+     "date": "2026-12-07",
+     "file": "ddg_001-no-1-chestnut-avenue-dc652799-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-07",
+     "file": "ddg_001-no-1-chestnut-avenue-dc652799-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-07",
+     "file": "ddg_001-no-1-chestnut-avenue-dc652799-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "doddington/ddg_001"
+  },
   "dd9b94e4-2439-4129-9b72-3c8c1796dc1b": {
    "extras": {
     "1": {

@@ -17459,6 +17459,47 @@
    "seen": "2026-12-07",
    "judged": "2026-12-07",
    "published_as": "bentivoglio/bnt_002"
+  },
+  {
+   "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84",
+   "user_id": "p_93268936c7d94f408d689cef",
+   "mine": false,
+   "name": "No1 Chestnut Avenue",
+   "unsure_among": null,
+   "species": "Sweet Chestnut",
+   "age": "450",
+   "girth_cm": 1000,
+   "girth_hugs": null,
+   "note": "These Sweet Chestnut trees (Castanea sativa) were planted well before Doddington Hall was built, so they are at least 450 years old.\n'No. 1 Chestnut Avenue' is featured as part of the Ancient Canopy dedicated to her late Majesty Queen Elizabeth II, in celebration of her Platinum Jubilee.\nAll three trees are registered in The Tree Register, No. 1 is in the top 5 largest in the British Isles.",
+   "latitude": 53.2208366666667,
+   "longitude": -0.654196666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_93268936c7d94f408d689cef/DC652799-6A09-40CE-B457-02BFAEC00C84.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-1.jpg",
+    "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-2.jpg",
+    "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-07: the whole sweet chestnut from the path in December: a dark, burred, split trunk with long limbs snaking low over a carpet of fallen copper leaves and rising again, last leaves on the branches, the hall's brick behind, overcast daylight, colour; further photographs show two more of the old chestnuts with the red-brick hall and a bench between them, the view up one trunk, and the plaque at their feet, fully legible. Live as doddington/ddg_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-07",
+   "judged": "2026-12-07",
+   "published_as": "doddington/ddg_001"
   }
  ]
 }

@@ -1,0 +1,123 @@
+{
+  "city": "Doddington",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Doddington is a village a few miles west of Lincoln, around Doddington Hall, an Elizabethan house built between 1595 and 1600. In its gardens stand three sweet chestnuts that, by the plaque at their feet, were planted before the hall and are at least 450 years old. A reader sent us the first of them, No. 1 Chestnut Avenue, one of the five largest sweet chestnuts in the British Isles by the plaque's account, its limbs sprawling low across the ground.",
+  "meta_description": "No. 1 Chestnut Avenue at Doddington Hall near Lincoln: a sweet chestnut at least 450 years old, one of the largest in the British Isles, sent by a reader.",
+  "hero_tree_id": "ddg_001",
+  "oldest_tree_id": "ddg_001",
+  "question_meta": "The oldest tree at Doddington Hall near Lincoln: No. 1 Chestnut Avenue, a sweet chestnut at least 450 years old, where it stands and how to see it.",
+  "question_answer": "No. 1 Chestnut Avenue, a sweet chestnut in the gardens of Doddington Hall, is at least 450 years old by the plaque at its foot, older than the hall itself.",
+  "question_context": "A reader sent us this tree from the gardens of Doddington Hall, the Elizabethan house a few miles west of Lincoln that was built between 1595 and 1600. The plaque at its foot says the sweet chestnuts here were planted well before the hall, so they are at least 450 years old. It names this one No. 1 Chestnut Avenue and says all three are recorded in The Tree Register, with No. 1 in the top five largest in the British Isles. It was also chosen for the Ancient Canopy, the old trees dedicated to Queen Elizabeth II for her Platinum Jubilee. The reader puts its girth at about ten metres, a figure that is theirs rather than a register's. In the photographs the trunk is a dark, burred mass from which long limbs run low over the ground and rise again into crowns of their own. The gardens belong to the privately owned hall and open to visitors with a ticket, so check the opening times before you go.",
+  "faq": [
+    {
+      "q": "Where is No. 1 Chestnut Avenue?",
+      "a": "In the gardens of Doddington Hall, in the village of Doddington a few miles west of Lincoln."
+    },
+    {
+      "q": "Can I visit No. 1 Chestnut Avenue?",
+      "a": "Yes, with a ticket to the gardens of Doddington Hall, which is privately owned. Check the hall's opening times before you go."
+    },
+    {
+      "q": "How old is No. 1 Chestnut Avenue?",
+      "a": "At least 450 years by the plaque at its foot, which says the chestnuts were planted well before the hall was built in 1595 to 1600."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ddg_001",
+      "name": "No. 1 Chestnut Avenue",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "at least 450 years, by the plaque at its foot",
+      "age_min": 450,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Gardens of Doddington Hall, Doddington, Lincolnshire",
+        "latitude": 53.2208366666667,
+        "longitude": -0.654196666666667,
+        "neighbourhood": "Doddington"
+      },
+      "how_to_recognise": "In the gardens below the brick hall: a dark, burred and split trunk whose long limbs snake low over the ground and rise again, with a black sign on a post naming 'No. 1 Chestnut Avenue'.",
+      "paid_entry": true,
+      "access": "In the gardens of Doddington Hall, a privately owned house that opens its gardens to visitors with a ticket; check the hall's opening times before you go. A low hoop rail keeps feet off the roots.",
+      "verified_sources": [
+        "Plaque at the tree by Doddington Hall, photographed by a reader 2026-12-07: at least 450 years old, 'No. 1 Chestnut Avenue', part of the Ancient Canopy, registered in The Tree Register, in the top 5 largest in the British Isles",
+        "https://en.wikipedia.org/wiki/Doddington_Hall,_Lincolnshire (Doddington Hall: built 1595 to 1600; gardens open to visitors)"
+      ],
+      "story": "\"These Sweet Chestnut trees were planted well before the Hall was built, so they are at least 450 years old,\" says the plaque at their feet in the gardens of Doddington Hall, a few miles west of Lincoln. The hall itself went up between 1595 and 1600.\n\nThe sign names this one No. 1 Chestnut Avenue. It is the first of three chestnuts here recorded in The Tree Register, and by the plaque's account among the five largest sweet chestnuts in the British Isles. It was also chosen for the Ancient Canopy, the old trees dedicated to Queen Elizabeth II for her Platinum Jubilee. The reader who sent us its photographs puts its girth at about ten metres; that figure is theirs.\n\nWhat the photographs show is a tree that long ago stopped growing upwards and started growing out. The trunk is a dark, knotted mass, burred and split open, and from it the limbs snake low across the ground, some resting on it, some rising again into crowns of their own, until the old tree has become a small wood. In December its last leaves hang copper over a carpet of fallen ones, and the brick of the hall shows through the branches.\n\nStay on the path and follow one limb with your eye, from the trunk to where it turns up again.",
+      "found_by_reader": {
+        "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (dc652799-6a09-40ce-b457-02bfaec00c84, through the app). Photographs viewed: the whole sweet chestnut from the path in December: a dark, burred, split trunk with long limbs snaking low over a carpet of fallen copper leaves and rising again, last leaves on the branches, the hall's brick behind, overcast daylight, colour; further photographs show two more of the old chestnuts with the red-brick hall and a bench between them, the view up one trunk, and the plaque at their feet, fully legible. Plaque at their feet: 'These Sweet Chestnut trees (Castanea sativa) were planted well before the Hall was built, so they are at least 450 years old. 'No. 1 Chestnut Avenue' is featured as part of the Ancient Canopy dedicated to her late Majesty Queen Elizabeth II in celebration of her Platinum Jubilee. All three trees are registered in The Tree Register, No. 1 is in the top 5 largest in the British Isles. We ask you not to walk under them, or the soil will be compacted, damaging their fragile roots. Please no climbing - it is dangerous for you and the trees.' Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'No1 Chestnut Avenue', age '450', girth 1000 cm (kept in the story as theirs, not in girth_cm). No register entry within 100 m in our imported registers; the plaque names The Tree Register.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_93268936c7d94f408d689cef",
+        "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: the whole sweet chestnut from the path in December: a dark, burred, split trunk with long limbs snaking low over a carpet of fallen copper leaves and rising again, last leaves on the branches, the hall's brick behind, overcast daylight, colour; further photographs show two more of the old chestnuts with the red-brick hall and a bench between them, the view up one trunk, and the plaque at their feet, fully legible. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue-dc652799-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_93268936c7d94f408d689cef",
+          "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue-dc652799-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_93268936c7d94f408d689cef",
+          "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue-dc652799-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_93268936c7d94f408d689cef",
+          "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

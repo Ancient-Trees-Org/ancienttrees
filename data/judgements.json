@@ -902,6 +902,74 @@
    "agreed": null
   },
   {
+   "id": "lead:dc652799-6a09-40ce-b457-02bfaec00c84",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "No1 Chestnut Avenue",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_93268936c7d94f408d689cef/DC652799-6A09-40CE-B457-02BFAEC00C84.jpg",
+   "reader_note": "These Sweet Chestnut trees (Castanea sativa) were planted well before Doddington Hall was built, so they are at least 450 years old.\n'No. 1 Chestnut Avenue' is featured as part of the Ancient Canopy dedicated to her late Majesty Queen Elizabeth II, in celebration of her Platinum Jubilee.\nAll three trees are registered in The Tree Register, No. 1 is in the top 5 largest in the British Isles.",
+   "reader_girth_cm": 1000,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Live as doddington/ddg_001: a sprawling sweet chestnut at Doddington Hall, limbs snaking low and rising again, photo GPS at the tree, plaque read (at least 450 years, The Tree Register, top 5 largest in the British Isles, Ancient Canopy). Gardens open with a ticket.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dc652799-6a09-40ce-b457-02bfaec00c84",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the whole sweet chestnut, its limbs snaking low over fallen copper leaves; lead photograph of doddington/ddg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dc652799-6a09-40ce-b457-02bfaec00c84-extra-1",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): two more of the old chestnuts with the red-brick hall and a bench between them; in the gallery of doddington/ddg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dc652799-6a09-40ce-b457-02bfaec00c84-extra-2",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the view up one of the chestnut trunks; in the gallery of doddington/ddg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dc652799-6a09-40ce-b457-02bfaec00c84-extra-3",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/dc652799-6a09-40ce-b457-02bfaec00c84-extra-3.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the plaque at the trees' feet, read into verify_notes; in the gallery of doddington/ddg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

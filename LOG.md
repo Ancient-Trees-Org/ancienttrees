@@ -1,4 +1,14 @@
 # LOG
+## 2026-12-07 reader judge: No. 1 Chestnut Avenue at Doddington Hall is live
+
+- **New tree and new place: doddington/ddg_001, No. 1 Chestnut Avenue.** A reader sent it from the gardens of Doddington Hall, west of Lincoln. It is a sweet chestnut whose limbs snake low over the ground and rise again into crowns of their own, with the hall behind.
+  - The pin is the photograph's own GPS fix, so it is confirmed.
+  - The reader's plaque photo was read into verify_notes and gives the page its facts: "planted well before the Hall was built, so they are at least 450 years old", one of three trees in The Tree Register, in the top five largest in the British Isles, and part of the Ancient Canopy for the Platinum Jubilee.
+  - The hall's dates (1595 to 1600) come from Wikipedia. The reader's girth of about 10 m is stated in the story as theirs.
+  - Access is a garden ticket (`paid_entry`). The plaque's "please don't walk under them" is left out of the story; the access line names the hoop rail.
+  - All four of the reader's photographs are up: the whole tree leads, and the gallery has the trio with the hall, a view up a trunk and the plaque.
+  - Doddington has one tree, so it has no place page yet.
+- Nothing else waited: no copyright notices, reports on our trees, doubting notes, reader edits, feedback, tips or readers' words.
 ## 2026-12-07 reader judge: Grimston's Oak gets its first photograph
 
 - **London/lon_042, Grimston's Oak, now has a photograph**: a reader's app photo, taken today 20 m from our pin. It shows the whole wide oak alone in its leafy clearing in Epping Forest, in winter sun. The tree had no photograph before. The confirmed pin stays where it is, and the photo is filed under December. The reader's mail went with `--send`; the pin step could not read Supabase (HTTPError), but the pin is confirmed, so nothing waits on it.
