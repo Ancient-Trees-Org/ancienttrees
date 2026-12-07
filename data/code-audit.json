@@ -1600,9 +1600,10 @@
    "file": "site/src/lib/search-form.ts",
    "summary": "After a city was picked in the map's search, the header search showed no results (soft page swap removed its listeners), so Australia could not be picked",
    "first_seen": "2026-12-07",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/pagecheck.py walk_search_after_fly"
+   "test": "scripts/pagecheck.py walk_search_after_fly",
+   "fixed_in": "cf143bdee"
   },
   {
    "id": "ESC-2026-12-07-a-country-picked-in-the-search-elsewhere",
@@ -1611,9 +1612,10 @@
    "file": "site/src/lib/world-js.ts",
    "summary": "A country picked in the search elsewhere opened /explore on the timezone guess (Amsterdam, 'No trees mapped here yet') until the map had loaded, seconds on a phone",
    "first_seen": "2026-12-07",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/pagecheck.py walk_country_arrival"
+   "test": "scripts/pagecheck.py walk_country_arrival",
+   "fixed_in": "84e8fea73"
   }
  ]
 }
