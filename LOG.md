@@ -1,4 +1,9 @@
 # LOG
+## 2026-12-07 session: the search answers again after a city picked on the map
+
+- **Fixed on the website**: after picking a city in the search on the map (/explore, then London), the header search showed no results at all, so a second search (Australia) could not be clicked. Hidde found it. The map page's own copy of the search script wired the header field, and the soft swap to the city removed those listeners. Now the field's wiring is kept across the swap, and the swap wires any search field it brings in (search-form.ts, soft-nav-js.ts).
+- Test: pagecheck.py `walk_search_after_fly` (London, then Australia, from the header search) runs before every deploy. It failed on the live site and passed with the fix patched in. Escaped bug ESC-2026-12-07-after-a-city-was-picked-in-the-map-s-sea.
+- Not fixed yet: when you arrive at /explore#country=Australia from another page, the map waits on the timezone guess (Amsterdam, panel "No trees mapped here yet") until the map has loaded, 5 to 8 seconds on a phone.
 ## 2026-12-07 reader judge: the white poplars of Bentivoglio's hospital park
 
 - **New tree, bentivoglio/bnt_002, The White Poplars of the Hospital Park**: a reader's tree from the app, sent by the same reader who sent the Fir of Bentivoglio. It shows two big white poplars on the open lawn of a town park beside the hospital, the larger about 350 cm round by the reader's measure. All four of the reader's photographs are on the page: the whole tree leads, and the second poplar, the view up the trunk and the forked lower trunk are in the gallery. The pin was placed by hand, so it is approximate. Bentivoglio now has two trees, so the intro and meta were updated.
