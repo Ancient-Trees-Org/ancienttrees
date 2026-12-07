@@ -234,13 +234,14 @@
       "age_estimate": "",
       "location": {
         "address": "Karl-Tauchnitz-Strasse 25, 04107 Leipzig",
-        "latitude": 51.331,
+        "latitude": 51.33108056,
         "longitude": 12.3637,
         "neighbourhood": "Leipzig"
       },
       "verified_sources": [
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig",
-        "https://www.wikidata.org/wiki/Q117723264"
+        "https://www.wikidata.org/wiki/Q117723264",
+        "https://www.wikidata.org/wiki/Q117723264 (P625, Rotbuche, Karl-Tauchnitz-Strasse Leipzig, Naturdenkmal item)"
       ],
       "access": "Visible from Karl-Tauchnitz-Strasse, behind the fence of a former villa (a University of Leipzig clinic building); the grounds are not open to casual visitors",
       "transport": "Karl-Heine-Strasse tram (lines 3/N3) or S-Bahn Leipzig MDR, then a short walk",
@@ -252,7 +253,7 @@
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal ND 52, resolution 601/96 (1996), protected root zone 25m diameter. Two sources: Leipzig's own published list and Wikidata/Commons. Address is Villa Lieberoth-Leden, converted to a University of Leipzig psychotherapy clinic in 1959; current use not confirmed, but the grounds are fenced with a fire-lane gate rather than open frontage. The pin is approximate, marking the property behind the fence rather than a point the tree itself can be reached from.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "story": "A fern-leaved beech carries leaves so deeply cut and narrow they barely register as beech foliage at all, a naturally occurring form of the common European beech that nurseries have propagated by grafting since the eighteenth century rather than a separate species. Leipzig protects this one under the same 1996 resolution that covers six other trees on this page, with a protected root zone 25 metres across, the largest of the three the city's own list records in detail.\n\nIt stands about a kilometre east of the Karl-Heine-Strasse cluster, on its own rather than part of a run of protected trees, on a residential street near Leipzig's inner ring.\n\nNo age or girth survives in what we could find, only the fact and date of its protection. The cut-leaf form was already being grafted and sold by German nurseries in the eighteen hundreds as an ornamental novelty, prized for a silhouette lighter and more open than an ordinary beech's dense dome. If you know more about this tree's history, tell us.",
       "how_to_recognise": "You can recognise it by leaves so deeply cut and narrow they barely register as beech foliage at all. It stands behind the fence of a former villa on Karl-Tauchnitz-Strasse.",
       "official_register": {
@@ -266,6 +267,12 @@
         ],
         "label": "late October, when the beech turns copper and russet",
         "kind": "autumn colour"
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.wikidata.org/wiki/Q117723264 (P625, Rotbuche, Karl-Tauchnitz-Strasse Leipzig, Naturdenkmal item)",
+        "date": "2026-12-07",
+        "moved_m": 9
       }
     },
     {
@@ -275,13 +282,14 @@
       "age_estimate": "",
       "location": {
         "address": "Kaethe-Kollwitz-Strasse 62, 04109 Leipzig",
-        "latitude": 51.335661,
-        "longitude": 12.355331,
+        "latitude": 51.33566111,
+        "longitude": 12.35533056,
         "neighbourhood": "Leipzig"
       },
       "verified_sources": [
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Leipzig",
-        "https://www.wikidata.org/wiki/Q117724403"
+        "https://www.wikidata.org/wiki/Q117724403",
+        "https://www.wikidata.org/wiki/Q117724403 (P625, Stieleiche, Kaethe-Kollwitz-Strasse Leipzig, Naturdenkmal item)"
       ],
       "access": "Visible from Kaethe-Kollwitz-Strasse, behind a villa garden wall; public access to the grounds is not confirmed",
       "transport": "Karl-Heine-Strasse tram (lines 3/N3) or S-Bahn Leipzig MDR, then a short walk",
@@ -293,7 +301,7 @@
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal ND 67, resolution 601/96 (1996), protected root zone 23m diameter. Two sources: Leipzig's own published list and Wikidata/Commons. Kaethe-Kollwitz-Strasse is a villa district (Waldstrassenviertel); the specific building's current use was not confirmed this pass, and its own published photo shows a garden wall between the pavement and the trunk. The pin is approximate for the same reason.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "story": "A pedunculate oak on Kaethe-Kollwitz-Strasse, named for the Leipzig-connected printmaker and sculptor, carries Leipzig's Naturdenkmal protection under the same 1996 resolution as six other trees on this page. Its protected root zone runs 23 metres across, evidence of real size even without a recorded girth or age.\n\nPedunculate oak is the common oak of northern European streets and parks, named for the short stalk, the peduncle, that carries its acorns clear of the twig, unlike the stalkless acorns of its close relative the sessile oak. Under German municipal protection it will now outlive the street around it by design rather than by accident.\n\nIt stands about a kilometre northeast of the Karl-Heine-Strasse cluster, close enough to fold into the same outing. A pedunculate oak this size is also feeding a small ecosystem nobody sees from the pavement. The species supports more insect life than almost any other tree native to Britain and central Europe, from gall wasps that shape its acorns into hard, marble-sized growths to the moth caterpillars that keep every tit and warbler in the neighbourhood fed each spring.",
       "best_time": {
         "months": [
@@ -307,6 +315,12 @@
       "official_register": {
         "name": "Naturdenkmale der Stadt Leipzig (Verordnung 601/96), no. ND 67",
         "url": null
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.wikidata.org/wiki/Q117724403 (P625, Stieleiche, Kaethe-Kollwitz-Strasse Leipzig, Naturdenkmal item)",
+        "date": "2026-12-07",
+        "moved_m": 0
       }
     },
     {

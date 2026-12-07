@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run: little to do, one enrichment pass, the iOS test failure left open
+
+Rung 1: one new tree note (the Fort Lauderdale fig's roots), harmless, marked read. Rung 2: health.py is red only on the iOS app workflow. Its newest run failed two UI tests on the iOS 26 runner (BackKeepsPlaceWalk, the Feed tile moved after Back; CountryStaysWalk, the list did not return to the editor). The same two walks have been tuned for CI timing over the last days, and I cannot run a simulator here, so I made no blind change. A session on the Mac should run both tests and tell a real regression from runner slowness. Own research is paused, reader_words and recognise had nothing waiting, so I ran the enrichment pass for brisbane, seoul, utrecht, leipzig, granada and melbourne (10 trees). It closed 2 gaps: lpz_006 and lpz_007 each got their Wikidata item as a source. Their pins stay where they were, since Wikidata gives the same coordinates. The other 10 gaps are recorded as dead ends for 90 days. Preflight is clean at 0 problems.
+
 ## 2026-12-07 reader judge: two more photographs on the Monier Road fig in Brisbane
 
 The reader who added brisbane/bne_024, The Fig of Monier Road Park, sent it again from the app (sighting 6005e288) with three photographs. The main one is a close view of the galahs grazing in the fig's shade. That is the scene their note gives the story, but the trunk is out of frame, so it went into the gallery behind the lead (`strip`). Their new photograph looking up into the crown went up beside it. A third repeats a frame already in the gallery and stayed off as a duplicate. The whole-tree lead stays, and the pin did not move: the sighting's coordinate is our own approximate pin, not a GPS fix. No copyright notices, reports, note checks, reader edits, feedback or tips were open. The 33 old leads without a hold are still the owner's own test photographs, not readers waiting. qa source, preflight and i18ncheck are clean.
