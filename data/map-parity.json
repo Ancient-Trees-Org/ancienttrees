@@ -487,6 +487,16 @@
       "status": "done",
       "owed": "nothing",
       "why": "the website catches up with the phones: the own-tree page and its Edit tree existed there since 2026-11-30"
+    },
+    {
+      "what": "The map's view and the tree chosen on it come back after the system ended the app in the background",
+      "since": "2026-12-07",
+      "web": "the address keeps the place (#tree=, the map's own URL state); a closed tab is a fresh visit",
+      "ios": "nothing saved yet: iOS suspends a backgrounded app and ends it far less eagerly than Android; how often it does for us is not measured",
+      "android": "MapTab saves the chosen tree's id and the map's view box in Android's saved state (rememberSaveable), with the tab and its pages (Pages.kt navSaver); scripts/android_kill_restore.py walks it",
+      "status": "one-sided",
+      "owed": "nothing",
+      "why": "Android ends apps in the background for memory as a matter of course (142 times on 53 of 228 phones in 30 days, most right after a pin was tapped); Android's own answer is saved state. Revisit for iOS if MetricKit starts showing background memory exits"
     }
   ]
 }
