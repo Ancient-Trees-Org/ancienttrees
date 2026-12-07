@@ -103,6 +103,34 @@
    "agreed": null
   },
   {
+   "id": "lead:a72b8d34-87fd-46fa-a543-ab471e9671e5",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "Sea Grape - Botanical Park - Plantation",
+   "city": null,
+   "species": "Sea Grape",
+   "photo": "p_ca474e91be243db9beb540be/A72B8D34-87FD-46FA-A543-AB471E9671E5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sea Grape"
+   },
+   "verdict": "publish",
+   "reason": "Duplicate of fort-lauderdale/ftl_018: the same reader's same four photographs of the three-stemmed sea grape, sent again. No new page; their newer age (about 50 years) and their hand-placed pin 87 m west went onto ftl_018.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

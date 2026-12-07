@@ -10194,8 +10194,10 @@
    "tree_id": "ftl_018"
   },
   "a72b8d34-87fd-46fa-a543-ab471e9671e5": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ftl_018",
+   "note": "duplicate of e1a38f32"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

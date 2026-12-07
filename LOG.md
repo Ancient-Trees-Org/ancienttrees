@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 reader judge: the Plantation sea grape sent twice, the reader's newer age and pin taken
+
+The same reader sent the Plantation sea grape (ftl_018) a second time through the app (sighting a72b8d34), with the same four photographs in a new order. It is not a new tree, so it is marked a duplicate of ftl_018 and needs no new page. The re-send gave the age as 50 years (it had been 30+) and put the hand-placed pin 87 m west of the first. Both pins were placed by hand, so we cannot tell which is right, and the reader wins: ftl_018 now says "about 50 years, by a reader's estimate" in its field and story, and the pin moved to their newer spot, still approximate. The photographs needed nothing: the whole-tree one already leads. No copyright notices, reports, note checks, reader edits, feedback, tips or late items were open. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-07 reader judge: a sea grape in Plantation, Fort Lauderdale, live with all four photographs
 
 New on the site: fort-lauderdale/ftl_018, The Sea Grape of Plantation Gardens, sent through the app by the same reader who gave us the Plantation fig and mahogany. Their photographs show a sea grape grown into a tree, three flaking stems over a wide spread of pale surface roots on a park lawn; for a species usually clipped as a beach hedge, that is somewhat special. All four photographs are on the page, and the whole-tree one leads (lead_photo.py swap from the roots close-up). The pin was placed by hand, so it stays approximate, about 20 m from the OSM park "Botanical Gardens". The age (30+) is the reader's, and their note is quoted. No copyright notices, reports, note checks, reader edits, feedback or tips were open. qa source, preflight and i18ncheck are clean.

@@ -16848,6 +16848,47 @@
    "seen": "2026-12-07",
    "judged": "2026-12-07",
    "published_as": "fort-lauderdale/ftl_018"
+  },
+  {
+   "sighting_id": "a72b8d34-87fd-46fa-a543-ab471e9671e5",
+   "user_id": "p_ca474e91be243db9beb540be",
+   "mine": false,
+   "name": "Sea Grape - Botanical Park - Plantation",
+   "unsure_among": null,
+   "species": "Sea Grape",
+   "age": "50 years ",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 26.1283349728617,
+   "longitude": -80.2324422551722,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ca474e91be243db9beb540be/A72B8D34-87FD-46FA-A543-AB471E9671E5.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a72b8d34-87fd-46fa-a543-ab471e9671e5-extra-1.jpg",
+    "out/sightings/a72b8d34-87fd-46fa-a543-ab471e9671e5-extra-2.jpg",
+    "out/sightings/a72b8d34-87fd-46fa-a543-ab471e9671e5-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 87,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "duplicate",
+   "why": "Photographs viewed 2026-12-07: the same four photographs as e1a38f32, published this morning as fort-lauderdale/ftl_018 (the whole three-stemmed sea grape on the lawn, its roots over sandy ground, a bark close-up, leaves), sent again in another order. Not a new tree. The re-send's age (50 years) and its hand-placed pin 87 m west went onto ftl_018 as the reader's newer word.",
+   "seen": "2026-12-07",
+   "judged": "2026-12-07",
+   "published_as": "fort-lauderdale/ftl_018"
   }
  ]
 }
