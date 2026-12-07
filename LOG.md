@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run (third restart): one enrichment pass, nothing gained
+
+Shipped 0 trees. No claims, leads.py --ready 0, pending holds only stale files, own research paused. Ran the enrichment pass nara+warsaw+venice+monterey+kanazawa+fulufjallet+san-francisco (10 pin gaps, verify agent, about 8 min): Overpass refused tree-node queries, no coordinate source for Nara, Kanazawa, Stanyan or the Presidio; Venice and Warsaw are not small sites. Only Old Tjikko had a Wikidata/OSM coordinate, about 3 m from the current pin, so `--apply` refused it (no URL) and it changed nothing. The 10 gaps are dead-ended for 90 days (data/enrich-done.json). Claim released. iOS red is still the appfit drift on collect-identify 'Highlights' (x=16 vs 20) plus the feed TRAIL; needs a Mac render. For Hidde: nothing new.
+
 ## 2026-12-07 night run (restart, second early stop): still nothing a run may do
 
 Shipped 0 trees. Pulled; no claims standing; leads.py --ready 0; passcheck --pending holds only stale files, id collisions and 50 m duplicates of live trees (none safe to write); reader_words 0 waiting (3 mail sentences wait for the sender's yes); own research paused. enrich.py --next names nara+warsaw+venice+monterey+kanazawa+fulufjallet+san-francisco (10 gaps), not started in this restart. health.py exit 1 only on iOS (same appfit layout drift as the earlier entry, needs a Mac render). For Hidde: nothing new.
