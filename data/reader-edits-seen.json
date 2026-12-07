@@ -1158,6 +1158,22 @@
     "species": "Giant sequoia (Sequiadendron giganteum)"
    }
   },
+  "35bbd61a-327b-4a80-81eb-f2cbee07badd": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_022",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": 41.04215,
+    "lng": 28.730992,
+    "months": [
+     12
+    ],
+    "name": "A tree in Avcılar",
+    "note": "2a22dc16a49ba1a3",
+    "species": null
+   }
+  },
   "36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lancaster/lan_001",
@@ -1911,6 +1927,22 @@
     "species": "Mexican Sycamore"
    }
   },
+  "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_023",
+   "values": {
+    "age": "400 years",
+    "girth_cm": null,
+    "lat": 40.990713,
+    "lng": 28.770803,
+    "months": [
+     12
+    ],
+    "name": "Oriental Plane in Istanbul",
+    "note": "12a41ecbcefdd45c",
+    "species": "Oriental Plane"
+   }
+  },
   "5e4cd77c-c4a1-429f-8504-11e89b2364ca": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "florianopolis/fln_004",
@@ -2486,6 +2518,22 @@
     "name": "The Linton Yew",
     "note": "e0c45565f8a34b71",
     "species": "European Yew"
+   }
+  },
+  "7786c79f-ef27-4746-a3e3-fa6ec5ea9911": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_020",
+   "values": {
+    "age": "250 years",
+    "girth_cm": null,
+    "lat": 41.189392,
+    "lng": 28.987012,
+    "months": [
+     12
+    ],
+    "name": "A tree in Istanbul",
+    "note": "b52d0b34871e43c8",
+    "species": null
    }
   },
   "792fd983-0f7d-4818-9112-8fbdf8e8c409": {
@@ -3212,6 +3260,22 @@
     "species": "Common Fig"
    }
   },
+  "a2901909-5cbc-4a06-92fd-c80e6904d13e": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_025",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": 41.175912,
+    "lng": 28.985208,
+    "months": [
+     12
+    ],
+    "name": "A tree in Istanbul",
+    "note": "efe15287d0b88eb4",
+    "species": null
+   }
+  },
   "a295c899-6db5-4990-8a43-a5163e3b749a": {
    "seen_at": "2026-12-07T07:47:22",
    "tree": "istanbul/ist_018",
@@ -3919,6 +3983,22 @@
     "species": "River Red Gum"
    }
   },
+  "b7d99b09-f879-4966-b389-2cc895572492": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_024",
+   "values": {
+    "age": "150 years",
+    "girth_cm": null,
+    "lat": 40.987533,
+    "lng": 28.776438,
+    "months": [
+     12
+    ],
+    "name": "A tree in Istanbul",
+    "note": "6474aa082c7889a4",
+    "species": null
+   }
+  },
   "b859fb14-b1a6-4e57-9e40-1641eb16df11": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "varese/var_009",
@@ -4495,6 +4575,22 @@
     "name": "European Beech in London",
     "note": "da2e6fdffe0254d9",
     "species": "European Beech"
+   }
+  },
+  "cfec9156-b81c-4650-b256-d28111531bf6": {
+   "seen_at": "2026-12-07T07:56:36",
+   "tree": "istanbul/ist_021",
+   "values": {
+    "age": "250 years",
+    "girth_cm": null,
+    "lat": 41.045178,
+    "lng": 28.727503,
+    "months": [
+     12
+    ],
+    "name": "A tree in Avcılar",
+    "note": "146a732205b87bc7",
+    "species": null
    }
   },
   "d154ad48-c150-4631-ad2c-f192da020616": {
