@@ -10343,35 +10343,53 @@
    "pin_checked": "2026-12-07"
   },
   "7786c79f-ef27-4746-a3e3-fa6ec5ea9911": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_020",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "cfec9156-b81c-4650-b256-d28111531bf6": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_021",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "35bbd61a-327b-4a80-81eb-f2cbee07badd": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_022",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_023",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "b7d99b09-f879-4966-b389-2cc895572492": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_024",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "bab7a6de-2235-4385-b1a9-d944008eb8df": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-07"
   },
   "a2901909-5cbc-4a06-92fd-c80e6904d13e": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_025",
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "147f202a-c072-4056-8515-3ba2c8470a13": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-07"
   }
  },

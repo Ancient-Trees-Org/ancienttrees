@@ -1,4 +1,13 @@
 # LOG
+## 2026-12-07 reader judge: six more Istanbul trees from the city's ambassador, among them a propped plane behind a fountain at Küçükçekmece station
+
+Istanbul's ambassador sent a second batch of eight app photographs. All eight have the photo's own location, and every one was viewed. Six are live under Istanbul, each with his photograph leading, the pin at its fix and every age stated as his estimate:
+- ist_020: a broad tree hung with mistletoe at the wall of the Valide Sultan Dam in Belgrad Forest, photographed in snow (about 250 years). Species open.
+- ist_021 and ist_022: two old oaks in the strip he describes between a marsh and the Bathonea excavations at Küçükçekmece Lake (about 250 and 200). He calls them Turkish oaks, so they are listed as Oak (Quercus sp.) with his word in the story. Access passes on his advice to go with a guide. His note on ist_022 is quoted.
+- ist_023: a huge Oriental plane on a steel A-frame prop behind a calligraphy fountain in the square by Küçükçekmece Marmaray station (about 400). It is free, and the easiest of the 25 to reach. The fountain's Ottoman inscription is unread, and the story asks readers to read it.
+- ist_024: a trunk made of knobs and folds in a lane of low houses in Küçükçekmece (about 150; he says himself it is not big). It may be a fig, but the species is left open. Access asks visitors to look from the lane.
+- ist_025: four tall red, stringy-barked trunks near Bahçeköy, shown as one point. He thinks they are planted redwoods, but the species is left open.
+Two are held `not_public`, and both got the standard mail: an oak in lakeside woodland behind university guards, and a great plane at Eyüp inside a military zone. The app sent month 12 for all eight. Only the snow photo keeps December. The two in opening spring leaf are filed as April, and the three that show no season carry no month (their leads were corrected to match). Istanbul now has 25 trees, and the meta, question_meta and FAQ counts follow; the FAQ's free count, which was stale at "fifteen of nineteen", now reads 23 of 25. Nothing else was waiting: no copyright notices, reports, note checks, edits or open feedback. His congratulations for the new trees wait until the deploy puts them in the live feed.
 ## 2026-12-07 reader judge: five forest veterans around Istanbul from the city's ambassador, three more photos of the Bahçeköy planes
 
 Istanbul's ambassador sent eight photographs through the app. This follows the 12-06 mail that suggested he start with five favourites. All eight have camera location, and every one was viewed. Five are trees we did not map, and all five are live under Istanbul, each with the reader's photograph leading and the pin at its fix:

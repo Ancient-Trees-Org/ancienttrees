@@ -3,9 +3,9 @@
   "country": "Turkey",
   "status": "needs_curation",
   "intro": "Istanbul's most storied trees were not supposed to be the ones that survived. The plane that watched Mehmed the Conqueror ride into the fallen city in 1453 stood in Topkapı Palace's first courtyard until 1928. Dolmabahçe's palace planes were felled for canker disease in 2022. What lived through centuries instead turns out to be humbler: trees inside a university's working forest, a bazaar entrance with a poet living under it since 1964, a plane a 2017 storm knocked flat that gardeners nursed back upright. Istanbul's oldest tree, at roughly 1,300 years, predates the Ottoman conquest by seven centuries.",
-  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Eighteen more, from a poet's bazaar tree to a storm survivor, still stand.",
+  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Twenty-four more, from a poet's bazaar tree to a storm survivor, still stand.",
   "question_answer": "The oldest tree in Istanbul is an Oriental plane growing inside Istanbul University-Cerrahpaşa's forestry research forest in Bahçeköy, Sarıyer, estimated at 1,300 to 1,400 years old. Its trunk measures 4.5 metres across, hollowed out enough that only the outer layer of wood is still doing the work of keeping it alive.",
-  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, exact location, and eighteen more remarkable trees across the city.",
+  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, location, and twenty-four more remarkable trees across the city.",
   "question_context": "Istanbul's claim to its oldest tree comes from an unlikely source: a survey of a university's own working forest rather than a palace garden or a mosque courtyard, the places most of the city's other famous old trees grow. Istanbul University-Cerrahpaşa's Faculty of Forestry maintains an education and research forest in Bahçeköy, on the edge of Belgrad Forest, and when its own foresters dated the Oriental planes growing inside it, they found the oldest at somewhere between 1,300 and 1,400 years, predating the 1453 Ottoman conquest by seven centuries and the university itself by well over a millennium. Sources differ on the exact figure: Hürriyet Daily News quotes forestry academic Süleyman Çoban's estimate of 1,300 years, while Turkish wire coverage of the same survey rounds up to 1,400, with a trunk roughly 4.5 metres across either way. Two more officially protected monumental trees share the same forest, an octopus-shaped plane and a double-trunked specimen roughly half the age. None of the three has a plaque you would notice from the forest road. Getting there: no direct metro; bus from Sarıyer or a taxi from Hacıosman station (M2 line).",
   "faq": [
     {
@@ -18,11 +18,11 @@
     },
     {
       "q": "Are Istanbul's ancient trees free to visit?",
-      "a": "Fifteen of the nineteen are free; the Topkapı courtyard plane needs a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
+      "a": "Twenty-three of the twenty-five are free; the Topkapı courtyard plane and the Topkapı yew need a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
     },
     {
       "q": "Where do Istanbul's ancient trees cluster?",
-      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the nineteen trees on this list grow inside a single protected forest in Bahçeköy."
+      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the twenty-five trees on this list grow inside a single protected forest in Bahçeköy."
     }
   ],
   "trees": [
@@ -840,6 +840,282 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a pale, high-key view of a great leaning trunk on a slope, mossy and burred, its limbs reaching sideways and holed where branches fell, thin bare young stems all round, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "ist_020",
+      "name": "The Mistletoe Tree of the Valide Sultan Dam",
+      "species": "species not established",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "location": {
+        "address": "Beside the Valide Sultan Dam (Valide Sultan Bendi), Belgrad Forest, near Bahçeköy, Sarıyer",
+        "latitude": 41.1893916666667,
+        "longitude": 28.9870116666667,
+        "neighbourhood": "Belgrad Forest, Sarıyer"
+      },
+      "how_to_recognise": "At the corner of the dam's old stone wall, beside a wooden walkway: an ivy-wrapped trunk that splits into long leaning limbs, its crown hung with many dark round clumps of mistletoe, easiest to see in winter.",
+      "access": "Beside the dam in Belgrad Forest, a short walk from Bahçeköy, according to the reader. The forest is open to walkers; we have not confirmed opening hours or any entry charge.",
+      "story": "\"This tree is on the edge of the Valide Sultan Ottoman Dam and is a short walk from Bahçeköy forest town,\" wrote the reader who sent us this photograph, taken on a day when snow lay over the whole of the Belgrad Forest.\n\nThe tree rises from the foot of the old stone wall beside the dam, ivy climbing its trunk. A little way up it divides into several long, leaning limbs, and its crown is hung with dark round clumps of mistletoe, a dozen or more. In winter, with every leaf gone, they make it easy to pick out from the bare trees around it. Behind it the dressed stone parapet of the dam runs off along the water, and a wooden walkway passes close by.\n\nThe reader puts it at about 250 years old. That is their estimate; we have seen no record or measurement. We cannot yet name the species either, and would welcome a reader who has seen it in leaf.\n\nThe dams of the Belgrad Forest were built to store water for Ottoman Istanbul, and walkers still follow the paths between them. Come in winter, as the reader did, when the mistletoe stands out best, and look for the ivy-wrapped trunk at the corner of the wall.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "7786c79f-ef27-4746-a3e3-fa6ec5ea9911",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7786c79f-ef27-4746-a3e3-fa6ec5ea9911",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (7786c79f-ef27-4746-a3e3-fa6ec5ea9911, 2026-12-07, through the app). Photograph viewed: a broad old tree beside the stone wall of a dam in deep snow, ivy up its trunk, long leaning limbs and a crown hung with a dozen dark clumps of mistletoe, a wooden walkway beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Istanbul', species 'None', age '250 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_020-mistletoe-tree-of-the-valide-sultan-dam.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1344,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "7786c79f-ef27-4746-a3e3-fa6ec5ea9911",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a broad old tree beside the stone wall of a dam in deep snow, ivy up its trunk, long leaning limbs and a crown hung with a dozen dark clumps of mistletoe, a wooden walkway beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date; the snow on every branch agrees"
+      }
+    },
+    {
+      "id": "ist_021",
+      "name": "The Old Oak by Bathonea",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "location": {
+        "address": "Strip of old oaks between the marsh and the archaeological site of Bathonea, Küçükçekmece Lake, Avcılar",
+        "latitude": 41.0451778333333,
+        "longitude": 28.7275033333333,
+        "neighbourhood": "Avcılar"
+      },
+      "how_to_recognise": "On a grassy bank in a line of old oaks: a short, very thick trunk flared at the foot and mossy on its damp side, opening at head height into heavy limbs, one with a dark hollow, a pale outcrop of rough stone just behind it.",
+      "access": "On the ground between a marsh and the Bathonea excavations by Küçükçekmece Lake. The reader recommends going with a guide; we have not confirmed who manages the land or when it is open.",
+      "story": "\"This tree is part of a strip of old Turkish Oaks which connect a patch of marshland with the ancient Roman archeological site of Bathonea,\" wrote the reader who sent it to us from Avcılar, on the western shore of Küçükçekmece Lake.\n\nIn the photograph the trunk is the thing. It rises short and very thick from a grassy bank, flared at the foot, its bark deeply furrowed and green with moss where it stays damp. At about head height it opens into a broad crown of heavy limbs, one of them holed where an old branch came away, and leafy shoots hang down almost to the grass in front of it. Behind it stands a pale outcrop of rough stone.\n\nThe reader puts it at about 250 years. That is their estimate, not a measured age. They count it among the Turkish oaks of this strip; we would welcome someone who can confirm the species from its leaves and acorns.\n\nThe reader also recommends going with a guide if you want to visit. We have not confirmed who manages the ground or when it is open, so ask locally before you go, then walk the line of old oaks between the marsh and the ruins.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "cfec9156-b81c-4650-b256-d28111531bf6",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "cfec9156-b81c-4650-b256-d28111531bf6",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (cfec9156-b81c-4650-b256-d28111531bf6, 2026-12-07, through the app). Photograph viewed: a very thick, flared, mossy trunk on a grassy bank opening into heavy limbs with a hollow at the fork, leafy shoots hanging in front, a pale outcrop of stone behind, late-summer leaf, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Avcılar', species 'None', age '250 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_021-old-oak-by-bathonea.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "cfec9156-b81c-4650-b256-d28111531bf6",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a very thick, flared, mossy trunk on a grassy bank opening into heavy limbs with a hollow at the fork, leafy shoots hanging in front, a pale outcrop of stone behind, late-summer leaf, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "ist_022",
+      "name": "The Twisting Oak of Bathonea",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "location": {
+        "address": "Strip of old oaks near the archaeological site of Bathonea, Küçükçekmece Lake, Avcılar",
+        "latitude": 41.04215,
+        "longitude": 28.7309916666667,
+        "neighbourhood": "Avcılar"
+      },
+      "how_to_recognise": "A trunk that leans one way and then the other, its bark in small square plates, dividing into several twisting limbs covered in knuckles and short stubby shoots, climbers crowding its base.",
+      "access": "Near the Bathonea excavations by Küçükçekmece Lake. The reader recommends going with a guide; we have not confirmed who manages the land or when it is open.",
+      "story": "\"One of the Turkish oaks close to Roman Bathonea,\" wrote the reader who sent this second tree from the same strip of old oaks on the shore of Küçükçekmece Lake in Avcılar.\n\nTheir black-and-white photograph shows a trunk that will not grow straight. It rises from the leaf litter, leans one way and then the other, and divides into several limbs that twist off at odd angles. Along its length the bark is broken into small square plates, and where branches were lost or cut the wood has thrown out thick knuckles and short, stubby shoots, so that the whole tree looks gnarled. Climbers and young trees crowd in around its base.\n\nThe reader gives it about 200 years. That is their estimate; we have seen no measurement or record. They name it a Turkish oak, like its neighbour along the strip, and we would welcome a reader who can confirm it.\n\nThe reader recommends a guide for a visit to this ground between the marsh and the ancient site, and we have not confirmed who manages it, so ask locally before you go. \"It's a fine old tree in a place where there are not many such trees,\" the reader adds. Walk the strip of oaks and you will know this one by its twisting stems.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "35bbd61a-327b-4a80-81eb-f2cbee07badd",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "35bbd61a-327b-4a80-81eb-f2cbee07badd",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (35bbd61a-327b-4a80-81eb-f2cbee07badd, 2026-12-07, through the app). Photograph viewed: a black-and-white view of a leaning, twisting oak trunk with small square bark plates, dividing into several limbs thick with knuckles and stubby shoots, climbers and young trees round its base, daylight. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Avcılar', species 'None', age '200 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_022-twisting-oak-of-bathonea.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1487,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "35bbd61a-327b-4a80-81eb-f2cbee07badd",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a black-and-white view of a leaning, twisting oak trunk with small square bark plates, dividing into several limbs thick with knuckles and stubby shoots, climbers and young trees round its base, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "ist_023",
+      "name": "The Fountain Plane of Küçükçekmece",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 400 years, by a reader's estimate",
+      "location": {
+        "address": "Square beside Küçükçekmece Marmaray station, Küçükçekmece",
+        "latitude": 40.9907133333333,
+        "longitude": 28.7708033333333,
+        "neighbourhood": "Küçükçekmece"
+      },
+      "how_to_recognise": "In a raised bed in the square by Küçükçekmece station: a stone fountain with a brick arch and a panel of calligraphy, and directly behind it a huge plane trunk propped by a tall steel frame shaped like a letter A.",
+      "access": "In a public square next to Küçükçekmece Marmaray station; free, at any time.",
+      "story": "\"It's a lucky tree to have both been planted and preserved over time when so many trees have not been,\" wrote the reader who sent us this Oriental plane. \"It's easily seen because it's next to the Küçükçekmece Marmaray station.\"\n\nThe tree stands in a small raised bed in a busy square, with shop signs, traffic and an apartment block all round it. In front of it is a stone fountain, a çeşme, with a brick arch, a carved panel of Ottoman calligraphy set into it and a spout below. Behind the fountain rises the plane's massive trunk, gnarled and swollen, its great limbs spreading wide over the street. A tall steel frame shaped like a letter A stands against the trunk, propping it up, so somebody is looking after this tree.\n\nThe reader puts it at about 400 years old. That is their estimate; we have not seen a record. The inscription on the fountain may say more about the place, and we would welcome a reader who can read it to us.\n\nYou do not need to search for this one. Step out of Küçükçekmece station, find the fountain, and the plane is above you.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (5c50a3dc-fadb-4c5e-81d4-74d6e075a5df, 2026-12-07, through the app). Photograph viewed: a black-and-white view of a massive Oriental plane in a raised bed in a busy square, a stone fountain with a panel of Ottoman calligraphy in front of it, a steel A-frame propping the trunk, shops and flats behind, new leaves opening, daylight. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Oriental Plane in Istanbul', species 'Oriental Plane', age '400 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_023-fountain-plane-of-k-k-ekmece.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1434,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a black-and-white view of a massive Oriental plane in a raised bed in a busy square, a stone fountain with a panel of Ottoman calligraphy in front of it, a steel A-frame propping the trunk, shops and flats behind, new leaves opening, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 4,
+        "taken_month_basis": "what it shows: the plane's leaves just opening; the app's December is the day it was sent from the reader's library"
+      }
+    },
+    {
+      "id": "ist_024",
+      "name": "The Knuckled Lane Tree of Küçükçekmece",
+      "species": "species not established",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "location": {
+        "address": "Paved lane between houses, Küçükçekmece",
+        "latitude": 40.9875333333333,
+        "longitude": 28.7764383333333,
+        "neighbourhood": "Küçükçekmece"
+      },
+      "how_to_recognise": "In a narrow paved lane between low houses with barred windows: a smooth grey trunk covered from the ground up in knobs, swellings and folds, topped by a dense brush of thin straight shoots.",
+      "access": "Beside a paved lane between houses; the reader calls it easily accessible. The houses either side are homes, so look from the lane.",
+      "story": "\"It's an easily accessible, beautiful old tree, even if it's neither so old nor so large,\" wrote the reader who sent us this one from a lane of low houses in Küçükçekmece, a short walk from the old plane by the Marmaray station.\n\nTheir black-and-white photograph shows why they sent it anyway. The trunk grows out of a narrow paved strip between two single-storey houses, and it is covered from the ground up in knobs, swellings and twisted ridges, as if the wood had been poured and had set in folds. Above it a dense brush of thin straight shoots fans out against the sky, buds and new leaves just opening at their tips, the look of a tree that has been cut back hard many times and keeps growing back.\n\nThe reader gives it about 150 years. That is their estimate, and they are the first to say it is no giant. We cannot name the species with certainty; the smooth grey bark and the opening leaves look to us like a fig's, but we would like someone who has stood under it to tell us.\n\nThe houses on either side are homes, so look from the lane. You will know it by the trunk that seems to be made of knots.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "b7d99b09-f879-4966-b389-2cc895572492",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b7d99b09-f879-4966-b389-2cc895572492",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (b7d99b09-f879-4966-b389-2cc895572492, 2026-12-07, through the app). Photograph viewed: a black-and-white view of a tree in a narrow paved lane between single-storey houses, its trunk covered in knobs, swellings and folds, a dense fan of thin straight shoots above with leaves just opening, daylight. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Istanbul', species 'None', age '150 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_024-knuckled-lane-tree-of-k-k-ekmece.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1522,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "b7d99b09-f879-4966-b389-2cc895572492",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a black-and-white view of a tree in a narrow paved lane between single-storey houses, its trunk covered in knobs, swellings and folds, a dense fan of thin straight shoots above with leaves just opening, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 4,
+        "taken_month_basis": "what it shows: buds and the first leaves just opening on bare shoots; the app's December is the day it was sent from the reader's library"
+      }
+    },
+    {
+      "id": "ist_025",
+      "name": "The Four Red-Barked Trees near Bahçeköy",
+      "species": "species not established",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "location": {
+        "address": "Woods near Bahçeköy, edge of the Belgrad Forest, Sarıyer",
+        "latitude": 41.1759116666667,
+        "longitude": 28.9852083333333,
+        "neighbourhood": "Bahçeköy, Sarıyer"
+      },
+      "how_to_recognise": "Four tall, straight trunks standing close together with thick, soft, red-brown bark peeling in long fibrous strips, far taller and redder than the broadleaved trees around them.",
+      "access": "In the woods near Bahçeköy; the reader reached them on foot. We have not confirmed who manages the ground or its opening hours.",
+      "story": "\"Not one tree but four,\" wrote the reader who sent us this photograph from the woods near Bahçeköy, on the edge of Istanbul's Belgrad Forest. \"They look like a group of planted redwoods but I'm not sure that that's the case and I would have to return there to check.\"\n\nThe photograph is taken from between the trunks, looking straight up. Four tall, straight stems rise from the corners of the frame and lean in towards each other, their thick bark red-brown, soft-looking and peeling in long fibrous strips. High above, they meet a canopy of green leaves from the broadleaved trees around them, already touched with yellow, and thin climbing stems cross the gap between them like threads.\n\nThe reader gives the group about 200 years. That is their estimate, not a record we have seen, and the species is not settled either; the red, stringy bark is what makes them think of redwoods. If you know these trees or who planted them, tell us.\n\nOne thing is certain from the picture. When you find them, the best place to stand is where the reader stood, in the middle of the four, looking up.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "a2901909-5cbc-4a06-92fd-c80e6904d13e",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a2901909-5cbc-4a06-92fd-c80e6904d13e",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (a2901909-5cbc-4a06-92fd-c80e6904d13e, 2026-12-07, through the app). Photograph viewed: a view straight up from between four tall straight trunks with thick red-brown fibrous bark leaning in towards each other, a green canopy touched with yellow above, thin climbing stems across the gap, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Istanbul', species 'None', age '200 years'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_025-four-red-barked-trees-near-bah-ek-y.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "a2901909-5cbc-4a06-92fd-c80e6904d13e",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a view straight up from between four tall straight trunks with thick red-brown fibrous bark leaning in towards each other, a green canopy touched with yellow above, thin climbing stems across the gap, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
     }
   ]

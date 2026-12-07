@@ -495,6 +495,212 @@
    "agreed": null
   },
   {
+   "id": "lead:7786c79f-ef27-4746-a3e3-fa6ec5ea9911",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Istanbul",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/7786C79F-EF27-4746-A3E3-FA6EC5EA9911.jpg",
+   "reader_note": "This tree is on the edge of the Valide Sultan Ottoman Dam and is a short walk from Bahçeköy forest town. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A broad old mistletoe-hung tree at the wall of the Valide Sultan Dam in snow, at its GPS fix. Live as istanbul/ist_020, species left open.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:cfec9156-b81c-4650-b256-d28111531bf6",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Avcılar",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/CFEC9156-B81C-4650-B256-D28111531BF6.jpg",
+   "reader_note": "This tree is part of a strip of old Turkish Oaks which connect a patch of marshland with the ancient Roman archeological site of Bathonea. A guide is recommended if you want to visit.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A very thick, flared, mossy oak trunk in the strip of old oaks by Bathonea, at its GPS fix. Live as istanbul/ist_021, Oak (Quercus sp.), Turkish oak as the reader's word.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:35bbd61a-327b-4a80-81eb-f2cbee07badd",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Avcılar",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/35BBD61A-327B-4A80-81EB-F2CBEE07BADD.jpg",
+   "reader_note": "One of the Turkish oaks close to Roman Bathonea. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A twisting, knuckled oak near Bathonea in black and white, at its GPS fix. Live as istanbul/ist_022.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5c50a3dc-fadb-4c5e-81d4-74d6e075a5df",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "Oriental Plane in Istanbul",
+   "city": null,
+   "species": "Oriental Plane",
+   "photo": "p_4f64496a1aa7d576bbdb483e/5C50A3DC-FADB-4C5E-81D4-74D6E075A5DF.jpg",
+   "reader_note": "It’s a lucky tree to have both been planted and preserved over time when so many trees have not been. It’s easily seen because it’s next to the.Küçükçekmece Marmaray station. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane"
+   },
+   "verdict": "publish",
+   "reason": "A massive propped Oriental plane behind a calligraphy fountain in the square by Kucukcekmece Marmaray station, at its GPS fix. Live as istanbul/ist_023.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b7d99b09-f879-4966-b389-2cc895572492",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Istanbul",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/B7D99B09-F879-4966-B389-2CC895572492.jpg",
+   "reader_note": "It’s an easily accessible, beautiful old tree, even if it’s neither so old nor so large.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A trunk covered in knobs and folds in a lane of low houses in Kucukcekmece, at its GPS fix; striking even if not big. Live as istanbul/ist_024, species left open.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:bab7a6de-2235-4385-b1a9-d944008eb8df",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Istanbul",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/BAB7A6DE-2235-4385-B1A9-D944008EB8DF.jpg",
+   "reader_note": "This is a fine tree in a beautiful patch of Lakeside Woodland, which is protected and also difficult to access unless you ready to slip past the university guards. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "A fine oak by a woodland track, but the reader says the woodland is behind university guards: not_public, standard mail asks whether it can be seen from a path.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a2901909-5cbc-4a06-92fd-c80e6904d13e",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Istanbul",
+   "city": null,
+   "species": null,
+   "photo": "p_4f64496a1aa7d576bbdb483e/A2901909-5CBC-4A06-92FD-C80E6904D13E.jpg",
+   "reader_note": "Not one tree but four. They look like a group of planted redwoods but I’m not sure that that’s the case and I would have to return there to check.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Four tall red, fibrous-barked trunks seen from between them near Bahcekoy, at its GPS fix; one ensemble, one place to stand. Live as istanbul/ist_025, species left open.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:147f202a-c072-4056-8515-3ba2c8470a13",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "Oriental Plane in Eyüp",
+   "city": null,
+   "species": "Oriental Plane",
+   "photo": "p_4f64496a1aa7d576bbdb483e/147F202A-C072-4056-8515-3BA2C8470A13.jpg",
+   "reader_note": "This is a wonderful old tree, presumably the remnant of a former estate which is now under the reservoir. Unfortunately, it’s inside a military zone and is currently inaccessible unless you are very transgressive.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane"
+   },
+   "verdict": "hold",
+   "reason": "A great Oriental plane, but the reader says it stands inside a military zone: not_public, standard mail asks whether it can be seen from outside.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
