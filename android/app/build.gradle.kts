@@ -47,7 +47,7 @@ android {
         applicationId = "app.ancienttrees.map"
         minSdk = 26
         targetSdk = 36
-        versionCode = 10
+        versionCode = 11
         versionName = "0.1.0"
     }
 

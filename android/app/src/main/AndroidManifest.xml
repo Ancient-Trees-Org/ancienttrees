@@ -11,6 +11,11 @@
          Not required: a phone without one still installs and picks from the gallery. -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <!-- The CAMERA permission implies these two as REQUIRED unless said otherwise, and
+         Play then drops every device without a rear autofocus camera (build 10: 366
+         device models lost, tablets and Chromebooks; 2026-12-07). -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
 
     <!-- allowBackup false: hard rule 11, nothing a person does lives on the device.
          enableOnBackInvokedCallback: the back gesture drags a pushed page with the finger
