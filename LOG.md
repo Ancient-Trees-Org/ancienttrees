@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: Hiroshima ambassador badge taken off on the reader's word
+
+- **Hiroshima has no ambassador again.** The reader asked on 2026-12-03 whether they wanted to keep the Hiroshima badge answered that they were only visiting and are back home now, so cannot look after it. Badge revoked (`ambassador.py --revoke`), keep-ask row marked removed, feedback 2288 filed `handled`. No mail sent. Their photographs stay on the Hiroshima trees.
+- Nothing else waited: no copyright notices, queued photographs, readers' trees, reports, doubting notes, reader edits or tips.
 ## 2026-12-07 reader judge: one mail reply filed, nothing else waiting
 
 - **Nothing changed on the site.** A Bentivoglio reader replied to our fix mail to say adding a tree in the app works now. Filed `handled` (feedback 2287), and marked done in reader_words since it holds nothing to quote.

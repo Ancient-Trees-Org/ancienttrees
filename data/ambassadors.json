@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-07T10:06Z",
+  "synced": "2026-12-07T16:42Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -403,15 +403,6 @@
       "public": true,
       "since": "2026-11-24",
       "display_name": "Jakob G.",
-      "profile_public": true
-    },
-    {
-      "user_id": "d8b4c312-fb89-4384-9dbc-f27bf8a87a26",
-      "place_slug": "hiroshima",
-      "place_name": "Hiroshima",
-      "public": true,
-      "since": "2026-11-25",
-      "display_name": "Gnarled Olive 1956",
       "profile_public": true
     },
     {
@@ -5778,7 +5769,7 @@
       "place_name": "Hiroshima",
       "asked": "2026-12-03",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-07"
     },
     {
       "user_id": "p_7e44bc8df9bd3137413fdca6",
