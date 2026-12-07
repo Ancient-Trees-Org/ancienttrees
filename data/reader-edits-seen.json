@@ -5151,6 +5151,22 @@
     "species": "Ginkgo"
    }
   },
+  "e40c2304-4b99-404c-90fa-f07b5f959b27": {
+   "seen_at": "2026-12-07T20:01:43",
+   "tree": "denver/dnv_002",
+   "values": {
+    "age": "113",
+    "girth_cm": 130,
+    "lat": 39.738855,
+    "lng": -104.99005,
+    "months": [
+     12
+    ],
+    "name": "Bur Oak in Denver",
+    "note": "65ad47a8cfc27cd5",
+    "species": "Bur Oak"
+   }
+  },
   "e42a929e-26dd-4a6e-9278-3a8915a43459": {
    "seen_at": "2026-12-02T12:13:07",
    "tree": "glenmoore/gle_003",
