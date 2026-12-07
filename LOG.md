@@ -1,4 +1,10 @@
 # LOG
+## 2026-12-07 session: Android's map holds less in the background; the iPhone counts its background exits
+
+- **Android, next build:** once someone has opened My trees, its map no longer stays alive in the background while another tab is in front. Measured on the emulator over two runs: the app holds 226 MB in the background instead of 240 MB (native heap 111 instead of 125). That is a small win. The main map itself holds about 90 MB, and Android's "give memory back" call (MapView.onLowMemory) frees only about 5 MB. Nothing changes on screen. Test: HiddenMapTest.
+- **The bigger lever is not built:** letting the main map go as well whenever the app leaves the screen. It would roughly halve what the app holds in the background, but the map would visibly redraw each time someone switches back from another app. Since today the app comes back where you were after a background kill anyway, the kill now costs a moment, not your place.
+- **iPhone, same problem?** It has not happened on screen: 0 memory exits on 296 iPhones in 30 days. In the background nothing was counted until now. From the next iOS build, MetricKit's background exits (memory pressure among them) join the daily app_exit_counts event. The iPhone app has no restore after a background kill yet. Whether it needs one waits for those numbers.
+- **Build 11 testers so far:** 2 people (Berlin and Italy) plus 4 Google Play robots, which are filtered out.
 ## 2026-12-07 session: a tree sent twice no longer looks "not added"
 
 - **The Queen White Oak (Glenmoore, PA) was live all along** as glenmoore/gle_001. The reader sent it twice a few minutes apart. The judge published one row and folded the other into it, but only the published row was linked to the tree. So the second link (/t?id=16e302dd…) kept status "sent" and looked as if it had never been added. `sightings_link.py` now also links every sighting the lead file folds into a live tree (`published_as`). Ten stuck rows were linked tonight: Kyoto ×2, Taketa ×2, Ames, Ragusa, Glenmoore, Belton, Fort Lauderdale, Istanbul. Test: scripts/test_sightings_link_folded.py.
