@@ -415,6 +415,50 @@ def walk_tree_view(browser, base):
             pass
 
 
+# A SECOND SEARCH AFTER A CITY PICKED ON THE MAP (Hidde, 2026-12-07: "i looked
+# for australia but cant click it in search results", "it was after i search
+# for other stuff"): the soft swap to the city removed the header field's
+# listeners, so it showed no results. The walk picks London from the header
+# search on /explore, then searches Australia there and picks it.
+def walk_search_after_fly(browser, base):
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    page = ctx.new_page()
+    try:
+        page.goto(base + "/explore", wait_until="domcontentloaded", timeout=LOAD_MS)
+        if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
+            return None
+        for word, row, lands in (("london", "London", "/london"), ("australia", "Australia", "/explore")):
+            page.click("#bar-q")
+            page.fill("#bar-q", "")
+            page.type("#bar-q", word, delay=30)
+            sel = "#bar-q ~ .ats-drop:not([hidden]) .ats-row b"
+            try:
+                page.wait_for_function(
+                    "([s, r]) => Array.from(document.querySelectorAll(s)).some(b => b.textContent === r)",
+                    arg=[sel, row], timeout=15000)
+            except Exception:
+                return ["the header search showed no %s row for '%s' (at %s)" % (row, word, page.url[:100])]
+            page.locator(sel, has_text=row).first.click()
+            try:
+                page.wait_for_url(lambda u: lands in u, timeout=15000)
+            except Exception:
+                return ["picking %s did not reach %s (at %s)" % (row, lands, page.url[:100])]
+            time.sleep(1.5)
+        try:
+            page.wait_for_function("() => /Australia/.test((document.getElementById('ex-h1') || {}).textContent || '')",
+                                   timeout=15000)
+        except Exception:
+            return ["after London, Australia did not open on the map"]
+        return []
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # THE MINE VIEW with trees on it (mapPageScript({kind: "mine"}), 2026-11-30):
 # signed out, /account only shows an empty world. With SUPABASE_SERVICE_KEY the
 # walk signs the test account in (test_session.py, ours, private, left out of
@@ -516,6 +560,15 @@ def run_walk(browser, pw, base, failures):
             print("  ok    tree view %s" % TREE_VIEW_WALK[0])
     else:
         print("  ok    tree view %s" % TREE_VIEW_WALK[0])
+    what = walk_search_after_fly(browser, base)
+    if what is None:
+        print("  skip  search after a city: no WebGL on this machine")
+    elif what:
+        for one in what:
+            failures.append(("/explore", "header search after a city", "desktop", one))
+            print("  FAIL  search after a city %s" % one)
+    else:
+        print("  ok    search after a city, London then Australia")
     for path, label, embedded in MAP_WALK:
         for size in WALK_WIDTHS:
             what = walk(browser, base, path, embedded, size)

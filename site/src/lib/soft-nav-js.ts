@@ -154,6 +154,8 @@ export const SOFT_NAV_JS = `
       Array.prototype.forEach.call(adopted.querySelectorAll('script'), function(s) { s.remove(); run(s); });
       scripts.forEach(run);
     } finally { P.rec--; }
+    // Search fields the new page part brought, wired once and kept (search-form.ts).
+    if (window.atSearchWire) { try { window.atSearchWire(); } catch (e) {} }
     if (window.atPaintUnits) { try { window.atPaintUnits(); } catch (e) {} }
     var nm = window.atMainMap;
     var gone = false;

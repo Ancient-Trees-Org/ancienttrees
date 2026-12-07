@@ -1592,6 +1592,17 @@
    "status": "open",
    "found_by": "hidde",
    "test": "scripts/test_late_photo_lead.py"
+  },
+  {
+   "id": "ESC-2026-12-07-after-a-city-was-picked-in-the-map-s-sea",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/search-form.ts",
+   "summary": "After a city was picked in the map's search, the header search showed no results (soft page swap removed its listeners), so Australia could not be picked",
+   "first_seen": "2026-12-07",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_search_after_fly"
   }
  ]
 }

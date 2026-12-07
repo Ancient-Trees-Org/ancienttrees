@@ -105,7 +105,20 @@ export function searchWidgetJs(lang = "en"): string {
   }
   // Every .at-search on the page gets wired, so a second placement (a header
   // bar, the AllTrails pattern) needs no new script.
-  Array.prototype.forEach.call(document.querySelectorAll('form.at-search'), setup);
+  // The fields stay wired across a soft page swap (soft-nav-js.ts): a map
+  // page carries its own copy of this script among its page scripts, whose
+  // listeners the swap removes, and the header's field (never swapped, and
+  // already marked ready) went dead after a city picked on the map (Hidde,
+  // 2026-12-07: "i looked for australia but cant click it"). So wiring is
+  // never written down for removal, and the swap wires any field it brings.
+  function wireAll() {
+    var P = window.atPage, rec = P ? P.rec : 0;
+    if (P) { P.rec = 0; }
+    try { Array.prototype.forEach.call(document.querySelectorAll('form.at-search'), setup); }
+    finally { if (P) { P.rec = rec; } }
+  }
+  wireAll();
+  window.atSearchWire = wireAll;
   function setup(form) {
   if (form.getAttribute('data-ready')) return;
   form.setAttribute('data-ready', '1');
