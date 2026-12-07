@@ -4819,6 +4819,25 @@
     "species": null
    }
   },
+  "e1a38f32-b58d-4cf9-8511-12c205931485": {
+   "seen_at": "2026-12-07T02:08:40",
+   "tree": "fort-lauderdale/ftl_018",
+   "values": {
+    "age": "30 + years",
+    "girth_cm": null,
+    "lat": 26.128155,
+    "lng": -80.231597,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Sea Grape - Botanical Park, Plantation, FL",
+    "note": "4e2772c2cc825007",
+    "species": "Sea Grape"
+   }
+  },
   "e229a150-5543-4042-992c-6f98125afa85": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "zapotitlan-salinas/zps_001",
