@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run (00:32 window): nothing a run may do
+
+Shipped 0 trees; changed nothing but this entry. Reader backlog empty, no new tree notes, leads.py --ready 0, own research paused. health.py exits 1 only on iOS: the 21:17 run failed on the same two appfit findings as before (collect-identify 'Highlights' DRIFT x=16 vs 20, feed 'feed-author' TRAIL W-21.5 vs W-16). A scheduled iOS run was still in progress. A Mac session has to render these; fixing Swift layout blind here would be a guess. For Hidde: nothing new, the iOS layout drift is still open.
+
 ## 2026-12-06 reader judge: one thank-you filed, nothing else waiting
 
 - A reader replied to one of our mails with thanks and a line of Rumi; nothing to act on, closed `handled` (the digest shows the words whole).
