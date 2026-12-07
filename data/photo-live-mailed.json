@@ -4168,49 +4168,37 @@
    ]
   },
   "p_287d56a83be74225f6e98de7": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-07",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3d34fb7b-83d2-44eb-be9b-8b7aa38dd9c6",
      "tree_id": "maa_010",
-     "tree_name": "The Tulip Trees of Nolenspark",
-     "city": "Maastricht",
-     "city_slug": "maastricht",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-07"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_fd89d7d99516a838ba581aef": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-07",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a1073290-2bb6-4337-b8db-0732417b91ad",
      "tree_id": "frn_001",
-     "tree_name": "Waverley Abbey Yew",
-     "city": "Farnham",
-     "city_slug": "farnham",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-07"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_7af8f9c0b8e7d515a93264f3": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-07",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "d9b79849-be87-4688-bdc1-28cb0a32a765",
      "tree_id": "nyc_003",
-     "tree_name": "The Camperdown Elm",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-07"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
