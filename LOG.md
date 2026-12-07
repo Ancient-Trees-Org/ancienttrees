@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 night run, fourth attempt: same empty shelf, nothing shipped
+
+Pulled, no claims standing, leads.py --ready 0, prepare.py says own research is paused and only names depth lanes that earlier attempts found empty (reader_words 0 usable). health.py is red only on the iOS app: BackKeepsPlaceWalk (Feed tile 189 to 91.5 after Back) and CountryStaysWalk (list did not return to the editor), which need a Mac simulator. For Hidde: none. No trees shipped.
+
 ## 2026-12-07 night run, third attempt: confirmed the shelf is empty, shipped nothing
 
 No claims, leads.py --ready 0, pending stories only stale or duplicate files, reader_words 0 (3 mail sentences wait for the senders yes), recognise --stuck 0, pagegaps only species and park pages that sit under the strict cut. iOS red is the same two UI walks (BackKeepsPlaceWalk: Feed tile 189 to 91.5 after Back; CountryStaysWalk: list did not return to the editor), needs a Mac simulator. For Hidde: none. No trees shipped.
