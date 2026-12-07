@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run, second attempt: nothing to ship, nothing claimed
+
+No claims stood and leads.py --ready was empty. The pending-stories list holds only stale duplicates of published trees, plus one Taiwan and one Wexford entry that are lone trees in places under four trees. Own research is paused, and reader_words, recognise --stuck and enrich --next had nothing waiting. health.py is red only on the iOS app's two UI walks (BackKeepsPlaceWalk, CountryStaysWalk), which need a Mac simulator and were left open. No trees shipped.
+
 ## 2026-12-07 night run: little to do, one enrichment pass, the iOS test failure left open
 
 Rung 1: one new tree note (the Fort Lauderdale fig's roots), harmless, marked read. Rung 2: health.py is red only on the iOS app workflow. Its newest run failed two UI tests on the iOS 26 runner (BackKeepsPlaceWalk, the Feed tile moved after Back; CountryStaysWalk, the list did not return to the editor). The same two walks have been tuned for CI timing over the last days, and I cannot run a simulator here, so I made no blind change. A session on the Mac should run both tests and tell a real regression from runner slowness. Own research is paused, reader_words and recognise had nothing waiting, so I ran the enrichment pass for brisbane, seoul, utrecht, leipzig, granada and melbourne (10 trees). It closed 2 gaps: lpz_006 and lpz_007 each got their Wikidata item as a source. Their pins stay where they were, since Wikidata gives the same coordinates. The other 10 gaps are recorded as dead ends for 90 days. Preflight is clean at 0 problems.
