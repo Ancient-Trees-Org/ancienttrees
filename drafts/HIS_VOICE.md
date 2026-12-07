@@ -588,3 +588,7 @@ Nick (Istanbul ambassador, hiking guide) offered 13 years of geotagged photos an
 ## 2026-12-06: no sorry about the Gmail block once we have been in touch since (Nick Hobbs)
 
 The sorry for the block belongs only in the first mail after the silence. Nick had heard from us the same day, and my next draft still opened with it. His verdict: **"we hebben vandaag contact gehad met nick dus hou op over di block"**. Before writing a sorry, check the thread for any mail of ours since their waiting one; if there is one, leave it out.
+
+## 2026-12-07: an ambassador who sets the pace gets the call and a question about the app (Kenny, Nashville)
+
+Kenny said he would test for two weeks and then call with field notes. My draft praised his letters to owners and told him the badge was on his account. Hidde cut both and added: "And how you've experienced using the app. Just so you know the android version will be available hopefully by the end of the week." So: no compliment on a plan they told us about, no bookkeeping (the badge simply shows in the app); take up their call, ask what using the app was like, and give one piece of real news that matters to them.

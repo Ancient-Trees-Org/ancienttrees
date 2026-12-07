@@ -1,4 +1,10 @@
 # LOG
+## 2026-12-07 session: Kenny (Nashville) answered; badge on his account
+
+- **Sent** (Hidde's own text, his yes): reply to Kenny. He is testing for one or two weeks, texting his clients and writing to owners of trees he spots. A call follows in about two weeks on Google Meet, with his field notes and how the app felt. The mail says Android is hopefully out by the end of the week.
+- **Ambassador**: Kenny confirmed the "Kenny R" account (Sign in with Apple) is his. The Nashville badge is now on that account, and the mail-only entry is dropped. No extra mail went out.
+- For Hidde: Kenny will propose a day and time for the call.
+
 ## 2026-12-07 session: three readers' trees that were held too strictly are live
 
 Hidde asked which leads should have gone further. A sweep of all 78 readers' leads that are not live, looking at the photographs of every borderline one, found three:
