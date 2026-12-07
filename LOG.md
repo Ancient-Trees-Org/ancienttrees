@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: the Bagolaro of Piazza Hortis gets its first photograph
+
+- **trieste/tri_009, The Bagolaro of Piazza Hortis, has its first photograph.** A reader sent it from the app, 20 m from our pin. It shows the whole hackberry in December daylight, bare, alone inside its railing in the square's garden. The species and setting match our record. The photo is filed under December, the month on the photograph itself.
+- Nothing else waited: no copyright notices, reports, doubting notes, reader edits, feedback, tips, further photographs or readers' words. The 33 open leads in _sightings.json are all our own test photographs (`mine`), so they are not reader work.
 ## 2026-12-07 reader judge: No. 1 Chestnut Avenue at Doddington Hall is live
 
 - **New tree and new place: doddington/ddg_001, No. 1 Chestnut Avenue.** A reader sent it from the gardens of Doddington Hall, west of Lincoln. It is a sweet chestnut whose limbs snake low over the ground and rise again into crowns of their own, with the hall behind.

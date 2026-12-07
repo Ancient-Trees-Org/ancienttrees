@@ -4283,6 +4283,21 @@
      "mailed": "2026-12-07"
     }
    ]
+  },
+  "p_8ac97496bb2219cae5ccd415": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "b58d3e9f-b049-4948-9ecb-ffb5dc809c83",
+     "tree_id": "tri_009",
+     "tree_name": "The Bagolaro of Piazza Hortis",
+     "city": "Trieste",
+     "city_slug": "trieste",
+     "display_name": null,
+     "live": "2026-12-07"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

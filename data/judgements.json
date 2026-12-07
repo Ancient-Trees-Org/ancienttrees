@@ -970,6 +970,28 @@
    "agreed": null
   },
   {
+   "id": "sight:b58d3e9f-b049-4948-9ecb-ffb5dc809c83",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Bagolaro of Piazza Hortis",
+   "city": "Trieste",
+   "species": "Mediterranean Hackberry (Celtis australis)",
+   "photo": "out/sightings/b58d3e9f-b049-4948-9ecb-ffb5dc809c83.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 20,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Hackberry (Celtis australis)"
+   },
+   "verdict": "publish",
+   "reason": "The whole hackberry in daylight, bare in December, alone inside its railing in Piazza Hortis, 20 m from our pin; species and setting match. First photograph of tri_009.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
