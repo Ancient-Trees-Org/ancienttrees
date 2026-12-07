@@ -1100,6 +1100,35 @@
    "agreed": null
   },
   {
+   "id": "lead:1188958a-014e-4636-9c5c-e5e5ac00c635",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "London Plane in Rome",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_aa4097ab4c07fedba7b4ba7b/1188958A-014E-4636-9C5C-E5E5AC00C635.jpg",
+   "reader_note": "There is another nearby, but this one is bigger I guess. The place it’s not at its best, there is a noisy road with many cars running day and night, but the tree is huge. I will add a photo as soon as possible",
+   "reader_girth_cm": 560,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.094,
+    "via": "girth",
+    "note": "109% of the genus reference (512 cm, n=2, max 512)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: photograph looked at, a dark blur with no tree in it; same species and nearly the girth (560 vs 553 cm) of our registered Viale Jonio plane rom_025, fix 758 m east on the same avenue, so asked whether it is that tree or another (photo_elsewhere reply, submission 2291)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
