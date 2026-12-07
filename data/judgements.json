@@ -747,8 +747,8 @@
    },
    "verdict": "hold",
    "reason": "not_theirs: looked at the photograph, a phone shot of a printed picture (halftone dots, paper sheen) of a crown behind a fence; someone else's photograph, so it stays off the page. Sent only into the reader's collection, so there is no row to reply to.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "deze expliciet mailen denk ik?",
+   "agreed": true,
    "shown": [
     "2026-12-07"
    ]

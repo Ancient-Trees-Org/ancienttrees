@@ -6,6 +6,7 @@
 ## 2026-12-07 session: a felled Paris chestnut retired; obvious holds no longer reach Hidde
 
 - **The Horse Chestnut of Square Louise Michel (par_030) is retired**: a reader's photograph at the tree showed a large cut stump. The judge had kept it "until a second account"; Hidde: "take off obviously". Redirect added, Paris counts 58 more in English and French.
+- **The reader who sent two printed pictures (Hundred-Horse Chestnut, Tricase oak) got one mail** on Hidde's yes ("deze expliciet mailen"): why they stay off and that a photo of their own goes on the page. Through Resend, logged in the send log.
 - **Hidde agreed with five holds and said four never needed him** (Istanbul woodland behind guards, the Eyüp plane in a military zone, the dead Cimadolmo tree, the stump): "you didnt need my opinion for these right? please learn from this". Now his inspect page leaves out a hold on a closed fact (`not_public`, `not_theirs`, `wrong_subject`, `wrong_tree`, `dead`, `inappropriate`) and shows only judgement calls (`inspect_readers.obvious_hold()`, scripts/test_obvious_hold.py). BRIEF_READER_JUDGE.md: every hold names its code, a plainly dead tree is `dead` not `not_special`, and a reader's stump photo at our tree retires it the same run.
 ## 2026-12-07 session: the Mac gets a night shift, the GitHub night run one slot a night
 
