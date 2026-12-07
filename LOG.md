@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 night run, third attempt: confirmed the shelf is empty, shipped nothing
+
+No claims, leads.py --ready 0, pending stories only stale or duplicate files, reader_words 0 (3 mail sentences wait for the senders yes), recognise --stuck 0, pagegaps only species and park pages that sit under the strict cut. iOS red is the same two UI walks (BackKeepsPlaceWalk: Feed tile 189 to 91.5 after Back; CountryStaysWalk: list did not return to the editor), needs a Mac simulator. For Hidde: none. No trees shipped.
+
 
 ## 2026-12-07 night run, second attempt: nothing to ship, nothing claimed
 
