@@ -17418,6 +17418,47 @@
    "hold": "not_public",
    "judged": "2026-12-07",
    "not_public_evidence": "the reader writes it stands inside a military zone and is inaccessible; their mail reply: only 'unofficially'"
+  },
+  {
+   "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",
+   "user_id": "p_64aded5e0bdd8d60b3e78790",
+   "mine": false,
+   "name": "White Poplar in Bentivoglio",
+   "unsure_among": null,
+   "species": "White Poplar",
+   "age": null,
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "Two big poplar located in the Park of Bentivoglio's Hospital.",
+   "latitude": 44.6359099135766,
+   "longitude": 11.4171601999674,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_64aded5e0bdd8d60b3e78790/5DA21AF1-DFE4-4F26-87E7-9A2C12C56CF4.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-1.jpg",
+    "out/sightings/5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-2.jpg",
+    "out/sightings/5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 129,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-07: a big white poplar in winter from its foot: a short lichen-grey trunk splitting low into several chalk-white stems, open park lawn with fallen leaves, staked young trees, a road and a yellow apartment block beyond, daylight, colour; further photographs show the second poplar a few paces off, the view up the trunk and the forked lower trunk. Live as bentivoglio/bnt_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-07",
+   "judged": "2026-12-07",
+   "published_as": "bentivoglio/bnt_002"
   }
  ]
 }

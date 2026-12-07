@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: the white poplars of Bentivoglio's hospital park
+
+- **New tree, bentivoglio/bnt_002, The White Poplars of the Hospital Park**: a reader's tree from the app, sent by the same reader who sent the Fir of Bentivoglio. It shows two big white poplars on the open lawn of a town park beside the hospital, the larger about 350 cm round by the reader's measure. All four of the reader's photographs are on the page: the whole tree leads, and the second poplar, the view up the trunk and the forked lower trunk are in the gallery. The pin was placed by hand, so it is approximate. Bentivoglio now has two trees, so the intro and meta were updated.
+- Nothing else waited: no copyright notices, reports, doubting notes, reader edits, feedback or readers' words.
 ## 2026-12-07 reader judge: the Kyoto ambassador keeps the badge
 
 - A reader answered "Your Kyoto badge" by mail: they have moved away but want to keep it and can still check facts. Kept (`ambassador.py --keep`), feedback 2282 handled. reader_words had matched that mail to the Mainau sequoia; closed as not about any tree.

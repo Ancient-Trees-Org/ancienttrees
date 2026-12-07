@@ -2,8 +2,8 @@
   "city": "Bentivoglio",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Bentivoglio is a small town on the flat farmland of the Po plain, about twenty kilometres north-east of Bologna. In its centre a tall evergreen conifer, about twenty metres high by a reader's measure, rises far above the two-storey buildings around it, its crown a dense dark pyramid that sweeps down to the lawn. A reader sent us its photographs and knows it as a silver fir; we would like to confirm which conifer it is.",
-  "meta_description": "A tall fir in the centre of Bentivoglio, near Bologna, sent by a reader: about twenty metres high, where it stands and how to see it.",
+  "intro": "Bentivoglio is a small town on the flat farmland of the Po plain, about twenty kilometres north-east of Bologna, and a reader has sent us two of its trees, a short walk apart. In the centre a tall evergreen conifer, about twenty metres high by the reader's measure, rises far above the two-storey buildings around it. Nearby, on the lawn of the park beside the hospital, two big white poplars split low into chalk-white stems, the larger about three and a half metres round by the reader's measure.",
+  "meta_description": "Two trees in Bentivoglio, near Bologna, sent by a reader: a twenty-metre fir in the centre and the big white poplars of the hospital park.",
   "hero_tree_id": "bnt_001",
   "oldest_tree_id": "bnt_001",
   "question_meta": "A tall fir in the centre of Bentivoglio, near Bologna, sent by a reader: about twenty metres high, where it stands and how to see it.",
@@ -107,6 +107,94 @@
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "b19c636e-ecb0-4db0-8d3e-5487d853e570-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "bnt_002",
+      "name": "The White Poplars of the Hospital Park",
+      "species": "White Poplar (Populus alba)",
+      "location": {
+        "address": "Park beside the hospital, Bentivoglio, Metropolitan City of Bologna",
+        "latitude": 44.6359099135766,
+        "longitude": 11.4171601999674,
+        "neighbourhood": "Bentivoglio"
+      },
+      "how_to_recognise": "The two biggest trees on the open lawn of the hospital park: white poplars whose lichen-grey trunks split low into several chalk-white stems, a yellow apartment block across the road.",
+      "access": "Free. On the open lawn of the park beside the hospital, next to the road.",
+      "verified_sources": [
+        "Photographs and note sent by a reader through the Ancient Trees app, 2026-12-07: two big white poplars in the park of Bentivoglio's hospital"
+      ],
+      "story": "\"Two big poplar,\" wrote the reader who sent us these trees from the park beside the hospital in Bentivoglio, on the plain north-east of Bologna. They put the trunk of the bigger one at about three and a half metres round.\n\nThey are white poplars, the tree of the Po plain's riverbanks, and in December they are easy to read. With the leaves down on the grass the whole frame shows. A short, thick trunk grey with lichen and moss, a burr on one side, splits low into several stems that climb together and turn chalk white as they go, until the crown is a white net against the sky. The second poplar stands a few paces off on the same lawn, built the same way, its forked trunk pale against the yellow apartment block across the road.\n\nAround them is an ordinary town park: open grass, a road along its edge, young trees staked in a row. The poplars are by far the biggest things in it, and the reader's photographs show that from every side, from the foot of the trunk and from straight underneath.\n\nWe do not know when they were planted or how old they are. If the town or the hospital has a record, tell us here.\n\nCome in winter, as the reader did, when the bark is brightest against a clear sky.",
+      "found_by_reader": {
+        "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",
+        "date": "2026-12-07"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",
+        "date": "2026-12-07",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (5da21af1-dfe4-4f26-87e7-9a2c12c56cf4, through the app). Photographs viewed: a big white poplar in winter from its foot: a short lichen-grey trunk splitting low into several chalk-white stems, open park lawn with fallen leaves, staked young trees, a road and a yellow apartment block beyond, daylight, colour; further photographs show the second poplar a few paces off, the view up the trunk and the forked lower trunk. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'White Poplar in Bentivoglio', species 'White Poplar', girth 350 cm (kept in the story as theirs, not in girth_cm). Pin placed by hand, 129 m from our Fir of Bentivoglio (bnt_001, same reader); park open, no fence in the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bnt_002-white-poplars-of-the-hospital-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+        "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a big white poplar in winter from its foot: a short lichen-grey trunk splitting low into several chalk-white stems, open park lawn with fallen leaves, staked young trees, a road and a yellow apartment block beyond, daylight, colour; further photographs show the second poplar a few paces off, the view up the trunk and the forked lower trunk. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bnt_002-the-white-poplars-of-the-hospital-park-5da21af1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bnt_002-the-white-poplars-of-the-hospital-park-5da21af1-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bnt_002-the-white-poplars-of-the-hospital-park-5da21af1-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }
