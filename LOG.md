@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run (restart, second early stop): still nothing a run may do
+
+Shipped 0 trees. Pulled; no claims standing; leads.py --ready 0; passcheck --pending holds only stale files, id collisions and 50 m duplicates of live trees (none safe to write); reader_words 0 waiting (3 mail sentences wait for the sender's yes); own research paused. enrich.py --next names nara+warsaw+venice+monterey+kanazawa+fulufjallet+san-francisco (10 gaps), not started in this restart. health.py exit 1 only on iOS (same appfit layout drift as the earlier entry, needs a Mac render). For Hidde: nothing new.
+
 ## 2026-12-07 night run (00:32 window): nothing a run may do
 
 Shipped 0 trees; changed nothing but this entry. Reader backlog empty, no new tree notes, leads.py --ready 0, own research paused. health.py exits 1 only on iOS: the 21:17 run failed on the same two appfit findings as before (collect-identify 'Highlights' DRIFT x=16 vs 20, feed 'feed-author' TRAIL W-21.5 vs W-16). A scheduled iOS run was still in progress. A Mac session has to render these; fixing Swift layout blind here would be a guess. For Hidde: nothing new, the iOS layout drift is still open.
