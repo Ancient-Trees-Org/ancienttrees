@@ -10401,8 +10401,19 @@
    "pin_checked": "2026-12-07"
   },
   "fdf8fb9e-0feb-4326-98bf-699bd2300e8c": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "added",
+   "date": "2026-12-07",
+   "city_slug": "london",
+   "tree_id": "lon_057",
+   "lat": 51.6209153715832,
+   "lon": -0.330997008065836,
+   "pin_checked": "2026-12-07"
+  },
+  "a619c2c0-bfa4-4e89-966f-6cffa9c7b059": {
+   "outcome": "held",
+   "date": "2026-12-07",
+   "tree_id": "sal_001",
+   "reason": "not_theirs: a phone photograph of a printed picture (halftone dots, paper sheen, turned on its side), a dense crown against blue sky with a fence below. A reproduction of a book or postcard, so we cannot tell who took it; its coordinate is our own pin echoed back. The tree already has readers' photo"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

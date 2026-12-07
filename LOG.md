@@ -1,4 +1,10 @@
 # LOG
+## 2026-12-07 reader judge: the Bentley Priory yews get their four late photographs; a printed picture held
+
+- **The Yews by Summerhouse Lake (london/lon_057)**: the reopened lead fdf8fb9e (the one Hidde asked about this morning) was judged from its photographs. All four show the same reader's same leaning yews, so they went into lon_057's gallery, not onto a second tree. The lead photograph (all three yews by the wall) stays the lead. The pin moved 40 m to the reader's phone fix and is now confirmed. Lead published as london/lon_057, sightings-processed `added`.
+- **The Hundred-Horse Chestnut (santalfio/sal_001)**: a new reader's photograph is a phone shot of a printed picture (halftone dots, paper sheen, turned on its side), with our own pin echoed back as its location. Held `not_theirs`. It was sent only into the reader's own collection, so there is no row to reply to and no mail went.
+- Nothing open in copyright notices, reports, note checks, readers' edits, feedback or readers' words. The 33 other waiting leads in _sightings.json are our own account's (`mine`), not readers'.
+
 ## 2026-12-07 session: a reader's photographs that arrive after the tree no longer get lost
 
 Hidde, on the Bentley Priory yews held `not_special` "sent without a photograph": "there is a photo ?? wtf". The app sent the row on 12-04 before its four photographs. The judge held the empty lead, the photographs reached the row on 12-05, and sightings_inbox.py skipped the row because a lead already existed. Now `fill_late_photo()` gives such a lead its photographs and reopens a held one (`reopened` records the old verdict), and the done-check lets the row through. Test: scripts/test_late_photo_lead.py (ESC-2026-12-07). A sweep of every photo-less lead not yet live found only this one. They are the same reader's same yews as london/lon_057 (live since 12-05, about 40 m away, beyond the 30 m match). The lead now says its four photographs belong in lon_057's gallery, for the reader judge: never a second tree. His word is filed as a disagreement.

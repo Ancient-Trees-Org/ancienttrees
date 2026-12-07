@@ -16055,8 +16055,8 @@
    "location_kind": "device",
    "photo": "p_64c558cfea32eeed57eb5a1b/FDF8FB9E-0FEB-4326-98BF-699BD2300E8C.jpg",
    "nearest_published_m": null,
-   "status": "lead",
-   "why": "photographs arrived 2026-12-07, after the lead was filed without them. Same reader and the same yews as london/lon_057 (The Yews by Summerhouse Lake, live 2026-12-05, about 40 m from this pin; brick wall and leaning red trunk in both sets): these four photographs belong in lon_057's gallery, never a second tree. Hidde 2026-12-07: \"there is a photo ?? wtf\".",
+   "status": "published",
+   "why": "Looked at 2026-12-07: a yew leaning low across a leaf-covered path beside a lawn, the same reader's same yews as london/lon_057 (leaning red trunk, path, lawn; sent 40 m from its pin). Put in lon_057's gallery, never a second tree; its further photographs follow through reader_extras.py.",
    "seen": "2026-12-07",
    "user_id": "p_64c558cfea32eeed57eb5a1b",
    "extra_files": [
@@ -16071,7 +16071,9 @@
     "hold": "not_special",
     "why": "its photographs arrived after the verdict",
     "first_seen": "2026-12-04"
-   }
+   },
+   "published_as": "london/lon_057",
+   "judged": "2026-12-07"
   },
   {
    "sighting_id": "4de08174-116d-4e18-8191-542676a45e2b",

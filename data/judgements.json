@@ -729,6 +729,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a619c2c0-bfa4-4e89-966f-6cffa9c7b059",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Hundred-Horse Chestnut",
+   "city": "Sant'Alfio",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/a619c2c0-bfa4-4e89-966f-6cffa9c7b059.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: looked at the photograph, a phone shot of a printed picture (halftone dots, paper sheen) of a crown behind a fence; someone else's photograph, so it stays off the page. Sent only into the reader's collection, so there is no row to reply to.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
@@ -2101,8 +2123,8 @@
     "score": null,
     "note": "nothing measurable about European Yew"
    },
-   "verdict": "hold",
-   "reason": "not_special: two yews in Bentley Priory Nature Reserve, about 200 years and 1.5 m round by the reader's own guess, sent without a photograph; nothing in the words marks them out. A photograph or story would reopen it.",
+   "verdict": "publish",
+   "reason": "Looked at the four photographs that arrived 12-05: the same reader's same leaning yews as london/lon_057 (red trunk low across the path, brick wall). All four are in lon_057's gallery and its pin moved 40 m to the reader's fix; no second tree.",
    "hidde": "there is a photo ?? wtf",
    "agreed": false,
    "shown": [
