@@ -630,6 +630,11 @@
    "status": "handled",
    "what": "reply confirms the held Istanbul woodland oak is behind a guarded gate; not_public hold stands, noted on the lead"
   },
+  "2282": {
+   "date": "2026-12-07",
+   "status": "handled",
+   "what": "Yes to keeping the Kyoto badge: kept with ambassador.py --keep"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

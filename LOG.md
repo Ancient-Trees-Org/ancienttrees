@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: the Kyoto ambassador keeps the badge
+
+- A reader answered "Your Kyoto badge" by mail: they have moved away but want to keep it and can still check facts. Kept (`ambassador.py --keep`), feedback 2282 handled. reader_words had matched that mail to the Mainau sequoia; closed as not about any tree.
+- Nothing else waited: no copyright notices, queue photographs, reader leads (the 33 open-looking leads are Hidde's own test photographs, `mine`), reports, doubting notes, reader edits or tips.
 ## 2026-12-07 session: a felled Paris chestnut retired; obvious holds no longer reach Hidde
 
 - **The Horse Chestnut of Square Louise Michel (par_030) is retired**: a reader's photograph at the tree showed a large cut stump. The judge had kept it "until a second account"; Hidde: "take off obviously". Redirect added, Paris counts 58 more in English and French.
