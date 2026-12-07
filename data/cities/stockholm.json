@@ -3,7 +3,7 @@
   "country": "Sweden",
   "status": "needs_curation",
   "oldest_tree_id": "sto_001",
-  "intro": "Stockholm protects nearly 3,000 ancient oaks, most of them on Djurgården, a legacy of a royal law that made felling one a capital crime because the navy needed the timber for warships. The eight gathered here go beyond simple age: an 800-year oak the city built a motorway junction around rather than remove, two oaks a Scottish geologist used to prove Scandinavia's land was rising out of the sea, elms Stockholmers once occupied overnight to save from chainsaws, an ash Linnaeus recorded in the 1740s, and a hollow oak on a hospital's own grounds you can step inside.",
+  "intro": "Stockholm protects nearly 3,000 ancient oaks, most of them on Djurgården, a legacy of a royal law that made felling one a capital crime because the navy needed the timber for warships. The trees gathered here go beyond simple age: an 800-year oak the city built a motorway junction around rather than remove, two oaks a Scottish geologist used to prove Scandinavia's land was rising out of the sea, elms Stockholmers once occupied overnight to save from chainsaws, an ash Linnaeus recorded in the 1740s, and a hollow oak on a hospital's own grounds you can step inside.",
   "meta_description": "Stockholm's most remarkable trees: the 800-year Birger Jarl's Oak, Lyell's oak, the protest-saved Kungstradgarden elms, and Prince Eugen's giant oak.",
   "question_answer": "Stockholm's oldest tree is generally considered Birger Jarl's Oak, on a traffic island at the Kristineberg motorway interchange on Kungsholmen, estimated at roughly 800 years old, as old as the city itself. Its trunk is more than two metres across, among the nine thickest oaks recorded in Stockholm.",
   "question_meta": "Birger Jarl's Oak on Kungsholmen, roughly 800 years old and named for Stockholm's founder, is the city's oldest tree, on a motorway traffic island.",
@@ -344,6 +344,55 @@
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "how_to_recognise": "You can recognise it by the trunk pressed into the cottage's yellow wall, grown into the building rather than beside it, 6.1 metres round. It stands at Karl XI's fishing cottage, Fiskartorpet."
+    },
+    {
+      "id": "sto_009",
+      "name": "The Autumn Giant of Djurgården",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Open parkland beside a footpath on Djurgården, Stockholm",
+        "latitude": 59.3291666666667,
+        "longitude": 18.1216888333333,
+        "neighbourhood": "Djurgarden"
+      },
+      "story": "In October this tree turns the whole of its tall crown to fire. A reader walking on Djurgården photographed it at the peak, orange and copper at the top fading to gold lower down, rising alone above the parkland with a walker on the footpath beneath it looking very small.\n\nIt stands on the island that holds most of Stockholm's protected old oaks, and the reader took it for an oak. The photograph does not settle that, because the crown is a single blaze of colour and the leaves are too far up to read. What it does show is the shape, a straight dark trunk carrying the crown far above the trees around it, and a tree that stands apart from them in a way you notice from across the grass.\n\nNobody has measured it or dated it for us yet. Come in October, when it is at its brightest, and if you know what it is or how big it is round, tell us and the page will say so.",
+      "how_to_recognise": "A tall, straight-trunked broadleaf standing above the trees around it on open parkland beside a footpath on Djurgården, its whole crown orange and gold in October.",
+      "access": "Free, on open parkland beside a public footpath on Djurgården.",
+      "best_time": {
+        "months": [
+          10
+        ],
+        "label": "Autumn colour in October",
+        "kind": "autumn colour"
+      },
+      "verified_sources": [],
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "bfc89932-0e03-486f-9857-72e11af25298",
+        "date": "2026-12-07",
+        "note": "The location stored in the reader's photograph."
+      },
+      "found_by_reader": {
+        "sighting_id": "bfc89932-0e03-486f-9857-72e11af25298",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sto_009-autumn-giant-of-djurg-rden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_dfdceb3527ac9b7eb918f7ae",
+        "sighting_id": "bfc89932-0e03-486f-9857-72e11af25298",
+        "taken_month": 10,
+        "taken_month_basis": "what it shows: full autumn colour",
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-07: a tall broadleaf in full autumn colour, orange and copper at the top and gold below, standing on open parkland beside a footpath with a walker passing for scale, blue sky and white cloud, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-07 session: Hidde, 2026-12-07, asking which held leads should have gone further; the closed list says a tree that stands out in its own setting is special, and when you hesitate it goes live. (was held not_special 2026-11-17). Sent by a reader through the app (sighting bfc89932-0e03-486f-9857-72e11af25298). Photograph viewed: a tall broadleaf in full autumn colour, orange and copper at the top and gold below, standing on open parkland beside a footpath with a walker passing for scale, blue sky and white cloud, daylight, colour. Their own words and figures stated as theirs; nothing else invented."
     }
   ]
 }

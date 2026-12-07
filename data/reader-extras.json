@@ -2191,6 +2191,41 @@
    },
    "tree": "new-forest/nwf_002"
   },
+  "8e99752e-a501-45c2-8247-ab981c960467": {
+   "extras": {
+    "1": {
+     "date": "2026-12-07",
+     "file": "cdr_001-the-great-hawthorn-of-caldas-da-rainha-8e99752e-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-07",
+     "file": "cdr_001-the-great-hawthorn-of-caldas-da-rainha-8e99752e-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "caldas-da-rainha/cdr_001"
+  },
+  "8faa5fe0-68a1-43db-bfac-d5be097e97bd": {
+   "extras": {
+    "1": {
+     "date": "2026-12-07",
+     "file": "hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-07",
+     "file": "hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-07",
+     "file": "hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "hillerod/hlr_001"
+  },
   "8fcb5cde-944b-4d35-a9bd-79412712a8db": {
    "extras": {
     "1": {

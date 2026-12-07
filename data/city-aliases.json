@@ -999,6 +999,9 @@
       "Opština Cajvana",
       "Oraș Cajvana"
     ],
+    "caldas-da-rainha": [
+      "Kaldas da Rainja"
+    ],
     "cambridge": [
       "Kembridžas",
       "Kembridža",
@@ -2353,6 +2356,10 @@
       "Higašiómi",
       "Higashiōmi-shi",
       "Higasiômi-chhī"
+    ],
+    "hillerod": [
+      "Hileriodas",
+      "Hillerod"
     ],
     "hilo": [
       "Hilas"
@@ -6206,6 +6213,7 @@
     "cairns": "Cairns",
     "cairo": "Cairo",
     "cajvana": "Cajvana",
+    "caldas-da-rainha": "Caldas da Rainha",
     "calvos": "Calvos e Frades",
     "camaldoli": "Camaldoli",
     "cambridge": "Cambridge",
@@ -6461,6 +6469,7 @@
     "higashimiyoshi": "Higashimiyoshi",
     "higashine": "Higashine",
     "higashiomi": "Higashiōmi",
+    "hillerod": "Hillerød",
     "hilo": "Hilo, Hawaii",
     "hilvarenbeek": "Hilvarenbeek",
     "hilversum": "Hilversum",

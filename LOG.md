@@ -1,4 +1,13 @@
 # LOG
+## 2026-12-07 session: three readers' trees that were held too strictly are live
+
+Hidde asked which leads should have gone further. A sweep of all 78 readers' leads that are not live, looking at the photographs of every borderline one, found three:
+- stockholm/sto_009, The Autumn Giant of Djurgården: a tall crown in full autumn colour, held `not_special`, which is the very example in the brief.
+- hillerod/hlr_001, The Old Pollard Willow of Gadevang (new one-tree place): a massive old pollard, held `not_special`.
+- caldas-da-rainha/cdr_001, The Great Hawthorn of Caldas da Rainha (new one-tree place): a broad hawthorn white with blossom, held with no closed reason at all.
+
+All three went up with the reader's extra photographs. Stockholm's intro no longer names a count. Everything else stays held on evidence: the Signal Tree in Akron (the park closed through 2028), the pecan (a private wedding venue), private gardens and yards, dead or felled trees, screenshots and young or ordinary trees. Each `not_public` hold now names its evidence. Congratulation mails: tree_approved.py has chv_001, sto_009, hlr_001 and cdr_001 waiting for the live feed, so they go after this deploy (Hidde: "alsnog de automatische mail. Ja").
+
 ## 2026-12-07 session: unsure about public ground is no longer a hold; the Cahuzac tree is live
 
 New rule (Hidde: "kunnen we niet gewoon bomen live zetten? ... joh, het is prima. En we horen het wel. Mensen kunnen altijd klachten indienen"): a reader's tree we cannot tell is on public ground goes live, with an access line saying only what we know, and a reader's report takes it down. `not_public` now needs `not_public_evidence`: the reader's own words, a gate, fence, guard or sign, a house or private garden, or a source. Enforced by preflight `check_not_public_names_what_shows_it()` (scripts/test_not_public_evidence.py), with BRIEF_READER_JUDGE.md and CLAUDE.md updated. Of the nine `not_public` holds, only Cahuzac rested on not knowing. It is now live as cahuzac-sur-vere/chv_001, The Burred Tree of Cahuzac-sur-Vère: species unknown, approximate pin, and a one-tree place, so it has no place page. The two Istanbul holds carry their evidence (university guards, military zone).

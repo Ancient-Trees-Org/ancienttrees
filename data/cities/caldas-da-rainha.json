@@ -1,0 +1,106 @@
+{
+  "city": "Caldas da Rainha",
+  "country": "Portugal",
+  "intro": "Caldas da Rainha is a spa town in Portugal's Oeste, named for the queen who founded its thermal hospital in the fifteenth century. A reader sent us a hawthorn from a grassy slope nearby, below a stand of stone pines. Every spring it grows into a broad white mound of blossom, wider than it is tall and far larger than the hedge shrubs most hawthorns stay.",
+  "meta_description": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a reader: what it looks like and when to go.",
+  "question_meta": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a reader: what it looks like and when to go.",
+  "question_answer": "The Great Hawthorn of Caldas da Rainha stands on a grassy slope below stone pines near the town and flowers white in spring.",
+  "question_context": "A reader photographed this hawthorn in spring on a grassy slope near Caldas da Rainha, the spa town in Portugal's Oeste region. The photographs show it in full flower, white from the ground to the top, a broad round crown wider than it is tall, with stone pines dark behind it and a blue sky above. Underneath, only visible from close by, is a short dark trunk. Most hawthorns stay hedge shrubs, which is what made the reader write that it is \"unusual tall and large\". They name it an English hawthorn and give it about 200 years and a trunk about 50 centimetres round; those figures are theirs, and nobody else has measured it. Hawthorn flowers for a few weeks in spring, and the rest of the year it is a dense green mound that is easy to pass without noticing. We do not know yet whether a path passes it; the pin is where the reader's photograph was taken.",
+  "faq": [
+    {
+      "q": "When does the great hawthorn near Caldas da Rainha flower?",
+      "a": "In spring, when it turns white from the ground to the top."
+    },
+    {
+      "q": "Can I visit The Great Hawthorn of Caldas da Rainha?",
+      "a": "It stands on a grassy slope near the town. We do not know yet whether a path passes it."
+    },
+    {
+      "q": "How old is the great hawthorn near Caldas da Rainha?",
+      "a": "The reader who sent it puts it at about 200 years; nobody else has dated it."
+    }
+  ],
+  "status": "needs_curation",
+  "hero_tree_id": "cdr_001",
+  "oldest_tree_id": "cdr_001",
+  "trees": [
+    {
+      "id": "cdr_001",
+      "name": "The Great Hawthorn of Caldas da Rainha",
+      "species": "Hawthorn (Crataegus sp.)",
+      "location": {
+        "address": "On a grassy slope below stone pines, near Caldas da Rainha",
+        "latitude": 39.4079133333333,
+        "longitude": -9.18772,
+        "neighbourhood": "Caldas da Rainha"
+      },
+      "story": "For a few weeks each spring this hawthorn disappears under its own blossom. A reader sent it to us from a grassy slope near Caldas da Rainha, white from the ground to the top, with stone pines dark behind it and a blue sky above.\n\n\"It is unusual tall and large,\" they wrote, and it is: most hawthorns are hedge shrubs, and this one has grown into a broad, round crown wider than it is tall, on a short dark trunk you only see when you step close and look underneath. The reader names it an English hawthorn, gives it about 200 years and a trunk about 50 centimetres round. Those figures are theirs; nobody else has measured it for us.\n\nCome in spring, when it flowers. The rest of the year it is a dense green mound on the slope, easy to walk past without knowing what it does in spring.",
+      "how_to_recognise": "A broad, round hawthorn wider than it is tall on a grassy slope below stone pines, white with blossom in spring, its short dark trunk hidden under the crown.",
+      "access": "On a grassy slope near Caldas da Rainha. We do not know whether a path passes it; the pin is where the reader's photograph was taken.",
+      "best_time": {
+        "months": [
+          3,
+          4
+        ],
+        "label": "White blossom in spring",
+        "kind": "flowers"
+      },
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_basis": "source",
+      "verified_sources": [],
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8e99752e-a501-45c2-8247-ab981c960467",
+        "date": "2026-12-07",
+        "note": "The location stored in the reader's photograph."
+      },
+      "found_by_reader": {
+        "sighting_id": "8e99752e-a501-45c2-8247-ab981c960467",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cdr_001-great-hawthorn-of-caldas-da-rainha.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1002,
+        "source": "contributor",
+        "contributor_user_id": "p_f1c3b912410e4fb008ba4100",
+        "sighting_id": "8e99752e-a501-45c2-8247-ab981c960467",
+        "taken_month": 4,
+        "taken_month_basis": "what it shows: hawthorn in full blossom",
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-07: a broad hawthorn smothered in white blossom on a grassy slope near Caldas da Rainha, stone pines behind it and blue sky, wider than it is tall; the second photograph shows its short dark trunk beneath the crown. Spring daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-07 session: Hidde, 2026-12-07, asking which held leads should have gone further; the closed list says a tree that stands out in its own setting is special, and when you hesitate it goes live. (was kept as a lead 2026-11-15 with no closed reason ('a big bush')). Sent by a reader through the app (sighting 8e99752e-a501-45c2-8247-ab981c960467). Photograph viewed: a broad hawthorn smothered in white blossom on a grassy slope near Caldas da Rainha, stone pines behind it and blue sky, wider than it is tall; the second photograph shows its short dark trunk beneath the crown. Spring daylight, colour. Their own words and figures stated as theirs; nothing else invented.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cdr_001-the-great-hawthorn-of-caldas-da-rainha-8e99752e-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_f1c3b912410e4fb008ba4100",
+          "sighting_id": "8e99752e-a501-45c2-8247-ab981c960467-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cdr_001-the-great-hawthorn-of-caldas-da-rainha-8e99752e-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_f1c3b912410e4fb008ba4100",
+          "sighting_id": "8e99752e-a501-45c2-8247-ab981c960467-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

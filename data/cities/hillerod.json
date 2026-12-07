@@ -1,0 +1,108 @@
+{
+  "city": "Hillerød",
+  "country": "Denmark",
+  "intro": "Hillerød is the town around Frederiksborg Castle in North Zealand, about forty minutes by train from Copenhagen. A reader sent us an old pollard willow from Gadevang on its southern edge, beside a path at the edge of a playground and a ball court. Its trunk is short, massive and leaning, with deeply ridged grey bark, and its round head of thin shoots turns a pale bright green in spring.",
+  "meta_description": "An old pollard willow beside a playground in Gadevang, Hillerød, sent by a reader: what it looks like and where it stands.",
+  "question_meta": "An old pollard willow beside a playground in Gadevang, Hillerød, sent by a reader: what it looks like and where it stands.",
+  "question_answer": "The Old Pollard Willow of Gadevang stands beside the path at the edge of a playground and ball court in Gadevang, on the southern edge of Hillerød.",
+  "question_context": "A reader photographed this willow in spring beside a path at the edge of a playground and a ball court in Gadevang, a village on the southern edge of Hillerød in North Zealand. The photographs show a short, massive trunk that leans a little, its grey bark cut into deep ridges, with the stub of a cut limb on one side and a dense, rounded head of thin pale green shoots on top. That is the shape of a pollard: a willow cut back to the top of its trunk every few years so that long straight rods grow up from it, once harvested for baskets, fencing and firewood. The trunk keeps thickening while the head is cut again and again, which is why an old pollard looks so heavy below and so light above. Nobody has measured this one or told us its age. It stands on open ground beside a public path, a few minutes' walk from the houses of Gadevang.",
+  "faq": [
+    {
+      "q": "Can I visit The Old Pollard Willow of Gadevang?",
+      "a": "Yes. It stands beside a public path at the edge of a playground in Gadevang, Hillerød."
+    },
+    {
+      "q": "Why is the willow in Gadevang so thick at the bottom?",
+      "a": "It is a pollard: cut back to the top of its trunk again and again, so the trunk thickens while the head stays a mass of thin shoots."
+    },
+    {
+      "q": "How old is the pollard willow in Gadevang?",
+      "a": "Nobody has measured or dated it yet."
+    }
+  ],
+  "status": "needs_curation",
+  "hero_tree_id": "hlr_001",
+  "oldest_tree_id": "hlr_001",
+  "trees": [
+    {
+      "id": "hlr_001",
+      "name": "The Old Pollard Willow of Gadevang",
+      "species": "Willow (Salix sp.)",
+      "location": {
+        "address": "Beside the path by the playground and ball court, Gadevang, Hillerød",
+        "latitude": 55.9517466666667,
+        "longitude": 12.2649216666667,
+        "neighbourhood": "Gadevang"
+      },
+      "story": "A ball court and a playground sit a few metres from this willow, and it looks older than anything around it. A reader sent it to us from Gadevang, on the southern edge of Hillerød. It has a short trunk, thick and leaning, its grey bark cut into deep ridges, and on top a great round head of thin green shoots.\n\nThat shape is a pollard. For centuries willows like this were cut back to the top of the trunk every few years, and the long straight rods that sprang up were harvested for baskets, fences and firewood. The trunk keeps thickening while the head is cut again and again, which is why an old pollard looks so much heavier below than above. A stub on one side shows where a limb was taken off.\n\nNobody has told us its age or measured it, but the trunk has the look of one that has been cut many times. Come in spring, when the new shoots are a pale bright green, and if you know how old it is, tell us.",
+      "how_to_recognise": "A short, massive, leaning willow trunk with deeply ridged grey bark and a round head of thin shoots, beside the path at the edge of the playground and ball court in Gadevang.",
+      "access": "Free, beside a public path by the playground in Gadevang.",
+      "verified_sources": [],
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd",
+        "date": "2026-12-07",
+        "note": "The location stored in the reader's photograph."
+      },
+      "found_by_reader": {
+        "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hlr_001-old-pollard-willow-of-gadevang.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_c9d7d7122bebe14afd5b82d4",
+        "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd",
+        "taken_month": 5,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-07: an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-07 session: Hidde, 2026-12-07, asking which held leads should have gone further; the closed list says a tree that stands out in its own setting is special, and when you hesitate it goes live. (was held not_special 2026-11-23). Sent by a reader through the app (sighting 8faa5fe0-68a1-43db-bfac-d5be097e97bd). Photograph viewed: an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour. Their own words and figures stated as theirs; nothing else invented.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c9d7d7122bebe14afd5b82d4",
+          "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c9d7d7122bebe14afd5b82d4",
+          "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_c9d7d7122bebe14afd5b82d4",
+          "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

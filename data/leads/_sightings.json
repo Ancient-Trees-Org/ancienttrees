@@ -2311,7 +2311,8 @@
    "status": "held",
    "why": "not_public: Hidde 2026-11-22 asked whether it can be seen from public ground; the Woodland Trust's Ancient Tree Inventory (tree 23583) says it is not visible from public land, in a private garden off Oak Lane, owner's permission needed (also Wikipedia). Clearly special; ships if that changes.",
    "seen": "2026-11-15",
-   "hold": "not_public"
+   "hold": "not_public",
+   "not_public_evidence": "Woodland Trust Ancient Tree Inventory 23583: in a private garden, not visible from public land"
   },
   {
    "sighting_id": "5ebfb2e9-b400-49f6-9383-68ed78f7a7a9",
@@ -2901,9 +2902,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "2026-11-15 evening: a hawthorn in full white blossom on a slope near Caldas da Rainha, Portugal, with a GPS fix; the reader calls it unusually tall and large, but it reads as a big bush, no age or measurement. Kept as a lead; a season row candidate, not a page.",
-   "seen": "2026-11-15"
+   "status": "published",
+   "why": "Live 2026-12-07 (kept as a lead 2026-11-15 with no closed reason ('a big bush')): a broad hawthorn smothered in white blossom on a grassy slope near Caldas da Rainha, stone pines behind it and blue sky, wider than it is tall; the second photograph shows its short dark trunk beneath the crown. Spring daylight, colour.",
+   "seen": "2026-11-15",
+   "published_as": "caldas-da-rainha/cdr_001",
+   "judged": "2026-12-07"
   },
   {
    "sighting_id": "460c96b9-89e2-41ac-a829-ec911be11ef7",
@@ -4397,12 +4400,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Viewed 2026-11-17: a tall maple in full orange autumn colour on open parkland, a fine tree but an ordinary one for its kind; nothing in frame for a visitor to seek out beyond the season's colour.",
+   "status": "published",
+   "why": "Live 2026-12-07 (held not_special 2026-11-17): a tall broadleaf in full autumn colour, orange and copper at the top and gold below, standing on open parkland beside a footpath with a walker passing for scale, blue sky and white cloud, daylight, colour.",
    "seen": "2026-11-16",
    "species_basis": "genus read from the tree's own name; ask the reader which species",
-   "judged": "2026-11-17",
-   "hold": "not_special"
+   "judged": "2026-12-07",
+   "published_as": "stockholm/sto_009"
   },
   {
    "sighting_id": "b4902ef7-a641-4d4d-86c4-98b316da873d",
@@ -5339,7 +5342,8 @@
    "why": "Photograph viewed 2026-11-17: a large pecan at Meadowlark 1939 in Griffin, GA, a wedding venue; no public access shown. Held: not_public (closed list, Hidde 2026-11-17).",
    "seen": "2026-11-17",
    "judged": "2026-11-17",
-   "hold": "not_public"
+   "hold": "not_public",
+   "not_public_evidence": "the reader's own note: the centrepiece of Meadowlark 1939, a private wedding venue's estate"
   },
   {
    "sighting_id": "a48cae8c-f582-4ca2-b055-05c4020fca0c",
@@ -5528,7 +5532,8 @@
    "why": "Photographs viewed 2026-11-17: a black mulberry cut back to a hollow stump with fresh regrowth on the lawn of Ladywell House, Lewisham, the former vicarage rebuilt in 1692; the second picture shows it in full leaf before the 2022 damage. Alive, and special for its story, but it stands in the private garden of a house a developer bought in 2022. Held: not_public (closed list, Hidde 2026-11-17) unless the reader says it is seen from the street.",
    "seen": "2026-11-17",
    "hold": "not_public",
-   "judged": "2026-11-17"
+   "judged": "2026-11-17",
+   "not_public_evidence": "the lawn of Ladywell House, a private residence (the reader's photographs and the lead's research)"
   },
   {
    "sighting_id": "0ddad207-52ba-4a72-8f76-64b3a09f2721",
@@ -7016,7 +7021,8 @@
    "why": "Photographs viewed 2026-11-18: the Signal Tree, Akron, a three-stemmed bur oak, whole tree and its 1986 plaque, daylight, colour, construction fencing at the right edge. A real and special tree (data/leads/akron.json, tip 1115). Held not_public: Summit Metro Parks' alerts page, read 2026-11-18, still says the Chuckery Area of Cascade Valley Metro Park is closed for the Gorge Dam and NSIT work through at least 2028. Goes live the day the area reopens, or when the reader says it can be seen from open ground (pin on that spot). The standard not_public mail says 'private property', which is false here, so no mail; the answer is in drafts/reply-reader-1115-2026-11-17.md for Hidde. 2026-11-19: the same reader moved its pin in the app (report 1000092) to 41.120214, -81.517614, 31 m east of their photograph's GPS fix; the photo's GPS stays the pin (GPS beats a hand-moved pin), their spot kept here in case it is the viewing place from open ground. No mail: their own tree, not live.",
    "seen": "2026-11-18",
    "hold": "not_public",
-   "judged": "2026-11-18"
+   "judged": "2026-11-18",
+   "not_public_evidence": "Summit Metro Parks' alerts page: the Chuckery Area and Peck Road entrance closed since 2023 for the Gorge Dam work, the tree behind barriers, through at least 2028 (data/leads/akron.json)"
   },
   {
    "sighting_id": "7bf536d3-50d1-49f7-8ded-90a84364ac92",
@@ -9283,7 +9289,8 @@
    "why": "Viewed 2026-11-21: a tall Royal Paulownia (Paulownia tomentosa, per a black botanical label screwed to its trunk in the reader's second photo), a broad crown going yellow over a thick grey trunk, standing at the back of a mown lawn with a house close behind it; sunny autumn daylight, the tree fills the frame. Worth a page by its size for the species. The pin is hand-placed on a house lot on Winding Way, a residential street in Springs, East Hampton (NY); no public garden, park or arboretum within reach (the Folly Tree Arboretum is 2.5 km off), and the photo is taken from inside the lawn, so we cannot tell whether it is seen from the street. Held not_public until the reader says it can be seen from a street or path; then it goes live with the pin on that spot. No standard mail: hold_reply.py takes website submissions only. 2026-11-23: the same reader sent a Royal Paulownia with the same arboretum label from the Douglas E. Dayton Arboretum in East Hampton village (sighting f973faab), live as east-hampton/ehp_002; very likely this same tree with the hand-placed pin dropped 5 km off. Its photo was not on disk to compare; stays held, never published twice.",
    "seen": "2026-11-21",
    "hold": "not_public",
-   "judged": "2026-11-21"
+   "judged": "2026-11-21",
+   "not_public_evidence": "the photograph: the back of a mown private lawn with a house close behind"
   },
   {
    "sighting_id": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
@@ -10277,7 +10284,8 @@
    "why": "Three photographs viewed 2026-11-22: a massive old oak (lobed leaves turning copper and gold), short thick furrowed trunk, wide crown, standing in a mown yard beside a weathered barn, a hoop coop and a white house with a fence, pickups parked under a row of big trees behind; daylight, colour. Clearly special. The pin (no location kind, so treated as hand-placed) is in the countryside NE of Clarksville, Tennessee, no register or park within reach, and every photograph is taken from inside the yard, so we cannot tell whether it can be seen from a road. If the reader says it can, it goes live with the pin on the viewing spot.",
    "seen": "2026-11-22",
    "hold": "not_public",
-   "judged": "2026-11-22"
+   "judged": "2026-11-22",
+   "not_public_evidence": "the photographs: a private yard beside a barn, a coop and a fenced house"
   },
   {
    "sighting_id": "tip-1490",
@@ -10793,11 +10801,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Photographs viewed 2026-11-23: an old pollarded willow by a path next to a playground and a ball court in Gadevang, Hillerød. A fat trunk, but a common pollard, and nothing in the frames says a walker should come for it.",
+   "status": "published",
+   "why": "Live 2026-12-07 (held not_special 2026-11-23): an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour.",
    "seen": "2026-11-23",
-   "hold": "not_special",
-   "judged": "2026-11-23"
+   "judged": "2026-12-07",
+   "published_as": "hillerod/hlr_001"
   },
   {
    "sighting_id": "7c8a8735-4486-4b48-a5ea-5ac657f58122",
