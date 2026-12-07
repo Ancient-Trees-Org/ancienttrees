@@ -1,0 +1,113 @@
+{
+  "city": "Ciudad Victoria",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Ciudad Victoria is the capital of Tamaulipas, in northeastern Mexico, at the foot of the Sierra Madre Oriental. A reader sent us two of its trees, both in and beside Paseo Méndez, the park along Boulevard Praxedis Balboa: one massive furrowed trunk beside the park's running path, and a pair of very tall trees rising over a low wall. We do not yet know what species they are, and we would like readers to tell us.",
+  "meta_description": "Two big trees in Paseo Méndez, Ciudad Victoria, sent by a reader: a massive trunk by the running path and two tall crowns over a wall.",
+  "question_meta": "The biggest trees in Ciudad Victoria that readers have sent us: two giants in and beside Paseo Méndez, and how to find them.",
+  "question_answer": "The two trees we map in Ciudad Victoria both stand in or beside Paseo Méndez, the public park along Boulevard Praxedis Balboa. The bigger trunk is beside the park's running path.",
+  "question_context": "Ciudad Victoria is the capital of Tamaulipas, in northeastern Mexico. So far we map two of its trees, both sent by a reader who photographed them in December. The first stands beside the red running path in Paseo Méndez: a single massive trunk, broad and flaring at the foot, its grey-brown bark broken into deep furrows and small plates, under a dense crown of glossy leaves that reaches over the lawn and the path. A sawn log and a pale stone lie against its base, which makes it easy to pick out. The second is a pair of very tall trees a short walk away, seen from the park's footpath over a low terracotta wall, their lower trunks wrapped in big split-leaved climbers and their open crowns spreading high above the garden behind. We do not yet know the species, age or girth of any of them. If you know these trees, or other old trees in Ciudad Victoria, tell us and we will add them.",
+  "faq": [
+    {
+      "q": "Where are the big trees in Ciudad Victoria?",
+      "a": "The two we map stand in and beside Paseo Méndez, the public park along Boulevard Praxedis Balboa: one massive trunk by the running path, and two tall trees seen over a low wall from the footpath."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Yes. The great trunk is in the public park and free to visit. The two tall trees are seen from the park's footpath over a low wall; we do not know whether the garden behind it is open."
+    },
+    {
+      "q": "What species are the trees in Paseo Méndez?",
+      "a": "We do not know yet. A reader sent us their photographs without a species, and we would rather ask than guess. If you know them, tell us on the tree's page."
+    }
+  ],
+  "hero_tree_id": "cvi_001",
+  "oldest_tree_id": "cvi_001",
+  "trees": [
+    {
+      "id": "cvi_001",
+      "name": "The Great Trunk of Paseo Méndez",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Paseo Méndez, Boulevard Praxedis Balboa, Ciudad Victoria, Tamaulipas",
+        "latitude": 23.7240018118636,
+        "longitude": -99.1531136472478,
+        "neighbourhood": "Paseo Méndez"
+      },
+      "how_to_recognise": "Beside the red running path in the park: by far the widest trunk along it, deeply furrowed and flaring at the foot, with a sawn log and a pale stone lying against its base.",
+      "access": "Free, in Paseo Méndez, a public park beside Boulevard Praxedis Balboa.",
+      "story": "Of all the trees along the red running path in Paseo Méndez, this is the one a reader in Ciudad Victoria chose to send us, and the photograph makes it easy to see why.\n\nThe trunk is broad at the foot and flares where it meets the ground, its grey-brown bark broken into deep furrows and small square plates. It rises clean for a few metres and then disappears into a dense crown of glossy leaves that hangs out over the lawn on one side and the path on the other. Beside it, the trees that line the path look like saplings. A sawn length of log and a pale stone lie against its base.\n\nWe do not yet know its species, its age or its girth. The bark and the leaves could belong to more than one of the big trees of northeastern Mexico, and we would rather ask than guess. If you know it, or have put a tape round it, tell us here and we will add your figures to the page.\n\nOur pin marks this part of the park rather than the trunk itself. Walk the running path past the playground and look for the widest tree beside it, the one with the log at its foot.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+        "date": "2026-12-07"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+        "date": "2026-12-07",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd, through the app, no name, species, age, girth or note given). Photograph viewed: one massive trunk from its flaring foot into a dense crown of glossy leaves, deeply furrowed grey-brown bark in small plates, a sawn log and a pale stone at its foot, a lawn on one side and a red running path lined with much slimmer trees on the other, a playground behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Site named from OpenStreetMap at the pin (Paseo Méndez). Species left unknown on purpose; readers are asked.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cvi_001-great-trunk-of-paseo-m-ndez.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_aadd9e58ea9b00d8b01f0cc0",
+        "sighting_id": "fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: one massive trunk from its flaring foot into a dense crown of glossy leaves, deeply furrowed grey-brown bark in small plates, a sawn log and a pale stone at its foot, a lawn on one side and a red running path lined with much slimmer trees on the other, a playground behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "cvi_002",
+      "name": "The Twin Crowns over the Paseo Méndez Wall",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Paseo Méndez footpath, Ciudad Victoria, Tamaulipas",
+        "latitude": 23.724657499269,
+        "longitude": -99.1523608215262,
+        "neighbourhood": "Paseo Méndez"
+      },
+      "how_to_recognise": "Two very tall trees rising side by side behind a low terracotta wall, their lower trunks hidden under big split-leaved climbers, a stone-walled building with a tiled roof beside them.",
+      "access": "Seen from the public footpath of Paseo Méndez, over a low wall; we do not know whether the garden behind the wall is open.",
+      "story": "A reader walking the footpath of Paseo Méndez in Ciudad Victoria stopped at a low terracotta wall, looked up, and sent us what they saw: two trees rising side by side far above everything around them.\n\nTheir trunks climb in long dark limbs that fork again and again until the two crowns spread across most of the sky, fine-leaved and open enough for the clouds to show through. Lower down, the garden behind the wall has taken them over. Big split-leaved climbers, the kind sold as house plants in colder countries, wrap the lower trunks in green right up to the first forks, and a stone-walled building with a tiled roof stands in their shade on the left.\n\nWe do not know what they are. The small leaves and the long, upswept limbs could belong to more than one of the big trees of Tamaulipas, and we would rather ask than guess. Nor do we know their age or their girth. If you know these two, or the garden they grow in, tell us here and we will add it.\n\nSee them from the path, standing a few steps back from the wall, so that both crowns fit in one look.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph these trees, on the public footpath; the photograph was checked to show them."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (fafd56a7-78ff-4f0d-9a2a-550ebc6a4895, through the app, no name, species, age, girth or note given). Photograph viewed: two tall trees side by side seen from below over a low terracotta wall, long dark upswept limbs into fine-leaved open crowns, big split-leaved climbers covering the lower trunks, a stone-walled building with a tiled roof on the left, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Site named from OpenStreetMap at the pin (Paseo Méndez). Species left unknown on purpose; readers are asked.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cvi_002-twin-crowns-over-the-paseo-m-ndez-wall.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_aadd9e58ea9b00d8b01f0cc0",
+        "sighting_id": "fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: two tall trees side by side seen from below over a low terracotta wall, long dark upswept limbs into fine-leaved open crowns, big split-leaved climbers covering the lower trunks, a stone-walled building with a tiled roof on the left, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

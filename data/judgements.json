@@ -992,6 +992,56 @@
    "agreed": null
   },
   {
+   "id": "lead:fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Ciudad Victoria",
+   "city": null,
+   "species": null,
+   "photo": "p_aadd9e58ea9b00d8b01f0cc0/FAFD56A7-78FF-4F0D-9A2A-550EBC6A4895.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two very tall trees with long upswept limbs and open crowns, climbers on the lower trunks, seen from the Paseo Méndez footpath over a low wall, daylight, colour. Device GPS fix on the public path; seen from public ground, so live as ciudad-victoria/cvi_002 with an honest access line, species asked of readers.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Ciudad Victoria",
+   "city": null,
+   "species": null,
+   "photo": "p_aadd9e58ea9b00d8b01f0cc0/FC9EAAEB-4CC8-4936-8358-4E1B4DF83FFD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: one massive furrowed trunk with a dense crown beside the running path in Paseo Méndez, far wider than the trees along the path, daylight, colour. Somewhat special, a photograph and a hand-placed pin in a named public park: live as ciudad-victoria/cvi_001, approximate pin, species asked of readers.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
@@ -40093,6 +40143,26 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): one massive furrowed trunk beside the running path in Paseo Méndez; lead photograph of ciudad-victoria/cvi_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/fafd56a7-78ff-4f0d-9a2a-550ebc6a4895.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): two very tall trees over a low wall seen from the Paseo Méndez footpath; lead photograph of ciudad-victoria/cvi_002.",
    "hidde": null,
    "agreed": null
   }

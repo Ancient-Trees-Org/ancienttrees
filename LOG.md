@@ -1,4 +1,11 @@
 # LOG
+## 2026-12-07 reader judge: two trees in Ciudad Victoria, Mexico, are live
+
+- **New place: ciudad-victoria, with two trees from one reader**, in and beside Paseo Méndez (the park was named from OpenStreetMap at the pins). Two trees is enough for a place page, so it has intro, question fields and three FAQ. City names were looked up with city_names.py.
+  - **cvi_001, The Great Trunk of Paseo Méndez**: one massive furrowed trunk under a dense crown beside the park's running path, far wider than the trees along it. The reader placed the pin by hand, so it is approximate, and the story says the pin marks the area.
+  - **cvi_002, The Twin Crowns over the Paseo Méndez Wall**: two very tall trees seen from the public footpath over a low wall, climbers on their lower trunks. The pin is the phone's GPS fix on the path, so it is confirmed. The access line says we do not know whether the garden behind the wall is open (Hidde, 2026-12-07: "we horen het wel").
+  - The reader sent no name, species, age or girth. Both trees are "Unknown species (broadleaf, to be confirmed)" and the stories ask readers. Both photos are filed under December, the photographs' own month, and both lead their tree. No further photographs were sent.
+- Nothing else waited: no copyright notices, reports, doubting notes, reader edits, feedback, tips or readers' words.
 ## 2026-12-07 reader judge: the Bagolaro of Piazza Hortis gets its first photograph
 
 - **trieste/tri_009, The Bagolaro of Piazza Hortis, has its first photograph.** A reader sent it from the app, 20 m from our pin. It shows the whole hackberry in December daylight, bare, alone inside its railing in the square's garden. The species and setting match our record. The photo is filed under December, the month on the photograph itself.
