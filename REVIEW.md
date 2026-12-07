@@ -18,6 +18,20 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-07
+
+Web half: the last 24 hours were reader-judge, release-check and log commits plus two reader trees (Melbourne Edinburgh Gardens photographs; Mama Beech of Pendle Hill, mdp_003, Media PA). The Mama Beech page reads honestly (age "by the sign at the tree", age_basis source, no girth invented, no em dashes in site/dist/media-pennsylvania). Fixed since yesterday: contribute.html no longer says "verified against independent sources". Still standing in site/dist (grep today), replacements as in the 2026-11-21 entry:
+
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html (and miami.gpx, key-west.gpx) "writer must not invent any": public copy narrates process.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html (and api/trees.json, api/browse.json, so the iPhone collection screen) "every coordinate verified": hard rule 2, about 1,860 pins are approximate.
+- NOTE Mama Beech meta description and title say "in Media" while the address is Wallingford; fine as the place name, only worth knowing.
+
+Monday duties: the 6b reading of the week's English strings and the corpus-rot audit (6) were not done in this run, for lack of budget; the next run should do both.
+
+App half (iPhone SE: profile-signed-in, profile, refused, review-ask, search, signin-email): looked at all six. Nothing a person would stumble on. The signed-out Settings, location sheet, rating ask, "lis" search and sign-in sheet agree with their titles and with each other.
+
+- NOTE APP profile.png / profile-signed-in.png: the screen is titled "Settings" and carries "Ancient Trees Plus" under Help. Hard list 2 keeps the paywall off the website until Hidde says so; if "Plus" is only a placeholder row it is for a session to confirm it promises nothing priced. FOR HIDDE only if it names a price.
+
 ## 2026-12-06
 
 Web half: the last 24 hours were reader-judge, log and run-health commits plus two new reader trees (Melbourne mel_028, English oak of the Abbotsford Convent; Alexandria Bicentennial Sweet Gum, wdc_040). Both built pages read honestly (register figures attributed, unknown age stated, no em dashes anywhere in site/dist). The WARNs of 2026-12-05 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
