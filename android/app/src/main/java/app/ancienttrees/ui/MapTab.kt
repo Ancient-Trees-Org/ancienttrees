@@ -218,11 +218,28 @@ fun MapTab(
     val trees = catalogue?.trees.orEmpty()
     val month = remember { Calendar.getInstance().get(Calendar.MONTH) + 1 }
 
+    // BACK WHERE YOU WERE (Pages.kt navSaver, 2026-12-07): Android ended the app in
+    // the background most often right after a pin was tapped. The chosen tree and
+    // the map's view go into the saved state, and come back with the person.
+    var savedSelected by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf<String?>(null) }
+    var savedView by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf<List<Double>?>(null) }
+    val restoring = remember { savedSelected != null || savedView != null }
+    var restored by remember { mutableStateOf(!restoring) }
+    LaunchedEffect(Unit) {
+        if (restoring) savedView?.let { v -> MapRestore.box(v)?.let { b -> moveTo = MoveRequest(System.nanoTime(), b); region = b } }
+    }
+    LaunchedEffect(selected?.id, restored) { if (restored) savedSelected = selected?.id }
+    LaunchedEffect(region, restored) { if (restored) region?.let { savedView = MapRestore.list(it) } }
+
     LaunchedEffect(searching) { onSearching(searching) }
     LaunchedEffect(raise) { if (raise > 0) sheet.height = SheetHeight.HALF }
     LaunchedEffect(catalogue) {
         val c = catalogue ?: return@LaunchedEffect
         launch.select?.let { id -> c.tree(id)?.let { selected = it } }
+        if (!restored) {
+            if (launch.select == null) savedSelected?.let { id -> c.tree(id)?.let { selected = it } }
+            restored = true
+        }
     }
 
     // A tapped pin (TreePlaceSheet.swift PinSelection): the card stop while a
@@ -1197,3 +1214,14 @@ fun PlainResultRow(
 
 /** Whether map_moved went out since the app started (MapTab.swift, 2026-11-15). */
 internal object MapMoved { var sent = false }
+
+/** The map's view as four numbers for the saved state, and back; nonsense comes back as null. */
+internal object MapRestore {
+    fun list(b: ViewBox): List<Double> = listOf(b.south, b.west, b.north, b.east)
+    fun box(v: List<Double>): ViewBox? {
+        if (v.size != 4 || v.any { it.isNaN() || it.isInfinite() }) return null
+        val (s, w, n, e) = v
+        if (s < -90 || n > 90 || s >= n || w < -180 || e > 180) return null
+        return ViewBox(s, w, n, e)
+    }
+}

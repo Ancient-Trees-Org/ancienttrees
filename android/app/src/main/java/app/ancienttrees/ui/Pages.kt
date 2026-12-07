@@ -99,7 +99,84 @@ class Nav(initialTab: Int) {
 
     /** Take every page matching [what] off every stack (signing out leaves no profile page open). */
     fun removeAll(what: (Page) -> Boolean) = stacks.forEach { s -> s.removeAll { what(it.page) } }
+
+    /** The tab and each stack as text, for Android's saved state ([NavSaver]). */
+    fun toSaved(): List<String> = listOf(tab.toString()) + stacks.map { s ->
+        s.mapNotNull { encodePage(it.page) }.joinToString(PAGE_SEP)
+    }
+
+    companion object {
+        /** A Nav from [toSaved]; pages that cannot be read again are left out, the rest keep their order. */
+        fun fromSaved(saved: List<String>, fallbackTab: Int): Nav {
+            val nav = Nav(saved.firstOrNull()?.toIntOrNull()?.takeIf { it in 0..4 && it != 3 } ?: fallbackTab)
+            saved.drop(1).take(nav.stacks.size).forEachIndexed { i, line ->
+                if (line.isNotEmpty()) line.split(PAGE_SEP).mapNotNull(::decodePage).forEach { nav.push(it, onTab = i) }
+            }
+            return nav
+        }
+    }
 }
+
+// BACK WHERE YOU WERE AFTER ANDROID ENDED THE APP BEHIND YOUR BACK (2026-12-07,
+// Hidde: "look into it right now"). Android ends an app in the background when it
+// needs the memory: 142 times on 53 of 228 Android phones in 30 days, never on
+// screen, most often right after a pin or a tree was opened (people leave for
+// Maps, mail, the camera). The app then started over on the bare map, the tree
+// gone. Android's own answer is saved state: the system keeps a small bundle for
+// the task and hands it back when the person returns ("Save UI states",
+// developer.android.com/topic/libraries/architecture/saving-states), which is
+// what Google Maps and komoot do. Pages are values by id already, so a stack is a
+// line of text. A Feed post (FeedTree) holds the server's whole post and is left
+// out: the page under it comes back.
+private const val PAGE_SEP = "\u001F"
+private const val PART_SEP = "\u001E"
+
+internal fun encodePage(p: Page): String? = when (p) {
+    is Page.TreePage -> "tree$PART_SEP${p.id}"
+    is Page.Mine -> "mine$PART_SEP${p.id}"
+    is Page.Shared -> "shared$PART_SEP${p.id}"
+    is Page.Species -> "species$PART_SEP${p.name}"
+    is Page.TreeMap -> "treemap$PART_SEP${p.id}"
+    is Page.Settings -> "settings"
+    is Page.Privacy -> "privacy"
+    is Page.Person -> "person$PART_SEP${p.userId}"
+    is Page.People -> "people$PART_SEP${p.source.name}$PART_SEP${p.owner.orEmpty()}"
+    is Page.Discover -> when (val d = p.page) {
+        is DiscoverPage.Collection -> "collection$PART_SEP${d.slug}"
+        is DiscoverPage.Index -> "index$PART_SEP${d.kind.name}"
+        DiscoverPage.Visitors -> "visitors"
+        DiscoverPage.Activity -> "activity"
+    }
+    is Page.FeedTree -> null
+}
+
+internal fun decodePage(s: String): Page? {
+    val parts = s.split(PART_SEP)
+    val arg = parts.getOrNull(1).orEmpty()
+    return when (parts[0]) {
+        "tree" -> arg.takeIf { it.isNotEmpty() }?.let { Page.TreePage(it) }
+        "mine" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Mine(it) }
+        "shared" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Shared(it) }
+        "species" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Species(it) }
+        "treemap" -> arg.takeIf { it.isNotEmpty() }?.let { Page.TreeMap(it) }
+        "settings" -> Page.Settings
+        "privacy" -> Page.Privacy
+        "person" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Person(it) }
+        "people" -> runCatching { PeopleSource.valueOf(arg) }.getOrNull()
+            ?.let { Page.People(it, parts.getOrNull(2)?.takeIf { o -> o.isNotEmpty() }) }
+        "collection" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Discover(DiscoverPage.Collection(it)) }
+        "index" -> runCatching { IndexKind.valueOf(arg) }.getOrNull()?.let { Page.Discover(DiscoverPage.Index(it)) }
+        "visitors" -> Page.Discover(DiscoverPage.Visitors)
+        "activity" -> Page.Discover(DiscoverPage.Activity)
+        else -> null
+    }
+}
+
+/** For rememberSaveable: the tab and the stacks survive Android ending the app in the background. */
+fun navSaver(fallbackTab: Int) = androidx.compose.runtime.saveable.Saver<Nav, ArrayList<String>>(
+    save = { ArrayList(it.toSaved()) },
+    restore = { Nav.fromSaved(it, fallbackTab) },
+)
 
 /** Laid out but not placed: composed, drawing nothing, taking no touches. */
 fun Modifier.placedIf(placed: Boolean): Modifier = layout { m, c ->

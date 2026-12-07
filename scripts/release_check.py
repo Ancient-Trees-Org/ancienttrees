@@ -164,6 +164,10 @@ def android_stages():
         stage("android-cold-start", "tapping through the first seconds of a cold start (build 9's freeze)",
               py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk#coldStartTaps"), 10 * MIN,
               ["android:walk:coldStartTaps"]),
+        # Android ends the app in the background when it needs memory (142 times on 53
+        # phones in 30 days); the person must come back where they were (2026-12-07).
+        stage("android-kill-restore", "back on the same tree after Android ended the app in the background",
+              py("scripts/android_kill_restore.py"), 10 * MIN),
         stage("android-monkey", "3,000 random touches from Android's own monkey, fixed seed",
               py("scripts/release_check.py", "--monkey"), 20 * MIN),
         stage("android-flows", "every flow walked with a finger",

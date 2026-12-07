@@ -112,7 +112,9 @@ class MainActivity : ComponentActivity() {
         app.ancienttrees.feed.CataloguePreload.start(applicationContext)
         // Photographs on disk between launches (RemoteImage.kt, the iPhone's ImageStore.prepareCache).
         app.ancienttrees.ui.ImageStore.prepareCache(applicationContext)
-        link = intent?.data
+        // Back after Android ended the app (savedInstanceState): the link that first
+        // opened it was read then, and the restored stack already holds its page.
+        link = if (savedInstanceState == null) intent?.data else null
         launch = LaunchArgs.from(intent, applicationInfo)
         app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
         app.ancienttrees.ui.ContentTranslation.fake = "-fake-translate" in launch.args
@@ -240,7 +242,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // A place, species or tree a tree page sends to the map.
     var go by remember { mutableStateOf<Pair<Long, SearchHit>?>(null) }
     // THE TABS AND THEIR STACKS (Pages.kt, ContentView.swift's three paths).
-    val nav = remember { app.ancienttrees.ui.Nav(if (launch.tab == 1 || launch.tab == 2 || launch.tab == app.ancienttrees.ui.Feed.TAB) launch.tab!! else 0) }
+    // Saveable: when Android ended the app in the background, the person comes back
+    // to the tab and the pages they left (Pages.kt navSaver, 2026-12-07).
+    val firstTab = if (launch.tab == 1 || launch.tab == 2 || launch.tab == app.ancienttrees.ui.Feed.TAB) launch.tab!! else 0
+    val nav = androidx.compose.runtime.saveable.rememberSaveable(saver = app.ancienttrees.ui.navSaver(firstTab)) { app.ancienttrees.ui.Nav(firstTab) }
     fun openTree(t: Tree) = nav.push(app.ancienttrees.ui.Page.TreePage(t.id))
     /** A place on the map: the map's stack empties and the map tab shows (navigator.searchOnMap). */
     // A PLACE LINK ON A PAGE IN ANOTHER TAB goes to the map, and back comes home to
@@ -693,7 +698,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // The parity script's launch arguments: the iPhone's own (LaunchArgs.kt).
     val fixedAt = launch.at
     // Once, on the first catalogue: a refresh's newer one must not open it all again.
-    var launched by remember { mutableStateOf(false) }
+    // Saveable, so a restore after Android ended the app does not open them a second time.
+    var launched by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
     LaunchedEffect(catalogue != null) {
         val c = catalogue ?: return@LaunchedEffect
         if (launched) return@LaunchedEffect
