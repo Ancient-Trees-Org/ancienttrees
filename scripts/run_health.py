@@ -364,6 +364,9 @@ def what_changed(since_sha):
         "cities": by_city,
         "trees": delta,
         "logged": "LOG.md" in files,
+        # Files other than LOG.md: zero means the attempt only wrote that it
+        # found nothing, which the probe reads as an empty shelf.
+        "other_files": len([f for f in files if f != "LOG.md"]),
     }
 
 
@@ -811,6 +814,14 @@ def probe(result, changed, minutes, elapsed=None, spent_week=None, spent_day=Non
         return False, (f"the last 24h spent {spent_day} of {DAY_BUDGET_MINUTES} budgeted "
                        f"minutes; the rest of the week gets its share")
 
+    # An empty shelf is not an early stop (Hidde, 2026-12-07, "Ja, bouw het",
+    # after two days of night windows restarted up to four times each to log
+    # "nothing a run may do" again). The continuation exists for a run that
+    # stopped while work waited; one that changed nothing but LOG.md looked
+    # and found none, and a fresh attempt pays the orientation to find the same.
+    if changed is not None and changed.get("other_files") == 0:
+        return False, ("the attempt changed nothing but LOG.md: an empty shelf, "
+                       "not an early stop")
     shipped = (changed or {}).get("trees") or 0
     week = f"; week at {spent_week}/{WEEK_BUDGET_MINUTES} min" if spent_week is not None else ""
     return True, (f"stopped after {round(used)} min having shipped {shipped} tree(s); "

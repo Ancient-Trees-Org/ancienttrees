@@ -1,4 +1,9 @@
 # LOG
+## 2026-12-07 session: the Mac gets a night shift, the GitHub night run one slot a night
+
+Hidde: "Ja, bouw het". From tonight four scheduled tasks on his Mac: at 02:30 the morning package (digest page, readers to inspect, inbox read with a draft reply for every open mail, nothing sent), at 03:00 tests (first the evening list, then any red iOS or Android CI run reproduced on the simulator and fixed with a test), at 05:30 a watcher that reruns a failed part once, at 07:00 one morning page (out/night/<date>/morning.html, preview "morning"). Each part leaves a marker (scripts/night_shift.py, test_night_shift.py). When the Mac slept or both tries failed, the first session after 07:45 runs the package at once (brief.py). Why: over 6 and 7 December the GitHub night run opened about 20 windows, and roughly 18 logged "nothing a run may do"; it also restarted an empty run up to four times, and the iOS red since 12-06 waited because the Linux server has no simulator. Now one slot a night (claude_gate.py `SLOT_HOURS = {0, 1}`, the old four in a comment), and no restart after an attempt that changed nothing but LOG.md (run_health.py `probe`). Research and sourcing code untouched, still behind their switches. Reader judge, deploy and all QA workflows unchanged.
+For Hidde: the Mac must be awake at night, on the charger with the Claude app open (a closed lid sleeps).
+
 ## 2026-12-07 reader judge: a printed picture of the Tricase oak held
 
 - **Quercia Vallonea di Tricase (tricase/trc_001)**: a new reader's photograph is a phone shot of a printed picture (paper texture, faded print colour, three people in 1980s clothes posed at the trunk), with our own pin as its location. Held `not_theirs`; the page keeps its current photograph. It went only into the reader's own collection, so there is no row to reply to and no mail went. Same pattern as the Hundred-Horse Chestnut this morning.

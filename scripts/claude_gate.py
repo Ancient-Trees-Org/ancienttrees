@@ -33,7 +33,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Four slots since 2026-10-29 (Hidde, "ok", when own supply opened again
 # without the photo rule and the two slots left the runs 280 minutes a week):
 # 00, 06, 12 and 18 UTC, each two hours wide.
-SLOT_HOURS = {0, 1, 6, 7, 12, 13, 18, 19}
+# One slot since 2026-12-07 (Hidde, "Ja, bouw het"): with own research and
+# sourcing paused the 06, 12 and 18 slots logged "nothing a run may do" for
+# days, and the Mac's night shift (scripts/night_shift.py) now carries the
+# digest, the inbox and the Mac-only tests. Research and sourcing code stays;
+# the four slots come back by restoring the set below.
+# SLOT_HOURS = {0, 1, 6, 7, 12, 13, 18, 19}
+SLOT_HOURS = {0, 1}
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 READER_WORK_STARTS_WINDOW = False
 
@@ -114,7 +120,7 @@ def main():
     if reasons:
         print("claude gate: start (%s)" % "; ".join(reasons))
         return 0
-    print("claude gate: skip, no reader work waiting and outside the 00, 06, 12 and 18 UTC slots")
+    print("claude gate: skip, no reader work waiting and outside the night slot (%s UTC)" % ", ".join("%02d" % h for h in sorted(SLOT_HOURS)))
     return 1
 
 

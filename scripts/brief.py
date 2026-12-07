@@ -439,8 +439,39 @@ def drafts_not_sent(out):
         out += ["  %s  %s" % (k, n) for k, n in rows] + [""]
 
 
+def morning_package(out):
+    """The last reserve of the Mac's night shift (scripts/night_shift.py).
+
+    Hidde, 2026-12-07: "als hij dan faalt, ben ik gelijk de lul". The watcher
+    reruns a failed part once in the night; when the Mac slept or both tries
+    failed, the first session of the morning runs it at once instead of waiting
+    for him to ask."""
+    now = datetime.datetime.now()
+    if (now.hour, now.minute) < (7, 45) or now.hour >= 13 or now.date().isoformat() < "2026-12-08":
+        return  # the first night shift is the night to 2026-12-08
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import night_shift
+        day = now.date().isoformat()
+        lines, bad = night_shift.status_lines(day)
+        page = ROOT / "out" / "night" / day / "morning.html"
+    except Exception as e:
+        out += [f"(could not read the night shift: {e})", ""]
+        return
+    if not bad and page.exists():
+        out += ["MORNING PAGE READY: open it first with preview_start {name: \"morning\"}, "
+                f"then {night_shift.URL % day}", ""]
+        return
+    out += ["MORNING PACKAGE NOT COMPLETE, run what is missing NOW, before anything else:"]
+    out += [f"  {l}" for l in lines]
+    out += ["  Missing ochtendpakket: run_scheduled_task nacht-ochtendpakket (or follow its "
+            "SKILL.md in this session); then python3 scripts/night_shift.py --morning.",
+            "  Tell Hidde in one line that the night missed it and it is running now.", ""]
+
+
 def main():
     out = ["ANCIENT TREES — state at session start", ""]
+    morning_package(out)
     worktrees_beside_the_repo(out)
     since_last_visit(out)
     app_crashes(out)

@@ -70,7 +70,12 @@
       "name": "inspect",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory",
+        "-m",
+        "http.server",
+        "8766",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
         "/private/tmp/claude-501/-Users-hidde-Documents-Ancienttrees/preview/inspect"
       ],
       "port": 8766
@@ -219,7 +224,10 @@
       "name": "discover-mock",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "-m", "http.server", "8817", "--directory",
+        "-m",
+        "http.server",
+        "8817",
+        "--directory",
         "/private/tmp/claude-501/-Users-hidde-Developer-Ancienttrees/21debb77-8f86-4ed0-b299-6161af05512b/scratchpad/design-2026-11-27-discover"
       ],
       "port": 8817
@@ -236,7 +244,10 @@
       "name": "first-finder",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "-m", "http.server", "8818", "--directory",
+        "-m",
+        "http.server",
+        "8818",
+        "--directory",
         "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-11-29-first-finder"
       ],
       "port": 8818
@@ -245,7 +256,10 @@
       "name": "edit-tree",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "-m", "http.server", "8819", "--directory",
+        "-m",
+        "http.server",
+        "8819",
+        "--directory",
         "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-11-30-edit-tree"
       ],
       "port": 8819
@@ -254,10 +268,99 @@
       "name": "web-feed",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
-        "-m", "http.server", "8820", "--directory",
+        "-m",
+        "http.server",
+        "8820",
+        "--directory",
         "/Users/hidde/Developer/Ancienttrees"
       ],
       "port": 8820
+    },
+    {
+      "name": "add-tree-hint",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8821",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-03-add-tree-hint"
+      ],
+      "port": 8821
+    },
+    {
+      "name": "photo-sent",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8822",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-03-photo-sent"
+      ],
+      "port": 8822
+    },
+    {
+      "name": "edit-own-tree",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8824",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-04-edit-own-tree"
+      ],
+      "port": 8824
+    },
+    {
+      "name": "plus-page",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8823",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-03-plus"
+      ],
+      "port": 8823
+    },
+    {
+      "name": "one-report",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8825",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-04-one-report"
+      ],
+      "port": 8825
+    },
+    {
+      "name": "morning",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8827",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/out"
+      ],
+      "port": 8827
+    },
+    {
+      "name": "own-tree-page",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8826",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-06-own-tree-page"
+      ],
+      "port": 8826
     }
   ]
 }
