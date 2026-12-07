@@ -4659,6 +4659,25 @@
     "species": null
    }
   },
+  "da75a31f-5632-4e85-8f79-3bc50b7e6248": {
+   "seen_at": "2026-12-07T06:51:13",
+   "tree": "media-pennsylvania/mdp_003",
+   "values": {
+    "age": "300",
+    "girth_cm": null,
+    "lat": 39.907418,
+    "lng": -75.364155,
+    "months": [
+     12,
+     12,
+     12,
+     null
+    ],
+    "name": "American Beech at Pendle Hill",
+    "note": "e63dbd7a1f9647a9",
+    "species": "American Beech"
+   }
+  },
   "dac0493f-948b-4aec-a3fb-10fd3bd90692": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "philadelphia/phl_023",
