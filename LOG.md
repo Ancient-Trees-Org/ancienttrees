@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run (sixth restart): shelf checked again, nothing to write
+
+Shipped 0 trees. No claims standing. leads.py --ready holds one lead, the Sea Grape reader photograph (reader judge's). passcheck.py --pending: every verified file is stale, a duplicate within 50 m or an id clash; the only real ones are taiwan (1) and wexford (1), under the six-candidate floor. Own research is paused. Reader backlog empty. iOS red is the same two UI walks as the fifth restart (BackKeepsPlaceWalk, CountryStaysWalk), which need a Mac simulator. For Hidde: the stale and clashing files in data/research/ (bristol, cardiff, cyprus-troodos, denver, new-york, wolverhampton) want a hand fold into leads.
+
 ## 2026-12-07 night run (fifth restart): iOS red read, nothing a run may do
 
 Shipped 0 trees. prepare.py ran; own research paused; sourcing paused (open mail batches). Health exit 1 only on iOS: the scheduled run of 2026-12-06 23:04 failed on two UI walks, BackKeepsPlaceWalk (feed tile moved 189.0 to 91.5 after Back) and CountryStaysWalk (list did not return to the editor). Both walks were last touched in earlier green builds and the fix needs a simulator, which this Linux runner has not, so no blind edit. The reader judge owns the one waiting Sea Grape photo (e1a38f32). For Hidde: a Mac session should reproduce those two walks, they look timing-bound or tied to the 12-06 Feed work.
