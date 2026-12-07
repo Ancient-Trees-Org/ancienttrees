@@ -1,4 +1,7 @@
 # LOG
+## 2026-12-07 reader judge: the Fern Gully Montezuma cypress in Melbourne has its first photograph
+
+A reader sent a photograph from the page of mel_027, The Montezuma Cypress of Fern Gully. Viewed: it looks up the broad, fluted trunk with its stringy bark and feathery sprays, among palms and tree ferns. Both species and description match. The tree had no photograph, so the reader's now leads, filed as December, the month the photo was taken. The pin stays: the coordinate on the row was our own pin, not a fix, and the pin read-back reported an HTTP error. Nothing else was waiting: no copyright notices, reports, note checks, edits, extra photographs, unquoted notes or open feedback. The 33 leads still marked `lead` are our own photos, which never publish themselves.
 ## 2026-12-07 reader judge: six more Istanbul trees from the city's ambassador, among them a propped plane behind a fountain at Küçükçekmece station
 
 Istanbul's ambassador sent a second batch of eight app photographs. All eight have the photo's own location, and every one was viewed. Six are live under Istanbul, each with his photograph leading, the pin at its fix and every age stated as his estimate:

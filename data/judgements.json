@@ -701,6 +701,28 @@
    "agreed": null
   },
   {
+   "id": "sight:484674f4-5e0c-4162-a65d-189159f6b49a",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Montezuma Cypress of Fern Gully",
+   "city": "Melbourne",
+   "species": "Montezuma Cypress (Taxodium mucronatum)",
+   "photo": "out/sightings/484674f4-5e0c-4162-a65d-189159f6b49a.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Montezuma Cypress (Taxodium mucronatum)"
+   },
+   "verdict": "publish",
+   "reason": "A view up the fluted, shaggy-barked trunk among palms and tree ferns: the Fern Gully Montezuma cypress, sent from its own page. The tree had no photograph, so it leads now.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
