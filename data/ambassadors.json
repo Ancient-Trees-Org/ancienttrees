@@ -3426,6 +3426,16 @@
         "No. 1 Chestnut Avenue"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_aadd9e58ea9b00d8b01f0cc0",
+      "place_slug": "ciudad-victoria",
+      "place_name": "Ciudad Victoria",
+      "date": "2026-12-07",
+      "trees": [
+        "The Great Trunk of Paseo Méndez"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
