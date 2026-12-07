@@ -36,6 +36,7 @@ import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
@@ -188,6 +189,14 @@ class ButtonWalk {
         scenario = ActivityScenario.launch(intent)
         // The catalogue is read before anything stands; a tab bar or a page means it has.
         rule.waitUntil(45_000) { buttons().isNotEmpty() }
+        // PAST THE LOADING SCREEN (release check, 2026-12-07): the map composes under it
+        // with no catalogue yet, so its "no trees here yet" card and Add a tree are in the
+        // tree while the screen shows the spinner; tapped through the cover they read as
+        // dead. On a fresh debug install the catalogue took 22 s on the medium phone.
+        rule.waitUntil(90_000) {
+            runCatching { rule.onAllNodesWithTag("launch-loading", useUnmergedTree = true).fetchSemanticsNodes().isEmpty() }
+                .getOrDefault(false).also { beat = System.currentTimeMillis() }
+        }
     }
 
     /** Our activity is no longer in front: a browser tab, a maps app or the share sheet took over. */
@@ -296,7 +305,17 @@ class ButtonWalk {
 
     private fun onScreen(r: Rect) = screen().deflate(1f).contains(r.center)
 
-    private fun spot(t: Target): Rect? = buttons().firstOrNull { it.first == t && onScreen(it.second) }?.second
+    /**
+     * ONLY WHAT A FINGER CAN REACH (release check, 2026-12-07): a tile's save button whose
+     * centre sat under the tab bar was "on screen", the tap landed on the Feed tab already
+     * open, and the save read as dead. A control below the bar's top is scrolled up first.
+     */
+    private fun reachable(all: List<Pair<Target, Rect>>): List<Pair<Target, Rect>> {
+        val barTop = all.filter { it.first.tag.startsWith("tab-") }.minOfOrNull { it.second.top } ?: Float.MAX_VALUE
+        return all.filter { (t, r) -> onScreen(r) && (t.tag.startsWith("tab-") || r.center.y < barTop) }
+    }
+
+    private fun spot(t: Target): Rect? = reachable(buttons()).firstOrNull { it.first == t }?.second
 
     private fun swipeUp() {
         runCatching { rule.onAllNodes(isRoot()).onFirst().performTouchInput { swipeUp() } }
@@ -328,7 +347,7 @@ class ButtonWalk {
     private fun targets(): List<Target> {
         val seen = LinkedHashSet<Target>()
         for (pass in 0 until 4) {
-            for ((t, r) in buttons()) if (onScreen(r) && (t.tag.isNotEmpty() || t.label.isNotEmpty())) seen.add(t)
+            for ((t, _) in reachable(buttons())) if (t.tag.isNotEmpty() || t.label.isNotEmpty()) seen.add(t)
             if (pass < 3) swipeUp()
         }
         return seen.toList()
