@@ -6293,6 +6293,22 @@
     "species": "Bodhi Tree"
    }
   },
+  "fafd56a7-78ff-4f0d-9a2a-550ebc6a4895": {
+   "seen_at": "2026-12-07T14:55:39",
+   "tree": "ciudad-victoria/cvi_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 23.724657,
+    "lng": -99.152361,
+    "months": [
+     12
+    ],
+    "name": "A tree in Ciudad Victoria",
+    "note": null,
+    "species": null
+   }
+  },
   "fb383f1e-0383-4579-9603-21cca3aedd94": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "mexico-city/mex_011",
@@ -6323,6 +6339,22 @@
     "name": "American Sycamore near Media",
     "note": "a7385ab184b1d811",
     "species": "American Sycamore"
+   }
+  },
+  "fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd": {
+   "seen_at": "2026-12-07T14:55:39",
+   "tree": "ciudad-victoria/cvi_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 23.724002,
+    "lng": -99.153114,
+    "months": [
+     12
+    ],
+    "name": "A tree in Ciudad Victoria",
+    "note": null,
+    "species": null
    }
   },
   "fd353c48-ea8b-4530-aeef-6b57609b37c7": {
