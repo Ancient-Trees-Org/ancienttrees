@@ -249,6 +249,9 @@ def run_all(cmd, session, a):
                        "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 got = instrument(one, PER_SCREEN)
+            # Said as each screen ends, so a walk stopped by an outer limit still tells
+            # what it had walked (release check of 2026-12-06: three hours, no word).
+            print(f"screen {screen} {t}: {'ok' if 'OK (1 test)' in got else 'FAIL'}", flush=True)
             out += got
     return Out(out)
 

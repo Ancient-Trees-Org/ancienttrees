@@ -36,6 +36,7 @@ import html
 import json
 import os
 import pathlib
+import signal
 import subprocess
 import sys
 import time
@@ -294,8 +295,19 @@ def run_stage(s, folder):
         with open(log, "w") as f:
             f.write("$ " + " ".join(s["run"]["cmd"]) + "\n\n")
             f.flush()
-            rc = subprocess.run(s["run"]["cmd"], cwd=cwd, env=env, stdout=f, stderr=subprocess.STDOUT,
-                                timeout=s["limit"]).returncode
+            # Its own process group, so a stage that runs out of time takes its children
+            # with it (2026-12-07: an adb instrument outlived the walk that started it).
+            p = subprocess.Popen(s["run"]["cmd"], cwd=cwd, env=dict(env, PYTHONUNBUFFERED="1"), stdout=f,
+                                 stderr=subprocess.STDOUT, start_new_session=True)
+            try:
+                rc = p.wait(timeout=s["limit"])
+            except subprocess.TimeoutExpired:
+                os.killpg(p.pid, signal.SIGTERM)
+                try:
+                    p.wait(timeout=30)
+                except subprocess.TimeoutExpired:
+                    os.killpg(p.pid, signal.SIGKILL)
+                raise
         status = "pass" if rc == 0 else "fail"
     except subprocess.TimeoutExpired:
         status = "timeout"
