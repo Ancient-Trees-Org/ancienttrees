@@ -3,9 +3,9 @@
   "country": "Turkey",
   "status": "needs_curation",
   "intro": "Istanbul's most storied trees were not supposed to be the ones that survived. The plane that watched Mehmed the Conqueror ride into the fallen city in 1453 stood in Topkapı Palace's first courtyard until 1928. Dolmabahçe's palace planes were felled for canker disease in 2022. What lived through centuries instead turns out to be humbler: trees inside a university's working forest, a bazaar entrance with a poet living under it since 1964, a plane a 2017 storm knocked flat that gardeners nursed back upright. Istanbul's oldest tree, at roughly 1,300 years, predates the Ottoman conquest by seven centuries.",
-  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Thirteen more, from a poet's bazaar tree to a storm survivor, still stand.",
+  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Eighteen more, from a poet's bazaar tree to a storm survivor, still stand.",
   "question_answer": "The oldest tree in Istanbul is an Oriental plane growing inside Istanbul University-Cerrahpaşa's forestry research forest in Bahçeköy, Sarıyer, estimated at 1,300 to 1,400 years old. Its trunk measures 4.5 metres across, hollowed out enough that only the outer layer of wood is still doing the work of keeping it alive.",
-  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, exact location, and thirteen more remarkable trees across the city.",
+  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, exact location, and eighteen more remarkable trees across the city.",
   "question_context": "Istanbul's claim to its oldest tree comes from an unlikely source: a survey of a university's own working forest rather than a palace garden or a mosque courtyard, the places most of the city's other famous old trees grow. Istanbul University-Cerrahpaşa's Faculty of Forestry maintains an education and research forest in Bahçeköy, on the edge of Belgrad Forest, and when its own foresters dated the Oriental planes growing inside it, they found the oldest at somewhere between 1,300 and 1,400 years, predating the 1453 Ottoman conquest by seven centuries and the university itself by well over a millennium. Sources differ on the exact figure: Hürriyet Daily News quotes forestry academic Süleyman Çoban's estimate of 1,300 years, while Turkish wire coverage of the same survey rounds up to 1,400, with a trunk roughly 4.5 metres across either way. Two more officially protected monumental trees share the same forest, an octopus-shaped plane and a double-trunked specimen roughly half the age. None of the three has a plaque you would notice from the forest road. Getting there: no direct metro; bus from Sarıyer or a taxi from Hacıosman station (M2 line).",
   "faq": [
     {
@@ -18,11 +18,11 @@
     },
     {
       "q": "Are Istanbul's ancient trees free to visit?",
-      "a": "Ten of the fourteen are free; the Topkapı courtyard plane needs a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
+      "a": "Fifteen of the nineteen are free; the Topkapı courtyard plane needs a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
     },
     {
       "q": "Where do Istanbul's ancient trees cluster?",
-      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the fourteen trees on this list grow inside a single protected forest in Bahçeköy."
+      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the nineteen trees on this list grow inside a single protected forest in Bahçeköy."
     }
   ],
   "trees": [
@@ -63,7 +63,22 @@
       "curation_status": "flagged",
       "notes": "Age is disputed between sources: 1,300 years per Hürriyet Daily News quoting Istanbul University's Süleyman Çoban, versus 1,400 years and a roughly 5m diameter in Turkish wire coverage of the same forest survey. Presented as a range. Pin refined further 2026-07-27: the same national GIS layer (turkiye_anit_agaclari) carries an individual tree record in this forest aged exactly 1,382 years, an almost exact match to the 1,300-1,400 range already sourced here, about 1.9km from the prior campus-building geocode and deeper into the actual research forest rather than the campus courtyard, which fits the story's own description of a tree standing in forest rather than among the campus buildings. Upgraded to confirmed 2026-07-28: pulled every Platanus record the same registry carries for all of Sarıyer district (40 trees) to test the species-mislabel theory directly rather than leave it asserted. This 1,382-year record is the single oldest of the 40 by nearly 600 years, the next being 823; several other records the registry also labels 'Londra Çınarı/Platanus acerifolia' carry ages of 816 and 579 years, which are themselves taxonomically impossible for a true London Plane hybrid (the cross only originated around 1670, capping a real specimen near 350 years), confirming the registry's Turkish-name-to-Latin-name pairing is unreliable site-wide for old plane trees rather than uniquely wrong for this one record. Combined with the independent, non-registry news sourcing already matching this record's age almost exactly and its coordinates already sitting at the stored pin, treating the location itself as confirmed while the species-label caveat stays recorded rather than resolved.",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its immense hollow trunk, 4.5 metres across, fed only by a thin surviving layer of outer bark. It stands inside the university forestry research station in Bahçeköy's Belgrad Forest."
+      "how_to_recognise": "You can recognise it by its immense hollow trunk, 4.5 metres across, fed only by a thin surviving layer of outer bark. It stands inside the university forestry research station in Bahçeköy's Belgrad Forest.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ist_001-the-oldest-plane-of-bah-ek-y-fccf88aa.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+          "sighting_id": "fccf88aa-a3c5-450f-8f16-1df90044c47f",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The same hollow plane in fresh spring leaf: the arched, see-through trunk with its charred black side beside a wet forest track, 15 m from our pin. The September lead is the clearer frame, so this goes in the gallery. Species seen: plane: palmate maple-like leaves, smooth mottled grey bark on the stems. Fits the description: an immense hollow trunk opened into arches you can see through, one side charred, young stems rising from the shell.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "ist_002",
@@ -101,7 +116,35 @@
       "curation_status": "flagged",
       "notes": "Age is disputed: some sources give roughly 580 years (tying early growth to Suleiman the Magnificent's reign), others a more conservative 400. Presented as a range. Pin refined 2026-07-27: Turkey's national monumental-tree GIS layer (turkiye_anit_agaclari) carries an individual tree record 380m from the Oldest Plane of Bahçeköy's own registry point (ist_001), aged exactly 579 years, essentially an exact match to this entry's 'up to 580 years' figure, but the registry labels that record's species Platanus acerifolia rather than the Platanus orientalis this entry's Turkish sources describe, most likely a mislabeling given the extreme age, so kept approximate despite the strong age match. Upgraded to confirmed 2026-07-28: OpenStreetMap carries a separately mapped node (id 11816636713) named \"Yatık Çınar\", denotation=natural_monument, matching this entry's own already-cited source (dogadakiler.com's page is titled \"Yatik-Cinar-Anit-Agac\", Yatık Çınar being the tree's registry name and Ahtapot Çınar/Octopus Plane its popular nickname for the same specimen). About 47m from the prior pin, well within the same site. The node carries no survey/imagery provenance in its OSM edit history, so this rests on a name match across two independent sources rather than a government-surveyed coordinate; recorded honestly.",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its low, spreading limbs that touch the ground and thicken into what look like separate trunks, the Octopus shape. It stands at a bend on the old Çayırbaşı to Bahçeköy road."
+      "how_to_recognise": "You can recognise it by its low, spreading limbs that touch the ground and thicken into what look like separate trunks, the Octopus shape. It stands at a bend on the old Çayırbaşı to Bahçeköy road.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ist_002-the-ahtapot-nar-d6578fdd.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1099,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+          "sighting_id": "d6578fdd-5025-40ad-853d-acb1fa9bb36c",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: Black-and-white view of the Octopus plane: thick limbs leaning out from one base, one lying along the ground and rising again, a ring-shaped burl at the foot, 14 m from our pin. The reader's own monochrome edit; in the gallery behind the colour lead. Species seen: plane: flaking patchy bark, palmate leaves in the canopy. Fits the description: low spreading limbs lying on the ground and curling up again like separate trunks, the Octopus shape.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ist_002-the-ahtapot-nar-18e95dbd.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+          "sighting_id": "18e95dbd-512c-4a47-b362-cd89f4966915",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: Black-and-white close view of the Octopus plane's base in winter: the ring-shaped burl, a great limb running out low across the ground, beside a low stone wall, 8 m from our pin. The reader's own monochrome edit; in the gallery. Species seen: plane: camouflage-patch flaking bark, plane leaves on the ground. Fits the description: a massive trunk with a limb lying low along the ground, the low stone wall of the forest road the lead shows.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "ist_003",
@@ -565,6 +608,239 @@
       },
       "girth_cm": 364,
       "height_m": 13
+    },
+    {
+      "id": "ist_015",
+      "name": "The Venerable Tree of the Bilezikçi Estate",
+      "species": "species not established",
+      "age_estimate": "about 300 years, by a reader's estimate",
+      "location": {
+        "address": "Woods of the former Bilezikçi Estate, near Bahçeköy, Sarıyer",
+        "latitude": 41.17287,
+        "longitude": 29.0057972166667,
+        "neighbourhood": "Bahçeköy, Sarıyer"
+      },
+      "how_to_recognise": "At the edge of a woodland clearing: a mossy grey trunk ridged in a diamond pattern, splitting above head height into five or six upright limbs, a healed ring around a dark hollow at the fork.",
+      "access": "The reader walked to it in the woods of the former estate. We have not confirmed who manages the land or its opening hours.",
+      "story": "\"This is one of the venerable trees in the former Bilezikçi Estate,\" wrote the reader who sent us this photograph from the wooded hills of Sarıyer, a few hundred metres from the old planes of the Bahçeköy forest.\n\nThe tree stands at the edge of a clearing, its trunk grey and ridged in a close diamond pattern, green with moss on the side that stays damp. A little above head height it stops being one trunk. Five or six great limbs rise from a swollen crown like the fingers of a hand, and where an old branch once came away the wood has healed into a thick lipped ring around a dark hollow. Cedars and pines stand behind it, and in the reader's winter photograph its own branches are bare against a white sky.\n\nThe reader puts it at about 300 years old. That is their estimate; we have not seen a measurement or a record. Nor are we sure of the species. The diamond-ridged bark looks like an ash's, but we would like someone who has seen it in leaf to tell us.\n\nStand back across the clearing to see the whole hand of limbs, then walk round to find the hollow.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "aa612017-0036-4725-b7cd-0ab3289a9e01",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "aa612017-0036-4725-b7cd-0ab3289a9e01",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (aa612017-0036-4725-b7cd-0ab3289a9e01, 2026-12-07, through the app). Photograph viewed: the whole lower tree in a woodland clearing, a ridged mossy trunk opening into five or six great limbs, a healed hollow at the fork, bare branches, cedars behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Istanbul', species 'None', age '300 years'. Every figure on the page is stated as theirs; the species is left open for readers.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_015-venerable-tree-of-the-bilezik-i-estate.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "aa612017-0036-4725-b7cd-0ab3289a9e01",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: the whole lower tree in a woodland clearing, a ridged mossy trunk opening into five or six great limbs, a healed hollow at the fork, bare branches, cedars behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "ist_016",
+      "name": "The Sentinel Oak of Şile",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "location": {
+        "address": "Forest near Şile, Istanbul",
+        "latitude": 40.975945,
+        "longitude": 29.63193,
+        "neighbourhood": "Şile"
+      },
+      "how_to_recognise": "On a wooded slope above a valley: two slim, straight, mossy oak trunks side by side, and set just behind and between them a thicker knotted oak trunk that twists as it climbs.",
+      "access": "In open forest; the reader reached it on foot. Paths in these woods are unsigned.",
+      "story": "\"A tree that stands like a sentinel with two siblings in a wood where there are a few older trees,\" wrote the reader who sent us this oak from the forest near Şile, on Istanbul's Black Sea side.\n\nIn the photograph you can see all three. Two straight, slender oaks stand in front like a pair of guards, mossy to the waist, and between them, set a little back, rises the older tree, a thicker, knotted trunk that twists as it climbs, scarred and burred, before opening into a crown of deeply lobed leaves. Behind them the ground drops away and the far side of a green valley shows through the branches.\n\nThe reader gives it about 150 years. That is their estimate, not a measurement we have seen, and we do not yet know which oak it is; the lobed leaves point to one of the deciduous oaks of the Black Sea forests. If you know, tell us.\n\nWoods like this one cover the hills between Istanbul and the Black Sea coast, and they hold more old trees than most visitors to the city ever see. Find the pair of slim trunks first; the sentinel is the one standing behind them.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "9278c214-7508-464f-8127-91f5a2fd2d51",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9278c214-7508-464f-8127-91f5a2fd2d51",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (9278c214-7508-464f-8127-91f5a2fd2d51, 2026-12-07, through the app). Photograph viewed: three oak trunks in a sunlit summer wood, two slim straight ones in front and a thicker, knotted, twisting trunk between them, lobed oak leaves, a valley beyond, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Sile', species 'None', age '150 years'. Every figure on the page is stated as theirs; the species is left open for readers.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_016-sentinel-oak-of-ile.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1374,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "9278c214-7508-464f-8127-91f5a2fd2d51",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: three oak trunks in a sunlit summer wood, two slim straight ones in front and a thicker, knotted, twisting trunk between them, lobed oak leaves, a valley beyond, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "ist_017",
+      "name": "The Waterfall Tree near Gebze",
+      "species": "species not established",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "location": {
+        "address": "Stream valley near a waterfall, north of Gebze, Kocaeli",
+        "latitude": 40.9497283333333,
+        "longitude": 29.6439966666667,
+        "neighbourhood": "north of Gebze"
+      },
+      "how_to_recognise": "On the bank of a rocky stream: a squat, mossy trunk that splits low into two swollen stems, each ending in a knuckled head of thin upright shoots, a big lichened boulder in the water in front of it.",
+      "access": "In forest beside a stream; the reader says the place is quite difficult to reach. Expect rough, wet ground and no path to the tree itself.",
+      "story": "\"This complex tree stands in an exceptionally beautiful place near a notable waterfall, which is quite difficult to access,\" wrote the reader who sent it to us from the wooded hills north of Gebze, east of Istanbul.\n\nComplex is the word. The trunk is short and enormously thick, split low down into two great swollen stems whose tops have become knuckled heads bristling with thin new shoots, the shape a tree takes when it has been cut back again and again, the way trees were once pollarded for poles and fodder. Holes and hollows open in the bark, moss covers the rest, and roots grip the rocks of a stream that runs dark and clear past its foot. Everything around it is fresh spring green.\n\nThe reader puts it at about 250 years. That is their estimate; we have seen no record. We cannot yet name the species either, and would welcome a reader who can.\n\nThe reader warns that the place is hard to reach, so go prepared for rough, wet ground, and come in spring, as they did, when the stream is full and the leaves are new.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "cd31e37b-76a7-4830-ac62-9f80098d96b6",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "cd31e37b-76a7-4830-ac62-9f80098d96b6",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (cd31e37b-76a7-4830-ac62-9f80098d96b6, 2026-12-07, through the app). Photograph viewed: a short, enormously thick trunk split into two swollen, knuckled stems bristling with shoots, holed and mossy, its roots on the rocks of a dark clear stream, fresh green leaves all round, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Gebze', species 'None', age '250 years'. Every figure on the page is stated as theirs; the species is left open for readers.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_017-waterfall-tree-near-gebze.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1376,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "cd31e37b-76a7-4830-ac62-9f80098d96b6",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a short, enormously thick trunk split into two swollen, knuckled stems bristling with shoots, holed and mossy, its roots on the rocks of a dark clear stream, fresh green leaves all round, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 5,
+        "taken_month_basis": "what it shows: fresh spring leaf on every tree and a full stream; the app's December is the day the photograph was sent from the reader's library"
+      }
+    },
+    {
+      "id": "ist_018",
+      "name": "The Knotted Tree of Beykoz",
+      "species": "species not established",
+      "age_estimate": "about 400 years, by a reader's estimate",
+      "location": {
+        "address": "Forest of northern Beykoz, Istanbul",
+        "latitude": 41.184955,
+        "longitude": 29.1856366666667,
+        "neighbourhood": "Beykoz"
+      },
+      "how_to_recognise": "Look for the trunk where several massive limbs meet, their bark in thick plates, one of them swelling into a burr with a round dark hole at its tip, ivy threading through.",
+      "access": "In open forest; the reader reached it on foot. Paths in these woods are unsigned.",
+      "story": "\"It's a beautiful tree, but I don't have a photograph which does better justice to the whole of it,\" wrote the reader who sent us this one from the forest of northern Beykoz, on the Asian side of Istanbul. \"To add when we next go by it.\"\n\nSo for now we have the detail, and the detail is something. Their black-and-white picture is filled edge to edge with the meeting of limbs and trunk: bark broken into thick plates and furrows, branches that swell into knuckles where they leave the stem, a burr with a round dark hole at its tip like an open mouth, ivy threading through it all. It is the kind of wood a tree grows only after a very long life of losing limbs and healing over.\n\nThe reader gives it about 400 years. That is their estimate; we have not seen a measurement, and we cannot name the species from the bark alone. When they go back for the whole tree, we will put that photograph here too.\n\nIf you find it first, stand back far enough to fit the whole crown in, and send us what you see.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "a295c899-6db5-4990-8a43-a5163e3b749a",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a295c899-6db5-4990-8a43-a5163e3b749a",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (a295c899-6db5-4990-8a43-a5163e3b749a, 2026-12-07, through the app). Photograph viewed: a black-and-white close view of the meeting of trunk and limbs: thick plated bark, swollen knuckled branches, a burr with a round dark hole at its tip, ivy, daylight. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Beykoz', species 'None', age '400 years'. Every figure on the page is stated as theirs; the species is left open for readers.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_018-knotted-tree-of-beykoz.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "a295c899-6db5-4990-8a43-a5163e3b749a",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a black-and-white close view of the meeting of trunk and limbs: thick plated bark, swollen knuckled branches, a burr with a round dark hole at its tip, ivy, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "ist_019",
+      "name": "The Streamside Tree of Beykoz",
+      "species": "species not established",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "location": {
+        "address": "Stream valley in the forest of Beykoz, Istanbul",
+        "latitude": 41.1525166666667,
+        "longitude": 29.1992,
+        "neighbourhood": "Beykoz"
+      },
+      "how_to_recognise": "On the bank of a forest stream: a great leaning trunk, smooth and patched with moss, swollen with burrs, its limbs reaching out sideways over the slope and holed where old branches fell, among thin young trees.",
+      "access": "In open forest beside a stream; the reader reached it on foot. Paths in these woods are unsigned.",
+      "story": "\"The best place to find what I call venerable trees in the forest around Istanbul are along the old streams where the trees don't get cut,\" wrote the reader who sent us this tree from the woods of Beykoz. \"This is such a tree.\"\n\nTheir photograph, pale and almost silvery, shows what they mean. A great leaning trunk rises from the bank, its bark smooth and patched with moss, swollen into burrs and knots along its length, and from the top of it a crowd of limbs reaches sideways out over the slope, holed where old branches fell and the wood rotted back. Thin young stems stand all around it, bare in winter, which only makes the old tree look like something left over from another forest.\n\nThe reader puts it at about 200 years. That is their estimate, not a measured age, and we have not yet named the species; if you know these streamside trees, tell us.\n\nTake their rule with you when you go. Follow the old streams of the Beykoz forest, where nobody cuts the trees, and look along the banks for more like this one.",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "40413dcc-d238-4fba-877d-6a3ceea9b805",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "40413dcc-d238-4fba-877d-6a3ceea9b805",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by Istanbul's ambassador (40413dcc-d238-4fba-877d-6a3ceea9b805, 2026-12-07, through the app). Photograph viewed: a pale, high-key view of a great leaning trunk on a slope, mossy and burred, its limbs reaching sideways and holed where branches fell, thin bare young stems all round, daylight. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Beykoz', species 'None', age '200 years'. Every figure on the page is stated as theirs; the species is left open for readers.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_019-streamside-tree-of-beykoz.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 998,
+        "source": "contributor",
+        "contributor_user_id": "p_4f64496a1aa7d576bbdb483e",
+        "sighting_id": "40413dcc-d238-4fba-877d-6a3ceea9b805",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a pale, high-key view of a great leaning trunk on a slope, mossy and burred, its limbs reaching sideways and holed where branches fell, thin bare young stems all round, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

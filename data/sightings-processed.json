@@ -10264,28 +10264,77 @@
    "date": "2026-12-07"
   },
   "aa612017-0036-4725-b7cd-0ab3289a9e01": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_015",
+   "city_slug": "istanbul"
   },
   "9278c214-7508-464f-8127-91f5a2fd2d51": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_016",
+   "city_slug": "istanbul"
   },
   "cd31e37b-76a7-4830-ac62-9f80098d96b6": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_017",
+   "city_slug": "istanbul"
   },
   "a295c899-6db5-4990-8a43-a5163e3b749a": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_018",
+   "city_slug": "istanbul"
   },
   "3ce26b2d-f247-4493-b04d-9f6db65f7d2c": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_018",
+   "city_slug": "istanbul",
+   "duplicate_of": "a295c899-6db5-4990-8a43-a5163e3b749a"
   },
   "40413dcc-d238-4fba-877d-6a3ceea9b805": {
-   "outcome": "lead",
-   "date": "2026-12-07"
+   "outcome": "published",
+   "date": "2026-12-07",
+   "tree_id": "ist_019",
+   "city_slug": "istanbul"
+  },
+  "fccf88aa-a3c5-450f-8f16-1df90044c47f": {
+   "outcome": "added",
+   "date": "2026-12-07",
+   "tree_id": "ist_001",
+   "city_slug": "istanbul",
+   "file": "ist_001-the-oldest-plane-of-bah-ek-y-fccf88aa.jpg",
+   "reason": "The same hollow plane in fresh spring leaf: the arched, see-through trunk with its charred black side beside a wet forest track, 15 m from our pin. The September lead is the clearer frame, so this goes in the gallery. Species seen: plane: palmate maple-like leaves, smooth mottled grey bark on the st",
+   "lat": 41.1667666666667,
+   "lon": 29.0100777833333,
+   "extras": 0,
+   "pin_checked": "2026-12-07"
+  },
+  "d6578fdd-5025-40ad-853d-acb1fa9bb36c": {
+   "outcome": "added",
+   "date": "2026-12-07",
+   "tree_id": "ist_002",
+   "city_slug": "istanbul",
+   "file": "ist_002-the-ahtapot-nar-d6578fdd.jpg",
+   "reason": "Black-and-white view of the Octopus plane: thick limbs leaning out from one base, one lying along the ground and rising again, a ring-shaped burl at the foot, 14 m from our pin. The reader's own monochrome edit; in the gallery behind the colour lead. Species seen: plane: flaking patchy bark, palmate",
+   "lat": 41.170145,
+   "lon": 29.011125,
+   "extras": 0,
+   "pin_checked": "2026-12-07"
+  },
+  "18e95dbd-512c-4a47-b362-cd89f4966915": {
+   "outcome": "added",
+   "date": "2026-12-07",
+   "tree_id": "ist_002",
+   "city_slug": "istanbul",
+   "file": "ist_002-the-ahtapot-nar-18e95dbd.jpg",
+   "reason": "Black-and-white close view of the Octopus plane's base in winter: the ring-shaped burl, a great limb running out low across the ground, beside a low stone wall, 8 m from our pin. The reader's own monochrome edit; in the gallery. Species seen: plane: camouflage-patch flaking bark, plane leaves on the",
+   "lat": 41.1702116666667,
+   "lon": 29.01118055,
+   "extras": 0,
+   "pin_checked": "2026-12-07"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -4126,6 +4126,33 @@
      "city_slug": "istanbul",
      "display_name": null,
      "live": "2026-12-06"
+    },
+    {
+     "sighting_id": "fccf88aa-a3c5-450f-8f16-1df90044c47f",
+     "tree_id": "ist_001",
+     "tree_name": "The Oldest Plane of Bahçeköy",
+     "city": "Istanbul",
+     "city_slug": "istanbul",
+     "display_name": null,
+     "live": "2026-12-07"
+    },
+    {
+     "sighting_id": "d6578fdd-5025-40ad-853d-acb1fa9bb36c",
+     "tree_id": "ist_002",
+     "tree_name": "The Ahtapot Çınar",
+     "city": "Istanbul",
+     "city_slug": "istanbul",
+     "display_name": null,
+     "live": "2026-12-07"
+    },
+    {
+     "sighting_id": "18e95dbd-512c-4a47-b362-cd89f4966915",
+     "tree_id": "ist_002",
+     "tree_name": "The Ahtapot Çınar",
+     "city": "Istanbul",
+     "city_slug": "istanbul",
+     "display_name": null,
+     "live": "2026-12-07"
     }
    ],
    "sent": []
