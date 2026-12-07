@@ -4,6 +4,10 @@
 - **Quercia Vallonea di Tricase (tricase/trc_001)**: a new reader's photograph is a phone shot of a printed picture (paper texture, faded print colour, three people in 1980s clothes posed at the trunk), with our own pin as its location. Held `not_theirs`; the page keeps its current photograph. It went only into the reader's own collection, so there is no row to reply to and no mail went. Same pattern as the Hundred-Horse Chestnut this morning.
 - Nothing open in copyright notices, reports, note checks, readers' edits, feedback or readers' words. The 33 other waiting leads in _sightings.json are our own account's (`mine`), not readers'.
 
+## 2026-12-07 session: Nick (Istanbul), the lakeside woodland oak stays off the map
+
+- **Sent** (his yes on the text): reply to Nick in his thread. The oak in the lakeside woodland can only be reached past the university guards ("unofficially"), so it stays off the map: we only show trees that are really open to visit, where the owner lets people in, or easy to reach without upsetting anyone. The lead stays held `not_public` with that evidence.
+
 ## 2026-12-07 session: Kenny (Nashville) answered; badge on his account
 
 - **Sent** (Hidde's own text, his yes): reply to Kenny. He is testing for one or two weeks, texting his clients and writing to owners of trees he spots. A call follows in about two weeks on Google Meet, with his field notes and how the app felt. The mail says Android is hopefully out by the end of the week.
