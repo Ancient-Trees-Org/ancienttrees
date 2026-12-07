@@ -1,9 +1,20 @@
 {
- "_note": "Plus answers and waitlist rows left out of every count (scripts/plus_answers.py, the digest): our own tests. Hidde, 2026-11-09. The rows stay in the database.",
+ "_note": "Plus answers and waitlist rows left out of every count (scripts/plus_answers.py, the digest): our own tests. Hidde, 2026-11-09. Under robots: rows Google Play's pre-launch robots wrote, matched to their PostHog plus-answer event within 10 seconds (2026-12-07, Hidde: \"Yes, filter them\"); newer ones are matched live by plus_answers.robot_rows. The rows stay in the database.",
  "answers": [
   "2026-11-05T09:10:23.10423+00:00",
   "2026-11-06T20:31:06.42408+00:00",
   "2026-11-08T14:18:13.820191+00:00"
+ ],
+ "robots": [
+  "2026-11-18T16:25:41.94442+00:00",
+  "2026-11-18T16:26:55.779681+00:00",
+  "2026-11-19T15:22:42.510864+00:00",
+  "2026-11-20T11:42:49.601226+00:00",
+  "2026-11-20T12:45:43.48908+00:00",
+  "2026-11-22T11:41:09.498422+00:00",
+  "2026-11-24T19:10:25.047561+00:00",
+  "2026-11-29T18:32:49.09938+00:00",
+  "2026-12-07T09:30:26.037557+00:00"
  ],
  "waitlist": [
   "2026-11-05T09:10:33.161574+00:00"

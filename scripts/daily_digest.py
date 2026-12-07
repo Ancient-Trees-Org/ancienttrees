@@ -3450,7 +3450,42 @@ def _ph_ours():
     ids = [i for i in ids if i]
     if ids:
         clauses.append("distinct_id NOT IN (%s)" % ", ".join("'%s'" % i for i in ids))
+    clauses.append("distinct_id NOT IN (%s)" % PLAY_ROBOTS)
     return " AND ".join(clauses), cfg
+
+
+# GOOGLE PLAY'S PRE-LAUNCH ROBOTS ARE NOT PEOPLE (Hidde, 2026-12-07, "Yes, filter
+# them", after "5 phones, 9 shares" on Android build 11 turned out to be 4 robots).
+# Play runs every new build on its own test phones within the hour: a US IP that
+# geolocates only to the country's centre (37.751, -97.822), Android 11, one session
+# of at most ~20 minutes that taps every screen, and never returns. 35 such installs
+# from 2026-11-18 to 12-07, and 9 of the Plus answers. US iPhones at that centre
+# point are real people (they come back over days), so the cut is Android 11 only.
+PLAY_ROBOT_WHERE = """toString(properties.$geoip_latitude) = '37.751'
+                AND toString(properties.$geoip_longitude) = '-97.822'
+                AND toString(properties.os) = 'Android 11'"""
+PLAY_ROBOTS = "SELECT DISTINCT distinct_id FROM events WHERE " + PLAY_ROBOT_WHERE
+
+
+def _ph_play_robot_times(event):
+    """Timestamps ('YYYY-MM-DDTHH:MM:SS') of `event` sent by Play's robots, so a
+    Supabase row the same tap wrote can be matched; [] without a key."""
+    key = os.environ.get("POSTHOG_READ_KEY")
+    if not key:
+        try:
+            import posthog as ph
+            key = ph.read_key()
+        except Exception:
+            key = None
+    if not key:
+        return []
+    project, _ = _ph_project(key)
+    if not project:
+        return []
+    ev = re.sub(r"[^a-z_-]", "", event)
+    rows = _posthog("SELECT timestamp FROM events WHERE event = '%s' AND distinct_id IN (%s)"
+                    % (ev, PLAY_ROBOTS), key, project) or []
+    return [str(r[0])[:19] for r in rows]
 
 
 def tree_doors_section(_today=None):
@@ -4587,7 +4622,7 @@ def plus_section(today):
     if not key:
         return ""
     try:
-        rows, _ = pa.get(key, "/rest/v1/plus_answers?select=created_at,choices,idea")
+        rows, _ = pa.get(key, "/rest/v1/plus_answers?select=created_at,surface,choices,idea")
         listed = pa.waitlist_count(key)
         rows = pa.counted_answers(rows)
     except urllib.error.HTTPError as e:

@@ -62,15 +62,46 @@ def get(key, path):
 
 
 def not_counted():
-    """Rows that are our own tests, by created_at (Hidde, 2026-11-09). They stay
+    """Rows that are our own tests, by created_at (Hidde, 2026-11-09), and under
+    "robots" the ones Google Play's pre-launch robots wrote (2026-12-07). They stay
     in the database and leave every count here and in the digest."""
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "plus-answers-not-counted.json")
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
 
-def counted_answers(rows):
-    skip = set(not_counted()["answers"])
+def robot_rows(rows, robot_times):
+    """created_at of the app rows Google Play's pre-launch robots wrote: the row
+    lands within ROBOT_SECONDS after the robot's own plus-answer event in PostHog
+    (Hidde, 2026-12-07; daily_digest.PLAY_ROBOTS says who they are). The table
+    holds no install id, so the time is the only link."""
+    import datetime
+
+    def sec(s):
+        return datetime.datetime.strptime(str(s)[:19], "%Y-%m-%dT%H:%M:%S")
+    ts = [sec(t) for t in robot_times]
+    out = set()
+    for r in rows:
+        if r.get("surface") != "app" or not r.get("created_at"):
+            continue
+        c = sec(r["created_at"])
+        if any(0 <= (c - t).total_seconds() <= ROBOT_SECONDS for t in ts):
+            out.add(r["created_at"])
+    return out
+
+
+ROBOT_SECONDS = 10
+
+
+def counted_answers(rows, robot_times=None):
+    skip = set(not_counted()["answers"]) | set(not_counted().get("robots") or [])
+    if robot_times is None:
+        try:
+            import daily_digest
+            robot_times = daily_digest._ph_play_robot_times("plus-answer")
+        except Exception:
+            robot_times = []
+    skip |= robot_rows(rows, robot_times)
     return [r for r in rows if r.get("created_at") not in skip]
 
 

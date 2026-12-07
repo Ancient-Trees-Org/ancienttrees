@@ -126,7 +126,8 @@ def plus_ideas(key):
     import inbox
     try:
         import plus_answers
-        skip = set(plus_answers.not_counted()["answers"])
+        nc = plus_answers.not_counted()
+        skip = set(nc["answers"]) | set(nc.get("robots") or [])
     except Exception:  # noqa: BLE001
         skip = set()
     try:
