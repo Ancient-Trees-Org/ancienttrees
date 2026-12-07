@@ -1959,6 +1959,22 @@
     "species": "Black Mulberry"
    }
   },
+  "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3": {
+   "seen_at": "2026-12-07T01:34:02",
+   "tree": "brisbane/bne_024",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -27.55689,
+    "lng": 152.958663,
+    "months": [
+     12
+    ],
+    "name": "Moreton Bay Fig near Brisbane",
+    "note": "772f66ae3730ab65",
+    "species": "Moreton Bay Fig"
+   }
+  },
   "60878254-21f7-4e0d-8d06-91700db3e06a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "orroroo/orr_001",
