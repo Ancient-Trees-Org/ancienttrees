@@ -3608,6 +3608,26 @@
    },
    "tree": "stanton-upon-hine-heath/sth_001"
   },
+  "da75a31f-5632-4e85-8f79-3bc50b7e6248": {
+   "extras": {
+    "1": {
+     "date": "2026-12-07",
+     "file": "mdp_003-mama-beech-of-pendle-hill-da75a31f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-07",
+     "file": "mdp_003-mama-beech-of-pendle-hill-da75a31f-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-07",
+     "file": "mdp_003-mama-beech-of-pendle-hill-da75a31f-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "media-pennsylvania/mdp_003"
+  },
   "dadb2ea4-792f-460d-b66d-d46f064f0a8a": {
    "extras": {
     "1": {

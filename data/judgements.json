@@ -241,6 +241,44 @@
    "agreed": null
   },
   {
+   "id": "lead:da75a31f-5632-4e85-8f79-3bc50b7e6248",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "American Beech at Pendle Hill",
+   "city": null,
+   "species": "American Beech",
+   "photo": "p_3bb2d9b77f839015a3f92de9/DA75A31F-5632-4E85-8F79-3BC50B7E6248.jpg",
+   "reader_note": "It is said to be one of the tallest American Beech in Pennsylvania. Regal in stature with an immense girth it is cordoned off to preserve surrounding undergrowth and prevent further vandalism. On the grounds of Pendle Hill Quaker Study Center behind the main house and refectory.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about American Beech"
+   },
+   "verdict": "publish",
+   "reason": "Four photographs viewed: a huge American beech at Pendle Hill, Wallingford, roots flaring like fingers, hollow trunk, tall upright stems, plus Pendle Hill's sign at the tree (Pennsylvania state champion, 105 ft in 2017, over 300 years). Live as media-pennsylvania/mdp_003 with the whole-tree photo leading; pin hand-placed, so approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:da75a31f-5632-4e85-8f79-3bc50b7e6248",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/da75a31f-5632-4e85-8f79-3bc50b7e6248.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the beech's foot, roots flaring like fingers over copper leaf litter and a hollow low in the trunk, daylight, colour; in the gallery of media-pennsylvania/mdp_003, whose lead is the same reader's whole-tree photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

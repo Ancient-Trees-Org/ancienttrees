@@ -2,13 +2,13 @@
   "city": "Media",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Tyler Arboretum, outside Media in Delaware County, still keeps a handful of the plants the Painter brothers set out between the 1840s and the 1860s. Two of them are here. A giant sequoia counted the largest in Pennsylvania lost its top in 1895 and grew several spires in its place. A many-stemmed ginkgo stands behind Lachford Hall and turns gold in November. Tyler charges admission, and from Center City Philadelphia it is well over half an hour by public transport, nearer an hour or more.",
-  "meta_description": "Two Painter-era trees at Tyler Arboretum near Media, PA: Pennsylvania's largest giant sequoia and a many-stemmed ginkgo behind Lachford Hall.",
-  "question_meta": "Tyler Arboretum's giant sequoia, planted around 1856 by one account, is counted Pennsylvania's largest. Two Painter-era trees are mapped here.",
+  "intro": "Tyler Arboretum, outside Media in Delaware County, still keeps a handful of the plants the Painter brothers set out between the 1840s and the 1860s. Two of them are here. A giant sequoia counted the largest in Pennsylvania lost its top in 1895 and grew several spires in its place. A many-stemmed ginkgo stands behind Lachford Hall and turns gold in November. Tyler charges admission. A few kilometres east, at Pendle Hill in Wallingford, grows Mama Beech, the state's champion American beech, believed to be over 300 years old.",
+  "meta_description": "Three old trees near Media, PA: the state's largest giant sequoia and a Painter ginkgo at Tyler Arboretum, and Mama Beech at Pendle Hill.",
+  "question_meta": "Tyler Arboretum's giant sequoia is counted Pennsylvania's largest, and Pendle Hill's Mama Beech is the state champion beech. Three trees are mapped here.",
   "question_answer": "The best-known old tree near Media is the giant sequoia at Tyler Arboretum, counted the largest in Pennsylvania by the arboretum and Wikipedia and the state champion since 1950. The Painter brothers planted it around 1856, by one account, inside a planting window the arboretum gives as the 1840s to the 1860s, so it is roughly 170 years old. In 2006 it measured 29 metres tall and 3.93 metres round.",
   "question_context": "Tyler Arboretum keeps what survives of the trees two brothers, the Painters, planted on this ground in the middle of the nineteenth century. The arboretum keeps the survivors as its legacy collection, fenced to protect the roots and marked with blue tags. Not all of them last: the Painters' Cedar of Lebanon, once Pennsylvania's state champion, declined and was taken down, and the arboretum kept cuttings from it in December 2020.\n\nThe giant sequoia is the famous one. Its central leader was cut off in 1895, which is why it carries several spires, and it is treated every year against fungal disease and fitted with lightning protection. It grows above Painter Road. The ginkgo, behind Lachford Hall, has no published measurements. It splits low into many great stems, a split-rail fence rings its roots, and in November it turns yellow and drops its leaves in a carpet.\n\nNo planting year is recorded for the ginkgo, so its age comes from the Painters' window, about 160 to 185 years. Tyler charges admission. The nearest rail is Media station on the Media/Wawa line, several kilometres off, then a taxi or local bus; allow an hour or more from Center City Philadelphia.",
   "hero_tree_id": "mdp_001",
-  "oldest_tree_id": "mdp_001",
+  "oldest_tree_id": "mdp_003",
   "faq": [
     {
       "q": "Can you get to Tyler Arboretum by public transport?",
@@ -136,6 +136,101 @@
         "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-20: The Painter ginkgo itself: a massive multi-stemmed ginkgo in full yellow autumn leaf, fallen fan leaves carpeting the ground, a split-rail fence round its roots and a lightning-protection cable running up the trunk, beside a stone wall. Daylight, colour, the trunk fills the frame. Our page had no photograph. Species seen: fan-shaped yellow ginkgo leaves on the branches and the ground, deeply furrowed grey bark. Fits the description: a very large old multi-stemmed trunk, the fence round its roots and the lightning-protection cable the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "paid_entry": true
+    },
+    {
+      "id": "mdp_003",
+      "name": "Mama Beech of Pendle Hill",
+      "species": "American Beech (Fagus grandifolia)",
+      "age_estimate": "over 300 years, by the sign at the tree",
+      "age_min": 300,
+      "age_max": null,
+      "age_basis": "source",
+      "height_m": 32,
+      "location": {
+        "address": "Pendle Hill, Wallingford, Delaware County, PA",
+        "latitude": 39.9074181781913,
+        "longitude": -75.3641546833395,
+        "neighbourhood": "Wallingford, Delaware County"
+      },
+      "story": "\"Regal in stature with an immense girth,\" wrote the reader who sent us this beech from the grounds of Pendle Hill, the Quaker study and retreat center at Wallingford, just east of Media.\n\nThe community there calls it Mama Beech, and the sign Pendle Hill has put up beside it says it is the Pennsylvania state champion American beech, measured at 105 feet tall in 2017. The same sign says it is believed to be over 300 years old, which would make it a young tree when William Penn founded Philadelphia.\n\nThe reader's photographs show why people stop. The smooth grey bark that marks the species pours down into a foot of roots spread over the leaf litter like fingers, and a dark hollow opens low in the trunk. Higher up the trunk breaks into a crown of great upright stems, bare and silver against a winter sky.\n\nIt is not well. The sign says beech bark disease and beech leaf disease threaten beeches across the region, and that a fungus has weakened this tree's wood, so the ground beneath its canopy is now roped off, to keep visitors safe and to protect the tree. Native ferns, sedges and grasses are being planted among its roots.\n\nWalk round it from outside the rope. It stands behind the main house and the refectory, where the reader found it.",
+      "how_to_recognise": "Behind Pendle Hill's main house and refectory: a huge smooth grey beech, roots flaring like fingers, a hollow low in the trunk and several tall upright stems, roped off beside a sign headed 'American Beech'.",
+      "verified_sources": [
+        "Sign at the tree by Pendle Hill (A Quaker Study, Retreat, and Conference Center, pendlehill.org), photographed by a reader 2026-12-07: American Beech (Fagus grandifolia), 'Mama Beech', current Pennsylvania State Champion of its species, measured at 105 feet tall in 2017, believed to be over 300 years old"
+      ],
+      "access": "On the grounds of Pendle Hill, a Quaker study, retreat and conference center in Wallingford, where the sign at the tree welcomes visitors. The ground beneath its canopy is roped off. We have not confirmed visiting hours; check with Pendle Hill before you go.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mdp_003-mama-beech-of-pendle-hill-da75a31f-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-07",
+          "why": "the whole tree from root flare to its upright stems; the lead was a close-up of the roots and hollow"
+        }
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248",
+        "date": "2026-12-07",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248",
+        "date": "2026-12-07"
+      },
+      "verify_notes": "2026-12-07 reader judge: sent by a reader through the app (da75a31f-5632-4e85-8f79-3bc50b7e6248), four photographs viewed: the foot of a huge smooth grey beech, its roots flaring like fingers over copper leaf litter, a hollow low in the trunk, woodland behind, overcast daylight, colour. The reader's other photographs show the whole tree splitting into tall upright stems, the trunk beside the white house, and Pendle Hill's sign at the tree. Sign at the tree by Pendle Hill (photographed by the reader 2026-12-07), full text: 'AMERICAN BEECH. Scientific Name: Fagus grandifolia. Natural Habitat Region: Northeastern US and Canada. Tree Life Span: Up to 400 years. Mature Height and Size: Up to 120 feet, with a typical spread of 40-50 feet and trunk diameter of 2-3 feet. Native to most of the eastern US, American Beech is noted for its shade tolerance, smooth gray bark, stately form, and edible nut, which is an important food source for many species of local animals, including fox, racoon, white tail deer, rabbit, squirrel, and opossum. This tree here (affectionately called \"Mama Beech\" by the Pendle Hill community) is the current Pennsylvania State Champion of its species, measured at 105 feet tall in 2017. It is also believed to be over 300 years old, which historically places it as a young tree at the time that William Penn founded Philadelphia. Unfortunately, beech trees across the region are currently threatened by several concerning diseases, including beech bark disease and beech leaf disease. Mama Beech has also become infected with a certain fungus that severely weakens a tree's wood and structure. For this reason, we have restricted the area directly beneath its canopy to keep visitors safe and to safeguard the health of this magnificent and beloved tree. While you are here enjoying the company of Mama Beech, you can also get to know the native ferns, sedges, grasses and other native perennials getting established among its roots. PENDLE HILL, A Quaker Study, Retreat, and Conference Center. PENDLEHILL.ORG'. Height 105 ft = 32 m and the age are the sign's. Reader's own figures: name 'American Beech at Pendle Hill', species 'American Beech', age '300'. Reader's note says it is cordoned off to preserve undergrowth and prevent further vandalism, on the grounds behind the main house and refectory. Pin hand-placed by the reader, so approximate. pendlehill.org/visit returned 403 to curl, so visiting hours unconfirmed; the sign addresses visitors. Published under the closed list (Hidde, 2026-11-17).",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mdp_003-mama-beech-of-pendle-hill.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "no date in the file; sent on 2026-12-07 and it shows the same bare-crowned, leaf-littered December visit as the reader's other photographs, dated December",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved by the reader judge on 2026-12-07: the foot of a huge smooth grey beech, its roots flaring like fingers over copper leaf litter, a hollow low in the trunk, woodland behind, overcast daylight, colour. The reader's other photographs show the whole tree splitting into tall upright stems, the trunk beside the white house, and Pendle Hill's sign at the tree. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mdp_003-mama-beech-of-pendle-hill-da75a31f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mdp_003-mama-beech-of-pendle-hill-da75a31f-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1219,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

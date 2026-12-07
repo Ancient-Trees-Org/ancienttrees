@@ -16889,6 +16889,47 @@
    "seen": "2026-12-07",
    "judged": "2026-12-07",
    "published_as": "fort-lauderdale/ftl_018"
+  },
+  {
+   "sighting_id": "da75a31f-5632-4e85-8f79-3bc50b7e6248",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "American Beech at Pendle Hill",
+   "unsure_among": null,
+   "species": "American Beech",
+   "age": "300",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "It is said to be one of the tallest American Beech in Pennsylvania. Regal in stature with an immense girth it is cordoned off to preserve surrounding undergrowth and prevent further vandalism. On the grounds of Pendle Hill Quaker Study Center behind the main house and refectory.",
+   "latitude": 39.9074181781913,
+   "longitude": -75.3641546833395,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_3bb2d9b77f839015a3f92de9/DA75A31F-5632-4E85-8F79-3BC50B7E6248.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-1.jpg",
+    "out/sightings/da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-2.jpg",
+    "out/sightings/da75a31f-5632-4e85-8f79-3bc50b7e6248-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    null
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-07: the foot of a huge smooth grey beech, its roots flaring like fingers over copper leaf litter, a hollow low in the trunk, woodland behind, overcast daylight, colour. The reader's other photographs show the whole tree splitting into tall upright stems, the trunk beside the white house, and Pendle Hill's sign at the tree. Pendle Hill's sign at the tree read and used: Pennsylvania state champion American beech, 105 ft in 2017, believed over 300 years. Live as media-pennsylvania/mdp_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-07",
+   "judged": "2026-12-07",
+   "published_as": "media-pennsylvania/mdp_003"
   }
  ]
 }
