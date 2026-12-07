@@ -1,4 +1,9 @@
 # LOG
+## 2026-12-07 session: Android build 11 live, Play robots filtered, wave 10 sent
+
+- **Android build 11 approved** by Google and live in the closed test (camera optional again). Recorded in data/android-releases.json with its device baseline.
+- **Play's pre-launch robots are out of the numbers** (Hidde: "Yes, filter them"): Android 11 at the US centroid geolocation, 35 installs since 11-18, cut in `_ph_ours()`. They had written 9 of the 28 Plus answers, nearly all "offline maps"; without them offline maps falls from first to last (19 real answers: walks 7, log 7, something else 7, season 6, offline 4). test_play_robots.py.
+- **Wave 10 sent** (Hidde: "you add and invite them plz dont ask me"): the 4 Gmail waitlist sign-ups of 12-03 to 12-06, added to Play's Android testers (1,061 to 1,065, saved, his Chrome), then wave 9's text with "public version soon" through Resend. Batch drafts/batches/android-test-invite-newapp-wave10-2026-12-07.json (private). The 6 non-Gmail sign-ups since 12-03 wait for the public launch (production access expected around 12-09).
 ## 2026-12-07 session: iOS CI steadied for build 49
 
 - **Two flaky iPhone tests steadied** (no app change). They had kept ios.yml red since the night of 12-06, which blocks release.py.
