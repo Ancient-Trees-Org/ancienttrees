@@ -4199,6 +4199,21 @@
      "mailed": "2026-12-07"
     }
    ]
+  },
+  "p_df30ba079110672de65f3d33": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "6005e288-d591-4a5e-bb92-5d7d65794414",
+     "tree_id": "bne_024",
+     "tree_name": "The Fig of Monier Road Park",
+     "city": "Brisbane",
+     "city_slug": "brisbane",
+     "display_name": null,
+     "live": "2026-12-07"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

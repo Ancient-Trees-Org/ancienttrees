@@ -131,6 +131,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6005e288-d591-4a5e-bb92-5d7d65794414",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig of Monier Road Park",
+   "city": "Brisbane",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/6005e288-d591-4a5e-bb92-5d7d65794414.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "The reader who added this fig came back with a close view of the galahs grazing in its shade (the scene their note gives the story), into the gallery behind the lead since the trunk is out of frame; their new photo looking up into the crown went up beside it, and a third that repeats a gallery photo stayed off as a duplicate. The whole-tree lead stays.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

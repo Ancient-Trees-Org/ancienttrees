@@ -937,6 +937,31 @@
           "contributor_user_id": "p_df30ba079110672de65f3d33",
           "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bne_024-the-fig-of-monier-road-park-6005e288.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_df30ba079110672de65f3d33",
+          "sighting_id": "6005e288-d591-4a5e-bb92-5d7d65794414",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The same reader who added this fig, back with a close view of the galahs grazing in its shade, the scene their note and the story describe; the tree itself is out of frame, so it goes in the gallery and never leads. Species seen: no trunk in frame; the broad leathery fig leaves fallen on the shaded lawn under it, and the same send carries two photographs of this Moreton Bay fig's crown and fused stems. Fits the description: four galahs on the lawn in the fig's shade, the scene the story quotes from the reader.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bne_024-the-fig-of-monier-road-park-6005e288-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_df30ba079110672de65f3d33",
+          "sighting_id": "6005e288-d591-4a5e-bb92-5d7d65794414-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

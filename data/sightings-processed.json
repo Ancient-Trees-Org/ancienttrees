@@ -10198,6 +10198,18 @@
    "date": "2026-12-07",
    "tree_id": "ftl_018",
    "note": "duplicate of e1a38f32"
+  },
+  "6005e288-d591-4a5e-bb92-5d7d65794414": {
+   "outcome": "added",
+   "date": "2026-12-07",
+   "tree_id": "bne_024",
+   "city_slug": "brisbane",
+   "file": "bne_024-the-fig-of-monier-road-park-6005e288.jpg",
+   "reason": "The same reader who added this fig, back with a close view of the galahs grazing in its shade, the scene their note and the story describe; the tree itself is out of frame, so it goes in the gallery and never leads. Species seen: no trunk in frame; the broad leathery fig leaves fallen on the shaded ",
+   "lat": -27.5568901319074,
+   "lon": 152.958663333108,
+   "extras": 2,
+   "pin_checked": "2026-12-07"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1453,6 +1453,22 @@
    },
    "tree": "brisbane/bne_024"
   },
+  "6005e288-d591-4a5e-bb92-5d7d65794414": {
+   "extras": {
+    "1": {
+     "date": "2026-12-07",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the galahs under the fig's fused stems, the same frame as its gallery photograph x3"
+    },
+    "2": {
+     "date": "2026-12-07",
+     "file": "bne_024-the-fig-of-monier-road-park-6005e288-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "brisbane/bne_024"
+  },
   "612dba2e-2227-4ca5-87fd-41f581f70f79": {
    "extras": {
     "1": {

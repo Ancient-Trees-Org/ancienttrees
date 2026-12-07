@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 reader judge: two more photographs on the Monier Road fig in Brisbane
+
+The reader who added brisbane/bne_024, The Fig of Monier Road Park, sent it again from the app (sighting 6005e288) with three photographs. The main one is a close view of the galahs grazing in the fig's shade. That is the scene their note gives the story, but the trunk is out of frame, so it went into the gallery behind the lead (`strip`). Their new photograph looking up into the crown went up beside it. A third repeats a frame already in the gallery and stayed off as a duplicate. The whole-tree lead stays, and the pin did not move: the sighting's coordinate is our own approximate pin, not a GPS fix. No copyright notices, reports, note checks, reader edits, feedback or tips were open. The 33 old leads without a hold are still the owner's own test photographs, not readers waiting. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-07 reader judge: the Plantation sea grape sent twice, the reader's newer age and pin taken
 
 The same reader sent the Plantation sea grape (ftl_018) a second time through the app (sighting a72b8d34), with the same four photographs in a new order. It is not a new tree, so it is marked a duplicate of ftl_018 and needs no new page. The re-send gave the age as 50 years (it had been 30+) and put the hand-placed pin 87 m west of the first. Both pins were placed by hand, so we cannot tell which is right, and the reader wins: ftl_018 now says "about 50 years, by a reader's estimate" in its field and story, and the pin moved to their newer spot, still approximate. The photographs needed nothing: the whole-tree one already leads. No copyright notices, reports, note checks, reader edits, feedback, tips or late items were open. qa source, preflight and i18ncheck are clean.
