@@ -3408,18 +3408,8 @@
    ]
   },
   "p_8e81b8648dbc14a87b1c569f": {
-   "last": "2026-11-26",
-   "pending": [
-    {
-     "sighting_id": "0020f602-5458-42cc-81b7-347a6c07be61",
-     "tree_id": "lon_042",
-     "tree_name": "Grimston's Oak",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-07"
-    }
-   ],
+   "last": "2026-12-07",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "d231f7ce-25a9-4ad1-a162-a1ba237cdba4",
@@ -3430,6 +3420,11 @@
      "sighting_id": "23ce27a5-b254-49a5-8753-5efb5a8e8e7d",
      "tree_id": "var_001",
      "mailed": "2026-11-26"
+    },
+    {
+     "sighting_id": "0020f602-5458-42cc-81b7-347a6c07be61",
+     "tree_id": "lon_042",
+     "mailed": "2026-12-07"
     }
    ]
   },
