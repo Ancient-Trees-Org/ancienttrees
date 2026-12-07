@@ -1943,6 +1943,25 @@
     "species": "Oriental Plane"
    }
   },
+  "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4": {
+   "seen_at": "2026-12-07T11:18:42",
+   "tree": "bentivoglio/bnt_002",
+   "values": {
+    "age": null,
+    "girth_cm": 350,
+    "lat": 44.63591,
+    "lng": 11.41716,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "White Poplar in Bentivoglio",
+    "note": "4dd48bf7132d41a5",
+    "species": "White Poplar"
+   }
+  },
   "5e4cd77c-c4a1-429f-8504-11e89b2364ca": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "florianopolis/fln_004",
