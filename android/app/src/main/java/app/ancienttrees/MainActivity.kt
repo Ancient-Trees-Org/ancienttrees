@@ -1291,6 +1291,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                     initialSheet = if (launch.sheetFull) app.ancienttrees.ui.SheetHeight.FULL else app.ancienttrees.ui.SheetHeight.HALF,
                                     initialLane = myLane,
                                     onUseMyLocation = { if (refused) recovering = true else askLocation() },
+                                    active = nav.tab == 2,
                                     actions = app.ancienttrees.ui.MyTreesActions(
                                         openTree = { openTree(it) },
                                         openMine = { nav.push(app.ancienttrees.ui.Page.Mine(it)) },

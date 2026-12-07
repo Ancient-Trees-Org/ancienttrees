@@ -45,6 +45,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -143,10 +144,19 @@ fun MyTreesScreen(
     scrollTop: Int = 0,
     initialLane: TreesLane = TreesLane.SEEN,
     onUseMyLocation: () -> Unit = {},
+    /** This tab is the one in front (its map may let go in the background otherwise). */
+    active: Boolean = true,
 ) {
     PlainText {
-        MyTreesInner(catalogue, origin, located, granted, signedIn, email, saves, mine, actions, initialSheet, initialLane, onUseMyLocation, scrollTop)
+        MyTreesInner(catalogue, origin, located, granted, signedIn, email, saves, mine, actions, initialSheet, initialLane, onUseMyLocation, scrollTop, active)
     }
+}
+
+/** Whether My trees keeps its map: always while it is the tab in front; let go once
+ *  the app leaves the screen with another tab in front; made again only when the
+ *  tab is in front again (not merely because the app came back). */
+internal object HiddenMap {
+    fun keep(kept: Boolean, active: Boolean, onScreen: Boolean): Boolean = active || (kept && onScreen)
 }
 
 @Composable
@@ -164,6 +174,7 @@ private fun MyTreesInner(
     initialLane: TreesLane,
     onUseMyLocation: () -> Unit,
     scrollTop: Int = 0,
+    active: Boolean = true,
 ) {
     val density = LocalDensity.current
     // -sheet=full opens the sheet as the page (the Polarsteps transition).
@@ -302,8 +313,20 @@ private fun MyTreesInner(
     val ownAsTrees = remember(mine.version, shows) { ownTrees.associate { s -> s.asTree().id to s } }
     val navBottom = WindowInsets.navigationBars.getBottom(density).toFloat()
 
+    // THIS TAB'S MAP LETS GO IN THE BACKGROUND (2026-12-07, build 11: Android ended
+    // the app for memory four times in five minutes on a tester's phone). A second
+    // live map held ~30 MB of the ~125 MB native heap on the emulator, and
+    // MapView.onLowMemory gave back only ~5 MB of it. While the app is on screen
+    // nothing changes; once it leaves the screen with another tab in front, this
+    // map is let go, and it is made again (framed on the lane) when the tab returns.
+    val lifecycle = androidx.lifecycle.compose.LocalLifecycleOwner.current.lifecycle
+    val started by lifecycle.currentStateFlow.collectAsState()
+    var keepMap by remember { mutableStateOf(true) }
+    val onScreen = started.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)
+    LaunchedEffect(active, onScreen) { keepMap = HiddenMap.keep(keepMap, active, onScreen) }
+
     Box(Modifier.fillMaxSize().background(Brand.colors.ground).testTag("collection-tab")) {
-        TreeMapView(
+        if (keepMap) TreeMapView(
             // Ours as pins; YOUR OWN in your photograph, as the iPhone's TreeMap(mine:)
             // and our Map tab draw them (Hidde 2026-11-17: "waarom zoveel grijs").
             // THE MAP FOLLOWS THE LANE, as Collect.swift's coverMap (Hidde,

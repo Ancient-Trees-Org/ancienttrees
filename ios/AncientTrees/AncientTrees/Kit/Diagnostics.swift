@@ -93,7 +93,11 @@ extension Diagnostics: MXMetricManagerSubscriber {
     public func didReceive(_ payloads: [MXMetricPayload]) {
         for p in payloads {
             guard let f = p.applicationExitMetrics?.foregroundExitData else { continue }
-            let counts: [String: Int] = [
+            // IN THE BACKGROUND TOO (2026-12-07, after Android's build 11 was ended for
+            // memory in the background): how often iOS ends us off screen for memory,
+            // which the foreground counts and ExitWatch never see.
+            let b = p.applicationExitMetrics?.backgroundExitData
+            var counts: [String: Int] = [
                 "normal": f.cumulativeNormalAppExitCount,
                 "memory": f.cumulativeMemoryResourceLimitExitCount,
                 "bad_access": f.cumulativeBadAccessExitCount,
@@ -101,6 +105,12 @@ extension Diagnostics: MXMetricManagerSubscriber {
                 "watchdog": f.cumulativeAppWatchdogExitCount,
                 "illegal_instruction": f.cumulativeIllegalInstructionExitCount,
             ]
+            if let b {
+                counts["bg_normal"] = b.cumulativeNormalAppExitCount
+                counts["bg_memory_pressure"] = b.cumulativeMemoryPressureExitCount
+                counts["bg_memory_limit"] = b.cumulativeMemoryResourceLimitExitCount
+                counts["bg_suspended_locked_file"] = b.cumulativeSuspendedWithLockedFileExitCount
+            }
             Measure.event("app_exit_counts", counts.mapValues(String.init)
                 .merging(["app_version": p.latestApplicationVersion]) { a, _ in a })
         }
