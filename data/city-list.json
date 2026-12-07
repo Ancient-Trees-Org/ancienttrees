@@ -60,25 +60,12 @@
    "trees": 5
   },
   {
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "slug": "copenhagen",
+   "city": "Ljubljana",
+   "country": "Slovenia",
+   "slug": "ljubljana",
    "status": "published",
-   "trees": 57
-  },
-  {
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "slug": "amsterdam",
-   "status": "published",
-   "trees": 28
-  },
-  {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
+   "demand_views_90d": 125046,
+   "trees": 4
   },
   {
    "city": "Munich",
@@ -86,14 +73,6 @@
    "slug": "munich",
    "status": "published",
    "trees": 63
-  },
-  {
-   "city": "Ljubljana",
-   "country": "Slovenia",
-   "slug": "ljubljana",
-   "status": "published",
-   "demand_views_90d": 125046,
-   "trees": 4
   },
   {
    "city": "New York",
@@ -125,12 +104,27 @@
    "trees": 0
   },
   {
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "slug": "amsterdam",
+   "status": "published",
+   "trees": 28
+  },
+  {
    "city": "Granada",
    "country": "Spain",
    "slug": "granada",
    "status": "published",
    "demand_views_90d": 86361,
    "trees": 11
+  },
+  {
+   "city": "Singapore",
+   "country": "Singapore",
+   "slug": "singapore",
+   "status": "published",
+   "demand_views_90d": 967821,
+   "trees": 34
   },
   {
    "city": "Kyoto",
@@ -152,14 +146,6 @@
    "trees": 19
   },
   {
-   "city": "Singapore",
-   "country": "Singapore",
-   "slug": "singapore",
-   "status": "published",
-   "demand_views_90d": 967821,
-   "trees": 34
-  },
-  {
    "city": "Edinburgh",
    "country": "United Kingdom",
    "slug": "edinburgh",
@@ -167,12 +153,18 @@
    "trees": 22
   },
   {
-   "city": "Vilnius",
-   "country": "Lithuania",
-   "slug": "vilnius",
+   "city": "Seville",
+   "country": "Spain",
+   "slug": "seville",
    "status": "published",
-   "demand_views_90d": null,
-   "trees": 12
+   "trees": 44
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
+   "status": "published",
+   "trees": 63
   },
   {
    "city": "Los Angeles",
@@ -245,6 +237,13 @@
    "trees": 12
   },
   {
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "slug": "copenhagen",
+   "status": "published",
+   "trees": 57
+  },
+  {
    "city": "Toronto",
    "country": "Canada",
    "slug": "toronto",
@@ -276,12 +275,18 @@
    "trees": 11
   },
   {
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "slug": "bristol",
+   "city": "Eindhoven",
+   "country": "Netherlands",
+   "slug": "eindhoven",
    "status": "published",
-   "demand_views_90d": 163983,
-   "trees": 26
+   "trees": 17
+  },
+  {
+   "city": "Enschede",
+   "country": "Netherlands",
+   "slug": "enschede",
+   "status": "published",
+   "trees": 13
   },
   {
    "city": "Milan",
@@ -291,11 +296,12 @@
    "trees": 30
   },
   {
-   "city": "Vienna",
-   "country": "Austria",
-   "slug": "vienna",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "slug": "bristol",
    "status": "published",
-   "trees": 62
+   "demand_views_90d": 163983,
+   "trees": 26
   },
   {
    "city": "Chicago",
@@ -385,19 +391,26 @@
    "trees": 6
   },
   {
-   "city": "Okinawa",
-   "country": "Japan",
-   "slug": "okinawa",
+   "city": "Boston",
+   "country": "United States",
+   "slug": "boston",
    "status": "published",
-   "trees": 6,
-   "note": "Opened 2026-08-31 from Okinawa prefecture's hundred notable trees (midorihana-okinawa.jp, run by the prefecture's environment department), which publishes per tree the species, height, girth, an estimated AGE, the owner, a coordinate and the designation history, and marks revoked certifications. The best-documented register used today. Yonagusuku's banyan, Okinawa's biggest tree at 23.5 m girth, is excluded and recorded as blocked: the register names its owner as a private household."
+   "trees": 40
   },
   {
-   "city": "Seville",
-   "country": "Spain",
-   "slug": "seville",
+   "city": "Florence",
+   "country": "Italy",
+   "slug": "florence",
    "status": "published",
-   "trees": 44
+   "trees": 29
+  },
+  {
+   "city": "Valencia",
+   "country": "Spain",
+   "slug": "valencia",
+   "status": "published",
+   "demand_views_90d": 162209,
+   "trees": 31
   },
   {
    "city": "Dresden",
@@ -422,34 +435,19 @@
    "trees": 21
   },
   {
-   "city": "Warsaw",
-   "country": "Poland",
-   "slug": "warsaw",
+   "city": "Vienna",
+   "country": "Austria",
+   "slug": "vienna",
    "status": "published",
-   "demand_views_90d": 197929,
-   "trees": 38
+   "trees": 62
   },
   {
-   "city": "Boston",
-   "country": "United States",
-   "slug": "boston",
+   "city": "Vilnius",
+   "country": "Lithuania",
+   "slug": "vilnius",
    "status": "published",
-   "trees": 40
-  },
-  {
-   "city": "Florence",
-   "country": "Italy",
-   "slug": "florence",
-   "status": "published",
-   "trees": 29
-  },
-  {
-   "city": "Valencia",
-   "country": "Spain",
-   "slug": "valencia",
-   "status": "published",
-   "demand_views_90d": 162209,
-   "trees": 31
+   "demand_views_90d": null,
+   "trees": 12
   },
   {
    "city": "Glasgow",
@@ -499,13 +497,6 @@
    "trees": 36
   },
   {
-   "city": "Eindhoven",
-   "country": "Netherlands",
-   "slug": "eindhoven",
-   "status": "published",
-   "trees": 17
-  },
-  {
    "city": "Kuala Lumpur",
    "country": "Malaysia",
    "slug": "kuala-lumpur",
@@ -551,6 +542,14 @@
    "status": "published",
    "demand_views_90d": 104938,
    "trees": 17
+  },
+  {
+   "city": "Warsaw",
+   "country": "Poland",
+   "slug": "warsaw",
+   "status": "published",
+   "demand_views_90d": 197929,
+   "trees": 38
   },
   {
    "city": "Stockholm",
@@ -600,19 +599,19 @@
    "trees": 31
   },
   {
+   "city": "Madrid",
+   "country": "Spain",
+   "slug": "madrid",
+   "status": "published",
+   "trees": 19
+  },
+  {
    "city": "Seoul",
    "country": "South Korea",
    "slug": "seoul",
    "status": "published",
    "demand_views_90d": 206265,
    "trees": 8
-  },
-  {
-   "city": "Madrid",
-   "country": "Spain",
-   "slug": "madrid",
-   "status": "published",
-   "trees": 19
   },
   {
    "city": "Krakow",
@@ -655,20 +654,20 @@
    "trees": 12
   },
   {
-   "city": "York",
-   "country": "United Kingdom",
-   "slug": "york",
-   "status": "published",
-   "demand_views_90d": 118066,
-   "trees": 8
-  },
-  {
    "city": "Chiang Mai",
    "country": "Thailand",
    "slug": "chiang-mai",
    "status": "published",
    "demand_views_90d": null,
    "trees": 3
+  },
+  {
+   "city": "York",
+   "country": "United Kingdom",
+   "slug": "york",
+   "status": "published",
+   "demand_views_90d": 118066,
+   "trees": 8
   },
   {
    "city": "Bilbao",
@@ -1004,20 +1003,20 @@
    "trees": 6
   },
   {
-   "city": "Rio de Janeiro",
-   "country": "Brazil",
-   "slug": "rio-de-janeiro",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 6
-  },
-  {
    "city": "Delft",
    "country": "Netherlands",
    "slug": "delft",
    "status": "published",
    "demand_views_90d": 31293,
    "trees": 12
+  },
+  {
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "slug": "rio-de-janeiro",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 6
   },
   {
    "city": "Cork",
@@ -1138,6 +1137,14 @@
    "status": "published",
    "demand_views_90d": 33227,
    "trees": 19
+  },
+  {
+   "city": "Okinawa",
+   "country": "Japan",
+   "slug": "okinawa",
+   "status": "published",
+   "trees": 6,
+   "note": "Opened 2026-08-31 from Okinawa prefecture's hundred notable trees (midorihana-okinawa.jp, run by the prefecture's environment department), which publishes per tree the species, height, girth, an estimated AGE, the owner, a coordinate and the designation history, and marks revoked certifications. The best-documented register used today. Yonagusuku's banyan, Okinawa's biggest tree at 23.5 m girth, is excluded and recorded as blocked: the register names its owner as a private household."
   },
   {
    "city": "Braga",
@@ -1274,13 +1281,6 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 1
-  },
-  {
-   "city": "Enschede",
-   "country": "Netherlands",
-   "slug": "enschede",
-   "status": "published",
-   "trees": 13
   },
   {
    "city": "Sintra",
