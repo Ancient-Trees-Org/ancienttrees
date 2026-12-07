@@ -1,4 +1,13 @@
 # LOG
+## 2026-12-07 Android release check (Hidde's, from chat): not ready on paper, no app fault found
+
+Ran 21:44 to 05:50 on main as of c223d8a23 (what Android build 10 would be), nothing uploaded. 9 of 10 stages green: unit tests, release build, cold start, rapid tree opening, flows, feed tiles, crash ledger, and the monkey (3,000 random taps, no crash). The button walk is the one red: every one of its 16 screens was green signed out and signed in at least once after the walk's fixes, but its last whole run ran out of its 180 minutes on the final screen, so there is no single green whole run. The crash buffer held no crash of ours all night. Report and notes: out/release-check/2026-12-06-2144-android/ in the keuring-2026-12-06 worktree. One buttons-only run (`release_check.py --run <that folder> --failed`, about 2.5 h) closes it.
+
+Observation, not yet a fault: the catalogue took 22 s to load on a fresh debug install on the emulator. Measure the release build on a phone before calling it a problem.
+
+Breakage fixed in the check itself, not the app: the SDK path for a fresh worktree; the monkey no longer injects flip events the API 37 emulator refuses, and reads the crash buffer; the button walk taps only above the tab bar, waits past the launch spinner, and walks a screen once more when the test rule's own clock crashes; a stage out of time now stops its children and keeps the screens it walked (scripts/test_release_check_timeout.py).
+
+For Hidde: start one buttons-only run before uploading Android build 10, or upload on tonight's evidence; your call.
 ## 2026-12-07 reader judge: four new photographs on Edinburgh Gardens trees in Melbourne
 
 One reader sent four photographs of trees we already map in Edinburgh Gardens, Fitzroy North. All four show the right tree, by species and by setting, and all four are on the pages now. The southern mahogany (mel_013) is a sunlit photo of the whole tree that fills the frame, so it now leads that page; the overcast photo that led before moved to the gallery. The other three went into their trees' galleries behind the current leads, which show more of each tree: the remnant river red gum (mel_002), the gum by the skate bowl (mel_019, with the Fitzroy Skatepark sign in the frame and jacarandas in flower) and the holm oak (mel_001, seen under its crown). All four pins were already confirmed, so none moved. No copyright notices, reports, note checks, reader edits, feedback or tips were open, and reader_words had nothing waiting. The 33 old leads without a hold are still the owner's own test photographs. qa source, preflight and i18ncheck are clean.
