@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 night run (fifth restart): iOS red read, nothing a run may do
+
+Shipped 0 trees. prepare.py ran; own research paused; sourcing paused (open mail batches). Health exit 1 only on iOS: the scheduled run of 2026-12-06 23:04 failed on two UI walks, BackKeepsPlaceWalk (feed tile moved 189.0 to 91.5 after Back) and CountryStaysWalk (list did not return to the editor). Both walks were last touched in earlier green builds and the fix needs a simulator, which this Linux runner has not, so no blind edit. The reader judge owns the one waiting Sea Grape photo (e1a38f32). For Hidde: a Mac session should reproduce those two walks, they look timing-bound or tied to the 12-06 Feed work.
+
 ## 2026-12-07 reader judge: a great fig in Darra, Brisbane, live with all four photographs
 
 New on the site: brisbane/bne_024, The Fig of Monier Road Park, a reader's tree from the app. It is a huge spreading fig with a dome crown far wider than tall and dozens of fused stems and aerial roots, with galahs on the lawn in two photographs. All four of their photographs are on the page. The whole-crown view leads; the panorama from under the crown goes to the gallery (lead_photo --swap). The pin was placed by hand, so it is approximate; it falls inside Monier Road Park, Darra (OpenStreetMap). The species is the reader's word, Moreton Bay fig. verify_notes says a rubber fig cannot be ruled out from the leaves. The Brisbane intro, question_context and FAQ now count 23. No copyright notices, reports, note checks, edits, open feedback or reader words were waiting. For Hidde: nothing.
