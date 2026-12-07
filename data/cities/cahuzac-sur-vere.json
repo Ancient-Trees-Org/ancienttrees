@@ -1,0 +1,70 @@
+{
+  "city": "Cahuzac-sur-Vère",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Cahuzac-sur-Vère is a village in the Gaillac wine country of the Tarn, in the valley of the Vère. A reader sent us an old tree from the scrub at the edge of a meadow nearby: a short, stout trunk that swells into a great rounded burr, covered in moss and ivy, with younger stems rising from its top. Its species, age and size are not known yet.",
+  "meta_description": "An old burred tree at a meadow's edge near Cahuzac-sur-Vère in the Tarn, sent by a reader: what it looks like and where it stands.",
+  "hero_tree_id": "chv_001",
+  "oldest_tree_id": "chv_001",
+  "question_meta": "An old burred tree at a meadow's edge near Cahuzac-sur-Vère in the Tarn, sent by a reader: what it looks like and where it stands.",
+  "question_answer": "The Burred Tree of Cahuzac-sur-Vère stands in scrub at the edge of a meadow near the village. Nobody has identified, measured or dated it yet.",
+  "question_context": "A reader photographed this tree in December 2026 at the edge of a meadow near Cahuzac-sur-Vère, a village in the Gaillac wine country of the Tarn, in the valley of the Vère. The photograph shows a short, stout trunk standing in winter scrub, with the green of the meadow behind it. Halfway up, the trunk swells into a great rounded burr that wraps it like a collar, its bark folded over itself, the top of the swelling covered in moss and hung with ivy. Several younger stems rise from the top of that old bole into bare branches, the shape a tree takes when it has been cut back repeatedly and regrown, though that is a reading of the photograph rather than a record. Its species is not known yet, and nobody has measured its girth or dated it. The reader placed the pin on the map by hand, so it marks the area at the meadow's edge rather than the trunk itself, and we do not know whether a path passes it. Anyone who knows this corner of the valley can tell us what kind of tree it is and how to reach it.",
+  "faq": [
+    {
+      "q": "Can I visit The Burred Tree of Cahuzac-sur-Vère?",
+      "a": "It stands at the edge of a meadow near the village. We do not know yet whether a path passes it."
+    },
+    {
+      "q": "What kind of tree is the burred tree near Cahuzac-sur-Vère?",
+      "a": "Nobody has told us yet. If you know, tell us and the page will say so."
+    },
+    {
+      "q": "How old is the burred tree near Cahuzac-sur-Vère?",
+      "a": "Nobody has measured or dated it yet."
+    }
+  ],
+  "trees": [
+    {
+      "id": "chv_001",
+      "name": "The Burred Tree of Cahuzac-sur-Vère",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "At the edge of a meadow near Cahuzac-sur-Vère, Tarn (the pin marks the area; the exact spot is not known yet)",
+        "latitude": 43.9834732341281,
+        "longitude": 1.89778362114232,
+        "neighbourhood": "Cahuzac-sur-Vère"
+      },
+      "story": "A reader walking near Cahuzac-sur-Vère, a village in the Gaillac wine country of the Tarn, found this tree in the scrub at the edge of a meadow and sent it to us in December. It is not tall. What stops you is the trunk: low and stout, it swells halfway up into a great rounded burr that wraps it like a collar, the bark folded over itself where the wood has kept growing outwards for a very long time. Moss covers the top of the swelling and ivy spills down over it.\n\nFrom the top of that old bole several younger stems rise into the bare winter branches, which is how a tree looks when it was cut back again and again and kept regrowing. That is a reading of the photograph, not a record: nobody has told us its species, its age or how big it is round.\n\nThe reader placed the pin on the map by hand, so it marks the area at the meadow's edge rather than the trunk itself, and we do not know yet whether a path passes it. If you know this corner of the Vère valley, tell us what kind of tree it is and how to reach it, and the page will say so.",
+      "how_to_recognise": "A short, stout trunk in scrub at a meadow's edge that swells into a huge rounded burr like a collar, covered in moss and ivy, with several younger stems rising from its top.",
+      "verified_sources": [],
+      "access": "At the edge of a meadow near Cahuzac-sur-Vère. We do not know whether a path passes it; the pin is where the reader placed it by hand and marks the area, not the tree itself.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "e59c1ae6-94d2-4918-901d-33503380df39",
+        "date": "2026-12-07",
+        "note": "Placed on the map by hand by the reader; it marks the area, not the trunk."
+      },
+      "found_by_reader": {
+        "sighting_id": "e59c1ae6-94d2-4918-901d-33503380df39",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/chv_001-burred-tree-of-cahuzac-sur-v-re.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_b1071ff35e84e907481d907d",
+        "sighting_id": "e59c1ae6-94d2-4918-901d-33503380df39",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-06); viewed and approved on 2026-12-07: a squat old bole in winter scrub at the edge of a green meadow, its trunk swelling into a great rounded burr like a collar, thick with moss and hung with ivy, several younger stems rising from the top of it among bare branches, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-07 session, Hidde's word: Hidde, 2026-12-07: \"kunnen we niet gewoon bomen live zetten? ... joh, het is prima. En we horen het wel. Mensen kunnen altijd klachten indienen.\", overruling our not_public hold, which rested only on the photograph showing no path or road. Sent by a reader through the app (sighting e59c1ae6-94d2-4918-901d-33503380df39, submission 2222). Photograph viewed: a squat old bole in winter scrub at the edge of a green meadow, its trunk swelling into a great rounded burr like a collar, thick with moss and hung with ivy, several younger stems rising from the top of it among bare branches, overcast daylight, colour. Pin approximate, the area only; species unknown; no age or girth. Nothing else invented."
+    }
+  ]
+}

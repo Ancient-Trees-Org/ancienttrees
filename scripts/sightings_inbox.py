@@ -917,6 +917,8 @@ def main():
                                       "not recorded, because a lead is not a credit.",
                              "leads": []})
     lead_ids = {l.get("sighting_id") for l in leads_doc["leads"]}
+    belongs = {l.get("sighting_id"): l.get("belongs_to") for l in leads_doc["leads"]
+               if l.get("belongs_to") and l.get("status") != "published"}
 
     queue, new_leads, skipped, mine, rematched = [], 0, 0, 0, 0
     today = datetime.date.today().isoformat()
@@ -949,6 +951,7 @@ def main():
                           and match(row, index)[0] is not None)
                       # A lead filed before its photographs reached the row
                       # (2026-12-07, fill_late_photo below).
+                      or (outcome == "lead" and sid in belongs)
                       or (outcome == "lead" and row.get("photo")
                           and any(l.get("sighting_id") == sid and not l.get("photo")
                                   for l in leads_doc["leads"]))
@@ -986,8 +989,15 @@ def main():
         if is_mine:
             mine += 1
         tid, how, dist = match(row, index)
+        # A JUDGE CAN SAY WHICH OF OUR TREES A LEAD IS (2026-12-07, the
+        # Bentley Priory yews: the same reader's same trees as lon_057, sent
+        # 40 m from its pin, past MATCH_M). `belongs_to` on the lead, a tree
+        # id, sends the photograph to that tree's queue instead.
+        bt = belongs.get(sid)
+        if bt and bt in index:
+            tid, how, dist = bt, "belongs_to (a judge said so)", None
         among = unsure.get(sid.lower())
-        if among is not None:
+        if among is not None and not bt:
             # One route: an unsure photograph is a lead, never a queue entry
             # for the first tree on the app's list (see unsure_sightings).
             tid = None

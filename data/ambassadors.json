@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-06T16:41Z",
+  "synced": "2026-12-07T10:06Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -631,6 +631,15 @@
       "profile_public": true
     },
     {
+      "user_id": "c2f43124-0567-4379-b978-6881760254d1",
+      "place_slug": "nashville",
+      "place_name": "Nashville",
+      "public": true,
+      "since": "2026-12-07",
+      "display_name": "Kenny R",
+      "profile_public": true
+    },
+    {
       "user_id": null,
       "place_slug": "copenhagen",
       "place_name": "Copenhagen",
@@ -707,18 +716,6 @@
       "source": "mail yes 2026-10-10; name held off the page until she says yes to that separately Name on the page: (their words, kept privately) (mail 2026-10-10 20:18), read as yes.",
       "address_hmac": [
         "f79067ea92a5ccc609dfe1f3e70d7611d2dcc3a4d409179b12c2684943277c67"
-      ]
-    },
-    {
-      "user_id": null,
-      "place_slug": "nashville",
-      "place_name": "Nashville",
-      "public": true,
-      "since": "2026-12-06",
-      "display_name": "Kenny R.",
-      "source": "mail, granted by Hidde",
-      "address_hmac": [
-        "ba67c7a6cee96fc864d20920bde9ffa4d8a1be92a08913861e03e50bf25d10ca"
       ]
     }
   ],

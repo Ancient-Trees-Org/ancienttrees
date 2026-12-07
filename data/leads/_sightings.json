@@ -16779,11 +16779,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "a squat, ivy-hung old bole with a swollen burr, standing in scrub at a meadow's edge; worth the walk, but the pin was placed by hand and the photo shows no path or road, so we cannot tell it is seen from public ground. Asked the reader (submission 2222) whether a path passes it.",
+   "status": "published",
+   "why": "Live on Hidde's word 2026-12-07 (unsure about public ground is no hold): a squat old bole in winter scrub at the edge of a green meadow, its trunk swelling into a great rounded burr like a collar, thick with moss and hung with ivy, several younger stems rising from the top of it among bare branches, overcast daylight, colour.",
    "seen": "2026-12-06",
-   "hold": "not_public",
-   "judged": "2026-12-06"
+   "judged": "2026-12-07",
+   "published_as": "cahuzac-sur-vere/chv_001"
   },
   {
    "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
@@ -17342,7 +17342,8 @@
    "why": "Photograph viewed 2026-12-07: a fine old oak with spreading limbs beside a sunlit woodland track, black and white. The reader writes that the lakeside woodland is protected and hard to reach unless you slip past the university guards: the ground is behind a guarded gate, so it cannot be visited from public ground. Held not_public; the standard mail asks whether it can be seen from a path or street. 2026-12-07: the reader replied by mail (feedback 2281) that it can only be reached unofficially, so the hold stands.",
    "seen": "2026-12-07",
    "hold": "not_public",
-   "judged": "2026-12-07"
+   "judged": "2026-12-07",
+   "not_public_evidence": "the reader writes the lakeside woodland is protected and reached only past the university guards"
   },
   {
    "sighting_id": "a2901909-5cbc-4a06-92fd-c80e6904d13e",
@@ -17407,7 +17408,8 @@
    "why": "Photograph viewed 2026-12-07: a view up the great trunk of an Oriental plane in leaf against a blue sky, flaking bark, heavy limbs. The reader writes that it stands inside a military zone and is currently inaccessible. Held not_public; the standard mail asks whether it can be seen from outside the zone.",
    "seen": "2026-12-07",
    "hold": "not_public",
-   "judged": "2026-12-07"
+   "judged": "2026-12-07",
+   "not_public_evidence": "the reader writes it stands inside a military zone and is inaccessible; their mail reply: only 'unofficially'"
   }
  ]
 }

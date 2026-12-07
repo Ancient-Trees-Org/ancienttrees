@@ -34,6 +34,17 @@ def get(path, key):
         return json.loads(r.read() or b"[]")
 
 
+def late_photos(rows, root):
+    """Rows with a photograph whose lead was filed without one: work for the judge."""
+    try:
+        leads = json.load(open(os.path.join(root, "data", "leads", "_sightings.json"))).get("leads", [])
+    except Exception:  # noqa: BLE001
+        return 0
+    bare = {l.get("sighting_id") for l in leads
+            if not l.get("photo") and l.get("status") != "published"}
+    return len([r for r in rows if r.get("id") in bare])
+
+
 def main():
     minutes = 25
     if "--minutes" in sys.argv:
@@ -63,6 +74,10 @@ def main():
             done = {}
         rows = get("/rest/v1/sightings?select=id&shared=eq.true&photo=not.is.null&updated_at=gte." + since, key)
         n += len([r for r in rows if r["id"] not in done])
+        # Or its photographs came after the tree (2026-12-07, the Bentley
+        # Priory yews: the row was done as a photo-less lead, the pictures
+        # arrived a day later and nothing woke the judge).
+        n += late_photos(rows, root)
         n += len(get("/rest/v1/submissions?select=id&kind=in.(tree,city,ambassador)&created_at=gte." + since, key))
         # A copyright notice wakes the judge at once: the photograph is promised
         # off the site within a day (Hidde, 2026-12-06; scripts/copyright_claims.py).

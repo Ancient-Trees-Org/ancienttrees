@@ -1917,6 +1917,37 @@ def check_a_reader_lead_names_a_closed_reason():
     return out
 
 
+NOT_PUBLIC_EVIDENCE_SINCE = "2026-12-07"
+
+
+def check_not_public_names_what_shows_it():
+    """A reader's tree held not_public says what shows the ground is closed.
+
+    Hidde, 2026-12-07, on the Cahuzac-sur-Vère tree held because "the photo
+    shows no path or road, so we cannot tell": "kunnen we niet gewoon bomen
+    live zetten? ... joh, het is prima. En we horen het wel. Mensen kunnen
+    altijd klachten indienen." Not knowing is no longer a hold. not_public
+    needs `not_public_evidence`: the reader's own words, a gate, fence, guard
+    or sign in the photo, a house or private garden around it, or a source
+    saying it cannot be seen from public land. Held from that day on.
+    """
+    with open("data/leads/_sightings.json", encoding="utf-8") as fh:
+        leads = json.load(fh).get("leads", [])
+    out = []
+    for r in leads:
+        if r.get("hold") != "not_public" or r.get("status") == "published":
+            continue
+        if (r.get("judged") or "") < NOT_PUBLIC_EVIDENCE_SINCE:
+            continue
+        if (r.get("not_public_evidence") or "").strip():
+            continue
+        out.append("sighting %s (%s) is held not_public without `not_public_evidence`. Unsure is not "
+                   "a hold: put it live with an honest access line, and readers tell us if the ground "
+                   "is closed (Hidde, 2026-12-07)."
+                   % ((r.get("sighting_id") or "?")[:12], r.get("name")))
+    return out
+
+
 READER_PHOTO_UNUSED_REASONS = ("duplicate", "not_theirs", "not_a_photograph", "wrong_subject",
                                "retired", "waits_for_their_yes")
 
@@ -4200,6 +4231,7 @@ def main():
                 + check_a_new_tree_is_rich_or_a_readers()
                 + check_a_new_tree_has_a_photograph()
                 + check_a_reader_lead_names_a_closed_reason()
+                + check_not_public_names_what_shows_it()
                 + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
                 + check_own_supply_is_paused()

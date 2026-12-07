@@ -1,4 +1,10 @@
 # LOG
+## 2026-12-07 session: unsure about public ground is no longer a hold; the Cahuzac tree is live
+
+New rule (Hidde: "kunnen we niet gewoon bomen live zetten? ... joh, het is prima. En we horen het wel. Mensen kunnen altijd klachten indienen"): a reader's tree we cannot tell is on public ground goes live, with an access line saying only what we know, and a reader's report takes it down. `not_public` now needs `not_public_evidence`: the reader's own words, a gate, fence, guard or sign, a house or private garden, or a source. Enforced by preflight `check_not_public_names_what_shows_it()` (scripts/test_not_public_evidence.py), with BRIEF_READER_JUDGE.md and CLAUDE.md updated. Of the nine `not_public` holds, only Cahuzac rested on not knowing. It is now live as cahuzac-sur-vere/chv_001, The Burred Tree of Cahuzac-sur-Vère: species unknown, approximate pin, and a one-tree place, so it has no place page. The two Istanbul holds carry their evidence (university guards, military zone).
+
+Late photographs: a judge can now send a lead to one of our trees with `belongs_to` (sightings_inbox.py), and the 15-minute poll wakes the reader judge when photographs reach a lead that was filed without them (`reader_poll.late_photos()`, in scripts/test_late_photo_lead.py). The reader judge put the Bentley Priory yews' four photographs on lon_057 in the same hour (entry below).
+
 ## 2026-12-07 reader judge: the Bentley Priory yews get their four late photographs; a printed picture held
 
 - **The Yews by Summerhouse Lake (london/lon_057)**: the reopened lead fdf8fb9e (the one Hidde asked about this morning) was judged from its photographs. All four show the same reader's same leaning yews, so they went into lon_057's gallery, not onto a second tree. The lead photograph (all three yews by the wall) stays the lead. The pin moved 40 m to the reader's phone fix and is now confirmed. Lead published as london/lon_057, sightings-processed `added`.

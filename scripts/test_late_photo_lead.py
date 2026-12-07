@@ -67,5 +67,22 @@ class LatePhoto(unittest.TestCase):
         self.assertFalse(si.fill_late_photo(lead, row(), "2026-12-05"))
 
 
+class PollWakes(unittest.TestCase):
+    def test_a_late_photograph_wakes_the_judge(self):
+        import json
+        import shutil
+        import tempfile
+        import reader_poll
+        root = tempfile.mkdtemp()
+        try:
+            os.makedirs(os.path.join(root, "data", "leads"))
+            with open(os.path.join(root, "data", "leads", "_sightings.json"), "w") as fh:
+                json.dump({"leads": [held_lead(), {"sighting_id": "other", "photo": "p_x/y.jpg"}]}, fh)
+            self.assertEqual(reader_poll.late_photos([{"id": SID}, {"id": "other"}], root), 1)
+            self.assertEqual(reader_poll.late_photos([{"id": "other"}], root), 0)
+        finally:
+            shutil.rmtree(root)
+
+
 if __name__ == "__main__":
     unittest.main()
