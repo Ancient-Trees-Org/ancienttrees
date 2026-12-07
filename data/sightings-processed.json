@@ -10267,38 +10267,44 @@
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_015",
-   "city_slug": "istanbul"
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "9278c214-7508-464f-8127-91f5a2fd2d51": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_016",
-   "city_slug": "istanbul"
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "cd31e37b-76a7-4830-ac62-9f80098d96b6": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_017",
-   "city_slug": "istanbul"
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "a295c899-6db5-4990-8a43-a5163e3b749a": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_018",
-   "city_slug": "istanbul"
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "3ce26b2d-f247-4493-b04d-9f6db65f7d2c": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_018",
    "city_slug": "istanbul",
-   "duplicate_of": "a295c899-6db5-4990-8a43-a5163e3b749a"
+   "duplicate_of": "a295c899-6db5-4990-8a43-a5163e3b749a",
+   "pin_checked": "2026-12-07"
   },
   "40413dcc-d238-4fba-877d-6a3ceea9b805": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ist_019",
-   "city_slug": "istanbul"
+   "city_slug": "istanbul",
+   "pin_checked": "2026-12-07"
   },
   "fccf88aa-a3c5-450f-8f16-1df90044c47f": {
    "outcome": "added",
@@ -10335,6 +10341,38 @@
    "lon": 29.01118055,
    "extras": 0,
    "pin_checked": "2026-12-07"
+  },
+  "7786c79f-ef27-4746-a3e3-fa6ec5ea9911": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "cfec9156-b81c-4650-b256-d28111531bf6": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "35bbd61a-327b-4a80-81eb-f2cbee07badd": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "b7d99b09-f879-4966-b389-2cc895572492": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "bab7a6de-2235-4385-b1a9-d944008eb8df": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "a2901909-5cbc-4a06-92fd-c80e6904d13e": {
+   "outcome": "lead",
+   "date": "2026-12-07"
+  },
+  "147f202a-c072-4056-8515-3ba2c8470a13": {
+   "outcome": "lead",
+   "date": "2026-12-07"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

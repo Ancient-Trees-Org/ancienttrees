@@ -1270,6 +1270,22 @@
     "species": "White Fig and Banyan Fig"
    }
   },
+  "40413dcc-d238-4fba-877d-6a3ceea9b805": {
+   "seen_at": "2026-12-07T07:47:22",
+   "tree": "istanbul/ist_019",
+   "values": {
+    "age": "200 years",
+    "girth_cm": null,
+    "lat": 41.152517,
+    "lng": 29.1992,
+    "months": [
+     12
+    ],
+    "name": "A tree in Beykoz",
+    "note": "c2d50414b61838a7",
+    "species": null
+   }
+  },
   "40b57e0b-fc77-4f71-affd-50f82641ab10": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bristol/bri_023",
@@ -2908,6 +2924,22 @@
     "species": null
    }
   },
+  "9278c214-7508-464f-8127-91f5a2fd2d51": {
+   "seen_at": "2026-12-07T07:47:22",
+   "tree": "istanbul/ist_016",
+   "values": {
+    "age": "150 years",
+    "girth_cm": null,
+    "lat": 40.975945,
+    "lng": 29.63193,
+    "months": [
+     12
+    ],
+    "name": "A tree in Sile",
+    "note": "dc486cd6b38ec976",
+    "species": null
+   }
+  },
   "92fac7a0-332e-4b6b-8d54-463b3e592c17": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "castlemorton/ctm_001",
@@ -3180,6 +3212,22 @@
     "species": "Common Fig"
    }
   },
+  "a295c899-6db5-4990-8a43-a5163e3b749a": {
+   "seen_at": "2026-12-07T07:47:22",
+   "tree": "istanbul/ist_018",
+   "values": {
+    "age": "400 years",
+    "girth_cm": null,
+    "lat": 41.184955,
+    "lng": 29.185637,
+    "months": [
+     12
+    ],
+    "name": "A tree in Beykoz",
+    "note": "6b251701da556bf7",
+    "species": null
+   }
+  },
   "a29ed9d7-1555-4579-ad0a-759824034cf3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "cassano-dadda/cda_001",
@@ -3369,6 +3417,22 @@
     ],
     "name": "A tree near Przybudki",
     "note": null,
+    "species": null
+   }
+  },
+  "aa612017-0036-4725-b7cd-0ab3289a9e01": {
+   "seen_at": "2026-12-07T07:47:22",
+   "tree": "istanbul/ist_015",
+   "values": {
+    "age": "300 years",
+    "girth_cm": null,
+    "lat": 41.17287,
+    "lng": 29.005797,
+    "months": [
+     12
+    ],
+    "name": "A tree in Istanbul",
+    "note": "282bb979e512db10",
     "species": null
    }
   },
@@ -4367,6 +4431,22 @@
     "name": "Forked European Beech near St Ives, Bingley",
     "note": null,
     "species": "European Beech"
+   }
+  },
+  "cd31e37b-76a7-4830-ac62-9f80098d96b6": {
+   "seen_at": "2026-12-07T07:47:22",
+   "tree": "istanbul/ist_017",
+   "values": {
+    "age": "250 years",
+    "girth_cm": null,
+    "lat": 40.949728,
+    "lng": 29.643997,
+    "months": [
+     12
+    ],
+    "name": "A tree in Gebze",
+    "note": "c7d474e8b589a2ac",
+    "species": null
    }
   },
   "ce8ed8fd-2125-4c9a-ae9a-9cc6b2ad0995": {
