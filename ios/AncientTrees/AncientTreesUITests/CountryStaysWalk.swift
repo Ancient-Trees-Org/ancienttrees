@@ -4,7 +4,7 @@ import XCTest
 /// bij mij nog niet blijven staan", after the server took the flag again).
 /// The editor filled its name and country in a .task on the Form, and the
 /// Country picker pushes its list over that Form, so coming back ran the task
-/// again and put the old country back before Save. This picks "Don't show"
+/// again and put the old country back before Save. This picks Belgium
 /// over a profile that has NL and checks the row still says so on return.
 final class CountryStaysWalk: XCTestCase {
     override func setUpWithError() throws {
@@ -25,20 +25,23 @@ final class CountryStaysWalk: XCTestCase {
         XCTAssertTrue(Self.says(row, "Netherlands"), "the row does not start on the saved country")
         row.tapWhenSettled()
 
-        // The list opens on the chosen country (2026-11-26, iOS Settings'
-        // Region list), so "Don't show" at its top is a scroll away.
-        XCTAssertTrue(app.searchFields["Search countries"].waitForExistence(timeout: 10), "the country list did not open")
-        let none = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Don't show")).firstMatch
-        for _ in 0..<12 where !none.exists { app.swipeDown() }
-        XCTAssertTrue(none.waitForExistence(timeout: 5), "the list has no Don't show at its top")
-        // Settled first: a tap while the list still glides after the swipes
-        // lands on whatever row is passing (CI's slower iOS 26 runner).
-        none.tapWhenSettled()
+        // Picked through the search, one row and no scrolling (2026-12-07:
+        // up to twelve swipes for "Don't show" at the top, then a tap on a
+        // list still gliding, failed three ways on CI's iOS 26 runner: no
+        // Don't show found, or a tap that never left the list). Any other
+        // country than the saved one tests the same thing.
+        let search = app.searchFields["Search countries"]
+        XCTAssertTrue(search.waitForExistence(timeout: 10), "the country list did not open")
+        search.tap()
+        search.typeText("Belgium")
+        let pick = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Belgium")).firstMatch
+        XCTAssertTrue(pick.waitForExistence(timeout: 10), "the search found no Belgium")
+        pick.tapWhenSettled()
 
         XCTAssertTrue(row.waitForExistence(timeout: 20), "the list did not go back to the editor")
         // Long enough for an appearance task to have run again.
         sleep(3)
-        XCTAssertTrue(Self.says(row, "Don't show"),
+        XCTAssertTrue(Self.says(row, "Belgium"),
                       "coming back from the list put the old country back: \(row.label) / \(String(describing: row.value))")
     }
 

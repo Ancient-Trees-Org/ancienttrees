@@ -61,16 +61,26 @@ final class BackKeepsPlaceWalk: XCTestCase {
                 .prefix(8).map { "\(Int($0.frame.minY))" }.joined(separator: ",")
             return XCTFail("no tile in view after scrolling; tops: \(frames)")
         }
-        let label = a.label, before = a.frame.minY
+        let label = a.label, before = a.frame.minY, column = a.frame.minX
         XCTAssertFalse(label.isEmpty, "the tile has no label to find it again by")
         a.tap()
         sleep(2)
         back(app)
         sleep(2)
-        let again = app.descendants(matching: .any).matching(identifier: id)
-            .matching(NSPredicate(format: "label == %@", label)).firstMatch
-        XCTAssertTrue(again.waitForExistence(timeout: 5), "the tile is gone after Back")
-        XCTAssertEqual(again.frame.minY, before, accuracy: 2,
-                       "Back moved the Feed: the tile stood at \(before), now at \(again.frame.minY)")
+        // Found again by name AND column: two photographs of one tree carry the
+        // same label, and the first of them stood a row higher (scheduled run
+        // 47713924931, 2026-12-06: "stood at 189.0, now at 91.5", the night a
+        // reader shared several Istanbul trees twice). The tapped tile is the
+        // one in its own column nearest where it was.
+        let same = app.descendants(matching: .any).matching(identifier: id)
+            .matching(NSPredicate(format: "label == %@", label))
+        XCTAssertTrue(same.firstMatch.waitForExistence(timeout: 5), "the tile is gone after Back")
+        let tops = same.allElementsBoundByIndex
+            .filter { abs($0.frame.minX - column) <= 2 }
+            .map(\.frame.minY)
+        let now = tops.min { abs($0 - before) < abs($1 - before) }
+        XCTAssertNotNil(now, "no tile of that name in its column after Back")
+        XCTAssertEqual(now ?? -1, before, accuracy: 2,
+                       "Back moved the Feed: the tile stood at \(before), now at \(now ?? -1)")
     }
 }
