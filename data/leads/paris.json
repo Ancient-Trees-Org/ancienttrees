@@ -208,6 +208,53 @@
       "latitude": 48.87408216,
       "longitude": 2.25916497,
       "reason": "Register 2009236, 410 cm, 21 m (sheet 397 cm, 16 m), planted 1910. No sign it is alive (lifecheck NONE, no Commons or iNaturalist hit). Access unresolved: paris.fr says part of the Tir aux Pigeons wooded site remains closed to the public and the grounds were long a private sports club; the register point could not be placed inside the open part. Needs a photograph or access source."
+    },
+    {
+      "id": "par_030",
+      "name": "The Horse Chestnut of Square Louise Michel",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "roughly 125 years",
+      "age_min": 115,
+      "age_max": 135,
+      "girth_cm": 370,
+      "location": {
+        "address": "6 Place Saint Pierre",
+        "latitude": 48.884471602947016,
+        "longitude": 2.343107759067453,
+        "neighbourhood": "Square Louise Michel, below the Sacre-Coeur, 18th arrondissement"
+      },
+      "story": "The best-known figure for this chestnut is forty centimetres out of date. Two published accounts of the garden give it a trunk of 330 centimetres; the city register now measures 370. Nothing has gone wrong. The tree kept growing while the paperwork stood still, which is the most cheerful sort of disagreement between sources.\n\nIt was planted in 1902, and the register and both accounts agree on that, which makes it one of the better-dated trees on this page. In 1902 the basilica above it was a building site: work on the Sacre-Coeur ran from 1875 to 1914, so the chestnut spent its first dozen years growing under scaffolding and cranes. The garden itself arrived later still, laid out in 1927.\n\nHorse chestnuts are the most familiar tree on this list and the most taken for granted. This one is 21 metres tall under a broad even crown, and it does the two things the species is loved for on schedule: white flower spikes standing upright all over it in May, conkers split out of their green cases on the path in September.\n\nOne correction to the name Paris gives it. The marronnier d'Inde is not from India and not from here either. It came out of the mountains of the Balkans in the sixteenth century, and Europe has been planting it in squares ever since.",
+      "verified_sources": [
+        "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arbresremarquablesparis (register_id 112503: Aesculus hippocastanum, girth 370cm, height 21m, Square Louise Michel)",
+        "https://fr.wikipedia.org/wiki/Square_Louise-Michel_(Paris) and https://www.pariszigzag.fr/insolite/lieux-insolites/square-louise-michel-montmartre/ (both cite this Marronnier d Inde: 20m tall, 3.30m circumference, planted 1902; pariszigzag piece last updated 28 November 2024)",
+        "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/112503.pdf"
+      ],
+      "access": "Free, public municipal garden (Square Louise Michel), open standard Paris park hours and closed at night",
+      "transport": "Anvers (Metro 2) or Abbesses (Metro 12), 5-8 min walk up the Butte Montmartre",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "how_to_recognise": "A broad even crown 21 m tall, in the same terraced garden as the plane and the wingnut.",
+      "curation_status": "ai_generated",
+      "location_precision": "confirmed",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "label": "May, when it flowers",
+        "kind": "flowers"
+      },
+      "height_m": 21.0,
+      "verify_notes": "Height 21.0 m from the paris-arbres-remarquables register, matched on our own pin (0 m away). 2026-12-06 reader judge: a reader sent a photograph through the app for this tree (sighting 309768e5, coordinate = our own pin, no fix, no note) showing a large, recently cut stump in a mulched bed by a lamp post, the Sacre-Coeur and the Place Saint-Pierre carousel behind. Not tied to this tree: the City of Paris tree-work programmes list fellings in Square Louise Michel in April-May 2025 (a robinia and a maple) and May 2026 (a robinia, willow, beech, fig and sophora), no horse chestnut named. Unconfirmed; a second account or a photograph of the empty spot retires it the same day.",
+      "official_register": {
+        "name": "Arbres remarquables de Paris (Ville de Paris), no. 112503",
+        "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/112503.pdf"
+      },
+      "removed": "2026-12-07",
+      "removed_reason": "a reader's photograph at the tree shows a large cut stump (sighting 309768e5, 2026-12-06); felled"
     }
   ],
   "blocked": [

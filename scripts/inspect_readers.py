@@ -110,6 +110,20 @@ def is_duplicate(j):
     return bool(re.search(r"\bduplicate\b|companion row", j.get("reason") or "", re.I))
 
 
+OBVIOUS = ("not_public", "not_theirs", "wrong_subject", "wrong_tree", "dead", "inappropriate")
+SOFT = ("not_special", "doubt_location", "doubt_photo", "doubt_info", "bad_frame", "no_location")
+
+
+def obvious_hold(j):
+    """A hold whose reason names a closed fact (not reachable, not their
+    photograph, not this tree, dead) and no judgement call."""
+    if j.get("verdict") not in ("hold", "reject"):
+        return False
+    why = (j.get("reason") or "").lower()
+    has = lambda code: re.search(r"(?<![a-z_])%s(?![a-z_])" % code, why)  # noqa: E731
+    return any(has(c) for c in OBVIOUS) and not any(has(c) for c in SOFT)
+
+
 def selection(include_answered=False, live=None, fresh_days=2):
     """[(sighting id, judgement row, how many sightings of the same tree)],
     strangers only, one row per tree, newest first as judgements.json keeps them.
@@ -164,6 +178,14 @@ def selection(include_answered=False, live=None, fresh_days=2):
         # tips waiting for a spot, two app rows the reader took back). Those
         # are the run's work; his eye goes to a photograph or a reader's words.
         if not include_answered and not j.get("photo") and not (j.get("reader_note") or "").strip():
+            continue
+        # AN OBVIOUS HOLD IS NOT HIS TO SEE (Hidde, 2026-12-07, on a woodland
+        # behind university guards, a plane in a military zone, a printed
+        # picture, a dead tree and a stump: "you didnt need my opinion for
+        # these right? please learn from this"). His eye goes where the run
+        # may have been too strict (not_special, a doubt, a bad frame); a hold
+        # on a closed fact stands without him.
+        if not include_answered and obvious_hold(j):
             continue
         key =((j.get("tree") or sid).lower(), (j.get("city") or "").lower())
         if key in by_tree:

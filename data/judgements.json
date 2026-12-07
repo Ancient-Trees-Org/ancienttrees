@@ -644,8 +644,8 @@
    "measure": null,
    "verdict": "hold",
    "reason": "A fine oak by a woodland track, but the reader says the woodland is behind university guards: not_public, standard mail asks whether it can be seen from a path.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "deze kan niet en hoef je niet te vragen obvious toch?",
+   "agreed": true,
    "shown": [
     "2026-12-07"
    ]
@@ -700,8 +700,8 @@
    },
    "verdict": "hold",
    "reason": "A great Oriental plane, but the reader says it stands inside a military zone: not_public, standard mail asks whether it can be seen from outside.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "zelfde voor de volgende (kan niet, obvious)",
+   "agreed": true,
    "shown": [
     "2026-12-07"
    ]
@@ -748,7 +748,10 @@
    "verdict": "hold",
    "reason": "not_theirs: looked at the photograph, a phone shot of a printed picture (halftone dots, paper sheen) of a crown behind a fence; someone else's photograph, so it stays off the page. Sent only into the reader's collection, so there is no row to reply to.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "sight:402c7516-50fe-4f3e-a776-0a33c16e12ca",
@@ -1088,8 +1091,8 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Photograph viewed: the ivy-smothered, largely dead crown of a multi-stemmed tree rising out of scrub near Cimadolmo, no note, no name, no size cue. An ordinary dying hedgerow tree; held not_special.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "looks very dead",
+   "agreed": true,
    "shown": [
     "2026-12-07"
    ]
@@ -1349,8 +1352,8 @@
    },
    "verdict": "hold",
    "reason": "Photograph viewed: no tree in frame, a large cut stump by the carousel below the Sacre-Coeur. Rejected as a photo. Paris felled other species in Square Louise Michel in 2025 and May 2026; the coordinate is our own pin, so the stump is not tied to par_030. Tree kept, noted in verify_notes; a second account retires it.",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "take off obviously, you didnt need my opinion for these right?",
+   "agreed": true,
    "shown": [
     "2026-12-07"
    ]

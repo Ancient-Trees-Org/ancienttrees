@@ -209,6 +209,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-07, scripts/retire.py: a reader's photograph at the tree shows a large cut stump (sighting 309768e5, 2026-12-06);
+  ["paris", "horse-chestnut-of-square-louise-michel"],
   // 2026-12-05, scripts/retire.py: Reported dead or gone on 2026-12-05 (report 1000187) by the same reader who sent the tree,
   ["chiang-mai", "bodhi-tree-at-sunset"],
   // 2026-12-01, scripts/retire.py: felled: reader report 1000175 ('Tree got cut down') and a reader's photograph of 2026-12-0

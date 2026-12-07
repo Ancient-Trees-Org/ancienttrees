@@ -13,6 +13,10 @@ A lead with `status: "lead"` and no `hold` is WAITING, whatever its `why` says. 
 
 Look at every photograph with Read before you decide. Never judge one blind; if a file is missing, leave that tree for the next run and say so in LOG.md.
 
+**An obvious hold is yours, never Hidde's** (Hidde, 2026-12-07, on a woodland behind university guards, a plane in a military zone, a printed picture, a dead hedgerow tree and a stump: "you didnt need my opinion for these right? please learn from this"). Every hold and reject names its code from the closed list in its verdict reason (`not_public`, `not_theirs`, `wrong_subject`, `dead`, ...): his inspect page leaves out a hold on a closed fact (`inspect_readers.obvious_hold()`) and shows him only judgement calls (`not_special`, a doubt, `bad_frame`). A tree that is plainly dead in the photograph is `dead`, never `not_special`.
+
+**A reader's photograph of a stump or a felled trunk at one of our trees retires that tree the same run** (same day, the Square Louise Michel chestnut, held "until a second account"): the photo at the spot is the evidence; `retire.py <city> <id> --reason "a reader's photograph at the tree shows a stump (sighting <id>)"`. Only when the photo could be another trunk (no GPS near our pin, other trees felled nearby on a different spot) does it wait.
+
 ## Copyright notices, first
 
 `python3 scripts/copyright_claims.py --open` before anything else (Hidde, 2026-12-06, after a warning about photo-claim agencies: "timmer dit traject echt helemaal goed dicht"). A notice is somebody saying a photograph on the site is theirs; the terms promise it comes off within a day, and our hosting protection holds only while we act fast. So the photograph goes first and the judging after, whoever sent it and however unlikely the claim looks:
