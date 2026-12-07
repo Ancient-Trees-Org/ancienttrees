@@ -2,45 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-09-27T16:53:17+00:00",
-   "date": "2026-09-27",
-   "run_id": "36334868654",
-   "minutes": 120.0,
-   "minutes_basis": "wall clock: the agent wrote no duration, which usually means the job was cancelled at its timeout",
-   "attempts": 1,
-   "turns": null,
-   "denials": null,
-   "denials_source": "NOT FOUND; result keys were: ",
-   "ended": "cut off at the cap, no result record",
-   "tokens": null,
-   "claims_held": [
-    "_famous-spain",
-    "_famous-france"
-   ],
-   "commits": 6,
-   "cities_touched": 4,
-   "cities": [
-    {
-     "city": "bosaca",
-     "trees": 1
-    },
-    {
-     "city": "liernu",
-     "trees": 1
-    },
-    {
-     "city": "lozorno",
-     "trees": 1
-    },
-    {
-     "city": "viroflay",
-     "trees": 1
-    }
-   ],
-   "trees": 4,
-   "logged": true
-  },
-  {
    "started": "2026-09-27T18:54:45+00:00",
    "date": "2026-09-27",
    "run_id": "36338905098",
@@ -15427,6 +15388,30 @@
    "commits": 4,
    "cities_touched": 0,
    "cities": [],
+   "trees": 0,
+   "logged": true
+  },
+  {
+   "started": "2026-12-07T03:50:17+00:00",
+   "date": "2026-12-07",
+   "run_id": "47744869945",
+   "minutes": 6.9,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 78,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 472991,
+   "claims_held": [],
+   "commits": 5,
+   "cities_touched": 1,
+   "cities": [
+    {
+     "city": "leipzig",
+     "trees": 0
+    }
+   ],
    "trees": 0,
    "logged": true
   }
