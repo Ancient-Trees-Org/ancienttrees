@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: one mail reply filed, nothing else waiting
+
+- **Nothing changed on the site.** A Bentivoglio reader replied to our fix mail to say adding a tree in the app works now. Filed `handled` (feedback 2287), and marked done in reader_words since it holds nothing to quote.
+- Nothing else waited: no copyright notices, queued photographs, readers' trees, reports, doubting notes, reader edits or tips. The 33 open leads in _sightings.json are still our own test photographs (`mine`).
 ## 2026-12-07 reader judge: two trees in Ciudad Victoria, Mexico, are live
 
 - **New place: ciudad-victoria, with two trees from one reader**, in and beside Paseo Méndez (the park was named from OpenStreetMap at the pins). Two trees is enough for a place page, so it has intro, question fields and three FAQ. City names were looked up with city_names.py.

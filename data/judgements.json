@@ -1042,6 +1042,26 @@
    "agreed": null
   },
   {
+   "id": "sight:fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): one massive furrowed trunk beside the running path in Paseo Méndez; lead photograph of ciudad-victoria/cvi_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/fafd56a7-78ff-4f0d-9a2a-550ebc6a4895.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): two very tall trees over a low wall seen from the Paseo Méndez footpath; lead photograph of ciudad-victoria/cvi_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
@@ -40143,26 +40163,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",
-   "seen": "2026-12-07",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-07 (reader judge): one massive furrowed trunk beside the running path in Paseo Méndez; lead photograph of ciudad-victoria/cvi_001.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",
-   "seen": "2026-12-07",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/fafd56a7-78ff-4f0d-9a2a-550ebc6a4895.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-07 (reader judge): two very tall trees over a low wall seen from the Paseo Méndez footpath; lead photograph of ciudad-victoria/cvi_002.",
    "hidde": null,
    "agreed": null
   }
