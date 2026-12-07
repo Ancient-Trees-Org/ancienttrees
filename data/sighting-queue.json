@@ -1,53 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-07",
- "queue": [
-  {
-   "sighting_id": "a619c2c0-bfa4-4e89-966f-6cffa9c7b059",
-   "user_id": "p_b411fdc6cd3d1a6d15f76de6",
-   "tree_id": "sal_001",
-   "city_slug": "santalfio",
-   "city": "Sant'Alfio",
-   "tree_name": "The Hundred-Horse Chestnut",
-   "match": "app",
-   "distance_m": 0,
-   "mine": false,
-   "current_photo": "approved",
-   "current_source": "contributor",
-   "tree_species": "Sweet Chestnut (Castanea sativa)",
-   "recognise": "You can recognise it by its three great stems, once taken for three separate chestnuts, all growing from one root. It stands on the slope above Sant'Alfio, up a few steps from the entrance.",
-   "tree_girth_cm": 2200,
-   "tree_height_m": 22,
-   "story": "What looks like three enormous chestnuts on the slope above Sant'Alfio is one tree. The original trunk split long ago, and the three stems left standing, 10.5, 23 and 23.6 metres round, all grow from a single root system. A study by CREA, Italy's agricultural research council, put the whole thing at roughly 2,200 years old in 2022. Earlier estimates, part folklore and part botany, ran as high as 4,000.\n\nThe name comes from a story. A queen was caught in a storm on Etna with a hundred mounted knights, and the entire company is said to have sheltered under this one canopy. In 1780 someone arrived with a tape and reported 57.9 metres around, though that measurement took in the branches. The reg",
-   "name": "The Hundred-Horse Chestnut",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-07",
-   "photo_path": "p_b411fdc6cd3d1a6d15f76de6/A619C2C0-BFA4-4E89-966F-6CFFA9C7B059.jpg",
-   "long_edge": 1600,
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 37.750183,
-   "longitude": 15.130367,
-   "file": "out/sightings/a619c2c0-bfa4-4e89-966f-6cffa9c7b059.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 120.7,
-    "contrast": 46.1,
-    "colour": 0.23,
-    "blown": 0.0,
-    "dark": 0.0,
-    "subject": 120.7,
-    "subject_colour": 0.23
-   },
-   "vouched": null,
-   "rank": 1,
-   "worth": "the tree already has one: ship this only if it is better"
-  }
- ]
+ "queue": []
 }
