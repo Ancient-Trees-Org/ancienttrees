@@ -1,4 +1,4 @@
-To: nick.hobbs@icloud.com (reply in his thread, to his answer on our not_public mail of 2026-12-07 11:09)
+To: Nick (Istanbul) (reply in his thread, to his answer on our not_public mail of 2026-12-07 11:09)
 Subject: Re: (our standard not_public mail, the oak in the lakeside woodland)
 audience: app user (Istanbul ambassador)
 thread-read: 2026-12-07, our last mail (standard, signed Ancient Trees) asked whether the oak can be seen from a street or path; he answered it can only be accessed "unofficially".
