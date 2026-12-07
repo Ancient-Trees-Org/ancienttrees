@@ -16770,6 +16770,43 @@
    "seen": "2026-12-06",
    "hold": "not_public",
    "judged": "2026-12-06"
+  },
+  {
+   "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
+   "user_id": "p_df30ba079110672de65f3d33",
+   "mine": false,
+   "name": "Moreton Bay Fig near Brisbane",
+   "unsure_among": null,
+   "species": "Moreton Bay Fig",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A sweet family of gallahs (/ɡəˈlɑː/; Eolophus roseicapilla; pink and grey cockatoo; galah cockatoo; rose-breasted cockatoo) can be found grazing in the shade beneath this enormous fig.",
+   "latitude": -27.5568901319074,
+   "longitude": 152.958663333108,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df30ba079110672de65f3d33/5F8C7E20-07A5-4A6D-BB4C-F6CCDB4809D3.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-1.jpg",
+    "out/sightings/5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-2.jpg",
+    "out/sightings/5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "A huge spreading fig in Monier Road Park, Darra: dome crown far wider than tall, dozens of fused stems and aerial roots, galahs on the lawn. Somewhat special, photographs, hand-placed pin inside a named public park: live.",
+   "seen": "2026-12-07",
+   "published_as": "brisbane/bne_024",
+   "judged": "2026-12-07"
   }
  ]
 }

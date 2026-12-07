@@ -2,11 +2,11 @@
   "city": "Brisbane",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Walter Hill planted most of what's on this page. Appointed first curator of Brisbane's City Botanic Gardens in 1855, he spent three decades filling it with trees that were experiments as much as ornament, among them the tree that started Australia's macadamia industry. Thirteen of these twenty-two stand inside that garden; the rest scatter across a CBD traffic island, Newstead Park, a Toowong corner, a Milton street corner, a Manly West road reserve, a Paddington park and an eastern-suburbs street corner where a poinciana flames red in early summer. All twenty-two are free and unfenced.",
+  "intro": "Walter Hill planted most of what's on this page. Appointed first curator of Brisbane's City Botanic Gardens in 1855, he spent three decades filling it with trees that were experiments as much as ornament, among them the tree that started Australia's macadamia industry. Thirteen of these twenty-three stand inside that garden; the rest scatter across a CBD traffic island, Newstead Park, a Toowong corner, a Milton street corner, a Manly West road reserve, a Paddington park, a park in Darra and an eastern-suburbs street corner where a poinciana flames red in early summer. All twenty-three are free and unfenced.",
   "meta_description": "Brisbane's old trees cluster in the City Botanic Gardens: the tree that founded Australia's macadamia industry, a banyan 49 metres round, a 45m Cook Pine.",
   "question_meta": "Brisbane's oldest tree is a macadamia planted from 1858 trials in the City Botanic Gardens. Where it stands, and 21 more of the city's oldest trees.",
   "question_answer": "The oldest tree in Brisbane is the Macadamia Nut Tree in the City Botanic Gardens, at the southern end of the rainforest section near Alice Street. Walter Hill, the gardens' first curator, began trialling the nut here in 1858 using seed brought from Gympie, and the tree that grew from those trials is still standing: roughly 165 years old, 17 metres tall, a metre through the trunk. The National Trust of Australia's significant tree database and a State Library of Queensland account independently record it as the first macadamia brought into cultivation anywhere, and popular sources go further, calling it the oldest cultivated macadamia alive and the starting point of a crop now grown commercially across four continents. That wider claim rests on secondary sources rather than the two-source bar this page applies to age itself, but nothing found contradicts it. The next oldest tree here is close behind: Prince Albert's Cook Pine, planted in 1868 and now the tallest tree in the gardens at 45 metres, though its estimated age band (roughly 158 years) sits below the macadamia's.",
-  "question_context": "This page draws on the National Trust of Australia's Significant Tree Database and, for several entries, the State Library of Queensland, both describing work under Walter Hill, the City Botanic Gardens' first curator from 1855. Thirteen of the 22 trees here stand inside that garden; one more, the Eagle Street Fig Trees, is a kilometre north on a traffic island, planted in 1889. Three stand three kilometres upriver in Newstead Park, led by the Talking Tree, which predates Newstead House beside it. One, a memorial crow's ash in Toowong, was planted in September 1924 by a council abolished the next year, one stands on a Milton street corner, and the furthest out, a Bunya pine, marks a farm and cannery site in Manly West, 14km from the centre. Most carry only one directly-verified source, so their planting dates are that source's account rather than independently corroborated, and the page says so on each. The Macadamia Nut Tree's 1858 date comes from when Hill's trials began rather than a single measured planting day, which is why its age is a band. A reader added a poinciana in the eastern suburbs. See all 22 on the Brisbane page.",
+  "question_context": "This page draws on the National Trust of Australia's Significant Tree Database and, for several entries, the State Library of Queensland, both describing work under Walter Hill, the City Botanic Gardens' first curator from 1855. Thirteen of the 23 trees here stand inside that garden; one more, the Eagle Street Fig Trees, is a kilometre north on a traffic island, planted in 1889. Three stand three kilometres upriver in Newstead Park, led by the Talking Tree, which predates Newstead House beside it. One, a memorial crow's ash in Toowong, was planted in September 1924 by a council abolished the next year, one stands on a Milton street corner, and the furthest out, a Bunya pine, marks a farm and cannery site in Manly West, 14km from the centre. Most carry only one directly-verified source, so their planting dates are that source's account rather than independently corroborated, and the page says so on each. The Macadamia Nut Tree's 1858 date comes from when Hill's trials began rather than a single measured planting day, which is why its age is a band. Readers added a poinciana and a spreading Darra fig. See all 23 on the Brisbane page.",
   "faq": [
     {
       "q": "What is the oldest tree in Brisbane?",
@@ -14,7 +14,7 @@
     },
     {
       "q": "Are these trees free to visit?",
-      "a": "Yes, all 22. Thirteen stand inside the City Botanic Gardens, a free public park open daily with no gate and no ticket. One more, the Eagle Street Fig Trees, grows on a small public reserve where Eagle, Elizabeth and Creek Streets meet, also free and open at all hours. Three stand in Newstead Park, free parkland with no ticket, though the Newstead House museum beside them is separately ticketed. One, a memorial crow's ash in Toowong, stands on an open street corner. A heritage-listed fig stands on a Milton street corner. The furthest out, a Bunya pine, stands on a public road reserve in Manly West. A fig a reader sent us stands in Neal Macrossan Park, a public park in Paddington. A royal poinciana a reader sent us stands on a grassed street corner in the eastern suburbs, seen from the footpath."
+      "a": "Yes, all 23. Thirteen stand inside the City Botanic Gardens, a free public park open daily with no gate and no ticket. One more, the Eagle Street Fig Trees, grows on a small public reserve where Eagle, Elizabeth and Creek Streets meet, also free and open at all hours. Three stand in Newstead Park, free parkland with no ticket, though the Newstead House museum beside them is separately ticketed. One, a memorial crow's ash in Toowong, stands on an open street corner. A heritage-listed fig stands on a Milton street corner. The furthest out, a Bunya pine, stands on a public road reserve in Manly West. A fig a reader sent us stands in Neal Macrossan Park, a public park in Paddington. A royal poinciana a reader sent us stands on a grassed street corner in the eastern suburbs, seen from the footpath. Another fig a reader sent us stands in Monier Road Park, a public park in Darra."
     },
     {
       "q": "Can I see them all in one walk?",
@@ -855,6 +855,90 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "bne_024",
+      "name": "The Fig of Monier Road Park",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "location": {
+        "address": "Monier Road Park, Darra, Brisbane (the pin marks the area; the exact spot in the park is not known yet)",
+        "latitude": -27.5568901319074,
+        "longitude": 152.958663333108,
+        "neighbourhood": "Darra"
+      },
+      "story": "A reader sent us this fig from Monier Road Park in Darra, in Brisbane's south-west, and wrote that a family of galahs \"can be found grazing in the shade beneath this enormous fig.\" Their photographs show both: four pink and grey cockatoos picking over the grass, and the fig above them.\n\nSeen from the lawn, the crown is a single dome of glossy leaves far wider than the tree is tall. Underneath, it is something else. There is no one trunk. Dozens of stems, some thick as a body and some thin as rope, stand together where aerial roots dropped from the branches, reached the soil and thickened into new trunks. Long limbs run out almost level from the middle, and the ground around them is a raised mound of roots and fallen leaves.\n\nThe reader knows it as a Moreton Bay fig, the great fig of the Queensland coast. We have no age, girth or planting record for it, and our pin marks the park rather than the tree itself. If you know its story, tell us here.",
+      "how_to_recognise": "A lone fig on an open lawn whose low dome of glossy leaves is far wider than it is tall, standing on a mound of roots with dozens of stems and hanging roots fused together in place of a single trunk.",
+      "verified_sources": [],
+      "access": "Free, in Monier Road Park, Darra, a public park. Our pin marks the area of the park the reader placed it in, not the tree itself.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
+        "date": "2026-12-07",
+        "note": "Placed by hand on the map by the reader who sent it; inside Monier Road Park (OpenStreetMap). It marks the area, not the trunk."
+      },
+      "found_by_reader": {
+        "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bne_024-the-fig-of-monier-road-park-5f8c7e20-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1098,
+        "source": "contributor",
+        "contributor_user_id": "p_df30ba079110672de65f3d33",
+        "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-07",
+          "why": "the whole dome-shaped crown and its base in one frame; the panorama from under the crown bends the tree"
+        }
+      },
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3, 2026-12-07, through the app). Photographs viewed: a wide panorama from under the crown of a huge evergreen fig on a mown lawn, its short trunk a cluster of fused stems and hanging roots on a broad mound of bare earth and roots, long level limbs reaching out on all sides, a hall and gum trees behind, bright daylight, colour. Further photographs show the whole dome-shaped crown against a blue sky, and the fused stems and roots with four galahs on the grass. Live under the closed list for a reader's tree (Hidde, 2026-11-17). Pin hand-placed (location_kind 'placed'), so approximate; it falls inside Monier Road Park, Darra (OpenStreetMap). The reader's own figures: name 'Moreton Bay Fig near Brisbane' (place is the app's guess), species 'Moreton Bay Fig', no age, no girth. Species is the reader's identification; the leaves are broad and glossy and a rubber fig (Ficus elastica) cannot be ruled out from the photographs. Every figure not in verified_sources is stated as theirs.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bne_024-fig-of-monier-road-park.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 694,
+          "source": "contributor",
+          "contributor_user_id": "p_df30ba079110672de65f3d33",
+          "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a wide panorama from under the crown of a huge evergreen fig on a mown lawn, its short trunk a cluster of fused stems and hanging roots on a broad mound of bare earth and roots, long level limbs reaching out on all sides, a hall and gum trees behind, bright daylight, colour. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bne_024-the-fig-of-monier-road-park-5f8c7e20-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_df30ba079110672de65f3d33",
+          "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bne_024-the-fig-of-monier-road-park-5f8c7e20-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_df30ba079110672de65f3d33",
+          "sighting_id": "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

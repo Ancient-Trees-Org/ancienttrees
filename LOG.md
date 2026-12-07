@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 reader judge: a great fig in Darra, Brisbane, live with all four photographs
+
+New on the site: brisbane/bne_024, The Fig of Monier Road Park, a reader's tree from the app. It is a huge spreading fig with a dome crown far wider than tall and dozens of fused stems and aerial roots, with galahs on the lawn in two photographs. All four of their photographs are on the page. The whole-crown view leads; the panorama from under the crown goes to the gallery (lead_photo --swap). The pin was placed by hand, so it is approximate; it falls inside Monier Road Park, Darra (OpenStreetMap). The species is the reader's word, Moreton Bay fig. verify_notes says a rubber fig cannot be ruled out from the leaves. The Brisbane intro, question_context and FAQ now count 23. No copyright notices, reports, note checks, edits, open feedback or reader words were waiting. For Hidde: nothing.
+
 ## 2026-12-07 night run (fourth restart): nothing left a run may do
 
 Shipped 0 trees. Pulled; no claims; leads.py --ready 0; reader_words 0 waiting; recognise --stuck empty; no open rows in data/code-audit.json; pagegaps only species and park intros behind the strict cut (no traction value). Own research paused. health.py exit 1 only on iOS: the 21:17 run failed in ScreenDepthTests, a session's work in progress, a newer run was still going; needs a Mac. For Hidde: nothing new.
