@@ -1,4 +1,12 @@
 # LOG
+## 2026-12-07 session: iOS CI steadied for build 49
+
+- **Two flaky iPhone tests steadied** (no app change). They had kept ios.yml red since the night of 12-06, which blocks release.py.
+  - BackKeepsPlaceWalk now finds the tapped tile again by its name and its column. Two photographs of one tree share a name, and that night the test read the copy one row higher.
+  - CountryStaysWalk picks a country through the search instead of twelve swipes and a tap on a list that was still scrolling.
+- Both pass locally on iOS 18.6. The push run before these fixes was already fully green.
+- **Local note**: the iOS 26.5 SE simulator on the Mac hangs at app start in CLLocationManager's authorizationStatus (locationd does not answer, even after an erase). The iOS 18.6 one works. This is the simulator, not the app.
+- **For Hidde**: once this run is green, build 49 can be archived. It carries the Account crash fix, the Followers +, swipe-up on a pin's card and Which one is it.
 ## 2026-12-07 session: the search answers again after a city picked on the map
 
 - **Fixed on the website**: after picking a city in the search on the map (/explore, then London), the header search showed no results at all, so a second search (Australia) could not be clicked. Hidde found it. The map page's own copy of the search script wired the header field, and the soft swap to the city removed those listeners. Now the field's wiring is kept across the swap, and the swap wires any search field it brings in (search-form.ts, soft-nav-js.ts).
