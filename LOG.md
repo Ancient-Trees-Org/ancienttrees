@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 session: Android build 11 sent to Google's review for the closed test
+
+Hidde chose to release on the overnight check's evidence (no Android phone to test on himself). Build 10 was uploaded first, but Play's review step showed it would drop 366 device models that build 9 supported: the new in-app camera's CAMERA permission implied a required rear autofocus camera. Build 11 declares the camera not required (AndroidManifest.xml; aapt2 badging shows camera, camera.any and camera.autofocus all not-required), and Play then showed no device lost (8,834 phones, 5,425 tablets). Build 10 sits unused in Play's library. Build 11 (out/play/ancient-trees-0.1.0-11.aab, the app code of the release check plus that manifest line) went to review at about 07:30, full rollout to the Alpha testers, English release notes. Reviews usually take hours to a few days. Once Play shows it released: add 11 to data/android-releases.json (not before, or bug_fixed_mail.py tells readers too early) and watch `app_crashes.py --open` for Android build 11, the camera on real phones especially.
+
 ## 2026-12-07 reader judge: the Istanbul reader confirms the woodland oak can't be reached, so it stays held
 
 The only new item was a mail reply (feedback 2281) from the reader whose lakeside woodland oak in Istanbul is held `not_public`. They say it can only be reached unofficially, which confirms the hold. That is noted on the lead and the row is closed `handled`. Nothing else was waiting: no copyright notices, queue photographs, waiting leads, reports, note checks, edits, tips or unquoted notes. The 33 leads still marked `lead` are our own photographs. Nothing on the site changed.
