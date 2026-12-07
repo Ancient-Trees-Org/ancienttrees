@@ -2940,6 +2940,38 @@
     "species": "Ficus macrophylla (Villa di)"
    }
   },
+  "8e99752e-a501-45c2-8247-ab981c960467": {
+   "seen_at": "2026-12-07T10:23:36",
+   "tree": "caldas-da-rainha/cdr_001",
+   "values": {
+    "age": "200",
+    "girth_cm": 50,
+    "lat": 39.407913,
+    "lng": -9.18772,
+    "months": [
+     4
+    ],
+    "name": "English Hawthorn",
+    "note": "2e1b7bdfec381dfc",
+    "species": "English Hawthorn (Crataegus laevigata)"
+   }
+  },
+  "8faa5fe0-68a1-43db-bfac-d5be097e97bd": {
+   "seen_at": "2026-12-07T10:23:36",
+   "tree": "hillerod/hlr_001",
+   "values": {
+    "age": "100",
+    "girth_cm": 300,
+    "lat": 55.951747,
+    "lng": 12.264922,
+    "months": [
+     5
+    ],
+    "name": "White Willow near Jægerspris Nordskov",
+    "note": null,
+    "species": "White Willow"
+   }
+  },
   "91a05164-37fb-4d24-b428-ecc2c8a9bdf7": {
    "seen_at": "2026-12-02T12:13:07",
    "tree": "trowutta/trw_001",
@@ -4219,6 +4251,22 @@
      10
     ],
     "name": "The Weeping Fig of Campo Santana",
+    "note": null,
+    "species": null
+   }
+  },
+  "bfc89932-0e03-486f-9857-72e11af25298": {
+   "seen_at": "2026-12-07T10:23:36",
+   "tree": "stockholm/sto_009",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 59.329167,
+    "lng": 18.121689,
+    "months": [
+     10
+    ],
+    "name": "Prince Eugen's Oak",
     "note": null,
     "species": null
    }
