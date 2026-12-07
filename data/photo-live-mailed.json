@@ -4053,17 +4053,7 @@
   },
   "p_64c558cfea32eeed57eb5a1b": {
    "last": "2026-12-05",
-   "pending": [
-    {
-     "sighting_id": "fdf8fb9e-0feb-4326-98bf-699bd2300e8c",
-     "tree_id": "lon_057",
-     "tree_name": "The Yews by Summerhouse Lake",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-07"
-    }
-   ],
+   "pending": [],
    "sent": [
     {
      "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",

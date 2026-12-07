@@ -3386,6 +3386,36 @@
         "The Plane of Via Costa"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_b1071ff35e84e907481d907d",
+      "place_slug": "cahuzac-sur-vere",
+      "place_name": "Cahuzac-sur-Vère",
+      "date": "2026-12-07",
+      "trees": [
+        "The Burred Tree of Cahuzac-sur-Vère"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_f1c3b912410e4fb008ba4100",
+      "place_slug": "caldas-da-rainha",
+      "place_name": "Caldas da Rainha",
+      "date": "2026-12-07",
+      "trees": [
+        "The Great Hawthorn of Caldas da Rainha"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_c9d7d7122bebe14afd5b82d4",
+      "place_slug": "hillerod",
+      "place_name": "Hillerød",
+      "date": "2026-12-07",
+      "trees": [
+        "The Old Pollard Willow of Gadevang"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
