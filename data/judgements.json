@@ -751,6 +751,28 @@
    "agreed": null
   },
   {
+   "id": "sight:402c7516-50fe-4f3e-a776-0a33c16e12ca",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "Quercia Vallonea di Tricase",
+   "city": "Tricase",
+   "species": "Valonia Oak (Quercus ithaburensis subsp. macrolepis)",
+   "photo": "out/sightings/402c7516-50fe-4f3e-a776-0a33c16e12ca.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Valonia Oak (Quercus ithaburensis subsp. macrolepis)"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: looked at the photograph, a phone shot of a printed picture (paper texture, faded print colour, three people posed at the trunk) of the oak's crown; someone else's photograph, so it stays off the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
