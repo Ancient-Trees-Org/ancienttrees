@@ -2,25 +2,25 @@
   "city": "Denver",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "In City Park, Denver keeps an elm with a plaque saying it grew from a cutting of the tree at Shakespeare's grave in Stratford. Wikipedia dates the planting to 23 April 1916, three hundred years to the day after Shakespeare died, though that part of the article carries no source, and the Stratford lineage has never been proven. It stands in the southeast part of the park, near 17th Avenue and Colorado Boulevard, free to visit.",
-  "meta_description": "Denver's Shakespeare Elm in City Park, said by its plaque to come from the tree at Shakespeare's grave and dated to 1916.",
-  "question_meta": "Denver's oldest mapped tree is the Shakespeare Elm in City Park, dated to 23 April 1916.",
-  "question_answer": "The oldest tree we map in Denver is the Shakespeare Elm in City Park, a little over 110 years old if the planting date of 23 April 1916 is right. That date comes from Wikipedia's history of the park, in a passage without a source. Its plaque says it grew from a cutting of the tree at Shakespeare's grave, a claim nobody has proved.",
-  "question_context": "City Park is a free public park, open at all times, and buses run along both Colorado Boulevard and 17th Avenue. The elm stands in the southeast part of the park; a reader who knows it puts it just south of the loop path, between the path and the corner of 17th Avenue and Colorado Boulevard. Our pin follows that description rather than a fix on the trunk, so look for the plaque on the trunk. It reads that the scion it was grown from was taken from the tree at Shakespeare's grave at Stratford-on-Avon. A local guide calls it the elm supposedly grown from a switch off the grave, which is the right amount of doubt. The species is often given as wych elm, but we have not seen that on a source we could check, so we call it an elm. If you find it, a photograph taken at the trunk would let us put the pin in the right place.",
-  "hero_tree_id": "dnv_001",
-  "oldest_tree_id": "dnv_001",
+  "intro": "Denver's two trees on our map stand a few kilometres apart. In Civic Center Park, in front of the City and County Building, a bur oak that a reader says was planted in 1914, while the park was being made, spreads a broad low crown over the lawn. In City Park to the east, an elm carries a plaque saying it grew from a cutting of the tree at Shakespeare's grave in Stratford, and Wikipedia dates its planting to 23 April 1916. Both are free to visit.",
+  "meta_description": "Two old trees in Denver: a bur oak in Civic Center Park, planted in 1914 by a reader's account, and City Park's Shakespeare Elm of 1916.",
+  "question_meta": "Denver's oldest mapped trees: a bur oak in Civic Center Park, planted in 1914 by a reader's account, and City Park's Shakespeare Elm, dated to 1916.",
+  "question_answer": "The oldest tree we map in Denver is probably the bur oak in Civic Center Park, planted in 1914 by the account of the reader who sent it to us. Close behind is the Shakespeare Elm in City Park, dated to 23 April 1916 by Wikipedia's history of the park, in a passage without a source. Neither date has a record we could check.",
+  "question_context": "Both trees are in free public parks. The bur oak stands on the west side of Civic Center Park, the green between the State Capitol and the City and County Building, with the columns of the City and County Building behind it. A reader photographed it in December: a short, furrowed trunk under a crown far wider than it is tall, inside a low chain fence. The reader gives 1914 for its planting and 130 centimetres for its girth. The Shakespeare Elm stands in the southeast part of City Park, a few kilometres east; a reader who knows it puts it just south of the loop path, between the path and the corner of 17th Avenue and Colorado Boulevard. Our pin there follows that description rather than a fix on the trunk, so look for the plaque, which says the scion it was grown from was taken from the tree at Shakespeare's grave at Stratford-on-Avon. A local guide calls it the elm supposedly grown from a switch off the grave, which is the right amount of doubt. If you know the records of either tree, tell us.",
+  "hero_tree_id": "dnv_002",
+  "oldest_tree_id": "dnv_002",
   "faq": [
     {
-      "q": "Where is the Shakespeare Elm in Denver?",
-      "a": "Near the southeast corner of City Park, between the park's loop path and the corner of 17th Avenue and Colorado Boulevard. Look for the plaque on the trunk."
+      "q": "Where are the old trees in Denver?",
+      "a": "A bur oak on the west side of Civic Center Park, in front of the City and County Building, and the Shakespeare Elm near the southeast corner of City Park, between the park's loop path and the corner of 17th Avenue and Colorado Boulevard."
     },
     {
       "q": "Did the Shakespeare Elm really come from Shakespeare's grave?",
       "a": "That is what its plaque says. Nobody has proved it, and a local guide calls it a tree supposedly grown from a switch off the grave."
     },
     {
-      "q": "Is City Park free?",
-      "a": "Yes. It is a public city park, open at all times."
+      "q": "Are Denver's old trees free to visit?",
+      "a": "Yes. Both stand in public city parks, Civic Center Park and City Park, with no ticket."
     }
   ],
   "trees": [
@@ -56,6 +56,53 @@
       },
       "pin_source": "reader mail reply, feedback 2057: closer to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path; placed by hand from that description",
       "verify_notes": "2026-12-03: a Denver reader (our ambassador) wrote by mail that the elm stands closer to the corner of 17th Ave and Colorado Blvd, just south of the footpath loop, between the path and the two roads; pin moved from 39.7475,-104.9407 to that spot, still approximate. They also call it a wych elm."
+    },
+    {
+      "id": "dnv_002",
+      "name": "The Bur Oak of Civic Center Park",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "planted in 1914, by a reader's account",
+      "age_min": 112,
+      "age_max": 113,
+      "age_basis": "source",
+      "location": {
+        "address": "Civic Center Park, west side, facing the City and County Building, Denver, CO",
+        "latitude": 39.7388548077165,
+        "longitude": -104.990050278961,
+        "neighbourhood": "Civic Center"
+      },
+      "story": "\"Planted in 1914 during the creation of Civic Center Park,\" wrote the reader who sent us this bur oak from the heart of Denver. If they are right, it went into the ground while the park itself was being laid out, and it has watched more than a century of the city's public life from the lawn.\n\nThe photograph was taken in December, with snow still lying on the grass. With its leaves down, the oak shows the whole of its frame. A short, deeply furrowed trunk that opens almost at once into thick limbs, and those limbs breaking into a dense net of crooked branches that spreads far wider than the tree is tall. A few dry brown leaves still hang in it. Behind it rise the columns and the tower of the City and County Building, and a low chain fence on black posts keeps a circle of bark mulch clear around its roots.\n\nBur oaks are trees of the prairie edge, at home with drought and wind, which suits a city on the high plains. The reader gives its girth as 130 centimetres. That figure and the 1914 planting are theirs; we have not yet found a record to set beside them. If you know one, tell us here.\n\nCome on a clear winter morning, when the bare crown is drawn against the sky.",
+      "how_to_recognise": "On the west side of Civic Center Park, facing the City and County Building: a broad, low-forking oak with a deeply furrowed trunk, standing in a circle of bark mulch inside a low chain fence on black posts.",
+      "verified_sources": [],
+      "access": "Free, in Civic Center Park, a public park in downtown Denver.",
+      "found_by_reader": {
+        "sighting_id": "e40c2304-4b99-404c-90fa-f07b5f959b27",
+        "date": "2026-12-07"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e40c2304-4b99-404c-90fa-f07b5f959b27",
+        "moved_m": 0,
+        "date": "2026-12-07",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-07 reader judge: sent by a reader (e40c2304-4b99-404c-90fa-f07b5f959b27, through the app). Photograph viewed: the whole bur oak from the foot of its deeply furrowed trunk into a broad, low-forking crown of bare crooked limbs, a few dry leaves still hanging, a low chain fence on black posts around a circle of bark mulch, snow on the lawn, the columns and tower of the City and County Building behind, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). The reader's own figures: name 'Bur Oak in Denver', species 'Bur Oak', age '113', girth 130 cm, note 'Planted on 1914 during the creation of Civic Center Park'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dnv_002-bur-oak-of-civic-center-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_43296b4149990a775a24a4a6",
+        "sighting_id": "e40c2304-4b99-404c-90fa-f07b5f959b27",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: the whole bur oak from the foot of its deeply furrowed trunk into a broad, low-forking crown of bare crooked limbs, a few dry leaves still hanging, a low chain fence on black posts around a circle of bark mulch, snow on the lawn, the columns and tower of the City and County Building behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

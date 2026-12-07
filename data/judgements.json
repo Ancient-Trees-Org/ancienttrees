@@ -1062,6 +1062,44 @@
    "agreed": null
   },
   {
+   "id": "sight:e40c2304-4b99-404c-90fa-f07b5f959b27",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e40c2304-4b99-404c-90fa-f07b5f959b27.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the whole bur oak in Civic Center Park with the City and County Building behind; lead photograph of denver/dnv_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e40c2304-4b99-404c-90fa-f07b5f959b27",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "Bur Oak in Denver",
+   "city": null,
+   "species": "Bur Oak",
+   "photo": "p_43296b4149990a775a24a4a6/E40C2304-4B99-404C-90FA-F07B5F959B27.jpg",
+   "reader_note": "Planted on 1914 during the creation of Civic Center Park ",
+   "reader_girth_cm": 130,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bur Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole bur oak in Civic Center Park, Denver, broad low-forking crown of bare limbs, furrowed trunk inside a chain fence, City and County Building behind, daylight, colour; photo GPS fix at the tree. Live as denver/dnv_002 with the reader's 1914 planting and girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

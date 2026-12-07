@@ -17566,6 +17566,39 @@
    "seen": "2026-12-07",
    "judged": "2026-12-07",
    "published_as": "ciudad-victoria/cvi_001"
+  },
+  {
+   "sighting_id": "e40c2304-4b99-404c-90fa-f07b5f959b27",
+   "user_id": "p_43296b4149990a775a24a4a6",
+   "mine": false,
+   "name": "Bur Oak in Denver",
+   "unsure_among": null,
+   "species": "Bur Oak",
+   "age": "113",
+   "girth_cm": 130,
+   "girth_hugs": null,
+   "note": "Planted on 1914 during the creation of Civic Center Park ",
+   "latitude": 39.7388548077165,
+   "longitude": -104.990050278961,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_43296b4149990a775a24a4a6/E40C2304-4B99-404C-90FA-F07B5F959B27.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-07: the whole bur oak from the foot of its deeply furrowed trunk into a broad, low-forking crown of bare crooked limbs, a few dry leaves still hanging, a low chain fence on black posts around a circle of bark mulch, snow on the lawn, the columns and tower of the City and County Building behind, blue sky, daylight, colour. Live as denver/dnv_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-07",
+   "judged": "2026-12-07",
+   "published_as": "denver/dnv_002"
   }
  ]
 }

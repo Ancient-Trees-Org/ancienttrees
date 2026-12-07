@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: a bur oak in Denver's Civic Center Park is live
+
+- **Denver now has two trees, so it gets a place page.** A reader sent a bur oak from the west side of Civic Center Park, with the City and County Building behind it: the whole tree in a clear December photo, and the photo carries a GPS fix. It is live as denver/dnv_002 with their photo as the lead, filed under December. The pin is confirmed. The reader says it was planted in 1914, when the park was laid out, and gives a girth of 130 cm. The page states both as theirs. No register entry or article about the tree turned up (corroborate.py). Denver's intro, meta, question fields and FAQ were rewritten for two trees. The oak is the hero and the oldest, on the reader's 1914 against the elm's unsourced 1916. The congratulation mail goes from tell-readers.yml after the deploy.
+- Nothing else waited: no copyright notices, queued photographs, reports, doubting notes, reader edits, tips or feedback. The other 33 open leads in _sightings.json are still our own test photographs (`mine`).
 ## 2026-12-07 reader judge: Hiroshima ambassador badge taken off on the reader's word
 
 - **Hiroshima has no ambassador again.** The reader asked on 2026-12-03 whether they wanted to keep the Hiroshima badge answered that they were only visiting and are back home now, so cannot look after it. Badge revoked (`ambassador.py --revoke`), keep-ask row marked removed, feedback 2288 filed `handled`. No mail sent. Their photographs stay on the Hiroshima trees.
