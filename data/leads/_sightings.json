@@ -16807,6 +16807,45 @@
    "seen": "2026-12-07",
    "published_as": "brisbane/bne_024",
    "judged": "2026-12-07"
+  },
+  {
+   "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485",
+   "user_id": "p_ca474e91be243db9beb540be",
+   "mine": false,
+   "name": "Sea Grape - Botanical Park, Plantation, FL",
+   "unsure_among": null,
+   "species": "Sea Grape",
+   "age": "30 + years ",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Root System and peeling bark.",
+   "latitude": 26.1281550745603,
+   "longitude": -80.2315972964269,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ca474e91be243db9beb540be/E1A38F32-B58D-4CF9-8511-12C205931485.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/e1a38f32-b58d-4cf9-8511-12c205931485-extra-1.jpg",
+    "out/sightings/e1a38f32-b58d-4cf9-8511-12c205931485-extra-2.jpg",
+    "out/sightings/e1a38f32-b58d-4cf9-8511-12c205931485-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 700,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-07"
   }
  ]
 }
