@@ -1,4 +1,7 @@
 # LOG
+## 2026-12-07 reader judge: the Istanbul reader confirms the woodland oak can't be reached, so it stays held
+
+The only new item was a mail reply (feedback 2281) from the reader whose lakeside woodland oak in Istanbul is held `not_public`. They say it can only be reached unofficially, which confirms the hold. That is noted on the lead and the row is closed `handled`. Nothing else was waiting: no copyright notices, queue photographs, waiting leads, reports, note checks, edits, tips or unquoted notes. The 33 leads still marked `lead` are our own photographs. Nothing on the site changed.
 ## 2026-12-07 reader judge: the Fern Gully Montezuma cypress in Melbourne has its first photograph
 
 A reader sent a photograph from the page of mel_027, The Montezuma Cypress of Fern Gully. Viewed: it looks up the broad, fluted trunk with its stringy bark and feathery sprays, among palms and tree ferns. Both species and description match. The tree had no photograph, so the reader's now leads, filed as December, the month the photo was taken. The pin stays: the coordinate on the row was our own pin, not a fix, and the pin read-back reported an HTTP error. Nothing else was waiting: no copyright notices, reports, note checks, edits, extra photographs, unquoted notes or open feedback. The 33 leads still marked `lead` are our own photos, which never publish themselves.
