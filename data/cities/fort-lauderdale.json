@@ -853,6 +853,102 @@
           "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: Close-up of the fig's leaves against its pale lichen-spotted limbs, sent by the reader who added the tree, at its pin (0 m). Belongs in the gallery, not the lead: the lead shows the whole tree. Species seen: broad leathery oval Ficus leaves with pale midrib, smooth grey fig limbs. Fits the description: smooth pale fig limbs and leaves; the same reader's fourth photograph of this tree, taken at its pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
+    },
+    {
+      "id": "ftl_018",
+      "name": "The Sea Grape of Plantation Gardens",
+      "species": "Sea Grape (Coccoloba uvifera)",
+      "age_estimate": "more than 30 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Botanical Gardens park, Plantation Gardens, Plantation, FL 33317",
+        "latitude": 26.1281550745603,
+        "longitude": -80.2315972964269,
+        "neighbourhood": "Plantation"
+      },
+      "story": "A reader sent us this sea grape from a small park in the Plantation Gardens neighbourhood of Plantation, west of Fort Lauderdale, and their note names the two things to look at: \"Root System and peeling bark.\"\n\nMost people in South Florida know sea grape as a hedge along the beach, a salt-proof shrub of round, leathery leaves clipped low to keep the sea view open. Left alone on an inland lawn, this one has done what the species can do and grown into a tree. Three thick stems rise together from one base and lean apart, carrying a wide, low crown of leaves as broad as a hand.\n\nThe bark comes away from the stems in thin curling flakes, leaving a patchwork of grey, cream and orange-tan, so the trunks look camouflaged. Underfoot, the roots run out from the base over bare sandy ground in every direction, pale and ribbed, some of them metres long before they slip under the grass.\n\nThe reader puts it at more than 30 years old. That is their estimate; we have no measurement or planting date for it. If you know when this park was laid out, or have measured the tree, tell us here.\n\nIn late summer, look up for the hanging clusters of purple fruit that give the tree its name.",
+      "how_to_recognise": "A sea grape standing alone on the park lawn, three stems of flaking grey, cream and orange-tan bark rising from one base, its pale roots spread over a ring of bare sandy ground, round leathery leaves overhead.",
+      "access": "Free, in a public park; visit in daylight.",
+      "verified_sources": [
+        "Photograph by a reader at the tree, sent through the app on 2026-12-07 (sighting e1a38f32-b58d-4cf9-8511-12c205931485)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485",
+        "date": "2026-12-07"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485",
+        "date": "2026-12-07",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-07 reader judge: sent by a reader through the app (sighting e1a38f32-b58d-4cf9-8511-12c205931485), named 'Sea Grape - Botanical Park, Plantation, FL', species 'Sea Grape', age '30 + years', note 'Root System and peeling bark.'; location_kind placed (hand-placed, so approximate). Photographs viewed: the foot of a sea grape: three stems of flaking grey, cream and orange-tan bark rising from one base, pale ribbed roots running out over bare sandy ground into the lawn, daylight, colour. Further photographs: the whole tree from the lawn, three stems leaning apart under a wide low crown of round leathery leaves, park paths and benches behind; a bark close-up with curling flakes; round leathery leaves on a twig. The pin falls about 20 m south of the OpenStreetMap park polygon named 'Botanical Gardens' (way 155145264, Plantation Gardens), which matches the reader's 'Botanical Park'; 700 m west of ftl_007. No register entry within 100 m. Species plainly Coccoloba uvifera from the round leathery leaves and flaking bark. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a sea grape grown into a three-stemmed tree with a wide root spread is somewhat special for a species usually clipped as a hedge. The age is the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ftl_018-the-sea-grape-of-plantation-gardens-e1a38f32-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_ca474e91be243db9beb540be",
+        "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-07",
+          "why": "the gallery photo shows the whole tree, three stems, crown and root spread; the lead was a close-up of the base and roots"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ftl_018-sea-grape-of-plantation-gardens.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-07: the foot of a sea grape: three stems of flaking grey, cream and orange-tan bark rising from one base, pale ribbed roots running out over bare sandy ground into the lawn, daylight, colour. Further photographs: the whole tree from the lawn, three stems leaning apart under a wide low crown of round leathery leaves, park paths and benches behind; a bark close-up with curling flakes; round leathery leaves on a twig. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ftl_018-the-sea-grape-of-plantation-gardens-e1a38f32-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ftl_018-the-sea-grape-of-plantation-gardens-e1a38f32-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_ca474e91be243db9beb540be",
+          "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

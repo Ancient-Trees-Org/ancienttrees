@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-07 reader judge: a sea grape in Plantation, Fort Lauderdale, live with all four photographs
+
+New on the site: fort-lauderdale/ftl_018, The Sea Grape of Plantation Gardens, sent through the app by the same reader who gave us the Plantation fig and mahogany. Their photographs show a sea grape grown into a tree, three flaking stems over a wide spread of pale surface roots on a park lawn; for a species usually clipped as a beach hedge, that is somewhat special. All four photographs are on the page, and the whole-tree one leads (lead_photo.py swap from the roots close-up). The pin was placed by hand, so it stays approximate, about 20 m from the OSM park "Botanical Gardens". The age (30+) is the reader's, and their note is quoted. No copyright notices, reports, note checks, reader edits, feedback or tips were open. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-07 night run (sixth restart): shelf checked again, nothing to write
 
 Shipped 0 trees. No claims standing. leads.py --ready holds one lead, the Sea Grape reader photograph (reader judge's). passcheck.py --pending: every verified file is stale, a duplicate within 50 m or an id clash; the only real ones are taiwan (1) and wexford (1), under the six-candidate floor. Own research is paused. Reader backlog empty. iOS red is the same two UI walks as the fifth restart (BackKeepsPlaceWalk, CountryStaysWalk), which need a Mac simulator. For Hidde: the stale and clashing files in data/research/ (bristol, cardiff, cyprus-troodos, denver, new-york, wolverhampton) want a hand fold into leads.

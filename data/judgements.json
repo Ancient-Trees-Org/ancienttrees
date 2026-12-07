@@ -65,6 +65,44 @@
    "agreed": null
   },
   {
+   "id": "lead:e1a38f32-b58d-4cf9-8511-12c205931485",
+   "seen": "2026-12-07",
+   "kind": "a tree we do not map",
+   "tree": "Sea Grape - Botanical Park, Plantation, FL",
+   "city": null,
+   "species": "Sea Grape",
+   "photo": "p_ca474e91be243db9beb540be/E1A38F32-B58D-4CF9-8511-12C205931485.jpg",
+   "reader_note": "Root System and peeling bark.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sea Grape"
+   },
+   "verdict": "publish",
+   "reason": "Live as fort-lauderdale/ftl_018: a sea grape grown into a three-stemmed tree with flaking bark and a wide spread of surface roots on a park lawn in Plantation; somewhat special for a species usually clipped as a hedge. Hand-placed pin, approximate; four photographs viewed, the whole-tree one leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e1a38f32-b58d-4cf9-8511-12c205931485",
+   "seen": "2026-12-07",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/e1a38f32-b58d-4cf9-8511-12c205931485.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-07 (reader judge): the sea grape's three flaking stems and pale surface roots over bare sandy ground, park lawn behind, daylight, colour; in the gallery of fort-lauderdale/ftl_018, whose lead is the same reader's whole-tree photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",
