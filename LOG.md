@@ -1,4 +1,8 @@
 # LOG
+## 2026-12-07 reader judge: Grimston's Oak gets its first photograph
+
+- **London/lon_042, Grimston's Oak, now has a photograph**: a reader's app photo, taken today 20 m from our pin. It shows the whole wide oak alone in its leafy clearing in Epping Forest, in winter sun. The tree had no photograph before. The confirmed pin stays where it is, and the photo is filed under December. The reader's mail went with `--send`; the pin step could not read Supabase (HTTPError), but the pin is confirmed, so nothing waits on it.
+- Nothing else waited: no copyright notices, reports, doubting notes, reader edits, feedback, tips or readers' words. The 33 open-looking leads are still the owner account's own photographs (`mine`).
 ## 2026-12-07 session: Android build 11 live, Play robots filtered, wave 10 sent
 
 - **Android build 11 approved** by Google and live in the closed test (camera optional again). Recorded in data/android-releases.json with its device baseline.
