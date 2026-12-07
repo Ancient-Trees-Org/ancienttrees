@@ -150,6 +150,10 @@ def android_stages():
         stage("android-unit", "every unit test, and the app and its tests compile",
               gradle("assembleDebug", "assembleDebugAndroidTest", "testDebugUnitTest"), 30 * MIN,
               ["android:unit:GroupedSectionTest"]),
+        # No emulator sees this: it has every feature. Build 10 asked for a camera and Play
+        # would have dropped 366 device models (2026-12-07).
+        stage("android-requirements", "asks nothing of a phone the last released build did not",
+              py("scripts/android_requirements.py"), 2 * MIN),
         stage("android-release-build", "the release bundle as Google Play takes it (R8 on)",
               gradle("bundleRelease"), 25 * MIN),
         stage("android-emulator", "one emulator running (the one already up, else the medium phone)",
