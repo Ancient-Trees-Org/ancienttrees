@@ -1581,6 +1581,17 @@
    "test": "scripts/test_form_trees.py; qa check_the_web_reads_columns_that_exist()",
    "reader_line": "The trees you added on the website now show in My trees, each with the ⋯ to edit it",
    "fixed_in": "da1bf0971"
+  },
+  {
+   "id": "ESC-2026-12-07-a-reader-s-tree-filed-as-a-lead-before-i",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/sightings_inbox.py",
+   "summary": "A reader's tree filed as a lead before its photographs reached the database was judged without them (held not_special 'no photograph'), and the inbox never gave the lead the photographs that arrived a day later: the Bentley Priory yews, lead fdf8fb9e",
+   "first_seen": "2026-12-07",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/test_late_photo_lead.py"
   }
  ]
 }

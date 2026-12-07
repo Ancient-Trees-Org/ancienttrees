@@ -645,7 +645,10 @@
    "verdict": "hold",
    "reason": "A fine oak by a woodland track, but the reader says the woodland is behind university guards: not_public, standard mail asks whether it can be seen from a path.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "lead:a2901909-5cbc-4a06-92fd-c80e6904d13e",
@@ -698,7 +701,10 @@
    "verdict": "hold",
    "reason": "A great Oriental plane, but the reader says it stands inside a military zone: not_public, standard mail asks whether it can be seen from outside.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "sight:484674f4-5e0c-4162-a65d-189159f6b49a",
@@ -1039,7 +1045,10 @@
    "verdict": "hold",
    "reason": "Photograph viewed: the ivy-smothered, largely dead crown of a multi-stemmed tree rising out of scrub near Cimadolmo, no note, no name, no size cue. An ordinary dying hedgerow tree; held not_special.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "lead:42bf3f13-eeda-46c9-a088-6009b81f758c",
@@ -1297,7 +1306,10 @@
    "verdict": "hold",
    "reason": "Photograph viewed: no tree in frame, a large cut stump by the carousel below the Sacre-Coeur. Rejected as a photo. Paris felled other species in Square Louise Michel in 2025 and May 2026; the coordinate is our own pin, so the stump is not tied to par_030. Tree kept, noted in verify_notes; a second account retires it.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "lead:4b2edbe1-5c4b-45d3-882d-1d2bf1f29803",
@@ -1351,7 +1363,10 @@
    "verdict": "hold",
    "reason": "gnarled old bole in scrub at a meadow edge, hand-placed pin, no path in frame: not_public until the reader says it is seen from a path; asked",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "sight:d9b79849-be87-4688-bdc1-28cb0a32a765",
@@ -1874,8 +1889,8 @@
    },
    "verdict": "publish",
    "reason": "Looked at: the church-wall fig itself, near-bare. Held 2026-12-05 because the sender had asked for none of their photographs on the site; on their own new yes of 2026-12-06 (feedback 2212) it went into the tree's gallery behind the leafy lead.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "yeah but were not going to ask everybody if they want their photos privat",
+   "agreed": false
   },
   {
    "id": "sight:40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
@@ -1896,8 +1911,8 @@
    },
    "verdict": "publish",
    "reason": "Looked at: the Monterey cypress over the creek, plainly this tree. Held 2026-12-05 because the sender had asked for none of their photographs on the site; on their own new yes of 2026-12-06 (feedback 2212) it went into the tree's gallery behind the sunlit lead, and its GPS fix confirmed the pin.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "yeah but were not going to ask everybody if they want their photos privat",
+   "agreed": false
   },
   {
    "id": "sight:667e8095-0716-4ad9-8d36-c8347a571195",
@@ -2088,8 +2103,11 @@
    },
    "verdict": "hold",
    "reason": "not_special: two yews in Bentley Priory Nature Reserve, about 200 years and 1.5 m round by the reader's own guess, sent without a photograph; nothing in the words marks them out. A photograph or story would reopen it.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "there is a photo ?? wtf",
+   "agreed": false,
+   "shown": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "sight:tip-2058",

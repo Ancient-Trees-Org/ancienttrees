@@ -432,6 +432,44 @@ def fetch_extras(row):
     return out
 
 
+def fill_late_photo(lead, row, today, sign_file=None, extra_files=None):
+    """Give an existing lead the photographs its row gained after it was filed.
+
+    Returns True when the lead changed. A lead a judge held (or left) while it
+    had no photograph is reopened, because the verdict was made without the
+    one thing that decides a reader's tree: never judged blind (CLAUDE.md).
+    A lead that already had a photograph, or a row that still has none, is
+    left alone, and so is a lead that went live.
+    """
+    if lead.get("photo") or not row.get("photo"):
+        return False
+    if lead.get("published_as") or lead.get("status") == "published":
+        return False
+    lead["photo"] = coded_path(row.get("photo"))
+    if row.get("user_id") and not lead.get("user_id"):
+        lead["user_id"] = people.ref(row["user_id"])
+    if row.get("sign_photo") and not lead.get("sign_photo"):
+        lead["sign_photo"] = coded_path(row.get("sign_photo"))
+        if sign_file:
+            lead["sign_file"] = sign_file(row)
+    if row.get("extra_photos") and not lead.get("extra_files") and extra_files:
+        lead["extra_files"] = extra_files(row)
+    if row.get("extra_photo_months") and not lead.get("extra_months"):
+        lead["extra_months"] = row.get("extra_photo_months")
+    if lead.get("taken_month") is None:
+        lead["taken_month"] = taken_month(row)
+    before = lead.get("status")
+    if before not in (None, "lead"):
+        lead["reopened"] = {"date": today, "was": before, "hold": lead.get("hold"),
+                            "why": "its photographs arrived after the verdict"}
+        lead.pop("hold", None)
+        lead.pop("judged", None)
+        lead["status"] = "lead"
+    lead["why"] = ("photographs arrived %s, after the lead was filed without them; "
+                   "judge it again with the pictures." % today)
+    return True
+
+
 _REGISTERS = None
 
 
@@ -905,6 +943,11 @@ def main():
             reopen = (outcome == "ours"
                       or (outcome == "lead" and sid.lower() not in unsure
                           and match(row, index)[0] is not None)
+                      # A lead filed before its photographs reached the row
+                      # (2026-12-07, fill_late_photo below).
+                      or (outcome == "lead" and row.get("photo")
+                          and any(l.get("sighting_id") == sid and not l.get("photo")
+                                  for l in leads_doc["leads"]))
                       or (outcome in ("held", "rejected")
                           and (sid in v_sight or people.ref(row.get("user_id")) in v_user)))
             if not reopen:
@@ -1016,6 +1059,17 @@ def main():
                     "seen": today,
                 })
                 new_leads += 1
+            else:
+                # THE PHOTOGRAPH CAN ARRIVE AFTER THE LEAD (2026-12-07, the
+                # Bentley Priory yews): the app sent the row first and its four
+                # photographs a day later, a judge had held the photo-less lead
+                # not_special, and this branch skipped the row because the lead
+                # existed, so the photographs never reached it. Hidde: "there
+                # is a photo ?? wtf".
+                for l in leads_doc["leads"]:
+                    if l.get("sighting_id") == sid and fill_late_photo(
+                            l, row, today, sign_file=fetch_sign, extra_files=fetch_extras):
+                        new_leads += 1
             done[sid] = {"outcome": "lead", "date": today}
             continue
         t = index[tid]
