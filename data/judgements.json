@@ -153,6 +153,94 @@
    "agreed": null
   },
   {
+   "id": "sight:1a0a9c78-cff0-47aa-b3bb-63a55f421fce",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Remnant River Red Gum of Edinburgh Gardens",
+   "city": "Melbourne",
+   "species": "River Red Gum (Eucalyptus camaldulensis)",
+   "photo": "out/sightings/1a0a9c78-cff0-47aa-b3bb-63a55f421fce.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 67,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum (Eucalyptus camaldulensis)"
+   },
+   "verdict": "publish",
+   "reason": "The whole remnant river red gum on the open lawn, a smooth pale trunk; goes into mel_002's gallery behind the closer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:66407b37-bfef-4c5a-a062-7c2fd54f9dcd",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Gum by the Edinburgh Gardens Skate Bowl",
+   "city": "Melbourne",
+   "species": "Eucalyptus (Eucalyptus sp.)",
+   "photo": "out/sightings/66407b37-bfef-4c5a-a062-7c2fd54f9dcd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 41,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus (Eucalyptus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The tall gum with the Fitzroy Skatepark sign beside it and jacarandas in flower behind; goes into mel_019's gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:3100a5f4-d213-4462-8480-8264cfc8779c",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Finer Holm Oak of Edinburgh Gardens",
+   "city": "Melbourne",
+   "species": "Holm Oak (Quercus ilex)",
+   "photo": "out/sightings/3100a5f4-d213-4462-8480-8264cfc8779c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 22,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Holm Oak (Quercus ilex)"
+   },
+   "verdict": "publish",
+   "reason": "Under the holm oak's crown, its dark trunk splitting low into wide limbs, the courts behind; goes into mel_001's gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:bcdd91e7-b36c-4304-af1e-d927cf11d736",
+   "seen": "2026-12-07",
+   "kind": "photo of a tree we map",
+   "tree": "The Southern Mahogany of Edinburgh Gardens",
+   "city": "Melbourne",
+   "species": "Southern Mahogany (Eucalyptus botryoides)",
+   "photo": "out/sightings/bcdd91e7-b36c-4304-af1e-d927cf11d736.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Mahogany (Eucalyptus botryoides)"
+   },
+   "verdict": "publish",
+   "reason": "The southern mahogany filling the frame in sunlight, its rough fibrous trunk clear; it now leads mel_013 and the overcast lead moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",
    "seen": "2026-12-06",
    "kind": "photo on a reader's new tree",

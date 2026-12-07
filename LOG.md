@@ -1,4 +1,7 @@
 # LOG
+## 2026-12-07 reader judge: four new photographs on Edinburgh Gardens trees in Melbourne
+
+One reader sent four photographs of trees we already map in Edinburgh Gardens, Fitzroy North. All four show the right tree, by species and by setting, and all four are on the pages now. The southern mahogany (mel_013) is a sunlit photo of the whole tree that fills the frame, so it now leads that page; the overcast photo that led before moved to the gallery. The other three went into their trees' galleries behind the current leads, which show more of each tree: the remnant river red gum (mel_002), the gum by the skate bowl (mel_019, with the Fitzroy Skatepark sign in the frame and jacarandas in flower) and the holm oak (mel_001, seen under its crown). All four pins were already confirmed, so none moved. No copyright notices, reports, note checks, reader edits, feedback or tips were open, and reader_words had nothing waiting. The 33 old leads without a hold are still the owner's own test photographs. qa source, preflight and i18ncheck are clean.
 ## 2026-12-07 night run, fourth attempt: same empty shelf, nothing shipped
 
 Pulled, no claims standing, leads.py --ready 0, prepare.py says own research is paused and only names depth lanes that earlier attempts found empty (reader_words 0 usable). health.py is red only on the iOS app: BackKeepsPlaceWalk (Feed tile 189 to 91.5 after Back) and CountryStaysWalk (list did not return to the editor), which need a Mac simulator. For Hidde: none. No trees shipped.

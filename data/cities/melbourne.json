@@ -199,6 +199,19 @@
           "sighting_id": "b6bb10c9-d418-4437-b701-1015e35e7f5f",
           "note": "Photographed by a reader and sent through the app (2026-11-19); in the strip since 2026-11-19, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "live_first_on": "2026-11-19"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mel_001-the-finer-holm-oak-of-edinburgh-gardens-3100a5f4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_125cc5de010c1f0e8cc513a9",
+          "sighting_id": "3100a5f4-d213-4462-8480-8264cfc8779c",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: Under the crown: a heavy dark trunk that splits low into spreading limbs, with the tennis courts behind. A good view of its structure, but less of the tree than the current lead, so it goes into the gallery. Species seen: small dark leathery evergreen oak leaves, very dark heavy trunk dividing low into wide limbs. Fits the description: a massive evergreen oak in a mulch ring between paths, beside the courts by the bowling club, with the park's elm avenue behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -242,7 +255,22 @@
         "url": null
       },
       "girth_cm": 434,
-      "height_m": 28
+      "height_m": 28,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_002-the-remnant-river-red-gum-of-edinburgh-gardens-1a0a9c78.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_125cc5de010c1f0e8cc513a9",
+          "sighting_id": "1a0a9c78-cff0-47aa-b3bb-63a55f421fce",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The whole tree on the open lawn in daylight, from further back than the current lead, which shows the tree larger. Goes into the gallery. Species seen: smooth pale mottled bark down to the base, narrow drooping eucalypt leaves, open spreading crown. Fits the description: a big lone smooth-barked gum in a mulch ring on Edinburgh Gardens' open lawn, the same leaning pale trunk as the lead photo.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mel_003",
@@ -563,21 +591,36 @@
       "access": "Free, always open. Public City of Yarra park, 24 hectares, unrestricted access, the same park as the already-published Holm Oak and River Red Gum, about 0.1km from the River Red Gum.",
       "transport": "Rushall railway station (Mernda line) is about a 3 minute walk from the gardens; tram route 11/112 runs along nearby St Georges Road.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_013-the-southern-mahogany-of-edinburgh-gardens.jpg",
+        "url": "https://ancienttrees.app/photos/mel_013-the-southern-mahogany-of-edinburgh-gardens-bcdd91e7.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 12,
         "source": "contributor",
-        "contributor_user_id": "p_b2a980e8fd735a2cd9bc8dd4",
-        "sighting_id": "e0458b06-5210-49c5-9346-2380ad069f7f",
-        "note": "Photographed by a reader and sent through the app (2026-10-05); a viewing pass approved it on 2026-10-05: Whole tree in daylight, crown and trunk readable, isolated on lawn. Species seen: Eucalyptus: dense rounded crown of lance leaves, thick rough fibrous dark bark on a short massive trunk. Fits the description: Very large, broad single trunk with rough bark, standing in open grass at a street corner of the gardens.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 10
+        "contributor_user_id": "p_125cc5de010c1f0e8cc513a9",
+        "sighting_id": "bcdd91e7-b36c-4304-af1e-d927cf11d736",
+        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The whole tree filling the frame in sunlight and blue sky: a short massive trunk with rough fibrous bark under a broad crown, the street corner and Victorian houses behind. It beats the overcast lead, which moves into the gallery. Species seen: rough fibrous dark bark on a short massive trunk, dense crown of lance-shaped eucalypt leaves. Fits the description: a very large rough-barked eucalypt alone on the lawn at the street corner of the gardens (Alfred Crescent), the same tree as the current lead.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by the rough fibrous bark held on the trunk where the park's river red gum is smooth and pale, on a trunk 4.34 metres round and 25 metres tall. It stands off Alfred Crescent in Edinburgh Gardens."
+      "how_to_recognise": "You can recognise it by the rough fibrous bark held on the trunk where the park's river red gum is smooth and pale, on a trunk 4.34 metres round and 25 metres tall. It stands off Alfred Crescent in Edinburgh Gardens.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_013-the-southern-mahogany-of-edinburgh-gardens.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_b2a980e8fd735a2cd9bc8dd4",
+          "sighting_id": "e0458b06-5210-49c5-9346-2380ad069f7f",
+          "note": "Photographed by a reader and sent through the app (2026-10-05); a viewing pass approved it on 2026-10-05: Whole tree in daylight, crown and trunk readable, isolated on lawn. Species seen: Eucalyptus: dense rounded crown of lance leaves, thick rough fibrous dark bark on a short massive trunk. Fits the description: Very large, broad single trunk with rough bark, standing in open grass at a street corner of the gardens.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 10
+        }
+      ]
     },
     {
       "id": "mel_014",
@@ -853,6 +896,19 @@
           "contributor_user_id": "p_208e853a0292b8f518700a87",
           "sighting_id": "269a3040-d241-4af0-ab00-ab8db2ee2ecf",
           "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: Looked: the whole gum from the lawn, straight trunk rough and dark at the foot, smooth pale bark above, broad crown of narrow hanging leaves, the painted skate bowl at bottom right; daylight and colour, GPS 3 m from our pin. Same reader as the lead photograph, another view of the same tree; it joins the strip and the lead stays. Species seen: eucalypt: narrow hanging grey-green leaves, rough lower bark, smooth pale upper bark. Fits the description: beside the painted skate bowl, tall straight trunk with rough grey bark low and smooth pale bark above, mulch ring on the lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mel_019-the-gum-by-the-edinburgh-gardens-skate-bowl-66407b37.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_125cc5de010c1f0e8cc513a9",
+          "sighting_id": "66407b37-bfef-4c5a-a062-7c2fd54f9dcd",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The whole gum in a mulch ring with the Fitzroy Skatepark sign in the foreground and jacarandas in flower behind. The current lead shows the tree closer, so this goes into the gallery. Species seen: tall straight eucalypt trunk, rough grey bark low down, dense crown of narrow leaves. Fits the description: a tall gum on the lawn by the skate bowl path, the 'Fitzroy Skatepark' sign beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },

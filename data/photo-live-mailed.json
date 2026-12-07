@@ -4214,6 +4214,48 @@
     }
    ],
    "sent": []
+  },
+  "p_125cc5de010c1f0e8cc513a9": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "1a0a9c78-cff0-47aa-b3bb-63a55f421fce",
+     "tree_id": "mel_002",
+     "tree_name": "The Remnant River Red Gum of Edinburgh Gardens",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-07"
+    },
+    {
+     "sighting_id": "66407b37-bfef-4c5a-a062-7c2fd54f9dcd",
+     "tree_id": "mel_019",
+     "tree_name": "The Gum by the Edinburgh Gardens Skate Bowl",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-07"
+    },
+    {
+     "sighting_id": "3100a5f4-d213-4462-8480-8264cfc8779c",
+     "tree_id": "mel_001",
+     "tree_name": "The Finer Holm Oak of Edinburgh Gardens",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-07"
+    },
+    {
+     "sighting_id": "bcdd91e7-b36c-4304-af1e-d927cf11d736",
+     "tree_id": "mel_013",
+     "tree_name": "The Southern Mahogany of Edinburgh Gardens",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-07"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
