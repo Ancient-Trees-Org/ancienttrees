@@ -63,6 +63,25 @@ def wanted():
                 sid = sighting_row_id(p.get("sighting_id"))
                 if p.get("source") == "contributor" and sid:
                     out.setdefault(sid, t["id"])
+    # A sighting folded into a live tree (the same tree sent twice, or a photo
+    # we read but did not put on the page) carries `published_as` in the lead
+    # file and no photograph on the page, so it kept status "sent" and its
+    # reader saw it as still waiting (Hidde, 2026-12-07, the Queen White Oak
+    # in Glenmoore: "why was this tree not added?"; 12 rows that day).
+    live = set()
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        slug = os.path.basename(path)[:-5]
+        with open(path, encoding="utf-8") as fh:
+            live.update(slug + "/" + (t.get("id") or "") for t in json.load(fh).get("trees") or [])
+    lead_path = os.path.join(ROOT, "data", "leads", "_sightings.json")
+    if os.path.exists(lead_path):
+        with open(lead_path, encoding="utf-8") as fh:
+            leads = json.load(fh)
+        for lead in leads if isinstance(leads, list) else leads.get("leads", []):
+            sid = sighting_row_id(lead.get("sighting_id"))
+            where = lead.get("published_as") or ""
+            if sid and where in live:
+                out.setdefault(sid, where.split("/", 1)[1])
     return out
 
 

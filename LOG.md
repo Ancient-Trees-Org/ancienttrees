@@ -1,4 +1,7 @@
 # LOG
+## 2026-12-07 session: a tree sent twice no longer looks "not added"
+
+- **The Queen White Oak (Glenmoore, PA) was live all along** as glenmoore/gle_001. The reader sent it twice a few minutes apart. The judge published one row and folded the other into it, but only the published row was linked to the tree. So the second link (/t?id=16e302dd…) kept status "sent" and looked as if it had never been added. `sightings_link.py` now also links every sighting the lead file folds into a live tree (`published_as`). Ten stuck rows were linked tonight: Kyoto ×2, Taketa ×2, Ames, Ragusa, Glenmoore, Belton, Fort Lauderdale, Istanbul. Test: scripts/test_sightings_link_folded.py.
 ## 2026-12-07 session: the digest says where a sudden wave of phones came from
 
 - **New in the digest: "Where did they come from?"** It appears only on a day when one country gets at least 15 new phones and three times its normal day. It names the country, the phones, the website's new visitors beside them, and the source. Tested on the days we know: it catches TGCom24 (Italy, 11-22), Corriere Dove Viaggi (Italy, 11-24), CTV/CP24 (Canada, 11-29) and VD (Italy, 12-06). It skips the tail days after a spike, unless the tail is bigger, which means a new source. Two spikes with no known source: Denmark on 11-23 (19 phones) and the US on 12-01 (40).
