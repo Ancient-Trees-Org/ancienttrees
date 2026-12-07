@@ -16057,7 +16057,7 @@
    "nearest_published_m": null,
    "status": "lead",
    "why": "photographs arrived 2026-12-07, after the lead was filed without them. Same reader and the same yews as london/lon_057 (The Yews by Summerhouse Lake, live 2026-12-05, about 40 m from this pin; brick wall and leaning red trunk in both sets): these four photographs belong in lon_057's gallery, never a second tree. Hidde 2026-12-07: \"there is a photo ?? wtf\".",
-   "seen": "2026-12-04",
+   "seen": "2026-12-07",
    "user_id": "p_64c558cfea32eeed57eb5a1b",
    "extra_files": [
     "out/sightings/fdf8fb9e-0feb-4326-98bf-699bd2300e8c-extra-1.jpg",
@@ -16069,7 +16069,8 @@
     "date": "2026-12-07",
     "was": "held",
     "hold": "not_special",
-    "why": "its photographs arrived after the verdict"
+    "why": "its photographs arrived after the verdict",
+    "first_seen": "2026-12-04"
    }
   },
   {

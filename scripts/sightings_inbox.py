@@ -461,10 +461,14 @@ def fill_late_photo(lead, row, today, sign_file=None, extra_files=None):
     before = lead.get("status")
     if before not in (None, "lead"):
         lead["reopened"] = {"date": today, "was": before, "hold": lead.get("hold"),
+                            "first_seen": lead.get("seen"),
                             "why": "its photographs arrived after the verdict"}
         lead.pop("hold", None)
         lead.pop("judged", None)
         lead["status"] = "lead"
+        # Arrived again, as far as the judge is concerned: preflight's grace
+        # for a lead nobody has judged yet counts from `seen`.
+        lead["seen"] = today
     lead["why"] = ("photographs arrived %s, after the lead was filed without them; "
                    "judge it again with the pictures." % today)
     return True

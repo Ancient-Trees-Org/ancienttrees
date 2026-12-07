@@ -47,6 +47,8 @@ class LatePhoto(unittest.TestCase):
         self.assertNotIn("hold", lead)
         self.assertEqual(lead["reopened"]["was"], "held")
         self.assertEqual(lead["reopened"]["hold"], "not_special")
+        self.assertEqual(lead["seen"], "2026-12-05")  # the judge's grace starts again
+        self.assertNotIn("judged", lead)
 
     def test_row_still_without_photo_changes_nothing(self):
         lead = held_lead()
