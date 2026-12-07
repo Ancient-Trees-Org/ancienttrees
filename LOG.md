@@ -46,6 +46,14 @@
 
 - **London/lon_042, Grimston's Oak, now has a photograph**: a reader's app photo, taken today 20 m from our pin. It shows the whole wide oak alone in its leafy clearing in Epping Forest, in winter sun. The tree had no photograph before. The confirmed pin stays where it is, and the photo is filed under December. The reader's mail went with `--send`; the pin step could not read Supabase (HTTPError), but the pin is confirmed, so nothing waits on it.
 - Nothing else waited: no copyright notices, reports, doubting notes, reader edits, feedback, tips or readers' words. The 33 open-looking leads are still the owner account's own photographs (`mine`).
+## 2026-12-07 session: Android comes back where you were after a background kill
+
+- **What changed in the product (next Android build)**: Android ends our app in the background when it needs memory: 142 times on 53 of 228 Android phones in 30 days, never on screen, most right after a pin (50) or a tree (40) was opened. The app then started over on the bare map. It now comes back on the same tab, page, chosen tree and map view (Android's saved state). Hidde: "look into it right now", after a new Italian tester on build 11 had four of these in five minutes.
+- **Memory, measured on the emulator**: release build 11 holds ~300 MB in use and ~220 MB in the background, ~150 MB of it the map engine, which `onLowMemory` barely shrinks. Heavy, but in the range of other map apps. Not fixed: making the map engine smaller is a separate piece of work.
+- **Tests**: RestoreAfterKillTest (unit) and scripts/android_kill_restore.py (emulator: open a tree by link, Home, end the process, come back). It fails on build 11 and passes now. It is the new release-check stage android-kill-restore.
+- **Breakage**: the shared emulator had been up four days and collapsed during this (load 700, 1.4 GB swap); restarted with android_walk.revive().
+- **Not checked**: the map-card restore is covered by the code and the unit test only, not walked on the emulator.
+
 ## 2026-12-07 session: Android build 11 live, Play robots filtered, wave 10 sent
 
 - **Android build 11 approved** by Google and live in the closed test (camera optional again). Recorded in data/android-releases.json with its device baseline.
