@@ -1603,6 +1603,17 @@
    "status": "open",
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_search_after_fly"
+  },
+  {
+   "id": "ESC-2026-12-07-a-country-picked-in-the-search-elsewhere",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/world-js.ts",
+   "summary": "A country picked in the search elsewhere opened /explore on the timezone guess (Amsterdam, 'No trees mapped here yet') until the map had loaded, seconds on a phone",
+   "first_seen": "2026-12-07",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_country_arrival"
   }
  ]
 }

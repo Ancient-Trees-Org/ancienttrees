@@ -52,7 +52,10 @@ var REGIONS = {
 };
 // The place kept in the address wins over the timezone guess (atTreeMap
 // read it already: back from a tree page lands where you were).
-if (!T.fromAddress) {
+// A place in the address (#country=, #@town, #tree=, #near) is where it
+// opens, so the guess never shows first (Hidde, 2026-12-07: Australia from
+// the search sat on Amsterdam, "No trees mapped here yet", for seconds).
+if (!T.fromAddress && !/^#(country=|@|tree=|near$)/.test(location.hash)) {
   try {
     var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
     if (REGIONS[tz]) { map.jumpTo({center: REGIONS[tz], zoom: 9}); }
@@ -171,8 +174,19 @@ window.atMapPlace = function(kind, key) {
     var st = window.atSheetTop ? window.atSheetTop() : null;
     if (st !== null && st < mr.bottom) { lift = Math.min(mr.bottom - st, mr.height * 0.6); }
   } catch (e) {}
+  var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
   _searchFit = true;
-  map.fitBounds(b, { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9, duration: 900 });
+  // Before the map has loaded an animation waits for it (seconds on a
+  // phone), so the camera is put on the country at once instead.
+  if (!map.loaded()) {
+    var cam = null;
+    try { cam = map.cameraForBounds(b, fit); } catch (e) {}
+    if (cam) { map.jumpTo(cam); } else { map.jumpTo({center: b.getCenter(), zoom: 3}); }
+    _searchFit = false;
+    return true;
+  }
+  fit.duration = 900;
+  map.fitBounds(b, fit);
   return true;
 };
 // A country picked in the search anywhere else lands here (#country=Greece,

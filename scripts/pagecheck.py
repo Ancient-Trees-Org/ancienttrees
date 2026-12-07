@@ -459,6 +459,41 @@ def walk_search_after_fly(browser, base):
             pass
 
 
+# A COUNTRY PICKED IN THE SEARCH ELSEWHERE lands on /explore#country=<name>
+# (Hidde, 2026-12-07): the map stood on the timezone guess, the panel saying
+# "No trees mapped here yet", until the map had loaded (seconds on a phone).
+# From the first moment the map exists it must be on the country.
+def walk_country_arrival(browser, base):
+    ctx = browser.new_context(viewport={"width": 375, "height": 812}, is_mobile=True, has_touch=True)
+    page = ctx.new_page()
+    try:
+        page.goto(base + "/explore#country=Australia", wait_until="commit", timeout=LOAD_MS)
+        bad = []
+        t0 = time.time()
+        while time.time() - t0 < 30:
+            s = page.evaluate("""() => { const m = window.atMainMap; if (!m) return null;
+              const c = m.getCenter();
+              const empty = Array.from(document.querySelectorAll('.split *')).some(e =>
+                e.children.length === 0 && /No trees mapped here yet/.test(e.textContent) && e.offsetParent);
+              return {lat: c.lat, lng: c.lng, loaded: m.loaded(), empty: empty}; }""")
+            if s:
+                if not (105 < s["lng"] < 165 and s["lat"] < 0):
+                    bad.append("the map stood at %.1f, %.1f before reaching Australia" % (s["lat"], s["lng"]))
+                if s["empty"]:
+                    bad.append("the panel said 'No trees mapped here yet' while Australia was searched")
+                if bad or s["loaded"]:
+                    return bad
+            time.sleep(0.2)
+        return bad
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # THE MINE VIEW with trees on it (mapPageScript({kind: "mine"}), 2026-11-30):
 # signed out, /account only shows an empty world. With SUPABASE_SERVICE_KEY the
 # walk signs the test account in (test_session.py, ours, private, left out of
@@ -569,6 +604,13 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  search after a city %s" % one)
     else:
         print("  ok    search after a city, London then Australia")
+    what = walk_country_arrival(browser, base)
+    if what:
+        for one in what:
+            failures.append(("/explore#country=Australia", "a searched country", "phone", one))
+            print("  FAIL  country arrival %s" % one)
+    else:
+        print("  ok    country arrival, on Australia from the start")
     for path, label, embedded in MAP_WALK:
         for size in WALK_WIDTHS:
             what = walk(browser, base, path, embedded, size)
