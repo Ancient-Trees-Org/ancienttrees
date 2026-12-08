@@ -3295,6 +3295,24 @@
     "species": null
    }
   },
+  "a0a706df-1db0-43cb-a96a-143f7a28eb5c": {
+   "seen_at": "2026-12-08T06:10:34",
+   "tree": "kotohira/kth_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 34.18763,
+    "lng": 133.818772,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "The Sacred Camphor",
+    "note": "ae36c51035df3639",
+    "species": null
+   }
+  },
   "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "manaccan/mnc_002",
@@ -3875,6 +3893,22 @@
     "name": "The Sweeping Horse Chestnut of Ripley Park",
     "note": null,
     "species": "Horse Chestnut"
+   }
+  },
+  "b3d8ef18-9557-48f5-a24c-7ed7daa2f005": {
+   "seen_at": "2026-12-08T06:10:34",
+   "tree": "kotohira/kth_001",
+   "values": {
+    "age": "370 years old",
+    "girth_cm": null,
+    "lat": 34.18765,
+    "lng": 133.821563,
+    "months": [
+     12
+    ],
+    "name": "Great Sendan of Kotohira",
+    "note": "1402b91e2228aeae",
+    "species": "Chinaberry"
    }
   },
   "b3d97fd9-33cf-40bc-a557-1c8dccbfec24": {
