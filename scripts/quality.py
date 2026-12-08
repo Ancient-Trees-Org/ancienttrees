@@ -615,12 +615,20 @@ def _dot(colour, size=11):
             'background:%s;vertical-align:-1px;margin-right:5px"></span>' % (size, size, HEX[colour]))
 
 
-def html(q):
-    """The same block for the digest page, with real lights."""
+def lights(q):
+    """The lights alone, a dot and a name each (the digest page's Quality row)."""
+    bc, _br = _backup(q)
+    heads = "&nbsp;&nbsp;".join("%s%s" % (_dot(overall(q, p)), NAMES[p]) for p in PLATFORMS)
+    return heads + "&nbsp;&nbsp;&nbsp;%sBackup" % _dot(bc)
+
+
+def html(q, full=False):
+    """The same block for the digest page, with real lights. full: always the
+    table, also when all is green (the digest page's Quality row opens on it;
+    Hidde, 2026-12-08: "dit had voorheen een mooiere weergave")."""
     import html as _h
     bc, br = _backup(q)
-    heads = "&nbsp;&nbsp;".join("%s%s" % (_dot(overall(q, p)), NAMES[p]) for p in PLATFORMS)
-    heads += "&nbsp;&nbsp;&nbsp;%sBackup" % _dot(bc)
+    heads = lights(q)
     bad = _bad_rows(q)
     backup_bad = bc in ("orange", "red")
     style = 'style="margin:10px 0 6px;font-size:15px"'
@@ -628,7 +636,7 @@ def html(q):
     # dot beside "nothing wrong seen").
     grey = [NAMES[p] for p in PLATFORMS if overall(q, p) == "grey"]
     note = ("; grey: %s has no checks wired yet" % ", ".join(grey)) if grey else ""
-    if not bad and not backup_bad:
+    if not bad and not backup_bad and not full:
         return '<p %s><strong>Quality</strong>&nbsp;&nbsp;%s&nbsp;&nbsp;%s</p>' % (
             style, heads, _h.escape(_tail(q) + note))
     # Anything orange or red: the whole table Hidde approved on 2026-11-04,

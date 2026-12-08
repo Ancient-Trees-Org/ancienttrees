@@ -375,8 +375,12 @@ th,td{border-bottom:1px solid #e3e3dc;padding:5px 9px;text-align:left;vertical-a
 th{background:#eef0e8;position:sticky;top:0}td:first-child,th{white-space:nowrap}code,pre{font:12.5px ui-monospace,Menlo,monospace;background:#f0f1ec;border-radius:4px}
 code{padding:1px 4px}pre{padding:10px;overflow-x:auto}a{color:#3d6b35}ul{padding-left:20px}
 h2{font-size:17px;margin:28px 0 8px;padding-top:12px;border-top:1px solid #e3e3dc}
-details{margin:8px 0;padding:8px 12px;background:#fff;border:1px solid #ecebe4;border-radius:10px}
-summary{cursor:pointer}details[open] summary{margin-bottom:8px}.odd{color:#a5481f;font-weight:600}
+.rows{max-width:640px;margin:24px 0;border-top:1px solid #e3e3dc}
+.row{display:block;border-bottom:1px solid #e3e3dc;color:inherit;text-decoration:none}
+.row>summary,.row.link,div.row{display:flex;align-items:center;gap:10px;padding:11px 4px;cursor:pointer;list-style:none}
+.row>summary::-webkit-details-marker{display:none}.row span{flex:1}.row b{font-weight:600}
+.row i{font-style:normal;color:#8a8f84;width:12px;transition:transform .15s}.row[open]>summary i{transform:rotate(90deg)}
+.row>div{padding:0 4px 12px}.odd{color:#a5481f;font-weight:600}
 </style></head><body><h1>Daily digest %(day)s</h1>
 %(body)s</body></html>"""
 
@@ -392,6 +396,10 @@ def fresh_answers(md):
         seen = last_seen()
         blocks = {"**Trees readers sent, for you to inspect": daily_digest.reader_trees_to_inspect(
                       datetime.date.today()),
+                  # The seven days computed now, so a rule changed since the
+                  # morning's entry shows today (2026-12-08: Feedback is the
+                  # app's button only, mail never counts).
+                  "**Day by day": daily_digest.day_by_day_section(datetime.date.today()),
                   # Only what the runs left since his last look (2026-12-08).
                   "**Waiting for you": daily_digest.waiting_for_you_section(
                       datetime.date.today(), since=seen[:10] if seen else None),
@@ -525,9 +533,8 @@ def north_star_html(today):
     def tile(label, vals, note=""):
         # vals[-2] is through yesterday, vals[-3] through the day before.
         y, w = vals[-2] - vals[-3], vals[-2] - vals[-9]
-        d = ('<span class="ns-delta%s">+%d yesterday (%s)</span>'
-             '<span class="ns-delta">+%d in the last 7 days</span>'
-             % (" up" if y > 0 else "", y, yday.strftime("%a %d %b"), w))
+        d = ('<span class="ns-delta%s">+%d yesterday</span>'
+             '<span class="ns-delta">+%d in 7 days</span>' % (" up" if y > 0 else "", y, w))
         return ('<div class="ns-tile"><div class="ns-label">%s</div>'
                 '<div class="ns-value">%d</div>%s%s%s'
                 '<div class="ns-axis"><span>%s</span><span>now</span></div></div>'
@@ -544,8 +551,7 @@ def north_star_html(today):
         except Exception:  # noqa: BLE001
             return ""
         vals = [sum(1 for d in op["days"] if d < c) for c in cuts]
-        return tile("Trees with a photograph of their own (a reader's or given to us)", vals,
-                    "of %d trees; %d only a stock photo, %d none" % (op["total"], op["commons"], op["none"]))
+        return tile("Trees with a photograph of their own", vals)
 
     def ambassador_tile():
         try:
@@ -560,16 +566,16 @@ def north_star_html(today):
                for a in amb if (a.get("since") or "") == yday.isoformat()]
         return tile("Ambassadors", vals, ("New yesterday: " + "; ".join(new)) if new else "")
 
-    style = ('<style>.ns{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 22px}'
-             '.ns-tile{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:14px 16px 10px;width:252px}'
+    style = ('<style>.ns{display:flex;gap:10px;flex-wrap:nowrap;margin:6px 0 22px}'
+             '.ns-tile{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:12px 14px 8px;flex:1 1 0;min-width:0}'
              '.ns-label{font-size:13px;line-height:18px;color:#5d6457;min-height:36px}'
              '.ns-value{font-size:40px;font-weight:600;line-height:1.1;margin:2px 0;color:#1f2a17}'
              '.ns-delta{display:block;font-size:13px;line-height:18px;color:#5d6457}.ns-delta.up{color:#4A6B2A;font-weight:600}'
              '.ns-note{display:block;font-size:12px;line-height:16px;color:#5d6457;margin-top:4px}'
-             '.ns-tile svg{display:block;margin-top:8px}'
+             '.ns-tile svg{display:block;margin-top:8px;width:100%;height:auto}'
              '.ns-axis{display:flex;justify-content:space-between;font-size:11px;color:#5d6457;margin-top:2px}</style>')
-    return (style + '<h2>North star</h2><div class="ns">'
-            + tile("People who uploaded a tree or photo of their own", series(0))
+    return (style + '<div class="ns">'
+            + tile("People who uploaded a tree or photo", series(0))
             + tile("... and did it on more than one day", series(1)) + photo_tile()
             + ambassador_tile() + "</div>")
 
@@ -579,7 +585,7 @@ def quality_html():
     saying so, never an empty space where the line should be."""
     try:
         import quality
-        return quality.html(quality.assess())
+        return quality.html(quality.assess(), full=True)
     except Exception as e:
         return "<p><strong>Quality</strong>: could not be drawn (%s)</p>" % html.escape(str(e)[:90])
 
@@ -624,26 +630,25 @@ def mark_seen(auto=False):
 
 
 # THE PAGE'S ORDER (Hidde, 2026-12-08: "zoals je hoort gaat 80% langs me heen
-# op deze manier"). DATA.md keeps every block, for the runs that read it; his
-# page shows, in this order: what needs him, the north star by day, the seven
-# days, the quality lights, what was searched, app crashes; then folded, to
-# open when he wants them; and leaves out the rest. A block nobody placed
-# here goes into "Everything else", folded, so nothing vanishes unseen.
-FOR_YOU = ("**URGENT", "**Where did they come from", "**Press and mentions","**Ambassador requests", "**Open for you",
-           "**Trees readers sent, for you to inspect", "**Waiting for you")
-SHOWN = (("**Day by day", None), (QUALITY_MARK, None), ("**Searched yesterday", None),
-         ("**App crashes", None))
-FOLDED = (("**Everything readers sent", "readers"), ("**Readers' photographs", "readers"),
-          ("**Plus question", "plus"), ("**What they wrote", "plus"),
-          ("**Fixed since", "Fixed since your last look"),
-          ("**Where trees are opened in the app", "Where in the app people open trees"),
-          ("**Search**", "google"), ("**What Bing shows", "bing"))
+# op deze manier", then "less is more ... nummers, en doorklikken"). DATA.md
+# keeps every block, for the runs that read it. His page: the north star, the
+# seven days as a table, then one list of a label and a number per line, each
+# opening its block (compose). A block nobody placed goes under "Everything
+# else", so nothing vanishes unseen.
+PLACES = (("**URGENT", "urgent"), ("**Where did they come from", "press"), ("**Press and mentions", "press"),
+          ("**Ambassador requests", "amb"), ("**Open for you", "open"),
+          ("**Trees readers sent, for you to inspect", "inspect"), ("**Waiting for you", "waiting"),
+          ("**Day by day", "days"), ("**Searched yesterday", "searched"), ("**App crashes", "crashes"),
+          ("**Everything readers sent", "readers"), ("**Readers' photographs", "readers"),
+          ("**Plus question", "plus"), ("**What they wrote", "plus"), ("**Fixed since", "fixed"),
+          ("**Where trees are opened in the app", "opened"), ("**Search**", "google"),
+          ("**What Bing shows", "bing"))
 # Gone from his page (2026-12-08): the summary line, the week against the week
 # before and the return table ("haal allemaal maar weg"), the one-line north
 # star and the ambassador line (both in the tiles now), what readers gave
 # (photographs on their own trees read "not live yet"), the verdict table
 # (the inspect page carries what he decides), and the night run's half.
-DROPPED = ("**Today:", "**North star:", "**The numbers that matter", "**Return per week",
+DROPPED = (QUALITY_MARK, "**Today:", "**North star:", "**The numbers that matter", "**Return per week",
            "**New ambassadors yesterday", "**What readers gave us", "**What was sent in",
            STAR_MARK)
 
@@ -701,71 +706,110 @@ def anomaly(text, cols, names):
     return False, "nothing out of the ordinary (newest full day %s)" % day
 
 
-def fold(summary, inner, open_=False):
-    return '<details%s><summary>%s</summary>%s</details>' % (" open" if open_ else "", summary, inner)
+def _n(pattern, text, default=0):
+    m = re.search(pattern, text or "")
+    return int(m.group(1)) if m else default
+
+
+def _row(label, value, inner=None, href=None, odd=False):
+    """One line of the list: a label and a number; a click opens the rest."""
+    val = '<b class="%s">%s</b>' % ("odd" if odd else "", html.escape(str(value)))
+    head = '<span>%s</span>%s' % (html.escape(label), val)
+    if href:
+        return '<a class="row link" href="%s" target="_blank">%s<i>›</i></a>' % (href, head)
+    if inner:
+        return '<details class="row"><summary>%s<i>›</i></summary><div>%s</div></details>' % (head, inner)
+    return '<div class="row">%s<i></i></div>' % head
+
+
+def _table_only(block):
+    """A block's first table, without its heading or footnotes."""
+    lines = [ln for ln in block.splitlines() if ln.startswith("|")]
+    return render("\n".join(lines)) if lines else render(block)
 
 
 def compose(md, star_html, last_look):
-    """His page from the entry's blocks (see the order above)."""
-    top, shown, folds, rest = [], {}, {}, []
+    """His page (Hidde, 2026-12-08, on the first rebuild: "less is more, ik heb
+    fucking overload ... ik wil alleen essentiële tekst zien, en dan nummers,
+    en doorklikken als ik meer nodig heb"). The north star, the seven days as a
+    table, then one list: a label and a number per line, each opening its
+    block. No sentence of explanation anywhere on the face of the page."""
+    found, rest = {}, []
     for b in blocks(md):
         head = b.split("\n", 1)[0]
         if any(head.startswith(p) for p in DROPPED):
             continue
-        if any(head.startswith(p) for p in FOR_YOU):
-            top.append(b)
-            continue
-        hit = next((k for p, k in FOLDED if head.startswith(p)), None)
-        if hit:
-            folds.setdefault(hit, []).append(b)
-            continue
-        hit = next((p for p, _ in SHOWN if head.startswith(p)), None)
-        if hit:
-            shown[hit] = b
-            continue
-        rest.append(b)
+        key = next((k for p, k in PLACES if head.startswith(p)), None)
+        if key:
+            found.setdefault(key, []).append(b)
+        else:
+            rest.append(b)
+    get = lambda k: "\n\n".join(found.get(k, []))
 
-    out = ['<h2>For you</h2>']
-    out.append(render("\n\n".join(top)) if top else
-               "<p>Nothing waits for you: no open feedback, no tree to inspect, no question from a run.</p>")
+    out = []
     if star_html:
         out.append(star_html)
-    for p, _ in SHOWN:
-        if p in shown:
-            html_ = quality_html() if p == QUALITY_MARK else render(shown[p])
-            if p == "**Day by day":
-                out.append("<h2>The last seven days</h2>")
-            out.append(html_)
+    if found.get("days"):
+        out.append("<h2>Last 7 days</h2>" + _table_only(get("days")))
 
-    out.append("<h2>To open when you want it</h2>")
-    rd = folds.pop("readers", [])
-    if rd:
-        n_photo = re.search(r"have not seen: (\d+)", "\n".join(rd))
-        n_rows = sum(1 for line in "\n".join(rd).splitlines()
-                     if line.startswith("| 20"))
-        out.append(fold("<strong>Everything readers sent since you last looked</strong> (%d messages%s, "
-                        "since %s UTC). The reader judge handled all of it; what needs you is under "
-                        "For you." % (n_rows, ", %s photographs you have not seen" % n_photo.group(1)
-                                      if n_photo else "", (last_look or "?")[:16].replace("T", " ")),
-                        render("\n\n".join(rd))))
-    pl = folds.pop("plus", [])
-    if pl:
-        m = re.search(r"\((\d+) answers, (\d+) new", pl[0])
-        out.append(fold("<strong>Plus question</strong>%s" % (
-            " (%s answers, %s new)" % m.groups() if m else ""), render("\n\n".join(pl))))
+    rows = []
+    if found.get("urgent"):
+        rows.append('<p class="odd">%s</p>' % inline(get("urgent").split("\n")[0].replace("**", "")))
+    rows.append(_row("Trees to inspect", _n(r"\((\d+) you have not looked at", get("inspect")),
+                     href="http://127.0.0.1:8766/"))
+    o = get("open")
+    rows.append(_row("Open for you", _n(r"Open for you\*\* \((\d+);", o), inner=_table_only(o) if "|" in o else None))
+    if found.get("amb"):
+        a = get("amb")
+        rows.append(_row("Ambassador requests", _n(r"\((\d+) ", a), inner=render(a), odd=True))
+    w = get("waiting")
+    nw = sum(1 for ln in w.splitlines() if ln.startswith("- "))
+    rows.append(_row("Waiting for you", nw, inner=render("\n".join(
+        ln for ln in w.splitlines() if ln.startswith("- "))) if nw else None))
+    p = get("press")
+    if "Where did they come from" in p:
+        rows.append(_row("Press", "%d new" % sum(1 for ln in p.splitlines() if ln.startswith("- ")),
+                         inner=render(p), odd=True))
+    else:
+        rows.append(_row("Press and mentions", "nothing new"))
+    rd = get("readers")
+    rows.append(_row("New reader photographs", _n(r"have not seen: (\d+)", rd),
+                     href="http://127.0.0.1:8766/photos.html"))
+    full = "\n\n".join(b for b in found.get("readers", []) if b.startswith("**Everything readers sent"))
+    rows.append(_row("Readers sent since you looked", sum(1 for ln in full.splitlines() if ln.startswith("| 20")),
+                     inner=_table_only(full) if full else None))
+    try:
+        import quality
+        q = quality.assess()
+        rows.append(_row("Quality", "", inner=quality_html()).replace(
+            '<b class=""></b>', '<b>%s</b>' % quality.lights(q), 1))
+    except Exception:  # noqa: BLE001
+        rows.append(_row("Quality", "?", inner=quality_html()))
+    c = get("crashes")
+    if c:
+        rows.append(_row("App crashes without a fix", c.count("no code fix"), inner=_table_only(c),
+                         odd=c.count("no code fix") > 0))
+    s = get("searched")
+    if s:
+        terms = re.sub(r"\s*\(\d+ times?\)", "", s.split(":**", 1)[-1]).strip(" .").split(", ")
+        rows.append(_row("Searched yesterday", ", ".join(terms[:3]), inner=render(s)))
     for key, label, cols, names in (("google", "Google", (1, 2), ("clicks", "impressions")),
                                     ("bing", "Bing", (2, 1), ("clicks", "impressions"))):
-        bs = folds.pop(key, [])
-        if not bs:
-            continue
-        odd, line = anomaly("\n".join(bs), cols, names)
-        out.append(fold("<strong>%s</strong>: %s%s" % (
-            label, '<span class="odd">' if odd else "", html.escape(line) + ("</span>" if odd else "")),
-            render("\n\n".join(bs))))
-    for key, bs in folds.items():
-        out.append(fold("<strong>%s</strong>" % html.escape(key), render("\n\n".join(bs))))
+        if found.get(key):
+            odd, _line = anomaly(get(key), cols, names)
+            rows.append(_row(label, "look" if odd else "normal", inner=render(get(key)), odd=bool(odd)))
+    pl = get("plus")
+    if pl:
+        m = re.search(r"\((\d+) answers, (\d+) new", pl)
+        rows.append(_row("Plus answers", "%s (%s new)" % m.groups() if m else "?", inner=render(pl)))
+    f = get("fixed")
+    if f:
+        rows.append(_row("Fixed", _n(r"Fixed since [^:]*: (\d+)", f), inner=_table_only(f)))
+    if found.get("opened"):
+        rows.append(_row("Where in the app trees are opened", "", inner=render(get("opened"))))
     if rest:
-        out.append(fold("<strong>Everything else</strong> (%d blocks)" % len(rest), render("\n\n".join(rest))))
+        rows.append(_row("Everything else", len(rest), inner=render("\n\n".join(rest))))
+    out.append('<div class="rows">%s</div>' % "".join(rows))
     return "\n".join(out)
 
 

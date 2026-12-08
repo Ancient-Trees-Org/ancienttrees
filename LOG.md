@@ -20,6 +20,7 @@ Hidde: "zoals je hoort gaat 80% langs me heen op deze manier". The digest page (
 - **Waiting for you** shows each "For Hidde" line whole, with its day, only since his last look, and leaves out "none" and work meant for a session.
 - **Press and mentions** is one line every day, also when nothing happened; the two Google Alerts feeds ("Ancient Trees" app, "Hidde Burgmans") have returned no item yet.
 - Quality: a grey light says why (Android has no checks wired yet).
+- **Second pass, same morning** (Hidde: "less is more, ik heb fucking overload ... nummers, en doorklikken"): the four north star tiles on one line at the top, then the seven days as a bare table (computed fresh, so Feedback is the app button only), then one list of a label and a number per line, each opening its block: trees to inspect (links to the inspect page), open for you, waiting for you, press, new reader photographs (links to photos.html), readers sent, quality (lights; opens the full table, always drawn now), app crashes without a fix, searched yesterday, Google, Bing, Plus answers, fixed, where in the app trees are opened.
 - Sent on his yes: the reply to the Rome plane reader (submission 2291), photo came through as a dark blur.
 
 ## 2026-12-08 session: mail is no longer feedback in the digest
