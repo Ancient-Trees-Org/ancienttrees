@@ -18,6 +18,18 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08
+
+Tuesday, so no Monday duties. Last 24 hours: one reader tree (White Oak of Bryn Coed, bco_001, Pennsylvania), reader-judge and Android parity commits. No em dashes and no banned words in site/dist HTML (the two "must-see" hits are a third party's URL and headline in a source link).
+
+- WARN data/cities/bryn-coed.json bco_001 story: "It has had the whole meadow to itself, so it grew out instead of up" (and "young for a white oak, which can live two or three centuries") are causal and species claims no source says; the plaque only gives measurements and "100 to 150 years". Rule: no bridge claims, never fabricate (hard rule 2). Cut the "so" clause or source it.
+- WARN same story, "so even in bare winter that the crown reads as one shape" is ungrammatical ("so even ... that"). Replacement: "so even in bare winter the crown reads as one shape against the sky." The closer "If you know its history, tell us here." points to a field the page may not have.
+- NOTE same page: pin is a hand-placed approximate one, honestly labelled in the address; fine.
+- WARN APP tree-nophoto.png (Maastricht, Waldeckpark): the Species row shows "Caucasian Wingnut Pterocarya >" with the Latin name cut to the genus on the SE-size phone, so a species reads as a genus. Claims precision the screen does not give.
+- NOTE APP tree-nophoto.png: the "Add a photo" button in the "No photograph yet" card wraps to two lines; the same action sits in the bottom bar, so a shorter label ("Add") would fit. Look only.
+- NOTE APP species.png, tree.png, visitors.png: no contradiction, no cropped photograph, counts plausible.
+- Still standing from 2026-12-07 (grep today): WARN site/dist/miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy narrates process); WARN collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html and api/browse.json "every coordinate verified" (hard rule 2, about 1,860 pins approximate).
+
 ## 2026-12-07
 
 Web half: the last 24 hours were reader-judge, release-check and log commits plus two reader trees (Melbourne Edinburgh Gardens photographs; Mama Beech of Pendle Hill, mdp_003, Media PA). The Mama Beech page reads honestly (age "by the sign at the tree", age_basis source, no girth invented, no em dashes in site/dist/media-pennsylvania). Fixed since yesterday: contribute.html no longer says "verified against independent sources". Still standing in site/dist (grep today), replacements as in the 2026-11-21 entry:
