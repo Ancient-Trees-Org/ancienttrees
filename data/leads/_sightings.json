@@ -17936,6 +17936,39 @@
    "seen": "2026-12-08",
    "judged": "2026-12-08",
    "published_as": "mudeford/mdf_001"
+  },
+  {
+   "sighting_id": "tip-2312",
+   "user_id": "p_484cca9fec43bf85daa1364f",
+   "mine": false,
+   "name": "Wellingtonia",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": 800,
+   "girth_hugs": null,
+   "note": "https://ttw.org.uk/groups/trees/#flip-wellingtonia",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Wellington",
+   "taken_month": null,
+   "photo": "p_484cca9fec43bf85daa1364f/e8892a22-02db-4758-96e1-56ac4ef822b0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/tip-2312-extra-1.jpg",
+    "out/sightings/tip-2312-extra-2.jpg",
+    "out/sightings/tip-2312-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "held",
+   "hold": "doubt_photo",
+   "why": "doubt_photo: a striking Wellingtonia (Sequoiadendron giganteum) standing beside a big oak in a field above Wellington, Somerset, with the town's spire and water tower behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page (no. 57, 'Flip's Wellingtonia', the page the reader linked), so we cannot tell who took them. That page places it 'in the field between Foxdown Hill and Rockwell Green' with a what3words map we could not read here, so the tree cannot go live without the photo on an honest pin either. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live with the oak beside it as its recognition line. Source for a later page: https://ttw.org.uk/groups/trees/#flip-wellingtonia",
+   "judged": "2026-12-08",
+   "seen": "2026-12-08"
   }
  ]
 }

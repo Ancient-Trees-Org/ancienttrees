@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: Trate gets its ambassador; a Wellington Wellingtonia held on whose photo it is
+
+- **What changed**: the reader who added the Castle Linden of Cmurek (trt_001) answered our mail by offering to be Trate's acting ambassador. The wish is the yes, so `ambassador.py --grant` gave them the badge (feedback 2313 `handled`). This machine had no mail credentials, so the "Looking after Trate" mail did not go from here. `--welcome-missing` at the knock should send it.
+- **Held**: tip 2312, a Wellingtonia beside a big oak in the field between Foxdown Hill and Rockwell Green, Wellington, Somerset. It is a fine tree and would go live, but all four photographs are pixel for pixel the pictures on Transition Town Wellington's Tree Tales page ("Flip's Wellingtonia", no. 57), which is the link the reader sent. Held `doubt_photo`, and the standard mail asks whether they took them (`hold_reply.py`). That page's pin is a what3words map we could not read here, so the tree cannot go live without the photo on an honest pin. A yes, or the exact spot, puts it up, with the oak beside it as the recognition line.
+- Nothing else waited: no copyright notices, reports, note checks or reader edits. qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: a summer photograph joins the Cmurek linden's gallery
 
 - **What changed**: the reader who added the Castle Linden of Cmurek (trt_001, Trate) sent a May photograph from its page: the forked trunk in full leaf with the stone benches, the board and the castle gate. Same tree, species checked; it goes in the gallery behind their own bare whole-tree lead, filed `green`.

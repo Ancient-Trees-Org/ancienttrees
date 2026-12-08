@@ -379,6 +379,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-2312",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Wellingtonia",
+   "city": "Wellington",
+   "species": null,
+   "photo": "p_484cca9fec43bf85daa1364f/e8892a22-02db-4758-96e1-56ac4ef822b0.jpg",
+   "reader_note": "https://ttw.org.uk/groups/trees/#flip-wellingtonia",
+   "reader_girth_cm": 800,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: the four photographs are the same pictures as Transition Town Wellington's Tree Tales page the reader linked, so we cannot tell who took them; no readable pin without them; standard mail asks",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

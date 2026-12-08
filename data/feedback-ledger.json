@@ -645,6 +645,11 @@
    "status": "handled",
    "what": "Reader declined the Hiroshima badge (back home, cannot look after it); badge revoked, no mail"
   },
+  "2313": {
+   "date": "2026-12-08",
+   "status": "handled",
+   "what": "a yes to be acting ambassador of Trate by mail; badge granted with ambassador.py --grant; more photographs offered through the app"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
