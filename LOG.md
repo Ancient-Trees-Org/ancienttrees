@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run (second attempt, same window): nothing to do, rechecked
+
+- Nothing changed. No claims standing, 0 READY leads, health.py clear, enrich and recognise empty, no open code-audit rows. The 384 "awaiting a writer" are stale files or duplicates of live trees (passcheck --pending flags them), not writable. Own research stays paused, so no verify pass was dispatched.
+
 ## 2026-12-08 night run (14:51 UTC window): nothing useful to do, nothing changed
 
 - Nothing changed on the site. Rung 1: 0 photographs waiting; one tree note (Mudeford Wood Oak, "at least 500 years") already on the page as the reader's estimate, marked seen. Rung 2: health.py clear, no BLOCKER, no late reader mail. Rungs 5 to 9: own research paused, `enrich.py --next` and `recognise.py --stuck` empty, 0 READY leads (the 384 "awaiting a writer" are stale or held files). pagegaps shows only 6 species (mostly "unknown") and 3 parks (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens), all behind the strict Google cut, so I did not spend a window on them. PRODUCT_TODO has nothing unblocked that avoids visual taste.
