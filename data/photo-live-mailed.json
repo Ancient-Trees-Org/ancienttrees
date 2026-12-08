@@ -1168,17 +1168,7 @@
   },
   "p_a52c97c9ecd3468c7f9a998f": {
    "last": "2026-11-16",
-   "pending": [
-    {
-     "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
-     "tree_id": "lax_018",
-     "tree_name": "The Chinese Garden Live Oak",
-     "city": "Los Angeles",
-     "city_slug": "los-angeles",
-     "display_name": null,
-     "live": "2026-12-08"
-    }
-   ],
+   "pending": [],
    "sent": [
     {
      "sighting_id": "8fcb5cde-944b-4d35-a9bd-79412712a8db",
@@ -4336,19 +4326,15 @@
    ]
   },
   "p_b77973521a91442a4fc7204e": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-08",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "32e9c9a0-85fe-4b9c-bb83-a70a6fb0e1a3",
      "tree_id": "aus_008",
-     "tree_name": "The Sorin Oak",
-     "city": "Austin",
-     "city_slug": "austin",
-     "display_name": null,
-     "live": "2026-12-08"
+     "mailed": "2026-12-08"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
