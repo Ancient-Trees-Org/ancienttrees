@@ -537,6 +537,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "the same split as city and country: the app has no state page, and a searched place stays on its map there (Hidde, 2026-08-24); the website has the page, so a state row only appears where it exists, on all three"
+  },
+  {
+   "what": "The map search's speed while typing: names folded once, the ranking worked out once per query",
+   "since": "2026-12-08",
+   "web": "search-form.ts filters a prebuilt index in the browser; nothing changes",
+   "ios": "MapSearch.swift unchanged; Hidde found the slowness on his Samsung, the iPhone was not reported slow",
+   "android": "SpeciesSearch.fold and its word split remember what they folded; MapSearch.kt remembers the ranking and the nearby trees by query, lane and place instead of redoing them every redraw",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "a speed fix inside Android's own code; what the search finds and shows is the same on all three"
   }
  ]
 }
