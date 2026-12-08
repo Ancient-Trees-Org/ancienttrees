@@ -143,6 +143,7 @@ final class ScreenDepthTests: XCTestCase {
         check(SheetSectionHead.self)
         check(ShelfHeader.self)
         check(SignInSheet.self)
+        check(SignInWall.self)
         check(SnackBar.self)
         check(SpeciesChooser.self)
         check(SpeciesMark.self)
