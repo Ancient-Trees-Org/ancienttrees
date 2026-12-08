@@ -587,11 +587,11 @@
       "age_basis": "source",
       "location": {
         "address": "Liu Fang Yuan (Garden of Flowing Fragrance), The Huntington, 1151 Oxford Rd, San Marino, CA 91108",
-        "latitude": 34.1283,
-        "longitude": -118.1157,
+        "latitude": 34.128808,
+        "longitude": -118.116364,
         "neighbourhood": "San Marino"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "verified_sources": [
         "https://huntington.org/verso/five-must-see-trees-huntington",
         "https://web.archive.org/web/2025/https://huntington.org/news/news-release-expanded-chinese-garden-huntington-open-oct-9",
@@ -601,15 +601,45 @@
       "transport": "No rail; Metro A Line Lake station then bus, about 25-40 min; drive 1151 Oxford Rd.",
       "curation_status": "flagged",
       "recognise": "Low, open, spreading oak with remnants of two former trunks and upright limbs that are resprouts, in the Chinese Garden.",
-      "verify_notes": "Owner sources only (one source, US bar). Huntington blog 2023-05-09: 'one of the oldest trees at The Huntington', estimated 200 years old; Tim Thibault (curator of woody plant materials): remnants of two former trunks, first life lasted about half its age, then damaged or burned, main upright limbs are resprouts; undersides of large limbs produce compression wood. Huntington Chinese Garden expansion release (2020): a coast live oak 'estimated to be at least 300 years old', framing the Courtyard of Assembled Worthies/Flowery Brush Library area (north section); not stated to be the same tree, but the 2023 blog calls it 'the ancient Coast Live Oak in the Chinese Garden'. Figures conflict (200 vs 300+): stated as a range. Huntington video 'Protecting Our Ancient Coast Live Oak' (2023-01-17) says the garden preserved its old coast live oaks. Exact trunk not placed: no GPS found; Chinese Garden is a walk-through garden so no location_site. Coordinate is the north part of the garden (garden entrance nodes 34.1276,-118.1162 and 34.1284,-118.1153); approximate. Artist Tang Qingnian made a portrait of it (2019 residency). Alive: 2023 blog/video; 2020 release photo.",
+      "verify_notes": "Owner sources only (one source, US bar). Huntington blog 2023-05-09: 'one of the oldest trees at The Huntington', estimated 200 years old; Tim Thibault (curator of woody plant materials): remnants of two former trunks, first life lasted about half its age, then damaged or burned, main upright limbs are resprouts; undersides of large limbs produce compression wood. Huntington Chinese Garden expansion release (2020): a coast live oak 'estimated to be at least 300 years old', framing the Courtyard of Assembled Worthies/Flowery Brush Library area (north section); not stated to be the same tree, but the 2023 blog calls it 'the ancient Coast Live Oak in the Chinese Garden'. Figures conflict (200 vs 300+): stated as a range. Huntington video 'Protecting Our Ancient Coast Live Oak' (2023-01-17) says the garden preserved its old coast live oaks. Until 2026-12-08 the trunk was not placed (pin on the north part of the garden, approximate). 2026-12-08: a reader's app photograph with the photo's own GPS fix (sighting 22bfba6c) shows a low, propped, spreading coast live oak with the garden's moon gate behind it; pin moved 83 m to that fix, now confirmed. Artist Tang Qingnian made a portrait of it (2019 residency). Alive: 2023 blog/video; 2020 release photo.",
       "how_to_recognise": "A low, open, spreading oak in the northern part of the Chinese Garden, wider than it is tall, with the stumps of two old trunks at its base and upright limbs that grew back from them.",
-      "story": "This oak was growing long before anyone built a Chinese garden around it. The Huntington calls it one of the oldest trees on its grounds, though its own figures differ: about 200 years in a 2023 account by its garden staff, at least 300 in the 2020 announcement of the garden's expansion. Either way it is older than The Huntington itself, and older than Los Angeles' oldest documented tree, the fan palm in Exposition Park.\n\nIt has lived twice. According to Tim Thibault, the Huntington's curator of woody plants, the oak's first life lasted roughly half its age, until it was damaged or burned. What stands now grew back from that. The remnants of two former trunks are still at the base, and the main upright limbs are resprouts that rose from them. Its big horizontal limbs carry their own weight by laying down compression wood on their undersides.\n\nWhen the Huntington enlarged Liu Fang Yuan, the Garden of Flowing Fragrance, it kept its old coast live oaks, and in 2019 the visiting artist Tang Qingnian made a portrait of this one. Look in the northern part of the garden for a low, open crown that spreads wider than it stands tall. We have no exact pin for the trunk, so the map point marks that part of the garden. The Huntington charges for entry, and the Chinese Garden is inside.",
+      "story": "This oak was growing long before anyone built a Chinese garden around it. The Huntington calls it one of the oldest trees on its grounds, though its own figures differ: about 200 years in a 2023 account by its garden staff, at least 300 in the 2020 announcement of the garden's expansion. Either way it is older than The Huntington itself, and older than Los Angeles' oldest documented tree, the fan palm in Exposition Park.\n\nIt has lived twice. According to Tim Thibault, the Huntington's curator of woody plants, the oak's first life lasted roughly half its age, until it was damaged or burned. What stands now grew back from that. The remnants of two former trunks are still at the base, and the main upright limbs are resprouts that rose from them. Its big horizontal limbs carry their own weight by laying down compression wood on their undersides.\n\nWhen the Huntington enlarged Liu Fang Yuan, the Garden of Flowing Fragrance, it kept its old coast live oaks, and in 2019 the visiting artist Tang Qingnian made a portrait of this one. Look in the northern part of the garden for a low, open crown that spreads wider than it stands tall, its longest limbs resting on posts. The Huntington charges for entry, and the Chinese Garden is inside.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_a52c97c9ecd3468c7f9a998f",
+        "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-08: this tree: a low, open, sprawling coast live oak, wider than it is tall, its long limbs propped on posts, in daylight and colour; the second photo shows the Chinese Garden's moon gate behind it. Our page has no photograph. Species seen: small leathery evergreen oak leaves, grey furrowed bark, sinuous horizontal limbs: coast live oak. Fits the description: low, open crown spreading far wider than tall, several upright limbs rising from a broad base, in a planted garden with the Chinese Garden's moon gate behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+        "moved_m": 83,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak-22bfba6c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_a52c97c9ecd3468c7f9a998f",
+          "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "lax_014",

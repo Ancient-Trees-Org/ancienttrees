@@ -580,6 +580,31 @@
    "agreed": null
   },
   {
+   "id": "lead:22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Los Angeles",
+   "city": null,
+   "species": null,
+   "photo": "p_a52c97c9ecd3468c7f9a998f/22BFBA6C-338C-4D4A-B69F-3C3F7E4599BD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "a reader's photograph of our Chinese Garden Live Oak at the Huntington (lax_018): low, propped coast live oak, moon gate behind; it becomes the tree's first photograph, with a second in the gallery, and the photo's GPS fix confirms the pin 83 m from our old approximate one",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",
@@ -40792,6 +40817,22 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Chinese Garden Live Oak",
+   "city": "Los Angeles",
+   "species": "Coast Live Oak (Quercus agrifolia)",
+   "photo": "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "approved by the reader judge 2026-12-08: a low, propped coast live oak with the Chinese Garden's moon gate behind; the tree's first photograph, a second in its gallery",
    "hidde": null,
    "agreed": null
   }

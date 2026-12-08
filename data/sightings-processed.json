@@ -10623,8 +10623,16 @@
    "date": "2026-12-08"
   },
   "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd": {
-   "outcome": "lead",
-   "date": "2026-12-08"
+   "outcome": "published",
+   "date": "2026-12-08",
+   "tree_id": "lax_018",
+   "city_slug": "los-angeles",
+   "file": "lax_018-the-chinese-garden-live-oak.jpg",
+   "reason": "this tree: a low, open, sprawling coast live oak, wider than it is tall, its long limbs propped on posts, in daylight and colour; the second photo shows the Chinese Garden's moon gate behind it. Our page has no photograph. Species seen: small leathery evergreen oak leaves, grey furrowed bark, sinuou",
+   "lat": 34.1288083333333,
+   "lon": -118.116363883333,
+   "extras": 1,
+   "pin_checked": "2026-12-08"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

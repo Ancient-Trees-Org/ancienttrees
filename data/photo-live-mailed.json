@@ -1168,7 +1168,17 @@
   },
   "p_a52c97c9ecd3468c7f9a998f": {
    "last": "2026-11-16",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+     "tree_id": "lax_018",
+     "tree_name": "The Chinese Garden Live Oak",
+     "city": "Los Angeles",
+     "city_slug": "los-angeles",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "8fcb5cde-944b-4d35-a9bd-79412712a8db",

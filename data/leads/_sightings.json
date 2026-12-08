@@ -18109,6 +18109,44 @@
    "seen": "2026-12-08",
    "hold": "doubt_photo",
    "judged": "2026-12-08"
+  },
+  {
+   "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+   "user_id": "p_a52c97c9ecd3468c7f9a998f",
+   "mine": false,
+   "name": "A tree in Los Angeles",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 34.1288083333333,
+   "longitude": -118.116363883333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a52c97c9ecd3468c7f9a998f/22BFBA6C-338C-4D4A-B69F-3C3F7E4599BD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/22bfba6c-338c-4d4a-b69f-3c3f7e4599bd-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 83,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "published_as": "los-angeles/lax_018",
+   "judged": "2026-12-08",
+   "belongs_to": "lax_018",
+   "why": "a reader's photograph of our Chinese Garden Live Oak (lax_018): a low, open, propped coast live oak far wider than tall, the Chinese Garden's moon gate behind it in the second photo, GPS fix 83 m north of our approximate pin in the garden's northern part, where the Huntington's sources put the ancient oak. Goes on that tree, not a new page.",
+   "seen": "2026-12-08"
   }
  ]
 }

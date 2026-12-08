@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the Huntington's ancient oak gets its first photograph and a real pin
+
+- **Live (after the next deploy)**: a reader's two photographs of The Chinese Garden Live Oak in Los Angeles (lax_018, the Huntington's Liu Fang Yuan). The tree had no photograph. The reader's lead was filed as "a tree we do not map" because it stood 83 m from our pin, which was only approximate. The photographs show a low, sprawling coast live oak, wider than it is tall, with its limbs on posts and the garden's moon gate behind it, so `belongs_to` sent them to lax_018. The wide view leads and the second photograph is in the gallery. The photograph's own GPS fix moved the pin 83 m, and it is now confirmed. The story's "we have no exact pin" sentence is gone. The reader's "on the page" mail is queued for after the deploy (sightings_publish.py, data/photo-live-mailed.json).
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips or readers' words. qa (source), preflight and i18ncheck are clean.
+
 ## 2026-12-08 session: deploys stalled at 3.2 GB; a second attempt now, and what the site weighs
 
 - **Breakage, fixed for now**: four of the day's nine website deploys timed out in "Deploy to GitHub Pages" (14:58, 15:31, 16:53, 17:22 UTC builds). Readers' trees and fixes waited for the next build that got through. The artifact went from 2.84 GB to 3.2 GB at the 13:05 build, when the 800 and 1200 photograph copies landed. Five deploys at 2.84 GB that morning all went through; at 3.2 GB GitHub's file sync stalled on four. The five that worked took two to five minutes with the same artifact. The 30-minute wait deploy.yml asked for never applied: the action caps it at 10 minutes, GitHub's own limit. deploy.yml now tries a stalled deploy a second time from the same artifact (the action cancels the first itself).
