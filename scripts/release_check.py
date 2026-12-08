@@ -254,8 +254,11 @@ def start_emulator():
         time.sleep(10)
     clear_locks(AVD)
     emu = pathlib.Path.home() / "Library" / "Android" / "sdk" / "emulator" / "emulator"
-    # Cold: a snapshot brought the network back broken once (2026-12-08).
-    subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-snapshot-load", "-no-boot-anim"],
+    # Cold: a snapshot brought the network back broken once (2026-12-08). Headless, as
+    # the emulator that did boot that day: started with a window from the check, it ran
+    # eight minutes without adb ever seeing it, twice.
+    subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-snapshot-load", "-no-boot-anim",
+                      "-no-window", "-no-audio", "-port", "5556", "-memory", "4096"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
                      cwd=str(emu.parent))
     end = time.time() + 8 * MIN
