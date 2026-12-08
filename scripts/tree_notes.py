@@ -309,6 +309,9 @@ def noted():
 
 
 def main():
+    global KEY
+    if not KEY and "--noted" not in sys.argv[1:]:
+        KEY = people.service_key()  # the Mac's env file, as note_checks.py reads it
     if "--noted" in sys.argv[1:] and not KEY:
         print("tree notes: SUPABASE_SERVICE_KEY absent, data/tree-notes-live.json left as it is")
         return 0
