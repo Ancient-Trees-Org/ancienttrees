@@ -188,6 +188,12 @@ def test_clock_race(got):
     SnapshotStateObserver", and the main thread's next draw threw "performMeasureAndLayout
     called during measure layout". On a phone the Recomposer runs on the main thread's
     AndroidUiDispatcher and that clock does not exist, so the screen is walked once more."""
+    # The same race can also arrive as the test's own assertion instead of a crash
+    # (release check 2026-12-08, ButtonWalk feed signed out: "calling recordModificationsOf
+    # and applyChanges concurrently is not supported"; walked again, both ok). Walked once
+    # more; a second time it still fails, so a real fault in the app is never hidden.
+    if "recordModificationsOf and applyChanges concurrently" in got:
+        return True
     if "Process crashed" not in got and "INSTRUMENTATION_RESULT: shortMsg" not in got:
         return False
     try:

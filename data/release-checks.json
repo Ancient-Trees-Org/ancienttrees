@@ -2,6 +2,20 @@
  "_about": "Every release check (scripts/release_check.py): when, which platform, which commit, ready or not. Newest first.",
  "runs": [
   {
+   "run": "2026-12-08-0951-android",
+   "platform": "android",
+   "commit": "e9adc708f",
+   "ready": false,
+   "passed": 11,
+   "stages": 12,
+   "failed": [
+    "android-buttons"
+   ],
+   "not_run": [],
+   "finished": "2026-12-08T13:11:40",
+   "rerun": "2026-12-08: android-buttons failed on 2 of 32 walks (feed signed out: Compose's test-clock race, recordModificationsOf; tree signed in: stood still 30 s once). android_walk.py --screens feed,tree on the same build: all four ok. The test-clock race now gets the one retry the crash form already had."
+  },
+  {
    "run": "2026-12-06-2144-android",
    "platform": "android",
    "commit": "9a3d77011",
