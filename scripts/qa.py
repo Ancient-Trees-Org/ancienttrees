@@ -3304,11 +3304,22 @@ def check_the_app_never_loads_our_original():
                     continue
                 if width > copy * 1.15:
                     bad.append("%s %s: %s (%d px)" % (t.get("id"), field, u.rsplit("/", 1)[-1], width))
-    if not bad:
-        return []
-    return ["the app feed hands phones %d original photograph(s) where a %s copy belongs "
-            "(vendor_photos.py --small makes them; thumbUrl must ask for a width we host): %s"
-            % (len(bad), "800/1200", "; ".join(bad[:5]))]
+    out = []
+    if bad:
+        out.append("the app feed hands phones %d original photograph(s) where a %s copy belongs "
+                   "(vendor_photos.py --small makes them; thumbUrl must ask for a width we host): %s"
+                   % (len(bad), "800/1200", "; ".join(bad[:5])))
+    # And Wikimedia's own 1280 (up to 1.5 MB) where our 1200 belongs (Hidde,
+    # 2026-12-08, "Ja, bouw het"): photos.yml fetches the copies into the
+    # Actions cache each night and the deploy restores it, so a few new trees
+    # may wait a night; hundreds means the cache did not come back.
+    wiki = sorted({t.get("id") for t in trees
+                   if "upload.wikimedia.org" in ((t.get("photo") or {}).get("hero") or "")})
+    if len(wiki) > 25:
+        out.append("the app feed sends %d heroes to Wikimedia's own 1280 where our 1200 copy belongs "
+                   "(the phone-copies cache did not come back: gh workflow run photos.yml, then deploy): %s"
+                   % (len(wiki), ", ".join(wiki[:5])))
+    return out
 
 
 def check_species_answer_to_their_latin_name():
