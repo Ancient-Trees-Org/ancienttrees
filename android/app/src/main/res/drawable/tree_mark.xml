@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The website's favicon.svg as a vector (iOS: Assets TreeMark): our face
+     beside our answer under a visitor's note (2026-12-08). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path android:fillColor="#F6F2E9"
+        android:pathData="M12,0H52A12,12 0,0 1,64 12V52A12,12 0,0 1,52 64H12A12,12 0,0 1,0 52V12A12,12 0,0 1,12 0Z" />
+    <path android:fillColor="#6B4F33" android:pathData="M29.4,30h5.2v28h-5.2z" />
+    <path android:fillColor="#3A5222" android:pathData="M9,26a23,15.5 0,1 0,46 0a23,15.5 0,1 0,-46 0z" />
+    <path android:fillColor="#4A6B2A" android:pathData="M8.2,25a10.8,10.8 0,1 0,21.6 0a10.8,10.8 0,1 0,-21.6 0z" />
+    <path android:fillColor="#4A6B2A" android:pathData="M34.2,25a10.8,10.8 0,1 0,21.6 0a10.8,10.8 0,1 0,-21.6 0z" />
+    <path android:fillColor="#5B7F35" android:pathData="M20.8,14.5a11.2,11.2 0,1 0,22.4 0a11.2,11.2 0,1 0,-22.4 0z" />
+    <path android:fillColor="#86A34D" android:pathData="M17,17a6.5,6.5 0,1 0,13 0a6.5,6.5 0,1 0,-13 0z" />
+    <path android:fillColor="#D9A13F" android:pathData="M44.8,16a3.2,3.2 0,1 0,6.4 0a3.2,3.2 0,1 0,-6.4 0z" />
+</vector>

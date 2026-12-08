@@ -31,6 +31,13 @@ public final class TreeNotes {
         /// public profile (supabase/reader-names.sql), so a tap on the name
         /// opens their profile (Hidde, 2026-11-17). Nil before that SQL.
         public var author_id: String? = nil
+        /// The note's own id, its heart ("note-<id>" in photo_likes) and our
+        /// answer under it (Hidde, 2026-12-08; supabase/note-hearts-answers.sql).
+        /// Nil before that SQL is pasted: then neither shows.
+        public var note_id: String? = nil
+        public var answer: String? = nil
+        public var answered_at: String? = nil
+        public var answerDate: Date? { answered_at.map { TreeNotes.date($0) } }
         public var id: String { tree_id + "|" + created_at + "|" + String(body.prefix(24)) }
         public var date: Date { TreeNotes.date(created_at) }
     }
@@ -72,6 +79,10 @@ public final class TreeNotes {
         all.filter { $0.tree_id == tree && !isMine($0) }
     }
 
+    /// Your own note as everyone sees it: its id and our answer (2026-12-08).
+    public func minePublic(_ tree: String) -> Note? {
+        all.first { $0.tree_id == tree && isMine($0) }
+    }
     public func isMine(_ n: Note) -> Bool {
         guard let m = mine else { return false }
         return abs(n.date.timeIntervalSince(m.date)) < 2

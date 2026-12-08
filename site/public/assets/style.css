@@ -4127,6 +4127,15 @@ body:has(form.hero-search) .nav-search, body:has(form.ex-search) .nav-search { d
 .td-avatar-anon { background: var(--cream-dark); color: var(--moss); }
 .td-avatar-anon svg { width: 16px; height: 16px; }
 .td-note-mine { background: var(--moss-light); }
+.td-note-when { display: inline-flex; align-items: center; gap: 6px; flex: none; }
+/* The heart on a note (2026-12-08): the photo heart, at the end of the line. */
+.td-note-like { display: inline-flex; align-items: center; }
+/* Our answer under a note, the owner's response on Google Maps: indented
+   with a thin line, our logo in the same 28px circle as the note's face. */
+.td-note-answer { margin: 14px 0 2px; padding: 2px 0 2px 14px; border-left: 2px solid var(--cream-dark); }
+.td-note-answer .td-note-meta { justify-content: flex-start; }
+.td-note-answer p { margin: 4px 0 0; }
+.td-avatar-us { background-image: url(/favicon.svg); background-size: 18px; background-repeat: no-repeat; background-position: center; }
 .td-note-borrowed { opacity: 0.85; }
 .td-notes-none { margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: var(--ink-mid); }
 .td-notes-none a { color: var(--moss); }

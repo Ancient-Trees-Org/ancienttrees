@@ -14,6 +14,8 @@
         <item quantity="other">**%1$s**さんほか**%2$d人**が、あなたの**%3$s**の写真にハートを贈りました。</item>
     </plurals>
     <string name="likes_you_liked">この写真にハートを贈りました</string>
+    <string name="likes_note_like">このメモにハートを贈る</string>
+    <string name="likes_note_you_liked">このメモにハートを贈りました</string>
     <string name="likes_like">この写真にハートを贈る</string>
     <string name="likes_you">あなた</string>
     <plurals name="likes_hearts">

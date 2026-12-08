@@ -196,6 +196,8 @@ fun PhotoHeart(
      * framed to the 18 of the face: build 45 pass 3, Android's byline stood 13 lower).
      */
     line: androidx.compose.ui.unit.Dp? = null,
+    /** The same heart on a visitor's note (2026-12-08, "note-<id>"): only its spoken words differ. */
+    forNote: Boolean = false,
 ) {
     val hang = if (line != null) Alignment.TopCenter else Alignment.Center
     val hangStart = if (line != null) Alignment.TopStart else Alignment.CenterStart
@@ -204,7 +206,10 @@ fun PhotoHeart(
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     val s = PhotoLikes.state(photoId)
-    val likeSaid = androidx.compose.ui.res.stringResource(if (s.mine) app.ancienttrees.R.string.likes_you_liked else app.ancienttrees.R.string.likes_like)
+    val likeSaid = androidx.compose.ui.res.stringResource(
+        if (forNote) (if (s.mine) app.ancienttrees.R.string.likes_note_you_liked else app.ancienttrees.R.string.likes_note_like)
+        else (if (s.mine) app.ancienttrees.R.string.likes_you_liked else app.ancienttrees.R.string.likes_like),
+    )
     val countSaid = androidx.compose.ui.res.pluralStringResource(app.ancienttrees.R.plurals.likes_see_who, s.count, s.count)
     var likers by remember { mutableStateOf(false) }
     LaunchedEffect(photoId, marks.signedIn) { PhotoLikes.want(photoId, marks.token()) }

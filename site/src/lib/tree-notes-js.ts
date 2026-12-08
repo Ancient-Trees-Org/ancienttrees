@@ -1,6 +1,9 @@
 // NOTES FROM VISITORS on a tree page (2026-10-24; CONVENTIONS.md, "Notes from
 // visitors on a tree page"). komoot's Tips and AllTrails' reviews in shape:
-// one note per person per tree, dated, no replies, no likes, no stars; live
+// one note per person per tree, dated, no replies between readers, no stars
+// (since 2026-12-08 a heart on a note and our own answer under it, the
+// owner's response on Google Maps: CONVENTIONS.md "A heart and our answer on
+// a visitor's note"; supabase/note-hearts-answers.sql); live
 // for everyone the moment it is written (Hidde: "zet gewoon live en we kunnen
 // altijd wegmodereren later"), the night run reads it afterwards
 // (scripts/tree_notes.py). Table and function: supabase/tree-notes.sql.
@@ -120,11 +123,36 @@ export const TREE_NOTES_JS = `
       w = window.atNameLink(w, r.author_id || null, 'n:' + r.created_at, 'td-note-who-link');
     }
     meta.appendChild(w);
-    meta.appendChild(el('span', null, dayOf(r.created_at)));
+    var when = el('span', 'td-note-when', dayOf(r.created_at));
+    // The heart on a note is a photo_likes row 'note-<id>' (one heart, one
+    // likers sheet; photo-likes-js.ts fills the slot). Only once the note
+    // has an id, i.e. after the SQL is pasted.
+    if (r.note_id) {
+      var slot = el('span', 'td-note-like');
+      slot.setAttribute('data-photo-like', 'note-' + r.note_id);
+      slot.setAttribute('data-like-kind', 'note');
+      when.appendChild(slot);
+    }
+    meta.appendChild(when);
     li.appendChild(meta);
     // A reader's own em dash as a spaced hyphen, as the build writes it
     // (lib/notes-built.ts noDash; hard rule 3).
     li.appendChild(el('p', null, String(r.body || '').replace(/\\s*\\u2014\\s*/g, ' - ')));
+    // Our answer, indented under the note with a thin line, as Ancient Trees.
+    if (r.answer) {
+      var ans = el('div', 'td-note-answer');
+      var am = el('div', 'td-note-meta');
+      var aw = el('span', 'td-note-who');
+      var av = el('span', 'td-avatar td-avatar-us');
+      av.setAttribute('aria-hidden', 'true');
+      aw.appendChild(av);
+      aw.appendChild(el('b', null, 'Ancient Trees'));
+      am.appendChild(aw);
+      if (r.answered_at) am.appendChild(el('span', null, dayOf(r.answered_at)));
+      ans.appendChild(am);
+      ans.appendChild(el('p', null, String(r.answer)));
+      li.appendChild(ans);
+    }
     return li;
   }
   function sameNote(a, b) {
@@ -135,6 +163,9 @@ export const TREE_NOTES_JS = `
     var here = rows.filter(function(r) { return r.tree_id === treeId; });
     var list = [];
     if (own) {
+      // Your own note takes its id and our answer from the public row.
+      var pub = here.filter(function(r) { return sameNote(r, own); })[0];
+      if (pub) { own.note_id = pub.note_id; own.answer = pub.answer; own.answered_at = pub.answered_at; }
       list.push(card(own, true));
       here = here.filter(function(r) { return !sameNote(r, own); });
     }
@@ -145,6 +176,7 @@ export const TREE_NOTES_JS = `
       list.forEach(function(c) { ul.appendChild(c); });
       body.appendChild(ul);
       placeAsk();
+      if (window.atPhotoLikes && window.atPhotoLikes.load) { try { window.atPhotoLikes.load(); } catch (e) {} }
       return;
     }
     // Nobody here yet: the card as the page rendered it. It no longer

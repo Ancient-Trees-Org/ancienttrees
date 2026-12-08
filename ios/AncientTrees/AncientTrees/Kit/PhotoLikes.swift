@@ -146,6 +146,9 @@ struct PhotoHeart: View {
     /// The glyph's size: 14 in a byline, 19 in the Feed's actions row beside
     /// the save and share glyphs (2026-11-26).
     var size: CGFloat = 14
+    /// The same heart on a visitor's note (2026-12-08), id "note-<note id>"
+    /// (supabase/note-hearts-answers.sql): only its spoken words differ.
+    var forNote = false
     @Environment(Account.self) private var account
     @Environment(Nudge.self) private var nudge
     @State private var showingLikers = false
@@ -179,7 +182,9 @@ struct PhotoHeart: View {
             // stood (Hidde, 2026-11-22, option A of two screenshots: "a"): the
             // nine points either side reach past the heart without moving it.
             .padding(.horizontal, -9)
-            .accessibilityLabel(s.mine ? "You liked this photo" : "Like this photo")
+            .accessibilityLabel(forNote
+                ? (s.mine ? String(localized: "You liked this note") : String(localized: "Like this note"))
+                : (s.mine ? "You liked this photo" : "Like this photo"))
             .accessibilityIdentifier("photo-like")
             if s.count > 0 {
                 Button {

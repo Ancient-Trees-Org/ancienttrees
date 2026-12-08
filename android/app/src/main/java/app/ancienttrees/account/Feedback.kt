@@ -192,8 +192,14 @@ class MyVotes {
 
 /** TreeNotes.swift: the notes on one tree, and yours. */
 class TreeNotes {
-    data class Note(val treeId: String, val body: String, val createdAt: String, val authorName: String?, val authorAvatar: String?, val authorId: String? = null) {
+    /** noteId, answer, answeredAt: the note's heart ("note-<id>") and our answer under it
+     *  (Hidde, 2026-12-08; supabase/note-hearts-answers.sql). Null before that SQL. */
+    data class Note(
+        val treeId: String, val body: String, val createdAt: String, val authorName: String?, val authorAvatar: String?,
+        val authorId: String? = null, val noteId: String? = null, val answer: String? = null, val answeredAt: String? = null,
+    ) {
         val date: Instant get() = parseDate(createdAt)
+        val answerDate: Instant? get() = answeredAt?.let { parseDate(it) }
     }
 
     data class Mine(val body: String, val createdAt: String) {
@@ -209,6 +215,9 @@ class TreeNotes {
         private set
 
     fun here(tree: String): List<Note> = all.filter { it.treeId == tree && !isMine(it) }
+
+    /** Your own note as everyone sees it: its id and our answer (TreeNotes.minePublic). */
+    fun minePublic(tree: String): Note? = all.firstOrNull { it.treeId == tree && isMine(it) }
 
     private fun isMine(n: Note): Boolean {
         val m = mine ?: return false
@@ -271,6 +280,9 @@ class TreeNotes {
                     o.optString("author_name").takeIf { it.isNotEmpty() && it != "null" },
                     o.optString("author_avatar").takeIf { it.isNotEmpty() && it != "null" },
                     o.optString("author_id").takeIf { it.isNotEmpty() && it != "null" },
+                    o.optString("note_id").takeIf { it.isNotEmpty() && it != "null" },
+                    o.optString("answer").takeIf { it.isNotEmpty() && it != "null" },
+                    o.optString("answered_at").takeIf { it.isNotEmpty() && it != "null" },
                 )
             }
         }.getOrDefault(emptyList())

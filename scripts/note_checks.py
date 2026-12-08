@@ -29,6 +29,7 @@ note becomes an open check, handled like a report on the tree
     python3 scripts/note_checks.py --open        print every open check with the note
     python3 scripts/note_checks.py --count       number of open checks
     python3 scripts/note_checks.py --close <code|tree_id> fixed|holds|retired|asked "what we did"
+                                         [--answer "<our words under the note>"]
 
 The ledger, data/note-checks.json, holds codes, tree ids, kinds and our own
 summary, never the reader's words (they stay in Supabase). A check open over
@@ -250,6 +251,11 @@ def main():
         doc = load()
         added = scan(doc=doc)
         save(doc)
+        try:  # answers written before the SQL was pasted land on a later scan
+            import tree_notes
+            tree_notes.push_answers()
+        except Exception:  # noqa: BLE001
+            pass
         print("note checks: %d new note(s) to read (a doubt or a fact given), %d open" % (len(added), len(open_checks(doc))))
         return 0
     if "--count" in a:
@@ -276,6 +282,15 @@ def main():
         k = close(a[i + 1], a[i + 2], a[i + 3], doc)
         save(doc)
         print("note checks: closed", k)
+        # Our answer under the note, for the reader and everyone after them
+        # (Hidde, 2026-12-08): --answer "<our words>", shown as Ancient Trees.
+        if "--answer" in a:
+            import tree_notes
+            if not tree_notes.KEY:
+                import people
+                tree_notes.KEY = people.service_key()
+            code, tree_id = k.split("|", 1)
+            return tree_notes.answer(code, tree_id, a[a.index("--answer") + 1])
         return 0
     print(__doc__)
     return 1

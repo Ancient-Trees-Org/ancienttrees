@@ -2448,14 +2448,16 @@ struct TreeDetail: View {
                     .foregroundStyle(Brand.ink)
                 let here = notes.here(tree.id)
                 if let m = notes.mine {
+                    let pub = notes.minePublic(tree.id)
                     noteCard(body: m.body, date: m.date, name: String(localized: "Your note", comment: "label on the person's own note"),
                              avatar: profiles.me?.avatar_url, initial: profiles.me?.display_name.first,
-                             mine: true)
+                             mine: true, noteId: pub?.note_id, answer: pub?.answer, answerDate: pub?.answerDate)
                 }
                 ForEach(here) { n in
                     noteCard(body: n.body, date: n.date, name: n.author_name ?? String(localized: "A visitor", comment: "name for a person whose profile is private"),
                              avatar: n.author_avatar, initial: n.author_name?.first, mine: false,
-                             onName: n.author_name == nil ? nil : { openNoteAuthor(n) })
+                             onName: n.author_name == nil ? nil : { openNoteAuthor(n) },
+                             noteId: n.note_id, answer: n.answer, answerDate: n.answerDate)
                 }
                 // EMPTY: ONE GREY CARD WITH THE ASK INSIDE (Hidde, 2026-10-25:
                 // "a grey card like the cards are in app when you have not
@@ -2519,7 +2521,8 @@ struct TreeDetail: View {
     /// grey, the words at 16. Yours on the moss tint.
     private func noteCard(body: String, date: Date, name: String, avatar: String?,
                           initial: Character?, mine: Bool, onGrey: Bool = false,
-                          onName: (() -> Void)? = nil) -> some View {
+                          onName: (() -> Void)? = nil, noteId: String? = nil,
+                          answer: String? = nil, answerDate: Date? = nil) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 8) {
                 let who = HStack(spacing: 8) {
@@ -2559,12 +2562,51 @@ struct TreeDetail: View {
                 Spacer(minLength: 8)
                 Text(date.formatted(date: .abbreviated, time: .omitted))
                     .font(.caption).foregroundStyle(Brand.inkSoft)
+                // THE HEART ON A NOTE (Hidde, 2026-12-08, "wel likes!"): the
+                // photo heart at the end of the person's line, id "note-<id>".
+                if let noteId {
+                    PhotoHeart(photoId: "note-" + noteId, forNote: true)
+                        .padding(.vertical, -10)
+                }
             }
             Text(body)
                 .font(.system(size: 16))
                 .lineSpacing(3)
                 .foregroundStyle(Brand.ink)
                 .fixedSize(horizontal: false, vertical: true)
+            // OUR ANSWER UNDER THE NOTE (Hidde, 2026-12-08; Google Maps'
+            // "Response from the owner"): indented with a thin line, our
+            // logo in the same 28 circle, the words at the note's size.
+            // No replies between readers.
+            if let answer {
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(spacing: 8) {
+                        ZStack {
+                            Circle().fill(Brand.moss.opacity(0.12))
+                            Image("TreeMark").resizable().scaledToFit().frame(width: 18, height: 18)
+                        }
+                        .frame(width: 28, height: 28)
+                        .accessibilityHidden(true)
+                        Text(verbatim: "Ancient Trees")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundStyle(Brand.ink)
+                        if let answerDate {
+                            Text(answerDate.formatted(date: .abbreviated, time: .omitted))
+                                .font(.caption).foregroundStyle(Brand.inkSoft)
+                        }
+                    }
+                    Text(answer)
+                        .font(.system(size: 16))
+                        .lineSpacing(3)
+                        .foregroundStyle(Brand.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.leading, 14)
+                .overlay(alignment: .leading) { Rectangle().fill(Brand.creamDark).frame(width: 2) }
+                .padding(.top, 8)
+                .accessibilityElement(children: .combine)
+                .accessibilityIdentifier("note-answer")
+            }
         }
         .padding(.horizontal, 14).padding(.vertical, 12)
         .frame(maxWidth: .infinity, alignment: .leading)

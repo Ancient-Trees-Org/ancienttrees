@@ -11,6 +11,10 @@
 // it opens who gave one (PhotoLikers.astro's sheet, signed in only, from
 // photo_likers() in supabase/photo-hearts-who.sql).
 //
+// Since 2026-12-08 the same heart stands on a visitor's note: its id is
+// 'note-<note uuid>' (supabase/note-hearts-answers.sql), its slot carries
+// data-like-kind="note" for the words.
+//
 // One script for every place the byline stands (the home row, /visitors, the
 // tree page under the hero and in the opened photograph). A slot is
 // <span data-photo-like="<photo id>"></span>; this fills it with the two
@@ -28,7 +32,7 @@ export function photoLikesJs(): string {
   const words: Record<string, string[]> = {};
   for (const l of LANGS) {
     const u = ui(l);
-    words[l] = [u.photoLike, u.photoLiked, u.photoHeartsOne, u.photoHeartsMany, u.photoHeartsWho];
+    words[l] = [u.photoLike, u.photoLiked, u.photoHeartsOne, u.photoHeartsMany, u.photoHeartsWho, u.noteLike, u.noteLiked];
   }
   const off = icon("heart", "bold", "pl-off");
   const on = icon("heart", "fill", "pl-on");
@@ -71,7 +75,9 @@ export function photoLikesJs(): string {
         slot.appendChild(c);
       }
       b.setAttribute('aria-pressed', s.mine ? 'true' : 'false');
-      b.setAttribute('aria-label', s.mine ? W[1] : W[0]);
+      // A heart on a visitor's note (2026-12-08) says "note", not "photo".
+      var nt = slot.getAttribute('data-like-kind') === 'note';
+      b.setAttribute('aria-label', s.mine ? W[nt ? 6 : 1] : W[nt ? 5 : 0]);
       // From one, never a zero (Hidde, 2026-08-26: "pas van 1 tellen").
       var cnt = slot.querySelector('.pl-count');
       cnt.textContent = s.n ? String(s.n) : '';

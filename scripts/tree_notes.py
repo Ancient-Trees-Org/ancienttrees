@@ -16,6 +16,10 @@ read them afterwards. This is that reader.
                                                  under the one it is about (2026-11-29)
   python3 scripts/tree_notes.py --show <code> <tree_id>
                                                  put it back
+  python3 scripts/tree_notes.py --answer <code> <tree_id> "<our words>"
+                                                 our answer under that note, shown as
+                                                 "Ancient Trees" on web and app (2026-12-08)
+  python3 scripts/tree_notes.py --push-answers   push answers Supabase does not have yet
   python3 scripts/tree_notes.py --count          one line for the digest
   python3 scripts/tree_notes.py --noted          write data/tree-notes-live.json (tree ids
                                                  with a visible reader's note; Google reads
@@ -201,6 +205,83 @@ def move(code, from_tree, to_tree, why=""):
     return 0
 
 
+ANSWERS = os.path.join(ROOT, "data", "note-answers.json")
+
+
+def load_answers():
+    try:
+        return json.load(open(ANSWERS, encoding="utf-8"))
+    except Exception:
+        return {"_note": "Our answers under readers' notes (Hidde, 2026-12-08, 'Ja, bouw het'): "
+                         "(code|tree_id) -> our words, the day, and whether Supabase has it. "
+                         "Written by scripts/tree_notes.py --answer; pushed to note_answers "
+                         "(supabase/note-hearts-answers.sql). Our words only, never the reader's.",
+                "answers": {}}
+
+
+def save_answers(doc):
+    with open(ANSWERS, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+
+
+def answer(code, tree_id, text):
+    """Our answer under one note, shown under it on web and app as "Ancient
+    Trees" (Hidde, 2026-12-08: the owner's response on Google Maps). Kept in
+    data/note-answers.json and pushed to Supabase; a push that cannot land
+    yet (the SQL not pasted, offline) waits for push_answers()."""
+    text = (text or "").strip()
+    if not text or len(text) > 600:
+        print("tree notes: an answer is 1 to 600 characters")
+        return 1
+    if "—" in text or "–" in text:
+        print("tree notes: no em or en dashes in an answer (hard rule 3)")
+        return 1
+    if not people.uid(code):
+        print(f"tree notes: no account behind code {code}")
+        return 1
+    doc = load_answers()
+    doc.setdefault("answers", {})[f"{code}|{tree_id}"] = {
+        "text": text, "on": datetime.date.today().isoformat(), "pushed": False}
+    save_answers(doc)
+    n = push_answers(doc)
+    print(f"tree notes: answer on {code}|{tree_id} saved" + ("" if n else ", waits for Supabase"))
+    return 0
+
+
+def push_answers(doc=None):
+    """Push every answer Supabase does not have yet. Returns how many landed."""
+    if not KEY:
+        return 0
+    doc = load_answers() if doc is None else doc
+    landed = 0
+    for k, a in doc.get("answers", {}).items():
+        if a.get("pushed"):
+            continue
+        code, tree_id = k.split("|", 1)
+        uid = people.uid(code)
+        if not uid:
+            continue
+        try:
+            got = supa(f"/rest/v1/tree_notes?select=id&user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(tree_id)}")
+            if not got or not got[0].get("id"):
+                continue
+            h = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json",
+                 "Prefer": "resolution=merge-duplicates,return=minimal"}
+            body = json.dumps({"note_id": got[0]["id"], "body": a["text"],
+                               "answered_at": a["on"] + "T12:00:00Z"}).encode()
+            req = urllib.request.Request(SUPA + "/rest/v1/note_answers?on_conflict=note_id",
+                                         data=body, method="POST", headers=h)
+            urllib.request.urlopen(req, timeout=30).read()
+        except Exception:  # noqa: BLE001  the table or the column is not there yet
+            continue
+        a["pushed"] = True
+        landed += 1
+    if landed:
+        save_answers(doc)
+    return landed
+
+
 def count():
     r = rows()
     live = [x for x in r if not x.get("hidden")]
@@ -253,6 +334,12 @@ def main():
     if "--move" in a:
         i = a.index("--move")
         return move(a[i + 1], a[i + 2], a[i + 3], a[i + 4] if len(a) > i + 4 else "")
+    if "--answer" in a:
+        i = a.index("--answer")
+        return answer(a[i + 1], a[i + 2], a[i + 3] if len(a) > i + 3 else "")
+    if "--push-answers" in a:
+        print(f"tree notes: {push_answers()} answer(s) pushed")
+        return 0
     if "--count" in a:
         return count()
     if "--noted" in a:

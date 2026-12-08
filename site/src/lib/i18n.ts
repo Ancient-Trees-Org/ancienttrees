@@ -169,6 +169,8 @@ export interface UIStrings {
   cardMore: string;
   cardSave: string;
   cardSaved: string;
+  noteLike: string;
+  noteLiked: string;
   photoLike: string;
   photoLiked: string;
   worthTheVisit: string;
@@ -807,6 +809,8 @@ const EN: UIStrings = {
   cardMore: "Read more and get directions \u2192",
   cardSave: "Save",
   cardSaved: "Saved",
+  noteLike: "Like this note",
+  noteLiked: "You liked this note",
   photoLike: "Like this photo",
   photoLiked: "You liked this photo",
   worthTheVisit: "Worth the visit",
@@ -1569,6 +1573,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Leer m\u00e1s y c\u00f3mo llegar \u2192",
     cardSave: "Guardar",
     cardSaved: "Guardado",
+    noteLike: "Me gusta esta nota",
+    noteLiked: "Te gusta esta nota",
     photoLike: "Me gusta esta foto",
     photoLiked: "Te gusta esta foto",
     worthTheVisit: "Merece la visita",
@@ -2029,6 +2035,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Leggi di pi\u00f9 e come arrivare \u2192",
     cardSave: "Salva",
     cardSaved: "Salvato",
+    noteLike: "Mi piace questa nota",
+    noteLiked: "Ti piace questa nota",
     photoLike: "Mi piace questa foto",
     photoLiked: "Ti piace questa foto",
     worthTheVisit: "Vale la visita",
@@ -2489,6 +2497,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Lees meer en route \u2192",
     cardSave: "Bewaren",
     cardSaved: "Bewaard",
+    noteLike: "Geef deze notitie een hartje",
+    noteLiked: "Je gaf deze notitie een hartje",
     photoLike: "Geef deze foto een hartje",
     photoLiked: "Je gaf deze foto een hartje",
     worthTheVisit: "De moeite waard",
@@ -2949,6 +2959,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Mehr lesen und Anfahrt \u2192",
     cardSave: "Merken",
     cardSaved: "Gemerkt",
+    noteLike: "Diese Notiz gef\u00e4llt mir",
+    noteLiked: "Dir gef\u00e4llt diese Notiz",
     photoLike: "Dieses Foto gef\u00e4llt mir",
     photoLiked: "Dir gef\u00e4llt dieses Foto",
     worthTheVisit: "Den Besuch wert",
@@ -3409,6 +3421,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Ler mais e como chegar \u2192",
     cardSave: "Guardar",
     cardSaved: "Guardado",
+    noteLike: "Gostar desta nota",
+    noteLiked: "Gostou desta nota",
     photoLike: "Gostar desta foto",
     photoLiked: "Gostou desta foto",
     worthTheVisit: "Vale a visita",
@@ -3869,6 +3883,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "Lire la suite et l’acc\u00e8s \u2192",
     cardSave: "Enregistrer",
     cardSaved: "Enregistr\u00e9",
+    noteLike: "J\u2019aime cette note",
+    noteLiked: "Vous aimez cette note",
     photoLike: "J\u2019aime cette photo",
     photoLiked: "Vous aimez cette photo",
     worthTheVisit: "Vaut la visite",
@@ -4328,6 +4344,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     cardMore: "\u8a73\u3057\u304f\u898b\u308b\u30fb\u884c\u304d\u65b9 \u2192",
     cardSave: "\u4fdd\u5b58",
     cardSaved: "\u4fdd\u5b58\u6e08\u307f",
+    noteLike: "このメモにいいね",
+    noteLiked: "いいね済み",
     photoLike: "\u3053\u306e\u5199\u771f\u306b\u3044\u3044\u306d",
     photoLiked: "\u3044\u3044\u306d\u6e08\u307f",
     worthTheVisit: "行く価値あり",

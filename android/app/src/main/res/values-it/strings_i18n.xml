@@ -15,6 +15,8 @@
         <item quantity="other">**%1$s** e **altri %2$d** hanno messo un cuore alla tua fotografia di **%3$s**.</item>
     </plurals>
     <string name="likes_you_liked">Hai messo un cuore a questa foto</string>
+    <string name="likes_note_like">Metti un cuore a questa nota</string>
+    <string name="likes_note_you_liked">Hai messo un cuore a questa nota</string>
     <string name="likes_like">Metti un cuore a questa foto</string>
     <string name="likes_you">Tu</string>
     <plurals name="likes_hearts">

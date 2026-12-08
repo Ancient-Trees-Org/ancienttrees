@@ -17,6 +17,7 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.background
@@ -83,6 +84,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -1441,11 +1443,16 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
         )
         val here = notes.here(tree.id)
         notes.mine?.let { m ->
-            NoteCard(m.body, m.date, stringResource(R.string.notes_your), initial = me?.first?.firstOrNull(), mine = true)
+            val pub = notes.minePublic(tree.id)
+            NoteCard(
+                m.body, m.date, stringResource(R.string.notes_your), initial = me?.first?.firstOrNull(), mine = true,
+                noteId = pub?.noteId, answer = pub?.answer, answerDate = pub?.answerDate,
+            )
         }
         for (n in here) {
             NoteCard(
                 n.body, n.date, n.authorName ?: stringResource(R.string.notes_visitor), initial = n.authorName?.firstOrNull(), mine = false, avatar = n.authorAvatar,
+                noteId = n.noteId, answer = n.answer, answerDate = n.answerDate,
                 onName = if (n.authorName == null) null else {
                     {
                         openPerson(scope, signedIn, n.authorId, actions) {
@@ -1570,7 +1577,10 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
 }
 
 @Composable
-private fun NoteCard(body: String, date: java.time.Instant, name: String, initial: Char?, mine: Boolean, avatar: String? = null, onName: (() -> Unit)? = null) {
+private fun NoteCard(
+    body: String, date: java.time.Instant, name: String, initial: Char?, mine: Boolean, avatar: String? = null,
+    noteId: String? = null, answer: String? = null, answerDate: java.time.Instant? = null, onName: (() -> Unit)? = null,
+) {
     val brand = Brand.colors
     val day = remember(date) {
         DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withZone(ZoneId.systemDefault()).format(date)
@@ -1599,8 +1609,31 @@ private fun NoteCard(body: String, date: java.time.Instant, name: String, initia
             }
             Text(name, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1, modifier = Modifier.weight(1f))
             Text(day, fontSize = 12.sp, color = brand.inkSoft)
+            // The heart on a note (Hidde, 2026-12-08, "wel likes!"): the photo heart at the
+            // end of the person's line, id "note-<id>" (TreeDetail.swift noteCard).
+            if (noteId != null) {
+                Box(Modifier.height(28.dp), contentAlignment = Alignment.Center) { PhotoHeart("note-$noteId", forNote = true) }
+            }
         }
         Text(body, fontSize = 16.sp, lineHeight = 22.sp, color = brand.ink)
+        // Our answer under the note (Google Maps' "Response from the owner"): indented with
+        // a thin line, our logo in the same 28 circle, the words at the note's size.
+        if (answer != null) {
+            val answerDay = answerDate?.let { DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withZone(ZoneId.systemDefault()).format(it) }
+            Row(Modifier.padding(top = 8.dp).height(IntrinsicSize.Min).semantics(mergeDescendants = true) {}.testTag("note-answer")) {
+                Box(Modifier.width(2.dp).fillMaxHeight().background(brand.creamDark))
+                Column(Modifier.padding(start = 14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Box(Modifier.size(28.dp).clip(CircleShape).background(brand.moss.copy(alpha = 0.12f)), contentAlignment = Alignment.Center) {
+                            Image(painterResource(R.drawable.tree_mark), null, Modifier.size(18.dp))
+                        }
+                        Text("Ancient Trees", fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1)
+                        if (answerDay != null) Text(answerDay, fontSize = 12.sp, color = brand.inkSoft)
+                    }
+                    Text(answer, fontSize = 16.sp, lineHeight = 22.sp, color = brand.ink)
+                }
+            }
+        }
     }
 }
 
