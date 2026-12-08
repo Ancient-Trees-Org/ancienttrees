@@ -2218,6 +2218,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x1.jpg": {
+   "base": "bco_001-the-white-oak-of-bryn-coed-b31f6a24-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bco_001-white-oak-of-bryn-coed.jpg": {
+   "base": "bco_001-white-oak-of-bryn-coed",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x2.jpg": {
+   "base": "bco_001-the-white-oak-of-bryn-coed-b31f6a24-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9f/D%C4%85b_Gniewko%2C_Brzoza%2C_Gmina_Wielka_Nieszawka%2C_okr._Toru%C5%88.jpg": {
    "base": "brp_001-gniewko-oak",
    "widths": [
@@ -3555,6 +3573,12 @@
   },
   "https://ancienttrees.app/photos/dlh_002-banyan-by-the-arcades.jpg": {
    "base": "dlh_002-banyan-by-the-arcades",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dnv_002-bur-oak-of-civic-center-park.jpg": {
+   "base": "dnv_002-bur-oak-of-civic-center-park",
    "widths": [
     500
    ]
@@ -4991,6 +5015,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gen_018-the-holm-oak-of-cimeti-re-des-rois-da491ffa-x1.jpg": {
+   "base": "gen_018-the-holm-oak-of-cimeti-re-des-rois-da491ffa-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gen_018-the-holm-oak-of-cimeti-re-des-rois.jpg": {
+   "base": "gen_018-the-holm-oak-of-cimeti-re-des-rois",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gen_019-the-himalayan-cedar-of-parc-mon-repos.jpg": {
    "base": "gen_019-the-himalayan-cedar-of-parc-mon-repos",
    "widths": [
@@ -5949,6 +5985,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/imr_001-boundary-beech-of-sol-n.jpg": {
+   "base": "imr_001-boundary-beech-of-sol-n",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/imr_001-the-boundary-beech-of-sol-n-a03d05f6-x1.jpg": {
+   "base": "imr_001-the-boundary-beech-of-sol-n-a03d05f6-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Imperia_-_pino_del_Qeensland_-_202109241618.jpg": {
    "base": "imp_001-the-bunya-pine-of-the-palazzo-della-provincia",
    "widths": [
@@ -6473,6 +6521,30 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fb/2019_Lime_tree_of_Kop%C4%8Dany_SK.jpg": {
    "base": "kop_001-the-lime-tree-of-kop-any",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kth_001-great-sendan-of-kotohira.jpg": {
+   "base": "kth_001-great-sendan-of-kotohira",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kth_002-sacred-camphor-of-kinryo-no-sato.jpg": {
+   "base": "kth_002-sacred-camphor-of-kinryo-no-sato",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x1.jpg": {
+   "base": "kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x2.jpg": {
+   "base": "kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x2",
    "widths": [
     500
    ]
@@ -8321,6 +8393,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mgt_001-witchs-olive-of-magliano.jpg": {
+   "base": "mgt_001-witchs-olive-of-magliano",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x1.jpg": {
+   "base": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x2.jpg": {
+   "base": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x3.jpg": {
+   "base": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ryotokuji_no_Ohatsuki_Icho_B.jpg": {
    "base": "mai_001-ryotokuji-no-ohatsuki-icho",
    "widths": [
@@ -9146,6 +9242,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mdf_001-mudeford-wood-oak.jpg": {
+   "base": "mdf_001-mudeford-wood-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mdf_001-the-mudeford-wood-oak-tip-2308-x1.jpg": {
+   "base": "mdf_001-the-mudeford-wood-oak-tip-2308-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mdf_001-the-mudeford-wood-oak-tip-2308-x2.jpg": {
+   "base": "mdf_001-the-mudeford-wood-oak-tip-2308-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mum_001-fig-that-swallowed-its-railings.jpg": {
    "base": "mum_001-fig-that-swallowed-its-railings",
    "widths": [
@@ -9500,6 +9614,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nap_002-the-camphor-of-the-royal-orchard.jpg": {
+   "base": "nap_002-the-camphor-of-the-royal-orchard",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/579727236/original.jpg": {
    "base": "nap_013-the-false-kapok-of-the-botanical-garden",
    "widths": [
@@ -9520,6 +9640,18 @@
   },
   "https://ancienttrees.app/photos/nap_033-downy-oak-of-capodimonte.jpg": {
    "base": "nap_033-downy-oak-of-capodimonte",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nap_034-three-black-pines-of-capodimonte.jpg": {
+   "base": "nap_034-three-black-pines-of-capodimonte",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nap_035-evergreen-oak-at-the-orchard-gate.jpg": {
+   "base": "nap_035-evergreen-oak-at-the-orchard-gate",
    "widths": [
     500
    ]
@@ -13075,6 +13207,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-c67ed8d0.jpg": {
+   "base": "trt_001-the-castle-linden-of-cmurek-c67ed8d0",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f9/275%2C_Lipsk%C3%A9ho_lipy_-_lipy_z_dia%C4%BEky_2.jpg": {
    "base": "tst_001-lipsk-s-lindens",
    "widths": [
@@ -13107,6 +13245,12 @@
   },
   "https://ancienttrees.app/photos/tgg_001-the-ghost-gum-of-trephina-gorge-sign.jpg": {
    "base": "tgg_001-the-ghost-gum-of-trephina-gorge-sign",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/trc_001-quercia-vallonea-di-tricase-c9d82ec2.jpg": {
+   "base": "trc_001-quercia-vallonea-di-tricase-c9d82ec2",
    "widths": [
     500
    ]
