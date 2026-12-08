@@ -3842,6 +3842,25 @@
     "species": "Pedunculate Oak"
    }
   },
+  "b31f6a24-5bc4-4964-ab57-8bd63084dcd8": {
+   "seen_at": "2026-12-08T01:27:05",
+   "tree": "bryn-coed/bco_001",
+   "values": {
+    "age": "100-150",
+    "girth_cm": 515,
+    "lat": 40.126328,
+    "lng": -75.605407,
+    "months": [
+     12,
+     12,
+     12,
+     null
+    ],
+    "name": "The White Oak of Bryn Coed",
+    "note": "85fe0c24239e8501",
+    "species": "White Oak"
+   }
+  },
   "b3855abd-4792-4f15-a8cd-6e9a1e79c8c7": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "ripley/rpl_002",
