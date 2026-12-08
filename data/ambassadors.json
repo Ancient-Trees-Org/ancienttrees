@@ -3457,6 +3457,16 @@
         "The Witch's Olive of Magliano"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_860fff7e9c75d755a6da96f4",
+      "place_slug": "mudeford",
+      "place_name": "Mudeford",
+      "date": "2026-12-08",
+      "trees": [
+        "The Mudeford Wood Oak"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [

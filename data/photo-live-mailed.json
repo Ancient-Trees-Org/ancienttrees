@@ -4279,19 +4279,15 @@
    ]
   },
   "p_2c71763432822329e61d99d4": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-08",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c9d82ec2-f9e2-4ab9-9b18-8e9de52a357f",
      "tree_id": "trc_001",
-     "tree_name": "Quercia Vallonea di Tricase",
-     "city": "Tricase",
-     "city_slug": "tricase",
-     "display_name": null,
-     "live": "2026-12-08"
+     "mailed": "2026-12-08"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
