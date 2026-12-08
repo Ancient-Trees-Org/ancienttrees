@@ -550,6 +550,36 @@
    "agreed": null
   },
   {
+   "id": "tip:2321",
+   "seen": "2026-12-08",
+   "kind": "a tip without a photograph",
+   "tree": "849E26C0-ED28-45E0-8B62-C7541CDDF313",
+   "city": "Baarn",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "hold",
+   "reason": "the submissions row of an app tree Hidde sent while testing in Baarn (same account as lead:106ca84b, his word 12-04); the sighting was deleted after sending, nothing to judge; account added to data/our-accounts.json",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2322",
+   "seen": "2026-12-08",
+   "kind": "a tip without a photograph",
+   "tree": "167FD372-BC76-44D0-B730-E51644764E6D",
+   "city": "Baarn",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "hold",
+   "reason": "the submissions row of an app tree Hidde sent while testing in Baarn (same account as lead:106ca84b, his word 12-04); the sighting was deleted after sending, nothing to judge; account added to data/our-accounts.json",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

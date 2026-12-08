@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: nothing from strangers; two Baarn test trees closed and their account marked ours
+
+- **Closed**: tips 2321 and 2322 (Baarn, 18:49) were app trees sent and then deleted, so no photograph exists to judge. They came from the same account as lead 106ca84b, which Hidde said on 12-04 was him testing. Both are held as tests, and the account is added to data/our-accounts.json (by hash) so its rows no longer reach the judge or the people counts.
+- Nothing else waited: no copyright notices, queued photographs, leads, reports, note checks, reader edits, feedback or readers' words. qa --source-only and preflight (0 problems) are clean.
+
 ## 2026-12-08 reader judge: a fifth Wellington tip held on whose photos they are
 
 - **Held**: tip 2320, "Fiona's Oak", is a craggy veteran oak that hangs over the footpath through the Basins in Wellington, Somerset. It comes from the same account as tips 2312, 2316, 2317 and 2319 and follows the same pattern. All four photographs are Transition Town Wellington's Tree Tales pictures (no. 8) at their 1000 x 750 size, and that page credits the tree to another named person. The only pin is a what3words link (confusion.bubbles.flesh) that we cannot read here. It is plainly special and would go live, so it is held `doubt_photo`, and the standard mail asks whether they took the photographs (`hold_reply.py 2320`, which goes at the next knock). If the account is the group itself, one yes covers all five trees. A session that can resolve the what3words spots could put all five live on honest pins.

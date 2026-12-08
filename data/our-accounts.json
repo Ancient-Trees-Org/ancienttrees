@@ -29,6 +29,11 @@
       "sha1": "f796e8b1d9d437fffb57c1b5bb300675bb1fe865",
       "who": "the Google Play reviewer's account (Play Console > App content > Sign-in details), made 2026-11-17, profile private",
       "ref": "p_7156496d4ed6c2aa65074703"
+    },
+    {
+      "sha1": "87991a1aec533b77ee0f34500b554b417f702fac",
+      "who": "Hidde testing adding trees in Baarn (his word on lead 106ca84b, 2026-12-04: \"tree in baarn was me testing\"); its 12-08 trees were deleted right after sending",
+      "ref": "p_00f2a515812040bc3825969e"
     }
   ]
 }
