@@ -46,6 +46,59 @@
    "agreed": null
   },
   {
+   "id": "lead:b3d8ef18-9557-48f5-a24c-7ed7daa2f005",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Great Sendan of Kotohira",
+   "city": null,
+   "species": "Chinaberry",
+   "photo": "p_c012131bf04247df547791e5/B3D8EF18-9557-48F5-A24C-7ED7DAA2F005.jpg",
+   "reader_note": "Designated natural monument.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Chinaberry"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole massive chinaberry, bare winter crown on wooden props, name post 大センダンの木 at its side, open gravel ground; photo GPS fix. Live as kotohira/kth_001, a new place.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a0a706df-1db0-43cb-a96a-143f7a28eb5c",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "The Sacred Camphor",
+   "city": null,
+   "species": null,
+   "photo": "p_c012131bf04247df547791e5/A0A706DF-1DB0-43CB-A96A-143F7A28EB5C.jpg",
+   "reader_note": "Found in the grounds of a sake maker at the base of Konpira-san in Kotohira.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photographs viewed: a big sacred camphor with shimenawa, shrine and stone pillar 金陵の郷の大楠 in the open courtyard of Kinryo no Sato; photo GPS fix. Live as kotohira/kth_002 with both further photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

@@ -1,0 +1,152 @@
+{
+  "city": "Kotohira",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Kotohira is the shrine town at the foot of Konpira-san in Kagawa, on Shikoku, where pilgrims climb long stone steps to the Kotohira-gū shrine. A reader walked its streets and sent us two of its trees: a sacred camphor wearing a straw rope in a sake brewery's courtyard on the shrine road, and a great chinaberry, propped on wooden poles, in an open ground among old tiled houses.",
+  "meta_description": "Two old trees in Kotohira, at the foot of Konpira-san in Kagawa, sent by a reader: a sacred camphor in a sake brewery's courtyard and a great chinaberry.",
+  "hero_tree_id": "kth_002",
+  "oldest_tree_id": "kth_001",
+  "question_meta": "The old trees of Kotohira, Kagawa: a sacred camphor at Kinryo no Sato and the Great Sendan, a chinaberry a reader puts at 370 years.",
+  "question_answer": "By a reader's estimate the oldest tree we map in Kotohira is the Great Sendan, a chinaberry of about 370 years in an open ground among tiled houses. The other is a sacred camphor in the courtyard of Kinryo no Sato on the road up to Konpira-san.",
+  "question_context": "Kotohira grew up around Kotohira-gū, the shrine on Konpira-san that pilgrims reach by a long climb of stone steps, and both of the trees we map there were sent to us by one reader in December. The first stands in the courtyard of Kinryo no Sato, a sake brewery's grounds on the road to the shrine. A stone pillar at its foot names it the great camphor of Kinryo no Sato, a board calls it the sacred camphor, and a straw rope with white paper streamers circles the trunk beside a small copper-roofed shrine. Its thick grey trunk carries a great burr, and its evergreen crown rises far above the white storehouses. The second is a chinaberry, sendan in Japanese, a few hundred metres east. A wooden post names it the great sendan tree. Its short massive trunk breaks low into wide mossy limbs held up on wooden props. The reader puts it at about 370 years old and calls it a designated natural monument; we have not yet read a source that says so. Neither has a girth we can give yet. If you have read the boards beside them, tell us.",
+  "faq": [
+    {
+      "q": "Can I visit the camphor at Kinryo no Sato?",
+      "a": "Yes. It stands in the open courtyard of Kinryo no Sato on the approach to Konpira-san; go in the daytime and stay outside the bamboo fence, as the signs ask."
+    },
+    {
+      "q": "How old is the Great Sendan of Kotohira?",
+      "a": "About 370 years, by the estimate of the reader who sent it to us. We have not yet read a source that gives its age."
+    },
+    {
+      "q": "What is a sendan?",
+      "a": "Sendan is the Japanese name for the chinaberry, Melia azedarach, a tree that usually grows fast and stays slender, which is why a trunk as massive as Kotohira's is worth the walk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kth_001",
+      "name": "The Great Sendan of Kotohira",
+      "species": "Chinaberry (Melia azedarach)",
+      "age_estimate": "about 370 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Kotohira, Nakatado District, Kagawa",
+        "latitude": 34.18765,
+        "longitude": 133.821563333333,
+        "neighbourhood": "Kotohira"
+      },
+      "how_to_recognise": "In an open gravel ground among old tiled houses: a short, massive dark trunk breaking low into wide mossy limbs held up on tall wooden props, with a wooden post reading 大センダンの木 and an information board beside it.",
+      "access": "Seen from the open gravel ground around it, where the reader stood. We do not know whether the ground is open at all hours.",
+      "verified_sources": [
+        "Wooden name post at the tree, '大センダンの木' (the great sendan tree), photographed by a reader 2026-12-08"
+      ],
+      "story": "A reader sent us this tree from Kotohira, the shrine town at the foot of Konpira-san in Kagawa, and called it the Great Sendan. Sendan is the Japanese name for the chinaberry, Melia azedarach, and a wooden post beside the trunk carries the same name: 大センダンの木, the great sendan tree.\n\nChinaberries are usually quick, slender trees that grow fast and do not last, which is what makes this one worth the walk. Its trunk is short, dark and massive, swollen and furrowed, and it breaks low into great limbs that spread wider than the houses around it. Moss runs along the tops of the branches, and tall wooden props stand under the heaviest of them. In the reader's December photograph the leaves are gone and the crown is a net of grey twigs with pale yellow tufts, spread against a blue sky.\n\nThe reader puts it at about 370 years old and writes that it is a designated natural monument. Those are their words; the board beside the tree is too small to read in the photograph. If you have read it, tell us here.\n\nIt stands in an open gravel ground among old tiled houses. Walk round to the board, then step back to take in the whole crown.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "b3d8ef18-9557-48f5-a24c-7ed7daa2f005",
+        "date": "2026-12-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b3d8ef18-9557-48f5-a24c-7ed7daa2f005",
+        "moved_m": 0,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (sighting b3d8ef18-9557-48f5-a24c-7ed7daa2f005). Photograph viewed: the whole chinaberry in bare winter crown from across an open gravel ground: a short massive dark trunk, wide mossy limbs on tall wooden props, tiled houses behind, a wooden post reading 大センダンの木 and an information board at the right, its reflection in a puddle, daylight, colour. Signs read from the reader's photographs: Wooden post at the right of the tree reads '大センダンの木' (the great sendan tree); a smaller line above it and the information board beside it are too small to read in the photograph. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Published under the closed list for a reader's tree. The reader's own figures: name 'Great Sendan of Kotohira', species 'Chinaberry', age '370 years old', note 'Designated natural monument.'. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kth_001-great-sendan-of-kotohira.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "b3d8ef18-9557-48f5-a24c-7ed7daa2f005",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); viewed and approved on 2026-12-08: the whole chinaberry in bare winter crown from across an open gravel ground: a short massive dark trunk, wide mossy limbs on tall wooden props, tiled houses behind, a wooden post reading 大センダンの木 and an information board at the right, its reflection in a puddle, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "kth_002",
+      "name": "The Sacred Camphor of Kinryo no Sato",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "location": {
+        "address": "Kinryo no Sato, on the approach to Konpira-san, Kotohira, Kagawa",
+        "latitude": 34.18763,
+        "longitude": 133.818771666667,
+        "neighbourhood": "Kotohira"
+      },
+      "how_to_recognise": "In a sake brewery's paved courtyard: a thick grey camphor trunk with a great burr, a straw rope round it, a small green-roofed shrine beside it and a stone pillar reading 金陵の郷の大楠.",
+      "access": "In the open courtyard of Kinryo no Sato, a sake brewery's grounds on the approach to Konpira-san, where the reader walked in; visit in the daytime. Signs ask visitors to stay outside the bamboo fence.",
+      "verified_sources": [
+        "Stone pillar at the tree, '金陵の郷の大楠', and a board headed '御神木の楠', photographed by a reader 2026-12-08"
+      ],
+      "story": "\"Found in the grounds of a sake maker at the base of Konpira-san in Kotohira,\" wrote the reader who sent us this camphor, and the stone pillar at its foot names the place: 金陵の郷, Kinryo no Sato, a sake brewery's grounds on the road up to the shrine.\n\nIt is the brewery's sacred tree. A small board in front of it is headed 御神木の楠, the sacred camphor, and the trunk wears a shimenawa, the thick straw rope hung with white paper streamers that Shinto ties around sacred things. A small shrine with a copper roof gone green stands right beside it on a stone base.\n\nEverything else in the courtyard is low: white-walled storehouses under grey tiled roofs, sake barrels stacked in the shade. The camphor rises straight out of them, its grey trunk thick and deeply fissured, swollen with a great burr where the first limbs leave it, and its dense evergreen crown spreads far above the roofs. A bamboo fence keeps a ring of grass clear around the roots, and red signs ask visitors in three languages not to step inside.\n\nWe do not know its age or girth yet, and the board's text is too small to read in the photograph. If you have read it, tell us here.\n\nStand back across the paving to see the whole tree above the storehouses.",
+      "found_by_reader": {
+        "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c",
+        "date": "2026-12-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c",
+        "moved_m": 0,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (sighting a0a706df-1db0-43cb-a96a-143f7a28eb5c). Photograph viewed: the whole camphor from the courtyard paving, a thick grey trunk with a great burr rising above white-walled tiled storehouses into a dense evergreen crown, a shimenawa round the trunk, a small copper-roofed shrine beside it, a bamboo fence, daylight, colour. Two further photographs of the trunk, rope, shrine and signs. Signs read from the reader's photographs: Stone pillar at its foot reads '金陵の郷の大楠' (the great camphor of Kinryo no Sato); a small board in front is headed '御神木の楠' (the sacred camphor), its text too small to read; red signs '立入禁止 Do Not Enter 禁止入内' inside the bamboo fence. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Published under the closed list for a reader's tree. The reader's own figures: name 'The Sacred Camphor', species 'None', age 'None', note 'Found in the grounds of a sake maker at the base of Konpira-san in Kotohira.'. Every figure not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kth_002-sacred-camphor-of-kinryo-no-sato.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); viewed and approved on 2026-12-08: the whole camphor from the courtyard paving, a thick grey trunk with a great burr rising above white-walled tiled storehouses into a dense evergreen crown, a shimenawa round the trunk, a small copper-roofed shrine beside it, a bamboo fence, daylight, colour. Two further photographs of the trunk, rope, shrine and signs. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/kth_002-the-sacred-camphor-of-kinryo-no-sato-a0a706df-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

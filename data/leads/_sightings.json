@@ -17673,6 +17673,78 @@
    "seen": "2026-12-08",
    "published_as": "bryn-coed/bco_001",
    "judged": "2026-12-08"
+  },
+  {
+   "sighting_id": "b3d8ef18-9557-48f5-a24c-7ed7daa2f005",
+   "user_id": "p_c012131bf04247df547791e5",
+   "mine": false,
+   "name": "Great Sendan of Kotohira",
+   "unsure_among": null,
+   "species": "Chinaberry",
+   "age": "370 years old",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Designated natural monument.",
+   "latitude": 34.18765,
+   "longitude": 133.821563333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c012131bf04247df547791e5/B3D8EF18-9557-48F5-A24C-7ED7DAA2F005.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-08: the whole chinaberry in bare winter crown from across an open gravel ground: a short massive dark trunk, wide mossy limbs on tall wooden props, tiled houses behind, a wooden post reading 大センダンの木 and an information board at the right, its reflection in a puddle, daylight, colour. Live as kotohira/kth_001 under the closed list.",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "kotohira/kth_001"
+  },
+  {
+   "sighting_id": "a0a706df-1db0-43cb-a96a-143f7a28eb5c",
+   "user_id": "p_c012131bf04247df547791e5",
+   "mine": false,
+   "name": "The Sacred Camphor",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Found in the grounds of a sake maker at the base of Konpira-san in Kotohira.",
+   "latitude": 34.18763,
+   "longitude": 133.818771666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c012131bf04247df547791e5/A0A706DF-1DB0-43CB-A96A-143F7A28EB5C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a0a706df-1db0-43cb-a96a-143f7a28eb5c-extra-1.jpg",
+    "out/sightings/a0a706df-1db0-43cb-a96a-143f7a28eb5c-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-08: the whole camphor from the courtyard paving, a thick grey trunk with a great burr rising above white-walled tiled storehouses into a dense evergreen crown, a shimenawa round the trunk, a small copper-roofed shrine beside it, a bamboo fence, daylight, colour. Two further photographs of the trunk, rope, shrine and signs. Live as kotohira/kth_002 under the closed list.",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "kotohira/kth_002"
   }
  ]
 }
