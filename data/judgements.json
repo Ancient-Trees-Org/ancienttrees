@@ -232,6 +232,28 @@
    "agreed": null
   },
   {
+   "id": "sight:da491ffa-e0c4-4e32-8dff-3ca66724d138",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Holm Oak of Cimetière des Rois",
+   "city": "Geneva",
+   "species": "Holm Oak (Quercus ilex)",
+   "photo": "out/sightings/da491ffa-e0c4-4e32-8dff-3ca66724d138.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Holm Oak (Quercus ilex)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at both photos: the wide holm oak at the Cimetiere des Rois gate, 16 m from our pin. Its first photograph; the whole-crown frame from inside the gate leads, the street-side view is in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

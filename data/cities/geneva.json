@@ -779,10 +779,22 @@
       "curation_status": "flagged",
       "story": "This oak is nearly twice as wide as it is tall. Twelve metres of height, a crown twenty metres across, a trunk 2.64 metres round, and it sits at the main entrance of the Cimetière des Rois, the plot Geneva keeps for the people it wants to remember. Everyone going in or coming out passes under it.\n\nHolm oak is a Mediterranean evergreen and has no obvious business this far north, yet the canton lists two of them as remarkable trees, this one and another in Parc Geisendorf, and the city's arborist rates the pair as equals. Being evergreen it looks the same in February as in July, which at a cemetery gate is closer to a job than a habit.\n\nBehind it lies Jorge Luis Borges, who chose Geneva over Buenos Aires for the end and got a headstone carved with Old English, and somewhere behind it lies John Calvin, who asked in 1564 to be buried without a marker and was obeyed so completely that the stone bearing his initials marks a guess at the spot rather than the spot. A cemetery full of certainties about who is there and vagueness about exactly where.\n\nThe canton's last recorded field visit, in 2012, put the tree in good condition. Its planting is filed only as mid twentieth century, no closer. Which makes this a young tree keeping very old company.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gen_018-the-holm-oak-of-cimeti-re-des-rois-da491ffa-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_18ab583bf11c12476cf3436d",
+        "sighting_id": "da491ffa-e0c4-4e32-8dff-3ca66724d138-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-08",
+          "why": "the whole crown and trunk in frame from inside the cemetery gate; the first photo crops the crown"
+        }
       },
       "height_m": 12.0,
       "verify_notes": "Height 12.0 m from the geneva-sitg-arbres-remarquables register, matched on our own pin (0 m away).",
@@ -790,7 +802,22 @@
       "official_register": {
         "name": "Inventaire des arbres isolés (SITG, République et canton de Genève), no. 286334",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gen_018-the-holm-oak-of-cimeti-re-des-rois.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_18ab583bf11c12476cf3436d",
+          "sighting_id": "da491ffa-e0c4-4e32-8dff-3ca66724d138",
+          "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: Looked at: the wide, dark evergreen holm oak at the cemetery gate, its trunk forking low into heavy spreading limbs over the pavement, a crown far wider than tall; taken 16 m from our pin in grey December daylight. The tree had no photograph. Species seen: dense small dark evergreen leaves, dark furrowed trunk, broad domed crown: holm oak. Fits the description: crown much wider than its height, standing at the main entrance of the Cimetiere des Rois by the railings and gate.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "gen_019",

@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: Geneva's Cimetière des Rois holm oak gets its first photographs
+
+What changed for people: **The Holm Oak of Cimetière des Rois (gen_018)**, which had no photograph, now has two from one reader, taken today 16 m from our pin. Both show the wide evergreen crown at the cemetery's main entrance. The species and the "twice as wide as tall" description match. The view from inside the gate shows the whole crown, so it leads (`lead_photo.py --swap`). The street-side photo, with the trunk by the railings, is in the gallery. Both are filed under December. The pin was already confirmed and stays where it is. The reader is mailed by sightings_publish.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback were open. The 33 "mine" leads are still the owner account's test photos and were left alone.
+
 ## 2026-12-08 reader judge: three photographs from Capodimonte, two new Naples trees
 
 What changed for people: one reader walking the Real Bosco di Capodimonte sent three photographs, and all three are on the site (pages and pins after the deploy).

@@ -3320,7 +3320,17 @@
   },
   "p_18ab583bf11c12476cf3436d": {
    "last": "2026-11-25",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "da491ffa-e0c4-4e32-8dff-3ca66724d138",
+     "tree_id": "gen_018",
+     "tree_name": "The Holm Oak of Cimetière des Rois",
+     "city": "Geneva",
+     "city_slug": "geneva",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "42b23058-5ddc-4386-b371-992865e29867",
