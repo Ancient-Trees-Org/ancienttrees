@@ -517,6 +517,16 @@
    "status": "done",
    "owed": "nothing",
    "why": "one cause on every surface, a request for a width we do not host; web measured by photocheck.py (taps a pin), the feed by qa check_the_app_never_loads_our_original()"
+  },
+  {
+   "what": "The map's head: its Share button answers, and a searched country does not carry the whole map's text below the list",
+   "since": "2026-12-08",
+   "web": "ExploreMap.astro loads share-js.ts (it never had, the head's Share did nothing); world-js.ts _headFor hides .explore-prose while a country search holds",
+   "ios": "MapTab has no world prose under the list and its share uses the system sheet",
+   "android": "the same as iOS",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "two faults in the website's own map page; the phones never had either. Caught now by pagecheck.py (every share button tapped, the country walk)"
   }
  ]
 }
