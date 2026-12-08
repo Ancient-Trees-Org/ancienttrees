@@ -4595,6 +4595,13 @@ AllTrails, komoot, Polarsteps, Google Maps, Tripadvisor and iNaturalist all put 
 Where a photographer finds it (2026-12-06, "bouw 1-3"): besides the footer, Google Maps puts the legal report on the photo's own report menu, so ours carries "A photo here is mine" as the last option of "Something's wrong" on web, iPhone and Android. It opens the same notice form with the tree's page filled in (`?kind=copyright&where=<page>`), never a report row, since a notice needs a name, an email and a good-faith line and no account.
 
 
-## When Android ends the app in the background for memory (2026-12-07, from memory of Android's own guidance, not re-read)
+## When Android ends the app in the background for memory (2026-12-08, read; the 12-07 version was from memory and wrong)
 
-Android's guidance (developer.android.com, "Save UI states" and "Manage your app's memory") treats a background process death as normal: the app saves what the person was looking at and puts it back on return, and answers onTrimMemory by dropping caches it can rebuild. Map apps (Google Maps, AllTrails, komoot) keep their map alive in the background and do not tear it down themselves. For us: restore after a kill (rememberSaveable, 2026-12-07), let go of a hidden second map, clear image caches on a trim; the main map stays.
+Read 2026-12-08 (Hidde: "niet uit je geheugen doe onderzoek"):
+- developer.android.com/topic/libraries/architecture/saving-states: the system "may destroy the application process while the user is away"; the app saves and restores UI state itself (rememberSaveable, SavedStateHandle), small data only.
+- developer.android.com/guide/components/activities/process-lifecycle: the system "regularly kills the cached apps as needed"; the order among cached apps is "an implementation detail".
+- developer.android.com/reference/android/content/ComponentCallbacks2: at TRIM_MEMORY_UI_HIDDEN (20) "Large allocations with the UI should be released"; at TRIM_MEMORY_BACKGROUND (40) "Releasing more memory will prolong the time that your process can remain cached". onLowMemory and the RUNNING_* levels are never delivered since API 34; UI_HIDDEN and BACKGROUND still are.
+- Map SDKs (Google Maps MapView, MapLibre's getting-started, Mapbox): they only say to forward the lifecycle calls and onLowMemory; none says to keep or to destroy a map in the background. MapLibre 13.7.1's MapView.onLowMemory calls the native map's onLowMemory, which gave back ~5 MB on our emulator.
+- What Google Maps, AllTrails or komoot do themselves is not documented anywhere we read. The earlier line saying they keep their map was a guess and is withdrawn.
+
+So Android's own advice is to restore after a kill AND to let go of large UI allocations (a map is one) once the UI is hidden. For us: restore (rememberSaveable, 2026-12-07), the hidden second map let go (2026-12-07), image caches cleared at UI_HIDDEN; letting go of the main map at UI_HIDDEN is in line with the guidance, its cost is a redraw on return.
