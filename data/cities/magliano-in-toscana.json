@@ -1,0 +1,115 @@
+{
+  "city": "Magliano in Toscana",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Magliano in Toscana is a walled hill town in the Maremma, in the province of Grosseto in southern Tuscany. Just outside its walls, in an olive grove beside the church of the Santissima Annunziata, grows the Olivo della Strega, the Witch's Olive: a huge dead trunk with a living stem rising out of it, long said to be 3,000 years old or more. A reader sent us its photographs.",
+  "meta_description": "The Witch's Olive at Magliano in Toscana, the Olivo della Strega: an olive said to be 3,000 years old, its legend and how to find it.",
+  "hero_tree_id": "mgt_001",
+  "oldest_tree_id": "mgt_001",
+  "question_meta": "The oldest tree in Magliano in Toscana: the Olivo della Strega, an olive long put at 3,000 to 3,500 years, beside the Santissima Annunziata.",
+  "question_answer": "The oldest tree we map in Magliano in Toscana is the Olivo della Strega, the Witch's Olive, an olive usually put at 3,000 to 3,500 years old. It grows in an olive grove beside the church of the Santissima Annunziata, just outside the town walls.",
+  "question_context": "Magliano in Toscana sits on a hill in the Maremma between Grosseto and the coast, and its famous tree stands a short walk outside the walls, in an olive grove next to the church of the Santissima Annunziata. The Olivo della Strega is two trees in one. Its original trunk is dead, a great heap of twisted, hollowed grey wood covered in lichen and moss, and out of its side grows a younger stem, at least two centuries old by the accounts we have read, alive and still bearing olives under a wide silver-green crown. Its age is usually given as 3,000 to 3,500 years, though an olive this hollow is hard to date. Travellers described the giant long before it had its name: the naturalist Giorgio Santi measured it around 1800 and the English explorer George Dennis saw it in 1844. The name comes from a local legend of a witch who danced round the trunk every Friday and twisted it. Tuscany lists it among its monumental trees, and a wire fence now keeps visitors a step back. A reader sent us its photographs in December.",
+  "faq": [
+    {
+      "q": "Where is the Olivo della Strega?",
+      "a": "In an olive grove beside the church of the Santissima Annunziata, just outside the walls of Magliano in Toscana in the province of Grosseto."
+    },
+    {
+      "q": "How old is the Witch's Olive?",
+      "a": "It is usually put at 3,000 to 3,500 years old. Its original trunk is dead; the living stem that grows from it is at least two centuries old."
+    },
+    {
+      "q": "Why is it called the Witch's Olive?",
+      "a": "A Maremma legend says a witch danced round the trunk every Friday and twisted it into its shape."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mgt_001",
+      "name": "The Witch's Olive of Magliano",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "3,000 to 3,500 years by the usual estimate; its living stem at least 200",
+      "age_min": 3000,
+      "age_max": 3500,
+      "age_basis": "source",
+      "location": {
+        "address": "Olive grove beside the church of the Santissima Annunziata, Magliano in Toscana, Grosseto",
+        "latitude": 42.5960510611251,
+        "longitude": 11.2904377699948,
+        "neighbourhood": "Santissima Annunziata"
+      },
+      "how_to_recognise": "In the olive grove beside the church of the Santissima Annunziata: a huge heap of dead, twisted, lichen-grey wood inside a wire fence, with a living olive trunk rising out of its side into a wide silver-green crown.",
+      "access": "Seen from the wire fence round it, in an olive grove beside the church of the Santissima Annunziata just outside Magliano in Toscana, where the reader walked up to it. We do not know whether the grove is open at all hours.",
+      "verified_sources": [
+        "https://it.wikipedia.org/wiki/Olivo_della_Strega (Olivo della Strega: an olive in a grove beside the church of the Santissima Annunziata, Magliano in Toscana; age estimated at 3,000 to 3,500 years; original trunk dead, a living sucker at least two centuries old; base girth 8.5 m; listed as a monumental tree of Tuscany under regional law 60/1998; described by Giorgio Santi and George Dennis)",
+        "https://www.wikidata.org/wiki/Q3881884 (olivo della Strega, at 42.596596, 11.291157, about 60 m from the reader's pin)"
+      ],
+      "story": "\"3000/3500 years old,\" wrote the reader who sent us this olive from Magliano in Toscana, in the hills of the Maremma, and that is the age long given to the Olivo della Strega, the Witch's Olive. It grows in an olive grove beside the small church of the Santissima Annunziata, just outside the town walls.\n\nThe photograph shows two trees in one. On the left lies the original trunk, long dead but still enormous, a heap of twisted, hollowed grey wood crusted with lichen and moss. Out of its side rises a younger stem, alive and still bearing fruit, at least two centuries old by the accounts we have read, and its silver-green crown spreads wide over the grove. Old olives renew themselves this way, and this one is said to have crept slowly south as its northern side died.\n\nThe name comes from Maremma folklore, in which a witch was said to dance round the trunk every Friday, twisting it as she went. Travellers admired the giant long before it had that name. The naturalist Giorgio Santi measured it at thirty feet round around 1800, and the English explorer George Dennis stopped to look at it in 1844. Tuscany lists it among its monumental trees.\n\nThe reader puts its girth at nine metres. A wire fence keeps visitors a step back; walk along it to see the old wood from every side.",
+      "found_by_reader": {
+        "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955",
+        "date": "2026-12-08"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955",
+        "date": "2026-12-08",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. Wikidata's coordinate for the tree is about 60 m east."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (sighting ab15972a-d09e-438d-8116-f9ac37960955). Photograph viewed: the whole olive from beside its wire fence in an olive grove: a huge heap of dead, twisted, lichen-grey wood on the left, a living trunk rising out of it into a wide silver-green crown, a walker on the path at the right, low winter sun, daylight, colour. Three further photographs: the dead wood close, the living trunk beside it, and the whole tree from below against a blue sky. The white boards on the fence in the background of the third photograph are too small to read. corroborate.py: no register entry within 100 m (Tuscany's regional list is not imported). Identified as the Olivo della Strega by its place and Wikidata Q3881884 about 60 m away; Italian Wikipedia's description (dead original trunk with a living sucker, fenced) matches the photographs. Published under the closed list for a reader's tree. The reader's own figures: name 'Olive', species 'Olive', age '3000/3500 years old', girth 900 cm (stated as theirs in the story; Wikipedia gives 8.5 m at the base).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mgt_001-witchs-olive-of-magliano.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+        "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); viewed and approved on 2026-12-08: the whole olive from beside its wire fence in an olive grove: a huge heap of dead, twisted, lichen-grey wood on the left, a living trunk rising out of it into a wide silver-green crown, a walker on the path at the right, low winter sun, daylight, colour. Three further photographs: the dead wood close, the living trunk beside it, and the whole tree from below against a blue sky. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+          "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+          "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mgt_001-the-witch-s-olive-of-magliano-ab15972a-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_b411fdc6cd3d1a6d15f76de6",
+          "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

@@ -99,6 +99,34 @@
    "agreed": null
   },
   {
+   "id": "lead:ab15972a-d09e-438d-8116-f9ac37960955",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Olive",
+   "city": null,
+   "species": "Olive",
+   "photo": "p_b411fdc6cd3d1a6d15f76de6/AB15972A-D09E-438D-8116-F9AC37960955.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 900,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: the Olivo della Strega at Magliano in Toscana, a huge dead lichen-grey trunk with a living stem and full crown rising from it, fenced in an olive grove; identified by Wikidata Q3881884 about 60 m off and Italian Wikipedia. Live as magliano-in-toscana/mgt_001 with all four photographs, hand-placed pin kept approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

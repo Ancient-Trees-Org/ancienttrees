@@ -2679,6 +2679,26 @@
    },
    "tree": "chatenay-malabry/cma_003"
   },
+  "ab15972a-d09e-438d-8116-f9ac37960955": {
+   "extras": {
+    "1": {
+     "date": "2026-12-08",
+     "file": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-08",
+     "file": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-08",
+     "file": "mgt_001-the-witch-s-olive-of-magliano-ab15972a-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "magliano-in-toscana/mgt_001"
+  },
   "aba8f604-0c2b-4ae7-adab-a5e40bc28f57": {
    "extras": {
     "1": {

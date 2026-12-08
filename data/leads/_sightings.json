@@ -17745,6 +17745,43 @@
    "seen": "2026-12-08",
    "judged": "2026-12-08",
    "published_as": "kotohira/kth_002"
+  },
+  {
+   "sighting_id": "ab15972a-d09e-438d-8116-f9ac37960955",
+   "user_id": "p_b411fdc6cd3d1a6d15f76de6",
+   "mine": false,
+   "name": "Olive",
+   "unsure_among": null,
+   "species": "Olive",
+   "age": "3000/3500 years old",
+   "girth_cm": 900,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 42.5960510611251,
+   "longitude": 11.2904377699948,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b411fdc6cd3d1a6d15f76de6/AB15972A-D09E-438D-8116-F9AC37960955.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ab15972a-d09e-438d-8116-f9ac37960955-extra-1.jpg",
+    "out/sightings/ab15972a-d09e-438d-8116-f9ac37960955-extra-2.jpg",
+    "out/sightings/ab15972a-d09e-438d-8116-f9ac37960955-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-08: the whole olive from beside its wire fence in an olive grove: a huge heap of dead, twisted, lichen-grey wood on the left, a living trunk rising out of it into a wide silver-green crown, a walker on the path at the right, low winter sun, daylight, colour. Three further photographs: the dead wood close, the living trunk beside it, and the whole tree from below against a blue sky. Live as magliano-in-toscana/mgt_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "magliano-in-toscana/mgt_001"
   }
  ]
 }

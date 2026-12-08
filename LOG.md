@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the Witch's Olive of Magliano in Toscana live
+
+- **New tree, new place**: a reader sent the Olivo della Strega at Magliano in Toscana (Grosseto) through the app, four photographs: the huge dead, lichened original trunk with a living stem and full crown rising from it, fenced in an olive grove beside the Santissima Annunziata. Identified by Wikidata Q3881884 (about 60 m from their pin) and Italian Wikipedia, both in `verified_sources`. Live as magliano-in-toscana/mgt_001 with all four photographs (lead: the whole tree; three in the gallery). Pin hand-placed, so approximate. Age 3,000 to 3,500 by the usual estimate, living stem at least 200 (Wikipedia); the reader's 9 m girth stays in the story as theirs. One-tree place, so no place page.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, reader edits, tips or feedback without a verdict.
+
 ## 2026-12-08 session: the digest page rebuilt around what Hidde reads
 
 Hidde: "zoals je hoort gaat 80% langs me heen op deze manier". The digest page (show_digest.py; DATA.md unchanged, the runs still read it) now has one order: **For you** (press and mentions, open feedback, trees to inspect, Waiting for you), the **north star by day** (+ yesterday, + last 7 days, a 30-day line) with a fourth tile for **ambassadors** and yesterday's new names, the seven days day by day, the quality lights, yesterday's searches, app crashes. Folded, to open: everything readers sent, the Plus answers, what was fixed, where in the app trees are opened, Google and Bing (each with one line saying whether the newest full day stands out). Gone from his page: the Today line, the week against the week before, return per week, what readers gave, the verdict table, the night run's half.
