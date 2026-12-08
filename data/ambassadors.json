@@ -3437,6 +3437,16 @@
         "The Fig in Manaccan Church Wall"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_c012131bf04247df547791e5",
+      "place_slug": "kotohira",
+      "place_name": "Kotohira",
+      "date": "2026-12-08",
+      "trees": [
+        "The Great Sendan of Kotohira"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
