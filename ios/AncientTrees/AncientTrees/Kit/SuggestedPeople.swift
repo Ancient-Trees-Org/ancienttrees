@@ -41,11 +41,17 @@ public enum SuggestedPeople {
 
     public static func reason(ambassadorOf place: String) -> String { String(localized: "\(place) ambassador") }
 
-    /// Below the first rows, Suggested keeps going (Hidde, 2026-11-25, "Ja,
-    /// bouw het"; Instagram's suggested people load more as you scroll): the
+    /// Below the first rows, Suggested fills up (Hidde, 2026-11-25) with the
     /// public profiles who photographed the most trees anywhere, a page at a
-    /// time (supabase/suggested-more.sql).
+    /// time (supabase/suggested-more.sql), up to `cap` and no further.
     public static let page = 20
+
+    /// SUGGESTED ENDS (Hidde, 2026-12-08: "Ik zou hier niet een endless scroll
+    /// van maken. Niet relevant voor gebruiker en dan makkelijk users
+    /// scrapen"): at most this many people, then the list stops. The server
+    /// holds the same line (supabase/suggested-more.sql), so the limit is not
+    /// only the phone's. Android: SuggestedPeople.CAP in People.kt.
+    public static let cap = 30
 
     public static func reason(photographedAnywhere n: Int) -> String {
         n == 1 ? String(localized: "Photographed 1 tree") : String(localized: "Photographed \(n) trees")

@@ -410,7 +410,17 @@ struct FeedView: View {
         Measure.event("feed_filter", ["filter": f.rawValue])
         // Following asks again who you follow, so somebody followed a moment
         // ago is in it (release walk 2026-11-26, pass 1).
-        Task { if f == .following { await loadFollowing() }; await fill() }
+        // A list read without a session carries no account ids, so Following
+        // would match nothing in it: read it again signed in (2026-12-08).
+        Task {
+            if f == .following {
+                await loadFollowing()
+                if account.isSignedIn && FeedPosts.readSignedOut(posts.map(\.post)) {
+                    await restart(); return
+                }
+            }
+            await fill()
+        }
     }
 
     // MARK: - a post

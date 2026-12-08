@@ -184,8 +184,8 @@ struct PeopleView: View {
             list[i].profile.avatar_url = p.avatar_url
         }
         await profiles.loadAmbassadors(for: ids, token: token)
-        suggestions = list
-        noMore = false
+        suggestions = Array(list.prefix(SuggestedPeople.cap))
+        noMore = suggestions.count >= SuggestedPeople.cap
     }
 
     /// THE NEXT PAGE OF SUGGESTED (Hidde, 2026-11-25: "dat doorloopt en nieuwe
@@ -197,16 +197,18 @@ struct PeopleView: View {
     private func loadMore() async {
         guard source == .search, !loadingMore, !noMore, !DemoPeople.on,
               let me = account.session?.userId else { return }
+        guard suggestions.count < SuggestedPeople.cap else { noMore = true; return }
         loadingMore = true
         defer { loadingMore = false }
         let token = await account.freshToken()
         let shown = suggestions
+        let room = SuggestedPeople.cap - shown.count
         guard let rows = await profiles.morePhotographers(skip: shown.map(\.profile.user_id),
-                                                          n: SuggestedPeople.page, token: token) else {
+                                                          n: min(SuggestedPeople.page, room), token: token) else {
             noMore = true; return
         }
-        let next = SuggestedPeople.more(rows, after: shown, me: me, blocked: { moderation.hides($0) })
-        if rows.count < SuggestedPeople.page { noMore = true }
+        let next = Array(SuggestedPeople.more(rows, after: shown, me: me, blocked: { moderation.hides($0) }).prefix(room))
+        if rows.count < min(SuggestedPeople.page, room) || shown.count + next.count >= SuggestedPeople.cap { noMore = true }
         if next.isEmpty { noMore = true; return }
         await profiles.loadAmbassadors(for: next.map(\.profile.user_id), token: token)
         suggestions += next

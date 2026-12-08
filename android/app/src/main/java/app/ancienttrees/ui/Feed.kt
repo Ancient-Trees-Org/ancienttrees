@@ -234,6 +234,8 @@ fun FeedScreen(
             // it (Feed.swift choose, release walk 2026-11-26).
             if (f == FeedPosts.Filter.FOLLOWING) {
                 host.myId()?.let { me -> following = host.followingIds(me, host.token()).map { it.lowercase() }.toSet() }
+                // A list read without a session has no account ids: read it again signed in.
+                if (host.signedIn() && FeedPosts.readSignedOut(posts.map { it.first })) { restart(); return@launch }
             }
             fill()
         }

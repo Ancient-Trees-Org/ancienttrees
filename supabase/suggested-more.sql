@@ -16,6 +16,12 @@
 -- No new table, no new column: published photographs and public profiles
 -- are already readable this way through suggested_photographers().
 --
+-- SUGGESTED ENDS (Hidde, 2026-12-08: "Ik zou hier niet een endless scroll
+-- van maken. Niet relevant voor gebruiker en dan makkelijk users scrapen"):
+-- the apps stop at 30 people, and so does the server, so the limit is not
+-- only the phone's. Once `skip` holds 30 or more, nothing comes back; one
+-- call gives at most 20.
+--
 -- Paste into Supabase, SQL editor, Run. Safe to run twice.
 
 create or replace function public.suggested_more(skip uuid[] default '{}', n int default 20)
@@ -30,6 +36,7 @@ as $$
   from public.sightings s
   join public.profiles p on p.user_id = s.user_id
   where auth.uid() is not null
+    and coalesce(cardinality(skip), 0) < 30
     and s.status = 'published'
     and p.public
     and coalesce(p.display_name, '') <> ''
@@ -42,7 +49,7 @@ as $$
                        or (b.blocker = p.user_id and b.blocked = auth.uid()))
   group by p.user_id, p.display_name, p.avatar_url
   order by trees desc, p.display_name, p.user_id
-  limit least(greatest(n, 1), 50)
+  limit least(greatest(n, 1), 20)
 $$;
 
 revoke all on function public.suggested_more(uuid[], int) from public;

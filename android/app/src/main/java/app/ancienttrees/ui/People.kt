@@ -154,6 +154,9 @@ private data class Suggestion(val profile: Profiles.Profile, val reason: String,
 // for this account, refreshed behind the list as Discover's shelves are.
 private var lastSuggestions: Pair<String, List<Suggestion>>? = null
 
+/** Suggested shows at most this many people, then ends (SuggestedPeople.cap in the iOS app). */
+const val SUGGESTED_CAP = 30
+
 @Composable
 fun FindPeopleScreen(host: PeopleHost, source: PeopleSource, owner: String? = null, onBack: () -> Unit) = PlainText { FindPeopleInner(host, source, owner, onBack) }
 
@@ -202,20 +205,26 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
      *  last one or when the server cannot answer. */
     suspend fun loadMore() {
         if (source != PeopleSource.SEARCH || me == null || demo || loadingMore || noMore) return
+        // SUGGESTED ENDS at SUGGESTED_CAP (Hidde, 2026-12-08: no endless scroll, "dan
+        // makkelijk users scrapen"; SuggestedPeople.cap in the iOS app, and the server's own line).
+        val room = SUGGESTED_CAP - suggestions.size
+        if (room <= 0) { noMore = true; return }
         loadingMore = true
         try {
             val shown = suggestions
-            val rows = host.profiles.morePhotographers(shown.map { it.profile.userId }, 20, token())
+            val ask = minOf(20, room)
+            val rows = host.profiles.morePhotographers(shown.map { it.profile.userId }, ask, token())
             if (rows == null) { noMore = true; return }
-            if (rows.size < 20) noMore = true
+            if (rows.size < ask) noMore = true
             val seen = shown.map { it.profile.userId }.toHashSet()
             val next = rows.filter {
                 it.userId != me && !host.moderation.hides(it.userId) && it.displayName.isNotEmpty() && seen.add(it.userId)
             }.map {
                 Suggestion(Profiles.Profile(it.userId, it.displayName, it.avatarUrl),
                     if (it.trees == 1) anywhereOne else anywhereMany.format(it.trees), false)
-            }
+            }.take(room)
             if (next.isEmpty()) { noMore = true; return }
+            if (shown.size + next.size >= SUGGESTED_CAP) noMore = true
             host.profiles.loadAmbassadors(next.map { it.profile.userId }, token())
             suggestions = shown + next
         } finally { loadingMore = false }

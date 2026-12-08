@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: Following in the Feed was empty; Suggested people ends at 30
+
+- **Following showed "Nobody you follow has added anything yet." to Hidde, who follows ten people who all posted** (JOEY R. the day before). The server was right (signed in, all 48 rows carry the account id). The app was not: a list read without a session (a token that could not be refreshed, or before the session was there) has names but no ids, and the Feed kept that list for as long as the app was open, so Following matched none of it. Now choosing Following reads the list again signed in when it holds such rows (`FeedPosts.readSignedOut`, iOS and Android; test in FeedPostsTests). Reaches phones with the next build.
+- **Find people's Suggested no longer scrolls on forever** (Hidde: "Niet relevant voor gebruiker en dan makkelijk users scrapen"; reverses his 2026-11-25 "dat doorloopt"): at most 30 people on iOS and Android, and the server holds the same line once he pastes supabase/suggested-more.sql (nothing past 30 skipped, at most 20 a call).
+- For Hidde: paste supabase/suggested-more.sql in the Supabase SQL editor.
+
 ## 2026-12-08 reader judge: the boundary beech of Solàn above Imèr, Trentino
 
 What changed for people: **The Boundary Beech of Solàn (imer/imr_001)** is live, a new one-tree place in Italy, from a reader's app tree. It is a lone big beech in the hay meadows above Imèr. Italy's MASAF monumental list has it as 01/E288/TN/22 (beech, 23 m), 33 m from the reader's pin, so the pin is the register's coordinate (approximate). The reader asked us to "read a photo", meaning the information board they photographed. It says the tree may have been left to grow to mark the 1795 boundary between Imèr and Canal San Bovo. That gives the age on the page: "perhaps about 230 years", and the reader's own estimate is 231. Their December photo of the bare tree leads, and the board is in the gallery.

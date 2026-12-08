@@ -85,4 +85,27 @@ final class FeedPostsTests: XCTestCase {
         XCTAssertEqual(FeedPosts.evenCut(h), 4)
         XCTAssertEqual(FeedPosts.evenCut([300, 300, 300]), 3)
     }
+
+    /// Hidde, 2026-12-08: he follows ten people who all posted, and Following
+    /// said "Nobody you follow has added anything yet." The list on screen had
+    /// been read without a session (named posts, no account ids), so Following
+    /// matched none of it; such a list must be read again signed in.
+    func testAListReadSignedOutIsReadAgainForFollowing() throws {
+        let signedOut = try posts()
+        XCTAssertTrue(FeedPosts.readSignedOut(signedOut))
+        XCTAssertFalse(FeedPosts.passes(signedOut[0], .following, following: ["0e3d9c7a-1111-2222-3333-444455556666"], origin: nil))
+        let one = """
+        [{"key":"k1","kind":"photo","tree_id":"bhm_001","tree_name":"The Preston Twin","place":"Brighton",
+          "url":"/brighton/preston-twin","latitude":50.84,"longitude":-0.15,"photo_url":"https://x/a.jpg",
+          "photo_w":800,"photo_h":1067,"published_at":"2026-11-26T09:19:14Z","author_name":"Milo S.",
+          "author_avatar":null,"author_id":"0E3D9C7A-1111-2222-3333-444455556666","checked":true},
+         {"key":"k2","kind":"tree","tree_id":"ulv_002","tree_name":"A fir","place":"Ulverston",
+          "url":"/ulverston/x","latitude":54.1,"longitude":-3.0,"photo_url":"https://x/c.jpg","photo_w":800,
+          "photo_h":1419,"published_at":"2026-11-26T08:46:00Z","author_name":null,"author_avatar":null,
+          "author_id":null,"checked":true}]
+        """
+        let signedIn = try JSONDecoder().decode([FeedPosts.Post].self, from: Data(one.utf8))
+        XCTAssertFalse(FeedPosts.readSignedOut(signedIn), "a private profile's post has no id either way")
+        XCTAssertTrue(FeedPosts.passes(signedIn[0], .following, following: ["0e3d9c7a-1111-2222-3333-444455556666"], origin: nil))
+    }
 }

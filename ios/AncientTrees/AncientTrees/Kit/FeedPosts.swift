@@ -188,6 +188,17 @@ public enum FeedPosts {
         return 2 * r * asin(min(1, sqrt(a)))
     }
 
+    /// Posts read without a session: a named post with no account id. The
+    /// server gives the id only to a signed-in caller, so a list loaded while
+    /// the session could not be refreshed (or before it was there) holds no
+    /// ids, and Following matched none of it for as long as the app stayed
+    /// open (Hidde, 2026-12-08: he follows ten people who all posted, and
+    /// Following said "Nobody you follow has added anything yet."). Following
+    /// reads the list again when this is true.
+    static func readSignedOut(_ posts: [Post]) -> Bool {
+        posts.contains { $0.author_name != nil && $0.author_id == nil }
+    }
+
     /// Whether a post passes the filter.
     static func passes(_ p: Post, _ f: Filter, following: Set<String>,
                        origin: (lat: Double, lng: Double)?) -> Bool {

@@ -147,6 +147,10 @@ object FeedPosts {
         return s
     }
 
+    /** Posts read without a session: a named post with no account id (FeedPosts.readSignedOut
+     *  in the iOS app, 2026-12-08). Following matched nothing in such a list; it reads it again. */
+    fun readSignedOut(posts: List<Post>): Boolean = posts.any { it.authorName != null && it.authorId == null }
+
     fun passes(p: Post, f: Filter, following: Set<String>, origin: Pair<Double, Double>?): Boolean = when (f) {
         Filter.EVERYONE -> true
         Filter.FOLLOWING -> p.authorId?.lowercase()?.let { it in following } == true
