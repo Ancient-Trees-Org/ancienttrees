@@ -18072,6 +18072,43 @@
    "seen": "2026-12-08",
    "hold": "doubt_photo",
    "judged": "2026-12-08"
+  },
+  {
+   "sighting_id": "tip-2320",
+   "user_id": "p_484cca9fec43bf85daa1364f",
+   "mine": false,
+   "name": "Oak",
+   "unsure_among": null,
+   "species": "Oak (Quercus sp.)",
+   "age": null,
+   "girth_cm": 800,
+   "girth_hugs": null,
+   "note": "https://ttw.org.uk/groups/trees/#fiona-oak",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Wellington",
+   "taken_month": null,
+   "photo": "p_484cca9fec43bf85daa1364f/7e8bbe9e-ec6b-4527-8e90-383689f7dd6a.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/tip-2320-extra-1.jpg",
+    "out/sightings/tip-2320-extra-2.jpg",
+    "out/sightings/tip-2320-extra-3.jpg"
+   ],
+   "extra_months": [
+    null,
+    7,
+    7
+   ],
+   "nearest_published_m": null,
+   "register": null,
+   "status": "held",
+   "why": "doubt_photo: a broad, craggy veteran oak (Quercus) on a grassy path edge, a short burred trunk under a wide spreading crown, photographed in autumn sun and in June leaf; plainly special, it would go live. But all four photographs are the same pictures, at the same 1000 x 750 size, as Transition Town Wellington's Tree Tales page (no. 8, 'Fiona's Oak', the page the reader linked), credited there to another named person, so we cannot tell who took them. The page says it 'hangs over the footpath' down through the Basins in Wellington, Somerset, and pins it by what3words only (confusion.bubbles.flesh), which we could not read here. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live on the Basins path. Source: https://ttw.org.uk/groups/trees/#fiona-oak",
+   "seen": "2026-12-08",
+   "hold": "doubt_photo",
+   "judged": "2026-12-08"
   }
  ]
 }

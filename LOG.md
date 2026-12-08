@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: a fifth Wellington tip held on whose photos they are
+
+- **Held**: tip 2320, "Fiona's Oak", is a craggy veteran oak that hangs over the footpath through the Basins in Wellington, Somerset. It comes from the same account as tips 2312, 2316, 2317 and 2319 and follows the same pattern. All four photographs are Transition Town Wellington's Tree Tales pictures (no. 8) at their 1000 x 750 size, and that page credits the tree to another named person. The only pin is a what3words link (confusion.bubbles.flesh) that we cannot read here. It is plainly special and would go live, so it is held `doubt_photo`, and the standard mail asks whether they took the photographs (`hold_reply.py 2320`, which goes at the next knock). If the account is the group itself, one yes covers all five trees. A session that can resolve the what3words spots could put all five live on honest pins.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, reader edits, feedback, tips, tree notes or readers' words, and nothing is late. qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: the Battle of Nashville Oak gets its first photograph; three Wellington tips held on whose photos they are
 
 - **What changed**: a reader sent the Battle of Nashville Oak's (nsh_006) first photograph. It shows the whole bare oak in December with its pale, scaly white-oak bark and leaning trunk, beside the tall monument that the recognition line names. It is now the lead, filed `bare`. Their GPS fix, 34 m from the pin, moved the pin and made it `confirmed`. The story no longer says "Our pin is approximate". It now ends by pointing to the leaning, pale-trunked oak beside the monument. Nashville has no translations.

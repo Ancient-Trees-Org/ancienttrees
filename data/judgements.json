@@ -529,6 +529,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-2320",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Oak",
+   "city": "Wellington",
+   "species": null,
+   "photo": "p_484cca9fec43bf85daa1364f/7e8bbe9e-ec6b-4527-8e90-383689f7dd6a.jpg",
+   "reader_note": "https://ttw.org.uk/groups/trees/#fiona-oak",
+   "reader_girth_cm": 800,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: a craggy veteran oak over the Basins footpath in Wellington, Somerset, special enough to go live, but all four photographs are Transition Town Wellington's Tree Tales pictures (Fiona's Oak, no. 8) at their 1000 x 750 size, credited there to another person, and the only pin is a what3words link; standard mail asks whether they took them",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",
