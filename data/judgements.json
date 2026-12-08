@@ -444,6 +444,91 @@
    "agreed": null
   },
   {
+   "id": "sight:fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "Battle of Nashville Oak",
+   "city": "Nashville",
+   "species": "Chinkapin Oak (Quercus muehlenbergii)",
+   "photo": "out/sightings/fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Chinkapin Oak (Quercus muehlenbergii)"
+   },
+   "verdict": "publish",
+   "reason": "The whole bare oak beside the tall Battle of Nashville monument, pale scaly white-group oak bark, daylight; the tree's first photograph, now its lead; the reader's GPS fix 34 m from our pin confirms it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-2316",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Copper Beach",
+   "city": "Wellington",
+   "species": null,
+   "photo": "p_484cca9fec43bf85daa1364f/b9d77f31-223a-458b-96c0-bad0caa66f82.jpg",
+   "reader_note": "https://ttw.org.uk/groups/trees/#anita-roy-copper-beach",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: a fine copper beech over High Path, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person; no readable spot. Asked whether they took them.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-2317",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Oak",
+   "city": "Wellington",
+   "species": null,
+   "photo": "p_484cca9fec43bf85daa1364f/87001eb3-de74-4404-abfd-133c5cf88c1f.jpg",
+   "reader_note": "https://ttw.org.uk/groups/trees/#simon-parkin-oak",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: an old hollow oak, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person; no readable spot. Asked whether they took them and where it stands.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-2319",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Lucombe Oak",
+   "city": "Wellington",
+   "species": null,
+   "photo": "p_484cca9fec43bf85daa1364f/81f89335-4a08-47f2-8757-534ea8535c0a.jpg",
+   "reader_note": "https://ttw.org.uk/groups/trees/#addy-lucombe-oak",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: a broad Lucombe oak in Linden Meadow, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person. Asked whether they took them.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

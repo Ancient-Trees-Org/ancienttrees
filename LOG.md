@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the Battle of Nashville Oak gets its first photograph; three Wellington tips held on whose photos they are
+
+- **What changed**: a reader sent the Battle of Nashville Oak's (nsh_006) first photograph. It shows the whole bare oak in December with its pale, scaly white-oak bark and leaning trunk, beside the tall monument that the recognition line names. It is now the lead, filed `bare`. Their GPS fix, 34 m from the pin, moved the pin and made it `confirmed`. The story no longer says "Our pin is approximate". It now ends by pointing to the leaning, pale-trunked oak beside the monument. Nashville has no translations.
+- **Held**: tips 2316 (a copper beech over High Path), 2317 (an old hollow oak) and 2319 (a Lucombe oak in Linden Meadow), all in Wellington, Somerset. They come from the same account as this morning's Wellingtonia (tip 2312), and they follow the same pattern. Every photograph is one of Transition Town Wellington's Tree Tales pictures at its 1000 px size, and that page credits each tree to a different named person. The only pin given is a what3words link we cannot read here. All three are fine trees and would go live. Each is held `doubt_photo`, and the standard mail asks whether they took the photographs (`hold_reply.py`; contributor_reply sends one mail per address). If the account turns out to be the group itself, one yes from them covers all four.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips, further photographs or readers' words. qa --source-only, preflight (0 problems) and i18ncheck are clean. The pin catch-up could not read coordinates (HTTPError), but the queue's own fix moved this pin.
+
 ## 2026-12-08 reader judge: the Battle of Nashville Oak's pin moved to the reader's spot
 
 - **What changed**: a reader moved the pin of the Battle of Nashville Oak (nsh_006) 7 m on the map, with no words of their own. Our pin was only the middle of the park, so theirs replaces it (`pin_source` records report 1000194). It stays `approximate` because a hand-placed spot is not a GPS fix. The story no longer says the pin marks the middle of the park, only that it is approximate. No translations of Nashville exist. Closed with the standard pin thank-you.

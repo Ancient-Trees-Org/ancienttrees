@@ -212,12 +212,18 @@
       "species": "Chinkapin Oak (Quercus muehlenbergii)",
       "location": {
         "address": "Battle of Nashville Monument Park, Battlefield Drive at Granny White Pike, Nashville, TN 37204",
-        "latitude": 36.114609,
-        "longitude": -86.792517,
+        "latitude": 36.114308,
+        "longitude": -86.792463,
         "neighbourhood": "Oak Hill / Granny White Pike"
       },
-      "pin_source": "reader report 1000194, a pin moved by hand on the map (7 m from ours)",
-      "story": "This oak was already a big tree when the Battle of Nashville was fought across its farm on 15 and 16 December 1864. That is the Tennessee Urban Forestry Council's account. Its register describes a large oak on the Noel Place farm, documented as such through the years, and named it a Historic Tree in 1999.\n\nThe farm was in the thick of the fighting. Federal cannon fire damaged the Noel house, and Confederate troops built breastworks across the land. Today the oak stands in Battle of Nashville Monument Park, a small public park of about two and a half acres bounded by Battlefield Drive, Granny White Pike and Clifton Lane, close to the tall monument to the battle.\n\nWhich oak it is depends on whom you ask. The register lists it as a chinkapin oak. The Battle of Nashville Trust calls it a basket oak, a different species, and the Nashville Historical Newsletter reports that other experts have identified it as a chinkapin rather than a chestnut oak. We follow the register and say so. A reader who knows their oak leaves could settle it.\n\nNobody has published its age, girth or height, so the register's word that it was large in 1864 is the only clock it has. Our pin is approximate. Look for the oak beside the monument.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
+        "moved_m": 34,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "story": "This oak was already a big tree when the Battle of Nashville was fought across its farm on 15 and 16 December 1864. That is the Tennessee Urban Forestry Council's account. Its register describes a large oak on the Noel Place farm, documented as such through the years, and named it a Historic Tree in 1999.\n\nThe farm was in the thick of the fighting. Federal cannon fire damaged the Noel house, and Confederate troops built breastworks across the land. Today the oak stands in Battle of Nashville Monument Park, a small public park of about two and a half acres bounded by Battlefield Drive, Granny White Pike and Clifton Lane, close to the tall monument to the battle.\n\nWhich oak it is depends on whom you ask. The register lists it as a chinkapin oak. The Battle of Nashville Trust calls it a basket oak, a different species, and the Nashville Historical Newsletter reports that other experts have identified it as a chinkapin rather than a chestnut oak. We follow the register and say so. A reader who knows their oak leaves could settle it.\n\nNobody has published its age, girth or height, so the register's word that it was large in 1864 is the only clock it has. Look for the leaning oak with the pale, scaly trunk beside the monument.",
       "how_to_recognise": "You can recognise it by its place beside the tall Battle of Nashville monument. It stands in the small park where Battlefield Drive, Granny White Pike and Clifton Lane meet.",
       "verified_sources": [
         "https://tufc.com/project/battle-of-nashville-oak/",
@@ -231,13 +237,21 @@
       },
       "access": "Free; the monument park is a small public park (about 2.5 acres) open dawn to dusk per Nashville Sites listing (hours from a third-party city-history site; not checked against Tennessee Historical Commission).",
       "transport": "No public transport verified; the park is on Granny White Pike about 6 miles south of downtown. WeGo service to this exact spot not verified.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/nsh_006-battle-of-nashville-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1272,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_72fc57ce4422e6977117aa69",
+        "sighting_id": "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: The whole bare oak from below on the leaf-strewn lawn, its leaning pale trunk with a hollow scar and wide twisting limbs against a blue sky, the tall white Battle of Nashville monument on its paved circle beside it; daylight, colour. The tree's first photograph. Species seen: pale grey, flaky-scaled bark and a broad, crooked crown of a white-group oak, last brown oak leaves on the twigs and the lawn. Fits the description: stands right beside the tall Battle of Nashville monument in the small park, as the recognition line says; a big, old open-grown trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {

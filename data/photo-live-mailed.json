@@ -4313,6 +4313,21 @@
     }
    ],
    "sent": []
+  },
+  "p_72fc57ce4422e6977117aa69": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
+     "tree_id": "nsh_006",
+     "tree_name": "Battle of Nashville Oak",
+     "city": "Nashville",
+     "city_slug": "nashville",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

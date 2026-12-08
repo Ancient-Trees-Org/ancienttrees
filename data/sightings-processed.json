@@ -10595,16 +10595,28 @@
    "pin_checked": "2026-12-08"
   },
   "tip-2316": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-08"
   },
   "tip-2317": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-08"
   },
   "tip-2319": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-08"
+  },
+  "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa": {
+   "outcome": "published",
+   "date": "2026-12-08",
+   "tree_id": "nsh_006",
+   "city_slug": "nashville",
+   "file": "nsh_006-battle-of-nashville-oak.jpg",
+   "reason": "The whole bare oak from below on the leaf-strewn lawn, its leaning pale trunk with a hollow scar and wide twisting limbs against a blue sky, the tall white Battle of Nashville monument on its paved circle beside it; daylight, colour. The tree's first photograph. Species seen: pale grey, flaky-scaled",
+   "lat": 36.1143083333333,
+   "lon": -86.7924633333333,
+   "extras": 0,
+   "pin_checked": "2026-12-08"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

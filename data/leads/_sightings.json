@@ -17997,9 +17997,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-08"
+   "status": "held",
+   "why": "doubt_photo: a big copper beech, bare, its grey trunk splitting into a wide dome of limbs above a garden railing and red-brick gabled houses; somewhat special, it would go live (Tree Tales says it overhangs High Path, a public path, from a private garden). But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Anita Roy's Copper Beech', the page the reader linked), credited there to another named person, so we cannot tell who took them. That page places it only by a what3words link we could not read here. Standard doubt_photo mail asks whether they took them; a yes, or their own photo, puts it live on High Path with the view from the path as access. Source: https://ttw.org.uk/groups/trees/#anita-roy-copper-beach",
+   "seen": "2026-12-08",
+   "hold": "doubt_photo",
+   "judged": "2026-12-08"
   },
   {
    "sighting_id": "tip-2317",
@@ -18028,9 +18030,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-08"
+   "status": "held",
+   "why": "doubt_photo: an old oak looking up from its foot, a deeply fissured, burred trunk with a dark hollow and ivy, autumn-yellow leaves against a blue sky; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Simon Parkin's Oak', the page the reader linked), credited there to another named person, so we cannot tell who took them, and the page gives no place we could read here (what3words only). Standard doubt_photo mail asks whether they took them and where it stands. Source: https://ttw.org.uk/groups/trees/#simon-parkin-oak",
+   "seen": "2026-12-08",
+   "hold": "doubt_photo",
+   "judged": "2026-12-08"
   },
   {
    "sighting_id": "tip-2319",
@@ -18063,9 +18067,11 @@
    ],
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-08"
+   "status": "held",
+   "why": "doubt_photo: a broad, dark evergreen dome of a Lucombe oak alone in a summer meadow of tall grass, houses and a hill behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Addy's Lucombe Oak' in Linden Meadow, the page the reader linked), credited there to another named person, so we cannot tell who took them. The page pins it by what3words only, which we could not read here. Standard doubt_photo mail asks whether they took them; a yes puts it live in Linden Meadow. Source: https://ttw.org.uk/groups/trees/#addy-lucombe-oak",
+   "seen": "2026-12-08",
+   "hold": "doubt_photo",
+   "judged": "2026-12-08"
   }
  ]
 }
