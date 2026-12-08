@@ -1665,6 +1665,17 @@
    "found_by": "hidde",
    "test": "qa.py check_every_search_finds_a_place_in_every_language",
    "fixed_in": "529d055e0"
+  },
+  {
+   "id": "ESC-2026-12-08-android-send-another-link-on-check-your-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
+   "summary": "Android: Send another link on Check your email spun for good and sent nothing; the screen's scope was cancelled mid-request (build 12, sign-in wall)",
+   "first_seen": "2026-12-08",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "android:unit:LinkStepTest"
   }
  ]
 }

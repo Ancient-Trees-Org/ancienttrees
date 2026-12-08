@@ -16,6 +16,8 @@ import android.net.Uri
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import org.json.JSONObject
@@ -137,12 +139,9 @@ class Account(context: Context) {
         val back = URLEncoder.encode(Supa.CALLBACK, "UTF-8")
         val body = JSONObject().put("email", clean).put("create_user", true)
             .apply { if (mail != null) put("data", mail) }.toString()
-        val r = Supa.send("/auth/v1/otp?redirect_to=$back", body = body)
-        if (r.ok) {
-            state = SignIn.LinkSent(clean)
-        } else {
-            state = SignIn.SignedOut
-            problem = Problem.COULD_NOT_SEND
+        linkStep(clean, send = { Supa.send("/auth/v1/otp?redirect_to=$back", body = body).ok }) { s, p ->
+            state = s
+            problem = p
         }
     }
 
@@ -301,6 +300,23 @@ class Account(context: Context) {
     companion object {
         private const val KEY_REFRESH = "session.refresh"
         const val STAND_IN_ID = "00000000-0000-0000-0000-000000000000"
+
+        /**
+         * THE LINK IS ASKED FOR TO THE END, WHOEVER ASKED (Hidde's Samsung, 2026-12-08,
+         * build 12's sign-in wall: "de button blijft bij me vastlopen"). "Send another
+         * link" lives on Check your email, and the step it starts takes that screen away
+         * (Working shows the form), so the screen's own coroutine scope was cancelled
+         * mid-request: the state stayed Working, the button spun for good and no link
+         * left. The request and its answer now finish whatever happens to the screen,
+         * as the iPhone's unstructured Task does.
+         */
+        internal suspend fun linkStep(
+            clean: String,
+            send: suspend () -> Boolean,
+            set: (SignIn, Problem?) -> Unit,
+        ) = withContext(NonCancellable) {
+            if (send()) set(SignIn.LinkSent(clean), null) else set(SignIn.SignedOut, Problem.COULD_NOT_SEND)
+        }
 
         /** Supabase's authorize URL for one provider, coming back to the app's callback. */
         fun authorizeUrl(provider: String): String =
