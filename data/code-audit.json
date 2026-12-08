@@ -1589,9 +1589,10 @@
    "file": "scripts/sightings_inbox.py",
    "summary": "A reader's tree filed as a lead before its photographs reached the database was judged without them (held not_special 'no photograph'), and the inbox never gave the lead the photographs that arrived a day later: the Bentley Priory yews, lead fdf8fb9e",
    "first_seen": "2026-12-07",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/test_late_photo_lead.py"
+   "test": "scripts/test_late_photo_lead.py",
+   "fixed_in": "fff575c77"
   },
   {
    "id": "ESC-2026-12-07-after-a-city-was-picked-in-the-map-s-sea",

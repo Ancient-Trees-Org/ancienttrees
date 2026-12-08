@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run (01:08 UTC): rung 2 only, no trees
+
+- Rung 1: one reader photograph of an unmapped tree (White Oak of Bryn Coed, PA, 515 cm girth, GPS fix, lone big oak) waits for a verdict; left to the reader judge, which owns readers' trees.
+- Rung 2: closed the open web bug row (late photographs reaching a filed lead) as fixed in fff575c77; test_late_photo_lead.py passes (5 tests). Health: open bugs now green.
+- Still red and not mine to clear: `gh workflow run postbox.yml` (33h since last run) and `gh workflow run deploy.yml` (live site behind main) both refused with HTTP 403 from this runner. A session or Hidde needs to dispatch them.
+- Own research paused, so no verify or write pass. Nothing else done.
+
 ## 2026-12-07 session: Android's map holds less in the background; the iPhone counts its background exits
 
 - **Android, next build:** once someone has opened My trees, its map no longer stays alive in the background while another tab is in front. Measured on the emulator over two runs: the app holds 226 MB in the background instead of 240 MB (native heap 111 instead of 125). That is a small win. The main map itself holds about 90 MB, and Android's "give memory back" call (MapView.onLowMemory) frees only about 5 MB. Nothing changes on screen. Test: HiddenMapTest.
