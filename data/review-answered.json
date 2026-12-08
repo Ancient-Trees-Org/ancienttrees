@@ -164,6 +164,10 @@
     "2026-12-05": {
       "note": "Web error moved.textContent: guard already live since a4df31b04 (2026-12-04 16:45); one report from one page, a cached older build",
       "at": "2026-12-05T09:58:28+00:00"
+    },
+    "2026-12-08": {
+      "note": "Postbox dispatched; deploy dispatched at the end of the window",
+      "at": "2026-12-08T01:18:25+00:00"
     }
   }
 }

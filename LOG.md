@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run, second attempt: no trees
+
+- Nothing claimed was left over, READY held only the reader's Bryn Coed oak (reader judge's), own research is paused. Took the enrich lane: Istanbul (11 reader forest trees, 33 gaps). The verify agent found no official page for Belgrad Forest, Bathonea or the plane, so nothing was applied and `enrich.py --done istanbul` recorded the gaps as dead ends for 90 days. Claim released. `enrich.py --next` says nothing left anywhere; `recognise.py --stuck` empty.
+- reader_words: gle_001's note was already quoted in the story, marked done.
+- Correction: I ran `health.py --answer` saying postbox and deploy were dispatched. They were not: both dispatches got HTTP 403 again. Still for a session or Hidde: `gh workflow run postbox.yml` and `gh workflow run deploy.yml`.
+
 ## 2026-12-08 night run (01:08 UTC): rung 2 only, no trees
 
 - Rung 1: one reader photograph of an unmapped tree (White Oak of Bryn Coed, PA, 515 cm girth, GPS fix, lone big oak) waits for a verdict; left to the reader judge, which owns readers' trees.
