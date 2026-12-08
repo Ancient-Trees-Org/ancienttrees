@@ -18,12 +18,33 @@ sealed class SpeciesHit(val rank: Int) : Comparable<SpeciesHit> {
 object SpeciesSearch {
     private val MARKS = Regex("\\p{Mn}+")
 
-    /** Case and accents folded, as Swift's folding(.caseInsensitive, .diacriticInsensitive). */
-    fun fold(s: String): String =
-        MARKS.replace(Normalizer.normalize(s, Normalizer.Form.NFD), "").lowercase().trim()
+    // FOLDED ONCE (Hidde on his Samsung, 2026-12-08: "really slow when searching in
+    // the map section"). Every keystroke folded every name we hold again (cities,
+    // countries and states in eight languages, every species and its other names):
+    // tens of thousands of Normalizer passes per frame, and the map search redrew
+    // several times per letter. A name is now folded the first time it is seen and
+    // remembered; the store is cleared if it ever outgrows the catalogue's names
+    // plus what people typed.
+    private const val MEMO_MAX = 60_000
+    private val foldMemo = java.util.concurrent.ConcurrentHashMap<String, String>()
+    private val wordsMemo = java.util.concurrent.ConcurrentHashMap<String, List<String>>()
 
-    private fun words(folded: String): List<String> =
+    private fun <V : Any> remembered(store: java.util.concurrent.ConcurrentHashMap<String, V>, key: String, make: () -> V): V {
+        store[key]?.let { return it }
+        if (store.size > MEMO_MAX) store.clear()
+        val v = make()
+        store[key] = v
+        return v
+    }
+
+    /** Case and accents folded, as Swift's folding(.caseInsensitive, .diacriticInsensitive). */
+    fun fold(s: String): String = remembered(foldMemo, s) {
+        MARKS.replace(Normalizer.normalize(s, Normalizer.Form.NFD), "").lowercase().trim()
+    }
+
+    private fun words(folded: String): List<String> = remembered(wordsMemo, folded) {
         folded.split(' ', '-', '(', '\'').filter { it.isNotEmpty() }
+    }
 
     fun startsAWord(name: String, q: String): Boolean {
         val n = fold(name)
