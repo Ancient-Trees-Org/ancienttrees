@@ -66,6 +66,41 @@ final class SignedInRoundTrip: XCTestCase {
         XCTAssertTrue(ok, "\(what): the heart reads \"\(h.label)\"")
     }
 
+    /// THE FEEDBACK BUTTON REACHES US (Hidde, 2026-12-08: "Dus lezen we dat
+    /// überhaupt als mensen daar iets invullen?", after 13 days without a
+    /// single message from it). Profile > Send feedback, type, Send, and the
+    /// sheet must say Sent, which it only does when the server took the row.
+    /// The words carry AT_FEEDBACK_MARK, so the script that runs it
+    /// (out/tmp/feedback_roundtrip.py pattern: find the row by the mark, then
+    /// delete it) leaves nothing behind. Without a mark it skips, so CI does
+    /// not file a message every run. First run 2026-12-08: passed, row 2300.
+    func testFeedbackFromTheProfileReachesTheServer() throws {
+        let mark = ProcessInfo.processInfo.environment["AT_FEEDBACK_MARK"] ?? ""
+        try XCTSkipIf(mark.isEmpty, "no AT_FEEDBACK_MARK: nothing could delete the row afterwards")
+        let app = launch(["-tab=2", "-settings"])
+        let button = app.buttons["profile-feedback"]
+        XCTAssertTrue(button.waitForExistence(timeout: 20), "no Send feedback row on the profile")
+        for _ in 0..<6 where !button.isHittable { app.swipeUp() }
+        button.tap()
+        let sheet = app.descendants(matching: .any)["contribute-sheet"]
+        XCTAssertTrue(sheet.waitForExistence(timeout: 10), "Send feedback opened no form")
+        let field = app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 10), "the feedback form has no text field")
+        field.tap()
+        field.typeText("Test from the app's own UI test, please ignore [\(mark)]")
+        let send = app.buttons["Send"]
+        XCTAssertTrue(send.waitForExistence(timeout: 5) && send.isEnabled, "Send is not there or not enabled")
+        send.tap()
+        XCTAssertFalse(app.descendants(matching: .any)["signin-sheet"].waitForExistence(timeout: 3),
+                       "Send asked to sign in: the app did not take the test session")
+        let sent = app.navigationBars["Sent"]
+        let failed = app.staticTexts["That did not go through. Try again in a moment."]
+        let deadline = Date().addingTimeInterval(30)
+        while Date() < deadline && !sent.exists && !failed.exists { usleep(300_000) }
+        XCTAssertFalse(failed.exists, "the server refused the feedback: \"That did not go through\"")
+        XCTAssertTrue(sent.exists, "no Sent after 30 seconds")
+    }
+
     func testASaveReachesTheServerAndComesBack() {
         // Start clean: if an earlier run left it saved, remove it first.
         var app = launch(["-tab=0", "-open=tree:ams_001"])
