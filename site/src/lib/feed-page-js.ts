@@ -185,11 +185,21 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   // ---- laying it out --------------------------------------------------------
   // The page at most 1300 wide (Hidde, 2026-12-08, "Ja, 1300 zonder kolom",
   // after AllTrails' 1240 and Unsplash's 1296 were measured on a 2560 screen).
-  // FOUR COLUMNS from 1000 (Hidde, same day, on a laptop with three: "te
-  // groot, je ziet net niet lekker dat er meer achter elkaar volgt"): our
-  // photographs are mostly upright phone shots, so three of 396 made one row
-  // taller than the screen; four of about 290 show the next row starting.
-  function columns() { var w = list.clientWidth; return w >= 1000 ? 4 : w >= 560 ? 3 : 2; }
+  // THE SCREEN'S HEIGHT DECIDES three or four (Hidde, same day, on a laptop
+  // with three: "je moet het wel kunnen zien dat er een nieuwe rij begint. Dus
+  // of dat 3 of 4 breed is, geen idee"): our photographs are mostly upright
+  // phone shots (3 by 4), so three of about 400 made one row taller than a
+  // laptop screen. Three when the first row and the top of the next fit on
+  // the screen the page opens on, else four (from a list of 1000 wide).
+  function columns() {
+    var w = list.clientWidth;
+    if (w < 560) return 2;
+    if (w < 1000) return 3;
+    var gap = 16, peek = 120, caption = 56;
+    var tile = (w - 2 * gap) / 3 * 4 / 3 + caption;
+    var top = list.getBoundingClientRect().top + scrollY;
+    return top + tile + gap + peek <= innerHeight ? 3 : 4;
+  }
   // WHERE PEOPLE YOU MAY KNOW STANDS. In the grid a row between the
   // photographs on every width, never a right column (Hidde, 2026-12-08: the
   // rail took a third of a laptop's photographs): where the columns end
