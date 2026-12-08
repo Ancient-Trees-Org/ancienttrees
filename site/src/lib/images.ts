@@ -78,9 +78,12 @@ function vendored(): Record<string, { base: string; widths: number[] }> {
       // original, never committed): without it a request above 500 fell
       // through to the 1600 pixel original, ~700 KB to 1 MB, labelled 900w
       // (Hidde, 2026-12-08, a map card's photograph loading slowly).
-      if (!rec.widths.includes(800) &&
-          fs.existsSync(path.join(dir, `${rec.base}-800.jpg`))) {
-        rec.widths = [...rec.widths, 800].sort((a, b) => a - b);
+      // And the 1200 for the app's phone-wide card and hero, same step.
+      for (const w of [800, 1200]) {
+        if (!rec.widths.includes(w) &&
+            fs.existsSync(path.join(dir, `${rec.base}-${w}.jpg`))) {
+          rec.widths = [...rec.widths, w].sort((a, b) => a - b);
+        }
       }
     }
   } catch {

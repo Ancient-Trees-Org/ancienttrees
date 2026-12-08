@@ -512,11 +512,11 @@
    "what": "The card a pin opens loads its photograph at the card's size, never the original",
    "since": "2026-12-08",
    "web": "map-card-js.ts sets the copied card's sizes to 320px (the .map-pop width) or 100vw on a phone; srcset offers the deploy's 500 and 800 copies",
-   "ios": "the card loads the feed's photo.thumb, cardUrl() in app-feed.ts: our largest hosted copy up to 1000, now the 800 instead of the 500",
-   "android": "the same feed photo.thumb",
-   "status": "one-sided",
+   "ios": "TreeCard on the map loads photo.full, the feed's hero: thumbUrl(url, 1200) in app-feed.ts, the deploy's 1200 copy (was 1280, which found no copy and handed the phone the original; corrected the same day after measuring, the first version of this row said the apps never loaded it)",
+   "android": "the same feed hero",
+   "status": "done",
    "owed": "nothing",
-   "why": "the fault was the website's own markup (a 560 sizes and the original offered as 900w); the apps never loaded the original, and the feed carries the new copy to both"
+   "why": "one cause on every surface, a request for a width we do not host; web measured by photocheck.py (taps a pin), the feed by qa check_the_app_never_loads_our_original()"
   }
  ]
 }

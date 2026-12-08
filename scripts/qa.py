@@ -3227,6 +3227,45 @@ def check_a_thumbnail_is_actually_a_thumbnail():
     return out
 
 
+def check_the_app_never_loads_our_original():
+    """The app feed never hands a phone the original of a photograph we host.
+
+    Hidde, 2026-12-08, after a map card's photograph loaded slowly: "hoe zorg
+    je dat je deze fout niet steeds maakt". The website's map card loaded the
+    1600 pixel original (924 KB) for a 320 card; fixed the same morning, and
+    then the app's map card turned out to do it too, through the feed's
+    `hero`, which asked for 1280 where only the original stood: 925 trees.
+    photocheck.py measures the website in a browser; nothing measured what the
+    feed gives the phones. This reads the built feed: a `thumb` or `hero` on
+    our own domain without a width in its name is the original, and fails
+    when the photograph is wider than the copy that should have been there.
+    """
+    import re as _re
+    path = DIST / "api" / "trees.json"
+    if not path.exists():
+        return []
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    trees = doc.get("trees", []) if isinstance(doc, dict) else doc
+    bad = []
+    for t in trees:
+        p = t.get("photo") or {}
+        for ph in [p] + list(p.get("photos") or t.get("photos") or []):
+            if not isinstance(ph, dict):
+                continue
+            width = ph.get("width") or 0
+            for field, copy in (("thumb", 800), ("hero", 1200)):
+                u = ph.get(field) or ""
+                if "ancienttrees.app/photos/" not in u or _re.search(r"-\d{3,4}\.jpg$", u):
+                    continue
+                if width > copy * 1.15:
+                    bad.append("%s %s: %s (%d px)" % (t.get("id"), field, u.rsplit("/", 1)[-1], width))
+    if not bad:
+        return []
+    return ["the app feed hands phones %d original photograph(s) where a %s copy belongs "
+            "(vendor_photos.py --small makes them; thumbUrl must ask for a width we host): %s"
+            % (len(bad), "800/1200", "; ".join(bad[:5]))]
+
+
 def check_species_answer_to_their_latin_name():
     """A species answers to its scientific name on every surface, 2026-10-03.
 
@@ -3674,6 +3713,7 @@ def check_vendored_photos_are_served():
             if w == 500:  # the build's row-thumbnail copy (vendor_photos.py --small)
                 pointed_at.add(f"{rec['base']}-250.jpg")
                 pointed_at.add(f"{rec['base']}-800.jpg")  # its sharp card copy, same step
+                pointed_at.add(f"{rec['base']}-1200.jpg")  # the app's phone-wide copy, same step
             if name not in on_disk:
                 failures.append(
                     f"photo-manifest names {name}, which is not in the build: "
@@ -6052,6 +6092,7 @@ def main():
     failures += check_species_answer_to_their_latin_name()
     failures += check_species_answer_to_every_name()
     failures += check_a_thumbnail_is_actually_a_thumbnail()
+    failures += check_the_app_never_loads_our_original()
     failures += check_every_feed_is_in_the_version()
     failures += check_park_key_is_one_function()
     failures += check_vendored_photos_are_served()

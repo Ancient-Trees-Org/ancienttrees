@@ -350,6 +350,12 @@ SMALL = 250
 # 800 at q78 progressive 200 KB (p90 305). The hero keeps the original.
 LARGE = 800
 LARGE_QUALITY = 78
+# And a 1200 for the app, whose card and hero span the phone (~1180 pixels on
+# a 3x screen): the feed's hero asked for 1280, found no copy and handed the
+# app the original, 924 KB for one card on the map (2026-12-08, the same day).
+# Median ~320 KB at q78 on the 60-photo sample. qa's
+# check_the_app_never_loads_our_original() keeps it.
+PHONE = 1200
 
 
 def small_copies():
@@ -375,24 +381,25 @@ def small_copies():
             fh.write(fitted)
         made += 1
     print("row thumbnails: %d copies at %d made" % (made, SMALL))
-    sharp = 0
-    for rec in man.values():
-        if LARGE in rec.get("widths", []):
-            continue
-        src = os.path.join(OUT, "%s.jpg" % rec["base"])
-        out = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], LARGE))
-        if os.path.exists(out) or not os.path.exists(src):
-            continue
-        with open(src, "rb") as fh:
-            blob = fh.read()
-        fitted = fit(blob, LARGE, LARGE_QUALITY)
-        # An original no wider than about 1150 is served as it is.
-        if fitted is None or fitted is blob:
-            continue
-        with open(out, "wb") as fh:
-            fh.write(fitted)
-        sharp += 1
-    print("sharp copies: %d at %d made" % (sharp, LARGE))
+    for width in (LARGE, PHONE):
+        sharp = 0
+        for rec in man.values():
+            if width in rec.get("widths", []):
+                continue
+            src = os.path.join(OUT, "%s.jpg" % rec["base"])
+            out = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], width))
+            if os.path.exists(out) or not os.path.exists(src):
+                continue
+            with open(src, "rb") as fh:
+                blob = fh.read()
+            fitted = fit(blob, width, LARGE_QUALITY)
+            # An original no wider than 1.15 times this is served as it is.
+            if fitted is None or fitted is blob:
+                continue
+            with open(out, "wb") as fh:
+                fh.write(fitted)
+            sharp += 1
+        print("sharp copies: %d at %d made" % (sharp, width))
     return 0
 
 

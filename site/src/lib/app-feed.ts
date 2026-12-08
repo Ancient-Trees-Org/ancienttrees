@@ -276,7 +276,10 @@ function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: n
       // never bursts, which is why it may come straight from Wikimedia;
       // the card is what a shelf loads by the dozen and it stays on our
       // own domain at the width we host.
-      hero: absolute(thumbUrl(p.url, 1280)),
+      // 1200, not 1280 (2026-12-08): our own photographs have a 1200 copy
+      // from the deploy and none at 1280, so 1280 handed the app the 1600
+      // pixel original. Wikimedia still answers 1200 with its 1280 bucket.
+      hero: absolute(thumbUrl(p.url, 1200)),
       credit_required: creditRequired(p.license),
       // The name as it should be PRINTED, host dropped. The trimming
       // rule lived in Swift and the website printed the long form, so

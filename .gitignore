@@ -76,6 +76,7 @@ drafts/reply-andrea-varese-ambassador-2026-11-26.md
 site/public/photos/*-250.jpg
 # Sharp copies at 800 from our own originals, made by the same deploy step (2026-12-08)
 site/public/photos/*-800.jpg
+site/public/photos/*-1200.jpg
 
 # Readers notes fetched for the build (scripts/notes_for_build.py); their words never live in the repo
 data/build/
