@@ -159,6 +159,9 @@ jobs:
         working-directory: site
         run: npx astro build
 
+      - name: What the site weighs
+        run: python3 scripts/dist_size.py --dist site/dist
+
       - name: QA the built site
         run: python3 scripts/qa.py
 
