@@ -3988,6 +3988,14 @@
       "place_slug": "cimadolmo",
       "place_name": "Cimadolmo",
       "date": "2026-12-06"
+    },
+    {
+      "row": null,
+      "user_id": "p_295caeff712bf82da1299717",
+      "place_slug": "trate",
+      "place_name": "Trate",
+      "date": "2026-12-08",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
