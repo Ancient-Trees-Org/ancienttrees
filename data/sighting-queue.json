@@ -1,5 +1,53 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-08",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
+   "user_id": "p_72fc57ce4422e6977117aa69",
+   "tree_id": "nsh_006",
+   "city_slug": "nashville",
+   "city": "Nashville",
+   "tree_name": "Battle of Nashville Oak",
+   "match": "app",
+   "distance_m": 34,
+   "mine": false,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Chinkapin Oak (Quercus muehlenbergii)",
+   "recognise": "You can recognise it by its place beside the tall Battle of Nashville monument. It stands in the small park where Battlefield Drive, Granny White Pike and Clifton Lane meet.",
+   "tree_girth_cm": null,
+   "tree_height_m": null,
+   "story": "This oak was already a big tree when the Battle of Nashville was fought across its farm on 15 and 16 December 1864. That is the Tennessee Urban Forestry Council's account. Its register describes a large oak on the Noel Place farm, documented as such through the years, and named it a Historic Tree in 1999.\n\nThe farm was in the thick of the fighting. Federal cannon fire damaged the Noel house, and Confederate troops built breastworks across the land. Today the oak stands in Battle of Nashville Monument Park, a small public park of about two and a half acres bounded by Battlefield Drive, Granny White Pike and Clifton Lane, close to the tall monument to the battle.\n\nWhich oak it is depends on wh",
+   "name": "Battle of Nashville Oak",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-12-08",
+   "photo_path": "p_72fc57ce4422e6977117aa69/FE19EE91-0D3D-412F-A2B3-F9D818CD6DFA.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 36.1143083333333,
+   "longitude": -86.7924633333333,
+   "file": "out/sightings/fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 122.3,
+    "contrast": 36.5,
+    "colour": 0.33,
+    "blown": 0.0,
+    "dark": 0.0,
+    "subject": 122.2,
+    "subject_colour": 0.33
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
