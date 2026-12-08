@@ -59,3 +59,33 @@ jobs:
           git commit -m "Vendor $n photograph file(s) onto our own domain"
           git pull --rebase --autostash -q
           git push
+
+  # The app's phone-wide copy of every Wikimedia photograph we host (Hidde,
+  # 2026-12-08, "Ja, bouw het"): Wikimedia's 1280 is sharp but up to 1.5 MB,
+  # ours at 1200 is ~300 KB. Fetched once at one request every three seconds
+  # and kept in the Actions cache, never in the repository; deploy.yml
+  # restores it before the build. A normal night fetches only a new tree's.
+  phone-copies:
+    needs: vendor
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+      - name: Restore the copies made before
+        uses: actions/cache/restore@v4
+        with:
+          path: site/public/photos/*-1200.jpg
+          key: phone-copies-${{ github.run_id }}
+          restore-keys: phone-copies-
+      - name: Fetch what is missing
+        run: python3 scripts/vendor_photos.py --phone
+      - name: Keep them
+        uses: actions/cache/save@v4
+        with:
+          path: site/public/photos/*-1200.jpg
+          key: phone-copies-${{ github.run_id }}

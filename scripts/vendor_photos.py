@@ -403,6 +403,74 @@ def small_copies():
     return 0
 
 
+def recompress(blob, width):
+    """Always re-encoded, even when no narrower: fit() hands back a file no
+    wider than 1.15 times the width as it came, and Wikimedia's 1280 came
+    at 1.2 MB for 1280 pixels (akl_003, 2026-12-08). The weight is the point
+    of this copy, so it is written at LARGE_QUALITY whatever its width."""
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        return None
+    try:
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(blob)))
+        if im.mode != "RGB":
+            im = im.convert("RGB")
+        if im.width > width:
+            im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=LARGE_QUALITY, optimize=True, progressive=True)
+        out = buf.getvalue()
+        return out if len(out) < len(blob) else blob
+    except Exception:
+        return None
+
+
+def phone_copies(budget=0):
+    """The 1200 copy for a Wikimedia photograph we already host at 500.
+
+    Hidde, 2026-12-08, "Ja, bouw het": the app's card and hero loaded
+    Wikimedia's own 1280 rendering, sharp but up to 1.5 MB (Nellie's Tree),
+    where our own photographs now get a 1200 at ~300 KB. Instagram shows a
+    phone-wide photograph at 1080 (its help centre), so sharp at phone width
+    is the norm and the fix is the weight, not the size: fetch Wikimedia's
+    1280 once, fit it to 1200 at LARGE_QUALITY, keep it.
+
+    Never committed (.gitignore): photos.yml fetches what is missing each
+    night and keeps the files in the Actions cache, which deploy.yml restores
+    before the build; images.ts offers a 1200 only when the file is there, so
+    a build without the cache serves Wikimedia's 1280 as before. One request
+    every RATE seconds, as the rest of this script; `budget` caps a run."""
+    try:
+        with open(os.path.join(ROOT, "data", "photo-manifest.json"), encoding="utf-8") as fh:
+            man = json.load(fh).get("photos", {})
+    except (OSError, ValueError):
+        man = {}
+    made = failed = 0
+    for url, rec in sorted(man.items()):
+        if PHONE in rec.get("widths", []):
+            continue
+        src = wikimedia_at(url, PHONE)
+        if not src:
+            continue
+        out = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], PHONE))
+        if os.path.exists(out):
+            continue
+        if budget and made + failed >= budget:
+            break
+        blob = fetch(src)
+        time.sleep(RATE)
+        fitted = recompress(blob, PHONE) if blob else None
+        if fitted is None:
+            failed += 1
+            continue
+        with open(out, "wb") as fh:
+            fh.write(fitted)
+        made += 1
+    print("phone copies of Wikimedia photographs: %d made, %d failed" % (made, failed))
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -411,9 +479,13 @@ def main():
                     help="rebuild data/photo-manifest.json from what is on disk")
     ap.add_argument("--small", action="store_true",
                     help="make the build-only 250 copies from the 500s (deploy.yml)")
+    ap.add_argument("--phone", action="store_true",
+                    help="fetch the missing 1200 copies of Wikimedia photographs (photos.yml, cached)")
     args = ap.parse_args()
 
     os.makedirs(OUT, exist_ok=True)
+    if args.phone:
+        return phone_copies(args.limit)
     if args.small:
         return small_copies()
     own_copies(dry_run=args.dry_run)

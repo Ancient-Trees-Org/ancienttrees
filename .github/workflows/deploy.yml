@@ -104,6 +104,16 @@ jobs:
       # 1600 pixel original (Hidde, 2026-11-18). Made here from the original
       # in the checkout, before preflight reads the manifest; qa's
       # check_every_own_photo_has_a_card_copy() fails the deploy if it stops.
+      # The app's 1200 copies of Wikimedia photographs, fetched by photos.yml
+      # and kept in the Actions cache (2026-12-08). Missing, the build serves
+      # Wikimedia's own 1280 as before: heavier, never broken.
+      - name: The phone copies of Wikimedia photographs
+        uses: actions/cache/restore@v4
+        with:
+          path: site/public/photos/*-1200.jpg
+          key: phone-copies-none
+          restore-keys: phone-copies-
+
       - name: Small copies of our own photographs
         run: |
           python3 -m pip install --quiet pillow
