@@ -3585,6 +3585,22 @@
     "species": "River Red Gum"
    }
   },
+  "ab15972a-d09e-438d-8116-f9ac37960955": {
+   "seen_at": "2026-12-08T09:27:04",
+   "tree": "magliano-in-toscana/mgt_001",
+   "values": {
+    "age": "3000/3500 years old",
+    "girth_cm": 900,
+    "lat": 42.596051,
+    "lng": 11.290438,
+    "months": [
+     12
+    ],
+    "name": "Olive",
+    "note": null,
+    "species": "Olive"
+   }
+  },
   "aba8f604-0c2b-4ae7-adab-a5e40bc28f57": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "melbourne/mel_020",
