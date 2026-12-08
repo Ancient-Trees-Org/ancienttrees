@@ -63,20 +63,35 @@
         "label": "June to August, when it drops its leaves and the whole tree is that trunk"
       },
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gija_Jumula.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Martinvl, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/per_001-gija-jumulu-0a6b460d.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5184,
-        "height": 3456,
-        "taken_month": 9
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_936f0d7e3042323eeecbbed1",
+        "sighting_id": "0a6b460d-fc0c-4e38-9eea-fc1fe19197b4",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: The whole Gija Jumulu boab in frame in bright daylight: the twin swollen grey trunks inside the round railing at the Two Rivers Lookout, bare branches against a blue sky. A reader's photograph of the whole tree, so it leads; the Commons photograph moves to the gallery. Species seen: bottle-shaped pale grey swollen trunk splitting in two, bare stubby branching crown: a boab. Fits the description: swollen bottle-shaped grey trunk, bare, inside a circular fence on a paved lookout with an interpretive board, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its swollen, bottle-shaped grey trunk, bare through the dry season. It stands at the Two Rivers Lookout, at the end of the Forrest Carpark in Kings Park.",
       "height_m": 18,
       "official_register": {
         "name": "Botanic Gardens and Parks Authority, Kings Park attraction page (Gija Jumulu)",
         "url": "https://www.bgpa.wa.gov.au/gija-jumulu"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gija_Jumula.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Martinvl, via Wikimedia Commons",
+          "status": "approved",
+          "width": 5184,
+          "height": 3456,
+          "taken_month": 9
+        }
+      ]
     },
     {
       "id": "per_002",

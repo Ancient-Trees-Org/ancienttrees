@@ -4335,6 +4335,21 @@
      "mailed": "2026-12-08"
     }
    ]
+  },
+  "p_936f0d7e3042323eeecbbed1": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "0a6b460d-fc0c-4e38-9eea-fc1fe19197b4",
+     "tree_id": "per_001",
+     "tree_name": "Gija Jumulu",
+     "city": "Perth",
+     "city_slug": "perth",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

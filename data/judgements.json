@@ -643,6 +643,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0a6b460d-fc0c-4e38-9eea-fc1fe19197b4",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "Gija Jumulu",
+   "city": "Perth",
+   "species": "Boab (Adansonia gregorii)",
+   "photo": "out/sightings/0a6b460d-fc0c-4e38-9eea-fc1fe19197b4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Boab (Adansonia gregorii)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Gija Jumulu boab in daylight at the Two Rivers Lookout; species and setting match. Now the lead photograph, the Commons photo in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

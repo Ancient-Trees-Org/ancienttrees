@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: a reader's photograph of Perth's Gija Jumulu boab now leads its page
+
+A reader sent a photograph of the Gija Jumulu boab (per_001) in Kings Park through the app, taken today 34 m from our confirmed pin. It shows the whole tree in bright daylight: the twin swollen trunks inside the round railing at the Two Rivers Lookout, as the recognition line describes. Their photograph is now the lead and the Commons photo has moved to the gallery. Photo month 12 is from the file. Boab has no Seasons row, so `season_seen` was left off. The reader got the "on the page" mail. Pin catch-up could not read Supabase (HTTPError), but the pin is already confirmed.
+
+Nothing else was waiting. There were no copyright notices, reports, note checks, reader edits, feedback, tips, readers' words or extra photographs. The 33 open `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: Denver's Shakespeare Elm pinned on the city's own inventory point
 
 Our Denver ambassador answered our mail (feedback 2326) with the Shakespeare Elm's coordinates (dnv_001), taken from the GIS tree inventory they keep with Denver Forestry. The numbers were Colorado Central State Plane feet. Converted, they give 39.744319,-104.941762. That is about 35 m from the pin we had placed by hand from their earlier description, and it is the spot they described. The pin now sits on that point and is `confirmed`, with the inventory named as a source. I rewrote the story's line "our pin is near, not on the trunk". The row is closed `handled`, and reader_words is told there is nothing to quote. No mail went out.
