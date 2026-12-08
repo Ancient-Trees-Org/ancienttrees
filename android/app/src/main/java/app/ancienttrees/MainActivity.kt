@@ -535,7 +535,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // "You are signed in", after the person signed in on the sheet (not after a
     // quiet restore at launch): ContentView's onChange(of: isSignedIn).
     LaunchedEffect(signedIn) {
-        if (signedIn && asking) {
+        if (signedIn && (asking || Measure.signInAsk?.get("from") == "wall")) {
             snack = app.ancienttrees.ui.Snack(signedInText, icon = app.ancienttrees.ui.SignedInIcon)
             // The sheet's ask, closed (SignIn.kt "signin_shown"; SignIn.swift finishIfSignedIn).
             Measure.signInAsk?.let { Measure.event("signin_done", it.toMap() + ("method" to (it["method"] ?: "?"))) }
@@ -613,6 +613,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // THE COVER (HeroCover.swift, ContentView.swift): 2.4 seconds or a tap, cold
     // start only; the location question comes half a second after it has gone.
     var showingCover by remember { mutableStateOf("-no-cover" !in launch.args) }
+    // THE SIGN-IN WALL (ContentView.swift `walled`, Hidde 2026-12-08): no account
+    // and the switch on, nothing but the wall. -wall holds it for the sweep, -no-wall
+    // lets the walks test the app behind it. Not while the stored token is still
+    // being checked, so a signed-in phone never sees it flash.
+    val walled = ("-wall" in launch.args || ("-no-wall" !in launch.args && app.ancienttrees.ui.AppSwitches.signInWall)) &&
+        account.state !is SignIn.SignedIn && account.state !is SignIn.Checking
     LaunchedEffect(Unit) {
         if (showingCover) kotlinx.coroutines.delay(2400)
         showingCover = false
@@ -641,10 +647,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // Over the photograph both bars go clear with white icons; afterwards the window
     // gets back EXACTLY what it had (re-running enableEdgeToEdge left the bottom bar
     // looking different, Hidde 2026-11-17: "de twee menus lopen door elkaar").
-    DisposableEffect(showingCover) {
+    DisposableEffect(showingCover || walled) {
         val activity = context as? android.app.Activity
         val window = activity?.window
-        if (!showingCover || window == null) return@DisposableEffect onDispose { }
+        if (!(showingCover || walled) || window == null) return@DisposableEffect onDispose { }
         val bars = androidx.core.view.WindowCompat.getInsetsController(window, window.decorView)
         @Suppress("DEPRECATION") val navColor = window.navigationBarColor
         @Suppress("DEPRECATION") val statusColor = window.statusBarColor
@@ -668,8 +674,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             bars.isAppearanceLightStatusBars = lightStatus
         }
     }
-    LaunchedEffect(showingCover) {
-        if (showingCover) return@LaunchedEffect
+    LaunchedEffect(showingCover, walled) {
+        // Behind the wall the map is not on screen: asked on the way through.
+        if (showingCover || walled) return@LaunchedEffect
         kotlinx.coroutines.delay(500)
         // ASKED ONCE, as the iPhone asks only while the answer is .notDetermined: after
         // a "Don't allow" every cold start asked again (round 3, 2026-11-17). The
@@ -1559,6 +1566,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             enter = androidx.compose.animation.EnterTransition.None,
             exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(400)),
         ) { HeroCover { showingCover = false } }
+        androidx.compose.animation.AnimatedVisibility(
+            visible = walled,
+            enter = androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(350)),
+            exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(350)),
+        ) { app.ancienttrees.ui.SignInWall(account) }
         // The root's two questions (ContentView.swift): which maps app, and the review ask.
         app.ancienttrees.ui.DirectionsAskHost()
         app.ancienttrees.ui.ReviewAskHost(review, launch.args) { feedbackFromReview = true }

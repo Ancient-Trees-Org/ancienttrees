@@ -247,6 +247,9 @@ def screens(sub):
         # future from making such sloppy designs").
         ("map-pin",       ["-tab=0", f'-select={sub["tree"]}'], 8),
         ("explore",       ["-tab=1", "-no-cover"], 4),
+        # THE SIGN-IN WALL at the first start (2026-12-08): every other screen
+        # is swept behind it with -no-wall; -wall draws it on its own.
+        ("signin-wall",   ["-wall"], 5),
         ("collect-intro", ["-collect"], 5),
         ("collect-away",  ["-collect", "-at=52.03,5.91"], 6),
         # The step a photograph with no location of its own leads to. 8, like
@@ -623,7 +626,7 @@ def main():
 
         for screen, extra, wait in plan:
             sh("xcrun", "simctl", "terminate", udid, BUNDLE, check=False)
-            sh("xcrun", "simctl", "launch", udid, BUNDLE, ORIGIN, "-reset-blocks", *extra)
+            sh("xcrun", "simctl", "launch", udid, BUNDLE, ORIGIN, "-reset-blocks", "-no-wall", *extra)
             time.sleep(wait)
             path = out / slug / f"{screen}.png"
             sh("xcrun", "simctl", "io", udid, "screenshot", "--type=png", str(path))

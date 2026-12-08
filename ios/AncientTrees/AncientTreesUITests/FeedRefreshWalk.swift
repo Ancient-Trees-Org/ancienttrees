@@ -20,7 +20,7 @@ final class FeedRefreshWalk: XCTestCase {
 
     private func walk(_ extra: [String], _ id: String) {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-at=52.0907,5.1214", "-tab=4"] + extra
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-at=52.0907,5.1214", "-tab=4"] + extra
         app.launch()
         let tile = app.descendants(matching: .any)[id].firstMatch
         XCTAssertTrue(tile.waitForExistence(timeout: 30), "the Feed shows no posts")

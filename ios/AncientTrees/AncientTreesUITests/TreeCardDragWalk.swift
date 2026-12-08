@@ -13,7 +13,7 @@ final class TreeCardDragWalk: XCTestCase {
 
     func testDraggingATreeCardDownKeepsTheTabBar() {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-at=52.3676,4.9041", "-tab=0", "-select=ams_001"]
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-at=52.3676,4.9041", "-tab=0", "-select=ams_001"]
         app.launch()
         let card = app.buttons["place-card"]
         XCTAssertTrue(card.waitForExistence(timeout: 30), "no tree card on the map")

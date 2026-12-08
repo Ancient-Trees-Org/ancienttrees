@@ -14,7 +14,7 @@ final class BackKeepsPlaceWalk: XCTestCase {
 
     private func launch(_ args: [String]) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-at=52.0907,5.1214"] + args
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-at=52.0907,5.1214"] + args
         app.launch()
         return app
     }

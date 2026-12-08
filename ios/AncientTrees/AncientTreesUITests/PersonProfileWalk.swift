@@ -8,7 +8,7 @@ final class PersonProfileWalk: XCTestCase {
 
     private func launch() -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-signed-in", "-people-demo", "-tab=1",
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-signed-in", "-people-demo", "-tab=1",
                                "-open=person:00000000-0000-0000-0000-0000000000a1"]
         app.launch()
         return app

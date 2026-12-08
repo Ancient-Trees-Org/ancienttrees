@@ -19,6 +19,17 @@ public final class AppSwitches {
     /// The Ancient Trees Plus question: the row on a city and in Settings.
     public private(set) var plusAsk = true
 
+    /// THE SIGN-IN WALL at the first start (Hidde, 2026-12-08: "Bouw maar de
+    /// harde paywall", read as the login wall; komoot, Polarsteps, Wikiloc and
+    /// Outdooractive let nobody in without an account, CONVENTIONS.md
+    /// "Signing in at the first start of the app"). On until the feed says
+    /// `"signin_wall": false`, which is the way back without a release if
+    /// App Review holds 5.1.1(v) against it. -no-wall draws the app without
+    /// it, for the walks that test the signed-out controls.
+    /// -wall shows it even then, for the sweep's own look at it.
+    public private(set) var signInWall = AppSwitches.wallForced || !ProcessInfo.processInfo.arguments.contains("-no-wall")
+    private static var wallForced: Bool { ProcessInfo.processInfo.arguments.contains("-wall") }
+
     /// This install answered the Plus question, so its rows go (Hidde,
     /// 2026-11-05: "ja dit mag je wel lokkaal opslaan"; data/cross-device.json
     /// plus.answered.v1). The one flag here that is the device's, not the
@@ -41,5 +52,10 @@ public final class AppSwitches {
               let j = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let s = j["switches"] as? [String: Any] else { return }
         plusAsk = (s["plus_ask"] as? Bool) ?? true
+        if Self.wallForced {
+            signInWall = true
+        } else if !ProcessInfo.processInfo.arguments.contains("-no-wall") {
+            signInWall = (s["signin_wall"] as? Bool) ?? true
+        }
     }
 }

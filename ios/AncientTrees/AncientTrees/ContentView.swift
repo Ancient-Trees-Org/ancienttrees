@@ -744,6 +744,17 @@ struct ContentView: View {
         .reviewAsk(reviewPrompt)
     }
 
+    /// No account and the wall is on: nothing but SignInWall shows.
+    private var walled: Bool { AppSwitches.shared.signInWall && !account.isSignedIn }
+
+    private func askForLocationOnce() {
+        let args = ProcessInfo.processInfo.arguments
+        if location.status == .notDetermined,
+           debugOrigin == nil, !args.contains("-no-location-ask") {
+            location.request()
+        }
+    }
+
     /// What moves between tabs and pages from outside the page itself.
     private func routed(_ cat: Catalogue) -> some View {
         tabs(cat)
@@ -992,11 +1003,29 @@ struct ContentView: View {
         // start. And it shows the same photograph Discover is wearing this
         // launch, so the two are one thing rather than two decorations.
         .overlay {
-            if showingCover, let photo = Heroes.image {
+            if showingCover, !walled, let photo = Heroes.image {
                 HeroCover(photo: photo) { withAnimation(.easeOut(duration: 0.35)) { showingCover = false } }
                     .transition(.opacity)
                     .zIndex(2)
             }
+        }
+        // THE SIGN-IN WALL (Hidde, 2026-12-08; Screens/SignInWall.swift): a
+        // phone with no account sees the cover's photograph and the sign-in
+        // buttons and nothing else, at the first start and after a sign-out.
+        // It goes the moment the account is there; the snackbar says so.
+        .overlay {
+            if walled {
+                SignInWall(photo: Heroes.image)
+                    .appObjects(self)
+                    .transition(.opacity)
+                    .zIndex(3)
+            }
+        }
+        .animation(.easeOut(duration: 0.35), value: walled)
+        // Signed in through the wall: the location question the cover's
+        // clock would have asked, now that the map is on screen.
+        .onChange(of: walled) { was, now in
+            if was && !now { askForLocationOnce() }
         }
         // 2.4 SECONDS, and the number comes from reading rather than from a
         // convention, because neither platform publishes one for this.
@@ -1031,11 +1060,9 @@ struct ContentView: View {
             // A debug origin (-at=) or -no-location-ask skips it, so the UI
             // tests are not stopped by a system alert.
             try? await Task.sleep(for: .seconds(0.5))
-            let args = ProcessInfo.processInfo.arguments
-            if location.status == .notDetermined,
-               debugOrigin == nil, !args.contains("-no-location-ask") {
-                location.request()
-            }
+            // Behind the wall the map is not on screen yet: asked on the way
+            // through instead (onChange of `walled`).
+            if !walled { askForLocationOnce() }
         }
         // SIGNING OUT EMPTIES THIS PHONE (Hidde, 2026-08-29: "de favourites en
         // seen moet ook leeg wanneer niet ingelogd", and beside it "profielfoto

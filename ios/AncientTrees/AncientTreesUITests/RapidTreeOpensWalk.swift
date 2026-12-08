@@ -39,7 +39,7 @@ final class RapidTreeOpensWalk: XCTestCase {
     func testTreesOpenedOneAfterAnotherFromTheMap() throws {
         for city in ["52.5200,13.4050", "45.4215,-75.6972"] {   // Berlin, Ottawa: where it crashed
             let app = XCUIApplication()
-            app.launchArguments = ["-at=\(city)", "-tab=0", "-no-cover", "-no-location-ask",
+            app.launchArguments = ["-no-wall", "-at=\(city)", "-tab=0", "-no-cover", "-no-location-ask",
                                    "-no-nudge", "-no-review-prompt", "-signed-in"]
             app.launch()
             XCTAssertTrue(app.buttons["tab-map"].waitForExistence(timeout: 30), "the app did not finish launching")

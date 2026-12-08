@@ -441,7 +441,7 @@ final class FlowWalk: XCTestCase {
             // Amsterdam unless the flow names its own place: the app reads the
             // FIRST -at=, so a flow's own would otherwise be ignored.
             let place = flow.args.contains { $0.hasPrefix("-at=") } ? [] : ["-at=52.3731,4.8922"]
-            app.launchArguments = place + ["-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt"] + flow.args
+            app.launchArguments = place + ["-no-wall", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt"] + flow.args
             app.launch()
             // The catalogue is 2.5 MB of JSON and nothing exists until it is
             // read; a step taken before that taps an empty window.

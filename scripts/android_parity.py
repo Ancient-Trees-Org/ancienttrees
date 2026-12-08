@@ -112,7 +112,7 @@ def ios_warm(version):
     if not udid:
         return
     run(["xcrun", "simctl", "boot", udid])
-    run(["xcrun", "simctl", "launch", udid, appsweep.BUNDLE, ORIGIN, "-no-cover"])
+    run(["xcrun", "simctl", "launch", udid, appsweep.BUNDLE, ORIGIN, "-no-cover", "-no-wall"])
 
     def head():
         data = run(["xcrun", "simctl", "get_app_container", udid, appsweep.BUNDLE, "data"]).stdout.strip()

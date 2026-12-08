@@ -208,7 +208,7 @@ fun SignInSheet(account: Account, reason: SignInReason, onDismiss: () -> Unit) {
 
 /** AllTrails' and Airbnb's sheet: the icon, a title and a line, the pills, the terms. */
 @Composable
-private fun Ask(account: Account, reason: SignInReason) {
+internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) {
     val context = LocalContext.current
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
@@ -226,9 +226,15 @@ private fun Ask(account: Account, reason: SignInReason) {
     val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
     val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
 
-    Column(verticalArrangement = Arrangement.spacedBy(24.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(if (wall) 20.dp else 24.dp)) {
+        // In the wall (SignInWall.kt) the photograph above says the promise:
+        // the card carries only the sheet's own line (SignIn.swift wallLine).
+        if (wall) Text(
+            detail(SignInReason.General), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
         // THE HEADER: the app's own icon, the brand face at 26, centred.
-        Column(
+        if (!wall) Column(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(8.dp),
             modifier = Modifier.fillMaxWidth().padding(horizontal = 22.dp).padding(top = 6.dp, bottom = 4.dp),
@@ -364,7 +370,7 @@ private fun Terms() {
 
 /** "Check your email": the same header as the first step, then Open Gmail or Mail and Send another link. */
 @Composable
-private fun CheckYourEmail(account: Account, to: String) {
+internal fun CheckYourEmail(account: Account, to: String) {
     val context = LocalContext.current
     val brand = Brand.colors
     val scope = rememberCoroutineScope()

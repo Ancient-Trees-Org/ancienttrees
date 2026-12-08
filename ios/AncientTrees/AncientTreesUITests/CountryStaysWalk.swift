@@ -13,7 +13,7 @@ final class CountryStaysWalk: XCTestCase {
 
     func testAPickedCountryStaysOnTheRow() {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-signed-in", "-tab=2", "-profile-edit", "-country=NL"]
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-signed-in", "-tab=2", "-profile-edit", "-country=NL"]
         app.launch()
 
         let row = app.buttons["profile-country"].firstMatch

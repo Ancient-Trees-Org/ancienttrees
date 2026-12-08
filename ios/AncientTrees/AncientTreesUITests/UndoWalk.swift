@@ -12,7 +12,7 @@ final class UndoWalk: XCTestCase {
 
     func testRemoveFromCollectedOffersUndo() {
         let app = XCUIApplication()
-        app.launchArguments = ["-signed-in", "-tab=0", "-open=tree:cph_001",
+        app.launchArguments = ["-no-wall", "-signed-in", "-tab=0", "-open=tree:cph_001",
                                "-collected=cph_001", "-collectsheet", "-at=55.6761,12.5683"]
         app.launch()
 

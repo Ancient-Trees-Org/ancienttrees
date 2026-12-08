@@ -13,7 +13,7 @@ final class WantRemoveWalk: XCTestCase {
 
     func testTheBookmarkOnATileTakesItOffTheList() {
         let app = XCUIApplication()
-        app.launchArguments = ["-signed-in", "-no-cover", "-no-location-ask", "-tab=2", "-lane=want",
+        app.launchArguments = ["-no-wall", "-signed-in", "-no-cover", "-no-location-ask", "-tab=2", "-lane=want",
                                "-saved=cph_001", "-at=55.6761,12.5683"]
         app.launch()
 

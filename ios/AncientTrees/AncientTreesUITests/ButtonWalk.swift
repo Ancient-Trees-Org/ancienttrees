@@ -35,7 +35,7 @@ final class ButtonWalk: XCTestCase {
 
     /// Amsterdam unless a screen names its own place: the app reads the FIRST
     /// -at=, so the default is added only when a screen has none.
-    private static let base = ["-no-location-ask", "-reset-collection", "-reset-blocks", "-no-cover"]
+    private static let base = ["-no-wall", "-no-location-ask", "-reset-collection", "-reset-blocks", "-no-cover"]
     private static let origin = "-at=52.3731,4.8922"
 
     /// name, launch arguments. Each is walked signed out and signed in.

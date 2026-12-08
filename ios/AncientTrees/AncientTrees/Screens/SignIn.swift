@@ -27,6 +27,10 @@ import CryptoKit
 
 struct SignInSheet: View {
     let reason: SignInReason
+    /// Drawn inside the first-start wall (SignInWall.swift) rather than as a
+    /// sheet: the same buttons, steps and events, without the cross, the
+    /// handle, the detents or the headline the photograph above already says.
+    var wall = false
 
     @Environment(Account.self) private var account
     @Environment(Saved.self) private var saved
@@ -72,15 +76,36 @@ struct SignInSheet: View {
             .first ?? 0
     }
 
-    var body: some View {
-        ScrollView {
-            VStack(spacing: 18) {
-                switch account.state {
-                case .signedIn: done
-                case .codeSent(let to): codeEntry(to)
-                default: ask
-                }
+    /// What the sheet and the wall both hold: the step this sign-in is on.
+    private var steps: some View {
+        VStack(spacing: 18) {
+            switch account.state {
+            case .signedIn: done
+            case .codeSent(let to): codeEntry(to)
+            default: ask
             }
+        }
+    }
+
+    var body: some View {
+        if wall { wallBody } else { sheetBody }
+    }
+
+    /// In the wall: no ScrollView (the card is as tall as its step), no
+    /// cross, nothing to swipe away. Inset 24, the measured sheet's number.
+    private var wallBody: some View {
+        steps
+            .padding(.horizontal, 24)
+            .padding(.top, 24)
+            .padding(.bottom, 12)
+            .onAppear(perform: setUp)
+            .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("signin-wall")
+    }
+
+    private var sheetBody: some View {
+        ScrollView {
+            steps
             .padding(.horizontal, 22)
             // 36: room for the handle drawn 12 down (below), then the tile.
             .padding(.top, 36)
@@ -134,27 +159,7 @@ struct SignInSheet: View {
         // time this runs, so the two cannot both fire.
         .onDisappear { nudge.sheetGone() }
         .scrollBounceBehavior(.basedOnSize)
-        .onAppear {
-            // WHO MEETS THIS SHEET AND WHO GOES THROUGH (Hidde, 2026-12-03,
-            // on 10% of phones signed in). Where it was asked from and why,
-            // never who: "signin_done" below closes the pair.
-            origin = nudge.from ?? Measure.tab
-            nudge.from = nil
-            if !account.isSignedIn {
-                Measure.event("signin_shown", ["reason": Self.kind(reason), "from": origin])
-            }
-            apple.onCredential = { cred in
-                guard let data = cred.identityToken,
-                      let token = String(data: data, encoding: .utf8) else { return }
-                let given = [cred.fullName?.givenName, cred.fullName?.familyName]
-                    .compactMap { $0 }.joined(separator: " ")
-                Task {
-                    method = "apple"
-                    await account.signInWithApple(idToken: token, nonce: rawNonce, name: given)
-                    await finishIfSignedIn()
-                }
-            }
-        }
+        .onAppear(perform: setUp)
         // 660 was measured against a sheet carrying the typed email route as
         // well. With that hidden for 1.0 (Launch.emailSignIn) the same height
         // left nearly half the sheet empty under the two buttons, which reads
@@ -176,6 +181,29 @@ struct SignInSheet: View {
         .accessibilityIdentifier("signin-sheet")
     }
 
+    /// Once per appearance, sheet or wall.
+    private func setUp() {
+        // WHO MEETS THIS SHEET AND WHO GOES THROUGH (Hidde, 2026-12-03,
+        // on 10% of phones signed in). Where it was asked from and why,
+        // never who: "signin_done" below closes the pair.
+        origin = wall ? "wall" : (nudge.from ?? Measure.tab)
+        nudge.from = nil
+        if !account.isSignedIn {
+            Measure.event("signin_shown", ["reason": Self.kind(reason), "from": origin])
+        }
+        apple.onCredential = { cred in
+            guard let data = cred.identityToken,
+                  let token = String(data: data, encoding: .utf8) else { return }
+            let given = [cred.fullName?.givenName, cred.fullName?.familyName]
+                .compactMap { $0 }.joined(separator: " ")
+            Task {
+                method = "apple"
+                await account.signInWithApple(idToken: token, nonce: rawNonce, name: given)
+                await finishIfSignedIn()
+            }
+        }
+    }
+
     // MARK: - the ask
 
     /// THE SHAPE OF AllTrails' AND Airbnb's SHEET (Hidde, 2026-10-01: "do we
@@ -185,8 +213,8 @@ struct SignInSheet: View {
     /// line linking the terms. Email is a third button that opens its field,
     /// rather than a field always on show below an "or".
     private var ask: some View {
-        VStack(alignment: .leading, spacing: 24) {
-            header
+        VStack(alignment: .leading, spacing: wall ? 20 : 24) {
+            if wall { wallLine } else { header }
 
             // 16 between 48-tall buttons, the website's own dialog measured
             // against AllTrails (CONVENTIONS.md, the shape of a sign-in
@@ -466,7 +494,8 @@ struct SignInSheet: View {
             // a sign-in, and until now it swallowed the tap: press the heart
             // signed out, sign in, and land back on the tree with it unsaved.
             nudge.settle(ranThrough: true)
-            dismiss()
+            // The wall is not presented: it goes when the account is there.
+            if !wall { dismiss() }
         }
     }
 
@@ -511,6 +540,17 @@ struct SignInSheet: View {
         .padding(.top, 6)
         // 28 to the first button (the website's number), 24 stays under them.
         .padding(.bottom, 4)
+    }
+
+    /// The wall's one line: the photograph above already carries the promise,
+    /// so the card says only what the account is for, the sheet's own
+    /// sentence (SignInReason.general).
+    private var wallLine: some View {
+        Text(SignInReason.general.detail)
+            .font(.subheadline).foregroundStyle(Brand.inkSoft)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity)
     }
 
     @ViewBuilder private var problemLine: some View {

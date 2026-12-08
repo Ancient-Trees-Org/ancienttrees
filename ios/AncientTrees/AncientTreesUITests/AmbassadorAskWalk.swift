@@ -24,7 +24,7 @@ final class AmbassadorAskWalk: XCTestCase {
 
     private func launch(_ args: [String]) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask"] + args
+        app.launchArguments = ["-no-wall", "-no-location-ask"] + args
         app.launch()
         _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)
         return app

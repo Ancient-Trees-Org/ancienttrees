@@ -40,7 +40,7 @@ final class AncientTreesUITests: XCTestCase {
         // makes the list deterministic: Amsterdam always has trees near it.
         // And a clean collection, because serial testing shares one simulator
         // across every test and a tick left by one would greet the next.
-        app.launchArguments = ["-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt"] + args
+        app.launchArguments = ["-no-wall", "-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt"] + args
         app.launch()
         return app
     }
@@ -281,7 +281,7 @@ final class AncientTreesUITests: XCTestCase {
     @MainActor
     func testCollectAsksForAPhotographRatherThanAChoice() throws {
         let app = XCUIApplication()
-        app.launchArguments = ["-at=52.3667,4.9086", "-reset-collection", "-collect", "-no-cover"]
+        app.launchArguments = ["-no-wall", "-at=52.3667,4.9086", "-reset-collection", "-collect", "-no-cover"]
         app.launch()
         XCTAssertTrue(app.staticTexts["Add a tree"].waitForExistence(timeout: 12),
                       "the centre button does not open on the collect intro")

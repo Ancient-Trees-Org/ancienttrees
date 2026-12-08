@@ -8,7 +8,7 @@ final class ShareProfileWalk: XCTestCase {
 
     func testShareYourProfileOpensTheShareSheet() {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-signed-in", "-public=on", "-tab=4", "-open=people:all"]
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-signed-in", "-public=on", "-tab=4", "-open=people:all"]
         app.launch()
         let row = app.descendants(matching: .any)["people-share"].firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 30), "no Share your profile row")

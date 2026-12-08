@@ -4616,3 +4616,17 @@ What map apps do, read in their source on 2026-12-08 (closed apps such as AllTra
 None tears its map down in the background. The common way: keep the map, release caches under memory pressure, put the camera back after a kill.
 
 So Android's own advice is to restore after a kill and release what can be rebuilt; the map apps read do that and keep the map itself. For us: restore (rememberSaveable, 2026-12-07), the hidden second map let go (2026-12-07), caches cleared on a trim; the main map stays, as in every map app read.
+
+## Signing in at the first start of the app (2026-12-08, looked up)
+
+Hidde asked whether AllTrails is smarter with a sign-in screen, after PostHog showed about 1 in 10 iPhone installs ever signing in (8 to 11% each week since 2026-11-15). Looked up from screensdesign.com walkthrough videos, with each upload date read from the page's own VideoObject data, plus Hidde's own phone:
+- **komoot** (video Aug 2026): a privacy consent screen, then "Where every route becomes a story" with Google, Apple, Facebook and email. No skip: Hidde, on his own phone the same day, "komoot ook niet". Of the five, only AllTrails lets you use one tab (Explore) signed out.
+- **Polarsteps** (Sep 2026): privacy consent, then a full map with "Create a new account" and "Log in". No skip: Hidde, on his own phone the same day, "polarsteps kom je niet in zonder inlog".
+- **Wikiloc** (Jul 2026): a short quiz and a location warm-up, then "Your recommended trails are waiting for you" over blurred trail cards, with Apple, Google and email. No skip seen.
+- **Outdooractive** (Nov 2026): sign-up over a full-screen forest photograph, with **"Cancel"** top right.
+- **AllTrails** (Apr 2025 video): "Sign up or log in to start exploring", no skip. On Hidde's phone, 2026-12-08, signed out: Explore is open, and every other tab shows a full sign-in wall with an X, a contextual title ("Meld je aan of log in om je favoriete routes op te slaan"), Apple, Google, Facebook and email, and an unticked "Krijg nuttige producttips en speciale aanbiedingen". Screenshot: drafts/design-2026-12-08-first-launch/ref-alltrails-wall-2026-12-08.png. A fresh install today was not seen.
+- **PictureThis**: no account at the start; a trial paywall instead.
+- **The web is softer everywhere**: komoot tour pages read without an account, only route detail and the GPX sit behind sign-up; AllTrails' web uses a dismissable sheet (see "The shape of a sign-in sheet").
+- **Apple 5.1.1(v)**: "If your app doesn't include significant account-based features, let people use it without a login" (read through a summary of developer.apple.com/app-store/review/guidelines/, not verbatim).
+
+So the convention in our corner is a sign-in screen before anything, in the app only. Design: drafts/design-2026-12-08-first-launch/index.html.

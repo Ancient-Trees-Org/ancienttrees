@@ -310,6 +310,9 @@ object AppSwitches {
     /** android_review_question: the question before Google Play's review card (ui/ReviewAsk.kt). */
     var reviewQuestion by mutableStateOf(true)
         private set
+    /** signin_wall: the first start asks for an account (ui/SignInWall.kt, AppSwitches.swift). */
+    var signInWall by mutableStateOf(true)
+        private set
     private var answered by mutableStateOf<Boolean?>(null)
 
     private fun prefs(c: Context) = c.applicationContext.getSharedPreferences("device", Context.MODE_PRIVATE)
@@ -344,6 +347,7 @@ object AppSwitches {
         } ?: return
         plusAsk = s.optBoolean("plus_ask", true)
         reviewQuestion = s.optBoolean("android_review_question", true)
+        signInWall = s.optBoolean("signin_wall", true)
     }
 }
 

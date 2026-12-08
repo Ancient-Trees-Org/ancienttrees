@@ -52,20 +52,19 @@ import UIKit
 //           1320 x 2868, not lifted (it measured 132 of 255).
 //   hero-2  Kaijun Zhu, Unsplash (the camphor with the roots, was hero-3;
 //           the one Hidde kept from the first set)
-//   hero-3  General Sherman, Eric Kilby, CC BY-SA 2.0, via Wikimedia Commons
-//           (seq_001). The licence asks for a VISIBLE credit, so `credit`
-//           below carries it and the cover prints it.
+//   hero-3  General Sherman, Eric Kilby, CC BY-SA 2.0: TAKEN OUT 2026-12-08.
+//           CC 1.0 to 3.0 are off since 2026-12-06 (no cure period), and the
+//           cover became the sign-in wall the same day, where a credit line
+//           would sit among the buttons. `credits` stays for a later photo.
 // All three lifted in the midtones (gamma 0.78, out/tmp/hero_lift.py) on the
 // same day: they measured 87 to 95 of 255 and read dark (Hidde). An
 // adaptation, which CC BY-SA allows under the same licence.
 public enum Heroes {
-    public static let names = ["hero-1", "hero-2", "hero-3"]
+    public static let names = ["hero-1", "hero-2"]
 
     /// The credit a licence obliges us to show, per photograph; nil where the
     /// licence asks for none (our own, Unsplash).
-    public static let credits: [String: String] = [
-        "hero-3": String(localized: "Photo: Eric Kilby, CC BY-SA 2.0"),
-    ]
+    public static let credits: [String: String] = [:]
     public static var credit: String? { credits[current] }
 
     private static let key = "hero.index.v1"

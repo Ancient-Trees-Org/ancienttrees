@@ -43,9 +43,10 @@ import app.ancienttrees.R
  * last is a device setting (data/cross-device.json hero.index.v1).
  */
 internal object Heroes {
-    private val names = listOf(R.drawable.hero_1, R.drawable.hero_2, R.drawable.hero_3)
+    private val names = listOf(R.drawable.hero_1, R.drawable.hero_2)
     /** The credit a licence obliges us to show; none for CC0 or Unsplash. */
-    private val credits = mapOf(2 to "Photo: Eric Kilby, CC BY-SA 2.0")
+    // hero_3, General Sherman (CC BY-SA 2.0), out on 2026-12-08: CC 1.0 to 3.0 are off.
+    private val credits = emptyMap<Int, String>()
     private var current: Int? = null
 
     /** The one for this launch, resolved once so a redraw cannot swap it mid-scroll. */

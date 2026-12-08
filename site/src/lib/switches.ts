@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 
-export type SwitchName = "plus_ask" | "android_review_question";
+export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall";
 
 let cached: Record<string, unknown> | null = null;
 
@@ -31,5 +31,9 @@ export function switchOn(name: SwitchName): boolean {
 
 /** Every switch, for /api/version.json. */
 export function switches(): Record<SwitchName, boolean> {
-  return { plus_ask: switchOn("plus_ask"), android_review_question: switchOn("android_review_question") };
+  return {
+    plus_ask: switchOn("plus_ask"),
+    android_review_question: switchOn("android_review_question"),
+    signin_wall: switchOn("signin_wall"),
+  };
 }

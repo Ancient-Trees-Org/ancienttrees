@@ -17,7 +17,7 @@ final class LocationAskWalk: XCTestCase {
     func testFirstOpenAsksForLocation() {
         let app = XCUIApplication()
         app.resetAuthorizationStatus(for: .location)
-        app.launchArguments = ["-reset-collection", "-no-review-prompt"]
+        app.launchArguments = ["-no-wall", "-reset-collection", "-no-review-prompt"]
         app.launch()
 
         let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
@@ -52,7 +52,7 @@ final class LocationAskWalk: XCTestCase {
 
     func testProfileHasALocationRow() {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-no-cover", "-open=profile:me"]
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-no-cover", "-open=profile:me"]
         app.launch()
         let row = app.buttons["profile-location"].firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 20), "Profile has no Location row")

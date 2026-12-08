@@ -11,7 +11,7 @@ final class CardSwipeUpWalk: XCTestCase {
     @MainActor
     func testSwipingATappedPinsCardUpOpensTheTree() throws {
         let app = XCUIApplication()
-        app.launchArguments = ["-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt", "-map", "-signed-in"]
+        app.launchArguments = ["-no-wall", "-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt", "-map", "-signed-in"]
         app.launch()
         let map = app.otherElements["tree-map"]
         XCTAssertTrue(map.waitForExistence(timeout: 14), "no map")
