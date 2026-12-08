@@ -698,11 +698,28 @@ def check_search_names():
         | set(doc.get("unresolved_names", {}))
     missing = sorted(os.path.basename(p)[:-5] for p in glob.glob("data/cities/*.json")
                      if os.path.basename(p)[:-5] not in accounted)
-    if not missing:
-        return []
-    return ["%d city/cities have never been looked up in other languages (%s). "
-            "Run: python3 scripts/city_names.py"
-            % (len(missing), ", ".join(missing[:8]))]
+    out = []
+    if missing:
+        out.append("%d city/cities have never been looked up in other languages (%s). "
+                   "Run: python3 scripts/city_names.py"
+                   % (len(missing), ", ".join(missing[:8])))
+    # Countries the same way (Hidde, 2026-12-08: "waarom kan ik suisse niet vinden").
+    cf = os.path.join("data", "country-names.json")
+    have = set()
+    if os.path.exists(cf):
+        with open(cf, encoding="utf-8") as fh:
+            have = set(json.load(fh).get("names", {}))
+    countries = set()
+    for p in glob.glob("data/cities/*.json"):
+        with open(p, encoding="utf-8") as fh:
+            c = json.load(fh).get("country")
+        if c:
+            countries.add(c)
+    nameless = sorted(countries - have)
+    if nameless:
+        out.append("%d country/countries have no names in other languages (%s). "
+                   "Run: python3 scripts/country_names.py" % (len(nameless), ", ".join(nameless[:8])))
+    return out
 
 
 _NUMBER_WORDS = {w: n for n, w in enumerate((

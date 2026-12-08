@@ -513,6 +513,10 @@ public struct BrowseFeed: Codable, Sendable {
     public let favourites: [String]?
     /// The tree-islands shelf, decided the same way (2026-10-04).
     public let islands: [String]?
+    /// Every mapped country's names in other languages (Suisse, Zwitserland,
+    /// スイス), for search only; the website's list (data/country-names.json,
+    /// Hidde 2026-12-08). Absent on an older snapshot.
+    public var countryNames: [String: [String]]? = nil
 }
 
 /// The browse facets as the app holds them: keyed for lookup, answering only
@@ -543,6 +547,8 @@ public struct BrowseFacets: Sendable {
     /// The tree-islands shelf as the website ordered it; empty on an older
     /// snapshot, and Home then leaves the shelf out.
     public let islands: [String]
+    /// Country name -> its names in other languages, for search only.
+    public let countryNames: [String: [String]]
 
     private let cityBySlug: [String: BrowseFacet]
     private let countryByName: [String: BrowseFacet]
@@ -550,7 +556,8 @@ public struct BrowseFacets: Sendable {
 
     public init(cities: [BrowseFacet], countries: [BrowseFacet],
                 species: [BrowseFacet], parks: [BrowseFacet], favourites: [String] = [],
-                islands: [String] = []) {
+                islands: [String] = [], countryNames: [String: [String]] = [:]) {
+        self.countryNames = countryNames
         self.cities = cities
         self.countries = countries
         self.species = species
@@ -569,13 +576,15 @@ public struct BrowseFacets: Sendable {
         self.init(cities: feed?.cities ?? [], countries: feed?.countries ?? [],
                   species: feed?.species ?? [], parks: feed?.parks ?? [],
                   favourites: feed?.favourites ?? [],
-                  islands: feed?.islands ?? [])
+                  islands: feed?.islands ?? [],
+                  countryNames: feed?.countryNames ?? [:])
     }
 
     public func face(city slug: String) -> String? { cityBySlug[slug]?.face }
     public func facePhoto(city slug: String) -> Int? { cityBySlug[slug]?.face_photo }
     public func facePhoto(country name: String) -> Int? { countryByName[name]?.face_photo }
     public func aka(city slug: String) -> [String] { cityBySlug[slug]?.aka ?? [] }
+    public func aka(country name: String) -> [String] { countryNames[name] ?? [] }
     public func popularity(city slug: String) -> Int { cityBySlug[slug]?.popularity ?? 0 }
     public func ambassadors(city slug: String) -> [CityAmbassador] { cityBySlug[slug]?.ambassadors ?? [] }
     public func seated(city slug: String) -> Bool { cityBySlug[slug]?.seated ?? false }

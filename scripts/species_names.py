@@ -16,7 +16,12 @@ Where the names come from, in order of trust:
   1. our own translations (data/i18n/<lang>/*.json), which a translate pass
      wrote and which the site already publishes;
   2. Wikidata (CC0): the label and the "taxon common name" (P1843) in each of
-     our seven languages plus English synonyms.
+     our seven languages plus English synonyms;
+  3. the English Wikipedia's langlinks for the taxon's article, only for a
+     language the first two left empty (Hidde, 2026-12-08: "Dingen moeten
+     gewoon in meerdere talen beschikbaar zijn"; 105 of our searchable
+     species had no Italian name). The article's title in that language is
+     the name its readers look it up by: Vijg, Holländische Ulme.
 
 What is in it:
   - every species we map, keyed by our canonical common name;
@@ -46,6 +51,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "species-names.json"
 # Wikidata's raw answer per taxon, so a rebuild asks only for what is new.
 CACHE = ROOT / "data" / "research" / "wikidata-species-names.json"
+# Wikipedia's langlinks per taxon title, kept for the same reason.
+WP_CACHE = ROOT / "data" / "research" / "wikipedia-species-langlinks.json"
 LANGS = ["nl", "de", "es", "it", "fr", "pt", "ja"]
 WIKIDATA = "https://query.wikidata.org/sparql"
 UA = "AncientTreesSpeciesNames/1.0 (https://ancienttrees.app)"
@@ -185,6 +192,24 @@ def ask_wikidata(names, cache):
     return cache
 
 
+def ask_wikipedia(names, cache):
+    """Langlinks in our languages for every taxon title not asked before."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from city_names import langlinks_for, strip_qualifier
+    todo = [n for n in names if n not in cache]
+    if todo:
+        try:
+            got = langlinks_for(todo)
+        except Exception as e:
+            print("wikipedia: failed (%s); kept what we had" % e)
+            return cache
+        for n in todo:
+            links = got.get(n, {})
+            cache[n] = {l: strip_qualifier(links[l]) for l in LANGS if links.get(l)}
+        print("wikipedia: %d titles asked" % len(todo))
+    return cache
+
+
 def keep(name, common, latin):
     """A name worth searching by: not the one we print, not the Latin itself,
     and not a Wikidata label that is only the Latin again."""
@@ -199,7 +224,7 @@ def keep(name, common, latin):
     return len(name) <= 60
 
 
-def entry(common, latin, wd, local, mapped, genus=False):
+def entry(common, latin, wd, local, mapped, genus=False, wp=None):
     names = {}
     # "Oak (Quercus sp.)" is a genus answer and searches by the genus names.
     b = latin if genus else (binomial(latin) or latin.split()[0])
@@ -207,6 +232,10 @@ def entry(common, latin, wd, local, mapped, genus=False):
         pool = []
         pool += sorted(local.get(fold(b), {}).get(lang, set()))
         pool += (wd.get(b) or {}).get(lang, [])
+        if wp and lang != "en" and not any(keep(n.strip(), common, b) for n in pool):
+            w = (wp.get(b) or {}).get(lang)
+            if w:
+                pool.append(w)
         seen, kept = set(), []
         for n in pool:
             # Lower-case labels on Wikidata ("zomereik") read wrong under a
@@ -255,13 +284,17 @@ def build(refresh=False):
     wanted |= genera
 
     cache = ask_wikidata(sorted(wanted), dict(previous))
+    wp_prev = {}
+    if WP_CACHE.exists() and not refresh:
+        wp_prev = json.load(open(WP_CACHE, encoding="utf-8"))
+    wp = ask_wikipedia(sorted(wanted), dict(wp_prev))
 
     species = []
     for common in sorted(mapped_latin):
-        species.append(entry(common, mapped_latin[common], cache, local, True))
+        species.append(entry(common, mapped_latin[common], cache, local, True, wp=wp))
     by_common = {e["common"]: e for e in species}
     for b in sorted(leads):
-        e = entry(leads[b], b, cache, local, False)
+        e = entry(leads[b], b, cache, local, False, wp=wp)
         twin = by_common.get(e["common"])
         if twin:
             # A synonym of a species we map (Platanus x hispanica is our
@@ -284,18 +317,20 @@ def build(refresh=False):
             if not common:
                 continue
             common = common[:1].upper() + common[1:]
-        gen.append(entry(common, g, cache, local, True, genus=True))
+        gen.append(entry(common, g, cache, local, True, genus=True, wp=wp))
 
     out = {
         "_note": ("Every name a reader might type for a kind of tree. Written by "
                   "scripts/species_names.py; read by site/src/pages/api/species.json.ts "
                   "(the app's feed) and search-index.json.ts (the website). The common "
                   "name we print stays the city file's; the rest only answers a search."),
-        "_licence": "Names from our own translations and from Wikidata (CC0).",
+        "_licence": "Names from our own translations, Wikidata (CC0) and the titles of Wikipedia articles.",
         "species": species,
         "genera": gen,
     }
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    WP_CACHE.write_text(json.dumps({k: wp[k] for k in sorted(wp)}, ensure_ascii=False, indent=1) + "\n",
+                        encoding="utf-8")
     CACHE.write_text(json.dumps({k: cache[k] for k in sorted(cache)}, ensure_ascii=False, indent=1) + "\n",
                      encoding="utf-8")
     status(out)

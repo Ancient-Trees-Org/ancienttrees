@@ -10,6 +10,7 @@ import { cityIsRenderable, renderableTrees, slugify } from "../lib/trees";
 import { groupTreesBySpecies, SPECIES_MIN_TREES } from "../lib/species";
 import { byCityListOrderEntry } from "../lib/city-order";
 import { citySearchNames } from "../lib/city-aliases";
+import { countrySearchNames } from "../lib/country-names";
 import { speciesSearchNames } from "../lib/species-names";
 import { cityPopularity } from "../lib/popularity";
 import { sciNameHtml } from "../lib/latin";
@@ -96,5 +97,14 @@ export async function GET() {
     u: `species/${introBySlug.get(common)!.data.slug}`,
   }));
 
-  return new Response(JSON.stringify({ c, k, s, t }), { headers: { "Content-Type": "application/json" } });
+  // `kn` is every mapped country's name in other languages (Suisse,
+  // Zwitserland, スイス), one table rather than a copy on every city row:
+  // it answers for the country's row and for its cities.
+  const allNames = countrySearchNames();
+  const kn: Record<string, string[]> = {};
+  for (const country of new Set(allCities.map((e) => e.data.country))) {
+    if (allNames[country]?.length) kn[country] = allNames[country];
+  }
+
+  return new Response(JSON.stringify({ c, k, kn, s, t }), { headers: { "Content-Type": "application/json" } });
 }

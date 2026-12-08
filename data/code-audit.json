@@ -1651,6 +1651,17 @@
    "status": "open",
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_country_arrival(): .explore-prose hidden under a searched country"
+  },
+  {
+   "id": "ESC-2026-12-08-search-found-a-country-only-by-its-engli",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/search-form.ts",
+   "summary": "Search found a country only by its English name: Suisse, Zwitserland, Schweiz found nothing, on the website and in both apps",
+   "first_seen": "2026-12-08",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "qa.py check_every_search_finds_a_place_in_every_language"
   }
  ]
 }

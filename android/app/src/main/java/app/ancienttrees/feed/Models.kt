@@ -249,6 +249,9 @@ data class Browse(
     /** Discover's favourite cities and tree islands, in the website's order (lib/favourites.ts). */
     val favourites: List<String> = emptyList(),
     val islands: List<String> = emptyList(),
+    /** Every mapped country's names in other languages (Suisse, Zwitserland, スイス), for
+     *  search only: browse.json `countryNames`, the website's list (Hidde 2026-12-08). */
+    val countryNames: Map<String, List<String>> = emptyMap(),
 )
 
 data class Catalogue(
@@ -290,6 +293,7 @@ data class Catalogue(
     fun treesInCountry(name: String): List<Tree> = byCountry[name].orEmpty()
     fun treesOfSpecies(common: String): List<Tree> = bySpecies[common].orEmpty()
     fun aka(city: String): List<String> = cityFacets[city]?.aka.orEmpty()
+    fun countryAka(country: String): List<String> = browse?.countryNames?.get(country).orEmpty()
     fun popularity(city: String): Int = cityFacets[city]?.popularity ?: 0
     fun focus(country: String): ViewBox? = countryFacets[country]?.focus
     fun scientificName(common: String): String? = scientific[common]

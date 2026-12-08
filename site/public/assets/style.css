@@ -2237,7 +2237,11 @@ footer { border-top: 1px solid var(--cream-dark); }
      content passing behind a bar. A hairline and a breath of shadow is the
      convention every scrolling sheet uses. */
   .sheet-grab { border-bottom: 1px solid var(--cream-dark);
-    box-shadow: 0 2px 6px rgba(26, 32, 18, 0.05); position: relative; z-index: 1; }
+    box-shadow: 0 2px 6px rgba(26, 32, 18, 0.05); position: relative; z-index: 5; }
+  /* z-index 5, above the cards' save buttons (z-index 2) in the body below:
+     at 1 the search's dropdown, which lives in this bar, lay UNDER a
+     Highlights save button, and a tap on a result there saved the tree
+     instead (found 2026-12-08). */
   .sheet-body { flex: 1 1 auto; overflow-y: hidden; -webkit-overflow-scrolling: touch;
     overscroll-behavior: contain; touch-action: pan-y; }
   /* The peek is one line and a count, the way Maps shows a single row above

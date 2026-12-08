@@ -458,16 +458,19 @@ private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, 
     val q = fold(query)
     if (q.length < 2) return Ranked(emptyList(), emptyList(), emptyList())
     val places = ArrayList<PlaceRow>()
+    fun startsAWord(name: String) = name.startsWith(q) || name.contains(" $q")
+    // A country answers to its name in every language too (Suisse, Zwitserland, スイス;
+    // Hidde 2026-12-08), as MapSearch.swift's countryOther and the website's countryAlt.
+    fun countryOther(name: String) = c.countryAka(name).any { startsAWord(fold(it)) }
     for (k in idx.countries) {
-        if (fold(k.name).startsWith(q)) {
+        if (fold(k.name).startsWith(q) || countryOther(k.name)) {
             places.add(PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name)))
         }
     }
-    fun startsAWord(name: String) = name.startsWith(q) || name.contains(" $q")
     for (city in idx.cities) {
         val n = fold(city.name)
         val other = c.aka(city.slug).any { startsAWord(fold(it)) }
-        if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other) {
+        if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other || countryOther(city.country)) {
             places.add(PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng)))
         }
     }

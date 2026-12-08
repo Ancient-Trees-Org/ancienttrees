@@ -4419,6 +4419,55 @@ def check_an_age_is_never_cut_inside_a_number():
     return problems
 
 
+def check_every_search_finds_a_place_in_every_language():
+    """A place answers to its name in every language, on all three searches.
+
+    Hidde, 2026-12-08: "waarom kan ik suisse niet vinden in de zoekbalk", then
+    "Dingen moeten gewoon in meerdere talen beschikbaar zijn. Dus kun je dat
+    consistent doortrekken." Cities had their other names since 2026-08-18 and
+    species since 2026-10-31; countries had none on any surface, so Suisse,
+    Zwitserland and Schweiz found nothing. This refuses a mapped country
+    without names in data/country-names.json, a city without the site's
+    languages considered (city_names.py SITE_LANGS), and any of the three
+    searches (website search-form.ts with search-index.json, the iPhone's and
+    Android's MapSearch) that stops reading the country names.
+
+    Removing this needs Hidde."""
+    import json as _json
+    problems = []
+    names = {}
+    f = ROOT / "data" / "country-names.json"
+    if f.exists():
+        names = _json.loads(f.read_text(encoding="utf-8")).get("names", {})
+    countries = set()
+    for cf in (ROOT / "data" / "cities").glob("*.json"):
+        c = _json.loads(cf.read_text(encoding="utf-8")).get("country")
+        if c:
+            countries.add(c)
+    nameless = sorted(countries - set(names))
+    if nameless:
+        problems.append("%d mapped country/countries have no names in other languages, so a "
+                        "search for them in Dutch or French finds nothing: %s. Run "
+                        "python3 scripts/country_names.py" % (len(nameless), ", ".join(nameless[:8])))
+    readers = {
+        "site/src/pages/search-index.json.ts": "countrySearchNames(",
+        "site/src/pages/api/browse.json.ts": "countryNames",
+        "site/src/lib/search-form.ts": "IDX.kn",
+        "ios/AncientTrees/AncientTrees/Screens/MapSearch.swift": "aka(country:",
+        "android/app/src/main/java/app/ancienttrees/ui/MapSearch.kt": "countryAka(",
+    }
+    for rel, needle in readers.items():
+        path = ROOT / rel
+        if path.exists() and needle not in path.read_text(encoding="utf-8"):
+            problems.append("%s no longer reads the country names (%s), so its search "
+                            "finds a country only by its English name" % (rel, needle))
+    cn = (ROOT / "scripts" / "city_names.py").read_text(encoding="utf-8")
+    if 'SITE_LANGS = ["nl", "de", "fr", "es", "it", "pt", "ja"]' not in cn:
+        problems.append("scripts/city_names.py no longer keeps the site's seven languages "
+                        "(SITE_LANGS) in every city's search names")
+    return problems
+
+
 def check_one_save_button():
     """The save button is one function, saveButtonHtml() in
     site/src/lib/save-button.ts: SaveHeart.astro renders through it and every
@@ -5840,6 +5889,7 @@ def main():
         check_a_map_is_only_built_when_it_can_be,
         check_one_tree_card_on_every_map,
         check_one_save_button,
+        check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
         check_every_reader_photo_has_an_owner,
         check_an_age_is_never_cut_inside_a_number,

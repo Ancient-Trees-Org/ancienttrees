@@ -55,27 +55,32 @@
       "La Corogne",
       "La Coruña",
       "Corunha",
+      "ア・コルーニャ",
       "La Corunya",
       "La Korunja",
       "Akoruņa",
       "Coruña",
       "Korunga",
       "Korunjo",
-      "La Coronha"
+      "La Coronha",
+      "La Korunya"
     ],
     "aachen": [
       "Aken",
       "Aix-la-Chapelle",
       "Aquisgrán",
       "Aquisgrana",
+      "アーヘン",
       "Aquisgrà",
       "Akwizgran",
       "Cáchy",
       "Achenas",
       "Āhene",
-      "Akisgran"
+      "Akisgran",
+      "Aquisgranum"
     ],
     "aarhus": [
+      "オーフス",
       "Århus",
       "Orhusas",
       "Orhūsa",
@@ -85,7 +90,8 @@
       "Oarhoes",
       "Orhus",
       "Orxus",
-      "Årousse"
+      "Årousse",
+      "Ōhu"
     ],
     "achnacarry": [
       "Castelo de Achnacarry",
@@ -96,6 +102,7 @@
     ],
     "adelaide": [
       "Adelaida",
+      "アデレード",
       "Adelaidopolis",
       "Adalet",
       "Adelaid",
@@ -107,11 +114,13 @@
       "Ātaraita"
     ],
     "aga": [
+      "阿賀町",
       "Aga Machi"
     ],
     "agrigento": [
       "Agrigent",
       "Agrigente",
+      "アグリジェント",
       "Agridžentas",
       "Agridžento",
       "Agrigentum",
@@ -125,6 +134,7 @@
       "Ajhole"
     ],
     "aizuwakamatsu": [
+      "会津若松市",
       "Aizuwakamacu",
       "Aizuvakamacu",
       "Aidzuvakamacu",
@@ -133,10 +143,14 @@
       "Aizuwakamatu-chhī",
       "Veiginhrozsoeng Si"
     ],
+    "akaroa": [
+      "アカロア"
+    ],
     "albersdorf": [
       "Albersdörp"
     ],
     "albuquerque": [
+      "アルバカーキ",
       "Albukerkė",
       "Alba Quercus",
       "Albukwér kwé",
@@ -152,13 +166,21 @@
       "Vườn quốc gia Alerce Costero"
     ],
     "algiers": [
+      "Algier",
       "Alger",
-      "El Djazaïr",
       "Argel",
       "Algeri",
-      "Algier"
+      "アルジェ",
+      "Alžír",
+      "Algír",
+      "Cezayir",
+      "Alžyras",
+      "Alžīra",
+      "Alžiir",
+      "Cathair na hAilgéire"
     ],
     "alicante": [
+      "アリカンテ",
       "Alacant",
       "Alikantė",
       "Alakanta",
@@ -168,11 +190,13 @@
       "Alicanti"
     ],
     "alishan": [
+      "阿里山郷",
       "A Lý Sơn",
       "Arisan go",
       "Â-lî-sân-hiông"
     ],
     "alkmaar": [
+      "アルクマール",
       "Alkmaras",
       "Alkmāra",
       "Alcmaria",
@@ -182,12 +206,14 @@
       "Gemeente Alkmaar"
     ],
     "allentown": [
+      "アレンタウン",
       "Alentaunas",
       "Alentauna",
       "Allenschteddel",
       "Allentaun"
     ],
     "allouville-bellefosse": [
+      "アルヴィル＝ベルフォス",
       "Allouville e Bellefosse"
     ],
     "alpujarras": [
@@ -204,16 +230,20 @@
       "Alum Creek State Park"
     ],
     "amersfoort": [
+      "アメルスフォールト",
       "Amersfortas",
       "Amersforta",
       "Amersfoart",
+      "Amersfort",
       "Gemeente Amersfoort"
     ],
     "ames": [
+      "エイムズ",
       "Eimsa"
     ],
     "amsterdam": [
       "Amesterdão",
+      "アムステルダム",
       "Amszterdam",
       "Amsterdamas",
       "Amsterdama",
@@ -222,17 +252,20 @@
       "Amstelodamum",
       "Amaterama",
       "Amistardam",
-      "Amsterdamm"
+      "Amsterdamm",
+      "Amsterdamo"
     ],
     "amt-neuhaus": [
       "Praefectura Neohusana"
     ],
     "angra-do-heroismo": [
+      "アングラ・ド・エロイズモ",
       "Angra do Heroišmas",
       "Angra du Eroižmu",
       "Ribuwa ra tinhenha"
     ],
     "ann-arbor": [
+      "アナーバー",
       "An Arboras",
       "Enārbora",
       "An-Arbaro",
@@ -256,25 +289,30 @@
       "Amberes",
       "Anversa",
       "Antuérpia",
+      "アントウェルペン",
       "Antwerpia",
       "Antverpy",
       "Antverpenas",
       "Antverpene",
-      "Antuairp"
+      "Antuairp",
+      "Anberes"
     ],
     "anuradhapura": [
       "Anuradapura",
+      "アヌラーダプラ",
       "Anurádhapuraja",
       "Anuradhapur"
     ],
     "aosta": [
       "Aoste",
+      "アオスタ",
       "Augusta Praetoria",
       "Aosto",
       "Aoûta",
       "Osta"
     ],
     "apeldoorn": [
+      "アペルドールン",
       "Apeldornas",
       "Apeldorna",
       "Apeldornium",
@@ -290,6 +328,7 @@
       "Ardkinglas House"
     ],
     "arezzo": [
+      "アレッツォ",
       "Arecas",
       "Areco",
       "Arretium",
@@ -306,15 +345,18 @@
       "Argirópolis"
     ],
     "arita": [
+      "有田町",
       "Arita Chō"
     ],
     "armagh": [
+      "アーマー",
       "Arma",
       "Ard Mhacha",
       "Armacha",
       "Ard Maghey"
     ],
     "arnhem": [
+      "アーネム",
       "Arnhemas",
       "Arnema",
       "Arenacum",
@@ -324,6 +366,7 @@
       "Gemeente Arnhem"
     ],
     "aruba": [
+      "アルバ",
       "Arwba",
       "Arubo",
       "Aruuba",
@@ -332,13 +375,19 @@
       "Orubīeg"
     ],
     "asago": [
+      "朝来市",
       "Asago-chhī",
       "Asago-shi"
     ],
+    "asheville": [
+      "アシュビル"
+    ],
     "aspromonte": [
+      "アスプロモンテ",
       "Asprumunti"
     ],
     "assen": [
+      "アッセン",
       "Asenas",
       "Asena",
       "Gemeente Assen"
@@ -347,6 +396,7 @@
       "Assise",
       "Asís",
       "Assis",
+      "アッシジ",
       "Asyż",
       "Asyžius",
       "Asīze",
@@ -356,6 +406,7 @@
       "Assizi"
     ],
     "atami": [
+      "熱海市",
       "Atamis",
       "Atami-chhī"
     ],
@@ -365,25 +416,30 @@
       "Athènes",
       "Atenas",
       "Atene",
+      "アテネ",
       "Atenes",
       "Aten",
       "Ateena",
       "Ateny",
-      "Athény"
+      "Athény",
+      "Atena"
     ],
     "athens-georgia": [
       "Athens",
+      "アセンズ",
       "Athens i Georgia",
       "Atensas",
       "Atensa",
       "Atens"
     ],
     "atlanta": [
+      "アトランタ",
       "Atlant",
       "ma tomo Alanta",
       "Ātaranata"
     ],
     "auckland": [
+      "オークランド",
       "Oklandas",
       "Oklenda",
       "Tāmaki Makaurau",
@@ -393,9 +449,11 @@
       "Aukilani",
       "Awklanda",
       "Okaladi",
-      "Oklan"
+      "Oklan",
+      "Oklend"
     ],
     "austin": [
+      "オースティン",
       "Ostinas",
       "Ostina",
       "Austinopolis",
@@ -415,25 +473,34 @@
       "Parque histórico de Ayutthaya",
       "Parco storico di Ayutthaya",
       "Cidade Histórica de Ayutthaya",
+      "アユタヤ歴史公園",
       "Park historyczny Ajutthaja",
       "Historický park Ajutthaja",
       "Ajutajos istorinis parkas",
-      "Ajutaja"
+      "Ajutaja",
+      "Park Storiku ta' Ayutthaya"
     ],
     "baarn": [
+      "バールン",
       "Baern",
       "Baoren",
       "Gemeente Baarn"
     ],
+    "bad-blumau": [
+      "ブルマウ温泉"
+    ],
     "bad-homburg": [
       "Bad Homburg vor der Höhe",
+      "バート・ホムブルク・フォア・デア・ヘーエ",
       "Bad Homburgas",
       "Bad Homburg v.d. Höhe"
     ],
     "bad-staffelstein": [
+      "バート・シュタッフェルシュタイン",
       "Staffelsteinium"
     ],
     "bagnolo-san-vito": [
+      "バニョーロ・サン・ヴィート",
       "Balneolum",
       "Bagnöl",
       "San Vito Bagnöl"
@@ -443,6 +510,7 @@
     ],
     "bali": [
       "Provincia de Bali",
+      "バリ州",
       "Bali provints",
       "Bailí",
       "Bali Séng",
@@ -463,11 +531,13 @@
     ],
     "baltimore": [
       "Baltimora",
+      "ボルチモア",
       "Baltimor",
       "Bealdimōr"
     ],
     "bamberg": [
       "Bamberga",
+      "バンベルク",
       "Bamberk",
       "Bambergas",
       "Babin",
@@ -477,6 +547,7 @@
     ],
     "bangkok": [
       "Banguecoque",
+      "バンコク",
       "Bankokas",
       "Bangkoka",
       "Bancác",
@@ -485,17 +556,21 @@
       "Bancocum",
       "Bangcoc",
       "Bankok",
-      "Bankoko"
+      "Bankoko",
+      "Bankoks"
     ],
     "bangor-maine": [
       "Bangor",
+      "バンゴー",
       "Bangora"
     ],
     "bansko": [
+      "バンスコ",
       "Banskas"
     ],
     "bar": [
       "Antivari",
+      "バール",
       "Bar i Montenegro",
       "Baras",
       "Tivari",
@@ -505,6 +580,7 @@
     "barcelona": [
       "Barcelone",
       "Barcellona",
+      "バルセロナ",
       "Barselona",
       "Bartzelona",
       "Barcino",
@@ -512,9 +588,11 @@
       "Barcelono",
       "Barcelůna",
       "Barcillona",
-      "Barsaluna"
+      "Barsaluna",
+      "Barselon"
     ],
     "bari": [
+      "バーリ",
       "Baris",
       "Barium",
       "Bare"
@@ -523,6 +601,7 @@
       "Batasek"
     ],
     "bath": [
+      "バース",
       "Batas",
       "Bāta",
       "Caerfaddon",
@@ -531,6 +610,7 @@
       "Bat"
     ],
     "baton-rouge": [
+      "バトンルージュ",
       "Baton Ružas",
       "Batonrūža",
       "Rubribaculum",
@@ -548,14 +628,17 @@
       "Pékin",
       "Pechino",
       "Pequim",
+      "北京市",
       "Pequín",
       "Pekinas",
       "Pekina",
       "Béising",
       "Pekini",
-      "Bắc Kinh"
+      "Bắc Kinh",
+      "Pechinum"
     ],
     "belfast": [
+      "ベルファスト",
       "Belfastas",
       "Belfāsta",
       "Béal Feirste",
@@ -565,11 +648,13 @@
       "Belfasto",
       "Beul Feirste",
       "Bilfawst",
+      "Bilfāst",
       "Bèlpas"
     ],
     "belgrade": [
       "Belgrado",
       "Belgrad",
+      "ベオグラード",
       "Beograd",
       "Bělehrad",
       "Belgradas",
@@ -577,10 +662,12 @@
       "Béalgrád",
       "Beogradi",
       "Belogradum",
-      "Belgaraad"
+      "Belgaraad",
+      "Belgraaid"
     ],
     "benevento": [
       "Bénévent",
+      "ベネヴェント",
       "Benewent",
       "Beneventas",
       "Beneventum",
@@ -591,6 +678,7 @@
     "bengaluru": [
       "Bangalore",
       "Bangalor",
+      "ベンガルール",
       "Bengalúr",
       "Bangalúr",
       "Bengalūras",
@@ -598,13 +686,15 @@
       "Bangaluri",
       "Banqalor",
       "Begaluru",
-      "Bengalour"
+      "Bengalour",
+      "Bengaluro"
     ],
     "benmore": [
       "Benmore Botanic Garden",
       "Jardín Botánico Benmore"
     ],
     "bentivoglio": [
+      "ベンティヴォーリオ",
       "Bentivolium",
       "Bäntvói"
     ],
@@ -613,6 +703,7 @@
     ],
     "bergamo": [
       "Bergame",
+      "ベルガモ",
       "Bèrgam",
       "Bergamas",
       "Bergomum",
@@ -626,13 +717,15 @@
       "Berlijn",
       "Berlino",
       "Berlim",
+      "ベルリン",
       "Berliini",
       "Berlynas",
       "Berlīne",
       "Berliin",
       "Beirlín",
       "Berlini",
-      "Berlyn"
+      "Berlyn",
+      "Berolinum"
     ],
     "bettws-newydd": [
       "Betws Newydd"
@@ -642,6 +735,7 @@
       "Bialoveža"
     ],
     "biei": [
+      "美瑛町",
       "Biei-chō"
     ],
     "big-bear-lake": [
@@ -649,6 +743,7 @@
     ],
     "bilbao": [
       "Bilbau",
+      "ビルバオ",
       "Bilbo",
       "Bilbaum",
       "Bilbaw",
@@ -658,6 +753,7 @@
       "Biou"
     ],
     "birmingham": [
+      "バーミンガム",
       "Birmingamas",
       "Birmingema",
       "Birminghamia",
@@ -671,6 +767,7 @@
     ],
     "birmingham-alabama": [
       "Birmingham",
+      "バーミングハム",
       "Birmingham i Alabama",
       "Birmingamas",
       "Birmingema",
@@ -682,6 +779,7 @@
       "Biorra"
     ],
     "bisceglie": [
+      "ビシェーリエ",
       "Bišeljė",
       "Vigiliae",
       "Baseia",
@@ -697,6 +795,7 @@
       "Blair o Atholl"
     ],
     "boise": [
+      "ボイシ",
       "Boisis",
       "Boisisitija",
       "Xylopolis",
@@ -711,13 +810,15 @@
       "Bologne",
       "Bolonia",
       "Bolonha",
+      "ボローニャ",
       "Bolonya",
       "Bolonija",
       "Boloņa",
       "Bolonja",
       "Bononia",
       "Bolonjo",
-      "Bolonne"
+      "Bolonne",
+      "Bulogna"
     ],
     "bonnerue": [
       "Houffalize",
@@ -730,6 +831,7 @@
     "bordeaux": [
       "Burdeos",
       "Bordéus",
+      "ボルドー",
       "Bordo",
       "Bordele",
       "Bordeos",
@@ -737,12 +839,14 @@
       "Bodo",
       "Bordieus",
       "Bordèu",
-      "Bordôx"
+      "Bordôx",
+      "Bourdel"
     ],
     "bosaca": [
       "Bosác"
     ],
     "boston": [
+      "ボストン",
       "Bostonas",
       "Bostona",
       "Bostún",
@@ -760,14 +864,17 @@
       "Bloc",
       "Bloque",
       "Matacão",
+      "巨礫",
       "Block",
       "Steinblokk",
       "Balvan",
       "Skala",
-      "Tömb"
+      "Tömb",
+      "Riedulys"
     ],
     "brac": [
       "Brazza",
+      "ブラチ島",
       "Bračas",
       "Brača",
       "Pulau Brač",
@@ -777,20 +884,24 @@
     ],
     "bracon": [
       "Arbois",
+      "アルボワ",
       "Arbosia"
     ],
     "braga": [
+      "ブラガ",
       "Bracara Augusta",
       "Braqa",
       "Vraca"
     ],
     "bratislava": [
+      "ブラチスラヴァ",
       "Pozsony",
       "An Bhratasláiv",
       "Bratisllava",
       "Bratislavia",
       "Baratislawa",
       "Bratislav",
+      "Bratislave",
       "Bratislavo",
       "Bratislawa",
       "Bratislawah",
@@ -801,8 +912,12 @@
       "HMS Brecon",
       "Brekona"
     ],
+    "breda": [
+      "ブレダ"
+    ],
     "bregenz": [
       "Brégence",
+      "ブレゲンツ",
       "Bregencja",
       "Brėgencas",
       "Brēgenca",
@@ -811,6 +926,7 @@
       "Bregenco"
     ],
     "bridgetown": [
+      "ブリッジタウン",
       "Bridžtaunas",
       "Bridžtauna",
       "Pontipolis",
@@ -822,6 +938,7 @@
       "Brycgtūn"
     ],
     "brighton": [
+      "ブライトン",
       "Braitonas",
       "Braitona",
       "Brightonia",
@@ -831,6 +948,7 @@
       "Peritiana"
     ],
     "brisbane": [
+      "ブリスベン",
       "Brisbanas",
       "Brisbena",
       "Birisibeni",
@@ -840,9 +958,11 @@
       "Brėsbens",
       "Meaanjin",
       "Perisipeni",
-      "Pilipeni"
+      "Pilipeni",
+      "Pilisipeini"
     ],
     "bristol": [
+      "ブリストル",
       "Bristolis",
       "Bristole",
       "Briostó",
@@ -856,6 +976,7 @@
     ],
     "brno": [
       "Brünn",
+      "ブルノ",
       "Bërno",
       "Bruna",
       "Brynn",
@@ -864,6 +985,7 @@
     "bruges": [
       "Brugge",
       "Brujas",
+      "ブルッヘ",
       "Brygge",
       "Brugia",
       "Bruggy",
@@ -871,10 +993,12 @@
       "Brige",
       "Bruxas",
       "Brugae",
-      "Bruches"
+      "Bruches",
+      "Brudje"
     ],
     "brunswick-georgia": [
-      "Brunswick"
+      "Brunswick",
+      "ブランズウィック"
     ],
     "brussels": [
       "Brussels Hoofdstedelijk Gewest",
@@ -883,10 +1007,12 @@
       "Región de Bruselas-Capital",
       "Regione di Bruxelles-Capitale",
       "Bruxelas",
+      "ブリュッセル",
       "Regió de Brussel·les-Capital",
       "Bruxelles",
       "Bryssel",
-      "Hovudstadsregionen Brussel"
+      "Hovudstadsregionen Brussel",
+      "Bruselský region"
     ],
     "bucaco": [
       "Serra do Buçaco",
@@ -899,16 +1025,19 @@
       "Bukarest",
       "Bucarest",
       "Bucareste",
+      "ブカレスト",
       "București",
       "Bukareszt",
       "Bukurešť",
       "Bukarešta",
       "Bükreş",
-      "Bukareštas"
+      "Bukareštas",
+      "Bukareste"
     ],
     "budapest": [
       "Boedapest",
       "Budapeste",
+      "ブダペスト",
       "Budapeszt",
       "Budimpešta",
       "Budapesta",
@@ -916,9 +1045,11 @@
       "Búdaipeist",
       "Budapesti",
       "Budapestinum",
-      "Bhudhapesti"
+      "Bhudhapesti",
+      "Boudapès"
     ],
     "buenos-aires": [
+      "ブエノスアイレス",
       "Buenosairesa",
       "Bonus Aër",
       "Bonaero",
@@ -928,10 +1059,12 @@
       "Buenos Ajres",
       "Buenos Ayres",
       "Buenos-Ayres",
-      "Buenuxâires"
+      "Buenuxâires",
+      "Buonos Aires"
     ],
     "buffalo": [
       "Búfalo",
+      "バッファロー",
       "Buffalo i New York",
       "Bafalas",
       "Baffalo",
@@ -946,6 +1079,7 @@
     ],
     "busan": [
       "Pusan",
+      "釜山広域市",
       "Puszan",
       "Pusanas",
       "Pusana",
@@ -960,15 +1094,18 @@
       "Cadix",
       "Cadice",
       "Cádis",
+      "カディス",
       "Kadyks",
       "Kadisas",
       "Kadisa",
       "Gades",
       "Cai",
       "Càdeze",
-      "Càdici"
+      "Càdici",
+      "Kadis"
     ],
     "cagliari": [
+      "カリャリ",
       "Càller",
       "Kaljaris",
       "Kaljāri",
@@ -978,31 +1115,43 @@
       "Castèl",
       "Càliari",
       "Kagliari",
-      "Kaljaro"
+      "Kaljaro",
+      "Kalyari"
     ],
     "cahuzac-sur-vere": [
       "Caüsac de Vera"
+    ],
+    "cairns": [
+      "ケアンズ",
+      "Kernsas",
+      "Kērnsa",
+      "Cùirn",
+      "Kens"
     ],
     "cairo": [
       "Kairo",
       "Le Caire",
       "El Cairo",
       "Il Cairo",
+      "カイロ",
       "El Caire",
       "Kair",
       "Káhira",
       "Kahire",
       "Kairas",
-      "Kaira"
+      "Kaira",
+      "Caireo"
     ],
     "cajvana": [
       "Opština Cajvana",
       "Oraș Cajvana"
     ],
     "caldas-da-rainha": [
+      "カルダス・ダ・ライーニャ",
       "Kaldas da Rainja"
     ],
     "cambridge": [
+      "ケンブリッジ",
       "Kembridžas",
       "Kembridža",
       "Caergrawnt",
@@ -1012,10 +1161,12 @@
       "Cantebruge",
       "Grantanbrycg",
       "Kambrij",
-      "Kambriǧ"
+      "Kambriǧ",
+      "Kembric"
     ],
     "canberra": [
       "Camberra",
+      "キャンベラ",
       "Kanbera",
       "Kanberra",
       "Kabera",
@@ -1024,13 +1175,15 @@
       "Kan-pei-la",
       "Kanapela",
       "Kanber",
-      "Kanbero"
+      "Kanbero",
+      "Kanipela"
     ],
     "cannock-chase": [
       "Cannock Chase National Landscape"
     ],
     "canterbury": [
       "Cantuária",
+      "カンタベリー",
       "Kenterberis",
       "Kenterberija",
       "Caergaint",
@@ -1046,10 +1199,12 @@
       "Ciudad del Cabo",
       "Città del Capo",
       "Cidade do Cabo",
+      "ケープタウン",
       "Ciutat del Cap",
       "Kapstaden",
       "Kapkaupunki",
-      "Kapsztad"
+      "Kapsztad",
+      "Kapské Město"
     ],
     "capeni": [
       "Baraolt",
@@ -1058,6 +1213,7 @@
       "Oraș Baraolt"
     ],
     "cardiff": [
+      "カーディフ",
       "Kardifas",
       "Kārdifa",
       "Caerdydd",
@@ -1067,9 +1223,11 @@
       "Cayr Deeth",
       "Cárdif",
       "Kadif",
-      "Kardiff"
+      "Kardiff",
+      "Kardifo"
     ],
     "carmarthen": [
+      "カーマーゼン",
       "Caerfyrddin",
       "Karmardenas",
       "Karmārtena",
@@ -1077,29 +1235,35 @@
       "Karvyrdhin"
     ],
     "casargo": [
+      "カザルゴ",
       "Casargum",
       "Casargh"
     ],
     "cascais": [
+      "カスカイス",
       "Cascais Kommune",
       "Kaškaišas"
     ],
     "caserta": [
       "Caserte",
+      "カゼルタ",
       "Kazerta",
       "Caxerta",
       "Kaserto"
     ],
     "cassano-dadda": [
+      "カッサーノ・ダッダ",
       "Cassianum",
       "Cassan"
     ],
     "castelbuono": [
+      "カステルブオーノ",
       "Castellum Bonum",
       "Castelbuène",
       "Castiddubbonu"
     ],
     "castellammare-di-stabia": [
+      "カステッランマーレ・ディ・スタービア",
       "Kastelamare di Stabija",
       "Kastellammāre di Stabija",
       "Castellamare di Stabia",
@@ -1112,6 +1276,7 @@
     "castle-howard": [
       "Château Howard",
       "Castillo de Howard",
+      "カースル・ハワード",
       "Castell de Howard",
       "Howard",
       "Grad Howard",
@@ -1134,13 +1299,16 @@
       "Parque nacional Cát Tiên",
       "Parco nazionale di Cat Tien",
       "Parque Nacional de Cat Tien",
+      "カッティエン国立公園",
       "Parc Nacional de Cat Tien",
       "Cát Tiênin kansallispuisto",
       "Park Narodowy Cát Tiên",
-      "Národní park Cát Tiên"
+      "Národní park Cát Tiên",
+      "Taman Nasional Cát Tiên"
     ],
     "catania": [
       "Catane",
+      "カターニア",
       "Katania",
       "Katánie",
       "Katanya",
@@ -1167,6 +1335,7 @@
       "Di tích quốc gia Cedar Breaks"
     ],
     "cerro-veronese": [
+      "チェッロ・ヴェロネーゼ",
       "Silva Alferia",
       "El Sèro"
     ],
@@ -1174,6 +1343,7 @@
       "Česka Lypa"
     ],
     "cesky-krumlov": [
+      "チェスキー・クルムロフ",
       "Česky Krumlovas",
       "Česki Krumlova",
       "Crumlovia",
@@ -1181,21 +1351,26 @@
       "Çeski Krumlov"
     ],
     "chapel-hill-north-carolina": [
-      "Chapel Hill"
+      "Chapel Hill",
+      "チャペルヒル"
     ],
     "charleston": [
+      "チャールストン",
       "Čarlstonas",
       "Čārlstona",
       "Carolopolis",
       "Çarlston"
     ],
     "chatenay-malabry": [
+      "シャトネ＝マラブリー",
       "Šatnē Malabrī"
     ],
     "chattanooga": [
+      "チャタヌーガ",
       "Čatanuga"
     ],
     "chiang-mai": [
+      "テーサバーンナコーン・チエンマイ",
       "Čiang Mai",
       "Csiangmaj",
       "Čiangmajus",
@@ -1204,6 +1379,7 @@
       "Chiangmay"
     ],
     "chicago": [
+      "シカゴ",
       "Čikaga",
       "Çikago",
       "Sicagum",
@@ -1213,13 +1389,15 @@
       "Cikagu",
       "Ciĕ-gă-gŏ̤",
       "E-Chicago",
-      "Hikāko"
+      "Hikāko",
+      "Kikako"
     ],
     "chirk": [
       "Y Waun",
       "Čerkas"
     ],
     "christchurch": [
+      "クライストチャーチ",
       "Kraistčerčas",
       "Kraistčērča",
       "Christopolis",
@@ -1229,12 +1407,15 @@
       "Kolokakala",
       "Kraisjej",
       "Kraystcherch",
-      "Kraystçerç"
+      "Kraystçerç",
+      "Kristkirko"
     ],
     "cimadolmo": [
+      "チマドルモ",
       "Culmen de Ulmo"
     ],
     "cincinnati": [
+      "シンシナティ",
       "Sinsinatis",
       "Sinsinati",
       "Cincinnatūn",
@@ -1242,9 +1423,12 @@
       "Áshįįhkooh Yílíní"
     ],
     "cinovec": [
-      "Dubí"
+      "Dubí",
+      "ドゥビー",
+      "Dubí i Teplice"
     ],
     "ciudad-victoria": [
+      "シウダービクトリア",
       "Siudad Viktorija",
       "Sjudadviktorija",
       "Lungsod ng Victoria",
@@ -1253,6 +1437,7 @@
       "Victoria llaqta"
     ],
     "cleveland": [
+      "クリーブランド",
       "Klivlandas",
       "Klīvlenda",
       "Clevelandia",
@@ -1269,11 +1454,13 @@
       "Clonfertia"
     ],
     "coeur-dalene": [
+      "コー・ダリーン",
       "Ker d'Alenas",
       "Kordeleina",
       "Couer d'Alene"
     ],
     "coimbra": [
+      "コインブラ",
       "Koimbra",
       "Conimbriga",
       "Coinvra",
@@ -1281,6 +1468,7 @@
       "Koimbro"
     ],
     "colchester": [
+      "コルチェスター",
       "Kolčesteris",
       "Kolčestera",
       "Camulodunum",
@@ -1288,6 +1476,7 @@
     ],
     "college-station": [
       "College Station",
+      "カレッジステーション",
       "Koledž Steišenas"
     ],
     "collm": [
@@ -1297,20 +1486,24 @@
       "Keulen",
       "Köln",
       "Colonia",
+      "ケルン",
       "Kolonia",
       "Kolín nad Rýnem",
       "Kolín nad Rýnom",
       "Kelnas",
       "Ķelne",
       "Cwlen",
-      "Këlni"
+      "Këlni",
+      "Colonia Agrippina"
     ],
     "columbia-missouri": [
       "Columbia",
+      "コロンビア",
       "Columbia i Missouri"
     ],
     "como": [
       "Côme",
+      "コモ",
       "Komas",
       "Komo",
       "Novum Comum",
@@ -1335,7 +1528,9 @@
       "Nacionalni park Congaree"
     ],
     "connemara": [
-      "Conamara"
+      "コネマラ山地",
+      "Conamara",
+      "Konamara"
     ],
     "coos-bay": [
       "Baia di Coos"
@@ -1345,22 +1540,26 @@
       "Copenhague",
       "Copenaghen",
       "Copenhaga",
+      "コペンハーゲン",
       "Copenhaguen",
       "Köpenhamn",
       "Kööpenhamina",
       "Kopenhaga",
       "Kodaň",
-      "Koppenhága"
+      "Koppenhága",
+      "Kopenhag"
     ],
     "coppell": [
       "Coppell"
     ],
     "coppenbrugge": [
+      "コッペンブリュッゲ",
       "Pons Cobbanus"
     ],
     "cordoba": [
       "Cordoue",
       "Cordova",
+      "コルドバ",
       "Córdoba i Spania",
       "Kordoba",
       "Kordova",
@@ -1373,6 +1572,7 @@
     "corfu": [
       "Korfu",
       "Corfou",
+      "ケルキラ島",
       "Kérkyra",
       "Krf",
       "Kerkīra",
@@ -1380,13 +1580,16 @@
       "Corcyra",
       "Insulo Korfu",
       "Korfoe",
-      "Korfou"
+      "Korfou",
+      "Korfuo"
     ],
     "corigliano-d-otranto": [
+      "コリリアーノ・ドトラント",
       "Corilianum",
       "Corianu"
     ],
     "cork": [
+      "コーク",
       "Korkas",
       "Korka",
       "Corcaigh",
@@ -1402,6 +1605,7 @@
       "Cuan Bhaile na Cúirte"
     ],
     "crecy-en-ponthieu": [
+      "クレシー＝アン＝ポンティユー",
       "Kresčak",
       "Creciacum",
       "Carcy-in-Pontiu"
@@ -1409,6 +1613,7 @@
     "crete": [
       "Kreta",
       "Creta",
+      "クレタ島",
       "Kreeta",
       "Girit",
       "An Chréit",
@@ -1416,11 +1621,13 @@
       "Krít",
       "Kriti",
       "Creto",
-      "Crita"
+      "Crita",
+      "Criti"
     ],
     "curacao": [
       "Curazao",
       "Curaçau",
+      "キュラソー",
       "Kurasav",
       "Kiurasao",
       "Kirasao",
@@ -1428,21 +1635,36 @@
       "Curasau",
       "Curasīeg",
       "Korsow",
-      "Kulasao"
+      "Kulasao",
+      "Kuracao"
+    ],
+    "curinga": [
+      "クリンガ"
     ],
     "cyprus": [
       "Republik Zypern",
       "Chypre",
       "Chipre",
       "Cipro",
+      "キプロス",
       "Xipre",
       "Cypern",
       "Republikken Kypros",
       "Kyproksen tasavalta",
       "Cypr",
-      "Kypr"
+      "Kypr",
+      "Ciper"
+    ],
+    "daintree": [
+      "Daintree-Regenwald",
+      "Forêt de Daintree",
+      "Foresta pluviale di Daintree",
+      "Daintree Rainforest",
+      "Daintreen sademetsä",
+      "Daintree Pluvarbaro"
     ],
     "dallas": [
+      "ダラス",
       "Dalasas",
       "Dalasa",
       "Dallasium",
@@ -1451,12 +1673,14 @@
     ],
     "dartmoor": [
       "Parque nacional de Dartmoor",
+      "ダートムーア",
       "Dartmūras",
       "Dārtmūra",
       "Dartmoor Forest",
       "Park Kenedhlek Dartmoor"
     ],
     "darwin": [
+      "ダーウィン",
       "Darwin i Australia",
       "Darvinas",
       "Dārvina",
@@ -1471,6 +1695,7 @@
       "Demblina"
     ],
     "delft": [
+      "デルフト",
       "Delftas",
       "Delfta",
       "Delfum",
@@ -1478,6 +1703,7 @@
     ],
     "delhi": [
       "Deli",
+      "デリー",
       "Dillí",
       "Delis",
       "Deilí",
@@ -1486,27 +1712,32 @@
       "Delhio",
       "Dilhi",
       "Dähli",
-      "Ndéli"
+      "Ndéli",
+      "Teeli"
     ],
     "den-bosch": [
       "'s-Hertogenbosch",
       "Bois-le-Duc",
       "Bolduque",
+      "スヘルトーヘンボス",
       "Hertogenbosas",
       "Hertogenbosa",
       "Hertogenbosch",
       "Silva Ducis",
       "Bwès-do-Duk-di-Braibant",
       "D'n Bos",
-      "De Bosk"
+      "De Bosk",
+      "Se Heretogesbusc"
     ],
     "dengfeng": [
+      "登封市",
       "Teng-feng",
       "Zgodovinski spomeniki Dengfenga",
       "Dengfeng Shi",
       "Teng-hong-chhī"
     ],
     "denver": [
+      "デンバー",
       "Denveris",
       "Denvera",
       "Denverium",
@@ -1519,6 +1750,7 @@
       "Derbis"
     ],
     "deventer": [
+      "デーフェンテル",
       "Deventeris",
       "Deventera",
       "Daventria",
@@ -1531,10 +1763,19 @@
       "Digouona",
       "Divon-le-Ben"
     ],
+    "djanet": [
+      "Yanet",
+      "ジャーネット",
+      "Dżanat",
+      "Džanetas",
+      "Canet",
+      "Ĝanet"
+    ],
     "doneraile": [
       "Dún ar Aill"
     ],
     "dordrecht": [
+      "ドルトレヒト",
       "Dordrechtas",
       "Dordrehta",
       "Dordracum",
@@ -1550,6 +1791,7 @@
     "dresden": [
       "Dresde",
       "Dresda",
+      "ドレスデン",
       "Drezno",
       "Drážďany",
       "Drezda",
@@ -1557,7 +1799,8 @@
       "Drēzdene",
       "Dresdeni",
       "Dreesdje",
-      "Dresdeno"
+      "Dresdeno",
+      "Dresdn"
     ],
     "drnava": [
       "Dernő"
@@ -1567,6 +1810,7 @@
     ],
     "dublin": [
       "Dublino",
+      "ダブリン",
       "Dublinas",
       "Dublina",
       "Baile Átha Cliath",
@@ -1575,10 +1819,12 @@
       "Dublini",
       "Dublinum",
       "Diblen",
-      "Difelin"
+      "Difelin",
+      "Divlyn"
     ],
     "dubrovnik": [
       "Ragusa",
+      "ドゥブロヴニク",
       "Dubrownik",
       "Dubrovnikas",
       "Dubrovnika",
@@ -1594,28 +1840,33 @@
       "Sistema de irrigación de Dujiangyan",
       "Sistema di irrigazione del Dujiangyan",
       "Sistema de irrigação de Dujiangyan",
+      "都江堰",
       "Dujiangyans bevattningssystem",
       "Dujiangyanin kastelujärjestelmä",
       "System irygacyjny Dujiangyan",
-      "Tuťiangjenský zavlažovací systém"
+      "Tuťiangjenský zavlažovací systém",
+      "Zavlažovací systém pri Tu-ťiang-jene"
     ],
     "duleek": [
       "Damhliag",
       "Dulecum"
     ],
     "dunkeld": [
+      "ダンケルド",
       "Dùn Chailleann"
     ],
     "eagle-wisconsin": [
       "Eagle"
     ],
     "ede": [
+      "エーデ",
       "Ee",
       "Gemeente Ede"
     ],
     "edinburgh": [
       "Édimbourg",
       "Edimburgo",
+      "エディンバラ",
       "Edimburg",
       "Edynburg",
       "Edinburg",
@@ -1623,9 +1874,14 @@
       "Edinburga",
       "Dùn Èideann",
       "Caeredin",
-      "Edinburgo"
+      "Edinburgo",
+      "Edinborg"
+    ],
+    "effeltrich": [
+      "エッフェルトリヒ"
     ],
     "eindhoven": [
+      "アイントホーフェン",
       "Eindhovenas",
       "Eindhovena",
       "Eindovia",
@@ -1635,22 +1891,28 @@
       "Ejndhoave",
       "Endehoftūn",
       "Eyndhoven",
-      "Eyndxoven"
+      "Eyndxoven",
+      "Gemeente Eindhoven"
     ],
     "emmen": [
+      "エメン",
       "Emenas",
       "Emena",
       "Emmeni vald",
       "Gemeente Emmen"
     ],
     "emo": [
-      "Emo Court",
-      "Ioma"
+      "Emocore",
+      "エモ",
+      "Tilfinningarokk",
+      "Emoo"
     ],
     "enniskerry": [
+      "エニスケリー",
       "Áth na Sceire"
     ],
     "enschede": [
+      "エンスヘデ",
       "Enshede",
       "Enscheda",
       "Eanske",
@@ -1671,6 +1933,7 @@
     "essaouira": [
       "Esauira",
       "Essauira",
+      "エッサウィラ",
       "As-Suwajra",
       "As-Sawíra",
       "Szavíra",
@@ -1678,12 +1941,14 @@
       "Savira",
       "As-Shawirah",
       "Esaŭiro",
-      "Mugadur"
+      "Mugadur",
+      "Swira"
     ],
     "estavayer-le-lac": [
       "Estavalyér-lo-Lèc"
     ],
     "exeter": [
+      "エクセター",
       "Ekseteris",
       "Eksetera",
       "Caerwysg",
@@ -1693,6 +1958,7 @@
       "Karesk"
     ],
     "fara-in-sabina": [
+      "ファーラ・イン・サビーナ",
       "Fara",
       "Fara n Sabina",
       "Fara sa Sabina"
@@ -1703,7 +1969,9 @@
     "ferrara": [
       "Ferrare",
       "Ferrária",
+      "フェラーラ",
       "Ferara",
+      "Ferare",
       "Firrara",
       "Frara"
     ],
@@ -1716,6 +1984,7 @@
       "Lago Fish"
     ],
     "flagstaff": [
+      "フラッグスタッフ",
       "Flagstāfa"
     ],
     "fleringen": [
@@ -1734,35 +2003,46 @@
       "Florencia",
       "Firenze",
       "Florença",
+      "フィレンツェ",
       "Florens",
       "Florencja",
       "Florencie",
       "Firence",
       "Firenca",
-      "Florența"
+      "Florența",
+      "Floransa"
     ],
     "florence-county-wisconsin": [
       "Florence County",
       "Comté de Florence",
       "Condado de Florence",
       "Contea di Florence",
+      "フローレンス郡",
       "Hrabstwo Florence",
       "Florence megye",
       "Comitatul Florence",
       "Florence'i maakond",
       "Florence konderria",
-      "Quận Florence"
+      "Quận Florence",
+      "Florence Comitatus"
     ],
     "florianopolis": [
+      "フロリアノーポリス",
       "Floriānopolisa",
       "Florianburg"
     ],
+    "fond-du-lac": [
+      "フォンデュラク"
+    ],
     "fontainebleau": [
+      "フォンテーヌブロー",
       "Fontenblo",
       "Fons Bleaudi"
     ],
     "fonte-colombo": [
-      "Santuario di Fonte Colombo"
+      "Sanctuaire de Greccio",
+      "Santuario de Greccio",
+      "Santuario di Greccio"
     ],
     "fontenay-abbey": [
       "Abdij van Fontenay",
@@ -1770,11 +2050,13 @@
       "Abbaye de Fontenay",
       "Abadía de Fontenay",
       "Abbazia di Fontenay",
+      "フォントネーのシトー会修道院",
       "Fontenay",
       "Fontenayn apottiluostari",
       "Opactwo Fontenay",
       "Klášter Fontenay",
-      "Kláštor Fontenay"
+      "Kláštor Fontenay",
+      "Cistercijanska opatija v Fontenayju"
     ],
     "foresta-umbra": [
       "Gargano",
@@ -1787,22 +2069,27 @@
       "Garganu"
     ],
     "formentera": [
+      "フォルメンテラ島",
       "Frumentaria",
       "Formenteara",
       "Formentero"
     ],
     "formigine": [
+      "フォルミージネ",
       "Formidžinė",
       "Formigo",
       "Furmézen"
     ],
     "fort-lauderdale": [
+      "フォートローダーデール",
       "Fort Loderdeilis",
       "Fortloderdeila",
       "Fort Lauerdale",
-      "Fort Loderdeil"
+      "Fort Loderdeil",
+      "Fort-Loderdeyl"
     ],
     "fort-worth": [
+      "フォートワース",
       "Fort Vertas",
       "Fortvērta",
       "Arx Vorthensis",
@@ -1810,6 +2097,7 @@
       "Fort-Uort"
     ],
     "fortaleza": [
+      "フォルタレザ",
       "Fortalexia",
       "Fortalez",
       "Fortalezo",
@@ -1821,6 +2109,7 @@
       "Fartairchill"
     ],
     "francistown": [
+      "フランシスタウン",
       "Frensistaunas",
       "Frānsistauna",
       "Fransistaun",
@@ -1831,12 +2120,14 @@
       "Francfort-sur-le-Main",
       "Fráncfort del Meno",
       "Francoforte sul Meno",
+      "フランクフルト・アム・マイン",
       "Frankfurt del Main",
       "Frankfurt nad Menem",
       "Frankfurt nad Mohanem",
       "Frankfurt nad Mohanom",
       "Frankfurt ob Majni",
-      "Frankfurt na Majni"
+      "Frankfurt na Majni",
+      "Frankfurt pe Main"
     ],
     "freiburg": [
       "Freiburg im Breisgau",
@@ -1844,15 +2135,18 @@
       "Friburgo de Brisgovia",
       "Friburgo in Brisgovia",
       "Friburgo na Brisgóvia",
+      "フライブルク・イム・ブライスガウ",
       "Friburg de Brisgòvia",
       "Fryburg Bryzgowijski",
       "Breisgau Freiburgas",
       "Freiburga",
-      "Friburgo"
+      "Friburgo",
+      "Frajburgu"
     ],
     "fribourg": [
       "Freiburg im Üechtland",
       "Friburgo",
+      "フリブール",
       "Friburg",
       "Fryburg",
       "Fribūras",
@@ -1860,7 +2154,8 @@
       "Friburgum Nuithonum",
       "Freiburg",
       "Friborgh",
-      "Friburgh"
+      "Friburgh",
+      "Friburgu"
     ],
     "friedewald": [
       "Monte Kali"
@@ -1869,15 +2164,18 @@
       "Frýdlant v Čechách"
     ],
     "fujikawaguchiko": [
+      "富士河口湖町",
       "Fudzsikavagucsiko"
     ],
     "fukuoka": [
+      "福岡市",
       "Fukuok",
       "Fukuoka Shi",
       "Hukuoka-chhī",
       "Whukuoka"
     ],
     "fukutsu": [
+      "福津市",
       "Fukutsu Shi",
       "Hukutu-chhī"
     ],
@@ -1891,9 +2189,12 @@
       "Fulufjället Nationalpark",
       "Fulufjällets nationalpark",
       "Fulufjälletin kansallispuisto",
-      "Park Narodowy Fulufjället"
+      "Park Narodowy Fulufjället",
+      "Národní park Fulufjället",
+      "Fulufjeleto nacionalinis parkas"
     ],
     "galway": [
+      "ゴールウェイ",
       "Golvėjus",
       "Golveja",
       "Gaillimh",
@@ -1902,16 +2203,19 @@
       "Galliu"
     ],
     "garmen": [
+      "グルメン",
       "Gyrmen",
       "Gŭrmen"
     ],
     "gavardo": [
+      "ガヴァルド",
       "Gavardum",
       "Gaàrt"
     ],
     "gdansk": [
       "Danzig",
       "Danzica",
+      "グダニスク",
       "Gdanjsk",
       "Gdanskas",
       "Gdaņska",
@@ -1919,12 +2223,14 @@
       "Gedanum",
       "Dantsic",
       "Gdansko",
-      "Gdański"
+      "Gdański",
+      "Gduńsk"
     ],
     "geashill": [
       "Géisill"
     ],
     "geelong": [
+      "ジーロング",
       "Džilongas",
       "Džīlonga",
       "Celonq",
@@ -1942,23 +2248,27 @@
       "Ginebra",
       "Ginevra",
       "Genebra",
+      "ジュネーヴ",
       "Genewa",
       "Ženeva",
       "Cenevre",
       "An Ghinéiv",
-      "Genefa"
+      "Genefa",
+      "Xenebra"
     ],
     "genoa": [
       "Genua",
       "Gênes",
       "Génova",
+      "ジェノヴァ",
       "Janov",
       "Cenova",
       "Genuja",
       "Dženova",
       "Xénova",
       "Gjenova",
-      "Chenova"
+      "Chenova",
+      "Genove"
     ],
     "gent": [
       "Gent",
@@ -1973,6 +2283,7 @@
       "Gento"
     ],
     "george-town": [
+      "ジョージタウン",
       "George Town i Penang",
       "Džordžtaunas",
       "Džordžtauna",
@@ -1987,6 +2298,7 @@
       "Gerniko"
     ],
     "gettysburg": [
+      "ゲティスバーグ",
       "Getisburga",
       "Gettisberq",
       "Gettysbarrig"
@@ -1995,18 +2307,22 @@
       "Gent",
       "Gand",
       "Gante",
+      "ヘント",
       "Gant",
       "Gandawa",
       "Gentas",
       "Gente",
       "Gandavum",
       "Ganti",
-      "Gento"
+      "Gento",
+      "Gint"
     ],
     "ghisonaccia": [
       "Ghisunaccia"
     ],
     "giessen": [
+      "Gießen",
+      "ギーセン",
       "Gysenas",
       "Gīsene",
       "Gieseni",
@@ -2021,12 +2337,14 @@
       "Hithorn"
     ],
     "gifu": [
+      "岐阜市",
       "Gifu-shi",
       "Gihu-chhī"
     ],
     "girona": [
       "Gérone",
       "Gerona",
+      "ジローナ",
       "Cherona",
       "Žirona",
       "Xirona",
@@ -2037,6 +2355,7 @@
       "Ĝirono"
     ],
     "glasgow": [
+      "グラスゴー",
       "Glazgas",
       "Glāzgova",
       "Glaschú",
@@ -2046,9 +2365,11 @@
       "Glasgovo",
       "Glazgo",
       "Glazgos",
-      "Glesga"
+      "Glesga",
+      "Glázgua"
     ],
     "glastonbury": [
+      "グラストンベリー",
       "Glastonia"
     ],
     "glen-affric": [
@@ -2068,7 +2389,9 @@
       "Glenvego nacionalinis parkas",
       "Glenvejas nacionālais parks",
       "Glenveagh' rahvuspark",
-      "Páirc Náisiúnta Ghleann Bheatha"
+      "Páirc Náisiúnta Ghleann Bheatha",
+      "Glenveagh Parke Nazionala",
+      "Parque Nacional de Glenveagh"
     ],
     "goliad": [
       "Goliad",
@@ -2093,6 +2416,7 @@
     "gothenburg": [
       "Göteborg",
       "Gotemburgo",
+      "ヨーテボリ",
       "Geteborgas",
       "Gēteborga",
       "Gautaborg",
@@ -2100,11 +2424,13 @@
       "Gothoburgum",
       "Geatnaburg",
       "Goateboarch",
-      "Gotemburg"
+      "Gotemburg",
+      "Gotemburgu"
     ],
     "gottingen": [
       "Gotinga",
       "Gottinga",
+      "ゲッティンゲン",
       "Getynga",
       "Getingenas",
       "Getingene",
@@ -2113,6 +2439,7 @@
     "gran-canaria": [
       "Grande Canarie",
       "Grã-Canária",
+      "グラン・カナリア島",
       "Gran Kanarija",
       "Grankanārija",
       "Kanaria Handia",
@@ -2124,6 +2451,7 @@
     ],
     "granada": [
       "Grenade",
+      "グラナダ",
       "Grenada",
       "Granata",
       "Granado",
@@ -2134,6 +2462,7 @@
       "Qranada"
     ],
     "graz": [
+      "グラーツ",
       "Štýrský Hradec",
       "Gradec",
       "Gracas",
@@ -2143,7 +2472,8 @@
       "Gearda",
       "Grats",
       "Graz Stadt",
-      "Qrats"
+      "Qrats",
+      "ma tomo Ka"
     ],
     "grazalema": [
       "Natuurpark Sierra de Grazalema",
@@ -2152,14 +2482,17 @@
       "Sierra de Grazalema Natural Park",
       "Grazalemako Mendilerroaren Natura Parkea",
       "Parque Natural da Serra de Grazalema",
-      "Natura Parko Grazalema"
+      "Natura Parko Grazalema",
+      "Naturala Parko Sierra de Grazalema"
     ],
     "great-smoky-mountains": [
+      "Great Smoky Mountains National Park",
       "Great-Smoky-Mountains-Nationalpark",
       "Parc national des Great Smoky Mountains",
       "Parque nacional de las Grandes Montañas Humeantes",
       "Parco nazionale delle Great Smoky Mountains",
       "Parque Nacional das Grandes Montanhas Fumegantes",
+      "グレート・スモーキー山脈国立公園",
       "Parc Nacional Great Smoky Mountains",
       "Great Smoky Mountains nationalpark",
       "Great Smoky Mountainsin kansallispuisto",
@@ -2169,6 +2502,7 @@
     "grenada": [
       "Grenade",
       "Granada",
+      "グレナダ",
       "Greanáda",
       "Granata",
       "Gerenaada",
@@ -2176,7 +2510,8 @@
       "Giranaadaa",
       "Grenaada",
       "Grenadeän",
-      "Grenadieg"
+      "Grenadieg",
+      "Grenado"
     ],
     "gresford": [
       "Gresffordd"
@@ -2184,6 +2519,7 @@
     "groningen": [
       "Groningue",
       "Groninga",
+      "フローニンゲン",
       "Groningenas",
       "Groningena",
       "Grins",
@@ -2191,15 +2527,18 @@
       "Groninge",
       "Groningo",
       "Grunnen",
-      "Grunneng"
+      "Grunneng",
+      "Qroningen"
     ],
     "guernica": [
       "Gernika-Lumo",
       "Gernika",
       "Guernica y Luno",
+      "ゲルニカ",
       "Gerniko"
     ],
     "guidonia-montecelio": [
+      "グイドーニア・モンテチェーリオ",
       "Gvidonija Montečelijus",
       "Gvidonija Montečelio",
       "Guidonia Castrum Monticellorum",
@@ -2208,11 +2547,14 @@
       "Quidoniya Monteçelyo"
     ],
     "guimaraes": [
+      "ギマランイス",
       "Gimarainsas",
       "Gimarainša",
-      "Vimaranum"
+      "Vimaranum",
+      "Qimaraynş"
     ],
     "haarlem": [
+      "ハールレム",
       "Harlemas",
       "Hārlema",
       "Harlemum",
@@ -2224,6 +2566,7 @@
       "Xarlem"
     ],
     "haarlemmermeer": [
+      "ハーレマーメール",
       "Hārlemermēra",
       "Harlemensis sinus",
       "Gemeente Haarlemmermeer",
@@ -2240,10 +2583,13 @@
       "Hainichin kansallispuisto",
       "Park Narodowy Hainich",
       "Vườn quốc gia Hainich",
+      "Gidan shakatawa na Hainich",
       "Hainich Kok-ka Kong-hn̂g",
-      "Hainich nasjonalpark"
+      "Hainich nasjonalpark",
+      "Nacia Parko Hainich"
     ],
     "hallstatt": [
+      "ハルシュタット",
       "Halštatas",
       "Hallštate",
       "Hoistod"
@@ -2252,19 +2598,23 @@
       "Hambourg",
       "Hamburgo",
       "Amburgo",
+      "ハンブルク",
       "Hamborg",
       "Hampuri",
       "Hamburk",
       "Hamburgas",
       "Hamburga",
       "Hanburgo",
-      "Hamburgu"
+      "Hamburgu",
+      "Amburgu"
     ],
     "hampton-virginia": [
       "Hampton",
+      "ハンプトン",
       "Hamptonas"
     ],
     "hanoi": [
+      "ハノイ",
       "Hanoj",
       "Hanojus",
       "Hanoja",
@@ -2274,7 +2624,8 @@
       "Ha Nui",
       "Hanojo",
       "Hanoy",
-      "He-ney-se"
+      "He-ney-se",
+      "Hà Nội Chhī"
     ],
     "harderwijk": [
       "Hardervicum",
@@ -2284,6 +2635,7 @@
       "Harderwyk"
     ],
     "hasselt": [
+      "ハッセルト",
       "Haseltas",
       "Haselta",
       "Hasseletum",
@@ -2300,15 +2652,19 @@
       "Zemský okres Emsland",
       "Emsland járás",
       "Emslandi kreis",
-      "Circulus Terrae Emesensis"
+      "Circulus Terrae Emesensis",
+      "Districto d'Emsland",
+      "Distrikto Emsland"
     ],
     "heerlen": [
+      "ヘールレン",
       "Hērlena",
       "Gemeente Heerlen",
       "Hearlen",
       "Heële"
     ],
     "heidelberg": [
+      "ハイデルベルク",
       "Heidelbergas",
       "Heidelberga",
       "Hajdelberg",
@@ -2322,10 +2678,12 @@
       "'Eintjeszand"
     ],
     "hel": [
+      "ヘル",
       "Helis",
       "Hela"
     ],
     "helmond": [
+      "ヘルモント",
       "Helmondas",
       "Helmonda",
       "Gemeente Helmond",
@@ -2333,6 +2691,7 @@
     ],
     "helsinki": [
       "Helsínquia",
+      "ヘルシンキ",
       "Helsingfors",
       "Helsinky",
       "Helsinkis",
@@ -2341,49 +2700,63 @@
       "Helsinqui",
       "Helsingia",
       "Elisinki",
-      "Elsingki"
+      "Elsingki",
+      "Elsinki"
     ],
     "henrykow-lubanski": [
       "Henryków"
     ],
+    "hervey-bay": [
+      "ハービー・ベイ"
+    ],
     "higashi-hiroshima": [
+      "東広島市",
       "Higašihirošima",
       "Higashihiroshima Shi",
       "Higasihirosima-chhī"
     ],
     "higashiagatsuma": [
+      "東吾妻町",
       "Higashiagatsuma Machi"
     ],
     "higashimiyoshi": [
+      "東みよし町",
       "Higashimiyoshi Chō"
     ],
     "higashine": [
+      "東根市",
       "Higasine-chhī"
     ],
     "higashiomi": [
+      "東近江市",
       "Higašiómi",
       "Higashiōmi-shi",
       "Higasiômi-chhī"
     ],
     "hillerod": [
+      "ヒレレズ",
       "Hileriodas",
       "Hillerod"
     ],
     "hilo": [
+      "ヒロ",
       "Hilas"
     ],
     "hilvarenbeek": [
       "Gemeente Hilvarenbeek"
     ],
     "hilversum": [
+      "ヒルフェルスム",
       "Hilversuma",
       "Gemeente Hilversum",
       "Hilfertsom"
     ],
     "himi": [
+      "氷見市",
       "Himi-chhī"
     ],
     "hiroshima": [
+      "広島市",
       "Hiroszima",
       "Hirošima",
       "Hirosjima",
@@ -2400,12 +2773,15 @@
       "Ciudad Ho Chi Minh",
       "Ho Chi Minh",
       "Cidade de Ho Chi Minh",
+      "ホーチミン市",
       "Ciutat Ho Chi Minh",
       "Ho Chi Minh-byen",
       "Ho Chi Minh-staden",
-      "Hồ Chí Minhin kaupunki"
+      "Hồ Chí Minhin kaupunki",
+      "Ho Či Minovo Město"
     ],
     "hobart": [
+      "ホバート",
       "Hobartas",
       "Hobārta",
       "Hobartum",
@@ -2427,15 +2803,19 @@
       "Borgen Hochosterwitz",
       "Hochosterwitzin linna",
       "Zamek Hochosterwitz",
-      "Grad Ostrovica"
+      "Grad Ostrovica",
+      "Dvorac Ostrovica",
+      "Hohostervicas pils"
     ],
     "hoi-an": [
       "Cidade Antiga de Hoi An",
+      "ホイアン",
       "Hojanas",
       "Hojana",
       "Hội An Chhī"
     ],
     "hokuto": [
+      "北杜市",
       "Hokuto-chhī",
       "Hokuto-shi"
     ],
@@ -2445,6 +2825,7 @@
     ],
     "hong-kong": [
       "Hongkong",
+      "香港",
       "Honkongas",
       "Honkonga",
       "Hong Cong",
@@ -2453,18 +2834,24 @@
       "Gonkong",
       "Hiong-káng",
       "Hiông-kóng",
-      "Hiŏng-gē̤ng"
+      "Hiŏng-gē̤ng",
+      "Honcgconcg"
     ],
     "hoorn": [
+      "ホールン",
       "Hornas",
       "Horna",
       "Gemeente Hoorn",
       "Hoarn"
     ],
+    "horaiji": [
+      "鳳来寺"
+    ],
     "horn-bremen": [
       "International School of Bremen"
     ],
     "houston": [
+      "ヒューストン",
       "Hiustonas",
       "Hjūstona",
       "Hustonia",
@@ -2477,6 +2864,7 @@
     ],
     "howrah": [
       "Haora",
+      "ハウラー",
       "Haura",
       "Xaorah"
     ],
@@ -2492,6 +2880,7 @@
     ],
     "huntsville-alabama": [
       "Huntsville",
+      "ハンツビル",
       "Huntsville i Alabama",
       "Hantsvilis",
       "Hantsvila",
@@ -2499,6 +2888,7 @@
     ],
     "hvar": [
       "Lesina",
+      "フヴァル島",
       "Hvaras",
       "Hvara",
       "Hvari",
@@ -2507,10 +2897,12 @@
       "Otok Hvar"
     ],
     "ibigawa": [
+      "揖斐川町",
       "Ibigava",
       "Ibigawa-chō"
     ],
     "ibiza": [
+      "イビサ島",
       "Eivissa",
       "Ibisa",
       "Eivisa",
@@ -2521,28 +2913,39 @@
       "Isla d'Eivissa"
     ],
     "ichinohe": [
+      "一戸町",
       "Ichinohe-machi"
     ],
     "iga": [
+      "伊賀市",
       "Iga-chhī",
       "Iga-shi"
     ],
     "iheya": [
+      "伊平屋村",
       "Iheya Son"
     ],
     "iida": [
+      "飯田市",
       "Iida-chhī"
+    ],
+    "ilha-grande": [
+      "Isla Grande",
+      "Isola Grande",
+      "Grandė"
     ],
     "imer": [
       "Imerium"
     ],
     "imperia": [
+      "インペリア",
       "Imperija",
       "'Mberie",
       "Imperie",
       "Inperia"
     ],
     "indianapolis": [
+      "インディアナポリス",
       "Indianapolisa",
       "Indianapolo",
       "Indianàpulis",
@@ -2555,6 +2958,7 @@
       "İnnimon"
     ],
     "innsbruck": [
+      "インスブルック",
       "Insbrukas",
       "Insbruka",
       "Aeni Pons",
@@ -2564,12 +2968,14 @@
       "İnsbruk"
     ],
     "inverness": [
+      "インヴァネス",
       "Invernesas",
       "Invernesa",
       "Inbhir Nis",
       "Innerness"
     ],
     "ise": [
+      "伊勢市",
       "Isze",
       "Ise-chhī"
     ],
@@ -2581,20 +2987,24 @@
       "Îles Tremiti",
       "Islas Tremiti",
       "Ilhas Tremiti",
+      "イーゾレ・トレーミティ",
       "Tremiti",
       "Tremitské ostrovy",
       "Tremitsko otočje",
       "Ishujt Tremiti",
       "Kepulauan Tremiti",
-      "Diomedeae Insulae"
+      "Diomedeae Insulae",
+      "Isuli Tremiti"
     ],
     "isparta": [
       "Esparta",
+      "ウスパルタ",
       "Ysparta"
     ],
     "istanbul": [
       "Estambul",
       "Istambul",
+      "イスタンブール",
       "Carigrad",
       "Isztambul",
       "Stambulas",
@@ -2602,9 +3012,11 @@
       "Iostanbúl",
       "Istanbwl",
       "Stambolli",
-      "Istanboel"
+      "Istanboel",
+      "Constantinopolis"
     ],
     "ito": [
+      "伊東市",
       "Itas",
       "Itô-chhī"
     ],
@@ -2614,6 +3026,7 @@
       "Itoshiro-damu"
     ],
     "iwaki": [
+      "いわき市",
       "Ivaki",
       "Ivakis",
       "Banjsingz Si",
@@ -2621,10 +3034,15 @@
       "Iwaki-shi"
     ],
     "iwata": [
+      "磐田市",
       "Ivata",
       "Iwata-chhī"
     ],
+    "jachymov": [
+      "ヤーヒモフ"
+    ],
     "jacksonville": [
+      "ジャクソンビル",
       "Džeksonvilis",
       "Džeksonvila",
       "Ceksonvill",
@@ -2639,12 +3057,15 @@
       "Jijoca de Jericoacoara"
     ],
     "jihlava": [
+      "イフラヴァ",
       "Iglavia"
     ],
     "kaga": [
+      "加賀市",
       "Kaga-chhī"
     ],
     "kagoshima": [
+      "鹿児島市",
       "Kagošima",
       "Kagoshima Shi",
       "Kagosima-chhī",
@@ -2652,10 +3073,15 @@
       "Kaqoşima"
     ],
     "kamakura": [
+      "鎌倉市",
       "Kamakura-chhī",
       "Kamakuro"
     ],
+    "kanagi": [
+      "金木町"
+    ],
     "kanazawa": [
+      "金沢市",
       "Kanazava",
       "Kanadzava",
       "Kanazavo",
@@ -2664,11 +3090,13 @@
     ],
     "kandy": [
       "Cândia",
+      "キャンディ",
       "Mahanuvara",
       "Kandi",
       "Kandis"
     ],
     "kansas-city": [
+      "カンザスシティ",
       "Kansas City i Missouri",
       "Kanzas Sitis",
       "Kanzassitija",
@@ -2678,32 +3106,40 @@
       "Caasimada Kansas",
       "Cita Kansas",
       "Kansas Kuro",
-      "Kansas Lakanbalen"
+      "Kansas Lakanbalen",
+      "Kansasurbo"
     ],
     "kantang": [
       "Amphoe Kantang",
       "Distretto di Kantang",
+      "カンタン郡",
       "Districtul Kantang",
       "Kantang Kūn"
     ],
     "kasama": [
+      "笠間市",
       "Kasama-chhī",
       "Kasama-shi"
     ],
     "kastela": [
       "Castelli",
+      "カシュテラ",
       "Castra"
     ],
     "kasukabe": [
+      "春日部市",
       "Kaszukabe",
       "Kasukabe-chhī"
     ],
     "kauai": [
+      "Kauaʻi",
+      "カウアイ島",
       "Kaway",
       "ma lili Kawawi"
     ],
     "kaunas": [
       "Caunas",
+      "カウナス",
       "Kowno",
       "Kauņa",
       "Cawnas",
@@ -2713,12 +3149,17 @@
       "Kawnas",
       "Kaŭno"
     ],
+    "kawatana": [
+      "川棚温泉駅"
+    ],
     "kawazu": [
+      "河津町",
       "Kawazu Chō"
     ],
     "kefalonia": [
       "Céphalonie",
       "Cefalonia",
+      "ケファロニア島",
       "Kefalinia",
       "Kefalonija",
       "Kefalonya",
@@ -2726,14 +3167,18 @@
       "Zefalonia",
       "Qefalonia",
       "Cephalonia",
-      "Cephallenia"
+      "Cephallenia",
+      "Cifalonia"
     ],
     "keren": [
       "Cheren",
-      "Sanhit"
+      "ケレン",
+      "Kerenas",
+      "Kereno"
     ],
     "key-west": [
       "Cayo Hueso",
+      "キーウェスト",
       "Ki Vestas",
       "Kīvesta",
       "Caio Os",
@@ -2749,14 +3194,18 @@
       "Parc Nacional de Khao Yai",
       "Khao Yai nationalpark",
       "Khao Yain kansallispuisto",
-      "Park Narodowy Khao Yai"
+      "Park Narodowy Khao Yai",
+      "Nacionalni park Khao Jai",
+      "Kau Jajaus nacionalinis parkas"
     ],
     "killarney": [
+      "キラーニー",
       "Kilarnis",
       "Cill Airne",
       "Keeill Airney"
     ],
     "kimotsuki": [
+      "肝付町",
       "Kimotsuki Chō"
     ],
     "kingley-vale": [
@@ -2768,11 +3217,13 @@
       "Parque nacional Cañón de los Reyes",
       "Parco nazionale di Kings Canyon",
       "Parque Nacional de Kings Canyon",
+      "キングズ・キャニオン国立公園",
       "Kings Canyon nationalpark",
       "Kings Canyonin kansallispuisto",
       "Park Narodowy Kings Canyon",
       "Národní park Kings Canyon",
-      "Nacionalni park Kings Canyon"
+      "Nacionalni park Kings Canyon",
+      "Karalių Kanjono nacionalinis parkas"
     ],
     "kintai": [
       "Kinty",
@@ -2780,20 +3231,24 @@
       "Kintā"
     ],
     "kitakata": [
+      "喜多方市",
       "Kitakata-chhī",
       "Kitakata-shi"
     ],
     "kitamoto": [
+      "北本市",
       "Kitamoto-chhī"
     ],
     "ko-pha-ngan": [
       "Ko Pha-ngan",
+      "パンガン島",
       "Koh Phangan",
       "Phangan"
     ],
     "kochi": [
       "Cochin",
       "Cochim",
+      "コーチ",
       "Koczin",
       "Kóčin",
       "Koči",
@@ -2812,6 +3267,7 @@
       "Kopcsány"
     ],
     "koriyama": [
+      "郡山市",
       "Kórijama",
       "Ginqsan Si",
       "Kôriyama-chhī",
@@ -2820,6 +3276,7 @@
     "kos": [
       "Cos",
       "Coo",
+      "コス島",
       "Kosz",
       "İstanköy",
       "Kosas",
@@ -2833,10 +3290,12 @@
       "Osečná"
     ],
     "kotohira": [
+      "琴平町",
       "Kotohira Chō"
     ],
     "kotor": [
       "Cattaro",
+      "コトル",
       "Kotoras",
       "Kotora",
       "Kotorri",
@@ -2844,23 +3303,29 @@
       "Cater",
       "Càtaro"
     ],
+    "kozaki": [
+      "神崎町"
+    ],
     "krakow": [
       "Krakau",
       "Cracovie",
       "Cracovia",
+      "クラクフ",
       "Krakova",
       "Krakov",
       "Krakkó",
       "Krokuva",
       "Krakovia",
       "Kraká",
-      "Krakovi"
+      "Krakovi",
+      "Krakovja"
     ],
     "krasnystaw": [
       "Krasnystavas",
       "Krasnistava"
     ],
     "kremnica": [
+      "クレムニツァ",
       "Körmöcbánya",
       "Cremnicia",
       "Kremnitsa",
@@ -2869,25 +3334,29 @@
     "krka-national-park": [
       "Nationaal park Krka",
       "Nationalpark Krka",
-      "Parc national de Krka",
+      "Parc national de la Krka",
       "Parque nacional Krka",
       "Parco nazionale della Cherca",
       "Parc Nacional de Krka",
       "Krka Nationalpark",
       "Nationalparken Krka",
       "Krkan kansallispuisto",
-      "Park Narodowy Krka"
+      "Park Narodowy Krka",
+      "Národní park Krka",
+      "Národný park Krka"
     ],
     "ksiaz": [
       "Slot Fürstenstein",
       "Schloss Fürstenstein",
       "Château de Książ",
       "Castello di Książ",
+      "クションシュ城",
       "Castell de Książ",
       "Zamek Książ",
       "Castelul Książ"
     ],
     "kumamoto": [
+      "熊本市",
       "Kumamotas",
       "Kumamoto-chhī",
       "Kumamoto-shi",
@@ -2895,6 +3364,7 @@
       "Yanayin Kumamoto"
     ],
     "kununurra": [
+      "カナナラ",
       "Kananara"
     ],
     "kvam": [
@@ -2905,6 +3375,7 @@
     "kyoto": [
       "Kioto",
       "Quioto",
+      "京都市",
       "Kjóto",
       "Kiotas",
       "Kyotum",
@@ -2912,7 +3383,8 @@
       "Hēancyō",
       "IKyoto",
       "Kiaⁿ-to͘-chhī",
-      "Kijuots"
+      "Kijuots",
+      "Kyuṭu"
     ],
     "kyustendil": [
       "Kjoestendil",
@@ -2930,6 +3402,7 @@
       "Adrada"
     ],
     "la-crosse": [
+      "ラクロス",
       "Lakrosa",
       "La Kross"
     ],
@@ -2938,13 +3411,16 @@
       "LaCrosse"
     ],
     "la-morra": [
+      "ラ・モッラ",
       "Murra",
       "La Mora"
     ],
     "la-palma": [
+      "ラ・パルマ島",
       "Isla de La Palma"
     ],
     "la-salle": [
+      "ラ・サル",
       "Sala",
       "La Sâla"
     ],
@@ -2954,6 +3430,7 @@
       "Jaciment de La Tène"
     ],
     "lafayette-louisiana": [
+      "ラファイエット",
       "Lafajetas"
     ],
     "lake-waikaremoana": [
@@ -2979,6 +3456,7 @@
       "Langwarrin Flora and Fauna reserve"
     ],
     "lansing": [
+      "ランシング",
       "Lansingas",
       "Lansinga",
       "Lansingo",
@@ -2986,6 +3464,7 @@
       "ma tomo Lensin"
     ],
     "lanzarote": [
+      "ランサローテ島",
       "Lansarotė",
       "Insula Lanzarotta",
       "Lanzarote Island"
@@ -2995,6 +3474,7 @@
       "Laorne"
     ],
     "las-vegas": [
+      "ラスベガス",
       "Las Vegasas",
       "Lasvegasa",
       "Campi",
@@ -3005,6 +3485,7 @@
     "lausanne": [
       "Lausana",
       "Losanna",
+      "ローザンヌ",
       "Lozanna",
       "Lozana",
       "Lozan",
@@ -3012,7 +3493,8 @@
       "Laŭzano",
       "Losani",
       "Losena",
-      "Lusana"
+      "Lusana",
+      "Luzan"
     ],
     "le-guerno": [
       "Ar Gwernoù",
@@ -3024,15 +3506,18 @@
     ],
     "leamington-spa": [
       "Leamington Spa",
+      "ロイヤル・レミントン・スパ",
       "Rojal Lemington Spa",
       "Rojallemingtonspā"
     ],
     "lecce": [
+      "レッチェ",
       "Lečė",
       "Lupiae",
       "Lecci"
     ],
     "leeds": [
+      "リーズ",
       "Lidsas",
       "Līdsa",
       "Ledesia",
@@ -3041,7 +3526,11 @@
       "Lungsod ng Leeds",
       "Ritis"
     ],
+    "leesburg": [
+      "リーズバーグ"
+    ],
     "leeuwarden": [
+      "レーワルデン",
       "Ljouwert",
       "Leuvardenas",
       "Leuvardena",
@@ -3052,6 +3541,7 @@
     "leiden": [
       "Leyde",
       "Leida",
+      "ライデン",
       "Lejda",
       "Leidenas",
       "Leidene",
@@ -3059,10 +3549,12 @@
       "Gemeente Leiden",
       "Leidn",
       "Leien",
-      "Leyden"
+      "Leyden",
+      "Leydn"
     ],
     "leipzig": [
       "Lipsia",
+      "ライプツィヒ",
       "Lipsk",
       "Lipsko",
       "Lipcse",
@@ -3071,7 +3563,8 @@
       "Kreisfreie Stadt Leipzig",
       "Lajpcig",
       "Lajpcik",
-      "Leypsiq"
+      "Leypsiq",
+      "Lipekika"
     ],
     "leliceni": [
       "Csíkszentlélek község",
@@ -3084,7 +3577,8 @@
       "Les Clayes sous Bois"
     ],
     "lesaka": [
-      "Lesaca"
+      "Lesaca",
+      "レサカ"
     ],
     "letenye": [
       "Letina",
@@ -3095,19 +3589,23 @@
       "Louvain",
       "Lovaina",
       "Lovanio",
+      "ルーヴェン",
       "Lovaň",
       "Levenas",
       "Lēvena",
       "Lováin",
       "Lovanium",
-      "Leuve"
+      "Leuve",
+      "Loveno"
     ],
     "lewes": [
+      "ルイス",
       "Luisas",
       "Lūisa"
     ],
     "lexington-kentucky": [
       "Lexington",
+      "レキシントン",
       "Lexington i Kentucky",
       "Leksingtonas",
       "Leksingtona",
@@ -3119,6 +3617,7 @@
       "Lexington-Fayette"
     ],
     "lima": [
+      "リマ",
       "Líoma",
       "Liima",
       "Lim",
@@ -3130,10 +3629,12 @@
       "ma tomo Lima"
     ],
     "limmersdorf": [
-      "Thurnau"
+      "Thurnau",
+      "ツルナウ"
     ],
     "lincoln-nebraska": [
       "Lincoln",
+      "リンカーン",
       "Lincoln i Nebraska",
       "Linkolnas",
       "Linkolna",
@@ -3148,14 +3649,17 @@
       "Château de Linderhof",
       "Castello di Linderhof",
       "Palácio de Linderhof",
+      "リンダーホーフ城",
       "Linderhof Slot",
       "Dvorec Linderhof",
       "Linderhof kastély",
       "Castelul Linderhof",
-      "Linderhofo rūmai"
+      "Linderhofo rūmai",
+      "Kastelo Linderhof"
     ],
     "linton-herefordshire": [
       "Herefordshire",
+      "ヘレフォードシャー",
       "Herefordšyras",
       "Herefordšīra",
       "Swydd Henffordd",
@@ -3171,12 +3675,14 @@
       "Lisbonne",
       "Lisboa",
       "Lisbona",
+      "リスボン",
       "Lizbona",
       "Lisabon",
       "Lisszabon",
       "Lisabona",
       "Lizbon",
-      "Liospóin"
+      "Liospóin",
+      "Olisipo"
     ],
     "liskiava": [
       "Liszkowo",
@@ -3186,6 +3692,7 @@
       "Lios Mór"
     ],
     "liverpool": [
+      "リヴァプール",
       "Liverpulis",
       "Liverpūle",
       "Learpholl",
@@ -3195,10 +3702,12 @@
       "Liverpolium",
       "Kutha Liverpool",
       "Lerphoyll",
-      "Lerpol"
+      "Lerpol",
+      "Liferpōl"
     ],
     "livorno": [
       "Livourne",
+      "リヴォルノ",
       "Liorna",
       "Livornas",
       "Labro",
@@ -3211,6 +3720,7 @@
     "ljubljana": [
       "Liubliana",
       "Lubiana",
+      "リュブリャナ",
       "Lublana",
       "Lublaň",
       "Liúibleána",
@@ -3218,13 +3728,15 @@
       "Labacum",
       "Jubaljana",
       "Labaceaster",
-      "Laiboch"
+      "Laiboch",
+      "Liublianne"
     ],
     "llanfihangel-nant-melan": [
       "Llanfihangel Nant Melan"
     ],
     "lodz": [
       "Lodz",
+      "ウッチ",
       "Lodzė",
       "Lodza",
       "Lodzh",
@@ -3233,12 +3745,14 @@
       "Lodzo",
       "Luc",
       "Luodzė",
+      "Lūcg",
       "Wuje"
     ],
     "logan-ohio": [
       "Logan"
     ],
     "lohja": [
+      "ロホヤ",
       "Lojo",
       "Lohja linn",
       "Lohj"
@@ -3247,18 +3761,22 @@
       "Londen",
       "Londres",
       "Londra",
+      "ロンドン",
       "Lontoo",
       "Londyn",
       "Londonas",
       "Londona",
       "Londain",
       "Llundain",
-      "Londinium"
+      "Londinium",
+      "ILondon"
     ],
     "long-beach-mississippi": [
-      "Long Beach"
+      "Long Beach",
+      "ロングビーチ"
     ],
     "los-angeles": [
+      "ロサンゼルス",
       "Los Andželas",
       "Losandželosa",
       "Os Ánxeles",
@@ -3268,7 +3786,8 @@
       "Enġelasburg",
       "Las Anjiliiz",
       "Los Anceles",
-      "Los Andželes"
+      "Los Andželes",
+      "Los Andžels"
     ],
     "lough-gur": [
       "Loch Goir",
@@ -3284,13 +3803,20 @@
     "lucca": [
       "Lucques",
       "Luca",
+      "ルッカ",
       "Lukka",
       "Luka",
       "Locca",
       "Luko"
     ],
-    "lulin": [],
+    "lulin": [
+      "Révolte des Lulins",
+      "Revolta de Lulin",
+      "緑林軍",
+      "Khởi nghĩa Lục Lâm"
+    ],
     "lumbini": [
+      "ルンビニ",
       "Lumbinis",
       "Lâm-tỳ-ni",
       "Lumbini sal park",
@@ -3304,15 +3830,18 @@
       "Luxembourg",
       "Luxemburgo",
       "Lussemburgo",
+      "ルクセンブルク市",
       "Ciutat de Luxemburg",
       "Luxembourg by",
       "Luksemburg",
       "Lucemburk",
       "Liuksemburgas",
-      "Luksemburga"
+      "Luksemburga",
+      "Lucsamburg"
     ],
     "lyon": [
       "Lione",
+      "リヨン",
       "Lió",
       "Lionas",
       "Liona",
@@ -3321,12 +3850,15 @@
       "León d'o Roine",
       "Lioni",
       "Liono",
-      "Liun"
+      "Liun",
+      "Liyon"
     ],
     "lytham": [
-      "Lytham St Annes"
+      "Lytham St Annes",
+      "リザム・セント・アンズ"
     ],
     "maastricht": [
+      "マーストリヒト",
       "Mastrichtas",
       "Māstrihta",
       "Traiectum Mosae",
@@ -3336,9 +3868,11 @@
       "Mastriĥto",
       "Mestreech",
       "Màstrit",
-      "Mâstrèct"
+      "Mâstrèct",
+      "Måstraik"
     ],
     "macugnaga": [
+      "マクニャーガ",
       "Macuniaca",
       "Machignaga"
     ],
@@ -3346,15 +3880,18 @@
       "Autonome Region Madeira",
       "Madère",
       "Madera",
+      "マデイラ諸島",
       "Madeira-szigetek",
       "Madeiros autonominis regionas",
       "Maidéara",
       "Rexión Autónoma de Madeira",
       "Madeiraeyjar",
       "Ishujt Madeira",
-      "Madeiraeilande"
+      "Madeiraeilande",
+      "Insulae Materiae"
     ],
     "madrid": [
+      "マドリード",
       "Madryt",
       "Madridas",
       "Madride",
@@ -3364,9 +3901,11 @@
       "Matritum",
       "Ma-te-li",
       "Maadiriidi",
-      "Madri"
+      "Madri",
+      "Madrido"
     ],
     "maebashi": [
+      "前橋市",
       "Maebaši",
       "Maebašis",
       "Maebashi Shi",
@@ -3376,15 +3915,18 @@
       "Magesc"
     ],
     "magliano-in-toscana": [
+      "マリアーノ・イン・トスカーナ",
       "Magliano in Toscana vald",
       "Manlianum",
       "Magliano sa Toscana",
       "Maglianu n Tuscana"
     ],
     "maibara": [
+      "米原市",
       "Maibara-chhī"
     ],
     "maidstone": [
+      "メードストン",
       "Meidstonas",
       "Meidstona",
       "Meydston"
@@ -3393,6 +3935,7 @@
       "Île de Mainau",
       "Isola di Mainau",
       "Ilha Mainau",
+      "マイナウ島",
       "Mainava",
       "Ynys Mainau",
       "Maineän"
@@ -3404,6 +3947,7 @@
       "Malatski"
     ],
     "malaga": [
+      "マラガ",
       "Malaca",
       "Malago",
       "Malaqa",
@@ -3412,6 +3956,7 @@
     "mallorca": [
       "Majorque",
       "Maiorca",
+      "マヨルカ島",
       "Majorka",
       "Malorka",
       "Maljorka",
@@ -3419,15 +3964,21 @@
       "Maillorque",
       "Maiorche",
       "Majorca",
-      "Majorko"
+      "Majorko",
+      "Malhòrca"
     ],
     "malmo": [
+      "マルメ",
       "Malmė",
       "Malmogia",
       "Malmjo"
     ],
+    "malsfeld": [
+      "マールスフェルト"
+    ],
     "malta": [
       "Malte",
+      "マルタ",
       "Melita",
       "IMalitha",
       "IMalta",
@@ -3436,7 +3987,8 @@
       "Male",
       "Malita",
       "Malt",
-      "Maltae"
+      "Maltae",
+      "Maltakondre"
     ],
     "mamhilad": [
       "Mamheilad"
@@ -3445,12 +3997,14 @@
       "Manahan"
     ],
     "manchester": [
+      "マンチェスター",
       "Mančesteris",
       "Mančestra",
       "Manchain",
       "Manceinion",
       "Mançester",
       "Mancunium",
+      "City of Manchester",
       "Mameceaster",
       "Manchuin",
       "Manchêtre",
@@ -3459,42 +4013,55 @@
     "mangaluru": [
       "Mangalore",
       "Mangalor",
+      "マンガルール",
       "Mangalúr",
       "Mangaloro",
       "Manqalur"
     ],
     "martina-franca": [
+      "マルティーナ・フランカ",
       "Martina Franka",
       "Martina",
       "Martina Franghe"
     ],
     "martinique": [
-      "Le Prêcheur",
-      "Le Precheur",
       "Martinica",
+      "マルティニーク",
+      "Martynika",
       "Martinik",
-      "Madinina"
+      "Martinika",
+      "Martinîc",
+      "Departement Martinique",
+      "Maatiniik",
+      "Madinina",
+      "Maritike",
+      "Martinike",
+      "Martinikeän"
     ],
     "martinsville-new-jersey": [
       "Martinsville"
     ],
     "matera": [
+      "マテーラ",
       "Mathera",
       "Matere",
       "Matero",
       "Matêa"
     ],
     "matsumae": [
+      "松前町",
       "Macumae",
       "Matsumae-chō"
     ],
     "maui": [
+      "マウイ島",
       "ma lili Mawi"
     ],
     "meares-island": [
       "Isola Meares"
     ],
     "melbourne": [
+      "メルボルン",
       "Melburnas",
       "Melburna",
       "Melburni",
@@ -3504,7 +4071,8 @@
       "Melben",
       "Melbon",
       "Melborns",
-      "Melburn"
+      "Melburn",
+      "Melburno"
     ],
     "melykut": [
       "Milkut"
@@ -3512,6 +4080,7 @@
     "menorca": [
       "Minorque",
       "Minorca",
+      "メノルカ島",
       "Minorka",
       "Menorka",
       "Mionarca",
@@ -3521,6 +4090,7 @@
     "messina": [
       "Messine",
       "Mesina",
+      "メッシーナ",
       "Mesyna",
       "Messana",
       "Mecina",
@@ -3535,15 +4105,18 @@
       "Ciudad de México",
       "Città del Messico",
       "Cidade do México",
+      "メキシコシティ",
       "Ciutat de Mèxic",
       "Mexico by",
       "Meksyk",
-      "Mexiko"
+      "Mexiko",
+      "Mexikóváros"
     ],
     "meycauayan": [
       "Mecabayan"
     ],
     "miami": [
+      "マイアミ",
       "Majamis",
       "Maiami",
       "Miamia",
@@ -3562,7 +4135,7 @@
       "Mizëzdroje"
     ],
     "miharu": [
-      "Miharu",
+      "三春町",
       "Miharu Machi"
     ],
     "milan": [
@@ -3570,22 +4143,26 @@
       "Mailand",
       "Milano",
       "Milão",
+      "ミラノ",
       "Milà",
       "Mediolan",
       "Milanas",
       "Milāna",
       "Mediolanum",
-      "Megelan"
+      "Megelan",
+      "Meláne"
     ],
     "millena": [
       "Villeneta"
     ],
     "milton-keynes": [
+      "ミルトン・キーンズ",
       "Milton Keinsas",
       "Miltonkīnza",
       "Milton-Kins"
     ],
     "milwaukee": [
+      "ミルウォーキー",
       "Milvokis",
       "Milvoki",
       "Milvauchia",
@@ -3600,15 +4177,19 @@
       "Montañas Akaishi",
       "Monti Akaishi",
       "Montanhas de Akaishi",
+      "赤石山脈",
       "Muntanyes Akaishi",
       "Akaishibergen",
       "Góry Akaishi",
-      "Akaišio kalnai"
+      "Akaišio kalnai",
+      "Pegunungan Akaishi"
     ],
     "minamiaso": [
+      "南阿蘇村",
       "Minamiaso-mura"
     ],
     "minneapolis": [
+      "ミネアポリス",
       "Mineapolis",
       "Mineapolisa",
       "Mineapoli",
@@ -3621,10 +4202,12 @@
       "Minobu-chō"
     ],
     "mirano": [
+      "ミラーノ",
       "Miranum",
       "Miran"
     ],
     "mito": [
+      "水戸市",
       "Mito-chhī",
       "Mito-shi",
       "Mito-sṳ"
@@ -3634,14 +4217,17 @@
       "Préfecture de Miyazaki",
       "Prefectura de Miyazaki",
       "Prefettura di Miyazaki",
+      "宮崎県",
       "Miyazaki prefektur",
       "Miyazakin prefektuuri",
       "Prefektura Miyazaki",
       "Prefektura Mijazaki",
       "Mijazaki",
-      "Mijazaki prefektúra"
+      "Mijazaki prefektúra",
+      "Prefectura Miyazaki"
     ],
     "mobile": [
+      "モービル",
       "Mobile i Alabama",
       "Mobilis",
       "Mobila",
@@ -3649,6 +4235,7 @@
     ],
     "modena": [
       "Modène",
+      "モデナ",
       "Mutina",
       "Modeno",
       "Mòdna"
@@ -3665,11 +4252,13 @@
     ],
     "monterey": [
       "Monterrey",
+      "モントレー",
       "Monterėjus",
       "County Monterey",
       "Monterej"
     ],
     "montreal": [
+      "モントリオール",
       "Monrealis",
       "Monreāla",
       "Montreali",
@@ -3679,14 +4268,16 @@
       "Mont-reyal",
       "Monteal",
       "Montrealo",
-      "Moriak"
+      "Moriak",
+      "Mountriyâo"
     ],
     "morioka": [
+      "盛岡市",
       "Morioka-chhī",
       "Morioka-shi"
     ],
     "motosu": [
-      "Motosu",
+      "本巣市",
       "Motosu-chhī"
     ],
     "mountrath": [
@@ -3695,6 +4286,7 @@
     "mumbai": [
       "Bombay",
       "Bombaim",
+      "ムンバイ",
       "Bombai",
       "Mumbaj",
       "Bombaj",
@@ -3702,19 +4294,22 @@
       "Mumbaja",
       "Bůmbaj",
       "Dakbayan sa Bombay",
-      "Modorbyht"
+      "Modorbyht",
+      "Mubai"
     ],
     "munich": [
       "München",
       "Monaco di Baviera",
       "Munique",
+      "ミュンヘン",
       "Múnic",
       "Monachium",
       "Mnichov",
       "Münih",
       "Miunchenas",
       "Minhene",
-      "Mynihu"
+      "Mynihu",
+      "Monacum"
     ],
     "munsterland": [
       "Regierungsbezirk Münster",
@@ -3722,11 +4317,13 @@
       "Región de Münster",
       "Distretto governativo di Münster",
       "Münster",
+      "ミュンスター行政管区",
       "Münsterin hallintopiiri",
       "Rejencja Münster",
       "Vládní obvod Münster",
       "Münsteri ringkond",
-      "Provincia Monasterium"
+      "Provincia Monasterium",
+      "Distriktaro Monastero"
     ],
     "muxika": [
       "Múgica"
@@ -3736,6 +4333,7 @@
       "Mijava"
     ],
     "nagano": [
+      "長野市",
       "Naganas",
       "Lungsod ng Nagano",
       "Nagano Shi",
@@ -3743,6 +4341,7 @@
       "Naqano"
     ],
     "nagasaki": [
+      "長崎市",
       "Nagaszaki",
       "Nagasakis",
       "Nagasacum",
@@ -3753,14 +4352,17 @@
       "Naqasaki"
     ],
     "nagi": [
+      "奈義町",
       "Nagi-chō"
     ],
     "nago": [
+      "名護市",
       "Nago Shi",
       "Nago-chhī"
     ],
     "nagoya": [
       "Nagoia",
+      "名古屋市",
       "Nagoja",
       "INagoya",
       "Nagoi",
@@ -3769,9 +4371,11 @@
       "Nagoya-shi",
       "Nagoya-sṳ",
       "Nakoia",
-      "Naqoya"
+      "Naqoya",
+      "ma tomo Nakoja"
     ],
     "nairobi": [
+      "ナイロビ",
       "Nairobis",
       "Nairobia",
       "Na-low-pi",
@@ -3781,21 +4385,25 @@
       "Nayiiroobii",
       "Nayrobi",
       "Nayroobi",
-      "Nayrubi"
+      "Nayrubi",
+      "Naywobi"
     ],
     "nanjing": [
       "Nankin",
       "Nanchino",
       "Nanquim",
+      "南京市",
       "Nanquín",
       "Nanking",
       "Nankinas",
       "Naņdzjina",
       "Nanjing Shi",
       "Nankeen",
-      "Nam Kinh"
+      "Nam Kinh",
+      "Nanchinum"
     ],
     "nantes": [
+      "ナント",
       "Nantas",
       "Nante",
       "Naoned",
@@ -3810,14 +4418,17 @@
       "Neapel",
       "Nápoles",
       "Napoli",
+      "ナポリ",
       "Nàpols",
       "Neapol",
       "Neapelj",
       "Napulj",
       "Nápoly",
-      "Neapolis"
+      "Neapolis",
+      "Neapole"
     ],
     "nara": [
+      "奈良市",
       "Lungsod ng Nara",
       "Nai-liòng-sṳ",
       "Nara-chhī",
@@ -3825,9 +4436,11 @@
       "ma tomo Nala"
     ],
     "narita": [
+      "成田市",
       "Narita-chhī"
     ],
     "nashville": [
+      "ナッシュビル",
       "Našvilis",
       "Našvila",
       "Nasburgum",
@@ -3847,14 +4460,20 @@
       "Kirchenschiff",
       "Nef",
       "Navata",
+      "身廊",
       "Nau",
       "Kirkeskib",
       "Skepp",
       "Kyrkjeskip",
       "Laiva",
-      "Nawa"
+      "Nawa",
+      "Loď"
+    ],
+    "neudrossenfeld": [
+      "ノイドロッセンフェルト"
     ],
     "neuenrade": [
+      "ノイエンラーデ",
       "Niggenroe"
     ],
     "nevern": [
@@ -3862,6 +4481,7 @@
     ],
     "new-forest": [
       "Nationaal park New Forest",
+      "ニュー・フォレスト",
       "Park Kenedhlek Koswik Nowydh",
       "Wana Anyar"
     ],
@@ -3869,29 +4489,34 @@
       "La Nouvelle-Orléans",
       "Nueva Orleans",
       "Nova Orleães",
+      "ニューオーリンズ",
       "Nova Orleans",
       "Nowy Orlean",
       "Naujasis Orleanas",
       "Ņūorleāna",
       "Nova Aurelia",
       "Bag-ong Orleans",
-      "Niej-Orleans"
+      "Niej-Orleans",
+      "Niwēorlēanas"
     ],
     "new-york": [
       "New York City",
       "Nueva York",
       "Nova Iorque",
+      "ニューヨーク",
       "Nova York",
       "New York by",
       "Nowy Jork",
       "Niujorkas",
       "Ņujorka",
       "Nua-Eabhrac",
-      "Dinas Efrog Newydd"
+      "Dinas Efrog Newydd",
+      "New York-borg"
     ],
     "nice": [
       "Nizza",
       "Niza",
+      "ニース",
       "Niça",
       "Nicea",
       "Nisa",
@@ -3899,13 +4524,19 @@
       "Nicc",
       "Nico",
       "Nis",
-      "Nissa"
+      "Nissa",
+      "Nissa Marìtima"
     ],
     "nichinan-tottori": [
       "Nichinan",
+      "日南町",
       "Nichinan Chō"
     ],
+    "niedenstein": [
+      "ニーデンシュタイン"
+    ],
     "nihonmatsu": [
+      "二本松市",
       "Nihommatsu",
       "Nihonmacu",
       "Nihonmatsu Shi",
@@ -3914,20 +4545,24 @@
     "nijmegen": [
       "Nimègue",
       "Nimega",
+      "ナイメーヘン",
       "Neimegenas",
       "Neimegena",
       "Noviomagus Batavorum",
       "Gemeen Nimwaege",
       "Gemeente Nijmegen",
-      "Neymeqen",
+      "Neymegen",
       "Nimego",
-      "Nimwaege"
+      "Nimwaege",
+      "Nimwege"
     ],
     "nikaho": [
+      "にかほ市",
       "Nikaho-chhī",
       "Nikaho-shi"
     ],
     "nishio": [
+      "西尾市",
       "Nišio",
       "Nisio-chhī"
     ],
@@ -3942,28 +4577,33 @@
       "Isla Norfolk",
       "Isola Norfolk",
       "Ilha Norfolque",
+      "ノーフォーク島",
       "Illa Norfolk",
       "Norfolkön",
       "Norfolkinsaari",
-      "Norfolkov ostrov"
+      "Norfolkov ostrov",
+      "Norfolk-sziget"
     ],
     "north-berwick": [
       "Bearaig a Tuath",
       "North Berrick"
     ],
     "norwich": [
+      "ノリッジ",
       "Noridžas",
       "Noridža",
       "Nordovicum",
       "Noric"
     ],
     "noto": [
+      "ノート",
       "Nuotu",
       "Notas",
       "Netum",
       "Notu"
     ],
     "nottingham": [
+      "ノッティンガム",
       "Notingamas",
       "Notingema",
       "Nottinghamia",
@@ -3973,12 +4613,14 @@
       "Snotingahām"
     ],
     "novi-ligure": [
+      "ノーヴィ・リーグレ",
       "Novae",
       "Neuve",
       "Novi Liguri",
       "Növe"
     ],
     "numata": [
+      "沼田市",
       "Numata-chhī"
     ],
     "nuremberg": [
@@ -3986,29 +4628,36 @@
       "Nürnberg",
       "Norimberga",
       "Nuremberga",
+      "ニュルンベルク",
       "Norymberga",
       "Norimberk",
       "Norimberg",
       "Niurnbergas",
       "Nirnberga",
-      "Nurenberg"
+      "Nurenberg",
+      "Nyrëmberg"
     ],
     "nyingchi": [
       "Nyingtri",
       "Linzhi",
       "Prefettura di Nyingchi",
+      "ニンティ市",
       "Ňingthri",
       "Nyingcsi",
       "Njingči prefektūra",
       "Nyingchi prefektura",
       "Njinĉi",
       "Nyingchi Chhī",
-      "Nyingchi Prefecture"
+      "Nyingchi Prefecture",
+      "Nyingchi-sṳ"
     ],
     "oahu": [
+      "Oʻahu",
+      "オアフ島",
       "ma lili Owaju"
     ],
     "oakland": [
+      "オークランド",
       "Oakland i California",
       "Oklandas",
       "Oklenda",
@@ -4017,6 +4666,7 @@
       "Ōkerana"
     ],
     "oakville": [
+      "オークビル",
       "Oakville i Ontario"
     ],
     "oberndorf-bei-salzburg": [
@@ -4024,22 +4674,26 @@
       "Owerndorf ba Såizburg"
     ],
     "odawara": [
+      "小田原市",
       "Odavara",
       "Odawara-chhī",
       "Odaŭara"
     ],
     "ofunato": [
+      "大船渡市",
       "Ofunatas",
       "Ôhunato-chhī",
       "Ōfunato-shi"
     ],
     "ogi": [
+      "小城市",
       "Ogi-chhī",
       "Ogi-shi",
       "Ogi-sṳ",
       "Oqi"
     ],
     "oguni": [
+      "小国町",
       "Oguni Machi"
     ],
     "oisterwijk": [
@@ -4047,13 +4701,21 @@
       "Oisterwiek"
     ],
     "okinawa": [
-      "Naha",
-      "Okinawa Honto",
       "Okinawa Hontō",
-      "Okinawa-jima",
-      "Uchinaa"
+      "Île Okinawa",
+      "Isla de Okinawa",
+      "Isola di Okinawa",
+      "Ilha de Okinawa",
+      "沖縄本島",
+      "Illa d'Okinawa",
+      "Okinava",
+      "Insula Okinawa",
+      "Okinavos sala",
+      "Ynys Okinawa",
+      "Illa de Okinawa"
     ],
     "oklahoma-city": [
+      "オクラホマシティ",
       "Oklahoma Sitis",
       "Oklahomasitija",
       "Cathair Oklahoma",
@@ -4063,13 +4725,16 @@
       "Bandar Raya Oklahoma",
       "Thành phố Oklahoma",
       "Oklahomapolis",
-      "Cita Oklahoma"
+      "Cita Oklahoma",
+      "Kutha Oklahoma"
     ],
     "okuizumo": [
+      "奥出雲町",
       "Okuizumo Chō"
     ],
     "omishima": [
       "Isla Ōmi",
+      "大三島",
       "Ōmi Shima"
     ],
     "ondategi": [
@@ -4086,14 +4751,20 @@
       "Sabionsell"
     ],
     "orlando": [
+      "オーランド",
       "Orlando i Florida",
       "Orlandas",
       "Urlànd"
     ],
+    "ormond-beach": [
+      "オーモンドビーチ"
+    ],
     "oroville": [
+      "オーロビル",
       "Orovill"
     ],
     "osaka": [
+      "大阪市",
       "Oszaka",
       "Ósaca",
       "Ozaca",
@@ -4103,9 +4774,11 @@
       "Thai-fán-sṳ",
       "Tāi-pán-chhī",
       "Uśàka",
-      "ma tomo Osaka"
+      "ma tomo Osaka",
+      "Ōsaka-shi"
     ],
     "oslo": [
+      "オスロ",
       "Oslas",
       "Osloa",
       "Aw-s-lu",
@@ -4115,29 +4788,36 @@
       "Uoslos",
       "Uslu",
       "ma tomo Usilu",
-      "Ōhoro"
+      "Ōhoro",
+      "Ōslēah"
     ],
     "oss": [
+      "オス",
       "Oss i Nederland",
       "Osas",
       "Gemeente Oss"
     ],
     "ota": [
+      "太田市",
       "Ôta-chhī",
       "Ōta-shi"
     ],
     "otama": [
+      "大玉村",
       "Ōtama-mura"
     ],
     "otoyo": [
+      "大豊町",
       "Ōtoyo Chō"
     ],
     "otsu": [
+      "大津市",
       "Ócu",
       "Ôtu-chhī",
       "Ōtsu-shi"
     ],
     "ottawa": [
+      "オタワ",
       "Otava",
       "Ottavia",
       "Otavo",
@@ -4153,11 +4833,13 @@
       "Owrtyn"
     ],
     "oxford": [
+      "オックスフォード",
       "Oksford",
       "Oksfordas",
       "Oksforda",
       "Rhydychen",
       "Oxonia",
+      "City of Oxford",
       "Oksfordo",
       "Oksfuords",
       "Oxnaford",
@@ -4165,11 +4847,13 @@
       "ma tomo Opo"
     ],
     "oyodo": [
+      "大淀町",
       "Ōyodo-chō"
     ],
     "padua": [
       "Padoue",
       "Padova",
+      "パドヴァ",
       "Padwa",
       "Paduja",
       "Patavium",
@@ -4177,24 +4861,31 @@
       "Padove",
       "Padovo",
       "Padue",
-      "Padui"
+      "Padui",
+      "Paduya"
+    ],
+    "painswick": [
+      "ペインスウィック"
     ],
     "pajuris": [
       "Pojurze",
       "Pajūre"
     ],
     "palagiano": [
+      "パラジャーノ",
       "Palatianus",
       "Palagianu",
       "Palasciane"
     ],
     "palazzolo-acreide": [
+      "パラッツォーロ・アクレイデ",
       "Palacolo Akreidė",
       "Palatiolum",
       "Palazzolu Acrèidi"
     ],
     "palermo": [
       "Palerme",
+      "パレルモ",
       "Palerm",
       "Palermas",
       "Panormus",
@@ -4202,26 +4893,31 @@
       "Palèrum"
     ],
     "palm-beach": [
-      "Palm Beach, Florida"
+      "パームビーチ",
+      "Palmbīča"
     ],
     "palma-de-mallorca": [
       "Palma",
       "Palma di Maiorca",
       "Palma de Maiorca",
+      "パルマ・デ・マヨルカ",
       "Palma på Mallorca",
       "Maljorkos Palma",
       "Palma de Majorka",
       "Palma de Majorca",
       "Palma de Majorko",
       "Palma de Mayorka",
-      "Palma di Majorca"
+      "Palma di Majorca",
+      "Palma ëd Majòrca"
     ],
     "palo-alto": [
+      "パロアルト",
       "Palo Altas",
       "Paloalto"
     ],
     "pamplona": [
       "Pampelune",
+      "パンプローナ",
       "Pampeluna",
       "Iruñea",
       "Pompelo",
@@ -4232,6 +4928,7 @@
     "paris": [
       "Parijs",
       "Parigi",
+      "パリ",
       "Pariisi",
       "Paryż",
       "Paříž",
@@ -4239,15 +4936,18 @@
       "Paryžius",
       "Parīze",
       "Pariis",
-      "Páras"
+      "Páras",
+      "Parisi"
     ],
     "parma": [
       "Parme",
+      "パルマ",
       "Parm",
       "Parmo"
     ],
     "paros": [
       "Paro",
+      "パロス島",
       "Par",
       "Párosz",
       "Berre",
@@ -4260,6 +4960,9 @@
       "Manghenpass",
       "Manghenpasset"
     ],
+    "pelham": [
+      "ペルハム"
+    ],
     "pennant-melangell": [
       "Saint Melangell’s Church",
       "Église Sainte-Melangell",
@@ -4270,6 +4973,7 @@
       "Pèrôges"
     ],
     "perth": [
+      "パース",
       "Pertas",
       "Pērta",
       "Perthia",
@@ -4279,10 +4983,12 @@
       "Peraha",
       "Pert",
       "Perto",
-      "Perts"
+      "Perts",
+      "Pet"
     ],
     "perugia": [
       "Pérouse",
+      "ペルージャ",
       "Perusa",
       "Perudža",
       "Peruxhia",
@@ -4291,7 +4997,8 @@
       "Perosa",
       "Peruca",
       "Perugge",
-      "Peruggia"
+      "Peruggia",
+      "Perugje"
     ],
     "perusic": [
       "Gmina Perušić",
@@ -4299,6 +5006,7 @@
       "Perušičius"
     ],
     "peterborough": [
+      "ピーターバラ",
       "Piterboras",
       "Pīterboro",
       "Petroburgum"
@@ -4306,6 +5014,7 @@
     "philadelphia": [
       "Philadelphie",
       "Filadelfia",
+      "フィラデルフィア",
       "Filadelfie",
       "Filadelfija",
       "Filideilfia",
@@ -4313,13 +5022,15 @@
       "Filadelfi",
       "Filadelfijo",
       "Filadelfio",
-      "Filadelfiya"
+      "Filadelfiya",
+      "Filadélfiye"
     ],
     "pianello": [
       "U Pianellu"
     ],
     "pisa": [
       "Pise",
+      "ピサ",
       "Piza",
       "Pisae",
       "Lungsod ng Pisa",
@@ -4330,6 +5041,7 @@
       "Puszcza Piska"
     ],
     "pittsburgh": [
+      "ピッツバーグ",
       "Pitsbergas",
       "Pitsburga",
       "Pittsburgum",
@@ -4342,10 +5054,12 @@
       "ma tomo Pipe"
     ],
     "plunge": [
+      "プルンゲ",
       "Plongė",
       "Pluñhi"
     ],
     "poggio-renatico": [
+      "ポッジョ・レナーティコ",
       "Podium Renaticum",
       "Al Puz"
     ],
@@ -4359,17 +5073,23 @@
       "Poleski Park Narodowy",
       "Poleský národní park",
       "Parcul Național Poleski",
-      "Polesės nacionalinis parkas"
+      "Polesės nacionalinis parkas",
+      "Polesie rahvuspark",
+      "Vườn quốc gia Polesie"
     ],
     "portalegre": [
-      "Portus Alacer"
+      "ポルタレグレ",
+      "Portus Alacer",
+      "Portaleqre"
     ],
     "portici": [
+      "ポルティチ",
       "Portičis",
       "Porticus Herculanenses",
       "Puortece"
     ],
     "portland": [
+      "ポートランド",
       "Portland i Oregon",
       "Portlandas",
       "Portlenda",
@@ -4381,15 +5101,18 @@
     ],
     "porto": [
       "Oporto",
+      "ポルト",
       "Portas",
       "Portu",
       "Portus Cale",
+      "Caleport",
       "Oportu"
     ],
     "portumna": [
       "Port Omna"
     ],
     "potsdam": [
+      "ポツダム",
       "Poczdam",
       "Postupim",
       "Potsdamas",
@@ -4404,6 +5127,7 @@
     "poznan": [
       "Posen",
       "Posnânia",
+      "ポズナン",
       "Poznanj",
       "Poznanė",
       "Poznaņa",
@@ -4416,15 +5140,18 @@
       "Praag",
       "Prag",
       "Praga",
+      "プラハ",
       "Praha",
       "IPraha",
       "Parāka",
       "Pi̱rak",
       "Praach",
       "Praghe",
-      "Prago"
+      "Prago",
+      "Prah"
     ],
     "prescott": [
+      "プレスコット",
       "Náshdóí Bikooh"
     ],
     "priekule": [
@@ -4432,11 +5159,13 @@
     ],
     "princeton-new-jersey": [
       "Princeton",
+      "プリンストン",
       "Prinstona",
       "Princetonia",
       "Prinston"
     ],
     "providence": [
+      "プロビデンス",
       "Providensas",
       "Providensa",
       "Providentia",
@@ -4449,12 +5178,14 @@
     ],
     "pula": [
       "Pola",
+      "プーラ",
       "Pulj",
       "Pietas Iulia",
       "Pul"
     ],
     "quebec-city": [
       "Québec",
+      "ケベック・シティー",
       "Ciutat de Quebec",
       "Kvebekas",
       "Kvebeka",
@@ -4463,9 +5194,11 @@
       "Québecborg",
       "Kebeku",
       "Quebecstad",
-      "Kota Quebec"
+      "Kota Quebec",
+      "Bandar Raya Quebec"
     ],
     "quito": [
+      "キト",
       "Kitas",
       "Kito",
       "Kuito",
@@ -4476,12 +5209,14 @@
     ],
     "rab": [
       "Arbe",
+      "ラブ島",
       "Raba",
       "Pulau Rab",
       "Arba",
       "Otok Rab"
     ],
     "radomsko": [
+      "ラドムスコ",
       "Radomskas"
     ],
     "rambynas": [
@@ -4525,12 +5260,14 @@
     "regensburg": [
       "Ratisbonne",
       "Ratisbona",
+      "レーゲンスブルク",
       "Ratyzbona",
       "Řezno",
       "Rėgensburgas",
       "Rēgensburga",
       "Regensburq",
       "Regensbörj",
+      "Regnesburg",
       "Rengschburg",
       "ma tomo Lekenpu"
     ],
@@ -4544,6 +5281,7 @@
     "reykjavik": [
       "Reikiavik",
       "Reiquiavique",
+      "レイキャヴィーク",
       "Reikjavikas",
       "Reikjavika",
       "Réicivíc",
@@ -4551,12 +5289,14 @@
       "Rejkjavik",
       "Reykiavica",
       "Liykeyawiyke",
-      "Reikahiki"
+      "Reikahiki",
+      "Reikiavike"
     ],
     "rhenen": [
       "Gemeente Rhenen"
     ],
     "riga": [
+      "リーガ",
       "Riika",
       "Ryga",
       "Riia",
@@ -4566,9 +5306,11 @@
       "Rig",
       "Rigah",
       "Rigo",
-      "Riqa"
+      "Riqa",
+      "Rīnga"
     ],
     "rio-de-janeiro": [
+      "リオデジャネイロ",
       "Rio de Žaneiras",
       "Riodežaneiro",
       "Río de Xaneiro",
@@ -4578,14 +5320,17 @@
       "Riiyoodee Saanayiroo",
       "Rio d' Janeiro",
       "Rio de Djenero",
-      "Rio de Janeiru"
+      "Rio de Janeiru",
+      "Rio de Janeyro"
     ],
     "ripon": [
+      "リポン",
       "Ripona",
       "Ripum",
       "Hrypum"
     ],
     "riverside": [
+      "リバーサイド",
       "Riverside i California",
       "Riversaidas",
       "Riversaida",
@@ -4599,6 +5344,7 @@
     "rome": [
       "Rom",
       "Roma",
+      "ローマ",
       "Rooma",
       "Rzym",
       "Řím",
@@ -4606,15 +5352,18 @@
       "Rhufain",
       "Erroma",
       "Ruma",
-      "ERoma"
+      "ERoma",
+      "IRoma"
     ],
     "ronda": [
+      "ロンダ",
       "Arunda",
       "Arundo",
       "Rundro"
     ],
     "roosendaal": [
       "Rosendael",
+      "ローゼンダール",
       "Rozendalis",
       "Roosendael",
       "Rôosndoal"
@@ -4623,11 +5372,13 @@
       "Ros Treabhair"
     ],
     "rothenburg-ob-der-tauber": [
+      "ローテンブルク・オプ・デア・タウバー",
       "Rotenburga pie Tauberes"
     ],
     "rotterdam": [
       "Róterdam",
       "Roterdão",
+      "ロッテルダム",
       "Roterdamas",
       "Roterdama",
       "Roterdami",
@@ -4640,6 +5391,7 @@
     "rouen": [
       "Ruan",
       "Ruão",
+      "ルーアン",
       "Ruanas",
       "Ruāna",
       "Rothomagus",
@@ -4647,7 +5399,8 @@
       "Roeaan",
       "Rouan",
       "Rouwan",
-      "Rovan"
+      "Rovan",
+      "Rueno"
     ],
     "rumskulla": [
       "Vimmerby",
@@ -4659,9 +5412,18 @@
       "Comuna Vimmerby",
       "Vimmerby udalerria",
       "Concello de Vimmerby",
-      "Kommun Vimmerby"
+      "Kommun Vimmerby",
+      "Vimmerby Chū-tī-chhī",
+      "Vimmerby Municipality"
+    ],
+    "rungis": [
+      "ランジス"
+    ],
+    "runnymede": [
+      "ラニーミード"
     ],
     "ruvo-di-puglia": [
+      "ルーヴォ・ディ・プーリア",
       "Apulijos Ruvas",
       "Rubi",
       "Ruve de Pugghie",
@@ -4674,6 +5436,7 @@
       "Voere"
     ],
     "sacramento": [
+      "サクラメント",
       "Sakramentas",
       "Sakramento",
       "Sacramentum",
@@ -4684,31 +5447,37 @@
       "ma tomo Sakamento"
     ],
     "sakegawa": [
+      "鮭川村",
       "Sakegava",
       "Sakekawa-mura"
     ],
     "sakurai": [
+      "桜井市",
       "Sakurai-chhī",
       "Sakurai-shi"
     ],
     "salamanca": [
       "Salamanque",
+      "サラマンカ",
       "Salamanka",
       "Salmantica",
       "Salamanko"
     ],
     "salem-massachusetts": [
+      "セイラム",
       "Seilema",
       "Sejlem"
     ],
     "salem-oregon": [
       "Salem",
+      "セイラム",
       "Seilemas",
       "Seilema",
       "Salems",
       "Sejlem"
     ],
     "salt-lake-city": [
+      "ソルトレイクシティ",
       "Solt Leik Sitis",
       "Soltleiksitija",
       "Cathair Salt Lake",
@@ -4718,24 +5487,28 @@
       "Urbs Lacus Salsi",
       "Lungsod ng Salt Lake",
       "Sallaga Urbo",
-      "Sealtmeresburg"
+      "Sealtmeresburg",
+      "Solt Leik Sėtis"
     ],
     "salzburg": [
       "Salzbourg",
       "Salzburgo",
       "Salisburgo",
+      "ザルツブルク",
       "Salcburk",
       "Zalcburgas",
       "Zalcburga",
       "Salcburgu",
       "Salisburgum",
       "Salcburgo",
-      "Salcepaw"
+      "Salcepaw",
+      "Salisborgh"
     ],
     "samoens": [
       "Samoentium"
     ],
     "san-antonio": [
+      "サンアントニオ",
       "San Antonijus",
       "Sanantonio",
       "Antoniopolis",
@@ -4745,6 +5518,7 @@
       "Sant Antóni"
     ],
     "san-diego": [
+      "サンディエゴ",
       "San Diegas",
       "Sandjego",
       "Didacopolis",
@@ -4757,6 +5531,7 @@
     ],
     "san-francisco": [
       "São Francisco",
+      "サンフランシスコ",
       "San Fransiskas",
       "Sanfrancisko",
       "San Frantzisko",
@@ -4765,9 +5540,11 @@
       "Gô-gĭng-săng",
       "Hana Panahiko",
       "Kapalakiko",
-      "Khiu-kîm-sân"
+      "Khiu-kîm-sân",
+      "Kū-kim-soaⁿ"
     ],
     "san-jose": [
+      "サンノゼ",
       "San Jose i California",
       "San Chozė",
       "Sanhosē",
@@ -4780,16 +5557,19 @@
       "Tólą́ Nihiníyíní"
     ],
     "san-pietro-in-amantea": [
+      "サン・ピエトロ・イン・アマンテーア",
       "Fanum Sancti Petri in Amantia",
       "San Pitre in Amantea",
       "Santu Pietru de la Mantia"
     ],
     "san-quirico-d-orcia": [
+      "サン・クイーリコ・ドルチャ",
       "Sanctus Quiricus in Nosenna",
       "San Quiricu d'Orcia"
     ],
     "sankt-vith": [
       "Saint-Vith",
+      "ザンクト・フィート",
       "Sankt-Vith",
       "St. Vith",
       "Sankt Väit",
@@ -4797,22 +5577,26 @@
     ],
     "sanremo": [
       "San Remo",
+      "サンレーモ",
       "Sanremas",
       "Villa Matutiae",
       "Sanremu",
       "Sant Rémol"
     ],
     "santa-barbara": [
+      "サンタバーバラ",
       "Santabarbara",
       "Barbaropolis",
       "County Santa Barbara"
     ],
     "santa-cruz": [
+      "サンタクルーズ",
       "Santakrūza",
       "County Santa Cruz",
       "Santa Kruz"
     ],
     "santa-cruz-de-tenerife": [
+      "サンタ・クルス・デ・テネリフェ",
       "Tenerifės Santa Krusas",
       "Santakrusa de Tenerife",
       "Santa Cruz Tenerifekoa",
@@ -4823,6 +5607,7 @@
       "Santa-Krus-de-Tenerife"
     ],
     "santa-fe": [
+      "サンタフェ",
       "Santafē",
       "Sancta Fides",
       "Hāleġelēafa",
@@ -4834,12 +5619,14 @@
       "Opština Santa María del Tule"
     ],
     "santalfio": [
+      "サンタルフィオ",
       "Fanum Sancti Alphii ad Varam",
       "Sand'Alfio",
       "Sant'Arfiu"
     ],
     "sao-paulo": [
       "San Paolo",
+      "サンパウロ",
       "San Paulas",
       "Sanpaulu",
       "Paulopolis",
@@ -4848,9 +5635,11 @@
       "San Paulos",
       "San Paulu",
       "San Paulu dû Brasili",
-      "San Pauluw"
+      "San Pauluw",
+      "San Pawlo"
     ],
     "sapporo": [
+      "札幌市",
       "Saporo",
       "Szapporo",
       "Saporas",
@@ -4862,6 +5651,7 @@
       "ma tomo Sapolo"
     ],
     "sarcedo": [
+      "サルチェード",
       "Sarcetum"
     ],
     "sardinia": [
@@ -4871,16 +5661,20 @@
       "Cerdeña",
       "Sardegna",
       "Sardenha",
+      "サルデーニャ",
       "Sardenya",
       "Sardinien",
       "Sardinian alue",
-      "Sardynia"
+      "Sardynia",
+      "Sardinija"
     ],
     "saulkrasti": [
+      "サウルクラスチ",
       "Saulkrastai",
       "Saulkrastē"
     ],
     "savannah": [
+      "サバンナ",
       "Savana",
       "Savanna"
     ],
@@ -4890,9 +5684,17 @@
       "Savernake-arbaro"
     ],
     "scarborough": [
+      "スカーブラ",
       "Skarboras",
       "Skārboro",
       "Scarburgum"
+    ],
+    "scheessel": [
+      "Scheeßel",
+      "シェーセル"
+    ],
+    "schenklengsfeld": [
+      "シェンクレングスフェルト"
     ],
     "schlettau": [
       "Šletava"
@@ -4905,11 +5707,13 @@
       "Skono"
     ],
     "scottsdale": [
+      "スコッツデール",
       "Skotsdeilis",
       "Skotsdeila",
       "Forrotenhēg"
     ],
     "seattle": [
+      "シアトル",
       "Sietlas",
       "Sietla",
       "Siatëll",
@@ -4919,10 +5723,15 @@
       "Siatli",
       "Sietl",
       "Siyaatil",
-      "Séatl"
+      "Séatl",
+      "Sīatl"
+    ],
+    "sedona": [
+      "セドナ"
     ],
     "segovia": [
       "Ségovie",
+      "セゴビア",
       "Segowia",
       "Segovija",
       "Segovio",
@@ -4948,6 +5757,7 @@
     "seoul": [
       "Seoel",
       "Seúl",
+      "ソウル特別市",
       "Soul",
       "Szöul",
       "Seulas",
@@ -4955,6 +5765,7 @@
       "Súl",
       "Seuli",
       "Seulum",
+      "ESeoul",
       "Houra"
     ],
     "sequoia-national-park": [
@@ -4962,18 +5773,22 @@
       "Parque nacional de las Secuoyas",
       "Parco nazionale di Sequoia",
       "Parque Nacional da Sequoia",
+      "セコイア国立公園",
       "Parc Nacional Sequoia",
       "Sequoia nationalpark",
       "Sequoian kansallispuisto",
       "Park Narodowy Sekwoi",
       "Národní park Sequoia",
-      "Národný park Sequoia"
+      "Národný park Sequoia",
+      "Nacionalni park Sequoia"
     ],
     "serra-san-bruno": [
+      "セッラ・サン・ブルーノ",
       "Serra Sancti Brunonis",
       "Serra San Brunu"
     ],
     "setubal": [
+      "セトゥーバル",
       "Setubalis",
       "Setubala",
       "Caetobriga",
@@ -4983,16 +5798,19 @@
       "Sevilla",
       "Siviglia",
       "Sevilha",
+      "セビリア",
       "Sewilla",
       "Sevilija",
       "Sevilja",
       "Sivilja",
       "Hispalis",
       "Sebilha",
-      "Seviggia"
+      "Seviggia",
+      "Sevija"
     ],
     "shanghai": [
       "Xangai",
+      "上海市",
       "Szanghaj",
       "Šanghaj",
       "Šangaj",
@@ -5001,9 +5819,11 @@
       "Šanhaja",
       "Sjanghaí",
       "Shangai",
-      "Thượng Hải"
+      "Thượng Hải",
+      "Sciamhaevum"
     ],
     "sheffield": [
+      "シェフィールド",
       "Šefildas",
       "Šefīlda",
       "Sefelda",
@@ -5011,18 +5831,28 @@
       "Şeffild"
     ],
     "shikokuchuo": [
+      "四国中央市",
       "Shikoku-chūō Shi",
       "Sikokuchuo",
       "Sikokutyûô-chhī"
     ],
     "shimizu": [
-      "Shimizu-ku"
+      "Shimizu-ku",
+      "清水区"
     ],
     "shingu": [
+      "新宮市",
       "Singû-chhī"
     ],
+    "shinkamigoto": [
+      "新上五島町"
+    ],
     "shiwa": [
+      "紫波町",
       "Shiwa-chō"
+    ],
+    "shokawa": [
+      "ショウカワ・イコイ"
     ],
     "sila": [
       "Nationaal park Sila",
@@ -5034,9 +5864,12 @@
       "Park Narodowy Sila",
       "Národní park Sila",
       "Národný park Sila",
-      "Sila Nemzeti Park"
+      "Sila Nemzeti Park",
+      "Silos nacionalinis parkas",
+      "Vườn quốc gia Sila"
     ],
     "silale": [
+      "シラレ",
       "Šėlalė"
     ],
     "siliqua": [
@@ -5048,23 +5881,30 @@
       "Singapur",
       "Singapour",
       "Singapura",
+      "シンガポール",
       "Szingapúr",
       "Singapūras",
       "Singeapór",
       "Singapôr",
       "Singapori",
       "Singapoer",
-      "Hingapoa"
+      "Hingapoa",
+      "ISingapholo"
+    ],
+    "sintra": [
+      "シントラ"
     ],
     "siquijor": [
       "Provincia de Siquijor",
       "Provincia di Siquijor",
+      "シキホル州",
       "Sikichoras",
       "Sikihora",
       "Propinsi Siquijor",
       "Sikijoro"
     ],
     "sittard-geleen": [
+      "シッタート・ヘレーン",
       "Gemeente Sittard-Geleen",
       "Zittert-Gelaen"
     ],
@@ -5073,6 +5913,7 @@
     ],
     "sliven": [
       "Sliwen",
+      "スリヴェン",
       "Szliven",
       "Slivenas",
       "Slivena",
@@ -5087,6 +5928,7 @@
       "Smolian"
     ],
     "sofia": [
+      "ソフィア",
       "Sofie",
       "Sofija",
       "Szófia",
@@ -5096,20 +5938,25 @@
       "Serdica",
       "Sofii",
       "Sofijo",
-      "Sofio"
+      "Sofio",
+      "Sofiya"
     ],
     "solingen": [
+      "ゾーリンゲン",
       "Zolingenas",
       "Zolingene",
       "Salingiacum",
-      "Solich"
+      "Solich",
+      "Zolingen"
     ],
     "soreze": [
+      "ソレーズ",
       "Sorese"
     ],
     "sorrento": [
       "Sorrent",
       "Sorrente",
+      "ソレント",
       "Sorentas",
       "Surrentum",
       "Surrentu",
@@ -5117,11 +5964,13 @@
     ],
     "split": [
       "Spalato",
+      "スプリト",
       "Splitas",
       "Splita",
       "Spalatum"
     ],
     "spokane": [
+      "スポケーン",
       "Spokanas",
       "Spokena",
       "Spocanum",
@@ -5132,20 +5981,24 @@
     "spoleto": [
       "Spolète",
       "Espoleto",
+      "スポレート",
       "Spoletas",
       "Spoletium",
       "Spuletu"
     ],
     "sremski-karlovci": [
+      "スレムスキ・カルロヴツィ",
       "Srijemski Karlovci",
       "Karlóca",
       "Carloviț",
       "Karlofça",
-      "Carolovicia"
+      "Carolovicia",
+      "Sremski Karlovtsi"
     ],
     "st-augustine": [
       "Saint Augustine",
       "San Agustín",
+      "セントオーガスティン",
       "St. Augustine i Florida",
       "Sent Ogastinas",
       "Sentogastina",
@@ -5162,25 +6015,29 @@
       "Saint Louis",
       "Saint-Louis",
       "San Luis",
+      "セントルイス",
       "Sent Luisas",
       "Sentluisa",
       "Urbs Sancti Ludovici",
       "Béésh Názhah",
       "Saint Louis City",
       "Sankta Luiso",
-      "Sent Loisos"
+      "Sent Loisos",
+      "Sent Luis"
     ],
     "st-peter-port": [
       "Saint Peter Port",
       "Saint-Pierre-Port",
       "Porto de São Pedro",
+      "セント・ピーター・ポート",
       "Sent Piter Portas",
       "Sentpīterporta",
       "Puertu San Pedru",
       "Saint Pierre Port",
       "Sanct Petrusport",
       "Sanktapetrurbo",
-      "Senpite minatu"
+      "Senpite minatu",
+      "Sent Piter Port"
     ],
     "stanislaus-national-forest": [
       "Forêt nationale de Stanislaus",
@@ -5192,11 +6049,13 @@
       "Stary Smokovecas"
     ],
     "stelmuze": [
+      "スタルムジェー",
       "Stelmožė"
     ],
     "stockholm": [
       "Estocolmo",
       "Stoccolma",
+      "ストックホルム",
       "Estocolm",
       "Tukholma",
       "Sztokholm",
@@ -5204,12 +6063,18 @@
       "Stokholmas",
       "Stokholma",
       "Stócólm",
-      "Stokkhólmur"
+      "Stokkhólmur",
+      "Stokholmi"
+    ],
+    "stow-on-the-wold": [
+      "ストウ＝オン＝ザ＝ウォルド"
     ],
     "strasbourg": [
       "Straatsburg",
+      "Straßburg",
       "Estrasburgo",
       "Strasburgo",
+      "ストラスブール",
       "Estrasburg",
       "Strasburg",
       "Štrasburk",
@@ -5225,6 +6090,7 @@
       "Abati Ystrad Fflur"
     ],
     "stratford-upon-avon": [
+      "ストラトフォード＝アポン＝エイヴォン",
       "Stratford nad Avonou",
       "Stratfordas prie Eivono",
       "Stretforda pie Eivonas",
@@ -5237,6 +6103,7 @@
     "stuttgart": [
       "Stoccarda",
       "Estugarda",
+      "シュトゥットガルト",
       "Štutgartas",
       "Štutgarte",
       "Shtutgarti",
@@ -5244,13 +6111,15 @@
       "Shtutgart",
       "Stocarda",
       "Stuagart",
-      "Stuccarda"
+      "Stuccarda",
+      "Stucàrda"
     ],
     "sukhothai": [
       "Sukhothaj",
       "Sukotay"
     ],
     "sulechow": [
+      "スレフフ",
       "Sulechuvas",
       "Sulehova",
       "Sulechůw"
@@ -5259,6 +6128,7 @@
       "Sunderland"
     ],
     "suzuka": [
+      "鈴鹿市",
       "Szuzuka",
       "Sudzuka",
       "Susuka",
@@ -5270,6 +6140,7 @@
     ],
     "sydney": [
       "Sídney",
+      "シドニー",
       "Sidnėjus",
       "Sidneja",
       "Sidnej",
@@ -5278,14 +6149,17 @@
       "Poihākena",
       "Senē",
       "Serene",
-      "Sidinee"
+      "Sidinee",
+      "Sidnei"
     ],
     "taasinge": [
-      "Tåsinge"
+      "Tåsinge",
+      "トーシンエ島"
     ],
     "taipei": [
       "Taipeh",
       "Taipé",
+      "台北市",
       "Tajpej",
       "Tchaj-pej",
       "Taibėjus",
@@ -5293,32 +6167,42 @@
       "Taipeia",
       "Daizbaek",
       "Dài-báe̤k",
-      "Tajbej"
+      "Tajbej",
+      "Tajpeo"
+    ],
+    "takachiho": [
+      "高千穂町"
     ],
     "takahagi": [
+      "高萩市",
       "Takahagi-chhī",
       "Takahagi-shi"
     ],
     "takayama": [
+      "高山市",
       "Takajama",
       "Takayama-chhī"
     ],
     "takeo": [
+      "武雄市",
       "Takeo Shi",
       "Takeo-chhī",
       "Takeochō-takeo"
     ],
     "taketa": [
+      "竹田市",
       "Takedamachi",
       "Taketa-chhī"
     ],
     "takua-pa": [
       "Amphoe Takua Pa",
       "Distretto di Takua Pa",
+      "タクワパー郡",
       "Districtul Takua Pa",
       "Takua Pa Kūn"
     ],
     "tallahassee": [
+      "タラハシー",
       "Talahasis",
       "Talahasī",
       "Tallahassia",
@@ -5326,6 +6210,7 @@
     ],
     "tallinn": [
       "Tallin",
+      "タリン",
       "Tallinna",
       "Talin",
       "Talinas",
@@ -5334,15 +6219,18 @@
       "Talini",
       "Refal",
       "Revel",
-      "Talino"
+      "Talino",
+      "Talins"
     ],
     "tampa": [
+      "タンパ",
       "Tampa i Florida",
       "Tampo"
     ],
     "tangier": [
       "Tanger",
       "Tangeri",
+      "タンジェ",
       "Tanca",
       "Tanžeras",
       "Tanžera",
@@ -5350,38 +6238,50 @@
       "Tanjah",
       "Tingis",
       "Tandjî",
-      "Tanger-Assilah"
+      "Tanger-Assilah",
+      "Tangher"
     ],
     "tarragona": [
       "Tarragone",
+      "タラゴナ",
       "Taragona",
       "Tarraco",
       "Taragono",
       "Tarraqona"
     ],
     "tata": [
+      "タタ",
       "Tata i Ungarn"
     ],
     "tauranga": [
+      "タウランガ",
       "Taurana",
       "Tauranga-moana",
       "Toranga"
     ],
+    "tavira": [
+      "タヴィラ",
+      "Tavira Municipality"
+    ],
     "te-araroa": [
       "Te Araroa Trail",
-      "Senda Te Araroa"
+      "Senda Te Araroa",
+      "テ・アラロア"
     ],
     "telavi": [
       "Telawi",
+      "テラヴィ",
       "Telavis",
       "Thelavi"
     ],
     "telgte": [
+      "テルクテ",
       "Telligte",
       "Telqte"
     ],
     "tenerife": [
       "Teneriffa",
+      "テネリフェ島",
       "Teneryfa",
       "Insula Nivaria",
       "Heūeke",
@@ -5400,23 +6300,27 @@
       "La Haya",
       "L'Aia",
       "Haia",
+      "デン・ハーグ",
       "La Haia",
       "Haag",
       "Haga",
       "Hag",
-      "Lahey"
+      "Lahey",
+      "An Háig"
     ],
     "thessaloniki": [
       "Thessalonique",
       "Salónica",
       "Salonicco",
+      "テッサロニキ",
       "Tessalònica",
       "Saloniki",
       "Soluň",
       "Szaloniki",
       "Salonic",
       "Selanik",
-      "Salonikai"
+      "Salonikai",
+      "Teasaloinicé"
     ],
     "thredbo": [
       "Thredbo Village"
@@ -5424,6 +6328,7 @@
     "tilburg": [
       "Tilbourg",
       "Tilburgo",
+      "ティルブルフ",
       "Tilburgas",
       "Tilburga",
       "Tilliburgis",
@@ -5432,17 +6337,23 @@
       "Tilburgu",
       "Tilburq"
     ],
+    "tillamook": [
+      "ティラムック"
+    ],
     "toba": [
+      "鳥羽市",
       "Toba-chhī",
       "Toba-shi"
     ],
     "toblach": [
       "Dobbiaco",
+      "ドッビアーコ",
       "Duplagum",
       "Dobbiaco - Toblach"
     ],
     "toga": [
       "Toge",
+      "トガ",
       "Tooga",
       "Pretesta",
       "Togo",
@@ -5452,21 +6363,25 @@
       "Tokio",
       "Präfektur Tokio",
       "Tóquio",
+      "東京都",
       "Tokijas",
       "Tokija",
       "Tokyo prefektuur",
       "Tóiceo",
       "Tokjo",
       "Tokium",
-      "Dunghgingh"
+      "Dunghgingh",
+      "Dŭng-gĭng-dŭ"
     ],
     "tombeboeuf": [
+      "Tombebœuf",
       "Tombabuèu"
     ],
     "torna-hallestad": [
       "Torna Hellestad"
     ],
     "toronto": [
+      "トロント",
       "Torontas",
       "Torontum",
       "Toronts",
@@ -5475,11 +6390,13 @@
       "ma Towano"
     ],
     "toul": [
+      "トゥール",
       "Tulis",
       "Tullum Leucorum"
     ],
     "toulouse": [
       "Tolosa",
+      "トゥールーズ",
       "Tolosa de Llenguadoc",
       "Tuluza",
       "Tolosa Okzitania",
@@ -5488,7 +6405,8 @@
       "Toulousa",
       "Toulouz",
       "Tuluz",
-      "Tuluzo"
+      "Tuluzo",
+      "Tulóśa"
     ],
     "tranekaer": [
       "Langeland",
@@ -5500,7 +6418,9 @@
       "Gmina Langeland",
       "Langeland község",
       "Comuna Langeland",
-      "Munisipalitas Langeland"
+      "Munisipalitas Langeland",
+      "Comun de Langeland",
+      "Kommun Langeland"
     ],
     "trencianske-stankovce": [
       "Trencsénsztankóc"
@@ -5508,6 +6428,7 @@
     "trento": [
       "Trente",
       "Trient",
+      "トレント",
       "Trydent",
       "Trident",
       "Trentas",
@@ -5515,17 +6436,20 @@
       "Tridentum",
       "Treant",
       "Trent",
-      "Trentu"
+      "Trentu",
+      "Trènde"
     ],
     "trephina-gorge": [
       "Trephina Gorge Nature Park"
     ],
     "tricase": [
+      "トリカーゼ",
       "Tricasium",
       "Thricase"
     ],
     "trieste": [
       "Triëst",
+      "トリエステ",
       "Terst",
       "Trst",
       "Trieszt",
@@ -5534,7 +6458,8 @@
       "Tergeste",
       "Triesti",
       "Triesto",
-      "Triests"
+      "Triests",
+      "Triyest"
     ],
     "tsagarada": [
       "Tsangkarada",
@@ -5552,19 +6477,24 @@
       "Mbuga ya Taifa ya Tsitsikamma"
     ],
     "tsuruoka": [
+      "鶴岡市",
       "Curuoka",
       "Turuoka-chhī"
     ],
     "tucson": [
+      "ツーソン",
       "Tusonas",
       "Tūsona",
       "Tūsōn"
     ],
     "tullamore": [
+      "タラモア",
       "Talamoras",
+      "Tulamora",
       "Tulach Mhór"
     ],
     "tulsa": [
+      "タルサ",
       "Talsa",
       "Tulse"
     ],
@@ -5572,29 +6502,39 @@
       "Turijn",
       "Torino",
       "Turim",
+      "トリノ",
       "Torí",
       "Turyn",
       "Turinas",
       "Turīna",
       "Augusta Taurinorum",
       "ITurin",
-      "Torine"
+      "Torine",
+      "Torinu"
     ],
     "turku": [
+      "トゥルク",
       "Åbo",
       "Turu",
       "Túrcú",
       "Aboa",
-      "ma tomo Tuku"
+      "ma tomo Tuku",
+      "Ēabūan"
     ],
     "uda": [
+      "宇陀市",
       "Uda Shi",
       "Uda-chhī"
     ],
     "ueda": [
+      "上田市",
       "Ueda-chhī"
     ],
+    "ueki": [
+      "植木町"
+    ],
     "unnan": [
+      "雲南市",
       "Unnan Shi",
       "Unnan-chhī",
       "Unnan-sṳ"
@@ -5604,6 +6544,7 @@
     ],
     "utrecht": [
       "Utreque",
+      "ユトレヒト",
       "Utrechtas",
       "Utrehta",
       "Traiectum ad Rhenum",
@@ -5612,7 +6553,8 @@
       "Utert",
       "Utraik",
       "Utrech",
-      "Utreht"
+      "Utreht",
+      "Utrext"
     ],
     "uzovska-panica": [
       "Uzapanyit"
@@ -5623,6 +6565,7 @@
     ],
     "valencia": [
       "Valence",
+      "バレンシア",
       "Walencja",
       "Valencie",
       "Valencija",
@@ -5631,10 +6574,15 @@
       "Valentzia",
       "Valensia",
       "Valentia",
-      "Baléncia"
+      "Baléncia",
+      "Valantsa"
+    ],
+    "valentin-tineo": [
+      "ヴァレンティン"
     ],
     "valley-forge": [
       "Vale Forge",
+      "バレーフォージ",
       "Veli Fordža",
       "Velli-Forc"
     ],
@@ -5642,6 +6590,7 @@
       "Valombrosa"
     ],
     "vancouver": [
+      "バンクーバー",
       "Vankuveris",
       "Vankūvera",
       "Vankuvër",
@@ -5654,12 +6603,14 @@
     ],
     "vancouver-washington": [
       "Vancouver",
+      "バンクーバー",
       "Vancouver i Washington",
       "Vankuveris",
       "Vankūvera",
       "Vankuver"
     ],
     "varese": [
+      "ヴァレーゼ",
       "Varezė",
       "Baretium",
       "Varais",
@@ -5701,12 +6652,15 @@
       "Venecia",
       "Venezia",
       "Veneza",
+      "ヴェネツィア",
       "Venetsia",
       "Wenecja",
       "Benátky",
-      "Benetke"
+      "Benetke",
+      "Venecija"
     ],
     "venlo": [
+      "フェンロー",
       "Venlas",
       "Venlonum",
       "Fenlo",
@@ -5714,6 +6668,7 @@
     ],
     "venon": [
       "Grenoble",
+      "グルノーブル",
       "Grenoblis",
       "Gratianopolis",
       "Grenobel",
@@ -5729,11 +6684,13 @@
       "Wjeprze"
     ],
     "vernole": [
+      "ヴェルノレ",
       "Vernulae",
       "Ernule"
     ],
     "verona": [
       "Vérone",
+      "ヴェローナ",
       "Werona",
       "Berona",
       "Veronn-a",
@@ -5749,6 +6706,7 @@
       "Faux de Verzy"
     ],
     "vico-del-gargano": [
+      "ヴィーコ・デル・ガルガーノ",
       "Castrum Vici",
       "Vico d'u Gargano",
       "Vicu dû Garganu",
@@ -5759,20 +6717,24 @@
       "Wien",
       "Vienne",
       "Viena",
+      "ウィーン",
       "Wiedeń",
       "Vídeň",
       "Viedeň",
       "Dunaj",
       "Beč",
-      "Bécs"
+      "Bécs",
+      "Viyana"
     ],
     "vieques": [
       "Isla Vieques",
+      "ビエケス島",
       "Vjekesas",
       "Vjekesa",
       "Vieques Municipality"
     ],
     "vigeois": [
+      "ヴィジョワ",
       "Vosias",
       "Visoas"
     ],
@@ -5780,6 +6742,7 @@
       "Vilafan"
     ],
     "viljandi": [
+      "ヴィリャンディ",
       "Viljandis",
       "Vilyandi",
       "Viländi"
@@ -5790,6 +6753,7 @@
     ],
     "vilnius": [
       "Vilna",
+      "ヴィリニュス",
       "Wilno",
       "Vilnias",
       "Vilniusi",
@@ -5798,14 +6762,17 @@
       "IVilnyusi",
       "Vilnis",
       "Vilno",
-      "Vilnyus"
+      "Vilnyus",
+      "Vilnüs"
     ],
     "viroflay": [
+      "ヴィロフレー",
       "Villa Offleni"
     ],
     "waipoua-forest": [
       "Forêt de Waipoua",
       "Bosque de Waipoua",
+      "ワイポウア森林保護区",
       "Waipouaskogen",
       "Las Waipoua",
       "Waipoua-erdő"
@@ -5820,16 +6787,19 @@
       "Varsovie",
       "Varsovia",
       "Varsavia",
+      "ワルシャワ",
       "Warszawa",
       "Varsova",
       "Varšava",
       "Varsó",
       "Varšuva",
-      "Varssavi"
+      "Varssavi",
+      "Vársá"
     ],
     "washington-dc": [
       "Washington",
       "Washington D. C.",
+      "ワシントンD.C.",
       "Waszyngton",
       "Vašingtonas",
       "Vašingtona",
@@ -5837,15 +6807,20 @@
       "Vasingtonia",
       ".uacintyn. zei tcadu",
       "Distrito de Columbia",
-      "Huà-sêng-dáung Dĕk-kṳ̆"
+      "Huà-sêng-dáung Dĕk-kṳ̆",
+      "IWashington"
     ],
     "waterford": [
+      "ウォーターフォード",
       "Voterfordas",
       "Voterforda",
       "Port Láirge",
       "Vaterfordium",
       "County Waterford",
       "Purt Largey"
+    ],
+    "wessobrunn": [
+      "ヴェッソブルン"
     ],
     "westerlo": [
       "Vesterlas"
@@ -5856,8 +6831,14 @@
       "Arboretum Nasional Westonbirt",
       "Gwezeg Westonbirt"
     ],
+    "willistown": [
+      "Willistown Township",
+      "Municipio de Willistown",
+      "Xã Willistown"
+    ],
     "wilmington-delaware": [
       "Wilmington",
+      "ウィルミントン",
       "Wilmington i Delaware",
       "Vilmingtonas",
       "Vilmingtona",
@@ -5865,7 +6846,8 @@
       "Wieghelmestūn on Delawarlande"
     ],
     "windsor": [
-      "Windsor Great Park"
+      "ウィンザー",
+      "Vindzoras"
     ],
     "winterswijk": [
       "Gemeente Winterswijk",
@@ -5873,7 +6855,11 @@
       "Winterswiek",
       "Winterswyk"
     ],
+    "wojslawice": [
+      "Wojsławice"
+    ],
     "wolverhampton": [
+      "ウルヴァーハンプトン",
       "Vulverhamptonas",
       "Vulverhemptona",
       "Wolvrenehamptonia",
@@ -5881,10 +6867,12 @@
       "Vulverhempton"
     ],
     "worthing": [
+      "ワージング",
       "Verdingas",
       "Vērtinga"
     ],
     "wrexham": [
+      "レクサム",
       "Reksamas",
       "Reksema",
       "Wrecsam",
@@ -5892,8 +6880,10 @@
       "Wreksam"
     ],
     "wroclaw": [
+      "Wrocław",
       "Breslau",
       "Breslavia",
+      "ヴロツワフ",
       "Vratislav",
       "Vroclav",
       "Vroclavas",
@@ -5904,6 +6894,7 @@
       "Vroclavo"
     ],
     "wuppertal": [
+      "ヴッパータール",
       "Vupertalis",
       "Vupertāle",
       "Vallis Vipperae",
@@ -5915,6 +6906,7 @@
     ],
     "xalapa": [
       "Xalapa-Enríquez",
+      "ハラパ",
       "Chalapa",
       "Halapa",
       "Ialapa",
@@ -5922,14 +6914,17 @@
       "ma tomo Kalapa"
     ],
     "yabu": [
+      "養父市",
       "Yabu-chhī"
     ],
     "yakushima": [
+      "屋久島",
       "Jakušima",
       "Yakuşima"
     ],
     "yamanashi-city": [
       "Yamanashi",
+      "山梨市",
       "Jamanaši",
       "Yamanashi-shi",
       "Yamanasi-chhī"
@@ -5937,6 +6932,7 @@
     "yangpyeong": [
       "District de Yangpyeong",
       "Contea di Yangpyeong",
+      "楊平郡",
       "Yangpyeong-gun",
       "Yangpyeong Khiun",
       "Yangpyeong Kūn"
@@ -5945,6 +6941,7 @@
       "Xian de Yangshuo",
       "Contea di Yangshuo",
       "Condado de Yangshuo",
+      "陽朔県",
       "Dương Sóc",
       "Iông-sok-koān",
       "Yangshuo Xian",
@@ -5956,15 +6953,18 @@
       "Parc national de Yellowstone",
       "Parque nacional de Yellowstone",
       "Parco nazionale di Yellowstone",
+      "イエローストーン国立公園",
       "Parc Nacional de Yellowstone",
       "Yellowstone nationalpark",
       "Yellowstone nasjonalpark",
       "Yellowstonen kansallispuisto",
       "Park Narodowy Yellowstone",
-      "Yellowstonský národní park"
+      "Yellowstonský národní park",
+      "Yellowstonský národný park"
     ],
     "york": [
       "Iorque",
+      "ヨーク",
       "Jorkas",
       "Jorka",
       "Eabhrac",
@@ -5973,19 +6973,22 @@
       "Eabhraig",
       "Eoforwīc",
       "Evrek",
-      "Ioka"
+      "Ioka",
+      "Jorko"
     ],
     "yosemite-national-park": [
       "Yosemite-Nationalpark",
       "Parc national de Yosemite",
       "Parque nacional de Yosemite",
       "Parco nazionale di Yosemite",
+      "ヨセミテ国立公園",
       "Parc Nacional de Yosemite",
       "Yosemite nationalpark",
       "Yosemiten kansallispuisto",
       "Park Narodowy Yosemite",
       "Národní park Yosemite",
-      "Yosemitský národný park"
+      "Yosemitský národný park",
+      "Nacionalni park Yosemite"
     ],
     "yoshida": [
       "Jošida"
@@ -5993,6 +6996,7 @@
     "ypres": [
       "Ieper",
       "Ypern",
+      "イーペル",
       "Ypry",
       "Ipras",
       "Ipra",
@@ -6000,12 +7004,14 @@
       "Ypra",
       "Iper",
       "Ipr",
-      "Ipro"
+      "Ipro",
+      "Yper"
     ],
     "yvignac-la-tour": [
       "Ivinieg"
     ],
     "zaanstad": [
+      "ザーンスタット",
       "Zaanstadi vald",
       "Gemeente Zaanstad",
       "Saanstêd",
@@ -6013,35 +7019,53 @@
     ],
     "zadar": [
       "Zara",
+      "ザダル",
       "Zadaras",
       "Zadara",
       "Iader",
       "Chadra"
     ],
     "zafferana-etnea": [
+      "ザッフェラーナ・エトネーア",
       "Zafarana"
     ],
     "zakynthos": [
       "Zante",
-      "Zakinthos",
-      "Zacinto"
+      "Zacinto",
+      "ザキントス島",
+      "Illa de Zacint",
+      "Zakintos",
+      "Zákinthosz",
+      "Zakintas",
+      "Zakinta",
+      "Zákynthose saar",
+      "Zakintosi",
+      "Zacynthus",
+      "Insulo Zakintos"
     ],
     "zaragoza": [
       "Saragossa",
       "Saragosse",
       "Saragozza",
       "Saragoça",
+      "サラゴサ",
       "Saragosa",
       "Caesaraugusta",
+      "Saragos",
       "Saragoza",
       "Saraqosa",
       "Zaragozo",
       "ma tomo Salakosa"
     ],
     "zehdenick": [
+      "ゼーデニック",
       "Cēdenika"
     ],
+    "zierenberg": [
+      "ツィーレンベルク"
+    ],
     "zilina": [
+      "ジリナ",
       "Żylina",
       "Zsolna",
       "Solna",
@@ -6051,6 +7075,7 @@
     "zurich": [
       "Zurigo",
       "Zurique",
+      "チューリッヒ",
       "Zúric",
       "Zurych",
       "Curych",
@@ -6058,9 +7083,11 @@
       "Ciurichas",
       "Cīrihe",
       "Zyrihu",
-      "Turicum"
+      "Turicum",
+      "Cyurix"
     ],
     "zwolle": [
+      "ズヴォレ",
       "Zvolė",
       "Zvolle",
       "Suvolla",
@@ -6069,6 +7096,7 @@
       "Swol"
     ],
     "zywiec": [
+      "ジヴィエツ",
       "Žyvecas",
       "Živeca",
       "Żywjec"
@@ -7202,32 +8230,27 @@
     "zwolle": "Zwolle",
     "zywiec": "Żywiec"
   },
-  "search_names_note": "Generated by scripts/city_names.py from the English Wikipedia's langlinks: every published city's name in the languages people actually type, so the site search finds Den Haag as well as The Hague. Latin script only and capped per city, because search-index.json is downloaded by every visitor who touches the search box. FOR SEARCH ONLY. This block is never the authority on which name a city publishes under; that stays the hand-curated `aliases` block, which checkCityNames reads and which must not be fed generated data.",
+  "search_names_note": "Generated by scripts/city_names.py from the English Wikipedia's langlinks: every published city's name in the languages people actually type, so the site search finds Den Haag as well as The Hague. The site's seven languages in their own script (Japanese included), every other language Latin script only, capped per city, because search-index.json is downloaded by every visitor who touches the search box. FOR SEARCH ONLY. This block is never the authority on which name a city publishes under; that stays the hand-curated `aliases` block, which checkCityNames reads and which must not be fed generated data.",
   "no_other_names": {
     "aberford": "Aberford",
     "adlestrop": "Adlestrop",
     "aguas-de-moura": "Águas de Moura",
-    "akaroa": "Akaroa",
     "alstonville": "Alstonville, New South Wales",
     "amerongen": "Amerongen",
     "ancient-bristlecone-pine-forest": "Ancient Bristlecone Pine Forest",
     "apollo-bay": "Apollo Bay",
     "ashbrittle": "Ashbrittle",
-    "asheville": "Asheville, North Carolina",
     "astbury": "Astbury",
     "aubers": "Aubers",
     "azeitao": "Azeitão (São Lourenço e São Simão)",
-    "bad-blumau": "Bad Blumau",
     "bargischow": "Bargischow",
     "barmstedt": "Barmstedt",
     "batenburg": "Batenburg",
     "beltingham": "Beltingham",
     "bingley": "Bingley",
     "borrowdale": "Borrowdale",
-    "breda": "Breda",
     "breukelen": "Breukelen",
     "broadwindsor": "Broadwindsor",
-    "cairns": "Cairns",
     "calvos": "Calvos e Frades",
     "camaldoli": "Camaldoli",
     "canicosa-de-la-sierra": "Canicosa de la Sierra",
@@ -7250,20 +8273,16 @@
     "coromandel-forest-park": "Coromandel Forest Park",
     "craigends": "Craigends",
     "cremines": "Crémines",
-    "curinga": "Curinga",
     "curraghchase": "Curraghchase Forest Park",
     "cusop": "Cusop",
-    "daintree": "Daintree Rainforest",
     "dartington": "Dartington",
     "daruvar": "Daruvar",
     "defynnog": "Defynnog",
     "den-hout": "Den Hout",
     "dinder": "Dinder",
-    "djanet": "Djanet",
     "doornenburg": "Doornenburg",
     "doveridge": "Doveridge",
     "dunsfold": "Dunsfold",
-    "effeltrich": "Effeltrich",
     "eichigt": "Eichigt",
     "ekero": "Ekerö",
     "elleholm": "Elleholm",
@@ -7272,7 +8291,6 @@
     "farnham": "Farnham",
     "felsomocsolad": "Felsőmocsolád",
     "florence-court": "Florence Court",
-    "fond-du-lac": "Fond du Lac, Wisconsin",
     "galenbeck": "Galenbeck",
     "gilgandra": "Gilgandra, New South Wales",
     "gjerrild": "Gjerrild",
@@ -7289,35 +8307,27 @@
     "hatley": "Hatley, Cambridgeshire",
     "hawling": "Hawling",
     "hazelwood-sligo": "Hazelwood, County Sligo",
-    "hervey-bay": "Hervey Bay",
     "hethersett": "Hethersett",
     "hniszow": "Hniszów",
     "hochneukirchen-gschaidt": "Hochneukirchen-Gschaidt",
-    "horaiji": "Hōrai-ji",
     "horni-bradlo": "Horní Bradlo",
     "horta": "Horta, Azores",
-    "ilha-grande": "Ilha Grande",
     "itchen-abbas": "Itchen Abbas",
-    "jachymov": "Jáchymov",
     "jarvselja": "Järvselja",
     "jauze": "Jauzé",
     "johnstown-castle": "Johnstown Castle",
     "jurgaiciai": "Jurgaičiai",
-    "kanagi": "Kanagi, Aomori",
     "kanker": "Kanker, Chhattisgarh",
     "katikati": "Katikati",
-    "kawatana": "Kawatana-Onsen Station",
     "kemble": "Kemble, Gloucestershire",
     "kilmacurragh": "National Botanic Gardens, Kilmacurragh",
     "kingston-st-mary": "Kingston St Mary",
     "kisantu": "Kisantu",
-    "kozaki": "Kōzaki",
     "kozy": "Kozy",
     "krabi": "Krabi",
     "la-lande-patry": "La Lande-Patry",
     "lanercost": "Lanercost",
     "lebec": "Lebec, California",
-    "leesburg": "Leesburg, Virginia",
     "leggett": "Leggett, California",
     "liernu": "Liernu",
     "lightning-ridge": "Lightning Ridge, New South Wales",
@@ -7334,7 +8344,6 @@
     "lytchett-matravers": "Lytchett Matravers",
     "machov": "Machov",
     "macon": "Macon, Belgium",
-    "malsfeld": "Malsfeld",
     "maria-aurora": "Maria Aurora, Aurora",
     "market-bosworth": "Market Bosworth",
     "maxaranguape": "Maxaranguape",
@@ -7352,19 +8361,14 @@
     "msecke-zehrovice": "Mšecké Žehrovice",
     "nedvedice": "Nedvědice",
     "nether-alderley": "Nether Alderley",
-    "neudrossenfeld": "Neudrossenfeld",
     "ngahinapouri": "Ngāhinapōuri",
     "nicorps": "Nicorps",
-    "niedenstein": "Niedenstein",
     "nova-ves-pod-plesi": "Nová Ves pod Pleší",
     "nuenen": "Nuenen",
     "oldbridge": "Oldbridge",
-    "ormond-beach": "Ormond Beach, Florida",
     "otari-wiltons-bush": "Ōtari-Wilton's Bush",
-    "painswick": "Painswick",
     "parry-kauri-park": "Warkworth & District Museum",
     "patagonia-arizona": "Patagonia, Arizona",
-    "pelham": "Pelham, Ontario",
     "pemberton": "Pemberton, Western Australia",
     "penacova": "Penacova",
     "peruc": "Peruc",
@@ -7381,52 +8385,38 @@
     "rogalin": "Rogalin",
     "rudy": "Rudy",
     "runa": "Runa, Portugal",
-    "rungis": "Rungis",
-    "runnymede": "Runnymede",
     "sachsenbrunn": "Sachsenbrunn",
     "safety-harbor": "Safety Harbor, Florida",
     "sambeek": "Sambeek",
     "sao-bras-de-alportel": "São Brás de Alportel",
-    "scheessel": "Scheeßel",
-    "schenklengsfeld": "Schenklengsfeld",
     "schlagsdorf": "Schlagsdorf",
     "sebastopol": "Sebastopol, California",
-    "sedona": "Sedona, Arizona",
     "serenbe": "Serenbe",
-    "shinkamigoto": "Shin-Kamigotō",
-    "shokawa": "Shokawa",
     "silton": "Silton",
     "simsbury": "Simsbury, Connecticut",
-    "sintra": "Sintra",
     "solon-springs": "Solon Springs, Wisconsin",
     "squamish": "Squamish, British Columbia",
     "stanton-upon-hine-heath": "Stanton upon Hine Heath",
     "stedham": "Stedham",
     "stoutenburg": "Stoutenburg",
-    "stow-on-the-wold": "Stow-on-the-Wold",
     "stratfield-saye": "Stratfield Saye",
-    "takachiho": "Takachiho, Miyazaki",
     "tamboril": "Tamboril, Dominican Republic",
     "tandridge": "Tandridge",
     "tangmere": "Tangmere",
     "tasinge": "Tåsinge",
     "tatobity": "Tatobity",
-    "tavira": "Tavira",
     "teleci": "Telecí",
     "thalmassing": "Thalmassing",
     "thomasville": "Thomasville, Georgia",
     "tilaran": "Tilarán",
-    "tillamook": "Tillamook, Oregon",
     "tolpuddle": "Tolpuddle",
     "tortworth": "Tortworth",
     "trate": "Trate",
     "trollskogen": "Trollskogen",
     "trowutta": "Trowutta, Tasmania",
     "tuatapere": "Tuatapere",
-    "ueki": "Ueki, Kumamoto",
     "ulverston": "Ulverston",
     "untermerzbach": "Untermerzbach",
-    "valentin-tineo": "Valentin",
     "vales": "Vales",
     "velke-opatovice": "Velké Opatovice",
     "vir": "Vír",
@@ -7435,17 +8425,14 @@
     "wantisden": "Wantisden",
     "warlingham": "Warlingham",
     "wellfleet": "Wellfleet, Massachusetts",
-    "wessobrunn": "Wessobrunn",
     "westerham": "Westerham",
-    "willistown": "Willistown",
     "wimborne-st-giles": "Wimborne St Giles",
     "wolfheze": "Wolfheze",
     "woodside": "Woodside, California",
     "woolland": "Woolland",
     "wye-mills-maryland": "Wye Mills, Maryland",
     "yungaburra": "Yungaburra",
-    "zapotitlan-salinas": "Zapotitlán Salinas",
-    "zierenberg": "Zierenberg"
+    "zapotitlan-salinas": "Zapotitlán Salinas"
   },
   "unresolved_names": {
     "albertshausen": "no article within 40 km, tried Albertshausen; Albertshausen, Germany; search: Raccoon; search: Bad Wildungen; search: Bad Kissingen (Bad Kissingen, title does not match)",

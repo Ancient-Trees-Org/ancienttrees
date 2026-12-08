@@ -443,7 +443,13 @@ struct MapSearch: View {
         guard q.count >= 2 else { return ([], [], []) }
 
         var places: [Place] = []
-        for c in countries where Self.fold(c.name).hasPrefix(q) {
+        // A country answers to its name in every language too (Suisse,
+        // Zwitserland, スイス; Hidde 2026-12-08), on the start of any word,
+        // as the website's search does (search-form.ts countryAlt).
+        let countryOther = { (name: String) in
+            catalogue.facets.aka(country: name).contains { Self.startsAWord(Self.fold($0), q) }
+        }
+        for c in countries where Self.fold(c.name).hasPrefix(q) || countryOther(c.name) {
             places.append(Place(id: "k:" + c.name, name: c.name,
                                 sub: countrySub(c),
                                 icon: "globe.europe.africa", hit: .country(c.name)))
@@ -453,7 +459,8 @@ struct MapSearch: View {
             // Sevilla finds Seville: the other-language names travel in
             // browse.json, the same list the website's search reads.
             let other = catalogue.facets.aka(city: c.slug).contains { Self.startsAWord(Self.fold($0), q) }
-            if Self.startsAWord(n, q) || Self.fold(c.country).hasPrefix(q) || n.contains(q) || other {
+            if Self.startsAWord(n, q) || Self.fold(c.country).hasPrefix(q) || n.contains(q) || other
+                || countryOther(c.country) {
                 places.append(Place(id: "c:" + c.slug, name: c.name,
                                     sub: "\(c.country) · \(treesLabel(c.count))",
                                     icon: "building.2",

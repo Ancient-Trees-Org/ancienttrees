@@ -29,6 +29,7 @@
 // quietly disagree with the website's.
 import { getCollection } from "astro:content";
 import { cityIsInFeed, feedTreesOf, slugify, type CityEntry } from "../../lib/trees";
+import { countrySearchNames } from "../../lib/country-names";
 import { cityFaceTree, countryFaceTree, speciesFaceTree, parkFaceTree, usablePhoto, usablePhotos, faceTreesOf } from "../../lib/images";
 import { COUNTRY_MIN_CITIES, groupTreesBySpecies } from "../../lib/species";
 import { groupTreesByPark, parkGroupKey, parkTitle } from "../../lib/parks";
@@ -208,7 +209,16 @@ export async function GET() {
   const favourites = favouriteCitySlugs(cities);
   // The tree-islands shelf, same rule (lib/favourites.ts, 2026-10-04).
   const islands = islandSlugs(cities);
-  const payload = { cities: cityFacets, favourites, islands, collections, parks, countries, species };
+  // Every mapped country's name in other languages (Suisse, Zwitserland,
+  // スイス), for search only: the website's search-index.json `kn`, sent so
+  // both apps find the same countries (Hidde, 2026-12-08). Every country with
+  // trees, not only those with an intro, because the app searches them all.
+  const allCountryNames = countrySearchNames();
+  const countryNames: Record<string, string[]> = {};
+  for (const country of new Set(cities.map((c) => c.data.country))) {
+    if (allCountryNames[country]?.length) countryNames[country] = allCountryNames[country];
+  }
+  const payload = { cities: cityFacets, favourites, islands, collections, parks, countries, species, countryNames };
   const body = JSON.stringify(payload);
   return new Response(
     JSON.stringify({ version: await feedVersion(body), licence: FEED_LICENCE, ...payload }),

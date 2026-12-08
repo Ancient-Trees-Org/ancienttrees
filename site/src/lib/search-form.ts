@@ -211,9 +211,13 @@ export function searchWidgetJs(lang = "en"): string {
     // query is specific enough to be asking for one.
     var out = [];
     var places = [], species = [], trees = [];
+    // A country answers to its name in every language too (IDX.kn, Hidde
+    // 2026-12-08: "waarom kan ik suisse niet vinden"): Suisse, Zwitserland,
+    // スイス. Start of any word, so Bretagne finds Grande-Bretagne; countries
+    // are few enough that this never makes a wall.
     IDX.k.forEach(function(k) {
       var i = norm(k.country).indexOf(q);
-      if (i === 0) places.unshift({kind: 'country', it: k});
+      if (i === 0 || countryAlt(k.country)) places.unshift({kind: 'country', it: k});
       else if (i > 0) places.push({kind: 'country', it: k});
     });
     IDX.c.forEach(function(c) {
@@ -226,7 +230,7 @@ export function searchWidgetJs(lang = "en"): string {
       // still shows the English name: that is what the page is called.
       var alt = c.a && c.a.some(function(n) { return norm(n).indexOf(q) === 0; });
       if (alt) { places.push({kind: 'city', it: c}); return; }
-      if (i > 0 || norm(c.country).indexOf(q) === 0) places.push({kind: 'city', it: c});
+      if (i > 0 || norm(c.country).indexOf(q) === 0 || countryAlt(c.country)) places.push({kind: 'city', it: c});
     });
     // A species answers to its common name OR its scientific name (2026-10-03,
     // a reader asked for Latin names). The convention is iNaturalist's
@@ -236,6 +240,11 @@ export function searchWidgetJs(lang = "en"): string {
     // Its name in any of our languages answers too (s.a, 2026-10-31: Hidde
     // often does not know the English name), on the start of any word, and
     // the row then says which name matched, iNaturalist's matched_term.
+    function countryAlt(country) {
+      return ((IDX.kn && IDX.kn[country]) || []).some(function(n) {
+        var x = norm(n); return x.indexOf(q) === 0 || x.indexOf(' ' + q) !== -1 || x.indexOf('-' + q) !== -1;
+      });
+    }
     function wordStart(name) { var x = norm(name); return x.indexOf(q) === 0 || x.indexOf(' ' + q) !== -1 || x.indexOf('-' + q) !== -1; }
     IDX.s.forEach(function(s) {
       var l = norm(s.l || '');
@@ -451,7 +460,8 @@ export function searchWidgetJs(lang = "en"): string {
     // was typed: "Bern" finds Oberndorf and a linden in Vilnius by their
     // letters, but the visitor meant the town.
     var strong = res.some(function(r) {
-      if (r.kind === 'country') return norm(r.it.country).indexOf(q) === 0;
+      if (r.kind === 'country') return norm(r.it.country).indexOf(q) === 0 ||
+        ((IDX.kn && IDX.kn[r.it.country]) || []).some(function(n) { return norm(n).indexOf(q) === 0; });
       if (r.kind !== 'city') return false;
       // A name in another language counts only whole: Brno's "Bërno" begins
       // with "bern", and nobody typing Bern means Brno.

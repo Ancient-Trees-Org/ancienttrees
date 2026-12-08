@@ -1,6 +1,6 @@
 {
  "_note": "Every name a reader might type for a kind of tree. Written by scripts/species_names.py; read by site/src/pages/api/species.json.ts (the app's feed) and search-index.json.ts (the website). The common name we print stays the city file's; the rest only answers a search.",
- "_licence": "Names from our own translations and from Wikidata (CC0).",
+ "_licence": "Names from our own translations, Wikidata (CC0) and the titles of Wikipedia articles.",
  "species": [
   {
    "common": "Adam's Laburnum",
@@ -8,7 +8,18 @@
   },
   {
    "common": "Adriatic Oak",
-   "latin": "Quercus virgiliana"
+   "latin": "Quercus virgiliana",
+   "names": {
+    "nl": [
+     "Donzige eik"
+    ],
+    "de": [
+     "Flaumeiche"
+    ],
+    "fr": [
+     "Chêne pubescent"
+    ]
+   }
   },
   {
    "common": "African Butter Tree",
@@ -235,6 +246,9 @@
    "common": "American Chestnut",
    "latin": "Castanea dentata",
    "names": {
+    "nl": [
+     "Amerikaanse kastanje"
+    ],
     "de": [
      "Amerikanische Kastanie"
     ],
@@ -388,6 +402,9 @@
    "common": "Amur Cork Tree",
    "latin": "Phellodendron amurense",
    "names": {
+    "nl": [
+     "Mantsjoerijse kurkboom"
+    ],
     "de": [
      "Amur-Korkbaum",
      "Amurkorkbaum"
@@ -899,6 +916,12 @@
    "common": "Banuyo",
    "latin": "Wallaceodendron celebicum",
    "names": {
+    "es": [
+     "Wallaceodendron"
+    ],
+    "fr": [
+     "Wallaceodendron"
+    ],
     "pt": [
      "Wallaceodendron"
     ]
@@ -945,6 +968,9 @@
      "Sandarac",
      "Sandarac Gum Tree",
      "arar tree"
+    ],
+    "nl": [
+     "Tetraclinis"
     ],
     "de": [
      "Sandarakbaum"
@@ -1214,8 +1240,20 @@
    "common": "Bitter Orange",
    "latin": "Citrus aurantium",
    "names": {
+    "nl": [
+     "Zure sinaasappel"
+    ],
+    "de": [
+     "Bitterorange"
+    ],
     "es": [
      "Naranjo amargo"
+    ],
+    "fr": [
+     "Bigaradier"
+    ],
+    "pt": [
+     "Laranja-azeda"
     ]
    }
   },
@@ -1796,6 +1834,12 @@
      "Pipal tree",
      "sacred fig"
     ],
+    "nl": [
+     "Bodhiboom"
+    ],
+    "de": [
+     "Pappel-Feige"
+    ],
     "es": [
      "Acyutavāsa",
      "Arbol Plaska",
@@ -1913,7 +1957,21 @@
   },
   {
    "common": "Brazilian Pepper",
-   "latin": "Schinus terebinthifolius"
+   "latin": "Schinus terebinthifolius",
+   "names": {
+    "nl": [
+     "Roze peper"
+    ],
+    "de": [
+     "Brasilianischer Pfefferbaum"
+    ],
+    "pt": [
+     "Aroeira-vermelha"
+    ],
+    "ja": [
+     "サンショウモドキ"
+    ]
+   }
   },
   {
    "common": "Breadnut",
@@ -2088,6 +2146,9 @@
     "en": [
      "Butternut Tree",
      "White walnut"
+    ],
+    "nl": [
+     "Witte walnoot"
     ],
     "de": [
      "Butter-Walnuss",
@@ -2633,6 +2694,9 @@
      "Cashew-appel",
      "Cashewappel"
     ],
+    "de": [
+     "Cashewbaum"
+    ],
     "es": [
      "Merey",
      "acaju",
@@ -2667,8 +2731,14 @@
     "en": [
      "prickly castor oil tree"
     ],
+    "nl": [
+     "Kalopanax"
+    ],
     "de": [
      "Baumaralie"
+    ],
+    "pt": [
+     "Kalopanax"
     ],
     "ja": [
      "ハリギリ"
@@ -3074,6 +3144,9 @@
     "en": [
      "Engler's beech"
     ],
+    "de": [
+     "Englers Buche"
+    ],
     "ja": [
      "シナブナ"
     ]
@@ -3099,6 +3172,9 @@
    "common": "Chinese Juniper",
    "latin": "Juniperus chinensis",
    "names": {
+    "nl": [
+     "Chinese jeneverbes"
+    ],
     "de": [
      "Chinesischer Wacholder"
     ],
@@ -3287,6 +3363,9 @@
      "chir",
      "long-leaved Indian pine"
     ],
+    "nl": [
+     "Chir-den"
+    ],
     "de": [
      "Emodikiefer"
     ],
@@ -3386,6 +3465,9 @@
    "names": {
     "en": [
      "California live oak"
+    ],
+    "de": [
+     "Kalifornische Steineiche"
     ]
    }
   },
@@ -4025,6 +4107,9 @@
      "coral erythrina",
      "brazilian coral tree"
     ],
+    "de": [
+     "Echter Korallenbaum"
+    ],
     "es": [
      "Árbol del coral",
      "Corallodendron falcatum"
@@ -4437,6 +4522,9 @@
    "common": "Daimyo Oak",
    "latin": "Quercus dentata",
    "names": {
+    "nl": [
+     "Japanse keizereik"
+    ],
     "de": [
      "Japanische Kaiser-Eiche"
     ],
@@ -4601,6 +4689,9 @@
      "jano",
      "janos",
      "mimbre"
+    ],
+    "pt": [
+     "Chilopsis"
     ],
     "ja": [
      "デザートウィロー"
@@ -4908,6 +4999,9 @@
     "nl": [
      "Hollandse iep",
      "Hollandse iep, cultivar 'Belgica'"
+    ],
+    "de": [
+     "Holländische Ulme"
     ]
    }
   },
@@ -4918,6 +5012,9 @@
     "nl": [
      "Hollandse iep",
      "Hollandse iep, cultivar 'Belgica'"
+    ],
+    "de": [
+     "Holländische Ulme"
     ]
    }
   },
@@ -6347,6 +6444,12 @@
    "names": {
     "es": [
      "Pomelo"
+    ],
+    "pt": [
+     "Toranja"
+    ],
+    "ja": [
+     "グレープフルーツ"
     ]
    }
   },
@@ -6439,6 +6542,9 @@
    "common": "Greek Strawberry Tree",
    "latin": "Arbutus andrachne",
    "names": {
+    "nl": [
+     "Griekse aardbeiboom"
+    ],
     "de": [
      "Östlicher Erdbeerbaum"
     ],
@@ -6564,6 +6670,12 @@
    "names": {
     "de": [
      "Dornulme"
+    ],
+    "es": [
+     "Hemiptelea"
+    ],
+    "pt": [
+     "Hemiptelea"
     ]
    }
   },
@@ -6731,8 +6843,20 @@
     "en": [
      "Hiba Arbor-vitae"
     ],
+    "nl": [
+     "Thujopsis"
+    ],
     "de": [
      "Hiba-Lebensbaum"
+    ],
+    "es": [
+     "Thujopsis"
+    ],
+    "fr": [
+     "Thujopsis"
+    ],
+    "pt": [
+     "Thujopsis"
     ],
     "ja": [
      "あすなろ",
@@ -6759,7 +6883,12 @@
   },
   {
    "common": "Higan Cherry",
-   "latin": "Prunus subhirtella var. ascendens"
+   "latin": "Prunus subhirtella var. ascendens",
+   "names": {
+    "ja": [
+     "コヒガン"
+    ]
+   }
   },
   {
    "common": "Hill's Fig",
@@ -7272,6 +7401,9 @@
     "nl": [
      "Hollandse iep",
      "Hollandse iep, cultivar 'Belgica'"
+    ],
+    "de": [
+     "Holländische Ulme"
     ]
    }
   },
@@ -7305,6 +7437,9 @@
      "California incense cedar",
      "bastard cedar",
      "white cedar"
+    ],
+    "nl": [
+     "Wierookceder"
     ],
     "de": [
      "Kalifornische Flusszeder",
@@ -7583,6 +7718,9 @@
    "common": "Japanese Beech",
    "latin": "Fagus crenata",
    "names": {
+    "nl": [
+     "Japanse beuk"
+    ],
     "de": [
      "Gekerbte Buche",
      "Kerb-Buche",
@@ -7636,6 +7774,9 @@
     "en": [
      "Sugi"
     ],
+    "nl": [
+     "Sikkelcipres"
+    ],
     "de": [
      "Japanische Zeder",
      "Sicheltanne",
@@ -7675,6 +7816,9 @@
     "en": [
      "Japanese cedar",
      "Sugi"
+    ],
+    "nl": [
+     "Sikkelcipres"
     ],
     "de": [
      "Japanische Zeder",
@@ -8545,6 +8689,9 @@
    "common": "Kentucky Coffeetree",
    "latin": "Gymnocladus dioica",
    "names": {
+    "nl": [
+     "Doodsbeenderenboom"
+    ],
     "de": [
      "Geweihbaum"
     ],
@@ -8626,6 +8773,9 @@
     "en": [
      "bee-bee tree"
     ],
+    "nl": [
+     "Bijenboom"
+    ],
     "de": [
      "Samthaarige Stinkesche",
      "Euodia hupehensis",
@@ -8692,6 +8842,9 @@
     ],
     "nl": [
      "lacebark-den"
+    ],
+    "de": [
+     "Bunges Kiefer"
     ],
     "es": [
      "Pino chino de Bunges"
@@ -8823,7 +8976,12 @@
   },
   {
    "common": "Lavalle Hawthorn",
-   "latin": "Crataegus x lavallei"
+   "latin": "Crataegus x lavallei",
+   "names": {
+    "de": [
+     "Lederblättriger Weißdorn"
+    ]
+   }
   },
   {
    "common": "Lebanon Oak",
@@ -8841,6 +8999,9 @@
    "common": "Lemon-scented Gum",
    "latin": "Eucalyptus citriodora",
    "names": {
+    "de": [
+     "Zitroneneukalyptus"
+    ],
     "ja": [
      "ユーカリシトリオドラ",
      "ユーカリプタス・シトリオドラ"
@@ -9076,6 +9237,9 @@
     ],
     "pt": [
      "Plátano"
+    ],
+    "ja": [
+     "モミジバスズカケノキ"
     ]
    }
   },
@@ -9100,6 +9264,9 @@
     ],
     "pt": [
      "Plátano"
+    ],
+    "ja": [
+     "モミジバスズカケノキ"
     ]
    }
   },
@@ -9762,12 +9929,26 @@
   },
   {
    "common": "Mondell Pine",
-   "latin": "Pinus eldarica"
+   "latin": "Pinus eldarica",
+   "names": {
+    "nl": [
+     "Turkse den"
+    ],
+    "de": [
+     "Kalabrische Kiefer"
+    ],
+    "fr": [
+     "Pin de Calabre"
+    ]
+   }
   },
   {
    "common": "Mongolian Oak",
    "latin": "Quercus mongolica",
    "names": {
+    "nl": [
+     "Mongoolse eik"
+    ],
     "de": [
      "Mongolische Eiche"
     ],
@@ -9905,6 +10086,9 @@
     "en": [
      "Montezuma Bald Cypress"
     ],
+    "nl": [
+     "Mexicaanse moerascypres"
+    ],
     "de": [
      "Ahuehuete",
      "Ahuehuete-baum",
@@ -10037,7 +10221,18 @@
   },
   {
    "common": "Mountain Gall Oak",
-   "latin": "Quercus alpestris"
+   "latin": "Quercus alpestris",
+   "names": {
+    "nl": [
+     "Portugese eik"
+    ],
+    "de": [
+     "Portugiesische Eiche"
+    ],
+    "pt": [
+     "Carvalho-português"
+    ]
+   }
   },
   {
    "common": "Mountain Winterberry",
@@ -10248,14 +10443,20 @@
    "common": "Norfolk Island Hibiscus",
    "latin": "Lagunaria patersonii",
    "names": {
+    "nl": [
+     "Lagunaria"
+    ],
     "es": [
+     "Lagunaria"
+    ],
+    "fr": [
+     "Lagunaria"
+    ],
+    "pt": [
      "Lagunaria"
     ],
     "de": [
      "Norfolkeibisch"
-    ],
-    "pt": [
-     "Lagunaria"
     ]
    }
   },
@@ -10853,6 +11054,9 @@
    "common": "Ombu",
    "latin": "Phytolacca dioica",
    "names": {
+    "de": [
+     "Zweihäusige Kermesbeere"
+    ],
     "it": [
      "cremesina arborea"
     ],
@@ -10890,6 +11094,9 @@
    "common": "Oriental Beech",
    "latin": "Fagus orientalis",
    "names": {
+    "nl": [
+     "Oosterse beuk"
+    ],
     "de": [
      "Orient-Buche",
      "Orientbuche"
@@ -12044,6 +12251,9 @@
    "common": "Pyrenean Oak",
    "latin": "Quercus pyrenaica",
    "names": {
+    "nl": [
+     "Pyrenese eik"
+    ],
     "de": [
      "Pyrenäen-Eiche",
      "Pyrenäeneiche"
@@ -12079,6 +12289,9 @@
      "golden aspen",
      "mountain apen",
      "popple"
+    ],
+    "nl": [
+     "Amerikaanse ratelpopulier"
     ],
     "de": [
      "Amerikanische Zitterpappel"
@@ -12348,6 +12561,9 @@
     ],
     "nl": [
      "Indische kapokboom"
+    ],
+    "de": [
+     "Asiatischer Kapokbaum"
     ],
     "pt": [
      "Paineira-vermelha-da-índia"
@@ -12766,6 +12982,9 @@
      "Luchu Pine",
      "Okinawa pine"
     ],
+    "nl": [
+     "Luchu-den"
+    ],
     "ja": [
      "リュウキュウマツ"
     ]
@@ -12810,6 +13029,9 @@
      "Cycaspalm",
      "Smalbladige sagopalm",
      "Vredespalm"
+    ],
+    "de": [
+     "Japanischer Sagopalmfarn"
     ],
     "es": [
      "Cica",
@@ -12884,6 +13106,9 @@
    "common": "Saucer Magnolia",
    "latin": "Magnolia x soulangeana",
    "names": {
+    "nl": [
+     "Gewone magnolia"
+    ],
     "de": [
      "Tulpen-Magnolie"
     ]
@@ -12893,6 +13118,9 @@
    "common": "Sausage Tree",
    "latin": "Kigelia africana",
    "names": {
+    "nl": [
+     "Kigelia"
+    ],
     "de": [
      "Leberwurstbaum"
     ],
@@ -13396,6 +13624,9 @@
    "names": {
     "en": [
      "upland hickory"
+    ],
+    "de": [
+     "Schuppenrinden-Hickory"
     ],
     "es": [
      "Hicoria ovada",
@@ -14361,7 +14592,12 @@
   },
   {
    "common": "Strangler Fig",
-   "latin": "Urostigma sp."
+   "latin": "Urostigma sp.",
+   "names": {
+    "es": [
+     "Baniano"
+    ]
+   }
   },
   {
    "common": "Strawberry Tree",
@@ -14451,6 +14687,9 @@
    "common": "Sugar Pine",
    "latin": "Pinus lambertiana",
    "names": {
+    "nl": [
+     "Suikerden"
+    ],
     "de": [
      "Zucker-Kiefer"
     ],
@@ -14993,6 +15232,9 @@
     "en": [
      "Needle Juniper"
     ],
+    "nl": [
+     "Heilige jeneverbes"
+    ],
     "de": [
      "Igel-Wacholder"
     ],
@@ -15213,6 +15455,9 @@
      "Machaerium fertile",
      "Palo rosa",
      "Tipa"
+    ],
+    "fr": [
+     "Tipuana"
     ],
     "pt": [
      "Tipuana",
@@ -15440,6 +15685,9 @@
     "nl": [
      "Turkse den"
     ],
+    "de": [
+     "Kalabrische Kiefer"
+    ],
     "es": [
      "Pino turco"
     ],
@@ -15460,6 +15708,9 @@
    "names": {
     "nl": [
      "Turner-eik"
+    ],
+    "de": [
+     "Immergrüne Eiche"
     ],
     "fr": [
      "Chêne de Turner"
@@ -15658,6 +15909,9 @@
      "tupelo-gum",
      "tupelogum"
     ],
+    "de": [
+     "Wasser-Tupelobaum"
+    ],
     "fr": [
      "Tupelo aquatique"
     ]
@@ -15796,7 +16050,12 @@
   },
   {
    "common": "Weeping Higan Cherry",
-   "latin": "Prunus subhirtella"
+   "latin": "Prunus subhirtella",
+   "names": {
+    "ja": [
+     "コヒガン"
+    ]
+   }
   },
   {
    "common": "Weeping Japanese Pagoda Tree",
@@ -16002,7 +16261,24 @@
   },
   {
    "common": "Weeping willow hybrid",
-   "latin": "Salix x pendulina 'Lasipalatski'"
+   "latin": "Salix x pendulina 'Lasipalatski'",
+   "names": {
+    "nl": [
+     "Treurwilg"
+    ],
+    "de": [
+     "Echte Trauerweide"
+    ],
+    "fr": [
+     "Saule pleureur"
+    ],
+    "pt": [
+     "Salgueiro-chorão"
+    ],
+    "ja": [
+     "シダレヤナギ"
+    ]
+   }
   },
   {
    "common": "Wentworth Elm",
@@ -16011,6 +16287,9 @@
     "nl": [
      "Hollandse iep",
      "Hollandse iep, cultivar 'Belgica'"
+    ],
+    "de": [
+     "Holländische Ulme"
     ]
    }
   },
@@ -16929,6 +17208,9 @@
      "yoshino-sierkers",
      "yoshinokers"
     ],
+    "de": [
+     "Yoshino-Kirschbaum"
+    ],
     "fr": [
      "Cerisier Yoshino"
     ],
@@ -17166,6 +17448,9 @@
     "nl": [
      "amoeresdoorn"
     ],
+    "de": [
+     "Feuer-Ahorn"
+    ],
     "fr": [
      "érable de l'Amour"
     ]
@@ -17191,6 +17476,9 @@
    "names": {
     "nl": [
      "Klon Henry'ego"
+    ],
+    "de": [
+     "Henrys Ahorn"
     ]
    }
   },
@@ -17236,6 +17524,9 @@
     "en": [
      "Freeman's maple",
      "Freemans maple"
+    ],
+    "fr": [
+     "Érable de Freeman"
     ]
    }
   },
@@ -17250,6 +17541,9 @@
      "Madiera palm",
      "Paurotis palm"
     ],
+    "nl": [
+     "Acoelorrhaphe"
+    ],
     "de": [
      "paurotis"
     ],
@@ -17263,6 +17557,9 @@
      "Acoelorrhaphe",
      "Paurotis",
      "palmier des Everglades"
+    ],
+    "pt": [
+     "Acoelorrhaphe"
     ],
     "ja": [
      "ライトヤシ"
@@ -17292,7 +17589,21 @@
   {
    "common": "Red Horsechestnut",
    "latin": "Aesculus carnea",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Rode paardenkastanje"
+    ],
+    "de": [
+     "Fleischrote Rosskastanie"
+    ],
+    "fr": [
+     "Marronnier à fleurs rouges"
+    ],
+    "ja": [
+     "ベニバナトチノキ"
+    ]
+   }
   },
   {
    "common": "Bottlebrush buckeye",
@@ -17330,7 +17641,18 @@
   {
    "common": "Rain tree",
    "latin": "Albizia saman",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Regenbaum"
+    ],
+    "pt": [
+     "Árvore-da-chuva"
+    ],
+    "ja": [
+     "モンキーポッド"
+    ]
+   }
   },
   {
    "common": "Heart-leaved Alder",
@@ -17368,7 +17690,18 @@
   {
    "common": "Thinleaf Alder",
    "latin": "Alnus tenuifolia",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Witte els"
+    ],
+    "de": [
+     "Grau-Erle"
+    ],
+    "fr": [
+     "Aulne blanc"
+    ]
+   }
   },
   {
    "common": "Devil tree",
@@ -17429,6 +17762,9 @@
      "Pond Apple",
      "annone des marais",
      "bobwood"
+    ],
+    "nl": [
+     "Zwampzuurzak"
     ],
     "fr": [
      "annone des marais",
@@ -17609,7 +17945,21 @@
   {
    "common": "Populus nigra",
    "latin": "Black poplar",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Zwarte populier"
+    ],
+    "de": [
+     "Schwarz-Pappel"
+    ],
+    "fr": [
+     "Peuplier noir"
+    ],
+    "ja": [
+     "セイヨウハコヤナギ"
+    ]
+   }
   },
   {
    "common": "Palm, Palmyra / African palmyra palm / Toddy palm / Ron palm",
@@ -17655,7 +18005,13 @@
    "latin": "Bretschneidera sinensis",
    "mapped": false,
    "names": {
+    "nl": [
+     "Bretschneidera"
+    ],
     "es": [
+     "Bretschneidera"
+    ],
+    "fr": [
      "Bretschneidera"
     ],
     "pt": [
@@ -17677,6 +18033,9 @@
     ],
     "de": [
      "Papiermaulbeerbaum"
+    ],
+    "pt": [
+     "Amoreira-do-papel"
     ],
     "ja": [
      "カジノキ"
@@ -17779,6 +18138,9 @@
    "names": {
     "de": [
      "Spottnuss"
+    ],
+    "fr": [
+     "Caryer tomenteux"
     ]
    }
   },
@@ -17816,7 +18178,12 @@
   {
    "common": "Chinese Toon",
    "latin": "Cedrela sinensis",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "ja": [
+     "チャンチン"
+    ]
+   }
   },
   {
    "common": "Redbud",
@@ -17844,6 +18211,9 @@
    "names": {
     "en": [
      "curl-leaf mountain mahogany"
+    ],
+    "fr": [
+     "Cercocarpe à feuilles ondulées"
     ]
    }
   },
@@ -17907,6 +18277,12 @@
    "names": {
     "en": [
      "silk-floss tree"
+    ],
+    "de": [
+     "Florettseidenbaum"
+    ],
+    "ja": [
+     "トックリキワタ"
     ]
    }
   },
@@ -17921,6 +18297,9 @@
     ],
     "nl": [
      "Ikakopruim"
+    ],
+    "de": [
+     "Kokospflaume"
     ],
     "fr": [
      "icaquier"
@@ -17969,6 +18348,9 @@
      "cannella",
      "cinnamomo"
     ],
+    "fr": [
+     "Cannelier de Ceylan"
+    ],
     "ja": [
      "シナモン",
      "セイロンニッケイ"
@@ -17982,18 +18364,34 @@
    "names": {
     "en": [
      "Spiny Fiddlewood"
+    ],
+    "nl": [
+     "Hertenrits"
     ]
    }
   },
   {
    "common": "Orange",
    "latin": "Citrus sinensis",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "fr": [
+     "Oranger"
+    ],
+    "ja": [
+     "オレンジ"
+    ]
+   }
   },
   {
    "common": "Tachibana citrus",
    "latin": "Citrus tachibana",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "ja": [
+     "タチバナ"
+    ]
+   }
   },
   {
    "common": "CLUSIA, Florida / Pitch-apple / Autograph tree",
@@ -18002,6 +18400,9 @@
    "names": {
     "en": [
      "Scotch attorney"
+    ],
+    "de": [
+     "Balsamapfel"
     ]
    }
   },
@@ -18353,6 +18754,9 @@
     "de": [
      "Nootka-Scheinzypresse"
     ],
+    "fr": [
+     "Cyprès de Nootka"
+    ],
     "ja": [
      "アラスカヒノキ"
     ]
@@ -18516,7 +18920,15 @@
   {
    "common": "Russian Olive",
    "latin": "Eleagnus angustifolia",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Schmalblättrige Ölweide"
+    ],
+    "ja": [
+     "ヤナギバグミ"
+    ]
+   }
   },
   {
    "common": "Ear Pod Tree",
@@ -18761,7 +19173,21 @@
   {
    "common": "Taxus baccata",
    "latin": "European yew",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Venijnboom"
+    ],
+    "de": [
+     "Europäische Eibe"
+    ],
+    "fr": [
+     "If commun"
+    ],
+    "ja": [
+     "ヨーロッパイチイ"
+    ]
+   }
   },
   {
    "common": "INKWOOD",
@@ -18946,6 +19372,15 @@
    "names": {
     "nl": [
      "Zevenzonenboom"
+    ],
+    "es": [
+     "Heptacodium"
+    ],
+    "fr": [
+     "Heptacodium"
+    ],
+    "pt": [
+     "Heptacodium"
     ]
    }
   },
@@ -18989,6 +19424,12 @@
      "coast hibiscus",
      "coastal cottonwood"
     ],
+    "nl": [
+     "Waroeboom"
+    ],
+    "de": [
+     "Lindenblättriger Eibisch"
+    ],
     "es": [
      "majagua",
      "malibago"
@@ -18996,6 +19437,9 @@
     "fr": [
      "ee",
      "hibiscus"
+    ],
+    "pt": [
+     "Algodoeiro-da-praia"
     ],
     "ja": [
      "オオハマボウ"
@@ -19033,6 +19477,9 @@
    "latin": "Ilex opaca",
    "mapped": false,
    "names": {
+    "de": [
+     "Amerikanische Stechpalme"
+    ],
     "fr": [
      "Houx americain"
     ],
@@ -19191,7 +19638,15 @@
   {
    "common": "Chilean Laurel/Tepa",
    "latin": "Laureliopsis philippiana",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Laureliopsis"
+    ],
+    "es": [
+     "Laureliopsis"
+    ]
+   }
   },
   {
    "common": "Glossy Privet",
@@ -19242,12 +19697,43 @@
   {
    "common": "Tanoak",
    "latin": "Lithocarpus densiflorus",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Notholithocarpus"
+    ],
+    "pt": [
+     "Notholithocarpus"
+    ]
+   }
   },
   {
    "common": "Platanus hybrida Brot.",
    "latin": "London plane",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Gewone plataan"
+    ],
+    "de": [
+     "Ahornblättrige Platane"
+    ],
+    "es": [
+     "Platanus × hispanica"
+    ],
+    "it": [
+     "Platanus × hispanica"
+    ],
+    "fr": [
+     "Platane commun"
+    ],
+    "pt": [
+     "Platanus × hispanica"
+    ],
+    "ja": [
+     "モミジバスズカケノキ"
+    ]
+   }
   },
   {
    "common": "Blueleaf Honeysuckle",
@@ -19278,6 +19764,9 @@
    "names": {
     "en": [
      "Catalina ironwood tree"
+    ],
+    "pt": [
+     "Lyonothamnus"
     ]
    }
   },
@@ -19531,6 +20020,12 @@
     ],
     "es": [
      "Palma Corcho"
+    ],
+    "fr": [
+     "Microcycas"
+    ],
+    "pt": [
+     "Microcycas"
     ]
    }
   },
@@ -19546,6 +20041,12 @@
    "names": {
     "en": [
      "red bayberry"
+    ],
+    "nl": [
+     "Yang mei"
+    ],
+    "ja": [
+     "ヤマモモ"
     ]
    }
   },
@@ -19640,6 +20141,9 @@
     "es": [
      "Olmediella"
     ],
+    "fr": [
+     "Olmediella"
+    ],
     "pt": [
      "Olmediella"
     ]
@@ -19727,7 +20231,12 @@
   {
    "common": "Parrotia persica",
    "latin": "Persian ironwood",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "pt": [
+     "Parrotia"
+    ]
+   }
   },
   {
    "common": "Albizia julibrissin",
@@ -19800,6 +20309,9 @@
    "latin": "Picea polita",
    "mapped": false,
    "names": {
+    "de": [
+     "Tigerschwanz-Fichte"
+    ],
     "ja": [
      "ハリモミ"
     ]
@@ -20011,7 +20523,12 @@
   {
    "common": "Chinese Pisty",
    "latin": "Pistachia chinensis",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "ja": [
+     "カイノキ"
+    ]
+   }
   },
   {
    "common": "BLACKBEAD, Florida Keys",
@@ -20128,6 +20645,9 @@
    "latin": "Populus laurifolia",
    "mapped": false,
    "names": {
+    "nl": [
+     "Laurierpopulier"
+    ],
     "de": [
      "Lorbeerblättrige Pappel"
     ]
@@ -20410,6 +20930,9 @@
    "names": {
     "en": [
      "Scout apricot"
+    ],
+    "de": [
+     "Mandschurische Aprikose"
     ]
    }
   },
@@ -20694,6 +21217,9 @@
      "Maul Oak",
      "golden oak"
     ],
+    "de": [
+     "Canyon-Eiche"
+    ],
     "es": [
      "encina mejicana azul",
      "encino roble"
@@ -20740,7 +21266,12 @@
   {
    "common": "chestnut oak",
    "latin": "Quercus prinus",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Kastanien-Eiche"
+    ]
+   }
   },
   {
    "common": "Net Leaf Oak",
@@ -20813,6 +21344,9 @@
      "American Mangrove",
      "Red Mangrove"
     ],
+    "nl": [
+     "Rode mangrove"
+    ],
     "de": [
      "Rote Mangrove"
     ],
@@ -20838,6 +21372,9 @@
     "nl": [
      "Geelbloeiende tuinazalea",
      "Pontische azalea"
+    ],
+    "de": [
+     "Gelbe Azalee"
     ],
     "ja": [
      "キバナツツジ"
@@ -20909,7 +21446,12 @@
   {
    "common": "Blue Elderberry",
    "latin": "Sambucus caerulea",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Blauer Holunder"
+    ]
+   }
   },
   {
    "common": "Mexican / Blue Elderberry",
@@ -20999,7 +21541,24 @@
   {
    "common": "Chinese Tallow",
    "latin": "Sapium sebiferum",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "de": [
+     "Chinesischer Talgbaum"
+    ],
+    "es": [
+     "Triadica sebifera"
+    ],
+    "it": [
+     "Triadica sebifera"
+    ],
+    "fr": [
+     "Triadica sebifera"
+    ],
+    "ja": [
+     "ナンキンハゼ"
+    ]
+   }
   },
   {
    "common": "Brazilian Pepper Or Christmas Berry",
@@ -21094,8 +21653,14 @@
    "latin": "Sophora japonica",
    "mapped": false,
    "names": {
+    "nl": [
+     "Honingboom"
+    ],
     "de": [
      "Schnurbaum"
+    ],
+    "ja": [
+     "エンジュ"
     ]
    }
   },
@@ -21160,6 +21725,9 @@
     "en": [
      "African Tuliptree",
      "Nandi Flame"
+    ],
+    "nl": [
+     "Spathodea"
     ],
     "de": [
      "Afrikanischer Tulpenbaum"
@@ -21332,6 +21900,9 @@
     "fr": [
      "If de l'Ouest"
     ],
+    "pt": [
+     "Teixo-do-pacífico"
+    ],
     "ja": [
      "タイヘイヨウイチイ"
     ]
@@ -21370,6 +21941,12 @@
      "Buffalo thatch",
      "Key thatch palm",
      "Peaberry palm"
+    ],
+    "es": [
+     "Leucothrinax"
+    ],
+    "fr": [
+     "Leucothrinax"
     ]
    }
   },
@@ -21428,7 +22005,15 @@
   {
    "common": "Oriental Arborvitae",
    "latin": "Thuja orientalis",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Platycladus"
+    ],
+    "es": [
+     "Platycladus"
+    ]
+   }
   },
   {
    "common": "Large-leaved lime",
@@ -21506,7 +22091,18 @@
   {
    "common": "elm",
    "latin": "Ulmus campestris",
-   "mapped": false
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Ruwe iep"
+    ],
+    "de": [
+     "Bergulme"
+    ],
+    "fr": [
+     "Orme de montagne"
+    ]
+   }
   },
   {
    "common": "Smoothleaf Elm",
@@ -21515,6 +22111,12 @@
    "names": {
     "en": [
      "Smooth-leafed elm"
+    ],
+    "nl": [
+     "Gladde iep"
+    ],
+    "de": [
+     "Feldulme"
     ],
     "fr": [
      "Orme à feuilles de charme"
@@ -23129,6 +23731,9 @@
     ],
     "pt": [
      "Marmeleiro"
+    ],
+    "ja": [
+     "シドニア"
     ]
    }
   },
@@ -25362,6 +25967,9 @@
     ],
     "nl": [
      "mammoetboom"
+    ],
+    "ja": [
+     "セコイア"
     ]
    }
   },
@@ -25608,6 +26216,15 @@
    "latin": "Tamarindus",
    "genus": true,
    "names": {
+    "nl": [
+     "Tamarinde"
+    ],
+    "de": [
+     "Tamarindenbaum"
+    ],
+    "fr": [
+     "Tamarinier"
+    ],
     "ja": [
      "タマリンド属"
     ]
@@ -26064,6 +26681,12 @@
     "de": [
      "Grasbaum",
      "Grasbäume"
+    ],
+    "es": [
+     "Xanthorrhoeoideae"
+    ],
+    "pt": [
+     "Xanthorrhoeoideae"
     ],
     "ja": [
      "ススキノキ属"

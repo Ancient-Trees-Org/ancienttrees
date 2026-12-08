@@ -188,6 +188,9 @@ object FeedParser {
             root.getString("version"), collections, cities, a + b + c, countries, sci,
             countryFaces = countryFaces, countryFacePhotos = countryFacePhotos, speciesFaces = speciesFaces, speciesIntros = intros,
             favourites = root.strings("favourites"), islands = root.strings("islands"),
+            countryNames = root.optJSONObject("countryNames")?.let { o ->
+                o.keys().asSequence().associateWith { k -> o.strings(k) }
+            }.orEmpty(),
         )
     }
 
