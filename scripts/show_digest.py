@@ -380,7 +380,9 @@ h2{font-size:17px;margin:28px 0 8px;padding-top:12px;border-top:1px solid #e3e3d
 .row>summary,.row.link,div.row{display:flex;align-items:center;gap:10px;padding:11px 4px;cursor:pointer;list-style:none}
 .row>summary::-webkit-details-marker{display:none}.row span{flex:1}.row b{font-weight:600}
 .row i{font-style:normal;color:#8a8f84;width:12px;transition:transform .15s}.row[open]>summary i{transform:rotate(90deg)}
-.row>div{padding:0 4px 12px}.odd{color:#a5481f;font-weight:600}
+.row>div{padding:0 4px 12px}
+.days td:nth-child(n+2):nth-child(-n+7),.days th:nth-child(n+2):nth-child(-n+7){color:#a3a89c}
+.days td:nth-child(8){font-weight:600}.odd{color:#a5481f;font-weight:600}
 </style></head><body><h1>Daily digest %(day)s</h1>
 %(body)s</body></html>"""
 
@@ -750,7 +752,10 @@ def compose(md, star_html, last_look):
     if star_html:
         out.append(star_html)
     if found.get("days"):
-        out.append("<h2>Last 7 days</h2>" + _table_only(get("days")))
+        # Yesterday stands out; the six days before it in light grey (Hidde,
+        # 2026-12-08). Columns: label, six days, yesterday, the total.
+        out.append("<h2>Last 7 days</h2>" + _table_only(get("days")).replace(
+            "<table>", '<table class="days">', 1))
 
     rows = []
     if found.get("urgent"):
