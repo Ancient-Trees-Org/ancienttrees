@@ -492,11 +492,21 @@
       "what": "The map's view and the tree chosen on it come back after the system ended the app in the background",
       "since": "2026-12-07",
       "web": "the address keeps the place (#tree=, the map's own URL state); a closed tab is a fresh visit",
-      "ios": "nothing saved yet: iOS suspends a backgrounded app and ends it far less eagerly than Android; how often it does for us is not measured",
+      "ios": "nothing saved yet; how often iOS ends us in the background is measured from the next iOS build (MetricKit background exits in app_exit_counts, 2026-12-07)",
       "android": "MapTab saves the chosen tree's id and the map's view box in Android's saved state (rememberSaveable), with the tab and its pages (Pages.kt navSaver); scripts/android_kill_restore.py walks it",
       "status": "one-sided",
       "owed": "nothing",
       "why": "Android ends apps in the background for memory as a matter of course (142 times on 53 of 228 phones in 30 days, most right after a pin was tapped); Android's own answer is saved state. Revisit for iOS if MetricKit starts showing background memory exits"
+    },
+    {
+      "what": "The small map pictures (and the rest of the decoded pictures) are let go when Android asks for memory back",
+      "since": "2026-12-08",
+      "web": "the browser manages its own memory",
+      "ios": "MapInset.swift keeps the pictures in an NSCache, which the system empties under memory pressure; nothing else of ours",
+      "android": "MapInsetMemory.trim from MainActivity.onTrimMemory (keepAfterTrim: none once out of sight), beside ImageStore and OwnPhotoMemory; TrimCachesTest",
+      "status": "one-sided",
+      "owed": "nothing",
+      "why": "Android's ComponentCallbacks2 asks an app to release large UI allocations at TRIM_MEMORY_UI_HIDDEN; StreetComplete, Organic Maps and OsmAnd release caches the same way (CONVENTIONS.md 2026-12-08)"
     }
   ]
 }
