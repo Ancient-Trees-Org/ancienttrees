@@ -605,6 +605,10 @@ export function searchWidgetJs(lang = "en"): string {
   form.addEventListener('submit', function(e) {
     e.preventDefault();
     if (rows.length) { go(rows[active >= 0 ? active : 0]); }
+    // Nothing typed yet: the search button puts you in the field, as
+    // Google's and Airbnb's do, rather than doing nothing (Hidde, 2026-12-08,
+    // the web's button walk found it dead).
+    else if (input && !String(input.value || '').trim()) { input.focus(); }
   });
   }
 })();

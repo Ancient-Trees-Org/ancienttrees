@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the website gets the app's QA, in two layers
+
+- **What Hidde found**: the map's Share in the head did nothing (/explore never loaded share-js), and a country searched on the map kept the whole map's text (tightest walks, islands) under it. Both fixed (25e563332) and recorded as escaped bugs with their tests.
+- **Layer 1, before every deploy and hourly live** (pagecheck.py, ~2.5 min measured): every kind of button on eight pages tapped at phone and desktop width, the maps zoomed with +, - and the wheel and dragged, every text field typed into. On the live site it found the dead Share and the home page's search button doing nothing with an empty field; the second now puts you in the field, as Google's and Airbnb's do.
+- **Layer 2, daily** (scripts/signedin_walk.py, signedin-walk.yml): the test account signs in on the live site, saves, opens the collect sheet (the photo picker; a sent photo would be public, so none is sent), undoes a collected tree, signs out, every step read back after a reload. The logout call is answered by the walk, because Supabase's logout ends every session of the account and the app's tests share it. Green on the live site today. In the digest's quality line (Web, Live) and health.py.
+- **One route list for all three platforms**: data/qa-routes.json, 12 routes, qa refuses a missing cell. Open on the phones: map zoom and drag (both), the sign-in form and a full sign out (both), country search and collect (Android).
+
 ## 2026-12-08 session: the Seasons row files a photo by what it shows, not only its month
 
 - **What changed for readers**: on the tree page and in both apps (through the feed), a photograph now lands in the season it shows. The judge records `season_seen` (snow, bare, blossom, fresh_leaf, green, turning); `seasonOfShot()` in seasons.ts lets the month choose only among the seasons that look allows (site/src/lib/season-seen.json, which now also holds the deciduous/evergreen lists). Bare in early April stays spring, autumn colour under a spring date goes to autumn.

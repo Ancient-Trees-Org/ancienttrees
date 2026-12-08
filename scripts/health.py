@@ -72,6 +72,11 @@ WATCHED = {
     # without asking.
     "livecheck.yml": ("Live sign-in check", datetime.timedelta(hours=26),
                       "gh workflow run livecheck.yml"),
+    # SIGNED IN FOR REAL on the live site, daily (2026-12-08, Hidde: "Eerst
+    # beide lagen"): the test account signs in, saves, undoes a collected
+    # tree and signs out, every step read back after a reload.
+    "signedin-walk.yml": ("Signed-in walk", datetime.timedelta(hours=26),
+                          "gh workflow run signedin-walk.yml"),
     # THE READER JUDGE, watched from 2026-11-25. The repo moved to the
     # Ancient-Trees-Org organisation without the Claude app, so its agent step
     # died in 16 seconds on every run for five hours while the run itself said

@@ -1,0 +1,89 @@
+{
+ "_about": "What a person does in Ancient Trees, and which test walks it on each platform (Hidde, 2026-12-08: \"het lijkt me goed dat we app en web dezelfde quality assurance gaan geven\"). Each platform's value is a test, as a path from the repository root and then what in it, or a line starting \"open:\" that says what is missing. qa.py check_every_route_has_a_test_or_says_so() refuses a row without all three, and a test path that does not exist. 'when' says when the web's test runs: deploy (blocks the deploy, and hourly on the live site through pages-live.yml) or daily (signedin-walk.yml, smoke.yml). An open cell is a gap to close, never a reason to delete the row.",
+ "rows": [
+  {
+   "route": "Every page opens without crashing, hanging or a script error",
+   "web": "scripts/pagecheck.py check()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/StressWalk.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/ButtonWalk.kt opens every main screen"
+  },
+  {
+   "route": "Every button does something when tapped",
+   "web": "scripts/pagecheck.py walk_buttons()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/ButtonWalk.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/ButtonWalk.kt"
+  },
+  {
+   "route": "Share opens the share sheet",
+   "web": "scripts/pagecheck.py check(), every visible share button",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/ShareProfileWalk.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/ButtonWalk.kt counts the share sheet as an answer"
+  },
+  {
+   "route": "The map zooms in and out and moves when dragged",
+   "web": "scripts/pagecheck.py walk_map_moves()",
+   "web_when": "deploy",
+   "ios": "open: no test pinches or drags the map and reads the camera back",
+   "android": "open: no test pinches or drags the map and reads the camera back"
+  },
+  {
+   "route": "A pin on the map opens the tree's card",
+   "web": "scripts/pagecheck.py walk() (MAP_WALK)",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/AncientTreesUITests.swift taps map pins",
+   "android": "android/app/src/test/java/app/ancienttrees/map/PinTapTest.kt (the rule, not a tap on a screen)"
+  },
+  {
+   "route": "A country searched on the map stays that country, its head and text",
+   "web": "scripts/pagecheck.py walk_country_arrival()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/CountryStaysWalk.swift",
+   "android": "open: no walk searches a country"
+  },
+  {
+   "route": "Text typed into a field stays there",
+   "web": "scripts/pagecheck.py walk_typing()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/FlowWalk.swift types into search",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt types into search"
+  },
+  {
+   "route": "Signed out, saving asks you to sign in and saves nothing",
+   "web": "scripts/smoke_test.py signed_out_controls_ask()",
+   "web_when": "daily",
+   "ios": "ios/AncientTrees/AncientTreesUITests/SignedOutWalk.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt"
+  },
+  {
+   "route": "The sign-in form sends the link and says check your inbox",
+   "web": "scripts/signedin_walk.py step_signin_form()",
+   "web_when": "daily",
+   "ios": "open: no test sends the address (the mail link itself no machine can follow)",
+   "android": "open: no test sends the address (the mail link itself no machine can follow)"
+  },
+  {
+   "route": "Signed in, a save reaches the server and comes back after a reload",
+   "web": "scripts/signedin_walk.py step_save_and_collect()",
+   "web_when": "daily",
+   "ios": "ios/AncientTrees/AncientTreesUITests/SignedInRoundTrip.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/SignedInRoundTrip.kt"
+  },
+  {
+   "route": "Collecting asks for a photograph, and a collected tree can be undone",
+   "web": "scripts/signedin_walk.py step_save_and_collect()",
+   "web_when": "daily",
+   "ios": "ios/AncientTrees/AncientTreesUITests/UndoWalk.swift",
+   "android": "open: no walk collects or undoes a tree"
+  },
+  {
+   "route": "Signing out takes the session away and stays signed out",
+   "web": "scripts/signedin_walk.py step_sign_out()",
+   "web_when": "daily",
+   "ios": "open: FlowWalk.swift only checks that Sign out asks first, then cancels",
+   "android": "open: FlowWalk.kt only checks that Sign out asks first, then cancels"
+  }
+ ]
+}

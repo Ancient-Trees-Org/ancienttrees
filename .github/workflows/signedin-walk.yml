@@ -1,0 +1,49 @@
+name: Signed in on the live site
+
+# Layer 2 of the website's QA, once a day (Hidde, 2026-12-08: "Controleer deze
+# test ook of ... je kunt inloggen, uitloggen, etc.", then "Eerst beide
+# lagen"). Layer 1 (scripts/pagecheck.py) runs before every deploy and every
+# hour, signed out and writing nothing. This walks the live site with the test
+# account (scripts/test_session.py, ours): the sign-in form up to "check your
+# inbox", a save and the collect sheet read back from the server after a
+# reload, and signing out. What it saves is deleted again. Daily rather than
+# per deploy because it writes to the database and leans on Supabase, so it can
+# go red while the site is fine; scripts/quality.py puts a red run in the
+# digest's quality line (Web, Live) and health.py makes it rung-2 work.
+
+on:
+  schedule:
+    - cron: "25 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: signedin-walk
+  cancel-in-progress: true
+
+jobs:
+  walk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/pagecheck.py
+            scripts/signedin_walk.py
+            scripts/test_session.py
+            scripts/inbox.py
+            scripts/ours.py
+            data/our-accounts.json
+          sparse-checkout-cone-mode: false
+
+      - name: Install the browser check
+        run: python3 -m pip install --quiet playwright==1.60.0
+
+      - name: Walk the live site signed in
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python3 scripts/signedin_walk.py

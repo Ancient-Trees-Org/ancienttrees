@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Do the pages RUN? A real Chrome opens a fixed set of pages and waits.
+"""Do the pages RUN, and do they answer the hand? A real Chrome opens a fixed
+set of pages and waits; then (2026-12-08) taps every kind of button, zooms
+and drags the maps and types into every field (run_hand_walks below).
 
 Hidde, 2026-11-06 ("ons platform wordt steeds groter, dit soort fouten worden
 steeds duurder", then "dit lijkt me een goed systeem doe het"): that afternoon
@@ -598,6 +600,283 @@ def walk_mine(browser, base):
                 pass
 
 
+# ---------------------------------------------------------------------------
+# THE WEB'S BUTTON WALK, MAP MOVES AND TYPING (Hidde, 2026-12-08: "Controleer
+# deze test ook of de kaart werkt. In- en uitzoomen of teksten kunnen worden
+# ingetypt ... app en web dezelfde quality assurance"). The app has had
+# ButtonWalk.swift since November; the website only knew whether a page
+# crashed, so the map's Share sat dead for weeks. Three walks, signed out,
+# nothing written anywhere: every button on the pages people land on must
+# change something when tapped, every map must zoom with its buttons and the
+# wheel and move when dragged, and every text field must keep what is typed.
+# The routes they cover are listed with the app's and Android's in
+# data/qa-routes.json.
+
+BUTTON_PAGES = ["/", "/explore", "/london", "/london/totteridge-yew", "/united-kingdom",
+                "/contribute", "/feed", "/account"]
+BUTTON_WIDTHS = [(1280, 800, "desktop"), (390, 844, "phone")]
+# Buttons that rightly change nothing a page can see, each with its reason.
+# Keep this short: every line is a button nobody checks.
+BUTTON_QUIET = {}
+
+_MARK_BUTTONS = r"""
+() => {
+  const seen = new Set(), out = [];
+  const all = Array.from(document.querySelectorAll('button, [role="button"]'));
+  window.__pwShown = (b) => {
+    if (b.disabled || b.closest('[hidden], [aria-hidden="true"], [inert], .maplibregl-ctrl, template, dialog:not([open])')) return false;
+    // A closed <details> keeps its panel in the page (the phone's menu and
+    // search slide); only its summary is a control then.
+    const d = b.closest('details:not([open])');
+    if (d && !b.closest('summary')) return false;
+    // A tab already chosen (the Feed's grid lane) does nothing when chosen
+    // again, by every platform's convention.
+    if (b.getAttribute('aria-selected') === 'true' || b.getAttribute('aria-current') || (b.classList.contains('lane') && b.classList.contains('on'))) return false;
+    const r = b.getBoundingClientRect(), cs = getComputedStyle(b);
+    if (r.width < 4 || r.height < 4 || cs.visibility === 'hidden' || cs.display === 'none' || +cs.opacity === 0) return false;
+    if (r.right <= 0 || r.left >= innerWidth) return false;
+    return !!(b.offsetParent || cs.position === 'fixed');
+  };
+  all.forEach((b, i) => {
+    b.dataset.pwI = String(i);
+    if (!window.__pwShown(b)) return;
+    const act = b.dataset.act || b.dataset.f || b.dataset.kind || b.dataset.lane || '';
+    const sig = b.id ? '#' + b.id : (b.tagName.toLowerCase() + '.' + Array.from(b.classList).sort().join('.') + (act ? '[' + act + ']' : ''));
+    if (seen.has(sig)) return;
+    seen.add(sig);
+    out.push({ i: i, sig: sig, label: (b.getAttribute('aria-label') || b.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40) });
+  });
+  return out;
+}
+"""
+
+_TAP_BUTTON = r"""
+async (i) => {
+  const b = document.querySelector('[data-pw-i="' + i + '"]');
+  if (!b || !b.isConnected) return 'gone';
+  // Judged again at the moment of the tap: an earlier tap may have closed
+  // the sheet this button sits in (the sign-in X on /contribute).
+  if (!window.__pwShown(b)) return 'gone';
+  let n = 0;
+  const mo = new MutationObserver((ms) => { n += ms.length; });
+  mo.observe(document.documentElement, { subtree: true, childList: true, attributes: true, characterData: true });
+  const href = location.href, focus = document.activeElement;
+  const calls = window.__pwCalls || 0;
+  b.click();
+  await new Promise((r) => setTimeout(r, 500));
+  mo.disconnect();
+  const changed = n > 0 || location.href !== href || document.activeElement !== focus || (window.__pwCalls || 0) !== calls;
+  return changed ? 'ok' : 'dead';
+}
+"""
+
+# Stand-ins for what leaves the page, so a tap that only shares, opens a
+# window or asks the network still counts, and nothing really goes out.
+_STUBS = r"""
+window.__pwCalls = 0;
+try { Object.defineProperty(navigator, 'share', { configurable: true, value: () => { window.__pwCalls++; return Promise.resolve(); } }); } catch (e) {}
+window.open = function () { window.__pwCalls++; return null; };
+(function () { const f = window.fetch; window.fetch = function () { window.__pwCalls++; return f.apply(this, arguments); }; })();
+"""
+
+
+def _settle(page):
+    page.keyboard.press("Escape")
+    page.evaluate("() => document.querySelectorAll('dialog[open]').forEach((d) => { try { d.close(); } catch (e) {} })")
+
+
+def walk_buttons(browser, base, path, size):
+    """Every kind of button on one page, tapped once: a list of the dead."""
+    w, h, label = size
+    ctx = browser.new_context(viewport={"width": w, "height": h}, is_mobile=label == "phone",
+                              has_touch=label == "phone")
+    ctx.add_init_script(_STUBS)
+    page = ctx.new_page()
+    dead = []
+    try:
+        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_timeout(4000)
+        todo = page.evaluate(_MARK_BUTTONS)
+        for b in todo:
+            if b["sig"] in BUTTON_QUIET:
+                continue
+            try:
+                got = page.evaluate(_TAP_BUTTON, b["i"])
+            except Exception:
+                # The tap left the page: that is an answer. Come back for the rest.
+                got = "ok"
+                try:
+                    page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+                    page.wait_for_timeout(3000)
+                    page.evaluate(_MARK_BUTTONS)
+                except Exception:
+                    break
+            if got == "dead":
+                dead.append("%s (%s)" % (b["label"] or b["sig"], b["sig"]))
+            try:
+                if page.url.split("#")[0] != (base + path).split("#")[0]:
+                    page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+                    page.wait_for_timeout(3000)
+                    page.evaluate(_MARK_BUTTONS)
+                else:
+                    _settle(page)
+            except Exception:
+                pass
+        return dead, len(todo)
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]], 0
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
+MAP_MOVE_PAGES = ["/explore#map=6/52.2/5.3", "/london"]
+
+
+def walk_map_moves(browser, base, path):
+    """The map answers the hand: + zooms in, - zooms out, the wheel zooms, a
+    drag moves it. None when the machine has no WebGL."""
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    page = ctx.new_page()
+    state = "() => { const m = window.atMainMap; if (!m) return null; const c = m.getCenter(); return {z: m.getZoom(), lng: c.lng, lat: c.lat}; }"
+    bad = []
+    try:
+        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+        if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
+            return None
+        try:
+            page.wait_for_function("() => window.atMainMap && window.atMainMap.loaded()", timeout=25000)
+        except Exception:
+            return ["the map never finished loading"]
+        page.wait_for_timeout(1500)
+        s0 = page.evaluate(state)
+        if page.locator(".maplibregl-ctrl-zoom-in").count():
+            page.click(".maplibregl-ctrl-zoom-in")
+            page.wait_for_timeout(900)
+            s1 = page.evaluate(state)
+            if not s1["z"] > s0["z"] + 0.3:
+                bad.append("the + button did not zoom in (%.2f to %.2f)" % (s0["z"], s1["z"]))
+            page.click(".maplibregl-ctrl-zoom-out")
+            page.wait_for_timeout(900)
+            s2 = page.evaluate(state)
+            if not s2["z"] < s1["z"] - 0.3:
+                bad.append("the - button did not zoom out (%.2f to %.2f)" % (s1["z"], s2["z"]))
+        else:
+            bad.append("the map has no zoom buttons")
+        box = page.locator("#map").bounding_box() or page.locator(".maplibregl-map").first.bounding_box()
+        cx, cy = box["x"] + box["width"] * 0.6, box["y"] + box["height"] * 0.5
+        s3 = page.evaluate(state)
+        page.mouse.move(cx, cy)
+        page.mouse.wheel(0, -600)
+        page.wait_for_timeout(1200)
+        s4 = page.evaluate(state)
+        if not s4["z"] > s3["z"] + 0.1:
+            bad.append("the mouse wheel did not zoom (%.2f to %.2f)" % (s3["z"], s4["z"]))
+        page.mouse.move(cx, cy)
+        page.mouse.down()
+        for k in range(1, 11):
+            page.mouse.move(cx - 18 * k, cy - 8 * k)
+            page.wait_for_timeout(20)
+        page.mouse.up()
+        page.wait_for_timeout(900)
+        s5 = page.evaluate(state)
+        if abs(s5["lng"] - s4["lng"]) < 1e-6 and abs(s5["lat"] - s4["lat"]) < 1e-6:
+            bad.append("dragging did not move the map")
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
+TYPING_PAGES = ["/", "/explore", "/contribute", "/account"]
+_FIELDS = r"""
+() => Array.from(document.querySelectorAll('input, textarea')).map((f, i) => {
+  f.dataset.pwF = String(i);
+  const t = (f.getAttribute('type') || 'text').toLowerCase();
+  const r = f.getBoundingClientRect(), cs = getComputedStyle(f);
+  const ok = ['text', 'search', 'email', 'url', ''].indexOf(t) !== -1 || f.tagName === 'TEXTAREA';
+  const closed = f.closest('details:not([open]), dialog:not([open]), [hidden], [inert], [aria-hidden="true"]');
+  const shown = !closed && r.width > 4 && r.height > 4 && r.right > 0 && r.left < innerWidth && cs.visibility !== 'hidden' && cs.display !== 'none' && (f.offsetParent || cs.position === 'fixed');
+  return ok && shown && !f.readOnly && !f.disabled ? { i: i, name: f.name || f.id || f.placeholder || t, email: t === 'email' } : null;
+}).filter(Boolean)
+"""
+
+
+def walk_typing(browser, base, path):
+    """Every visible text field keeps what is typed into it."""
+    ctx = browser.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+    page = ctx.new_page()
+    bad = []
+    try:
+        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_timeout(2500)
+        for f in page.evaluate(_FIELDS):
+            word = "walk@example.org" if f["email"] else "Eik 12"
+            sel = '[data-pw-f="%d"]' % f["i"]
+            try:
+                page.click(sel, timeout=3000)
+                page.fill(sel, "")
+                page.type(sel, word, delay=15)
+                got = page.eval_on_selector(sel, "(e) => e.value")
+                if word not in (got or ""):
+                    bad.append("typing into %s kept %r, not %r" % (f["name"], got, word))
+                page.fill(sel, "")
+                _settle(page)
+            except Exception as e:
+                bad.append("could not type into %s (%s)" % (f["name"], str(e).splitlines()[0][:80]))
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
+def run_hand_walks(browser, base, failures):
+    """The three walks above, each failure once more before it counts."""
+    for path in BUTTON_PAGES:
+        for size in BUTTON_WIDTHS:
+            dead, n = walk_buttons(browser, base, path, size)
+            if dead:
+                again, n = walk_buttons(browser, base, path, size)
+                dead = [d for d in dead if d in again]
+            for d in dead:
+                failures.append((path, "every button", size[2], "a button does nothing when tapped: " + d))
+                print("  FAIL  buttons %-30s %-7s %s" % (path, size[2], d))
+            if not dead:
+                print("  ok    buttons %-30s %-7s %d kinds tapped" % (path, size[2], n))
+    for path in MAP_MOVE_PAGES:
+        what = walk_map_moves(browser, base, path)
+        if what is None:
+            print("  skip  map moves %s: no WebGL on this machine" % path)
+            continue
+        if what:
+            what = walk_map_moves(browser, base, path) or []
+        for one in what:
+            failures.append((path, "map zoom and drag", "desktop", one))
+            print("  FAIL  map moves %-30s %s" % (path, one))
+        if not what:
+            print("  ok    map moves %s: +, -, wheel, drag" % path)
+    for path in TYPING_PAGES:
+        what = walk_typing(browser, base, path)
+        if what:
+            what = walk_typing(browser, base, path)
+        for one in what:
+            failures.append((path, "typing", "phone", one))
+            print("  FAIL  typing %-30s %s" % (path, one))
+        if not what:
+            print("  ok    typing %s" % path)
+    return browser
+
+
 def run_walk(browser, pw, base, failures):
     what = walk_mine(browser, base)
     if what is None:
@@ -652,6 +931,8 @@ def run_walk(browser, pw, base, failures):
                         print("  FAIL  map walk %-30s %-7s %s" % (path, size[2], one))
                     continue
             print("  ok    map walk %-30s %s" % (path, size[2]))
+    # About two and a half minutes (measured 2026-12-08 on the live site).
+    browser = run_hand_walks(browser, base, failures)
     return browser
 
 

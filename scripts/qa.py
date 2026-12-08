@@ -4772,6 +4772,40 @@ def check_a_sql_file_names_real_columns():
     return [line for line in r.stdout.splitlines() if line.strip()] if r.returncode else []
 
 
+def check_every_route_has_a_test_or_says_so():
+    """data/qa-routes.json: what a person does, and the test that walks it on
+    the website, the iPhone and Android (Hidde, 2026-12-08: "het lijkt me goed
+    dat we app en web dezelfde quality assurance gaan geven"). Every row names
+    all three; a cell is a test whose file exists, or "open: <what is
+    missing>", so a gap is written down rather than forgotten.
+
+    Removing this needs Hidde."""
+    path = ROOT / "data" / "qa-routes.json"
+    if not path.exists():
+        return ["data/qa-routes.json is gone: the routes every platform's tests walk"]
+    try:
+        rows = json.loads(path.read_text(encoding="utf-8")).get("rows", [])
+    except ValueError as e:
+        return ["data/qa-routes.json does not parse: %s" % e]
+    problems = []
+    for i, r in enumerate(rows):
+        label = str(r.get("route", "row %d" % i))[:60]
+        if not str(r.get("route", "")).strip():
+            problems.append("qa-routes row %d names no route" % i)
+        if r.get("web_when") not in ("deploy", "daily"):
+            problems.append("qa-routes '%s': web_when must be deploy or daily" % label)
+        for k in ("web", "ios", "android"):
+            v = str(r.get(k, "")).strip()
+            if not v:
+                problems.append("qa-routes '%s' says nothing for %s (a test, or open: what is missing)" % (label, k))
+            elif v.startswith("open:"):
+                if len(v) < 12:
+                    problems.append("qa-routes '%s' is open on %s without saying what is missing" % (label, k))
+            elif not (ROOT / v.split()[0]).exists():
+                problems.append("qa-routes '%s' names %s for %s, which does not exist" % (label, v.split()[0], k))
+    return problems
+
+
 def check_map_parity_ledger():
     """data/map-parity.json, the ledger of how the maps differ between the
     website, the iPhone and Android (scripts/mapparity.py makes a one-sided
@@ -5973,6 +6007,7 @@ def main():
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,
+        check_every_route_has_a_test_or_says_so,
         check_a_sql_file_names_real_columns,
         check_one_place_card,
         check_a_readers_photo_never_moves_a_city_cover,

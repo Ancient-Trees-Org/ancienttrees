@@ -423,6 +423,27 @@ def photos_cell():
     return "green", ""
 
 
+def signedin_cell():
+    """signedin-walk.yml, daily: the test account signs in on the live site,
+    saves, opens the collect sheet, undoes a collected tree and signs out,
+    each read back after a reload (scripts/signedin_walk.py; Hidde,
+    2026-12-08, "Eerst beide lagen"). Red when the last two runs failed (it
+    leans on Supabase, so one red run can be theirs), orange for one."""
+    rows = runs("signedin-walk.yml", limit=5)
+    if rows is None:
+        return "grey", "signed-in walk unknown"
+    done = [r for r in rows if r.get("status") == "completed"
+            and r.get("conclusion") in ("success", "failure", "timed_out")]
+    if not done:
+        return "grey", "signed-in walk has no finished run yet (unknown)"
+    if done[0]["conclusion"] == "success":
+        return "green", ""
+    if len(done) >= 2 and done[1]["conclusion"] != "success":
+        return "red", ("signing in, saving, collecting or signing out fails on the live site "
+                       "(signedin-walk.yml; python3 scripts/signedin_walk.py names the step)")
+    return "orange", "the signed-in walk failed once (signedin-walk.yml)"
+
+
 def speed_cell():
     try:
         import page_speed
@@ -537,7 +558,7 @@ def assess(now=None):
     q["web"] = {
         "next": combine([ci_cell("deploy.yml", "deploy", now, deploy=True), code, fresh,
                          speed_cell(), security_cell(now), legal]),
-        "live": combine([web_live(), uptime_cell(now), livecheck_cell(now), photos_cell()]),
+        "live": combine([web_live(), uptime_cell(now), livecheck_cell(now), photos_cell(), signedin_cell()]),
         "bugs": web_bugs[:2],
     }
     ios_bugs = bug_cell("APP", today)
