@@ -193,6 +193,10 @@ def readers_in_full(day):
                 continue
             if is_ours(r.get("user_id")):
                 continue
+            # A reader's answer to our mail is read in the mailbox, never here
+            # (Hidde, 2026-12-08: "Mijn mail lees ik gewoon apart").
+            if str(r.get("page") or "").startswith("mail-reply:"):
+                continue
             extra = []
             if r.get("location_hint"):
                 extra.append("where: %s" % r["location_hint"])

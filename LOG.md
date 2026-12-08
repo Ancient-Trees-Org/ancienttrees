@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: mail is no longer feedback in the digest
+
+The digest's "Written feedback" row (37 last week) was 33 readers' answers to our mails plus 4 tree corrections; the app's Send feedback button sent nothing (19 rows ever, the last on 11-25, all read and handled). Now "Feedback" counts only the button (page `app-profile`) and shows even at 0, "Correction on a tree" counts words about a tree, and mail replies (`mail-reply:`) leave the day table, the headline's contributions and the digest page's readers-in-full list (Hidde: "Mijn mail lees ik gewoon apart"). qa `check_mail_never_counts_as_feedback()`.
+
 ## 2026-12-08 reader judge: Kotohira opens with two readers' trees
 
 New place, Kotohira (Kagawa, Japan), from one reader's two app trees, both with a photo GPS fix, both photographs looked at: the Great Sendan (kth_001), a massive chinaberry on wooden props in an open gravel ground, its name post 大センダンの木 read from the photo, 370 years and "designated natural monument" stated as the reader's; and the Sacred Camphor of Kinryo no Sato (kth_002), the shimenawa-roped camphor in a sake brewery's courtyard on the Konpira-san approach, its stone pillar 金陵の郷の大楠 and board heading 御神木の楠 read and used (board text too small to read, said so). The reader's two further photographs of the camphor are in its gallery; the whole-tree photo leads. Verdicts written. No copyright notices, reports, note checks, reader edits, open feedback or readers' words waiting. qa source and preflight clean (0 problems), i18ncheck clean.

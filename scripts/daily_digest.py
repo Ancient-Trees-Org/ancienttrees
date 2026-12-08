@@ -2333,8 +2333,24 @@ def ambassador_requests_section(today):
     return "\n".join(out)
 
 
-FEEDBACK_KINDS = ("Pin moved", "Written feedback",
+FEEDBACK_KINDS = ("Feedback", "Correction on a tree", "Pin moved",
                   "Report on a tree", "Could not tell which tree", "Collected far from our pin")
+
+# The app's Send feedback button sends page "app-profile" (Contribute.swift,
+# Contribute.kt). Only that is "Feedback" (Hidde, 2026-12-08: "wat voor mij
+# het kopje feedback moet zijn is als mensen in de app gaan naar het
+# feedback-knopje en daar iets invoeren").
+FEEDBACK_BUTTON_PAGE = "app-profile"
+
+
+def is_mail(row):
+    """A reader's answer to one of our mails, filed into submissions by
+    reader_mail_replies.py with page "mail-reply:<id>". NEVER counted as
+    feedback or a contribution, and never shown among readers' words on the
+    digest page (Hidde, 2026-12-08: "vanaf nu niet meer mail onder feedback
+    gooien. Mijn mail lees ik gewoon apart"; 33 of the week's 37 "written
+    feedback" rows were mail). qa check_mail_never_counts_as_feedback."""
+    return str(row.get("page") or "").startswith("mail-reply:")
 
 
 def vote_rows(key, since):
@@ -2375,11 +2391,13 @@ def is_vote(row):
     return low in ("worth it", "not worth it") or low.startswith("vote undone")
 
 
-def feedback_kind(why):
+def feedback_kind(why, page=None):
     """Which of FEEDBACK_KINDS one feedback or correction row is, from its
     words (Hidde, 2026-11-16: the day table's single Feedback row of 98 was
     66 worth-it taps and 20 moved pins, "een aparte lijst ... dat zegt wat
-    meer"). Anything a person typed themselves is written feedback."""
+    meer"). Words typed into the app's feedback button are Feedback; other
+    typed words, about a tree, are a correction. Mail never reaches this
+    (is_mail)."""
     w = (why or "").strip()
     low = w.lower()
     # Votes never reach this: they have their own row (is_vote).
@@ -2391,7 +2409,9 @@ def feedback_kind(why):
         return "Could not tell which tree"
     if low.startswith("report:") or low.startswith("report detail:"):
         return "Report on a tree"
-    return "Written feedback"
+    if page == FEEDBACK_BUTTON_PAGE:
+        return "Feedback"
+    return "Correction on a tree"
 
 
 def day_by_day_section(today):
@@ -2475,11 +2495,11 @@ def day_by_day_section(today):
         except Exception as e:
             print("day_by_day photos: %s" % str(e)[:100])
         try:
-            subs = _supa_rows("/rest/v1/submissions?select=id,created_at,kind,why,user_id"
+            subs = _supa_rows("/rest/v1/submissions?select=id,created_at,kind,why,user_id,page"
                               "&created_at=gte.%s&order=created_at" % since, key)
             subs = _with_reports(subs, key, since)
             subs = [r for r in subs or [] if r.get("id") not in TEST_SUBMISSION_IDS
-                    and not is_ours(r.get("user_id"))
+                    and not is_ours(r.get("user_id")) and not is_mail(r)
                     and not (r.get("why") or "").startswith("vote undone")]
             fill("Trees sent", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
             fill("Ambassador asks", ((r["created_at"], 1) for r in subs if r.get("kind") == "ambassador"))
@@ -2489,8 +2509,8 @@ def day_by_day_section(today):
             # you seperate feedback in that way"); a kind with nothing all
             # week stays out.
             for kind in FEEDBACK_KINDS:
-                mine = [(r["created_at"], 1) for r in feedback if feedback_kind(r.get("why")) == kind]
-                if mine:
+                mine = [(r["created_at"], 1) for r in feedback if feedback_kind(r.get("why"), r.get("page")) == kind]
+                if mine or kind == "Feedback":  # a week without any is news too
                     fill(kind, mine)
             # From tree_votes (vote_rows), where votes live since 2026-11-16.
             fill("Worth-it votes", ((r["created_at"], 1) for r in vote_rows(key, since[:10])))
@@ -4347,12 +4367,12 @@ def _hl_supabase(today):
     # stranger sends (a tree, a city, a correction, an ambassador ask) plus
     # every photograph shared from the app. Worth-it votes are their own row
     # (Hidde, 2026-11-16: "hele andere dingen"; is_vote).
-    rows, _ = _supa("/rest/v1/submissions?select=id,created_at,why,user_id"
+    rows, _ = _supa("/rest/v1/submissions?select=id,created_at,why,user_id,page"
                     "&created_at=gte.%sT00:00:00" % since, key)
     rows = _with_reports(rows, key, since)
     wk, votes = [0, 0], [0, 0]
     for r in rows or []:
-        if r.get("id") in TEST_SUBMISSION_IDS or is_ours(r.get("user_id")):
+        if r.get("id") in TEST_SUBMISSION_IDS or is_ours(r.get("user_id")) or is_mail(r):
             continue
         if (r.get("why") or "").startswith("vote undone"):
             continue

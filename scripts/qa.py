@@ -792,6 +792,59 @@ def check_a_readers_tree_links_its_sighting():
     return out
 
 
+def check_mail_never_counts_as_feedback():
+    """Mail is never feedback; Feedback is the app's feedback button only.
+
+    Hidde, 2026-12-08, after 33 of a week's 37 "written feedback" rows proved
+    to be readers' answers to our mails: "wat voor mij het kopje feedback moet
+    zijn is als mensen in de app gaan naar het feedback-knopje en daar iets
+    invoeren ... vanaf nu niet meer mail onder feedback gooien. Mijn mail lees
+    ik gewoon apart". So daily_digest.is_mail() spots a mail-reply row (run
+    here on sample rows), the day table and the headline's contributions skip
+    it, feedback_kind() calls only page "app-profile" Feedback, and the digest
+    page's readers-in-full list leaves mail out. Removing this check needs Hidde.
+    """
+    out = []
+    root = Path(__file__).resolve().parent.parent
+    src = (root / "scripts/daily_digest.py").read_text(encoding="utf-8")
+    ns = {}
+    for name in ("is_mail", "feedback_kind"):
+        m = re.search(r"^def %s\(.*?(?=^def |\Z)" % name, src, re.M | re.S)
+        if not m:
+            return [f"scripts/daily_digest.py: {name}() is gone; mail is never feedback (Hidde, 2026-12-08)."]
+        try:
+            exec(m.group(0), ns)
+        except Exception as e:
+            return [f"scripts/daily_digest.py: {name}() does not run ({e})"]
+    ns["FEEDBACK_BUTTON_PAGE"] = re.search(r'^FEEDBACK_BUTTON_PAGE = "([^"]+)"', src, re.M).group(1) \
+        if re.search(r'^FEEDBACK_BUTTON_PAGE = "', src, re.M) else None
+    if ns["FEEDBACK_BUTTON_PAGE"] != "app-profile":
+        out.append('daily_digest.FEEDBACK_BUTTON_PAGE must be "app-profile", the page the app\'s '
+                   "feedback button sends (Contribute.swift, Contribute.kt).")
+    for page, want in (("mail-reply:607", True), ("mail-reply:unknown", True),
+                       ("app-profile", False), ("/willistown/x", False), (None, False)):
+        if ns["is_mail"]({"page": page}) != want:
+            out.append(f"daily_digest.is_mail() calls page {page!r} {'not mail' if want else 'mail'} "
+                       "(Hidde, 2026-12-08).")
+    for why, page, want in (("The map is slow", "app-profile", "Feedback"),
+                            ("This oak is a beech", "/london/x", "Correction on a tree"),
+                            ("This oak is a beech", "app:suggest-edit", "Correction on a tree")):
+        got = ns["feedback_kind"](why, page)
+        if got != want:
+            out.append(f"daily_digest.feedback_kind({why!r}, {page!r}) is {got!r}, want {want!r}: "
+                       "only the app's feedback button is Feedback (Hidde, 2026-12-08).")
+    day = re.search(r"^def day_by_day_section\(.*?(?=^def )", src, re.M | re.S)
+    if not day or "not is_mail(r)" not in day.group(0):
+        out.append("daily_digest.day_by_day_section() counts mail replies as feedback (Hidde, 2026-12-08).")
+    hl = re.search(r"^def _hl_supabase\(.*?(?=^def )", src, re.M | re.S)
+    if not hl or "is_mail(r)" not in hl.group(0):
+        out.append("daily_digest._hl_supabase() counts mail replies as readers' contributions (Hidde, 2026-12-08).")
+    sd = (root / "scripts/show_digest.py").read_text(encoding="utf-8")
+    if 'startswith("mail-reply:")' not in sd:
+        out.append("show_digest.readers_in_full() shows mail replies among readers' words (Hidde, 2026-12-08).")
+    return out
+
+
 def check_votes_never_count_as_contributions():
     """A worth-it vote is never counted with trees, photos, corrections or notes.
 
@@ -5699,6 +5752,7 @@ def main():
         check_the_digest_never_shows_bots,
         check_the_headline_never_judges_take_me_there,
         check_votes_never_count_as_contributions,
+        check_mail_never_counts_as_feedback,
         check_reports_are_read_from_their_own_table,
         check_a_readers_tree_links_its_sighting,
         check_the_digest_page_shows_readers_words,
@@ -5949,6 +6003,7 @@ def main():
     failures += check_the_digest_never_shows_bots()
     failures += check_the_headline_never_judges_take_me_there()
     failures += check_votes_never_count_as_contributions()
+    failures += check_mail_never_counts_as_feedback()
     failures += check_reports_are_read_from_their_own_table()
     failures += check_a_readers_tree_links_its_sighting()
     failures += check_the_digest_page_shows_readers_words()
