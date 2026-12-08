@@ -17632,6 +17632,45 @@
    "seen": "2026-12-07",
    "hold": "doubt_location",
    "judged": "2026-12-07"
+  },
+  {
+   "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "The White Oak of Bryn Coed",
+   "unsure_among": null,
+   "species": "White Oak",
+   "age": "100-150",
+   "girth_cm": 515,
+   "girth_hugs": null,
+   "note": "Approaching this lone white oak across the treeless meadow of Bryn Coed Preserve of Natural Lands natlands.org there is little that gives a sense of its enormity. Only when you stand on the edge of its protected perimeter (A sign says, “This is a fragile plant and wildlife habit. Please help us protect this native resource. PLEASE STAY ON THE TRAIL” ) under its 108 ft spread canopy do you realize its majesty.",
+   "latitude": 40.1263278269322,
+   "longitude": -75.6054072240969,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/B31F6A24-5BC4-4964-AB57-8BD63084DCD8.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-1.jpg",
+    "out/sightings/b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-2.jpg",
+    "out/sightings/b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    null
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-08"
   }
  ]
 }
