@@ -19,6 +19,16 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Find people's Suggested no longer scrolls on forever** (Hidde: "Niet relevant voor gebruiker en dan makkelijk users scrapen"; reverses his 2026-11-25 "dat doorloopt"): at most 30 people on iOS and Android, and the server holds the same line once he pastes supabase/suggested-more.sql (nothing past 30 skipped, at most 20 a call).
 - For Hidde: paste supabase/suggested-more.sql in the Supabase SQL editor.
 
+## 2026-12-08 session: search finds every place in every language
+
+Product: Hidde could not find "suisse". Countries were searchable only in English, on the website and both apps; cities and species already had other names. Now countries answer to their names in the site's seven languages, their own language and everyday names (Suisse, Zwitserland, Schweiz, スイス, VS, Engeland), and a country's cities come up too. Every city now carries its Japanese name as well (チューリッヒ, 京都市). Species gaps filled from Wikipedia titles where Wikidata had nothing; the gaps that remain are mostly species that language calls by the Latin name, which search already finds. Commits 529d055e0 and the escaped-bug row.
+
+Breakage fixed: on the phone map sheet, the search dropdown lay under a Highlights save button, so a tap on a result there saved a tree. .sheet-grab z-index 1 to 5.
+
+Not reproduced: Hidde's "can't click a search result on the map". Yesterday's fix (cf143bdee) holds on the live site: map, then city, tree, species, country, each followed by a second search, desktop and 375px, all clicked through. Asked him for the device and steps.
+
+Not searchable at all yet: US states (the only region pages) and parks. Their own question for Hidde, not built.
+
 ## 2026-12-08 reader judge: the boundary beech of Solàn above Imèr, Trentino
 
 What changed for people: **The Boundary Beech of Solàn (imer/imr_001)** is live, a new one-tree place in Italy, from a reader's app tree. It is a lone big beech in the hay meadows above Imèr. Italy's MASAF monumental list has it as 01/E288/TN/22 (beech, 23 m), 33 m from the reader's pin, so the pin is the register's coordinate (approximate). The reader asked us to "read a photo", meaning the information board they photographed. It says the tree may have been left to grow to mark the 1795 boundary between Imèr and Canal San Bovo. That gives the age on the page: "perhaps about 230 years", and the reader's own estimate is 231. Their December photo of the bare tree leads, and the board is in the gallery.
