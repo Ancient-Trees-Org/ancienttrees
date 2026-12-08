@@ -3427,6 +3427,16 @@
         "The Great Trunk of Paseo Méndez"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_b4394ae41139d013921d623e",
+      "place_slug": "manaccan",
+      "place_name": "Manaccan",
+      "date": "2026-12-08",
+      "trees": [
+        "The Fig in Manaccan Church Wall"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [

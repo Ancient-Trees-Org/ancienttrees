@@ -892,27 +892,8 @@
    ]
   },
   "p_b4394ae41139d013921d623e": {
-   "last": "2026-11-22",
-   "pending": [
-    {
-     "sighting_id": "4f9824f5-73c8-4186-acf2-aec0e9cab52b",
-     "tree_id": "mnc_002",
-     "tree_name": "The Fig in Manaccan Church Wall",
-     "city": "Manaccan",
-     "city_slug": "manaccan",
-     "display_name": null,
-     "live": "2026-12-06"
-    },
-    {
-     "sighting_id": "40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
-     "tree_id": "mnc_001",
-     "tree_name": "The Monterey Cypress over the Creek",
-     "city": "Manaccan",
-     "city_slug": "manaccan",
-     "display_name": null,
-     "live": "2026-12-06"
-    }
-   ],
+   "last": "2026-12-08",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "8335e815-9828-4129-a977-f7e5c1d4487c",
@@ -963,22 +944,22 @@
      "sighting_id": "1dde934f-5b8b-415c-9b32-febb864eac2a",
      "tree_id": "gra_007",
      "mailed": "2026-11-22"
+    },
+    {
+     "sighting_id": "4f9824f5-73c8-4186-acf2-aec0e9cab52b",
+     "tree_id": "mnc_002",
+     "mailed": "2026-12-08"
+    },
+    {
+     "sighting_id": "40d3a422-6fb7-4b47-b99e-8bae19a8aa28",
+     "tree_id": "mnc_001",
+     "mailed": "2026-12-08"
     }
    ]
   },
   "p_4a3e8be0cafb822ba00b39d3": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "6e645f81-f585-48a5-9553-72f109dd8d95",
-     "tree_id": "bne_006",
-     "tree_name": "The Eagle Street Fig Trees",
-     "city": "Brisbane",
-     "city_slug": "brisbane",
-     "display_name": null,
-     "live": "2026-12-03"
-    }
-   ],
+   "last": "2026-12-08",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ab926a56-7355-4115-aaeb-20715143d5c0",
@@ -994,6 +975,11 @@
      "sighting_id": "e494bdab-3974-4a47-9974-23dbe270e2af",
      "tree_id": "wai_001",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "6e645f81-f585-48a5-9553-72f109dd8d95",
+     "tree_id": "bne_006",
+     "mailed": "2026-12-08"
     }
    ]
   },
@@ -1496,18 +1482,8 @@
    ]
   },
   "p_dc0896ccc090a0d74571d474": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "6859e43d-fe23-4f26-8792-feae81be1c43",
-     "tree_id": "aze_001",
-     "tree_name": "The Millennial Olives of Azeitao",
-     "city": "Azeitao",
-     "city_slug": "azeitao",
-     "display_name": null,
-     "live": "2026-12-04"
-    }
-   ],
+   "last": "2026-12-08",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "f696cf2f-53e9-4a97-b27a-fba78e23a118",
@@ -1533,6 +1509,11 @@
      "sighting_id": "45cea55f-dae1-40ab-8e95-9f3dd886587e",
      "tree_id": "agm_001",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "6859e43d-fe23-4f26-8792-feae81be1c43",
+     "tree_id": "aze_001",
+     "mailed": "2026-12-08"
     }
    ]
   },
@@ -3069,18 +3050,8 @@
    ]
   },
   "p_da3da5a4ed100473ae2ad2cf": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "2b683b86-64bf-4bc1-945c-4de4e919f30a",
-     "tree_id": "spl_004",
-     "tree_name": "The Black Walnut of Đardin",
-     "city": "Split",
-     "city_slug": "split",
-     "display_name": null,
-     "live": "2026-12-01"
-    }
-   ],
+   "last": "2026-12-08",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "e585bee9-5973-43f0-83aa-027decd6bd22",
@@ -3101,6 +3072,11 @@
      "sighting_id": "00433fac-03a3-48ed-a513-56ddfa936aa9",
      "tree_id": "spl_001",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "2b683b86-64bf-4bc1-945c-4de4e919f30a",
+     "tree_id": "spl_004",
+     "mailed": "2026-12-08"
     }
    ]
   },
@@ -3798,23 +3774,18 @@
    ]
   },
   "p_cf6da535e398a2e75a957235": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "4142348c-ea47-46d2-9852-4b0142794ea7",
-     "tree_id": "nyc_074",
-     "tree_name": "The Willow Oak of Steinway Street",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-11-30"
-    }
-   ],
+   "last": "2026-12-08",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
      "tree_id": "nyc_121",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "4142348c-ea47-46d2-9852-4b0142794ea7",
+     "tree_id": "nyc_074",
+     "mailed": "2026-12-08"
     }
    ]
   },
@@ -4163,19 +4134,15 @@
    "sent": []
   },
   "p_e6433d003905deb21485153b": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-08",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "18d7c2a5-5cca-46b6-b74e-c8ed2253e6f7",
      "tree_id": "cmd_001",
-     "tree_name": "The Black Poplar of San Michele di Piave",
-     "city": "Cimadolmo",
-     "city_slug": "cimadolmo",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-08"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_89cf78fed4c3053e09338caf": {
    "last": "2026-12-06",
@@ -4285,19 +4252,15 @@
    ]
   },
   "p_8ac97496bb2219cae5ccd415": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-08",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "b58d3e9f-b049-4948-9ecb-ffb5dc809c83",
      "tree_id": "tri_009",
-     "tree_name": "The Bagolaro of Piazza Hortis",
-     "city": "Trieste",
-     "city_slug": "trieste",
-     "display_name": null,
-     "live": "2026-12-07"
+     "mailed": "2026-12-08"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
