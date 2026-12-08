@@ -529,10 +529,10 @@
    "why": "two faults in the website's own map page; the phones never had either. Caught now by pagecheck.py (every share button tapped, the country walk)"
   },
   {
-   "what": "A searched US state (Californië, Kalifornien): where it lands",
+   "what": "A searched US state (Californië, Kalifornien): where it lands, and its name never gets a stranger's empty-town card",
    "since": "2026-12-08",
-   "web": "search-form.ts opens the state's page /united-states/<slug>, which is itself a map of its places",
-   "ios": "MapTab frames the state on the map (FocusPlace.state, the middle 96 percent of its trees) with its trees in the sheet, as a country",
+   "web": "search-form.ts opens the state's page /united-states/<slug>, which is itself a map of its places; a place found by its state or country name counts as ours, so no empty-town card leads (search-form.ts show())",
+   "ios": "MapTab frames the state on the map (FocusPlace.state, the middle 96 percent of its trees) with its trees in the sheet, as a country; oursIsNamed knows country and state names in every language",
    "android": "the same as iOS (MapTab.kt FocusPlace.State)",
    "status": "one-sided",
    "owed": "nothing",

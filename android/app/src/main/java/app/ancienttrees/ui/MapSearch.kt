@@ -599,7 +599,9 @@ private fun SpeciesResultRow(c: Catalogue, name: String, hit: SpeciesHit, query:
 /** One of our cities or countries carries exactly this name, in English or another language. */
 private fun oursIsNamed(c: Catalogue, idx: SearchIndex, raw: String): Boolean {
     val q = fold(raw)
-    if (idx.countries.any { fold(it.name) == q }) return true
+    if (idx.countries.any { k -> fold(k.name) == q || c.countryAka(k.name).any { fold(it) == q } }) return true
+    // A US state's name in any language is ours too (MapSearch.swift oursIsNamed, 2026-12-08).
+    if (c.states.any { st -> fold(st.name) == q || st.aka.any { fold(it) == q } }) return true
     return idx.cities.any { city -> fold(city.name) == q || c.aka(city.slug).any { fold(it) == q } }
 }
 

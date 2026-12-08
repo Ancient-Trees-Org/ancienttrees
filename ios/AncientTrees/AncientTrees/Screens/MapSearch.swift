@@ -169,7 +169,14 @@ struct MapSearch: View {
     /// in another language browse.json knows.
     private func oursIsNamed(_ raw: String) -> Bool {
         let q = Self.fold(raw)
-        if countries.contains(where: { Self.fold($0.name) == q }) { return true }
+        if countries.contains(where: { k in
+            Self.fold(k.name) == q || catalogue.facets.aka(country: k.name).contains { Self.fold($0) == q }
+        }) { return true }
+        // A US state's name in any language (Florida, Kalifornien) is ours too,
+        // never a stranger's town with "no trees here" (2026-12-08).
+        if catalogue.facets.states.contains(where: { st in
+            Self.fold(st.name) == q || (st.aka ?? []).contains { Self.fold($0) == q }
+        }) { return true }
         return biggestCities.contains { c in
             Self.fold(c.name) == q || catalogue.facets.aka(city: c.slug).contains { Self.fold($0) == q }
         }

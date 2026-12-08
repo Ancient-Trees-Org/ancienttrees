@@ -41,7 +41,7 @@ Breakage fixed: on the phone map sheet, the search dropdown lay under a Highligh
 
 Not reproduced: Hidde's "can't click a search result on the map". Yesterday's fix (cf143bdee) holds on the live site: map, then city, tree, species, country, each followed by a second search, desktop and 375px, all clicked through. Asked him for the device and steps.
 
-Not searchable at all yet: US states (the only region pages) and parks. Their own question for Hidde, not built.
+US states built the same afternoon (Hidde: "Ja, bouw het"): Californië, Kalifornien, カリフォルニア州 find California. A state row where the website has its page (10 states): the website opens the page, the phones frame the state on the map. Every US place also answers to its state's names, so Florida finds Florida's places. States are not kept in recent searches (the table's kinds are fixed in SQL). Commit 9d64e8132. Parks are still not searchable.
 
 ## 2026-12-08 reader judge: the boundary beech of Solàn above Imèr, Trentino
 

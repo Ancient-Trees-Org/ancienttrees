@@ -483,6 +483,14 @@ export function searchWidgetJs(lang = "en"): string {
       if (r.kind === 'country') return norm(r.it.country).indexOf(q) === 0 ||
         ((IDX.kn && IDX.kn[r.it.country]) || []).some(function(n) { return norm(n).indexOf(q) === 0; });
       if (r.kind !== 'city') return false;
+      // A US place found by its state's name ("florida") is ours as surely:
+      // without this, Colombia's Floridablanca led the list.
+      if (r.it.st && (norm(r.it.st).indexOf(q) === 0 ||
+          ((IDX.sn && IDX.sn[r.it.st]) || []).some(function(n) { return norm(n).indexOf(q) === 0; }))) return true;
+      // And a place found by its country's name where the country has no
+      // row of its own ("noorwegen" finds Norway's places).
+      if (norm(r.it.country).indexOf(q) === 0 ||
+          ((IDX.kn && IDX.kn[r.it.country]) || []).some(function(n) { return norm(n).indexOf(q) === 0; })) return true;
       // A name in another language counts only whole: Brno's "Bërno" begins
       // with "bern", and nobody typing Bern means Brno.
       return norm(r.it.city).indexOf(q) === 0 || (r.it.a && r.it.a.some(function(n) { return norm(n) === q; }));
