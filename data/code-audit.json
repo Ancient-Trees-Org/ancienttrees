@@ -1673,9 +1673,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
    "summary": "Android: Send another link on Check your email spun for good and sent nothing; the screen's scope was cancelled mid-request (build 12, sign-in wall)",
    "first_seen": "2026-12-08",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "android:unit:LinkStepTest"
+   "test": "android:unit:LinkStepTest",
+   "fixed_in": "0d77d7143"
   }
  ]
 }
