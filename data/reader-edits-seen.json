@@ -51,6 +51,22 @@
     "species": "White Oak"
    }
   },
+  "01dc0a22-ed3d-4ec7-a649-2baf2b198aac": {
+   "seen_at": "2026-12-08T10:50:55",
+   "tree": "naples/nap_035",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.879293,
+    "lng": 14.260555,
+    "months": [
+     12
+    ],
+    "name": "The Historic Citrus Grove of the Bourbons",
+    "note": null,
+    "species": null
+   }
+  },
   "023bf7b4-8706-4819-ba17-6bc7fb6dc744": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "curacao/cuw_002",
@@ -1845,6 +1861,22 @@
     "name": "Fig",
     "note": "25b9dbaca123b606",
     "species": "Fig"
+   }
+  },
+  "573d898a-ee95-4065-8881-c949fb216be4": {
+   "seen_at": "2026-12-08T10:50:55",
+   "tree": "naples/nap_034",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.878971,
+    "lng": 14.260209,
+    "months": [
+     12
+    ],
+    "name": "Black Pine in Naples",
+    "note": null,
+    "species": "Black Pine"
    }
   },
   "5784282e-f1a8-4516-ab2e-cce4d2f0f3be": {
