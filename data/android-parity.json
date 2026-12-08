@@ -223,6 +223,10 @@
         "what": "place-card -> tab-discover",
         "why": "The fitted card stands barDepth + 8 above the tab bar on both phones (BottomSheet.swift fitted, MapSheet.kt barPx). Measured to the tab item, Android's docked bar is 56 with the word under the icon where the iPhone's capsule item is 50, so the item's top sits about 4 higher and the gap reads 8 against 12 (_android_forced \"Tab bar\", Hidde 2026-11-17).",
         "within": 5
+      },
+      {
+        "what": "Species right",
+        "why": "Not layout: the iPhone's Species filter chip was paired with the word Species in Android's tree card on a scrolled page. On the first page the chips' words stand at 276.3 and 276.8 and end 1 apart (night QA 2026-12-08, CI run 47920192870)."
       }
     ]
   },
@@ -390,6 +394,10 @@
       {
         "what": "tab-discover | tab-my-trees",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "mytrees-add-library -> tab-discover",
+        "why": "The two add buttons stand 4.4 lower than the iPhone's (the half stop, 52 percent of a taller visible height); the rest is Android's docked tab bar, whose items start 14.7 lower than the iPhone's floating capsule (_android_forced \"Tab bar\", Hidde 2026-11-17). It follows the device's bars: 37.6 on CI's emulator, 49.5 on the Mac's (status bar 24 against 47.6). Night QA 2026-12-08."
       }
     ]
   },
@@ -1068,6 +1076,10 @@
       {
         "what": "activity-bell -> sheet-page-close",
         "why": "Not layout: the iPhone's page-close chevron (BottomSheet.swift, sheet-page-close) is in its accessibility tree at opacity 0 while the sheet rests at half; it is not drawn and Android rightly has nothing there (night QA 2026-12-08)."
+      },
+      {
+        "what": "top safe area -> activity-bell",
+        "why": "The bell stands on the gear's line in My trees' header, 10 under Android's status bar, the full sheets' rule (Hidde 2026-11-17, MyTrees.kt; the gear's own line is allowed above). Night QA 2026-12-08."
       }
     ]
   },

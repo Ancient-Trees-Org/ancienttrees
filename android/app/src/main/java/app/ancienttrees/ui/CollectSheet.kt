@@ -916,9 +916,12 @@ private fun IdentifyStep(
     }
     Column(Modifier.fillMaxSize()) {
         // THE CLOSE BUTTON ON THE TITLE'S LINE (it floated 44 above it).
+        // The X's middle 40 under the sheet's top, as the iPhone's (identifyTitle:
+        // 18 above its 44 box; this box is 48, so 11 here). At 4 the title and X
+        // stood 7 higher than the iPhone's (android_spacing, night QA 2026-12-08).
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 4.dp),
+            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 11.dp),
         ) {
             Text(
                 stringResource(if (leads || (candidates.isEmpty() && ownNear.isNotEmpty())) R.string.cf_which else R.string.cf_new_tree_q),

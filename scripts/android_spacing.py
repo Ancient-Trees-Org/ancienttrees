@@ -708,6 +708,11 @@ TAB_IDS = ("tab-map", "tab-discover", "tab-my-trees", "tab-collect")
 IOS_LARGE_TOP_GAP = 12.0
 IOS_LARGE_NAV_MID = 38.0
 IOS_LARGE_CLOSE_MID = 26.0
+# Which one is it carries its X on the title's line since 2026-12-01
+# (CollectSheet.swift identifyTitle: 18 above a 44 box), so its middle is 40
+# under the top: the iPhone 17 Pro's dump of 2026-12-08 reads the sheet at 62
+# and the X from 80 to 124. 26 is the other steps' closeRow (4 + 22).
+IOS_CLOSE_MID_BY_SCREEN = {"collect-identify": 40.0}
 FULL_SHEET_NAV = {"contribute", "feedback", "profile-edit", "species-pick"}
 FULL_SHEET_X = {"collect-place", "collect-identify"}
 # The fitted collect steps: BrandSheet's layout on the iPhone (CollectSheet.swift
@@ -884,7 +889,7 @@ def judge(screen, ios, xml_pages, density, safe_and, screen_h_dp, allowed, h_pen
             if x is None:
                 missing.append("sheet close button not found")
             else:
-                insets_["full sheet: close middle under its top"] = (IOS_LARGE_CLOSE_MID, round(x["y"] + x["h"] / 2 - ft, 1))
+                insets_["full sheet: close middle under its top"] = (IOS_CLOSE_MID_BY_SCREEN.get(screen, IOS_LARGE_CLOSE_MID), round(x["y"] + x["h"] / 2 - ft, 1))
     elif screen in FULL_SHEET_NAV | FULL_SHEET_X:
         missing.append("full sheet top not found")
     if top_i and grab_a and sheet_pairs:
