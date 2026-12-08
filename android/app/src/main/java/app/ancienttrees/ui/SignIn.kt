@@ -226,13 +226,8 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
     val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
     val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
 
-    Column(verticalArrangement = Arrangement.spacedBy(if (wall) 20.dp else 24.dp)) {
-        // In the wall (SignInWall.kt) the photograph above says the promise:
-        // the card carries only the sheet's own line (SignIn.swift wallLine).
-        if (wall) Text(
-            detail(SignInReason.General), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
-            modifier = Modifier.fillMaxWidth(),
-        )
+    Column(verticalArrangement = Arrangement.spacedBy(24.dp)) {
+        // In the wall (SignInWall.kt) the wall's own headline stands above.
         // THE HEADER: the app's own icon, the brand face at 26, centred.
         if (!wall) Column(
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -438,12 +433,12 @@ private fun mailApp(context: Context, address: String): Pair<Int, () -> Unit>? {
 
 /** The icon the home screen shows, 56 with radius 14 and a hairline, never a lookalike. */
 @Composable
-fun AppIconTile() {
+fun AppIconTile(size: androidx.compose.ui.unit.Dp = 56.dp, radius: androidx.compose.ui.unit.Dp = 14.dp) {
     val brand = Brand.colors
-    val shape = RoundedCornerShape(14.dp)
+    val shape = RoundedCornerShape(radius)
     Image(
         painterResource(R.drawable.app_icon), null,
-        Modifier.size(56.dp).clip(shape).border(1.dp, brand.ink.copy(alpha = 0.1f), shape),
+        Modifier.size(size).clip(shape).border(1.dp, brand.ink.copy(alpha = 0.1f), shape),
     )
 }
 

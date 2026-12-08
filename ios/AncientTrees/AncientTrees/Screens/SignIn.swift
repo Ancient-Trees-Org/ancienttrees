@@ -213,8 +213,8 @@ struct SignInSheet: View {
     /// line linking the terms. Email is a third button that opens its field,
     /// rather than a field always on show below an "or".
     private var ask: some View {
-        VStack(alignment: .leading, spacing: wall ? 20 : 24) {
-            if wall { wallLine } else { header }
+        VStack(alignment: .leading, spacing: 24) {
+            if !wall { header }
 
             // 16 between 48-tall buttons, the website's own dialog measured
             // against AllTrails (CONVENTIONS.md, the shape of a sign-in
@@ -542,17 +542,6 @@ struct SignInSheet: View {
         .padding(.bottom, 4)
     }
 
-    /// The wall's one line: the photograph above already carries the promise,
-    /// so the card says only what the account is for, the sheet's own
-    /// sentence (SignInReason.general).
-    private var wallLine: some View {
-        Text(SignInReason.general.detail)
-            .font(.subheadline).foregroundStyle(Brand.inkSoft)
-            .multilineTextAlignment(.center)
-            .fixedSize(horizontal: false, vertical: true)
-            .frame(maxWidth: .infinity)
-    }
-
     @ViewBuilder private var problemLine: some View {
         if let p = account.problem {
             Text(p).font(.footnote).foregroundStyle(.red).multilineTextAlignment(.leading)
@@ -636,6 +625,9 @@ private struct FlushBottomOnFloatingSheet: ViewModifier {
 /// rule for its own tile, CONVENTIONS.md, the app button). The asset catalog
 /// only ships an icon set, so this asks Info.plist which file that became.
 struct AppIconTile: View {
+    /// 56 on the sheet; the wall draws it at 64 (SignInWall.swift).
+    var size: CGFloat = 56
+    var radius: CGFloat = 14
     private static var image: UIImage? {
         let icons = Bundle.main.infoDictionary?["CFBundleIcons"] as? [String: Any]
         let primary = icons?["CFBundlePrimaryIcon"] as? [String: Any]
@@ -647,10 +639,10 @@ struct AppIconTile: View {
         if let ui = Self.image {
             Image(uiImage: ui)
                 .resizable()
-                .frame(width: 56, height: 56)
-                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .frame(width: size, height: size)
+                .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
                 .overlay {
-                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    RoundedRectangle(cornerRadius: radius, style: .continuous)
                         .strokeBorder(Brand.ink.opacity(0.1), lineWidth: 1)
                 }
                 .accessibilityHidden(true)

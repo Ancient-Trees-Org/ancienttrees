@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the app asks for an account at the first start (iPhone and Android)
+
+- **What changed in the product**: a phone with no account sees, after the 2.4 s cover, one screen: the app icon, "Trees worth the walk, wherever you are." and the sign-in buttons, with no way past (Hidde: "Bouw maar de harde paywall"; design option B, "rustig voor nu"). Sign-out returns to it. The location question now comes after signing in. The website stays open. One in ten installs signed in when it was optional (PostHog, installs since 2026-11-15); read the effect from signin_shown/signin_done with from=wall, against that baseline.
+- **The way back without a release**: `"signin_wall": false` in data/app-switches.json, if App Review holds guideline 5.1.1(v) against it.
+- General Sherman (hero-3, CC BY-SA 2.0) is out of both apps' covers, under the 2026-12-06 rule.
+- Tests: SignInWallWalk (new, passes), SignedOutWalk and LocationAskWalk pass behind -no-wall; every other walk launches with -no-wall; the sweep draws the wall as "signin-wall".
+- Research and design: CONVENTIONS.md "Signing in at the first start of the app"; drafts/design-2026-12-08-first-launch/ (ontwerp.html).
+- Also today: the mail-consent mockup redrawn on the real screens (drafts/design-2026-12-08-mail-consent/), waiting for his yes on the new data field. Found there: on a 390x844 phone the website's terms line sits below the screen after "Continue with email" (846 to 863, nothing scrolls); to fix with that build.
 ## 2026-12-08 session: facts in readers' notes reach the trees
 
 Hidde asked how notes are used: 151 notes from 99 people on 147 trees since 10-30, about 30 a week now, median 20 words; four trees carry notes from two people. Doubting notes were already investigated (19 checks, all closed), but a fact given without doubt stayed only in the note. `note_checks.py` now flags those too (kind `given`: a measurement, planting year, tag, champion title; BRIEF_READER_JUDGE.md says how they are used), with tests. First scan: 39 notes, 11 trees changed (girths for phl_007, cop_052, fer_006, bol_014, gda_010; heights for mdr_013, pag_001; the 1939 tag on bos_017; readers' ages beside ours on wmg_001 and ist_001; has_001's 2026 measurements in fields and story), 28 already on the page. Hidde also wants an answer from us under a note and readers who reply to and like notes (reverses the 2026-10-24 "no replies, no likes"); mockup first, not built.

@@ -3,11 +3,15 @@ package app.ancienttrees.ui
 // THE FIRST START ASKS FOR AN ACCOUNT (Screens/SignInWall.swift, Hidde 2026-12-08:
 // "Bouw maar de harde paywall"; CONVENTIONS.md "Signing in at the first start of
 // the app": komoot, Polarsteps, Wikiloc and Outdooractive let nobody in without
-// one). The cover's photograph and two lines, which now stay, over a white card
-// holding the sign-in sheet's own steps (SignIn.kt Ask, wall mode). No close and
-// nothing behind it; the system back leaves the app, as on any first screen.
+// one). Option B of drafts/design-2026-12-08-first-launch/ontwerp.html (Hidde:
+// "optie B rustig voor nu"): the icon and the promise in the middle of the ground,
+// the sign-in sheet's own steps (SignIn.kt Ask, wall mode) at the foot. No close
+// and nothing behind it; the system back leaves the app, as on any first screen.
 // Off without a release: data/app-switches.json "signin_wall": false.
 
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -51,10 +55,7 @@ import app.ancienttrees.account.SignIn
 
 @Composable
 fun SignInWall(account: Account) {
-    val context = LocalContext.current
-    val i = remember { Heroes.pick(context) }
     val brand = Brand.colors
-    val shadow = Shadow(Color.Black.copy(alpha = 0.4f), Offset(0f, 2f), 20f)
     // WHO MEETS THE WALL (SignIn.swift setUp, origin "wall"); MainActivity sends
     // "signin_done" when it goes through.
     LaunchedEffect(Unit) {
@@ -63,47 +64,45 @@ fun SignInWall(account: Account) {
         Measure.signInAsk = ask
         Measure.event("signin_shown", ask.toMap())
     }
-    Box(
-        Modifier
-            .fillMaxSize()
-            .background(Color.Black)
-            // Nothing behind it takes a touch.
-            .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
-            .testTag("signin-wall"),
-    ) {
-        Image(painterResource(Heroes.image(i)), null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
-        // Darkest where the words stand, just above the card (SignInWall.swift).
-        Box(
-            Modifier.fillMaxSize().background(
-                Brush.verticalGradient(0.3f to Color.Transparent, 0.6f to Color.Black.copy(alpha = 0.5f), 0.7f to Color.Black.copy(alpha = 0.6f)),
-            ),
-        )
-        Column(Modifier.align(Alignment.BottomStart).fillMaxWidth().statusBarsPadding()) {
+    PlainText {
+        Column(
+            Modifier
+                .fillMaxSize()
+                .background(brand.ground)
+                // Nothing behind it takes a touch.
+                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
+                .statusBarsPadding()
+                .navigationBarsPadding()
+                .imePadding()
+                .testTag("signin-wall"),
+        ) {
+            Spacer(Modifier.weight(1f).heightIn(min = 24.dp))
             Column(
-                verticalArrangement = Arrangement.spacedBy(2.dp),
-                modifier = Modifier.fillMaxWidth().padding(start = 24.dp, end = 24.dp, bottom = 24.dp).semantics { heading() },
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(26.dp),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 28.dp),
             ) {
-                Text(stringResource(R.string.discover_hero_1), style = TextStyle(shadow = shadow), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = Color.White)
-                Text(stringResource(R.string.discover_hero_2), style = TextStyle(shadow = shadow), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.gold)
-            }
-            PlainText {
+                AppIconTile(size = 64.dp, radius = 15.dp)
                 Column(
-                    verticalArrangement = Arrangement.spacedBy(18.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .background(brand.ground, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
-                        .padding(horizontal = 24.dp)
-                        .padding(top = 24.dp, bottom = 12.dp)
-                        .navigationBarsPadding()
-                        .imePadding(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                    modifier = Modifier.semantics(mergeDescendants = true) { heading() },
                 ) {
-                    when (val s = account.state) {
-                        is SignIn.LinkSent -> CheckYourEmail(account, s.email)
-                        is SignIn.SignedIn -> Box(Modifier.fillMaxWidth().padding(vertical = 30.dp), contentAlignment = Alignment.Center) {
-                            CircularProgressIndicator(color = brand.inkSoft)
-                        }
-                        else -> Ask(account, SignInReason.General, wall = true)
+                    Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
+                    Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
+                }
+            }
+            Spacer(Modifier.weight(1f).heightIn(min = 24.dp))
+            Column(
+                verticalArrangement = Arrangement.spacedBy(18.dp),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp, bottom = 12.dp),
+            ) {
+                when (val s = account.state) {
+                    is SignIn.LinkSent -> CheckYourEmail(account, s.email)
+                    is SignIn.SignedIn -> Box(Modifier.fillMaxWidth().padding(vertical = 30.dp), contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator(color = brand.inkSoft)
                     }
+                    else -> Ask(account, SignInReason.General, wall = true)
                 }
             }
         }

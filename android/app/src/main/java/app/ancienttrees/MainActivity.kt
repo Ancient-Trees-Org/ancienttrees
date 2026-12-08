@@ -647,10 +647,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // Over the photograph both bars go clear with white icons; afterwards the window
     // gets back EXACTLY what it had (re-running enableEdgeToEdge left the bottom bar
     // looking different, Hidde 2026-11-17: "de twee menus lopen door elkaar").
-    DisposableEffect(showingCover || walled) {
+    DisposableEffect(showingCover) {
         val activity = context as? android.app.Activity
         val window = activity?.window
-        if (!(showingCover || walled) || window == null) return@DisposableEffect onDispose { }
+        if (!showingCover || window == null) return@DisposableEffect onDispose { }
         val bars = androidx.core.view.WindowCompat.getInsetsController(window, window.decorView)
         @Suppress("DEPRECATION") val navColor = window.navigationBarColor
         @Suppress("DEPRECATION") val statusColor = window.statusBarColor
@@ -1567,7 +1567,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(400)),
         ) { HeroCover { showingCover = false } }
         androidx.compose.animation.AnimatedVisibility(
-            visible = walled,
+            visible = walled && !showingCover,
             enter = androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(350)),
             exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(350)),
         ) { app.ancienttrees.ui.SignInWall(account) }

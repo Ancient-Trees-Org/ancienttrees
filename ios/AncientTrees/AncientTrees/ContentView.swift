@@ -1003,7 +1003,7 @@ struct ContentView: View {
         // start. And it shows the same photograph Discover is wearing this
         // launch, so the two are one thing rather than two decorations.
         .overlay {
-            if showingCover, !walled, let photo = Heroes.image {
+            if showingCover, let photo = Heroes.image {
                 HeroCover(photo: photo) { withAnimation(.easeOut(duration: 0.35)) { showingCover = false } }
                     .transition(.opacity)
                     .zIndex(2)
@@ -1013,9 +1013,11 @@ struct ContentView: View {
         // phone with no account sees the cover's photograph and the sign-in
         // buttons and nothing else, at the first start and after a sign-out.
         // It goes the moment the account is there; the snackbar says so.
+        // After the cover's 2.4 seconds, as on Android, where the stored token
+        // is still being checked while the cover stands.
         .overlay {
-            if walled {
-                SignInWall(photo: Heroes.image)
+            if walled, !showingCover {
+                SignInWall()
                     .appObjects(self)
                     .transition(.opacity)
                     .zIndex(3)

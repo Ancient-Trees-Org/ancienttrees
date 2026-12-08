@@ -4630,3 +4630,5 @@ Hidde asked whether AllTrails is smarter with a sign-in screen, after PostHog sh
 - **Apple 5.1.1(v)**: "If your app doesn't include significant account-based features, let people use it without a login" (read through a summary of developer.apple.com/app-store/review/guidelines/, not verbatim).
 
 So the convention in our corner is a sign-in screen before anything, in the app only. Design: drafts/design-2026-12-08-first-launch/index.html.
+
+**Built 2026-12-08, iOS and Android** (Hidde chose option B of the design page: "optie B rustig voor nu"): komoot's and AllTrails' quiet screen, the app icon and "Trees worth the walk, wherever you are." in the middle, the sign-in buttons and terms at the foot, after the 2.4 s cover. Screens/SignInWall.swift, ui/SignInWall.kt; off without a release with `"signin_wall": false` in data/app-switches.json.
