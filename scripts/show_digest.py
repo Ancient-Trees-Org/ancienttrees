@@ -730,6 +730,45 @@ def _table_only(block):
     return render("\n".join(lines)) if lines else render(block)
 
 
+def night_mails():
+    """The replies the Mac's morning package drafted (out/night/<day>/mail.md),
+    on the page he opens (Hidde, 2026-12-08: "we hadden afgesproken dat je
+    mails zou klaarzetten daar heb ik niks van gemerkt"; they sat only in
+    mail.md and morning.html). A draft whose file is gone was sent or dropped."""
+    night = os.path.join(ROOT, "out", "night")
+    try:
+        days = sorted(d for d in os.listdir(night) if os.path.isfile(os.path.join(night, d, "mail.md")))
+    except OSError:
+        return []
+    if not days:
+        return []
+    with open(os.path.join(night, days[-1], "mail.md"), encoding="utf-8") as fh:
+        text = fh.read()
+    got = []
+    for path in dict.fromkeys(re.findall(r"Draft: (drafts/[\w./-]+\.md)", text)):
+        full = os.path.join(ROOT, path)
+        if not os.path.isfile(full):
+            continue
+        with open(full, encoding="utf-8") as fh:
+            draft = fh.read()
+        note, _, mail = draft.partition("\n---\n")
+        if not mail:
+            note, mail = "", draft
+        title = note.split("\n", 1)[0].strip()
+        note = "\n".join(ln for ln in note.split("\n")[1:] if ln.strip() and not ln.startswith("audience:"))
+        got.append((title or path, note.strip(), mail.strip(), path))
+    return got
+
+
+def _mails_html(mails):
+    parts = []
+    for title, note, mail, path in mails:
+        parts.append('<h3>%s</h3>%s<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;'
+                     'padding:10px 12px;border-radius:8px">%s</pre><p style="color:#888">%s</p>'
+                     % (html.escape(title), render(note) if note else "", html.escape(mail), html.escape(path)))
+    return "".join(parts)
+
+
 def compose(md, star_html, last_look):
     """His page (Hidde, 2026-12-08, on the first rebuild: "less is more, ik heb
     fucking overload ... ik wil alleen essentiële tekst zien, en dan nummers,
@@ -764,6 +803,12 @@ def compose(md, star_html, last_look):
                      href="http://127.0.0.1:8766/"))
     o = get("open")
     rows.append(_row("Open for you", _n(r"Open for you\*\* \((\d+);", o), inner=_table_only(o) if "|" in o else None))
+    try:
+        mails = night_mails()
+        rows.append(_row("Mails ready for you", len(mails), inner=_mails_html(mails) if mails else None,
+                         odd=bool(mails)))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Mails ready for you", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     if found.get("amb"):
         a = get("amb")
         rows.append(_row("Ambassador requests", _n(r"\((\d+) ", a), inner=render(a), odd=True))
