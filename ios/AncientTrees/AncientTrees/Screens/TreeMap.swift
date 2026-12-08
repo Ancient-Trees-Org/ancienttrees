@@ -1313,6 +1313,43 @@ final class LaidOutMapView: MLNMapView {
         super.layoutSubviews()
         onLayout?()
     }
+
+    // NOT ON THE ACCESSIBILITY LIST: the compass and the credit button we hide.
+    // MLNMapView is an accessibility container and hands both out from
+    // accessibilityElement(at:) whatever their isHidden or isAccessibilityElement
+    // says, so VoiceOver and every UI test met "Compass" and "About this map" on
+    // each map screen as buttons that did nothing (ButtonWalk, CI from 2026-12-04,
+    // release check 2026-12-08). The rest of MapLibre's list stays in its order.
+    // MapHiddenControlsTests.
+
+    /// MapLibre's own indexes of the two controls, ascending.
+    private func hiddenIndexes() -> [Int] {
+        var out: [Int] = []
+        for control in [compassView as UIView, attributionButton as UIView] {
+            let i = super.index(ofAccessibilityElement: control)
+            if i != NSNotFound, i >= 0 { out.append(i) }
+        }
+        return out.sorted()
+    }
+
+    override func accessibilityElementCount() -> Int {
+        max(0, super.accessibilityElementCount() - hiddenIndexes().count)
+    }
+
+    override func accessibilityElement(at index: Int) -> Any? {
+        guard index >= 0, index < accessibilityElementCount() else { return nil }
+        var i = index
+        for skipped in hiddenIndexes() where skipped <= i { i += 1 }
+        return super.accessibilityElement(at: i)
+    }
+
+    override func index(ofAccessibilityElement element: Any) -> Int {
+        let obj = element as AnyObject
+        if obj === compassView || obj === attributionButton { return NSNotFound }
+        let i = super.index(ofAccessibilityElement: element)
+        guard i != NSNotFound else { return NSNotFound }
+        return i - hiddenIndexes().filter { $0 < i }.count
+    }
 }
 
 /// Where the style comes from. The same file the website renders, so a change to
