@@ -400,6 +400,50 @@
    "agreed": null
   },
   {
+   "id": "sight:3ad83ee8-e929-4caa-a778-0c9425f6a16c",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Paineira of Jardim Alfredo Keil",
+   "city": "Lisbon",
+   "species": "Silk Floss Tree (Ceiba speciosa)",
+   "photo": "out/sightings/3ad83ee8-e929-4caa-a778-0c9425f6a16c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Silk Floss Tree (Ceiba speciosa)"
+   },
+   "verdict": "publish",
+   "reason": "Photo of the Lisbon paineira (lis_009) from its garden: bottle trunk, big limbs, pink blooms. Leads over the iNaturalist stock photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:88be6f18-08ea-4435-919e-d2065abb9f27",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Paineira of Jardim Alfredo Keil",
+   "city": "Lisbon",
+   "species": "Silk Floss Tree (Ceiba speciosa)",
+   "photo": "out/sightings/88be6f18-08ea-4435-919e-d2065abb9f27.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Silk Floss Tree (Ceiba speciosa)"
+   },
+   "verdict": "publish",
+   "reason": "Second view of the same paineira's trunk from the other side of Jardim Alfredo Keil; in the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

@@ -3163,7 +3163,26 @@
   },
   "p_9d1616429a79ae63e672bbf8": {
    "last": "2026-11-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "3ad83ee8-e929-4caa-a778-0c9425f6a16c",
+     "tree_id": "lis_009",
+     "tree_name": "The Paineira of Jardim Alfredo Keil",
+     "city": "Lisbon",
+     "city_slug": "lisbon",
+     "display_name": null,
+     "live": "2026-12-08"
+    },
+    {
+     "sighting_id": "88be6f18-08ea-4435-919e-d2065abb9f27",
+     "tree_id": "lis_009",
+     "tree_name": "The Paineira of Jardim Alfredo Keil",
+     "city": "Lisbon",
+     "city_slug": "lisbon",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c34cee42-d585-4200-926b-7409b75205e1",

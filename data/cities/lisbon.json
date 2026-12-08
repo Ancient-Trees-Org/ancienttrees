@@ -384,12 +384,17 @@
       "access": "Free, public garden",
       "transport": "6 min walk from Restauradores station (Metro Blue Line)",
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446773354/large.jpeg",
-        "license": "CC0",
-        "attribution": "bobcat-otter, iNaturalist",
+        "url": "https://ancienttrees.app/photos/lis_009-the-paineira-of-jardim-alfredo-keil-3ad83ee8.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 771,
-        "height": 1024
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_9d1616429a79ae63e672bbf8",
+        "sighting_id": "3ad83ee8-e929-4caa-a778-0c9425f6a16c",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: A reader's daylight photograph of the paineira from its garden: the flared trunk with an old wound at its base, the big limbs and pink blooms in the crown, Praca da Alegria's balconied facade behind. Unique to us, so it leads over the iNaturalist stock photo. Species seen: swollen bottle-shaped trunk, palmate leaves, pink silk floss blooms in the crown: Ceiba speciosa. Fits the description: a mature silk floss tree in bloom filling a small cobbled public garden, 25 m from our pin in Jardim Alfredo Keil.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "This paineira is one of six individually classified trees within a nine-tree ensemble at Jardim Alfredo Keil, classified collectively in 2017. No source isolates this specimen's individual age. Photo is iNaturalist observation 249878863 (2024-10-31), a Ceiba speciosa in bloom 28m from this pin, well within the small garden. Viewed directly 2026-07-26: shows a mature trunk and branches covered in the characteristic pink, white-throated blooms of Ceiba speciosa against an urban backdrop consistent with Praça da Alegria, matching both the species and the location closely enough to approve despite the observer's ID being casual-grade rather than community-confirmed. Pin confirmed 2026-07-26 against Portugal's national registry of classified trees (ICNF), feature id 316, a conjunto arboreo (tree grouping) at Praca da Alegria listing exactly the garden's known species mix (2 Ceiba speciosa/crispiflora, 2 Metrosideros excelsa, 2 Erythrina crista-galli, 1 Celtis australis, 1 Washingtonia robusta), protected since 1970 with the 2017 classification adding to it. The registry's own point (38.717875, -9.145227) sits within 2m of the stored pin, so treated as confirmed even though, like the story itself says, the classification covers the ensemble rather than isolating this one paineira from its five neighbours.",
@@ -404,7 +409,30 @@
       "official_register": {
         "name": "Arvoredo de Interesse Público (ICNF), no. AIP11066602C",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446773354/large.jpeg",
+          "license": "CC0",
+          "attribution": "bobcat-otter, iNaturalist",
+          "status": "approved",
+          "width": 771,
+          "height": 1024
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lis_009-the-paineira-of-jardim-alfredo-keil-88be6f18.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_9d1616429a79ae63e672bbf8",
+          "sighting_id": "88be6f18-08ea-4435-919e-d2065abb9f27",
+          "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: The same reader's second view of the paineira's bottle-shaped trunk from the other side of the garden, pink blooms at the edge. A trunk view, so it goes in the gallery behind the first. Species seen: grey ridged bottle-swollen trunk, pink Ceiba blooms at the edge of the frame. Fits the description: the mature silk floss trunk in the small cobbled garden of Praca da Alegria.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "lis_010",

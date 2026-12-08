@@ -10569,6 +10569,30 @@
   "tip-2312": {
    "outcome": "held",
    "date": "2026-12-08"
+  },
+  "3ad83ee8-e929-4caa-a778-0c9425f6a16c": {
+   "outcome": "added",
+   "date": "2026-12-08",
+   "tree_id": "lis_009",
+   "city_slug": "lisbon",
+   "file": "lis_009-the-paineira-of-jardim-alfredo-keil-3ad83ee8.jpg",
+   "reason": "A reader's daylight photograph of the paineira from its garden: the flared trunk with an old wound at its base, the big limbs and pink blooms in the crown, Praca da Alegria's balconied facade behind. Unique to us, so it leads over the iNaturalist stock photo. Species seen: swollen bottle-shaped trun",
+   "lat": 38.7180229928707,
+   "lon": -9.14541400038558,
+   "extras": 0,
+   "pin_checked": "2026-12-08"
+  },
+  "88be6f18-08ea-4435-919e-d2065abb9f27": {
+   "outcome": "added",
+   "date": "2026-12-08",
+   "tree_id": "lis_009",
+   "city_slug": "lisbon",
+   "file": "lis_009-the-paineira-of-jardim-alfredo-keil-88be6f18.jpg",
+   "reason": "The same reader's second view of the paineira's bottle-shaped trunk from the other side of the garden, pink blooms at the edge. A trunk view, so it goes in the gallery behind the first. Species seen: grey ridged bottle-swollen trunk, pink Ceiba blooms at the edge of the frame. Fits the description: ",
+   "lat": 38.7180229928707,
+   "lon": -9.14541400038558,
+   "extras": 0,
+   "pin_checked": "2026-12-08"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
