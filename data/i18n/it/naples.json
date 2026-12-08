@@ -1,11 +1,11 @@
 {
  "_note": "Overlay italiano per Napoli, scritto a mano il 2026-09-02. Reso da data/cities/naples.json, che resta la fonte di verità: coordinate, foto, licenze, età e note di accesso vivono lì e qui non cambia nulla. I termini di ricerca sono l'unica cosa che non è una traduzione: il termine legale e quotidiano in Italia è 'alberi monumentali', quindi titolo, meta description e campi della domanda sono scritti come li cercherebbe un lettore italiano e non come resa letterale dell'inglese. Una differenza rispetto alla pagina inglese: la FAQ inglese parla di cinque alberi nell'Orto Botanico, ma sono sette, e l'italiano scrive sette.",
  "city": "Napoli",
- "title": "Alberi monumentali di Napoli: 25 giganti da vedere",
+ "title": "Alberi monumentali di Napoli: 28 giganti da vedere",
  "meta_description": "Gli alberi più notevoli di Napoli, in due passeggiate: la tenuta borbonica di Capodimonte con il suo canforo di 220 anni e l'Orto Botanico del 1807.",
  "intro": "Napoli ha più alberi monumentali censiti di qualsiasi altra città italiana, e li tiene in due posti che valgono una mattinata ciascuno. Il Real Bosco di Capodimonte è un'ex tenuta di caccia borbonica che la corte ha passato due secoli a riempire di esemplari arrivati dalla Cina, dal Messico e dall'Australia, e dieci di questi alberi crescono lì. La seconda passeggiata è il Real Orto Botanico, fondato per decreto nel 1807, dove altri sette stanno nel giro di 150 metri, compreso il tronco più largo del registro cittadino. Gli altri sono sparsi per la città.",
  "question_title": "Qual è l'albero più antico di Napoli? (220 anni)",
- "question_meta": "L'albero più antico di Napoli è un canforo di 220 anni a Capodimonte, portato dalla Cina dai Borbone. La sua storia, e altri venticinque alberi.",
+ "question_meta": "L'albero più antico di Napoli è un canforo di 220 anni a Capodimonte, portato dalla Cina dai Borbone. La sua storia, e altri ventisette alberi.",
  "question_answer": "L'albero più antico documentato di Napoli è il Canforo del Giardino dei Principi, una canfora del Real Bosco di Capodimonte piantata ai primi dell'Ottocento e oggi di circa 220 anni, portata direttamente dalla Cina in epoca borbonica. Cresce nel Giardino dei Principi, una parte gratuita del parco a nord della città.",
  "question_context": "Napoli è in testa al registro ufficiale italiano degli alberi monumentali, l'elenco nazionale istituito con la legge del 2013, con più esemplari censiti di qualsiasi altro comune del paese. Quel conteggio si concentra soprattutto in un posto solo, il Real Bosco di Capodimonte, l'ex tenuta reale di caccia borbonica: il museo del parco indica il Giardino dei Principi e la Real Fruttiera come casa di sei alberi specificamente monumentali. Fra questi, la canfora del Giardino dei Principi è quella datata con più costanza, attorno ai 220 anni, arrivata dalla Cina ai primi dell'Ottocento e oggi uno dei canfori più grandi d'Europa. Una seconda canfora nella vicina Real Fruttiera e un cipresso di Montezuma stanno nello stesso giardino ma portano solo una generica indicazione ottocentesca, senza datazione precisa da parte di alcuna fonte, una lacuna che riguarda anche altri alberi di questa lista. Il parco è gratuito nella maggior parte delle sue sezioni.",
  "faq": [
@@ -15,7 +15,7 @@
   },
   {
    "q": "Perché Capodimonte ha tanti degli alberi più antichi di Napoli?",
-   "a": "Perché i re Borbone hanno passato circa due secoli a trasformare una tenuta reale di caccia in una vetrina botanica funzionante, importando la canfora dalla Cina, il cipresso dal Messico e l'eucalipto dall'Australia. Molti dei ventisei alberi di questa lista, e più della metà degli alberi monumentali ufficialmente censiti in tutta Napoli, crescono dentro i suoi 134 ettari."
+   "a": "Perché i re Borbone hanno passato circa due secoli a trasformare una tenuta reale di caccia in una vetrina botanica funzionante, importando la canfora dalla Cina, il cipresso dal Messico e l'eucalipto dall'Australia. Molti dei ventotto alberi di questa lista, e più della metà degli alberi monumentali ufficialmente censiti in tutta Napoli, crescono dentro i suoi 134 ettari."
   },
   {
    "q": "Che fine ha fatto il famoso Pino di Posillipo?",
@@ -23,7 +23,7 @@
   },
   {
    "q": "Gli alberi notevoli di Napoli si visitano gratis?",
-   "a": "Sì, tutti e ventisei: stanno in parchi e piazze pubbliche, nel cortile di un archivio di Stato e in uno universitario. I giardini all'aperto del Real Bosco di Capodimonte sono gratuiti, mentre il museo e alcune sezioni restaurate hanno orari propri. Anche il Real Orto Botanico è gratuito e non chiede prenotazione, ma apre solo nei giorni feriali, fino alle 14:00 il lunedì, il mercoledì e il venerdì e fino alle 16:00 il martedì e il giovedì, quindi i sette alberi che ci stanno dentro non si possono vedere nel fine settimana."
+   "a": "Sì, tutti e ventotto: stanno in parchi e piazze pubbliche, nel cortile di un archivio di Stato e in uno universitario. I giardini all'aperto del Real Bosco di Capodimonte sono gratuiti, mentre il museo e alcune sezioni restaurate hanno orari propri. Anche il Real Orto Botanico è gratuito e non chiede prenotazione, ma apre solo nei giorni feriali, fino alle 14:00 il lunedì, il mercoledì e il venerdì e fino alle 16:00 il martedì e il giovedì, quindi i sette alberi che ci stanno dentro non si possono vedere nel fine settimana."
   }
  ],
  "strings_note": "Campi per albero: name, species (nome comune italiano, stesso nome latino), age_estimate, access, transport, story. Storie da 150 a 250 parole, stesso standard dell'inglese, nessun trattino lungo.",
@@ -233,6 +233,20 @@
    "access": "Gratuito. Il parco del Real Bosco di Capodimonte è a ingresso libero (il museo si paga, il parco no); è aperto dalle 7:00 fino alle 17:00 o alle 19:00 a seconda della stagione.",
    "how_to_recognise": "Una quercia isolata su un prato aperto accanto a un vialetto di ghiaia, larga quanto è alta, con un tronco corto e scuro che si allarga alla base sotto una chioma tonda e fitta, e una panchina di legno accanto.",
    "story": "In una città i cui parchi storici sono pieni di alberi portati dalla Cina, dal Messico e dall'Australia, questo c'era prima. La roverella è di casa sulle colline intorno a Napoli, e un lettore che passeggiava nel Real Bosco di Capodimonte a novembre l'ha fotografata, sola in mezzo a un prato, e ce l'ha mandata.\n\nIl registro nazionale degli alberi monumentali d'Italia la elenca, una roverella del Bosco con un tronco di 2,4 metri di circonferenza e un'altezza di 15 metri. Sono cifre modeste accanto ai canfori e all'eucalipto della stessa tenuta, ma il dono di questo albero è la forma. Avendo il prato tutto per sé, è cresciuto largo quanto è alto, un tronco corto e scuro che si allarga alla base sotto una cupola di foglie così fitta che quasi non si vede un ramo. Nella foto del lettore la chioma sta virando all'oliva e al bronzo, come fanno le roverelle a fine anno, tenendo le foglie secche fino a inverno inoltrato.\n\nC'è una panchina di legno accanto al tronco e un vialetto di ghiaia davanti. Sedetevi lì, poi fate il giro fino al lato aperto del prato per vedere tutta la cupola contro il cielo."
+  },
+  "nap_034": {
+   "name": "I tre pini neri di Capodimonte",
+   "species": "Pino nero (Pinus nigra)",
+   "access": "Gratuito, nel Real Bosco di Capodimonte, aperto tutti i giorni di giorno.",
+   "how_to_recognise": "Tre pini uno accanto all'altro su un prato, con i tronchi grigi e dritti spogli per quasi tutta l'altezza e le chiome che si incontrano in alto sopra tutto il resto; uno dei tronchi finisce in un moncone spezzato sotto le chiome.",
+   "story": "Un lettore che passeggiava nel Real Bosco di Capodimonte si è fermato su un prato vicino alle mura dell'antico frutteto reale, ha alzato gli occhi e ci ha mandato questo: tre pini neri cresciuti così vicini da sembrare un albero solo.\n\nQuello che la fotografia mostra è l'altezza. I tre tronchi salgono dritti e grigi dall'erba, a placche e solcati come una pelle di rettile, e restano spogli per quasi tutta la loro lunghezza. Solo vicino alla cima si aprono in rami, e lassù le tre chiome si incontrano in un'unica testa verde scuro che svetta sopra ogni latifoglia intorno. Uno dei tronchi ha perso la cima e finisce in un moncone frastagliato sotto gli altri, eppure il gruppo tiene la sua forma.\n\nCapodimonte era una tenuta di caccia dei Borbone prima di diventare un parco pubblico, e la corte ha passato due secoli a piantarla con alberi da tutto il mondo. Chi abbia piantato questi tre, e quando, ancora non lo sappiamo, e nemmeno la loro altezza o circonferenza. Se lo sapete, scriveteci qui e lo aggiungeremo.\n\nMettetevi ai piedi del tronco centrale e guardate dritto in su lungo le tre colonne, fino a dove si incontrano."
+  },
+  "nap_035": {
+   "name": "La quercia sempreverde alla porta del frutteto",
+   "species": "Quercia (Quercus sp.)",
+   "access": "Gratuito, nel Real Bosco di Capodimonte, aperto tutti i giorni di giorno.",
+   "how_to_recognise": "Una quercia sempreverde alta, dal tronco scuro, accanto al pilastro in pietra del cancello sormontato da una palla, dove il muro del frutteto reale incontra il viale; ai suoi piedi c'è un pannello con la mappa del parco.",
+   "story": "Appena fuori dalle mura del Giardino Torre, il frutteto reale di Capodimonte dove i Borbone coltivavano i loro mandarini, un lettore si è fermato sotto questa quercia e ce ne ha mandato la fotografia.\n\nÈ una quercia sempreverde, e vecchia. Un tronco grosso e scuro sale fin poco sopra l'altezza del muro, poi si biforca, e i rami si biforcano ancora in grossi bracci contorti, alcuni tagliati molto tempo fa in monconi arrotondati. Sopra tutto pende una chioma alta e leggera di piccole foglie scure che diventano d'argento quando il vento le solleva, così che contro il cielo azzurro l'albero sembra tremolare. Accanto c'è il pilastro in pietra del cancello del frutteto con la sua palla in cima, e l'albero è alto parecchie volte il muro.\n\nFoglie e corteccia sembrano quelle di un leccio, la quercia sempreverde delle colline mediterranee, ma vorremmo che un lettore ce lo confermasse. Non abbiamo ancora età, circonferenza né storia; se le conoscete, scriveteci qui.\n\nFate un passo indietro verso il pilastro del cancello per vedere tutta la chioma sopra il muro, poi entrate sotto e guardate su lungo il tronco fino a dove si divide."
   }
  }
 }

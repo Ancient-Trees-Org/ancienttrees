@@ -127,6 +127,111 @@
    "agreed": null
   },
   {
+   "id": "sight:7f110a87-4285-4c3f-9d6d-00cfc635387c",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Camphor of the Royal Orchard",
+   "city": "Naples",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/7f110a87-4285-4c3f-9d6d-00cfc635387c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole camphor beside the Giardino Torre's marble fountain, citrus all round; species and setting match nap_002, which had no photograph. Now its lead photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Historic Citrus Grove of the Bourbons",
+   "city": "Naples",
+   "species": "Mandarin (Citrus deliciosa)",
+   "photo": "out/sightings/01dc0a22-ed3d-4ec7-a649-2baf2b198aac.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mandarin (Citrus deliciosa)"
+   },
+   "verdict": "lead",
+   "reason": "Photograph viewed: sent for the citrus grove (nap_006) but shows one tall evergreen oak by the orchard gate pier, so another tree; judged as a new tree, see lead:01dc0a22.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:573d898a-ee95-4065-8881-c949fb216be4",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Black Pine in Naples",
+   "city": null,
+   "species": "Black Pine",
+   "photo": "p_bf153bcf4fc94c08df63eab0/573D898A-EE95-4065-8881-C949FB216BE4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 59 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 40.879389,
+      "lng": 14.260647,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "agrumi",
+      "species": "Insieme omogeneo di Citrus spp",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 59.4
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: three very tall pines rising together far above the surrounding trees on a lawn in the Real Bosco di Capodimonte, crowns meeting in one head; one place to stand, plainly special. Live as naples/nap_034, Austrian Pine (Pinus nigra) as the reader named it, confirmed pin from the phone's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Naples",
+   "species": null,
+   "photo": "p_bf153bcf4fc94c08df63eab0/01DC0A22-ED3D-4EC7-A649-2BAF2B198AAC.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall veteran evergreen oak, dark forked trunk, high silvery crown towering over the Giardino Torre wall and gate pier in the Real Bosco di Capodimonte; stands out in its setting. Live as naples/nap_035, species as Oak (Quercus sp.) with the reader asked, approximate pin (no GPS kind on the photo).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

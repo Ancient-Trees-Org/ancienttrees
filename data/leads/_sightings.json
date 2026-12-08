@@ -17782,6 +17782,76 @@
    "seen": "2026-12-08",
    "judged": "2026-12-08",
    "published_as": "magliano-in-toscana/mgt_001"
+  },
+  {
+   "sighting_id": "573d898a-ee95-4065-8881-c949fb216be4",
+   "user_id": "p_bf153bcf4fc94c08df63eab0",
+   "mine": false,
+   "name": "Black Pine in Naples",
+   "unsure_among": null,
+   "species": "Black Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.8789709332167,
+   "longitude": 14.2602085836285,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bf153bcf4fc94c08df63eab0/573D898A-EE95-4065-8881-C949FB216BE4.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 59,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 59 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 40.879389,
+      "lng": 14.260647,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "agrumi",
+      "species": "Insieme omogeneo di Citrus spp",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 59.4
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-08: three very tall, bare-stemmed pines rising together from a lawn far above the oaks and planes around them, their crowns touching in one dark green head against a blue sky, daylight, colour. Live as naples/nap_034 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "naples/nap_034"
+  },
+  {
+   "sighting_id": "01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+   "user_id": "p_bf153bcf4fc94c08df63eab0",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.879292940765,
+   "longitude": 14.2605554286861,
+   "near": "Naples",
+   "photo": "p_bf153bcf4fc94c08df63eab0/01DC0A22-ED3D-4EC7-A649-2BAF2B198AAC.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 13,
+   "sent_for": "nap_006",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-08: one tall evergreen oak against a blue sky, its dark trunk forking into heavy limbs under a crown of small dark leaves with pale undersides, a stone gate pier and the orchard wall behind it, a park sign at its foot, daylight, colour. Live as naples/nap_035 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "naples/nap_035"
   }
  ]
 }

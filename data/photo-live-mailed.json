@@ -4261,6 +4261,21 @@
      "mailed": "2026-12-08"
     }
    ]
+  },
+  "p_bf153bcf4fc94c08df63eab0": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "7f110a87-4285-4c3f-9d6d-00cfc635387c",
+     "tree_id": "nap_002",
+     "tree_name": "The Camphor of the Royal Orchard",
+     "city": "Naples",
+     "city_slug": "naples",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

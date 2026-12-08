@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: three photographs from Capodimonte, two new Naples trees
+
+What changed for people: one reader walking the Real Bosco di Capodimonte sent three photographs, and all three are on the site (pages and pins after the deploy).
+- **The Camphor of the Royal Orchard (nap_002)** has its first photograph: the whole tree beside the Giardino Torre fountain, mandarins in the foreground. Species and setting match.
+- **New: The Three Black Pines of Capodimonte (nap_034)**, three very tall pines on a lawn by the orchard walls whose crowns meet far above the trees around them. Austrian Pine (Pinus nigra), as the reader named it; confirmed pin from the phone's location.
+- **New: The Evergreen Oak at the Orchard Gate (nap_035)**. This photo was sent for the citrus grove (nap_006) but shows one tall evergreen oak by the orchard's gate pier, so it became a tree of its own (`other_tree`). Species given as Oak (Quercus sp.), and the story asks readers whether it is a holm oak. Pinned where the photo was taken, 13 m from the grove.
+- Naples now has 28 trees. The FAQ and question_meta counts follow it in English and Italian (the Italian title said 25; now 28), and both new trees are in the Italian overlay. The English intro's "ten of these trees grow there" (it was already 13) no longer gives a number.
+- Nothing else was waiting: no copyright notices, reports on our trees, note checks or reader edits were open. The 33 "mine" leads in _sightings.json are the owner account's test photos and were left alone. The congratulation mail waits for the deploy (tree_approved.py: not in the live feed yet).
+
 ## 2026-12-08 session: the Feed on a computer, bigger photographs, no right column
 
 What changed for people: /feed is at most 1300 wide with three columns of photographs (about 390 each; two on a phone), where a laptop showed three of 211 beside the People you may know column. That column is gone on every width (Hidde: "Ja, 1300 zonder kolom", after AllTrails 1240 and Unsplash 1296 were measured on a 2560 screen). Signed in, People you may know is a row between the photographs: in the grid where the columns end closest between row three and six, with the last two photographs of each column cut by at most a fifth so they end on one line above it; one by one after the eighth post, as before. Signed out the page shows photographs only (the column's sign-in card went with it). Checked on a local copy of the live page with this script and stylesheet, signed in with stand-in people, at 375, 1280, 1440 and 1920: the columns ended within a pixel of each other and the phone has no sideways scroll. Files: site/src/lib/feed-page-js.ts, FeedPage.astro, the THE FEED block in style.css, CONVENTIONS.md "The Feed on the website".

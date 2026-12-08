@@ -2,10 +2,10 @@
   "city": "Naples",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Naples has more catalogued monumental trees than any other Italian city, and keeps them in two places worth a morning each. The Real Bosco di Capodimonte is a former Bourbon hunting estate the court spent two centuries filling with specimens from China, Mexico and Australia, and ten of these trees grow there. The second walk is the Real Orto Botanico, founded by decree in 1807, where seven more stand within 150 metres, including the widest trunk on the city's register. The rest are scattered.",
+  "intro": "Naples has more catalogued monumental trees than any other Italian city, and keeps them in two places worth a morning each. The Real Bosco di Capodimonte is a former Bourbon hunting estate the court spent two centuries filling with specimens from China, Mexico and Australia, and more of these trees grow there than anywhere else in the city. The second walk is the Real Orto Botanico, founded by decree in 1807, where seven more stand within 150 metres, including the widest trunk on the city's register. The rest are scattered.",
   "meta_description": "Naples's most remarkable trees, in two walks: the Bourbon estate at Capodimonte with its 220-year-old camphor, and the 1807 botanical garden on Via Foria.",
   "question_answer": "Naples's oldest documented tree is the Canforo del Giardino dei Principi, a camphor tree in the Real Bosco di Capodimonte planted in the early 1800s and roughly 220 years old, brought directly from China during the Bourbon era. It grows in the Garden of the Princes, a free section of the park in the north of the city.",
-  "question_meta": "Naples's oldest tree is a 220-year-old camphor at Capodimonte, brought from China by the Bourbons. Its story, and twenty-five more trees.",
+  "question_meta": "Naples's oldest tree is a 220-year-old camphor at Capodimonte, brought from China by the Bourbons. Its story, and twenty-seven more trees.",
   "question_context": "Naples tops Italy's own official register of monumental trees, the national list created under a 2013 law, with more catalogued specimens than any other municipality in the country. Most of that count concentrates in one place, the Real Bosco di Capodimonte, the former Bourbon royal hunting estate whose Garden of the Princes and Royal Orchard the park's own museum has singled out as home to six specifically monumental trees. Among those, the camphor tree of the Garden of the Princes is the one most consistently dated, at roughly 220 years old, brought from China in the early 1800s and now one of the largest camphor trees anywhere in Europe. A second camphor in the nearby Royal Orchard and a Montezuma cypress share the same garden but only carry a broad 19th century estimate, undated precisely by any single source, a gap common to several other trees on this list. The park is free to enter in most sections.",
   "faq": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "q": "Why does Capodimonte have so many of Naples's oldest trees?",
-      "a": "Because the Bourbon kings spent roughly two centuries turning a royal hunting estate into a working botanical showcase, importing camphor from China, cypress from Mexico and eucalyptus from Australia. Many of the twenty-six trees on this list, and more than half of Naples's officially catalogued monumental trees citywide, grow within its 134 hectares."
+      "a": "Because the Bourbon kings spent roughly two centuries turning a royal hunting estate into a working botanical showcase, importing camphor from China, cypress from Mexico and eucalyptus from Australia. Many of the twenty-eight trees on this list, and more than half of Naples's officially catalogued monumental trees citywide, grow within its 134 hectares."
     },
     {
       "q": "What happened to the famous Pino di Posillipo?",
@@ -22,7 +22,7 @@
     },
     {
       "q": "Are Naples's remarkable trees free to see?",
-      "a": "All twenty-six are, standing in free public parks, squares and a state archive courtyard. What varies is the hours rather than the price. The Real Bosco di Capodimonte's outdoor gardens are free, though its museum and some restored sections keep separate hours. The Real Orto Botanico is also free and needs no booking, but it opens on weekdays only, until 14:00 on Monday, Wednesday and Friday and 16:00 on Tuesday and Thursday, so the seven trees there cannot be seen at a weekend."
+      "a": "All twenty-eight are, standing in free public parks, squares and a state archive courtyard. What varies is the hours rather than the price. The Real Bosco di Capodimonte's outdoor gardens are free, though its museum and some restored sections keep separate hours. The Real Orto Botanico is also free and needs no booking, but it opens on weekdays only, until 14:00 on Monday, Wednesday and Friday and 16:00 on Tuesday and Thursday, so the seven trees there cannot be seen at a weekend."
     }
   ],
   "trees": [
@@ -85,10 +85,17 @@
       "access": "Free, Real Bosco di Capodimonte (Giardino Torre, check restoration-phase opening hours)",
       "transport": "Bus C63/178 to Capodimonte, or 20 min uphill walk from Museo Nazionale metro",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/nap_002-the-camphor-of-the-royal-orchard.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_bf153bcf4fc94c08df63eab0",
+        "sighting_id": "7f110a87-4285-4c3f-9d6d-00cfc635387c",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: Looked at: the whole camphor in daylight, a massive multi-stemmed trunk under a dome of glossy evergreen leaves, beside the round marble fountain basin of the Giardino Torre with potted citrus along the rope and mandarins hanging in the foreground. GPS 26 m from our pin. Species seen: glossy simple evergreen leaves, dense rounded crown, deeply furrowed grey-brown bark on a very broad, buttressed trunk: camphor. Fits the description: the widest trunk on the estate beside a marble fountain in the walled orchard, citrus all round, exactly what the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Dimensions (730cm circumference, 20m height, 450 sqm canopy) from the park's own official page; a second, independent press article corroborates the Giardino Torre's Bourbon-era orchard history and citrus programme without repeating the exact camphor measurements. No individual planting year documented beyond '1800s'. Pin corrected 2026-07-26 against Campania's regional monumental-tree register (agricoltura.regione.campania.it, scheda 197, \"La Canfora n. 2 - Giardino Torre\"), which gives 40.880139, 14.261415 and an identical 730cm circumference, a strong identity match. The previous pin was a park-wide estimate roughly 900m off. No usable photo found.",
@@ -1357,6 +1364,92 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-11-29: the whole oak on a park lawn, a short dark trunk flaring at its foot and a broad round crown of leaves turning olive and bronze, a gravel path and a passer-by in front, wooden bench beside the trunk, blue sky with cloud, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "nap_034",
+      "name": "The Three Black Pines of Capodimonte",
+      "species": "Austrian Pine (Pinus nigra)",
+      "location": {
+        "address": "Lawn by the walls of the Giardino Torre, Real Bosco di Capodimonte, Via Miano 2, 80131 Napoli",
+        "latitude": 40.8789709332167,
+        "longitude": 14.2602085836285,
+        "neighbourhood": "Capodimonte"
+      },
+      "how_to_recognise": "Three pines standing side by side on a lawn, their straight grey trunks bare for most of their height and their crowns meeting high above everything else around them; one trunk ends in a broken stub below the crowns.",
+      "access": "Free, in the Real Bosco di Capodimonte, open daily in daytime.",
+      "story": "A reader walking through the Real Bosco di Capodimonte stopped on a lawn near the walls of the old royal orchard, looked up, and sent us this: three black pines growing so close together that they read as one tree.\n\nWhat the photograph shows is height. The three trunks rise straight and grey from the grass, plated and furrowed like reptile skin, and stay bare for most of their length. Only near the top do they break into branches, and there the three crowns meet in a single dark green head that stands clear above every broadleaf tree around it. One trunk has lost its top and ends in a jagged stub below the others, and still the group holds its shape.\n\nCapodimonte was a Bourbon hunting estate before it was a public park, and the court spent two centuries planting it with trees from across the world. Who planted these three, and when, we do not know yet, nor their height or girth. If you know, tell us here and we will add it.\n\nStand at the foot of the middle trunk and look straight up the three columns to where they meet.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "573d898a-ee95-4065-8881-c949fb216be4",
+        "date": "2026-12-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "573d898a-ee95-4065-8881-c949fb216be4",
+        "moved_m": 0,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (573d898a-ee95-4065-8881-c949fb216be4). Photograph viewed: three very tall, bare-stemmed pines rising together from a lawn far above the oaks and planes around them, their crowns touching in one dark green head against a blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own entry: name 'Black Pine in Naples', species 'Black Pine'. No girth, age or height known; nothing on the page beyond what the photograph shows.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nap_034-three-black-pines-of-capodimonte.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_bf153bcf4fc94c08df63eab0",
+        "sighting_id": "573d898a-ee95-4065-8881-c949fb216be4",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); viewed and approved on 2026-12-08: three very tall, bare-stemmed pines rising together from a lawn far above the oaks and planes around them, their crowns touching in one dark green head against a blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "nap_035",
+      "name": "The Evergreen Oak at the Orchard Gate",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "By the gate of the Giardino Torre (Real Fruttiera), Real Bosco di Capodimonte, Via Miano 2, 80131 Napoli",
+        "latitude": 40.879292940765,
+        "longitude": 14.2605554286861,
+        "neighbourhood": "Capodimonte"
+      },
+      "how_to_recognise": "A tall, dark-trunked evergreen oak beside the stone gate pier topped with a ball, where the wall of the royal orchard meets the path; a park map board stands at its foot.",
+      "access": "Free, in the Real Bosco di Capodimonte, open daily in daytime.",
+      "story": "Just outside the walls of the Giardino Torre, the royal orchard of Capodimonte where the Bourbons grew their mandarins, a reader stopped under this oak and sent us its photograph.\n\nIt is an evergreen oak, and an old one. A thick dark trunk climbs to about head height above the wall, then forks, and the forks fork again into heavy crooked limbs, some of them cut back long ago to round stubs. Over all of it hangs a loose, high crown of small dark leaves that turn silver when the wind lifts them, so that against the blue sky the tree seems to flicker. Beside it stands the orchard's stone gate pier with its ball on top, and the tree is taller than the wall by several times.\n\nThe leaves and bark look like a holm oak, the evergreen oak of the Mediterranean hills, but we would like a reader to confirm it. We have no age, girth or history for it yet; if you know them, tell us here.\n\nStand back by the gate pier to take in the whole crown above the wall, then walk in under it and look up the trunk to where it forks.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+        "date": "2026-12-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+        "moved_m": 0,
+        "date": "2026-12-08",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph was sent for nap_006, 13 m away, and checked to show this oak instead)."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (01dc0a22-ed3d-4ec7-a649-2baf2b198aac). Photograph viewed: one tall evergreen oak against a blue sky, its dark trunk forking into heavy limbs under a crown of small dark leaves with pale undersides, a stone gate pier and the orchard wall behind it, a park sign at its foot, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own entry: name '', species 'None'. No girth, age or height known; nothing on the page beyond what the photograph shows.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nap_035-evergreen-oak-at-the-orchard-gate.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_bf153bcf4fc94c08df63eab0",
+        "sighting_id": "01dc0a22-ed3d-4ec7-a649-2baf2b198aac",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); viewed and approved on 2026-12-08: one tall evergreen oak against a blue sky, its dark trunk forking into heavy limbs under a crown of small dark leaves with pale undersides, a stone gate pier and the orchard wall behind it, a park sign at its foot, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
     }
   ]
