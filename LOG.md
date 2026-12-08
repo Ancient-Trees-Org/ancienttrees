@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: a summer photograph joins the Cmurek linden's gallery
+
+- **What changed**: the reader who added the Castle Linden of Cmurek (trt_001, Trate) sent a May photograph from its page: the forked trunk in full leaf with the stone benches, the board and the castle gate. Same tree, species checked; it goes in the gallery behind their own bare whole-tree lead, filed `green`.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or tips. The 33 old September leads with no hold are our own (`mine`) or the retired Nara trees, as before.
+- qa --source-only, preflight (0 problems) and i18ncheck clean. The pin catch-up in sightings_publish could not read coordinates (HTTPError); nothing depended on it this run.
+
 ## 2026-12-08 session: mail consent at sign-up and in Settings (web, iPhone, Android), off until the SQL is in
 
 - **What changed in the product**: the email sign-up step can carry one unticked box, "Get our weekly tree mail and product updates", and Settings an "Email" group with two switches, "Weekly tree mail" and "Product updates" (Hidde, 2026-12-08, "Ja, bouw het"; his yes for the new personal-data column under hard list 1). Ticking the box turns both on. The yes is kept on the account with date, place and the exact words (supabase/mail-consent.sql, tables `mail_consent` and `mail_consent_log`), counted only once the address is confirmed. Privacy page names it. All eight languages, web, iOS and Android.

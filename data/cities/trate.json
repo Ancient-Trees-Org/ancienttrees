@@ -76,7 +76,23 @@
         "sighting_id": "3d93957a-f9bc-4e6a-945d-80943ef691f1",
         "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved on 2026-11-21: the whole bare lime on the castle terrace, a massive gnarled trunk splitting low into three great stems, two benches and an information board at its foot, the plain beyond, daylight, colour. Not an open licence: ask before reuse elsewhere.",
         "season_seen": "bare"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-c67ed8d0.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 901,
+          "taken_month": 5,
+          "season_seen": "green",
+          "source": "contributor",
+          "contributor_user_id": "p_295caeff712bf82da1299717",
+          "sighting_id": "c67ed8d0-1c7e-488f-9435-c011357f2b4e",
+          "note": "Photographed by a reader and sent through the app (2026-05-15); a viewing pass approved it on 2026-12-08: The same linden in summer leaf: the low three-way split of the gnarled trunk, the stone benches at its foot, the information board and Cmurek Castle's gate beside it. The lead (the whole tree, bare, by the same reader) shows more of the tree, so this one goes in the gallery. Species seen: lime: heart-shaped toothed leaves, ridged grey bark on a massive forked trunk. Fits the description: huge gnarled trunk splitting low into great stems, benches at its foot, information board beside it, paved terrace by the castle.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }

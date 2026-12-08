@@ -4288,6 +4288,21 @@
      "mailed": "2026-12-08"
     }
    ]
+  },
+  "p_295caeff712bf82da1299717": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "c67ed8d0-1c7e-488f-9435-c011357f2b4e",
+     "tree_id": "trt_001",
+     "tree_name": "The Castle Linden of Cmurek",
+     "city": "Trate",
+     "city_slug": "trate",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
