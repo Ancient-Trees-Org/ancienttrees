@@ -55,20 +55,35 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Quercia_Vallonea_di_Tricase.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "FedericaPiccinniPhoto, Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/trc_001-quercia-vallonea-di-tricase-c9d82ec2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5616,
-        "height": 3744,
-        "taken_month": 9
+        "width": 1600,
+        "height": 900,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_2c71763432822329e61d99d4",
+        "sighting_id": "c9d82ec2-f9e2-4ab9-9b18-8e9de52a357f",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-08: Whole tree in frame at low winter sun: a short massive trunk under a very wide, low, many-limbed crown on open grassland, 18 m from our confirmed pin. A reader's own photograph, so it leads; the Commons photo moves to the strip. Species seen: oak crown of crooked, lichen-covered limbs holding dull green semi-evergreen leaves in December, as Valonia oak does. Fits the description: the huge, low, spreading crown the recognition line names, far wider than it is tall, in a roadside field.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its huge, low, spreading crown, wide enough to have sheltered a hundred riders by local legend. It stands on the roadside between Tricase and Marina Serra.",
       "official_register": {
         "name": "Alberi monumentali della Puglia (Regione Puglia), no. 02/L419/LE/16",
         "url": null
       },
-      "verify_notes": "Register number from Alberi monumentali della Puglia (Regione Puglia) no. 02/L419/LE/16 (data/registers/puglia-alberi-monumentali.json), matched on our pin at 6 m (register_match.py, 2026-10-12)."
+      "verify_notes": "Register number from Alberi monumentali della Puglia (Regione Puglia) no. 02/L419/LE/16 (data/registers/puglia-alberi-monumentali.json), matched on our pin at 6 m (register_match.py, 2026-10-12).",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Quercia_Vallonea_di_Tricase.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "FedericaPiccinniPhoto, Wikimedia Commons",
+          "status": "approved",
+          "width": 5616,
+          "height": 3744,
+          "taken_month": 9
+        }
+      ]
     }
   ]
 }

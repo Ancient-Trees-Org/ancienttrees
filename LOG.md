@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: a reader's photograph now leads the Tricase oak
+
+- Product: the Quercia Vallonea di Tricase (trc_001) has a reader's own photograph as its lead: the whole wide, low crown at winter sunset, taken 18 m from our pin. The Commons photo moved to the strip. Photo-live mail handled by sightings_publish (bundled weekly rule).
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or open feedback. The 33 `lead` rows without a hold in _sightings.json are all our own account's test photos (`mine`), not readers'.
+- Breakage: none. sightings_publish's pin catch-up could not read coordinates (HTTPError); the pin is already confirmed, so nothing was lost.
+
 ## 2026-12-08 night run (fourth attempt, same window): nothing to do, rechecked
 
 - Nothing changed. No claims, 0 READY leads. The 384 "awaiting a writer" trees are stale files, duplicates within 50 m of live trees, or ids that collide with live trees; only taiwan and wexford hold one real unwritten tree each (under the six-candidate floor). reader_words, enrich, recognise and the code-audit queue are empty. Own research is paused, so nothing was dispatched.
