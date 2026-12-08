@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the Battle of Nashville Oak's pin moved to the reader's spot
+
+- **What changed**: a reader moved the pin of the Battle of Nashville Oak (nsh_006) 7 m on the map, with no words of their own. Our pin was only the middle of the park, so theirs replaces it (`pin_source` records report 1000194). It stays `approximate` because a hand-placed spot is not a GPS fix. The story no longer says the pin marks the middle of the park, only that it is approximate. No translations of Nashville exist. Closed with the standard pin thank-you.
+- Nothing else waited: no copyright notices, queued photographs, readers' trees, note checks, reader edits, feedback, tips or readers' words. The 33 old open leads are our own (`mine`) or the retired Nara trees, as before. qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: a reader's photographs now lead the Lisbon paineira
 
 - **What changed**: a reader sent two daylight photographs of the Paineira of Jardim Alfredo Keil (lis_009, Lisbon) from 25 m of its pin. Both show a mature silk floss tree: a swollen grey bottle trunk, big limbs and pink blooms in the crown, in the small cobbled garden. Species and setting checked. The wider frame, with the trunk, limbs and blooms, is now the lead (`add`), replacing the iNaturalist stock photo, which stays in the gallery. The second, a trunk view from the other side of the garden, sits behind it (`strip`). Season not set: Ceiba blooms in autumn, so "blossom" would misfile it.
