@@ -4334,6 +4334,21 @@
      "mailed": "2026-12-08"
     }
    ]
+  },
+  "p_b77973521a91442a4fc7204e": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "32e9c9a0-85fe-4b9c-bb83-a70a6fb0e1a3",
+     "tree_id": "aus_008",
+     "tree_name": "The Sorin Oak",
+     "city": "Austin",
+     "city_slug": "austin",
+     "display_name": null,
+     "live": "2026-12-08"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

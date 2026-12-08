@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the Sorin Oak in Austin gets its first photograph
+
+- **Live (after the next deploy)**: a reader's photograph of The Sorin Oak at St. Edward's University in Austin (aus_008). The tree had no photograph. It shows the whole low, sprawling Texas live oak in its circle of limestone edging on the hilltop, in daylight, 20 m from our pin. It is now the lead photograph, and it carries the photo's own month (December). No season tag was set because the tree is evergreen. Our pin was already confirmed, so it did not move. The pin step could not read the photo's coordinates (an HTTP error), but that changes nothing here. The reader's "on the page" mail goes through sightings_publish.py's usual route.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips, readers' words or extra photographs. The 33 `status: lead` rows in data/leads/_sightings.json are all our own account's (`mine`) and are not reader work. qa (source), preflight and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: the Huntington's ancient oak gets its first photograph and a real pin
 
 - **Live (after the next deploy)**: a reader's two photographs of The Chinese Garden Live Oak in Los Angeles (lax_018, the Huntington's Liu Fang Yuan). The tree had no photograph. The reader's lead was filed as "a tree we do not map" because it stood 83 m from our pin, which was only approximate. The photographs show a low, sprawling coast live oak, wider than it is tall, with its limbs on posts and the garden's moon gate behind it, so `belongs_to` sent them to lax_018. The wide view leads and the second photograph is in the gallery. The photograph's own GPS fix moved the pin 83 m, and it is now confirmed. The story's "we have no exact pin" sentence is gone. The reader's "on the page" mail is queued for after the deploy (sightings_publish.py, data/photo-live-mailed.json).

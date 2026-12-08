@@ -605,6 +605,44 @@
    "agreed": null
   },
   {
+   "id": "sight:22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Chinese Garden Live Oak",
+   "city": "Los Angeles",
+   "species": "Coast Live Oak (Quercus agrifolia)",
+   "photo": "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "approved by the reader judge 2026-12-08: a low, propped coast live oak with the Chinese Garden's moon gate behind; the tree's first photograph, a second in its gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:32e9c9a0-85fe-4b9c-bb83-a70a6fb0e1a3",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "The Sorin Oak",
+   "city": "Austin",
+   "species": "Texas Live Oak (Quercus fusiformis)",
+   "photo": "out/sightings/32e9c9a0-85fe-4b9c-bb83-a70a6fb0e1a3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 20,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Texas Live Oak (Quercus fusiformis)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's daylight photograph of the whole tree, 20 m from our confirmed pin: the low, sprawling live oak in its limestone-edged circle on the hilltop, as the recognition line describes. It is now the tree's lead photograph; the tree had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",
@@ -40817,22 +40855,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",
-   "seen": "2026-12-08",
-   "kind": "photo of a tree we map",
-   "tree": "The Chinese Garden Live Oak",
-   "city": "Los Angeles",
-   "species": "Coast Live Oak (Quercus agrifolia)",
-   "photo": "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak.jpg",
-   "reader_note": "",
-   "reader_girth_cm": null,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "approved by the reader judge 2026-12-08: a low, propped coast live oak with the Chinese Garden's moon gate behind; the tree's first photograph, a second in its gallery",
    "hidde": null,
    "agreed": null
   }
