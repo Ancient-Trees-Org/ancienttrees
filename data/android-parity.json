@@ -234,6 +234,16 @@
     "notes": [
       "Recent searches read and write recent_searches on the account, as the iPhone and the website do (account/RecentSearches.kt; -recentdemo shows three rows).",
       "A town we hold no trees in comes from Android's own Geocoder (EmptyPlace.kt) where the iPhone asks MKLocalSearch: the grey card, the towns, the nearest tree. Checked with Bern (card, Bern in Switzerland, the Linden of Morat 27 km)."
+    ],
+    "spacing_allowed": [
+      {
+        "what": "top safe area -> map-search",
+        "why": "Not layout: the iPhone's first map-search element is the back button (11 under the safe area), Android's is the whole search panel that holds it (0). The back buttons themselves sit 11 and 9.3 under the safe area (night QA 2026-12-08, CI run 47920192870)."
+      },
+      {
+        "what": "SPECIES left",
+        "why": "Not layout: the eyebrow SPECIES was paired with the lane chip Species. Android's keyboard is taller, so for 'lis' its species section starts just under the keyboard, out of the dump, and the measurer's swipes land on the keyboard and type ('tylis') instead of scrolling. Same search code on both phones (SpeciesSearch.swift/.kt, rank() in MapSearch); night QA 2026-12-08."
+      }
     ]
   },
   "tree": {
@@ -244,7 +254,7 @@
       "Remove from collected sits in the collect sheet under the two photo buttons, at once with Undo (the tick back on its first day), with the collected date line, as TreeDetail.uncollectWithUndo (-collectsheet opens it).",
       "The review prompt after three trees is Google Play's In-App Review (review-ask, ReviewAsk.kt): it agrees with review-ask's parity.",
       "The snackbar after a bookmark: Added to Want to visit with View, Removed with Undo, as SaveHeart.swift (SnackBar.kt).",
-  "Stories and the Getting there lines arrive in the app's language, translated on the phone with \"Translated by your phone · Show original\" under the story (ContentTranslation.kt, ML Kit; the iPhone's ContentTranslation.swift, Apple's Translation). One difference: Apple keeps languages in the system and asks before a download, so the iPhone translates by itself only when the language is already there and otherwise offers Translate; ML Kit keeps the model in the app and asks nothing, so Android fetches it by itself on Wi-Fi (about 30 MB, once) and offers Translate on mobile data (Hidde, 2026-12-04, \"Ja, bouw het\")."
+      "Stories and the Getting there lines arrive in the app's language, translated on the phone with \"Translated by your phone · Show original\" under the story (ContentTranslation.kt, ML Kit; the iPhone's ContentTranslation.swift, Apple's Translation). One difference: Apple keeps languages in the system and asks before a download, so the iPhone translates by itself only when the language is already there and otherwise offers Translate; ML Kit keeps the model in the app and asks nothing, so Android fetches it by itself on Wi-Fi (about 30 MB, once) and offers Translate on mobile data (Hidde, 2026-12-04, \"Ja, bouw het\")."
     ],
     "spacing_allowed": [
       {
@@ -290,7 +300,21 @@
       "session": "local_8724be8d",
       "name": "Discover (main conversation)",
       "since": "2026-11-10"
-    }
+    },
+    "spacing_allowed": [
+      {
+        "what": "tab-discover left",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-discover right",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-discover height",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      }
+    ]
   },
   "collection-tab": {
     "status": "parity",
@@ -1025,6 +1049,10 @@
       {
         "what": "tab-discover | tab-my-trees",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "activity-bell -> sheet-page-close",
+        "why": "Not layout: the iPhone's page-close chevron (BottomSheet.swift, sheet-page-close) is in its accessibility tree at opacity 0 while the sheet rests at half; it is not drawn and Android rightly has nothing there (night QA 2026-12-08)."
       }
     ]
   },
