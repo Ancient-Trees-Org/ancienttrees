@@ -2524,13 +2524,15 @@ struct TreeDetail: View {
             HStack(spacing: 8) {
                 let who = HStack(spacing: 8) {
                 ZStack {
-                    Circle().fill(mine || initial != nil ? Brand.moss : Brand.creamDark)
+                    // One light face everywhere (Hidde 2026-12-08): moss at 12% with a
+                    // moss letter, as PersonProfile, People and FeedPeople draw it.
+                    Circle().fill(mine || initial != nil ? Brand.moss.opacity(0.12) : Brand.creamDark)
                     if let avatar, let u = URL(string: avatar) {
                         TreePhoto(url: u) { Color.clear }.clipShape(.circle)
                     } else if let initial {
                         Text(String(initial).uppercased())
                             .font(.brand(12, .black, relativeTo: .caption))
-                            .foregroundStyle(Brand.onMoss)
+                            .foregroundStyle(Brand.moss)
                     } else {
                         Image(systemName: "leaf.fill")
                             .font(.system(size: 12, weight: .semibold))

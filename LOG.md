@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: one light face for every letter avatar
+
+- The note avatar under "From people who stood here" was the only solid green circle with a white letter; web, iOS and Android now draw it like every other face (light moss, moss letter), as Hidde asked. Web is live with the next deploy; iOS and Android come with the next builds.
+
 ## 2026-12-08 session: the website gets the app's QA, in two layers
 
 - **What Hidde found**: the map's Share in the head did nothing (/explore never loaded share-js), and a country searched on the map kept the whole map's text (tightest walks, islands) under it. Both fixed (25e563332) and recorded as escaped bugs with their tests.

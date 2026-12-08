@@ -1588,12 +1588,12 @@ private fun NoteCard(body: String, date: java.time.Instant, name: String, initia
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Box(
-                Modifier.size(28.dp).clip(CircleShape).background(if (mine || initial != null) brand.moss else brand.creamDark),
+                Modifier.size(28.dp).clip(CircleShape).background(if (mine || initial != null) brand.moss.copy(alpha = 0.12f) else brand.creamDark),
                 contentAlignment = Alignment.Center,
             ) {
                 when {
                     avatar != null -> RemoteImage(avatar, null, Modifier.fillMaxSize(), placeholder = false)
-                    initial != null -> Text(initial.uppercase(), fontFamily = BrandFace, fontWeight = FontWeight.Black, fontSize = 12.sp, color = brand.onMoss)
+                    initial != null -> Text(initial.uppercase(), fontFamily = BrandFace, fontWeight = FontWeight.Black, fontSize = 12.sp, color = brand.moss)
                     else -> Icon(Sym.LeafFill, null, tint = brand.moss, modifier = Modifier.size(14.dp))
                 }
             }

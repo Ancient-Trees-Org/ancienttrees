@@ -4118,7 +4118,7 @@ body:has(form.hero-search) .nav-search, body:has(form.ex-search) .nav-search { d
 .pv-credit.rn-byline .nfv-when { color: #9a9a9a; }
 /* The face beside a note: the bar's round profile picture, 28px; the initial
    without a picture; the leaf for "A visitor". */
-.td-avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--moss) center/cover no-repeat; color: #fff; font-size: 12px; font-weight: 700;
+.td-avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--moss-light) center/cover no-repeat; color: var(--moss); font-size: 12px; font-weight: 700;
   display: inline-flex; align-items: center; justify-content: center; flex: none; }
 .td-avatar-anon { background: var(--cream-dark); color: var(--moss); }
 .td-avatar-anon svg { width: 16px; height: 16px; }
