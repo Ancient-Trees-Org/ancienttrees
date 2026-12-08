@@ -81,6 +81,8 @@ struct MapSearch: View {
     enum Hit {
         case city(slug: String, name: String, lat: Double, lng: Double)
         case country(String)
+        /// A US state with a page on the website (2026-12-08), by name.
+        case state(String)
         case species(String)
         case tree(Tree)
         /// A real town with none of our trees (2026-10-25).
@@ -454,13 +456,26 @@ struct MapSearch: View {
                                 sub: countrySub(c),
                                 icon: "globe.europe.africa", hit: .country(c.name)))
         }
+        // A US state answers like a country, in every language (Kalifornien,
+        // Californië; Hidde 2026-12-08), where the website has its page; its
+        // places answer to its names too (search-form.ts stateAlt).
+        let stateNamed = { (st: USState) in
+            Self.fold(st.name).hasPrefix(q) || (st.aka ?? []).contains { Self.startsAWord(Self.fold($0), q) }
+        }
+        for st in catalogue.facets.states where st.page != nil && stateNamed(st) {
+            let n = st.cities.reduce(0) { $0 + catalogue.trees(inCity: $1).count }
+            places.append(Place(id: "s:" + st.name, name: st.name,
+                                sub: "United States · \(treesLabel(n))",
+                                icon: "globe.americas", hit: .state(st.name)))
+        }
         for c in biggestCities {
             let n = Self.fold(c.name)
             // Sevilla finds Seville: the other-language names travel in
             // browse.json, the same list the website's search reads.
             let other = catalogue.facets.aka(city: c.slug).contains { Self.startsAWord(Self.fold($0), q) }
             if Self.startsAWord(n, q) || Self.fold(c.country).hasPrefix(q) || n.contains(q) || other
-                || countryOther(c.country) {
+                || countryOther(c.country)
+                || (catalogue.facets.state(city: c.slug).map(stateNamed) ?? false) {
                 places.append(Place(id: "c:" + c.slug, name: c.name,
                                     sub: "\(c.country) · \(treesLabel(c.count))",
                                     icon: "building.2",
@@ -533,7 +548,8 @@ struct MapSearch: View {
                          sub: "Show on the map")
         // A person is not a search the account remembers: recent_searches
         // holds places, species and trees, the same rows the website reads.
-        case .person:
+        // Nor a state: that table takes city, country, species, tree, place.
+        case .person, .state:
             return nil
         }
     }

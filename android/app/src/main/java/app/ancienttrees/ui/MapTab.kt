@@ -129,12 +129,15 @@ data class MapFilters(
 sealed class FocusPlace {
     data class City(val slug: String) : FocusPlace()
     data class Country(val name: String) : FocusPlace()
+    data class State(val name: String) : FocusPlace()
 }
 
 /** What a search result asks of the map (MapSearch.Hit). */
 sealed class SearchHit {
     data class City(val slug: String, val name: String, val lat: Double, val lng: Double) : SearchHit()
     data class Country(val name: String) : SearchHit()
+    /** A US state with a page on the website (2026-12-08, MapSearch.Hit.state). */
+    data class State(val name: String) : SearchHit()
     data class Species(val name: String) : SearchHit()
     data class OneTree(val tree: Tree) : SearchHit()
     /** A real town with none of our trees (EmptyPlace, 2026-10-25). */
@@ -305,12 +308,14 @@ fun MapTab(
         when (val p = focusPlace) {
             is FocusPlace.City -> catalogue?.trees(p.slug).orEmpty()
             is FocusPlace.Country -> catalogue?.treesInCountry(p.name).orEmpty()
+            is FocusPlace.State -> catalogue?.treesInState(p.name).orEmpty()
             null -> emptyList()
         }
     }
     val placeTitle = when (val p = focusPlace) {
         is FocusPlace.City -> placeTrees.firstOrNull()?.city ?: p.slug
         is FocusPlace.Country -> p.name
+        is FocusPlace.State -> p.name
         null -> ""
     }
     val filtered = remember(trees, filters, marks.collected, marks.saved) {
@@ -365,10 +370,11 @@ fun MapTab(
         focusPlace = when (hit) {
             is SearchHit.City -> FocusPlace.City(hit.slug)
             is SearchHit.Country -> FocusPlace.Country(hit.name)
+            is SearchHit.State -> FocusPlace.State(hit.name)
             else -> null
         }
         // A PLACE RAISES THE LIST ONE STOP, NEVER LOWERS IT (Hidde, 2026-11-04).
-        if ((hit is SearchHit.City || hit is SearchHit.Country || hit is SearchHit.Place) && (sheet.height == SheetHeight.PEEK || sheet.height == SheetHeight.BAR)) sheet.height = SheetHeight.CARD
+        if ((hit is SearchHit.City || hit is SearchHit.Country || hit is SearchHit.State || hit is SearchHit.Place) && (sheet.height == SheetHeight.PEEK || sheet.height == SheetHeight.BAR)) sheet.height = SheetHeight.CARD
         flownPlace = hit as? SearchHit.Place
         selected = null
         val c = catalogue ?: return
@@ -406,6 +412,20 @@ fun MapTab(
                     val latM = (n - s) * 111_320
                     val lngM = (e - w) * 111_320 * cos(cLat * PI / 180)
                     fly(cLat, (w + e) / 2, maxOf(20_000.0, minOf(maxOf(latM, lngM) * 1.15, 6_000_000.0)))
+                }
+            }
+            // The state in view: the middle 96 percent of its trees (MapTab.swift .state).
+            is SearchHit.State -> {
+                val ts = c.treesInState(hit.name)
+                if (ts.isNotEmpty()) {
+                    val lats = ts.map { it.lat }.sorted()
+                    val lngs = ts.map { it.lng }.sorted()
+                    val lo = ((ts.size - 1) * 0.02).toInt()
+                    val hi = ((ts.size - 1) * 0.98).toInt()
+                    val cLat = (lats[lo] + lats[hi]) / 2
+                    val latM = (lats[hi] - lats[lo]) * 111_320
+                    val lngM = (lngs[hi] - lngs[lo]) * 111_320 * cos(cLat * PI / 180)
+                    fly(cLat, (lngs[lo] + lngs[hi]) / 2, maxOf(20_000.0, minOf(maxOf(latM, lngM) * 1.15, 2_500_000.0)))
                 }
             }
             is SearchHit.Species -> filters = filters.copy(species = hit.name)

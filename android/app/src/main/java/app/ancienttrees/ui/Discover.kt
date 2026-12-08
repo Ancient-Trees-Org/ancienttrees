@@ -361,7 +361,7 @@ fun DiscoverScreen(
                 resumed = false
                 // A PLACE LANDS ON THE MAP, as the map's own search does (2026-11-03).
                 when (hit) {
-                    is SearchHit.City, is SearchHit.Country, is SearchHit.Place -> act.openPlace(hit)
+                    is SearchHit.City, is SearchHit.Country, is SearchHit.State, is SearchHit.Place -> act.openPlace(hit)
                     is SearchHit.Species -> { resumeQuery = lastQuery; act.openSpecies(hit.name) }
                     is SearchHit.OneTree -> { resumeQuery = lastQuery; TreeSource.mark("search"); act.openTree(hit.tree) }
                     // Somebody's profile, pushed; Back returns to the results.

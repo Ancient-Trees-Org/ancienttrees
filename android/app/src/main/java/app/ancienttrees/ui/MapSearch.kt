@@ -467,10 +467,21 @@ private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, 
             places.add(PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name)))
         }
     }
+    // A US state answers like a country, in every language, where the website has its
+    // page; its places answer to its names too (MapSearch.swift stateNamed, 2026-12-08).
+    fun stateNamed(st: app.ancienttrees.feed.USState) =
+        fold(st.name).startsWith(q) || st.aka.any { startsAWord(fold(it)) }
+    for (st in c.states) {
+        if (st.page != null && stateNamed(st)) {
+            val n = st.cities.sumOf { c.trees(it).size }
+            places.add(PlaceRow("s:" + st.name, st.name, "United States · ${treesLabel(res, n)}", Sym.Public, SearchHit.State(st.name)))
+        }
+    }
     for (city in idx.cities) {
         val n = fold(city.name)
         val other = c.aka(city.slug).any { startsAWord(fold(it)) }
-        if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other || countryOther(city.country)) {
+        if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other || countryOther(city.country)
+            || c.state(city.slug)?.let { stateNamed(it) } == true) {
             places.add(PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng)))
         }
     }
@@ -625,7 +636,8 @@ private fun entryFor(c: Catalogue, idx: SearchIndex, hit: SearchHit): RecentSear
         "place", String.format(java.util.Locale.US, "%.4f,%.4f", hit.lat, hit.lng), hit.name, "Show on the map",
     )
     // A person is not a search the account remembers (recent_searches holds places, species and trees).
-    is SearchHit.Person -> null
+    // Not kept: recent_searches takes city, country, species, tree and place (entry(for:)).
+    is SearchHit.Person, is SearchHit.State -> null
 }
 
 private class RecentRow(val entry: RecentSearches.Entry, val name: String, val sub: String, val hit: SearchHit)

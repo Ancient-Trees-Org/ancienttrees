@@ -349,7 +349,7 @@ struct HomeView: View {
                 // (Hidde, 2026-11-03: the same search went to two different
                 // screens). A tree or a species is still its own page.
                 switch hit {
-                case .city, .country: navigator.searchOnMap = SearchOnMap(hit: hit)
+                case .city, .country, .state: navigator.searchOnMap = SearchOnMap(hit: hit)
                 case .species(let name): backToResults = typed; navigator.push = .species(name)
                 case .tree(let t): backToResults = typed; TreeSource.mark("search"); navigator.push = .tree(t.id)
                 // A town with none of our trees is a place on the MAP, where

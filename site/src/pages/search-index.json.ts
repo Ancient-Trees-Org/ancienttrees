@@ -10,7 +10,8 @@ import { cityIsRenderable, renderableTrees, slugify } from "../lib/trees";
 import { groupTreesBySpecies, SPECIES_MIN_TREES } from "../lib/species";
 import { byCityListOrderEntry } from "../lib/city-order";
 import { citySearchNames } from "../lib/city-aliases";
-import { countrySearchNames } from "../lib/country-names";
+import { countrySearchNames, stateSearchNames } from "../lib/country-names";
+import { publishedStatePages, usStateOf } from "../lib/us-states";
 import { speciesSearchNames } from "../lib/species-names";
 import { cityPopularity } from "../lib/popularity";
 import { sciNameHtml } from "../lib/latin";
@@ -18,6 +19,8 @@ import { sciNameHtml } from "../lib/latin";
 export async function GET() {
   const allCities = byCityListOrderEntry((await getCollection("cities")).filter(cityIsRenderable));
   const countryIntros = await getCollection("countries");
+  const stateIntros = await getCollection("states");
+  const stateOf = usStateOf();
   const speciesIntros = await getCollection("species");
 
   const byCountryCount = new Map<string, number>();
@@ -35,7 +38,9 @@ export async function GET() {
   const popularity = cityPopularity();
   // `v` is how visited the page is (see lib/popularity.ts), for the empty
   // search box's "Start here"; absent on a page with no search traffic.
-  const c: { city: string; country: string; n: number; u: string; a?: string[]; v?: number }[] = [];
+  // `st` is a US place's state, so "California" or "Kalifornien" finds its
+  // places too (Hidde, 2026-12-08), the way a country finds its cities.
+  const c: { city: string; country: string; n: number; u: string; a?: string[]; v?: number; st?: string }[] = [];
   // `i` is the tree's own id, carried since 2026-08-30 so anything holding an
   // id can resolve it to a name and a url without a second request.
   //
@@ -57,7 +62,8 @@ export async function GET() {
     // it (2026-11-05, every deploy that afternoon).
     const shown = renderableTrees(entry);
     c.push({ city: d.city, country: d.country, n: shown.length, u: entry.id,
-             ...(alt && alt.length ? { a: alt } : {}), ...(v ? { v } : {}) });
+             ...(alt && alt.length ? { a: alt } : {}), ...(v ? { v } : {}),
+             ...(d.country === "United States" && stateOf[entry.id] ? { st: stateOf[entry.id] } : {}) });
     for (const tree of shown) {
       t.push({ n: tree.name, c: d.city, u: `${entry.id}/${slugify(tree.name)}`, i: tree.id });
     }
@@ -106,5 +112,21 @@ export async function GET() {
     if (allNames[country]?.length) kn[country] = allNames[country];
   }
 
-  return new Response(JSON.stringify({ c, k, kn, s, t }), { headers: { "Content-Type": "application/json" } });
+  // `r` is a US state with its own page, a place row of its own that opens
+  // that page; `sn` every state's names in other languages, for its row and
+  // for its places (Hidde, 2026-12-08, "Ja, bouw het").
+  const statePages = publishedStatePages(allCities, stateIntros, (e) => renderableTrees(e).length);
+  const r: { state: string; places: number; n: number; u: string }[] = [];
+  for (const [state, slug] of [...statePages.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const places = allCities.filter((e) => e.data.country === "United States" && stateOf[e.id] === state);
+    r.push({ state, places: places.length, n: places.reduce((x, e) => x + renderableTrees(e).length, 0),
+             u: `united-states/${slug}` });
+  }
+  const allStateNames = stateSearchNames();
+  const sn: Record<string, string[]> = {};
+  for (const state of new Set(c.map((row) => row.st).filter(Boolean) as string[])) {
+    if (allStateNames[state]?.length) sn[state] = allStateNames[state];
+  }
+
+  return new Response(JSON.stringify({ c, k, kn, r, sn, s, t }), { headers: { "Content-Type": "application/json" } });
 }

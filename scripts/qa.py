@@ -4449,6 +4449,38 @@ def check_every_search_finds_a_place_in_every_language():
         problems.append("%d mapped country/countries have no names in other languages, so a "
                         "search for them in Dutch or French finds nothing: %s. Run "
                         "python3 scripts/country_names.py" % (len(nameless), ", ".join(nameless[:8])))
+    # US states the same way (Hidde, 2026-12-08, "Ja, bouw het"): every state
+    # we have a place in has names, and all three searches read them.
+    states = {}
+    if f.exists():
+        states = _json.loads(f.read_text(encoding="utf-8")).get("states", {})
+    usf = ROOT / "data" / "us-states.json"
+    if usf.exists():
+        want = set(_json.loads(usf.read_text(encoding="utf-8")).get("places", {}).values())
+        stateless = sorted(want - set(states))
+        if stateless:
+            problems.append("%d US state(s) have no names in other languages: %s. Run "
+                            "python3 scripts/country_names.py" % (len(stateless), ", ".join(stateless[:8])))
+    readers = {
+        "site/src/pages/search-index.json.ts": "stateSearchNames(",
+        "site/src/lib/country-names.ts": "export function stateSearchNames",
+        "ios/AncientTrees/AncientTrees/Kit/Models.swift": "public var states: [USState]?",
+        "android/app/src/main/java/app/ancienttrees/feed/FeedParser.kt": 'optJSONArray("states")',
+    }
+    for rel, needle in readers.items():
+        path = ROOT / rel
+        if path.exists() and needle not in path.read_text(encoding="utf-8"):
+            problems.append("%s no longer reads the US states' names (%s)" % (rel, needle))
+    state_search = {
+        "site/src/lib/search-form.ts": "IDX.sn",
+        "site/src/pages/api/browse.json.ts": "stateSearchNames(",
+        "ios/AncientTrees/AncientTrees/Screens/MapSearch.swift": "hit: .state(",
+        "android/app/src/main/java/app/ancienttrees/ui/MapSearch.kt": "SearchHit.State(",
+    }
+    for rel, needle in state_search.items():
+        path = ROOT / rel
+        if path.exists() and needle not in path.read_text(encoding="utf-8"):
+            problems.append("%s no longer finds a US state by name (%s)" % (rel, needle))
     readers = {
         "site/src/pages/search-index.json.ts": "countrySearchNames(",
         "site/src/pages/api/browse.json.ts": "countryNames",

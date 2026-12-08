@@ -12,3 +12,11 @@ export function countrySearchNames(): Record<string, string[]> {
   if (!fs.existsSync(f)) return {};
   return JSON.parse(fs.readFileSync(f, "utf-8")).names ?? {};
 }
+
+/** A US state's name in other languages (Californië, Kalifornien), the same
+ * file's `states` block, for search only (Hidde, 2026-12-08). */
+export function stateSearchNames(): Record<string, string[]> {
+  const f = path.join(DATA, "country-names.json");
+  if (!fs.existsSync(f)) return {};
+  return JSON.parse(fs.readFileSync(f, "utf-8")).states ?? {};
+}

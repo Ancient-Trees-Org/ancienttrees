@@ -517,6 +517,20 @@ public struct BrowseFeed: Codable, Sendable {
     /// スイス), for search only; the website's list (data/country-names.json,
     /// Hidde 2026-12-08). Absent on an older snapshot.
     public var countryNames: [String: [String]]? = nil
+    /// Every US state we have a place in (Hidde, 2026-12-08, "Ja, bouw het"):
+    /// its places, its names in other languages, and its web page's slug when
+    /// the website builds one. Absent on an older snapshot.
+    public var states: [USState]? = nil
+}
+
+/// A US state as the website groups it (data/us-states.json), for search:
+/// a row of its own where `page` is set (the website's rule), and every US
+/// place answers to its state's names.
+public struct USState: Codable, Hashable, Sendable {
+    public let name: String
+    public let cities: [String]
+    public let aka: [String]?
+    public let page: String?
 }
 
 /// The browse facets as the app holds them: keyed for lookup, answering only
@@ -549,6 +563,9 @@ public struct BrowseFacets: Sendable {
     public let islands: [String]
     /// Country name -> its names in other languages, for search only.
     public let countryNames: [String: [String]]
+    /// The US states, for search (USState).
+    public let states: [USState]
+    private let stateByCity: [String: USState]
 
     private let cityBySlug: [String: BrowseFacet]
     private let countryByName: [String: BrowseFacet]
@@ -556,8 +573,13 @@ public struct BrowseFacets: Sendable {
 
     public init(cities: [BrowseFacet], countries: [BrowseFacet],
                 species: [BrowseFacet], parks: [BrowseFacet], favourites: [String] = [],
-                islands: [String] = [], countryNames: [String: [String]] = [:]) {
+                islands: [String] = [], countryNames: [String: [String]] = [:],
+                states: [USState] = []) {
         self.countryNames = countryNames
+        self.states = states
+        var byCity: [String: USState] = [:]
+        for st in states { for c in st.cities { byCity[c] = st } }
+        self.stateByCity = byCity
         self.cities = cities
         self.countries = countries
         self.species = species
@@ -577,7 +599,8 @@ public struct BrowseFacets: Sendable {
                   species: feed?.species ?? [], parks: feed?.parks ?? [],
                   favourites: feed?.favourites ?? [],
                   islands: feed?.islands ?? [],
-                  countryNames: feed?.countryNames ?? [:])
+                  countryNames: feed?.countryNames ?? [:],
+                  states: feed?.states ?? [])
     }
 
     public func face(city slug: String) -> String? { cityBySlug[slug]?.face }
@@ -585,6 +608,9 @@ public struct BrowseFacets: Sendable {
     public func facePhoto(country name: String) -> Int? { countryByName[name]?.face_photo }
     public func aka(city slug: String) -> [String] { cityBySlug[slug]?.aka ?? [] }
     public func aka(country name: String) -> [String] { countryNames[name] ?? [] }
+    /// The US state a place is in, when it is a US place.
+    public func state(city slug: String) -> USState? { stateByCity[slug] }
+    public func state(named name: String) -> USState? { states.first { $0.name == name } }
     public func popularity(city slug: String) -> Int { cityBySlug[slug]?.popularity ?? 0 }
     public func ambassadors(city slug: String) -> [CityAmbassador] { cityBySlug[slug]?.ambassadors ?? [] }
     public func seated(city slug: String) -> Bool { cityBySlug[slug]?.seated ?? false }

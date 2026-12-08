@@ -28,8 +28,9 @@
 // which put every Small-leaved Lime in the Lime facet and made the app's counts
 // quietly disagree with the website's.
 import { getCollection } from "astro:content";
-import { cityIsInFeed, feedTreesOf, slugify, type CityEntry } from "../../lib/trees";
-import { countrySearchNames } from "../../lib/country-names";
+import { cityIsInFeed, cityIsRenderable, feedTreesOf, renderableTrees, slugify, type CityEntry } from "../../lib/trees";
+import { countrySearchNames, stateSearchNames } from "../../lib/country-names";
+import { publishedStatePages, usStateOf } from "../../lib/us-states";
 import { cityFaceTree, countryFaceTree, speciesFaceTree, parkFaceTree, usablePhoto, usablePhotos, faceTreesOf } from "../../lib/images";
 import { COUNTRY_MIN_CITIES, groupTreesBySpecies } from "../../lib/species";
 import { groupTreesByPark, parkGroupKey, parkTitle } from "../../lib/parks";
@@ -218,7 +219,26 @@ export async function GET() {
   for (const country of new Set(cities.map((c) => c.data.country))) {
     if (allCountryNames[country]?.length) countryNames[country] = allCountryNames[country];
   }
-  const payload = { cities: cityFacets, favourites, islands, collections, parks, countries, species, countryNames };
+  // Every US state we have a place in, with its places, its names in other
+  // languages and whether the website has its page (Hidde, 2026-12-08, "Ja,
+  // bouw het"). The app's search shows a state row where `page` is true, the
+  // website's rule, and finds every US place by its state's name.
+  const stateOf = usStateOf();
+  const webPages = publishedStatePages(cities.filter(cityIsRenderable), await getCollection("states"),
+                                       (e) => renderableTrees(e).length);
+  const stateNames = stateSearchNames();
+  const byState = new Map<string, string[]>();
+  for (const c of cities) {
+    const st = c.data.country === "United States" ? stateOf[c.id] : undefined;
+    if (st) byState.set(st, [...(byState.get(st) ?? []), c.id]);
+  }
+  const states = [...byState.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, slugs]) => ({
+    name,
+    cities: slugs,
+    ...(stateNames[name]?.length ? { aka: stateNames[name] } : {}),
+    ...(webPages.has(name) ? { page: webPages.get(name) } : {}),
+  }));
+  const payload = { cities: cityFacets, favourites, islands, collections, parks, countries, species, countryNames, states };
   const body = JSON.stringify(payload);
   return new Response(
     JSON.stringify({ version: await feedVersion(body), licence: FEED_LICENCE, ...payload }),

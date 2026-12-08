@@ -252,7 +252,13 @@ data class Browse(
     /** Every mapped country's names in other languages (Suisse, Zwitserland, スイス), for
      *  search only: browse.json `countryNames`, the website's list (Hidde 2026-12-08). */
     val countryNames: Map<String, List<String>> = emptyMap(),
+    /** Every US state we have a place in (browse.json `states`, Hidde 2026-12-08, Models.swift USState). */
+    val states: List<USState> = emptyList(),
 )
+
+/** A US state for search: a row where the website has its page (`page`), and every US
+ *  place answers to its state's names (Models.swift USState). */
+data class USState(val name: String, val cities: List<String>, val aka: List<String>, val page: String?)
 
 data class Catalogue(
     val version: String,
@@ -294,6 +300,13 @@ data class Catalogue(
     fun treesOfSpecies(common: String): List<Tree> = bySpecies[common].orEmpty()
     fun aka(city: String): List<String> = cityFacets[city]?.aka.orEmpty()
     fun countryAka(country: String): List<String> = browse?.countryNames?.get(country).orEmpty()
+    private val stateByCity: Map<String, USState> by lazy {
+        browse?.states.orEmpty().flatMap { st -> st.cities.map { it to st } }.toMap()
+    }
+    val states: List<USState> get() = browse?.states.orEmpty()
+    fun state(city: String): USState? = stateByCity[city]
+    fun treesInState(name: String): List<Tree> =
+        states.firstOrNull { it.name == name }?.cities.orEmpty().flatMap { trees(it) }
     fun popularity(city: String): Int = cityFacets[city]?.popularity ?: 0
     fun focus(country: String): ViewBox? = countryFacets[country]?.focus
     fun scientificName(common: String): String? = scientific[common]

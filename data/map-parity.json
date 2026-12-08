@@ -527,6 +527,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "two faults in the website's own map page; the phones never had either. Caught now by pagecheck.py (every share button tapped, the country walk)"
+  },
+  {
+   "what": "A searched US state (Californië, Kalifornien): where it lands",
+   "since": "2026-12-08",
+   "web": "search-form.ts opens the state's page /united-states/<slug>, which is itself a map of its places",
+   "ios": "MapTab frames the state on the map (FocusPlace.state, the middle 96 percent of its trees) with its trees in the sheet, as a country",
+   "android": "the same as iOS (MapTab.kt FocusPlace.State)",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "the same split as city and country: the app has no state page, and a searched place stays on its map there (Hidde, 2026-08-24); the website has the page, so a state row only appears where it exists, on all three"
   }
  ]
 }

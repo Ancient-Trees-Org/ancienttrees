@@ -191,6 +191,13 @@ object FeedParser {
             countryNames = root.optJSONObject("countryNames")?.let { o ->
                 o.keys().asSequence().associateWith { k -> o.strings(k) }
             }.orEmpty(),
+            states = root.optJSONArray("states")?.let { arr ->
+                (0 until arr.length()).mapNotNull { i ->
+                    val o = arr.optJSONObject(i) ?: return@mapNotNull null
+                    val n = o.optString("name").ifEmpty { return@mapNotNull null }
+                    USState(n, o.strings("cities"), o.strings("aka"), o.optString("page").ifEmpty { null })
+                }
+            }.orEmpty(),
         )
     }
 

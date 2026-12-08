@@ -220,6 +220,11 @@ export function searchWidgetJs(lang = "en"): string {
       if (i === 0 || countryAlt(k.country)) places.unshift({kind: 'country', it: k});
       else if (i > 0) places.push({kind: 'country', it: k});
     });
+    // A US state with its own page answers like a country, in every
+    // language (IDX.r and IDX.sn, Hidde 2026-12-08): Californië, Kalifornien.
+    (IDX.r || []).forEach(function(r) {
+      if (norm(r.state).indexOf(q) === 0 || stateAlt(r.state)) places.push({kind: 'state', it: r});
+    });
     IDX.c.forEach(function(c) {
       var i = norm(c.city).indexOf(q);
       if (i === 0) { places.push({kind: 'city', it: c}); return; }
@@ -230,7 +235,8 @@ export function searchWidgetJs(lang = "en"): string {
       // still shows the English name: that is what the page is called.
       var alt = c.a && c.a.some(function(n) { return norm(n).indexOf(q) === 0; });
       if (alt) { places.push({kind: 'city', it: c}); return; }
-      if (i > 0 || norm(c.country).indexOf(q) === 0 || countryAlt(c.country)) places.push({kind: 'city', it: c});
+      if (i > 0 || norm(c.country).indexOf(q) === 0 || countryAlt(c.country) ||
+          (c.st && (norm(c.st).indexOf(q) === 0 || stateAlt(c.st)))) places.push({kind: 'city', it: c});
     });
     // A species answers to its common name OR its scientific name (2026-10-03,
     // a reader asked for Latin names). The convention is iNaturalist's
@@ -242,6 +248,11 @@ export function searchWidgetJs(lang = "en"): string {
     // the row then says which name matched, iNaturalist's matched_term.
     function countryAlt(country) {
       return ((IDX.kn && IDX.kn[country]) || []).some(function(n) {
+        var x = norm(n); return x.indexOf(q) === 0 || x.indexOf(' ' + q) !== -1 || x.indexOf('-' + q) !== -1;
+      });
+    }
+    function stateAlt(state) {
+      return ((IDX.sn && IDX.sn[state]) || []).some(function(n) {
         var x = norm(n); return x.indexOf(q) === 0 || x.indexOf(' ' + q) !== -1 || x.indexOf('-' + q) !== -1;
       });
     }
@@ -294,6 +305,9 @@ export function searchWidgetJs(lang = "en"): string {
       if (r.kind === 'country') {
         name = r.it.country;
         sec = r.it.cities + ' cities &middot; ' + r.it.n + ' trees';
+      } else if (r.kind === 'state') {
+        name = r.it.state;
+        sec = r.it.places + ' places &middot; ' + r.it.n + ' trees &middot; United States';
       } else if (r.kind === 'city') {
         name = r.it.city;
         sec = r.it.n + (r.it.n === 1 ? ' tree' : ' trees') + ' &middot; ' + escT(r.it.country);
@@ -308,7 +322,7 @@ export function searchWidgetJs(lang = "en"): string {
         name = r.it.n;
         sec = escT(r.it.c);
       }
-      var label = (r.kind === 'country' || r.kind === 'city') ? 'Places'
+      var label = (r.kind === 'country' || r.kind === 'state' || r.kind === 'city') ? 'Places'
                 : r.kind === 'species' ? 'Species' : 'Trees';
       if (label !== lastKind) { head = '<div class="ats-head">' + label + '</div>'; lastKind = label; }
       // A place row says which place it is, so the search on /explore can
@@ -321,7 +335,11 @@ export function searchWidgetJs(lang = "en"): string {
       // A city still opens its page, which is itself a map with the walk.
       var href = r.kind === 'country' ? STR.explore + '#country=' + encodeURIComponent(r.it.country) : '/' + r.it.u;
       var key = r.kind === 'country' ? r.it.country : r.kind === 'city' ? r.it.u : r.kind === 'species' ? r.it.n : r.it.i;
-      return head + '<a class="ats-row"' + pk + rk(r.kind, key) + ' href="' + href + '"><b>' + escT(name) + '</b><span>' + sec + '</span></a>';
+      // A state opens its page and is not kept in recent searches: their
+      // table takes city, country, species, tree and place only
+      // (supabase/recent-searches.sql).
+      var rec = r.kind === 'state' ? '' : rk(r.kind, key);
+      return head + '<a class="ats-row"' + pk + rec + ' href="' + href + '"><b>' + escT(name) + '</b><span>' + sec + '</span></a>';
     }).join('');
   }
   // A town we hold no tree for: the grey card of an empty notes section (the
@@ -348,7 +366,7 @@ export function searchWidgetJs(lang = "en"): string {
     }
     // Our places that only contain the letters (Oberndorf for "bern") go: the
     // visitor meant the town. Species and trees follow the nearest tree.
-    var ourOther = res.filter(function(r) { return r.kind !== 'city' && r.kind !== 'country'; });
+    var ourOther = res.filter(function(r) { return r.kind !== 'city' && r.kind !== 'country' && r.kind !== 'state'; });
     html += '<div class="ats-head">Places</div>' + hits.map(function(p) {
       return row(p[0], escT(PL.k[p[2]]) + ' &middot; ' + escT(STR.onMap),
                  STR.explore + '#@' + p[3] + ',' + p[4] + ',' + encodeURIComponent(p[0]), null,
@@ -460,6 +478,8 @@ export function searchWidgetJs(lang = "en"): string {
     // was typed: "Bern" finds Oberndorf and a linden in Vilnius by their
     // letters, but the visitor meant the town.
     var strong = res.some(function(r) {
+      if (r.kind === 'state') return norm(r.it.state).indexOf(q) === 0 ||
+        ((IDX.sn && IDX.sn[r.it.state]) || []).some(function(n) { return norm(n).indexOf(q) === 0; });
       if (r.kind === 'country') return norm(r.it.country).indexOf(q) === 0 ||
         ((IDX.kn && IDX.kn[r.it.country]) || []).some(function(n) { return norm(n).indexOf(q) === 0; });
       if (r.kind !== 'city') return false;

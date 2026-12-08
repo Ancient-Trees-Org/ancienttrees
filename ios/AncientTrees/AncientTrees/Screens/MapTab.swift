@@ -105,7 +105,7 @@ struct MapTab: View {
     /// in the search field, by another search, and once none of its trees is
     /// in view any more.
     @State private var focusPlace: FocusPlace?
-    enum FocusPlace: Equatable { case city(String), country(String) }
+    enum FocusPlace: Equatable { case city(String), country(String), state(String) }
     @Environment(Units.self) private var units
     @Environment(Saved.self) private var saved
     @Environment(Account.self) private var account
@@ -273,6 +273,8 @@ struct MapTab: View {
         // filtering the whole list, without the scan on every read.
         case .city(let slug): catalogue.trees(inCity: slug)
         case .country(let name): catalogue.trees(inCountry: name)
+        case .state(let name):
+            (catalogue.facets.state(named: name)?.cities ?? []).flatMap { catalogue.trees(inCity: $0) }
         case nil: []
         }
     }
@@ -280,7 +282,7 @@ struct MapTab: View {
     private var placeTitle: String {
         switch focusPlace {
         case .city(let slug): placeTrees.first?.city ?? slug
-        case .country(let name): name
+        case .country(let name), .state(let name): name
         case nil: ""
         }
     }
@@ -877,6 +879,7 @@ struct MapTab: View {
                 switch hit {
                 case .city(let slug, _, _, _): focusPlace = .city(slug)
                 case .country(let name): focusPlace = .country(name)
+                case .state(let name): focusPlace = .state(name)
                 default: focusPlace = nil
                 }
                 // A PLACE RAISES THE LIST ONE STOP, NEVER LOWERS IT (Hidde,
@@ -885,7 +888,7 @@ struct MapTab: View {
                 // middle stop for a picked place, so its name, count, share and
                 // first card are in view; a sheet you raised yourself stays.
                 switch hit {
-                case .city, .country: if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
+                case .city, .country, .state: if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
                 default: break
                 }
                 selected = nil
@@ -944,6 +947,19 @@ struct MapTab: View {
                         let lngM = (maxLng - minLng) * 111_320 * cos(cLat * .pi / 180)
                         fly(to: cLat, lng: cLng,
                             span: max(20_000, min(max(latM, lngM) * 1.15, 6_000_000)))
+                    }
+                case .state(let name):
+                    // The state in view, framed on the middle 96 percent of
+                    // its trees, the country's rule without a mainland box.
+                    let ts = (catalogue.facets.state(named: name)?.cities ?? []).flatMap { catalogue.trees(inCity: $0) }
+                    if !ts.isEmpty {
+                        let lats = ts.map(\.lat).sorted(), lngs = ts.map(\.lng).sorted()
+                        let lo = Int(Double(ts.count - 1) * 0.02), hi = Int(Double(ts.count - 1) * 0.98)
+                        let cLat = (lats[lo] + lats[hi]) / 2, cLng = (lngs[lo] + lngs[hi]) / 2
+                        let latM = (lats[hi] - lats[lo]) * 111_320
+                        let lngM = (lngs[hi] - lngs[lo]) * 111_320 * cos(cLat * .pi / 180)
+                        fly(to: cLat, lng: cLng,
+                            span: max(20_000, min(max(latM, lngM) * 1.15, 2_500_000)))
                     }
                 case .species(let name):
                     filters.species = name
