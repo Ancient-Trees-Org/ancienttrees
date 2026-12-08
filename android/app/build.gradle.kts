@@ -47,7 +47,7 @@ android {
         applicationId = "app.ancienttrees.map"
         minSdk = 26
         targetSdk = 36
-        versionCode = 11
+        versionCode = 12
         versionName = "0.1.0"
     }
 
@@ -147,6 +147,8 @@ dependencies {
     implementation("org.maplibre.gl:android-sdk:13.7.1")
     // Google Play's in-app review card (ui/ReviewAsk.kt; Hidde, 2026-11-10: "prima doe dat").
     implementation("com.google.android.play:review:2.0.2")
+    // Play's own "update now" screen, only below the build app-version.json names (UpdateGate.kt, 2026-12-08).
+    implementation("com.google.android.play:app-update:2.1.0")
     // Tree stories in the app's language, translated on the phone (ui/ContentTranslation.kt;
     // Hidde, 2026-12-04: "Ja, bouw het"). Google's own on-device translator, the platform's standard.
     implementation("com.google.mlkit:translate:17.0.3")

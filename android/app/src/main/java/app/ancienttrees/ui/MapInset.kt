@@ -47,6 +47,12 @@ private val thumbs = object : LruCache<String, Bitmap>(12 * 1024 * 1024) {
     override fun sizeOf(key: String, value: Bitmap) = value.byteCount
 }
 
+/** Android asks for memory back (MainActivity.onTrimMemory, 2026-12-08): the small
+ *  map pictures go as the photographs do (keepAfterTrim) and are drawn again when seen. */
+object MapInsetMemory {
+    fun trim(level: Int) = thumbs.trimToSize(keepAfterTrim(level, thumbs.size()))
+}
+
 // ONE SNAPSHOTTER AT A TIME. Each MapSnapshotter starts its own render thread;
 // unbounded, a cheap phone ran dozens and the main thread stalled in the map
 // library (the small-phone walk, 2026-11-17: "isn't responding" twice). A picture

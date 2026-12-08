@@ -90,9 +90,20 @@ class MainActivity : ComponentActivity() {
     // go the moment the app is out of sight, as Android's "Manage your app's memory"
     // asks (onTrimMemory), so the system has less reason to pick us. They come back
     // from the disk cache when looked at again.
+    private var updateGate: app.ancienttrees.account.UpdateGate? = null
+
+    override fun onResume() {
+        super.onResume()
+        updateGate?.check()
+    }
+
     override fun onTrimMemory(level: Int) {
         super.onTrimMemory(level)
         app.ancienttrees.ui.ImageStore.trim(level)
+        // The two picture caches the 11-26 change missed (2026-12-08): your own
+        // photographs (up to 64 MB) and the small map pictures (12 MB).
+        app.ancienttrees.ui.OwnPhotoMemory.trim(level)
+        app.ancienttrees.ui.MapInsetMemory.trim(level)
         // And the maps' tiles, once the app is out of sight or the phone runs short.
         if (level >= android.content.ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) app.ancienttrees.map.LiveMaps.lowMemory()
     }
@@ -108,6 +119,10 @@ class MainActivity : ComponentActivity() {
         androidx.core.splashscreen.SplashScreen.Companion.run { installSplashScreen() }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        // Play's "update now" screen, only below the build the server names (account/UpdateGate.kt).
+        updateGate = app.ancienttrees.account.UpdateGate(this, runCatching {
+            androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(packageManager.getPackageInfo(packageName, 0)).toInt()
+        }.getOrDefault(0))
         // The catalogue starts reading now, not after the first frame (CataloguePreload).
         app.ancienttrees.feed.CataloguePreload.start(applicationContext)
         // Photographs on disk between launches (RemoteImage.kt, the iPhone's ImageStore.prepareCache).

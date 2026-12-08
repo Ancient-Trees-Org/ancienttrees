@@ -96,6 +96,10 @@
     {
       "what": "Text fields",
       "why": "Android's outlined text field: the label inside the outline, floating up to it on focus or text, the value left-aligned, moss when focused (FormField in Settings.kt). Edit profile's Name and Country (Country a read-only field with a down arrow that opens the choice, Material's exposed dropdown) and the Feedback and Tell us forms. The iPhone keeps Apple's label-left, value-right rows. Source: m3.material.io/components/text-fields and the exposed dropdown menu in m3.material.io/components/menus; CONVENTIONS.md 'Forms, page titles and lists on Android' (2026-11-17)."
+    },
+    {
+      "what": "Update now",
+      "why": "Google Play's own in-app update screen (developer.android.com/guide/playcore/in-app-updates, IMMEDIATE, \"best for cases where an update is critical\"), shown only below the build site/public/app-version.json names. The App Store offers no such screen to an app; the iPhone has none (2026-12-08)."
     }
   ],
   "map": {

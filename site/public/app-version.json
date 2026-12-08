@@ -1,0 +1,4 @@
+{
+  "_what": "The lowest app build that may still run. Below it Android shows Play's own update-now screen (android/.../account/UpdateGate.kt). 0 means none. Raise it only for a build that is broken for people, and only once the fixed build is live in Play.",
+  "android": { "min_build": 0 }
+}

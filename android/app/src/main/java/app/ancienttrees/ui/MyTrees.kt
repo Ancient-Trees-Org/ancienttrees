@@ -975,6 +975,13 @@ private val ownPhotos = object : LruCache<String, Bitmap>(64 * 1024 * 1024) {
     override fun sizeOf(key: String, value: Bitmap) = value.byteCount
 }
 
+/** Android asks for memory back (MainActivity.onTrimMemory, 2026-12-08): your own
+ *  photographs go as the rest of the pictures do (keepAfterTrim); they come back
+ *  from the account when looked at again. */
+object OwnPhotoMemory {
+    fun trim(level: Int) = ownPhotos.trimToSize(keepAfterTrim(level, ownPhotos.size()))
+}
+
 /**
  * OwnThumb: one of your own photographs, fetched with your token and decoded off
  * the main thread; the tile is drawn at once on the muted ground and the picture
