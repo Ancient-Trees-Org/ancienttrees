@@ -18,7 +18,7 @@ final class SignInFormWalk: XCTestCase {
 
     func testEmailFormReachesCheckYourEmail() {
         let app = XCUIApplication()
-        app.launchArguments = ["-no-location-ask", "-tab=0", "-stub=/auth/v1/otp"]
+        app.launchArguments = ["-no-wall", "-no-location-ask", "-tab=0", "-stub=/auth/v1/otp"]
         app.launch()
         _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)
 

@@ -135,7 +135,7 @@ def main():
         # appended after the default and never read. A shot that names a place
         # gets that place and no default at all.
         origin = [] if any(a.startswith("-at=") for a in extra) else [ORIGIN]
-        sh("xcrun", "simctl", "launch", udid, BUNDLE, *origin, "-reset-blocks", *extra)
+        sh("xcrun", "simctl", "launch", udid, BUNDLE, *origin, "-reset-blocks", "-no-wall", *extra)
         time.sleep(wait)
         f = out / f"{name}.png"
         sh("xcrun", "simctl", "io", udid, "screenshot", str(f))

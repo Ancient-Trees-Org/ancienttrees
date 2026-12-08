@@ -58,7 +58,7 @@ class SignedInRoundTrip {
     private fun open() {
         scenario?.close()
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
-            putExtra("args", arrayOf("-no-cover", "-at=37.9715,23.7275", "-open=tree:$tree"))
+            putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=37.9715,23.7275", "-open=tree:$tree"))
             putExtra("AT_TEST_SESSION", session)
         }
         scenario = ActivityScenario.launch(intent)
@@ -165,7 +165,7 @@ class SignedInRoundTrip {
     @Test fun aNameInTheFeedOpensTheirProfile() {
         scenario?.close()
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
-            putExtra("args", arrayOf("-no-cover", "-at=52.3731,4.8922", "-tab=4"))
+            putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=52.3731,4.8922", "-tab=4"))
             putExtra("AT_TEST_SESSION", session)
         }
         scenario = ActivityScenario.launch(intent)

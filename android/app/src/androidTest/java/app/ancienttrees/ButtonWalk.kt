@@ -97,7 +97,7 @@ class ButtonWalk {
     private val stalls = java.util.Collections.synchronizedList(ArrayList<String>())
 
     companion object {
-        private val base = listOf("-AppleLocale=en_NL", "-no-location-ask", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt")
+        private val base = listOf("-no-wall", "-AppleLocale=en_NL", "-no-location-ask", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt")
         private const val ORIGIN = "-at=52.3731,4.8922"
         /**
          * No beat for this long is a hang. Every reading of the screen beats, and a

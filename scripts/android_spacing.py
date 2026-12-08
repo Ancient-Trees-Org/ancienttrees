@@ -228,7 +228,7 @@ def frames():
     """
     import android_parity
     src = SWEEP_FRAMES.read_text()
-    base = ["-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover"]
+    base = ["-no-wall", "-at=52.3731,4.8922", "-reset-collection", "-reset-blocks", "-no-cover"]
     out = {}
     for m in re.finditer(r'^\s*\("([\w-]+)",\s*\[([^\]]*)\]', src, re.M):
         extra = re.findall(r'"([^"]*)"', m.group(2))

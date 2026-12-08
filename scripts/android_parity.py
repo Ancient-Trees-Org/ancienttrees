@@ -164,7 +164,7 @@ def _android(frames, build):
         run([ADB, "shell", "am", "start", "-W", "-n", ACTIVITY])
         time.sleep(10)
     # The live catalogue on the phone before the first frame, as on the iPhone (ios_warm).
-    run([ADB, "shell", "am", "start", "-n", ACTIVITY, "--esa", "args", "'" + ORIGIN.replace(",", "\\,") + ",-no-cover'"])
+    run([ADB, "shell", "am", "start", "-n", ACTIVITY, "--esa", "args", "'" + ORIGIN.replace(",", "\\,") + ",-no-cover,-no-wall'"])
     wait_for_catalogue(lambda: run([ADB, "exec-out", "run-as", PACKAGE, "head", "-c", "80", "files/catalogue/trees.json"]).stdout,
                        "android", live_version())
     # A RELEASE BUILD IGNORES EVERY LAUNCH ARGUMENT (LaunchArgs.from reads them

@@ -46,7 +46,7 @@ class SignInFormWalk {
             if (path.startsWith("/auth/v1/otp")) { synchronized(asked) { asked += path }; Supa.Reply(200, "{}") } else null
         }
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
-            putExtra("args", arrayOf("-no-cover", "-at=52.3731,4.8922", "-tab=0", "-signin"))
+            putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=52.3731,4.8922", "-tab=0", "-signin"))
         }
         scenario = ActivityScenario.launch(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-sheet"), slow)

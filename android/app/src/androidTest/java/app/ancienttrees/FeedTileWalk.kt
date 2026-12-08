@@ -36,7 +36,7 @@ class FeedTileWalk {
 
     private fun start(extra: List<String>) {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
-            .putExtra("args", (listOf("-at=52.3731,4.8922", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover", "-no-review-prompt", "-tab=4") + extra).toTypedArray())
+            .putExtra("args", (listOf("-no-wall", "-at=52.3731,4.8922", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover", "-no-review-prompt", "-tab=4") + extra).toTypedArray())
         scenario = ActivityScenario.launch(intent)
         rule.waitUntil(60_000) { rule.onAllNodesWithTag("feed-tile").fetchSemanticsNodes().isNotEmpty() }
         rule.waitForIdle()

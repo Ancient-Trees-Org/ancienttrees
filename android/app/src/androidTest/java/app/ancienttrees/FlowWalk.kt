@@ -169,7 +169,7 @@ class FlowWalk {
     private fun start(args: List<String>, data: Uri? = null) {
         val place = if (args.any { it.startsWith("-at=") }) emptyList() else listOf("-at=52.3731,4.8922")
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
-            putExtra("args", (place + listOf("-AppleLocale=en_NL", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt") + args).toTypedArray())
+            putExtra("args", (place + listOf("-no-wall", "-AppleLocale=en_NL", "-reset-collection", "-reset-blocks", "-no-cover", "-no-review-prompt") + args).toTypedArray())
             if (data != null) { action = Intent.ACTION_VIEW; this.data = data }
         }
         scenario?.close()
