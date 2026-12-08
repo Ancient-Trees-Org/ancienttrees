@@ -592,3 +592,7 @@ The sorry for the block belongs only in the first mail after the silence. Nick h
 ## 2026-12-07: an ambassador who sets the pace gets the call and a question about the app (Kenny, Nashville)
 
 Kenny said he would test for two weeks and then call with field notes. My draft praised his letters to owners and told him the badge was on his account. Hidde cut both and added: "And how you've experienced using the app. Just so you know the android version will be available hopefully by the end of the week." So: no compliment on a plan they told us about, no bookkeeping (the badge simply shows in the app); take up their call, ask what using the app was like, and give one piece of real news that matters to them.
+
+## 2026-12-08: the thread is older than the mailbox (Hans Erik, Copenhagen)
+
+The draft to Hans Erik answered his 12-04 mail as if it were the whole conversation, because the Workspace inbox starts on 2026-11-23. His real thread began on 09-20 in the blocked Gmail: he sent sixty Copenhagen trees from the Dansk Træregister with his photographs, became ambassador "for a year or two", and corrected us on Dyrehaven lying outside the city. Hidde: **"we hebben veel gesproken met hans erik - heb je dat gelezen"**. So before any reply, also read drafts/OUTREACH.md and every drafts/batches/*.json that carries the address: what we sent before 2026-11-23 lives only there. A person who gave this much is thanked for it in the reply, not answered as a stranger.
