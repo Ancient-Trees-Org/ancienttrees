@@ -10,9 +10,10 @@
 //     app's two glyphs (Material GridView / ViewAgenda) with a line under the
 //     one on screen (CONVENTIONS.md "A feed shown big or as a grid");
 //   - First find on a tree a reader added (the profile's chip and seal);
-//   - People you may know as a row between the photographs, signed in only
-//     (rpc suggested_more, the app's SuggestedPeople), on every width: no
-//     right column (Hidde, 2026-12-08, "Ja, 1300 zonder kolom");
+//   - People you may know, signed in only (rpc suggested_more, the app's
+//     SuggestedPeople): in the grid a row between the photographs, never a
+//     right column (Hidde, 2026-12-08, "Ja, 1300 zonder kolom"); one by one
+//     beside the list from 1100 wide, Instagram's right column;
 //   - Following signed out asks with the general sign-in sheet, as the app's
 //     chip does (nudge.require(.general)), and the chip is on after it.
 //
@@ -49,7 +50,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   var rows = [], cursor = null, done = false, busy = false, failed = false;
   var token = null, me = null, follows = null, people = null, here = null;
   var chip = 'everyone', view = 'grid';
-  var page, list, more, end, note, cols = [], ncols = 0, shown = [];
+  var page, list, rail, more, end, note, cols = [], ncols = 0, shown = [];
   function esc(t) { return String(t == null ? '' : t)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function api(path, opt) {
@@ -168,20 +169,38 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       }).join('') + '</div>';
     return el;
   }
+  function railHtml() {
+    if (!token) {
+      return '<div class="fd-join"><h2>' + esc(S.joinH) + '</h2><button type="button" class="profile-follow-btn fd-join-btn">' + esc(S.signIn) + '</button></div>';
+    }
+    if (!people || !people.length) return '';
+    return '<div class="fd-rail-h"><h2>' + esc(S.peopleH) + '</h2>' + findLink() + '</div>' +
+      people.slice(0, 5).map(function (p) {
+        return '<div class="fd-row"><a class="fd-row-link" href="/profile?u=' + encodeURIComponent(p.user_id) + '">' + personFace(p, 'fd-rface') +
+          '<span class="fd-rtext"><b>' + esc(p.display_name) + '</b><span>' + esc(trees(p.trees)) + '</span></span></a>' +
+          followBtn(p, 'fd-follow-link') + '</div>';
+      }).join('');
+  }
 
   // ---- laying it out --------------------------------------------------------
-  // THREE COLUMNS AT MOST, the page at most 1300 wide (Hidde, 2026-12-08,
-  // "Ja, 1300 zonder kolom", after AllTrails' 1240 and Unsplash's 1296 were
-  // measured on a 2560 screen): big photographs, never a wall of small ones.
-  function columns() { return list.clientWidth >= 560 ? 3 : 2; }
-  // WHERE PEOPLE YOU MAY KNOW STANDS. No right column on any width (Hidde,
-  // 2026-12-08: the rail took a third of a laptop's photographs). The row
-  // goes where the app puts it (Feed.swift): one by one after the eighth post;
-  // in the grid never opening the page but where the columns end closest
-  // between row three and six, and the last two photographs of each column
-  // are cut a little (a fifth at most) so the columns end on one line above
-  // it (Hidde, 2026-12-08: a row under uneven columns looked unnatural).
-  function wantStrip() { return !!token && chip === 'everyone' && !!people && people.length > 0; }
+  // The page at most 1300 wide (Hidde, 2026-12-08, "Ja, 1300 zonder kolom",
+  // after AllTrails' 1240 and Unsplash's 1296 were measured on a 2560 screen).
+  // FOUR COLUMNS from 1000 (Hidde, same day, on a laptop with three: "te
+  // groot, je ziet net niet lekker dat er meer achter elkaar volgt"): our
+  // photographs are mostly upright phone shots, so three of 396 made one row
+  // taller than the screen; four of about 290 show the next row starting.
+  function columns() { var w = list.clientWidth; return w >= 1000 ? 4 : w >= 560 ? 3 : 2; }
+  // WHERE PEOPLE YOU MAY KNOW STANDS. In the grid a row between the
+  // photographs on every width, never a right column (Hidde, 2026-12-08: the
+  // rail took a third of a laptop's photographs): where the columns end
+  // closest between row three and six, the last two photographs of each
+  // column cut a little (a fifth at most) so the columns end on one line
+  // above it (a row under uneven columns looked unnatural). One by one, the
+  // right column beside the list from 1100 wide, as Instagram's desktop feed
+  // (Hidde, same day: "daar had hij moeten blijven"), else the row after the
+  // eighth post as the app has it.
+  function railHere() { return view === 'one' && innerWidth >= 1100; }
+  function wantStrip() { return !!token && chip === 'everyone' && !!people && people.length > 0 && !railHere(); }
   var stripped = false, firstSet = [], seen = [];
   function drop(el) {
     var low = cols[0];
@@ -255,6 +274,8 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     ncols = columns();
     if (view === 'grid') newCols();
     rows.forEach(function (x) { if (passes(x)) { place(x, shown.length); shown.push(x); } });
+    page.classList.toggle('has-rail', railHere());
+    rail.innerHTML = railHere() ? railHtml() : '';
     status();
     paint();
   }
@@ -380,7 +401,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     document.addEventListener('click', function (e) {
       var t = e.target.closest && e.target;
       if (!t) return;
-      if (t.closest('.fd-ask')) { e.preventDefault(); askSignIn(); return; }
+      if (t.closest('.fd-ask') || t.closest('.fd-join-btn')) { e.preventDefault(); askSignIn(); return; }
       var x = t.closest('.fd-x');
       if (x) { var card = x.closest('.fd-person'); if (card) card.remove(); return; }
       var f = t.closest('[data-follow]');
@@ -393,7 +414,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       // width is laid out again.
       resized = setTimeout(function () {
         var w = list.clientWidth;
-        if (view === 'grid' && (columns() !== ncols || w !== listW)) { listW = w; render(); }
+        if ((view === 'grid' && (columns() !== ncols || w !== listW)) || railHere() !== page.classList.contains('has-rail')) { listW = w; render(); }
       }, 150);
     });
   }
@@ -401,6 +422,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   function start() {
     page = document.getElementById('fd-page');
     list = document.getElementById('fd-list');
+    rail = document.getElementById('fd-rail');
     more = document.getElementById('fd-more');
     end = document.getElementById('fd-end');
     note = document.getElementById('fd-note');
