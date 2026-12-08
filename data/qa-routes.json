@@ -26,8 +26,9 @@
    "route": "The map zooms in and out and moves when dragged",
    "web": "scripts/pagecheck.py walk_map_moves()",
    "web_when": "deploy",
-   "ios": "open: no test pinches or drags the map and reads the camera back",
-   "android": "open: no test pinches or drags the map and reads the camera back"
+   "ios": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): MapKit's own pinch and drag; no script of ours can leave it dead as on the web, and ButtonWalk taps the map's buttons",
+   "android": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): MapLibre's own pinch and drag; no script of ours can leave it dead as on the web, and ButtonWalk taps the map's buttons",
+   "web_why": "kept on the web: our sheets and bars sit over the map, so a CSS slip can block a drag"
   },
   {
    "route": "A pin on the map opens the tree's card",
@@ -41,11 +42,11 @@
    "web": "scripts/pagecheck.py walk_country_arrival()",
    "web_when": "deploy",
    "ios": "ios/AncientTrees/AncientTreesUITests/CountryStaysWalk.swift",
-   "android": "open: no walk searches a country"
+   "android": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): rare, and a wrong head under a search harms little"
   },
   {
    "route": "Text typed into a field stays there",
-   "web": "scripts/pagecheck.py walk_typing()",
+   "web": "scripts/pagecheck.py walk_search_after_fly() types into search; signedin_walk.py types the sign-in address",
    "web_when": "deploy",
    "ios": "ios/AncientTrees/AncientTreesUITests/FlowWalk.swift types into search",
    "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt types into search"
@@ -82,8 +83,9 @@
    "route": "Signing out takes the session away and stays signed out",
    "web": "scripts/signedin_walk.py step_sign_out()",
    "web_when": "daily",
-   "ios": "open: FlowWalk.swift only checks that Sign out asks first, then cancels",
-   "android": "open: FlowWalk.kt only checks that Sign out asks first, then cancels"
+   "ios": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): FlowWalk.swift checks Sign out asks first; staying signed in on your own phone harms nobody",
+   "android": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): FlowWalk.kt checks Sign out asks first; staying signed in on your own phone harms nobody",
+   "web_why": "kept on the web: a computer is often shared, so staying signed in there is a privacy fault"
   }
  ]
 }

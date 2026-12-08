@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Do the pages RUN, and do they answer the hand? A real Chrome opens a fixed
-set of pages and waits; then (2026-12-08) taps every kind of button, zooms
-and drags the maps and types into every field (run_hand_walks below).
+set of pages and waits; then (2026-12-08) taps every kind of button and
+zooms and drags the maps (run_hand_walks below).
 
 Hidde, 2026-11-06 ("ons platform wordt steeds groter, dit soort fouten worden
 steeds duurder", then "dit lijkt me een goed systeem doe het"): that afternoon
@@ -601,14 +601,18 @@ def walk_mine(browser, base):
 
 
 # ---------------------------------------------------------------------------
-# THE WEB'S BUTTON WALK, MAP MOVES AND TYPING (Hidde, 2026-12-08: "Controleer
+# THE WEB'S BUTTON WALK AND MAP MOVES (Hidde, 2026-12-08: "Controleer
 # deze test ook of de kaart werkt. In- en uitzoomen of teksten kunnen worden
 # ingetypt ... app en web dezelfde quality assurance"). The app has had
 # ButtonWalk.swift since November; the website only knew whether a page
 # crashed, so the map's Share sat dead for weeks. Three walks, signed out,
 # nothing written anywhere: every button on the pages people land on must
-# change something when tapped, every map must zoom with its buttons and the
-# wheel and move when dragged, and every text field must keep what is typed.
+# change something when tapped, and every map must zoom with its buttons and
+# the wheel and move when dragged (our own sheets and bars sit over the map,
+# so a CSS slip can block it). Typing into every field was dropped the same
+# day (Hidde: "bouw ook alleen nuttige tests voor web"): the search field is
+# typed into by walk_search_after_fly() and the sign-in field by
+# signedin_walk.py, and no other field has ever broken.
 # The routes they cover are listed with the app's and Android's in
 # data/qa-routes.json.
 
@@ -794,54 +798,8 @@ def walk_map_moves(browser, base, path):
             pass
 
 
-TYPING_PAGES = ["/", "/explore", "/contribute", "/account"]
-_FIELDS = r"""
-() => Array.from(document.querySelectorAll('input, textarea')).map((f, i) => {
-  f.dataset.pwF = String(i);
-  const t = (f.getAttribute('type') || 'text').toLowerCase();
-  const r = f.getBoundingClientRect(), cs = getComputedStyle(f);
-  const ok = ['text', 'search', 'email', 'url', ''].indexOf(t) !== -1 || f.tagName === 'TEXTAREA';
-  const closed = f.closest('details:not([open]), dialog:not([open]), [hidden], [inert], [aria-hidden="true"]');
-  const shown = !closed && r.width > 4 && r.height > 4 && r.right > 0 && r.left < innerWidth && cs.visibility !== 'hidden' && cs.display !== 'none' && (f.offsetParent || cs.position === 'fixed');
-  return ok && shown && !f.readOnly && !f.disabled ? { i: i, name: f.name || f.id || f.placeholder || t, email: t === 'email' } : null;
-}).filter(Boolean)
-"""
-
-
-def walk_typing(browser, base, path):
-    """Every visible text field keeps what is typed into it."""
-    ctx = browser.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
-    page = ctx.new_page()
-    bad = []
-    try:
-        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
-        page.wait_for_timeout(2500)
-        for f in page.evaluate(_FIELDS):
-            word = "walk@example.org" if f["email"] else "Eik 12"
-            sel = '[data-pw-f="%d"]' % f["i"]
-            try:
-                page.click(sel, timeout=3000)
-                page.fill(sel, "")
-                page.type(sel, word, delay=15)
-                got = page.eval_on_selector(sel, "(e) => e.value")
-                if word not in (got or ""):
-                    bad.append("typing into %s kept %r, not %r" % (f["name"], got, word))
-                page.fill(sel, "")
-                _settle(page)
-            except Exception as e:
-                bad.append("could not type into %s (%s)" % (f["name"], str(e).splitlines()[0][:80]))
-        return bad
-    except Exception as e:
-        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
-    finally:
-        try:
-            ctx.close()
-        except Exception:
-            pass
-
-
 def run_hand_walks(browser, base, failures):
-    """The three walks above, each failure once more before it counts."""
+    """The two walks above, each failure once more before it counts."""
     for path in BUTTON_PAGES:
         for size in BUTTON_WIDTHS:
             dead, n = walk_buttons(browser, base, path, size)
@@ -865,15 +823,6 @@ def run_hand_walks(browser, base, failures):
             print("  FAIL  map moves %-30s %s" % (path, one))
         if not what:
             print("  ok    map moves %s: +, -, wheel, drag" % path)
-    for path in TYPING_PAGES:
-        what = walk_typing(browser, base, path)
-        if what:
-            what = walk_typing(browser, base, path)
-        for one in what:
-            failures.append((path, "typing", "phone", one))
-            print("  FAIL  typing %-30s %s" % (path, one))
-        if not what:
-            print("  ok    typing %s" % path)
     return browser
 
 
