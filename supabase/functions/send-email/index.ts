@@ -121,6 +121,20 @@ async function has(dom: string, type: "MX" | "A" | "AAAA"): Promise<"yes" | "no"
   return await Promise.race([look, timeout]);
 }
 
+// True only when the domain publishes a null MX; a slow or failed lookup is false.
+async function nullMx(dom: string): Promise<boolean> {
+  const timeout = new Promise<boolean>((ok) => setTimeout(() => ok(false), 2500));
+  const look = (async () => {
+    try {
+      const recs = await Deno.resolveDns(dom, "MX") as any[];
+      return recs.length > 0 && recs.every((r) => !r.exchange || r.exchange === "." || r.exchange === "");
+    } catch {
+      return false;
+    }
+  })();
+  return await Promise.race([look, timeout]);
+}
+
 // A HARD TYPO OF A BIG PROVIDER IS REFUSED EVEN WHEN ITS DOMAIN TAKES MAIL
 // (Hidde, 2026-11-20, "ok doe"): outlook.co has a mail server (Microsoft's),
 // so the lookup above let it through and the welcome bounced; the reader
@@ -147,6 +161,14 @@ export async function undeliverable(addr: string): Promise<string | null> {
   if (at < 1) return null;
   const dom = addr.slice(at + 1).trim().toLowerCase();
   if (!dom || DOMAINS.includes(dom)) return null;
+  // RESERVED AND NULL-MX DOMAINS ARE REFUSED OUTRIGHT (2026-12-08, three
+  // welcome mails a night to user@example.com from a sign-up bot, each one a
+  // bounce on our sender name): example.com/.net/.org and the .test,
+  // .example, .invalid and .localhost endings can never take mail (RFC 2606),
+  // and a null MX ("0 .", RFC 7505) says so in the domain's own DNS, so no
+  // fallback to its web server applies.
+  if (/^(.+\.)?example\.(com|net|org)$/.test(dom) || /\.(test|example|invalid|localhost)$/.test(dom)) return "";
+  if (await nullMx(dom)) return "";
   const hard = hardTypo(dom);
   if (hard) return addr.slice(0, at).trim() + "@" + hard;
   if ((await has(dom, "MX")) !== "no") return null;
