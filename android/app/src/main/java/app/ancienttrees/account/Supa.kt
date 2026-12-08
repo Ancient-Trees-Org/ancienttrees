@@ -17,6 +17,14 @@ object Supa {
     /** The custom-scheme callback already on Supabase's redirect allow-list for the iPhone. */
     const val CALLBACK = "ancienttrees://auth-callback"
 
+    /**
+     * A TEST'S ANSWER FOR ONE ENDPOINT (2026-12-08, the sign-in form walk): an
+     * androidTest sets it so /auth/v1/otp answers 200 without a mail going out;
+     * a null from it lets the request reach the network as usual. Only
+     * androidTest code in this module can reach it, and nothing sets it in the app.
+     */
+    @Volatile internal var testAnswer: ((String) -> Reply?)? = null
+
     data class Reply(val code: Int, val body: String) {
         val ok: Boolean get() = code in 200..299
     }
@@ -29,6 +37,7 @@ object Supa {
         body: String? = null,
         prefer: String? = null,
     ): Reply = withContext(Dispatchers.IO) {
+        testAnswer?.invoke(path)?.let { return@withContext it }
         runCatching {
             val c = URL(URL_BASE + path).openConnection() as HttpURLConnection
             c.requestMethod = method

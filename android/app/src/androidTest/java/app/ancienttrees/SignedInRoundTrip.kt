@@ -103,6 +103,61 @@ class SignedInRoundTrip {
     }
 
     /**
+     * COLLECTED, REMOVED, UNDONE, REMOVED (2026-12-08, Hidde: "app en web dezelfde
+     * quality assurance"; the website's signed_in walk does the same). Collecting
+     * itself takes a photograph, which a test cannot take, so the tick is planted on
+     * the server as the camera's upload would leave it; then the tree page's own
+     * Remove from collected, its Undo, and Remove again, each read back from the
+     * server. Ends with no tick, which is also the clean-up.
+     */
+    @Test fun aCollectedTreeComesOffAndUndoPutsItBack() {
+        val parts = session.split("|")
+        val access = parts[0]
+        val uid = parts.getOrElse(2) { "" }
+        val visited = "/rest/v1/visited?tree_id=eq.$tree&select=tree_id"
+        fun onServer(): Boolean = kotlinx.coroutines.runBlocking { app.ancienttrees.account.Supa.rows(visited, access).isNotEmpty() }
+        fun waitServer(want: Boolean) {
+            val until = System.currentTimeMillis() + slow
+            while (onServer() != want) {
+                if (System.currentTimeMillis() > until) throw AssertionError("the server never said collected=$want")
+                Thread.sleep(1000)
+            }
+        }
+        val planted = kotlinx.coroutines.runBlocking {
+            app.ancienttrees.account.Supa.upsert(
+                "/rest/v1/visited?on_conflict=user_id,tree_id", access,
+                org.json.JSONArray().put(org.json.JSONObject().put("user_id", uid).put("tree_id", tree).put("visited_at", "2026-12-01")),
+            )
+        }
+        org.junit.Assert.assertTrue("could not plant the tick on the server", planted)
+        try {
+            val remove = ApplicationProvider.getApplicationContext<android.content.Context>().getString(R.string.uncollect)
+            fun removeOnce() {
+                open()
+                rule.waitUntilAtLeastOneExists(hasTestTag("tree-collect"), slow)
+                // The account's ticks arrive a moment after the page.
+                Thread.sleep(4000)
+                rule.onNodeWithTag("tree-collect").performClick()
+                rule.waitUntilAtLeastOneExists(androidx.compose.ui.test.hasText(remove), slow)
+                // The sheet springs in; a tap during the spring lands beside the button.
+                Thread.sleep(1500)
+                rule.waitForIdle()
+                rule.onNode(androidx.compose.ui.test.hasText(remove)).performClick()
+                rule.waitUntilAtLeastOneExists(hasTestTag("snack-undo"), slow)
+            }
+            removeOnce()
+            waitServer(false)
+            rule.onNodeWithTag("snack-undo").performClick()
+            waitServer(true)
+            // Closed and opened again: the tick is the server's, so Remove is offered again.
+            removeOnce()
+            waitServer(false)
+        } finally {
+            kotlinx.coroutines.runBlocking { app.ancienttrees.account.Supa.delete("/rest/v1/visited?tree_id=eq.$tree", access) }
+        }
+    }
+
+    /**
      * A NAME IN THE FEED OPENS THAT PERSON (2026-11-29). The Feed sends a post's account
      * id only to a real session, so ButtonWalk's stand-in cannot reach a profile from a
      * name (ButtonWalk.quietSignedIn); this walks it on the test account. Reads only.

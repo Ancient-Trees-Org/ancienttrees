@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the phones get the useful half of the web's new tests
+
+- **The sign-in form is typed on both phones**: Continue with email, an address, Send, and the check-your-email step must come (ios SignInFormWalk.swift, android SignInFormWalk.kt). No mail goes out: on iPhone a DEBUG-only launch argument `-stub=/auth/v1/otp` answers that one request and lets everything else through (Faults.swift); on Android `Supa.testAnswer`, set only by the test. Both green locally, both in CI by default.
+- **Android: a collected tree comes off, Undo puts it back, off again**, each read back from the server on the test account (SignedInRoundTrip.kt). The tick is planted on the server, because collecting takes a photograph a test cannot take; the website's walk does the same.
+- Invisible test tags added on Android: `signin-email-field`, `signin-email-send`, `tree-collect`.
+- **Breakage, fixed**: the 14:41 deploy was held by my own new web button walk, which called Continue with Google on /account dead because it only watched the address bar while the browser was still leaving. A navigation request now counts as an answer, and the sign-in redirect is stopped at our door. The site itself was fine.
+- data/qa-routes.json: no plain `open:` cells left; the rest are open on purpose with why.
+
 ## 2026-12-08 reader judge: a reader's oak in Mudeford Wood goes live
 
 - New on the map: The Mudeford Wood Oak (mudeford/mdf_001), Christchurch, Dorset, sent through the website (tip-2308) with three photographs of a big oak whose short flared trunk breaks low into five or six leaning limbs. No coordinate: pinned approximate at the centre of Mudeford Wood, which BCP Council lists as part of its Mude Valley nature reserve, so the ground is public. The reader's 7 m girth and 500+ years are stated as theirs; species left as Quercus sp. All three photographs up (lead plus two in the gallery). A one-tree place, so no place page yet.

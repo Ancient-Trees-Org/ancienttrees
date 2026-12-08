@@ -284,7 +284,7 @@ private fun Ask(account: Account, reason: SignInReason) {
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email, imeAction = ImeAction.Go, autoCorrectEnabled = false),
                     keyboardActions = KeyboardActions(onGo = { send() }),
                     modifier = Modifier.fillMaxWidth().focusRequester(focus)
-                        .onFocusChanged { fieldFocused = it.isFocused },
+                        .onFocusChanged { fieldFocused = it.isFocused }.testTag("signin-email-field"),
                     decorationBox = { inner ->
                         Box(
                             Modifier.fillMaxWidth().height(52.dp).background(brand.surfaceMuted, RoundedCornerShape(50)).padding(horizontal = 18.dp),
@@ -317,7 +317,7 @@ private fun Ask(account: Account, reason: SignInReason) {
                 val can = !working && '@' in address
                 Box(
                     Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(50)).background(brand.moss.copy(alpha = if (can) 1f else 0.5f))
-                        .clickable(enabled = can, role = Role.Button) { send() },
+                        .clickable(enabled = can, role = Role.Button) { send() }.testTag("signin-email-send"),
                     contentAlignment = Alignment.Center,
                 ) {
                     if (working) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))

@@ -1897,7 +1897,7 @@ private fun ActionBar(
             val collectIcon = if (collected) Sym.VerifiedFill else Sym.PhotoCameraSemibold
             val take = stringResource(R.string.take_me_there)
             if (standingHere) {
-                BigButton(collectLabel, collectIcon, Modifier.weight(1f), onClick = onCollect)
+                BigButton(collectLabel, collectIcon, Modifier.weight(1f).testTag("tree-collect"), onClick = onCollect)
                 BarCircle(Sym.TurnUpRight, take, onClick = onDirections)
             } else {
                 BigButton(
@@ -1907,7 +1907,7 @@ private fun ActionBar(
                     fallback = take,
                     onClick = onDirections,
                 )
-                BarCircle(collectIcon, collectLabel, on = collected, onClick = onCollect)
+                BarCircle(collectIcon, collectLabel, on = collected, tag = "tree-collect", onClick = onCollect)
             }
             // SaveHeart, inBar.
             val save = if (hearted) stringResource(R.string.saved_tap_remove, tree.name) else stringResource(R.string.save_tree, tree.name)

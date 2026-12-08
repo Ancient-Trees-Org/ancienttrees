@@ -18,6 +18,10 @@
 //     -fault=server    HTTP 500 on everything
 //     -fault=expired   HTTP 401 on everything, which is what a stale session is
 //     -fault=garbage   HTTP 200 carrying broken JSON
+//     -stub=/auth/v1/otp   ONE endpoint answers 200 {} and every other request
+//                          goes to the real network as usual (2026-12-08, the
+//                          sign-in form walk: "check your email" without a mail
+//                          going out, while the app still loads its trees)
 //
 // A unit test arms it in code and can be far more specific, handing a named
 // endpoint a canned answer:
@@ -92,6 +96,17 @@ public enum Faults {
 
     /// True while anything is armed. FaultProtocol asks this before claiming a
     /// request, so an unarmed app pays nothing at all for this file existing.
+    /// The -stub= launch arguments: substrings of URLs answered 200 {} while
+    /// everything else passes through. Unlike the stubs below, these never
+    /// arm the 404 for unmatched requests.
+    static let launchStubs: [String] = ProcessInfo.processInfo.arguments
+        .filter { $0.hasPrefix("-stub=") }
+        .map { String($0.dropFirst("-stub=".count)) }
+
+    static func launchStubbed(_ url: String) -> Bool {
+        launchStubs.contains { url.contains($0) }
+    }
+
     static var isArmed: Bool {
         box.lock.withLock { box.mode != nil || !box.stubs.isEmpty }
     }
@@ -140,7 +155,9 @@ public enum Faults {
 /// it answers, which is what stops a test reaching the live database.
 final class FaultProtocol: URLProtocol {
 
-    override class func canInit(with request: URLRequest) -> Bool { Faults.isArmed }
+    override class func canInit(with request: URLRequest) -> Bool {
+        Faults.isArmed || Faults.launchStubbed(request.url?.absoluteString ?? "")
+    }
 
     override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
 
@@ -154,6 +171,10 @@ final class FaultProtocol: URLProtocol {
 
         if let stub {
             reply(status: stub.status, body: stub.body)
+            return
+        }
+        if Faults.launchStubbed(url) {
+            reply(status: 200, body: Data("{}".utf8))
             return
         }
 
