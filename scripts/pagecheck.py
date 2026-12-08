@@ -696,6 +696,15 @@ def walk_buttons(browser, base, path, size):
                               has_touch=label == "phone")
     ctx.add_init_script(_STUBS)
     page = ctx.new_page()
+    # A tap that sends the page elsewhere (Continue with Google sets
+    # location.href to the sign-in host) is an answer even before the new
+    # page commits; the deploy of 2026-12-08 14:41 was stopped because the
+    # walk only looked at location.href. Count the request, and stop sign-ins
+    # at our door so nothing leaves.
+    navs = [0]
+    page.on("request", lambda r: navs.__setitem__(0, navs[0] + 1)
+            if r.is_navigation_request() and r.frame == page.main_frame else None)
+    page.route("**/auth/v1/authorize*", lambda route: route.abort())
     dead = []
     try:
         page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
@@ -704,6 +713,7 @@ def walk_buttons(browser, base, path, size):
         for b in todo:
             if b["sig"] in BUTTON_QUIET:
                 continue
+            before = navs[0]
             try:
                 got = page.evaluate(_TAP_BUTTON, b["i"])
             except Exception:
@@ -715,6 +725,8 @@ def walk_buttons(browser, base, path, size):
                     page.evaluate(_MARK_BUTTONS)
                 except Exception:
                     break
+            if got == "dead" and navs[0] != before:
+                got = "ok"
             if got == "dead":
                 dead.append("%s (%s)" % (b["label"] or b["sig"], b["sig"]))
             try:
