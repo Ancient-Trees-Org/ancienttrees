@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: the boundary beech of Solàn above Imèr, Trentino
+
+What changed for people: **The Boundary Beech of Solàn (imer/imr_001)** is live, a new one-tree place in Italy, from a reader's app tree. It is a lone big beech in the hay meadows above Imèr. Italy's MASAF monumental list has it as 01/E288/TN/22 (beech, 23 m), 33 m from the reader's pin, so the pin is the register's coordinate (approximate). The reader asked us to "read a photo", meaning the information board they photographed. It says the tree may have been left to grow to mark the 1795 boundary between Imèr and Canal San Bovo. That gives the age on the page: "perhaps about 230 years", and the reader's own estimate is 231. Their December photo of the bare tree leads, and the board is in the gallery.
+- They also sent a summer photo. It is 1170 px wide (an iPhone screen's width), has no camera data and shows July leaves, so it looks like a cropped screenshot. It waits for their yes (`photo_unused` waits_for_their_yes; the doubt_photo_live mail, row 2307, goes at the next knock). Their girth of 2300 cm is plainly a slip and is not on the page.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or reader words were open.
+
 ## 2026-12-08 reader judge: Geneva's Cimetière des Rois holm oak gets its first photographs
 
 What changed for people: **The Holm Oak of Cimetière des Rois (gen_018)**, which had no photograph, now has two from one reader, taken today 16 m from our pin. Both show the wide evergreen crown at the cemetery's main entrance. The species and the "twice as wide as tall" description match. The view from inside the gate shows the whole crown, so it leads (`lead_photo.py --swap`). The street-side photo, with the trunk by the railings, is in the gallery. Both are filed under December. The pin was already confirmed and stays where it is. The reader is mailed by sightings_publish.

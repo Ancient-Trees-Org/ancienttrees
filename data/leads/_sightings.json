@@ -17852,6 +17852,58 @@
    "seen": "2026-12-08",
    "judged": "2026-12-08",
    "published_as": "naples/nap_035"
+  },
+  {
+   "sighting_id": "a03d05f6-a864-4cfa-9fec-c8f27daf62bc",
+   "user_id": "p_c3514cf0a067ebfee67e1a5f",
+   "mine": false,
+   "name": "European Beech in Imer",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": "231",
+   "girth_cm": 2300,
+   "girth_hugs": null,
+   "note": "Read a photo",
+   "latitude": 46.1493073245274,
+   "longitude": 11.7695374844345,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c3514cf0a067ebfee67e1a5f/A03D05F6-A864-4CFA-9FEC-C8F27DAF62BC.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a03d05f6-a864-4cfa-9fec-c8f27daf62bc-extra-1.jpg",
+    "out/sightings/a03d05f6-a864-4cfa-9fec-c8f27daf62bc-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 33 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 46.149053,
+      "lng": 11.76975,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Faggio",
+      "species": "Fagus sylvatica L.",
+      "girth_cm": null,
+      "height_m": 23.0,
+      "distance_m": 32.7
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-08: the whole bare beech in December from the meadow, its short fluted grey trunk on a bed of copper leaves, a narrow paved lane curving round it, forest behind, overcast daylight, colour. The MASAF register lists it (01/E288/TN/22, 23 m) 33 m from their pin; the board in their second photo was read and used. Live as imer/imr_001. Their summer frame is an iPhone-screen-width crop without camera data: left off until they say they took it (doubt_photo_live).",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "imer/imr_001",
+   "photo_unused": "waits_for_their_yes"
   }
  ]
 }

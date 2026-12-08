@@ -254,6 +254,66 @@
    "agreed": null
   },
   {
+   "id": "lead:a03d05f6-a864-4cfa-9fec-c8f27daf62bc",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Imer",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_c3514cf0a067ebfee67e1a5f/A03D05F6-A864-4CFA-9FEC-C8F27DAF62BC.jpg",
+   "reader_note": "Read a photo",
+   "reader_girth_cm": 2300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 33 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 46.149053,
+      "lng": 11.76975,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Faggio",
+      "species": "Fagus sylvatica L.",
+      "girth_cm": null,
+      "height_m": 23.0,
+      "distance_m": 32.7
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a lone big beech in the Solàn meadows above Imèr, bare in December, the lane curving round it, plus the information board (read, used: perhaps the 1795 Imèr/Canal San Bovo boundary tree). MASAF register 01/E288/TN/22 (beech, 23 m) 33 m from the pin. Live as imer/imr_001 on their December photos; the summer frame is an iPhone-screen-width crop without camera data, held as doubt_photo and asked.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a03d05f6-a864-4cfa-9fec-c8f27daf62bc",
+   "seen": "2026-12-08",
+   "kind": "photo of a tree we map",
+   "tree": "imer/imr_001 The Boundary Beech of Solàn",
+   "city": null,
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "p_c3514cf0a067ebfee67e1a5f/A03D05F6-A864-4CFA-9FEC-C8F27DAF62BC.jpg",
+   "reader_note": "Read a photo",
+   "reader_girth_cm": null,
+   "coords": [
+    46.149053,
+    11.76975
+   ],
+   "register": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-08 (reader judge): the reader's December photographs lead (the bare beech) and sit in the gallery (the information board) of imer/imr_001; their summer frame waits for their yes (photo_unused waits_for_their_yes).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

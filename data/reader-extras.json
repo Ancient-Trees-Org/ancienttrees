@@ -2533,6 +2533,21 @@
    },
    "tree": "colchester/cls_002"
   },
+  "a03d05f6-a864-4cfa-9fec-c8f27daf62bc": {
+   "extras": {
+    "1": {
+     "date": "2026-12-08",
+     "file": "imr_001-the-boundary-beech-of-sol-n-a03d05f6-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-08",
+     "file": "imr_001-boundary-beech-of-sol-n.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "imer/imr_001"
+  },
   "a0a706df-1db0-43cb-a96a-143f7a28eb5c": {
    "extras": {
     "1": {
