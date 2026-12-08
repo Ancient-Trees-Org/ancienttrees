@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the digest page rebuilt around what Hidde reads
+
+Hidde: "zoals je hoort gaat 80% langs me heen op deze manier". The digest page (show_digest.py; DATA.md unchanged, the runs still read it) now has one order: **For you** (press and mentions, open feedback, trees to inspect, Waiting for you), the **north star by day** (+ yesterday, + last 7 days, a 30-day line) with a fourth tile for **ambassadors** and yesterday's new names, the seven days day by day, the quality lights, yesterday's searches, app crashes. Folded, to open: everything readers sent, the Plus answers, what was fixed, where in the app trees are opened, Google and Bing (each with one line saying whether the newest full day stands out). Gone from his page: the Today line, the week against the week before, return per week, what readers gave, the verdict table, the night run's half.
+- **Bug: the page opened on two trees.** The Mac's 02:30 build (with --keep) was counted as seen when the 09:01 page was built, so everything since his last real look was hidden. built.json now keeps `shown_at` (the last build made for him) and only that one is marked seen. Test scripts/test_digest_seen.py. The reader photographs it marked seen at 09:01 stay marked.
+- **Waiting for you** shows each "For Hidde" line whole, with its day, only since his last look, and leaves out "none" and work meant for a session.
+- **Press and mentions** is one line every day, also when nothing happened; the two Google Alerts feeds ("Ancient Trees" app, "Hidde Burgmans") have returned no item yet.
+- Quality: a grey light says why (Android has no checks wired yet).
+- Sent on his yes: the reply to the Rome plane reader (submission 2291), photo came through as a dark blur.
+
 ## 2026-12-08 session: mail is no longer feedback in the digest
 
 The digest's "Written feedback" row (37 last week) was 33 readers' answers to our mails plus 4 tree corrections; the app's Send feedback button sent nothing (19 rows ever, the last on 11-25, all read and handled). Now "Feedback" counts only the button (page `app-profile`) and shows even at 0, "Correction on a tree" counts words about a tree, and mail replies (`mail-reply:`) leave the day table, the headline's contributions and the digest page's readers-in-full list (Hidde: "Mijn mail lees ik gewoon apart"). qa `check_mail_never_counts_as_feedback()`.

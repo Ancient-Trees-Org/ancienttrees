@@ -2598,7 +2598,11 @@ def day_by_day_section(today):
     return "\n".join(out)
 
 
-def waiting_for_you_section(today):
+NOT_FOR_HIDDE = re.compile(r"^none\b|\b(a|any|the next|another) (mac )?session\b|\bneeds? a (mac|session)\b"
+                           r"|\bfrom a session\b|\bworkflow rights\b", re.I)
+
+
+def waiting_for_you_section(today, since=None):
     """What the runs and sessions of the last day left for Hidde, from the
     "For Hidde:" lines in LOG.md, newest first, each kind once.
 
@@ -2610,7 +2614,9 @@ def waiting_for_you_section(today):
     path = os.path.join(ROOT, "LOG.md")
     if not os.path.exists(path):
         return ""
-    since = (today - datetime.timedelta(days=1)).isoformat()
+    # The digest page passes when he last looked, so a line he has seen does
+    # not come back (Hidde, 2026-12-08: "ik lees ook daar de helft niet van").
+    since = since or (today - datetime.timedelta(days=1)).isoformat()
     lines, seen, entry_day = [], set(), None
     for line in open(path, encoding="utf-8"):
         m = re.match(r"^## (\d{4}-\d{2}-\d{2})", line)
@@ -2619,10 +2625,15 @@ def waiting_for_you_section(today):
             continue
         if not entry_day or entry_day < since:
             continue
-        for hit in re.finditer(r"\*{0,2}for hidde\*{0,2}:\*{0,2}\s*(.+?)(?:(?<=[.)])\s|$)",
-                               line, flags=re.I):
+        # The whole rest of the line, not its first sentence: a fragment cut at
+        # the first full stop read as nonsense (Hidde, 2026-12-08).
+        for hit in re.finditer(r"\*{0,2}for hidde\*{0,2}:\*{0,2}\s*(.+)$", line.rstrip(), flags=re.I):
             text = hit.group(1).strip().strip("*").strip()
             if not text or text.lower().startswith("nothing"):
+                continue
+            # "For Hidde: none." and work a session or the Mac does are not his
+            # (Hidde, 2026-12-08, on half the lines being unreadable to him).
+            if NOT_FOR_HIDDE.search(text):
                 continue
             # A draft that has gone out is not waiting (Hidde, 2026-10-26: "die
             # ambassadeurs zijn al gemaild"). sent_drafts.py reads the send
@@ -2636,7 +2647,9 @@ def waiting_for_you_section(today):
             if key in seen:
                 continue
             seen.add(key)
-            lines.append("- %s" % text[:220])
+            if len(text) > 300:
+                text = text[:300].rsplit(" ", 1)[0] + " ..."
+            lines.append("- %s: %s" % (entry_day[5:], text))
     # The contacts line is off (Hidde, 2026-11-24: "contacten qua outreach?
     # die mag dan weg", once contact sourcing paused while batches wait).
     # True brings back outreach_ready_line() and its sourcing note.

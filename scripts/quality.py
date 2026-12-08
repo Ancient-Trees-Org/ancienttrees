@@ -624,9 +624,13 @@ def html(q):
     bad = _bad_rows(q)
     backup_bad = bc in ("orange", "red")
     style = 'style="margin:10px 0 6px;font-size:15px"'
+    # A grey light says why it is grey (Hidde, 2026-12-08, on Android's grey
+    # dot beside "nothing wrong seen").
+    grey = [NAMES[p] for p in PLATFORMS if overall(q, p) == "grey"]
+    note = ("; grey: %s has no checks wired yet" % ", ".join(grey)) if grey else ""
     if not bad and not backup_bad:
         return '<p %s><strong>Quality</strong>&nbsp;&nbsp;%s&nbsp;&nbsp;%s</p>' % (
-            style, heads, _h.escape(_tail(q)))
+            style, heads, _h.escape(_tail(q) + note))
     # Anything orange or red: the whole table Hidde approved on 2026-11-04,
     # every row with its question, every cell a light and a word, Backup as
     # its own row (not a sentence tacked onto the line).

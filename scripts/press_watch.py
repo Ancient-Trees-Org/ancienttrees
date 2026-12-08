@@ -354,6 +354,23 @@ def block(day):
     return "\n".join(out)
 
 
+def status_line(day):
+    """One line for a quiet day, so the watch is visible when it finds nothing
+    (Hidde, 2026-12-08: "ook mis ik wat we hadden afgesproken over dat je in
+    de gaten zou houden of er iets van een alert is"; block() returns None on a
+    normal day, which looked like no watch at all)."""
+    st = load()
+    week = (datetime.date.fromisoformat(day) - datetime.timedelta(days=6)).isoformat()
+    spikes = [s for s in st["spikes"] if s.get("day", "") >= week]
+    alerts = [a for a in st["alerts"] if a.get("found", "") >= week]
+    n = len(feeds())
+    return ("**Press and mentions:** nothing new yesterday. Watched: new phones per country (a spike is "
+            "15+ and three times a normal day) and %d Google Alert%s (\"Ancient Trees\" app, \"Hidde "
+            "Burgmans\"). Last 7 days: %d spike%s, %d alert item%s." % (
+                n, "" if n == 1 else "s", len(spikes), "" if len(spikes) == 1 else "s",
+                len(alerts), "" if len(alerts) == 1 else "s"))
+
+
 def _num(v):
     if v is None:
         return "?"
