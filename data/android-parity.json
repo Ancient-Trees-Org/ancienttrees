@@ -313,6 +313,21 @@
       {
         "what": "tab-discover height",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "More for The Totteridge Yew right",
+        "why": "Touch area, not drawing: the button is the iPhone's 44, laid out as 24 and hanging 20 past the column (Home.swift trendRow, Discover.kt TrendRow), its dots centred at 308 on both (screenshot, night QA 2026-12-08). Android widens it to its 48 minimum touch area and UI Automator cuts that at the next column's start (326), so its right edge reads 4 short.",
+        "within": 5
+      },
+      {
+        "what": "More for The Ada Tree right",
+        "why": "Touch area, not drawing: the button is the iPhone's 44, laid out as 24 and hanging 20 past the column (Home.swift trendRow, Discover.kt TrendRow), its dots centred at 308 on both (screenshot, night QA 2026-12-08). Android widens it to its 48 minimum touch area and UI Automator cuts that at the next column's start (326), so its right edge reads 4 short.",
+        "within": 5
+      },
+      {
+        "what": "More for El Árbol del Tule right",
+        "why": "Touch area, not drawing: the button is the iPhone's 44, laid out as 24 and hanging 20 past the column (Home.swift trendRow, Discover.kt TrendRow), its dots centred at 308 on both (screenshot, night QA 2026-12-08). Android widens it to its 48 minimum touch area and UI Automator cuts that at the next column's start (326), so its right edge reads 4 short.",
+        "within": 5
       }
     ]
   },

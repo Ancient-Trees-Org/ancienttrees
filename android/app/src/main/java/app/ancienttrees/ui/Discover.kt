@@ -49,6 +49,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.lazy.LazyColumn
@@ -715,11 +716,15 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
                 Text(t.city, fontSize = 15.sp, color = brand.inkSoft, maxLines = if (large) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
         }
-        Box {
+        // The iPhone's More button: 44 wide, laid out as 24 (Home.swift trendRow,
+        // .padding(.trailing, -20)), so the row keeps 20 more for the name and the
+        // dots hang into the gap beside the column. Was 32 wide inside the column,
+        // 14 left of the iPhone's dots (android_spacing, night QA 2026-12-08).
+        Box(Modifier.width(24.dp).wrapContentWidth(Alignment.Start, unbounded = true)) {
             val more = stringResource(R.string.trending_more, t.name)
             Box(
                 contentAlignment = Alignment.Center,
-                modifier = Modifier.size(width = 32.dp, height = 44.dp)
+                modifier = Modifier.size(width = 44.dp, height = 44.dp)
                     .clickable(role = Role.Button) { menu = true }
                     .semantics { contentDescription = more },
             ) { Icon(Sym.MoreVert, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp)) }
