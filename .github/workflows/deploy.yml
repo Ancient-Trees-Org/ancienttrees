@@ -159,8 +159,11 @@ jobs:
         working-directory: site
         run: npx astro build
 
+      # GitHub Pages allows a 1 GB site and a 10 minute deploy; at 3.2 GB
+      # (2026-12-08) deploys began to stall. The table says what grew; the
+      # ceiling stops a sudden jump before the upload (scripts/dist_size.py).
       - name: What the site weighs
-        run: python3 scripts/dist_size.py --dist site/dist
+        run: python3 scripts/dist_size.py --dist site/dist --warn-mb 1000 --limit-mb 6000
 
       - name: QA the built site
         run: python3 scripts/qa.py
@@ -217,14 +220,36 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      # The site is ~2.2 GB and GitHub's file sync took over nine minutes on
-      # 2026-11-30, so the action's default ten-minute wait cancelled a good
-      # deploy. Thirty minutes until the photographs are made lighter.
+      # TEN MINUTES IS ALL WE GET, SO A STALL IS TRIED AGAIN (2026-12-08).
+      # The thirty minutes asked for here on 2026-11-30 never applied: the
+      # action logs "timeout value is greater than the allowed maximum" and
+      # waits 600000 ms, which is also GitHub's own limit ("deployments will
+      # timeout if they take longer than 10 minutes"). With the site at 3.2 GB
+      # (the 800 and 1200 photo copies of that day) four of nine deploys
+      # stalled in "syncing_files" and timed out, while the five others took
+      # two to five minutes with the very same artifact: GitHub's sync stalls
+      # now and then, and a stall left the live site on an older build. A
+      # failed first attempt is cancelled by the action itself, so the second
+      # starts clean from the same artifact. The real cure is a smaller site
+      # (scripts/dist_size.py, the build step "What the site weighs").
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: first
+        continue-on-error: true
         uses: actions/deploy-pages@v5
         with:
-          timeout: 1800000
+          timeout: 600000
+
+      - name: Deploy to GitHub Pages, second attempt
+        id: second
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          timeout: 600000
+
+      - name: The page address
+        id: deployment
+        if: always()
+        run: echo "page_url=${{ steps.first.outputs.page_url || steps.second.outputs.page_url }}" >> "$GITHUB_OUTPUT"
 
       # The reader mail runs in its own workflow (tell-readers.yml), started
       # here once the site is live. It used to be a job of this run, so the
