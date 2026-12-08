@@ -1629,6 +1629,28 @@
    "found_by": "hidde",
    "test": "scripts/test_sightings_link_folded.py",
    "fixed_in": "a7217c9f8"
+  },
+  {
+   "id": "ESC-2026-12-08-the-map-s-share-button-in-the-head-did-n",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/components/ExploreMap.astro",
+   "summary": "The map's Share button in the head did nothing: /explore never loaded share-js",
+   "first_seen": "2026-12-08",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py check(): every visible [data-share] must reach navigator.share"
+  },
+  {
+   "id": "ESC-2026-12-08-a-country-searched-on-the-map-kept-the-w",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/world-js.ts",
+   "summary": "A country searched on the map kept the whole map's text (What is on this map, tightest walks, islands) under it",
+   "first_seen": "2026-12-08",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_country_arrival(): .explore-prose hidden under a searched country"
   }
  ]
 }

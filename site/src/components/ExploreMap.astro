@@ -43,6 +43,9 @@ import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 // read until the chip row existed (2026-09-12).
 import { VISITED_SYNC_JS } from "../lib/visited-sync-js";
 import { SHEET_JS } from "../lib/sheet-js";
+// The share button in the head (PlaceHead) had no handler on this page: it
+// did nothing when tapped (Hidde, 2026-12-08).
+import { SHARE_JS } from "../lib/share-js";
 
 interface Props { lang?: string }
 const { lang = "en" } = Astro.props;
@@ -195,5 +198,5 @@ const scripts = mapScript + searchWidgetJs(lang);
       <div id="map" class="map"></div>
     </div>
   </div>
-  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + scripts + SHEET_JS} />
+  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + scripts + SHEET_JS + SHARE_JS} />
 </Base>

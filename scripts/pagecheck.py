@@ -150,6 +150,25 @@ def check(browser, base, path, size):
             return "the tab crashed (Chrome error code 5)"
         if errors:
             return "JavaScript error: " + errors[0]
+        # Every share button answers (Hidde, 2026-12-08: the map's share in
+        # the head did nothing, its page never loaded share-js.ts). A stand-in
+        # system sheet records the call; a button that never reaches it is
+        # dead.
+        dead = page.evaluate("""() => {
+            const calls = [];
+            try { Object.defineProperty(navigator, 'share', { configurable: true,
+                value: (d) => { calls.push(d); return Promise.resolve(); } }); } catch (e) { return []; }
+            const dead = [];
+            document.querySelectorAll('[data-share]').forEach((b) => {
+                if (!b.offsetParent && getComputedStyle(b).position !== 'fixed') return;
+                const n = calls.length;
+                b.click();
+                if (calls.length === n) dead.push((b.getAttribute('aria-label') || b.className).slice(0, 40));
+            });
+            return dead;
+        }""")
+        if dead:
+            return "a share button does nothing when tapped (%s)" % ", ".join(dead[:3])
         return None
     finally:
         try:
@@ -481,6 +500,12 @@ def walk_country_arrival(browser, base):
                     bad.append("the map stood at %.1f, %.1f before reaching Australia" % (s["lat"], s["lng"]))
                 if s["empty"]:
                     bad.append("the panel said 'No trees mapped here yet' while Australia was searched")
+                if s["loaded"]:
+                    # The world's prose (tightest walks, islands) is not the
+                    # searched country's (Hidde, 2026-12-08, Switzerland).
+                    page.wait_for_timeout(500)
+                    if page.evaluate("() => { const p = document.querySelector('.explore-prose'); return !!(p && !p.hidden); }"):
+                        bad.append("the whole map's text ('What is on this map', 'The tightest walks') showed under the searched country")
                 if bad or s["loaded"]:
                     return bad
             time.sleep(0.2)

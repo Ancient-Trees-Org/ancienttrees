@@ -106,6 +106,11 @@ function _headFor(name) {
       url: share ? share.getAttribute('data-share-url') : '', share: share ? share.getAttribute('data-share-title') : '' };
   }
   var W = _headFor.world;
+  // The world's prose under the list (How many trees in how many countries,
+  // the tightest walks, islands) speaks about the whole map: under a searched
+  // country it read as that country's text (Hidde, 2026-12-08, Switzerland).
+  var prose = document.querySelector('.explore-prose');
+  if (prose) { prose.hidden = !!name; }
   if (!name) {
     h1.innerHTML = W.title;
     if (eb) { eb.textContent = W.eb; eb.hidden = !W.eb; }
