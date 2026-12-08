@@ -3447,6 +3447,16 @@
         "The Great Sendan of Kotohira"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_b411fdc6cd3d1a6d15f76de6",
+      "place_slug": "magliano-in-toscana",
+      "place_name": "Magliano in Toscana",
+      "date": "2026-12-08",
+      "trees": [
+        "The Witch's Olive of Magliano"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
