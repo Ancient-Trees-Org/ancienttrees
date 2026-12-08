@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: Discover's "At their best now" drops the winter shape and the far
+
+- **What Hidde asked**: whether the December row made sense. From Baarn it opened with four bare oaks and limes 500 to 600 km away; only the Glastonbury Thorn was a real December moment. Northern hemisphere: 49 trees have December in best_time, 20 with a photo, 18 of the 49 are "bare silhouette".
+- **The rule now, iPhone and Android** (Home.swift buildShelves, Shelves.kt; Hidde: "Ja, bouw het"): a bare silhouette no longer counts for this row (it stays on the tree's page), and with a real location fix only trees within 1,000 km count. Under three the row goes, as before. From Baarn today: Glastonbury Thorn, Fortingall Yew, the Ferrara ginkgo. Without a fix there is no "near", so distance does not cut. The website has no such row. Test: ShelvesTest `atTheirBestNowLeavesOutTheWinterShapeAndTheFar`.
+- **Reaches phones with the next app build** on each platform.
+
 ## 2026-12-08 session: one light face for every letter avatar
 
 - The note avatar under "From people who stood here" was the only solid green circle with a white letter; web, iOS and Android now draw it like every other face (light moss, moss letter), as Hidde asked. Web is live with the next deploy; iOS and Android come with the next builds.

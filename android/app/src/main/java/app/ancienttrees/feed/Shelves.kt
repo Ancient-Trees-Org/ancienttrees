@@ -30,6 +30,9 @@ data class Shelves(
     val tail: List<Tree> = emptyList(),
 ) {
     companion object {
+        /** How far "at their best now" reaches with a real fix (Home.swift bestNowKm). */
+        const val BEST_NOW_KM = 1000.0
+
         /** The generated rankings, already The records (Home.swift `generated`). */
         private val GENERATED = setOf(
             "tallest-trees", "thickest-trees", "trees-older-than-400-years",
@@ -56,9 +59,17 @@ data class Shelves(
             // AT THEIR BEST NOW on your half of the world (without a fix the
             // north). No season photograph above it any more (Hidde, 2026-11-27:
             // "its too complicated i think we should just get rid of it").
+            // No winter shape, nothing far (Hidde, 2026-12-08, "Ja, bouw het";
+            // Home.swift buildShelves): a bare silhouette is not "at its best
+            // now" when every deciduous tree is bare, and with a real fix only
+            // trees within BEST_NOW_KM count. Under three the row goes.
             val south = located && lat < 0
-            val best = ranked.map { it.first }
-                .filter { month in it.bestMonths && (it.lat < 0) == south && it.photo != null }
+            val best = ranked
+                .filter { (t, km) ->
+                    month in t.bestMonths && (t.lat < 0) == south && t.photo != null &&
+                        t.seasonKey != "winter" && (!located || km <= BEST_NOW_KM)
+                }
+                .map { it.first }
                 .take(6)
 
             // The city you are standing in, for its open ambassador seat. Only with a real fix.

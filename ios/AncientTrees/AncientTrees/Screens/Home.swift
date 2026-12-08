@@ -109,6 +109,10 @@ struct HomeView: View {
 
     private var month: Int { Calendar.current.component(.month, from: Date()) }
 
+    /// How far "at their best now" reaches with a real fix: a day by train or
+    /// a short flight (Shelves.kt BEST_NOW_KM).
+    static let bestNowKm = 1000.0
+
     private var cities: [(slug: String, name: String, country: String, count: Int)] { deck.cities }
 
     /// Rebuilt when the catalogue changes under us, or when the map has moved
@@ -141,10 +145,17 @@ struct HomeView: View {
         // get rid of it"): it only found a near tree from September to November
         // in the north, never in the south, and in winter drew one from
         // hundreds of kilometres. CONVENTIONS.md "Discover after the Feed tab".
+        // NO WINTER SHAPE, NOTHING FAR (Hidde, 2026-12-08, "Ja, bouw het",
+        // after December opened with four bare oaks and limes 500 to 600 km
+        // from Baarn): a bare silhouette stays on the tree's page but is not
+        // "at its best now" when every deciduous tree is bare, and with a real
+        // fix only trees within `bestNowKm` count. Under three, the row goes
+        // (the view's own `count >= 3`). Shelves.kt carries the same rule.
         let south = location.known && origin.lat < 0
         s.best = Array(ranked.filter {
             ($0.tree.bestTime?.months ?? []).contains(month) && ($0.tree.lat < 0) == south
-                && $0.tree.photo != nil
+                && $0.tree.photo != nil && $0.tree.seasonKey != "winter"
+                && (!location.known || $0.km <= Self.bestNowKm)
         }.map(\.tree).prefix(6))
 
         // The city you are standing in, for its open ambassador seat. Only with
