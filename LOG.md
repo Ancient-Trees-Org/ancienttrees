@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: Denver's Shakespeare Elm pinned on the city's own inventory point
+
+Our Denver ambassador answered our mail (feedback 2326) with the Shakespeare Elm's coordinates (dnv_001), taken from the GIS tree inventory they keep with Denver Forestry. The numbers were Colorado Central State Plane feet. Converted, they give 39.744319,-104.941762. That is about 35 m from the pin we had placed by hand from their earlier description, and it is the spot they described. The pin now sits on that point and is `confirmed`, with the inventory named as a source. I rewrote the story's line "our pin is near, not on the trunk". The row is closed `handled`, and reader_words is told there is nothing to quote. No mail went out.
+
+Nothing else was waiting. There were no copyright notices, queue photographs, reports, note checks, reader edits or new tips. The 33 open `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: the Sorin Oak in Austin gets its first photograph
 
 - **Live (after the next deploy)**: a reader's photograph of The Sorin Oak at St. Edward's University in Austin (aus_008). The tree had no photograph. It shows the whole low, sprawling Texas live oak in its circle of limestone edging on the hilltop, in daylight, 20 m from our pin. It is now the lead photograph, and it carries the photo's own month (December). No season tag was set because the tree is evergreen. Our pin was already confirmed, so it did not move. The pin step could not read the photo's coordinates (an HTTP error), but that changes nothing here. The reader's "on the page" mail goes through sightings_publish.py's usual route.

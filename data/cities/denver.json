@@ -34,19 +34,20 @@
       "age_basis": "source",
       "location": {
         "address": "City Park, near the corner of 17th Avenue and Colorado Boulevard, Denver, CO",
-        "latitude": 39.744,
-        "longitude": -104.9418,
+        "latitude": 39.744319,
+        "longitude": -104.941762,
         "neighbourhood": "City Park"
       },
-      "story": "A plaque on this elm says it grew from a cutting taken from the tree at Shakespeare's grave in Stratford-upon-Avon. That is the plaque's claim, and Denver has repeated it for a century without anyone proving it. A local walking guide calls it the tree supposedly grown from a switch off Shakespeare's grave, which is about the right amount of doubt.\n\nThe planting date is better attested, though not by much. Wikipedia's history of City Park gives 23 April 1916, three hundred years to the day after Shakespeare died, though that part of the article carries no source. If that date is right, the tree is a little over 110 years old. The species is often given as wych elm, but we have not seen that on a source we could check, so read it as an elm.\n\nIt has outlasted everyone who planted it for that anniversary, and kept its plaque.\n\nFinding it takes a little work. It stands in the southeast part of City Park, and a reader who knows the park puts it close to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path, between the path and the two roads. Our pin follows that description, so it is near, not on the trunk. Look for the plaque.",
+      "story": "A plaque on this elm says it grew from a cutting taken from the tree at Shakespeare's grave in Stratford-upon-Avon. That is the plaque's claim, and Denver has repeated it for a century without anyone proving it. A local walking guide calls it the tree supposedly grown from a switch off Shakespeare's grave, which is about the right amount of doubt.\n\nThe planting date is better attested, though not by much. Wikipedia's history of City Park gives 23 April 1916, three hundred years to the day after Shakespeare died, though that part of the article carries no source. If that date is right, the tree is a little over 110 years old. The species is often given as wych elm, but we have not seen that on a source we could check, so read it as an elm.\n\nIt has outlasted everyone who planted it for that anniversary, and kept its plaque.\n\nFinding it takes a little work. It stands in the southeast part of City Park, close to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path, between the path and the two roads. Our pin is on the trunk as Denver's tree inventory records it. Look for the plaque.",
       "how_to_recognise": "You can recognise it by the plaque on the trunk about Shakespeare's grave at Stratford. It stands near the southeast corner of City Park, between the loop path and the corner of 17th Avenue and Colorado Boulevard.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/City_Park,_Denver",
-        "https://denverbyfoot.com/city-park-urban-hiking-denver/"
+        "https://denverbyfoot.com/city-park-urban-hiking-denver/",
+        "Denver Forestry tree inventory (GIS point for this elm), sent by a Denver reader on 2026-12-08"
       ],
       "access": "Free; public city park, always open.",
       "transport": "Bus on Colorado Blvd or 17th Ave; roughly 10 min walk from the City Park Esplanade stops.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
         "url": null,
@@ -54,8 +55,8 @@
         "attribution": null,
         "status": "missing"
       },
-      "pin_source": "reader mail reply, feedback 2057: closer to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path; placed by hand from that description",
-      "verify_notes": "2026-12-03: a Denver reader (our ambassador) wrote by mail that the elm stands closer to the corner of 17th Ave and Colorado Blvd, just south of the footpath loop, between the path and the two roads; pin moved from 39.7475,-104.9407 to that spot, still approximate. They also call it a wych elm."
+      "pin_source": "reader mail reply, feedback 2326: the elm's point in Denver Forestry's GIS tree inventory, Colorado Central State Plane (NAD83, US feet) X 3156978.26 Y 1696480.49, converted to 39.744319,-104.941762",
+      "verify_notes": "2026-12-03: a Denver reader (our ambassador) wrote by mail that the elm stands closer to the corner of 17th Ave and Colorado Blvd, just south of the footpath loop, between the path and the two roads; pin moved from 39.7475,-104.9407 to that spot, still approximate. They also call it a wych elm. 2026-12-08: the same reader sent the elm's coordinates from the GIS tree inventory they keep with Denver Forestry; converted from Colorado Central State Plane (EPSG:2232) to 39.744319,-104.941762, about 35 m from the hand-placed pin and at the spot their earlier description gave. Pin confirmed on the city's inventory point."
     },
     {
       "id": "dnv_002",
