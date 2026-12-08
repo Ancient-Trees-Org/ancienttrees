@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run, fourth attempt: nothing to ship
+
+- No claims standing, READY empty, enrich and recognise empty, reader_words clean (3 mail sentences wait for the sender's yes). The verified-not-published files are stale or duplicates of live trees under other ids (alpujarras, cardiff, coimbra, croatia, bristol id clashes), so no write pass was dispatched. Photo shortlist empty.
+- For Hidde: `gh workflow run deploy.yml` and `postbox.yml` returned HTTP 403 from this token. The live site is behind main and the postbox check is 33 hours old; both need a dispatch from a session with workflow rights.
+
 ## 2026-12-08 night run, third attempt: one reader tree live
 
 - New place Bryn Coed Preserve (Pennsylvania): the White Oak of Bryn Coed (bryn-coed/bco_001), a reader's lone oak. The sign in their photographs (Natural Lands, arborist-measured: 16.9 ft round, 74.5 ft tall, 108 ft canopy, PA Champion Tree score 305, age 100 to 150 by experts) is read into verify_notes and used as the source, so girth_cm 515 and height_m 22.7 are "by the plaque". Hand-placed pin, so approximate. Two further photos live, the sign photo left out (no_tree) with its text kept. Preflight clean; qa needs a site build, not run here.
