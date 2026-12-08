@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: a reader's oak in Mudeford Wood goes live
+
+- New on the map: The Mudeford Wood Oak (mudeford/mdf_001), Christchurch, Dorset, sent through the website (tip-2308) with three photographs of a big oak whose short flared trunk breaks low into five or six leaning limbs. No coordinate: pinned approximate at the centre of Mudeford Wood, which BCP Council lists as part of its Mude Valley nature reserve, so the ground is public. The reader's 7 m girth and 500+ years are stated as theirs; species left as Quercus sp. All three photographs up (lead plus two in the gallery). A one-tree place, so no place page yet.
+- Nothing else waited: no copyright notices, no queued photographs, no reports, no note checks, no edits, no open feedback.
+
 ## 2026-12-08 session: Discover's "At their best now" drops the winter shape and the far
 
 - **What Hidde asked**: whether the December row made sense. From Baarn it opened with four bare oaks and limes 500 to 600 km away; only the Glastonbury Thorn was a real December moment. Northern hemisphere: 49 trees have December in best_time, 20 with a photo, 18 of the 49 are "bare silhouette".

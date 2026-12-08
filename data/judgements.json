@@ -314,6 +314,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-2308",
+   "seen": "2026-12-08",
+   "kind": "a tree we do not map",
+   "tree": "Oak tree in mudeford woods",
+   "city": "Christchurch",
+   "species": null,
+   "photo": "p_860fff7e9c75d755a6da96f4/556b56bc-15d1-4a46-9b12-e6217bc2a7ec.jpg",
+   "reader_note": "It’s huge and centuries old . At least 500 years old",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Three photographs viewed: a big multi-limbed oak with a flared lichened trunk in Mudeford Wood, Christchurch (Dorset). No coordinate; placed at the wood (council Mude Valley nature reserve, public), approximate pin. Somewhat special; reader's 700 cm and 500+ years stated as theirs. Live as mudeford/mdf_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3",
    "seen": "2026-12-07",
    "kind": "a tree we do not map",

@@ -17904,6 +17904,38 @@
    "judged": "2026-12-08",
    "published_as": "imer/imr_001",
    "photo_unused": "waits_for_their_yes"
+  },
+  {
+   "sighting_id": "tip-2308",
+   "user_id": "p_860fff7e9c75d755a6da96f4",
+   "mine": false,
+   "name": "Oak tree in mudeford woods",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": 700,
+   "girth_hugs": null,
+   "note": "It’s huge and centuries old . At least 500 years old",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Christchurch",
+   "taken_month": null,
+   "photo": "p_860fff7e9c75d755a6da96f4/556b56bc-15d1-4a46-9b12-e6217bc2a7ec.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/tip-2308-extra-1.jpg",
+    "out/sightings/tip-2308-extra-2.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "published",
+   "why": "Photographs viewed 2026-12-08: looking up from the foot of a big oak: a short flared trunk, pale lichen low down, five or six great limbs leaving it almost at once and leaning out in every direction, a smooth rounded scar of a lost limb at the fork, a concrete-lined channel at the left, last yellow leaves among bare twigs, overcast daylight, colour. Placed at Mudeford Wood (Mude Valley nature reserve, public), approximate pin. Live as mudeford/mdf_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-08",
+   "judged": "2026-12-08",
+   "published_as": "mudeford/mdf_001"
   }
  ]
 }
