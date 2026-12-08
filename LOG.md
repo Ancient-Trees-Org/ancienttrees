@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run (third attempt, same window): nothing to do, rechecked
+
+- Nothing changed. Pulled, no claims, 0 READY leads, health.py clear, reader_words empty (3 mail quotes wait for the sender's yes), enrich and recognise empty, no open SPEED or CODE rows. Own research paused, so nothing dispatched.
+
 ## 2026-12-08 night run (second attempt, same window): nothing to do, rechecked
 
 - Nothing changed. No claims standing, 0 READY leads, health.py clear, enrich and recognise empty, no open code-audit rows. The 384 "awaiting a writer" are stale files or duplicates of live trees (passcheck --pending flags them), not writable. Own research stays paused, so no verify pass was dispatched.
