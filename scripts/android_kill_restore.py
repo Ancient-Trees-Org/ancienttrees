@@ -45,7 +45,10 @@ def start_and_wait(limit=120):
     """Start from the launcher and wait for the app's own "catalogue N trees" line, as a
     first start after an install rebuilds its snapshot (25 s on the emulator, 2026-12-07)."""
     adb("logcat", "-c")
-    adb("shell", "am", "start", "-n", MAIN, "-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER")
+    # -no-wall: the sign-in wall (build 12) would stand in front of the deep link;
+    # this test is about the saved state, the wall has its own walk.
+    adb("shell", "am", "start", "-n", MAIN, "-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER",
+        "--esa", "args", "'-no-wall'")
     end = time.time() + limit
     while time.time() < end:
         if " trees in " in adb("logcat", "-d", "-s", "AncientTrees"):
@@ -84,7 +87,7 @@ def main():
         adb("shell", "am", "force-stop", PKG)
         start_and_wait()
         adb("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d",
-            f"https://ancienttrees.app/open?tree={a.tree}", PKG)
+            f"https://ancienttrees.app/open?tree={a.tree}", "--esa", "args", "'-no-wall'", PKG)
         time.sleep(10)
         before = screen("before")
         if name not in before:

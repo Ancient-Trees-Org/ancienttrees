@@ -58,5 +58,17 @@ class Pin(unittest.TestCase):
             self.run_with(BOTH, {"ANDROID_SERIAL": "R5CR61FY7EE"})
 
 
+class Network(unittest.TestCase):
+    # 2026-12-08: an emulator without network failed the Feed and Discover for the app.
+    def test_no_route_is_offline(self):
+        self.assertFalse(emulator_lock.has_route("RTNETLINK answers: Network is unreachable\n"))
+
+    def test_a_route_out_is_online(self):
+        self.assertTrue(emulator_lock.has_route("8.8.8.8 via 10.0.2.2 dev eth0 src 10.0.2.15 uid 2000\n"))
+
+    def test_nothing_said_is_offline(self):
+        self.assertFalse(emulator_lock.has_route(""))
+
+
 if __name__ == "__main__":
     unittest.main()

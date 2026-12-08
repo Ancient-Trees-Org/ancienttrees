@@ -64,6 +64,36 @@ def pin_to_emulator():
     return os.environ["ANDROID_SERIAL"]
 
 
+def has_route(text):
+    """`ip route get 8.8.8.8` on the emulator found a way out."""
+    return "unreachable" not in text.lower() and " dev " in text
+
+
+def online(serial):
+    """THE EMULATOR HAS NETWORK (2026-12-08): the release check of build 12 failed the
+    Feed, Discover and a flow because the emulator said "Network is unreachable" and the
+    app sat on its loading screen. Those were the emulator's failures, not the app's."""
+    try:
+        r = subprocess.run([ADB, "-s", serial, "shell", "ip", "route", "get", "8.8.8.8"],
+                           capture_output=True, text=True, timeout=15)
+    except subprocess.TimeoutExpired:
+        return False
+    return has_route(r.stdout + r.stderr)
+
+
+def clear_locks(avd):
+    """A killed emulator leaves lock files, and the next start stops with "A snapshot
+    operation ... is pending" (2026-11-29, again 2026-12-08)."""
+    ini = pathlib.Path.home() / ".android" / "avd" / (avd + ".ini")
+    folder = None
+    if ini.exists():
+        for line in ini.read_text().splitlines():
+            if line.startswith("path="):
+                folder = pathlib.Path(line[5:].strip())
+    for f in (folder.glob("*.lock*") if folder and folder.exists() else []):
+        f.unlink(missing_ok=True)
+
+
 @contextlib.contextmanager
 def emulator(who, wait_minutes=30):
     LOCK.parent.mkdir(parents=True, exist_ok=True)
@@ -88,7 +118,10 @@ def emulator(who, wait_minutes=30):
     f.write(f"{who}, pid {os.getpid()}, since {time.strftime('%H:%M:%S')}\n")
     f.flush()
     try:
-        pin_to_emulator()
+        serial = pin_to_emulator()
+        if not online(serial):
+            sys.exit(f"{serial} has no network (no route out); every screen that loads trees would "
+                     "fail for the emulator's sake. Cold-boot it: release_check.py --emulator does.")
         yield
     finally:
         f.seek(0)

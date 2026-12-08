@@ -214,37 +214,67 @@ def stages_for(platform):
 AVD = "Medium_Phone_API_37.0"
 
 
-def answers():
+def running_emulators():
+    """Emulator serials only. A bare `adb shell` with Hidde's phone on the cable says
+    "more than one device", which read as "no emulator" and started a second copy of the
+    running one, which never booted (release check of build 12, 2026-12-08)."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from emulator_lock import emulators
     try:
-        return subprocess.run([ADB, "shell", "echo", "ok"], capture_output=True, text=True,
+        listing = subprocess.run([ADB, "devices"], capture_output=True, text=True, timeout=20).stdout
+    except subprocess.TimeoutExpired:
+        return []
+    return emulators(listing)
+
+
+def answers(serial):
+    try:
+        return subprocess.run([ADB, "-s", serial, "shell", "echo", "ok"], capture_output=True, text=True,
                               timeout=15).stdout.strip() == "ok"
     except subprocess.TimeoutExpired:
         return False
 
 
 def start_emulator():
-    """One emulator for the Android stages: the one already running, else the medium phone."""
+    """One emulator for the Android stages: the one already running if it answers and has
+    network, else the medium phone from a cold boot."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from emulator_lock import clear_locks, online
     # One heavy job: the check's own iPhones go down before an emulator comes up.
     for _, udid in (SMALL_OLD, BIG_NEW):
         subprocess.run(["xcrun", "simctl", "shutdown", udid], capture_output=True)
-    if answers():
-        print("an emulator is running")
+    up = running_emulators()
+    if up and answers(up[0]) and online(up[0]):
+        print(f"an emulator is running ({up[0]}) and has network")
         return 0
+    for serial in up:
+        print(f"{serial} does not answer or has no network; stopping it for a cold boot")
+        subprocess.run([ADB, "-s", serial, "emu", "kill"], capture_output=True, timeout=60)
+    if up:
+        time.sleep(10)
+    clear_locks(AVD)
     emu = pathlib.Path.home() / "Library" / "Android" / "sdk" / "emulator" / "emulator"
-    subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-boot-anim"],
+    # Cold: a snapshot brought the network back broken once (2026-12-08).
+    subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-snapshot-load", "-no-boot-anim"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
                      cwd=str(emu.parent))
     end = time.time() + 8 * MIN
     while time.time() < end:
         time.sleep(10)
+        up = running_emulators()
+        if not up:
+            continue
         try:
-            booted = subprocess.run([ADB, "shell", "getprop", "sys.boot_completed"], capture_output=True,
-                                    text=True, timeout=10).stdout.strip() == "1"
+            booted = subprocess.run([ADB, "-s", up[0], "shell", "getprop", "sys.boot_completed"],
+                                    capture_output=True, text=True, timeout=10).stdout.strip() == "1"
         except subprocess.TimeoutExpired:
             booted = False
         if booted:
             time.sleep(20)
-            print(f"{AVD} booted")
+            if not online(up[0]):
+                print(f"{AVD} booted without network")
+                return 1
+            print(f"{AVD} booted ({up[0]}) with network")
             return 0
     print(f"{AVD} did not boot in eight minutes")
     return 1
@@ -261,6 +291,12 @@ def monkey():
         if inst.returncode != 0:
             return 1
         subprocess.run([ADB, "logcat", "-b", "crash", "-c"], capture_output=True, timeout=30)
+        # Past the sign-in wall first (build 12): the monkey's own launcher intent then
+        # brings this task to the front, so its 3,000 touches land on the app rather
+        # than on one sign-in screen. The wall has its own walk.
+        subprocess.run([ADB, "shell", "am", "start", "-n", "app.ancienttrees.map/app.ancienttrees.MainActivity",
+                        "--esa", "args", "'-no-wall,-no-cover'"], capture_output=True, timeout=60)
+        time.sleep(15)
         # No flips, trackball or navigation keys: a phone has none, and on the API 37
         # emulator a flip cannot be injected (/dev/input/event0 EACCES), which aborted
         # the first night run at event 536 with no crash of ours (2026-12-06).
