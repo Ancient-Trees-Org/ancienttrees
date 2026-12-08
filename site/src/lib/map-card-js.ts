@@ -116,6 +116,13 @@ function atMapCard(map, opts) {
     // list card further down the page had not fetched it yet, so the card
     // opened on a grey box for a moment).
     Array.prototype.forEach.call(copy.querySelectorAll('img[loading="lazy"]'), function(im) { im.loading = 'eager'; });
+    // The copy kept the list card's sizes (560 on a desktop), so a sharp
+    // screen asked for 1120 and got the 1600 pixel original, ~900 KB for a
+    // 320 card (Hidde, 2026-12-08: "de foto duurt lang om te laden"). The
+    // pop is 320 wide on a desktop (.map-pop in style.css), the screen on a phone.
+    Array.prototype.forEach.call(copy.querySelectorAll('.tree-card-photo img[srcset]'), function(im) {
+      im.sizes = phone.matches ? '100vw' : '320px';
+    });
     el.appendChild(copy);
     var x = document.createElement('button');
     x.type = 'button';

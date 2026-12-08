@@ -245,7 +245,7 @@ function cardImg(url: string, sizes: string, widths = [400, 800]): string {
 // where one photo read as one tree.
 function mosaic(urls: string[]): string {
   return `<span class="shelf-ph shelf-mosaic">` +
-    urls.map((u) => `<img ${cardImg(u, "(max-width: 800px) 36vw, 10vw", [400])} alt="" loading="lazy">`).join("") +
+    urls.map((u) => `<img ${cardImg(u, "(max-width: 800px) 36vw, 10vw", [250, 400])} alt="" loading="lazy">`).join("") +
     `</span>`;
 }
 // ev/detail feed the homepage click instrumentation (2026-09-03, Hidde:

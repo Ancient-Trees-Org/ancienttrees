@@ -74,6 +74,14 @@ function vendored(): Record<string, { base: string; widths: number[] }> {
           fs.existsSync(path.join(dir, `${rec.base}-250.jpg`))) {
         rec.widths = [250, ...rec.widths];
       }
+      // The same for the 800 (vendor_photos.py --small makes it from the
+      // original, never committed): without it a request above 500 fell
+      // through to the 1600 pixel original, ~700 KB to 1 MB, labelled 900w
+      // (Hidde, 2026-12-08, a map card's photograph loading slowly).
+      if (!rec.widths.includes(800) &&
+          fs.existsSync(path.join(dir, `${rec.base}-800.jpg`))) {
+        rec.widths = [...rec.widths, 800].sort((a, b) => a - b);
+      }
     }
   } catch {
     VENDORED = {};

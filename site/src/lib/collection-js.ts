@@ -191,7 +191,7 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
     return atTreeCard({
       id: id, name: c.n || '', href: c.u || '', variant: 'compact', index: null, h: 3,
       metaParts: [common, c.ag || ''],
-      photo: c.p ? { src: c.p, srcset: c.p + ' 500w, ' + (c.p9 || c.p) + ' 900w', sizes: '(max-width: 800px) 100vw, 560px' } : null,
+      photo: c.p ? { src: c.p, srcset: c.p + ' 500w, ' + (c.p9 || c.p) + ' 800w', sizes: '(max-width: 800px) 100vw, 560px' } : null,
       savePhoto: c.p || '',
       // The species drawing for a tree without a photograph, where the page
       // carries the pins' drawings (every map does); else the broadleaf crown.

@@ -98,7 +98,7 @@ def may_rehost(lic):
     return False, "licence not recognised: %s" % lic
 
 
-def fit(blob, width):
+def fit(blob, width, quality=82):
     """Downscale when the source had no rendering of its own at this width.
 
     The comment above is right about WIKIMEDIA: fetching its own 500px beats
@@ -132,7 +132,7 @@ def fit(blob, width):
             im = im.convert("RGB")
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
         buf = io.BytesIO()
-        im.save(buf, "JPEG", quality=82, optimize=True)
+        im.save(buf, "JPEG", quality=quality, optimize=True, progressive=quality < 82)
         return buf.getvalue()
     except Exception:
         return None
@@ -340,6 +340,17 @@ def own_copies(dry_run=False):
 # preflight and qa count a -250 as pointed at whenever its -500 is.
 SMALL = 250
 
+# And an 800 from the original we host, made the same way and never committed
+# (.gitignore), for a card on a sharp screen: a 320 map card at 2x wants 640,
+# a 560 list card 1120 and settles for this. Without it images.ts fell through
+# to the original itself, 1600 pixels and 700 KB to 1 MB (median 685 KB over
+# 1,625 originals, measured 2026-12-08), which a map card loaded on every tap
+# (Hidde, 2026-12-08: "de foto duurt lang om te laden"). Measured on 60
+# originals that day: 1000 at q82 was 333 KB a file (540 MB for the site),
+# 800 at q78 progressive 200 KB (p90 305). The hero keeps the original.
+LARGE = 800
+LARGE_QUALITY = 78
+
 
 def small_copies():
     try:
@@ -364,6 +375,24 @@ def small_copies():
             fh.write(fitted)
         made += 1
     print("row thumbnails: %d copies at %d made" % (made, SMALL))
+    sharp = 0
+    for rec in man.values():
+        if LARGE in rec.get("widths", []):
+            continue
+        src = os.path.join(OUT, "%s.jpg" % rec["base"])
+        out = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], LARGE))
+        if os.path.exists(out) or not os.path.exists(src):
+            continue
+        with open(src, "rb") as fh:
+            blob = fh.read()
+        fitted = fit(blob, LARGE, LARGE_QUALITY)
+        # An original no wider than about 1150 is served as it is.
+        if fitted is None or fitted is blob:
+            continue
+        with open(out, "wb") as fh:
+            fh.write(fitted)
+        sharp += 1
+    print("sharp copies: %d at %d made" % (sharp, LARGE))
     return 0
 
 

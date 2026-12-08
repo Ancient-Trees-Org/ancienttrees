@@ -3673,6 +3673,7 @@ def check_vendored_photos_are_served():
             pointed_at.add(name)
             if w == 500:  # the build's row-thumbnail copy (vendor_photos.py --small)
                 pointed_at.add(f"{rec['base']}-250.jpg")
+                pointed_at.add(f"{rec['base']}-800.jpg")  # its sharp card copy, same step
             if name not in on_disk:
                 failures.append(
                     f"photo-manifest names {name}, which is not in the build: "

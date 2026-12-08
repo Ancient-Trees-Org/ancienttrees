@@ -15,7 +15,9 @@ screen's real density, after the browser picked from the srcset:
   SOFT   the file is stretched: one of its pixels covers more than SOFT_AT
          screen pixels across (blurry, the 428 px Roth-Linde, the 960 cap).
   HEAVY  the file is shrunk more than HEAVY_AT times (leaves shimmer, and a
-         tile weighs what a hero should: the 2026-11-18 readers' photos).
+         tile weighs what a hero should: the 2026-11-18 readers' photos),
+         or more than OVERSIZE_AT times AND over OVERSIZE_BYTES (slow: the
+         map card's 924 KB original of 2026-12-08).
          A photograph under 500 points that weighs over HEAVY_BYTES is only
          a note: slow, but not something anybody sees.
   BROKEN the file did not load.
@@ -25,7 +27,7 @@ icons are not photographs) and when it actually loaded. Lazy rows are
 scrolled into view first, so the shelves and the strip are measured too.
 
 The pages: home, New from visitors' See all page, a city, a country, the
-cities index, and the tree pages of
+cities index, the card a pin opens on a city map, and the tree pages of
 the three newest photographs in New from visitors, taken from the home page
 itself, so the check always looks at what readers sent last.
 
@@ -55,9 +57,18 @@ SOFT_AT = 2.0        # one file pixel over more than 2 screen pixels: blurry
 SOFT_NOTE = 1.6      # a near miss, printed with --notes
 HEAVY_AT = 3.5       # a file over 3.5 times the screen pixels it fills
 HEAVY_BYTES = 450_000
+# Too heavy AND too big together is a fault, not a note (Hidde, 2026-12-08: a
+# map card's photograph "duurt lang om te laden"): the 320 point card loaded the
+# 1600 pixel original, 924 KB, 2.5 times the pixels it shows. A hero that needs
+# its pixels is never caught by this; a card handed the master is.
+OVERSIZE_AT = 2.0
+OVERSIZE_BYTES = 400_000   # a tall 500 copy reaches ~340 KB and is the smallest we have
+# The map card a pin opens, measured on its own (the same photograph sits in the
+# list at another size, so the page's own pass says nothing about it).
+MAP_CARD_PAGE = "/london"
 THUMB = 60           # points; anything narrower is an avatar or an icon
 
-MEASURE = """async (dpr) => {
+MEASURE = """async ([dpr, scope]) => {
   // An <img> chosen from a srcset reports naturalWidth divided by the density
   // the browser assumed, not the file's pixels (a 500 file read as 175). So
   // each file is opened once more on its own and measured there.
@@ -74,7 +85,8 @@ MEASURE = """async (dpr) => {
     return real[src];
   };
   const out = [];
-  for (const img of document.images) {
+  const root = scope ? document.querySelector(scope) : document;
+  for (const img of (root ? root.querySelectorAll('img') : [])) {
     const r = img.getBoundingClientRect();
     if (r.width < %d || r.height < 20) continue;
     const st = getComputedStyle(img);
@@ -123,6 +135,9 @@ def judge(m):
     if s and 1 / s > HEAVY_AT:
         return "HEAVY", "%dx%d file over %dx%d pt: %.1f times more pixels across than the screen shows" % (
             m["nw"], m["nh"], m["w"], m["h"], 1 / s)
+    if s and 1 / s > OVERSIZE_AT and m["bytes"] > OVERSIZE_BYTES:
+        return "HEAVY", "%d KB, %dx%d file over %dx%d pt: %.1f times the pixels it shows (slow to load)" % (
+            m["bytes"] // 1000, m["nw"], m["nh"], m["w"], m["h"], 1 / s)
     # Weight alone looks fine and only slows the page (a Commons 960 card of
     # 600 KB, measured 2026-11-18), so it is a note, never the red light.
     if m["bytes"] > HEAVY_BYTES and m["w"] < 500:
@@ -146,7 +161,24 @@ def measure(browser, base, path, screen):
         if path == "/":
             links = page.eval_on_selector_all(
                 "#nfv a.nfv-tree", "els => els.map(e => e.getAttribute('href'))")
-        return page.evaluate(MEASURE, dpr), links
+        return page.evaluate(MEASURE, [dpr, None]), links
+    finally:
+        ctx.close()
+
+
+def measure_map_card(browser, base, screen):
+    """Tap a pin, as a reader does, and measure only the card it opens."""
+    w, h, dpr, _ = screen
+    ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=dpr)
+    page = ctx.new_page()
+    try:
+        page.goto(base + MAP_CARD_PAGE, wait_until="load", timeout=45000)
+        page.wait_for_selector(".maplibregl-marker", timeout=20000)
+        page.evaluate("() => document.querySelector('.maplibregl-marker').click()")
+        page.wait_for_selector(".map-pop img", timeout=10000)
+        page.wait_for_function(
+            "() => [...document.querySelectorAll('.map-pop img')].every(i => i.complete)", timeout=20000)
+        return page.evaluate(MEASURE, [dpr, ".map-pop"])
     finally:
         ctx.close()
 
@@ -190,6 +222,23 @@ def run(base, notes):
                         fails.append(row)
                         bad += 1
                 print("  %-5s %-48s %-7s %d photographs" % ("FAIL" if bad else "ok", path, screen[3], len(found)))
+        for screen in SCREENS:
+            path = MAP_CARD_PAGE + " (pin card)"
+            try:
+                found = measure_map_card(browser, base, screen)
+            except Exception as e:
+                print("  skip  %-48s %-7s %s" % (path, screen[3], str(e).splitlines()[0][:100]))
+                continue
+            bad = 0
+            for m in found:
+                counted += 1
+                kind, why = judge(m)
+                if kind and kind != "note":
+                    fails.append((path, screen[3], kind, m["src"].replace(base, ""), why))
+                    bad += 1
+                elif kind:
+                    near.append((path, screen[3], kind, m["src"].replace(base, ""), why))
+            print("  %-5s %-48s %-7s %d photographs" % ("FAIL" if bad else "ok", path, screen[3], len(found)))
         browser.close()
     if notes and near:
         print("\nNear misses (stretched 1.6 to 2 times, or heavy in bytes only):")

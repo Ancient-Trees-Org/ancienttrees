@@ -87,7 +87,7 @@ export async function GET() {
         x: tree.location.longitude,
         ...(meta ? { m: meta } : {}),
         ...(photo?.url
-          ? { p: thumbUrl(photo.url, 500), p9: thumbUrl(photo.url, 900) }
+          ? { p: thumbUrl(photo.url, 500), p9: thumbUrl(photo.url, 800) }
           : {}),
         ...(creditLine ? { ch: creditLineHtml(EN.photoCredit(creditLine), photo!) } : {}),
         // The card's own meta line is the common name and this short age

@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: map card photographs load at their size
+
+- **Faster photographs on map cards and the home page**: tapping a pin loaded the 1600 pixel original (924 KB for the Totteridge Yew) into a 320 card, because the card kept the list's `sizes` and the only copy above 500 was the original, offered as "900w". The deploy now makes an 800 copy of every photograph we host (`vendor_photos.py --small`, q78, median 231 KB, never committed, ~320 MB more in the deploy), cards ask for 800, and the map card says it is 320 wide. The Totteridge Yew card: 924 KB to 177 KB. The home page shelves had the same leak (1 MB originals in 180 point tiles) and are fixed by the same copies.
+- **The check that keeps it**: `photocheck.py` now taps a pin on /london and fails a photograph over twice the pixels it shows and over 400 KB (it only noted weight before). Before this deploy it was red on 13 photographs live; it should go green with it.
+
 ## 2026-12-08 reader judge: the Witch's Olive of Magliano in Toscana live
 
 - **New tree, new place**: a reader sent the Olivo della Strega at Magliano in Toscana (Grosseto) through the app, four photographs: the huge dead, lichened original trunk with a living stem and full crown rising from it, fenced in an olive grove beside the Santissima Annunziata. Identified by Wikidata Q3881884 (about 60 m from their pin) and Italian Wikipedia, both in `verified_sources`. Live as magliano-in-toscana/mgt_001 with all four photographs (lead: the whole tree; three in the gallery). Pin hand-placed, so approximate. Age 3,000 to 3,500 by the usual estimate, living stem at least 200 (Wikipedia); the reader's 9 m girth stays in the story as theirs. One-tree place, so no place page.
