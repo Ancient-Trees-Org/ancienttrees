@@ -1464,7 +1464,7 @@
       "id": "bos_017",
       "name": "The Pilgrim Path Nikko Fir",
       "species": "Nikko Fir (Abies homolepis)",
-      "age_estimate": "not documented",
+      "age_estimate": "about 87 years (planted 1939, by the tag on the tree, a visitor reports)",
       "girth_cm": 307,
       "height_m": 23.5,
       "location": {
@@ -1494,7 +1494,7 @@
       },
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it as a big evergreen fir, about 23 metres tall and 3.07 metres round, the only Nikko fir among the cemetery's large trees. It stands between Pilgrim Path and Spruce Avenue.",
-      "verify_notes": "Cemetery inventory: DBH 38.5 in (=98 cm diameter, 307 cm girth), 77 ft, checked alive 2025-10-07. DCR champion Nikko fir at Mount Auburn: 119.5 in circumference (=38.0 in diameter), 75.5 ft, 2022-08-03: match within 2 percent, only one Nikko fir in the query, flagged as inference. Fir native to central Japan, so a champion of a rare species. PINS: the coordinate is the cemetery's own mapped tree position (inventory section L8, avenue pair 'Pilgrim/Spruce'); not verified against a visible crown. Last inventory check 2025-10-07, measured 2025-10-07, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied.",
+      "verify_notes": "Cemetery inventory: DBH 38.5 in (=98 cm diameter, 307 cm girth), 77 ft, checked alive 2025-10-07. DCR champion Nikko fir at Mount Auburn: 119.5 in circumference (=38.0 in diameter), 75.5 ft, 2022-08-03: match within 2 percent, only one Nikko fir in the query, flagged as inference. Fir native to central Japan, so a champion of a rare species. PINS: the coordinate is the cemetery's own mapped tree position (inventory section L8, avenue pair 'Pilgrim/Spruce'); not verified against a visible crown. Last inventory check 2025-10-07, measured 2025-10-07, condition 'alive'. Inventory data is the cemetery's facts (existence, species, size), not text copied. 2026-12-08 note check (given): a visitor's note says the tag on the tree reads 'planted 1939'; age set from the tag.",
       "story": "Nikko fir grows wild in central Japan, and the biggest one Massachusetts has on record grows between two cemetery paths in Cambridge. The state recorded its champion in Mount Auburn in 2022 at 119.5 inches round and 75.5 feet tall, and the cemetery's own plant inventory has exactly one Nikko fir that fits.\n\nThat one stands between Pilgrim Path and Spruce Avenue. The inventory, last checked in October 2025, gives it a trunk 38.5 inches across, about 3.07 metres round, and a height of 77 feet, a shade over 23 metres. The two sets of figures agree within two percent. The state does not name the spot, so the pairing rests on species and size, which is as strong as this kind of match gets without a tag on the trunk.\n\nNikko fir is not a common sight outside Japan, and a champion of a rare species is a different thing from a champion oak. There may simply be few rivals. It is still a big conifer by any measure, and as an evergreen it looks much the same in every month you could visit.\n\nMount Auburn opened in 1831, and some 870 of the trees it has mapped since are 30 inches across or more. This is one of them. Nobody has published when it was planted. If you know, tell us.",
       "photo": {
         "url": "https://ancienttrees.app/photos/bos_017-the-pilgrim-path-nikko-fir.jpg",
@@ -1508,7 +1508,8 @@
         "contributor_user_id": "p_08293df73d646dc2b1163407",
         "sighting_id": "d1f950fc-6048-4d52-bc5d-2e77acfb8f42",
         "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: Large fir filling the frame in daylight among gravestones, a cemetery setting that fits Mount Auburn; tree has no photograph Species seen: tall conical fir, flat dark green needle sprays, tiered horizontal branching. Fits the description: big evergreen fir well over head height with a stout trunk, in a cemetery between graves.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-      }
+      },
+      "age_basis": "source"
     },
     {
       "id": "bos_018",

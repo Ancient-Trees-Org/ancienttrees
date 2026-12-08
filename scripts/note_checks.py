@@ -21,6 +21,9 @@ note becomes an open check, handled like a report on the tree
   not_special  "nothing to write home about": a signal, never a removal on
                its own (two such signals, or one and a photo of a small tree,
                and the tree is scored again with species_size.py)
+  given        not a doubt: a measurement, a planting year, what a tag or
+               sign says, a champion title (2026-12-08). It goes in the
+               fields and story as theirs, like a sign in a photograph.
 
     python3 scripts/note_checks.py --scan        add open checks for new doubting notes
     python3 scripts/note_checks.py --open        print every open check with the note
@@ -104,6 +107,20 @@ PATTERNS = {
         r"nicht (so |sehr |besonders )?besonders", r"entt[äa]usch",
         r"rien de (sp[ée]cial|particulier)", r"d[ée]cevant", r"nada (de )?especial", r"no vale la pena",
         r"niente di speciale", r"delud", r"nada de especial", r"n[ãa]o vale a pena",
+    ],
+    # Not a doubt: a fact the reader gives (Hidde, 2026-12-08, "dicht het gat",
+    # after a 4.2 m girth, a "planted 1939" tag and three stem girths sat in
+    # notes while the fields stayed empty). Read like a sign in a photograph:
+    # what it says goes in the fields and story as theirs.
+    "given": [
+        r"\b\d+([.,]\d+)? ?(m|cm|mm|ft|feet|foot|metres?|meters?|metri|metros|mètres|meter)\b",
+        r"\b(girth|circumference|diameter|dbh|spread|height)\b", r"\b\d+ ?(years?|yrs?) old\b",
+        r"\bplanted (in |around |about |c\.? ?)?1\d{3}\b", r"\b(tag|sign|plaque|label|board)\b[^.]{0,40}\b(says|reads|states|gives)\b",
+        r"\bstate champion\b", r"\b(oldest|tallest|biggest|largest) [a-z ]{0,30}\bin (the |its )?[a-z]",
+        r"\bomtrek\b", r"\bgeplant (in |rond )?1\d{3}\b", r"\b\d+ jaar oud\b",
+        r"\b(stammumfang|umfang)\b", r"\bgepflanzt\b", r"\bcirconf[ée]rence\b", r"\bplant[ée] en 1\d{3}\b",
+        r"\bcircunferencia\b", r"\bplantado en 1\d{3}\b", r"\bcirconferenza\b", r"\bpiantat[oa] nel 1\d{3}\b",
+        r"\bcircunfer[êe]ncia\b", r"\bplantad[oa] em 1\d{3}\b", r"\bet[àa] stimata\b", r"\b\d+ anni\b",
     ],
 }
 
@@ -233,7 +250,7 @@ def main():
         doc = load()
         added = scan(doc=doc)
         save(doc)
-        print("note checks: %d new doubting note(s), %d open" % (len(added), len(open_checks(doc))))
+        print("note checks: %d new note(s) to read (a doubt or a fact given), %d open" % (len(added), len(open_checks(doc))))
         return 0
     if "--count" in a:
         print(len(open_checks()))

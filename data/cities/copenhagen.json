@@ -2511,7 +2511,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-23 reader judge: sent by a reader (7c8a8735-4486-4b48-a5ea-5ac657f58122, 2026-11-23, through the app). Photograph viewed: the whole lower half of a big oak, its broad fissured trunk opening into thick limbs, standing on a wide plate of roots worn bare by feet, wood and fields behind, spring daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree near Copenhagen', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-23 reader judge: sent by a reader (7c8a8735-4486-4b48-a5ea-5ac657f58122, 2026-11-23, through the app). Photograph viewed: the whole lower half of a big oak, its broad fissured trunk opening into thick limbs, standing on a wide plate of roots worn bare by feet, wood and fields behind, spring daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree near Copenhagen', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs. 2026-12-08 note check (given): the reader's note gives age 250 years and girth 4 m.",
       "photo": {
         "url": "https://ancienttrees.app/photos/cop_052-the-oak-on-its-roots-in-birker-d-a98996f1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -2552,7 +2552,10 @@
           "sighting_id": "7c8a8735-4486-4b48-a5ea-5ac657f58122-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "girth_cm": 400,
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_basis": "source"
     },
     {
       "id": "cop_053",

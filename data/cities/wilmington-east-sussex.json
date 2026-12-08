@@ -28,7 +28,7 @@
       "id": "wmg_001",
       "name": "Wilmington Yew",
       "species": "European Yew (Taxus baccata)",
-      "age_estimate": "over 800 years",
+      "age_estimate": "over 800 years; about 1,600 by a visitor's estimate",
       "age_min": 800,
       "age_max": 2000,
       "age_basis": "derived",
@@ -90,7 +90,8 @@
           "sighting_id": "c7fe4024-7589-4dfc-8f9c-9d6819632aad-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "verify_notes": "2026-12-08 note check (given): a visitor's note puts it at about 1,600 years."
     }
   ]
 }

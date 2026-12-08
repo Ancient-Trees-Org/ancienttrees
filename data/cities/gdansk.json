@@ -417,7 +417,7 @@
       "age_estimate": "not documented; likely a late-19th or early-20th-century planting, since the species only reached European gardens after 1865",
       "age_min": null,
       "age_max": null,
-      "girth_cm": 189,
+      "girth_cm": 265,
       "height_m": 25,
       "location": {
         "address": "Park Oliwski im. Adama Mickiewicza, Oliwa, Gdansk",
@@ -458,7 +458,8 @@
           "date": "2026-12-06",
           "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
         }
-      }
+      },
+      "verify_notes": "2026-12-08 note check (given): a visitor's note gives three stem girths measured in 2026: 265, 225 and 209 cm, and says it is a female tree; girth_cm is now the biggest stem (was 189)."
     },
     {
       "id": "gda_011",

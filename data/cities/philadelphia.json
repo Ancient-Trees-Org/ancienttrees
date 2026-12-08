@@ -293,7 +293,7 @@
       "location_precision": "approximate",
       "pin_source": "reader report 1000135, pin moved by hand on the map 306 m from the cemetery coordinate, inside Laurel Hill East (2026-11-23)",
       "curation_status": "flagged",
-      "verify_notes": "2026-11-23 reader judge: a reader's photograph through the app is the lead (old hollow-based linden beside a cemetery drive, cut lobed leaves in the close-up), two further views in the strip; the same day a reader moved the pin by hand 306 m from our cemetery coordinate to a spot inside Laurel Hill East, taken (our pin was the cemetery, not the trunk), kept approximate because it is hand-placed. One source, the owner (Laurel Hill Cemetery arboretum notable-trees page): tag 473, Section T, Laurel Hill East; 'second-largest bigleaf linden in the state'; 'State Champion cut-leaf cultivar'; the cultivar is usually much smaller than the species. No girth, height or age on the page. Pin is only the cemetery coordinate (wiki), trunk not placed; cemetery map section T / tag 473 needed for the exact spot. Not a small site: cemetery is large, so no location_site. Findability depends on a recognition clue: irregularly lobed, cut or shredded looking leaves, tag 473, Section T. Life: owner page current; iNaturalist RECENT 2026-07-06 within the cemetery only. The weeping beech (tag 2338) and weeping pagoda tree (tag 758) are champions at Laurel Hill West in Bala Cynwyd, outside the city, not delivered.",
+      "verify_notes": "2026-11-23 reader judge: a reader's photograph through the app is the lead (old hollow-based linden beside a cemetery drive, cut lobed leaves in the close-up), two further views in the strip; the same day a reader moved the pin by hand 306 m from our cemetery coordinate to a spot inside Laurel Hill East, taken (our pin was the cemetery, not the trunk), kept approximate because it is hand-placed. One source, the owner (Laurel Hill Cemetery arboretum notable-trees page): tag 473, Section T, Laurel Hill East; 'second-largest bigleaf linden in the state'; 'State Champion cut-leaf cultivar'; the cultivar is usually much smaller than the species. No girth, height or age on the page. Pin is only the cemetery coordinate (wiki), trunk not placed; cemetery map section T / tag 473 needed for the exact spot. Not a small site: cemetery is large, so no location_site. Findability depends on a recognition clue: irregularly lobed, cut or shredded looking leaves, tag 473, Section T. Life: owner page current; iNaturalist RECENT 2026-07-06 within the cemetery only. The weeping beech (tag 2338) and weeping pagoda tree (tag 758) are champions at Laurel Hill West in Bala Cynwyd, outside the city, not delivered. 2026-12-08 note check (given): a visitor's note gives a girth of 4.2 m, measured by them; storm damage in 2010, new growth each year per staff, a cutting planted nearby in November 2026.",
       "photo": {
         "url": "https://ancienttrees.app/photos/phl_007-the-laurel-hill-cutleaf-linden.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -338,7 +338,8 @@
           "taken_month_basis": "sent with the lead photograph the same day; the same autumn shows in it",
           "season_seen": "green"
         }
-      ]
+      ],
+      "girth_cm": 420
     },
     {
       "id": "phl_008",

@@ -51,7 +51,7 @@
         "note": "The reader placed this pin by hand (in the app, or a map link sent by mail); not a GPS fix."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-23 reader judge: sent by a reader (tip-1487, 2026-11-22, through the website). Photograph viewed: looking straight up a big, many-limbed mesquite with dark shaggy bark and old sawn stubs, a fine web of twigs and feathery leaves above, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ancient mesquite', species 'None', age 'None', girth 300 cm. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-23 reader judge: sent by a reader (tip-1487, 2026-11-22, through the website). Photograph viewed: looking straight up a big, many-limbed mesquite with dark shaggy bark and old sawn stubs, a fine web of twigs and feathery leaves above, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ancient mesquite', species 'None', age 'None', girth 300 cm. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-08 note check (given): the reader's note gives about 14 m tall and 18 m wide (their estimate).",
       "photo": {
         "url": "https://ancienttrees.app/photos/pag_001-old-mesquite-of-north-4th-street.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -65,7 +65,8 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-22, through the website); viewed and approved on 2026-11-23: looking straight up a big, many-limbed mesquite with dark shaggy bark and old sawn stubs, a fine web of twigs and feathery leaves above, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date"
-      }
+      },
+      "height_m": 14
     }
   ]
 }

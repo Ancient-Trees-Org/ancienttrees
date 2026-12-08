@@ -51,8 +51,17 @@ expect("Kids play under it. It offers a lot of shade in summer.", [])
 expect("This is a Ficus species, probably Ficus concinna.", [], species="Balete (Ficus sp.)")
 expect("It's really near to the Christmas market", [])
 expect("Je kunt er via de weg naartoe lopen.", [])
-expect("Utah State Champion Hackberry", [])
 expect("Peak yellow mid-end of November", [])
+
+# Facts a reader gives (2026-12-08): they go in the fields, as theirs.
+expect("Utah State Champion Hackberry", ["given"])
+expect("I measured the girth at 4.2 meters.", ["given"])
+expect("The tag on the tree says \"planted 1939\", so it's nearly 90.", ["given"])
+expect("Trunk circumference are 265, 225, 209 cm (2026)", ["given"])
+expect("age: 250 years girth: 4 mtrs", ["given"])
+expect("Approximately 14 meters tall and 18 meters wide", ["given"])
+expect("Albero con una circonferenza di 480 cm e un'età stimata di 150 anni.", ["given"])
+expect("Love this tree so much!!", [])
 
 # Scan: a doubting note opens a check once, a changed note opens it again,
 # a quiet note opens nothing.

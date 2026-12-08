@@ -249,6 +249,513 @@
    "outcome": "holds",
    "what": "no doubt in it: praise for the tree's quiet presence in the cemetery, nothing about species, place or life",
    "closed": "2026-12-06"
+  },
+  "p_4f64496a1aa7d576bbdb483e|ist_001": {
+   "tree_id": "ist_001",
+   "city": "istanbul",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-06T09:07:18+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 300 to 400 years added beside the foresters' estimate.",
+   "closed": "2026-12-08"
+  },
+  "p_d42d3c9b7daed4f25e083164|mel_027": {
+   "tree_id": "mel_027",
+   "city": "melbourne",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-04T18:15:21.956203+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_b1c2adb628ba9e82109fb468|pam_023": {
+   "tree_id": "pam_023",
+   "city": "pamplona",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-03T18:55:31.759+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_b1c2adb628ba9e82109fb468|pam_001": {
+   "tree_id": "pam_001",
+   "city": "pamplona",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-03T18:44:35.027+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Height and canopy match the register on the page; base diameter is not a girth at chest height.",
+   "closed": "2026-12-08"
+  },
+  "p_d42d3c9b7daed4f25e083164|mel_025": {
+   "tree_id": "mel_025",
+   "city": "melbourne",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-02T07:26:53.633142+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_d42d3c9b7daed4f25e083164|mel_022": {
+   "tree_id": "mel_022",
+   "city": "melbourne",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-02T07:26:52.935355+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_85267135e45f537db1b81d0c|spl_002": {
+   "tree_id": "spl_002",
+   "city": "split",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-30T21:06:49+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Reads as a pasted summary, not their own measurement; nothing added.",
+   "closed": "2026-12-08"
+  },
+  "p_7b2115b8e39fa3b6538f86e3|bri_013": {
+   "tree_id": "bri_013",
+   "city": "bristol",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-29T17:39:27+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Directions and a grid reference; the pin is already a reader's GPS fix at the tree.",
+   "closed": "2026-12-08"
+  },
+  "p_08293df73d646dc2b1163407|bos_017": {
+   "tree_id": "bos_017",
+   "city": "boston",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-29T17:34:47.998901+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Age from the tag the visitor quotes, planted 1939.",
+   "closed": "2026-12-08"
+  },
+  "p_08293df73d646dc2b1163407|bos_019": {
+   "tree_id": "bos_019",
+   "city": "boston",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-29T16:12:12.513371+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_024b11425331f117ca847e10|wmg_001": {
+   "tree_id": "wmg_001",
+   "city": "wilmington-east-sussex",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-29T12:34:25+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 1,600 years added beside ours as a visitor's estimate.",
+   "closed": "2026-12-08"
+  },
+  "p_c9d7d7122bebe14afd5b82d4|cop_052": {
+   "tree_id": "cop_052",
+   "city": "copenhagen",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-28T09:55:55+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 4 m girth and 250 years now in the fields.",
+   "closed": "2026-12-08"
+  },
+  "p_f9fb609b80c74bb33255387a|aac_001": {
+   "tree_id": "aac_001",
+   "city": "aachen",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-28T09:42:22+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Directions only, no fact to add.",
+   "closed": "2026-12-08"
+  },
+  "p_e49177ca7e67fe2b96fe2900|mdr_013": {
+   "tree_id": "mdr_013",
+   "city": "madeira",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-26T12:33:21.06099+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 48 m from the Madeira 2008 survey now in height_m.",
+   "closed": "2026-12-08"
+  },
+  "p_ed78f0fc4542478a0ccd3d87|otg_001": {
+   "tree_id": "otg_001",
+   "city": "ota",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-24T12:45:55.242224+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_f0c4b3c42fa99912d3ce18aa|tsg_001": {
+   "tree_id": "tsg_001",
+   "city": "tsagarada",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-24T06:29:17+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_3bb2d9b77f839015a3f92de9|phl_007": {
+   "tree_id": "phl_007",
+   "city": "philadelphia",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-23T22:46:50+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 4.2 m girth now in girth_cm.",
+   "closed": "2026-12-08"
+  },
+  "p_158314cb4b1892ca53e88c7d|pag_001": {
+   "tree_id": "pag_001",
+   "city": "patagonia-arizona",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-23T16:28:59.235407+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 14 m height estimate now in height_m.",
+   "closed": "2026-12-08"
+  },
+  "p_2d57f02847d77aa9cc40c5a1|var_001": {
+   "tree_id": "var_001",
+   "city": "varese",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-23T10:55:57+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_f87e49ff8c6e119f0836c2fb|der_001": {
+   "tree_id": "der_001",
+   "city": "derby",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-22T16:41:46+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Their 1,500 is already on the page as a reader's estimate.",
+   "closed": "2026-12-08"
+  },
+  "p_22c8aa9b88602739b67d46a4|has_001": {
+   "tree_id": "has_001",
+   "city": "hasselt",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-21T17:09:18+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 2026 measurements (5.14 m, 23.2 m) and planting around 1750 in fields and story; the old 350 replaced.",
+   "closed": "2026-12-08"
+  },
+  "p_fdf05702bb8b7818e0c98b4d|gda_010": {
+   "tree_id": "gda_010",
+   "city": "gdansk",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-19T09:50:16.592907+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Three stem girths from 2026; the biggest, 265 cm, now in girth_cm, all three in verify_notes.",
+   "closed": "2026-12-08"
+  },
+  "p_208e853a0292b8f518700a87|mel_001": {
+   "tree_id": "mel_001",
+   "city": "melbourne",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-19T09:47:52+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Ages of the garden in general; the tree's own age is on the page.",
+   "closed": "2026-12-08"
+  },
+  "p_45d9738f444b2810255da5d2|pwt_001": {
+   "tree_id": "pwt_001",
+   "city": "powelltown",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T23:33:48+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "84 m is not supported by any record (67 to 76 m); the story already weighs the heights.",
+   "closed": "2026-12-08"
+  },
+  "p_43296b4149990a775a24a4a6|rlg_001": {
+   "tree_id": "rlg_001",
+   "city": "reelig-glen",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T18:36:58+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_43296b4149990a775a24a4a6|lgc_001": {
+   "tree_id": "lgc_001",
+   "city": "logan-canyon",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T18:31:05+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Oldest in Utah is the common claim; the page carries the cored age of about 1,500.",
+   "closed": "2026-12-08"
+  },
+  "p_43296b4149990a775a24a4a6|slc_005": {
+   "tree_id": "slc_005",
+   "city": "salt-lake-city",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T18:29:02+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_43296b4149990a775a24a4a6|slc_002": {
+   "tree_id": "slc_002",
+   "city": "salt-lake-city",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T18:27:49+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_43296b4149990a775a24a4a6|slc_003": {
+   "tree_id": "slc_003",
+   "city": "salt-lake-city",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T18:26:39+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_15642ad760ce3bac3f536318|cus_001": {
+   "tree_id": "cus_001",
+   "city": "cusop",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-18T08:52:01+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_e0b30a55cd62a31cebd6dc2f|osl_005": {
+   "tree_id": "osl_005",
+   "city": "oslo",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-17T20:07:03.305431+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_689c4e2ff0c620317107e194|blm_001": {
+   "tree_id": "blm_001",
+   "city": "balmerino",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-17T11:17:36.330061+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_64aded5e0bdd8d60b3e78790|fer_006": {
+   "tree_id": "fer_006",
+   "city": "ferrara",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-17T11:17:35.914395+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 480 cm circumference now in girth_cm.",
+   "closed": "2026-12-08"
+  },
+  "p_64aded5e0bdd8d60b3e78790|bol_014": {
+   "tree_id": "bol_014",
+   "city": "bologna",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-17T11:17:35.729853+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their 300 cm circumference now in girth_cm.",
+   "closed": "2026-12-08"
+  },
+  "p_64aded5e0bdd8d60b3e78790|pgr_001": {
+   "tree_id": "pgr_001",
+   "city": "poggio-renatico",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-16T16:29:35.84+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_050a7df1343144bf3f82d0f0|ntm_001": {
+   "tree_id": "ntm_001",
+   "city": "nottingham",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-16T13:17:47.305254+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_4cefec9f5644f57abdf55de5|cdl_003": {
+   "tree_id": "cdl_003",
+   "city": "kastela",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-16T13:17:46.818236+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_2488e74029ba86d35cd03b06|akr_001": {
+   "tree_id": "akr_001",
+   "city": "akaroa",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-16T13:17:46.484694+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page; nothing new to add.",
+   "closed": "2026-12-08"
+  },
+  "p_e3c1300149c1256c54642733|sal_001": {
+   "tree_id": "sal_001",
+   "city": "santalfio",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-11-15T10:47:27+00:00",
+   "flagged": "2026-12-08T14:15:23",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "The 4,000-year legend; the page carries the CREA study's age.",
+   "closed": "2026-12-08"
   }
  }
 }

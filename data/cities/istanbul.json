@@ -30,7 +30,7 @@
       "id": "ist_001",
       "name": "The Oldest Plane of Bahçeköy",
       "species": "Oriental Plane (Platanus orientalis)",
-      "age_estimate": "1,300-1,400 years",
+      "age_estimate": "1,300-1,400 years by the foresters' estimate; 300 to 400 years by a visitor's estimate",
       "age_min": 1300,
       "age_max": 1400,
       "location": {
@@ -80,7 +80,8 @@
           "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The same hollow plane in fresh spring leaf: the arched, see-through trunk with its charred black side beside a wet forest track, 15 m from our pin. The September lead is the clearer frame, so this goes in the gallery. Species seen: plane: palmate maple-like leaves, smooth mottled grey bark on the stems. Fits the description: an immense hollow trunk opened into arches you can see through, one side charred, young stems rising from the shell.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "season_seen": "green"
         }
-      ]
+      ],
+      "verify_notes": "2026-12-08 note check (given): a visitor's note guesses it was planted with the neighbouring planes, 300 to 400 years ago, and notes the area is officially closed to visitors but unfenced."
     },
     {
       "id": "ist_002",

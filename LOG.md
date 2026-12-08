@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: facts in readers' notes reach the trees
+
+Hidde asked how notes are used: 151 notes from 99 people on 147 trees since 10-30, about 30 a week now, median 20 words; four trees carry notes from two people. Doubting notes were already investigated (19 checks, all closed), but a fact given without doubt stayed only in the note. `note_checks.py` now flags those too (kind `given`: a measurement, planting year, tag, champion title; BRIEF_READER_JUDGE.md says how they are used), with tests. First scan: 39 notes, 11 trees changed (girths for phl_007, cop_052, fer_006, bol_014, gda_010; heights for mdr_013, pag_001; the 1939 tag on bos_017; readers' ages beside ours on wmg_001 and ist_001; has_001's 2026 measurements in fields and story), 28 already on the page. Hidde also wants an answer from us under a note and readers who reply to and like notes (reverses the 2026-10-24 "no replies, no likes"); mockup first, not built.
+
 ## 2026-12-08 session: the phones get the useful half of the web's new tests
 
 - **The sign-in form is typed on both phones**: Continue with email, an address, Send, and the check-your-email step must come (ios SignInFormWalk.swift, android SignInFormWalk.kt). No mail goes out: on iPhone a DEBUG-only launch argument `-stub=/auth/v1/otp` answers that one request and lets everything else through (Faults.swift); on Android `Supa.testAnswer`, set only by the test. Both green locally, both in CI by default.
