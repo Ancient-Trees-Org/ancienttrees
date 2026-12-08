@@ -43,6 +43,10 @@
     <string name="privacy_public">Pubblico</string>
     <string name="privacy_only_me">Solo io</string>
     <string name="settings_help">Aiuto</string>
+    <string name="settings_email">Email</string>
+    <string name="mail_weekly">Mail settimanale sugli alberi</string>
+    <string name="mail_product">Novità del prodotto</string>
+    <string name="mail_box">Ricevi la nostra mail settimanale sugli alberi e le novità del prodotto</string>
     <string name="settings_feedback">Invia un feedback</string>
     <string name="settings_rate">Valuta l\'app</string>
     <string name="settings_rate_sub">Una buona valutazione aiuta altri a trovare Ancient Trees.</string>

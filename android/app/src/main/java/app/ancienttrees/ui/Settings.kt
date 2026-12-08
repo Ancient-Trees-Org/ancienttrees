@@ -39,11 +39,15 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
@@ -307,6 +311,29 @@ private fun SettingsInner(host: SettingsHost, onBack: () -> Unit, askSignOut: Bo
                 }
             }
 
+            // EMAIL, two switches (Profile.swift emailCard; Hidde, 2026-12-08, "Ja,
+            // bouw het"; komoot's one switch per kind of mail). Signed in, and only once
+            // the server answered (account/MailConsent.kt).
+            val mailWeekly = app.ancienttrees.account.MailConsent.weekly
+            val mailProduct = app.ancienttrees.account.MailConsent.product
+            LaunchedEffect(host.signedIn) {
+                if (host.signedIn && "-mailbox" in host.args && "-signed-in" in host.args) app.ancienttrees.account.MailConsent.drawForTest()
+                else if (host.signedIn) app.ancienttrees.account.MailConsent.load(host.account)
+            }
+            if (host.signedIn && mailWeekly != null && mailProduct != null) {
+                val weeklyWords = stringResource(R.string.mail_weekly)
+                val productWords = stringResource(R.string.mail_product)
+                Group(stringResource(R.string.settings_email)) {
+                    SwitchRow(Sym.Mail, weeklyWords, mailWeekly, "profile-mail-weekly") { on ->
+                        scope.launch { app.ancienttrees.account.MailConsent.set(host.account, weekly = on, where = "android-settings", words = weeklyWords) }
+                    }
+                    RowDivider(48.dp)
+                    SwitchRow(Sym.Campaign, productWords, mailProduct, "profile-mail-product") { on ->
+                        scope.launch { app.ancienttrees.account.MailConsent.set(host.account, product = on, where = "android-settings", words = productWords) }
+                    }
+                }
+            }
+
             // HELP: feedback and a rating.
             Group(stringResource(R.string.settings_help)) {
                 // THE PLUS QUESTION (Profile.swift helpCard; Hidde, 2026-11-04): a
@@ -465,6 +492,26 @@ private fun Group(title: String, content: @Composable ColumnScope.() -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Eyebrow(title)
         Column(Modifier.fillMaxWidth().brandCard(), content = content)
+    }
+}
+
+/** A settings row with a switch, 48 high (PrivacySettings' Public profile row). */
+@Composable
+private fun SwitchRow(icon: ImageVector, title: String, on: Boolean, tag: String, change: (Boolean) -> Unit) {
+    val brand = Brand.colors
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+            .toggleable(value = on, role = Role.Switch, onValueChange = change)
+            .padding(horizontal = 16.dp).testTag(tag),
+    ) {
+        Icon(icon, null, tint = brand.moss, modifier = Modifier.size(SETTINGS_GLYPH))
+        Text(title, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
+        Switch(
+            checked = on, onCheckedChange = null,
+            colors = SwitchDefaults.colors(checkedTrackColor = brand.moss, checkedThumbColor = Color.White),
+        )
     }
 }
 

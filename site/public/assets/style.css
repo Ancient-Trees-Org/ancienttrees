@@ -2559,6 +2559,10 @@ footer { border-top: 1px solid var(--cream-dark); }
    address and the change are links in the weight and colour of
    .signin-applink, the quiet text action this sheet already has. */
 .signin-suggest[hidden] { display: none; }
+/* The mail box under the send button (2026-12-08): AllTrails' unticked box, our moss. */
+.signin-mail[hidden] { display: none; }
+.signin-mail { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--ink); text-align: left; cursor: pointer; }
+.signin-mail input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--moss); }
 .signin-suggest { margin: 0 !important; font-size: 13px; color: var(--ink-mid); text-align: center; }
 .signin-suggest-pick, .signin-change { font: inherit; font-size: 13px; font-weight: 700; color: var(--ink-mid);
   background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }

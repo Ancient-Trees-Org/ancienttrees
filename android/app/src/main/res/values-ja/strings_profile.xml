@@ -43,6 +43,10 @@
     <string name="privacy_public">公開</string>
     <string name="privacy_only_me">自分のみ</string>
     <string name="settings_help">ヘルプ</string>
+    <string name="settings_email">メール</string>
+    <string name="mail_weekly">毎週の木のメール</string>
+    <string name="mail_product">製品のお知らせ</string>
+    <string name="mail_box">毎週の木のメールと製品のお知らせを受け取る</string>
     <string name="settings_feedback">フィードバックを送る</string>
     <string name="settings_rate">アプリを評価</string>
     <string name="settings_rate_sub">高評価はほかの人がAncient Treesを見つける助けになります。</string>

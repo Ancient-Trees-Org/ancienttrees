@@ -20,6 +20,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -221,6 +223,11 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
     // the first Send with a suggestion holds once, the second goes out as typed.
     var heldFor by remember { mutableStateOf<String?>(null) }
     var fieldFocused by remember { mutableStateOf(false) }
+    // The mail box under the send button (MailConsent.kt), unticked; shown once an
+    // address is typed and only while the server keeps it (AppSwitches.mailConsent).
+    var mailYes by remember { mutableStateOf(false) }
+    val mailWords = stringResource(R.string.mail_box)
+    val mailShown = AppSwitches.mailConsent && address.isNotBlank()
     val working = account.state is SignIn.Working
     val focus = remember { FocusRequester() }
     val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
@@ -272,7 +279,11 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
                         heldFor = address.trim()
                     } else {
                         Measure.signInAsk?.put("method", "email")
-                        scope.launch { account.sendLink(address) }
+                        // A tick goes two ways (MailConsent.kt): in the request, for a new
+                        // account, and held in memory for one that already exists.
+                        val mail = if (mailShown && mailYes) app.ancienttrees.account.MailConsent.signupData(mailWords) else null
+                        app.ancienttrees.account.MailConsent.pending = if (mail != null) "android-signup" to mailWords else null
+                        scope.launch { account.sendLink(address, mail) }
                     }
                     Unit
                 }
@@ -323,6 +334,21 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
                 ) {
                     if (working) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
                     else Text(stringResource(R.string.signin_send), color = brand.onMoss, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+                }
+                // WEEKLY TREE MAIL AND PRODUCT UPDATES (SignIn.swift; Hidde, 2026-12-08):
+                // unticked, under the send button, above the terms, where AllTrails puts it.
+                if (mailShown) {
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        verticalAlignment = Alignment.Top,
+                        modifier = Modifier.fillMaxWidth()
+                            .toggleable(value = mailYes, role = Role.Checkbox) { mailYes = it }
+                            .padding(horizontal = 6.dp, vertical = 2.dp).testTag("signin-mail"),
+                    ) {
+                        Icon(if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
+                            tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.size(22.dp))
+                        Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                    }
                 }
             }
             if (!emailOpen) {

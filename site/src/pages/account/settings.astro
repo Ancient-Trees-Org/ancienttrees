@@ -101,6 +101,19 @@ const crumbItems: [string, string | null][] = [
       </button>
     </div>
 
+    {/* EMAIL, two switches (Hidde, 2026-12-08, "Ja, bouw het"; komoot's
+        Settings > Notifications: one switch per kind of mail). Both start off;
+        the box at sign-up turns both on. Stored on the account with the date,
+        the place and these words (supabase/mail-consent.sql), so the phone and
+        the laptop agree. Hidden until that table answers. */}
+    <div id="st-mail" hidden>
+      <p class="acct-group">Email</p>
+      <div class="acct-rows">
+        <button type="button" class="set-row" id="mail-weekly" role="switch" aria-checked="false" data-topic="weekly"><Fragment set:html={icon("envelope-simple", "bold", "ic set-ic")} /><span class="set-label">Weekly tree mail</span><span class="set-switch" aria-hidden="true"></span></button>
+        <button type="button" class="set-row" id="mail-product" role="switch" aria-checked="false" data-topic="product"><Fragment set:html={icon("megaphone", "bold", "ic set-ic")} /><span class="set-label">Product updates</span><span class="set-switch" aria-hidden="true"></span></button>
+      </div>
+    </div>
+
     <p class="acct-group">Help</p>
     <div class="acct-rows">
       {/* The Plus question, first in Help as in the app's Settings (Hidde,
@@ -258,6 +271,7 @@ const crumbItems: [string, string | null][] = [
         .then(function(r) { return r.ok ? r.json() : null; })
         .then(function(rows) { if (rows) privacy(rows[0] || null); })
         .catch(function() {});
+      mailRows(s.access_token);
     }).catch(function() {});
 
   // The switch reads "Public profile", so ON is public (Hidde, 2026-10-19:
@@ -294,6 +308,36 @@ const crumbItems: [string, string | null][] = [
     isPublic = Boolean(row && row.public);
     hasName = Boolean(row && row.display_name);
     paintPrivacy();
+  }
+  // EMAIL: the two switches, read from and written to the account
+  // (supabase/mail-consent.sql). No table yet, no group.
+  function mailRows(token) {
+    fetch(SB + "/rest/v1/mail_consent?select=weekly,product&user_id=eq." + encodeURIComponent(myId),
+          { headers: { "apikey": KEY, "Authorization": "Bearer " + token } })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(rows) {
+        if (!rows) return;
+        var cur = rows[0] || { weekly: false, product: false };
+        document.getElementById("st-mail").hidden = false;
+        ["weekly", "product"].forEach(function(topic) {
+          var row = document.getElementById("mail-" + topic);
+          row.setAttribute("aria-checked", cur[topic] ? "true" : "false");
+          row.addEventListener("click", function() {
+            var c = session();
+            if (!c) return;
+            var want = row.getAttribute("aria-checked") !== "true";
+            row.setAttribute("aria-checked", want ? "true" : "false");
+            var body = { p_where: "web-settings", p_words: row.querySelector(".set-label").textContent };
+            body["p_" + topic] = want;
+            fetch(SB + "/rest/v1/rpc/set_mail_consent", {
+              method: "POST",
+              headers: { "apikey": KEY, "Authorization": "Bearer " + c.access_token, "Content-Type": "application/json" },
+              body: JSON.stringify(body)
+            }).then(function(r) { if (!r.ok) throw 0; })
+              .catch(function() { row.setAttribute("aria-checked", want ? "false" : "true"); });
+          });
+        });
+      }).catch(function() {});
   }
   function step(name) {
     document.querySelectorAll("#priv-sheet .priv-step").forEach(function(d) {

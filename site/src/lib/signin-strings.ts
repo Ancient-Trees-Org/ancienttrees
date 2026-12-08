@@ -97,6 +97,11 @@ export interface SignInStrings {
    *  mail (2026-11-18, the send-email hook); the "Did you mean" line stays
    *  under it when there is a corrected address. */
   noMail: string;
+  /** The unticked box under the send button (Hidde, 2026-12-08, "Ja, bouw
+   *  het"; AllTrails' place for it, drafts/design-2026-12-08-mail-consent/).
+   *  Ticked, it turns on both the weekly tree mail and product updates; these
+   *  exact words are stored with the yes (supabase/mail-consent.sql). */
+  mailBox: string;
   /** On the check-your-inbox step: back to the field to fix the address. */
   change: string;
   /** Labels a screen reader gets, which were English on every page until
@@ -141,6 +146,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Not there? Look in your spam folder.",
     suggest: "Did you mean %s?",
     noMail: "That address can't receive mail.",
+    mailBox: "Get our weekly tree mail and product updates",
     change: "Use a different address",
     close: "Close",
     emailLabel: "Email address",
@@ -179,6 +185,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "¿No lo ves? Mira en la carpeta de spam.",
     suggest: "¿Querías decir %s?",
     noMail: "Esa dirección no puede recibir correo.",
+    mailBox: "Recibir nuestro correo semanal de árboles y las novedades del producto",
     change: "Usar otra dirección",
     close: "Cerrar",
     emailLabel: "Dirección de email",
@@ -214,6 +221,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Non lo trovi? Guarda nella cartella spam.",
     suggest: "Intendevi %s?",
     noMail: "Questo indirizzo non può ricevere posta.",
+    mailBox: "Ricevi la nostra mail settimanale sugli alberi e le novità del prodotto",
     change: "Usa un altro indirizzo",
     close: "Chiudi",
     emailLabel: "Indirizzo email",
@@ -249,6 +257,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Niet gevonden? Kijk in je spammap.",
     suggest: "Bedoel je %s?",
     noMail: "Dit adres kan geen mail ontvangen.",
+    mailBox: "Ontvang onze wekelijkse boommail en productupdates",
     change: "Ander adres gebruiken",
     close: "Sluiten",
     emailLabel: "E-mailadres",
@@ -284,6 +293,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Nicht da? Schau in deinen Spam-Ordner.",
     suggest: "Meintest du %s?",
     noMail: "Diese Adresse kann keine Mails empfangen.",
+    mailBox: "Unsere wöchentliche Baum-Mail und Produktneuigkeiten erhalten",
     change: "Andere Adresse verwenden",
     close: "Schließen",
     emailLabel: "E-Mail-Adresse",
@@ -319,6 +329,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Não o encontras? Vê na pasta de spam.",
     suggest: "Querias dizer %s?",
     noMail: "Este endereço não pode receber e-mails.",
+    mailBox: "Receber o nosso e-mail semanal de árvores e as novidades do produto",
     change: "Usar outro endereço",
     close: "Fechar",
     emailLabel: "Endereço de email",
@@ -354,6 +365,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "Introuvable ? Regardez dans vos spams.",
     suggest: "Vouliez-vous dire %s ?",
     noMail: "Cette adresse ne peut pas recevoir d'e-mails.",
+    mailBox: "Recevoir notre e-mail hebdomadaire sur les arbres et les nouveautés",
     change: "Utiliser une autre adresse",
     close: "Fermer",
     emailLabel: "Adresse email",
@@ -389,6 +401,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     spam: "届いていなければ、迷惑メールフォルダを確認する。",
     suggest: "もしかして %s?",
     noMail: "このアドレスはメールを受け取れません。",
+    mailBox: "毎週の木のメールと製品のお知らせを受け取る",
     change: "別のアドレスを使う",
     close: "閉じる",
     emailLabel: "メールアドレス",

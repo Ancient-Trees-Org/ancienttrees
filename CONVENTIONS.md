@@ -4632,3 +4632,9 @@ Hidde asked whether AllTrails is smarter with a sign-in screen, after PostHog sh
 So the convention in our corner is a sign-in screen before anything, in the app only. Design: drafts/design-2026-12-08-first-launch/index.html.
 
 **Built 2026-12-08, iOS and Android** (Hidde chose option B of the design page: "optie B rustig voor nu"): komoot's and AllTrails' quiet screen, the app icon and "Trees worth the walk, wherever you are." in the middle, the sign-in buttons and terms at the foot, after the 2.4 s cover. Screens/SignInWall.swift, ui/SignInWall.kt; off without a release with `"signin_wall": false` in data/app-switches.json.
+
+## Asking for mail at sign-up, and turning it off later (2026-12-08, looked up for the mail consent)
+
+- **At sign-up, one unticked box** under the email step, above the terms (AllTrails' sign-up form: an unticked "send me news and offers" box under the address). Under GDPR art. 7 and the Dutch Telecommunicatiewet 11.7 a ticked box is no consent, so it starts empty and saying no costs nothing: the account is made either way.
+- **Later, one switch per kind of mail** in Settings (komoot's Settings > Notifications > Email: one switch per mail, no sublines). Ours: "Weekly tree mail" and "Product updates" under an "Email" group between Preferences and Help.
+- Proof of the yes: date, where (`ios-signup`, `web-settings`, ...) and the exact words shown, on the account (supabase/mail-consent.sql), never on the device. The box only counts once the address is confirmed, so somebody typing another person's address gives no yes.

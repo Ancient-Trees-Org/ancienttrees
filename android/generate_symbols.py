@@ -189,6 +189,11 @@ GLYPHS = {
     "SettingsFillMedium": ("settings", True, 500, False),
     "PersonAddMedium": ("person_add", False, 500, False),
     "AddLink": ("add_link", False, 400, False),  # link.badge.plus (SharedTreeView's missing link)
+    # The mail consent (2026-12-08, Profile.swift emailCard, SignIn.swift's box).
+    "Mail": ("mail", False, 400, False),  # envelope
+    "Campaign": ("campaign", False, 400, True),  # megaphone
+    "CheckBox": ("check_box", True, 400, False),  # checkmark.square.fill
+    "CheckBoxBlank": ("check_box_outline_blank", False, 400, False),  # square
 }
 
 # SheetIconTile draws its symbol at 24 semibold (BrandSheet.swift): every glyph a

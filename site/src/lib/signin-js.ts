@@ -179,8 +179,48 @@ export const SIGNIN_JS = `
     } catch (e) {}
   }
 
+  // THE MAIL BOX (Hidde, 2026-12-08, "Ja, bouw het"; supabase/mail-consent.sql).
+  // Shown once the email field holds something, so nobody takes it for part of
+  // Google or Apple. A tick travels two ways, because it is made before there is
+  // an account: in the sign-in request's data, which Supabase keeps on a NEW
+  // account and the database trigger records; and in the pending intent this
+  // page already keeps for the half hour a link is valid, so an EXISTING
+  // account records it on landing (landed() below). Nothing new on the device.
+  ['signin', 'acct'].forEach(function(p) {
+    var f = document.getElementById(p + '-email');
+    var row = document.getElementById(p + '-mailrow');
+    if (!f || !row) return;
+    function paint() { row.hidden = !f.value.trim(); }
+    f.addEventListener('input', paint);
+    paint();
+  });
+  window.atMailBox = function(p) {
+    var box = document.getElementById(p + '-mail');
+    if (!box || !box.checked) return null;
+    var words = box.parentNode.textContent.trim();
+    try {
+      var want = JSON.parse(localStorage.getItem('ancienttrees_pending') || 'null') || {};
+      if (!want.at) want.at = Date.now();
+      want.mail = { where: box.getAttribute('data-where') || 'web-signup', words: words };
+      localStorage.setItem('ancienttrees_pending', JSON.stringify(want));
+    } catch (e) {}
+    return { mail_yes: box.getAttribute('data-where') || 'web-signup', mail_words: words };
+  };
+  function recordMailYes(m) {
+    try {
+      var s = JSON.parse(localStorage.getItem('ancienttrees_session') || 'null');
+      if (!s || !s.access_token) return;
+      fetch(SB + '/rest/v1/rpc/set_mail_consent', {
+        method: 'POST',
+        headers: { 'apikey': SBK, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ p_weekly: true, p_product: true, p_where: String(m.where || 'web-signup'), p_words: String(m.words || '') })
+      }).catch(function() {});
+    } catch (e) {}
+  }
+
   function landed() {
     var want = window.atJustSignedIn;
+    if (want && want.mail) recordMailYes(want.mail);
     // The END of the funnel, which had no event: signin-open and
     // signin-link-sent said who was asked and who typed an address, and nothing
     // said who arrived back signed in.
@@ -704,10 +744,13 @@ export const SIGNIN_JS = `
     var email = document.getElementById('signin-email').value.trim();
     if (!email) return;
     if (holdForSuggestion()) return;
+    var otp = { email: email, create_user: true };
+    var mail = window.atMailBox('signin');
+    if (mail) otp.data = mail;
     fetch(SB + '/auth/v1/otp?redirect_to=' + encodeURIComponent(location.origin + location.pathname), {
       method: 'POST',
       headers: { 'apikey': SBK, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email, create_user: true })
+      body: JSON.stringify(otp)
     }).then(function(r) {
       // The send-email hook refuses an address whose domain cannot receive
       // mail ("undeliverable:<corrected address or nothing>", 2026-11-18): say

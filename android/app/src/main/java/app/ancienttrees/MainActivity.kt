@@ -546,10 +546,13 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         if (!signedIn) {
             saves.forget()
             myTrees.forget()
+            app.ancienttrees.account.MailConsent.forget()
             if (!launch.signedIn) profiles.forgetLocally()
             return@LaunchedEffect
         }
         scope.launch {
+            // A tick in the mail box by an account that already existed (MailConsent.kt).
+            app.ancienttrees.account.MailConsent.recordPending(account)
             val t = account.fresh()?.accessToken
             profiles.load(account.session?.userId, t)
             moderation.load(account.session?.userId, t)

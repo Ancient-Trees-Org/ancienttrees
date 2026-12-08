@@ -125,7 +125,8 @@ class Account(context: Context) {
 
     // MARK: the emailed link
 
-    suspend fun sendLink(address: String) {
+    /** [mail]: the sign-up box's data when ticked (MailConsent.signupData), kept by Supabase on an account it creates. */
+    suspend fun sendLink(address: String, mail: JSONObject? = null) {
         val clean = address.trim()
         if (!clean.contains("@") || clean.length <= 3) {
             problem = Problem.NOT_AN_EMAIL
@@ -134,7 +135,8 @@ class Account(context: Context) {
         state = SignIn.Working
         problem = null
         val back = URLEncoder.encode(Supa.CALLBACK, "UTF-8")
-        val body = JSONObject().put("email", clean).put("create_user", true).toString()
+        val body = JSONObject().put("email", clean).put("create_user", true)
+            .apply { if (mail != null) put("data", mail) }.toString()
         val r = Supa.send("/auth/v1/otp?redirect_to=$back", body = body)
         if (r.ok) {
             state = SignIn.LinkSent(clean)

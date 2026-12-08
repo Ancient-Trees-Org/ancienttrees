@@ -313,6 +313,9 @@ object AppSwitches {
     /** signin_wall: the first start asks for an account (ui/SignInWall.kt, AppSwitches.swift). */
     var signInWall by mutableStateOf(true)
         private set
+    /** mail_consent: the mail box on the email step (account/MailConsent.kt); the one switch that starts OFF. */
+    var mailConsent by mutableStateOf(false)
+        private set
     private var answered by mutableStateOf<Boolean?>(null)
 
     private fun prefs(c: Context) = c.applicationContext.getSharedPreferences("device", Context.MODE_PRIVATE)
@@ -329,6 +332,7 @@ object AppSwitches {
 
     /** -plusoff draws the app as a switched-off feed would. */
     suspend fun refresh(args: List<String>) {
+        if ("-mailbox" in args) mailConsent = true
         if ("-plusoff" in args) {
             plusAsk = false
             return
@@ -348,6 +352,7 @@ object AppSwitches {
         plusAsk = s.optBoolean("plus_ask", true)
         reviewQuestion = s.optBoolean("android_review_question", true)
         signInWall = s.optBoolean("signin_wall", true)
+        mailConsent = "-mailbox" in args || s.optBoolean("mail_consent", false)
     }
 }
 

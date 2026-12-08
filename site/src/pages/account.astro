@@ -310,11 +310,18 @@ const canonical = `${BASE_URL}/account`;
   // with "Use a different address" beside it. It is their own address, on
   // their own screen, typed a second ago.
   function mask(e) { return e; }
+  // The mail box under the field (signin-js atMailBox), ticked or not.
+  function otpBody(email) {
+    var b = { email: email, create_user: true };
+    var m = window.atMailBox ? window.atMailBox("acct") : null;
+    if (m) b.data = m;
+    return b;
+  }
   function sendLink(email, done) {
     fetch(SB + "/auth/v1/otp?redirect_to=" + encodeURIComponent(location.origin + location.pathname), {
       method: "POST",
       headers: { "apikey": KEY, "Content-Type": "application/json" },
-      body: JSON.stringify({ email: email, create_user: true })
+      body: JSON.stringify(otpBody(email))
     }).then(function(r) {
       // Refused by the send-email hook: the domain cannot receive mail
       // (2026-11-18). done() gets "nomail" instead of false.

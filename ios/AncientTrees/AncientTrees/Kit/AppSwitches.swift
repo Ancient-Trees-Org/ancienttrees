@@ -30,6 +30,12 @@ public final class AppSwitches {
     public private(set) var signInWall = AppSwitches.wallForced || !ProcessInfo.processInfo.arguments.contains("-no-wall")
     private static var wallForced: Bool { ProcessInfo.processInfo.arguments.contains("-wall") }
 
+    /// THE MAIL BOX on the email sign-up step (Hidde, 2026-12-08, "Ja, bouw
+    /// het"; MailConsent.swift). OFF until the feed says `"mail_consent": true`,
+    /// the one switch that starts off: the box must never take a yes before the
+    /// table that keeps it exists (supabase/mail-consent.sql). -mailbox shows it.
+    public private(set) var mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox")
+
     /// This install answered the Plus question, so its rows go (Hidde,
     /// 2026-11-05: "ja dit mag je wel lokkaal opslaan"; data/cross-device.json
     /// plus.answered.v1). The one flag here that is the device's, not the
@@ -52,6 +58,7 @@ public final class AppSwitches {
               let j = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let s = j["switches"] as? [String: Any] else { return }
         plusAsk = (s["plus_ask"] as? Bool) ?? true
+        mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox") || ((s["mail_consent"] as? Bool) ?? false)
         if Self.wallForced {
             signInWall = true
         } else if !ProcessInfo.processInfo.arguments.contains("-no-wall") {

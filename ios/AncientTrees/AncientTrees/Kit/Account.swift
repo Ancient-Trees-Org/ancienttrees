@@ -271,6 +271,11 @@ public final class Account {
         state = .signedIn(email: s.email)
         problem = nil
         if let d = try? JSONEncoder().encode(s) { TokenStore.save(d) }
+        // A tick in the mail box on the email step (MailConsent.swift), for an
+        // account that already existed; a new one recorded it at creation.
+        if MailConsent.shared.pending != nil {
+            Task { await MailConsent.shared.recordPending(self) }
+        }
     }
 
     /// A token that will still be accepted, or nil.
@@ -397,7 +402,9 @@ public final class Account {
 
     // MARK: - the email route
 
-    public func sendCode(to address: String) async {
+    /// `mail`: the sign-up box's data when ticked (MailConsent.signupData),
+    /// which Supabase keeps on an account it creates.
+    public func sendCode(to address: String, mail: [String: String]? = nil) async {
         let clean = address.trimmingCharacters(in: .whitespacesAndNewlines)
         guard clean.contains("@"), clean.count > 3 else {
             problem = String(localized: "That does not look like an email address.")
@@ -429,8 +436,9 @@ public final class Account {
         let back = OAuth.callback
         let escaped = back.addingPercentEncoding(
             withAllowedCharacters: .alphanumerics) ?? back
-        let r = Supa.request("/auth/v1/otp?redirect_to=\(escaped)",
-                             body: ["email": clean, "create_user": true])
+        var otp: [String: Any] = ["email": clean, "create_user": true]
+        if let mail { otp["data"] = mail }
+        let r = Supa.request("/auth/v1/otp?redirect_to=\(escaped)", body: otp)
         guard let (_, resp) = try? await Net.data(for: r),
               let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             state = .signedOut

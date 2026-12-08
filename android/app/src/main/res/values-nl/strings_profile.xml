@@ -43,6 +43,10 @@
     <string name="privacy_public">Openbaar</string>
     <string name="privacy_only_me">Alleen ik</string>
     <string name="settings_help">Hulp</string>
+    <string name="settings_email">E-mail</string>
+    <string name="mail_weekly">Wekelijkse boommail</string>
+    <string name="mail_product">Productupdates</string>
+    <string name="mail_box">Ontvang onze wekelijkse boommail en productupdates</string>
     <string name="settings_feedback">Feedback sturen</string>
     <string name="settings_rate">Beoordeel de app</string>
     <string name="settings_rate_sub">Een goede beoordeling helpt anderen Ancient Trees te vinden.</string>

@@ -19,6 +19,9 @@
 // the submit and drives the sent/expired states off them.
 import { signInCopy } from "../lib/signin-strings";
 import { APPLE_SIGNIN, OPEN_APP_URL } from "../lib/site-config";
+import { switchOn } from "../lib/switches";
+// The mail box waits for supabase/mail-consent.sql (data/app-switches.json).
+const mailOn = switchOn("mail_consent");
 
 interface Props { lang?: string; prefix?: string }
 const { lang = "en", prefix = "signin" } = Astro.props as Props;
@@ -65,6 +68,10 @@ const Heading = p === "signin" ? "h3" : "h1";
         when the part after the @ is a letter or two off a known provider. */}
     <p class="signin-suggest" id={`${p}-suggest`} data-tpl={T.suggest} aria-live="polite" hidden></p>
     <button type="submit" class="oauth-btn oauth-quiet"><span>{T.send}</span></button>
+    {/* WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked, under
+        the send button and above the terms, as AllTrails places it. Shown once
+        an address is typed, so nobody reads it as part of Google or Apple. */}
+    {mailOn && (<label class="signin-mail" id={`${p}-mailrow`} hidden><input type="checkbox" id={`${p}-mail`} data-where="web-signup"><span>{T.mailBox}</span></label>)}
   </form>
   <a class="signin-applink" href="/app" data-ev="app-cta">{T.app}</a>
 </div>

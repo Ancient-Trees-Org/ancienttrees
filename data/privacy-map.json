@@ -59,7 +59,8 @@
     "vote-counts.sql": {"exempt": "public totals of votes per tree; names nobody"},
     "walks.sql": {"phrase": "walks you make"},
     "web-errors.sql": {"phrase": "When a script on this site fails"},
-    "wishes.sql": {"phrase": "the trees you want to visit"}
+    "wishes.sql": {"phrase": "the trees you want to visit"},
+    "mail-consent.sql": {"phrase": "Our weekly tree mail and product updates"}
   },
   "services": {
     "Supabase": "accounts and everything stored with them",

@@ -260,6 +260,8 @@ struct SignInSheet: View {
     }
 
     @State private var emailOpen = false
+    /// The mail box under the send button (MailConsent.swift), unticked.
+    @State private var mailYes = false
     /// The address a "Did you mean ...?" was shown for on a Send (Kit/
     /// EmailSuggest.swift). The first Send with a suggestion holds once so it
     /// is seen; a second Send for the same address goes out as typed.
@@ -281,8 +283,16 @@ struct SignInSheet: View {
             return
         }
         focus = nil
-        Task { await account.sendCode(to: address) }
+        // A tick goes two ways (MailConsent.swift): in the request, for a new
+        // account, and held in memory for one that already exists.
+        let mail = mailShown && mailYes ? MailConsent.signupData(words: MailConsent.boxWords) : nil
+        MailConsent.shared.pending = mail == nil ? nil : (where: "ios-signup", words: MailConsent.boxWords)
+        Task { await account.sendCode(to: address, mail: mail) }
     }
+
+    /// Once an address is typed, so nobody takes it for part of Apple or
+    /// Google; and only while the server keeps it (AppSwitches.mailConsent).
+    private var mailShown: Bool { AppSwitches.shared.mailConsent && !trimmedAddress.isEmpty }
 
     /// The third way in, closed until asked for.
     @ViewBuilder private var emailRoute: some View {
@@ -339,6 +349,29 @@ struct SignInSheet: View {
             }
             .buttonStyle(.plain)
             .disabled(account.state == .working || !address.contains("@"))
+
+            // WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked,
+            // under the send button and above the terms, where AllTrails puts
+            // it. iOS has no checkbox of its own; SF Symbols' square, our moss.
+            if mailShown {
+                Button { mailYes.toggle() } label: {
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Image(systemName: mailYes ? "checkmark.square.fill" : "square")
+                            .font(.system(size: 19))
+                            .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
+                        Text(MailConsent.boxWords)
+                            .font(.subheadline).foregroundStyle(Brand.ink)
+                            .multilineTextAlignment(.leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 0)
+                    }
+                    .padding(.horizontal, 6)
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(mailYes ? .isSelected : [])
+                .accessibilityIdentifier("signin-mail")
+            }
         }
     }
 

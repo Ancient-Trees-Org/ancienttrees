@@ -73,6 +73,8 @@ struct ProfileView: View {
     @State private var editingProfile = false
     /// Privacy settings, pushed from its row (-privacy opens it for the sweep).
     @State private var showingPrivacy = false
+    /// The Email group's two switches (Kit/MailConsent.swift).
+    private var mail: MailConsent { MailConsent.shared }
     /// Same debug scaffolding as -contribute and -feedback: the sweep cannot
     /// tap, so every screen needs an argument or it ships unlooked-at.
 
@@ -99,6 +101,7 @@ struct ProfileView: View {
                 // any app that HAS an upgrade; ours is a promise, and a promise
                 // belongs in a settings row.
                 settingsCard
+                emailCard
                 helpCard
                 aboutCard
                 accountCard
@@ -110,6 +113,9 @@ struct ProfileView: View {
             .padding(.horizontal, 16).padding(.top, 6)
         }
         .brandGround()
+        // The Email group asks the server each time Settings opens or the
+        // account changes; signed out it forgets what it held.
+        .task(id: account.isSignedIn) { await mail.load(account) }
         // A BAR, so there is a way back (Hidde, 2026-08-26: "als je op
         // instellingen drukt moet er een vorige button komen dat je weer terug
         // kan naar je me pagina"). This screen hid the navigation bar from the
@@ -384,6 +390,45 @@ struct ProfileView: View {
             }
             .brandCard()
         }
+    }
+
+    // MARK: - email
+
+    /// EMAIL, two switches (Hidde, 2026-12-08, "Ja, bouw het"; komoot's
+    /// Settings > Notifications, one switch per kind of mail). Both start off;
+    /// the box at sign-up turns both on (MailConsent.swift). Only signed in, and
+    /// only once the server answered, so a database without the table costs the
+    /// group and nothing else.
+    @ViewBuilder private var emailCard: some View {
+        if account.isSignedIn, let weekly = mail.weekly, let product = mail.product {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Email").font(.eyebrow).textCase(.uppercase)
+                    .foregroundStyle(Brand.inkSoft).tracking(0.8)
+                VStack(spacing: 0) {
+                    mailRow(String(localized: "Weekly tree mail"), "envelope", on: weekly, id: "profile-mail-weekly") { on in
+                        Task { await mail.set(weekly: on, where: "ios-settings", words: String(localized: "Weekly tree mail"), account: account) }
+                    }
+                    Divider().padding(.leading, 48)
+                    mailRow(String(localized: "Product updates"), "megaphone", on: product, id: "profile-mail-product") { on in
+                        Task { await mail.set(product: on, where: "ios-settings", words: String(localized: "Product updates"), account: account) }
+                    }
+                }
+                .brandCard()
+            }
+        }
+    }
+
+    private func mailRow(_ title: String, _ symbol: String, on: Bool, id: String,
+                         change: @escaping (Bool) -> Void) -> some View {
+        Toggle(isOn: Binding(get: { on }, set: change)) {
+            HStack(spacing: 12) {
+                Image(systemName: symbol).frame(width: 20).foregroundStyle(Brand.moss)
+                Text(title).font(.callout).foregroundStyle(Brand.ink)
+            }
+        }
+        .tint(Brand.moss)
+        .padding(.horizontal, 16).frame(height: 48)
+        .accessibilityIdentifier(id)
     }
 
     // MARK: - help
