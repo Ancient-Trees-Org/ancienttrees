@@ -1659,9 +1659,10 @@
    "file": "site/src/lib/search-form.ts",
    "summary": "Search found a country only by its English name: Suisse, Zwitserland, Schweiz found nothing, on the website and in both apps",
    "first_seen": "2026-12-08",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "qa.py check_every_search_finds_a_place_in_every_language"
+   "test": "qa.py check_every_search_finds_a_place_in_every_language",
+   "fixed_in": "529d055e0"
   }
  ]
 }
