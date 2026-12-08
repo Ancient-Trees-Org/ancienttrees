@@ -63,7 +63,7 @@
     <string name="sources_terms">Gebruiksvoorwaarden</string>
     <string name="delete_signed_in_as">Je bent ingelogd als</string>
     <string name="delete_keep">We bewaren je collectie onder dit adres. Log met hetzelfde adres in op ancienttrees.app en ze staat daar ook.</string>
-    <string name="delete_hold">We bewaren je e-mailadres, de naam, foto en het land dat je koos, en de bomen die je bewaarde, verzamelde en fotografeerde. Je kunt het allemaal op dit scherm verwijderen.</string>
+    <string name="delete_hold">We bewaren je e-mailadres, de naam, foto en het land dat je koos, de mails waar je om vroeg, en de bomen die je bewaarde, verzamelde en fotografeerde. Je kunt het allemaal op dit scherm verwijderen.</string>
     <string name="delete_other_address">Wil je een ander adres gebruiken, schrijf dan naar info@ancienttrees.app en we zetten je collectie over.</string>
     <string name="delete_type">Typ DELETE om te bevestigen</string>
     <string name="editor_title">Je profiel</string>

@@ -63,7 +63,7 @@
     <string name="sources_terms">Terms of use</string>
     <string name="delete_signed_in_as">You are signed in as</string>
     <string name="delete_keep">We keep your collection under this address. Sign in on ancienttrees.app with the same one and it is there too.</string>
-    <string name="delete_hold">We hold your email address, the name, picture and country you chose, and the trees you have saved, collected and photographed. You can delete all of it from this screen.</string>
+    <string name="delete_hold">We hold your email address, the name, picture and country you chose, the mails you asked for, and the trees you have saved, collected and photographed. You can delete all of it from this screen.</string>
     <string name="delete_other_address">To use a different address, write to info@ancienttrees.app and we will move your collection across.</string>
     <string name="delete_type">Type DELETE to confirm</string>
     <string name="editor_title">Your profile</string>

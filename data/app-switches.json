@@ -3,5 +3,5 @@
  "plus_ask": true,
  "android_review_question": true,
  "signin_wall": true,
- "mail_consent": false
+ "mail_consent": true
 }

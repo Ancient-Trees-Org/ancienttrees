@@ -63,7 +63,7 @@
     <string name="sources_terms">Conditions d\'utilisation</string>
     <string name="delete_signed_in_as">Vous êtes connecté en tant que</string>
     <string name="delete_keep">Nous gardons votre collection sous cette adresse. Connectez-vous sur ancienttrees.app avec la même et elle y est aussi.</string>
-    <string name="delete_hold">Nous conservons votre adresse e-mail, le nom, la photo et le pays que vous avez choisis, et les arbres que vous avez gardés, collectés et photographiés. Vous pouvez tout supprimer depuis cet écran.</string>
+    <string name="delete_hold">Nous conservons votre adresse e-mail, le nom, la photo et le pays que vous avez choisis, les e-mails que vous avez demandés, et les arbres que vous avez gardés, collectés et photographiés. Vous pouvez tout supprimer depuis cet écran.</string>
     <string name="delete_other_address">Pour utiliser une autre adresse, écrivez à info@ancienttrees.app et nous y transférerons votre collection.</string>
     <string name="delete_type">Tapez DELETE pour confirmer</string>
     <string name="editor_title">Votre profil</string>

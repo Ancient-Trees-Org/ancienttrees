@@ -25579,48 +25579,48 @@
         }
       }
     },
-    "We hold your email address, the name, picture and country you chose, and the trees you have saved, collected and photographed. You can delete all of it from this screen.": {
+    "We hold your email address, the name, picture and country you chose, the mails you asked for, and the trees you have saved, collected and photographed. You can delete all of it from this screen.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wir speichern deine E-Mail-Adresse, den Namen, das Bild und das Land, die du gewählt hast, und die Bäume, die du gespeichert, gesammelt und fotografiert hast. Du kannst alles auf diesem Bildschirm löschen."
+            "value": "Wir speichern deine E-Mail-Adresse, den Namen, das Bild und das Land, die du gewählt hast, die Mails, die du bestellt hast, und die Bäume, die du gespeichert, gesammelt und fotografiert hast. Du kannst alles auf diesem Bildschirm löschen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardamos tu correo, el nombre, la foto y el país que elegiste, y los árboles que guardaste, coleccionaste y fotografiaste. Puedes borrarlo todo desde esta pantalla."
+            "value": "Guardamos tu correo, el nombre, la foto y el país que elegiste, los correos que pediste, y los árboles que guardaste, coleccionaste y fotografiaste. Puedes borrarlo todo desde esta pantalla."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nous conservons votre adresse e-mail, le nom, la photo et le pays que vous avez choisis, et les arbres que vous avez gardés, collectés et photographiés. Vous pouvez tout supprimer depuis cet écran."
+            "value": "Nous conservons votre adresse e-mail, le nom, la photo et le pays que vous avez choisis, les e-mails que vous avez demandés, et les arbres que vous avez gardés, collectés et photographiés. Vous pouvez tout supprimer depuis cet écran."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conserviamo il tuo indirizzo email, il nome, la foto e il paese che hai scelto, e gli alberi che hai salvato, collezionato e fotografato. Puoi eliminare tutto da questa schermata."
+            "value": "Conserviamo il tuo indirizzo email, il nome, la foto e il paese che hai scelto, le email che hai chiesto, e gli alberi che hai salvato, collezionato e fotografato. Puoi eliminare tutto da questa schermata."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "メールアドレス、選んだ名前・写真・国、保存・コレクト・撮影した木を保管しています。この画面からすべて削除できます。"
+            "value": "メールアドレス、選んだ名前・写真・国、受け取りを選んだメール、保存・コレクト・撮影した木を保管しています。この画面からすべて削除できます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "We bewaren je e-mailadres, de naam, foto en het land dat je koos, en de bomen die je bewaarde, verzamelde en fotografeerde. Je kunt het allemaal op dit scherm verwijderen."
+            "value": "We bewaren je e-mailadres, de naam, foto en het land dat je koos, de mails waar je om vroeg, en de bomen die je bewaarde, verzamelde en fotografeerde. Je kunt het allemaal op dit scherm verwijderen."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardamos o teu email, o nome, a foto e o país que escolheste, e as árvores que guardaste, colecionaste e fotografaste. Podes apagar tudo neste ecrã."
+            "value": "Guardamos o teu email, o nome, a foto e o país que escolheste, os emails que pediste, e as árvores que guardaste, colecionaste e fotografaste. Podes apagar tudo neste ecrã."
           }
         }
       }

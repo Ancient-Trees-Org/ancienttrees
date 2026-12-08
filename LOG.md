@@ -16,9 +16,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-08 session: mail consent at sign-up and in Settings (web, iPhone, Android), off until the SQL is in
 
 - **What changed in the product**: the email sign-up step can carry one unticked box, "Get our weekly tree mail and product updates", and Settings an "Email" group with two switches, "Weekly tree mail" and "Product updates" (Hidde, 2026-12-08, "Ja, bouw het"; his yes for the new personal-data column under hard list 1). Ticking the box turns both on. The yes is kept on the account with date, place and the exact words (supabase/mail-consent.sql, tables `mail_consent` and `mail_consent_log`), counted only once the address is confirmed. Privacy page names it. All eight languages, web, iOS and Android.
-- **Not visible yet**: the switch `mail_consent` in data/app-switches.json stays false until the SQL is pasted; then flip it and the box and the Settings group appear everywhere. `-mailbox` shows it in the apps for tests.
+- **Live**: Hidde pasted the SQL the same afternoon; tables and `set_mail_consent` answer (it refuses anyone not signed in), and `mail_consent` is on. The delete sheet's "We hold ..." now names the mails you asked for, in every language on all three surfaces. `-mailbox` shows it in the apps for tests.
 - Checked: iOS build on the SE simulator and Android on the emulator, box unticked by default, appears after typing an address, ticks; Settings group renders. qa --source-only, privacycheck, crossdevice and the pre-push checks green. The website was not rendered locally (no Node); CI builds it.
-- FOR HIDDE: paste supabase/mail-consent.sql in the Supabase SQL editor.
+
 
 ## 2026-12-08 reader judge: a reader's photograph now leads the Tricase oak
 

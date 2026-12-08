@@ -63,7 +63,7 @@
     <string name="sources_terms">利用規約</string>
     <string name="delete_signed_in_as">ログイン中のアカウント</string>
     <string name="delete_keep">コレクションはこのアドレスで保存しています。同じアドレスで ancienttrees.app にログインすると、そこにもあります。</string>
-    <string name="delete_hold">メールアドレス、選んだ名前・写真・国、保存・コレクト・撮影した木を保管しています。この画面からすべて削除できます。</string>
+    <string name="delete_hold">メールアドレス、選んだ名前・写真・国、受け取りを選んだメール、保存・コレクト・撮影した木を保管しています。この画面からすべて削除できます。</string>
     <string name="delete_other_address">別のアドレスを使うには info@ancienttrees.app までご連絡ください。コレクションを移します。</string>
     <string name="delete_type">確認のため DELETE と入力してください</string>
     <string name="editor_title">プロフィール</string>
