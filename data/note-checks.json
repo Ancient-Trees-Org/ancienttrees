@@ -765,7 +765,10 @@
    ],
    "updated_at": "2026-12-08T14:24:06.858046+00:00",
    "flagged": "2026-12-08T14:38:04",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the age the note gives is the tree's age_estimate, by a reader's estimate, from the same reader who added it",
+   "closed": "2026-12-08"
   }
  }
 }

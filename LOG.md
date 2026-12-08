@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge: one note check closed, nothing else waiting
+
+- Nothing changed on the site. One note check closed: the Mudeford Wood Oak (mdf_001), a note flagged `given` for its age; that age is already on the page as the reader's estimate, from the same reader who added the tree (`holds`).
+- Nothing else was waiting: no copyright notice, photograph in the queue, report, reader's edit, feedback or tip. The 33 open leads in _sightings.json are our own account's photographs (`mine`), which never publish on their own.
+
 ## 2026-12-08 session: the app asks for an account at the first start (iPhone and Android)
 
 - **What changed in the product**: a phone with no account sees, after the 2.4 s cover, one screen: the app icon, "Trees worth the walk, wherever you are." and the sign-in buttons, with no way past (Hidde: "Bouw maar de harde paywall"; design option B, "rustig voor nu"). Sign-out returns to it. The location question now comes after signing in. The website stays open. One in ten installs signed in when it was optional (PostHog, installs since 2026-11-15); read the effect from signin_shown/signin_done with from=wall, against that baseline.
