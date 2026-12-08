@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the Feed on a computer, bigger photographs, no right column
+
+What changed for people: /feed is at most 1300 wide with three columns of photographs (about 390 each; two on a phone), where a laptop showed three of 211 beside the People you may know column. That column is gone on every width (Hidde: "Ja, 1300 zonder kolom", after AllTrails 1240 and Unsplash 1296 were measured on a 2560 screen). Signed in, People you may know is a row between the photographs: in the grid where the columns end closest between row three and six, with the last two photographs of each column cut by at most a fifth so they end on one line above it; one by one after the eighth post, as before. Signed out the page shows photographs only (the column's sign-in card went with it). Checked on a local copy of the live page with this script and stylesheet, signed in with stand-in people, at 375, 1280, 1440 and 1920: the columns ended within a pixel of each other and the phone has no sideways scroll. Files: site/src/lib/feed-page-js.ts, FeedPage.astro, the THE FEED block in style.css, CONVENTIONS.md "The Feed on the website".
+
 ## 2026-12-08 session: map card photographs load at their size
 
 - **Faster photographs on map cards and the home page**: tapping a pin loaded the 1600 pixel original (924 KB for the Totteridge Yew) into a 320 card, because the card kept the list's `sizes` and the only copy above 500 was the original, offered as "900w". The deploy now makes an 800 copy of every photograph we host (`vendor_photos.py --small`, q78, median 231 KB, never committed, ~320 MB more in the deploy), cards ask for 800, and the map card says it is 320 wide. The Totteridge Yew card: 924 KB to 177 KB. The home page shelves had the same leak (1 MB originals in 180 point tiles) and are fixed by the same copies.

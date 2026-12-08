@@ -10,9 +10,9 @@
 //     app's two glyphs (Material GridView / ViewAgenda) with a line under the
 //     one on screen (CONVENTIONS.md "A feed shown big or as a grid");
 //   - First find on a tree a reader added (the profile's chip and seal);
-//   - People you may know after the first rows, signed in only
-//     (rpc suggested_more, the app's SuggestedPeople), and beside the one by
-//     one list from 1100 wide, Instagram's right column;
+//   - People you may know as a row between the photographs, signed in only
+//     (rpc suggested_more, the app's SuggestedPeople), on every width: no
+//     right column (Hidde, 2026-12-08, "Ja, 1300 zonder kolom");
 //   - Following signed out asks with the general sign-in sheet, as the app's
 //     chip does (nudge.require(.general)), and the chip is on after it.
 //
@@ -49,7 +49,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   var rows = [], cursor = null, done = false, busy = false, failed = false;
   var token = null, me = null, follows = null, people = null, here = null;
   var chip = 'everyone', view = 'grid';
-  var page, list, rail, more, end, note, cols = [], ncols = 0, shown = [];
+  var page, list, more, end, note, cols = [], ncols = 0, shown = [];
   function esc(t) { return String(t == null ? '' : t)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function api(path, opt) {
@@ -168,40 +168,59 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       }).join('') + '</div>';
     return el;
   }
-  function railHtml() {
-    if (!token) {
-      return '<div class="fd-join"><h2>' + esc(S.joinH) + '</h2><button type="button" class="profile-follow-btn fd-join-btn">' + esc(S.signIn) + '</button></div>';
-    }
-    if (!people || !people.length) return '';
-    return '<div class="fd-rail-h"><h2>' + esc(S.peopleH) + '</h2>' + findLink() + '</div>' +
-      people.slice(0, 5).map(function (p) {
-        return '<div class="fd-row"><a class="fd-row-link" href="/profile?u=' + encodeURIComponent(p.user_id) + '">' + personFace(p, 'fd-rface') +
-          '<span class="fd-rtext"><b>' + esc(p.display_name) + '</b><span>' + esc(trees(p.trees)) + '</span></span></a>' +
-          followBtn(p, 'fd-follow-link') + '</div>';
-      }).join('');
-  }
 
   // ---- laying it out --------------------------------------------------------
-  function columns() {
-    var w = list.clientWidth;
-    return w >= 1100 ? 5 : w >= 860 ? 4 : w >= 560 ? 3 : 2;
+  // THREE COLUMNS AT MOST, the page at most 1300 wide (Hidde, 2026-12-08,
+  // "Ja, 1300 zonder kolom", after AllTrails' 1240 and Unsplash's 1296 were
+  // measured on a 2560 screen): big photographs, never a wall of small ones.
+  function columns() { return list.clientWidth >= 560 ? 3 : 2; }
+  // WHERE PEOPLE YOU MAY KNOW STANDS. No right column on any width (Hidde,
+  // 2026-12-08: the rail took a third of a laptop's photographs). The row
+  // goes where the app puts it (Feed.swift): one by one after the eighth post;
+  // in the grid never opening the page but where the columns end closest
+  // between row three and six, and the last two photographs of each column
+  // are cut a little (a fifth at most) so the columns end on one line above
+  // it (Hidde, 2026-12-08: a row under uneven columns looked unnatural).
+  function wantStrip() { return !!token && chip === 'everyone' && !!people && people.length > 0; }
+  var stripped = false, firstSet = [], seen = [];
+  function drop(el) {
+    var low = cols[0];
+    for (var k = 1; k < cols.length; k++) if (cols[k].offsetHeight < low.offsetHeight) low = cols[k];
+    low.appendChild(el);
   }
-  // WHERE PEOPLE YOU MAY KNOW STANDS (Hidde, 2026-12-04, choosing between a
-  // tile, a row and the rail: "this version was the best option"). From 1100
-  // wide the rail beside the list, in both views, as Instagram's desktop feed.
-  // Narrower there is no room, so the row goes where the app puts it
-  // (Feed.swift): one by one after the eighth post; in the grid never opening
-  // the page, after five to eight rows, where the columns end level (the app's
-  // FeedPosts.evenCut, measured here on the columns themselves).
-  function railHere() { return innerWidth >= 1100; }
-  function wantStrip() { return !!token && chip === 'everyone' && !railHere(); }
-  var stripped = false;
-  function gridCut(i) {
-    var lo = 5 * ncols, hi = 8 * ncols;
-    if (i < lo) return false;
-    if (i >= hi) return true;
+  function spread() {
     var h = cols.map(function (c) { return c.offsetHeight; });
-    return Math.max.apply(null, h) - Math.min.apply(null, h) < 48;
+    return Math.max.apply(null, h) - Math.min.apply(null, h);
+  }
+  function level() {
+    var b = cols.map(function (c) { return c.offsetHeight; });
+    var target = Math.round(b.reduce(function (a, v) { return a + v; }, 0) / b.length);
+    cols.forEach(function (c, i) {
+      var need = target - b[i], last = [].slice.call(c.children, -2).reverse();
+      last.forEach(function (t) {
+        var im = need && t.querySelector('.shelf-ph img');
+        if (!im) return;
+        var h = im.offsetHeight, d = Math.max(-h * 0.2, Math.min(h * 0.2, need));
+        im.style.aspectRatio = 'auto'; im.style.objectFit = 'cover'; im.style.height = (h + d) + 'px';
+        need -= d;
+      });
+    });
+  }
+  function cutAt(k) {
+    stripped = true;
+    var s = strip();
+    if (!s) return;
+    var rest = firstSet.slice(k);
+    rest.forEach(function (el) { el.remove(); });
+    level();
+    list.appendChild(s);
+    newCols();
+    rest.forEach(drop);
+  }
+  function bestCut() {
+    var b = seen[0];
+    seen.forEach(function (x) { if (x.s < b.s) b = x; });
+    return b.k;
   }
   function place(x, i) {
     if (view === 'one') {
@@ -209,15 +228,13 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       list.appendChild(post(x));
       return;
     }
-    if (!stripped && wantStrip() && gridCut(i)) {
-      // Under the columns so far, and a fresh set of columns under it.
-      stripped = true;
-      var s2 = strip();
-      if (s2) { list.appendChild(s2); newCols(); }
-    }
-    var low = cols[0];
-    for (var k = 1; k < cols.length; k++) if (cols[k].offsetHeight < low.offsetHeight) low = cols[k];
-    low.appendChild(tile(x));
+    var el = tile(x);
+    drop(el);
+    if (stripped || !wantStrip()) return;
+    firstSet.push(el);
+    var k = i + 1;
+    if (k >= 3 * ncols) seen.push({ k: k, s: spread() });
+    if (k >= 6 * ncols) cutAt(bestCut());
   }
   function newCols() {
     var g = document.createElement('div');
@@ -234,12 +251,10 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     page.classList.toggle('is-one', view === 'one');
     list.innerHTML = '';
     shown = [];
-    stripped = false;
+    stripped = false; firstSet = []; seen = [];
     ncols = columns();
     if (view === 'grid') newCols();
     rows.forEach(function (x) { if (passes(x)) { place(x, shown.length); shown.push(x); } });
-    page.classList.toggle('has-rail', railHere());
-    rail.innerHTML = railHere() ? railHtml() : '';
     status();
     paint();
   }
@@ -249,6 +264,8 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     paint();
   }
   function status() {
+    // The feed ended inside the range: the row goes at the best point seen.
+    if (done && view === 'grid' && !stripped && seen.length && wantStrip()) cutAt(bestCut());
     var empty = done && !shown.length;
     note.hidden = !empty;
     if (empty) {
@@ -363,23 +380,27 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     document.addEventListener('click', function (e) {
       var t = e.target.closest && e.target;
       if (!t) return;
-      if (t.closest('.fd-ask') || t.closest('.fd-join-btn')) { e.preventDefault(); askSignIn(); return; }
+      if (t.closest('.fd-ask')) { e.preventDefault(); askSignIn(); return; }
       var x = t.closest('.fd-x');
       if (x) { var card = x.closest('.fd-person'); if (card) card.remove(); return; }
       var f = t.closest('[data-follow]');
       if (f) { e.preventDefault(); follow(f); }
     });
-    var resized;
+    var resized, listW = list.clientWidth;
     addEventListener('resize', function () {
       clearTimeout(resized);
-      resized = setTimeout(function () { if ((view === 'grid' && columns() !== ncols) || railHere() !== page.classList.contains('has-rail')) render(); }, 150);
+      // The cut photographs carry heights in pixels, so a grid that changed
+      // width is laid out again.
+      resized = setTimeout(function () {
+        var w = list.clientWidth;
+        if (view === 'grid' && (columns() !== ncols || w !== listW)) { listW = w; render(); }
+      }, 150);
     });
   }
 
   function start() {
     page = document.getElementById('fd-page');
     list = document.getElementById('fd-list');
-    rail = document.getElementById('fd-rail');
     more = document.getElementById('fd-more');
     end = document.getElementById('fd-end');
     note = document.getElementById('fd-note');

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feed op brede schermen</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F7F4EE;--cream-dark:#E8E3D8;--ink:#26301E;--ink-mid:#5C6350;--moss:#4A6B2A;--moss-light:#EDF3E3;--gold:#D9A13F}
+*{box-sizing:border-box}
+body{margin:0;background:#E9E6DF;font-family:Gabarito,system-ui,sans-serif;color:var(--ink)}
+.doc{max-width:1500px;margin:0 auto;padding:32px 24px 80px}
+.doc h1{font-size:30px;margin:0 0 6px}.doc>p{color:var(--ink-mid);margin:0 0 20px;max-width:760px;line-height:1.5}
+.tabs{display:flex;gap:8px;margin:0 0 20px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:9px 16px;background:#fff;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--moss);color:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.pair{grid-template-columns:1fr}}
+.col h2{font-size:17px;margin:0 0 4px}.col p{font-size:14px;color:var(--ink-mid);margin:0 0 10px;line-height:1.45;min-height:3em}
+.viewport{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.12);position:relative}
+.screen{transform-origin:0 0;position:absolute;top:0;left:0;background:#fff;overflow:hidden}
+/* ---- the page, at real pixels ---- */
+.bar{height:56px;border-bottom:1px solid var(--cream-dark);background:rgba(247,244,238,.92);display:flex;align-items:center;padding:0 24px;gap:24px}
+.logo{font-weight:800;letter-spacing:.07em;font-size:16px}
+.search{flex:0 1 380px;height:40px;border-radius:999px;background:#fff;border:1px solid var(--cream-dark)}
+.nav{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:15px;align-items:center}
+.nav .on{background:var(--cream-dark);padding:8px 14px;border-radius:999px}
+.dl{background:var(--moss);color:#fff;padding:10px 18px;border-radius:999px}
+.page{margin:0 auto;padding:40px 40px 0}
+.page h3{font-size:40px;font-weight:800;margin:0 0 10px;line-height:1}
+.intro{color:var(--ink-mid);font-size:18px;margin:0 0 24px}
+.tools{display:flex;justify-content:space-between;align-items:flex-end;box-shadow:inset 0 -1px 0 var(--cream-dark);margin-bottom:24px}
+.chips{display:flex;gap:6px;margin-bottom:10px}
+.chip{border:1px solid var(--cream-dark);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.chip.on{background:var(--moss);color:#fff;border-color:var(--moss)}
+.lanes{display:flex}.lanes span{width:56px;height:48px;display:grid;place-items:center;color:#999}
+.lanes span.on{color:var(--ink);box-shadow:inset 0 -1.5px 0 var(--ink)}
+.lanes i{width:20px;height:20px;border:2px solid currentColor;border-radius:3px;display:block}
+.body{display:flex;gap:56px;align-items:flex-start}
+.grid{flex:1 1 auto;min-width:0;display:flex;gap:16px;align-items:flex-start}
+.gc{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:16px}
+.tile .ph{position:relative;border-radius:12px;overflow:hidden;background:#ddd;margin-bottom:6px}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.ff{position:absolute;left:6px;top:6px;background:var(--moss);color:#fff;font-size:10px;font-weight:600;padding:3px 7px;border-radius:999px}
+.tag{position:absolute;left:6px;bottom:6px;background:rgba(255,255,255,.92);font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
+.sv{position:absolute;right:8px;top:8px;width:32px;height:32px;border-radius:50%;background:#fff}
+.tile b{display:block;font-size:14px;font-weight:700;line-height:1.3}
+.who{font-size:13px;color:var(--ink-mid);display:flex;gap:6px;align-items:center;margin-top:2px}
+.av{width:18px;height:18px;border-radius:50%;background:var(--moss-light);color:var(--moss);font-size:9px;font-weight:800;display:grid;place-items:center}
+.rail{flex:0 0 300px}
+.rail-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.rail-h b{font-size:16px;font-weight:800}.find{color:var(--moss);font-weight:700;font-size:14px}
+.row{display:flex;align-items:center;gap:12px;padding:8px 0}
+.rf{flex:none;width:44px;height:44px;border-radius:50%;background:var(--moss-light);color:var(--moss);font-weight:800;display:grid;place-items:center}
+.rt{line-height:1.3}.rt b{display:block;font-size:14px}.rt span{font-size:12.5px;color:var(--ink-mid)}
+.fl{margin-left:auto;color:var(--moss);font-weight:700;font-size:14px}
+/* the proposed slim rail: Instagram's measures */
+.rail.slim .rf{width:36px;height:36px;font-size:14px}.rail.slim .row{padding:6px 0}
+/* people row in the grid: the app's FeedPeople strip */
+.strip{margin:8px 0 28px}
+.strip .rail-h b{font-size:18px}
+.cards{display:flex;gap:12px}
+.pc{flex:0 0 148px;background:#F2F2F2;border-radius:20px;padding:16px 10px 12px;text-align:center}
+.pc .rf{width:60px;height:60px;margin:0 auto 8px;font-size:22px}
+.pc b{display:block;font-size:14px}.pc span{display:block;font-size:12px;color:var(--ink-mid);margin:2px 0 10px}
+.pc em{font-style:normal;display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:6px 18px;font-weight:600;font-size:14px}
+.note{font-size:13px;color:var(--ink-mid);margin-top:10px;line-height:1.45}
+.mark{outline:3px dashed #D9A13F;outline-offset:6px;border-radius:12px}
+</style></head><body>
+<div class="doc">
+<h1>Feed op brede schermen</h1>
+<p>De echte Feed van vandaag (7 december), op drie schermbreedtes. Links de Feed zoals hij nu live staat, rechts het voorstel. In het voorstel komt de kolom met mensen pas als er naast drie grote foto's ruimte over is. Op een laptop staan de mensen als rij tussen de foto's, zoals in de app.</p>
+<div class="tabs" id="tabs"></div>
+<div class="pair">
+ <div class="col"><h2>Nu</h2><p id="nowtxt"></p><div class="viewport" id="vpNow"></div></div>
+ <div class="col"><h2>Voorstel</h2><p id="newtxt"></p><div class="viewport" id="vpNew"></div></div>
+</div>
+<p class="note" id="foot"></p>
+</div>
+<script>
+const T=[["/denver","e40c2304-4b99-404c-90fa-f07b5f959b27",1067,"The Bur Oak of Civic Center Park","Denver","Andrew C.","1h",1],
+["d","dc652799-6a09-40ce-b457-02bfaec00c84",1067,"No. 1 Chestnut Avenue","Doddington","Jason O.","8h",1],
+["i","b7d99b09-f879-4966-b389-2cc895572492",841,"The Knuckled Lane Tree of Küçükçekmece","Istanbul","Nick H.","13h",1],
+["i","7786c79f-ef27-4746-a3e3-fa6ec5ea9911",952,"The Mistletoe Tree of the Valide Sultan Dam","Istanbul","Nick H.","13h",1],
+["i","18e95dbd-512c-4a47-b362-cd89f4966915",800,"The Ahtapot Çınar","Istanbul","Nick H.","13h",0],
+["c","fc9eaaeb-4cc8-4936-8358-4e1b4df83ffd",1067,"The Great Trunk of Paseo Méndez","Ciudad Victoria","Carolina V.","6h",1],
+["l","0020f602-5458-42cc-81b7-347a6c07be61",600,"Grimston's Oak","London","Michele","8h",0],
+["i","a2901909-5cbc-4a06-92fd-c80e6904d13e",800,"The Four Red-Barked Trees near Bahçeköy","Istanbul","Nick H.","13h",1],
+["i","35bbd61a-327b-4a80-81eb-f2cbee07badd",861,"The Twisting Oak of Bathonea","Istanbul","Nick H.","13h",1],
+["i","cd31e37b-76a7-4830-ac62-9f80098d96b6",930,"The Waterfall Tree near Gebze","Istanbul","Nick H.","13h",1],
+["i","aa612017-0036-4725-b7cd-0ab3289a9e01",1067,"The Venerable Tree of the Bilezikçi Estate","Istanbul","Nick H.","13h",1],
+["c","fafd56a7-78ff-4f0d-9a2a-550ebc6a4895",1067,"The Twin Crowns over the Paseo Méndez Wall","Ciudad Victoria","Carolina V.","6h",1],
+["b","5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",1067,"The White Poplars of the Hospital Park","Bentivoglio","Genziana R.","9h",1],
+["i","5c50a3dc-fadb-4c5e-81d4-74d6e075a5df",893,"The Fountain Plane of Küçükçekmece","Istanbul","Nick H.","13h",1],
+["i","40413dcc-d238-4fba-877d-6a3ceea9b805",499,"The Streamside Tree of Beykoz","Istanbul","Nick H.","13h",1],
+["i","9278c214-7508-464f-8127-91f5a2fd2d51",932,"The Sentinel Oak of Şile","Istanbul","Nick H.","13h",1],
+["t","b58d3e9f-b049-4948-9ecb-ffb5dc809c83",1422,"The Bagolaro of Piazza Hortis","Trieste","Cristina A.","7h",0],
+["m","484674f4-5e0c-4162-a65d-189159f6b49a",1067,"The Montezuma Cypress of Fern Gully","Melbourne","Bruce R.","12h",0],
+["i","cfec9156-b81c-4650-b256-d28111531bf6",800,"The Old Oak by Bathonea","Istanbul","Nick H.","13h",1],
+["i","a295c899-6db5-4990-8a43-a5163e3b749a",800,"The Knotted Tree of Beykoz","Istanbul","Nick H.","13h",1],
+["i","fccf88aa-a3c5-450f-8f16-1df90044c47f",1067,"The Oldest Plane of Bahçeköy","Istanbul","Nick H.","13h",0]];
+const P=[["Hidde","Photographed 16 trees"],["Gink","Photographed 15 trees"],["Herbert K.","Photographed 14 trees"],["Quiet Cypress 5202","Photographed 14 trees"],["Nick H.","Photographed 13 trees"]];
+const IMG=id=>`https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/feed/${id}.jpg`;
+function tile(t){return `<div class="tile"><div class="ph" style="aspect-ratio:800/${t[2]}"><img src="${IMG(t[1])}">${t[7]?'<span class="ff">First find</span>':''}<span class="tag">${t[4]}</span><span class="sv"></span></div><b>${t[3]}</b><div class="who"><span class="av">${t[5][0]}</span>${t[5]} · ${t[6]}</div></div>`}
+function grid(n,colW){const cols=Array.from({length:n},()=>({h:0,html:''}));for(const t of T){const c=cols.reduce((a,b)=>b.h<a.h?b:a);c.html+=tile(t);c.h+=colW*t[2]/800+60}return `<div class="grid">${cols.map(c=>`<div class="gc">${c.html}</div>`).join('')}</div>`}
+function rail(slim){return `<aside class="rail${slim?' slim':''}"><div class="rail-h"><b>People you may know</b><span class="find">Find people</span></div>${P.map(p=>`<div class="row"><span class="rf">${p[0][0]}</span><span class="rt"><b>${p[0]}</b><span>${p[1]}</span></span><span class="fl">Follow</span></div>`).join('')}</aside>`}
+function strip(){return `<div class="strip mark"><div class="rail-h"><b>People you may know</b><span class="find">Find people</span></div><div class="cards">${P.map(p=>`<div class="pc"><span class="rf">${p[0][0]}</span><b>${p[0]}</b><span>${p[1]}</span><em>Follow</em></div>`).join('')}</div></div>`}
+function page(o){const inner=o.max-80;const gw=o.rail?inner-356:inner;const colW=(gw-16*(o.cols-1))/o.cols;
+ let body=o.empty?'':o.rail?`<div class="body">${grid(o.cols,colW)}${rail(o.slim)}</div>`:`<div class="body">${grid(o.cols,colW)}</div>`;
+ return {html:`<div class="bar"><span class="logo">Ancient Trees</span><span class="search"></span><span class="nav"><span>Map</span><span class="on">Feed</span><span>Explore</span><span class="dl">Download the app</span></span></div><div class="page" style="max-width:${o.max}px"><h3>Feed</h3><div class="intro">Trees people added and photographs they took.</div><div class="tools"><div class="chips"><span class="chip on">Everyone</span><span class="chip">Following</span><span class="chip">Near you</span></div><div class="lanes"><span class="on"><i></i></span><span><i style="border-radius:2px;height:14px"></i></span></div></div>${body}</div>`,colW:Math.round(colW)}}
+const W={
+ laptop:{label:"Laptop · 1280 breed",w:1280,now:{max:1100,cols:3,rail:1},nw:{max:1100,cols:4,rail:0}},
+ monitor:{label:"Monitor · 1600 breed",w:1600,now:{max:1100,cols:3,rail:1},nw:{max:1440,cols:3,rail:1,slim:1}},
+ groot:{label:"Groot scherm · 1920 breed",w:1920,now:{max:1100,cols:3,rail:1},nw:{max:1440,cols:3,rail:1,slim:1}}};
+const tabs=document.getElementById('tabs');
+Object.entries(W).forEach(([k,v],i)=>{const b=document.createElement('button');b.textContent=v.label;b.onclick=()=>show(k);b.dataset.k=k;tabs.appendChild(b)});
+function put(vp,w,html){vp.innerHTML=`<div class="screen" style="width:${w}px;height:1000px">${html}</div>`;const s=vp.clientWidth/w;vp.firstChild.style.transform=`scale(${s})`;vp.style.height=(1000*s)+'px'}
+let cur='laptop';
+function show(k){cur=k;const v=W[k];[...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+ if(k==='cut'){cutDemo();return}
+ const a=page(v.now),b=page(v.nw);put(vpNow,v.w,a.html);put(vpNew,v.w,b.html);
+ nowtxt.textContent=`De pagina is maximaal 1100 breed. De kolom met mensen neemt er 356 van, dus elke foto is ${a.colW} breed.`;
+ newtxt.textContent=k==='laptop'?`Geen kolom. Vier kolommen foto's van ${b.colW} breed. De mensen staan als rij verderop tussen de foto's: zie het tabblad Rij met mensen.`
+  :k==='monitor'?`De pagina wordt 1440 breed. Drie kolommen van ${b.colW}, zo groot als zonder kolom op een laptop. Een smallere kolom met mensen ernaast, met kleinere gezichtjes.`
+  :`De pagina blijft 1440 breed, net als op een monitor, en staat in het midden. Drie kolommen van ${b.colW} en de smalle kolom met mensen. Breder wordt hij niet (zoals Unsplash).`;
+ foot.textContent='';}
+// ---- the level cut (laptop): place tiles for real, find where the columns end
+// closest between row 3 and 6, trim the last photo of each column so all end
+// on one line, then the people row, then fresh columns.
+const TT=T.concat(T);
+function mkCols(host,n){const g=document.createElement('div');g.className='grid';const cs=[];for(let i=0;i<n;i++){const c=document.createElement('div');c.className='gc';g.appendChild(c);cs.push(c)}host.appendChild(g);return cs}
+function drop(cs,t){const low=cs.reduce((a,b)=>b.offsetHeight<a.offsetHeight?b:a);low.insertAdjacentHTML('beforeend',tile(t))}
+function levelCut(host,n,showLine){
+ // pass 1: find the best cut
+ const probe=document.createElement('div');host.appendChild(probe);let cs=mkCols(probe,n);let best=null;
+ TT.forEach((t,i)=>{drop(cs,t);const k=i+1;if(k>=3*n&&k<=6*n){const h=cs.map(c=>c.offsetHeight);const s=Math.max(...h)-Math.min(...h);if(!best||s<best.s)best={k,s}}});
+ probe.remove();
+ // pass 2: build it
+ cs=mkCols(host,n);TT.slice(0,best.k).forEach(t=>drop(cs,t));
+ const b=cs.map(c=>c.offsetHeight),target=Math.round(b.reduce((x,y)=>x+y)/n);
+ // spread the difference over the last two photos of a column, each at most a fifth
+ cs.forEach((c,i)=>{let need=target-b[i];const tl=[...c.children].slice(-2).reverse();
+  for(const t of tl){if(!need)break;const ph=t.querySelector('.ph');const h=ph.offsetHeight;const d=Math.max(-h*.2,Math.min(h*.2,need));ph.style.aspectRatio='auto';ph.style.height=(h+d)+'px';need-=d}});
+ host.insertAdjacentHTML('beforeend',strip().replace(' mark',showLine?' mark':''));
+ const cs2=mkCols(host,n);TT.slice(best.k).forEach(t=>drop(cs2,t));
+ return best;}
+function cutDemo(){const v=W.laptop,w=v.w,H=2300;
+ const mk=(vp,trim)=>{vp.innerHTML=`<div class="screen" style="width:${w}px;height:${H}px"></div>`;const sc=vp.firstChild;
+  const p=page({max:1100,cols:4,rail:0,empty:1});sc.innerHTML=p.html;
+  // rebuild the body by hand
+  sc.querySelector('.page').insertAdjacentHTML('beforeend','<div class="body"><div class="flow" style="flex:1;min-width:0"></div></div>');
+  const host=sc.querySelector('.flow');const best=levelCut(host,4,0);
+  if(!trim){host.innerHTML='';const cs=mkCols(host,4);TT.slice(0,best.k).forEach(t=>drop(cs,t));host.insertAdjacentHTML('beforeend',strip().replace(' mark',''));const c2=mkCols(host,4);TT.slice(best.k).forEach(t=>drop(c2,t))}
+  const s=vp.clientWidth/w;sc.style.transform=`scale(${s})`;vp.style.height=(H*s)+'px';return best};
+ const a=mk(vpNow,0),b=mk(vpNew,1);
+ nowtxt.textContent=`Zonder bijsnijden: de rij staat na ${a.k} foto's, op het punt waar de kolommen het dichtst bij elkaar eindigen. Ze lopen nog steeds ${a.s} pixels uit elkaar.`;
+ newtxt.textContent=`Met bijsnijden: hetzelfde punt, de laatste foto van elke kolom een paar pixels hoger of lager, zodat alles op één lijn eindigt. Daaronder staat de rij met mensen, en daarna gaan de foto's verder.`;
+ foot.textContent='Laptop van 1280 breed, vier kolommen (zoveel zet de site op deze breedte zonder kolom met mensen ernaast). De rij staat na minstens drie rijen foto\'s.';}
+W.cut={label:"Rij met mensen · laptop",w:1280};{const b=document.createElement('button');b.textContent=W.cut.label;b.dataset.k='cut';b.onclick=()=>show('cut');tabs.appendChild(b)}
+const vpNow=document.getElementById('vpNow'),vpNew=document.getElementById('vpNew');
+addEventListener('resize',()=>show(cur));show('laptop');
+</script></body></html>
