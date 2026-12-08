@@ -4604,4 +4604,11 @@ Read 2026-12-08 (Hidde: "niet uit je geheugen doe onderzoek"):
 - Map SDKs (Google Maps MapView, MapLibre's getting-started, Mapbox): they only say to forward the lifecycle calls and onLowMemory; none says to keep or to destroy a map in the background. MapLibre 13.7.1's MapView.onLowMemory calls the native map's onLowMemory, which gave back ~5 MB on our emulator.
 - What Google Maps, AllTrails or komoot do themselves is not documented anywhere we read. The earlier line saying they keep their map was a guess and is withdrawn.
 
-So Android's own advice is to restore after a kill AND to let go of large UI allocations (a map is one) once the UI is hidden. For us: restore (rememberSaveable, 2026-12-07), the hidden second map let go (2026-12-07), image caches cleared at UI_HIDDEN; letting go of the main map at UI_HIDDEN is in line with the guidance, its cost is a redraw on return.
+What map apps do, read in their source on 2026-12-08 (closed apps such as AllTrails, komoot and Google Maps publish nothing on it):
+- StreetComplete (MapLibre): keeps the map; onTrimMemory at BACKGROUND trims its own data caches, at COMPLETE clears them; saves the camera to preferences on every ON_STOP and starts from it after a kill.
+- Organic Maps: keeps the map; the renderer gives up its GL surface when the system destroys it; caches cleared on a memory warning.
+- OsmAnd: keeps the map; clears tile and renderer caches on onLowMemory; saves the last map location to settings on stop.
+- Google's Maps SDK "Memory management best practices": forward every lifecycle call, onTrimMemory included, to the MapView.
+None tears its map down in the background. The common way: keep the map, release caches under memory pressure, put the camera back after a kill.
+
+So Android's own advice is to restore after a kill and release what can be rebuilt; the map apps read do that and keep the map itself. For us: restore (rememberSaveable, 2026-12-07), the hidden second map let go (2026-12-07), caches cleared on a trim; the main map stays, as in every map app read.
