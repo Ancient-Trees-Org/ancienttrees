@@ -47,6 +47,8 @@ final class SweepFrames: XCTestCase {
         // A tapped pin: the sheet as that tree (2026-10-20, appsweep.py).
         ("map-pin",      ["-tab=0", "-select=ath_004"], nil),
         ("explore",      ["-tab=1"], nil),
+        // The sign-in wall at the first start (2026-12-08); -wall holds it over -no-wall.
+        ("signin-wall",  ["-wall"], "signin-wall"),
         ("collect-intro", ["-collect"], "spot-sheet"),
         ("collect-away", ["-collect", "-at=52.03,5.91"], "spot-sheet"),
         ("collect-place", ["-collect", "-collect-place"], "collect-place"),
