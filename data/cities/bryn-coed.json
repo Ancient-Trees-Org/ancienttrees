@@ -41,35 +41,39 @@
         "note": "The reader's hand-placed pin; it marks the spot in the meadow, not the trunk."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/bco_001-white-oak-of-bryn-coed.jpg",
+        "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
-        "height": 1200,
+        "height": 900,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
-        "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
-        "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-08: a lone white oak in bare winter crown standing in open meadow under blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-08",
+          "why": "the whole oak closer, its bare dome filling the frame; the wide meadow view shows the tree small and goes to the gallery"
+        }
       },
       "girth_cm": 515,
       "height_m": 22.7,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x1.jpg",
+          "url": "https://ancienttrees.app/photos/bco_001-white-oak-of-bryn-coed.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1600,
-          "height": 900,
-          "taken_month": 12,
-          "taken_month_basis": "the photograph's own date, kept by the app",
+          "height": 1200,
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
-          "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-08: a lone white oak in bare winter crown standing in open meadow under blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         },
         {
           "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x2.jpg",

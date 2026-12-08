@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 reader judge (second run): Bryn Coed lead photo
+
+- The Bryn Coed white oak (bryn-coed/bco_001) was also judged by this run. A run that finished minutes earlier had already published it, so I dropped my duplicate before pushing. The only change I kept is the lead photograph: the closer frame, where the whole bare crown fills the picture (further photo 1), now leads. The wide meadow view, with the tree small in it, is in the gallery. Nothing else was waiting: no copyright notices, reports, note checks, reader edits, open feedback, unjudged tips or unquoted reader words.
+
 ## 2026-12-08 night run, fourth attempt: nothing to ship
 
 - No claims standing, READY empty, enrich and recognise empty, reader_words clean (3 mail sentences wait for the sender's yes). The verified-not-published files are stale or duplicates of live trees under other ids (alpujarras, cardiff, coimbra, croatia, bristol id clashes), so no write pass was dispatched. Photo shortlist empty.
