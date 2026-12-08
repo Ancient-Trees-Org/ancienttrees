@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 night run, third attempt: one reader tree live
+
+- New place Bryn Coed Preserve (Pennsylvania): the White Oak of Bryn Coed (bryn-coed/bco_001), a reader's lone oak. The sign in their photographs (Natural Lands, arborist-measured: 16.9 ft round, 74.5 ft tall, 108 ft canopy, PA Champion Tree score 305, age 100 to 150 by experts) is read into verify_notes and used as the source, so girth_cm 515 and height_m 22.7 are "by the plaque". Hand-placed pin, so approximate. Two further photos live, the sign photo left out (no_tree) with its text kept. Preflight clean; qa needs a site build, not run here.
+- A one-tree place has no place page; the tree page ships. Not done: deploy dispatch (HTTP 403 earlier tonight, see above).
+
 ## 2026-12-08 night run, second attempt: no trees
 
 - Nothing claimed was left over, READY held only the reader's Bryn Coed oak (reader judge's), own research is paused. Took the enrich lane: Istanbul (11 reader forest trees, 33 gaps). The verify agent found no official page for Belgrad Forest, Bathonea or the plane, so nothing was applied and `enrich.py --done istanbul` recorded the gaps as dead ends for 90 days. Claim released. `enrich.py --next` says nothing left anywhere; `recognise.py --stuck` empty.

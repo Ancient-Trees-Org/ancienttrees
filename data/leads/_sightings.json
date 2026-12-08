@@ -17668,9 +17668,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-08"
+   "status": "published",
+   "why": "A lone white oak in an open meadow, whole crown in frame, daylight and colour; hand-placed pin, so approximate. Live under the reader-found rule.",
+   "seen": "2026-12-08",
+   "published_as": "bryn-coed/bco_001",
+   "judged": "2026-12-08"
   }
  ]
 }

@@ -1,0 +1,100 @@
+{
+  "city": "Bryn Coed Preserve",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Bryn Coed Preserve is a Natural Lands preserve of open meadow in Chester County, Pennsylvania, northwest of Philadelphia. Out in the grass stands a single white oak, so wide that from the path it is only a shape on the skyline. An arborist measured it for Pennsylvania's Champion Tree program, and a reader walked out to it and sent us its photographs.",
+  "meta_description": "A lone white oak in the meadow of Bryn Coed Preserve in Chester County, Pennsylvania, sent by a reader: where it stands and what we know about it.",
+  "hero_tree_id": "bco_001",
+  "oldest_tree_id": "bco_001",
+  "trees": [
+    {
+      "id": "bco_001",
+      "name": "The White Oak of Bryn Coed",
+      "species": "White Oak (Quercus alba)",
+      "age_estimate": "100 to 150 years, by the plaque at its foot",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Bryn Coed Preserve, Chester County, Pennsylvania (the pin marks the meadow spot the reader placed; the exact trunk is not known yet)",
+        "latitude": 40.1263278269322,
+        "longitude": -75.6054072240969,
+        "neighbourhood": "Bryn Coed Preserve"
+      },
+      "story": "\"Approaching this lone white oak across the treeless meadow of Bryn Coed Preserve there is little that gives a sense of its enormity,\" wrote the reader who sent it to us. From the path it is a rounded shape on the skyline, nothing more.\n\nUp close the numbers are plain. A sign beside it, put up by Natural Lands, says an arborist measured the trunk at 16.9 feet round, the tree at 74.5 feet tall and its canopy at 108 feet across. That scored 305 points, five over the 300 a tree needs to join Pennsylvania's Big Trees list, the state's Champion Tree program.\n\nExperts estimate the oak at 100 to 150 years old, young for a white oak, which can live two or three centuries. It has had the whole meadow to itself, so it grew out instead of up. A short trunk divides low into a dome of thick limbs, so even in bare winter that the crown reads as one shape against the sky.\n\nA fence rings its foot and the sign asks visitors to stay on the trail. If you know its history, tell us here.",
+      "how_to_recognise": "A lone white oak in the middle of an open meadow, a short trunk dividing low into a wide dome of limbs, with a protected ring and a trail sign at its edge.",
+      "verified_sources": [
+        "Plaque at the tree by Natural Lands (Bryn Coed Preserve), photographed by a reader 2026-12-07: arborist-measured circumference, height and canopy, Pennsylvania Champion Tree scoring"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
+        "date": "2026-12-08"
+      },
+      "verify_notes": "2026-12-08 session: sent by a reader through the app (sighting b31f6a24), species white oak, age 100-150, girth 515 cm, canopy 108 ft in their note; pin hand-placed (location_kind placed), so approximate. Photographs viewed: a lone bare-crowned oak in an open meadow under blue sky, and a closer view of the whole crown with a low trunk, daylight, colour. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Published under the reader-found rule (a good photograph of a tree worth the walk). Age, girth and canopy are the reader's. Nothing else invented. Plaque at its foot, read from the reader's photograph: 'aging gracefully. Many a visitor has been struck by the size and graceful beauty of this white oak (Quercus alba), but how old is she? Natural Lands worked with an arborist to determine the tree's circumference, height, and canopy, all key measurements required for official status as a Pennsylvania Champion Tree, a program run by the Pennsylvania Forestry Program. A tree must score 300 points to qualify for inclusion on the PA Big Trees list; the Bryn Coed oak totaled 305. Experts estimate the tree is relatively young: perhaps 100 to 150 years old.' Figures on the sign: 16.9 feet trunk circumference, 74.5 foot height, 108 foot spread of canopy.",
+      "access": "Open meadow in Bryn Coed Preserve, a Natural Lands preserve with public trails. Stay on the trail: a sign asks visitors to keep out of the protected ring around the tree.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's pin",
+        "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
+        "date": "2026-12-08",
+        "note": "The reader's hand-placed pin; it marks the spot in the meadow, not the trunk."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bco_001-white-oak-of-bryn-coed.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-08: a lone white oak in bare winter crown standing in open meadow under blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "girth_cm": 515,
+      "height_m": 22.7,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The lone white oak in the meadow of Bryn Coed Preserve in Chester County, Pennsylvania, sent by a reader: where it stands and what we know about it.",
+  "question_answer": "The tree we map at Bryn Coed Preserve is a lone white oak in the open meadow, reached by the preserve's trails. A sign asks visitors to stay on the trail.",
+  "question_context": "A reader sent us this white oak from Bryn Coed Preserve, a Natural Lands preserve in Chester County, Pennsylvania, and the way they describe the approach is the best advice for visiting. Across the treeless meadow the oak is a rounded shape and little more; only at the edge of the protected ring around it does its size show. A sign at its foot says Natural Lands had an arborist measure it: 16.9 feet round, 74.5 feet tall, a canopy 108 feet across, enough to score 305 points against the 300 needed for Pennsylvania's Big Trees list. The sign puts its age at perhaps 100 to 150 years, young for a white oak. The photographs show a short trunk dividing low into a dome of thick limbs, a bare winter crown so even that it reads as one shape against the sky. The oak stands in open grassland, which is why it grew outwards rather than up, and the sign asks visitors to stay on the trail to protect the plants and wildlife there. Our pin marks the spot the reader placed in the meadow, so look for the one lone oak.",
+  "faq": [
+    {
+      "q": "Can I visit the White Oak of Bryn Coed?",
+      "a": "Yes. It stands in the open meadow of Bryn Coed Preserve, which has public trails. Stay on the trail, as a sign beside the tree asks."
+    }
+  ]
+}
