@@ -18,6 +18,10 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 compliance
+
+Nothing new. No open rows. Checked this week's changes: the copyright notice route (privacy page names what is stored, five years, never shown; terms name the sender's confirmation and take-down; the public ledger data/copyright-claims.json holds no claimant name, address or words), the Bcc copy of replies to info+verstuurd@ (our own inbox, covered by the privacy page's mail sentence), translated stories on the phone (named), the digest clock (no reader data). Privacy and terms dated 6 December 2026.
+
 ## 2026-12-08
 
 Tuesday, so no Monday duties. Last 24 hours: one reader tree (White Oak of Bryn Coed, bco_001, Pennsylvania), reader-judge and Android parity commits. No em dashes and no banned words in site/dist HTML (the two "must-see" hits are a third party's URL and headline in a source link).
