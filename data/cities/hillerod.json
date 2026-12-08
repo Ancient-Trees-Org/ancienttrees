@@ -62,7 +62,8 @@
         "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd",
         "taken_month": 5,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-07: an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-07: an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "verify_notes": "2026-12-07 session: Hidde, 2026-12-07, asking which held leads should have gone further; the closed list says a tree that stands out in its own setting is special, and when you hesitate it goes live. (was held not_special 2026-11-23). Sent by a reader through the app (sighting 8faa5fe0-68a1-43db-bfac-d5be097e97bd). Photograph viewed: an old pollarded willow beside a path at the edge of a playground and a ball court in Gadevang, a short, massive leaning trunk of deeply furrowed grey bark, one stub of a cut limb at the side, a dense head of fresh pale green shoots above, spring sunlight, colour. Their own words and figures stated as theirs; nothing else invented.",
       "photos": [
@@ -76,7 +77,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c9d7d7122bebe14afd5b82d4",
           "sighting_id": "8faa5fe0-68a1-43db-bfac-d5be097e97bd-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/hlr_001-the-old-pollard-willow-of-gadevang-8faa5fe0-x2.jpg",

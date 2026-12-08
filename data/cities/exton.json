@@ -65,7 +65,8 @@
         "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the gnarled oak on a steep creek bank, a thick trunk under long twisting lichen-grey limbs reaching out over the water, the creek at the foot of the frame, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -78,7 +79,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "d154ad48-c150-4631-ad2c-f192da020616-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/ext_001-the-shamona-creek-white-oak-d154ad48-x2.jpg",

@@ -242,7 +242,8 @@
         "source": "contributor",
         "contributor_user_id": "p_fd3ccfba74ad26c21b4343f5",
         "sighting_id": "12844fcf-197d-4db6-8136-4062ef759d78",
-        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: The Shiba Toshogu ginkgo itself: the stone post in front reads 天然紀念物 芝東照宮公孫樹 (Natural Monument, Shiba Toshogu ginkgo) and the shrine's interpretive board stands beside it; 35 m from the pin, daylight, trunk to crown in frame. Species seen: ginkgo, fan-shaped leaves just turning yellow-green, massive furrowed trunk. Fits the description: huge old trunk inside a stone-post and chain fence with the designation post and sign, about 21 m crown.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: The Shiba Toshogu ginkgo itself: the stone post in front reads 天然紀念物 芝東照宮公孫樹 (Natural Monument, Shiba Toshogu ginkgo) and the shrine's interpretive board stands beside it; 35 m from the pin, daylight, trunk to crown in frame. Species seen: ginkgo, fan-shaped leaves just turning yellow-green, massive furrowed trunk. Fits the description: huge old trunk inside a stone-post and chain fence with the designation post and sign, about 21 m crown.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -989,7 +990,8 @@
         "source": "contributor",
         "contributor_user_id": "p_697eb4a0c77311e0508c5fb0",
         "sighting_id": "e2a41777-04a8-4864-aad1-99a9a84bb622",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-18, through the app); viewed and approved on 2026-11-18: the whole ginkgo in autumn gold from the veranda of a temple hall, its dark trunk on a mossy bed, a stone garden in front, visitors on the path, daylight, colour; extras show the crown from the forecourt, the stone post 都天然記念物 九品仏のイチョウ before the trunk, and the Setagaya 名木百選 plaque on the bark. Not an open licence: ask before reuse elsewhere."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-18, through the app); viewed and approved on 2026-11-18: the whole ginkgo in autumn gold from the veranda of a temple hall, its dark trunk on a mossy bed, a stone garden in front, visitors on the path, daylight, colour; extras show the crown from the forecourt, the stone post 都天然記念物 九品仏のイチョウ before the trunk, and the Setagaya 名木百選 plaque on the bark. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -1003,7 +1005,8 @@
           "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_697eb4a0c77311e0508c5fb0",
-          "sighting_id": "e2a41777-04a8-4864-aad1-99a9a84bb622"
+          "sighting_id": "e2a41777-04a8-4864-aad1-99a9a84bb622",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/tok_023-ginkgo-of-kuhonbutsu-stone-post.jpg",
@@ -1074,7 +1077,8 @@
         "sighting_id": "42f66634-36d7-46df-8a02-739114680321",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-20, through the app); viewed and approved on 2026-11-20: a huge swollen zelkova trunk wrapped in a straw rope with white paper zigzags, inside a low red fence on a city pavement, more roped zelkovas behind and the Okunitama Jinja-mae crossing sign beyond, autumn leaves, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-20, through the app); viewed and approved on 2026-11-20: a huge swollen zelkova trunk wrapped in a straw rope with white paper zigzags, inside a low red fence on a city pavement, more roped zelkovas behind and the Okunitama Jinja-mae crossing sign beyond, autumn leaves, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -1111,7 +1115,8 @@
           "source": "contributor",
           "contributor_user_id": "p_697eb4a0c77311e0508c5fb0",
           "sighting_id": "42f66634-36d7-46df-8a02-739114680321-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

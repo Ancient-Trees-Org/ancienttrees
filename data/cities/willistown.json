@@ -40,7 +40,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "c23e144f-d6a9-4473-8b17-e39cc9bc7050",
-        "note": "Photographed by a reader and sent through the app (2022-06-10); a viewing pass approved it on 2026-11-15: This sycamore's trunk in daylight with a bike against it; crown cut off, goes in the strip. Species seen: Mottled grey flaking bark, large lobed sycamore leaves: American sycamore.. Fits the description: Broad flared base on a grassy bank right beside a split-rail fence, as the recognition line describes... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2022-06-10); a viewing pass approved it on 2026-11-15: This sycamore's trunk in daylight with a bike against it; crown cut off, goes in the strip. Species seen: Mottled grey flaking bark, large lobed sycamore leaves: American sycamore.. Fits the description: Broad flared base on a grassy bank right beside a split-rail fence, as the recognition line describes... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -54,7 +55,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "fbdff0d4-6a3b-4bdc-9e85-3a5af160d7df",
-          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole sycamore from below in autumn colour, trunk filling the frame, bright daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole sycamore from below in autumn colour, trunk filling the frame, bright daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/wtn_001-sycamore-at-the-crum-creek-bridge-fbdff0d4.jpg",
@@ -125,7 +127,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "69cf3021-612b-4af4-a051-e91406fac8ca",
-        "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved 2026-11-20: the whole oak from the street side. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved 2026-11-20: the whole oak from the street side. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -140,7 +143,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "69cf3021-612b-4af4-a051-e91406fac8ca",
-          "note": "Same sighting, second photograph, viewed 2026-11-20: the trunk and the limbs spreading from it, from the lawn edge. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Same sighting, second photograph, viewed 2026-11-20: the trunk and the limbs spreading from it, from the lawn edge. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/wtn_002-the-white-oak-of-bryan-avenue-trunk.jpg",
@@ -154,7 +158,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "69cf3021-612b-4af4-a051-e91406fac8ca",
-          "note": "Same sighting, third photograph, viewed 2026-11-20: the burred trunk close, limbs above. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Same sighting, third photograph, viewed 2026-11-20: the burred trunk close, limbs above. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -203,7 +208,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "441ff6ca-2691-46b5-95f6-2273991de5b3",
-        "note": "Photographed by a reader and sent through the app; lead since 2026-11-24 at the reader's own request by mail (2026-11-23): the unaltered version of their earlier photo (441ff6ca-2691-46b5-95f6-2273991de5b3), keeping the old No Trespassing sign on the trunk, which marks this oak among the white oaks beside it. Same view, August 2022. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app; lead since 2026-11-24 at the reader's own request by mail (2026-11-23): the unaltered version of their earlier photo (441ff6ca-2691-46b5-95f6-2273991de5b3), keeping the old No Trespassing sign on the trunk, which marks this oak among the white oaks beside it. Same view, August 2022. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       }
     },
     {

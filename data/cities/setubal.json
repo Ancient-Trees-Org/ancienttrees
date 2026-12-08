@@ -100,7 +100,8 @@
         "source": "contributor",
         "contributor_user_id": "p_dc0896ccc090a0d74571d474",
         "sighting_id": "73aeb10a-7d8d-4715-acc3-7370c496056e",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-23: The whole plane in the cobbled square with its curved bench, cafe parasols and pastel houses, daylight, colour. Species seen: plane: mottled pale bark, maple-like leaves turning. Fits the description: a single plane in the middle of the Largo with a ring bench.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-23: The whole plane in the cobbled square with its curved bench, cafe parasols and pastel houses, daylight, colour. Species seen: plane: mottled pale bark, maple-like leaves turning. Fits the description: a single plane in the middle of the Largo with a ring bench.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "notes": "The register gives 60 years at the 2015 measurement, so about 71 today. The parish records a larger girth than the register (4.06m against 3.38m), which is base against breast height rather than a disagreement.",

@@ -1016,7 +1016,8 @@
         "source": "contributor",
         "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
         "sighting_id": "3f396716-2499-4084-8bc0-84c39d527979",
-        "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the whole tree from the lawn, a single deeply furrowed trunk under a tall dense crown of small rounded toothed leaves, the square's fence and parked cars behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the whole tree from the lawn, a single deeply furrowed trunk under a tall dense crown of small rounded toothed leaves, the square's fence and parked cars behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -1029,7 +1030,8 @@
           "source": "contributor",
           "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
           "sighting_id": "e6688149-4c24-4b27-b5d4-41c7fe1ebb4a",
-          "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk from closer in, a visitor at its foot for scale, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk from closer in, a visitor at its foot for scale, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/mel_021-furrowed-giant-of-curtain-square-c.jpg",
@@ -1041,7 +1043,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e2c999cdc7d88128b77253b8",
           "sighting_id": "87930ec6-49a8-4d09-b1aa-233e645888c9",
-          "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk and crown from a second reader, a little to the left, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk and crown from a second reader, a little to the left, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green"
         }
       ]
     },
@@ -1423,7 +1426,8 @@
         "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. Not an open licence: ask before reuse elsewhere.",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
       }
     }
   ]

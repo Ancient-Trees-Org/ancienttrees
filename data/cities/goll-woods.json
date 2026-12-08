@@ -107,7 +107,8 @@
         "sighting_id": "017ca42d-d76d-4780-b798-67c72e4e0dca",
         "note": "Photographed by a reader and sent through the app (2026-11-25); viewed and approved by the reader judge on 2026-11-25: looking up the pale, scaly trunk into a broad bare crown against blue sky, a sapling's red leaves in the foreground, clear November daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "age_estimate": "over 220 years (about four feet tall in 1805, by the core sample on the sign at its foot)",
       "age_min": 221,
@@ -170,7 +171,8 @@
         "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74",
         "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved by the reader judge on 2026-12-01: the tall, slightly leaning trunk of the elm in bare November woods, a brown wooden sign on a post in front reading 'STATE CHAMP ROCK ELM', blue sky, daylight, colour; a second photograph looks up the same trunk with the sign at the edge. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -183,7 +185,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
           "sighting_id": "f164beb1-52b2-48b0-bce5-b7ef17025c74-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     },
@@ -233,7 +236,8 @@
         "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40",
         "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved by the reader judge on 2026-12-01: the huge straight trunk of the bur oak from its mossy, buttressed foot, deep corky ridged bark, bare woods with a few orange beech leaves, daylight, colour; a second photograph is the Ohio Department of Natural Resources sign beside it; a third looks up the whole trunk to the crown with the sign post at the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -258,7 +262,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ed3ce913cbfa6c389149b684",
           "sighting_id": "6ed24ac9-d565-41d9-8d7b-4d702b3b2a40-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

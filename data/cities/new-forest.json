@@ -47,7 +47,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f127bf781505453e3305184d",
         "sighting_id": "b3d97fd9-33cf-40bc-a557-1c8dccbfec24",
-        "note": "Photographed by a reader and sent through the app; looked at 2026-11-17: The Knightwood Oak behind its fence with the information board, late autumn. Not an open licence: ask before reuse elsewhere. No name is printed beside it. Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app; looked at 2026-11-17: The Knightwood Oak behind its fence with the information board, late autumn. Not an open licence: ask before reuse elsewhere. No name is printed beside it. Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -68,7 +69,8 @@
           "source": "contributor",
           "contributor_user_id": "p_f127bf781505453e3305184d",
           "sighting_id": "b3d97fd9-33cf-40bc-a557-1c8dccbfec24-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },

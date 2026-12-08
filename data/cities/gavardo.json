@@ -47,7 +47,8 @@
         "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-11-29: a weeping beech seen from just outside its crown: a curtain of thin hanging branches covered in copper leaves from top to bottom, a darker trunk glimpsed inside, low sun, colour; the second frame is from inside the curtain, stems and copper leaves against blue sky. Not an open licence: ask before reuse elsewhere."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-29, through the app); viewed and approved on 2026-11-29: a weeping beech seen from just outside its crown: a curtain of thin hanging branches covered in copper leaves from top to bottom, a darker trunk glimpsed inside, low sun, colour; the second frame is from inside the curtain, stems and copper leaves against blue sky. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -60,7 +61,8 @@
           "source": "contributor",
           "contributor_user_id": "p_6d63e2df258d330b5847019b",
           "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

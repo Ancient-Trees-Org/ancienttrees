@@ -63,7 +63,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is a pond and villa with the ginkgos far off; 1 is the ginkgo whole, crown and trunk"
-        }
+        },
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -78,7 +79,8 @@
           "source": "contributor",
           "contributor_user_id": "p_def84f4332241b7d0ced972d",
           "sighting_id": "745e0fd4-abaf-413b-a870-67eb466731e0",
-          "note": "Photographed by a reader and sent through the app (2026-11-24); viewed and approved 2026-11-24: the two ginkgos in gold beyond the pond, the villa on the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app (2026-11-24); viewed and approved 2026-11-24: the two ginkgos in gold beyond the pond, the villa on the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini-crown.jpg",
@@ -92,7 +94,8 @@
           "source": "contributor",
           "contributor_user_id": "p_def84f4332241b7d0ced972d",
           "sighting_id": "745e0fd4-abaf-413b-a870-67eb466731e0",
-          "note": "Same sighting, viewed 2026-11-24: the gold crown sweeping almost to the ground. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Same sighting, viewed 2026-11-24: the gold crown sweeping almost to the ground. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/frm_001-the-golden-ginkgos-of-villa-gandini-leaves.jpg",
@@ -106,7 +109,8 @@
           "source": "contributor",
           "contributor_user_id": "p_def84f4332241b7d0ced972d",
           "sighting_id": "745e0fd4-abaf-413b-a870-67eb466731e0",
-          "note": "Same sighting, viewed 2026-11-24: one ginkgo framed through its own leaves. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Same sighting, viewed 2026-11-24: one ginkgo framed through its own leaves. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "turning"
         }
       ]
     }

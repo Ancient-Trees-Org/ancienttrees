@@ -699,7 +699,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01e51ab3c21b629be200e5b1",
         "sighting_id": "83ca6e1f-93af-48de-82a5-698ce992b7bc",
-        "note": "Photographed by a reader and sent through the app (2025-06-08); a viewing pass approved it on 2026-11-15: A broad old oak crown of heavy twisting limbs, photographed 19 metres from the pin among younger trees. Daylight, in leaf, the tree fills the frame. Species seen: Oak: lobed oak leaves, deeply fissured grey-brown bark on thick sinuous limbs; sessile versus pedunculate not separable from this view. Fits the description: A very large old oak with several massive limbs from a broad base, partly screened by young trees (a maple at left) in a wooded setting.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2025-06-08); a viewing pass approved it on 2026-11-15: A broad old oak crown of heavy twisting limbs, photographed 19 metres from the pin among younger trees. Daylight, in leaf, the tree fills the frame. Species seen: Oak: lobed oak leaves, deeply fissured grey-brown bark on thick sinuous limbs; sessile versus pedunculate not separable from this view. Fits the description: A very large old oak with several massive limbs from a broad base, partly screened by young trees (a maple at left) in a wooded setting.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "pin_source": {
         "kind": "reader GPS fix",
@@ -721,7 +722,8 @@
           "contributor_user_id": "p_7b2115b8e39fa3b6538f86e3",
           "sighting_id": "1b2096fe-4e2d-41f0-9517-b288ef04b372",
           "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-16"
+          "live_first_on": "2026-11-16",
+          "season_seen": "green"
         }
       ]
     },
@@ -1117,7 +1119,8 @@
         "sighting_id": "f0ac690d-989a-4400-a70a-cee219b24988",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: the whole copper beech on the corner of Downleaze in low sun, its crown copper and orange against a blue sky with cloud, the trunk behind a hedge and railings, villas behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       }
     }
   ]

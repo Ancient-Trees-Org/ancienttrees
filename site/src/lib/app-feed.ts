@@ -21,7 +21,7 @@ import { ageShort } from "./age-short";
 import { dayTrips, type DayTrip } from "./day-trips";
 import type { CityEntry } from "./trees";
 import { peakFor, seasonKey } from "./phenology";
-import { colourMonths, isSeasonal, seasonOfMonth, type Season } from "./seasons";
+import { colourMonths, isSeasonal, seasonOfShot, type Season } from "./seasons";
 import { miniPin } from "./map";
 import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
@@ -301,7 +301,7 @@ function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: n
       // Discover's season hero shows a tree only when its photograph was
       // taken in the tree's best months (Hidde, 2026-10-13).
       taken_month: (p as any).taken_month ?? null,
-      season: seasonOfMonth((p as any).taken_month, lat, colour),
+      season: seasonOfShot(p as any, lat, colour),
       sighting: (p as any).source === "contributor"
         ? (String((p as any).sighting_id ?? "").toLowerCase().match(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/)?.[0] ?? null)
         : null,

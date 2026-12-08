@@ -71,7 +71,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is one aspen trunk close-up; 3 shows the Pando grove with crowns in autumn gold"
-        }
+        },
+        "season_seen": "turning"
       },
       "girth_cm": null,
       "height_m": null,
@@ -121,7 +122,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
           "sighting_id": "14402db3-8eb4-4a0e-b2b5-4d2f49ea6a65-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

@@ -37,11 +37,12 @@
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_856cd2e3820af4b001f6554a",
         "sighting_id": "b2b14047-08e5-447f-a435-3a4f137809b0",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a large spreading oak in its clearing, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a large spreading oak in its clearing, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "fresh_leaf",
+        "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -66,7 +67,8 @@
           "contributor_user_id": "p_856cd2e3820af4b001f6554a",
           "sighting_id": "a04e6933-4b0d-4172-90d1-5d13dcfec0e5",
           "note": "Photographed by a reader and sent through the app (2026-05-14); in the strip since 2026-11-16, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-16"
+          "live_first_on": "2026-11-16",
+          "season_seen": "fresh_leaf"
         }
       ]
     }

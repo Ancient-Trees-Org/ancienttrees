@@ -65,7 +65,8 @@
         "sighting_id": "f2fc1760-9eaf-40e7-84c3-c0b294e94b16",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a broad beech in copper and gold autumn leaf on a park lawn, smooth grey trunk flaring into roots and splitting low into several stems, fallen leaves, blue sky, daylight, colour. The reader named it Ginkgo; the bark, leaves and form are a beech's. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "location_site": "Douglas E. Dayton Arboretum, East Hampton",
       "photos": [
@@ -80,7 +81,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a94e34ccafeeffaec7bf9e05",
           "sighting_id": "b6555e27-0c13-4715-b4d6-45b7f2ed37c9",
-          "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: A close view of the beech's lower trunk: stems fused into one broad smooth grey trunk, flaring into thick roots on a leaf-covered lawn, yellow beech leaves, cars on the lane beyond. The same reader's many-stemmed beech, 31 m from our pin; a trunk view behind the whole-tree lead. Species seen: smooth elephant-grey bark, oval toothed yellowing leaves, root flare: a beech. Fits the description: a short broad trunk splitting low into several stems, flaring at the foot into thick roots gripping the lawn, fallen leaves.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: A close view of the beech's lower trunk: stems fused into one broad smooth grey trunk, flaring into thick roots on a leaf-covered lawn, yellow beech leaves, cars on the lane beyond. The same reader's many-stemmed beech, 31 m from our pin; a trunk view behind the whole-tree lead. Species seen: smooth elephant-grey bark, oval toothed yellowing leaves, root flare: a beech. Fits the description: a short broad trunk splitting low into several stems, flaring at the foot into thick roots gripping the lawn, fallen leaves.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         }
       ]
     },
@@ -126,7 +128,8 @@
         "sighting_id": "f973faab-f5c6-4c6e-a229-cafab41e9cdb",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a tall Royal Paulownia at the far edge of a mown lawn, a thick pale grey trunk under a high crown of big leaves turning yellow, dark conifers beside it, blue sky, daylight, colour; a second photograph shows the black label on its trunk, 'Royal Paulownia, Paulownia tomentosa'. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -371,7 +374,8 @@
         "sighting_id": "05617476-9451-4e3b-964a-30cd0a06e17f",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-11-23); viewed and approved on 2026-11-23: the whole broad zelkova in full orange-red autumn colour behind a row of parked cars, its short dark trunk on a carpet of fallen leaves; further photos show the arboretum label, Japanese Zelkova, Zelkova serrata, on the mottled trunk, and the crown from below; sunny daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-11-23); viewed and approved on 2026-11-23: the whole broad zelkova in full orange-red autumn colour behind a row of parked cars, its short dark trunk on a carpet of fallen leaves; further photos show the arboretum label, Japanese Zelkova, Zelkova serrata, on the mottled trunk, and the crown from below; sunny daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "turning"
       },
       "location_site": "Douglas E. Dayton Arboretum, East Hampton",
       "photos": [
@@ -397,7 +401,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a94e34ccafeeffaec7bf9e05",
           "sighting_id": "05617476-9451-4e3b-964a-30cd0a06e17f-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

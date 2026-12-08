@@ -52,7 +52,8 @@
         "source": "contributor",
         "contributor_user_id": "p_8c9d4367614fc26d12dff403",
         "sighting_id": "tip-692",
-        "note": "Photographed by a reader and sent through the website; looked at 2026-11-15: the whole burred bole and the twisting limbs in leaf, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the website; looked at 2026-11-15: the whole burred bole and the twisting limbs in leaf, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -80,7 +81,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8c9d4367614fc26d12dff403",
           "sighting_id": "tip-692",
-          "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins-extra3.jpg",
@@ -93,7 +95,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8c9d4367614fc26d12dff403",
           "sighting_id": "tip-692",
-          "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green"
         }
       ]
     }

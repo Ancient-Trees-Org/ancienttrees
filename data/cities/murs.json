@@ -63,7 +63,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ece9ca6c7ea34ac62e71a9a5",
           "sighting_id": "15c9c8eb-0f24-4f63-8b09-9f54138fbcfc-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/mur_001-the-great-downy-oak-of-murs-15c9c8eb-x2.jpg",
@@ -75,7 +76,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ece9ca6c7ea34ac62e71a9a5",
           "sighting_id": "15c9c8eb-0f24-4f63-8b09-9f54138fbcfc-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

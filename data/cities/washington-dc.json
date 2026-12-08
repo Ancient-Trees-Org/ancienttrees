@@ -179,7 +179,8 @@
         "source": "contributor",
         "contributor_user_id": "p_55d4723005a3e9f5ecc973e2",
         "sighting_id": "3c48f8df-d5a1-41f7-9678-193a214eab1c",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall American elm in full leaf filling the frame, daylight and colour, standing on the Mall lawn by the gravel walk with the Natural History Museum dome across the green: the Jefferson Drive side, where our record puts it. A reader's own photograph, so it leads and the Commons-style iNaturalist picture moves into the strip. Species seen: elm: vase-shaped crown of upswept limbs on a tall clean trunk, small toothed leaves, ridged grey-brown bark with root flare. Fits the description: an elm in the row along the south side of the Mall's central lawn, opposite the museum dome, near the Freer side.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall American elm in full leaf filling the frame, daylight and colour, standing on the Mall lawn by the gravel walk with the Natural History Museum dome across the green: the Jefferson Drive side, where our record puts it. A reader's own photograph, so it leads and the Commons-style iNaturalist picture moves into the strip. Species seen: elm: vase-shaped crown of upswept limbs on a tall clean trunk, small toothed leaves, ridged grey-brown bark with root flare. Fits the description: an elm in the row along the south side of the Mall's central lawn, opposite the museum dome, near the Freer side.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
@@ -639,7 +640,8 @@
         "source": "contributor",
         "contributor_user_id": "p_7000e289bb3522744b204b19",
         "sighting_id": "a104b938-9cfc-492e-bb48-0babab021f3b",
-        "note": "Photographed by a reader and sent through the app (2026-07-10); a viewing pass approved it on 2026-11-24: The Travilah Oak in full summer leaf, whole crown from the split-rail fence, with three more: the crown again, the flagstone patio and benches under the limbs, and the trunk with its bicentennial plaque. Daylight, colour, this trunk. Species seen: lobed white-oak leaves, pale scaly grey bark, broad spreading crown. Fits the description: fence, patio with benches, floodlight fittings in the grass and the National Arborist Association bicentennial plaque at a huge single trunk by Travilah Road.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-07-10); a viewing pass approved it on 2026-11-24: The Travilah Oak in full summer leaf, whole crown from the split-rail fence, with three more: the crown again, the flagstone patio and benches under the limbs, and the trunk with its bicentennial plaque. Daylight, colour, this trunk. Species seen: lobed white-oak leaves, pale scaly grey bark, broad spreading crown. Fits the description: fence, patio with benches, floodlight fittings in the grass and the National Arborist Association bicentennial plaque at a huge single trunk by Travilah Road.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -667,7 +669,8 @@
           "source": "contributor",
           "contributor_user_id": "p_7000e289bb3522744b204b19",
           "sighting_id": "a104b938-9cfc-492e-bb48-0babab021f3b-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/wdc_016-travilah-oak-a104b938-x2.jpg",
@@ -679,7 +682,8 @@
           "source": "contributor",
           "contributor_user_id": "p_7000e289bb3522744b204b19",
           "sighting_id": "a104b938-9cfc-492e-bb48-0babab021f3b-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/wdc_016-travilah-oak-a104b938-x3.jpg",
@@ -691,7 +695,8 @@
           "source": "contributor",
           "contributor_user_id": "p_7000e289bb3522744b204b19",
           "sighting_id": "a104b938-9cfc-492e-bb48-0babab021f3b-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     },
@@ -1315,7 +1320,8 @@
         "source": "contributor",
         "contributor_user_id": "p_82e83785d717321d4934dd0e",
         "sighting_id": "04cba529-82c1-46a7-91a2-89556056e691",
-        "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-06: The whole tree in frame in daylight: a tall single grey trunk with a broad, wide-branched crown standing at the edge of rows of white headstones beside a cemetery road, a few late red-purple leaves still on it and star-shaped leaves on the asphalt. Sent from the tree's own pin; the page has no photograph yet. Species seen: deeply furrowed grey bark, star-shaped fallen leaves and the last red-purple autumn leaves in the crown, the habit of an old sweet gum. Fits the description: a big veteran standing among the rows of headstones of Alexandria National Cemetery, by the cemetery road, matching the pin and the cemetery setting the story names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-06: The whole tree in frame in daylight: a tall single grey trunk with a broad, wide-branched crown standing at the edge of rows of white headstones beside a cemetery road, a few late red-purple leaves still on it and star-shaped leaves on the asphalt. Sent from the tree's own pin; the page has no photograph yet. Species seen: deeply furrowed grey bark, star-shaped fallen leaves and the last red-purple autumn leaves in the crown, the habit of an old sweet gum. Fits the description: a big veteran standing among the rows of headstones of Alexandria National Cemetery, by the cemetery road, matching the pin and the cemetery setting the story names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       }
     },
     {
@@ -1473,7 +1479,8 @@
         "sighting_id": "e53755b2-3f8d-4db4-84e8-fc0ffb918481",
         "note": "Photographed by a reader and sent through the app (2026-11-27); viewed and approved on 2026-11-27: looking up into a slender many-stemmed maple in full autumn colour, small deeply lobed leaves scarlet and orange against a blue sky, yellow crowns of taller trees around it; a second photograph shows the reader's hand holding the arboretum label on one of its leaning stems, reading 'Acer pubipalmatum, maple', daylight, colour. Not an open licence: ask before reuse elsewhere.",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -1486,7 +1493,8 @@
           "source": "contributor",
           "contributor_user_id": "p_4d76c495781f6f5803ca5686",
           "sighting_id": "e53755b2-3f8d-4db4-84e8-fc0ffb918481-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

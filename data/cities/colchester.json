@@ -43,7 +43,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f0928aeb25ec62a35e302db8",
         "sighting_id": "3f14603e-26fa-4c63-b724-60c53457095d",
-        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: The whole Clingoe Hill oak in autumn leaf against a clear sky, the same hollowed, burred trunk with its pale markers as the current lead, open ground and other oaks behind; a second reader's view, no people in frame. Species seen: lobed oak leaves turning bronze, short massive furrowed trunk, broad domed crown. Fits the description: a huge domed oak standing alone in open grass, its short wide trunk hollowed and burred, trees behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: The whole Clingoe Hill oak in autumn leaf against a clear sky, the same hollowed, burred trunk with its pale markers as the current lead, open ground and other oaks behind; a second reader's view, no people in frame. Species seen: lobed oak leaves turning bronze, short massive furrowed trunk, broad domed crown. Fits the description: a huge domed oak standing alone in open grass, its short wide trunk hollowed and burred, trees behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -67,7 +68,8 @@
           "source": "contributor",
           "contributor_user_id": "p_48178e92fdea8f66a594fb70",
           "sighting_id": "d8edd734-1e64-45cb-afe4-47a85a4d804a",
-          "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a huge domed oak alone in open grass, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a huge domed oak alone in open grass, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/cls_001-the-oak-of-clingoe-hill-d8edd734-x1.jpg",
@@ -91,7 +93,8 @@
           "source": "contributor",
           "contributor_user_id": "p_48178e92fdea8f66a594fb70",
           "sighting_id": "d8edd734-1e64-45cb-afe4-47a85a4d804a-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ],
       "official_register": {

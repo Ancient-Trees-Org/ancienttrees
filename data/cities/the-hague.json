@@ -393,7 +393,8 @@
         "source": "contributor",
         "contributor_user_id": "p_b38b50ca6904809673b2c029",
         "sighting_id": "c2c03601-acf1-414b-b296-278ec1b46c4b",
-        "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-05: Two oaks of the same age side by side in the front garden of De Mesdag Collectie, the museum sign at the gate, 29 m from our register pin; the register notes the second oak beside it. Bare winter crown in grey daylight, the whole tree in frame. First photograph this tree has. Species seen: oak: rugged furrowed bark, lobed brown oak leaves still hanging in the neighbour's crown, broad open oak branching. Fits the description: a big old oak with a second oak of the same size beside it, in the garden of De Mesdag Collectie at Laan van Meerdervoort 7.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-05: Two oaks of the same age side by side in the front garden of De Mesdag Collectie, the museum sign at the gate, 29 m from our register pin; the register notes the second oak beside it. Bare winter crown in grey daylight, the whole tree in frame. First photograph this tree has. Species seen: oak: rugged furrowed bark, lobed brown oak leaves still hanging in the neighbour's crown, broad open oak branching. Fits the description: a big old oak with a second oak of the same size beside it, in the garden of De Mesdag Collectie at Laan van Meerdervoort 7.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -426,7 +427,8 @@
           "source": "contributor",
           "contributor_user_id": "p_b38b50ca6904809673b2c029",
           "sighting_id": "c2c03601-acf1-414b-b296-278ec1b46c4b-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     },

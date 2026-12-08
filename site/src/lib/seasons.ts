@@ -9,21 +9,17 @@
 import { phenologyByName } from "./phenology";
 import { speciesCommon } from "./species";
 import type { Tree } from "./trees";
+import SEEN from "./season-seen.json";
 
 export type Season = "spring" | "summer" | "autumn" | "winter";
 export const SEASONS: Season[] = ["spring", "summer", "autumn", "winter"];
 
 // Only for a species without a phenology file: the genera that change visibly
 // through the year. The evergreen exceptions inside a deciduous genus (holm and
-// cork oak, live oak) are listed first and win.
-const EVERGREEN = ["quercus ilex", "quercus suber", "quercus virginiana", "quercus coccifera", "magnolia grandiflora",
-  "prunus lusitanica", "prunus laurocerasus"];
-const DECIDUOUS = ["quercus robur", "quercus petraea", "quercus rubra", "quercus cerris", "quercus pubescens",
-  "quercus x rosacea", "quercus alba", "quercus frainetto", "quercus pyrenaica", "quercus faginea", "fagus", "tilia", "platanus",
-  "acer", "ulmus", "fraxinus", "castanea", "aesculus", "ginkgo", "salix", "populus", "carpinus", "prunus",
-  "malus", "pyrus", "juglans", "morus", "betula", "larix", "taxodium", "metasequoia", "liriodendron",
-  "robinia", "sophora", "styphnolobium", "catalpa", "zelkova", "celtis", "gleditsia", "sorbus", "alnus",
-  "paulownia", "pterocarya", "liquidambar", "nyssa", "cercis", "wisteria", "diospyros"];
+// cork oak, live oak) are listed first and win. The lists live in
+// season-seen.json, so scripts/season_seen.py asks the same question.
+const EVERGREEN: string[] = SEEN.evergreen;
+const DECIDUOUS: string[] = SEEN.deciduous;
 
 /** Inside the tropics there is no row: a year there is not four seasons. */
 export function outsideTropics(lat: number | null | undefined): boolean {
@@ -68,4 +64,27 @@ export function seasonOfMonth(month: number | null | undefined, lat: number, col
   }
   const north = month >= 3 && month <= 5 ? 0 : month <= 8 && month >= 6 ? 1 : month >= 9 && month <= 11 ? 2 : 3;
   return SEASONS[lat < 0 ? (north + 2) % 4 : north];
+}
+
+/** What a photograph shows, as the judge recorded it (photo.season_seen). */
+export type SeenState = keyof typeof SEEN.states;
+export const SEEN_STATES = Object.keys(SEEN.states) as SeenState[];
+
+/** THE SEASON A PHOTOGRAPH SHOWS (Hidde, 2026-12-08, "Ja, bouw het"). The
+ * month alone was a guess: an early-April poplar still bare, a mild green
+ * November, a forwarded photo dated the day it was picked. When the judge
+ * recorded what the photo shows (season-seen.json: snow, bare, blossom,
+ * fresh_leaf, green, turning), that decides; the month only chooses among
+ * the seasons that state fits (bare in early April stays spring, bare in
+ * January is winter, autumn colour under an April date is autumn). Without
+ * a recorded state, the month decides as before. The one place this is
+ * decided; the feed carries the answer to both apps. */
+export function seasonOfShot(
+  shot: { taken_month?: number | null; season_seen?: string | null } | null | undefined,
+  lat: number, colour?: number[],
+): Season | null {
+  const byMonth = seasonOfMonth(shot?.taken_month, lat, colour);
+  const fits = (SEEN.states as Record<string, string[]>)[shot?.season_seen ?? ""] as Season[] | undefined;
+  if (!fits) return byMonth;
+  return byMonth && fits.includes(byMonth) ? byMonth : fits[0];
 }

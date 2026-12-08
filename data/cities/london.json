@@ -166,7 +166,8 @@
         "source": "contributor",
         "contributor_user_id": "p_e8dba228047f1ba460227fd8",
         "sighting_id": "13cd8329-6443-4201-9f70-3476e77735db",
-        "note": "Photographed by a reader and sent through the app (2026-08-08); a viewing pass approved it on 2026-11-15: The Royal Oak in Richmond Park behind the bracken and rail, the hollow split pollard trunk clear, sunny daylight; a visitor in front. Strip photograph beside the lead. Species seen: oak crown, gnarled grey limbs, hollow trunk. Fits the description: huge hollow split pollard trunk in Richmond Park bracken.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-08-08); a viewing pass approved it on 2026-11-15: The Royal Oak in Richmond Park behind the bracken and rail, the hollow split pollard trunk clear, sunny daylight; a visitor in front. Strip photograph beside the lead. Species seen: oak crown, gnarled grey limbs, hollow trunk. Fits the description: huge hollow split pollard trunk in Richmond Park bracken.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Coordinates taken from the tree's own Woodland Trust Ancient Tree Inventory entry (ID 40404), grid reference TQ1938873126, converted from OSGB36 to WGS84. The ATI page carries no language obscuring or rounding this location (unlike some sensitive ATI entries), and the tree is a well-known, publicly signposted landmark, so the precise grid reference is used directly rather than the previous general \"near Pen Ponds\" estimate.",
@@ -224,7 +225,8 @@
         "source": "contributor",
         "contributor_user_id": "p_da68887efbcb3708dd151f6f",
         "sighting_id": "0b4c9e0a-916e-4f6c-a11c-d6850563f822",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The Cheapside Plane in full leaf behind the churchyard railings at the corner of Wood Street and Cheapside, daylight and colour; the reader's GPS fix is at the corner the story names. Species seen: London plane: mottled flaking bark, big burrs on the trunk, maple-shaped leaves in a tall open crown. Fits the description: a lone tall plane rising from a railed churchyard on a City street corner between office buildings, crown in open sky.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The Cheapside Plane in full leaf behind the churchyard railings at the corner of Wood Street and Cheapside, daylight and colour; the reader's GPS fix is at the corner the story names. Species seen: London plane: mottled flaking bark, big burrs on the trunk, maple-shaped leaves in a tall open crown. Fits the description: a lone tall plane rising from a railed churchyard on a City street corner between office buildings, crown in open sky.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Source URLs backfilled 2026-07-28: Atlas Obscura and Look Up London both independently corroborate the St Peter Cheap site, the 1853 cab-company advert, the 1901 'most valuable tree' claim and the Wordsworth connection.",
@@ -316,7 +318,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f51564d3707ccacb1bface30",
         "sighting_id": "9a624f9b-b890-4c08-866a-207e040a20fd",
-        "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The whole Greenwich chestnut in late-autumn gold on a grey-blue day: the squat, massive trunk under a wide, twisting crown, its leaves spread over the Flower Garden lawn and path. This trunk, daylight, colour; a reader's own photograph, so it leads. Species seen: long toothed lance-shaped leaves turning gold-brown, heavy twisting limbs, fallen chestnut leaves carpeting the grass. Fits the description: a thickened, low trunk carrying a broad crown of contorted limbs, alone on the lawn of a formal garden with a path behind and a cedar's edge at left, as in the Flower Garden of Greenwich Park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The whole Greenwich chestnut in late-autumn gold on a grey-blue day: the squat, massive trunk under a wide, twisting crown, its leaves spread over the Flower Garden lawn and path. This trunk, daylight, colour; a reader's own photograph, so it leads. Species seen: long toothed lance-shaped leaves turning gold-brown, heavy twisting limbs, fallen chestnut leaves carpeting the grass. Fits the description: a thickened, low trunk carrying a broad crown of contorted limbs, alone on the lawn of a formal garden with a path behind and a cedar's edge at left, as in the Flower Garden of Greenwich Park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "notes": "Replaces the dead/fallen Queen Elizabeth's Oak on 2026-07-27 per Hidde's living-trees rule. Coordinates upgraded 2026-07-28 to Woodland Trust ATI open-data record Id 2919 (girth 7.26m, Ancient, alive, verified 2021), the only ancient chestnut in that corner of the Flower Garden and ~30m from the approved photo's EXIF point, so precision is confirmed. Great-Tree identification is convergent (Wikipedia lists the Great Tree chestnut in the Flower Garden; this is the garden's largest ancient chestnut) and phrased as attributed. Deliberately NOT claiming Tree of the Year 2023: that shortlisted chestnut stands in the avenue near the Roman Temple, ~350m away. Age derives from the documented 1660-64 planting, not a ring count.",
@@ -506,7 +509,8 @@
         "source": "contributor",
         "contributor_user_id": "p_bf0eb996e2b54d6b87dae9bf",
         "sighting_id": "dd4f855b-da7e-4514-81ee-19b1e3bc7991",
-        "note": "Photographed by a reader and sent through the app (2024-07-21); a viewing pass approved it on 2026-11-15: This tree in summer daylight, whole crown in frame. Species seen: Low leaning gnarled trunk, broad heart-shaped toothed leaves: mulberry.. Fits the description: Sprawling propped mulberry inside a circular iron fence with a stone at its base, in a small park... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2024-07-21); a viewing pass approved it on 2026-11-15: This tree in summer daylight, whole crown in frame. Species seen: Low leaning gnarled trunk, broad heart-shaped toothed leaves: mulberry.. Fits the description: Sprawling propped mulberry inside a circular iron fence with a stone at its base, in a small park... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Source URLs backfilled 2026-07-28: Atlas Obscura and Morus Londinium (a Woodland Trust/academic mulberry-mapping project) both corroborate the Evelyn garden, the tree's age and the Peter the Great story; both also independently note historians doubt Peter himself planted it, consistent with this entry's own careful phrasing ('may have survived even that') rather than crediting him with planting it. Location corrected the same pass: the stored coordinate was about 700m from Sayes Court Street itself, whose Nominatim geocode (51.484, -0.031) agrees closely with the independently found Sayes Court Park coordinate from a parks-data source (51.4848, -0.0310). Moved onto the actual street/park cluster.",
@@ -524,7 +528,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d016b999a58f70a88f49fba6",
           "sighting_id": "d7c735de-a7f0-4e93-b70a-62161f7918cb",
-          "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The Evelyn Mulberry in autumn: the low sprawling mulberry inside its round iron fence, a metal prop under a limb and the stone marker at its foot, yellow leaves, Sayes Court Park's planes behind, daylight, colour. A group of visitors stands at the right, so it goes in the gallery behind the summer lead, not in place of it. Species seen: broad heart-shaped leaves turning yellow, low twisting limbs on a prop, mulberry habit. Fits the description: the fence around it and the stone marker at its base, propped in a park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The Evelyn Mulberry in autumn: the low sprawling mulberry inside its round iron fence, a metal prop under a limb and the stone marker at its foot, yellow leaves, Sayes Court Park's planes behind, daylight, colour. A group of visitors stands at the right, so it goes in the gallery behind the summer lead, not in place of it. Species seen: broad heart-shaped leaves turning yellow, low twisting limbs on a prop, mulberry habit. Fits the description: the fence around it and the stone marker at its base, propped in a park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         }
       ]
     },
@@ -564,7 +569,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: stock lead (viewed from Commons) looks straight up the trunk; 1 shows the plane whole, burred trunk and crown"
-        }
+        },
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "notes": "Coordinates updated 2026-07-22 from the EXIF geotag on a CC BY 4.0 photo captioned 'Barney of Barn Elms' (Matt Brown, May 2026). A second independent source found 2026-07-26: Open Plaques records a Great Trees of London commemorative plaque for this exact tree ('the oldest in London... platanus x hispanica') at 51.47441, -0.23106, about 9 metres from the EXIF position, close enough to be the same tree. Location precision upgraded on that agreement. Story rewritten 2026-07-28 to reach the standard word count, grounded entirely in facts already established above, no new claims added.",
@@ -591,7 +597,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e8dba228047f1ba460227fd8",
           "sighting_id": "9c93b205-3812-4c19-9040-a4efe3511170",
-          "note": "Photographed by a reader and sent through the app (2026-09-12); a viewing pass approved it on 2026-11-17: Sent for the Gnarled Beech of Hampstead Heath but shows a giant burred London plane at Barn Elms; GPS 17 m from Barney the Plane (lon_008). Main frame duplicates the reader's photo already in the strip, so the new close trunk view (extra 1) joins it. Species seen: plane: palmate leaves, pale flaking upper bark, massive burred bole. Fits the description: huge burred plane in woodland edge at Barn Elms, the reader standing at its foot for scale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-09-12); a viewing pass approved it on 2026-11-17: Sent for the Gnarled Beech of Hampstead Heath but shows a giant burred London plane at Barn Elms; GPS 17 m from Barney the Plane (lon_008). Main frame duplicates the reader's photo already in the strip, so the new close trunk view (extra 1) joins it. Species seen: plane: palmate leaves, pale flaking upper bark, massive burred bole. Fits the description: huge burred plane in woodland edge at Barn Elms, the reader standing at its foot for scale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         }
       ]
     },
@@ -626,7 +633,8 @@
         "source": "contributor",
         "contributor_user_id": "p_da68887efbcb3708dd151f6f",
         "sighting_id": "4bc25502-4712-4388-ab52-97d23703d9fe",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall London plane in full autumn leaf, trunk and crown in daylight, standing behind the churchyard railings with City office blocks behind; the reader's GPS fix is 30 m from our pin. It closes the gap: the planes had no photograph. Species seen: mottled, flaking plane bark on a tall clean trunk; palmate maple-like leaves turning yellow. Fits the description: a big, old plane inside the railed churchyard of St Paul's, surrounded by City buildings, as the story and recognition line place them.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall London plane in full autumn leaf, trunk and crown in daylight, standing behind the churchyard railings with City office blocks behind; the reader's GPS fix is 30 m from our pin. It closes the gap: the planes had no photograph. Species seen: mottled, flaking plane bark on a tall clean trunk; palmate maple-like leaves turning yellow. Fits the description: a big, old plane inside the railed churchyard of St Paul's, surrounded by City buildings, as the story and recognition line place them.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -820,7 +828,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: reader's whole plane in autumn colour, fills the frame"
-        }
+        },
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -895,7 +904,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: reader's whole plane with the swollen base, in leaf, fills the frame"
-        }
+        },
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -991,7 +1001,8 @@
         "source": "contributor",
         "contributor_user_id": "p_1930a537941dd45cebc49579",
         "sighting_id": "145ff4d3-da0a-437e-8295-38c085728740",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-18: Looked at: a low, leaning black mulberry with a dark, gnarled, burred trunk, two stems splitting from the base, propped by stakes, in a fern bed on the lawn of the Inner Temple garden. The terraced brick chambers behind it fit Paper Buildings and King's Bench Walk. Daylight, colour, the whole tree in frame. A slight lens smudge in the bottom-left corner, clear of the tree. Its GPS fix is 107 m from our approximate pin and inside the garden. Species seen: heart-shaped, toothed leaves turning yellow, rough dark fissured bark, a low leaning crown on staked limbs: the habit of an old black mulberry. Fits the description: a modest-sized tree, about ten metres of crown over a trunk of roughly a metre and a half round, an old orchard survivor in the garden by the buildings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-18: Looked at: a low, leaning black mulberry with a dark, gnarled, burred trunk, two stems splitting from the base, propped by stakes, in a fern bed on the lawn of the Inner Temple garden. The terraced brick chambers behind it fit Paper Buildings and King's Bench Walk. Daylight, colour, the whole tree in frame. A slight lens smudge in the bottom-left corner, clear of the tree. Its GPS fix is 107 m from our approximate pin and inside the garden. Species seen: heart-shaped, toothed leaves turning yellow, rough dark fissured bark, a low leaning crown on staked limbs: the habit of an old black mulberry. Fits the description: a modest-sized tree, about ten metres of crown over a trunk of roughly a metre and a half round, an old orchard survivor in the garden by the buildings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by the trunk, about a metre and a half round under ten metres of crown, an orchard survivor alongside a walnut and a quince. It stands by the railings of Benchers' Walk, outside Paper Buildings.",
       "official_register": {
@@ -1110,7 +1121,8 @@
         "source": "contributor",
         "contributor_user_id": "p_e8dba228047f1ba460227fd8",
         "sighting_id": "9f053596-3d72-460c-9c2a-bcd702cea329",
-        "note": "Photographed by a reader and sent through the app (2026-07-11); a viewing pass approved it on 2026-11-15: The whole tree standing tall over the park lawn on a sunny day, tagged at our pin. Species seen: tree of heaven: long pinnate leaves, smooth grey trunk, seed clusters in the crown. Fits the description: a very tall single-trunked tree by the open lawn and play area of Ravenscourt Park, houses behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-07-11); a viewing pass approved it on 2026-11-15: The whole tree standing tall over the park lawn on a sunny day, tagged at our pin. Species seen: tree of heaven: long pinnate leaves, smooth grey trunk, seed clusters in the crown. Fits the description: a very tall single-trunked tree by the open lawn and play area of Ravenscourt Park, houses behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "how_to_recognise": "You can recognise it by the circular green plaque at its foot naming it a Great Tree of London and one of the largest of its species in the country. It stands by the sports area and playground in Ravenscourt Park.",
       "photos": [
@@ -1258,7 +1270,8 @@
         "source": "contributor",
         "contributor_user_id": "p_17ebda916a359d13967483d9",
         "sighting_id": "64eec98b-ae65-4dac-afae-fc4a795786ee",
-        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-27: The Brockwell Oak in sunlit autumn leaf: the same broad, low-forked crown on a single massive trunk, inside the new split-rail fence, Brockwell Hall on the rise behind; 37 m from our pin. A fine full-tree frame in daylight and colour. Species seen: oak: rugged dark bark, lobed leaves turning russet-brown, broad spreading crown of a veteran pedunculate oak. Fits the description: a broad oak alone in open grass inside a low wooden fence in Brockwell Park, huge trunk, the hall behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-27: The Brockwell Oak in sunlit autumn leaf: the same broad, low-forked crown on a single massive trunk, inside the new split-rail fence, Brockwell Hall on the rise behind; 37 m from our pin. A fine full-tree frame in daylight and colour. Species seen: oak: rugged dark bark, lobed leaves turning russet-brown, broad spreading crown of a veteran pedunculate oak. Fits the description: a broad oak alone in open grass inside a low wooden fence in Brockwell Park, huge trunk, the hall behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -1272,7 +1285,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e03b678c7ff95e57e31ad99c",
           "sighting_id": "ad2b3c75-3e16-463b-8c24-6067e42f14ed",
-          "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-26: The Brockwell Oak itself, whole tree in frame in daylight: the squat burred trunk with the split stub, the broad crown in late autumn leaf, the new chestnut-paling fence and gate Lambeth put round its root area. A reader's own photograph, so it leads; the Commons one moves to the strip. Species seen: oak: rugged dark bark, lobed brown autumn leaves on the grass, broad spreading oak crown. Fits the description: a huge squat oak trunk standing alone in open grass in Brockwell Park; the reader's third picture is Lambeth's own sign on the fence naming it Brockwell Park's ancient oak.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-26: The Brockwell Oak itself, whole tree in frame in daylight: the squat burred trunk with the split stub, the broad crown in late autumn leaf, the new chestnut-paling fence and gate Lambeth put round its root area. A reader's own photograph, so it leads; the Commons one moves to the strip. Species seen: oak: rugged dark bark, lobed brown autumn leaves on the grass, broad spreading oak crown. Fits the description: a huge squat oak trunk standing alone in open grass in Brockwell Park; the reader's third picture is Lambeth's own sign on the fence naming it Brockwell Park's ancient oak.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Brockwell_Oak_%2810%29.jpg",
@@ -1293,7 +1307,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e03b678c7ff95e57e31ad99c",
           "sighting_id": "ad2b3c75-3e16-463b-8c24-6067e42f14ed-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_026-the-brockwell-oak-ad2b3c75-x2.jpg",
@@ -1305,7 +1320,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e03b678c7ff95e57e31ad99c",
           "sighting_id": "ad2b3c75-3e16-463b-8c24-6067e42f14ed-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_026-the-brockwell-oak-ad2b3c75-x3.jpg",
@@ -1448,11 +1464,12 @@
         "status": "approved",
         "width": 1600,
         "height": 1200,
-        "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_14a30efd07d48052d438a1ea",
         "sighting_id": "b18f5e71-a6f9-41db-869c-743e0c0ce388",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole recumbent mulberry in spring leaf: the gnarled trunk lying along the grass with branches rising straight up from it. The shot that shows what the page describes. Species seen: heart-shaped, coarsely toothed fresh mulberry leaves on twisting pale branches, burred fissured bark. Fits the description: the trunk lies on the ground with new upright branches building a squat crown, mown grass and a path behind, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole recumbent mulberry in spring leaf: the gnarled trunk lying along the grass with branches rising straight up from it. The shot that shows what the page describes. Species seen: heart-shaped, coarsely toothed fresh mulberry leaves on twisting pale branches, burred fissured bark. Fits the description: the trunk lies on the ground with new upright branches building a squat crown, mown grass and a path behind, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "fresh_leaf",
+        "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
       },
       "photos": [
         {
@@ -1486,11 +1503,12 @@
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 11,
           "source": "contributor",
           "contributor_user_id": "p_14a30efd07d48052d438a1ea",
           "sighting_id": "ac111c30-e0ed-48a7-aa1b-4315ca5a2db0",
-          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of the mulberry in flower in spring, gnarled branches behind; belongs in the gallery, not as the lead. Species seen: heart-shaped serrated leaves with mulberry female flower clusters (fuzzy styles) on stubby spurs. Fits the description: a tangle of old twisting branches behind, the squat crown of the recumbent tree; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of the mulberry in flower in spring, gnarled branches behind; belongs in the gallery, not as the lead. Species seen: heart-shaped serrated leaves with mulberry female flower clusters (fuzzy styles) on stubby spurs. Fits the description: a tangle of old twisting branches behind, the squat crown of the recumbent tree; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "fresh_leaf",
+          "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_030-the-gunnersbury-park-black-mulberry-a469122c.jpg",
@@ -1499,11 +1517,12 @@
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 11,
           "source": "contributor",
           "contributor_user_id": "p_14a30efd07d48052d438a1ea",
           "sighting_id": "a469122c-0c06-4206-afd9-9574a7dc67ab",
-          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of a young shoot with a green fruit spike, the fallen trunk blurred behind. Belongs in the gallery behind the lead. Species seen: broad ovate serrated mulberry leaves with an unripe catkin-like fruit cluster. Fits the description: a low branch over grass with the recumbent trunk lying on the ground in the background.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of a young shoot with a green fruit spike, the fallen trunk blurred behind. Belongs in the gallery behind the lead. Species seen: broad ovate serrated mulberry leaves with an unripe catkin-like fruit cluster. Fits the description: a low branch over grass with the recumbent trunk lying on the ground in the background.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "fresh_leaf",
+          "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
         }
       ]
     },
@@ -1979,7 +1998,8 @@
         "source": "contributor",
         "contributor_user_id": "p_373e5fd038454aac3df00232",
         "sighting_id": "9f0baaf2-c507-40f9-ab10-b3ca7c33e821",
-        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-20: A huge multi-stemmed plane in a burial-ground garden, whole trunk and crown in daylight, autumn leaf fall; this tree has no photograph yet. Species seen: flaking camouflage bark on the upper limbs, palmate fallen leaves and seed balls: London plane. Fits the description: a very wide, burred, multi-stemmed trunk, far the largest in a grassed garden with paths and benches, a church facade behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-20: A huge multi-stemmed plane in a burial-ground garden, whole trunk and crown in daylight, autumn leaf fall; this tree has no photograph yet. Species seen: flaking camouflage bark on the upper limbs, palmate fallen leaves and seed balls: London plane. Fits the description: a very wide, burred, multi-stemmed trunk, far the largest in a grassed garden with paths and benches, a church facade behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       }
     },
     {
@@ -2021,7 +2041,8 @@
         "source": "contributor",
         "contributor_user_id": "p_8e81b8648dbc14a87b1c569f",
         "sighting_id": "0020f602-5458-42cc-81b7-347a6c07be61",
-        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: Grimston's Oak itself, 20 m from our pin: a broad, open-grown oak with a massive short trunk and a wide crown of low spreading limbs, alone in a leaf-covered clearing ringed by younger woodland, in winter sun. Whole tree in frame, daylight and colour. Species seen: oak: rugged deeply fissured bark, wide crown of twisting crooked branches, last brown leaves held in the twigs. Fits the description: a wide veteran oak standing alone in an open glade where paths meet, with woodland all around, in Epping Forest.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: Grimston's Oak itself, 20 m from our pin: a broad, open-grown oak with a massive short trunk and a wide crown of low spreading limbs, alone in a leaf-covered clearing ringed by younger woodland, in winter sun. Whole tree in frame, daylight and colour. Species seen: oak: rugged deeply fissured bark, wide crown of twisting crooked branches, last brown leaves held in the twigs. Fits the description: a wide veteran oak standing alone in an open glade where paths meet, with woodland all around, in Epping Forest.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       }
     },
     {
@@ -2070,7 +2091,8 @@
         "source": "contributor",
         "contributor_user_id": "p_36f0881f0396f9c47693d500",
         "sighting_id": "ade4fd8a-9d64-4fad-8ad3-b4bd7304ceb2",
-        "note": "Photographed by a reader and sent through the app (2026-11-25); a viewing pass approved it on 2026-11-25: Three of the old chestnuts on George Green side by side in autumn colour under blue sky, Wanstead shopfronts behind; extras show a single crown, a leaning trunk and the twisted bark. Better than our current lead for showing the group. Species seen: long toothed lanceolate leaves turning gold, deeply furrowed spiralling bark. Fits the description: several broad old sweet chestnuts with massive trunks standing on an open green beside a high street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-25); a viewing pass approved it on 2026-11-25: Three of the old chestnuts on George Green side by side in autumn colour under blue sky, Wanstead shopfronts behind; extras show a single crown, a leaning trunk and the twisted bark. Better than our current lead for showing the group. Species seen: long toothed lanceolate leaves turning gold, deeply furrowed spiralling bark. Fits the description: several broad old sweet chestnuts with massive trunks standing on an open green beside a high street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -2094,7 +2116,8 @@
           "source": "contributor",
           "contributor_user_id": "p_36f0881f0396f9c47693d500",
           "sighting_id": "1acc3d6c-5ca2-447b-a23f-4921d1841992",
-          "note": "Photographed by a reader and sent through the app (2026-11-25); a viewing pass approved it on 2026-11-25: One of the George Green chestnuts alone, full crown in autumn gold, low sun; a good second picture behind the group shot. Species seen: chestnut crown of long serrated leaves in yellow, broad dark trunk. Fits the description: a big domed old chestnut on the open green, shopfronts and houses behind, a young staked tree beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-25); a viewing pass approved it on 2026-11-25: One of the George Green chestnuts alone, full crown in autumn gold, low sun; a good second picture behind the group shot. Species seen: chestnut crown of long serrated leaves in yellow, broad dark trunk. Fits the description: a big domed old chestnut on the open green, shopfronts and houses behind, a young staked tree beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_043-the-george-green-sweet-chestnuts-ade4fd8a-x2.jpg",
@@ -2106,7 +2129,8 @@
           "source": "contributor",
           "contributor_user_id": "p_36f0881f0396f9c47693d500",
           "sighting_id": "ade4fd8a-9d64-4fad-8ad3-b4bd7304ceb2-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_043-the-george-green-sweet-chestnuts-ade4fd8a-x3.jpg",
@@ -2166,7 +2190,8 @@
         "source": "contributor",
         "contributor_user_id": "p_e8dba228047f1ba460227fd8",
         "sighting_id": "9b7fd3c7-4236-4ea1-bfa7-c49c49b9766f",
-        "note": "Photographed by a reader and sent through the app (2026-08-10); a viewing pass approved it on 2026-11-15: The lone plane in the paved Windrush Square, whole crown in summer daylight with Brixton's shops and buses behind. Strip photograph beside the lead. Species seen: maple-like leaves, mottled plane bark, broad crown. Fits the description: one huge plane alone in a paved square.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-08-10); a viewing pass approved it on 2026-11-15: The lone plane in the paved Windrush Square, whole crown in summer daylight with Brixton's shops and buses behind. Strip photograph beside the lead. Species seen: maple-like leaves, mottled plane bark, broad crown. Fits the description: one huge plane alone in a paved square.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "story": "In 1940 a bomb destroyed the Brixton Theatre. The plane tree at the centre of what is now Windrush Square came through the same strike, and since then it has come through something almost as risky for a city tree, two redesigns of the ground around it.\n\nThe plot has a long paper trail. The plot was Brixton Oval, with the Tate Library built in 1893 and a garden laid out in 1905. In 1965 and 1966 the space was redesigned with the plane kept as its central feature. In the redevelopment of the late 2000s it was paved over once more, and the plane was kept once more. Lambeth Council, which looks after the square, describes it simply as the large mature London plane at its heart.\n\nHow old it is, nobody has pinned down. A local history piece says it has stood in the centre of Brixton for around a hundred years; a 2025 tree writer calls it Victorian and one of the finest planes in town. Somewhere past a century is as far as the sources go, and no one has published a girth. If you know more, tell us.\n\nIn 2008 it joined the Great Trees of London, named in a public poll of the city's twenty favourite trees. It stands alone in the middle of a paved square between the library and the Ritzy, free and open at all hours, five minutes from Brixton station.",
       "how_to_recognise": "You can recognise it as the one huge plane standing alone at the heart of the paved square. It stands in Windrush Square, between the Tate Library and the Ritzy cinema.",
@@ -2218,7 +2243,8 @@
         "source": "contributor",
         "contributor_user_id": "p_bf0eb996e2b54d6b87dae9bf",
         "sighting_id": "0c794f38-8f66-4856-8a22-20b91972520b",
-        "note": "Photographed by a reader and sent through the app (2022-05-19); a viewing pass approved it on 2026-11-15: This tree in summer daylight with its sign at the foot; closes a gap. Species seen: Tall rounded crown of small ovate serrated leaves on hanging shoots, dark ridged trunk: elm.. Fits the description: Big elm beside a riverside park path with an interpretation sign at its base, copper-leaved tree beside it, open field in front... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2022-05-19); a viewing pass approved it on 2026-11-15: This tree in summer daylight with its sign at the foot; closes a gap. Species seen: Tall rounded crown of small ovate serrated leaves on hanging shoots, dark ridged trunk: elm.. Fits the description: Big elm beside a riverside park path with an interpretation sign at its base, copper-leaved tree beside it, open field in front... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "pin_source": {
         "kind": "reader GPS fix",
@@ -2475,7 +2501,8 @@
         "source": "contributor",
         "contributor_user_id": "p_5b3aac020b64250d61a4e162",
         "sighting_id": "bc20d71a-11ea-4180-ad6f-78ec11b24d6b",
-        "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole trunk and its long propped limbs in leaf, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole trunk and its long propped limbs in leaf, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -2498,7 +2525,8 @@
           "source": "contributor",
           "contributor_user_id": "p_5b3aac020b64250d61a4e162",
           "sighting_id": "bc20d71a-11ea-4180-ad6f-78ec11b24d6b",
-          "note": "The same reader's winter photograph, looked at 2026-11-15: the bare crooked frame, the props and the fence in daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "The same reader's winter photograph, looked at 2026-11-15: the bare crooked frame, the props and the fence in daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -2540,7 +2568,8 @@
         "source": "contributor",
         "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
         "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
-        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-04: The whole oak in its winter frame from the path: a short massive bole inside a ring of black iron railings behind a wooden fence, the crown breaking into many heavy limbs as an old pollard does, last yellow leaves. The reader's second photograph shows the railed trunk close and the third the Friends of Bentley Priory Nature Reserve board titled The Master Oak. Species seen: oak: rugged ridged dark bark, lobed leaves turning yellow-brown, broad spreading crown of crooked limbs. Fits the description: a huge old oak in woodland scrub, fenced and railed, with the reserve's own Master Oak board beside it; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-04: The whole oak in its winter frame from the path: a short massive bole inside a ring of black iron railings behind a wooden fence, the crown breaking into many heavy limbs as an old pollard does, last yellow leaves. The reader's second photograph shows the railed trunk close and the third the Friends of Bentley Priory Nature Reserve board titled The Master Oak. Species seen: oak: rugged ridged dark bark, lobed leaves turning yellow-brown, broad spreading crown of crooked limbs. Fits the description: a huge old oak in woodland scrub, fenced and railed, with the reserve's own Master Oak board beside it; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -2567,7 +2596,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
           "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-04 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_051-the-master-oak-e9916415-x2.jpg",
@@ -2591,7 +2621,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
           "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     },
@@ -2628,7 +2659,8 @@
         "source": "contributor",
         "contributor_user_id": "p_1930a537941dd45cebc49579",
         "sighting_id": "ac011137-15ee-4125-ab0e-dd8b588d4709",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The fluted veteran beech with the dark hollow split open at its base, a low rope fence around it and autumn leaves underfoot, 15 m from our pin: exactly the recognition line. Species seen: smooth grey fluted bark, copper and gold beech leaves on the ground and in the crown. Fits the description: dark hollow at the base, fluted grey trunk, low rope fence, woodland on the Heath.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The fluted veteran beech with the dark hollow split open at its base, a low rope fence around it and autumn leaves underfoot, 15 m from our pin: exactly the recognition line. Species seen: smooth grey fluted bark, copper and gold beech leaves on the ground and in the crown. Fits the description: dark hollow at the base, fluted grey trunk, low rope fence, woodland on the Heath.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -2651,7 +2683,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ba79d4e725f3f8a59bf76f41",
           "sighting_id": "cfd86b34-8abd-47e1-b301-a3501dfa4a31",
-          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole beech with its hollow base in autumn colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app; looked at 2026-11-15: the whole beech with its hollow base in autumn colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_052-the-gnarled-beech-of-hampstead-heath-fc82fe90.jpg",
@@ -2664,7 +2697,8 @@
           "source": "contributor",
           "contributor_user_id": "p_475f151b890134c700cd1178",
           "sighting_id": "fc82fe90-7941-442d-845c-f938a4160742",
-          "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The same beech in early winter, bare crown, grey sky: fluted buttressed trunk, the dark hollow in its base and the low rope fence around it, 25 m from our GPS pin. Good photo of the tree, but the lead (autumn colour, the hollow plainly in frame) shows it better, so this goes in the gallery. Species seen: smooth grey fluted beech bark, beech leaf litter, a few copper leaves still hanging. Fits the description: veteran beech in Heath woodland with a hollow split base, fluted grey trunk and a low rope fence around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-06); a viewing pass approved it on 2026-12-06: The same beech in early winter, bare crown, grey sky: fluted buttressed trunk, the dark hollow in its base and the low rope fence around it, 25 m from our GPS pin. Good photo of the tree, but the lead (autumn colour, the hollow plainly in frame) shows it better, so this goes in the gallery. Species seen: smooth grey fluted beech bark, beech leaf litter, a few copper leaves still hanging. Fits the description: veteran beech in Heath woodland with a hollow split base, fluted grey trunk and a low rope fence around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -2711,7 +2745,8 @@
         "source": "contributor",
         "contributor_user_id": "p_8b86d4aa9a803a2e23ac0f7a",
         "sighting_id": "ca9231c6-da07-4271-9f9d-6d2f68cf6304",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole chestnut front-lit in low autumn sun, the twisted hollow trunk under a full gold crown, blue sky; clearer than the backlit lead from the same reader. Second file is a close-up of the spiralling trunk. Species seen: long serrated lance-shaped leaves of sweet chestnut, spiral-grained furrowed trunk. Fits the description: twisted, hollowed trunk with a broad rounded crown, beside a tarmac path on open grass, park railings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The whole chestnut front-lit in low autumn sun, the twisted hollow trunk under a full gold crown, blue sky; clearer than the backlit lead from the same reader. Second file is a close-up of the spiralling trunk. Species seen: long serrated lance-shaped leaves of sweet chestnut, spiral-grained furrowed trunk. Fits the description: twisted, hollowed trunk with a broad rounded crown, beside a tarmac path on open grass, park railings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -2726,7 +2761,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8b86d4aa9a803a2e23ac0f7a",
           "sighting_id": "24c1e280-6404-4056-af86-c3ac625d6e16",
-          "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-15: Whole twisted chestnut in autumn colour, backlit but clear, GPS fix at the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-15: Whole twisted chestnut in autumn colour, backlit but clear, GPS fix at the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_053-the-twisted-sweet-chestnut-of-greenwich-park-ca9231c6-x1.jpg",
@@ -2738,7 +2774,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8b86d4aa9a803a2e23ac0f7a",
           "sighting_id": "ca9231c6-da07-4271-9f9d-6d2f68cf6304-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },
@@ -2782,7 +2819,8 @@
         "source": "contributor",
         "contributor_user_id": "p_a2eecf296f5d8a35f0bd0bb2",
         "sighting_id": "5e81af24-c36d-4b03-a6ed-92b1030ccca3",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: the whole leaning tree in a fenced garden bed, its trunk swollen with burrs and propped by a wooden post, bare autumn crown, a woven hazel hurdle and chestnut paling behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: the whole leaning tree in a fenced garden bed, its trunk swollen with burrs and propped by a wooden post, bare autumn crown, a woven hazel hurdle and chestnut paling behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
       },
       "age_estimate": "200 to 300 years, by a reader's estimate",
       "age_min": 200,
@@ -2829,7 +2867,8 @@
         "sighting_id": "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: the whole ginkgo in full golden autumn leaf from its trunk to the top of the crown, low black railings and a path in front, brick walls and a white house around it, fallen leaves on the lawn, clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -2844,7 +2883,8 @@
           "sighting_id": "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f",
           "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: the same ginkgo from the railings, its trunk by a white house with an arched door, crown all gold, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
           "taken_month": 11,
-          "taken_month_basis": "autumn colour, sent with the lead photograph dated November"
+          "taken_month_basis": "autumn colour, sent with the lead photograph dated November",
+          "season_seen": "turning"
         }
       ]
     },
@@ -2895,7 +2935,8 @@
         "sighting_id": "5ecc87a6-c5d8-4c48-8755-934bdc698220",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "height_m": 9
     },

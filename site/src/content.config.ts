@@ -27,6 +27,10 @@ const photoFields = z
     // The month the photograph was taken, from Commons EXIF
     // (scripts/photo_months.py, 2026-10-13), so a season hero shows its season.
     taken_month: z.number().int().min(1).max(12).nullable().optional(),
+    // What the photograph shows, recorded by the judge who looked at it
+    // (site/src/lib/season-seen.json; seasonOfShot() in seasons.ts files the
+    // photo by it before its month; Hidde, 2026-12-08).
+    season_seen: z.enum(["snow", "bare", "blossom", "fresh_leaf", "green", "turning"]).nullable().optional(),
     note: z.string().nullable().optional(),
     // A photograph a reader sent us, and the account it came from. Both are
     // named here because zod strips what it does not name, and a stripped

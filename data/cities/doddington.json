@@ -72,7 +72,8 @@
         "source": "contributor",
         "contributor_user_id": "p_93268936c7d94f408d689cef",
         "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: the whole sweet chestnut from the path in December: a dark, burred, split trunk with long limbs snaking low over a carpet of fallen copper leaves and rising again, last leaves on the branches, the hall's brick behind, overcast daylight, colour; further photographs show two more of the old chestnuts with the red-brick hall and a bench between them, the view up one trunk, and the plaque at their feet, fully legible. Not an open licence: ask before reuse elsewhere."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: the whole sweet chestnut from the path in December: a dark, burred, split trunk with long limbs snaking low over a carpet of fallen copper leaves and rising again, last leaves on the branches, the hall's brick behind, overcast daylight, colour; further photographs show two more of the old chestnuts with the red-brick hall and a bench between them, the view up one trunk, and the plaque at their feet, fully legible. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -87,7 +88,8 @@
           "source": "contributor",
           "contributor_user_id": "p_93268936c7d94f408d689cef",
           "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue-dc652799-x2.jpg",
@@ -101,7 +103,8 @@
           "source": "contributor",
           "contributor_user_id": "p_93268936c7d94f408d689cef",
           "sighting_id": "dc652799-6a09-40ce-b457-02bfaec00c84-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/ddg_001-no-1-chestnut-avenue-dc652799-x3.jpg",

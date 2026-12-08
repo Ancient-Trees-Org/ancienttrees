@@ -159,6 +159,7 @@ The floor is a reason somebody standing there can see: big, tall or old for its 
 - Machinery: `photo_hunt.py` (API sweep into data/photo-queue.json), `photo_fetch.py --zero --out <dir> --per-tree 3`, `photo_verdicts.py`, `photo_last_resort.py`, `famous_trees.py` (research list only). Wikimedia rate-limits: about one fetch per three seconds; buckets 250/330/500/960. Every rendered image goes through `img_srcset()`.
 - Filename matching decides what to look at, never what ships; a geotag settles which trunk.
 - A photograph without a date goes into the season it plainly shows: snow or frost is winter, `taken_month` 1 (7 in the south) plus `taken_month_basis` (Hidde, 2026-11-17).
+- **What a photograph shows files it by season, before its month** (Hidde, 2026-12-08, "Ja, bouw het"): the judge who looks at a photo of a tree with a Seasons row records `season_seen` (`snow|bare|blossom|fresh_leaf|green|turning`, from the pixels, left out when it shows no season); `seasonOfShot()` in seasons.ts lets the month choose only among the seasons that look allows (site/src/lib/season-seen.json), for web and the feed. `python3 scripts/season_seen.py --set|--check|--todo`; a `--check` hit is a wrong date or another tree. qa `check_a_photo_is_filed_by_what_it_shows()`. Not a reader-facing control: the report button stays the way to tell us a tile is wrong.
 - Never ask Hidde to photograph or visit anything.
 
 ## Reader input

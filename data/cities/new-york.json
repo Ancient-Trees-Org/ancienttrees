@@ -553,7 +553,8 @@
         "source": "contributor",
         "contributor_user_id": "p_38747cbba7c8398a4aa974ff",
         "sighting_id": "2027a083-49e0-4647-bc76-cf915f483ec5",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: Daylight wide view of the Mall's double row of American elms in late November, bare crowns arching, Literary Walk's fencing and crowds along the right; the tree had no photograph Species seen: tall grey furrowed trunks forking into vase-shaped crowns, bare, the American elm habit. Fits the description: two long rows of elms on the lawn beside the Mall path, fencing and walkers along it, 86 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: Daylight wide view of the Mall's double row of American elms in late November, bare crowns arching, Literary Walk's fencing and crowds along the right; the tree had no photograph Species seen: tall grey furrowed trunks forking into vase-shaped crowns, bare, the American elm habit. Fits the description: two long rows of elms on the lawn beside the Mall path, fencing and walkers along it, 86 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "how_to_recognise": "You can recognise it by the two unbroken rows of elms meeting overhead, low fencing along the path to keep feet off their roots. It stands on the Mall, the avenue also called Literary Walk.",
       "girth_cm": 249,
@@ -575,7 +576,8 @@
           "source": "contributor",
           "contributor_user_id": "p_38747cbba7c8398a4aa974ff",
           "sighting_id": "2027a083-49e0-4647-bc76-cf915f483ec5-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     },
@@ -1024,7 +1026,8 @@
         "source": "contributor",
         "contributor_user_id": "p_ece9fae114626fb630d3dcbe",
         "sighting_id": "9cf2daf3-8781-4169-882b-efd6b6352ede",
-        "note": "Photographed by a reader and sent through the app (2025-11-15); a viewing pass approved it on 2026-11-17: this tree in autumn colour Species seen: ginkgo in full yellow autumn colour, street tree. Fits the description: large ginkgo crown over a Brooklyn street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2025-11-15); a viewing pass approved it on 2026-11-17: this tree in autumn colour Species seen: ginkgo in full yellow autumn colour, street tree. Fits the description: large ginkgo crown over a Brooklyn street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "best_time": {
         "months": [
@@ -1054,7 +1057,8 @@
           "source": "contributor",
           "contributor_user_id": "p_301957e27a3ccd7b6fb69a01",
           "sighting_id": "91a6d670-f3e9-4d7d-9972-265c4728a77a",
-          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The same gold ginkgo seen from under its crown on the MacDonough Street sidewalk, iron railings of the lot on the left; 27 m from the pin. A good second view, but the current lead shows the whole tree and the house better, so it goes in the gallery behind it. Species seen: ginkgo: fan-shaped leaves in full yellow autumn colour, heavy spreading limbs. Fits the description: a big ginkgo over the sidewalk in front of a fenced lot on a Brooklyn brownstone street, as described.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The same gold ginkgo seen from under its crown on the MacDonough Street sidewalk, iron railings of the lot on the left; 27 m from the pin. A good second view, but the current lead shows the whole tree and the house better, so it goes in the gallery behind it. Species seen: ginkgo: fan-shaped leaves in full yellow autumn colour, heavy spreading limbs. Fits the description: a big ginkgo over the sidewalk in front of a fenced lot on a Brooklyn brownstone street, as described.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/nyc_024-the-ginkgo-of-the-united-order-of-tents-9cf2daf3-x2.jpg",
@@ -1066,7 +1070,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ece9fae114626fb630d3dcbe",
           "sighting_id": "9cf2daf3-8781-4169-882b-efd6b6352ede-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },
@@ -1169,7 +1174,8 @@
         "source": "contributor",
         "contributor_user_id": "p_23acc4e1375404856960887e",
         "sighting_id": "f7ea860e-d319-4045-90c4-7f03ecffde3c",
-        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: a huge open-grown elm with a flared trunk and a Tree Trail marker post in front, in a fenced park lawn; fills the frame, daylight, first photograph of this tree Species seen: elm: small toothed asymmetric leaves, deeply ridged dark bark, broad vase crown. Fits the description: one of the biggest trees in the park, a trail marker at its foot, Fort Greene Park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: a huge open-grown elm with a flared trunk and a Tree Trail marker post in front, in a fenced park lawn; fills the frame, daylight, first photograph of this tree Species seen: elm: small toothed asymmetric leaves, deeply ridged dark bark, broad vase crown. Fits the description: one of the biggest trees in the park, a trail marker at its foot, Fort Greene Park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -1777,7 +1783,8 @@
         "source": "contributor",
         "contributor_user_id": "p_cf6da535e398a2e75a957235",
         "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
-        "note": "Photographed by a reader and sent through the app (2024-04-22); a viewing pass approved it on 2026-11-30: A tall, slim-trunked elm in fresh spring leaf inside the railed lawn of a Manhattan square, photographed from its foot; the reader's fix is 6 m from our pin. Daylight and colour, the whole tree in frame. The tree had no photograph. Species seen: elm: small toothed leaves just opening, deeply ridged grey-brown bark in long interlacing plates, a tall upswept crown forking high. Fits the description: very tall tree on a trunk slim for its height, standing inside the park railings with avenue traffic beyond, as the recognition line and story describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2024-04-22); a viewing pass approved it on 2026-11-30: A tall, slim-trunked elm in fresh spring leaf inside the railed lawn of a Manhattan square, photographed from its foot; the reader's fix is 6 m from our pin. Daylight and colour, the whole tree in frame. The tree had no photograph. Species seen: elm: small toothed leaves just opening, deeply ridged grey-brown bark in long interlacing plates, a tall upswept crown forking high. Fits the description: very tall tree on a trunk slim for its height, standing inside the park railings with avenue traffic beyond, as the recognition line and story describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "fresh_leaf"
       },
       "photos": [
         {
@@ -1790,7 +1797,8 @@
           "source": "contributor",
           "contributor_user_id": "p_cf6da535e398a2e75a957235",
           "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "fresh_leaf"
         },
         {
           "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x2.jpg",
@@ -1802,7 +1810,8 @@
           "source": "contributor",
           "contributor_user_id": "p_cf6da535e398a2e75a957235",
           "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "fresh_leaf"
         },
         {
           "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x3.jpg",
@@ -1964,7 +1973,8 @@
         "source": "contributor",
         "contributor_user_id": "p_301957e27a3ccd7b6fb69a01",
         "sighting_id": "03b008b9-bcbc-46c2-8ef2-a7f1da20627f",
-        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: Looking up a single big oak trunk into a crown in red and orange autumn colour, blue sky, playground shade roofs at the lower left; GPS fix 0 m from our pin. Closes the gap: the tree had no photograph. Species seen: oak: deeply furrowed grey bark, lobed leaves turning red and orange in November. Fits the description: a large single-trunked oak with playground structures beside it in a park, as the recognition line says (just north of the children's playground).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: Looking up a single big oak trunk into a crown in red and orange autumn colour, blue sky, playground shade roofs at the lower left; GPS fix 0 m from our pin. Closes the gap: the tree had no photograph. Species seen: oak: deeply furrowed grey bark, lobed leaves turning red and orange in November. Fits the description: a large single-trunked oak with playground structures beside it in a park, as the recognition line says (just north of the children's playground).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       }
     },
     {
@@ -3811,7 +3821,8 @@
         "sighting_id": "f104bd47-5f3a-47df-b794-3fa042f14dd3",
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-12-05); viewed and approved on 2026-12-05: the whole elm from the open grass of the North Meadow, its short thick trunk behind a ballfield's chain-link fence breaking into heavy twisting limbs under a broad bare crown, a soccer goal and an infield in front, buildings beyond the park, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-12-05); viewed and approved on 2026-12-05: the whole elm from the open grass of the North Meadow, its short thick trunk behind a ballfield's chain-link fence breaking into heavy twisting limbs under a broad bare crown, a soccer goal and an infield in front, buildings beyond the park, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -3836,7 +3847,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a94e34ccafeeffaec7bf9e05",
           "sighting_id": "f104bd47-5f3a-47df-b794-3fa042f14dd3-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

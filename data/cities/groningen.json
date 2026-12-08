@@ -245,7 +245,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
         "sighting_id": "62eb3e8f-66ef-4dcb-9069-fac45b46797c",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: the Martinikerkhof oak from its foot, trunk and thinning crown against a grey sky, as its recognition line describes; app match 13 m. Shot looking up, but it is this tree and its first photograph. Species seen: oak: deeply furrowed bark, crooked spreading limbs, lobed brown leaves left in the crown. Fits the description: a lone tall trunk with a thin, open crown in a square ringed by old town houses.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: the Martinikerkhof oak from its foot, trunk and thinning crown against a grey sky, as its recognition line describes; app match 13 m. Shot looking up, but it is this tree and its first photograph. Species seen: oak: deeply furrowed bark, crooked spreading limbs, lobed brown leaves left in the crown. Fits the description: a lone tall trunk with a thin, open crown in a square ringed by old town houses.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -435,7 +436,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead shows a beech small, framed by another tree's branch; 1 is a beech of the group filling the frame"
-        }
+        },
+        "season_seen": "turning"
       },
       "best_time": {
         "months": [
@@ -469,7 +471,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
           "sighting_id": "b9cab82b-f47c-4dc3-bb04-b96abd73163c",
-          "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: a big beech in autumn leaf on the lawn beside the Nieuwe Kerk, daylight; app match 64 m. A reader's photograph leads (READER FIRST). Species seen: beech: smooth grey trunk, dense crown of oval leaves turning yellow, low sweeping branches. Fits the description: a big beech on the church lawn with the brick wall and windows of the Nieuwe Kerk at left.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: a big beech in autumn leaf on the lawn beside the Nieuwe Kerk, daylight; app match 64 m. A reader's photograph leads (READER FIRST). Species seen: beech: smooth grey trunk, dense crown of oval leaves turning yellow, low sweeping branches. Fits the description: a big beech on the church lawn with the brick wall and windows of the Nieuwe Kerk at left.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/gro_014-the-green-beeches-of-the-nieuwe-kerkhof-b9cab82b-x1.jpg",
@@ -481,7 +484,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
           "sighting_id": "b9cab82b-f47c-4dc3-bb04-b96abd73163c-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },
@@ -567,7 +571,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
         "sighting_id": "57a70549-ac95-452e-894b-3bf467dc26ae",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: the whole broad loose crown of the Mespilifolia oak on the east edge of the Noorderplantsoen, grey daylight, houses of Werfstraat behind; app match 18 m. First photograph of this tree. Species seen: a broad loose oak crown in autumn colour with narrow, textured leaves and drooping tips, not a beech or lime. Fits the description: a single big tree behind a rhododendron hedge on the park's edge, brick houses close behind it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Looked 2026-11-15 evening: the whole broad loose crown of the Mespilifolia oak on the east edge of the Noorderplantsoen, grey daylight, houses of Werfstraat behind; app match 18 m. First photograph of this tree. Species seen: a broad loose oak crown in autumn colour with narrow, textured leaves and drooping tips, not a beech or lime. Fits the description: a single big tree behind a rhododendron hedge on the park's edge, brick houses close behind it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by the leaves, narrower and more textured than an ordinary sessile oak's, and by the drooping tips of its broad loose crown. It stands on the east edge of the Noorderplantsoen, in sight of Werfstraat.",
       "official_register": {
@@ -653,7 +658,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
         "sighting_id": "df0d3965-9232-4870-95fe-5ec6d504830f",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Large weeping linden by the water in autumn; the reader stands at the trunk for scale. Species seen: Weeping lime: pendulous crown, heart-shaped leaves. Fits the description: broad weeping crown beside a canal.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: Large weeping linden by the water in autumn; the reader stands at the trunk for scale. Species seen: Weeping lime: pendulous crown, heart-shaped leaves. Fits the description: broad weeping crown beside a canal.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "best_time": {
         "months": [
@@ -680,7 +686,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
           "sighting_id": "df0d3965-9232-4870-95fe-5ec6d504830f-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/gro_018-the-anwb-linden-of-wilhelminakade-df0d3965-x2.jpg",
@@ -692,7 +699,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
           "sighting_id": "df0d3965-9232-4870-95fe-5ec6d504830f-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },
@@ -784,7 +792,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
         "sighting_id": "50c5d727-3dc2-417e-bf7b-68ed8571acfc",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The courtyard limes in daylight; closes a gap. Species seen: Pollarded limes with knuckled heads, heart-shaped yellowing leaves: Tilia.. Fits the description: Row of pollarded limes in a brick almshouse courtyard with a hollow in the front trunk, as the Pepergasthuis courtyard... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The courtyard limes in daylight; closes a gap. Species seen: Pollarded limes with knuckled heads, heart-shaped yellowing leaves: Tilia.. Fits the description: Row of pollarded limes in a brick almshouse courtyard with a hollow in the front trunk, as the Pepergasthuis courtyard... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       }
     },
     {

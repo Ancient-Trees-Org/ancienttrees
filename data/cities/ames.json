@@ -48,7 +48,8 @@
         "sighting_id": "8ae07f75-f6ba-4055-a274-fb7f03b4f380",
         "note": "Photographed by a reader and sent through the app (2026-11-25); viewed and approved by the reader judge on 2026-11-25: the whole lone sycamore on a mown bank by the road, its upper limbs bone-white against bare dark woods, a crossing signal at the right edge, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 1,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "age_estimate": "about 200 years, by a reader's estimate",
       "age_min": 200,

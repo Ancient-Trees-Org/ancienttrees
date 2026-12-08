@@ -62,7 +62,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead oak small with a parked car in front; 1 the same oak fills the frame, no car"
-        }
+        },
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -76,7 +77,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "tip-875",
-          "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak alone in a field, trunk and crown readable, sun low behind the crown, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak alone in a field, trunk and crown readable, sun low behind the crown, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo-tip-875-x2.jpg",
@@ -88,7 +90,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "tip-875-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     }

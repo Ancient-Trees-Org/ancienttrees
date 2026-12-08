@@ -68,8 +68,8 @@
         "contributor_user_id": "p_ef440ba9274ea313cb8568a3",
         "sighting_id": "a29ed9d7-1555-4579-ad0a-759824034cf3",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-22, through the app); viewed and approved on 2026-11-22: the whole pollarded mulberry in front of a row of houses, a gnarled dark trunk and a ring of grey arms each ending in a tuft of green leaves, metal props, a small sign at its foot, a clipped hedge, daylight, colour. Not an open licence: ask before reuse elsewhere.",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08",
+        "season_seen": "fresh_leaf"
       }
     }
   ]

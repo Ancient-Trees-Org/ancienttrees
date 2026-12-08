@@ -68,7 +68,8 @@
         "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the whole tall bald cypress rising out of a damp gully of tree ferns, puriri and kawakawa, its feathery green crown against a blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -83,7 +84,8 @@
           "source": "contributor",
           "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
           "sighting_id": "00b36e53-2bb4-4e42-99f4-17f55656a391-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     },

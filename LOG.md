@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-08 session: the Seasons row files a photo by what it shows, not only its month
+
+- **What changed for readers**: on the tree page and in both apps (through the feed), a photograph now lands in the season it shows. The judge records `season_seen` (snow, bare, blossom, fresh_leaf, green, turning); `seasonOfShot()` in seasons.ts lets the month choose only among the seasons that look allows (site/src/lib/season-seen.json, which now also holds the deciduous/evergreen lists). Bare in early April stays spring, autumn colour under a spring date goes to autumn.
+- **Backfill**: 726 readers' photos on trees with a Seasons row, viewed on 46 contact sheets by two photo-judge passes (~300k tokens); 560 got a state, 166 show none (bark, plaques, evergreens, night). Six had a wrong November date (spring flowers and first leaf, the day they were sent): Cassano d'Adda mulberry, the Elleholm oak, Gort's Autograph Tree, three Gunnersbury mulberry shots. They sat under Autumn and now go to Spring; their month is removed with the reason in `taken_month_basis`.
+- **From now on**: the reader judge puts `season_seen` in each verdict (sightings_publish.py refuses an unknown one) and runs `python3 scripts/season_seen.py --check` after its verdicts; a hit is a wrong date or another tree. qa `check_a_photo_is_filed_by_what_it_shows()`; tests scripts/test_season_seen.py. No visitor-facing control (the iNaturalist tagging idea was considered and left out); the report button stays the way to say a tile is wrong.
+- Not covered: Commons and other non-reader photos (607 more on seasonal trees, `season_seen.py --todo --all`), left for a quiet window.
+
 ## 2026-12-08 session: Following in the Feed was empty; Suggested people ends at 30
 
 - **Following showed "Nobody you follow has added anything yet." to Hidde, who follows ten people who all posted** (JOEY R. the day before). The server was right (signed in, all 48 rows carry the account id). The app was not: a list read without a session (a token that could not be refreshed, or before the session was there) has names but no ids, and the Feed kept that list for as long as the app was open, so Following matched none of it. Now choosing Following reads the list again signed in when it holds such rows (`FeedPosts.readSignedOut`, iOS and Android; test in FeedPostsTests). Reaches phones with the next build.

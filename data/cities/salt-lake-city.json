@@ -102,7 +102,8 @@
         "source": "contributor",
         "contributor_user_id": "p_43296b4149990a775a24a4a6",
         "sighting_id": "211c1179-f19f-4b15-8cd1-69eaabcb8a91",
-        "note": "Photographed by a reader and sent through the app (2026-09-18); a viewing pass approved it on 2026-11-18: A broad, multi-limbed tree with a warty fluted trunk and a hollow, on the lawn at a corner of Washington Square, daylight; fixes 12 m from our pin. Species seen: small simple pointed leaves, corky ridged grey bark, wide spreading crown. Fits the description: a very wide crown on a thick trunk at the corner of the square, wider than it is tall.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-09-18); a viewing pass approved it on 2026-11-18: A broad, multi-limbed tree with a warty fluted trunk and a hollow, on the lawn at a corner of Washington Square, daylight; fixes 12 m from our pin. Species seen: small simple pointed leaves, corky ridged grey bark, wide spreading crown. Fits the description: a very wide crown on a thick trunk at the corner of the square, wider than it is tall.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "official_register": {
         "name": "Big Trees register for Salt Lake City (ArcGIS Big_Trees layer, state champion records), no. OBJECTID 150",
@@ -145,7 +146,8 @@
         "source": "contributor",
         "contributor_user_id": "p_43296b4149990a775a24a4a6",
         "sighting_id": "49cdc6d5-8952-40a5-9fa6-fe5f82bd438c",
-        "note": "Photographed by a reader and sent through the app (2026-09-18); a viewing pass approved it on 2026-11-18: A tall, narrow-crowned tree on the lawn at a corner of Washington Square, a broader tree just behind it, daylight; fixes 12 m from our pin. Species seen: palmately compound leaves of five leaflets, grey furrowed bark, upright narrow crown. Fits the description: the narrower of two big trees at the square's corner, with the broader one about 15 m behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-09-18); a viewing pass approved it on 2026-11-18: A tall, narrow-crowned tree on the lawn at a corner of Washington Square, a broader tree just behind it, daylight; fixes 12 m from our pin. Species seen: palmately compound leaves of five leaflets, grey furrowed bark, upright narrow crown. Fits the description: the narrower of two big trees at the square's corner, with the broader one about 15 m behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "official_register": {
         "name": "Big Trees register for Salt Lake City (ArcGIS Big_Trees layer, state champion records), no. OBJECTID 146",

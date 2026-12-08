@@ -158,7 +158,8 @@
         "source": "contributor",
         "contributor_user_id": "p_8debc1a01e9228232e31dc0d",
         "sighting_id": "75e408b1-04bb-4837-92c8-8a9e0ac8dd46",
-        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-25: The Giardini Cavour ginkgo in full November gold, in daylight: one shot up the straight trunk into the tiered limbs, one across the square with the whole crown blazing yellow on the lawn beside the palazzi. Species seen: fan-shaped leaves in flat sprays, clear yellow autumn colour, dark furrowed straight trunk, limbs in level tiers. Fits the description: a tall single trunk going up hard and straight, limbs coming off in tiers, hard yellow November leaves, in the park lawn by the street, at our pin. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-25: The Giardini Cavour ginkgo in full November gold, in daylight: one shot up the straight trunk into the tiered limbs, one across the square with the whole crown blazing yellow on the lawn beside the palazzi. Species seen: fan-shaped leaves in flat sprays, clear yellow autumn colour, dark furrowed straight trunk, limbs in level tiers. Fits the description: a tall single trunk going up hard and straight, limbs coming off in tiers, hard yellow November leaves, in the park lawn by the street, at our pin. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "notes": "Regional register card 004/L219/TO/01: 370 cm girth, 27 m, crown 22 m, age band 100-200, publicly owned. Second source for existence, species, place and height is Turismo Torino's route plus both press lists. The designation reason, particular vegetative architecture, is published by Mole24's table rather than by the register layer itself. Photo file is named for this exact register card number and shows the whole tree in daylight with the trunk readable. Sex not recorded anywhere, so the story makes no fruit claim.",
@@ -198,7 +199,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8debc1a01e9228232e31dc0d",
           "sighting_id": "75e408b1-04bb-4837-92c8-8a9e0ac8dd46-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },
@@ -597,7 +599,8 @@
         "sighting_id": "4912edd4-5e1a-4800-ab16-dc5cb9f63202",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: the whole weeping beech from the lawn, curtains of hanging branches in yellow, copper and green, a thick grey trunk, one long bare limb reaching out low to the left, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       }
     }
   ]

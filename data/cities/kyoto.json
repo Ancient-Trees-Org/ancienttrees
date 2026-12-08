@@ -613,7 +613,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead looks up into the crown; 1 shows the ginkgo whole by the shrine"
-        }
+        },
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "notes": "Age is a source estimate ('several hundred years', tabiiro.jp), not a measured figure, hence the wide age_min/age_max band and the hedged phrasing in the story. Wikipedia confirms the shrine's identity and coordinates but names only a quince as its notable tree, so it is used for location only. Coordinates are the shrine's; the tree stands north of the honden and is not itself GPS-fixed.",
@@ -641,7 +642,8 @@
           "source": "contributor",
           "contributor_user_id": "p_c19d55d83dfa148535100e72",
           "sighting_id": "cc33c8aa-5567-4244-9704-861be50e37d8",
-          "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-17: second view of the ginkgo Species seen: ginkgo canopy in autumn. Fits the description: canopy looking up.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-17: second view of the ginkgo Species seen: ginkgo canopy in autumn. Fits the description: canopy looking up.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         }
       ]
     },
@@ -714,7 +716,8 @@
         "contributor_user_id": "p_6312cf4c9007b0fcfae9011c",
         "sighting_id": "5d5debc9-0545-40a6-88a1-79f40b62cbd1",
         "note": "Photographed by a reader and sent through the app (2026-09-11); a viewing pass approved it on 2026-09-11: kyo_018 had no photo. Whole tree in frame, trunk and crown both readable, daylight, in leaf.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 9
+        "taken_month": 9,
+        "season_seen": "green"
       },
       "how_to_recognise": "You can recognise it by the trunk, 3.15 metres round under 19.5 metres of ginkgo. It stands at Inui-gomon, the gate in the northwest corner of the park, a kilometre and a half up the gravel from the Demizu gate.",
       "girth_cm": 315,

@@ -56,7 +56,8 @@
         "lead_since": {
           "date": "2026-12-08",
           "why": "the whole oak closer, its bare dome filling the frame; the wide meadow view shows the tree small and goes to the gallery"
-        }
+        },
+        "season_seen": "bare"
       },
       "girth_cm": 515,
       "height_m": 22.7,
@@ -73,7 +74,8 @@
           "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
           "taken_month": 12,
           "taken_month_basis": "the photograph's own date",
-          "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-08: a lone white oak in bare winter crown standing in open meadow under blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+          "note": "Photographed by a reader and sent through the app (2026-12-07); viewed and approved on 2026-12-08: a lone white oak in bare winter crown standing in open meadow under blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/bco_001-the-white-oak-of-bryn-coed-b31f6a24-x2.jpg",
@@ -87,7 +89,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "b31f6a24-5bc4-4964-ab57-8bd63084dcd8-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-08 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

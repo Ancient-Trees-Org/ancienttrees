@@ -75,7 +75,8 @@
         "lead_since": {
           "date": "2026-12-06",
           "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
-        }
+        },
+        "season_seen": "bare"
       },
       "how_to_recognise": "You can recognise it by the seed balls that hang on its bare limbs through winter, and the 1987 plaque at its foot. It stands on the verge of North Main Street in the middle of the village.",
       "fame": {
@@ -96,7 +97,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
           "sighting_id": "9689a5aa-c566-41e5-a674-f26dd189e7cc-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa-x2.jpg",
@@ -120,7 +122,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
           "sighting_id": "9689a5aa-c566-41e5-a674-f26dd189e7cc-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

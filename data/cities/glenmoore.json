@@ -74,7 +74,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead shows the oak small under a big sky; 2 fills the frame with trunk and limbs"
-        }
+        },
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -89,7 +90,8 @@
           "sighting_id": "98d3e6ae-ddd2-431f-85a2-a568a79e923c",
           "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the whole oak bare in late autumn, a massive short trunk under wide twisting limbs, beside a paved path and a pond, boulders on the lawn, cloudy blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "taken_month": 11,
-          "taken_month_basis": "the photograph's own date"
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/gle_001-the-queen-white-oak-of-springton-manor-98d3e6ae-x1.jpg",
@@ -146,7 +148,8 @@
         "sighting_id": "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the whole linden alone on a sloping lawn, a short dark trunk under a broad domed crown still half in leaf, boulders in the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -159,7 +162,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/gle_002-the-linden-of-springton-manor-7c5a5865-x2.jpg",
@@ -171,7 +175,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     },
@@ -221,7 +226,8 @@
         "sighting_id": "e42a929e-26dd-4a6e-9278-3a8915a43459",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: the whole bare white oak on a mown lawn, a massive trunk under a broad crown, its lowest limbs sweeping down to the grass and curving back up, a paved path and park buildings behind, cloudy blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -234,7 +240,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "e42a929e-26dd-4a6e-9278-3a8915a43459-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/gle_003-the-king-white-oak-of-springton-manor-e42a929e-x2.jpg",
@@ -246,7 +253,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "e42a929e-26dd-4a6e-9278-3a8915a43459-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/gle_003-the-king-white-oak-of-springton-manor-e42a929e-x3.jpg",

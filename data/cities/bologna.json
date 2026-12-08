@@ -149,7 +149,8 @@
         "source": "contributor",
         "contributor_user_id": "p_21429d1c6a44f14c7876e774",
         "sighting_id": "3aadb77e-e8f1-4c64-b125-719c0aca8134",
-        "note": "Photographed by a reader and sent through the app (2026-11-27); a viewing pass approved it on 2026-11-27: Sent for the Piazza Cavour ginkgo but shows the London plane of Piazza Minghetti, 17 m from the photo's fix: tall mottled trunk in its planted bed, the square's buildings behind, leaves turning in late autumn. Species seen: London plane: mottled flaking bark, maple-like lobed leaves, tall forked crown. Fits the description: a very tall plane rising from the bed of Piazza Minghetti, 17 m from the register pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-27); a viewing pass approved it on 2026-11-27: Sent for the Piazza Cavour ginkgo but shows the London plane of Piazza Minghetti, 17 m from the photo's fix: tall mottled trunk in its planted bed, the square's buildings behind, leaves turning in late autumn. Species seen: London plane: mottled flaking bark, maple-like lobed leaves, tall forked crown. Fits the description: a very tall plane rising from the bed of Piazza Minghetti, 17 m from the register pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "notes": "Height (39.5m) and circumference (455cm) corroborated across two independent sources, including the 'tallest monumental tree in the province' superlative, presented as sourced rather than independently verified against a full provincial register. Photo verified directly: shows the Minghetti statue directly in front of the described plane tree canopy, an exact match to the square and story. Pin tightened 2026-07-27: the only Platanus tree node OpenStreetMap maps in the piazza sits about 17m from the prior address-level estimate; kept `approximate` since the node itself carried no name or registry reference tying it individually to this tree. Upgraded to confirmed: Italy's official AMI national monumental-trees register lists a 'Platano comune' at Piazza Minghetti itself (record naming the exact square, species matching London Plane), read with a purpose-built binary XLS parser and independently landing about 11m from the already-tightened OSM node, two independent sources converging on the same point.",
@@ -565,7 +566,8 @@
         "source": "contributor",
         "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
         "sighting_id": "tip-668",
-        "note": "Photographed by a reader and sent through the website with an account (2026-11-13); a viewing pass approved it on 2026-11-14: the whole trunk and crown in daylight and colour, a person at its foot for scale. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the website with an account (2026-11-13); a viewing pass approved it on 2026-11-14: the whole trunk and crown in daylight and colour, a person at its foot for scale. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -621,7 +623,8 @@
         "source": "contributor",
         "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
         "sighting_id": "tip-995",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the website); viewed and approved on 2026-11-17: looking up a thick white poplar trunk that splits into several stems, pale upper bark, fresh green leaves, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the website); viewed and approved on 2026-11-17: looking up a thick white poplar trunk that splits into several stems, pale upper bark, fresh green leaves, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       }
     },
     {
@@ -666,7 +669,8 @@
         "sighting_id": "457844d5-b93c-4483-8bce-f79993d18a2e",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-02, through the app); viewed and approved on 2026-12-02: a big ginkgo in full gold rising behind an ochre-yellow wall and metal gate, a thick dark trunk dividing into many spreading limbs, ochre houses around it, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       }
     },
     {

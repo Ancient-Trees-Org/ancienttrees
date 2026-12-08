@@ -51,7 +51,8 @@
         "contributor_user_id": "p_99937a46dea700f64376d240",
         "sighting_id": "7482f05f-0c6e-4020-a7b4-a7216b9507a4",
         "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-03: The full-size copy of the reader's own lead photograph (the same frame he mailed at 240 x 320 on 11-29, sent through the app as we asked): the whole beech in autumn colour, grey fluted trunk forking into a wide crown, red leaf litter, daylight. Replaces the small mailed copy as lead. Species seen: beech: smooth grey fluted trunk, oval toothed leaves turning yellow and copper, beech mast litter. Fits the description: the biggest grey trunk in the stand on the wooded slope, wide crown, same tree and frame as our current lead.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month_basis": "the photograph's own date, 2026-11-15 (the same frame the reader mailed small on 2026-11-29)"
+        "taken_month_basis": "the photograph's own date, 2026-11-15 (the same frame the reader mailed small on 2026-11-29)",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -68,7 +69,8 @@
             "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / Sure thing, this is the beech (his reply, 2026-11-29)",
             "date": "2026-11-29",
             "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
-          }
+          },
+          "season_seen": "turning"
         }
       ]
     },
@@ -118,7 +120,8 @@
           "words": "We'd love to have them though! Could you send them again in reply to this mail? Then we'll put them on the pages. (our mail, 2026-11-29) / this is the chestnut (his reply, 2026-11-29)",
           "date": "2026-11-29",
           "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
-        }
+        },
+        "season_seen": "bare"
       }
     }
   ],

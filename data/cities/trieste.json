@@ -401,7 +401,8 @@
         "source": "contributor",
         "contributor_user_id": "p_8ac97496bb2219cae5ccd415",
         "sighting_id": "b58d3e9f-b049-4948-9ecb-ffb5dc809c83",
-        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The whole tree in daylight, bare in December: one broad hackberry standing alone inside a low railing in the middle of Piazza Hortis, taken 20 m from our pin. Closes the tree's photo gap. Species seen: smooth grey elephant-skin bark, tall fluted trunk, fine twiggy bare crown typical of Celtis. Fits the description: a single large tree inside a low fence in the square's garden, benches beside it, crown spreading over the paths.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-07); a viewing pass approved it on 2026-12-07: The whole tree in daylight, bare in December: one broad hackberry standing alone inside a low railing in the middle of Piazza Hortis, taken 20 m from our pin. Closes the tree's photo gap. Species seen: smooth grey elephant-skin bark, tall fluted trunk, fine twiggy bare crown typical of Celtis. Fits the description: a single large tree inside a low fence in the square's garden, benches beside it, crown spreading over the paths.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "height_m": 22.0,
       "verify_notes": "Height 22.0 m from the italy-masaf register, matched on our own pin (0 m away).",

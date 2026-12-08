@@ -167,7 +167,8 @@
         "sighting_id": "72d1ca58-7bbe-4b2b-b00e-5d5d3ad902d5",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: looking straight up a thick ginkgo trunk into wide-spreading limbs, its leaves turned butter yellow against a blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "age_estimate": "about 161 years (planted in 1865, by a reader's account)",
       "age_min": 161,
@@ -185,7 +186,8 @@
           "source": "contributor",
           "contributor_user_id": "p_8e81b8648dbc14a87b1c569f",
           "sighting_id": "d231f7ce-25a9-4ad1-a162-a1ba237cdba4",
-          "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The Varese ginkgo, bare after leaf fall, the yellow leaves on the path below; a second view of the tree, the lead in leaf stays. Species seen: ginkgo: bare winter crown of long rising limbs from a dark ridged trunk, its fan leaves fallen yellow on the gravel. Fits the description: a tall single trunk opening into long limbs, by a garden path with an information board, 23 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The Varese ginkgo, bare after leaf fall, the yellow leaves on the path below; a second view of the tree, the lead in leaf stays. Species seen: ginkgo: bare winter crown of long rising limbs from a dark ridged trunk, its fan leaves fallen yellow on the gravel. Fits the description: a tall single trunk opening into long limbs, by a garden path with an information board, 23 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },

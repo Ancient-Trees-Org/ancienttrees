@@ -1873,6 +1873,11 @@ def check_a_reader_photo_is_filed_by_season():
             for ph in [t.get("photo") or {}] + (t.get("photos") or []):
                 if ph.get("source") != "contributor" or not ph.get("url") or ph.get("taken_month"):
                     continue
+                # A month shown wrong by the photo itself (spring flowers
+                # under the day it was sent, 2026-12-08): left off on purpose,
+                # the photo files by what it shows (season_seen).
+                if ph.get("season_seen") and str(ph.get("taken_month_basis") or "").startswith("not the photo's date"):
+                    continue
                 m = known.get(str(ph.get("sighting_id") or "").lower())
                 if m:
                     out.append("%s/%s: the reader's photograph was taken in month %d (its lead "
@@ -1905,6 +1910,46 @@ def check_autumn_months_never_file_as_winter():
         return ["site/src/lib/seasons.ts: seasonOfMonth files an autumn month under winter; "
                 "a month after the colour months stays autumn (Hidde, 2026-11-24, the Rungis lime)"]
     return []
+
+
+def check_a_photo_is_filed_by_what_it_shows():
+    """What a photograph shows files it by season before its month does.
+
+    Hidde, 2026-12-08 ("Ja, bouw het"): the Seasons row filed photos by their
+    month alone, so an early-April poplar still bare, a mild green November or
+    a forwarded photo dated the day it was picked went into the wrong tile.
+    The judge records `photo.season_seen` (site/src/lib/season-seen.json);
+    seasonOfShot() in seasons.ts reads it first. Fails when a photo carries a
+    state the table does not know, or when the tree page or the app feed
+    files a photo by seasonOfMonth directly again. Removing this check needs
+    Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    try:
+        table = json.loads((root / "site" / "src" / "lib" / "season-seen.json").read_text(encoding="utf-8"))
+        known = set(table["states"])
+    except (OSError, ValueError, KeyError):
+        return ["site/src/lib/season-seen.json: missing or unreadable, so no photo is filed by what it shows"]
+    for rel in ("site/src/components/TreeDetail.astro", "site/src/lib/app-feed.ts"):
+        try:
+            src = (root / rel).read_text(encoding="utf-8")
+        except OSError:
+            continue
+        if "seasonOfShot(" not in src or "seasonOfMonth(" in src:
+            out.append("%s: files photos by season without seasonOfShot(), so what a photo shows "
+                       "is ignored (Hidde, 2026-12-08)" % rel)
+    for p in sorted((root / "data" / "cities").glob("*.json")):
+        try:
+            trees = json.loads(p.read_text(encoding="utf-8")).get("trees") or []
+        except ValueError:
+            continue
+        for t in trees:
+            for ph in [t.get("photo") or {}] + [x for x in (t.get("photos") or []) if isinstance(x, dict)]:
+                s = ph.get("season_seen")
+                if s is not None and s not in known:
+                    out.append("%s/%s: season_seen %r is not one of %s (scripts/season_seen.py)"
+                               % (p.stem, t.get("id"), s, ", ".join(sorted(known))))
+    return out
 
 
 def check_no_gps_in_public_copy():
@@ -5890,6 +5935,7 @@ def main():
         check_no_old_cc_photo,
         check_a_reader_photo_is_filed_by_season,
         check_autumn_months_never_file_as_winter,
+        check_a_photo_is_filed_by_what_it_shows,
         check_no_gps_in_public_copy,
         check_every_reader_photo_reaches_hidde,
         check_everything_sent_reaches_hidde,
@@ -6142,6 +6188,7 @@ def main():
     failures += check_no_old_cc_photo()
     failures += check_a_reader_photo_is_filed_by_season()
     failures += check_autumn_months_never_file_as_winter()
+    failures += check_a_photo_is_filed_by_what_it_shows()
     failures += check_no_gps_in_public_copy()
     failures += check_every_own_photo_has_a_card_copy()
     failures += check_every_copy_is_its_photograph()

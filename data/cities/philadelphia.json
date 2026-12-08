@@ -148,7 +148,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "c2a1f582-4998-479f-ab00-9c0c2758cf20",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: the whole base of the katsura in daylight: a dozen stems fanning from one root plate, autumn leaves on the ground Species seen: small heart-shaped leaves turning yellow, shaggy vertically fissured bark, many stems from one base: katsura. Fits the description: a very large multi-stemmed katsura in autumn yellow, in a planted arboretum setting with a rockery beside it; the size and autumn colour the recognition line points at.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: the whole base of the katsura in daylight: a dozen stems fanning from one root plate, autumn leaves on the ground Species seen: small heart-shaped leaves turning yellow, shaggy vertically fissured bark, many stems from one base: katsura. Fits the description: a very large multi-stemmed katsura in autumn yellow, in a planted arboretum setting with a rockery beside it; the size and autumn colour the recognition line points at.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "paid_entry": true,
       "pin_source": {
@@ -304,7 +305,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "310205a9-4579-44a8-b087-6b4e64e54d70",
-        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: A broad old linden in autumn leaf beside the drive among the monuments of Laurel Hill, the whole tree in frame, daylight and colour; a second view shows its wide spreading crown beside the Sheppard obelisk, and a trunk close-up shows the hollowed, buttressed base under cut, lobed leaves. Species seen: deeply lobed, cut leaves (the close-up), linden crown and furrowed old trunk. Fits the description: an old cut-leaf linden among the graves of Laurel Hill East, far larger than the cultivar usually grows; the cut leaves the recognition line points at are visible.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: A broad old linden in autumn leaf beside the drive among the monuments of Laurel Hill, the whole tree in frame, daylight and colour; a second view shows its wide spreading crown beside the Sheppard obelisk, and a trunk close-up shows the hollowed, buttressed base under cut, lobed leaves. Species seen: deeply lobed, cut leaves (the close-up), linden crown and furrowed old trunk. Fits the description: an old cut-leaf linden among the graves of Laurel Hill East, far larger than the cultivar usually grows; the cut leaves the recognition line points at are visible.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -333,7 +335,8 @@
           "sighting_id": "310205a9-4579-44a8-b087-6b4e64e54d70-extra-2",
           "note": "Photographed by a reader and sent through the app (2026-11-23) with the lead photograph; viewed and approved on 2026-11-23: the whole tree from across the graves, its broad crown just turning yellow beside the Sheppard obelisk and the cemetery drive, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
           "taken_month": 11,
-          "taken_month_basis": "sent with the lead photograph the same day; the same autumn shows in it"
+          "taken_month_basis": "sent with the lead photograph the same day; the same autumn shows in it",
+          "season_seen": "green"
         }
       ]
     },
@@ -484,7 +487,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "74f4a12b-4119-4694-ab59-125839f977f8",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: Under the hanging curtain of the weeping beech grove at Morris Arboretum, several layered trunks in autumn leaf, with the arboretum's own sign for this tree (Weeping European Beech, #1932-0409*A, planted by John and Lydia Morris before 1909, grove of rooted layers round the dead mother tree). This tree, daylight, colour. Species seen: beech leaves (oval, wavy edged, yellowing and copper), smooth grey snaking stems, weeping branches to the ground; the sign names Fagus sylvatica f. pendula. Fits the description: a ring of weeping beech stems under a hanging canopy, and the arboretum sign telling the same layering story we tell.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: Under the hanging curtain of the weeping beech grove at Morris Arboretum, several layered trunks in autumn leaf, with the arboretum's own sign for this tree (Weeping European Beech, #1932-0409*A, planted by John and Lydia Morris before 1909, grove of rooted layers round the dead mother tree). This tree, daylight, colour. Species seen: beech leaves (oval, wavy edged, yellowing and copper), smooth grey snaking stems, weeping branches to the ground; the sign names Fagus sylvatica f. pendula. Fits the description: a ring of weeping beech stems under a hanging canopy, and the arboretum sign telling the same layering story we tell.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "pin_source": {
         "kind": "reader GPS fix",

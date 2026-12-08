@@ -234,7 +234,8 @@
         "width": 563,
         "height": 938,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: the whole tree from the path, a straight grey trunk and the big pinnate leaves, the tallest thing in frame; filename names the species. Small (563 px), photo_light WEAK (shaded ravine), and it is the tree. Made the lead so the page carries a photograph unique to us; the Commons photograph moved to the strip, reversal is swapping them back.",
-        "taken_month": 10
+        "taken_month": 10,
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Height (~40m) is the municipal catalogue's own estimate, flagged there as uncertain due to measurement difficulty in the confined ravine; reported here as an estimate rather than a precise figure. Pin corrected 2026-07-26: the previous coordinates (41.3618, 2.1587) actually sat about 830m outside the garden's real bounds, not just an imprecise entrance estimate but a genuine error. OpenStreetMap carries this exact tree from Barcelona's own protected-tree catalogue, tagged \"Arbres d'interes local de Barcelona. Jardi Botanic Historic. Sector de l'estany\", species Pterocarya x rehderiana, which names both the right garden and the right ravine sector. Confirmed on that match.",
@@ -258,7 +259,8 @@
           "width": 1200,
           "height": 1600,
           "note": "Same set, summer: the trunk with the hanging chains of winged fruit that give the tree its name. photo_light OK.",
-          "taken_month": 7
+          "taken_month": 7,
+          "season_seen": "green"
         }
       ],
       "verify_notes": "2026-11-03: paid_entry corrected to false, the museum's own hours page reads 'Entrada gratuita'; access line gained the Amics' first-Sunday guided walk (their mail of 2026-11-02). 2026-11-03: pin moved 62 m to the city register's coordinate for no. 99400637930 ('Sector de l'estany'), beside the other three tall trees; the OSM node it stood on put it toward the Sot de la Masia. Still approximate. 2026-11-09: the Amics del Jardí Botànic wrote by mail that the Sot de l'Estany is closed to the public after the July landslides, pending works, reopening unconfirmed for January 2028; the Sot de la Masia stays open. They named this tree. Remove the closure sentences from access when it reopens.",
@@ -304,7 +306,8 @@
         "width": 553,
         "height": 922,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: looking up the straight trunk into the crown; filename names the species. Small (553 px), photo_light OK. Made the lead so the page carries a photograph unique to us; the Commons photograph moved to the strip, reversal is swapping them back.",
-        "taken_month": 9
+        "taken_month": 9,
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Pin corrected 2026-07-26: the previous coordinates (41.3618, 2.1587) actually sat about 830m outside the garden's real bounds, not just an imprecise entrance estimate but a genuine error. OpenStreetMap carries this exact tree from Barcelona's own protected-tree catalogue, tagged \"Arbres d'interes local de Barcelona. Antic Jardi Botanic\", species Fraxinus pennsylvanica, matching both the garden (an alternate name for the Jardi Botanic Historic) and the species. Confirmed on that match.",
@@ -329,7 +332,8 @@
           "width": 1200,
           "height": 1600,
           "note": "Same set: the ash (right) and the wingnut (centre) together above the path at the bottom of the Sot de l'Estany, the filename names both. photo_light OK.",
-          "taken_month": 7
+          "taken_month": 7,
+          "season_seen": "green"
         }
       ]
     },
@@ -692,7 +696,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2b760ccfef19d83856c999e0",
         "sighting_id": "ace9ab37-d149-40a2-87de-47f8f2961d57",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: the whole tree from the path, its leaning furrowed orange-brown trunk under a broad crown of yellowing leaves, the park's label at its foot behind the rope fence, daylight, colour Species seen: deeply furrowed orange-brown bark, ovate pointed leaves turning yellow, spreading crown: Maclura. Fits the description: a broad tree on a trunk about two and a half metres round beside a Ciutadella path, autumn leaf fall on the grass.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: the whole tree from the path, its leaning furrowed orange-brown trunk under a broad crown of yellowing leaves, the park's label at its foot behind the rope fence, daylight, colour Species seen: deeply furrowed orange-brown bark, ovate pointed leaves turning yellow, spreading crown: Maclura. Fits the description: a broad tree on a trunk about two and a half metres round beside a Ciutadella path, autumn leaf fall on the grass.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Municipal register (register_id 99400679805, catalogue number 0039-01-93, catalogued 1993) plus an independent beteve.cat article about the species in Barcelona, which supplies the fruit description, the fact that it is not edible, and the timing: the fruit falls in late autumn with some hanging into winter. That article is the basis for best_time. Dimensions differ between the register (16 m tall, crown 19 m) and bcnsostenible (14 m, crown 13.5 m) and are given as a range. Pin confirmed on three-way agreement: register 41.388569/2.187622, OSM node 6924265087 at 19 m, and iNaturalist observation 330848719 at 12 m, the last of which is a photograph taken in the park. Photo approved 2026-08-08 in a viewing pass: the Commons file by Teresa Grau Ros names the same catalogue number 0039-01-93 and shows the bare winter crown filling the frame in daylight. The iNaturalist observation, a close-up of a split fruit on the ground, was rejected as no portrait of the tree. The megafauna explanation for the fruit is presented as a hypothesis, which is what it is.",
@@ -1059,7 +1064,8 @@
         "width": 1600,
         "height": 1200,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: a wide-angle frame at the bottom of the Sot de l'Estany with the ash's trunk centre right and the garden's own label plaque, number 10, at its foot; the itinerary booklet numbers Fraxinus angustifolia 10. The crown is out of frame, so the picture shows where to stand rather than the full height; kept as the lead because the page had none and it settles which trunk. photo_light OK.",
-        "taken_month": 7
+        "taken_month": 7,
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "FLAGGED for having no age at all. The city register's planting-year field is empty and the Generalitat's file gives none either, so no age_min or age_max is set and the age_estimate says so plainly rather than inventing a range from the neighbours (the green ash beside it, bcn_006, is dated 1924). Everything else is unusually well sourced for Barcelona, because two separate authorities cover it: the city register (register_id 99400637941, catalogued 2015, 29 m tall, girth 2.5 m, crown 15 m) and the Generalitat de Catalunya, which registers it as the Freixe de Montjuic, code MA-13.931.02, at 29.0 x 2.5 x 15.4 m and declared it monumental on 2 April 2025. The tallest-in-Catalonia claim and the up-to-four-degrees microclimate figure both come from the Museu de Ciencies Naturals de Barcelona's own account of the declaration, which is the garden's operator and independent of the tree register. Pin approximate, and deliberately so: the city register gives 41.366868/2.152084 and the Generalitat gives 41.366939/2.151886, 18 m apart, and the neighbouring monumental sycamore (bcn_022) stands about 7 m from this point. An 18 m uncertainty cannot tell the two apart on the ground, so the pin gets someone into the right corner of the ravine and the garden's own labels do the rest. Photo: the Generalitat publishes File:Freixe de Montjuic.jpg on Commons under its attribution-gencat licence, but it was viewed directly and rejected. The frame is a dark shaded ravine in which an araucaria takes the foreground and no ash is identifiable, which fails the Cadiz standard on every count. Gap closed 2026-11-03 by the Amics' photograph (see photo.note).",
@@ -1122,7 +1128,8 @@
         "width": 510,
         "height": 851,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: looking up a slender twin-stemmed trunk into a thin high crown, the shape the register's 30 m on 1.4 m girth describes; filename names the species and the leaves visible at the right edge are lobed, not pinnate, unlike the mislabelled Generalitat file. Small (510 px) and backlit; photo_light WEAK; a person's photograph is never refused on the light score.",
-        "taken_month": 9
+        "taken_month": 9,
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "FLAGGED for having no age. The city register's planting year reads 'Per determinar' and the Generalitat's file gives none, so no age_min or age_max is set. Two independent authorities cover the tree: the city register (register_id 99400637939, catalogued 2015, 30 m tall, girth 1.4 m, crown 12 m) and the Generalitat de Catalunya, which registers it as the Platan Fals de Montjuic, code MA-13.931.04, at 30.0 x 1.38 x 12.0 m, declared monumental 2 April 2025. The rarity-in-Barcelona point comes from the Museu de Ciencies Naturals account of the declaration. Pin approximate: city register 41.36677/2.152069 against the Generalitat's 41.366884/2.151851, 22 m apart, and the monumental ash (bcn_021) stands about 7 m away. See the note on bcn_021: the pin puts a visitor in the right corner of the ravine, not on the exact trunk. PHOTO PROBLEM WORTH KEEPING. The Generalitat publishes File:Platan Fals de Montjuic.jpg on Commons under attribution-gencat, sourced from its own monumental-tree file for this tree. It was viewed directly and NOT used, because the tree in the frame has pinnate compound leaves, which is an ash, not a maple; Acer pseudoplatanus has palmate lobed leaves. Either the file is mislabelled or the photographer shot the wrong trunk in a ravine where the ash stands seven metres away. Recording it rather than acting on it: the identification of the tree itself rests on two official registers, not on this photograph.",
@@ -1725,7 +1732,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2b760ccfef19d83856c999e0",
         "sighting_id": "36abb76b-2773-4d02-a533-06c8ffeb285c",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: the whole plane from the path, a pale mottled trunk climbing into an unpruned crown of bronze autumn leaves, rope fence and walkers beside it, daylight, colour Species seen: pale flaking patchwork bark, maple-shaped leaves turning bronze, round seed balls: Platanus. Fits the description: a tall unpruned plane with a wide crown beside a park path in the Ciutadella, not a pollarded street plane.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: the whole plane from the path, a pale mottled trunk climbing into an unpruned crown of bronze autumn leaves, rope fence and walkers beside it, daylight, colour Species seen: pale flaking patchwork bark, maple-shaped leaves turning bronze, round seed balls: Platanus. Fits the description: a tall unpruned plane with a wide crown beside a park path in the Ciutadella, not a pollarded street plane.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by the crown, 24 metres across on a tree 25 metres tall, unpruned where the city's other planes are cut back to knuckles each winter. It stands between the Ciutadella lake and the zoo fence.",
       "official_register": {
@@ -1881,7 +1889,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2b760ccfef19d83856c999e0",
         "sighting_id": "05b74ec7-da04-49e0-9331-5154e3f564a1",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The plane in front of the university building on Placa de la Universitat, the city's species sign at its foot reading Platanus orientalis / Platan d'Orient; daylight, autumn leaf, whole tree in frame. The tree had no photograph. Species seen: pale flaking plane bark on the limbs, deeply lobed plane leaves, and the council's species sign naming Platanus orientalis at the trunk. Fits the description: a mid-sized plane with a forked crown standing at the kerb before the university's main building on the square, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-28); a viewing pass approved it on 2026-11-28: The plane in front of the university building on Placa de la Universitat, the city's species sign at its foot reading Platanus orientalis / Platan d'Orient; daylight, autumn leaf, whole tree in frame. The tree had no photograph. Species seen: pale flaking plane bark on the limbs, deeply lobed plane leaves, and the council's species sign naming Platanus orientalis at the trunk. Fits the description: a mid-sized plane with a forked crown standing at the kerb before the university's main building on the square, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by the leaves, cut far more deeply into narrow lobes than the hybrid planes on every street around it, and by its lower, looser shape. It stands in Placa de la Universitat in front of the university's main building.",
       "official_register": {
@@ -2018,7 +2027,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2b760ccfef19d83856c999e0",
         "sighting_id": "fb6fb166-8ed8-4362-b048-6b7104aadce4",
-        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The whole tree at dusk against a blue sky: a low, wide, flattened crown spreading wider than it is tall on several leaning stems, green fruit lying on the ground beneath, the city's yellow register post at its foot, on a street corner 26 m from our register pin. First photograph of this tree. Species seen: simple glossy oval leaves, low multi-stemmed leaning trunks, round green fruits fallen on the ground: Osage orange. Fits the description: wide flattened crown wider than the tree is tall, green fruit beneath, register post at the foot, street setting below Montjuic.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The whole tree at dusk against a blue sky: a low, wide, flattened crown spreading wider than it is tall on several leaning stems, green fruit lying on the ground beneath, the city's yellow register post at its foot, on a street corner 26 m from our register pin. First photograph of this tree. Species seen: simple glossy oval leaves, low multi-stemmed leaning trunks, round green fruits fallen on the ground: Osage orange. Fits the description: wide flattened crown wider than the tree is tall, green fruit beneath, register post at the foot, street setting below Montjuic.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by its wide, flattened crown, spreading wider than the tree is tall, and by heavy green fruit each autumn with a surface like folded brain. Trunk 1.40 metres round, the younger of Barcelona's two Osage oranges.",
       "official_register": {
@@ -2423,7 +2433,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2b760ccfef19d83856c999e0",
         "sighting_id": "74d256bd-eb4c-4c43-a449-d8ca0bf80f9f",
-        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The Poble-sec pagoda tree at dusk under the street lamps: the whole furrowed trunk forking into a broad crown of pinnate leaves, street and sports hall behind; daylight sky, colour, the tree fills the frame. First photograph this tree has. Species seen: pinnate leaves of small oval leaflets, deeply furrowed grey-brown bark, low fork into spreading limbs. Fits the description: a single big street tree on a paved corner with parked cars and street lamps, nothing else on the street of its size.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-30: The Poble-sec pagoda tree at dusk under the street lamps: the whole furrowed trunk forking into a broad crown of pinnate leaves, street and sports hall behind; daylight sky, colour, the tree fills the frame. First photograph this tree has. Species seen: pinnate leaves of small oval leaflets, deeply furrowed grey-brown bark, low fork into spreading limbs. Fits the description: a single big street tree on a paved corner with parked cars and street lamps, nothing else on the street of its size.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by being the only thing on the street worth looking at, 20 metres tall on a trunk 2.3 metres round, with cream white flower clusters in late summer. It stands on Carrer de la Guardia Urbana in Poble-sec.",
       "height_m": 20.0
@@ -2550,7 +2561,8 @@
         "width": 485,
         "height": 808,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: the whole tree beside the path at the bottom of the Sot de l'Estany, fluted grey trunk, visitors on the path for scale; filename names the species. Small (485 px), photo_light WEAK (backlit), usable.",
-        "taken_month": 9
+        "taken_month": 9,
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Single source: Barcelona's Catalog of Trees of Local Interest, register_id 99400455031, height ~18m, crown 13m, girth 1.2m, estimated age 80 years. A lower designation (local interest) than its four monumental neighbours in the same ravine, held back from earlier passes purely on count; shipped now per CLAUDE.md's ruling that count alone never blocks a verified tree.",
@@ -2635,7 +2647,8 @@
         "width": 1200,
         "height": 1600,
         "note": "Sent by mail on 2026-11-02 by the president of the Associació Amics del Jardí Botànic in answer to our photo ask of 2026-10-29, as part of a set of 26 photographs of the Jardí Botànic Històric (no private address kept in the repo). Looked at 2026-11-03: the whole crown in full November gold against a blue sky, above the raised beds of the vegetable garden in the Sot de la Masia, the terrace wall and steps behind; filename says Ginkgo biloba femella. Fills the frame, daylight, colour; photo_light OK. The 2009 guide places the female ginkgo on the central terrace of the Sot de la Masia, which matches the hort in the foreground.",
-        "taken_month": 11
+        "taken_month": 11,
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -2648,7 +2661,8 @@
           "width": 592,
           "height": 921,
           "note": "Same set, later in the season: the crown half bare with the last gold leaves and the farmhouse roof behind. Soft and blown out (photo_light WEAK), kept for the shape of the tree.",
-          "taken_month": 12
+          "taken_month": 12,
+          "season_seen": "bare"
         }
       ],
       "best_time": {
@@ -2749,7 +2763,8 @@
           "words": "Et passo algun arbre, un en cada correu. (reply, with the photographs attached, to our ask 'Tindries fotos d'aquests arbres que poguessim fer servir, amb el teu nom al costat?')",
           "date": "2026-11-15"
         },
-        "note": "Sent by mail on 2026-11-15 by Ricard Llerins Bonet (tree book author, Barcelona) in answer to our photo ask of 2026-10-25, one tree per mail. Taken 29-06-2015. Looked at 2026-11-16: the whole tree in full leaf, the hollow trunk at the bottom, the date palm beside it and the green city sign in the pit, which matches the register entry. Daylight, colour. He offered a current photo in a few days."
+        "note": "Sent by mail on 2026-11-15 by Ricard Llerins Bonet (tree book author, Barcelona) in answer to our photo ask of 2026-10-25, one tree per mail. Taken 29-06-2015. Looked at 2026-11-16: the whole tree in full leaf, the hollow trunk at the bottom, the date palm beside it and the green city sign in the pit, which matches the register entry. Daylight, colour. He offered a current photo in a few days.",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -2818,7 +2833,8 @@
         "sighting_id": "6b0ae614-aef6-44d1-a741-12f606bd8a68",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-11-28); viewed and approved on 2026-11-28: a black locust in Parc de la Ciutadella, its trunk a bundle of deep rope-like ridges under a tall open crown of yellowing pinnate leaves, two shrubs at its foot, palms and a gravel path behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-11-28); viewed and approved on 2026-11-28: a black locust in Parc de la Ciutadella, its trunk a bundle of deep rope-like ridges under a tall open crown of yellowing pinnate leaves, two shrubs at its foot, palms and a gravel path behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
       },
       "verify_notes": "2026-11-28 session, Hidde's word on the inspect page: Hidde, 2026-11-28: \"i would say worth putting live looks old no?\", overruling our doubt_location hold. Sent by a reader through the app (sighting 6b0ae614-aef6-44d1-a741-12f606bd8a68). Photograph viewed: a black locust in Parc de la Ciutadella, its trunk a bundle of deep rope-like ridges under a tall open crown of yellowing pinnate leaves, two shrubs at its foot, palms and a gravel path behind, daylight, colour. Pin approximate, the area only; species from the photograph. Nothing else invented."
     }

@@ -76,7 +76,8 @@
           "why": "the whole tree on its hill with the bench before it leads; the first photo cropped the crown and both sides"
         },
         "taken_month": 12,
-        "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf"
+        "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf",
+        "season_seen": "snow"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -97,7 +98,8 @@
           "source": "contributor",
           "contributor_user_id": "p_6ca1c8795002ac53b255d3e3",
           "sighting_id": "9dbd2f11-f823-466b-98a8-35194543795d",
-          "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-05: The Judas tree on Mélykút's church hill in late autumn: several dark, twisting stems from one base under a wide crown of round yellow leaves, frost on the grass, houses below the slope. 43 m from our pin. Species seen: round, heart-shaped leaves turning yellow, dark low-forking multi-stemmed trunks, broad spreading crown. Fits the description: an old, wide, many-stemmed Judas tree on a grassy hill above the town's houses, a bench before it; fits the church-hill tree our story describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-05: The Judas tree on Mélykút's church hill in late autumn: several dark, twisting stems from one base under a wide crown of round yellow leaves, frost on the grass, houses below the slope. 43 m from our pin. Species seen: round, heart-shaped leaves turning yellow, dark low-forking multi-stemmed trunks, broad spreading crown. Fits the description: an old, wide, many-stemmed Judas tree on a grassy hill above the town's houses, a bench before it; fits the church-hill tree our story describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "snow"
         },
         {
           "url": "https://ancienttrees.app/photos/mly_001-the-judas-tree-of-m-lyk-t-church-hill-9dbd2f11-x2.jpg",
@@ -111,7 +113,8 @@
           "sighting_id": "9dbd2f11-f823-466b-98a8-35194543795d-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "taken_month": 12,
-          "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf"
+          "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf",
+          "season_seen": "snow"
         },
         {
           "url": "https://ancienttrees.app/photos/mly_001-the-judas-tree-of-m-lyk-t-church-hill-9dbd2f11-x3.jpg",
@@ -125,7 +128,8 @@
           "sighting_id": "9dbd2f11-f823-466b-98a8-35194543795d-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-05 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "taken_month": 12,
-          "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf"
+          "taken_month_basis": "same visit as the reader's dated photograph (2026-12-05): the same frost and autumn leaf",
+          "season_seen": "turning"
         }
       ]
     }

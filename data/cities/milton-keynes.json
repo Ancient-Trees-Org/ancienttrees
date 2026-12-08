@@ -80,7 +80,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: reader's lime in leaf fills the frame (sprouting base, fenced); stock lead is bare and off-centre"
-        }
+        },
+        "season_seen": "green"
       }
     },
     {
@@ -163,7 +164,8 @@
         "source": "contributor",
         "contributor_user_id": "p_4dd8dcf5578c7ea25c0f9159",
         "sighting_id": "4ea907d1-6637-4070-aa8a-9a9d66a71f91",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: a row of old apple trees along the edge of a paved path, grey split and hollowed trunks all leaning out towards the path, green crowns, one branch reaching over the grass in the foreground; daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: a row of old apple trees along the edge of a paved path, grey split and hollowed trunks all leaning out towards the path, green crowns, one branch reaching over the grass in the foreground; daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       }
     }
   ]

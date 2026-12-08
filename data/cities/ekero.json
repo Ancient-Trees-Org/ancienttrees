@@ -61,7 +61,8 @@
         "source": "contributor",
         "contributor_user_id": "p_ff99d0483a2b527b15837a19",
         "sighting_id": "d73aaf2c-6f0c-4822-8e89-2989f918c04c",
-        "note": "Photographed by a reader and sent through the app (2019-02-02); a viewing pass approved it on 2026-11-17: Ekebyhovseken alone in a snowy meadow, the whole massive trunk and its broken, thinned crown against a grey sky, red farm buildings behind; daylight. Unique to a reader, winter. Species seen: Oak: rugged furrowed bark, twisting bare oak branching. Fits the description: a short, enormously thick trunk with a damaged thinned crown, standing by itself in an open field.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2019-02-02); a viewing pass approved it on 2026-11-17: Ekebyhovseken alone in a snowy meadow, the whole massive trunk and its broken, thinned crown against a grey sky, red farm buildings behind; daylight. Unique to a reader, winter. Species seen: Oak: rugged furrowed bark, twisting bare oak branching. Fits the description: a short, enormously thick trunk with a damaged thinned crown, standing by itself in an open field.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "snow"
       },
       "best_time": {
         "months": [
@@ -98,7 +99,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ff99d0483a2b527b15837a19",
           "sighting_id": "d73aaf2c-6f0c-4822-8e89-2989f918c04c-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
         },
         {
           "url": "https://ancienttrees.app/photos/eke_001-ekebyhovseken-d73aaf2c-x2.jpg",
@@ -110,7 +112,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ff99d0483a2b527b15837a19",
           "sighting_id": "d73aaf2c-6f0c-4822-8e89-2989f918c04c-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
         },
         {
           "url": "https://ancienttrees.app/photos/eke_001-ekebyhovseken-d73aaf2c-x3.jpg",
@@ -122,7 +125,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ff99d0483a2b527b15837a19",
           "sighting_id": "d73aaf2c-6f0c-4822-8e89-2989f918c04c-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
         }
       ]
     }

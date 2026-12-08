@@ -665,7 +665,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f351766b4a0e0a7e2b2b452b",
         "sighting_id": "b496e5e0-e922-41e7-a23f-a0201fe141b7",
-        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: A big single beech fills the frame in autumn colour, smooth grey trunk on a planted bed beside red-brick buildings on a residential street; sent from this tree's own page, and the tree had no photograph. Species seen: smooth elephant-grey beech bark, dense ovoid beech crown, coppery orange autumn leaves. Fits the description: a large old beech (thick trunk, consistent with 413 cm) standing at a church and rectory boundary of red brick, by a street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: A big single beech fills the frame in autumn colour, smooth grey trunk on a planted bed beside red-brick buildings on a residential street; sent from this tree's own page, and the tree had no photograph. Species seen: smooth elephant-grey beech bark, dense ovoid beech crown, coppery orange autumn leaves. Fits the description: a large old beech (thick trunk, consistent with 413 cm) standing at a church and rectory boundary of red brick, by a street.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -696,7 +697,8 @@
           "contributor_user_id": "p_f351766b4a0e0a7e2b2b452b",
           "sighting_id": "1d8d8c2e-a5ad-45d4-ba5f-72956149bc7c",
           "note": "Photographed by a reader and sent through the app (2026-11-18); in the strip since 2026-11-18, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-18"
+          "live_first_on": "2026-11-18",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/nij_017-the-copper-beech-of-the-antonius-abtkerk-e23fe779.jpg",
@@ -710,7 +712,8 @@
           "contributor_user_id": "p_f351766b4a0e0a7e2b2b452b",
           "sighting_id": "e23fe779-5876-4cd3-9fab-c50f7e28dcda",
           "note": "Photographed by a reader and sent through the app (2026-11-18); in the strip since 2026-11-18, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-18"
+          "live_first_on": "2026-11-18",
+          "season_seen": "turning"
         }
       ]
     },

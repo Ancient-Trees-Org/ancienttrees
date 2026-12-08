@@ -144,7 +144,8 @@
         "source": "contributor",
         "contributor_user_id": "p_230ca0c6269992f101ed0a8d",
         "sighting_id": "869c8d36-3764-40a1-a159-da4f7c51e5d2",
-        "note": "Photographed by a reader and sent through the app (2026-10-06); a viewing pass approved it on 2026-11-21: The whole Hauptallee in early autumn: rows of mature horse chestnuts both sides of the gravel avenue, crowns turning yellow, daylight and colour. The entry's subject is the avenue itself, and this shows it far better than the held bark close-up; the tree had no approved photograph. Species seen: horse chestnut: palmate compound leaves, dark ridged trunks, conkers' leaf litter browning on the verges. Fits the description: a long avenue lined with rows of old chestnuts running to a vanishing point, a park setting with paths beside it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-10-06); a viewing pass approved it on 2026-11-21: The whole Hauptallee in early autumn: rows of mature horse chestnuts both sides of the gravel avenue, crowns turning yellow, daylight and colour. The entry's subject is the avenue itself, and this shows it far better than the held bark close-up; the tree had no approved photograph. Species seen: horse chestnut: palmate compound leaves, dark ridged trunks, conkers' leaf litter browning on the verges. Fits the description: a long avenue lined with rows of old chestnuts running to a vanishing point, a park setting with paths beside it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "notes": "Corrected 2026-07-29: the entry previously stated the two oldest survivors as 236 and 266 years old, citing two sources that, re-checked directly, did not actually support that figure (German Wikipedia's Hauptallee article names no individual tree ages at all; traveltips.at only says the avenue's trees date to the 19th century). Traced the 236/266 figures to monumentaltrees.com via web search, permitted for verification only under hard rule 1, never as a citable source, and unreachable this session (HTTP 403) to confirm even that. Resolved properly rather than just softened: queried Vienna's own Baumkataster (data.wien.gv.at WFS, layer ogdwien:BAUMKATOGD) with a CQL_FILTER on OBJEKT_STRASSE (avoiding the BBOX reprojection problem that returned zero features on an earlier attempt this session, since the layer's native coordinates are in a projected CRS, not lat/long) and got real per-tree data: 251 individually registered trees on Hauptallee, 247 of them Aesculus hippocastanum, with real planting years. The oldest, BAUM_ID 39288 (254cm girth, planted 1840, at 48.20571418/16.41414589 in EPSG:4326), is now this entry's anchor tree and pin, replacing the old avenue-midpoint estimate and the unverifiable 236/266 claim with a specific, government-registered, individually documented specimen. Requeried this same record a second time before applying to guard against the single-query extraction inconsistency this session hit once (a different BAUM_ID's planting year came back differently across two summarized reads); this one held steady both times.",
@@ -230,7 +231,8 @@
         "status": "approved",
         "width": 1066,
         "height": 1600,
-        "note": "From her series on trees in urban settings, sent by mail on 2026-11-09 in answer to our photo ask of 2026-11-01: 'Sie können es aber gerne unter Nennung meines Namens aufnehmen, ich schicke es anbei mit.' Looked at 2026-11-09: the forked, partly hollow trunk with its plaque, the fence of the Botanical Institute and the Rennweg behind yellow site barriers, full crown in leaf, daylight and colour. Not an open licence: credit her and ask before reuse elsewhere."
+        "note": "From her series on trees in urban settings, sent by mail on 2026-11-09 in answer to our photo ask of 2026-11-01: 'Sie können es aber gerne unter Nennung meines Namens aufnehmen, ich schicke es anbei mit.' Looked at 2026-11-09: the forked, partly hollow trunk with its plaque, the fence of the Botanical Institute and the Rennweg behind yellow site barriers, full crown in leaf, daylight and colour. Not an open licence: credit her and ask before reuse elsewhere.",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal Nr. 9, protected since 22 December 1936. Coordinates from the Wikimedia Commons category page for this natural monument.",
@@ -316,7 +318,8 @@
         "lead_since": {
           "date": "2026-12-06",
           "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
-        }
+        },
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal Nr. 376 (girth 3.6 m, height and crown 20 m each) is confirmed by two independent sources. The '200 years old' figure and the Empress Elisabeth nickname story appear only in secondary tourism sources, not in either primary source, so age is flagged as a single-source estimate. Location upgraded to confirmed: baumkunde.de (a German tree register site) gives this tree's own surveyed geo-coordinates, tied to its Naturdenkmal 376 designation, about 150m from the previous fountain-area estimate.",
@@ -728,7 +731,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3c788cea8bd6bb5caafb5b4d",
         "sighting_id": "969cecfa-4f13-4256-928d-3b9042a42166",
-        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The trunk and crown of the pagoda tree in the Stadtpark, deeply furrowed bark, forking low with one stem leaning hard away; daylight and colour, 8 m from our pin, the park balustrade behind. Species seen: pinnate leaves of small leaflets still green in November, deeply ridged grey-brown bark. Fits the description: a thick trunk forking low into stems that lean away from each other in two directions, in open park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The trunk and crown of the pagoda tree in the Stadtpark, deeply furrowed bark, forking low with one stem leaning hard away; daylight and colour, 8 m from our pin, the park balustrade behind. Species seen: pinnate leaves of small leaflets still green in November, deeply ridged grey-brown bark. Fits the description: a thick trunk forking low into stems that lean away from each other in two directions, in open park lawn.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal Nr. 276, protected 16 December 1941 (Vienna monument register, register_id 3257446, 48.203669/16.379102). Baumkataster BAUM_ID 193786 at the same point to within 0.0 m: PFLANZJAHR 1860, girth 444 cm, height class 5 (21-25 m), crown class 6 (16-18 m). Note the Baumkataster still files the species under the old name Sophora japonica; the corpus canonical name is 'Japanese Pagoda Tree (Styphnolobium japonicum)', which seven other trees on the site already use. A second, much younger pagoda tree (BAUM_ID 193723, 1938, 238 cm) stands 18 m away and is not the monument. The 1860-versus-1862 point is stated as the tension it is rather than resolved, because the register's planting year is the city's own figure and no planting document has been seen. Photo viewed directly at 960x1387 before approval: daylight, colour, blue sky, the tree fills the frame from root flare to crown, the low fork clearly readable, a small white stone monument behind it for scale. Portrait format, but the tree is centred so the wide card crop still lands on trunk and lower crown.",
@@ -998,7 +1002,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3c788cea8bd6bb5caafb5b4d",
         "sighting_id": "7d61fd79-4873-4949-a216-1ddb64960ae6",
-        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The plane's thick, buttressed trunk and wide low limbs in autumn leaf, benches round it on the square, Ring buildings behind. Daylight and colour, the trunk is the subject. Species seen: plane: patchy flaking bark, broad palmate leaves turning, seed balls hanging. Fits the description: a single broad trunk over four metres round with limbs spreading low over benches on a small city square.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The plane's thick, buttressed trunk and wide low limbs in autumn leaf, benches round it on the square, Ring buildings behind. Daylight and colour, the trunk is the subject. Species seen: plane: patchy flaking bark, broad palmate leaves turning, seed balls hanging. Fits the description: a single broad trunk over four metres round with limbs spreading low over benches on a small city square.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "You can recognise it by the trunk, 434 centimetres round on a tree planted in 1928. It stands on Dr. Karl Lueger-Platz, the only protected tree on the stretch of Ring between Stubentor and the Stadtpark.",
       "girth_cm": 434,
@@ -1490,7 +1495,8 @@
         "source": "contributor",
         "contributor_user_id": "p_230ca0c6269992f101ed0a8d",
         "sighting_id": "4491f36f-c569-42f1-a84c-a9bab33dab9a",
-        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The whole tree in a Wieden park in late autumn: a big free-standing tree with smooth grey limbs and a fluted base, a dark conifer beside it, benches along the path, daylight, colour. The page had no photograph shown (the Commons file was held), so this leads. Species seen: smooth grey bark on the limbs, a fluted, muscled base, small brown leaves still held on the twigs in late November as a beech keeps them. Fits the description: one big free-standing tree with a wide crown in a small city park, a young dark conifer at its side as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The whole tree in a Wieden park in late autumn: a big free-standing tree with smooth grey limbs and a fluted base, a dark conifer beside it, benches along the path, daylight, colour. The page had no photograph shown (the Commons file was held), so this leads. Species seen: smooth grey bark on the limbs, a fluted, muscled base, small brown leaves still held on the twigs in late November as a beech keeps them. Fits the description: one big free-standing tree with a wide crown in a small city park, a young dark conifer at its side as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "verify_notes": "Register entry 3257993 matches ND 842, protected 2018-06-18, wording from de.wikipedia: 'maechtige ortsbildpraegende Freistandskrone', protected for its special character for the surroundings. Baumkataster BAUM_ID 227677: PFLANZJAHR 1895, STAMMUMFANG 337, height class 21-25 m, offset 0.0 m. Age band 100-160 derived from the cadastre planting year (a recorded year, not independent). Neighbours in cadastre: Picea omorika planted 2001, Taxus baccata 1997 (my reading 'planted around 2000'). Commons photo file 'Wiener Naturdenkmal 842 - Rotbuche, Wieden 03.jpg' exists. lifecheck RECENT.",
       "official_register": {
@@ -1546,7 +1552,8 @@
         "source": "contributor",
         "contributor_user_id": "p_230ca0c6269992f101ed0a8d",
         "sighting_id": "85138489-8105-46ff-b500-3c08c04ce8b1",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The two great spreading wingnuts either side of the Waldmüllerpark playground, in yellowing autumn leaf, overcast daylight, colour. First photograph of the pair. Species seen: long pinnate ash-like leaves turning yellow, broad multi-stemmed crowns, typical Pterocarya. Fits the description: a pair of tall, wide wingnuts some 25 m apart in the park, as recorded.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The two great spreading wingnuts either side of the Waldmüllerpark playground, in yellowing autumn leaf, overcast daylight, colour. First photograph of the pair. Species seen: long pinnate ash-like leaves turning yellow, broad multi-stemmed crowns, typical Pterocarya. Fits the description: a pair of tall, wide wingnuts some 25 m apart in the park, as recorded.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "verify_notes": "Pair folded into one entry: register ids 3257995 (48.180492,16.366176) and 3257996 (48.180707,16.365965). ND 845, protected 2019-01-07, de.wikipedia says 'der suedoestlichere der beiden Baeume' for the 48.180491 point. WARNING on pin: Baumkataster at 3257995 point returns a Celtis occidentalis 3.4 m away, not a wingnut, so only the 3257996 tree is confirmed by the cadastre (Pterocarya, BAUM_ID 193701, 251 cm, height class 31-35 m, PFLANZJAHR 0, 6.8 m offset). Pin set on 3257996. Commons file 'Wien 10 Waldmuellerpark b.jpg' is attached in the wiki list. No age basis. lifecheck RECENT (2026 iNaturalist).",
       "official_register": {
@@ -2491,7 +2498,8 @@
         "sighting_id": "1aa0a017-3d93-4520-84a1-8b8cc0c06b5c",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the whole plane from its swollen foot up into a crown still holding brown leaves and seed balls, snow on the grass, tall Gründerzeit houses and parked cars behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "snow"
       },
       "photos": [
         {
@@ -2506,7 +2514,8 @@
           "sighting_id": "f8ceac36-3884-471c-b104-95ccb4027a3d",
           "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the app); viewed and approved on 2026-12-02: the same plane from the other side, its two stems parting above the trunk, a school building on the right and a painted wall on the left, snow, daylight, colour. Sent by the same reader for the black pine nearby; same spot as the lead photograph. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "taken_month": 12,
-          "taken_month_basis": "the photograph's own date"
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "snow"
         }
       ]
     }

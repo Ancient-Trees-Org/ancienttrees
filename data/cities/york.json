@@ -59,7 +59,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
         "sighting_id": "8fa25dfc-55ff-4925-a144-70ee258e5496",
-        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole tall tree from the lawn, a thick straight trunk under a high crown of fine ash twigs with the last narrow leaflets, the arches of St Mary's Abbey ruins at the right; overcast daylight, the light flat but the tree plain. GPS fix 13 m from our pin. First photograph of this tree. Species seen: ash twigs and narrow, willow-like leaflets on a tall open crown. Fits the description: the tallest tree in the gardens, near the abbey ruins, a thick trunk about three and a half metres round.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole tall tree from the lawn, a thick straight trunk under a high crown of fine ash twigs with the last narrow leaflets, the arches of St Mary's Abbey ruins at the right; overcast daylight, the light flat but the tree plain. GPS fix 13 m from our pin. First photograph of this tree. Species seen: ash twigs and narrow, willow-like leaflets on a tall open crown. Fits the description: the tallest tree in the gardens, near the abbey ruins, a thick trunk about three and a half metres round.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "ai_generated",
       "notes": "Girth/height and champion status from York Museums Trust's two official pages (the garden's own site and its sister Yorkshire Museum collections site), both citing the Tree Register as the verifying body; treated as two independent confirmations given the Tree Register is a distinct national organisation from the trust. Coordinates: the only 'Ash' (as opposed to 'Common ash') record in the Woodland Trust's Ancient Tree Inventory within the garden's footprint sits at this point (girth 3.75m, consistent with the champion's measured 3.58m allowing for growth since the Tree Register's own measurement date); the ATI is a non-commercial lead list only, so this is a plausible coordinate lead, not a confirmed identification, hence approximate.",
@@ -107,7 +108,8 @@
         "source": "contributor",
         "contributor_user_id": "p_a34305df524a02846d85ddf5",
         "sighting_id": "308bdeb2-c35d-42ec-9bad-357b10a5f0b5",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The cut-leaved hornbeam's hollow fluted trunk and its long low arching limb in the Museum Gardens, with the old stone wall behind. Good daylight view. Species seen: Hornbeam: grey fluted muscular bark, serrated pleated leaves. Fits the description: Hollow split trunk, a limb curving low toward the grass, planted bed and the medieval wall of York Museum Gardens behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The cut-leaved hornbeam's hollow fluted trunk and its long low arching limb in the Museum Gardens, with the old stone wall behind. Good daylight view. Species seen: Hornbeam: grey fluted muscular bark, serrated pleated leaves. Fits the description: Hollow split trunk, a limb curving low toward the grass, planted bed and the medieval wall of York Museum Gardens behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "notes": "Same two-source basis as the Willow-Leaved Ash. Coordinates: the only 'Hornbeam' record in the Woodland Trust's Ancient Tree Inventory within the garden's footprint sits at this point (girth 2.5m, in the range of the champion's measured 2.14m); a plausible lead, not a confirmed identification, hence approximate. A CC-BY iNaturalist Carpinus betulus photo taken just south of the garden was checked and declined: its leaves are the ordinary, uncut form, not this cultivar's deeply incised leaves, so it is a different tree.",
@@ -128,7 +130,8 @@
           "contributor_user_id": "p_750f04647522883bc20e3a13",
           "sighting_id": "b24fa509-4aa6-42fc-9fda-04282a20e481",
           "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "live_first_on": "2026-11-15",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/yor_002-the-cut-leaved-hornbeam-f6e889ad.jpg",
@@ -141,7 +144,8 @@
           "source": "contributor",
           "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
           "sighting_id": "f6e889ad-bec9-43d7-bf19-ecfdb0ed552c",
-          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The hornbeam from the path: low curling limbs reaching out over the bed, a dark furrowed trunk, yellow serrated leaves, festoon lights strung through it, the precinct wall behind; daylight, colour. A good second view; the tree's reader lead stays. Species seen: yellow, sharply serrated hornbeam leaves, smooth fluted dark trunk. Fits the description: a low, contorted canopy curling out towards the grass, inside the gardens' champion cluster.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The hornbeam from the path: low curling limbs reaching out over the bed, a dark furrowed trunk, yellow serrated leaves, festoon lights strung through it, the precinct wall behind; daylight, colour. A good second view; the tree's reader lead stays. Species seen: yellow, sharply serrated hornbeam leaves, smooth fluted dark trunk. Fits the description: a low, contorted canopy curling out towards the grass, inside the gardens' champion cluster.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/yor_002-the-cut-leaved-hornbeam-810c3609.jpg",
@@ -154,7 +158,8 @@
           "source": "contributor",
           "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
           "sighting_id": "810c3609-4e33-454c-96ae-3380148dde04",
-          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The hornbeam from the lawn side: the twisting trunk up close with its award sign at the foot, curling limbs above, a marquee behind; overcast daylight, colour. A second view; the reader lead stays. Species seen: hornbeam leaves, serrated and yellow, on contorted limbs; fluted trunk. Fits the description: the same contorted trunk and curling canopy as the lead, rope ring and stones at its foot.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The hornbeam from the lawn side: the twisting trunk up close with its award sign at the foot, curling limbs above, a marquee behind; overcast daylight, colour. A second view; the reader lead stays. Species seen: hornbeam leaves, serrated and yellow, on contorted limbs; fluted trunk. Fits the description: the same contorted trunk and curling canopy as the lead, rope ring and stones at its foot.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ],
       "pin_source": {
@@ -197,7 +202,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
         "sighting_id": "701ab274-cd8d-4712-a1e0-d46296146d3b",
-        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole broad tree inside its rope ring by the old wall, copper beech leaves still on the outer twigs, the trunk swelling where the graft sits; overcast daylight, colour. GPS fix 1 m from our pin. A reader's photograph leads over the Commons one (Hidde, 2026-10-23). Species seen: beech: smooth dark trunk, small oval coppery leaves hanging on in November. Fits the description: a broad, nineteen-metre beech near the abbey precinct walls, trunk change low on the stem.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole broad tree inside its rope ring by the old wall, copper beech leaves still on the outer twigs, the trunk swelling where the graft sits; overcast daylight, colour. GPS fix 1 m from our pin. A reader's photograph leads over the Commons one (Hidde, 2026-10-23). Species seen: beech: smooth dark trunk, small oval coppery leaves hanging on in November. Fits the description: a broad, nineteen-metre beech near the abbey precinct walls, trunk change low on the stem.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "ai_generated",
       "notes": "Same two-source basis as the Willow-Leaved Ash. No distinguishing Ancient Tree Inventory or iNaturalist record identifies this specific specimen among York's several beeches, so its coordinate is only the garden's general location, not tree-level; marked approximate.",
@@ -233,7 +239,8 @@
           "contributor_user_id": "p_750f04647522883bc20e3a13",
           "sighting_id": "56342639-17a9-44b9-a876-bfe3cfa658dc",
           "note": "Photographed by a reader and sent through the app (2026-11-15); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "live_first_on": "2026-11-15",
+          "season_seen": "turning"
         }
       ]
     },
@@ -269,7 +276,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
         "sighting_id": "aab2b8be-5c24-4d80-ac8f-d2df2fd3c60a",
-        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole tree on its lawn in York Museum Gardens, bare but for a few leaves, its limbs curling into a loop above the trunk, fine drooping twigs; overcast daylight, colour. GPS fix 20 m from our pin. First photograph of this tree. Species seen: fine, slightly pendulous twigs and a light open crown of a cultivated alder, leafless in November. Fits the description: a ten-metre-class tree on an open lawn by a path in the gardens, as the record and recognition line say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-19); a viewing pass approved it on 2026-11-19: The whole tree on its lawn in York Museum Gardens, bare but for a few leaves, its limbs curling into a loop above the trunk, fine drooping twigs; overcast daylight, colour. GPS fix 20 m from our pin. First photograph of this tree. Species seen: fine, slightly pendulous twigs and a light open crown of a cultivated alder, leafless in November. Fits the description: a ten-metre-class tree on an open lawn by a path in the gardens, as the record and recognition line say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "ai_generated",
       "notes": "Same two-source basis as the Willow-Leaved Ash; both pages place it on 'the bottom lawn near the river', used to position the coordinate toward the garden's river edge. No Ancient Tree Inventory alder record exists inside the garden at all, so this stays garden-level, not tree-level; marked approximate. A CC-BY iNaturalist Alnus glutinosa photo taken just south of the garden was checked and declined: ordinary, uncut leaves, not this cultivar's deeply incised form.",
@@ -412,7 +420,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
         "sighting_id": "bee85803-fdec-48c4-84bb-e5b061af1994",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: looking straight up a pale, smooth beech trunk that forks into several stems under a full green crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: looking straight up a pale, smooth beech trunk that forks into several stems under a full green crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -426,7 +435,8 @@
           "source": "contributor",
           "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
           "sighting_id": "bfc1e32d-1f10-4f87-917c-fc19570af1dd",
-          "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: The whole beech, bare in November, its domed crown of fine twigs rising behind the railings and hedge of the Minster Yard houses; the same reader's in-leaf trunk shot stays the lead (in leaf beats bare), this one shows the whole tree and where it stands. Species seen: bare winter crown of dense fine twigs, smooth grey trunk, domed open-grown shape: beech. Fits the description: a tall broad-crowned tree in the Minster precinct, 17 m from our pin, sent by the reader who added the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-23); a viewing pass approved it on 2026-11-23: The whole beech, bare in November, its domed crown of fine twigs rising behind the railings and hedge of the Minster Yard houses; the same reader's in-leaf trunk shot stays the lead (in leaf beats bare), this one shows the whole tree and where it stands. Species seen: bare winter crown of dense fine twigs, smooth grey trunk, domed open-grown shape: beech. Fits the description: a tall broad-crowned tree in the Minster precinct, 17 m from our pin, sent by the reader who added the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -469,7 +479,8 @@
         "source": "contributor",
         "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
         "sighting_id": "edc354c1-8f72-43fc-99b8-3b1921a03b2e",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a big London plane on the lawn of Dean's Park, its short thick trunk flaring into the grass and splitting at head height into wide limbs, bare but for the last leaves, the Minster's tower at the left, a stone arcade at the right, fallen plane leaves over the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a big London plane on the lawn of Dean's Park, its short thick trunk flaring into the grass and splitting at head height into wide limbs, bare but for the last leaves, the Minster's tower at the left, a stone arcade at the right, fallen plane leaves over the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
       }
     }
   ]

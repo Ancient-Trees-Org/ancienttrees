@@ -106,7 +106,8 @@
         "source": "contributor",
         "contributor_user_id": "p_0f6b42161f64e6f916e0bea7",
         "sighting_id": "4ffdc2fe-39a1-473b-8816-5b881f38f2c7",
-        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: Both Leidsebosje planes in autumn leaf on their lawn by the road at Leidseplein, massive buttressed trunks, daylight, colour; the pair is the subject and fills the frame. Species seen: maple-shaped plane leaves turning, mottled plane bark, wide spreading crowns. Fits the description: two very thick-trunked planes side by side on the grass island beside the roundabout, as the entry describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-18); a viewing pass approved it on 2026-11-18: Both Leidsebosje planes in autumn leaf on their lawn by the road at Leidseplein, massive buttressed trunks, daylight, colour; the pair is the subject and fills the frame. Species seen: maple-shaped plane leaves turning, mottled plane bark, wide spreading crowns. Fits the description: two very thick-trunked planes side by side on the grass island beside the roundabout, as the entry describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
@@ -138,7 +139,8 @@
           "source": "contributor",
           "contributor_user_id": "p_0f6b42161f64e6f916e0bea7",
           "sighting_id": "ecbf8b3f-ba6e-46a1-a985-cee9151f2428",
-          "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The Leidsebosje planes from across the tram tracks, sun through the crowns and the kiosks behind; plainly these trees but backlit with wires across the sky, so it goes in the strip behind the reader's lead photograph. Species seen: plane: mottled trunks, broad maple-like leaves yellowing. Fits the description: a group of big old planes in the small park by Leidseplein, the square's kiosks and hedge in front.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-22); a viewing pass approved it on 2026-11-22: The Leidsebosje planes from across the tram tracks, sun through the crowns and the kiosks behind; plainly these trees but backlit with wires across the sky, so it goes in the strip behind the reader's lead photograph. Species seen: plane: mottled trunks, broad maple-like leaves yellowing. Fits the description: a group of big old planes in the small park by Leidseplein, the square's kiosks and hedge in front.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         }
       ]
     },
@@ -175,7 +177,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3fb43f5e6eaea7434db9a7e8",
         "sighting_id": "4f2dbb86-f2a1-4c74-874c-3d18bec6703e",
-        "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: Looking up a single massive straight trunk with deep, criss-crossed grey furrows into a high crown of thick spreading limbs, the last poplar leaves yellow in low sun, daylight, colour. Taken 11 m from our pin. Species seen: deeply furrowed grey poplar bark, triangular yellowing poplar leaves on the lower shoots, tall open crown of heavy ascending limbs: a hybrid black poplar. Fits the description: one very tall, very thick trunk towering over the park's other trees, standing among shrubs at the edge of a path, 11 m from the pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: Looking up a single massive straight trunk with deep, criss-crossed grey furrows into a high crown of thick spreading limbs, the last poplar leaves yellow in low sun, daylight, colour. Taken 11 m from our pin. Species seen: deeply furrowed grey poplar bark, triangular yellowing poplar leaves on the lower shoots, tall open crown of heavy ascending limbs: a hybrid black poplar. Fits the description: one very tall, very thick trunk towering over the park's other trees, standing among shrubs at the edge of a path, 11 m from the pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "notes": "Sources disagree on planting date (park-establishment era around 1870 vs a specific 1885 date); age range widened to cover both. Coordinates now geocoded precisely to Van Eeghenlaan 27 (Nominatim/OpenStreetMap), the address the tree stands directly opposite on the park side; multiple sources independently describe it that way (bomeninfo.nl: \"opposite house number 27\"; inhetvondelpark.nl: \"on the slope between the raised Van Eeghenlaan and the sunken Vondelpark\"). Not a surveyed trunk position, but a specific, walkable spot rather than a general park area. Cross-checked 2026-07-26 against Amsterdam's municipal tree registry (stamgegevens WFS): exactly two Populus canadensis 'Serotina' trees are marked 'Monumentale boom' in this stretch of the park, ids 989556 (planted 1862) and 989580 (planted 1892), about 30m apart and both within the existing pin's radius. Neither planting year lines up cleanly with the 140-156 age range already carried here, and there is no way from this dataset alone to tell which of the two is the specific record-holder the sources describe, so the address-based pin stands rather than moving to either registry point on a guess. No photo found for either candidate.",
@@ -731,7 +734,8 @@
         "source": "contributor",
         "contributor_user_id": "p_0f6b42161f64e6f916e0bea7",
         "sighting_id": "c7d330dc-6134-4098-87f1-ee6360aa7295",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall, straight, deeply furrowed trunk rising past three storeys in a brick and stone inner courtyard, autumn leaves on the paving, daylight and colour; the tree's first photograph. Species seen: elm: rough, vertically fissured grey-brown bark, small oval toothed leaves turning yellow. Fits the description: one very tall tree hemmed in by buildings on all sides of a small inner courtyard, as the story and recognition line describe for the Oudemanhuispoort.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: A tall, straight, deeply furrowed trunk rising past three storeys in a brick and stone inner courtyard, autumn leaves on the paving, daylight and colour; the tree's first photograph. Species seen: elm: rough, vertically fissured grey-brown bark, small oval toothed leaves turning yellow. Fits the description: one very tall tree hemmed in by buildings on all sides of a small inner courtyard, as the story and recognition line describe for the Oudemanhuispoort.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -1026,7 +1030,8 @@
         "contributor_user_id": "p_93268936c7d94f408d689cef",
         "sighting_id": "808db90d-fc21-4413-a407-fc01effd1aff",
         "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-20: The one old elm in front of Amsterdam Centraal, whole crown in frame against the station facade, heart plaque on the trunk, bright daylight; fills the frame and survives the centre crop. First photograph this tree has. Species seen: bare winter crown of fine twiggy upswept branches, grey furrowed bark, elm habit. Fits the description: a single large old elm standing alone on Stationsplein by the tram shelters, with the Centraal station building behind it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -1050,7 +1055,8 @@
           "contributor_user_id": "p_356d4ffeb1ba645c8598cdc8",
           "sighting_id": "a2b98e69-d805-4827-acee-a5da974e83a9",
           "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-20: A second reader's wide shot of the same elm from the quay side, station on the left, Sint-Nicolaaskerk behind; shows where it stands, so it goes beside the lead in the strip. Species seen: bare elm crown with upswept branches, dark furrowed trunk. Fits the description: the lone old tree on the Stationsplein pavement between the tram shelters and the water, Centraal behind it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "taken_month_basis": "the photograph's own date"
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/ams_032-the-last-elm-of-stationsplein-808db90d-x1.jpg",
@@ -1062,7 +1068,8 @@
           "source": "contributor",
           "contributor_user_id": "p_93268936c7d94f408d689cef",
           "sighting_id": "808db90d-fc21-4413-a407-fc01effd1aff-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/ams_032-the-last-elm-of-stationsplein-a2b98e69-x1.jpg",
@@ -1074,7 +1081,8 @@
           "source": "contributor",
           "contributor_user_id": "p_356d4ffeb1ba645c8598cdc8",
           "sighting_id": "a2b98e69-d805-4827-acee-a5da974e83a9-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     },
@@ -1282,7 +1290,8 @@
         "sighting_id": "ca3121a2-a7d7-4193-91d8-1aa8d9838b9f",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24: the whole bare poplar in November, several heavy grey stems leaning from one base on a green bank with steps, beside a brick waterside path between apartment blocks, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

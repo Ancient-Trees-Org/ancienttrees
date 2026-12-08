@@ -492,7 +492,8 @@
         "source": "contributor",
         "contributor_user_id": "p_eedfe380272ad69879b4d80c",
         "sighting_id": "e3020f6d-ff65-4bc6-b609-48ed5ec5df78",
-        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-17: this tree, good frame Species seen: pedunculate oak, gnarled limbs, autumn leaf. Fits the description: old gnarled oak beside a lake.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-17: this tree, good frame Species seen: pedunculate oak, gnarled limbs, autumn leaf. Fits the description: old gnarled oak beside a lake.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "pin_source": {
         "kind": "reader GPS fix",
@@ -512,7 +513,8 @@
           "source": "contributor",
           "contributor_user_id": "p_eedfe380272ad69879b4d80c",
           "sighting_id": "e3020f6d-ff65-4bc6-b609-48ed5ec5df78-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },

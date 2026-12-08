@@ -69,7 +69,8 @@
         "sighting_id": "1468cedd-7185-4735-9134-de8780782b10",
         "taken_month": 8,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole lime from its base into a full summer crown, backlit daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole lime from its base into a full summer crown, backlit daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "verify_notes": "2026-11-30 session: reader's tree, photographs viewed (whole tree, and a close view of the hollow trunk with lime leaves). Register check: nothing within 100 m. Reader gave 180 years and about 500 cm girth, stated as theirs in the story only. Place from Nominatim reverse geocode (Udrycze-Koniec, gmina Stary Zamosc); not in Krasnystaw town, about 20 km south-east. 2026-11-30 reader judge: the reader wrote back by mail (feedback 1939): the tree is part of a small English park laid out around 1850/1870 by the Zawadzki family, who lived in the manor opposite; the park holds Tilia cordata, Fraxinus excelsior (some very tall) and Carpinus betulus; a young arboretum was recently started; the park is open on Sunday afternoons. Stated as theirs, not quoted (no quote yes asked).",
       "photos": [
@@ -83,7 +84,8 @@
           "source": "contributor",
           "contributor_user_id": "p_f0ee460d680557ce72ebfa79",
           "sighting_id": "1468cedd-7185-4735-9134-de8780782b10-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     }

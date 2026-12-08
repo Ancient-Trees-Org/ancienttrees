@@ -151,7 +151,8 @@
         "source": "contributor",
         "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
         "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a big white poplar in winter from its foot: a short lichen-grey trunk splitting low into several chalk-white stems, open park lawn with fallen leaves, staked young trees, a road and a yellow apartment block beyond, daylight, colour; further photographs show the second poplar a few paces off, the view up the trunk and the forked lower trunk. Not an open licence: ask before reuse elsewhere."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a big white poplar in winter from its foot: a short lichen-grey trunk splitting low into several chalk-white stems, open park lawn with fallen leaves, staked young trees, a road and a yellow apartment block beyond, daylight, colour; further photographs show the second poplar a few paces off, the view up the trunk and the forked lower trunk. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -166,7 +167,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/bnt_002-the-white-poplars-of-the-hospital-park-5da21af1-x2.jpg",
@@ -180,7 +182,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/bnt_002-the-white-poplars-of-the-hospital-park-5da21af1-x3.jpg",
@@ -194,7 +197,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
           "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-07 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

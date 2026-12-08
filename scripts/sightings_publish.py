@@ -99,6 +99,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import people  # noqa: E402  account ids as codes in public files (2026-10-19)
 import ours  # noqa: E402
+import season_seen as seasons_seen  # noqa: E402  what a photo shows (2026-12-08)
 
 import mailer
 from email.message import EmailMessage
@@ -203,7 +204,7 @@ def credit_name(display_name):
     return name if name else FALLBACK_NAME
 
 
-def photo_block(entry, width, height, reason, today, fname=None):
+def photo_block(entry, width, height, reason, today, fname=None, season_seen=None):
     """The photo dict the tree gets. Pure, so it can be tested without a file."""
     # NO NAME ON IT (Hidde, 2026-09-04: "laten we niet mensen hun naam noemen,
     # laten we alleen hun fotos gebruiken als ze goed zijn, het kan mensen
@@ -237,6 +238,10 @@ def photo_block(entry, width, height, reason, today, fname=None):
         # library, so last winter's picture counts for winter.
         **({"taken_month": int(entry["taken_at"][5:7])}
            if re.match(r"\d{4}-\d{2}", entry.get("taken_at") or "") else {}),
+        # What the photograph shows (snow, bare, blossom, fresh_leaf, green,
+        # turning), from the verdict: it files the photo by season before its
+        # month does (scripts/season_seen.py; Hidde, 2026-12-08).
+        **({"season_seen": season_seen} if season_seen else {}),
         "source": "contributor",
         "contributor_user_id": people.ref(entry["user_id"]),
         "sighting_id": entry["sighting_id"],
@@ -1192,6 +1197,13 @@ def main():
             continue
         if not vouch:
             reason = f"{reason.strip()} Species seen: {seen}. Fits the description: {fits}.".strip()
+        # What the photograph shows, for the Seasons row: one of
+        # season-seen.json's states, or nothing when it shows no season.
+        look = (r.get("season_seen") or "").strip() or None
+        if look and look not in seasons_seen.states():
+            print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: season_seen {look!r} is not "
+                  f"one of {', '.join(seasons_seen.states())}. Left in the queue.")
+            continue
         if withheld(entry):
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: this reader asked "
                   f"for none of their photographs on the site (data/photos-withheld.json).")
@@ -1214,6 +1226,8 @@ def main():
                          "lat": entry.get("latitude"), "lon": entry.get("longitude")}
             counts["add"] += 1
             mark_status(sid, verdict, really)
+            if look:
+                print("  " + seasons_seen.set_seen(entry["city_slug"], entry["tree_id"], sid, look))
             print(f"  KEPT    {entry['tree_id']} {entry['tree_name'][:40]}: already in the strip, stays")
             continue
         if is_lead(entry):
@@ -1232,6 +1246,8 @@ def main():
                          "lat": entry.get("latitude"), "lon": entry.get("longitude")}
             counts[verdict] += 1
             mark_status(sid, verdict, really)
+            if look:
+                print("  " + seasons_seen.set_seen(entry["city_slug"], entry["tree_id"], sid, look))
             print(f"  KEPT    {entry['tree_id']} {entry['tree_name'][:40]}: already the lead, stays")
             continue
         stem = f"{entry['tree_id']}-{slugify(entry['tree_name'])}"
@@ -1241,7 +1257,7 @@ def main():
         except Exception as e:
             print(f"  {sid}: could not write the image ({e.__class__.__name__}: {str(e)[:80]})")
             continue
-        block = photo_block(entry, w, h, reason, today, fname=fname)
+        block = photo_block(entry, w, h, reason, today, fname=fname, season_seen=look)
         old_url = apply_to_city(entry, block, as_extra=verdict == "add", as_strip=verdict == "strip")
         dropped = drop_vendored(old_url) if old_url and old_url != block["url"] else 0
         done[sid] = {"outcome": "added" if extra else "published", "date": today,

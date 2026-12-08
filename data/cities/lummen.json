@@ -78,7 +78,8 @@
         "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole hollow oak from its foot, the trunk split open to grey weathered wood, a boardwalk at its base and a chestnut-paling fence around it, copper autumn crown, low daylight, colour; two further frames up the trunk and of the whole tree beyond the fence. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-11-30: the whole hollow oak from its foot, the trunk split open to grey weathered wood, a boardwalk at its base and a chestnut-paling fence around it, copper autumn crown, low daylight, colour; two further frames up the trunk and of the whole tree beyond the fence. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "turning"
       },
       "verify_notes": "2026-11-30 reader judge: reader's tree, three photographs viewed (the whole hollow oak from its foot, the trunk split open to grey weathered wood, a boardwalk at its base and a chestnut-paling fence around it, copper autumn crown, low daylight, colour; two further frames up the trunk and of the whole tree beyond the fence.) No sign in the photographs. Matched to the Flemish heritage inventory's Duizendjarige eik (130818): same species, a rotted core as the photograph shows, girth 657 cm (2007) against the reader's 671 cm; the son and grandson (130819) are not hollow by the inventory's text. Wikidata Q2115659 stands 48 m from the reader's fix. The reader's own figures: name 'The Old Summer Oak in Lummen' (zomereik is Dutch for pedunculate oak), age 1000, girth 671 cm; stated as theirs.",
       "photos": [
@@ -92,7 +93,8 @@
           "source": "contributor",
           "contributor_user_id": "p_15309c1d1aca8e9fc94fc697",
           "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/lum_001-the-thousand-year-oak-of-lummen-666ad0d1-x2.jpg",
@@ -104,7 +106,8 @@
           "source": "contributor",
           "contributor_user_id": "p_15309c1d1aca8e9fc94fc697",
           "sighting_id": "666ad0d1-6c04-4c05-ae11-9bb93c93fcda-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     }

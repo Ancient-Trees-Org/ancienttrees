@@ -67,7 +67,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is held (street scene); reader's planes in Plaza Campuzano already head the page, make it the lead"
-        }
+        },
+        "season_seen": "turning"
       },
       "how_to_recognise": "The tall plane trees clustered around the 1892 Antonio Trueba statue, right in the middle of the small square.",
       "pin_source": {
@@ -117,7 +118,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c35c044ba2fb9ea5470abeae",
         "sighting_id": "6fa67b16-2dfe-429c-a3c5-84f10d8c3c43",
-        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-16: Tall russet bald cypress with buttressed base at an institution gate, autumn colour. Species seen: feathery russet foliage, buttressed base (bald cypress). Fits the description: swollen buttressed trunk at main building.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-16: Tall russet bald cypress with buttressed base at an institution gate, autumn colour. Species seen: feathery russet foliage, buttressed base (bald cypress). Fits the description: swollen buttressed trunk at main building.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "how_to_recognise": "A bare-looking conifer with a swollen, buttressed trunk at the University of Deusto's main entrance, facing the Guggenheim across the river.",
       "verify_notes": "2026-11-17 session: girth_cm 942 removed. It was three metres of diameter from one web page turned into a girth by us, which CLAUDE.md does not allow (girth only from a register or plaque). A reader's tree note (2026-11-16) gives the trunk as no more than 2 m across at breast height, maybe 2.3 m at the base; stated in the story as theirs, no girth set from it. The same note confirms the rust colour in November. 2026-11-17 reader judge: pin moved 140 m on reader report 1000048; approximate.",
@@ -229,7 +231,8 @@
         "source": "contributor",
         "contributor_user_id": "p_c35c044ba2fb9ea5470abeae",
         "sighting_id": "53335cb3-ead5-4c24-802b-b1f1c1db0aa1",
-        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-16: Large bare horse chestnut in a park, daylight; the tree is not individually pinned, so a mature chestnut is all the record asks. Species seen: bare spreading crown, dark furrowed trunk, chestnut-like. Fits the description: mature horse chestnut in the park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-11-16: Large bare horse chestnut in a park, daylight; the tree is not individually pinned, so a mature chestnut is all the record asks. Species seen: bare spreading crown, dark furrowed trunk, chestnut-like. Fits the description: mature horse chestnut in the park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "how_to_recognise": "Not individually pinned within the park; look for a mature horse chestnut among the imported specimens, easiest to spot in May when it flowers white.",
       "pin_source": {

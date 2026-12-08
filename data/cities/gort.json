@@ -63,11 +63,12 @@
         "status": "approved",
         "width": 681,
         "height": 1600,
-        "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_347edd6d240a141462bb5d4a",
         "sighting_id": "c2491ee0-e011-490f-9f9a-42e8c90f9f92",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The Autograph Tree at Coole: the beech inside its tall iron cage with the plaque at its base. Note the leaves read green, not purple, in this spring light; worth a check of the copper beech label. Species seen: European beech: smooth grey bark with moss, beech leaves on fine twigs; leaves look green rather than copper here. Fits the description: Beech trunk enclosed in a protective circular railing with a plaque at its base, on a gravel path by a lawn, as the Autograph Tree is.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: The Autograph Tree at Coole: the beech inside its tall iron cage with the plaque at its base. Note the leaves read green, not purple, in this spring light; worth a check of the copper beech label. Species seen: European beech: smooth grey bark with moss, beech leaves on fine twigs; leaves look green rather than copper here. Fits the description: Beech trunk enclosed in a protective circular railing with a plaque at its base, on a gravel path by a lawn, as the Autograph Tree is.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "fresh_leaf",
+        "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
       },
       "location_precision": "confirmed",
       "curation_status": "ai_generated",

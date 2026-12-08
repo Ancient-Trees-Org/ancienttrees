@@ -59,7 +59,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is a dark backlit under-crown view; 2 is the whole tree filling the frame in daylight colour"
-        }
+        },
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -86,7 +87,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb792528c3370538a708e62",
           "sighting_id": "e604000d-20cf-4082-885d-3e34c988c961-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         },
         {
           "url": "https://ancienttrees.app/photos/arz_001-bella-di-ceciliano-e604000d-x3.jpg",

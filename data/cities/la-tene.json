@@ -135,7 +135,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2e79bf68318b596d2c9298dc",
         "sighting_id": "a6d28625-b0fb-469f-8653-84ff735dad85",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a dawn redwood in full autumn colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a dawn redwood in full autumn colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -182,7 +183,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2e79bf68318b596d2c9298dc",
         "sighting_id": "bf30b7a2-fe72-4e2f-beeb-7757e1e9174b",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a vast weeping beech crown with a person for scale, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a vast weeping beech crown with a person for scale, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -228,7 +230,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2e79bf68318b596d2c9298dc",
         "sighting_id": "c7dca666-5183-4987-b585-0f10639b5cb3",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a broad lime crown in daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a broad lime crown in daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

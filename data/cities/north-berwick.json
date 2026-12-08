@@ -53,7 +53,8 @@
         "source": "contributor",
         "contributor_user_id": "p_ec77d0473884f2c559525def",
         "sighting_id": "ae685cbf-6c8f-4f8b-b347-dc2c55d5707f",
-        "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The Union beeches on the lower slope of the Law, close and filling the frame in daylight; a clearer lead than the wide shot with ponies, which moves into the strip Species seen: smooth grey beech trunks, fine twiggy bare crowns, wind-shaped. Fits the description: a small group of tall bare-trunked beeches with flat spreading crowns above a band of conifers on the grassy slope of the Law.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-26); a viewing pass approved it on 2026-11-26: The Union beeches on the lower slope of the Law, close and filling the frame in daylight; a clearer lead than the wide shot with ponies, which moves into the strip Species seen: smooth grey beech trunks, fine twiggy bare crowns, wind-shaped. Fits the description: a small group of tall bare-trunked beeches with flat spreading crowns above a band of conifers on the grassy slope of the Law.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -92,7 +93,8 @@
           "source": "contributor",
           "contributor_user_id": "p_ec77d0473884f2c559525def",
           "sighting_id": "ae685cbf-6c8f-4f8b-b347-dc2c55d5707f-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

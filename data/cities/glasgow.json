@@ -102,7 +102,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
         "sighting_id": "161785ff-5053-43ea-ab48-c322827f19b2",
-        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: the whole Suffragette Oak in winter outline on the slope beside the path, its plaque post at the trunk, daylight and colour Species seen: tall single oak trunk with fissured dark bark, bare oak crown with a few last brown leaves. Fits the description: the oak on the Kelvingrove slope below the sandstone terrace, the Scotland's Tree of the Year plaque post beside its trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: the whole Suffragette Oak in winter outline on the slope beside the path, its plaque post at the trunk, daylight and colour Species seen: tall single oak trunk with fissured dark bark, bare oak crown with a few last brown leaves. Fits the description: the oak on the Kelvingrove slope below the sandstone terrace, the Scotland's Tree of the Year plaque post beside its trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "curation_status": "ai_generated",
       "notes": "Planting date (20 April 1918), organisers, 1995 plaque, 2015 Tree of the Year win and 2017 Storm Ophelia damage independently confirmed across Wikipedia, BBC News and the Institute of Chartered Foresters. Coordinates from Wikipedia's article-specific geotag, consistent with the Geograph photo's caption placing the tree near Glasgow University in Kelvingrove Park.",
@@ -128,7 +129,8 @@
           "source": "contributor",
           "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
           "sighting_id": "b12fba60-dc21-4955-a825-1a348df83dfa",
-          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: looking up the same trunk past its Scotland's Tree of the Year 2015 plaque, a good recognition shot behind the lead Species seen: fissured oak bark, bare oak crown with a few brown leaves. Fits the description: the plaque reading Scotland's Tree of the Year 2015 on its post at the trunk, the terrace behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: looking up the same trunk past its Scotland's Tree of the Year 2015 plaque, a good recognition shot behind the lead Species seen: fissured oak bark, bare oak crown with a few brown leaves. Fits the description: the plaque reading Scotland's Tree of the Year 2015 on its post at the trunk, the terrace behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -241,7 +243,8 @@
         "source": "contributor",
         "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
         "sighting_id": "a8424973-104b-4dda-ad4d-68ca02b1c18d",
-        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The whole ash from across Argyle Street: a single tall dark trunk inside the railings of the front strip, its bare crown rising above the four-storey sandstone tenement, blue sky, daylight, colour. A reader's own photograph leads. Species seen: bare winter ash: grey furrowed trunk, stout upswept twigs, open rounded crown. Fits the description: the only tree on the street, standing in the railed front garden strip of a sandstone tenement and rising well above its roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The whole ash from across Argyle Street: a single tall dark trunk inside the railings of the front strip, its bare crown rising above the four-storey sandstone tenement, blue sky, daylight, colour. A reader's own photograph leads. Species seen: bare winter ash: grey furrowed trunk, stout upswept twigs, open rounded crown. Fits the description: the only tree on the street, standing in the railed front garden strip of a sandstone tenement and rising well above its roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -265,7 +268,8 @@
           "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
           "sighting_id": "c62d8c77-f078-478f-babf-1c12d2426ef4",
           "note": "Photographed by a reader and sent through the app (2023-09-30); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-15"
+          "live_first_on": "2026-11-15",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-dcffbd99.jpg",
@@ -279,7 +283,8 @@
           "contributor_user_id": "p_4064b82aff8911752e244c2a",
           "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",
           "note": "Photographed by a reader and sent through the app (2026-11-22); in the strip since 2026-11-22, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-22"
+          "live_first_on": "2026-11-22",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-a063f4c0.jpg",
@@ -292,7 +297,8 @@
           "source": "contributor",
           "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
           "sighting_id": "a063f4c0-39c0-4b04-80aa-600e70c15e91",
-          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The same ash from further along Argyle Street, the long tenement terrace running away behind it and the tree the only one on the street, daylight, colour. Goes in the strip behind the reader's closer frame. Species seen: bare winter ash: tall single trunk, open crown of upswept twigs. Fits the description: the lone tree in the railed strip outside the tenement, rising above the roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: The same ash from further along Argyle Street, the long tenement terrace running away behind it and the tree the only one on the street, daylight, colour. Goes in the strip behind the reader's closer frame. Species seen: bare winter ash: tall single trunk, open crown of upswept twigs. Fits the description: the lone tree in the railed strip outside the tenement, rising above the roofline.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -515,7 +521,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead tree small beside reflection; 1 the same tree fills the centre"
-        }
+        },
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -529,7 +536,8 @@
           "source": "contributor",
           "contributor_user_id": "p_f7e53d17b9a7a7c4a1afc72f",
           "sighting_id": "3b16d0c8-0179-4677-a81d-66e7d6868fd0",
-          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: A second reader's photograph of the same bald cypress: the tall feathery column fox-red in autumn at the edge of the reedy pond, its reflection in the water, sandstone tenements behind, blue sky. The tree stands centred and whole, a strong frame beside the first reader's frosty one. Species seen: deciduous conifer with soft feathery foliage turned rust-orange, narrow columnar crown. Fits the description: tall narrow feathery conifer at the edge of a reedy pond, fox-red in autumn, sandstone tenements behind the railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-29); a viewing pass approved it on 2026-11-29: A second reader's photograph of the same bald cypress: the tall feathery column fox-red in autumn at the edge of the reedy pond, its reflection in the water, sandstone tenements behind, blue sky. The tree stands centred and whole, a strong frame beside the first reader's frosty one. Species seen: deciduous conifer with soft feathery foliage turned rust-orange, narrow columnar crown. Fits the description: tall narrow feathery conifer at the edge of a reedy pond, fox-red in autumn, sandstone tenements behind the railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "turning"
         }
       ]
     }

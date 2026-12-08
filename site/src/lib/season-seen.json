@@ -1,0 +1,19 @@
+{
+  "_why": "What a photograph SHOWS files it by season, the date only chooses among the seasons that fit (Hidde, 2026-12-08, 'Ja, bouw het'; the photo's month alone misfiled early-April bare trees, mild green Novembers and pick-time dates). Each state lists the seasons it can belong to, the first being the one it means when the month does not fit or is missing. evergreen and deciduous: for a species without a phenology file, which trees have a Seasons row (evergreen wins). Read by seasons.ts (seasonOfShot, isSeasonal) and by scripts/season_seen.py; the judge writes photo.season_seen.",
+  "states": {
+    "snow": ["winter"],
+    "bare": ["winter", "spring", "autumn"],
+    "blossom": ["spring", "summer"],
+    "fresh_leaf": ["spring", "summer"],
+    "green": ["summer", "spring", "autumn"],
+    "turning": ["autumn"]
+  },
+  "evergreen": ["quercus ilex", "quercus suber", "quercus virginiana", "quercus coccifera", "magnolia grandiflora",
+    "prunus lusitanica", "prunus laurocerasus"],
+  "deciduous": ["quercus robur", "quercus petraea", "quercus rubra", "quercus cerris", "quercus pubescens",
+    "quercus x rosacea", "quercus alba", "quercus frainetto", "quercus pyrenaica", "quercus faginea", "fagus", "tilia", "platanus",
+    "acer", "ulmus", "fraxinus", "castanea", "aesculus", "ginkgo", "salix", "populus", "carpinus", "prunus",
+    "malus", "pyrus", "juglans", "morus", "betula", "larix", "taxodium", "metasequoia", "liriodendron",
+    "robinia", "sophora", "styphnolobium", "catalpa", "zelkova", "celtis", "gleditsia", "sorbus", "alnus",
+    "paulownia", "pterocarya", "liquidambar", "nyssa", "cercis", "wisteria", "diospyros"]
+}

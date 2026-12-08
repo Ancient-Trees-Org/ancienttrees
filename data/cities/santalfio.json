@@ -65,7 +65,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is a tangle of foliage with the trunk barely seen; 3 shows the giant chestnut trunks and crown"
-        }
+        },
+        "season_seen": "green"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -94,7 +95,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e3c1300149c1256c54642733",
           "sighting_id": "137b17f1-9f95-420c-a56a-47dc3894ad22",
-          "note": "Photographed by a reader and sent through the app (2026-09-09); a viewing pass approved it on 2026-11-15: The Hundred-Horse Chestnut behind its rope fence, the ancient split trunk with a pale dead limb at the centre and chestnut burrs in the foreground. The extra file is the better view of the stems but only the main file publishes. Species seen: Sweet chestnut: long serrated lanceolate leaves, spiny green burrs, deeply furrowed spiralling bark. Fits the description: Enormous broken multi-stemmed trunk inside a rope fence on a dry slope with a path and a paling fence, as at Sant'Alfio.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-09-09); a viewing pass approved it on 2026-11-15: The Hundred-Horse Chestnut behind its rope fence, the ancient split trunk with a pale dead limb at the centre and chestnut burrs in the foreground. The extra file is the better view of the stems but only the main file publishes. Species seen: Sweet chestnut: long serrated lanceolate leaves, spiny green burrs, deeply furrowed spiralling bark. Fits the description: Enormous broken multi-stemmed trunk inside a rope fence on a dry slope with a path and a paling fence, as at Sant'Alfio.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/sal_001-the-hundred-horse-chestnut-d0a46fec.jpg",
@@ -107,7 +109,8 @@
           "source": "contributor",
           "contributor_user_id": "p_9ec0328688bf2cc97f49a822",
           "sighting_id": "d0a46fec-6bdf-4c48-b343-214b305c2814",
-          "note": "Photographed by a reader and sent through the app (2022-04-16); a viewing pass approved it on 2026-11-22: The Hundred-Horse Chestnut's enclosure in April before leaf-out: the great gnarled central stem on its wooden props between the big stems, rope path and green paling fence. A good view of the stems; the current lead is in leaf, so this goes in the strip behind it. Species seen: Sweet chestnut: deeply furrowed spiralling bark, massive burred multi-stemmed trunks, bare in spring. Fits the description: Three great stems from one base inside a rope and paling fence on a slope, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2022-04-16); a viewing pass approved it on 2026-11-22: The Hundred-Horse Chestnut's enclosure in April before leaf-out: the great gnarled central stem on its wooden props between the big stems, rope path and green paling fence. A good view of the stems; the current lead is in leaf, so this goes in the strip behind it. Species seen: Sweet chestnut: deeply furrowed spiralling bark, massive burred multi-stemmed trunks, bare in spring. Fits the description: Three great stems from one base inside a rope and paling fence on a slope, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/sal_001-the-hundred-horse-chestnut-d88315af.jpg",
@@ -120,7 +123,8 @@
           "source": "contributor",
           "contributor_user_id": "p_9ec0328688bf2cc97f49a822",
           "sighting_id": "d88315af-8100-48c3-8152-db0d21001544",
-          "note": "Photographed by a reader and sent through the app (2025-06-14); a viewing pass approved it on 2026-11-22: Looking up into the crown in June: chestnut leaves and the long pale catkins in flower on dark spreading limbs. A detail of the tree in flower, behind the lead in the strip. Species seen: Sweet chestnut: long lanceolate serrated leaves, upright cream flowering catkins, dark ridged limbs. Fits the description: The crown of a great chestnut seen from beneath, taken 20 m from our pin at Sant'Alfio.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2025-06-14); a viewing pass approved it on 2026-11-22: Looking up into the crown in June: chestnut leaves and the long pale catkins in flower on dark spreading limbs. A detail of the tree in flower, behind the lead in the strip. Species seen: Sweet chestnut: long lanceolate serrated leaves, upright cream flowering catkins, dark ridged limbs. Fits the description: The crown of a great chestnut seen from beneath, taken 20 m from our pin at Sant'Alfio.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/sal_001-the-hundred-horse-chestnut-d0a46fec-x1.jpg",
@@ -132,7 +136,8 @@
           "source": "contributor",
           "contributor_user_id": "p_9ec0328688bf2cc97f49a822",
           "sighting_id": "d0a46fec-6bdf-4c48-b343-214b305c2814-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/sal_001-the-hundred-horse-chestnut-d0a46fec-x2.jpg",
@@ -144,7 +149,8 @@
           "source": "contributor",
           "contributor_user_id": "p_9ec0328688bf2cc97f49a822",
           "sighting_id": "d0a46fec-6bdf-4c48-b343-214b305c2814-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/sal_001-the-hundred-horse-chestnut-d0a46fec-x3.jpg",

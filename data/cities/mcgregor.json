@@ -49,7 +49,8 @@
         "sighting_id": "4b676396-10f3-421a-b7e2-ff3138c7de2f",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-30, through the app); viewed and approved on 2026-11-30: a lone broad poplar in yellow autumn leaf in an open prairie field, a person standing at its foot for scale, the highway and a shelterbelt behind, overcast daylight, colour; the further frame shows it in summer green from the road. Not an open licence: ask before reuse elsewhere.",
         "taken_month": 11,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -62,7 +63,8 @@
           "source": "contributor",
           "contributor_user_id": "p_e6900f5f21f44eff65ee679f",
           "sighting_id": "4b676396-10f3-421a-b7e2-ff3138c7de2f-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     }

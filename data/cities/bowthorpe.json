@@ -53,7 +53,8 @@
         "source": "contributor",
         "contributor_user_id": "p_b88d0387be93737c1e25f04f",
         "sighting_id": "a7751610-e6bc-4dc1-96f6-63005ef4f2dc",
-        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-15: A vast hollow oak trunk with the crown above it, daylight, inside its fenced ring.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-15: A vast hollow oak trunk with the crown above it, daylight, inside its fenced ring.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green"
       },
       "girth_cm": 1300,
       "paid_entry": true,
@@ -80,7 +81,8 @@
           "source": "contributor",
           "contributor_user_id": "p_b88d0387be93737c1e25f04f",
           "sighting_id": "a7751610-e6bc-4dc1-96f6-63005ef4f2dc-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/bow_001-the-bowthorpe-oak-a7751610-x3.jpg",
@@ -92,7 +94,8 @@
           "source": "contributor",
           "contributor_user_id": "p_b88d0387be93737c1e25f04f",
           "sighting_id": "a7751610-e6bc-4dc1-96f6-63005ef4f2dc-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         }
       ]
     }

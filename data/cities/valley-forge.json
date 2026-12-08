@@ -68,7 +68,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "fd777c00-bef5-4180-b214-8508313c12fb",
-        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same sycamore from the open lawn, bare: one great limb arching up from limbs that touch the ground and turn back up, daylight, blue sky. Made the lead on 2026-11-17 after the reader said the earlier lead photograph was not one they took (report 1000077); that one came off the page. Species seen: smooth white and grey mottled bark, bare crown with seed balls: American sycamore. Fits the description: limbs run along the grass, touch down and climb back up, exactly as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same sycamore from the open lawn, bare: one great limb arching up from limbs that touch the ground and turn back up, daylight, blue sky. Made the lead on 2026-11-17 after the reader said the earlier lead photograph was not one they took (report 1000077); that one came off the page. Species seen: smooth white and grey mottled bark, bare crown with seed balls: American sycamore. Fits the description: limbs run along the grass, touch down and climb back up, exactly as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
       },
       "photos": [
         {
@@ -82,7 +83,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "455f464a-464b-476c-b634-b9bdc511f84c",
-          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same sprawling sycamore at Pawling Farm in November, bare: pale mottled limbs running out over leaf litter with the farm building behind; extras show the burred lower trunk and the crown from the lawn. Same reader who found it; the in-leaf lead stays (in leaf beats bare), these join the gallery. Species seen: white peeling upper limbs, olive-grey mottled bark, plane-type burrs on the trunk: American sycamore. Fits the description: long pale limbs lying along the grass and rising again, on the lawn by the Pawling Farm building.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: The same sprawling sycamore at Pawling Farm in November, bare: pale mottled limbs running out over leaf litter with the farm building behind; extras show the burred lower trunk and the crown from the lawn. Same reader who found it; the in-leaf lead stays (in leaf beats bare), these join the gallery. Species seen: white peeling upper limbs, olive-grey mottled bark, plane-type burrs on the trunk: American sycamore. Fits the description: long pale limbs lying along the grass and rising again, on the lawn by the Pawling Farm building.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/vfg_001-the-sprawling-sycamore-of-pawling-farm-79399d95.jpg",
@@ -119,7 +121,8 @@
           "source": "contributor",
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "455f464a-464b-476c-b634-b9bdc511f84c-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/vfg_001-the-sprawling-sycamore-of-pawling-farm-c4b5f1b1-x1.jpg",

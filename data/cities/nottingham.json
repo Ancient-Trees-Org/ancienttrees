@@ -55,7 +55,8 @@
         "source": "contributor",
         "contributor_user_id": "p_050a7df1343144bf3f82d0f0",
         "sighting_id": "tip-839",
-        "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak in snow, trunk and crown readable, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak in snow, trunk and crown readable, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "snow"
       }
     }
   ],

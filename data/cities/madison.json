@@ -78,7 +78,8 @@
         "source": "contributor",
         "contributor_user_id": "p_aad7d9ef9052b9ddb73256d9",
         "sighting_id": "dc24cfa4-d29d-405c-b603-538df9e37cc6",
-        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-25: The whole tree in full deep maroon-red autumn colour against a blue sky, daylight, the crown filling the frame above prairie grass and a path, a long low building roof behind at right. Better than the current lead (a bare silhouette at dusk by the same reader): it shows exactly what the recognition line points at. Species seen: dense rounded crown of glossy elliptic leaves turned deep crimson-maroon, dark central trunk with many near-horizontal limbs, the autumn form of a black tupelo. Fits the description: a mid-sized tree of about twelve metres in deep maroon autumn colour beside the Visitor Center building and a path with a gate rail at left, prairie planting around it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-25: The whole tree in full deep maroon-red autumn colour against a blue sky, daylight, the crown filling the frame above prairie grass and a path, a long low building roof behind at right. Better than the current lead (a bare silhouette at dusk by the same reader): it shows exactly what the recognition line points at. Species seen: dense rounded crown of glossy elliptic leaves turned deep crimson-maroon, dark central trunk with many near-horizontal limbs, the autumn form of a black tupelo. Fits the description: a mid-sized tree of about twelve metres in deep maroon autumn colour beside the Visitor Center building and a path with a gate rail at left, prairie planting around it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "photos": [
         {
@@ -92,7 +93,8 @@
           "source": "contributor",
           "contributor_user_id": "p_aad7d9ef9052b9ddb73256d9",
           "sighting_id": "fd7d9144-7117-4787-95fa-41774c530290",
-          "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: The whole bare tree in winter silhouette at dusk, sky still blue, colour: a single straight leader with many slender limbs held out flat in tiers and a dense twiggy crown, the low lit building and parking behind it across prairie grass. The reader picked this tree in the app; it has no photograph at all. Species seen: bare crown of many fine, crooked twigs on near-horizontal tiered limbs from one straight central trunk, the form of a black tupelo. Fits the description: a mid-sized tree of about twelve metres standing alone near a long low building with parking and lights, prairie grass around it, as at the Arboretum Visitor Center beside Curtis Prairie.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: The whole bare tree in winter silhouette at dusk, sky still blue, colour: a single straight leader with many slender limbs held out flat in tiers and a dense twiggy crown, the low lit building and parking behind it across prairie grass. The reader picked this tree in the app; it has no photograph at all. Species seen: bare crown of many fine, crooked twigs on near-horizontal tiered limbs from one straight central trunk, the form of a black tupelo. Fits the description: a mid-sized tree of about twelve metres standing alone near a long low building with parking and lights, prairie grass around it, as at the Arboretum Visitor Center beside Curtis Prairie.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "bare"
         }
       ]
     },
@@ -323,7 +325,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead is the plaque in front with the trunk behind; 2 shows the oak's trunk and limbs"
-        }
+        },
+        "season_seen": "bare"
       },
       "photos": [
         {

@@ -133,7 +133,8 @@
         "source": "contributor",
         "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
         "sighting_id": "5df3b5ab-3be0-4590-82f9-5f6e1ffd7246",
-        "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-20: The Painter ginkgo itself: a massive multi-stemmed ginkgo in full yellow autumn leaf, fallen fan leaves carpeting the ground, a split-rail fence round its roots and a lightning-protection cable running up the trunk, beside a stone wall. Daylight, colour, the trunk fills the frame. Our page had no photograph. Species seen: fan-shaped yellow ginkgo leaves on the branches and the ground, deeply furrowed grey bark. Fits the description: a very large old multi-stemmed trunk, the fence round its roots and the lightning-protection cable the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-20); a viewing pass approved it on 2026-11-20: The Painter ginkgo itself: a massive multi-stemmed ginkgo in full yellow autumn leaf, fallen fan leaves carpeting the ground, a split-rail fence round its roots and a lightning-protection cable running up the trunk, beside a stone wall. Daylight, colour, the trunk fills the frame. Our page had no photograph. Species seen: fan-shaped yellow ginkgo leaves on the branches and the ground, deeply furrowed grey bark. Fits the description: a very large old multi-stemmed trunk, the fence round its roots and the lightning-protection cable the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "turning"
       },
       "paid_entry": true
     },
@@ -174,7 +175,8 @@
         "lead_since": {
           "date": "2026-12-07",
           "why": "the whole tree from root flare to its upright stems; the lead was a close-up of the roots and hollow"
-        }
+        },
+        "season_seen": "bare"
       },
       "location_precision": "approximate",
       "pin_source": {

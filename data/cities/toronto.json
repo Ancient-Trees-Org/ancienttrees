@@ -310,7 +310,8 @@
         "source": "contributor",
         "contributor_user_id": "p_a30725b92f30d3f70303155e",
         "sighting_id": "fe8fc7e4-9e16-48b5-96c0-e8c2af7a020b",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the app); viewed and approved on 2026-11-17: the whole lower tree on a park lawn, a fluted red-brown trunk flaring into roots, tiered branches of feathery needles, shrub borders behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the app); viewed and approved on 2026-11-17: the whole lower tree on a park lawn, a fluted red-brown trunk flaring into roots, tiered branches of feathery needles, shrub borders behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       },
       "photos": [
         {
@@ -323,7 +324,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a30725b92f30d3f70303155e",
           "sighting_id": "fe8fc7e4-9e16-48b5-96c0-e8c2af7a020b-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/tro_007-the-dawn-redwood-of-kew-gardens-fe8fc7e4-x2.jpg",
@@ -347,7 +349,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a30725b92f30d3f70303155e",
           "sighting_id": "fe8fc7e4-9e16-48b5-96c0-e8c2af7a020b-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
         }
       ]
     },
