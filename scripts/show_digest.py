@@ -763,8 +763,11 @@ def night_mails():
 def _mails_html(mails):
     parts = []
     for title, note, mail, path in mails:
-        parts.append('<h3>%s</h3>%s<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;'
-                     'padding:10px 12px;border-radius:8px">%s</pre><p style="color:#888">%s</p>'
+        # One mail per line, a click opens it (Hidde, 2026-12-08: "kun je die
+        # emails ook openklikbaar maken").
+        parts.append('<details style="border-top:1px solid #eee;padding:8px 0"><summary style="cursor:pointer;'
+                     'font-weight:600">%s</summary>%s<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;'
+                     'padding:10px 12px;border-radius:8px">%s</pre><p style="color:#888">%s</p></details>'
                      % (html.escape(title), render(note) if note else "", html.escape(mail), html.escape(path)))
     return "".join(parts)
 
