@@ -1677,6 +1677,17 @@
    "found_by": "hidde",
    "test": "android:unit:LinkStepTest",
    "fixed_in": "0d77d7143"
+  },
+  {
+   "id": "ESC-2026-12-08-android-map-search-is-really-slow-while-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "Android map search is really slow while typing (Hidde on his Samsung, build 12): every keystroke folded every place, species and other name again, several times per letter",
+   "first_seen": "2026-12-08",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "android/app/src/test/java/app/ancienttrees/feed/SpeciesSearchTest.kt typingIntoTheSearchStaysQuickOverEveryName"
   }
  ]
 }

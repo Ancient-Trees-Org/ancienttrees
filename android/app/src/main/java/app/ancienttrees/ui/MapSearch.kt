@@ -319,6 +319,16 @@ fun MapSearch(
             }
         }
         Box(Modifier.fillMaxWidth().height(0.5.dp).background(brand.hairline))
+        // Worked out once per query, lane and place, never per redraw: the screen
+        // redraws for the geocoder's answer, the people lookup and the rise, and
+        // each redraw ranked every place, species and tree again (2026-12-08).
+        val ranked = remember(query, lane, origin, index) { rank(res, catalogue, index, query, lane, origin) }
+        val nearby = remember(origin, catalogue) {
+            catalogue.trees
+                .filter { Geo.km(origin.lat, origin.lng, it.lat, it.lng) <= 100 }
+                .sortedWith(compareBy<Tree>({ it.photo == null }, { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }))
+                .take(4)
+        }
         LazyColumn(Modifier.fillMaxWidth().weight(1f).nestedScroll(dropKeyboard)) {
             if (query.length < 2) {
                 val mine = recentRows(res, catalogue, index, recent.rows)
@@ -359,10 +369,7 @@ fun MapSearch(
                     }
                     item { Box(Modifier.padding(top = 10.dp).fillMaxWidth().height(0.5.dp).background(brand.hairline)) }
                 }
-                val near = catalogue.trees
-                    .filter { Geo.km(origin.lat, origin.lng, it.lat, it.lng) <= 100 }
-                    .sortedWith(compareBy<Tree>({ it.photo == null }, { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }))
-                    .take(4)
+                val near = nearby
                 if (near.isNotEmpty()) {
                     item { Head(stringResource(R.string.feed_near)) }
                     for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
@@ -376,7 +383,7 @@ fun MapSearch(
                     }
                 }
             } else {
-                val r = rank(res, catalogue, index, query, lane, origin)
+                val r = ranked
                 val showPlaces = lane == Lane.TOP || lane == Lane.PLACES
                 val showSpecies = lane == Lane.TOP || lane == Lane.SPECIES
                 val showTrees = lane == Lane.TOP || lane == Lane.TREES
