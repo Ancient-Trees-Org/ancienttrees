@@ -6058,6 +6058,22 @@
     "species": "Coast Redwood (Sequoia sempervirens)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000002308": {
+   "seen_at": "2026-12-08T14:26:23",
+   "tree": "mudeford/mdf_001",
+   "values": {
+    "age": "at least 500 years, by a reader's estimate",
+    "girth_cm": 700,
+    "lat": 50.737118,
+    "lng": -1.74202,
+    "months": [
+     12
+    ],
+    "name": "The Mudeford Wood Oak",
+    "note": "5eeac2bd0ff48eeb",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",
