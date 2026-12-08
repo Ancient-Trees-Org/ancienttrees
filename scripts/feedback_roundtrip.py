@@ -48,8 +48,10 @@ def main():
                             "testFeedbackFromTheProfileReachesTheServer"],
                            stdout=f, stderr=subprocess.STDOUT, env=env, timeout=1500)
     print("xcodebuild exit", r.returncode, "log", log)
-    rows = inbox.get("/rest/v1/submissions?select=id,created_at,kind,page,why&created_at=gte.%s"
-                     "&why=like.*%s*" % (started, mark), key) or []
+    import supa_page
+    rows = supa_page.read_all(lambda p: inbox.get(p, key),
+                              "/rest/v1/submissions?select=id,created_at,kind,page,why&created_at=gte.%s"
+                              "&why=like.*%s*" % (started, mark)) or []
     print("rows with the mark:", json.dumps(rows, indent=1))
     for row in rows:
         req = urllib.request.Request(inbox.SUPA + "/rest/v1/submissions?id=eq.%s" % row["id"], method="DELETE")
