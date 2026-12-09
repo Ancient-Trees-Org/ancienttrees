@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-09T16:11Z",
+  "synced": "2026-12-09T20:31Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -649,6 +649,15 @@
       "profile_public": true
     },
     {
+      "user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0",
+      "place_slug": "wrexham",
+      "place_name": "Wrexham",
+      "public": true,
+      "since": "2026-12-09",
+      "display_name": "Silver Sequoia 0551",
+      "profile_public": true
+    },
+    {
       "user_id": null,
       "place_slug": "copenhagen",
       "place_name": "Copenhagen",
@@ -757,14 +766,15 @@
       "user_id": null,
       "place_slug": "wrexham",
       "place_name": "Wrexham",
-      "public": true,
+      "public": false,
       "since": "2026-12-09",
       "display_name": "Rob McBride",
       "source": "mail, granted by Hidde",
       "address_hmac": [
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
-      ]
+      ],
+      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
     },
     {
       "user_id": null,
