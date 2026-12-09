@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: build 50's contents, the pin card grows into the page, the tab is Profile
+
+- **iPhone, live on main for build 50**: a tapped pin's card follows the finger up and the tree page grows out of it (iOS's zoom transition); a pull down on the page (below the photo, whose carousel keeps the drag) returns it into the card. Hidde: "De overgang als je de pin omhoog swiped is vreselijk". CardSwipeUpWalk checks both ways. Android owes it (map-parity row).
+- **Both phones**: the My trees tab is now Profile in all eight languages (Profiel, Profil, Perfil, Profilo, プロフィール). Meine Bäume and Minhas árvores did not fit the iPhone SE; Polarsteps' Ik, komoot's Profil, Strava and Google Maps' You (CONVENTIONS.md, "What the tab with your own things is called"). A Language row under Preferences opens the system's per-app language page on both phones. Android already declared its languages (generateLocaleConfig since 12-04).
+- **Android map search** is quick while typing again (Hidde's report from his Samsung): fixed in c7f527b89, escaped bug closed with its test.
+- **iOS CI red since 12-08** was appfit reading Discover's At their best row (three tiles, the third peeking in on purpose) as clipped; the shelf now declares itself (`discover-shelf`).
+- **Release check, night of 8 to 9 December**: Android ready; iOS 15 of 16, the button walk cannot finish in its 40 minutes (Hidde's call to raise it). One real VoiceOver fault found and not yet fixed: an invisible "Back to the map" button on My trees.
+- For Hidde: build 50 is made once iOS CI is green on main.
+
 ## 2026-12-09 session: Android build 12 sent to Play's closed test
 
 - **What changed**: build 12 (the sign-in wall, hearts and our answers on notes, the sign-in link fix) is uploaded to the closed test (Alpha) and sent to Google for review as a full rollout. The session did it at Hidde's word ("doe jij het"). He dropped in the 60 MB bundle himself, because the browser upload takes 10 MB at most. Play's only warning is the missing debug symbols for native code, and no device drops out. The release notes are in en-GB. Once Play shows it to testers, 12 goes into data/android-releases.json so the "fixed" mails go out.
