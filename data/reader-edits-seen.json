@@ -6282,6 +6282,22 @@
     "species": null
    }
   },
+  "f5ad3167-1b81-4a1b-af0d-ce40d41c983e": {
+   "seen_at": "2026-12-09T14:12:34",
+   "tree": "london/lon_058",
+   "values": {
+    "age": "250",
+    "girth_cm": 450,
+    "lat": 51.659217,
+    "lng": -0.188563,
+    "months": [
+     12
+    ],
+    "name": "Pine Tree, Hadley Wood. Barnet.",
+    "note": "ffec910d227a84c3",
+    "species": "Pine"
+   }
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "ancient-bristlecone-pine-forest/abp_002",
