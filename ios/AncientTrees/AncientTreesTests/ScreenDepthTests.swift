@@ -158,6 +158,7 @@ final class ScreenDepthTests: XCTestCase {
         check(TreeMetaLine.self)
         check(TreePlaceBody.self)
         check(TreePlaceHeader.self)
+        check(TreeRiseLayer.self)       // the tree page on the map tab, hosting TreeDetail
         check(TreeRow.self)
         check(VisitorFace.self)
         check(VisitorLine.self)

@@ -424,13 +424,6 @@ struct TreeDetail: View {
             // navigation bar's own area doing nothing.
             .ignoresSafeArea(edges: .top)
             .modifier(HeroBarBackground())
-            // A page that rose out of a pin's card goes back down from its
-            // top (TreeRise): the scroll stands still while it does.
-            .onScrollGeometryChange(for: Bool.self) {
-                $0.contentOffset.y <= -$0.contentInsets.top + 1
-            } action: { _, top in
-                pinPull?.atTop = top
-            }
             actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
                 .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { barHeight = $0 }

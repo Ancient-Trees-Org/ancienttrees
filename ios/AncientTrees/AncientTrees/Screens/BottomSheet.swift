@@ -980,7 +980,6 @@ extension EnvironmentValues {
 /// Whether the page's own scroll is at its top, and whether a pull down has
 /// taken the finger, so the two never move the page at once.
 @Observable final class PinPull {
-    var atTop = true
     var pulling = false
     /// Only a page standing at the top can be pulled down.
     var canPull = false
