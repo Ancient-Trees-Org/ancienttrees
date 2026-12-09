@@ -18226,6 +18226,51 @@
    "seen": "2026-12-09",
    "judged": "2026-12-09",
    "published_as": "london/lon_058"
+  },
+  {
+   "sighting_id": "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+   "user_id": "p_696e206a5363929edebc7673",
+   "mine": false,
+   "name": "A tree in Rome",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.8945564760261,
+   "longitude": 12.5031436886294,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_696e206a5363929edebc7673/28D3BDE2-0D6B-4C29-BD35-B6EE01F6BEFD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 70,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 56 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 41.895056,
+      "lng": 12.503222,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Podocarpo",
+      "species": "Podocarpus neriifolius D. Don",
+      "girth_cm": 230.0,
+      "height_m": 20.0,
+      "distance_m": 56.0
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-09: the whole cedar from the square, its dark leaning trunk and flat layered crown rising above yellowing plane trees, one long lower limb sweeping out to the right, the garden's iron railing and a lit kiosk at its foot, overcast late daylight, colour. Live as rome/rom_033 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-09",
+   "judged": "2026-12-09",
+   "published_as": "rome/rom_033"
   }
  ]
 }

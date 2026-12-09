@@ -1411,6 +1411,49 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "rom_033",
+      "name": "The Cedar over the Planes of Piazza Vittorio",
+      "species": "Cedar (Cedrus sp.)",
+      "location": {
+        "address": "Giardino Nicola Calipari, Piazza Vittorio Emanuele II, 00185 Roma",
+        "latitude": 41.8945564760261,
+        "longitude": 12.5031436886294,
+        "neighbourhood": "Esquilino"
+      },
+      "verified_sources": [],
+      "access": "Free, in the public garden inside Piazza Vittorio Emanuele II (Giardino Nicola Calipari), open in daytime; the crown is also seen over the railing from the square.",
+      "how_to_recognise": "In the garden inside Piazza Vittorio: the one dark evergreen crown standing flat and layered above the plane trees, on a leaning trunk, with a long lower limb sweeping out to one side.",
+      "story": "A reader walking round Piazza Vittorio Emanuele II on a grey December afternoon stopped at the railings and sent us this cedar, and once you have seen the photograph it is hard to miss in the square.\n\nThe public garden in the middle of Piazza Vittorio, the Giardino Nicola Calipari, is mostly plane trees, and in early winter they are a wall of yellow and brown. The cedar rises straight through them. Its dark trunk leans a little as it climbs, breaks into a flat, layered crown well above the planes, and throws one long lower limb far out to the right, its sprays hanging over the garden like a heavy curtain. Against an evening sky it is the one evergreen shape in the view.\n\nWe do not yet know which cedar it is, how tall it stands, or when it was planted. A willowleaf podocarp on Italy's register of monumental trees grows in the same garden. If you know this cedar's girth, species or story, tell us here and we will add it with your figures.\n\nWalk along the garden's railing and look up over the planes for the flat dark crown.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+        "moved_m": 0,
+        "date": "2026-12-09",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+        "date": "2026-12-09"
+      },
+      "verify_notes": "2026-12-09 reader judge: sent by a reader through the app (28d3bde2-0d6b-4c29-bd35-b6ee01f6befd, 2026-12-09). Photograph viewed: the whole cedar from the square, its dark leaning trunk and flat layered crown rising above yellowing plane trees, one long lower limb sweeping out to the right, the garden's iron railing and a lit kiosk at its foot, overcast late daylight, colour. Not the register's podocarp (rom_019, 56 to 70 m away): the photo shows a cedar's tiered needle sprays. Species left at genus; the drooping spray tips may mean a deodar. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader gave no name, species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_033-cedar-over-the-planes-of-piazza-vittorio.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_696e206a5363929edebc7673",
+        "sighting_id": "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-09, through the app); viewed and approved on 2026-12-09: the whole cedar from the square, its dark leaning trunk and flat layered crown rising above yellowing plane trees, one long lower limb sweeping out to the right, the garden's iron railing and a lit kiosk at its foot, overcast late daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
   "hero_tree_id": "rom_001"

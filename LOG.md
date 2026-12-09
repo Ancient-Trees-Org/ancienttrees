@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: a reader's cedar over the planes of Piazza Vittorio, Rome, is live (rom_033)
+
+- One reader's tree waited (app, GPS fix from the phone): a cedar standing flat and dark above the yellowing planes of the Giardino Nicola Calipari in Piazza Vittorio. It is not our register podocarp (rom_019) 70 m away. Live as rome/rom_033 with their photograph leading, species at genus (Cedar, Cedrus sp.; perhaps a deodar), and a story in English and Italian that asks readers for its girth and species. The Italian overlay's counts went up by one (32 trees).
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback without a verdict, no further photographs.
+
 ## 2026-12-09 session: Rob McBride is ambassador for Wales; the Brimmon Oak page carries his facts
 
 - Rob McBride (tree hunter, who named the Chirk oak) wrote to Hidde on LinkedIn; Hidde told him he would be ambassador. Granted by name for Newtown, Chirk, Wrexham and Llangernyw (`--grant-named`, both his addresses linked as hashes so the badge finds his account the day he signs in). Shropshire not granted: our only Shropshire place, Stanton upon Hine Heath, has a reader invited.

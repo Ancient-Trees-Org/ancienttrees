@@ -2,6 +2,16 @@
  "_note": "One verdict per reader submission. See DECISIONS.md 2026-09-23.",
  "judgements": [
   {
+   "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/28d3bde2-0d6b-4c29-bd35-b6ee01f6befd.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-09 (reader judge): the whole cedar above yellowing planes in the Piazza Vittorio garden, leaning dark trunk, flat layered crown and a long lower limb, overcast late daylight, colour; the lead of rome/rom_033.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
    "seen": "before 2026-09-23",
    "kind": "photo of a tree we map",
@@ -132,6 +142,43 @@
    },
    "verdict": "publish",
    "reason": "Photographs viewed: a huge cedar (the reader said pine; flat tiered blue-green sprays) behind a hedge and wall on Hadley Common, Barnet, its long low limbs resting on timber props, seen from the public road where the photo GPS stands. Somewhat special, visible from public ground: live as london/lon_058, Cedar (Cedrus sp.), the reader's 250 years and 450 cm stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+   "seen": "2026-12-09",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Rome",
+   "city": null,
+   "species": null,
+   "photo": "p_696e206a5363929edebc7673/28D3BDE2-0D6B-4C29-BD35-B6EE01F6BEFD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 56 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 41.895056,
+      "lng": 12.503222,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Podocarpo",
+      "species": "Podocarpus neriifolius D. Don",
+      "girth_cm": 230.0,
+      "height_m": 20.0,
+      "distance_m": 56.0
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a cedar with a dark leaning trunk and flat layered crown standing above yellowing planes in the Piazza Vittorio garden, one long lower limb sweeping out; GPS fix from the phone. Not the register podocarp rom_019 nearby (needles in tiered sprays). Somewhat special: the one evergreen crown rising over the planes. Live as rome/rom_033, species at genus.",
    "hidde": null,
    "agreed": null
   },
