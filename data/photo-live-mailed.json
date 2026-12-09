@@ -4098,55 +4098,35 @@
    ]
   },
   "p_4f64496a1aa7d576bbdb483e": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-09",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "86228778-2184-4584-8f46-2a5170d94137",
      "tree_id": "ist_001",
-     "tree_name": "The Oldest Plane of Bahçeköy",
-     "city": "Istanbul",
-     "city_slug": "istanbul",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-09"
     },
     {
      "sighting_id": "5cc477a8-a3e2-41e0-9bb3-c1a4919b3c09",
      "tree_id": "ist_002",
-     "tree_name": "The Ahtapot Çınar",
-     "city": "Istanbul",
-     "city_slug": "istanbul",
-     "display_name": null,
-     "live": "2026-12-06"
+     "mailed": "2026-12-09"
     },
     {
      "sighting_id": "fccf88aa-a3c5-450f-8f16-1df90044c47f",
      "tree_id": "ist_001",
-     "tree_name": "The Oldest Plane of Bahçeköy",
-     "city": "Istanbul",
-     "city_slug": "istanbul",
-     "display_name": null,
-     "live": "2026-12-07"
+     "mailed": "2026-12-09"
     },
     {
      "sighting_id": "d6578fdd-5025-40ad-853d-acb1fa9bb36c",
      "tree_id": "ist_002",
-     "tree_name": "The Ahtapot Çınar",
-     "city": "Istanbul",
-     "city_slug": "istanbul",
-     "display_name": null,
-     "live": "2026-12-07"
+     "mailed": "2026-12-09"
     },
     {
      "sighting_id": "18e95dbd-512c-4a47-b362-cd89f4966915",
      "tree_id": "ist_002",
-     "tree_name": "The Ahtapot Çınar",
-     "city": "Istanbul",
-     "city_slug": "istanbul",
-     "display_name": null,
-     "live": "2026-12-07"
+     "mailed": "2026-12-09"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_e6433d003905deb21485153b": {
    "last": "2026-12-08",
@@ -4215,19 +4195,15 @@
    ]
   },
   "p_df30ba079110672de65f3d33": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-09",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "6005e288-d591-4a5e-bb92-5d7d65794414",
      "tree_id": "bne_024",
-     "tree_name": "The Fig of Monier Road Park",
-     "city": "Brisbane",
-     "city_slug": "brisbane",
-     "display_name": null,
-     "live": "2026-12-07"
+     "mailed": "2026-12-09"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_125cc5de010c1f0e8cc513a9": {
    "last": "2026-12-07",
@@ -4300,19 +4276,15 @@
    ]
   },
   "p_295caeff712bf82da1299717": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-09",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c67ed8d0-1c7e-488f-9435-c011357f2b4e",
      "tree_id": "trt_001",
-     "tree_name": "The Castle Linden of Cmurek",
-     "city": "Trate",
-     "city_slug": "trate",
-     "display_name": null,
-     "live": "2026-12-08"
+     "mailed": "2026-12-09"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_72fc57ce4422e6977117aa69": {
    "last": "2026-12-08",
@@ -4337,19 +4309,15 @@
    ]
   },
   "p_936f0d7e3042323eeecbbed1": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-09",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "0a6b460d-fc0c-4e38-9eea-fc1fe19197b4",
      "tree_id": "per_001",
-     "tree_name": "Gija Jumulu",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-08"
+     "mailed": "2026-12-09"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
