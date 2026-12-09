@@ -358,7 +358,11 @@ def monkey():
         out = subprocess.run(cmd, capture_output=True, text=True, timeout=18 * MIN)
         print(out.stdout[-4000:])
         print(out.stderr[-2000:])
-        crash = subprocess.run([ADB, "logcat", "-d", "-b", "crash"], capture_output=True, text=True,
+        # The monkey's random touches reach the quick settings and can switch the network
+        # off (2026-12-09: every stage after it stopped on "no network"). Back on.
+        for c in (["cmd", "connectivity", "airplane-mode", "disable"], ["svc", "wifi", "enable"], ["svc", "data", "enable"]):
+            subprocess.run([ADB, "shell", *c], capture_output=True, timeout=60)
+        crash =subprocess.run([ADB, "logcat", "-d", "-b", "crash"], capture_output=True, text=True,
                                timeout=60).stdout
         ours = "Process: app.ancienttrees.map" in crash
         if ours:
