@@ -5398,6 +5398,22 @@
     "species": null
    }
   },
+  "e59f648f-aa51-4870-8f08-121c527272ef": {
+   "seen_at": "2026-12-09T13:50:28",
+   "tree": "bardolino/bdl_001",
+   "values": {
+    "age": "150",
+    "girth_cm": 1400,
+    "lat": 45.549167,
+    "lng": 10.717788,
+    "months": [
+     12
+    ],
+    "name": "A Magnolia Grandiflora in Bardolino",
+    "note": "74d34d160b63731f",
+    "species": "Southern Magnolia"
+   }
+  },
   "e604000d-20cf-4082-885d-3e34c988c961": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "arezzo/arz_001",
