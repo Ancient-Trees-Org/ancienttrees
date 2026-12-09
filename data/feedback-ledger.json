@@ -685,6 +685,11 @@
    "status": "handled",
    "what": "duplicate pointer to the previous mail, handled under 2335"
   },
+  "2347": {
+   "date": "2026-12-09",
+   "status": "needs_hidde",
+   "what": "New Orleans ambassador says he moved to New Mexico and points to his oak blog as a reference; his badge and any photo ask are Hidde's, and two earlier replies to him (drafts/reply-bill-guion-*-11-28, -12-01) are still unsent, so this folds into those rather than a third draft"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

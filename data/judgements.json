@@ -2,16 +2,6 @@
  "_note": "One verdict per reader submission. See DECISIONS.md 2026-09-23.",
  "judgements": [
   {
-   "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
-   "seen": "2026-12-09",
-   "kind": "photo on a reader's new tree",
-   "photo": "out/sightings/28d3bde2-0d6b-4c29-bd35-b6ee01f6befd.jpg",
-   "verdict": "publish",
-   "reason": "Viewed 2026-12-09 (reader judge): the whole cedar above yellowing planes in the Piazza Vittorio garden, leaning dark trunk, flat layered crown and a long lower limb, overcast late daylight, colour; the lead of rome/rom_033.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
    "id": "sight:84ebae36-c683-4d39-86ac-a7db33d70910",
    "seen": "before 2026-09-23",
    "kind": "photo of a tree we map",
@@ -24,6 +14,16 @@
    "measure": null,
    "verdict": "publish",
    "reason": "Recorded retroactively on 2026-09-23: approved by a viewing pass; reason in the photo note",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/28d3bde2-0d6b-4c29-bd35-b6ee01f6befd.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-09 (reader judge): the whole cedar above yellowing planes in the Piazza Vittorio garden, leaning dark trunk, flat layered crown and a long lower limb, overcast late daylight, colour; the lead of rome/rom_033.",
    "hidde": null,
    "agreed": null
   },

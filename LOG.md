@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: one mail reply, nothing else waiting
+
+- No copyright notices, no photographs in the queue, no open reports, no note checks, no edits by readers, no unjudged tips. The 33 leads in _sightings.json still at `lead` are all our own account's (`mine`), not readers' work.
+- Feedback 2347 (mail reply from the New Orleans ambassador: he has moved to New Mexico and points to his oak blog) closed `needs_hidde`. For Hidde: whether he keeps the New Orleans badge and whether to ask about his oak photographs; two earlier replies to him are still unsent in drafts/ (reply-bill-guion-new-orleans-2026-11-28, reply-bill-guion-dreyfous-2026-12-01), so this fits in those rather than a third draft.
+- data/judgements.json: one verdict reordered by an earlier scan, committed as is.
+
 ## 2026-12-09 session: iPhone, Japanese Feed crash fixed, no grey photos on a tab switch, a smoother close
 
 - **Crash**: the Feed crashed on opening in Japanese (two reports on Hidde's phone, 19:00). The Japanese "Photographed %lld trees in %@" put the place first without position numbers; the Feed's suggested-people row always measures a sample card with that sentence, so every Japanese phone crashed there. Fixed (%2$@ / %1$lld); qa's new `check_app_translations_keep_their_placeholders` refuses the next one, every language scanned, no other case. For Hidde: next build carries fix for the FeedPeopleRow `suggestions` crash in Japanese.
