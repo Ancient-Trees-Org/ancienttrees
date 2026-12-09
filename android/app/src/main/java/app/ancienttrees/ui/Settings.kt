@@ -265,6 +265,15 @@ private fun SettingsInner(host: SettingsHost, onBack: () -> Unit, askSignOut: Bo
                     }
                 }
                 RowDivider(48.dp)
+                // LANGUAGE (Hidde, 2026-12-09: "ikzelf switch nog wel eens tussen engels en
+                // nederlands"). Android 13+ keeps an app's language in the system (per-app
+                // language, fed by generateLocaleConfig); the row says the language the app
+                // runs in, named in itself, and opens that page, as the iPhone's does.
+                SettingsRow(Sym.Public, stringResource(R.string.settings_language),
+                    value = appLanguage(context), trailing = Sym.ChevronRight, tag = "profile-language") {
+                    openLanguageSettings(context)
+                }
+                RowDivider(48.dp)
                 // DIRECTIONS: which maps app Take me there opens, asked once on the
                 // first tap and changed here (Profile.swift, Hidde 2026-08-28). The two
                 // apps and nothing else: no "Ask again" (Hidde, 2026-08-29).
@@ -942,4 +951,21 @@ private fun versionLine(context: Context): String {
     @Suppress("DEPRECATION")
     val code = info?.let { if (android.os.Build.VERSION.SDK_INT >= 28) it.longVersionCode.toString() else it.versionCode.toString() } ?: "?"
     return stringResource(R.string.settings_version, info?.versionName ?: "?", code)
+}
+
+/** The language the app runs in, named in itself ("Nederlands", "English"). */
+private fun appLanguage(context: android.content.Context): String {
+    val l = context.resources.configuration.locales[0]
+    return l.getDisplayLanguage(l).replaceFirstChar { it.titlecase(l) }
+}
+
+/** The system's page for this app's language (Android 13+), else the phone's languages. */
+private fun openLanguageSettings(context: android.content.Context) {
+    val intent = if (android.os.Build.VERSION.SDK_INT >= 33) {
+        android.content.Intent(android.provider.Settings.ACTION_APP_LOCALE_SETTINGS,
+            android.net.Uri.fromParts("package", context.packageName, null))
+    } else {
+        android.content.Intent(android.provider.Settings.ACTION_LOCALE_SETTINGS)
+    }
+    runCatching { context.startActivity(intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)) }
 }

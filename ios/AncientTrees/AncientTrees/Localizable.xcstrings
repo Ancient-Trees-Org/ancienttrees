@@ -11254,6 +11254,53 @@
         }
       }
     },
+    "Language": {
+      "comment": "settings row: opens the system page where the app's language is chosen",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingua"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taal"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        }
+      }
+    },
     "Leave a note: share something you'd like the next visitors to read about this tree": {
       "localizations": {
         "de": {
@@ -31395,54 +31442,54 @@
       }
     },
     "tab.my-trees": {
-      "comment": "tab bar, short: the trees you collected and saved",
+      "comment": "tab bar, one short word: you, your saved and collected trees (Polarsteps' Ik, komoot's Profil)",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Meine Bäume"
+            "value": "Profil"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "My trees"
+            "value": "Profile"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mis árboles"
+            "value": "Perfil"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mes arbres"
+            "value": "Profil"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "I miei alberi"
+            "value": "Profilo"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "私の木"
+            "value": "プロフィール"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mijn bomen"
+            "value": "Profiel"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minhas árvores"
+            "value": "Perfil"
           }
         }
       }

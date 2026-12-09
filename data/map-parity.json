@@ -547,6 +547,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "a fault in how MapLibre iOS lists its controls for accessibility; nothing on screen changes on any platform"
+  },
+  {
+   "what": "A tapped pin's card swiped up grows into the tree's page, and a pull down returns it into the card",
+   "since": "2026-12-09",
+   "web": "the phone website keeps Airbnb's tap on its floating card (the 2026-12-04 row); nothing changes",
+   "ios": "BottomSheet.swift PinRise: the card follows the finger 1:1, the page grows out of the sheet with iOS's zoom transition and pulls back into it",
+   "android": "MapSheet.kt still nudges a third and pushes the page; owed: the same growth from the card before Android's next release",
+   "status": "open",
+   "owed": "android: the card grows into the tree page (MapSheet.kt), as PinRise on iOS",
+   "why": "Hidde asked for it on iOS first so build 50 can carry it (2026-12-09); Android follows in its next build"
   }
  ]
 }

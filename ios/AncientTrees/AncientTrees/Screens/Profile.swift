@@ -26,6 +26,13 @@ import SwiftUI
 import UIKit
 
 struct ProfileView: View {
+    /// The language the app runs in, named in itself ("Nederlands",
+    /// "English"), as a language list in Settings shows it.
+    static var appLanguage: String {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        let name = Locale(identifier: code).localizedString(forLanguageCode: code) ?? code
+        return name.prefix(1).uppercased() + name.dropFirst()
+    }
     let catalogue: Catalogue
     @Environment(Saved.self) private var saved
     @Environment(Account.self) private var account
@@ -287,6 +294,24 @@ struct ProfileView: View {
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
+                Divider().padding(.leading, 48)
+                // LANGUAGE (Hidde, 2026-12-09: "ikzelf switch nog wel eens
+                // tussen engels en nederlands"). Apple keeps an app's language
+                // in the system, Settings > Apps > Ancient Trees > Language
+                // (per-app language, iOS 13); its guidance is to send people
+                // there rather than build a picker. The row says the language
+                // the app runs in, named in itself, and opens that page.
+                Button {
+                    if let u = URL(string: UIApplication.openSettingsURLString) {
+                        UIApplication.shared.open(u)
+                    }
+                } label: {
+                    PrefRow(symbol: "globe", title: String(localized: "Language", comment: "settings row: opens the system page where the app's language is chosen"),
+                            value: Self.appLanguage, opens: true)
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("profile-language")
                 Divider().padding(.leading, 48)
                 // WHICH MAPS APP Take me there opens. It is asked once, on the
                 // first tap, and this is where somebody changes their mind
@@ -905,6 +930,9 @@ private struct PrefRow: View {
     let symbol: String
     let title: String
     let value: String
+    /// A row that leaves for another page (the system's Language page) ends
+    /// in the forward chevron, as Location's does; a menu keeps up-down.
+    var opens = false
 
     var body: some View {
         HStack(spacing: 12) {
@@ -921,7 +949,7 @@ private struct PrefRow: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
-            Image(systemName: "chevron.up.chevron.down")
+            Image(systemName: opens ? "chevron.right" : "chevron.up.chevron.down")
                 .font(.caption2).foregroundStyle(Brand.inkSoft)
         }
         .padding(.horizontal, 16).padding(.vertical, 6).frame(minHeight: 48)

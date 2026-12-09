@@ -31,6 +31,7 @@
     <string name="settings_preferences">Preferências</string>
     <string name="settings_distances">Distâncias</string>
     <string name="settings_appearance">Modo escuro</string>
+    <string name="settings_language">Idioma</string>
     <string name="appearance_system">Sistema</string>
     <string name="appearance_light">Claro</string>
     <string name="appearance_dark">Escuro</string>

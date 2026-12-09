@@ -31,6 +31,7 @@
     <string name="settings_preferences">環境設定</string>
     <string name="settings_distances">距離</string>
     <string name="settings_appearance">ダークモード</string>
+    <string name="settings_language">言語</string>
     <string name="appearance_system">システム</string>
     <string name="appearance_light">ライト</string>
     <string name="appearance_dark">ダーク</string>

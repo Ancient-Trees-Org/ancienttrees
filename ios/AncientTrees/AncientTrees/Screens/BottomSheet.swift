@@ -380,6 +380,8 @@ struct BottomSheet<Header: View, Content: View>: View {
     @Environment(\.sheetCardFits) private var cardFits
     /// What a swipe up on a tapped tree's card does: open its page.
     @Environment(\.sheetCardOpen) private var cardOpen
+    @Environment(\.sheetCardID) private var cardID
+    @Environment(\.pinZoom) private var pinZoom
     /// A results list over a map, Airbnb's (sheetResults).
     @Environment(\.sheetResults) private var results
     /// ONE TAPPED TREE RAISES NO FURTHER (Hidde, 2026-11-06: "als ik een pin
@@ -735,6 +737,8 @@ struct BottomSheet<Header: View, Content: View>: View {
             // sheet has become the screen; glass below that, as before.
             .background(Color(.systemBackground).opacity(progress))
             .clipShape(.rect(topLeadingRadius: 16 * (1 - progress), topTrailingRadius: 16 * (1 - progress)))
+            // Where a tapped tree's page grows from and goes back into (PinRise).
+            .pinRiseSource(cardID.map(PinRise.sourceID), in: pinZoom)
             .shadow(color: .black.opacity(0.12 * (1 - progress)), radius: 10, y: -3)
             .frame(maxHeight: .infinity, alignment: .bottom)
             // simultaneous, not exclusive: the scroll view has to keep working
@@ -767,11 +771,11 @@ struct BottomSheet<Header: View, Content: View>: View {
                         // raised over trees that then panned out of view must
                         // still come down.
                         if locked {
-                            // A tapped tree's card that opens its page gives a
-                            // little way upward, a third of the finger and at
-                            // most 40, so the swipe is felt before it opens.
+                            // A tapped tree's card that opens its page follows
+                            // the finger up (PinRise): the sheet grows under it,
+                            // as Google Maps' place card does, never past the top.
                             if cardFits, cardOpen != nil, value.translation.height < 0 {
-                                drag = max(value.translation.height / 3, -40)
+                                drag = max(value.translation.height, -(page - target))
                             } else {
                                 drag = max(0, value.translation.height)
                             }
@@ -795,8 +799,16 @@ struct BottomSheet<Header: View, Content: View>: View {
                         if cardFits, height == .card, let open = cardOpen,
                            CardSwipe.opens(drag: value.translation.height,
                                            velocity: value.velocity.height) {
-                            withAnimation(.spring(duration: 0.28)) { drag = 0 }
+                            // The page grows out of the sheet where the finger
+                            // left it; the sheet goes back to the card under the
+                            // page, so a pull down on the page returns into it.
+                            PinRise.pending = cardID
                             open()
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                                var t = Transaction(); t.disablesAnimations = true
+                                withTransaction(t) { drag = 0 }
+                                PinRise.pending = nil
+                            }
                             return
                         }
                         // WHERE THE FLICK WOULD END, not where the finger let
@@ -941,4 +953,71 @@ extension EnvironmentValues {
     @Entry var sheetScrollTop: UUID? = nil
     /// Opens the tapped tree's page; set by PinSelection while a tree is chosen.
     @Entry var sheetCardOpen: (() -> Void)? = nil
+    /// The tapped tree's id, so the sheet can be the place its page grows out
+    /// of (PinRise); set by PinSelection with sheetCardOpen.
+    @Entry var sheetCardID: String? = nil
+    /// The app's one namespace for a tree page growing out of a pin's card
+    /// (ContentView), nil outside the tab stacks.
+    @Entry var pinZoom: Namespace.ID? = nil
+}
+
+/// THE CARD GROWS INTO THE PAGE (Hidde, 2026-12-09: "De overgang als je de pin
+/// omhoog swiped is vreselijk, beter als je de boompagina als een soort van
+/// lijst naar boven trekt"; "die moet wss ook bij ios verbeterd"). Google Maps
+/// and Apple Maps: the place card is the top of a sheet that follows the
+/// finger up and becomes the place's page; pulled down, the page goes back
+/// into the card. Ours: the card follows the finger 1:1, and the page grows
+/// out of the sheet with iOS's own zoom transition, whose swipe down returns
+/// it into the card. The page is pushed as before, so back, deep links and
+/// tree_opened are unchanged; only the movement between the two is new.
+enum PinRise {
+    /// The tree whose page is being opened from a pin's card, read once by
+    /// the page it opens (PinRisePage) and cleared there.
+    static var pending: String?
+
+    static func sourceID(_ id: String) -> String { "pin-card-" + id }
+}
+
+/// The pushed page's side: zoom out of the card when it was opened from one,
+/// the ordinary push otherwise. Decided once, when the page is made, so a
+/// later redraw never changes how it leaves.
+struct PinRisePage<Content: View>: View {
+    let id: String
+    let ns: Namespace.ID
+    @ViewBuilder let content: Content
+    @State private var fromCard: Bool
+
+    init(id: String, ns: Namespace.ID, @ViewBuilder content: () -> Content) {
+        self.id = id
+        self.ns = ns
+        self.content = content()
+        _fromCard = State(initialValue: PinRise.pending == id)
+    }
+
+    var body: some View {
+        if fromCard {
+            content
+                .navigationTransition(.zoom(sourceID: PinRise.sourceID(id), in: ns))
+                .onAppear { if PinRise.pending == id { PinRise.pending = nil } }
+        } else {
+            content
+        }
+    }
+}
+
+
+extension View {
+    /// The sheet as the place a tree's page grows from (PinRise). Always the
+    /// same modifier, so the sheet keeps its identity whether a tree is chosen
+    /// or not; without a namespace (a sheet outside the tab stacks) nothing.
+    @ViewBuilder
+    func pinRiseSource(_ id: String?, in ns: Namespace.ID?) -> some View {
+        if let ns {
+            matchedTransitionSource(id: id ?? "pin-card-none", in: ns) { src in
+                src.clipShape(.rect(cornerRadius: 16))
+            }
+        } else {
+            self
+        }
+    }
 }

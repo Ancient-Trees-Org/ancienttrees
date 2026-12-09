@@ -112,7 +112,7 @@ struct TabBar: View {
         Item(title: String(localized: "Map", comment: "tab bar: the map"), symbol: "map", tag: 0),
         Item(title: String(localized: "Discover", comment: "tab bar: browse places and trees"), symbol: "magnifyingglass", tag: 1),
         Item(title: String(localized: "Feed", comment: "tab bar: posts from other people"), symbol: "feed.group", tag: 4, asset: true),
-        Item(title: String(localized: "tab.my-trees", defaultValue: "My trees", comment: "tab bar, short: the trees you collected and saved"), symbol: "leaf", tag: 2),
+        Item(title: String(localized: "tab.my-trees", defaultValue: "Profile", comment: "tab bar, one short word: you, your saved and collected trees (Polarsteps' Ik, komoot's Profil)"), symbol: "leaf", tag: 2),
     ]
 
     /// The tag the camera carries in the TabView, intercepted rather than

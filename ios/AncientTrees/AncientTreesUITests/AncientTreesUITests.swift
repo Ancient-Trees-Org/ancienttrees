@@ -256,7 +256,7 @@ final class AncientTreesUITests: XCTestCase {
     @MainActor
     func testThreeTabsAndCollectButton() throws {
         let app = launch(["-signed-in"])
-        for label in ["Map", "Discover", "My trees"] {
+        for label in ["Map", "Discover", "Profile"] {
             XCTAssertTrue(app.buttons[label].waitForExistence(timeout: 12),
                           "tab \(label) is missing from the bar")
         }

@@ -127,6 +127,7 @@ struct PinSelection: ViewModifier {
             // The card stop takes the tree's own height while one is chosen.
             .environment(\.sheetCardFits, selected != nil)
             .environment(\.sheetCardOpen, selected.flatMap { t in open.map { o in { o(t) } } })
+            .environment(\.sheetCardID, open == nil ? nil : selected?.id)
             .onChange(of: selected) { old, new in
                 if new != nil {
                     if old == nil { before = height }

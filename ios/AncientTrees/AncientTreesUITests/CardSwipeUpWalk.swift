@@ -39,6 +39,17 @@ final class CardSwipeUpWalk: XCTestCase {
                         from.press(forDuration: 0.05, thenDragTo: to, withVelocity: .fast, thenHoldForDuration: 0)
                         XCTAssertTrue(app.buttons["tree-take-me-there"].waitForExistence(timeout: 6),
                                       "a swipe up on the tapped tree's card did not open its page")
+                        // THE WAY BACK (PinRise, 2026-12-09): the page grew out
+                        // of the card, so a pull down from its top returns into
+                        // it, with the same tree still chosen on the map.
+                        Thread.sleep(forTimeInterval: 0.8)
+                        // Below the photo: its carousel scrolls sideways and keeps the drag.
+                        let pageTop = app.coordinate(withNormalizedOffset: CGVector(dx: 0.35, dy: 0.55))
+                        pageTop.press(forDuration: 0.05, thenDragTo: pageTop.withOffset(CGVector(dx: 0, dy: 260)),
+                                      withVelocity: .default, thenHoldForDuration: 0)
+                        XCTAssertTrue(app.buttons["place-card"].waitForExistence(timeout: 6),
+                                      "a pull down on the page did not bring the tree's card back")
+                        XCTAssertTrue(app.otherElements["tree-map"].exists, "not back on the map")
                         return
                     }
                     if app.navigationBars["Species"].exists || app.webViews.firstMatch.exists {
