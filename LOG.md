@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 release check, both (night of 8 to 9 December): Klaar om te releasen: nee
+
+Report: out/release-check/2026-12-08-2133-both/report.html in the worktree .claude/worktrees/keuring-2026-12-08 (notes.md beside it).
+- **Android: ready.** All 12 stages green after reruns. The button walk and feed-tiles failures were the emulator losing its network, not the app (no crash in any log).
+- **iOS: 15 of 16 required stages green.** Left: ios-buttons, which TIMEOUTs at 40 minutes every time. The walk relaunches the app per button and takes over 2 hours (CI too), so it can never pass in this limit. Raising the limit or speeding the walk up is Hidde's call; nothing was changed. Walked in full outside the stage: every screen answers except two buttons on My trees. "Back to the map" is a real VoiceOver fault: an invisible button that does nothing at half height. Not fixed; the next step is in notes.md. "Collected" was tapped while already open, which is correct; it waits for his word to go on the walk's quiet list.
+- **Fixed on main, nothing visible changed:** the iOS map no longer offers MapLibre's hidden "Compass" and "About this map" to VoiceOver (MapHiddenControlsTests). The release check no longer leaves a second emulator running after a failed boot (test_release_check_emulator.py). ButtonWalk no longer taps buttons hidden under the tab bar or the pinned search field, saves screenshots of a dead button, and can walk named screens only.
+- Not required and not touched: ios-fit-small has 5 right-edge findings on Explore, probably a side-scrolling row the check doesn't recognise. Not proven.
+- Nothing uploaded, archived or sent.
+
 ## 2026-12-09 night run, fourth attempt: nothing to ship
 
 Same state as the third attempt: no claims, 0 READY leads, reader_words 0 waiting, own research paused. health.py: iOS red (appfit, for the Mac) and one web error on one page, under the bar. No trees, no commits besides this line.
