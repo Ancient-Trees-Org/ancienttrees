@@ -1,8 +1,8 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-07",
- "tagged_pages_shown": 1018,
+ "google_data_through": "2026-12-08",
+ "tagged_pages_shown": 1016,
  "impressions": 4365,
  "clicks": 87,
  "pages": [
@@ -509,6 +509,19 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/hong-kong/camphor-of-she-shan-tsuen",
+   "impressions": 5,
+   "clicks": 1,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-17",
+    "2026-12-07"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-07"
+  },
+  {
    "path": "/sydney/bland-oak",
    "impressions": 5,
    "clicks": 1,
@@ -552,18 +565,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-04"
-  },
-  {
-   "path": "/hong-kong/camphor-of-she-shan-tsuen",
-   "impressions": 4,
-   "clicks": 1,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-17"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-17"
   },
   {
    "path": "/mallorca/lledoner-de-lluc",
@@ -1801,6 +1802,20 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/amsterdam/lomanstraat-cathedral-of-trees",
+   "impressions": 12,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-07"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-07"
+  },
+  {
    "path": "/es/alicante/ficus-of-parque-de-canalejas-south",
    "impressions": 12,
    "clicks": 0,
@@ -1938,19 +1953,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-15"
-  },
-  {
-   "path": "/amsterdam/lomanstraat-cathedral-of-trees",
-   "impressions": 11,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/es/malaga/tallest-araucaria-in-the-province",
@@ -2874,19 +2876,6 @@
    "last_day": "2026-11-10"
   },
   {
-   "path": "/perth",
-   "impressions": 7,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/pt/rio-de-janeiro/figueira-gigante-of-tijuca",
    "impressions": 7,
    "clicks": 0,
@@ -3246,6 +3235,20 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/singapore/banyan-of-tiong-bahru-park",
+   "impressions": 6,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-21",
+    "2026-12-07"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-07"
   },
   {
    "path": "/species/common-fig",
@@ -3793,19 +3796,6 @@
    "last_day": "2026-11-10"
   },
   {
-   "path": "/singapore/banyan-of-tiong-bahru-park",
-   "impressions": 5,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-21"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-21"
-  },
-  {
    "path": "/singapore/penaga-laut-of-the-botany-centre",
    "impressions": 5,
    "clicks": 0,
@@ -4028,6 +4018,18 @@
    "last_day": "2026-11-18"
   },
   {
+   "path": "/de/graz/panoramagasse-oak-no-54",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-11-14",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-12-08"
+  },
+  {
    "path": "/de/vienna/judas-tree-of-the-altes-akh",
    "impressions": 4,
    "clicks": 0,
@@ -4050,6 +4052,31 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-15"
+  },
+  {
+   "path": "/de/vienna/plane-of-dr-karl-lueger-platz",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-11-21",
+    "2026-11-30",
+    "2026-12-07"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-12-07"
+  },
+  {
+   "path": "/de/vienna/sisi-platane-of-volksgarten",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-01",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-08"
   },
   {
    "path": "/dublin/glasnevin-swamp-cypress",
@@ -4929,29 +4956,6 @@
    "last_day": "2026-11-08"
   },
   {
-   "path": "/de/vienna/plane-of-dr-karl-lueger-platz",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-09",
-    "2026-11-21",
-    "2026-11-30"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-30"
-  },
-  {
-   "path": "/de/vienna/sisi-platane-of-volksgarten",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-12-01"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-01"
-  },
-  {
    "path": "/de/vienna/turkish-hazels-of-resselpark",
    "impressions": 3,
    "clicks": 0,
@@ -5105,6 +5109,17 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/galenbeck/galenbeck-dance-linden-luisenlinde",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-12-08"
   },
   {
    "path": "/geneva/great-cedar-of-port-noir",
@@ -6221,17 +6236,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/de/graz/panoramagasse-oak-no-54",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-09",
-    "2026-11-14"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-14"
-  },
-  {
    "path": "/de/graz/volksgarten-plane-of-muhlgasse",
    "impressions": 2,
    "clicks": 0,
@@ -6592,16 +6596,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/galenbeck/galenbeck-dance-linden-luisenlinde",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/geneva/naville-cedar",
@@ -9122,16 +9116,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/geneva/holm-oak-of-cimetiere-des-rois",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-30"
-   ],
-   "first_day": "2026-11-30",
-   "last_day": "2026-11-30"
-  },
-  {
    "path": "/giessen/lindengruppe-an-der-lindbachquelle",
    "impressions": 1,
    "clicks": 0,
@@ -9180,6 +9164,16 @@
    ],
    "first_day": "2026-11-04",
    "last_day": "2026-11-04"
+  },
+  {
+   "path": "/graz/tegetthoffplatz-hornbeam",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-07"
+   ],
+   "first_day": "2026-12-07",
+   "last_day": "2026-12-07"
   },
   {
    "path": "/guimaraes/oak-of-santa-marinha-da-costa",
@@ -9850,16 +9844,6 @@
    ],
    "first_day": "2026-11-28",
    "last_day": "2026-11-28"
-  },
-  {
-   "path": "/lisbon/paineira-of-jardim-alfredo-keil",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-10",
-   "last_day": "2026-11-10"
   },
   {
    "path": "/lisbon/plane-tree-of-hospital-pulido-valente",
