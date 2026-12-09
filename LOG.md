@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: on the iPhone map a pin's card and its tree page are one sheet
+
+- **Product**: swiping a pin's card up now pulls the tree page out of the card over the live map (Google Maps' way); its own back arrow, or a pull from its top, takes it back down into the card. No pushed page from the map tab; lists, Discover, links and My trees still push. On Hidde's phone (Release build). Android owes it (data/map-parity.json); CONVENTIONS.md "Swiping a tapped pin's card up".
+- **Walks**: WayBackLook (arrow and pull), CardSwipeUpWalk, RapidTreeOpensWalk, TreeCardDragWalk, BackKeepsPlaceWalk and all unit tests green on the SE simulator.
+- **Breakage, older than this change**: ScreenDepthTests crashes on TreeDetail on this simulator, origin/main included (checked on a clean main build). ButtonWalk signed in: map-recentre does nothing once location is off (map with a pin, and the city map); sheet-page-close in My trees was tapped while not on screen. The signed-out half did not launch (simulator timeout).
+
 ## 2026-12-09 reader judge: a reader's cedar over the planes of Piazza Vittorio, Rome, is live (rom_033)
 
 - One reader's tree waited (app, GPS fix from the phone): a cedar standing flat and dark above the yellowing planes of the Giardino Nicola Calipari in Piazza Vittorio. It is not our register podocarp (rom_019) 70 m away. Live as rome/rom_033 with their photograph leading, species at genus (Cedar, Cedrus sp.; perhaps a deodar), and a story in English and Italian that asks readers for its girth and species. The Italian overlay's counts went up by one (32 trees).
