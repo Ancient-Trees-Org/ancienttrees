@@ -572,10 +572,10 @@
    "what": "The map's search bar opens where it stands: no second bar sliding up, the white comes in behind it, the same bar and look as Discover's",
    "since": "2026-12-09",
    "web": "the map's search is a field typed into in place already (search-form.ts); nothing owed",
-   "ios": "SearchBar in MapSearch.swift: one face for Map, Discover and the open field; opens without a slide, white fades in behind",
+   "ios": "SearchBar in MapSearch.swift: one face for Map, Discover and the open field; opens without a slide, white fades in behind; since 2026-12-09 a layer over the map tab (an overlay, no full-screen cover), so closing it fades out with no second bar flying in",
    "android": "MapSearch.kt still opens its own screen with its own field",
    "status": "open",
-   "owed": "android: the search opens on the tapped bar with white behind it, one bar for Map and Discover, as SearchBar on iOS"
+   "owed": "android: the search opens and closes on the tapped bar with white behind it, a layer over the map, one bar for Map and Discover, as SearchBar on iOS"
   }
  ]
 }
