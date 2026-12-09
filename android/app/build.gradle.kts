@@ -61,6 +61,15 @@ android {
         generateLocaleConfig = true
     }
 
+    // EVERY LANGUAGE ON EVERY PHONE (Hidde, build 13, 2026-12-09: "ik heb de android app
+    // op spaans gezet maar er gebeurt werkelijk niks"). A bundle splits languages and a
+    // phone gets only its system languages, so Spanish chosen for the app alone had no
+    // strings to show. Android's per-app language guide: keep the languages in the base
+    // (about 80 KB a language) or fetch them on demand; the base is the boring one.
+    bundle {
+        language { enableSplit = false }
+    }
+
     buildFeatures { compose = true }
 
     signingConfigs {

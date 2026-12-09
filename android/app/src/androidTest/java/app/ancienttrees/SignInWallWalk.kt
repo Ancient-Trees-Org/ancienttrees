@@ -75,6 +75,21 @@ class SignInWallWalk {
         assertTrue("the check-your-email step left the wall", exists("signin-wall"))
     }
 
+    // Hidde, build 13 (2026-12-09): after Continue with email he could still pick Google
+    // but not get back to Apple. Apple stays in reach, and Back closes the field.
+    @Test fun withTheEmailFieldOpenEveryOtherWayInStaysInReach() {
+        launch()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
+        rule.onNodeWithTag("signin-email").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
+        assertTrue("Google went when email opened", exists("signin-google"))
+        assertTrue("Apple went when email opened", exists("signin-apple"))
+        scenario?.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
+        assertFalse("Back left the email field open", exists("signin-email-field"))
+        assertTrue("Back left the wall", exists("signin-wall"))
+    }
+
     @Test fun signedInNeverSeesTheWall() {
         launch("-signed-in", "-tab=0")
         rule.waitUntilAtLeastOneExists(hasTestTag("tab-collect"), slow)

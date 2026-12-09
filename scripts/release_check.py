@@ -162,6 +162,8 @@ def android_stages():
         # would have dropped 366 device models (2026-12-07).
         stage("android-requirements", "asks nothing of a phone the last released build did not",
               py("scripts/android_requirements.py"), 2 * MIN),
+        stage("android-languages", "every language of the app reaches every phone (no language split)",
+              py("scripts/android_languages.py"), 1 * MIN),
         stage("android-release-build", "the release bundle as Google Play takes it (R8 on)",
               gradle("bundleRelease"), 25 * MIN),
         stage("android-emulator", "one emulator running (the one already up, else the medium phone)",
