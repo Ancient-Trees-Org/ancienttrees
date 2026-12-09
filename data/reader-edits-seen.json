@@ -6074,6 +6074,22 @@
     "species": "Oak (Quercus sp.)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000002312": {
+   "seen_at": "2026-12-09T13:35:41",
+   "tree": "wellington-somerset/wsm_001",
+   "values": {
+    "age": null,
+    "girth_cm": 800,
+    "lat": 50.972523,
+    "lng": -3.236061,
+    "months": [
+     12
+    ],
+    "name": "The Wellington Wellingtonia",
+    "note": "21be67c971335e9a",
+    "species": "Giant Sequoia (Sequoiadendron giganteum)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",
