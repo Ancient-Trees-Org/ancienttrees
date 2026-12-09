@@ -1024,6 +1024,13 @@ struct ContentView: View {
             if walled, !showingCover {
                 SignInWall()
                     .appObjects(self)
+                    // NOTHING BEHIND THE WALL FOR VOICEOVER EITHER (2026-12-09): a
+                    // finger cannot reach the app under the wall, but VoiceOver
+                    // could. Modal, VoiceOver reads the wall alone
+                    // (accessibilityViewIsModal); .accessibilityHidden on the
+                    // content below was tried and left every element in the tree.
+                    // SignInWallWalk checks the trait on every release check.
+                    .accessibilityAddTraits(.isModal)
                     .transition(.opacity)
                     .zIndex(3)
             }

@@ -1,0 +1,83 @@
+// THE SIGN-IN WALL, WALKED (2026-12-09): the Android twin of ios
+// AncientTreesUITests/SignInWallWalk.swift. Hidde: "de harde inlogwall zit er bij
+// beide in?"; every other walk launches with -no-wall, so until now nothing
+// walked the first screen every new person meets. -wall holds the wall whatever
+// the server's switch says, so the walk does not depend on the feed.
+//
+// No mail goes out: Supa.testAnswer answers /auth/v1/otp with Supabase's own
+// 200 {} and lets every other request reach the network as usual.
+
+package app.ancienttrees
+
+import android.content.Intent
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextInput
+import androidx.test.core.app.ActivityScenario
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import app.ancienttrees.account.Supa
+import java.util.concurrent.TimeUnit
+import org.junit.After
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.Timeout
+import org.junit.runner.RunWith
+
+@OptIn(ExperimentalTestApi::class)
+@RunWith(AndroidJUnit4::class)
+class SignInWallWalk {
+    @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(3, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
+    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    private var scenario: ActivityScenario<MainActivity>? = null
+    private val slow = 45_000L
+    private val asked = mutableListOf<String>()
+
+    @After fun close() {
+        Supa.testAnswer = null
+        scenario?.close()
+    }
+
+    private fun launch(vararg extra: String) {
+        val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
+            putExtra("args", arrayOf("-wall", "-no-cover", "-at=52.3731,4.8922") + extra)
+        }
+        scenario = ActivityScenario.launch(intent)
+    }
+
+    private fun exists(tag: String): Boolean =
+        rule.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty()
+
+    @Test fun signedOutMeetsOnlyTheWallAndReachesCheckYourEmail() {
+        Supa.testAnswer = { path ->
+            if (path.startsWith("/auth/v1/otp")) { synchronized(asked) { asked += path }; Supa.Reply(200, "{}") } else null
+        }
+        launch()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-wall"), slow)
+        // The tabs behind it are not there to reach.
+        assertFalse("a tab shows behind the wall", exists("tab-collect"))
+
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
+        rule.onNodeWithTag("signin-email").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
+        assertTrue("the email step left the wall", exists("signin-wall"))
+        rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
+        rule.waitForIdle()
+        rule.onNodeWithTag("signin-email-send").performClick()
+
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-change-address"), slow)
+        assertTrue("the send never asked /auth/v1/otp", synchronized(asked) { asked.isNotEmpty() })
+        assertTrue("the check-your-email step left the wall", exists("signin-wall"))
+    }
+
+    @Test fun signedInNeverSeesTheWall() {
+        launch("-signed-in", "-tab=0")
+        rule.waitUntilAtLeastOneExists(hasTestTag("tab-collect"), slow)
+        assertFalse("the wall showed to a signed-in phone", exists("signin-wall"))
+    }
+}

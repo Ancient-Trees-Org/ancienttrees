@@ -29,10 +29,32 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(wall.exists, "a swipe took the wall away")
         // The tabs behind it are not reachable.
         XCTAssertFalse(app.tabBars.buttons.firstMatch.isHittable, "a tab is hittable behind the wall")
+        // Nor offered to VoiceOver: the wall is modal, so VoiceOver reads it alone.
+        // XCUITest itself ignores modality and still lists the app behind, so the
+        // check is the trait, which XCUITest reports as an alert.
+        XCTAssertTrue(app.alerts["signin-wall"].exists, "the wall is not modal: VoiceOver reaches the app behind it")
         // The email route opens its field inside the wall.
         app.buttons["signin-email"].tap()
         XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
         XCTAssertTrue(wall.exists, "the email step left the wall")
+    }
+
+    // THROUGH THE WALL AS A NEW PERSON GOES (2026-12-09, Hidde: "de harde inlogwall
+    // zit er bij beide in?"; the release check now runs this walk): an address typed,
+    // Send, and the check-your-email step comes inside the wall. No mail goes out:
+    // -stub=/auth/v1/otp answers Supabase's 200 {} (Faults.swift, DEBUG only).
+    func testTheEmailRouteReachesCheckYourEmail() {
+        let app = launch(["-no-cover", "-stub=/auth/v1/otp"])
+        let wall = app.descendants(matching: .any)["signin-wall"].firstMatch
+        XCTAssertTrue(wall.waitForExistence(timeout: 30), "no sign-in wall signed out")
+        app.buttons["signin-email"].tap()
+        let field = app.textFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 5), "email field did not open")
+        field.tap()
+        field.typeText("walk@example.org\n")
+        let step = app.descendants(matching: .any)["signin-change-address"].firstMatch
+        XCTAssertTrue(step.waitForExistence(timeout: 20), "Send never reached the check-your-email step")
+        XCTAssertTrue(wall.exists, "the check-your-email step left the wall")
     }
 
     func testSignedInNeverSeesTheWall() {

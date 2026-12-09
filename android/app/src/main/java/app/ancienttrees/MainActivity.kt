@@ -20,6 +20,7 @@ import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.navigationBarsIgnoringVisibility
 import androidx.compose.foundation.layout.statusBarsIgnoringVisibility
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.activity.enableEdgeToEdge
@@ -1135,6 +1136,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     LaunchedEffect(nav.tab) { visited = visited + nav.tab }
 
     Box(Modifier.fillMaxSize()) {
+        val cat = catalogue
+        // NOTHING BEHIND THE WALL FOR TALKBACK EITHER (2026-12-09): the wall takes every
+        // touch, but what it covers stayed in the accessibility tree, so TalkBack offered
+        // the tabs and the map behind it (ContentView.swift .accessibilityHidden, the same).
+        // SignInWallWalk checks it on every release check. Not reindented, to keep the diff readable.
+        Box(Modifier.fillMaxSize().then(if (walled && !showingCover) Modifier.clearAndSetSemantics {} else Modifier)) {
         // THE MAP TAB: always drawn underneath, its pages only while it is the tab on screen.
         app.ancienttrees.ui.BackOnlyWhen(nav.tab == 0) {
             app.ancienttrees.ui.PageStack(
@@ -1216,7 +1223,6 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 },
             )
         }
-        val cat = catalogue
         // DISCOVER (Home.swift).
         if (1 in visited && cat != null) {
             app.ancienttrees.ui.BackOnlyWhen(nav.tab == 1) {
@@ -1506,6 +1512,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             dismiss = { snack = null },
             modifier = Modifier.align(Alignment.BottomCenter).windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.navigationBars),
         )
+        } // the app under the wall
         // THE LAUNCH LOADING SCREEN (ContentView.swift:869-895): until the catalogue is
         // read, the mark and a spinner on the app's own ground, never a bare map; after
         // six seconds a line saying it is taking too long.

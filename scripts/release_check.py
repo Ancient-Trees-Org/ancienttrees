@@ -122,6 +122,11 @@ def ios_stages():
               ["ios:walk:FlowWalk"]),
         stage("ios-buttons", "every button on the main screens answers, signed out and in",
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]), 40 * MIN),
+        # Every other walk launches with -no-wall; this is the first screen every new
+        # person meets (Hidde, 2026-12-09: "de harde inlogwall zit er bij beide in?").
+        stage("ios-wall", "the sign-in wall: nothing behind it, email through to check-your-email, never signed in",
+              xcode("test-without-building", SMALL_OLD,
+                    only=[f"{ui}/SignInWallWalk", f"{ui}/SignInFormWalk"]), 10 * MIN),
         stage("ios-signed-out", "signed out, every account control asks first",
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/SignedOutWalk"]), 20 * MIN),
         stage("ios-signed-in", "the real test account: save, read back, clean up",
@@ -139,7 +144,10 @@ def ios_stages():
               xcode("test", BIG_NEW, only=[f"{ui}/RapidTreeOpensWalk"]), 30 * MIN,
               ["ios:walk:RapidTreeOpensWalk"]),
         stage("ios-fit-small", "nothing cut off or drifting at the left and right edges, small and large text",
-              py("scripts/appfit.py", "--device", "iPhone SE (sweep)"), 40 * MIN, required=False),
+              # Required since 2026-12-09: CI's look and floor jobs fail on the same
+              # findings and release.py refuses to archive while CI is red, so a "yes"
+              # here with this red was a yes release.py would refuse.
+              py("scripts/appfit.py", "--device", "iPhone SE (sweep)"), 40 * MIN),
     ]
 
 
@@ -170,6 +178,10 @@ def android_stages():
               py("scripts/android_kill_restore.py"), 10 * MIN),
         stage("android-monkey", "3,000 random touches from Android's own monkey, fixed seed",
               py("scripts/release_check.py", "--monkey"), 20 * MIN),
+        # Every other walk launches with -no-wall (Hidde, 2026-12-09: "de harde
+        # inlogwall zit er bij beide in?").
+        stage("android-wall", "the sign-in wall: nothing behind it, email through to check-your-email, never signed in",
+              py("scripts/android_walk.py", "--no-build", "--only", "SignInWallWalk", "SignInFormWalk"), 10 * MIN),
         stage("android-flows", "every flow walked with a finger",
               py("scripts/android_walk.py", "--no-build", "--only", "FlowWalk"), 60 * MIN,
               ["android:walk:FlowWalk"]),
