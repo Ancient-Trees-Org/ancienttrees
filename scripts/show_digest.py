@@ -944,13 +944,27 @@ def main():
         print("reader words: %d shown, %d not matched in the database" % (shown, missing))
     md = quality_placeholder(md)
     # The north star line becomes two tiles with their trend (2026-11-12).
+    # A dropped connection once left the page without his numbers and he had
+    # to ask for them (Hidde, 2026-12-09: "waar zijn de stats? en waarom moet
+    # ik daar steeds naar vragen"): try three times, and if they still fail,
+    # say so in red at the top instead of leaving the tiles out silently.
     star = None
-    try:
-        star = north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1))
-    except Exception as e:
-        print("north star tiles: %s" % str(e)[:120])
+    star_err = None
+    for attempt in range(3):
+        try:
+            star = north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1))
+            star_err = None
+            break
+        except Exception as e:
+            star_err = str(e)[:120]
+            print("north star tiles (try %d): %s" % (attempt + 1, star_err))
+            import time
+            time.sleep(5 * (attempt + 1))
     if star:
         md = re.sub(r"^\*\*North star:.*$", STAR_MARK, md, count=1, flags=re.M)
+    elif star_err:
+        md = ("**YOUR NUMBERS ARE MISSING**: the stat tiles could not be fetched three times (%s). "
+              "Rebuild with `python3 scripts/show_digest.py --keep`.\n\n" % star_err) + md
     body = compose(md, star, last_seen())
     page = PAGE % {"day": html.escape(day), "body": body}
     for folder, name in ((OUT, "index.html"), (PREVIEW, "digest.html")):

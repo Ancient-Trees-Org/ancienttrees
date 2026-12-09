@@ -2516,9 +2516,18 @@ def day_by_day_section(today):
             fill("Worth-it votes", ((r["created_at"], 1) for r in vote_rows(key, since[:10])))
         except Exception as e:
             print("day_by_day submissions: %s" % str(e)[:100])
+    # Three tries: a reset connection left this row empty (2026-12-09).
     try:
         import asc_downloads
-        rows, note = asc_downloads.download_rows(days=9)
+        for attempt in range(3):
+            try:
+                rows, note = asc_downloads.download_rows(days=9)
+                break
+            except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+                if attempt == 2:
+                    raise
+                print("day_by_day downloads (try %d): %s" % (attempt + 1, str(e)[:100]))
+                time.sleep(5 * (attempt + 1))
         if not note:
             fill("App downloads", ((d, v.get("first-time download", 0))
                                    for d, v in asc_downloads.split_by_type(rows).items()))
