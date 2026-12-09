@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the Android sign-in wall checked end to end
+
+- **Not broken**: on a clean install of main (the same code as build 12), a real Supabase sign-in link for the test account, opened in the emulator's browser, came back into the app. It showed "You are signed in" and the wall lifted. Google's step shows a normal "Sign in with Google" page for our client, then returns on the same route.
+- **Found**: a phone that still has the old app (`app.ancienttrees.android`) gets Android's "Open with" chooser for the sign-in link, with two identical "Ancient Trees" entries, because both apps claim `ancienttrees://auth-callback`. Picking the old one signs in the old app, and the new one stays behind its wall. The fix for build 13 is a callback only the new app claims (`app.ancienttrees.map://auth-callback`), but Supabase's redirect allow-list does not have it yet: a probe fell back to https://ancienttrees.app. **For Hidde**: add it to the allow-list in the Supabase dashboard.
+- Also seen: the loading screen's tree and spinner show faintly through the wall for a moment. The first three Play phones on build 12 never reached Supabase at all (no link asked, no Google sign-in completed), so they did not get stuck on our side.
+
 ## 2026-12-09 reader judge: the Cloisters fig in Perth gets its first photographs
 
 - **What changed in the product:** per_003, the Port Jackson fig at The Cloisters in Perth, had no photograph. Now it has a reader's three, all from today. The lead is the whole tree with the CLOISTERS sign and the brick arches behind it, and the two views up the trunk are in its gallery. It stood 13 m from our confirmed pin, so the pin stays. The reader got the "on the page" mail through sightings_publish --send.
