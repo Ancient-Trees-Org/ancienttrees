@@ -78,7 +78,14 @@ final class ImageStore {
     /// nothing.
     private let memory: NSCache<NSURL, UIImage> = {
         let c = NSCache<NSURL, UIImage>()
-        c.totalCostLimit = 64 * 1024 * 1024
+        // AN EIGHTH OF THE PHONE, AT MOST 256 MB (Hidde, 2026-12-09: "er laden
+        // nog steeds random dingen die er al staan opnieuw als ik tussen feed
+        // en discover switch"). 64 MB held five to twenty decoded photographs
+        // (a 2048 pixel one is 12 MB), fewer than the Feed and Discover show
+        // between them, so each tab pushed the other's pictures out and the
+        // ones pushed out loaded again on return. NSCache gives memory back by
+        // itself when iOS runs low, so the larger ceiling costs nothing then.
+        c.totalCostLimit = Int(min(256 * 1024 * 1024, ProcessInfo.processInfo.physicalMemory / 8))
         return c
     }()
 

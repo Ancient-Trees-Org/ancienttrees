@@ -85,6 +85,8 @@ struct HomeView: View {
     @State private var visitorRowsFor: Bool?
     /// Discover's "Trending this month" shelf (Kit/Trending.swift).
     @State private var trending: [Tree] = []
+    /// The catalogue version Trending was loaded for.
+    @State private var trendingFor: String?
     /// Whether each server row has answered once this session: until then it
     /// stands as a placeholder of its final shape (CONVENTIONS.md "A row that
     /// loads from the server", 2026-11-29), never again after.
@@ -408,6 +410,11 @@ struct HomeView: View {
         }
         .task(id: catalogue.version) {
             if ProcessInfo.processInfo.arguments.contains("-discoverloading") { return }
+            // Once per catalogue, not every time Discover comes back into view:
+            // a `.task` runs again on each return, and the row was fetched and
+            // laid in again under the reader (Hidde, 2026-12-09).
+            if trendingFor == catalogue.version, trendingLoaded { return }
+            trendingFor = catalogue.version
             let t = await Trending.load(token: nil) { catalogue.tree($0) }
             withAnimation(Self.arrive) { trending = t; trendingLoaded = true }
         }
