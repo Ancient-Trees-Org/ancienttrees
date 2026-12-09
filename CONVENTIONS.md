@@ -4213,6 +4213,8 @@ The pattern: one short word for the tab that holds your own things, named after 
 
 **Ours (Hidde, same day: "doe je totale voorstel")**: the tab is **Profile**: Profiel, Profil, Perfil, Profilo, プロフィール. A noun, so no language has to pick between a familiar and a polite "you", and it names what sits at the top of the tab (your name and picture) with your trees under it, as komoot does. Both phones; the website keeps its own "My trees" page name.
 
+**The Feed tab (same day).** Its Spanish, Italian, Portuguese and French names (Novedades, Novità, Novidades, Fil) read as "news from us", where the tab holds other people's trees and photographs; Polarsteps' Dutch tab is "Activiteit". Hidde: "ik vind feed beter". Ours: **Feed** in every language, フィード in Japanese, as Dutch, German and English already had it.
+
 **Choosing the app's language (same day).** Hidde: "ikzelf switch nog wel eens tussen engels en nederlands". Apple keeps an app's language in the system (Settings > Apps > the app > Language, per-app language since iOS 13) and sends people there rather than to a picker of the app's own; Android 13+ has the same page, which our app already feeds (generateLocaleConfig). Ours: a **Language** row under Preferences on both phones, saying the language the app runs in named in itself ("Nederlands"), opening that system page. No picker of our own.
 
 ## Swiping a tapped pin's card up (2026-12-04)

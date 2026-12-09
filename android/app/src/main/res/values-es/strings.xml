@@ -69,7 +69,7 @@
     <string name="tab_map">Mapa</string>
     <string name="tab_discover">Descubrir</string>
     <string name="tab_my_trees">Perfil</string>
-    <string name="tab_feed">Novedades</string>
+    <string name="tab_feed">Feed</string>
     <string name="feed_everyone">Todos</string>
     <string name="feed_following">Siguiendo</string>
     <string name="feed_near">Cerca de ti</string>

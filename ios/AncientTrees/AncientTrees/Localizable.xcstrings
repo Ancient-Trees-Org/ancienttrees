@@ -9052,19 +9052,19 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novedades"
+            "value": "Feed"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fil"
+            "value": "Feed"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novità"
+            "value": "Feed"
           }
         },
         "ja": {
@@ -9082,7 +9082,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novidades"
+            "value": "Feed"
           }
         }
       }
