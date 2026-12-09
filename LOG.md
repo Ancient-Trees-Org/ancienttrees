@@ -13,6 +13,22 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the photographs moved to Supabase; the deploy is 0.85 GB, was 3.2 GB
+
+**What changed in the product:** every photograph on the website and in the app feed now loads from our Supabase storage (the public bucket `photos`, EU), no longer from ancienttrees.app/photos (Hidde, 2026-12-09: "Ja, verhuis ze"). Visitors see the same pictures; nothing else changed for them.
+
+- Before: the GitHub Pages upload was 3.2 GB (5,265 MB on disk, 2,358 MB of it photographs) against GitHub's 1 GB limit, and four of nine deploys on 12-08 stalled. After: 848 MB, deployed in 73 seconds (run 48291212314).
+- How: `scripts/photo_bucket.py --sync` fills the bucket at the start of every deploy (only main deletes what left the folder, at most 10% a run); `hosted()` in site/src/lib/images.ts turns our addresses into the bucket's (switch `PHOTOS_FROM_BUCKET`; false ships the folder again); the deploy leaves site/dist/photos out of the upload; `scripts/dist_size.py` measures the packed size and stops a deploy over 1,000 MB (warning from 800). The data still names photos as ancienttrees.app/photos/..., so no script changed.
+- Guards: qa `check_photos_load_from_the_bucket()` refuses a built page that still names /photos/; photocheck weighs the bucket's files too. Privacy page names Supabase for the photographs (date moved to 9 December).
+- Walked: a branch build (qa, Chrome pagecheck), then live: `photocheck.py --live` loads every photo from the bucket, map pin card included.
+- Costs: Supabase Pro includes 100 GB storage and 250 GB traffic a month; we use 2.4 GB of storage.
+
+**Not done / open:**
+- Old outside links to ancienttrees.app/photos/<file> now 404. Pages and the feed never use them; an old app build might show a missing picture for a tree whose feed it cached.
+- Supabase sends `X-Robots-Tag: none` with every photo, which keeps them out of Google Images (pages themselves are unaffected). Sending "all" at upload worked once on a brand-new test file but not on our photos, even deleted and created again; left as is. A custom domain on Supabase ($10 a month, his call) might be the fix; unverified.
+- Pre-existing, seen 12-08 before this change: photocheck flags 8 homepage tiles on a phone as 1200-wide files in a 180 pt tile (2.2x the pixels).
+- The pages themselves are 2.9 GB on disk (~300 KB of the same inline script on every tree page); moving that script into one shared file is the next saving, at 854 MB packed now.
+
 ## 2026-12-09 session: the Android sign-in wall checked end to end
 
 - **Not broken**: on a clean install of main (the same code as build 12), a real Supabase sign-in link for the test account, opened in the emulator's browser, came back into the app. It showed "You are signed in" and the wall lifted. Google's step shows a normal "Sign in with Google" page for our client, then returns on the same route.
