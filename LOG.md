@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the swipe up on a pin's card is now tested on Android
+
+- Hidde asked whether the swipe up on a tapped pin's card was tested. On Android it was not: only its thresholds were (CardSwipeTest). `CardSwipeWalk` now opens the map with one tree's card, swipes it up and checks the tree page is on screen. It passed on the emulator, and the frames show the card before and the page after. It is a stage of the release check (`android-card-swipe`). The iPhone already had CardSwipeUpWalk. The first version passed falsely: it swiped the loading screen and counted a tree page that was not on screen. It now waits for the card by its tree's name and checks that the page is really on screen.
+
 ## 2026-12-09 session: the database backup, two bugs fixed
 
 - **Found**: there is a fresh backup (`ancienttrees-backup-2026-12-07`, 30 MB database, 62 tables, every photo, 1.9 GB, kept to 2027-03-07). But db-backup.yml read only the newest 100 of the repository's 459 artifacts, never found an earlier backup, and made a full one almost every day (seven between 11-24 and 12-07). Each is 1.9 GB of Supabase egress, which matters for the mid-December Pro call.
