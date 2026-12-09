@@ -821,10 +821,13 @@ struct MapTab: View {
         // underneath. appfit's floor job caught it as "Favourites" and the
         // search placeholder both appearing, misaligned, on the search screen.
         .accessibilityHidden(searching)
-        .fullScreenCover(isPresented: $searching) {
-            MapSearch(catalogue: catalogue, origin: origin, onPick: { take($0) }, fromY: searchBarY)
-                .presentationBackground(.clear)
+        .overlay {
+            if searching {
+                MapSearch(catalogue: catalogue, origin: origin, onPick: { take($0) }, fromY: searchBarY,
+                          onClose: { searching = false })
+            }
         }
+        .onChange(of: searching) { _, open in navigator.searchOpen = open }
         .onChange(of: navigator.searchOnMap) { _, new in
             guard let r = new else { return }
             navigator.searchOnMap = nil

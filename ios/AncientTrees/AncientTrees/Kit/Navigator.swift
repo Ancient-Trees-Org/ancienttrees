@@ -42,6 +42,9 @@ public final class Navigator {
     /// tab's list is down to its count bar, so the root hides the tab bar
     /// until a tap or a swipe brings the list back. Set by MapTab only.
     public var mapTakesScreen = false
+    /// A search is open over Map or Discover: the tab bar steps away, as it
+    /// does under Google Maps' search (MapSearch.onClose).
+    public var searchOpen = false
 
     /// THE ONE-LINE CONFIRMATION at the bottom of the screen (Hidde,
     /// 2026-10-10: "when pressing the bookmark sign a confirmation ... this

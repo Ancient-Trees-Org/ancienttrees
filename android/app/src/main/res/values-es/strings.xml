@@ -155,7 +155,7 @@
     <string name="photo_count">%1$d de %2$d</string>
     <string name="no_photo_yet">Aún sin foto</string>
     <string name="no_photo_first">¿Has estado aquí? La tuya sería la primera en esta página.</string>
-    <string name="add_a_photo">Añadir una foto</string>
+    <string name="add_a_photo">Añadir foto</string>
     <string name="add_photo_label">Añadir una foto de este árbol</string>
     <string name="your_photo_here">Tu foto aquí</string>
     <string name="your_photo_here_sub">¿Has visto este árbol? Muestra al próximo visitante cómo es.</string>

@@ -27,6 +27,13 @@ struct MapSearch: View {
     /// Where the bar that was tapped stands, from the top of the screen, so
     /// the field opens on top of it and, on Discover, rises from there.
     var fromY: CGFloat? = nil
+    /// Takes the search away. A LAYER OVER THE SCREEN, not a window of its
+    /// own (Hidde, 2026-12-09: "de searchbalk komt nog steeds van boven
+    /// invliegen als je hem wegklikt"): a full-screen cover closed without
+    /// its slide came back for a moment and its field dropped in from the
+    /// top (the frames showed it). Google Maps' search is the map's own bar
+    /// typed into, so ours lives on the screen it searches.
+    var onClose: (() -> Void)? = nil
     /// False on the first frame: the field sits on the tapped bar and the
     /// white comes in behind it (SearchBar).
     @State private var appeared = false
@@ -236,7 +243,7 @@ struct MapSearch: View {
         withAnimation(.easeIn(duration: 0.18)) {
             appeared = false
         } completion: {
-            withoutSlide { dismiss() }
+            if let onClose { onClose() } else { withoutSlide { dismiss() } }
         }
     }
 

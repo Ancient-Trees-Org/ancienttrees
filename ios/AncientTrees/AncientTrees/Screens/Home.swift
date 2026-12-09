@@ -356,7 +356,9 @@ struct HomeView: View {
         // inline title keeps the bar (searchable lives in it) without the word
         // "Home" shouting over the hero.
         .toolbar(.hidden, for: .navigationBar)
-        .fullScreenCover(isPresented: $searching, onDismiss: { resumeQuery = nil }) {
+        .accessibilityHidden(searching)
+        .overlay {
+            if searching {
             MapSearch(catalogue: catalogue, origin: origin, onPick: { hit in
                 // A PLACE LANDS ON THE MAP, as the map's own search does
                 // (Hidde, 2026-11-03: the same search went to two different
@@ -372,9 +374,11 @@ struct HomeView: View {
                 // Somebody's profile, pushed; Back returns to the results.
                 case .person(let id): backToResults = typed; navigator.push = .person(id)
                 }
-            }, resume: resumeQuery, onQuery: { typed = $0 }, fromY: searchBarY)
-            .presentationBackground(.clear)
+            }, resume: resumeQuery, onQuery: { typed = $0 }, fromY: searchBarY,
+               onClose: { searching = false; resumeQuery = nil })
+            }
         }
+        .onChange(of: searching) { _, open in navigator.searchOpen = open }
         // Discover leaves for the picked tree or species: remember that, and
         // reopen the results when Discover is back on screen after it.
         .onDisappear { if backToResults != nil, !searching { awayOnResult = true } }

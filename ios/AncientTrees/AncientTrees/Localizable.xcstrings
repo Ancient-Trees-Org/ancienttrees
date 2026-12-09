@@ -3840,7 +3840,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir una foto"
+            "value": "Añadir foto"
           }
         },
         "fr": {
@@ -3852,7 +3852,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi una foto"
+            "value": "Aggiungi foto"
           }
         },
         "ja": {
@@ -3870,7 +3870,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar uma foto"
+            "value": "Adicionar foto"
           }
         }
       }

@@ -2805,6 +2805,8 @@ struct TreeDetail: View {
             Button { navigator.collectAbout = tree.name; navigator.collectTree = tree.id; navigator.collectAddsPhoto = true; navigator.collectNearby = true } label: {
                 Label("Add a photo", systemImage: "camera.fill")
                     .font(.subheadline.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(Brand.onMoss)
                     .padding(.horizontal, 14)
                     .frame(minHeight: 44)
@@ -2912,6 +2914,12 @@ struct TreeDetail: View {
         Button { startAddPhoto() } label: {
             Label("Add a photo", systemImage: "camera")
                 .font(.system(size: 14, weight: .semibold))
+                // ONE LINE IN EVERY LANGUAGE (Hidde, 2026-12-09: "de ajouter
+                // un photo ziet er ook dramatisch uit"; Portuguese broke in
+                // two on an SE, French at a larger text size). The pill keeps
+                // its words; the name beside it gives way and truncates.
+                .lineLimit(1)
+                .fixedSize()
                 .foregroundStyle(Brand.moss)
                 .padding(.horizontal, 14)
                 .frame(height: 36)

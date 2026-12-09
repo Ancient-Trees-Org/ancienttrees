@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="cf_add_photo">Aggiungi una foto</string>
+    <string name="cf_add_photo">Aggiungi foto</string>
     <string name="cf_add_tree">Aggiungi un albero</string>
     <string name="cf_add_this_tree">Aggiungi questo albero</string>
     <string name="cf_intro_photo">Condividi la tua foto sulla pagina di questo albero.</string>
