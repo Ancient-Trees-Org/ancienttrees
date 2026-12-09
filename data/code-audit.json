@@ -1697,9 +1697,10 @@
    "file": "ios/AncientTrees/AncientTrees/Localizable.xcstrings",
    "summary": "Feed crashed on open in Japanese: the ja 'Photographed %lld trees in %@' put %@ first without position numbers",
    "first_seen": "2026-12-09",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/qa.py check_app_translations_keep_their_placeholders"
+   "test": "scripts/qa.py check_app_translations_keep_their_placeholders",
+   "fixed_in": "fca28c121"
   },
   {
    "id": "ESC-2026-12-09-feed-and-discover-photos-flashed-grey-on",
@@ -1708,8 +1709,10 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/TreePhoto.swift",
    "summary": "Feed and Discover photos flashed grey on every tab switch: the cached picture was drawn only after .task ran, and avatars used AsyncImage",
    "first_seen": "2026-12-09",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "no_test_reason": "a one-frame placeholder on a tab switch; filmed in the simulator, no test reads a single frame",
+   "fixed_in": "fca28c121"
   },
   {
    "id": "ESC-2026-12-09-a-tree-you-added-still-opened-as-a-pushe",
@@ -1718,8 +1721,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/MapTab.swift",
    "summary": "A tree you added still opened as a pushed page from its map card, not the one-sheet rise",
    "first_seen": "2026-12-09",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "no_test_reason": "the rise is a finger gesture over a live map; WayBackLook covers the back arrow, not yet with a tree of your own",
+   "fixed_in": "fca28c121"
   }
  ]
 }

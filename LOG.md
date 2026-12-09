@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: iPhone, Japanese Feed crash fixed, no grey photos on a tab switch, a smoother close
+
+- **Crash**: the Feed crashed on opening in Japanese (two reports on Hidde's phone, 19:00). The Japanese "Photographed %lld trees in %@" put the place first without position numbers; the Feed's suggested-people row always measures a sample card with that sentence, so every Japanese phone crashed there. Fixed (%2$@ / %1$lld); qa's new `check_app_translations_keep_their_placeholders` refuses the next one, every language scanned, no other case. For Hidde: next build carries fix for the FeedPeopleRow `suggestions` crash in Japanese.
+- Feed and Discover photos no longer flash grey on every tab switch: a photo already in memory is drawn in the first frame, and the avatars no longer use AsyncImage.
+- Closing a tree page on the map eases out and stops, with no slow creep at the end, and the tab bar comes back as the page starts down.
+- A tree you added rises out of its card too, with back and Edit tree in its top row.
+- fca28c121, c3c02df96; installed on Hidde's phone (1.0.7 build 50). Three escaped bugs recorded and closed.
+
 ## 2026-12-09 session: AI search welcome, AI training refused
 
 - **Product**: robots.txt now refuses the AI training crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Meta, Bytespider, Cohere, the IETF training token) and keeps Google, Bing and AI search (ChatGPT search, Claude, Perplexity) open; Google Search and AI Overviews are untouched. Also our EU text and data mining reservation. DECISIONS.md and CONVENTIONS.md 2026-12-09.
