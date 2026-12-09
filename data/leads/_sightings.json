@@ -17413,11 +17413,11 @@
     "nearest": []
    },
    "status": "held",
-   "why": "Photograph viewed 2026-12-07: a view up the great trunk of an Oriental plane in leaf against a blue sky, flaking bark, heavy limbs. The reader writes that it stands inside a military zone and is currently inaccessible. Held not_public; the standard mail asks whether it can be seen from outside the zone.",
+   "why": "Photograph viewed 2026-12-07: a view up the great trunk of an Oriental plane in leaf against a blue sky, flaking bark, heavy limbs. The reader writes that it stands inside a military zone and is currently inaccessible. Held not_public; the standard mail asks whether it can be seen from outside the zone. 2026-12-09: the reader replied by mail (feedback 2332) that it cannot be seen without crossing a fence, so the hold stands.",
    "seen": "2026-12-07",
    "hold": "not_public",
    "judged": "2026-12-07",
-   "not_public_evidence": "the reader writes it stands inside a military zone and is inaccessible; their mail reply: only 'unofficially'"
+   "not_public_evidence": "the reader writes it stands inside a military zone and is inaccessible; their mail replies: only 'unofficially', and it cannot be seen without crossing a fence"
   },
   {
    "sighting_id": "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4",

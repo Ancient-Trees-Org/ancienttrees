@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the Eyüp plane stays held, as its reader confirmed
+
+A reader replied by mail (feedback 2332) to our `not_public` hold on the Oriental plane in Eyüp, Istanbul (sighting 147f202a). They say it cannot be seen without crossing a fence. The hold stands. Their answer is noted in the lead's `why` and `not_public_evidence`, and the row is closed `handled`. No mail was sent and nothing on the site changed.
+
+Nothing else was waiting. There were no copyright notices, queued photographs, reports, note checks, reader edits, tips or readers' words. The 33 open `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-09 release check, both (night of 8 to 9 December): Klaar om te releasen: nee
 
 Report: out/release-check/2026-12-08-2133-both/report.html in the worktree .claude/worktrees/keuring-2026-12-08 (notes.md beside it).
