@@ -537,6 +537,16 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "the same split as city and country: the app has no state page, and a searched place stays on its map there (Hidde, 2026-08-24); the website has the page, so a state row only appears where it exists, on all three"
+  },
+  {
+   "what": "The map's hidden compass and credit button stay out of VoiceOver and UI tests",
+   "since": "2026-12-09",
+   "web": "not touched: the fault is in how MapLibre iOS lists its controls for VoiceOver; the website was not checked for the same tonight",
+   "ios": "LaidOutMapView (TreeMap.swift) leaves MapLibre's hidden compass and attribution button out of the map view's accessibility list; they had reached VoiceOver as Compass and About this map, two buttons that did nothing (MapHiddenControlsTests)",
+   "android": "nothing changed: the Android button walk passes on every map screen, so its hidden MapLibre controls do not reach the accessibility tree",
+   "status": "one-sided",
+   "owed": "nothing",
+   "why": "a fault in how MapLibre iOS lists its controls for accessibility; nothing on screen changes on any platform"
   }
  ]
 }
