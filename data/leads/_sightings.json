@@ -17948,8 +17948,8 @@
    "girth_cm": 800,
    "girth_hugs": null,
    "note": "https://ttw.org.uk/groups/trees/#flip-wellingtonia",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.972523,
+   "longitude": -3.236061,
    "location_kind": null,
    "near": "Wellington",
    "taken_month": null,
@@ -17972,7 +17972,8 @@
    },
    "why": "no_location (2026-12-09): the reader answered our photo question (feedback 2335): they took these photographs themselves, so the photo doubt is settled and the photos may go up. What still holds it: the only exact spot is the what3words link on Tree Tales (manifests.scrapping.forces), which what3words refuses to this machine (403), and 'the field between Foxdown Hill and Rockwell Green' spans about a kilometre of farmland, too wide for an honest pin on a field tree. A coordinate or a dropped pin puts it live at once, with the oak beside it ('Laurel and Hardy' on Tree Tales) as its recognition line; draft reply for Hidde in drafts/reply-reader-2335-2026-12-09.md. Earlier verdict, 2026-12-08: doubt_photo: a striking Wellingtonia (Sequoiadendron giganteum) standing beside a big oak in a field above Wellington, Somerset, with the town's spire and water tower behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page (no. 57, 'Flip's Wellingtonia', the page the reader linked), so we cannot tell who took them. That page places it 'in the field between Foxdown Hill and Rockwell Green' with a what3words map we could not read here, so the tree cannot go live without the photo on an honest pin either. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live with the oak beside it as its recognition line. Source for a later page: https://ttw.org.uk/groups/trees/#flip-wellingtonia",
    "judged": "2026-12-08",
-   "seen": "2026-12-08"
+   "seen": "2026-12-08",
+   "pin_source": "what3words ///manifests.scrapping.forces, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
   },
   {
    "sighting_id": "tip-2316",
@@ -17985,8 +17986,8 @@
    "girth_cm": 300,
    "girth_hugs": null,
    "note": "https://ttw.org.uk/groups/trees/#anita-roy-copper-beach",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.981875,
+   "longitude": -3.238331,
    "location_kind": null,
    "near": "Wellington",
    "taken_month": null,
@@ -18005,7 +18006,8 @@
    "why": "doubt_photo: a big copper beech, bare, its grey trunk splitting into a wide dome of limbs above a garden railing and red-brick gabled houses; somewhat special, it would go live (Tree Tales says it overhangs High Path, a public path, from a private garden). But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Anita Roy's Copper Beech', the page the reader linked), credited there to another named person, so we cannot tell who took them. That page places it only by a what3words link we could not read here. Standard doubt_photo mail asks whether they took them; a yes, or their own photo, puts it live on High Path with the view from the path as access. Source: https://ttw.org.uk/groups/trees/#anita-roy-copper-beach",
    "seen": "2026-12-08",
    "hold": "doubt_photo",
-   "judged": "2026-12-08"
+   "judged": "2026-12-08",
+   "pin_source": "what3words ///flushes.excavate.submerge, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
   },
   {
    "sighting_id": "tip-2317",
@@ -18018,8 +18020,8 @@
    "girth_cm": 500,
    "girth_hugs": null,
    "note": "https://ttw.org.uk/groups/trees/#simon-parkin-oak",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.985945,
+   "longitude": -3.245611,
    "location_kind": null,
    "near": "Wellington",
    "taken_month": null,
@@ -18038,7 +18040,8 @@
    "why": "doubt_photo: an old oak looking up from its foot, a deeply fissured, burred trunk with a dark hollow and ivy, autumn-yellow leaves against a blue sky; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Simon Parkin's Oak', the page the reader linked), credited there to another named person, so we cannot tell who took them, and the page gives no place we could read here (what3words only). Standard doubt_photo mail asks whether they took them and where it stands. Source: https://ttw.org.uk/groups/trees/#simon-parkin-oak",
    "seen": "2026-12-08",
    "hold": "doubt_photo",
-   "judged": "2026-12-08"
+   "judged": "2026-12-08",
+   "pin_source": "what3words ///jumped.limelight.obviously, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
   },
   {
    "sighting_id": "tip-2319",
@@ -18051,8 +18054,8 @@
    "girth_cm": 600,
    "girth_hugs": null,
    "note": "https://ttw.org.uk/groups/trees/#addy-lucombe-oak",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.978479,
+   "longitude": -3.248308,
    "location_kind": null,
    "near": "Wellington",
    "taken_month": 7,
@@ -18075,7 +18078,8 @@
    "why": "doubt_photo: a broad, dark evergreen dome of a Lucombe oak alone in a summer meadow of tall grass, houses and a hill behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page ('Addy's Lucombe Oak' in Linden Meadow, the page the reader linked), credited there to another named person, so we cannot tell who took them. The page pins it by what3words only, which we could not read here. Standard doubt_photo mail asks whether they took them; a yes puts it live in Linden Meadow. Source: https://ttw.org.uk/groups/trees/#addy-lucombe-oak",
    "seen": "2026-12-08",
    "hold": "doubt_photo",
-   "judged": "2026-12-08"
+   "judged": "2026-12-08",
+   "pin_source": "what3words ///loved.stapled.segmented, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
   },
   {
    "sighting_id": "tip-2320",
@@ -18088,8 +18092,8 @@
    "girth_cm": 800,
    "girth_hugs": null,
    "note": "https://ttw.org.uk/groups/trees/#fiona-oak",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.979261,
+   "longitude": -3.244497,
    "location_kind": null,
    "near": "Wellington",
    "taken_month": null,
@@ -18112,7 +18116,8 @@
    "why": "doubt_photo: a broad, craggy veteran oak (Quercus) on a grassy path edge, a short burred trunk under a wide spreading crown, photographed in autumn sun and in June leaf; plainly special, it would go live. But all four photographs are the same pictures, at the same 1000 x 750 size, as Transition Town Wellington's Tree Tales page (no. 8, 'Fiona's Oak', the page the reader linked), credited there to another named person, so we cannot tell who took them. The page says it 'hangs over the footpath' down through the Basins in Wellington, Somerset, and pins it by what3words only (confusion.bubbles.flesh), which we could not read here. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live on the Basins path. Source: https://ttw.org.uk/groups/trees/#fiona-oak",
    "seen": "2026-12-08",
    "hold": "doubt_photo",
-   "judged": "2026-12-08"
+   "judged": "2026-12-08",
+   "pin_source": "what3words ///confusion.bubbles.flesh, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
   },
   {
    "sighting_id": "22bfba6c-338c-4d4a-b69f-3c3f7e4599bd",

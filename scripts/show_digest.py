@@ -553,7 +553,11 @@ def north_star_html(today):
         except Exception:  # noqa: BLE001
             return ""
         vals = [sum(1 for d in op["days"] if d < c) for c in cuts]
-        return tile("Trees with a photograph of their own", vals)
+        # Named UGC, with its share of all trees (Hidde, 2026-12-09: "noem
+        # UGC en kun je er bij zetten hoeveel % van totaal bomen dat hebben").
+        share = ("%.1f%% of all %s trees" % (100.0 * vals[-1] / op["total"], format(op["total"], ","))
+                 if op.get("total") else "")
+        return tile("Trees with a UGC photo", vals, share)
 
     def ambassador_tile():
         try:
