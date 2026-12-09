@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 night run, second attempt: nothing to ship
+
+No claims standing, leads.py --ready lists 0, own research paused, so no write or verify pass was possible. health.py: only iOS red (a newer ios.yml run on main was still in progress, appfit layout needs the Mac) and one web error on a single page (below the 3-page bar). No trees, no commits.
+
 ## 2026-12-09 night run: rung 2, crash answered, iOS red left for the Mac
 
 Rung 2 had two items. (1) The build 48 crash of 2026-12-08 21:30 (EXC_CRASH/SIGKILL, only main() on the stack, 0x47c3e8, one byte past the 0x47c3e7 hang call site) is an operating-system kill with no line of ours in it; answered in data/crash-fixes.json as looked at, no cause found, no code fix. (2) iOS app red: the scheduled run of 2026-12-08 16:27 failed in the floor job, not in tests (393 passed, 0 failed) but in the appfit layout check: 12 findings on 4 phones at large text, on the explore screen's tree card (Ferrara card ends at 400 on a 375 pt phone, save heart at 394, one image starts at x=-21). Fixing Swift layout needs Xcode and the simulator, which this Linux runner does not have, so it is left for the Mac's nacht-qa task. The newer run on main (48196154951) was still going at the time of writing. No trees, nothing else done: own research is paused and no reader work waited.
