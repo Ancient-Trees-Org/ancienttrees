@@ -13,15 +13,34 @@
 -- every row, as supabase/ambassadors.sql meant ("the app shows the badge to
 -- signed-in readers regardless"), and only the anonymous read narrows.
 --
+-- Second version, same evening: the first pasted cleanly and changed nothing,
+-- because read policies add up and the table carried another one besides
+-- "ambassadors are readable". So this drops EVERY read policy on the table,
+-- whatever its name, before setting the two below, and ends by listing what
+-- stands.
+--
 -- Paste in the SQL editor:
 -- https://supabase.com/dashboard/project/caimvxiyrtifilimlkqw/sql/new
 -- Check afterwards, with the publishable key from site/src/lib: a read of
 -- /rest/v1/ambassadors?select=public&public=eq.false returns [].
 
-drop policy if exists "ambassadors are readable" on public.ambassadors;
+do $$
+declare p record;
+begin
+  for p in
+    select policyname from pg_policies
+    where schemaname = 'public' and tablename = 'ambassadors' and cmd in ('SELECT', 'ALL')
+  loop
+    execute format('drop policy %I on public.ambassadors', p.policyname);
+  end loop;
+end $$;
 
 create policy "ambassadors are readable when signed in" on public.ambassadors
   for select to authenticated using (true);
 
 create policy "public ambassadors are readable by anyone" on public.ambassadors
   for select to anon using (public = true);
+
+-- What stands now: expect the two above and "own consent is writable".
+select policyname, cmd, roles, qual from pg_policies
+where schemaname = 'public' and tablename = 'ambassadors';
