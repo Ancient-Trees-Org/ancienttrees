@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 night run: rung 2, crash answered, iOS red left for the Mac
+
+Rung 2 had two items. (1) The build 48 crash of 2026-12-08 21:30 (EXC_CRASH/SIGKILL, only main() on the stack, 0x47c3e8, one byte past the 0x47c3e7 hang call site) is an operating-system kill with no line of ours in it; answered in data/crash-fixes.json as looked at, no cause found, no code fix. (2) iOS app red: the scheduled run of 2026-12-08 16:27 failed in the floor job, not in tests (393 passed, 0 failed) but in the appfit layout check: 12 findings on 4 phones at large text, on the explore screen's tree card (Ferrara card ends at 400 on a 375 pt phone, save heart at 394, one image starts at x=-21). Fixing Swift layout needs Xcode and the simulator, which this Linux runner does not have, so it is left for the Mac's nacht-qa task. The newer run on main (48196154951) was still going at the time of writing. No trees, nothing else done: own research is paused and no reader work waited.
+
+For Hidde: nothing new. iOS red is a layout clip on explore's tree card at large text (appfit, floor job of run 48106143096).
+
 ## 2026-12-09 reader judge: the Knobbly Chestnut Oak renamed for Malvern Retreat, as its reader asked
 
 The reader who added wtn_006 sent two reports. One was a suggested edit naming it "The Knobbly Chestnut Oak of Malvern Retreat". The other asked, in their own words, that Willistown not be tied to the tree because it stands in Malvern. It is their own tree, so it now carries their name. Its source line names the Malvern Retreat House, and the old address /willistown/knobbly-chestnut-oak-of-willistown redirects to the new one (RENAMED_TREE_SLUGS). Both reports are closed `holds`, with no mail.

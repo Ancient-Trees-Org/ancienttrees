@@ -102,6 +102,13 @@
       "what": "Two hangs of 2.0 s on one phone in the same minute (2026-12-05 20:51, store build 1.0.6 (48)), under HANG_LONG_SECS. Our only frame is main(), the same shape as the build 41 hang of 2026-11-21 (map first draw waiting in Metal for the shader compiler); the runner has no symbolication, so the deeper frames were not read this time (raw signature AncientTrees+0x47c3e7). No server data row is involved and no line of ours runs during a main() frame. Looked into 2026-12-06 from the report alone, no cause found, no code fix; a hang of 5 s or a second phone rings again. A session on the Mac can symbolicate 0x47c3e7 to confirm it is the same MapLibre draw."
     },
     {
+      "signature": "AncientTrees+0x47c3e8",
+      "kind": "crash",
+      "build": "48",
+      "answered_at": "2026-12-09",
+      "what": "One crash on one phone (2026-12-08 21:30, store build 1.0.6 (48)): EXC_CRASH / SIGKILL (10/9), the operating system ending the process, not an exception or fault in our code. Our only frame is main() at 0x47c3e8, one byte past the 0x47c3e7 call site of the 2026-12-05 build 48 hang and the build 41 hang (the main thread inside the run loop, the map's first draw waiting in Metal), so it reads as the same stall or memory pressure ending in a watchdog or jetsam kill rather than a new defect. No server data row is involved and no line of ours runs during a main() frame. Looked into 2026-12-09 from the report alone on the Linux runner (no Xcode, no device log), no cause found, no code fix; a second phone or a repeat rings again. A session on the Mac can read the report's termination reason (0x8badf00d versus memory) to settle it."
+    },
+    {
       "platform": "android",
       "signature": "no trace (anr)",
       "builds": [
