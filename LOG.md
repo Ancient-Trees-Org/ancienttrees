@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the database backup, two bugs fixed
+
+- **Found**: there is a fresh backup (`ancienttrees-backup-2026-12-07`, 30 MB database, 62 tables, every photo, 1.9 GB, kept to 2027-03-07). But db-backup.yml read only the newest 100 of the repository's 459 artifacts, never found an earlier backup, and made a full one almost every day (seven between 11-24 and 12-07). Each is 1.9 GB of Supabase egress, which matters for the mid-December Pro call.
+- **Fixed**: both lookups in db-backup.yml now read every page, so a full backup comes once in 28 days again, a changed-files one weekly between. Checked against the live repository: it now finds the 12-07 backup.
+- **Fixed**: the digest's Backup light said "Hidde's one-time setup" for any failure, because every failed log prints the workflow's script, which holds those words. It now names the setup only when the run raised that error (`backup_secrets_missing()` in quality.py, scripts/test_backup_cell.py), and otherwise says the run failed and how old the newest backup is. Yesterday's failure was a Supabase pooler timeout (`auth_query secret check timed out`); the secrets are set.
+- **Not in Drive**: the database backup lives as a GitHub artifact only; the nightly Drive archive (laptop_backup.py) holds keys, private files and memory, not the database.
+
 ## 2026-12-09 reader judge: the Wellington Wellingtonia's photographs are cleared, but it still has no spot
 
 - **What changed**: the Wellington tree group's lead replied (feedback 2335). They took the photographs of the Wellingtonia (tip 2312) themselves, so the photo doubt is settled and recorded on the lead as `photo_permission`. It still cannot go live. Its only exact spot is a what3words link, and what3words refuses this machine (403; Overpass has banned the runner too). "The field between Foxdown Hill and Rockwell Green" covers about a kilometre of farmland, too wide for an honest pin. The hold is now `no_location`.

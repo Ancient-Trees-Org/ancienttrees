@@ -43,8 +43,12 @@ jobs:
           # The newest backup KEPT, not the newest green run: a day with
           # nothing due ends green too, and measuring from it would never
           # make a second backup (found 2026-11-04).
-          LAST=$(gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
-                 --jq '[.artifacts[] | select(.name | startswith("ancienttrees-backup-")) | select(.expired | not)] | sort_by(.created_at) | last | .created_at // empty')
+          # Every page: the repository keeps hundreds of artifacts (deploys,
+          # photos), and reading only the newest 100 missed every backup, so
+          # each day made a full 1.9 GB one (found 2026-12-09).
+          LAST=$(gh api --paginate "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
+                 --jq '.artifacts[] | select(.name | startswith("ancienttrees-backup-")) | select(.expired | not) | .created_at' \
+                 | sort | tail -n 1)
           if [ -z "$LAST" ]; then
             echo "no earlier good backup"; echo "run=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
@@ -65,8 +69,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ARTS=$(gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
-                 --jq '[.artifacts[] | select(.name | startswith("ancienttrees-backup-")) | select(.expired | not)]')
+          ARTS=$(gh api --paginate "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
+                 --jq '.artifacts[] | select(.name | startswith("ancienttrees-backup-")) | select(.expired | not) | {name, created_at}' \
+                 | jq -s '.')
           FULL=$(echo "$ARTS" | jq -r '[.[] | select(.name | test("^ancienttrees-backup-[0-9]{4}-[0-9]{2}-[0-9]{2}$"))] | sort_by(.created_at) | last | .created_at // empty')
           LAST=$(echo "$ARTS" | jq -r 'sort_by(.created_at) | last | .created_at // empty')
           FULL_AGE=999

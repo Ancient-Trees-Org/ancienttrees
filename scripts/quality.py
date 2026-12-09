@@ -485,6 +485,15 @@ def security_cell(now):
 BACKUP_NOT_SET = "SUPABASE_DB_URL or BACKUP_PASSPHRASE is not set"
 
 
+def backup_secrets_missing(log):
+    """True only when the run raised the error, never when the log merely
+    prints the workflow's own script, which holds the same words in its echo
+    line on every failure (found 2026-12-09: a pooler timeout read as the
+    setup missing)."""
+    return any("##[error]" in line and BACKUP_NOT_SET in line and "echo" not in line
+               for line in (log or "").splitlines())
+
+
 def backup_cell(now):
     """db-backup.yml, the weekly encrypted database backup (Hidde,
     2026-11-04). Not per platform: its own item in the line. A run that was
@@ -511,7 +520,7 @@ def backup_cell(now):
                                  capture_output=True, text=True, timeout=90, cwd=ROOT).stdout
         except Exception:
             log = ""
-        if BACKUP_NOT_SET in log:
+        if backup_secrets_missing(log):
             return "red", "Hidde's one-time setup in BACKUP_RESTORE.md"
         failed = "last backup run failed"
     else:
@@ -536,7 +545,7 @@ def backup_cell(now):
     if days >= 8:
         return "orange", "last backup %.0f days ago" % days + ("; " + failed if failed else "")
     if failed:
-        return "orange", failed
+        return "orange", failed + "; newest backup %.0f days old" % days
     return "green", ""
 
 
