@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 night run, fourth attempt: nothing to ship
+
+Same state as the third attempt: no claims, 0 READY leads, reader_words 0 waiting, own research paused. health.py: iOS red (appfit, for the Mac) and one web error on one page, under the bar. No trees, no commits besides this line.
+
 ## 2026-12-09 night run, third attempt: nothing to ship
 
 No claims standing, 0 READY leads, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes). The "awaiting a writer" shelf is stale or duplicate files (ids clashing with live trees, pins within 50 m of live trees); only taiwan and wexford hold one real tree each, not worth a write pass. Own research stays paused. Web error "null has no property 'here'" is one page, under the threshold. iOS red is the build 48 appfit item already left for the Mac; a newer ios.yml run is in progress.
