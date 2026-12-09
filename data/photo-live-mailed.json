@@ -959,7 +959,17 @@
   },
   "p_4a3e8be0cafb822ba00b39d3": {
    "last": "2026-12-08",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00",
+     "tree_id": "per_003",
+     "tree_name": "Port Jackson Fig, The Cloisters",
+     "city": "Perth",
+     "city_slug": "perth",
+     "display_name": null,
+     "live": "2026-12-09"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ab926a56-7355-4115-aaeb-20715143d5c0",

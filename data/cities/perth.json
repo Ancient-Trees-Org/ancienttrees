@@ -155,17 +155,55 @@
       "curation_status": "ai_generated",
       "story": "In 1971 an office tower was built around this fig rather than over it. Mt Newman House went up on the site of The Cloisters on St Georges Terrace, and the architects designed the development to keep the tree where it was. The state heritage inventory files the result as a successful attempt to rehabilitate a mature existing tree and integrate it into a major city development, which is bureaucratic language for a decision most Australian cities were not making in 1971. It survived a later redevelopment of the site as well.\n\nIts age is a matter of record rather than of estimate, which is rare. A tenant of The Cloisters planted it as a small tree in 1887, and the heritage inventory and the building's own history agree on that, so the tree is 139 years old this year.\n\nIt has grown into the space it was spared. Eighteen metres tall, a trunk 3.9 metres round, a canopy spreading roughly 15 by 18 metres, condition assessed as very good. Port Jackson figs branch low and wide, so it fills the forecourt between the tower and The Cloisters' old brickwork and turns a piece of hard city frontage into shade.\n\nIt is a minute's walk off the main run of St Georges Terrace, free, and visible from the street at any hour, and it asks nothing of you but a look upwards.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+        "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00",
+        "note": "Photographed by a reader and sent through the app (2026-12-09); a viewing pass approved it on 2026-12-09: Our Port Jackson fig at The Cloisters: whole tree from below in daylight, the CLOISTERS sign and the old brick Gothic arches behind it, 13 m from our pin; first photograph this tree has. Species seen: small glossy oval fig leaves, smooth grey buttressed trunk, curtains of aerial roots hanging from the limbs. Fits the description: low wide branches over the forecourt between the office tower and The Cloisters' red brickwork, a glass canopy beside it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its low, wide branches filling the forecourt between the office tower and The Cloisters' old brickwork. It stands at 202 St Georges Terrace.",
       "official_register": {
         "name": "inHerit, Heritage Council of WA (Place 04380, Port Jackson Fig, Mt Newman House; City of Perth Heritage List, classified by the National Trust)",
         "url": "https://inherit.dplh.wa.gov.au/public/inventory/printsinglerecord/7a49751f-e3e0-4596-b144-e084c7219fa6"
       },
-      "height_m": 18
+      "height_m": 18,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters-33839a6b-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+          "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters-33839a6b-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+          "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "per_004",

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the Cloisters fig in Perth gets its first photographs
+
+- **What changed in the product:** per_003, the Port Jackson fig at The Cloisters in Perth, had no photograph. Now it has a reader's three, all from today. The lead is the whole tree with the CLOISTERS sign and the brick arches behind it, and the two views up the trunk are in its gallery. It stood 13 m from our confirmed pin, so the pin stays. The reader got the "on the page" mail through sightings_publish --send.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips or feedback. The 33 leads with `status: lead` in _sightings.json are on our own account (`mine`, or the Nara rows retired 2026-09-08), and the inbox doesn't count them as reader work.
+- The pin step in sightings_publish printed "could not read coordinates (HTTPError)". That did no harm here because the pin is confirmed, but if it keeps happening, photos on approximate pins won't move them.
+
 ## 2026-12-09 session: the release check walks the sign-in wall, and screen readers meet only the wall
 
 - **What changed in the product:** with the wall up, TalkBack (Android) and VoiceOver (iPhone) no longer reach the tabs and map behind it. Nothing visible changes. Found by the new walk: every walk until now launched with -no-wall, so nothing walked the first screen every new person meets.

@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:33839a6b-fb3e-433c-8569-aad9237e2d00",
+   "seen": "2026-12-09",
+   "kind": "photo of a tree we map",
+   "tree": "Port Jackson Fig, The Cloisters",
+   "city": "Perth",
+   "species": "Port Jackson Fig (Ficus rubiginosa)",
+   "photo": "out/sightings/33839a6b-fb3e-433c-8569-aad9237e2d00.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Port Jackson Fig (Ficus rubiginosa)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at all three: our Port Jackson fig at The Cloisters, the CLOISTERS sign and the old brick arches behind it, 13 m from our pin. The first photograph this tree has; the whole-tree view leads, the two views up the trunk sit in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
    "seen": "2026-12-08",
    "kind": "a tree we do not map",
