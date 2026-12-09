@@ -2,6 +2,31 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 import { renderableTrees, feedTreesOf, type CityEntry as CityEntryForFace } from "./trees";
+import { SUPABASE_URL, BASE_URL } from "./site-config";
+
+/** WHERE OUR OWN PHOTOGRAPHS ARE SERVED FROM (Hidde, 2026-12-09, "Ja, verhuis
+ * ze"). GitHub Pages allows a 1 GB site and the photographs alone were 2.35 GB
+ * of a 3.2 GB upload, so four of nine deploys stalled on 2026-12-08. They now
+ * live in the public Supabase bucket `photos`, which scripts/photo_bucket.py
+ * fills from site/public/photos in every deploy before the build, the way
+ * AllTrails and komoot keep theirs on a CDN apart from the site.
+ *
+ * The data keeps naming a photograph by its old address,
+ * https://ancienttrees.app/photos/<file>, which is its identity in every
+ * script (takedown, copyright claims, the manifest); only what a browser or a
+ * phone is handed goes through hosted(). False sends everything back to the
+ * site's own /photos/, as long as deploy.yml still ships the folder. */
+export const PHOTOS_FROM_BUCKET = true;
+export const PHOTO_BUCKET = `${SUPABASE_URL}/storage/v1/object/public/photos`;
+const OWN_PHOTOS = `${BASE_URL}/photos/`;
+
+/** The address a browser or phone loads one of our own photographs from. */
+export function hosted(u: string): string {
+  if (!PHOTOS_FROM_BUCKET || !u) return u;
+  if (u.startsWith("/photos/")) return `${PHOTO_BUCKET}/${u.slice("/photos/".length)}`;
+  if (u.startsWith(OWN_PHOTOS)) return `${PHOTO_BUCKET}/${u.slice(OWN_PHOTOS.length)}`;
+  return u;
+}
 
 // Ported from thumb_url()/img_srcset()/credit_required()/usable_photo(),
 // build_site.py:2441-2518. qa.py's image checks (full-resolution Wikimedia
@@ -105,7 +130,7 @@ function localCopy(url: string, width: number): string | null {
   const hit = vendored()[url];
   if (!hit) return null;
   const w = hit.widths.find((x) => width <= x);
-  return w ? `/photos/${hit.base}-${w}.jpg` : null;
+  return w ? hosted(`/photos/${hit.base}-${w}.jpg`) : null;
 }
 
 /** The url a CARD should load: the largest copy we host ourselves up to `max`,
@@ -126,7 +151,7 @@ export function cardUrl(url: string, max = 1000): string {
   const hit = vendored()[url];
   if (hit) {
     const w = hit.widths.filter((x) => x <= max).sort((a, b) => b - a)[0];
-    if (w) return `/photos/${hit.base}-${w}.jpg`;
+    if (w) return hosted(`/photos/${hit.base}-${w}.jpg`);
   }
   return thumbUrl(url, 500);
 }
@@ -168,7 +193,7 @@ export function thumbUrl(url: string, width: number): string {
   } catch {
     // fall through to returning the original url
   }
-  return url;
+  return hosted(url);
 }
 
 /** Image urls for METADATA only: og:image and schema.org `image`. Never for an
@@ -301,11 +326,15 @@ export function heroFrame(p: unknown): number {
  * label lets the browser pick the right file on its own. */
 function fileWidth(resolved: string, original: string, requested: number, intrinsic: number): number {
   let w = requested;
-  const local = resolved !== original && resolved.match(/^\/photos\/.+-(\d+)\.jpg$/);
+  // An original we host comes back through hosted(), so it is compared in
+  // that form (2026-12-09, the photographs moved to the bucket).
+  const isOriginal = resolved === original || resolved === hosted(original);
+  const own = resolved.startsWith("/photos/") || resolved.startsWith(PHOTO_BUCKET + "/");
+  const local = !isOriginal && own && resolved.match(/-(\d+)\.jpg$/);
   const wiki = resolved.match(/\/wikipedia\/commons\/thumb\/.+\/(\d+)px-[^/]+$/);
   if (local) w = Number(local[1]);
   else if (wiki) w = Number(wiki[1]);
-  else if (resolved === original && intrinsic > 0) w = intrinsic;
+  else if (isOriginal && intrinsic > 0) w = intrinsic;
   return intrinsic > 0 ? Math.min(w, intrinsic) : w;
 }
 

@@ -64,7 +64,7 @@
     "mail-consent.sql": {"phrase": "Our weekly tree mail and product updates"}
   },
   "services": {
-    "Supabase": "accounts and everything stored with them",
+    "Supabase": "accounts and everything stored with them; since 2026-12-09 also the public bucket photos, which every visitor loads the photographs from (scripts/photo_bucket.py)",
     "PostHog": "app use and app crash reports (Kit/CrashReporter.swift, account/CrashReporter.kt, since 2026-11-16); free plan, events kept one year (Hidde, 2026-11-10); a paid plan changes the retention and the privacy page with it",
     "Google": "Analytics after consent, sign-in with Google, the mail inbox; the on-device translation model on Android (ML Kit, 2026-12-04), which may send Google anonymous performance figures, never the text",
     "Apple": "sign-in with Apple, MetricKit crash reports",

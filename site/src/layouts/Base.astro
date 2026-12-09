@@ -120,6 +120,11 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{/* The photographs load from the Supabase bucket since 2026-12-09
+    (images.ts hosted()); opening that connection early saves the first
+    picture a round trip. No crossorigin: an <img> uses the other
+    connection pool, and a preconnect for the wrong one is wasted. */}
+<link rel="preconnect" href="https://caimvxiyrtifilimlkqw.supabase.co">
 <meta name="google-site-verification" content="uVA_hyHOJQWM3wH90g2QwP5qw2pk1WlPrtZ-lZKq2Hc">
 <title>{title}</title>
 <meta name="description" content={description}>

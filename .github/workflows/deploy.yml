@@ -120,6 +120,19 @@ jobs:
           python3 scripts/vendor_photos.py --manifest
           python3 scripts/vendor_photos.py --small
 
+      # THE PHOTOGRAPHS LIVE IN SUPABASE (Hidde, 2026-12-09, "Ja, verhuis ze").
+      # GitHub Pages allows a 1 GB site and they were 2.35 GB of a 3.2 GB
+      # upload. The pages name the public bucket `photos` (images.ts
+      # hosted()); this fills it from the folder, copies included, BEFORE the
+      # build, and a failed upload stops the deploy so no page ever points at
+      # a file that is not there. The folder stays the one source.
+      - name: The photographs to the bucket
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        # Only main deletes: a branch built from an older main would otherwise
+        # take a reader's newest photograph out from under the live site.
+        run: python3 scripts/photo_bucket.py --sync ${{ github.ref == 'refs/heads/main' && '--delete' || '' }}
+
       - name: Preflight the data
         run: python3 scripts/preflight.py
 

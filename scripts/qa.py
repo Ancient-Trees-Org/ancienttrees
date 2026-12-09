@@ -3300,7 +3300,10 @@ def check_the_app_never_loads_our_original():
             width = ph.get("width") or 0
             for field, copy in (("thumb", 800), ("hero", 1200)):
                 u = ph.get(field) or ""
-                if "ancienttrees.app/photos/" not in u or _re.search(r"-\d{3,4}\.jpg$", u):
+                # Ours on either host: the site's /photos/ until 2026-12-09,
+                # the Supabase bucket since (images.ts hosted()).
+                ours = "ancienttrees.app/photos/" in u or "/storage/v1/object/public/photos/" in u
+                if not ours or _re.search(r"-\d{3,4}\.jpg$", u):
                     continue
                 if width > copy * 1.15:
                     bad.append("%s %s: %s (%d px)" % (t.get("id"), field, u.rsplit("/", 1)[-1], width))
@@ -3730,6 +3733,48 @@ def check_tree_count_claims(pages):
 
 
 
+def check_photos_load_from_the_bucket():
+    """No page or feed loads one of our photographs from the site itself.
+
+    Hidde, 2026-12-09, "Ja, verhuis ze": the photographs moved to the public
+    Supabase bucket `photos` (images.ts `hosted()`, scripts/photo_bucket.py),
+    because GitHub Pages allows a 1 GB site and they were 2.35 GB of it, and
+    the build output no longer carries them. A page that still names
+    ancienttrees.app/photos/ or /photos/ shows a broken picture once the folder
+    is gone, so any address of that shape in the built HTML, feeds, sitemaps
+    or scripts fails here, before the upload. Reads the switch in images.ts:
+    with PHOTOS_FROM_BUCKET false the site serves its own folder again.
+    """
+    src = (ROOT / "site" / "src" / "lib" / "images.ts").read_text(encoding="utf-8")
+    if "export const PHOTOS_FROM_BUCKET = true" not in src:
+        return []
+    if not DIST.exists():
+        return []
+    needles = [b"ancienttrees.app/photos/", b'"/photos/', b"'/photos/", b" /photos/",
+               b"(/photos/", b",/photos/", b"=/photos/"]
+    hits = {}
+    for path in DIST.rglob("*"):
+        if path.suffix.lower() not in (".html", ".json", ".xml", ".js", ".css", ".txt", ".webmanifest"):
+            continue
+        rel = path.relative_to(DIST).as_posix()
+        if rel.startswith("photos/"):
+            continue
+        try:
+            blob = path.read_bytes()
+        except OSError:
+            continue
+        for n in needles:
+            i = blob.find(n)
+            if i >= 0:
+                hits.setdefault(rel, blob[max(0, i - 40):i + 80].decode("utf-8", "replace"))
+                break
+    if not hits:
+        return []
+    some = "; ".join("%s: ...%s..." % (k, v.replace("\n", " ")) for k, v in sorted(hits.items())[:4])
+    return ["%d built file(s) still load a photograph from the site's own /photos/, which the deploy "
+            "no longer carries (images.ts hosted() gives the bucket address): %s" % (len(hits), some)]
+
+
 def check_vendored_photos_are_served():
     """Every photograph we host must actually be pointed at, and exist.
 
@@ -3758,7 +3803,9 @@ def check_vendored_photos_are_served():
     if not man_path.exists():
         return []
     man = json.loads(man_path.read_text(encoding="utf-8")).get("photos", {})
-    photos_dir = DIST / "photos"
+    # The folder photo_bucket.py copies into the Supabase bucket before the
+    # build (2026-12-09): the build output may no longer carry the photographs.
+    photos_dir = ROOT / "site" / "public" / "photos"
     on_disk = {f.name for f in photos_dir.glob("*.jpg")} if photos_dir.exists() else set()
 
     pointed_at = set()
@@ -6271,6 +6318,7 @@ def main():
     failures += check_every_feed_is_in_the_version()
     failures += check_park_key_is_one_function()
     failures += check_vendored_photos_are_served()
+    failures += check_photos_load_from_the_bucket()
 
     if failures:
         print(f"QA FAILED: {len(failures)} problem(s) in {len(pages)} pages")

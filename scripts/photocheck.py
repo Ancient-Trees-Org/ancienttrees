@@ -125,6 +125,32 @@ SCROLL = """async () => {
 }"""
 
 
+_SIZES = {}
+
+
+def weigh(found):
+    """Fill in the bytes a browser could not see.
+
+    A photograph from another host (the Supabase bucket since 2026-12-09)
+    reports encodedBodySize 0 unless that host sends Timing-Allow-Origin, so
+    the weight checks below would pass every file in silence. Ask the host
+    once per file instead."""
+    import urllib.request
+    for m in found:
+        if m.get("broken") or m.get("bytes") or not str(m.get("src", "")).startswith("http"):
+            continue
+        src = m["src"]
+        if src not in _SIZES:
+            try:
+                req = urllib.request.Request(src, method="HEAD", headers={"User-Agent": "photocheck"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    _SIZES[src] = int(r.headers.get("Content-Length") or 0)
+            except Exception:
+                _SIZES[src] = 0
+        m["bytes"] = _SIZES[src]
+    return found
+
+
 def judge(m):
     if m.get("broken"):
         return "BROKEN", "did not load"
@@ -161,7 +187,7 @@ def measure(browser, base, path, screen):
         if path == "/":
             links = page.eval_on_selector_all(
                 "#nfv a.nfv-tree", "els => els.map(e => e.getAttribute('href'))")
-        return page.evaluate(MEASURE, [dpr, None]), links
+        return weigh(page.evaluate(MEASURE, [dpr, None])), links
     finally:
         ctx.close()
 
@@ -178,7 +204,7 @@ def measure_map_card(browser, base, screen):
         page.wait_for_selector(".map-pop img", timeout=10000)
         page.wait_for_function(
             "() => [...document.querySelectorAll('.map-pop img')].every(i => i.complete)", timeout=20000)
-        return page.evaluate(MEASURE, [dpr, ".map-pop"])
+        return weigh(page.evaluate(MEASURE, [dpr, ".map-pop"]))
     finally:
         ctx.close()
 

@@ -31,6 +31,7 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { submitLink } from "../lib/tree-copy";
 import { SPONSOR_URL } from "../lib/site-config";
+import { hosted } from "../lib/images";
 
 const canonical = `${BASE_URL}/about`;
 const GUARDIAN_URL = "https://www.theguardian.com/environment/2026/nov/15/ancient-tree-worth-a-detour-digital-app-";
@@ -57,7 +58,7 @@ const graph = [
       Benchmarked against Polarsteps' full-bleed hero, which crops a portrait
       tree to a strip on desktop and loses the crown. */}
   <figure class="about-photo">
-    <img src="/photos/about/hidde-cedar-1200.jpg" srcset="/photos/about/hidde-cedar-600.jpg 600w, /photos/about/hidde-cedar-1200.jpg 1200w" sizes="(max-width: 760px) 100vw, 540px" width="1200" height="1600" alt="Hidde beside a tall Japanese cedar in Kyushu">
+    <img src={hosted("/photos/about/hidde-cedar-1200.jpg")} srcset={`${hosted("/photos/about/hidde-cedar-600.jpg")} 600w, ${hosted("/photos/about/hidde-cedar-1200.jpg")} 1200w`} sizes="(max-width: 760px) 100vw, 540px" width="1200" height="1600" alt="Hidde beside a tall Japanese cedar in Kyushu">
     <figcaption>Me under a <a href="/taketa/cedars-of-noike-shrine">Japanese cedar in Kyushu</a></figcaption>
     {/* PRESS (Hidde, 2026-11-16, after the Guardian piece): the outlets'
         own logos, clickable to the article, after Polarsteps' "featured in"

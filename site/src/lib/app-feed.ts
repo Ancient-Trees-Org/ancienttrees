@@ -25,7 +25,7 @@ import { colourMonths, isSeasonal, seasonOfShot, type Season } from "./seasons";
 import { miniPin } from "./map";
 import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
-import { usablePhoto, usablePhotos, thumbUrl, cardUrl, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
+import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
 import { savesOf } from "./saves";
 import { readerSeen } from "./reader-edits";
 import { BASE_URL } from "./schema";
@@ -256,7 +256,9 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
 function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[]): FeedPhoto | null {
   return p?.url
     ? {
-      url: p.url,
+      // Where a phone loads it: the photo viewer zooms into this file
+      // (PhotoViewer.swift, its `original`), so ours points at the bucket too.
+      url: hosted(p.url),
       license: p.license ?? null,
       attribution: p.attribution ?? "",
       // So a client can lay out a list before the first byte of image
