@@ -18156,6 +18156,39 @@
    "belongs_to": "lax_018",
    "why": "a reader's photograph of our Chinese Garden Live Oak (lax_018): a low, open, propped coast live oak far wider than tall, the Chinese Garden's moon gate behind it in the second photo, GPS fix 83 m north of our approximate pin in the garden's northern part, where the Huntington's sources put the ancient oak. Goes on that tree, not a new page.",
    "seen": "2026-12-08"
+  },
+  {
+   "sighting_id": "e59f648f-aa51-4870-8f08-121c527272ef",
+   "user_id": "p_5d8fdbae1f544e32ea9d799f",
+   "mine": false,
+   "name": "A Magnolia Grandiflora in Bardolino",
+   "unsure_among": null,
+   "species": "Southern Magnolia",
+   "age": "150",
+   "girth_cm": 1400,
+   "girth_hugs": null,
+   "note": "Pretty cool",
+   "latitude": 45.5491666666667,
+   "longitude": 10.7177883333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5d8fdbae1f544e32ea9d799f/E59F648F-AA51-4870-8F08-121C527272EF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-09: the whole magnolia from its flared foot to the crown, three grey stems from one base, wire light-globes hung in the evergreen crown, a Christmas market and a yellow villa with the Italian and EU flags behind, daylight, colour. Live as bardolino/bdl_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-09",
+   "judged": "2026-12-09",
+   "published_as": "bardolino/bdl_001"
   }
  ]
 }

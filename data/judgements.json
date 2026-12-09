@@ -40,6 +40,34 @@
    "agreed": null
   },
   {
+   "id": "lead:e59f648f-aa51-4870-8f08-121c527272ef",
+   "seen": "2026-12-09",
+   "kind": "a tree we do not map",
+   "tree": "A Magnolia Grandiflora in Bardolino",
+   "city": null,
+   "species": "Southern Magnolia",
+   "photo": "p_5d8fdbae1f544e32ea9d799f/E59F648F-AA51-4870-8F08-121C527272EF.jpg",
+   "reader_note": "Pretty cool",
+   "reader_girth_cm": 1400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Magnolia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a giant multi-stemmed southern magnolia in a public lakeside space in Bardolino, Christmas lights in the crown, GPS from the photo. Special in its setting; live as bardolino/bdl_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
    "seen": "2026-12-08",
    "kind": "a tree we do not map",

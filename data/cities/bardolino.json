@@ -1,0 +1,75 @@
+{
+  "city": "Bardolino",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Bardolino is a wine town on the eastern shore of Lake Garda, in the province of Verona, its old centre running down to a lakeside promenade. Near the lake in the north of the town grows a southern magnolia that has risen on three grey stems far above the villa behind it, its crown hung with globes of light in December over the Christmas market. A reader sent us its photograph.",
+  "meta_description": "A giant southern magnolia in Bardolino on Lake Garda, sent by a reader: three grey stems, a crown hung with lights at Christmas, and where to find it.",
+  "hero_tree_id": "bdl_001",
+  "oldest_tree_id": "bdl_001",
+  "trees": [
+    {
+      "id": "bdl_001",
+      "name": "The Magnolia of Bardolino's Lakeside Park",
+      "species": "Southern Magnolia (Magnolia grandiflora)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Lakeside park in the north of the town centre, Bardolino, Verona",
+        "latitude": 45.5491666666667,
+        "longitude": 10.7177883333333,
+        "neighbourhood": "Bardolino"
+      },
+      "story": "\"Pretty cool,\" wrote the reader who sent us this tree from Bardolino on the eastern shore of Lake Garda, and the photograph shows why two words were enough.\n\nIt is a southern magnolia, Magnolia grandiflora, the evergreen of the American South that Italian villa gardens have planted since the eighteenth century for its glossy leaves and its white summer flowers the size of a plate. Most stay a neat dome. This one has grown into a giant. From a broad, flared foot three grey stems climb side by side, then branch and branch again into a tall, open crown far above the roofs of the yellow villa behind it.\n\nThe reader photographed it in December, when the town hangs wire globes of light all through its branches and the Christmas market sets out its long tables and wooden stalls in its shade. The reader puts it at about 150 years old. That figure is theirs; we have not seen a record of its planting, and if you know who planted it or when, tell us here.\n\nCome in summer for the flowers, or in December, when its lights come on over the market, and stand at its foot to see the three stems rise from one root.",
+      "how_to_recognise": "A very tall magnolia with glossy evergreen leaves, three smooth grey stems rising together from one flared foot on a bed of bark, in front of a yellow villa flying the Italian and EU flags.",
+      "access": "Free. In a public space in the town where the Christmas market stands; the reader walked up to its foot.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "e59f648f-aa51-4870-8f08-121c527272ef",
+        "date": "2026-12-09"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e59f648f-aa51-4870-8f08-121c527272ef",
+        "moved_m": 0,
+        "date": "2026-12-09",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-09 reader judge: sent by a reader through the app (sighting e59f648f-aa51-4870-8f08-121c527272ef), GPS from the photograph. Photograph viewed: the whole magnolia from its flared foot to the crown, three grey stems from one base, wire light-globes hung in the evergreen crown, a Christmas market and a yellow villa with the Italian and EU flags behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A Magnolia Grandiflora in Bardolino', species 'Southern Magnolia', age '150', girth 1400 cm (not used: probably taken round the whole flared base of the three stems, and no source to check it against). The yellow villa with flags and the public park by the lake fit Villa Carrara Bottagisio, the municipality's lakeside villa whose park is open to the public and hosts town events (gardatourism.it, culturaveneto.it), but no source names this magnolia, so the page does not name the villa. No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bdl_001-magnolia-of-bardolino-s-lakeside-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5d8fdbae1f544e32ea9d799f",
+        "sighting_id": "e59f648f-aa51-4870-8f08-121c527272ef",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-09); viewed and approved on 2026-12-09: the whole magnolia from its flared foot to the crown, three grey stems from one base, wire light-globes hung in the evergreen crown, a Christmas market and a yellow villa with the Italian and EU flags behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A giant southern magnolia in Bardolino on Lake Garda, sent by a reader: three grey stems, a crown hung with lights at Christmas, and where to find it.",
+  "question_answer": "The Magnolia of Bardolino's Lakeside Park grows in a public space near the lake in the north of Bardolino's town centre, on the eastern shore of Lake Garda. It is free to see.",
+  "question_context": "A reader sent us this tree from Bardolino, the wine town on the eastern shore of Lake Garda, with two words: pretty cool. It is a southern magnolia, Magnolia grandiflora, the evergreen of the American South that Italian villa gardens have planted since the eighteenth century for its glossy leaves and its huge white summer flowers. Most stay a neat dome. This one has grown into a giant: from a broad, flared foot three grey stems climb side by side, then branch into a tall, open crown far above the roofs of the yellow villa behind it. The reader photographed it in December, when the town hangs wire globes of light through its branches and the Christmas market sets out its tables and stalls in its shade. The reader puts it at about 150 years old; that figure is theirs, and we have not seen a record of its planting. Summer brings the flowers; December brings the lights.",
+  "faq": [
+    {
+      "q": "Where is the big magnolia in Bardolino?",
+      "a": "In a public space near the lake in the north of Bardolino's town centre, in front of a yellow villa, on the eastern shore of Lake Garda."
+    },
+    {
+      "q": "Can I visit The Magnolia of Bardolino's Lakeside Park?",
+      "a": "Yes. It stands in a public space where the town holds its Christmas market, and you can walk up to its foot."
+    },
+    {
+      "q": "When is the Bardolino magnolia at its best?",
+      "a": "In early summer, when a southern magnolia opens its big white flowers, or in December, when the town hangs globes of light in its crown."
+    }
+  ]
+}

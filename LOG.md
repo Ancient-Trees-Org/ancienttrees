@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the Bardolino magnolia is live
+
+- **What changed in the product:** bardolino/bdl_001, "The Magnolia of Bardolino's Lakeside Park", a giant three-stemmed southern magnolia on Lake Garda's eastern shore, hung with globes of light over the Christmas market (app sighting e59f648f). The reader's photo leads, and its GPS gives a confirmed pin. The reader's age (about 150 years) is stated as theirs. Their 14 m girth is kept only in verify_notes: it was probably taken round the whole flared base. Bardolino is a new one-tree place, so it has no place page (PLACE_PAGE_MIN_TREES); its intro, question fields and three FAQ are written for when it grows. City names were resolved with city_names.py.
+- The villa behind it looks like Villa Carrara Bottagisio, whose park is the town's public park, but no source names the magnolia, so the page names no villa.
+- Nothing else waited: no copyright notices, queue photos, reports, note checks, readers' edits, feedback or tips. There were no further photos and no season conflicts.
+
 ## 2026-12-09 session: the Wellingtonia of Wellington, Somerset, is live; Flip answered
 
 - **What changed in the product:** wellington-somerset/wsm_001, the giant redwood beside its oak in the field between Foxdown Hill and Rockwell Green (tip-2312). Its reader took the four photographs (feedback 2335), and the pin is the what3words square from Transition Town Wellington's Tree Tales (confirmed, `pin_source` published coordinate). The whole-tree frame leads, and the wider view with the oak and the town plus two trunk views are in the gallery. Access says honestly that no public footpath is confirmed. It is a one-tree place, so it has no place page.
