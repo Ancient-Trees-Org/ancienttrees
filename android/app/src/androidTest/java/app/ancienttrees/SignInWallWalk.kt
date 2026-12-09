@@ -75,19 +75,26 @@ class SignInWallWalk {
         assertTrue("the check-your-email step left the wall", exists("signin-wall"))
     }
 
-    // Hidde, build 13 (2026-12-09): after Continue with email he could still pick Google
-    // but not get back to Apple. Apple stays in reach, and Back closes the field.
-    @Test fun withTheEmailFieldOpenEveryOtherWayInStaysInReach() {
+    // Hidde, build 13 (2026-12-09): after Continue with email there was no way back to
+    // Apple. Email is a step of its own (AllTrails): only the field, and a back arrow
+    // that brings the three choices again; Android's back does the same.
+    @Test fun theEmailStepStandsAloneAndGoesBack() {
         launch()
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
         rule.onNodeWithTag("signin-email").performClick()
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
-        assertTrue("Google went when email opened", exists("signin-google"))
-        assertTrue("Apple went when email opened", exists("signin-apple"))
+        assertFalse("Google stayed beside the email step", exists("signin-google"))
+        assertFalse("Apple stayed beside the email step", exists("signin-apple"))
+        rule.onNodeWithTag("signin-email-back").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-apple"), slow)
+        assertTrue("the back arrow did not bring Google back", exists("signin-google"))
+        assertFalse("the back arrow left the email field", exists("signin-email-field"))
+
+        rule.onNodeWithTag("signin-email").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
         scenario?.onActivity { it.onBackPressedDispatcher.onBackPressed() }
-        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
-        assertFalse("Back left the email field open", exists("signin-email-field"))
-        assertTrue("Back left the wall", exists("signin-wall"))
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-apple"), slow)
+        assertTrue("Android's back left the wall", exists("signin-wall"))
     }
 
     @Test fun signedInNeverSeesTheWall() {

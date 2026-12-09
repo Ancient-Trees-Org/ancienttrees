@@ -222,13 +222,6 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
     var emailOpen by remember { mutableStateOf(toFix != null) }
     var address by remember { mutableStateOf(toFix ?: "") }
     LaunchedEffect(toFix) { if (toFix != null) account.addressToFix = null }
-    // BACK CLOSES THE EMAIL FIELD, NOT THE SCREEN (Hidde, build 13, 2026-12-09: "wanneer
-    // je bij inloggen op met email klikt kan je nog wel google kiezen maar niet meer terug
-    // om apple te kiezen"). Apple stands under email on Android and goes while the field
-    // is open; in the wall there is no sheet to close and open again. Android's back
-    // steps back one step (CONVENTIONS.md "One app on iPhone and Android": the system's
-    // reflexes take Android's form), so the three pills come back.
-    androidx.activity.compose.BackHandler(enabled = emailOpen) { emailOpen = false }
     // The address a "Did you mean ...?" was held for on a Send (EmailSuggest.kt):
     // the first Send with a suggestion holds once, the second goes out as typed.
     var heldFor by remember { mutableStateOf<String?>(null) }
@@ -268,7 +261,7 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
             // the full-colour G, developers.google.com/identity/branding-guidelines)
             // then email, and Apple LAST, as Android apps that offer it place it (Airbnb);
             // it stays for accounts made with Apple on an iPhone, often behind Apple's
-            // hidden address. Once email is chosen, Apple stays under the field. The iPhone
+            // hidden address. Once email is chosen, the pills under it go. The iPhone
             // keeps Apple first.
             // ONCE EMAIL IS CHOSEN, EMAIL ALONE (SignIn.swift; Hidde, 2026-12-09, AllTrails):
             // Google and Apple step aside, a back arrow and the system back bring them back.
@@ -379,11 +372,10 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
                     }
                 }
             }
-            // Apple stays under the open email field: on the iPhone every other way in
-            // stays in view while you type (Apple's and Google's buttons stand above the
-            // field there), so on Android too (2026-12-09, Hidde could not get back to Apple).
-            SignInPill(stringResource(R.string.signin_apple), loud = false, enabled = !working, tag = "signin-apple",
-                mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { Measure.signInAsk?.put("method", "apple"); account.openApple(context) }
+            if (!emailOpen) {
+                SignInPill(stringResource(R.string.signin_apple), loud = false, enabled = !working, tag = "signin-apple",
+                    mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { Measure.signInAsk?.put("method", "apple"); account.openApple(context) }
+            }
         }
         account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }
         // THE LEGAL LINE STAYS ABOVE THE KEYBOARD (review 2026-11-11: the email
