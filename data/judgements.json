@@ -395,7 +395,7 @@
    "register": null,
    "measure": null,
    "verdict": "hold",
-   "reason": "doubt_photo: the four photographs are the same pictures as Transition Town Wellington's Tree Tales page the reader linked, so we cannot tell who took them; no readable pin without them; standard mail asks",
+   "reason": "no_location: photo doubt settled by the reader's yes (feedback 2335); the only exact spot is a what3words link we cannot read, and the named field spans about a kilometre",
    "hidde": null,
    "agreed": null
   },

@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the Wellington Wellingtonia's photographs are cleared, but it still has no spot
+
+- **What changed**: the Wellington tree group's lead replied (feedback 2335). They took the photographs of the Wellingtonia (tip 2312) themselves, so the photo doubt is settled and recorded on the lead as `photo_permission`. It still cannot go live. Its only exact spot is a what3words link, and what3words refuses this machine (403; Overpass has banned the runner too). "The field between Foxdown Hill and Rockwell Green" covers about a kilometre of farmland, too wide for an honest pin. The hold is now `no_location`.
+- **The other four Wellington tips** (2316, 2317, 2319, 2320) stay `doubt_photo`. The reply says "many" of the group's photos are theirs and that the website's photos were sent with their owners' permission. That is permission for the group's site, not ours, and it does not say whose these four are.
+- **For Hidde**: a reply that asks for the Wellingtonia's spot and for whose the other four photos are, in drafts/reply-reader-2335-2026-12-09.md (needs_hidde). If you count the group's permission as enough for us, say so, and the four can go live once we have their spots. Rows 2336 to 2338 were "See previous email", closed `handled`.
+- A new note on the Oak at the Gate of the Dead (chr_001, Chirk) comes from the person who named it. It recalls the naming and the tree's 2014 European Tree of the Year entry, both already on the page. Marked read, nothing to hide.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks or reader edits, and nothing is late. qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-09 reader judge: a Play beta review filed, nothing else waiting
 
 An Android beta tester left a review in Play (feedback 2334). It praises the app and the map, notes that more trees are needed, and asks for a "tree trail" view that shows one group or trail of trees on its own. The wish is filed under "Ideas from readers" in PRODUCT_TODO.md, and the row is closed `handled`. Replies in Play are typed by Hidde, so the run sent nothing.
