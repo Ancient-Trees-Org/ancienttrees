@@ -581,7 +581,7 @@
    "what": "A tapped pin's card and its tree page are one sheet on the map: the page follows the finger up out of the card and goes back down into it by its back arrow or a pull down, no pushed page",
    "since": "2026-12-09",
    "web": "the phone website keeps Airbnb's tap on the floating card (row above)",
-   "ios": "TreeRise.swift with BottomSheet.swift and MapTab.swift: the page waits laid out under the card, rides the finger, its own back, share and report ride with it; other ways to a tree still push",
+   "ios": "TreeRise.swift with BottomSheet.swift and MapTab.swift: the page waits laid out under the card, rides the finger, its own back, share and report ride with it (a tree you added: back and Edit tree, since the evening of 2026-12-09); the fall eases out and the tab bar returns as it starts; other ways to a tree still push",
    "android": "the card's swipe up still opens the pushed tree page",
    "status": "open",
    "owed": "android: the same one sheet, the page growing out of the card and back into it"
