@@ -172,12 +172,6 @@ jobs:
         working-directory: site
         run: npx astro build
 
-      # GitHub Pages allows a 1 GB site and a 10 minute deploy; at 3.2 GB
-      # (2026-12-08) deploys began to stall. The table says what grew; the
-      # ceiling stops a sudden jump before the upload (scripts/dist_size.py).
-      - name: What the site weighs
-        run: python3 scripts/dist_size.py --dist site/dist --warn-mb 1000 --limit-mb 6000
-
       - name: QA the built site
         run: python3 scripts/qa.py
 
@@ -214,6 +208,26 @@ jobs:
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python3 scripts/pagecheck.py
+
+      # The photographs load from the Supabase bucket (step "The photographs
+      # to the bucket", images.ts hosted(), qa check_photos_load_from_the_
+      # bucket), so the upload no longer carries them: 2.35 GB of the 3.2 GB
+      # that stalled the deploys of 2026-12-08. Kept until here because
+      # nothing after the build reads them. With PHOTOS_FROM_BUCKET false in
+      # images.ts the folder ships again, as before.
+      - name: Leave the photographs out of the upload
+        run: |
+          if grep -q "export const PHOTOS_FROM_BUCKET = true" site/src/lib/images.ts; then
+            rm -rf site/dist/photos
+            echo "site/dist/photos left out: the pages load them from the bucket"
+          fi
+
+      # GitHub Pages allows a 1 GB site and a 10 minute deploy; at 3.2 GB
+      # (2026-12-08) deploys began to stall. The table says what grew; the
+      # ceiling, on the packed size the upload counts, stops it before the
+      # upload (scripts/dist_size.py). Lower it as the site shrinks.
+      - name: What the site weighs
+        run: python3 scripts/dist_size.py --dist site/dist --warn-mb 800 --limit-mb 1000
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
