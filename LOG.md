@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: AI search welcome, AI training refused
+
+- **Product**: robots.txt now refuses the AI training crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Meta, Bytespider, Cohere, the IETF training token) and keeps Google, Bing and AI search (ChatGPT search, Claude, Perplexity) open; Google Search and AI Overviews are untouched. Also our EU text and data mining reservation. DECISIONS.md and CONVENTIONS.md 2026-12-09.
+- **Not scraped**: GA shows no spike (down since the Guardian week); ~1,400 repository clones a day are our own 736 workflow runs.
+- **For Hidde**: paste supabase/ambassadors-anon-public-only.sql (strangers saw the account id and place of "not public" ambassadors; signed-in readers keep every row).
+- **Not done**: Cloudflare in front, only once a real scraper shows (reverses his 10-19 call, moves DNS and mail records).
+
 ## 2026-12-09 session: on the iPhone map a pin's card and its tree page are one sheet
 
 - **Product**: swiping a pin's card up now pulls the tree page out of the card over the live map (Google Maps' way); its own back arrow, or a pull from its top, takes it back down into the card. No pushed page from the map tab; lists, Discover, links and My trees still push. On Hidde's phone (Release build). Android owes it (data/map-parity.json); CONVENTIONS.md "Swiping a tapped pin's card up".

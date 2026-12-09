@@ -15,6 +15,7 @@
     "profiles-lockdown.sql": {"exempt": "stores nothing; it narrows who may read profiles and follows (your own row; a follow between two public profiles), so less is shown, never more"},
     "follow-activity.sql": {"exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"},
     "ambassadors.sql": {"phrase": "ambassador of a place"},
+    "ambassadors-anon-public-only.sql": {"exempt": "stores nothing; it narrows who may read ambassadors.sql's rows (a visitor without an account sees only public ambassadors), so less is shown, never more"},
     "avatars-policy.sql": {"phrase": "add a picture"},
     "contributor-reply.sql": {"phrase": "replies about what you sent us"},
     "delete-user.sql": {"phrase": "delete option"},
