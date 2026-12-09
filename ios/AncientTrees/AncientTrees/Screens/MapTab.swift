@@ -89,6 +89,8 @@ struct MapTab: View {
     /// The bottom of the search field and chip row over the map, in points.
     @State private var chromeBottom: CGFloat = 0
     @State private var pickingSpecies = false   // -species: launchSheet below
+    /// Where the search bar stands on screen, so the search opens on it.
+    @State private var searchBarY: CGFloat?
     @State private var searching = ProcessInfo.processInfo.arguments
         .contains { $0 == "-search" || $0.hasPrefix("-search=") }
     /// Where the map is looking. nil until it has been moved, so the first list
@@ -820,7 +822,8 @@ struct MapTab: View {
         // search placeholder both appearing, misaligned, on the search screen.
         .accessibilityHidden(searching)
         .fullScreenCover(isPresented: $searching) {
-            MapSearch(catalogue: catalogue, origin: origin) { take($0) }
+            MapSearch(catalogue: catalogue, origin: origin, onPick: { take($0) }, fromY: searchBarY)
+                .presentationBackground(.clear)
         }
         .onChange(of: navigator.searchOnMap) { _, new in
             guard let r = new else { return }
@@ -1573,11 +1576,12 @@ struct MapTab: View {
     private var searchField: some View { searchButton(id: "map-search-field") }
 
     private func searchButton(id: String) -> some View {
-        Button { searching = true } label: {
-            HStack(spacing: 8) {
+        Button { SearchBar.open { searching = true } } label: {
+            HStack(spacing: SearchBar.gap) {
                 Image(systemName: "magnifyingglass")
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(SearchBar.icon)
                     .foregroundStyle(Brand.ink)
+                    .frame(width: SearchBar.iconWidth)
                 // The whole sentence rather than one rotating noun (Hidde,
                 // 2026-08-22). A word that changes under your eyes is a nice
                 // trick on a field you are typing in and a distraction on a
@@ -1586,19 +1590,17 @@ struct MapTab: View {
                 // Maps and Apple Maps do; the cross at the end leaves it
                 // (Hidde, 2026-11-04: "the cross sounds good build it").
                 Text(focusPlace == nil ? Search.placeholder : placeTitle)
-                    .font(.system(size: 16, weight: .medium))
+                    .font(SearchBar.text)
                     .foregroundStyle(focusPlace == nil ? Brand.inkSoft : Brand.ink)
                     .lineLimit(1)
                 Spacer(minLength: 0)
                 if focusPlace != nil { Color.clear.frame(width: 28, height: 28) }
             }
-            .padding(.horizontal, 16).frame(height: 50)
-            .background(Brand.surface, in: .capsule)
-            .overlay { Capsule().strokeBorder(Brand.hairline, lineWidth: 1) }
-            .contentShape(.capsule)
+            .searchBarFace()
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier(id)
+        .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { searchBarY = $0 }
         .overlay(alignment: .trailing) {
             if focusPlace != nil {
                 Button(action: leavePlace) {
@@ -1616,9 +1618,8 @@ struct MapTab: View {
                 .accessibilityIdentifier("map-search-clear")
             }
         }
-        .shadow(color: .black.opacity(0.10), radius: 8, y: 2)
         .padding(.horizontal, 16)
-        .padding(.top, 6)
+        .padding(.top, SearchBar.top)
     }
 
     /// The cross in the field: the search goes and the map STAYS where you

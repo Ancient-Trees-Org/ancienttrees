@@ -857,7 +857,7 @@ struct TreeDetail: View {
                 .overlay {
                     // The photograph's own height, so the swap fills the same
                     // box (Hidde, 2026-10-14: it was a fixed 240 and left a band).
-                    MapInset(lat: tree.lat, lng: tree.lng, side: nil, height: heroHeight)
+                    MapInset(lat: tree.lat, lng: tree.lng, side: nil, height: heroHeight, waits: false)
                 }
                 .clipped()
                 // THE WHOLE PICTURE IS THE WAY TO THE REAL MAP (Hidde,
@@ -1025,7 +1025,7 @@ struct TreeDetail: View {
                         // tree and answers the same question. Airbnb does this
                         // exact thing with its photo and its map.
                         Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                            MapInset(lat: tree.lat, lng: tree.lng, side: 56).padding(10)
+                            MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10)
                         }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("tree-map-swap")
@@ -1047,7 +1047,7 @@ struct TreeDetail: View {
             // Add a photo control. No inset and no swap: the hero is the map.
             Color.clear
                 .frame(height: 300)
-                .overlay { MapInset(lat: tree.lat, lng: tree.lng, side: nil, height: 300) }
+                .overlay { MapInset(lat: tree.lat, lng: tree.lng, side: nil, height: 300, waits: false) }
                 .clipped()
                 .contentShape(.rect)
                 .onTapGesture { navigator.push = .treeMap(tree.id) }
@@ -1085,7 +1085,7 @@ struct TreeDetail: View {
                 .accessibilityLabel("No photograph")
             .overlay(alignment: .bottomTrailing) {
                 Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                    MapInset(lat: tree.lat, lng: tree.lng, side: 56).padding(10)
+                    MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10)
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("tree-map-swap")

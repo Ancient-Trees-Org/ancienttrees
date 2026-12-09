@@ -121,6 +121,7 @@ struct PinSelection: ViewModifier {
     /// The card's own open, which a swipe up on the card also does.
     var open: ((Tree) -> Void)? = nil
     @State private var before: SheetHeight?
+    @Environment(\.colorScheme) private var scheme
 
     func body(content: Content) -> some View {
         content
@@ -129,6 +130,8 @@ struct PinSelection: ViewModifier {
             .environment(\.sheetCardOpen, selected.flatMap { t in open.map { o in { o(t) } } })
             .environment(\.sheetCardID, open == nil ? nil : selected?.id)
             .onChange(of: selected) { old, new in
+                // The page this card opens, its maps drawn ahead (MapThumb.warm).
+                if let t = new, open != nil { MapThumb.warm(lat: t.lat, lng: t.lng, dark: scheme == .dark) }
                 if new != nil {
                     if old == nil { before = height }
                     // THE CARD STOP, not half (Hidde, 2026-10-20: "er is veel

@@ -993,11 +993,7 @@ enum PinRise {
     /// A push or pop with no slide of its own. SwiftUI's transaction does not
     /// reach UINavigationController's slide (the first try still slid in from
     /// the side, 2026-12-09), so UIKit's animations are off for that one step.
-    static func still(_ change: () -> Void) {
-        UIView.setAnimationsEnabled(false)
-        change()
-        DispatchQueue.main.async { UIView.setAnimationsEnabled(true) }
-    }
+    static func still(_ change: () -> Void) { withoutSlide(change) }
 
     static func capture(cardTop: CGFloat) {
         let window = UIApplication.shared.connectedScenes
@@ -1095,4 +1091,13 @@ private struct Backdrop: UIViewRepresentable {
         return box
     }
     func updateUIView(_ uiView: UIView, context: Context) {}
+}
+
+/// A push, pop or full-screen cover with no slide of its own: SwiftUI's
+/// transaction does not reach UIKit's slide, so UIKit's animations are off
+/// for that one step (PinRise, SearchBar).
+func withoutSlide(_ change: () -> Void) {
+    UIView.setAnimationsEnabled(false)
+    change()
+    DispatchQueue.main.async { UIView.setAnimationsEnabled(true) }
 }

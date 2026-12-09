@@ -24,6 +24,12 @@ struct MapSearch: View {
     /// Told what was typed when a result is picked, so the caller can bring
     /// the results back.
     var onQuery: ((String) -> Void)? = nil
+    /// Where the bar that was tapped stands, from the top of the screen, so
+    /// the field opens on top of it and, on Discover, rises from there.
+    var fromY: CGFloat? = nil
+    /// False on the first frame: the field sits on the tapped bar and the
+    /// white comes in behind it (SearchBar).
+    @State private var appeared = false
     @Environment(\.dismiss) private var dismiss
     @State private var query = ProcessInfo.processInfo.arguments
         .first { $0.hasPrefix("-search=") }.map { String($0.dropFirst(8)) } ?? ""
@@ -92,24 +98,31 @@ struct MapSearch: View {
     }
 
     var body: some View {
-        VStack(spacing: 0) {
-            field
-            if query.count >= 2 { lanes }
-            Divider()
-            ScrollView {
-                LazyVStack(alignment: .leading, spacing: 0) {
-                    if query.count < 2 { empty } else { results }
+        GeometryReader { g in
+            VStack(spacing: 0) {
+                field
+                    .offset(y: appeared ? 0 : lift(g))
+                Group {
+                    if query.count >= 2 { lanes }
+                    Divider()
+                    ScrollView {
+                        LazyVStack(alignment: .leading, spacing: 0) {
+                            if query.count < 2 { empty } else { results }
+                        }
+                        .padding(.bottom, 24)
+                    }
+                    .scrollDismissesKeyboard(.immediately)
                 }
-                .padding(.bottom, 24)
+                .opacity(appeared ? 1 : 0)
             }
-            .scrollDismissesKeyboard(.immediately)
+            .background(Brand.ground.ignoresSafeArea().opacity(appeared ? 1 : 0))
         }
-        .brandGround()
         .accessibilityIdentifier("map-search")
         // `-searchblur` (debug, with -search=) keeps the keyboard down so a
         // screenshot shows the whole result list; simctl cannot dismiss it.
         // Coming back to results keeps the keyboard down, so the list shows.
         .onAppear {
+            withAnimation(.easeOut(duration: 0.22)) { appeared = true }
             if let resume, query.isEmpty { query = resume; return }
             focused = !ProcessInfo.processInfo.arguments.contains("-searchblur")
         }
@@ -210,21 +223,40 @@ struct MapSearch: View {
 
     // MARK: - the field
 
+    /// How far the tapped bar stands below where the field rests.
+    private func lift(_ g: GeometryProxy) -> CGFloat {
+        guard let fromY else { return 0 }
+        return fromY - (g.frame(in: .global).minY + SearchBar.top)
+    }
+
+    /// Back, the other way: the white goes, the field returns to the bar it
+    /// came from, and the search is gone without a slide of its own.
+    private func close() {
+        focused = false
+        withAnimation(.easeIn(duration: 0.18)) {
+            appeared = false
+        } completion: {
+            withoutSlide { dismiss() }
+        }
+    }
+
+    /// The map's bar, typed into: the same capsule, font and place, with Back
+    /// where the magnifying glass was.
     private var field: some View {
-        HStack(spacing: 10) {
-            Button { dismiss() } label: {
+        HStack(spacing: SearchBar.gap) {
+            Button { close() } label: {
                 Image(systemName: "arrow.left")
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(SearchBar.icon)
                     .foregroundStyle(Brand.ink)
-                    .frame(width: 44, height: 44)
-                    .contentShape(.rect)
+                    .frame(width: SearchBar.iconWidth, height: SearchBar.height)
+                    .contentShape(Rectangle().inset(by: -12))
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Back to the map")
 
             TextField(Search.placeholder, text: $query)
                 .textFieldStyle(.plain)
-                .font(.system(size: 17, weight: .medium))
+                .font(SearchBar.text)
                 .autocorrectionDisabled()
                 .textInputAutocapitalization(.never)
                 .focused($focused)
@@ -234,18 +266,15 @@ struct MapSearch: View {
                 Button { query = "" } label: {
                     Image(systemName: "xmark.circle.fill")
                         .foregroundStyle(Brand.inkSoft)
-                        .frame(width: 44, height: 44)
-                        .contentShape(.rect)
+                        .frame(width: 28, height: SearchBar.height)
+                        .contentShape(Rectangle().inset(by: -8))
                 }
                 .buttonStyle(.plain)
+                .padding(.trailing, -6)
             }
         }
-        .padding(.horizontal, 6)
-        .frame(height: 54)
-        .background(Brand.surface, in: .capsule)
-        .overlay { Capsule().strokeBorder(Brand.hairline, lineWidth: 1) }
-        .shadow(color: .black.opacity(0.06), radius: 6, y: 2)
-        .padding(.horizontal, 16).padding(.top, 6).padding(.bottom, 10)
+        .searchBarFace()
+        .padding(.horizontal, 16).padding(.top, SearchBar.top).padding(.bottom, 10)
     }
 
     /// The chips under the field, which is the piece of Komoot's search that
@@ -533,7 +562,7 @@ struct MapSearch: View {
         }
         onQuery?(query)
         onPick(hit)
-        dismiss()
+        close()
     }
 
     private func entry(for hit: Hit) -> RecentSearches.Entry? {
@@ -855,4 +884,38 @@ struct MapSearch: View {
         let query: String, lane: Lane, lat: Double, lng: Double
     }
     @State private var cache = SearchCache()
+}
+
+/// THE ONE SEARCH BAR (Hidde, 2026-12-09: "de search op map en discover net
+/// iets anders ... ik zou deze hetzelfde opbouwen zowel qua component als
+/// transitie ... mn voorkeur gaat uit naar de opmaak van de map zoekbalk";
+/// and "ik wil gewoon dat de zoekbalk die inklikt blijft staan en wordt
+/// gebruikt, maar dat er een witte achtergrond achter komt"). Google Maps and
+/// Apple Maps: the bar you tap is the bar you type in; the screen behind it
+/// turns white and the suggestions come in under it. The map's bar, Discover's
+/// bar and the field in MapSearch all wear these numbers.
+enum SearchBar {
+    static let height: CGFloat = 50
+    static let top: CGFloat = 6
+    static let gap: CGFloat = 8
+    static let iconWidth: CGFloat = 20
+    static let icon = Font.system(size: 17, weight: .semibold)
+    static let text = Font.system(size: 16, weight: .medium)
+
+    /// Opens the search on top of the bar, with no slide up from below.
+    static func open(_ set: () -> Void) {
+        var t = Transaction(); t.disablesAnimations = true
+        withoutSlide { withTransaction(t) { set() } }
+    }
+}
+
+extension View {
+    /// The bar's capsule: the same on Map, Discover and while typing.
+    func searchBarFace() -> some View {
+        self.padding(.horizontal, 16).frame(height: SearchBar.height)
+            .background(Brand.surface, in: .capsule)
+            .overlay { Capsule().strokeBorder(Brand.hairline, lineWidth: 1) }
+            .contentShape(.capsule)
+            .shadow(color: .black.opacity(0.10), radius: 8, y: 2)
+    }
 }

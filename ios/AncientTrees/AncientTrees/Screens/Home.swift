@@ -52,6 +52,8 @@ struct HomeView: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @Environment(Units.self) private var units
     @State private var searching = false
+    /// Where the search bar stands on screen, so the search opens on it.
+    @State private var searchBarY: CGFloat?
     /// BACK FROM A RESULT IS THE RESULTS (release walk, 2026-11-25: Back from
     /// a tree found by search landed on Discover and the query was gone). The
     /// App Store's and Google Maps' search keep the list one Back away. What
@@ -305,24 +307,24 @@ struct HomeView: View {
                         // Strava's and Instagram's place, top right of the
                         // first screen with other people's news.
                     }
-                    Button { searching = true } label: {
-                        HStack(spacing: 10) {
+                    // The map's bar exactly (SearchBar in MapSearch.swift).
+                    Button { SearchBar.open { searching = true } } label: {
+                        HStack(spacing: SearchBar.gap) {
                             Image(systemName: "magnifyingglass")
-                                .font(.system(size: 17, weight: .semibold))
+                                .font(SearchBar.icon)
                                 .foregroundStyle(Brand.ink)
+                                .frame(width: SearchBar.iconWidth)
                             Text(Search.placeholder)
-                                .font(.system(size: 16, weight: .medium))
+                                .font(SearchBar.text)
                                 .foregroundStyle(Brand.inkSoft)
+                                .lineLimit(1)
                             Spacer(minLength: 0)
                         }
-                        .padding(.horizontal, 16).frame(height: 50)
-                        .background(Brand.surface, in: .capsule)
-                        .overlay { Capsule().strokeBorder(Brand.hairline, lineWidth: 1) }
-                        .shadow(color: .black.opacity(0.06), radius: 6, y: 2)
-                        .contentShape(.capsule)
+                        .searchBarFace()
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("explore-search")
+                    .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { searchBarY = $0 }
             }
             .padding(.horizontal, 16)
             .padding(.top, 4)
@@ -370,7 +372,8 @@ struct HomeView: View {
                 // Somebody's profile, pushed; Back returns to the results.
                 case .person(let id): backToResults = typed; navigator.push = .person(id)
                 }
-            }, resume: resumeQuery, onQuery: { typed = $0 })
+            }, resume: resumeQuery, onQuery: { typed = $0 }, fromY: searchBarY)
+            .presentationBackground(.clear)
         }
         // Discover leaves for the picked tree or species: remember that, and
         // reopen the results when Discover is back on screen after it.
@@ -380,7 +383,7 @@ struct HomeView: View {
             awayOnResult = false
             backToResults = nil
             resumeQuery = q
-            searching = true
+            SearchBar.open { searching = true }
         }        .refreshable { await store.refresh() }
         // Rebuilt when the catalogue changes, and when a fix arrives or moves a
         // long way, because two shelves (walks, best in your country) depend

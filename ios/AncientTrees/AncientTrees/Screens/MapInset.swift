@@ -62,6 +62,18 @@ enum MapThumb {
 
     static func cached(_ key: String) -> UIImage? { cache.object(forKey: key as NSString) }
 
+    /// The tree page's maps drawn ahead, while its card is still on the map,
+    /// so the page opens with them in place: the photograph's corner map and
+    /// the map a page without a photograph shows. Same sizes and distances as
+    /// MapInset asks for, so these are the renders it finds in the cache.
+    static func warm(lat: Double, lng: Double, dark: Bool) {
+        let wide = CGSize(width: UIScreen.main.bounds.width - 40, height: 300)
+        Task {
+            _ = await snapshot(lat: lat, lng: lng, size: CGSize(width: 56, height: 56), meters: 500, dark: dark)
+            _ = await snapshot(lat: lat, lng: lng, size: wide, meters: 700, dark: dark)
+        }
+    }
+
     static func key(_ lat: Double, _ lng: Double, _ size: CGSize, _ dark: Bool) -> String {
         "\(lat),\(lng),\(Int(size.width)),\(Int(size.height)),\(dark ? "d" : "l")"
     }
@@ -152,6 +164,11 @@ struct MapInset: View {
     /// The strip's corners: square on the tree page's edge-to-edge strip,
     /// rounded where it sits as a card (Edit tree's "Where it stands").
     var stripCorner: CGFloat = 0
+    /// Waits 0.4 s before drawing, so a card scrolling past never costs a map
+    /// render. A tree page's own maps do not wait (Hidde, 2026-12-09: "als je
+    /// omhoog scrollt naar de boom detail pagina dan duurt het best even voor
+    /// de kaart inlaadt"): they are what you came for.
+    var waits = true
 
     @State private var image: UIImage?
     @Environment(\.colorScheme) private var scheme
@@ -183,7 +200,7 @@ struct MapInset: View {
             // A card that scrolls past in half a second should never have cost
             // a map render. Anything still on screen after this is worth one;
             // a render already made for this look is shown at once.
-            if image == nil || MapThumb.cached(MapThumb.key(lat, lng, size, dark)) == nil {
+            if waits, image == nil || MapThumb.cached(MapThumb.key(lat, lng, size, dark)) == nil {
                 try? await Task.sleep(for: .milliseconds(400))
             }
             if Task.isCancelled { return }
