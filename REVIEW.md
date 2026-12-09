@@ -24,6 +24,9 @@ Web half: the last 24 hours were reader-judge, release-check, digest and log com
 - WARN site/dist/miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy narrates process; replacement as in the 2026-11-21 entry).
 - WARN site/dist/collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html, api/browse.json (also api/trees.json, miami.gpx, key-west.gpx) "every coordinate verified": hard rule 2, about 1,860 pins are approximate.
 - WARN data/cities/bryn-coed.json bco_001: causal "so it grew out instead of up" and the ungrammatical "so even in bare winter that the crown" from 2026-12-08, not yet changed.
+- WARN APP collect-describe.png (SE, a tree the reader is adding in Amsterdam): the top third of the screen is an empty white block above the title "A tree in Amsterdam", with only back and overflow buttons, so the screen looks broken before the Age, Girth and Species "Add" rows appear. A person would notice; a session decides the hero state.
+- NOTE APP city-map-full.png (Aachen): the section heading "The one tree" reads oddly for a place with a single tree, and a second "Map" pill floats above the tab bar's Map tab; the two say the same thing. Look only.
+- NOTE APP collect-compare.png: no contradiction; copy and counts plausible. city.png, collect-away.png and collect-identify.png were not opened this run.
 
 ## 2026-12-08 compliance
 
