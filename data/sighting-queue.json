@@ -1,5 +1,59 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-09",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00",
+   "user_id": "p_4a3e8be0cafb822ba00b39d3",
+   "tree_id": "per_003",
+   "city_slug": "perth",
+   "city": "Perth",
+   "tree_name": "Port Jackson Fig, The Cloisters",
+   "match": "app",
+   "distance_m": 13,
+   "mine": false,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Port Jackson Fig (Ficus rubiginosa)",
+   "recognise": "You can recognise it by its low, wide branches filling the forecourt between the office tower and The Cloisters' old brickwork. It stands at 202 St Georges Terrace.",
+   "tree_girth_cm": 390,
+   "tree_height_m": 18,
+   "story": "In 1971 an office tower was built around this fig rather than over it. Mt Newman House went up on the site of The Cloisters on St Georges Terrace, and the architects designed the development to keep the tree where it was. The state heritage inventory files the result as a successful attempt to rehabilitate a mature existing tree and integrate it into a major city development, which is bureaucratic language for a decision most Australian cities were not making in 1971. It survived a later redevelopment of the site as well.\n\nIts age is a matter of record rather than of estimate, which is rare. A tenant of The Cloisters planted it as a small tree in 1887, and the heritage inventory and the buil",
+   "name": "Port Jackson Fig, The Cloisters",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-12-09",
+   "photo_path": "p_4a3e8be0cafb822ba00b39d3/33839A6B-FB3E-433C-8569-AAD9237E2D00.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/33839a6b-fb3e-433c-8569-aad9237e2d00-extra-1.jpg",
+    "out/sightings/33839a6b-fb3e-433c-8569-aad9237e2d00-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "latitude": -31.95337,
+   "longitude": 115.853246666667,
+   "file": "out/sightings/33839a6b-fb3e-433c-8569-aad9237e2d00.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 82.4,
+    "contrast": 43.9,
+    "colour": 0.22,
+    "blown": 0.0,
+    "dark": 0.02,
+    "subject": 82.3,
+    "subject_colour": 0.22
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
