@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: a Play beta review filed, nothing else waiting
+
+An Android beta tester left a review in Play (feedback 2334). It praises the app and the map, notes that more trees are needed, and asks for a "tree trail" view that shows one group or trail of trees on its own. The wish is filed under "Ideas from readers" in PRODUCT_TODO.md, and the row is closed `handled`. Replies in Play are typed by Hidde, so the run sent nothing.
+
+Nothing else was waiting. There were no copyright notices, queued photographs, reports, note checks, reader edits, tips or readers' words. The 33 open `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-09 reader judge: the Eyüp plane stays held, as its reader confirmed
 
 A reader replied by mail (feedback 2332) to our `not_public` hold on the Oriental plane in Eyüp, Istanbul (sighting 147f202a). They say it cannot be seen without crossing a fence. The hold stands. Their answer is noted in the lead's `why` and `not_public_evidence`, and the row is closed `handled`. No mail was sent and nothing on the site changed.
