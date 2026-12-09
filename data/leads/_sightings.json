@@ -18189,6 +18189,43 @@
    "seen": "2026-12-09",
    "judged": "2026-12-09",
    "published_as": "bardolino/bdl_001"
+  },
+  {
+   "sighting_id": "f5ad3167-1b81-4a1b-af0d-ce40d41c983e",
+   "user_id": "p_64c558cfea32eeed57eb5a1b",
+   "mine": false,
+   "name": "Pine Tree, Hadley Wood. Barnet.",
+   "unsure_among": null,
+   "species": "Pine",
+   "age": "250",
+   "girth_cm": 450,
+   "girth_hugs": null,
+   "note": "Branches being held up by stilts due to size and age. ",
+   "latitude": 51.6592166666667,
+   "longitude": -0.188563333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_64c558cfea32eeed57eb5a1b/F5AD3167-1B81-4A1B-AF0D-CE40D41C983E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-1.jpg",
+    "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-2.jpg",
+    "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-09: a huge cedar behind a clipped yew hedge and a brick wall by the road at Hadley Common, a red-brick house beside it, its long low limbs resting on timber posts, one mossy limb looping down almost to the hedge, white posts and chains along the verge, overcast winter daylight, colour. The further photographs show the same tree from the verge across the road and closer under the propped limbs, the dark ridged trunk visible. Live as london/lon_058 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-09",
+   "judged": "2026-12-09",
+   "published_as": "london/lon_058"
   }
  ]
 }

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the propped cedar of Hadley Common is live
+
+- **What changed in the product:** london/lon_058, "The Propped Cedar of Hadley Common", is live (app sighting f5ad3167). It is a huge cedar in High Barnet with long low limbs resting on timber props, one mossy limb looping down to the hedge. It stands in private grounds behind a hedge but is plainly seen from the road, so the pin is the photo's GPS fix on the road. The reader called it a pine, but the photographs show a cedar, so it is published as Cedar (Cedrus sp.) and the page asks readers whether it is a Lebanon or Atlas cedar. The reader's figures (250 years, 450 cm) are stated as theirs, and their note is quoted. This is the same reader who sent the Summerhouse Lake yews (lon_057).
+- Photos: the reader's photo leads. One further photo is in the gallery; the other two were near-copies (one matched the lead, one left out as a duplicate). The photo is filed under December: the trees beside the cedar are bare, which fits the day it was sent.
+- Nothing else waited: no copyright notices, queue photos, reports, note checks, readers' edits, feedback, tips or unquoted reader words.
+
 ## 2026-12-09 reader judge: the Bardolino magnolia is live
 
 - **What changed in the product:** bardolino/bdl_001, "The Magnolia of Bardolino's Lakeside Park", a giant three-stemmed southern magnolia on Lake Garda's eastern shore, hung with globes of light over the Christmas market (app sighting e59f648f). The reader's photo leads, and its GPS gives a confirmed pin. The reader's age (about 150 years) is stated as theirs. Their 14 m girth is kept only in verify_notes: it was probably taken round the whole flared base. Bardolino is a new one-tree place, so it has no place page (PLACE_PAGE_MIN_TREES); its intro, question fields and three FAQ are written for when it grows. City names were resolved with city_names.py.

@@ -4397,6 +4397,27 @@
    },
    "tree": "mainau/mnu_001"
   },
+  "f5ad3167-1b81-4a1b-af0d-ce40d41c983e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-09",
+     "file": "lon_058-the-propped-cedar-of-hadley-common-f5ad3167-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-09",
+     "file": "lon_058-propped-cedar-of-hadley-common.jpg",
+     "verdict": "already_live"
+    },
+    "3": {
+     "date": "2026-12-09",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same view from the verge across the road as further photo 1, a step to the side"
+    }
+   },
+   "tree": "london/lon_058"
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "extras": {
     "1": {

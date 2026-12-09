@@ -68,6 +68,74 @@
    "agreed": null
   },
   {
+   "id": "sight:f5ad3167-1b81-4a1b-af0d-ce40d41c983e",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-09 (reader judge): the whole propped cedar from the road at Hadley Common, its mossy limb looping down to the hedge, overcast daylight, colour; the lead of london/lon_058.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-1",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-09 (reader judge): the whole cedar from the verge across the road, a street lamp in front, bare trees beside; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-2",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-09 (reader judge): the same view as the lead from a step to the side (matched as already on the page, not added twice).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-3",
+   "seen": "2026-12-09",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/f5ad3167-1b81-4a1b-af0d-ce40d41c983e-extra-3.jpg",
+   "verdict": "reject",
+   "reason": "Viewed 2026-12-09 (reader judge): the same view from the verge as further photo 1, a step to the side: left out as a duplicate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f5ad3167-1b81-4a1b-af0d-ce40d41c983e",
+   "seen": "2026-12-09",
+   "kind": "a tree we do not map",
+   "tree": "Pine Tree, Hadley Wood. Barnet.",
+   "city": null,
+   "species": "Pine",
+   "photo": "p_64c558cfea32eeed57eb5a1b/F5AD3167-1B81-4A1B-AF0D-CE40D41C983E.jpg",
+   "reader_note": "Branches being held up by stilts due to size and age. ",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a huge cedar (the reader said pine; flat tiered blue-green sprays) behind a hedge and wall on Hadley Common, Barnet, its long low limbs resting on timber props, seen from the public road where the photo GPS stands. Somewhat special, visible from public ground: live as london/lon_058, Cedar (Cedrus sp.), the reader's 250 years and 450 cm stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
    "seen": "2026-12-08",
    "kind": "a tree we do not map",
