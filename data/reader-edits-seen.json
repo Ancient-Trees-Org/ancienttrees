@@ -867,6 +867,22 @@
     "species": "Holm Oak"
    }
   },
+  "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd": {
+   "seen_at": "2026-12-09T15:45:36",
+   "tree": "rome/rom_033",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.894556,
+    "lng": 12.503144,
+    "months": [
+     12
+    ],
+    "name": "A tree in Rome",
+    "note": null,
+    "species": null
+   }
+  },
   "2aa7147b-3a7b-49eb-8b8a-da81f726eda1": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tangier/tng_001",
