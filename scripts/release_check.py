@@ -235,6 +235,36 @@ def answers(serial):
         return False
 
 
+def qemu_pids(ps_output, avd):
+    """The emulator processes of this phone in `ps -axo pid=,command=` output, whether
+    adb sees them or not. The release check of 2026-12-09 found two of them at once:
+    a boot that gave up after eight minutes left its emulator running where adb could
+    not see it, the next boot started a second one, and the phone came up without
+    network. test_release_check_emulator.py."""
+    pids = []
+    for line in ps_output.splitlines():
+        parts = line.strip().split(None, 1)
+        if len(parts) != 2 or not parts[0].isdigit():
+            continue
+        args = parts[1].split()
+        if not args or "qemu-system" not in pathlib.Path(args[0]).name:
+            continue
+        if any(a == "-avd" and b == avd for a, b in zip(args, args[1:])):
+            pids.append(int(parts[0]))
+    return pids
+
+
+def stop_stray_emulators():
+    """Stop every emulator process of this phone, seen by adb or not."""
+    ps = subprocess.run(["ps", "-axo", "pid=,command="], capture_output=True, text=True).stdout
+    pids = qemu_pids(ps, AVD)
+    for pid in pids:
+        print(f"stopping a leftover {AVD} emulator (pid {pid})")
+        subprocess.run(["kill", "-9", str(pid)], capture_output=True)
+    if pids:
+        time.sleep(5)
+
+
 def start_emulator():
     """One emulator for the Android stages: the one already running if it answers and has
     network, else the medium phone from a cold boot."""
@@ -252,6 +282,8 @@ def start_emulator():
         subprocess.run([ADB, "-s", serial, "emu", "kill"], capture_output=True, timeout=60)
     if up:
         time.sleep(10)
+    # One emulator, never two: adb lists only the ones that answer it.
+    stop_stray_emulators()
     clear_locks(AVD)
     emu = pathlib.Path.home() / "Library" / "Android" / "sdk" / "emulator" / "emulator"
     # Cold: a snapshot brought the network back broken once (2026-12-08). Headless, as
@@ -279,7 +311,8 @@ def start_emulator():
                 return 1
             print(f"{AVD} booted ({up[0]}) with network")
             return 0
-    print(f"{AVD} did not boot in eight minutes")
+    print(f"{AVD} did not boot in eight minutes; stopping it")
+    stop_stray_emulators()
     return 1
 
 
