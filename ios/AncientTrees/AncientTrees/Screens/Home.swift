@@ -627,6 +627,12 @@ struct HomeView: View {
         }
         .contentMargins(.horizontal, 16, for: .scrollContent)
         .scrollTargetBehavior(.viewAligned)
+        // A shelf by design, as the map's highlights are: appfit reads the name.
+        // When At their best held only three tiles (2026-12-08, far trees left
+        // out) the row was too narrow for the ten percent rule, and the third
+        // tile, peeking in at the edge as it should, was reported CLIPPED.
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("discover-shelf")
     }
     /// Three tiles and the edge of a fourth on every phone: 3 x 120 + 2 x 12
     /// + 16 is 400 points, so the fourth shows on the SE's 375 and on a 440.
