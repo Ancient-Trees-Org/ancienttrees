@@ -25,7 +25,7 @@ import { colourMonths, isSeasonal, seasonOfShot, type Season } from "./seasons";
 import { miniPin } from "./map";
 import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
-import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
+import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, photoDims, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
 import { savesOf } from "./saves";
 import { readerSeen } from "./reader-edits";
 import { BASE_URL } from "./schema";
@@ -238,7 +238,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // show and how to credit it, one city wore two faces and four
         // photographs disagreed across the two surfaces.
         ...(shots.length > 1
-          ? { photos: shots.map((x) => resolvePhoto(x, loc.latitude, colourMonths(t))).filter(Boolean) }
+          ? { photos: shots.map((x) => resolvePhoto(x, loc.latitude, colourMonths(t), heroFrame(p))).filter(Boolean) }
           : {}),
         ...(p?.url && isSeasonal(t, loc.latitude) ? { seasonal: true as const } : {}),
         // A mini pin when the map is zoomed out (lib/map.ts miniPin).
@@ -253,7 +253,17 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
   return out;
 }
 
-function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[]): FeedPhoto | null {
+/** `frame`: the shape of the hero frame this photo is swiped inside (the lead's,
+ *  heroFrame). A photo much wider than that frame is cropped by height, so
+ *  the 1200 copy stretches on a phone; it asks for 1920 instead (our own
+ *  photographs top out at the 1600 original, Wikimedia serves its 1920).
+ *  Hidde, 2026-12-09, the Cmurek linden, option 2: crop, but sharp; the
+ *  website does the same with coverSizes. */
+const WIDER_THAN_FRAME = 1.2;
+
+function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[], frame?: number): FeedPhoto | null {
+  const dims = photoDims(p);
+  const wide = !!(frame && dims.width && dims.width / dims.height / frame > WIDER_THAN_FRAME);
   return p?.url
     ? {
       // Where a phone loads it: the photo viewer zooms into this file
@@ -281,7 +291,7 @@ function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: n
       // 1200, not 1280 (2026-12-08): our own photographs have a 1200 copy
       // from the deploy and none at 1280, so 1280 handed the app the 1600
       // pixel original. Wikimedia still answers 1200 with its 1280 bucket.
-      hero: absolute(thumbUrl(p.url, 1200)),
+      hero: absolute(thumbUrl(p.url, wide ? 1920 : 1200)),
       credit_required: creditRequired(p.license),
       // The name as it should be PRINTED, host dropped. The trimming
       // rule lived in Swift and the website printed the long form, so

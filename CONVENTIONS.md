@@ -4048,6 +4048,8 @@ Follow-up, same day (Hidde: maybe not the other photos directly below it?): on a
 
 **Then dots, not a count (Hidde, same evening):** "i like the alltrails design better which shows dots for the amount of photos you can scroll through". This overrides the line in "Several photographs of one tree" that keeps Apple's page dots for flat lists; his call, said out loud. Web: one 7 px dot per photograph centred at the foot of the picture, the one showing filled. App: the system page control on the paged TabView, no background. Not checked against AllTrails' own page, which sat behind its device check.
 
+**A photo of another shape than the frame is cropped, sharp (Hidde, 2026-12-09, "ik vind optie 2 mooier").** The Cmurek linden: a 16:9 summer photo swiped inside the 4:5 frame of a portrait lead showed about 45 percent of its width and looked soft, because it was loaded at screen width. Mocked up both ways (drafts/design-2026-12-09-photo-ratio/): 1, the whole photo on a plain band, as Instagram's full view; 2, keep Airbnb's crop into the one frame. He picked 2. The frame stays the lead's; a wider photo fills it by height and loads the file that crop needs: `coverSizes()` in images.ts on the web, a 1920 `hero` in the feed for the phones (app-feed.ts `WIDER_THAN_FRAME`). The whole photo is one tap away in the viewer.
+
 ---
 
 ## Add a photo on a place that already has one (2026-10-13, looked up)

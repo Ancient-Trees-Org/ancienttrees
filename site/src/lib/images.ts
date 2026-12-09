@@ -316,6 +316,26 @@ export function heroFrame(p: unknown): number {
   return r >= HERO_OWN_SHAPE_BELOW ? 1.5 : Math.round(Math.max(r, 0.8) * 10000) / 10000;
 }
 
+/** The `sizes` of a photograph shown with object-fit: cover in a frame of
+ * shape `frame` (width over height): a photo wider than its frame fills it by
+ * height, so it needs a file that many times wider than the frame. Every
+ * `100vw` in `sizes` becomes that wider share; a photo no wider than its frame
+ * keeps `sizes` as it was.
+ *
+ * Hidde, 2026-12-09, the Cmurek linden: a 16:9 summer photo swiped inside a
+ * 4:5 frame was loaded at screen width (the 800 copy) and stretched over twice
+ * its pixels, so it looked soft. Option 2 of the mock, his pick: keep cropping
+ * the way Airbnb pages its photographs, but load the size the crop needs.
+ * The phones get the same from the feed: a wider `hero` file for such a
+ * photo (app-feed.ts WIDER_THAN_FRAME). */
+export function coverSizes(sizes: string, p: unknown, frame: number): string {
+  const { width, height } = photoDims(p);
+  if (!width || !frame) return sizes;
+  const k = width / height / frame;
+  if (k <= 1.01) return sizes;
+  return sizes.replace(/\b100vw\b/g, `${Math.ceil(k * 100)}vw`);
+}
+
 /** The width the file at `resolved` really has, for its srcset descriptor.
  *
  * The descriptor used to be the width we ASKED for, but thumbUrl answers with

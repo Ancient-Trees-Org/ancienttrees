@@ -39,7 +39,7 @@
  * wired by hand is the one that silently missed the Spanish city page. Every
  * string comes from UIStrings so the seven translated page sets get this too.
  */
-import { imgSrcset, hosted, photoDims, creditRequired, creditText, heroFrame, readerPhotoId } from "../lib/images";
+import { imgSrcset, hosted, photoDims, creditRequired, creditText, heroFrame, coverSizes, readerPhotoId } from "../lib/images";
 import CreditLine from "./CreditLine.astro";
 import { icon } from "../lib/icons";
 import { ui } from "../lib/i18n";
@@ -106,9 +106,13 @@ const leadCredit = shots[0].credit;
 // reads from the feed). A desktop keeps the strip under the picture.
 const withAdd = variant === "hero" && addSlide;
 const swipe = variant === "hero" && (many || withAdd);
+// A photo wider than the hero frame is cropped by height, so on a phone it
+// needs a wider file than the screen (coverSizes, Hidde 2026-12-09).
+const frame = variant === "hero" ? heroFrame(lead) : 0;
+const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
 ---
 <figure class={variant === "hero" ? "tree-photo tree-hero" : "tree-photo"}
-  style={variant === "hero" ? `--hero-ar:${heroFrame(lead)}` : undefined}>
+  style={variant === "hero" ? `--hero-ar:${frame}` : undefined}>
   {/* The stage holds the picture and whatever sits ON it. The tree page puts
       the app's map inset in the corner here (2026-09-24), which has to be
       positioned against the photograph rather than against the whole figure,
@@ -119,13 +123,13 @@ const swipe = variant === "hero" && (many || withAdd);
         {/* The hero's lead is the first thing on the page, so it loads at once
             and first (2026-10-25: lazy kept the top of every tree page white
             for seconds, measured on /paris and /lisbon at 375 and desktop). */}
-        <img {...imgSrcset(lead.url, widths, sizes, shots[0].dims.width, shots[0].dims.height)}
+        <img {...imgSrcset(lead.url, widths, sizesOf(lead), shots[0].dims.width, shots[0].dims.height)}
              alt={alt} loading={variant === "hero" ? "eager" : "lazy"}
              fetchpriority={variant === "hero" ? "high" : undefined} />
       </button>
       {swipe && shots.slice(1).map((s, i) => (
         <button type="button" class="photo-open photo-slide" aria-label={s.label} data-i={i + 1}>
-          <img {...imgSrcset(s.photo.url, widths, sizes, s.dims.width, s.dims.height)}
+          <img {...imgSrcset(s.photo.url, widths, sizesOf(s.photo), s.dims.width, s.dims.height)}
                alt="" loading="lazy" />
         </button>
       ))}

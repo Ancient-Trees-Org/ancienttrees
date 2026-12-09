@@ -3305,6 +3305,13 @@ def check_the_app_never_loads_our_original():
                 ours = "ancienttrees.app/photos/" in u or "/storage/v1/object/public/photos/" in u
                 if not ours or _re.search(r"-\d{3,4}\.jpg$", u):
                     continue
+                # A photo swiped inside a hero frame much narrower than itself
+                # is cropped by height and needs more than the 1200 copy
+                # (app-feed.ts WIDER_THAN_FRAME, Hidde 2026-12-09, option 2).
+                frame = p.get("frame") or 0
+                if (field == "hero" and frame and ph.get("height")
+                        and width / ph["height"] / frame > 1.2):
+                    continue
                 if width > copy * 1.15:
                     bad.append("%s %s: %s (%d px)" % (t.get("id"), field, u.rsplit("/", 1)[-1], width))
     out = []

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: a wide photo inside a tall hero frame loads sharp; Peter in Trate answered
+
+- **Product:** a photo swiped inside the tree page's hero whose shape is wider than the frame (the Cmurek linden's 16:9 summer photo in the 4:5 frame of its portrait lead) was loaded at screen width and stretched over twice its pixels. Hidde saw both options in a mock (drafts/design-2026-12-09-photo-ratio/) and picked option 2: keep the crop, load the size it needs. Web: `coverSizes()` in images.ts widens the phone `sizes` by the photo's shape over the frame's. Phones: the feed's `hero` asks for 1920 for such a photo (`WIDER_THAN_FRAME` in app-feed.ts), which for our own photographs is the 1600 original; qa's original-in-the-app check lets that through. Ruling in CONVENTIONS.md under "A portrait photograph as the lead on a phone".
+- **Mail:** Peter (Trate ambassador, acting for a friend who keeps the castle) got a reply on Hidde's "stuur mail": yes to acting ambassador, more photos in the app welcome, and what the board beside the linden says.
+- Not checked: no local build; CI builds it. photocheck.py does not look at swiped slides, which is why it never flagged this.
+
 ## 2026-12-09 reader judge: the propped cedar of Hadley Common is live
 
 - **What changed in the product:** london/lon_058, "The Propped Cedar of Hadley Common", is live (app sighting f5ad3167). It is a huge cedar in High Barnet with long low limbs resting on timber props, one mossy limb looping down to the hedge. It stands in private grounds behind a hedge but is plainly seen from the road, so the pin is the photo's GPS fix on the road. The reader called it a pine, but the photographs show a cedar, so it is published as Cedar (Cedrus sp.) and the page asks readers whether it is a Lebanon or Atlas cedar. The reader's figures (250 years, 450 cm) are stated as theirs, and their note is quoted. This is the same reader who sent the Summerhouse Lake yews (lon_057).
