@@ -159,11 +159,26 @@ final class ButtonWalk: XCTestCase {
     /// Where a finger would land on this button now, if its centre is on the
     /// screen. Tapping that point is exactly what a finger does, including
     /// meeting whatever lies on top of it (a sheet over a filter row).
+    ///
+    /// NOT UNDER THE TAB BAR (release check, 2026-12-09): on the SE's full map
+    /// list the last row's save button had its centre on screen but under the
+    /// floating tab bar, so the tap met the bar, nothing changed, and the
+    /// heart was called dead. A finger scrolls such a row up first; so does
+    /// the walk now (the caller swipes until a spot comes back). The tab bar's
+    /// own buttons are of course still tapped where they are.
     private func spot(_ app: XCUIApplication, _ t: Target) -> CGPoint? {
         let screen = app.windows.firstMatch.frame
-        for (b, f) in buttons(app) where b == t {
+        let all = buttons(app)
+        let isTab = t.id.hasPrefix("tab-")
+        let bar = isTab ? .null : all.filter { $0.0.id.hasPrefix("tab-") }
+            .reduce(CGRect.null) { $0.union($1.1) }
+        for (b, f) in all where b == t {
             let c = CGPoint(x: f.midX, y: f.midY)
-            if screen.insetBy(dx: 1, dy: 1).contains(c) { return c }
+            guard screen.insetBy(dx: 1, dy: 1).contains(c) else { continue }
+            // The bar's whole band, edge to edge: it floats with a gap and
+            // the camera button beside it.
+            if !bar.isNull, c.y >= bar.minY - 4 { continue }
+            return c
         }
         return nil
     }
@@ -205,12 +220,40 @@ final class ButtonWalk: XCTestCase {
             var p = spot(app, t)
             var tries = 0
             while p == nil && tries < 5 { app.swipeUp(); tries += 1; p = spot(app, t) }
+            // NOT UNDER THE PINNED SEARCH FIELD EITHER (release check,
+            // 2026-12-09): a swipe can carry a row up under what stays at the
+            // top, and on the SE's full map list the walk tapped a save heart
+            // at y = 22, behind the status bar and the search field, and
+            // called it dead (screenshot in that night's run folder). A button
+            // the walk scrolled to and left in the top quarter of the screen
+            // is dragged back towards the middle first, as a finger would; a
+            // button that stands there at launch (a back arrow, the search
+            // field itself) is tapped where it is.
+            let height = app.windows.firstMatch.frame.height
+            if tries > 0, let q = p, q.y < height * 0.25 {
+                let mid = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+                mid.press(forDuration: 0.05, thenDragTo: mid.withOffset(CGVector(dx: 0, dy: 200)))
+                p = spot(app, t)
+            }
             guard p != nil else { unreachable.append(key(t)); app.terminate(); continue }
             let before = settled(app)
             guard let at = spot(app, t) else { unreachable.append(key(t)); app.terminate(); continue }
+            let shotBefore = app.screenshot()
             tap(app, at: at)
             let after = settled(app)
-            if after == before { dead.append(key(t)) }
+            if after == before {
+                dead.append(key(t))
+                // WHICH ONE AND WHERE (release check, 2026-12-09): many buttons
+                // share an identifier (every save-heart), so the name alone
+                // could not say which row or where the finger landed.
+                print("ButtonWalk \(name): dead \(key(t)) '\(t.label)' tapped at (\(Int(at.x)), \(Int(at.y)))")
+                for (label, shot) in [("before", shotBefore), ("after", app.screenshot())] {
+                    let a = XCTAttachment(screenshot: shot)
+                    a.name = "\(name) dead \(key(t)) \(label)"
+                    a.lifetime = .keepAlways
+                    add(a)
+                }
+            }
             app.terminate()
         }
         XCTAssertTrue(dead.isEmpty,
@@ -222,11 +265,21 @@ final class ButtonWalk: XCTestCase {
         }
     }
 
+    /// Every screen, unless BUTTONWALK_SCREENS names some (comma separated),
+    /// for checking one screen in minutes instead of hours: pass it to
+    /// xcodebuild as TEST_RUNNER_BUTTONWALK_SCREENS. The daily walk and the
+    /// release check never set it.
+    private static var chosen: [(String, [String])] {
+        let raw = ProcessInfo.processInfo.environment["BUTTONWALK_SCREENS"] ?? ""
+        let names = Set(raw.split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) })
+        return names.isEmpty ? screens : screens.filter { names.contains($0.0) }
+    }
+
     func testEveryButtonAnswersSignedOut() {
-        for (name, args) in Self.screens { walk(name + " (signed out)", name, args) }
+        for (name, args) in Self.chosen { walk(name + " (signed out)", name, args) }
     }
 
     func testEveryButtonAnswersSignedIn() {
-        for (name, args) in Self.screens { walk(name + " (signed in)", name, args + ["-signed-in"]) }
+        for (name, args) in Self.chosen { walk(name + " (signed in)", name, args + ["-signed-in"]) }
     }
 }
