@@ -44,11 +44,16 @@ CACHE = "max-age=86400"
 # which keeps a photograph out of Google Images (seen 2026-12-09 on the first
 # upload; supabase/storage issue 1717). Our own photographs are what puts a
 # page in Google, so each is sent with "all". HEAD still answers "none" (the
-# same issue); GET, which is what a crawler does, answers "all".
+# same issue); GET, which is what a crawler does, answers "all". The tag is
+# taken only when an object is CREATED: an overwrite (POST with x-upsert, or
+# PUT) keeps the old one (tested 2026-12-09), so a version change deletes each
+# file and creates it again, one at a time; the CDN's cached copy covers the
+# second it is gone.
 ROBOTS = "all"
 # Bumped when every object must go up again with new headers (2026-12-09: the
-# robots tag). The bucket keeps the number in MARKER.
-VERSION = "2"
+# robots tag; "3" after "2" turned out to overwrite without effect). The
+# bucket keeps the number in MARKER.
+VERSION = "3"
 MARKER = "_sync-version.txt"
 DELETE_AT_MOST = 0.10
 THREADS = 8
@@ -131,10 +136,12 @@ def local():
     return out
 
 
-def upload(name):
+def upload(name, fresh=False):
     with open(os.path.join(FOLDER, name), "rb") as fh:
         blob = fh.read()
     kind = TYPES[os.path.splitext(name)[1].lower()]
+    if fresh:
+        call(f"/storage/v1/object/{BUCKET}", {"prefixes": [name]}, "DELETE")
     call(f"/storage/v1/object/{BUCKET}/{urllib.parse.quote(name)}", blob, "POST", raw=True,
          headers={"Content-Type": kind, "x-upsert": "true", "cache-control": CACHE, "x-robots-tag": ROBOTS})
     return len(blob)
@@ -174,7 +181,7 @@ def sync(dry, delete):
 
     def one(n):
         try:
-            return upload(n)
+            return upload(n, fresh=stale and n in have)
         except Exception as e:
             failed.append("%s (%s)" % (n, str(e)[:80]))
             return 0
