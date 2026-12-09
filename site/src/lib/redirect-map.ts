@@ -62,6 +62,9 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
 // A tree that gets renamed keeps its old URL resolving.
 // Mirrors RENAMED_TREE_SLUGS, build_site.py:5276.
 const RENAMED_TREE_SLUGS: [string, string, string][] = [
+  // wtn_006 (2026-12-09): the reader who added it named it for the Malvern
+  // Retreat House; it stands in Malvern, not Willistown.
+  ["willistown", "knobbly-chestnut-oak-of-willistown", "wtn_006"],
   // lon_052 (2026-12-06): a reader's suggested edit; Heath Hands names it the
   // Hollow Beech, near the Vale of Health.
   ["london", "gnarled-beech-of-hampstead-heath", "lon_052"],

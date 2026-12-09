@@ -320,7 +320,7 @@
     },
     {
       "id": "wtn_006",
-      "name": "The Knobbly Chestnut Oak of Willistown",
+      "name": "The Knobbly Chestnut Oak of Malvern Retreat",
       "species": "Chestnut Oak (Quercus montana)",
       "location": {
         "address": "Grounds of the Malvern Retreat House, Malvern, Pennsylvania",
@@ -332,7 +332,7 @@
       "access": "On the grounds of the Malvern Retreat House, private land that is open to the public at certain times, by the reader's account. Look from the paved path.",
       "story": "A reader walking in the grounds of the Malvern Retreat House, in the borough of Malvern, sent us this chestnut oak, and the first thing the photograph shows is its bark.\n\nChestnut oak usually has some of the deepest, most rugged bark of any eastern oak, in thick grey ridges. This tree has gone further. Its trunk is swollen with knobs and burrs from the ground up, as if it had been sculpted in clay, and moss has settled into every hollow. About head height the trunk splits into two stems, and those are lumpy too, climbing among the tall white pines around it until they open into a bare winter crown.\n\nThe reader puts its girth at about 470 centimetres, which is a very big chestnut oak; the species is more often found on dry ridges than as a broad trunk like this. That figure is theirs, and nobody has given us its age.\n\nIt stands beside a paved path near a car park. Walk round it slowly: from each side the burrs make a different face.",
       "verified_sources": [
-        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (63eec9cd-4e93-48aa-ae82-1e0c573a131e): Beside a paved path among pines, Willistown Township, Pennsylvania"
+        "Reader's photograph and note, sent to Ancient Trees 2026-12-02, through the app (63eec9cd-4e93-48aa-ae82-1e0c573a131e): Beside a paved path among pines on the grounds of the Malvern Retreat House, Malvern, Pennsylvania"
       ],
       "found_by_reader": {
         "sighting_id": "63eec9cd-4e93-48aa-ae82-1e0c573a131e",
@@ -346,7 +346,7 @@
         "note": "The reader placed this pin on the map in the app; not a fix taken at the tree."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (63eec9cd-4e93-48aa-ae82-1e0c573a131e, 2026-12-02, through the app). Photograph viewed: a bare chestnut oak beside a paved path, its thick knobbly trunk splitting into two lumpy, moss-covered stems among tall pines, a car park and a red sign behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Chestnut Oak in Willistown', species 'Chestnut Oak', age 'None', girth 470 cm, note ''. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-02 13:00: the reader who sent it wrote (report 1000180) that it is in Malvern, the borough surrounded by Willistown, on the private land of Malvern Retreat, publicly accessible at certain times; address, access and story follow them. The name keeps 'of Willistown' so its page address stays.",
+      "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (63eec9cd-4e93-48aa-ae82-1e0c573a131e, 2026-12-02, through the app). Photograph viewed: a bare chestnut oak beside a paved path, its thick knobbly trunk splitting into two lumpy, moss-covered stems among tall pines, a car park and a red sign behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Chestnut Oak in Willistown', species 'Chestnut Oak', age 'None', girth 470 cm, note ''. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-02 13:00: the reader who sent it wrote (report 1000180) that it is in Malvern, the borough surrounded by Willistown, on the private land of Malvern Retreat, publicly accessible at certain times; address, access and story follow them. The name keeps 'of Willistown' so its page address stays. 2026-12-09 reader judge: the same reader suggested the name 'The Knobbly Chestnut Oak of Malvern Retreat' (report 1000196) and asked that Willistown not be tied to it (report 1000195); their own tree, so renamed, the source line names Malvern, and the old address redirects (RENAMED_TREE_SLUGS). It still sits in the Willistown place file.",
       "photo": {
         "url": "https://ancienttrees.app/photos/wtn_006-knobbly-chestnut-oak-of-willistown.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

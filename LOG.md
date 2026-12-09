@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: the Knobbly Chestnut Oak renamed for Malvern Retreat, as its reader asked
+
+The reader who added wtn_006 sent two reports. One was a suggested edit naming it "The Knobbly Chestnut Oak of Malvern Retreat". The other asked, in their own words, that Willistown not be tied to the tree because it stands in Malvern. It is their own tree, so it now carries their name. Its source line names the Malvern Retreat House, and the old address /willistown/knobbly-chestnut-oak-of-willistown redirects to the new one (RENAMED_TREE_SLUGS). Both reports are closed `holds`, with no mail.
+
+For Hidde: the reader wrote to you by name. A suggested reply is in drafts/reply-reader-1000195-2026-12-09.md. The tree still sits in the Willistown place file, so its address starts /willistown/. Moving it to a Malvern place of its own is your call (the draft says what that involves).
+
+Nothing else was waiting. There were no copyright notices, queued photographs, note checks, reader edits, feedback, tips or readers' words. The 33 open `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-08 reader judge: a reader's photograph of Perth's Gija Jumulu boab now leads its page
 
 A reader sent a photograph of the Gija Jumulu boab (per_001) in Kings Park through the app, taken today 34 m from our confirmed pin. It shows the whole tree in bright daylight: the twin swollen trunks inside the round railing at the Two Rivers Lookout, as the recognition line describes. Their photograph is now the lead and the Commons photo has moved to the gallery. Photo month 12 is from the file. Boab has no Seasons row, so `season_seen` was left off. The reader got the "on the page" mail. Pin catch-up could not read Supabase (HTTPError), but the pin is already confirmed.
