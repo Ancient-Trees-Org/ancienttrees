@@ -717,7 +717,7 @@ struct FeedFace: View {
     var body: some View {
         Group {
             if let a = avatar, let u = URL(string: a) {
-                AsyncImage(url: u) { $0.resizable().scaledToFill() } placeholder: { Brand.moss.opacity(0.15) }
+                TreePhoto(url: u) { Brand.moss.opacity(0.15) }
             } else if known {
                 Text(String(name.prefix(1)))
                     .font(.system(size: 15, weight: .bold))

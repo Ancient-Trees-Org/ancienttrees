@@ -268,9 +268,19 @@ struct TreePhoto<Placeholder: View>: View {
     /// photograph until the new one lands.
     @State private var shown: URL?
 
+    /// What to draw now. A picture already in memory is drawn in the very
+    /// first frame, not after `.task` has run: a tab switched back to builds
+    /// its views anew, and waiting one pass for the cache showed the grey
+    /// placeholder over every photograph each time (Hidde, 2026-12-09: "niet
+    /// elke keer als er niks verandert").
+    private var picture: UIImage? {
+        if let image, shown == url { return image }
+        return url.flatMap { ImageStore.shared.cached($0) }
+    }
+
     var body: some View {
         Group {
-            if let image, shown == url {
+            if let image = picture {
                 // AN EMPTY BOX WITH THE PICTURE LAID OVER IT, which is what
                 // AsyncImage did for us and a plain Image does not.
                 //

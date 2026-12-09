@@ -35,6 +35,15 @@ import SwiftUI
     var standing = false
     /// The risen page's own top row, handed up by the page (TreeDetail).
     var bar: AnyView?
+    /// The chosen pin's sighting when the tree is one you added: its page is
+    /// your own page (edit, merge), not ours.
+    var mine: Sightings.Sighting?
+    /// On its way down to the card. The tab bar comes back as the fall
+    /// starts, not after the page has been hidden (Hidde, 2026-12-09: "duurt
+    /// het vervolgens net te lang voor het menu er is").
+    var falling = false
+    /// The page covers the map: the tab bar stays away while it does.
+    var covers: Bool { top != nil && !falling }
     /// Bumped by every rise and fall, so a fall that finishes after a new
     /// rise began does not hide the page under the finger.
     private var turn = 0
@@ -52,6 +61,7 @@ import SwiftUI
     /// Up to the top, from wherever it stands (the card, or under the finger).
     func rise() {
         turn += 1
+        falling = false
         let mine = turn
         if top == nil {
             // One frame at the card first, so the whole rise is seen.
@@ -71,8 +81,13 @@ import SwiftUI
         turn += 1
         let mine = turn
         standing = false
-        withAnimation(.spring(duration: duration, bounce: 0)) { top = cardTop } completion: {
-            if mine == self.turn { self.top = nil }
+        falling = true
+        // EASED OUT TO A STOP, not a spring: a spring's tail creeps the last
+        // few points for longer than the whole move before it, which is the
+        // "last stretch feels clunky" (Hidde, 2026-12-09). Material's
+        // emphasized decelerate, the curve a sheet uses to come to rest.
+        withAnimation(.timingCurve(0.05, 0.7, 0.1, 1, duration: duration)) { top = cardTop } completion: {
+            if mine == self.turn { self.top = nil; self.falling = false }
         }
     }
 
@@ -80,6 +95,7 @@ import SwiftUI
     func reset() {
         turn += 1
         standing = false
+        falling = false
         top = nil
     }
 }
@@ -117,7 +133,7 @@ struct TreeRiseLayer: View {
                 let shown = top.map { max(0, min(1, (rise.cardTop - $0) / 60)) } ?? 0
                 // Rounded while it rides over the map, square at the top.
                 let corner = 16 * min(1, (top ?? geo.size.height) / 40)
-                TreeDetail(tree: t, catalogue: catalogue, origin: origin)
+                TreeDetail(tree: t, mine: rise.mine, catalogue: catalogue, origin: origin)
                     .environment(pull)
                     .onAppear { wire() }
                     // The page's own toolbar would bring the map's navigation
@@ -128,7 +144,7 @@ struct TreeRiseLayer: View {
                     .environment(\.treeSheetClose, { rise.fall() })
                     .frame(width: geo.size.width, height: geo.size.height)
                     .clipShape(.rect(topLeadingRadius: corner, topTrailingRadius: corner))
-                    .shadow(color: .black.opacity(top == nil ? 0 : 0.12), radius: 10, y: -3)
+                    .shadow(color: .black.opacity(0.12 * shown), radius: 10, y: -3)
                     // Hidden well below the screen while it waits, still laid
                     // out, so its photograph and maps are ready when it rises.
                     .offset(y: top ?? geo.size.height + 40)

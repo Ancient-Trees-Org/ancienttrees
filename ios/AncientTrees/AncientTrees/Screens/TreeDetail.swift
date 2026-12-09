@@ -441,7 +441,7 @@ struct TreeDetail: View {
                             .destructive(String(localized: "Discard"), id: "discard-confirm") {
                                 confirmingDiscard = false
                                 if let m = live { sightings.remove(m.id) }
-                                dismiss()
+                                leave()
                             },
                             .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
                         ])
@@ -451,7 +451,7 @@ struct TreeDetail: View {
         // ITS OWN BUTTONS ON THE MAP (TreeRise): back, share and report ride
         // the page up out of the card, drawn by the layer above the page.
         .onAppear {
-            if let close = sheetClose, mine == nil { cardRise?.bar = AnyView(riseBar(close)) }
+            if let close = sheetClose, !isDraft { cardRise?.bar = AnyView(riseBar(close)) }
         }
         // The name renders once, in the body's own heading; a second copy in
         // the bar was the "title twice" mess from the findings list.
@@ -589,27 +589,7 @@ struct TreeDetail: View {
                 // of your own garden is the wrong way round.
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
-                        // ONE EDIT TREE (Hidde, 2026-11-30: "edit tree, en dat
-                        // je dan alles kan aanpassen, in plaats van dat je alle
-                        // opties onder die drie puntjes doet"): iNaturalist's
-                        // Edit Observation, Polarsteps' Edit step, AllTrails'
-                        // Edit activity. The five field lines and Remove moved
-                        // into it (Screens/EditTree.swift).
-                        Button { editingTree = true } label: {
-                            Label("Edit tree", systemImage: "pencil")
-                        }
-                        .accessibilityIdentifier("mine-menu-edit")
-                        // "Stop sharing the link" left this menu on 2026-10-30
-                        // (Hidde: "Deze functie begrijp ik niet; die zou ik
-                        // liever niet hebben"). Removing the tree still takes
-                        // its link down.
-                        // Not on an approved tree, which is ours by then,
-                        // nor on one already folded into ours.
-                        if let m = live, m.treeId == nil, m.status != .published, !isUnsure {
-                            Button { merging = true } label: {
-                                Label("Merge with another tree", systemImage: "arrow.triangle.merge")
-                            }
-                        }
+                        mineMenuItems
                     } label: {
                         Image(systemName: "ellipsis.circle")
                             .font(.system(size: 17, weight: .semibold))
@@ -632,7 +612,7 @@ struct TreeDetail: View {
         }
         // AFTER SEND on the unsure page: the thank-you it always had, and Done
         // closes the page (nothing was added to your trees as a tree of yours).
-        .sheet(isPresented: $sentUnsure, onDismiss: { dismiss() }) {
+        .sheet(isPresented: $sentUnsure, onDismiss: { leave() }) {
             BrandSheet(
                 icon: "paperplane.fill",
                 title: String(localized: "Thank you, that helps"),
@@ -686,7 +666,7 @@ struct TreeDetail: View {
                         removing = false
                         if let m = mine {
                             sightings.remove(m.id)
-                            dismiss()
+                            leave()
                         }
                     },
                     .secondary(String(localized: "Keep it")) { removing = false },
@@ -709,7 +689,7 @@ struct TreeDetail: View {
             if let m = live {
                 EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies) {
                     sightings.remove(m.id)
-                    dismiss()
+                    leave()
                 }
                 .environment(sightings)
                 .environment(account)
@@ -2901,6 +2881,32 @@ struct TreeDetail: View {
     }
 
     /// The report menu's items, for the bar's menu and the risen page's.
+    /// The menu on a tree you added: in the bar when pushed, on the risen
+    /// page's own row on the map (TreeRise).
+    @ViewBuilder private var mineMenuItems: some View {
+                    // ONE EDIT TREE (Hidde, 2026-11-30: "edit tree, en dat
+                    // je dan alles kan aanpassen, in plaats van dat je alle
+                    // opties onder die drie puntjes doet"): iNaturalist's
+                    // Edit Observation, Polarsteps' Edit step, AllTrails'
+                    // Edit activity. The five field lines and Remove moved
+                    // into it (Screens/EditTree.swift).
+                    Button { editingTree = true } label: {
+                        Label("Edit tree", systemImage: "pencil")
+                    }
+                    .accessibilityIdentifier("mine-menu-edit")
+                    // "Stop sharing the link" left this menu on 2026-10-30
+                    // (Hidde: "Deze functie begrijp ik niet; die zou ik
+                    // liever niet hebben"). Removing the tree still takes
+                    // its link down.
+                    // Not on an approved tree, which is ours by then,
+                    // nor on one already folded into ours.
+                    if let m = live, m.treeId == nil, m.status != .published, !isUnsure {
+                        Button { merging = true } label: {
+                            Label("Merge with another tree", systemImage: "arrow.triangle.merge")
+                        }
+                    }
+    }
+
     @ViewBuilder private var oursMenuItems: some View {
         // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
         // komoot's and AllTrails' word for changing a place
@@ -2925,6 +2931,12 @@ struct TreeDetail: View {
         }
     }
 
+    /// Off this page: down into its card on the map (TreeRise), else the
+    /// navigation's own back.
+    private func leave() {
+        if let sheetClose { sheetClose() } else { dismiss() }
+    }
+
     /// The risen page's own top row (TreeRise): back on the left, share and
     /// report in one capsule on the right, as iOS 26 draws the bar's own.
     private func riseBar(_ close: @escaping () -> Void) -> some View {
@@ -2942,6 +2954,18 @@ struct TreeDetail: View {
             .accessibilityLabel("Back")
             .accessibilityIdentifier("pin-page-back")
             Spacer()
+            if mine != nil {
+                // Yours: the ellipsis with Edit tree, as the pushed page has.
+                Menu { mineMenuItems } label: {
+                    Image(systemName: "ellipsis")
+                        .font(.system(size: 17, weight: .semibold))
+                        .frame(width: 44, height: 44)
+                        .riseGlass(.circle)
+                        .contentShape(.circle)
+                }
+                .accessibilityIdentifier("mine-menu")
+                .accessibilityLabel("More")
+            } else {
             HStack(spacing: 0) {
                 ShareLink(item: Shared.tag(URL(string: "https://ancienttrees.app" + tree.url)!, from: "tree"),
                           subject: Text(tree.name), message: Text("\(tree.name), \(tree.city).")) {
@@ -2964,6 +2988,7 @@ struct TreeDetail: View {
             }
             .padding(.horizontal, 4)
             .riseGlass(.capsule)
+            }
         }
         .foregroundStyle(Brand.moss)
         .padding(.horizontal, 16)

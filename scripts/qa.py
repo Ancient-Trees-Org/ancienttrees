@@ -1789,6 +1789,45 @@ def check_no_old_cc_photo():
     return out
 
 
+def check_app_translations_keep_their_placeholders():
+    """Every translation in the iPhone app fills its slots in the English order, or numbers them.
+
+    Hidde, 2026-12-09: the app crashed on opening the Feed in Japanese. The
+    Japanese "Photographed %lld trees in %@" read "%@で%lld本...": the place
+    first, with no position numbers, so the number went into the text slot
+    and the app crashed formatting it. A translation that moves a slot must
+    write it as %1$lld / %2$@. Removing this check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    spec = re.compile(r"%(\d+\$)?(lld|ld|d|u|@|\.\d+f|f|lf)")
+
+    def slots(text):
+        found, k = {}, 0
+        for m in spec.finditer(text):
+            kind = "@" if m.group(2) == "@" else "n"
+            if m.group(1):
+                found[int(m.group(1)[:-1])] = kind
+            else:
+                k += 1
+                found[k] = kind
+        return found
+
+    out = []
+    for path in sorted((root / "ios").rglob("*.xcstrings")):
+        cat = json.loads(path.read_text(encoding="utf-8"))
+        for key, v in cat.get("strings", {}).items():
+            want = slots(key)
+            for lang, loc in (v.get("localizations") or {}).items():
+                units = [loc["stringUnit"]] if "stringUnit" in loc else []
+                for var in (loc.get("variations") or {}).values():
+                    units += [x["stringUnit"] for x in var.values() if "stringUnit" in x]
+                for u in units:
+                    got = slots(u.get("value") or "")
+                    if got and got != want:
+                        out.append("%s %s: %r reads %r; a moved slot needs its number (%%1$lld, %%2$@)"
+                                   % (path.name, lang, key, u.get("value")))
+    return out
+
+
 MAKER_SINCE = "2026-12-07"  # a yes recorded from this day names the photographer
 
 
@@ -6038,6 +6077,7 @@ def main():
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,
         check_no_old_cc_photo,
+        check_app_translations_keep_their_placeholders,
         check_a_reader_photo_is_filed_by_season,
         check_autumn_months_never_file_as_winter,
         check_a_photo_is_filed_by_what_it_shows,
@@ -6292,6 +6332,7 @@ def main():
     failures += check_the_copyright_route_holds()
     failures += check_an_old_cc_photo_keeps_its_credit()
     failures += check_no_old_cc_photo()
+    failures += check_app_translations_keep_their_placeholders()
     failures += check_a_reader_photo_is_filed_by_season()
     failures += check_autumn_months_never_file_as_winter()
     failures += check_a_photo_is_filed_by_what_it_shows()

@@ -616,11 +616,15 @@ struct MapTab: View {
 
     /// A tapped tree's page, from its card: a tap, or a swipe up on it.
     private func openPlace(_ t: Tree) {
-        if let m = mine(for: t) { navigator.push = .mine(m.id); return }
-        TreeSource.mark("map/pin")
-        // The page grows out of the card on this map (TreeRise); pushed only
-        // if it is somehow not the one waiting under it.
-        if rise.tree?.id == t.id { rise.rise() } else { navigator.push = .tree(t.id) }
+        let own = mine(for: t)
+        if own == nil { TreeSource.mark("map/pin") }
+        // The page grows out of the card on this map (TreeRise), yours as well
+        // as ours (Hidde, 2026-12-09: "ook werkt het niet bij een zelf
+        // toegevoegde boom"); pushed only if it is somehow not the one waiting
+        // under it.
+        if rise.tree?.id == t.id, rise.mine?.id == own?.id { rise.rise() }
+        else if let own { navigator.push = .mine(own.id) }
+        else { navigator.push = .tree(t.id) }
     }
 
     /// The sheet's content, out of `body` for the type-checker (2026-11-26).
@@ -795,13 +799,15 @@ struct MapTab: View {
         // The chosen tree's page is built under its card, ready to rise; a
         // tree you added yourself has its own page, which is pushed.
         .onChange(of: selected?.id, initial: true) { _, _ in
-            let next = selected.flatMap { mine(for: $0) == nil ? $0 : nil }
-            if next?.id != rise.tree?.id {
+            let next = selected
+            let own = next.flatMap { mine(for: $0) }
+            if next?.id != rise.tree?.id || own?.id != rise.mine?.id {
                 rise.reset()
                 rise.tree = next
+                rise.mine = own
             }
         }
-        .onChange(of: rise.top != nil) { _, up in
+        .onChange(of: rise.covers) { _, up in
             withAnimation(.spring(duration: 0.3)) { navigator.treePageOpen = up }
         }
         .onDisappear { navigator.treePageOpen = false }

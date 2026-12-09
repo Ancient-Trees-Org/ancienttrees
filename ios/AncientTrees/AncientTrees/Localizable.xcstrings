@@ -15937,7 +15937,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@で%lld本の木を撮影しました"
+            "value": "%2$@で%1$lld本の木を撮影しました"
           }
         },
         "nl": {

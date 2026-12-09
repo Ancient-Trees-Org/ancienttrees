@@ -268,7 +268,7 @@ private struct ActivityFace: View {
     var body: some View {
         Group {
             if let a = avatar, let u = URL(string: a) {
-                AsyncImage(url: u) { $0.resizable().scaledToFill() } placeholder: { Brand.moss.opacity(0.15) }
+                TreePhoto(url: u) { Brand.moss.opacity(0.15) }
             } else {
                 Text(String(name.prefix(1)).uppercased())
                     .font(.system(size: 12, weight: .bold))

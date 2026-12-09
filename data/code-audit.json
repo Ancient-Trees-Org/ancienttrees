@@ -1689,6 +1689,37 @@
    "found_by": "hidde",
    "test": "android/app/src/test/java/app/ancienttrees/feed/SpeciesSearchTest.kt typingIntoTheSearchStaysQuickOverEveryName",
    "fixed_in": "c7f527b89"
+  },
+  {
+   "id": "ESC-2026-12-09-feed-crashed-on-open-in-japanese-the-ja-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Localizable.xcstrings",
+   "summary": "Feed crashed on open in Japanese: the ja 'Photographed %lld trees in %@' put %@ first without position numbers",
+   "first_seen": "2026-12-09",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_app_translations_keep_their_placeholders"
+  },
+  {
+   "id": "ESC-2026-12-09-feed-and-discover-photos-flashed-grey-on",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/TreePhoto.swift",
+   "summary": "Feed and Discover photos flashed grey on every tab switch: the cached picture was drawn only after .task ran, and avatars used AsyncImage",
+   "first_seen": "2026-12-09",
+   "status": "open",
+   "found_by": "hidde"
+  },
+  {
+   "id": "ESC-2026-12-09-a-tree-you-added-still-opened-as-a-pushe",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/MapTab.swift",
+   "summary": "A tree you added still opened as a pushed page from its map card, not the one-sheet rise",
+   "first_seen": "2026-12-09",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
