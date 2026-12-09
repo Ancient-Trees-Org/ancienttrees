@@ -2355,7 +2355,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     ticketNeeded: "Je hebt een kaartje nodig om deze boom te zien",
     pinExact: "Exact",
     pinApproximate: "Bij benadering",
-    discoverMore: "Ontdek meer",
+    discoverMore: "Meer ontdekken",
     sourcesHeading: "Bronnen",
     sourcesLine: "Waar de gegevens op deze pagina vandaan komen. Het verhaal is met AI geschreven op basis van deze bronnen, en lezers die de boom kennen verbeteren het.",
     howWeCheck: "Hoe we bomen kiezen en controleren",
