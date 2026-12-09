@@ -90,7 +90,7 @@
       "id": "ios-map-first-draw-hang",
       "platform": "ios",
       "what": "Build 48: two 2 s hangs while the map's first draw waited on Metal's shader compiler.",
-      "signatures": [{"signature": "AncientTrees+0x47c3e7", "builds": ["48"]}],
+      "signatures": [{"signature": "AncientTrees+0x47c3e7", "builds": ["48"]}, {"signature": "AncientTrees+0x47c3e8", "builds": ["48"]}],
       "caught_by": [],
       "not_reproducible": "The system's shader compiler on a real phone; a simulator compiles differently. Watched by the hang rule (5 s or a repeat rings)."
     },
