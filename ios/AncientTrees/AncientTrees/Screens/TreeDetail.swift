@@ -27,8 +27,14 @@ struct TreeDetail: View {
     @Environment(Saved.self) private var saved
     @Environment(Sightings.self) private var sightings
     @Environment(\.dismiss) private var dismiss
-    /// Set when the page rose out of a pin's card (PinRisePage): its pull down.
+    /// Set when the page rose out of a pin's card (TreeRise): its pull down.
     @Environment(PinPull.self) private var pinPull: PinPull?
+    /// Set when this page grew out of a pin's card on the map (TreeRise): its
+    /// own back arrow and buttons, since it has no navigation bar there.
+    @Environment(\.treeSheetClose) private var sheetClose
+    @Environment(\.sheetCardRise) private var cardRise
+    /// False while the page waits built and hidden under its card (TreeRise).
+    @Environment(\.treePageShown) private var pageShown
     /// The page this tree was opened on, for tree_opened (Kit/TreeSource.swift).
     @Environment(\.treeFrom) private var treeFrom
     @State private var editing: EditableField?
@@ -397,6 +403,8 @@ struct TreeDetail: View {
                         }
                     }
                     Color.clear.frame(height: 90)   // room for the pinned bar
+                        // The pull down to the card listens here (TreeRise).
+                        .background { if let p = pinPull { ScrollPullHook(pull: p) } }
                     }
                     .padding(.horizontal, 20)
                     .padding(.top, 20)
@@ -417,15 +425,11 @@ struct TreeDetail: View {
             .ignoresSafeArea(edges: .top)
             .modifier(HeroBarBackground())
             // A page that rose out of a pin's card goes back down from its
-            // top (PinRisePage): the scroll stands still while it does.
-            .scrollDisabled(pinPull?.pulling == true)
+            // top (TreeRise): the scroll stands still while it does.
             .onScrollGeometryChange(for: Bool.self) {
                 $0.contentOffset.y <= -$0.contentInsets.top + 1
             } action: { _, top in
                 pinPull?.atTop = top
-            }
-            .onScrollGeometryChange(for: CGFloat.self) { $0.contentInsets.top } action: { _, v in
-                pinPull?.insetTop = v
             }
             actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
@@ -451,6 +455,11 @@ struct TreeDetail: View {
                 }
         }
         .brandGround()
+        // ITS OWN BUTTONS ON THE MAP (TreeRise): back, share and report ride
+        // the page up out of the card, drawn by the layer above the page.
+        .onAppear {
+            if let close = sheetClose, mine == nil { cardRise?.bar = AnyView(riseBar(close)) }
+        }
         // The name renders once, in the body's own heading; a second copy in
         // the bar was the "title twice" mess from the findings list.
         .navigationTitle("")
@@ -549,27 +558,7 @@ struct TreeDetail: View {
                 // the heaviest of all of them.
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
-                        // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
-                        // komoot's and AllTrails' word for changing a place
-                        // somebody else made, checked before it shows.
-                        Button {
-                            if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
-                        } label: {
-                            Label("Suggest an edit", systemImage: "pencil")
-                        }
-                        .accessibilityIdentifier("ours-menu-suggest")
-                        Button { report("Something here is wrong:") } label: {
-                            Label("Something is wrong here", systemImage: "exclamationmark.bubble")
-                        }
-                        Button { report("The pin is in the wrong place.") } label: {
-                            Label("The pin is in the wrong place", systemImage: "mappin.slash")
-                        }
-                        Button { report("I could not tell which tree it was.") } label: {
-                            Label("I could not tell which tree", systemImage: "questionmark.circle")
-                        }
-                        Button { report("This tree is gone.") } label: {
-                            Label("This tree is gone", systemImage: "xmark.seal")
-                        }
+                        oursMenuItems
                     } label: {
                         // A REPORT ICON, not three dots (Hidde, 2026-08-26:
                         // "de drie puntjes moeten een report icoon worden").
@@ -754,9 +743,17 @@ struct TreeDetail: View {
             // presented from here, because a view that is leaving the
             // hierarchy is a bad place to present from; this only raises
             // the flag the root watches. See Kit/ReviewPrompt.swift.
-            reviewPrompt.consider()
+            if pageShown { reviewPrompt.consider() }
         }
-        .task {
+        // A page that went back down into its card (TreeRise) stays built,
+        // so going down is its pause.
+        .onChange(of: pageShown) { was, now in
+            if was && !now { reviewPrompt.consider() }
+        }
+        // Again each time it is seen: a page waiting under its card is not
+        // an open (TreeRise).
+        .task(id: pageShown) {
+            guard pageShown else { return }
             // The share card, drawn once per page. Only on your own trees, and
             // only if it has not been drawn already: this runs again when the
             // view comes back and redrawing 1080 by 1350 pixels for nothing is
@@ -2910,6 +2907,75 @@ struct TreeDetail: View {
         !showingMap && heroOwnShot == nil && tree.photo?.full != nil
     }
 
+    /// The report menu's items, for the bar's menu and the risen page's.
+    @ViewBuilder private var oursMenuItems: some View {
+        // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
+        // komoot's and AllTrails' word for changing a place
+        // somebody else made, checked before it shows.
+        Button {
+            if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
+        } label: {
+            Label("Suggest an edit", systemImage: "pencil")
+        }
+        .accessibilityIdentifier("ours-menu-suggest")
+        Button { report("Something here is wrong:") } label: {
+            Label("Something is wrong here", systemImage: "exclamationmark.bubble")
+        }
+        Button { report("The pin is in the wrong place.") } label: {
+            Label("The pin is in the wrong place", systemImage: "mappin.slash")
+        }
+        Button { report("I could not tell which tree it was.") } label: {
+            Label("I could not tell which tree", systemImage: "questionmark.circle")
+        }
+        Button { report("This tree is gone.") } label: {
+            Label("This tree is gone", systemImage: "xmark.seal")
+        }
+    }
+
+    /// The risen page's own top row (TreeRise): back on the left, share and
+    /// report in one capsule on the right, as iOS 26 draws the bar's own.
+    private func riseBar(_ close: @escaping () -> Void) -> some View {
+        HStack {
+            Button(action: close) {
+                Image(systemName: "chevron.left")
+                    .font(.system(size: 17, weight: .semibold))
+                    .frame(width: 44, height: 44)
+                    .riseGlass(.circle)
+                    // A plain button only takes taps on what it draws, and a
+                    // thin chevron draws almost nothing.
+                    .contentShape(.circle)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Back")
+            .accessibilityIdentifier("pin-page-back")
+            Spacer()
+            HStack(spacing: 0) {
+                ShareLink(item: Shared.tag(URL(string: "https://ancienttrees.app" + tree.url)!, from: "tree"),
+                          subject: Text(tree.name), message: Text("\(tree.name), \(tree.city).")) {
+                    Image(systemName: "square.and.arrow.up")
+                        .font(.system(size: 17, weight: .semibold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .countsShare("tree")
+                .accessibilityLabel("Share this tree")
+                Menu { oursMenuItems } label: {
+                    Image(systemName: "exclamationmark.bubble")
+                        .font(.system(size: 17, weight: .semibold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(.rect)
+                }
+                .accessibilityIdentifier("ours-menu")
+                .accessibilityLabel("Report a problem")
+            }
+            .padding(.horizontal, 4)
+            .riseGlass(.capsule)
+        }
+        .foregroundStyle(Brand.moss)
+        .padding(.horizontal, 16)
+    }
+
     private var addPhotoRow: some View {
         Button { startAddPhoto() } label: {
             Label("Add a photo", systemImage: "camera")
@@ -3413,5 +3479,17 @@ struct FieldEditor: View {
         .presentationDetents(field.long ? [.medium, .large]
                              : [.height(field.hint == nil ? 220 : 260)])
         .onAppear { text = initial; focused = true }
+    }
+}
+
+
+private extension View {
+    /// The bar's round glass on iOS 26, a material on older systems.
+    @ViewBuilder func riseGlass<S: Shape>(_ shape: S) -> some View {
+        if #available(iOS 26, *) {
+            self.glassEffect(.regular, in: shape)
+        } else {
+            self.background(.regularMaterial, in: shape)
+        }
     }
 }

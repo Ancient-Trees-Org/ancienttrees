@@ -45,6 +45,9 @@ public final class Navigator {
     /// A search is open over Map or Discover: the tab bar steps away, as it
     /// does under Google Maps' search (MapSearch.onClose).
     public var searchOpen = false
+    /// A tree's page grown out of a pin's card stands over the map tab
+    /// (TreeRise): the tab bar steps away, as on a pushed page.
+    public var treePageOpen = false
 
     /// THE ONE-LINE CONFIRMATION at the bottom of the screen (Hidde,
     /// 2026-10-10: "when pressing the bookmark sign a confirmation ... this

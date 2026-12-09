@@ -46,6 +46,10 @@ final class WayBackLook: XCTestCase {
             }
             Thread.sleep(forTimeInterval: 1.5)
             XCTAssertTrue(app.otherElements["tree-map"].exists, "not back on the map (\(way))")
+            // The page went down into its card, not under a photograph or a
+            // sheet left standing over it (the pull once opened the photo).
+            XCTAssertFalse(app.buttons["pin-page-back"].exists, "the tree page still stands (\(way))")
+            XCTAssertTrue(app.buttons["place-card"].exists, "no card to come back to (\(way))")
             XCTAssertEqual(app.buttons.matching(identifier: "map-search-field").count, 1, "not one search bar (\(way))")
             if app.buttons["place-close"].exists {
                 app.buttons["place-close"].tap()

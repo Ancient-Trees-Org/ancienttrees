@@ -66,7 +66,6 @@ struct ContentView: View {
     /// a tree card did nothing at all, on the map AND on Explore. Two UI tests
     /// caught it; nothing in a screenshot could have.
     @State private var mapPath: [Route] = []
-    /// Where a tree's page grows out of a pin's card (PinRise, BottomSheet.swift).
     /// The tree the near-a-tree banner is showing, and the ones it has shown
     /// since launch. In memory only: once per tree per launch, never stored.
     @State private var nearby: (tree: Tree, meters: Int)?
@@ -483,9 +482,7 @@ struct ContentView: View {
                 // environment (Sightings.ofTree, see its own doc comment for
                 // the 2026-09-11 bug this fixed): `yourShots`/`heroOwnShot`
                 // fill the slot only where we have no picture of our own.
-                PinRisePage(id: id) {
-                    TreeDetail(tree: t, catalogue: cat, origin: origin)
-                }
+                TreeDetail(tree: t, catalogue: cat, origin: origin)
             } else {
                 ContentUnavailableView("That tree is no longer on the map",
                                        systemImage: "tree",
@@ -597,7 +594,7 @@ struct ContentView: View {
         // than dimming it, so nothing invisible is left behind.
         // Hidden while the map tab's list is down to its count bar: the map
         // takes the screen, as on Airbnb (Navigator.mapTakesScreen, build 42).
-        if showing && !(tab == 0 && navigator.mapTakesScreen) && !navigator.searchOpen {
+        if showing && !(tab == 0 && (navigator.mapTakesScreen || navigator.treePageOpen)) && !navigator.searchOpen {
             TabBar(selected: tab,
                    select: { tabSelection.wrappedValue = $0 },
                    collect: { openCollect() })

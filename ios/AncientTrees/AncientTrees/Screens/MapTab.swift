@@ -91,6 +91,8 @@ struct MapTab: View {
     @State private var pickingSpecies = false   // -species: launchSheet below
     /// Where the search bar stands on screen, so the search opens on it.
     @State private var searchBarY: CGFloat?
+    /// A chosen tree's page, built under its card and grown out of it (TreeRise).
+    @State private var rise = TreeRise()
     @State private var searching = ProcessInfo.processInfo.arguments
         .contains { $0 == "-search" || $0.hasPrefix("-search=") }
     /// Where the map is looking. nil until it has been moved, so the first list
@@ -614,8 +616,11 @@ struct MapTab: View {
 
     /// A tapped tree's page, from its card: a tap, or a swipe up on it.
     private func openPlace(_ t: Tree) {
-        if let m = mine(for: t) { navigator.push = .mine(m.id) }
-        else { TreeSource.mark("map/pin"); navigator.push = .tree(t.id) }
+        if let m = mine(for: t) { navigator.push = .mine(m.id); return }
+        TreeSource.mark("map/pin")
+        // The page grows out of the card on this map (TreeRise); pushed only
+        // if it is somehow not the one waiting under it.
+        if rise.tree?.id == t.id { rise.rise() } else { navigator.push = .tree(t.id) }
     }
 
     /// The sheet's content, out of `body` for the type-checker (2026-11-26).
@@ -783,6 +788,23 @@ struct MapTab: View {
 
     var body: some View {
         screen
+        // Out of reach under a page that stands over the map.
+        .accessibilityHidden(rise.standing)
+        .overlay { TreeRiseLayer(rise: rise, catalogue: catalogue, origin: origin) }
+        .environment(\.sheetCardRise, rise)
+        // The chosen tree's page is built under its card, ready to rise; a
+        // tree you added yourself has its own page, which is pushed.
+        .onChange(of: selected?.id, initial: true) { _, _ in
+            let next = selected.flatMap { mine(for: $0) == nil ? $0 : nil }
+            if next?.id != rise.tree?.id {
+                rise.reset()
+                rise.tree = next
+            }
+        }
+        .onChange(of: rise.top != nil) { _, up in
+            withAnimation(.spring(duration: 0.3)) { navigator.treePageOpen = up }
+        }
+        .onDisappear { navigator.treePageOpen = false }
         .task {
             if let id = debugSelect, let t = catalogue.tree(id) {
                 selected = t
@@ -851,6 +873,8 @@ struct MapTab: View {
         // back to where you are, as its locate arrow does (Hidde, 2026-11-22).
         .onChange(of: navigator.scrollToTop?.token) { _, _ in
             guard navigator.scrollToTop?.tab == 0 else { return }
+            // A page standing over the map goes back into its card first.
+            if rise.top != nil { rise.fall(); return }
             selected = nil
             if dropped != nil { clearDropped() }
             recentreToken = UUID()
