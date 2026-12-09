@@ -596,3 +596,7 @@ Kenny said he would test for two weeks and then call with field notes. My draft 
 ## 2026-12-08: the thread is older than the mailbox (Hans Erik, Copenhagen)
 
 The draft to Hans Erik answered his 12-04 mail as if it were the whole conversation, because the Workspace inbox starts on 2026-11-23. His real thread began on 09-20 in the blocked Gmail: he sent sixty Copenhagen trees from the Dansk Træregister with his photographs, became ambassador "for a year or two", and corrected us on Dyrehaven lying outside the city. Hidde: **"we hebben veel gesproken met hans erik - heb je dat gelezen"**. So before any reply, also read drafts/OUTREACH.md and every drafts/batches/*.json that carries the address: what we sent before 2026-11-23 lives only there. A person who gave this much is thanked for it in the reply, not answered as a stranger.
+
+## 2026-12-09: an intro sent on another channel counts (Natalia Toret, NRC)
+
+Hidde had introduced himself and Ancient Trees on LinkedIn; she answered "Kan je me mailen". My mail repeated the intro and the Guardian link. His verdict: **"ze kent de intro al"**. A mail that continues a contact begun elsewhere (LinkedIn, a call, a form) is a reply, not a first mail: no intro, no link she already had, only the next step. Read what he sent on the other channel (drafts/OUTREACH.md) before writing, and never set `intro-asked` because someone asked for a mail.
