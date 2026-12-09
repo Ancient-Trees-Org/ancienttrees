@@ -40,6 +40,16 @@ KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
 # A day in browsers and the CDN; a file replaced under the same name is purged
 # by Supabase's CDN on upload, and the next build's page names it again.
 CACHE = "max-age=86400"
+# Supabase stores an X-Robots-Tag with every object and defaults it to "none",
+# which keeps a photograph out of Google Images (seen 2026-12-09 on the first
+# upload; supabase/storage issue 1717). Our own photographs are what puts a
+# page in Google, so each is sent with "all". HEAD still answers "none" (the
+# same issue); GET, which is what a crawler does, answers "all".
+ROBOTS = "all"
+# Bumped when every object must go up again with new headers (2026-12-09: the
+# robots tag). The bucket keeps the number in MARKER.
+VERSION = "2"
+MARKER = "_sync-version.txt"
 DELETE_AT_MOST = 0.10
 THREADS = 8
 TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png",
@@ -68,9 +78,16 @@ def call(path, body=None, method=None, headers=None, raw=False, tries=4):
         time.sleep(2 * (attempt + 1))
 
 
+def settings():
+    return {"public": True, "file_size_limit": 30_000_000,
+            "allowed_mime_types": sorted(set(TYPES.values()) | {"text/plain"})}
+
+
 def ensure_bucket(dry):
     try:
-        call(f"/storage/v1/bucket/{BUCKET}")
+        have = json.loads(call(f"/storage/v1/bucket/{BUCKET}"))
+        if not dry and sorted(have.get("allowed_mime_types") or []) != settings()["allowed_mime_types"]:
+            call(f"/storage/v1/bucket/{BUCKET}", dict(settings(), id=BUCKET, name=BUCKET), "PUT")
         return True
     except urllib.error.HTTPError as e:
         if e.code not in (400, 404):
@@ -78,9 +95,7 @@ def ensure_bucket(dry):
     if dry:
         print(f"photo_bucket: bucket {BUCKET} would be made, public (dry)")
         return False
-    call("/storage/v1/bucket", {"id": BUCKET, "name": BUCKET, "public": True,
-                                "file_size_limit": 30_000_000,
-                                "allowed_mime_types": sorted(set(TYPES.values()))})
+    call("/storage/v1/bucket", dict(settings(), id=BUCKET, name=BUCKET))
     print(f"photo_bucket: bucket {BUCKET} made, public")
     return True
 
@@ -121,8 +136,20 @@ def upload(name):
         blob = fh.read()
     kind = TYPES[os.path.splitext(name)[1].lower()]
     call(f"/storage/v1/object/{BUCKET}/{urllib.parse.quote(name)}", blob, "POST", raw=True,
-         headers={"Content-Type": kind, "x-upsert": "true", "cache-control": CACHE})
+         headers={"Content-Type": kind, "x-upsert": "true", "cache-control": CACHE, "x-robots-tag": ROBOTS})
     return len(blob)
+
+
+def bucket_version():
+    try:
+        return call(f"/storage/v1/object/authenticated/{BUCKET}/{MARKER}").decode().strip()
+    except urllib.error.HTTPError:
+        return ""
+
+
+def stamp_version():
+    call(f"/storage/v1/object/{BUCKET}/{MARKER}", VERSION.encode(), "POST", raw=True,
+         headers={"Content-Type": "text/plain", "x-upsert": "true", "cache-control": "no-cache"})
 
 
 def sync(dry, delete):
@@ -133,11 +160,14 @@ def sync(dry, delete):
         print("photo_bucket: no %s" % FOLDER)
         return 1
     have = remote() if ensure_bucket(dry) else {}
+    have.pop(MARKER, None)
     mine = local()
-    send = sorted(n for n, size in mine.items() if have.get(n) != size)
+    stale = bool(have) and bucket_version() != VERSION
+    send = sorted(n for n, size in mine.items() if stale or have.get(n) != size)
     gone = sorted(set(have) - set(mine))
-    print("photo_bucket: %d files here, %d in the bucket; %d to upload (%.0f MB), %d gone from the folder"
-          % (len(mine), len(have), len(send), sum(mine[n] for n in send) / 1e6, len(gone)))
+    print("photo_bucket: %d files here, %d in the bucket; %d to upload (%.0f MB)%s, %d gone from the folder"
+          % (len(mine), len(have), len(send), sum(mine[n] for n in send) / 1e6,
+             " (all again: the bucket's headers are from an older version)" if stale else "", len(gone)))
     if dry:
         return 0
     started, sent, failed = time.time(), 0, []
@@ -158,6 +188,8 @@ def sync(dry, delete):
         print("::error::photo_bucket: %d upload(s) failed, so pages could point at a missing file: %s"
               % (len(failed), "; ".join(failed[:5])))
         return 1
+    if stale or not have:
+        stamp_version()
     if gone and not delete:
         print("photo_bucket: %d gone from the folder left in the bucket (only main's deploy deletes)" % len(gone))
     elif gone:
