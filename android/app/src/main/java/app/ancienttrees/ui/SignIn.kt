@@ -72,6 +72,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextLinkStyles
@@ -260,8 +263,26 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
             // it stays for accounts made with Apple on an iPhone, often behind Apple's
             // hidden address. Once email is chosen, the pills under it go. The iPhone
             // keeps Apple first.
-            SignInPill(stringResource(R.string.signin_google), loud = true, enabled = !working, tag = "signin-google",
-                mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { Measure.signInAsk?.put("method", "google"); account.openGoogle(context) }
+            // ONCE EMAIL IS CHOSEN, EMAIL ALONE (SignIn.swift; Hidde, 2026-12-09, AllTrails):
+            // Google and Apple step aside, a back arrow and the system back bring them back.
+            // No X on Android, so the arrow stands at the head of the group.
+            androidx.activity.compose.BackHandler(enabled = emailOpen) { focusManager.clearFocus(); emailOpen = false }
+            if (emailOpen) {
+                Box(
+                    Modifier.size(44.dp).clip(CircleShape)
+                        .clickable(role = Role.Button) { focusManager.clearFocus(); emailOpen = false }
+                        .semantics { contentDescription = context.getString(R.string.back) }
+                        .testTag("signin-email-back"),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Box(Modifier.size(30.dp).background(brand.surfaceMuted, CircleShape), contentAlignment = Alignment.Center) {
+                        Icon(Sym.ArrowBack, null, tint = brand.inkSoft, modifier = Modifier.size(16.dp))
+                    }
+                }
+            } else {
+                SignInPill(stringResource(R.string.signin_google), loud = true, enabled = !working, tag = "signin-google",
+                    mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { Measure.signInAsk?.put("method", "google"); account.openGoogle(context) }
+            }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_email), loud = false, enabled = true, tag = "signin-email") {
                     emailOpen = true

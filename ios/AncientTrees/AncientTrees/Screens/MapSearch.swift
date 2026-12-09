@@ -872,17 +872,26 @@ struct MapSearch: View {
     /// (the map's TreesMemo pattern).
     final class SearchCache {
         nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
-        private var built: SearchIndex?
-        private var builtFor: (version: String, count: Int)?
+        // SHARED BY EVERY OPENING (Hidde, 2026-12-09: "wanneer je zoek aanklikt
+        // in Discover gaat het een beetje clunky en langzaam"). The search is
+        // built anew each time it opens, and with it this cache, so every tap
+        // on the bar folded every tree's name and counted every species again
+        // before the first frame. One index per catalogue, kept for the app.
+        @MainActor private static var built: SearchIndex?
+        @MainActor private static var builtFor: (version: String, count: Int)?
+
+        /// Built ahead, while nobody is waiting on it (Discover and the map
+        /// call this once they are on screen).
+        @MainActor static func warm(_ catalogue: Catalogue) { _ = SearchCache().index(for: catalogue) }
         var rankedKey: RankedKey?
         var ranked: (places: [Place], species: [String], trees: [Tree]) = ([], [], [])
 
         func index(for catalogue: Catalogue) -> SearchIndex {
-            if let b = built, let k = builtFor,
+            if let b = Self.built, let k = Self.builtFor,
                k.version == catalogue.version, k.count == catalogue.trees.count { return b }
             let b = SearchIndex(catalogue)
-            built = b
-            builtFor = (catalogue.version, catalogue.trees.count)
+            Self.built = b
+            Self.builtFor = (catalogue.version, catalogue.trees.count)
             rankedKey = nil
             return b
         }

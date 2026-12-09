@@ -133,6 +133,13 @@ struct SignInSheet: View {
         // 2026-08-24). A sheet is dismissed by its corner everywhere, and a
         // worded refusal at the end of the offer makes declining feel like an
         // answer you owe rather than a thing you close.
+        .overlay(alignment: .topLeading) {
+            if emailStep {
+                backButton
+                    .padding(.top, 10)
+                    .padding(.leading, 12)
+            }
+        }
         .overlay(alignment: .topTrailing) {
             Button { dismiss() } label: {
                 // APPLE'S CLOSE BUTTON: a small grey circle with the cross in
@@ -225,6 +232,14 @@ struct SignInSheet: View {
             // (Hidde, 2026-10-09: "still the buttons feel too far from each
             // other vertically"); 8 is where he had stopped complaining.
             VStack(spacing: 10) {
+                // ONCE EMAIL IS CHOSEN, EMAIL ALONE (Hidde, 2026-12-09: "net als
+                // bij alltrails ... alleen die optie te belichten maar een vorige
+                // knop toe te voegen"): Apple and Google step aside and a back
+                // arrow brings them back. In the wall the arrow stands here; in
+                // the sheet it takes the corner opposite the cross.
+                if emailOpen {
+                    if wall { backButton.frame(maxWidth: .infinity, alignment: .leading) }
+                } else {
                 // A CUSTOM Sign in with Apple button, which Apple's guidelines
                 // allow (HIG, Sign in with Apple, "Creating a custom button":
                 // their logo, "Continue with Apple", black or white). The
@@ -232,7 +247,19 @@ struct SignInSheet: View {
                 // cannot be told otherwise, so beside two pills that put the
                 // mark at the leading edge it was the one out of line (Hidde,
                 // 2026-10-09). The request underneath is unchanged.
-                Button { apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) }) } label: {
+                Button {
+                    // KEYBOARD DOWN FIRST (Hidde, 2026-12-09: after "Continue
+                    // with email" Google still worked and Apple did nothing).
+                    // Apple's sheet is refused while the email field holds the
+                    // keyboard and says nothing about it; Google opens a web
+                    // page and was never affected. Close the field, let the
+                    // keyboard go, then ask.
+                    let typing = focus != nil
+                    focus = nil
+                    DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
+                        apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
+                    }
+                } label: {
                     SignInPill(title: String(localized: "Continue with Apple"), loud: true) {
                         Image(systemName: "apple.logo")
                             .font(.system(size: 17, weight: .medium))
@@ -243,6 +270,7 @@ struct SignInSheet: View {
                 .disabled(account.state == .working)
 
                 GoogleSignInButton {
+                    focus = nil
                     Task {
                         method = "google"
                         await account.signInWithGoogle()
@@ -250,6 +278,7 @@ struct SignInSheet: View {
                     }
                 }
                 .disabled(account.state == .working)
+                }
 
                 if Launch.emailSignIn { emailRoute }
             }
@@ -260,6 +289,35 @@ struct SignInSheet: View {
     }
 
     @State private var emailOpen = false
+
+    /// On the email step of the first screen, not on "Check your email".
+    private var emailStep: Bool {
+        guard emailOpen else { return false }
+        switch account.state {
+        case .signedIn, .codeSent: return false
+        default: return true
+        }
+    }
+
+    /// Back to all three ways in, the address kept. The close button's grey
+    /// circle with Apple's arrow, so the two corners read as a pair.
+    private var backButton: some View {
+        Button {
+            focus = nil
+            withAnimation(.snappy) { emailOpen = false }
+        } label: {
+            Image(systemName: "arrow.left")
+                .font(.system(size: 13, weight: .bold))
+                .foregroundStyle(.secondary)
+                .frame(width: 30, height: 30)
+                .background(Brand.surfaceMuted, in: .circle)
+                .frame(width: 44, height: 44)
+                .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Back")
+        .accessibilityIdentifier("signin-email-back")
+    }
     /// The mail box under the send button (MailConsent.swift), unticked.
     @State private var mailYes = false
     /// The address a "Did you mean ...?" was shown for on a Send (Kit/
@@ -692,6 +750,9 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
                          ASAuthorizationControllerPresentationContextProviding {
     nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     var onCredential: ((ASAuthorizationAppleIDCredential) -> Void)?
+    /// Held until Apple answers: a controller nobody holds can be let go
+    /// before its sheet appears, which looks like a button that does nothing.
+    private var controller: ASAuthorizationController?
 
     func start(nonce: () -> String) {
         let request = ASAuthorizationAppleIDProvider().createRequest()
@@ -702,17 +763,29 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
         let controller = ASAuthorizationController(authorizationRequests: [request])
         controller.delegate = self
         controller.presentationContextProvider = self
+        self.controller = controller
         controller.performRequests()
     }
 
     nonisolated func authorizationController(controller: ASAuthorizationController,
                                              didCompleteWithAuthorization authorization: ASAuthorization) {
         guard let cred = authorization.credential as? ASAuthorizationAppleIDCredential else { return }
-        Task { @MainActor in self.onCredential?(cred) }
+        Task { @MainActor in self.controller = nil; self.onCredential?(cred) }
     }
 
     nonisolated func authorizationController(controller: ASAuthorizationController,
-                                             didCompleteWithError error: Error) {}
+                                             didCompleteWithError error: Error) {
+        // Counted, not shown: a cancel is the person's answer, anything else
+        // was a button that did nothing and should reach us (Measure, no
+        // personal data, the error's number only).
+        let code = (error as? ASAuthorizationError)?.code.rawValue ?? -1
+        Task { @MainActor in
+            self.controller = nil
+            if code != ASAuthorizationError.canceled.rawValue {
+                Measure.event("signin_apple_error", ["code": String(code)])
+            }
+        }
+    }
 
     nonisolated func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {
         MainActor.assumeIsolated {

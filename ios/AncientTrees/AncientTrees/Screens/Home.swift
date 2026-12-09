@@ -418,6 +418,12 @@ struct HomeView: View {
             let t = await Trending.load(token: nil) { catalogue.tree($0) }
             withAnimation(Self.arrive) { trending = t; trendingLoaded = true }
         }
+        // The search's index, built once Discover has settled rather than on
+        // the tap that opens the search.
+        .task(id: catalogue.version) {
+            try? await Task.sleep(for: .seconds(1.5))
+            MapSearch.SearchCache.warm(catalogue)
+        }
     }
 
     // MARK: - Trending this month (Hidde, 2026-11-26: "bouw maar gewoon"; Polarsteps' Verkennen)

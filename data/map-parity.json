@@ -585,6 +585,15 @@
    "android": "the card's swipe up still opens the pushed tree page",
    "status": "open",
    "owed": "android: the same one sheet, the page growing out of the card and back into it"
+  },
+  {
+   "what": "A searched place far off is flown to (out, across, in) rather than slid to, and the list under the map stays on the place asked for during the flight",
+   "since": "2026-12-09",
+   "web": "MapLibre GL's fitBounds eases there; its flight is not yet asked for",
+   "ios": "TreeMap.go: near moves still ease (setVisibleCoordinateBounds), a move over 1.5 screens flies (MLNMapView.fly, 1.1 to 2 s by distance); camera reports are held from the request until landing",
+   "android": "MapLibre Android's animateCamera eases there",
+   "status": "open",
+   "owed": "android and web: fly to a far searched place the same way (MapLibre's flyTo on web, a fly-style camera on Android), and hold the list on the place during it"
   }
  ]
 }

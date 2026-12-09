@@ -356,6 +356,11 @@ struct TreeMap: UIViewRepresentable {
         map.attributionButton.isHidden = true
         map.attributionButton.isAccessibilityElement = false
         map.attributionButton.accessibilityElementsHidden = true
+        // A NEW MOVE QUIETS THE REPORTS BEFORE ANYTHING ELSE RUNS: settle()
+        // below can report where the camera still stands (Amsterdam) one turn
+        // later, which overwrote the place just asked for, and the list said
+        // "No trees in view" over Bologna until the flight landed.
+        if let move = moveTo, context.coordinator.moved != move.token { context.coordinator.flying = true }
         context.coordinator.settle(map)
 
         if let move = moveTo, context.coordinator.moved != move.token {
@@ -365,7 +370,12 @@ struct TreeMap: UIViewRepresentable {
             // arrived and the opening shot pulled the map back to Amsterdam).
             context.coordinator.userMoved = true
             context.coordinator.lastMove = (move.region, Date())
-            map.setVisibleCoordinateBounds(Self.bounds(move.region), animated: true)
+            let coordinator = context.coordinator
+            Self.go(map, to: Self.bounds(move.region), flying: { coordinator.flying = $0 }) {
+                // Landed: one report of where it stands now.
+                coordinator.flying = false
+                coordinator.mapView(map, regionDidChangeAnimated: true)
+            }
         }
 
         // Paging through the sheet moves the map with you, which is the whole
@@ -430,6 +440,39 @@ struct TreeMap: UIViewRepresentable {
 
     /// The strip a pin must stand in to be seen: clear of the controls on top,
     /// of the card below, 40 points of air.
+    /// A searched place, reached THE WAY GOOGLE MAPS AND APPLE MAPS DO IT
+    /// (Hidde, 2026-12-09: "als je verschillende steden zoekt op de map gaat de
+    /// overgang van stad naar stad niet heel soepel"). A slide at the zoom it
+    /// has crossed a continent at street level, drawing every tile between
+    /// Amsterdam and Rome on the way. Far off, the camera rises, crosses and
+    /// comes down (MapLibre's own flight, van Wijk and Nuij's curve); nearby,
+    /// where the new place is on screen or close to it, it still slides.
+    /// `flying` is told when a flight starts, `landed` when it ends: the list
+    /// under the map stays on the place asked for and does not describe every
+    /// country the camera crosses on the way ("No trees in view" over Germany
+    /// on the way from Amsterdam to Rome).
+    @MainActor static func go(_ map: MLNMapView, to b: MLNCoordinateBounds,
+                              flying: (Bool) -> Void = { _ in }, landed: @escaping () -> Void = {}) {
+        let target = map.cameraThatFitsCoordinateBounds(b)
+        let here = map.camera.centerCoordinate
+        let there = target.centerCoordinate
+        let metres = CLLocation(latitude: here.latitude, longitude: here.longitude)
+            .distance(from: CLLocation(latitude: there.latitude, longitude: there.longitude))
+        let seen = map.visibleCoordinateBounds
+        let seenWide = CLLocation(latitude: seen.sw.latitude, longitude: seen.sw.longitude)
+            .distance(from: CLLocation(latitude: seen.ne.latitude, longitude: seen.ne.longitude))
+        if metres < max(seenWide, 1) * 1.5 {
+            flying(false)
+            map.setVisibleCoordinateBounds(b, animated: true)
+            return
+        }
+        // Long enough to read the move, never a wait: 1.1 s next door, up to
+        // 2 s across a continent.
+        let duration = min(2.0, max(1.1, 0.8 + log10(metres / 1000) * 0.4))
+        flying(true)
+        map.fly(to: target, withDuration: duration) { MainActor.assumeIsolated { landed() } }
+    }
+
     nonisolated static func openRect(_ size: CGSize, top: CGFloat, bottom: CGFloat) -> CGRect {
         let air: CGFloat = 40
         return CGRect(x: air, y: top + air, width: max(0, size.width - 2 * air),
@@ -1007,6 +1050,8 @@ struct TreeMap: UIViewRepresentable {
         /// A pile on one spot whose bubble was tapped, waiting for the camera
         /// to land on it before it spreads. See handleTap.
         var pendingSpread: String? = nil
+        /// A searched place is being flown to: in-between camera positions are not reported (TreeMap.go).
+        var flying = false
 
         /// EVERYTHING THAT NEEDS THE VIEW TO HAVE A SIZE, in one place, called
         /// from layoutSubviews as well as from updateUIView.
@@ -1210,7 +1255,7 @@ struct TreeMap: UIViewRepresentable {
             // not even show it. The Mac's simulator never felt it. The count
             // that read "No trees in view" after letting go is fixed by one
             // report at the moment of letting go instead (updateUIView).
-            guard parent.selected == nil, let binding = parent.region else { return }
+            guard parent.selected == nil, !flying, let binding = parent.region else { return }
             let now = TreeMap.region(map.visibleCoordinateBounds)
             if let last = binding.wrappedValue {
                 let a = CLLocation(latitude: last.center.latitude, longitude: last.center.longitude)

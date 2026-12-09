@@ -37,6 +37,13 @@ final class SignInWallWalk: XCTestCase {
         app.buttons["signin-email"].tap()
         XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
         XCTAssertTrue(wall.exists, "the email step left the wall")
+        // EMAIL ALONE, AND A WAY BACK (Hidde, 2026-12-09, AllTrails): after "Continue
+        // with email" Apple had stopped answering; now the others step aside and the
+        // back arrow brings all three again.
+        XCTAssertFalse(app.buttons["signin-apple"].exists, "Apple still beside the email field")
+        app.buttons["signin-email-back"].tap()
+        XCTAssertTrue(app.buttons["signin-apple"].waitForExistence(timeout: 5), "back did not bring Apple again")
+        XCTAssertTrue(app.buttons["signin-email"].exists, "back did not bring the email button again")
     }
 
     // THROUGH THE WALL AS A NEW PERSON GOES (2026-12-09, Hidde: "de harde inlogwall
