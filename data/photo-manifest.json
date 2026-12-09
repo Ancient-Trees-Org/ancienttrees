@@ -623,6 +623,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/aus_008-the-sorin-oak.jpg": {
+   "base": "aus_008-the-sorin-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ayu_001-buddha-head-fig-wat-mahathat.jpg": {
    "base": "ayu_001-buddha-head-fig-wat-mahathat",
    "widths": [
@@ -1050,6 +1056,12 @@
   },
   "https://ancienttrees.app/photos/bcn_063-roped-black-locust-of-the-ciutadella.jpg": {
    "base": "bcn_063-roped-black-locust-of-the-ciutadella",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bdl_001-magnolia-of-bardolino-s-lakeside-park.jpg": {
+   "base": "bdl_001-magnolia-of-bardolino-s-lakeside-park",
    "widths": [
     500
    ]
@@ -7259,8 +7271,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lis_009-the-paineira-of-jardim-alfredo-keil-3ad83ee8.jpg": {
+   "base": "lis_009-the-paineira-of-jardim-alfredo-keil-3ad83ee8",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/446773354/large.jpeg": {
    "base": "lis_009-the-paineira-of-jardim-alfredo-keil",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lis_009-the-paineira-of-jardim-alfredo-keil-88be6f18.jpg": {
+   "base": "lis_009-the-paineira-of-jardim-alfredo-keil-88be6f18",
    "widths": [
     500
    ]
@@ -8051,6 +8075,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lon_058-propped-cedar-of-hadley-common.jpg": {
+   "base": "lon_058-propped-cedar-of-hadley-common",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_058-the-propped-cedar-of-hadley-common-f5ad3167-x1.jpg": {
+   "base": "lon_058-the-propped-cedar-of-hadley-common-f5ad3167-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/LAHCM_19_-_Moreton_Bay_Fig_Tree_%28Los_Angeles%2C_California%29.jpg": {
    "base": "lax_003-the-moreton-bay-fig-at-st-johns-presbyterian-chu",
    "widths": [
@@ -8077,6 +8113,18 @@
   },
   "https://ancienttrees.app/photos/lax_031-library-park-fig-8fcb5cde-x1.jpg": {
    "base": "lax_031-library-park-fig-8fcb5cde-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak.jpg": {
+   "base": "lax_018-the-chinese-garden-live-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lax_018-the-chinese-garden-live-oak-22bfba6c-x1.jpg": {
+   "base": "lax_018-the-chinese-garden-live-oak-22bfba6c-x1",
    "widths": [
     500
    ]
@@ -9674,6 +9722,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nsh_006-battle-of-nashville-oak.jpg": {
+   "base": "nsh_006-battle-of-nashville-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nav_001-chestnut-above-cortine.jpg": {
    "base": "nav_001-chestnut-above-cortine",
    "widths": [
@@ -10871,6 +10925,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_001-gija-jumulu-0a6b460d.jpg": {
+   "base": "per_001-gija-jumulu-0a6b460d",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gija_Jumula.jpg": {
    "base": "per_001-gija-jumulu",
    "widths": [
@@ -10879,6 +10939,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/50/Moreton_Bay_Fig_Tree%2C_Royal_Perth_Hospital%2C_January_2021_02.jpg": {
    "base": "per_002-the-moreton-bay-fig-tree-royal-perth-hospital",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters.jpg": {
+   "base": "per_003-port-jackson-fig-the-cloisters",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters-33839a6b-x1.jpg": {
+   "base": "per_003-port-jackson-fig-the-cloisters-33839a6b-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_003-port-jackson-fig-the-cloisters-33839a6b-x2.jpg": {
+   "base": "per_003-port-jackson-fig-the-cloisters-33839a6b-x2",
    "widths": [
     500
    ]
@@ -11532,6 +11610,12 @@
   },
   "https://ancienttrees.app/photos/rom_028-the-hackberry-of-the-mura-latine-49ad0d36.jpg": {
    "base": "rom_028-the-hackberry-of-the-mura-latine-49ad0d36",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_033-cedar-over-the-planes-of-piazza-vittorio.jpg": {
+   "base": "rom_033-cedar-over-the-planes-of-piazza-vittorio",
    "widths": [
     500
    ]
@@ -14317,6 +14401,30 @@
   },
   "https://ancienttrees.app/photos/wfl_001-the-twisted-cedar-of-the-swamp-boardwalk-48dc4e46-x2.jpg": {
    "base": "wfl_001-the-twisted-cedar-of-the-swamp-boardwalk-48dc4e46-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x1.jpg": {
+   "base": "wsm_001-the-wellington-wellingtonia-tip-2312-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_001-wellington-wellingtonia.jpg": {
+   "base": "wsm_001-wellington-wellingtonia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x2.jpg": {
+   "base": "wsm_001-the-wellington-wellingtonia-tip-2312-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x3.jpg": {
+   "base": "wsm_001-the-wellington-wellingtonia-tip-2312-x3",
    "widths": [
     500
    ]
