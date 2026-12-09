@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: Android build 12 sent to Play's closed test
+
+- **What changed**: build 12 (the sign-in wall, hearts and our answers on notes, the sign-in link fix) is uploaded to the closed test (Alpha) and sent to Google for review as a full rollout. The session did it at Hidde's word ("doe jij het"). He dropped in the 60 MB bundle himself, because the browser upload takes 10 MB at most. Play's only warning is the missing debug symbols for native code, and no device drops out. The release notes are in en-GB. Once Play shows it to testers, 12 goes into data/android-releases.json so the "fixed" mails go out.
+
 ## 2026-12-09 session: the swipe up on a pin's card is now tested on Android
 
 - Hidde asked whether the swipe up on a tapped pin's card was tested. On Android it was not: only its thresholds were (CardSwipeTest). `CardSwipeWalk` now opens the map with one tree's card, swipes it up and checks the tree page is on screen. It passed on the emulator, and the frames show the card before and the page after. It is a stage of the release check (`android-card-swipe`). The iPhone already had CardSwipeUpWalk. The first version passed falsely: it swiped the loading screen and counted a tree page that was not on screen. It now waits for the card by its tree's name and checks that the page is really on screen.
