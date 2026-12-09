@@ -6819,6 +6819,10 @@
       "County Waterford",
       "Purt Largey"
     ],
+    "wellington-somerset": [
+      "Wellington",
+      "Wellington i Somerset"
+    ],
     "wessobrunn": [
       "ヴェッソブルン"
     ],
@@ -8186,6 +8190,7 @@
     "washington-dc": "Washington, D.C.",
     "waterford": "Waterford",
     "wellfleet": "Wellfleet, Massachusetts",
+    "wellington-somerset": "Wellington, Somerset",
     "wessobrunn": "Wessobrunn",
     "westerham": "Westerham",
     "westerlo": "Westerlo",

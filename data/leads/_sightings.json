@@ -17964,16 +17964,16 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "hold": "no_location",
+   "status": "published",
    "photo_permission": {
     "words": "Yes, I took the photos of the Wellingtonia.",
     "date": "2026-12-09"
    },
-   "why": "no_location (2026-12-09): the reader answered our photo question (feedback 2335): they took these photographs themselves, so the photo doubt is settled and the photos may go up. What still holds it: the only exact spot is the what3words link on Tree Tales (manifests.scrapping.forces), which what3words refuses to this machine (403), and 'the field between Foxdown Hill and Rockwell Green' spans about a kilometre of farmland, too wide for an honest pin on a field tree. A coordinate or a dropped pin puts it live at once, with the oak beside it ('Laurel and Hardy' on Tree Tales) as its recognition line; draft reply for Hidde in drafts/reply-reader-2335-2026-12-09.md. Earlier verdict, 2026-12-08: doubt_photo: a striking Wellingtonia (Sequoiadendron giganteum) standing beside a big oak in a field above Wellington, Somerset, with the town's spire and water tower behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page (no. 57, 'Flip's Wellingtonia', the page the reader linked), so we cannot tell who took them. That page places it 'in the field between Foxdown Hill and Rockwell Green' with a what3words map we could not read here, so the tree cannot go live without the photo on an honest pin either. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live with the oak beside it as its recognition line. Source for a later page: https://ttw.org.uk/groups/trees/#flip-wellingtonia",
-   "judged": "2026-12-08",
+   "why": "Photograph viewed 2026-12-09: a tall, narrow giant redwood standing in a field of young green wheat beside a broad, bare oak, a tractor track running up to them, Wellington's church spire and water tower low on the left horizon, clear blue sky, daylight, colour. The reader took it (feedback 2335) and Tree Tales' what3words square gives the spot. Live as wellington-somerset/wsm_001 under the closed list (Hidde, 2026-12-09: \"Yes, do both\"). Earlier: no_location (2026-12-09): the reader answered our photo question (feedback 2335): they took these photographs themselves, so the photo doubt is settled and the photos may go up. What still holds it: the only exact spot is the what3words link on Tree Tales (manifests.scrapping.forces), which what3words refuses to this machine (403), and 'the field between Foxdown Hill and Rockwell Green' spans about a kilometre of farmland, too wide for an honest pin on a field tree. A coordinate or a dropped pin puts it live at once, with the oak beside it ('Laurel and Hardy' on Tree Tales) as its recognition line; draft reply for Hidde in drafts/reply-reader-2335-2026-12-09.md. Earlier verdict, 2026-12-08: doubt_photo: a striking Wellingtonia (Sequoiadendron giganteum) standing beside a big oak in a field above Wellington, Somerset, with the town's spire and water tower behind; somewhat special, it would go live. But all four photographs are the same pictures, at the same 1000 px size, as Transition Town Wellington's Tree Tales page (no. 57, 'Flip's Wellingtonia', the page the reader linked), so we cannot tell who took them. That page places it 'in the field between Foxdown Hill and Rockwell Green' with a what3words map we could not read here, so the tree cannot go live without the photo on an honest pin either. Standard doubt_photo mail asks whether they took them; a yes, or the exact spot, puts it live with the oak beside it as its recognition line. Source for a later page: https://ttw.org.uk/groups/trees/#flip-wellingtonia",
+   "judged": "2026-12-09",
    "seen": "2026-12-08",
-   "pin_source": "what3words ///manifests.scrapping.forces, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09"
+   "pin_source": "what3words ///manifests.scrapping.forces, published by Transition Town Wellington's Tree Tales (https://ttw.org.uk/groups/trees/), read 2026-12-09",
+   "published_as": "wellington-somerset/wsm_001"
   },
   {
    "sighting_id": "tip-2316",

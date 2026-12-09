@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the Wellingtonia of Wellington, Somerset, is live; Flip answered
+
+- **What changed in the product:** wellington-somerset/wsm_001, the giant redwood beside its oak in the field between Foxdown Hill and Rockwell Green (tip-2312). Its reader took the four photographs (feedback 2335), and the pin is the what3words square from Transition Town Wellington's Tree Tales (confirmed, `pin_source` published coordinate). The whole-tree frame leads, and the wider view with the oak and the town plus two trunk views are in the gallery. Access says honestly that no public footpath is confirmed. It is a one-tree place, so it has no place page.
+- **Mail:** on Hidde's yes ("yes send the reply", "Yes, do both"), the reply in drafts/reply-reader-2335-2026-12-09.md went to the group through contributor_reply (row 2335 only). It thanks them and asks whether the group's permission covers the other four (copper beech, Simon's oak, Addy's Lucombe oak, Fiona's oak) with each photographer's name. Row 2320's older "did you take it?" mail for Fiona's oak never went out, and its reply_text is cleared because this mail asks the same.
+- The four stay `doubt_photo` until they answer. Their spots are already on the leads.
+
 ## 2026-12-09 session: the photographs moved to Supabase; the deploy is 0.85 GB, was 3.2 GB
 
 **What changed in the product:** every photograph on the website and in the app feed now loads from our Supabase storage (the public bucket `photos`, EU), no longer from ancienttrees.app/photos (Hidde, 2026-12-09: "Ja, verhuis ze"). Visitors see the same pictures; nothing else changed for them.

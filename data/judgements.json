@@ -411,15 +411,18 @@
    "reader_note": "https://ttw.org.uk/groups/trees/#flip-wellingtonia",
    "reader_girth_cm": 800,
    "coords": [
-    null,
-    null
+    50.972523,
+    -3.236061
    ],
    "register": null,
    "measure": null,
-   "verdict": "hold",
-   "reason": "no_location: photo doubt settled by the reader's yes (feedback 2335); the only exact spot is a what3words link we cannot read, and the named field spans about a kilometre",
-   "hidde": null,
-   "agreed": null
+   "verdict": "publish",
+   "reason": "Live as wellington-somerset/wsm_001 (2026-12-09): the reader took the photographs (feedback 2335) and Tree Tales' what3words square gives the spot; earlier hold no_location",
+   "hidde": "hier moeten we gewoon de zender voor mailen lijkt me toch?",
+   "agreed": true,
+   "shown": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "sight:3ad83ee8-e929-4caa-a778-0c9425f6a16c",
@@ -505,8 +508,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_photo: a fine copper beech over High Path, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person; no readable spot. Asked whether they took them.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "hier moeten we gewoon de zender voor mailen lijkt me toch?",
+   "agreed": true,
+   "shown": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "lead:tip-2317",
@@ -526,8 +532,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_photo: an old hollow oak, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person; no readable spot. Asked whether they took them and where it stands.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "hier moeten we gewoon de zender voor mailen lijkt me toch?",
+   "agreed": true,
+   "shown": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "lead:tip-2319",
@@ -547,8 +556,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_photo: a broad Lucombe oak in Linden Meadow, but all four photos are Transition Town Wellington's Tree Tales pictures, credited there to another named person. Asked whether they took them.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "hier moeten we gewoon de zender voor mailen lijkt me toch?",
+   "agreed": true,
+   "shown": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "lead:tip-2320",
@@ -1794,8 +1806,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_location: photograph looked at, a dark blur with no tree in it; same species and nearly the girth (560 vs 553 cm) of our registered Viale Jonio plane rom_025, fix 758 m east on the same avenue, so asked whether it is that tree or another (photo_elsewhere reply, submission 2291)",
-   "hidde": null,
-   "agreed": null
+   "hidde": "email the londonplane rome dude that obviously something went wrong with his photo",
+   "agreed": true,
+   "shown": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "sight:d41e52df-b380-4248-9b69-23c41bc49a23",

@@ -1,0 +1,118 @@
+{
+  "city": "Wellington, Somerset",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Wellington is a small market town in Somerset, below the Blackdown Hills, and the town the Duke of Wellington took his title from. On its western edge, in a field between Foxdown Hill and Rockwell Green, a giant redwood and a big oak stand side by side, a pair local people know as Laurel and Hardy. A reader who grew up with them sent us the Wellingtonia.",
+  "meta_description": "The Wellingtonia in a field above Wellington, Somerset, beside its oak: where it stands, what it looks like and what we know so far.",
+  "hero_tree_id": "wsm_001",
+  "oldest_tree_id": "wsm_001",
+  "trees": [
+    {
+      "id": "wsm_001",
+      "name": "The Wellington Wellingtonia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Farm field between Foxdown Hill and Rockwell Green, Wellington, Somerset",
+        "latitude": 50.972523,
+        "longitude": -3.236061,
+        "neighbourhood": "Rockwell Green"
+      },
+      "how_to_recognise": "A tall, narrow, dark-green giant redwood standing in an open field beside a broad, round-crowned oak, the two alone together above the town.",
+      "access": "Farmland. We have not confirmed a public footpath across the field; the pair stands tall above the town and shows from many sides. If you know the right of way, tell us.",
+      "story": "A Wellingtonia above Wellington is the kind of match a town might have planted on purpose, though nobody has told us whether this one was. The tree takes its English name from the Duke of Wellington, honoured when the species reached Britain in the 1850s, and the Duke took his title from this small Somerset town.\n\nIt stands in a farm field between Foxdown Hill and Rockwell Green, on the western edge of the town, beside a big oak. In the photographs a reader sent us, the giant redwood rises dark and narrow over the young wheat, the oak spreads wide and bare next to it, and Wellington's church spire and water tower sit low on the horizon behind.\n\nOn Transition Town Wellington's Tree Tales map, where local people describe the trees they love, the same reader writes that as a child they called the pair Laurel and Hardy, for their shapes, and that both stood there before they were born. Only years later did they walk up and touch the trunk. \"They are absolutely flipping huge,\" they write; it would take at least five people to reach round. They put its girth at about eight metres. That figure is theirs; we have no measurement or record of this tree.\n\nIf you know who planted the Wellingtonia, or when, tell us here.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#flip-wellingtonia (Transition Town Wellington, Tree Tales no. 57: a Wellingtonia in the field between Foxdown Hill and Rockwell Green, beside a huge oak, called Laurel and Hardy; its what3words square ///manifests.scrapping.forces gives the pin)",
+        "https://en.wikipedia.org/wiki/Wellington,_Somerset (the Duke of Wellington took his title from the town)",
+        "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum (named Wellingtonia in Britain after the Duke of Wellington, introduced 1853)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2312",
+        "date": "2026-12-09"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-2312",
+        "date": "2026-12-09",
+        "note": "Transition Town Wellington's Tree Tales map places this tree by the what3words square ///manifests.scrapping.forces (a 3 m square), read in the browser on 2026-12-09."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-09 session: sent by a reader through the website (tip-2312, 2026-12-08), name 'Wellingtonia', girth 800 cm, linking Tree Tales no. 57. The four photographs are the same as on Tree Tales; held doubt_photo, then the reader replied (feedback 2335): 'Yes, I took the photos of the Wellingtonia.' Lead photo viewed: a tall, narrow giant redwood standing in a field of young green wheat beside a broad, bare oak, a tractor track running up to them, Wellington's church spire and water tower low on the left horizon, clear blue sky, daylight, colour. Girth and the childhood name are the reader's. Access unchecked: no right of way confirmed; published under the closed list (unsure public ground goes live, Hidde 2026-12-07).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "source": "contributor",
+        "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+        "sighting_id": "tip-2312-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-09",
+          "why": "the whole Wellingtonia fills the frame; the wider view with the oak and the town goes to the gallery"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_001-wellington-wellingtonia.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-2312",
+          "permission": {
+            "words": "Yes, I took the photos of the Wellingtonia.",
+            "date": "2026-12-09"
+          },
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-08, through the website); they confirmed on 2026-12-09 that they took it. Viewed and approved on 2026-12-09: a tall, narrow giant redwood standing in a field of young green wheat beside a broad, bare oak, a tractor track running up to them, Wellington's church spire and water tower low on the left horizon, clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-2312-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_001-the-wellington-wellingtonia-tip-2312-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-2312-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Wellingtonia above Wellington, Somerset, sent by a reader: where it stands, the oak beside it and what we know so far.",
+  "question_answer": "The Wellington Wellingtonia is a giant redwood in a farm field between Foxdown Hill and Rockwell Green, on the western edge of Wellington in Somerset, standing beside a big oak. Its age is not recorded.",
+  "question_context": "A reader sent us this giant redwood from the field between Foxdown Hill and Rockwell Green, on the western edge of Wellington. The species is called Wellingtonia in Britain after the Duke of Wellington, and the Duke took his title from this town, so the pairing is a happy one, though we do not know who planted the tree or when. It stands beside a broad oak, and on Transition Town Wellington's Tree Tales map the reader writes that as a child they called the two Laurel and Hardy, for their shapes, and that both were there before they were born. They put the redwood's girth at about eight metres and say it would take at least five people to reach round it. Those figures are theirs; we have seen no measurement or record. The field is farmland and we have not confirmed a public footpath across it, but the two trees stand tall above the town and show from many sides.",
+  "faq": [
+    {
+      "q": "Can I visit the Wellington Wellingtonia?",
+      "a": "It stands in a farm field between Foxdown Hill and Rockwell Green. We have not confirmed a public footpath across the field; the tree shows from many sides of the town."
+    },
+    {
+      "q": "How old is the Wellington Wellingtonia?",
+      "a": "We do not know. The reader who sent it says it stood there before they were born; Wellingtonias reached Britain in the 1850s, so it can be no older than that."
+    },
+    {
+      "q": "Why is it called a Wellingtonia?",
+      "a": "Giant redwoods were named Wellingtonia in Britain after the Duke of Wellington, who took his title from this Somerset town."
+    }
+  ]
+}
