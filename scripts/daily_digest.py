@@ -2609,6 +2609,9 @@ def day_by_day_section(today):
 
 NOT_FOR_HIDDE = re.compile(r"^none\b|\b(a|any|the next|another) (mac )?session\b|\bneeds? a (mac|session)\b"
                            r"|\bfrom a session\b|\bworkflow rights\b", re.I)
+# A "For Hidde:" line about a mail: a draft, a reply, a batch to send.
+MAIL_LINE = re.compile(r"drafts/[\w./-]+\.(?:md|json)|\b(e-?mails?|mails?|repl(y|ies)|draft(ed|s)?|batch(es)?)\b",
+                       re.I)
 
 
 def waiting_for_you_section(today, since=None):
@@ -2649,6 +2652,11 @@ def waiting_for_you_section(today, since=None):
             # log and his Sent folder; a line whose every draft is sent drops.
             named = re.findall(r"drafts/[\w./-]+\.(?:md|json)", line[hit.start():])
             if named and all(sent_drafts.status_of(n.rstrip(".")) == "sent" for n in named):
+                continue
+            # Mails live in "Mails ready for you", never here too (Hidde,
+            # 2026-12-09: "dont put emails also in waiting for you that belong
+            # in the email sections").
+            if MAIL_LINE.search(text):
                 continue
             key = re.sub(r"[\d\W]+", " ", text.lower())
             key = re.sub(r"\b(still|wait|waits|the)\b", "", key).split()
