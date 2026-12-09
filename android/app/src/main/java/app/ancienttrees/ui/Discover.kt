@@ -221,6 +221,8 @@ fun DiscoverScreen(
     }
     LaunchedEffect(openCollection) { openCollection?.let { act.openPage(DiscoverPage.Collection(it.second)) } }
     var searching by remember { mutableStateOf(false) }
+    // The search index is built while Discover is read, never at the tap (2026-12-09).
+    LaunchedEffect(catalogue) { warmSearch(catalogue) }
     LaunchedEffect(searching) { act.searching(searching) }
     // BACK FROM A RESULT LANDS ON THE RESULTS (iOS walk 2026-11-25, F9): a species
     // or a tree picked from the search is a page pushed over Discover; when it goes,

@@ -215,6 +215,8 @@ fun MapTab(
     var moveTo by remember { mutableStateOf<MoveRequest?>(null) }
     var recentre by remember { mutableIntStateOf(0) }
     var searching by remember { mutableStateOf(launch.search != null) }
+    // The search index is built while the map is looked at, never at the tap (2026-12-09).
+    LaunchedEffect(catalogue) { catalogue?.let { warmSearch(it) } }
     var pickingSpecies by remember { mutableStateOf(false) }
     var searchBottom by remember { mutableFloatStateOf(0f) }
     var chromeBottom by remember { mutableFloatStateOf(0f) }

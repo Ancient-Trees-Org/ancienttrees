@@ -104,7 +104,28 @@ private class SearchIndex(c: Catalogue) {
     val folded: List<Pair<Tree, String>> = c.trees.map { it to fold(it.name) }
 
     fun treesNamed(q: String): List<Tree> = folded.filter { it.second.startsWith(q) || it.second.contains(" $q") }.map { it.first }
+
+    companion object {
+        // ONE INDEX PER CATALOGUE, NOT PER OPEN (Hidde on his Samsung, build 13,
+        // 2026-12-09: "wanneer je zoek aan klikt in discover gaat het clunky en
+        // langzaam"). The search screen is new at every tap, and it built this index
+        // (every place sorted, every tree name folded) in the frame it starts to rise
+        // and the keyboard comes up. Kept for as long as the catalogue is the same one.
+        @Volatile private var last: Pair<Catalogue, SearchIndex>? = null
+        fun of(c: Catalogue): SearchIndex {
+            last?.let { (cat, idx) -> if (cat === c) return idx }
+            return SearchIndex(c).also { last = c to it }
+        }
+    }
 }
+
+/** Builds the search index off the main thread, so the first tap on search finds it ready. */
+suspend fun warmSearch(c: Catalogue) {
+    kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { SearchIndex.of(c) }
+}
+
+/** For the test: the same catalogue hands back the same index. */
+internal fun searchIndexIsShared(c: Catalogue): Boolean = SearchIndex.of(c) === SearchIndex.of(c)
 
 /** Who is searching: the account's recent searches need a signed-in token (MainActivity provides it). */
 data class SearchAccount(
@@ -150,7 +171,7 @@ fun MapSearch(
     val res = LocalContext.current.resources
     val backSaid = stringResource(R.string.back_to_map)
     val clearSaid = stringResource(R.string.pin_address_clear)
-    val index = remember(catalogue) { SearchIndex(catalogue) }
+    val index = remember(catalogue) { SearchIndex.of(catalogue) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { if (!instant) runCatching { focus.requestFocus() } }
     // A FULL-SCREEN COVER (MapTab.swift:728, Home.swift:355): it slides up over the
