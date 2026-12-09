@@ -3765,14 +3765,20 @@ def check_photos_load_from_the_bucket():
             continue
         for n in needles:
             i = blob.find(n)
-            if i >= 0:
-                hits.setdefault(rel, blob[max(0, i - 40):i + 80].decode("utf-8", "replace"))
-                break
+            while i >= 0:
+                # Grouped by what stands just before the address (an
+                # attribute, a JSON key), so one build names every kind of
+                # leak, not only the first one it met.
+                before = blob[max(0, i - 24):i].decode("utf-8", "replace").replace("\n", " ")
+                key = re.sub(r"[^A-Za-z_\-:=\"' ]", "", before)[-18:]
+                if key not in hits:
+                    hits[key] = (rel, blob[max(0, i - 60):i + 70].decode("utf-8", "replace").replace("\n", " "))
+                i = blob.find(n, i + 1)
     if not hits:
         return []
-    some = "; ".join("%s: ...%s..." % (k, v.replace("\n", " ")) for k, v in sorted(hits.items())[:4])
-    return ["%d built file(s) still load a photograph from the site's own /photos/, which the deploy "
-            "no longer carries (images.ts hosted() gives the bucket address): %s" % (len(hits), some)]
+    some = "; ".join("%s: ...%s..." % v for _k, v in sorted(hits.items())[:8])
+    return ["%d kind(s) of built file still load a photograph from the site's own /photos/, which the "
+            "deploy no longer carries (images.ts hosted() gives the bucket address): %s" % (len(hits), some)]
 
 
 def check_vendored_photos_are_served():

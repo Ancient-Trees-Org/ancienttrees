@@ -12,6 +12,8 @@
 // person mailed us with their yes ("mail"). A Commons or Flickr photograph is
 // on other sites too, so it stays a plain image url.
 
+import { hosted } from "./images";
+
 type Shot = {
   url?: string | null;
   source?: string | null;
@@ -45,7 +47,9 @@ export function ownImageObjects(shots: Shot[], treeName: string, place: string):
     const day = ownPhotoDay(p);
     return {
       "@type": "ImageObject",
-      contentUrl: p.url,
+      // The address the file is served from: the Supabase bucket since
+      // 2026-12-09 (images.ts hosted()), which the image sitemap repeats.
+      contentUrl: hosted(p.url ?? ""),
       caption: `${treeName}, ${place}, photographed at the tree by ${byWhom(p)}`,
       creditText: p.source === "mine" ? "Ancient Trees" : "A visitor, via Ancient Trees",
       copyrightNotice: "Ancient Trees",

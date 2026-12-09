@@ -39,7 +39,7 @@
  * wired by hand is the one that silently missed the Spanish city page. Every
  * string comes from UIStrings so the seven translated page sets get this too.
  */
-import { imgSrcset, photoDims, creditRequired, creditText, heroFrame, readerPhotoId } from "../lib/images";
+import { imgSrcset, hosted, photoDims, creditRequired, creditText, heroFrame, readerPhotoId } from "../lib/images";
 import CreditLine from "./CreditLine.astro";
 import { icon } from "../lib/icons";
 import { ui } from "../lib/i18n";
@@ -193,7 +193,7 @@ const swipe = variant === "hero" && (many || withAdd);
           {s.credit && <span class="pv-credit">{s.credit}</span>}
           {!s.credit && s.by && <span class="pv-credit" data-photo-by={s.by} data-tpl={byTpl}></span>}
           {set.length > 1 && <span class="pv-count">{s.label}</span>}
-          <a class="pv-full" href={s.photo.url} target="_blank" rel="noopener">{t.photoFull}</a>
+          <a class="pv-full" href={hosted(s.photo.url ?? "")} target="_blank" rel="noopener">{t.photoFull}</a>
         </div>
       </div>
     ))}
