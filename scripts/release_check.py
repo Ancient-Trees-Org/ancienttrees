@@ -179,6 +179,9 @@ def android_stages():
               py("scripts/android_walk.py", "--no-build", "--only", "ButtonWalk"), 180 * MIN),
         stage("android-feed-tiles", "the feed's tiles open what they show",
               py("scripts/android_walk.py", "--no-build", "--only", "FeedTileWalk"), 20 * MIN),
+        # Hidde, 2026-12-08: "is die meegenomen", the swipe up on a pin's card.
+        stage("android-card-swipe", "a swipe up on a tapped pin's card opens the tree",
+              py("scripts/android_walk.py", "--no-build", "--only", "CardSwipeWalk"), 10 * MIN),
     ]
 
 
