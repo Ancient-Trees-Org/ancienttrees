@@ -3528,6 +3528,16 @@
         "The Mudeford Wood Oak"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_5d8fdbae1f544e32ea9d799f",
+      "place_slug": "bardolino",
+      "place_name": "Bardolino",
+      "date": "2026-12-09",
+      "trees": [
+        "The Magnolia of Bardolino's Lakeside Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
