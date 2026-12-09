@@ -4664,6 +4664,12 @@ So the convention in our corner is a sign-in screen before anything, in the app 
 
 **Built 2026-12-08, iOS and Android** (Hidde chose option B of the design page: "optie B rustig voor nu"): komoot's and AllTrails' quiet screen, the app icon and "Trees worth the walk, wherever you are." in the middle, the sign-in buttons and terms at the foot, after the 2.4 s cover. Screens/SignInWall.swift, ui/SignInWall.kt; off without a release with `"signin_wall": false` in data/app-switches.json.
 
+## Signing in with email, a step of its own (2026-12-09)
+
+Hidde, on his Samsung with build 13: after "Continue with email" Google stayed on the Android wall and Apple went, so there was no way back to Apple. His ruling the same day: "net als bij alltrails bij de inlogwall (ios en android) als je op een optie klikt alleen die optie te belichten maar een vorige knop toe te voegen mochten mensen zich bedenken". AllTrails' email route is its own step with a back control, from his own use of their app; Airbnb and komoot open email the same way (a screen of its own with a back arrow), seen in the walkthroughs of "Signing in at the first start of the app" above. Not looked up again today.
+
+Built on both phones (commit dfedbcdf0): once email is chosen only the field, the send button and the terms show; a back arrow brings Apple and Google again (the iPhone's sheet: opposite the cross; the wall and Android: at the head of the group, 44 to hit); Android's system back does the same. Tests: SignInWallWalk on both platforms (iOS testSignedOutMeetsOnlyTheWall, Android theEmailStepStandsAloneAndGoesBack).
+
 ## Asking for mail at sign-up, and turning it off later (2026-12-08, looked up for the mail consent)
 
 - **At sign-up, one unticked box** under the email step, above the terms (AllTrails' sign-up form: an unticked "send me news and offers" box under the address). Under GDPR art. 7 and the Dutch Telecommunicatiewet 11.7 a ticked box is no consent, so it starts empty and saying no costs nothing: the account is made either way.

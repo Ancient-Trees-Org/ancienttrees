@@ -1761,6 +1761,30 @@
    "found_by": "hidde",
    "no_test_reason": "camera motion is judged by eye; filmed Amsterdam to Rome and Bologna on the simulator",
    "fixed_in": "58653f35b"
+  },
+  {
+   "id": "ESC-2026-12-09-android-discover-s-search-opened-clunky-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/MapSearch.kt",
+   "summary": "Android: Discover's search opened clunky and slow (Hidde on his Samsung, build 13): the search index was built in the frame the search rose and the keyboard came up",
+   "first_seen": "2026-12-09",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "android/app/src/test/java/app/ancienttrees/ui/SearchIndexTest.kt everyOpenOfTheSearchUsesTheIndexBuiltBefore",
+   "fixed_in": "d1b487bfc"
+  },
+  {
+   "id": "ESC-2026-12-09-android-the-app-set-to-spanish-in-androi",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/build.gradle.kts",
+   "summary": "Android: the app set to Spanish in Android's per-app language showed nothing new (Hidde, build 13): the bundle split languages, so a phone got only its system languages",
+   "first_seen": "2026-12-09",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/android_languages.py (release check stage android-languages)",
+   "fixed_in": "06bcc171a"
   }
  ]
 }
