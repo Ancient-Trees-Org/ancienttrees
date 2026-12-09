@@ -26,6 +26,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Closing a tree page on the map eases out and stops, with no slow creep at the end, and the tab bar comes back as the page starts down.
 - A tree you added rises out of its card too, with back and Edit tree in its top row.
 - fca28c121, c3c02df96; installed on Hidde's phone (1.0.7 build 50). Three escaped bugs recorded and closed.
+- Later the same evening: signing in by email now shows email alone with a back arrow, AllTrails' way, iPhone and Android (Apple had stopped answering once the email field was open; not reproduced on the simulator, so Apple also waits for the keyboard and logs `signin_apple_error`). Discover's search opens faster (one shared index, built ahead). A far searched city is flown to instead of slid to, and the list holds the place during the flight. 58653f35b; map parity row open for web and Android.
 
 ## 2026-12-09 session: AI search welcome, AI training refused
 

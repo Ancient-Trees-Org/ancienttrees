@@ -1733,8 +1733,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/SignIn.swift",
    "summary": "After Continue with email, Continue with Apple did nothing (Google still worked); the sign-in sheet now shows email alone with a back arrow, AllTrails' way, iOS and Android",
    "first_seen": "2026-12-09",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "SignInWallWalk.testSignedOutMeetsOnlyTheWall: Apple gone beside the field, back brings it again",
+   "fixed_in": "58653f35b"
   },
   {
    "id": "ESC-2026-12-09-tapping-search-in-discover-opened-clunky",
@@ -1743,8 +1745,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/MapSearch.swift",
    "summary": "Tapping search in Discover opened clunky and slow: the search index was built on first open; now shared and built ahead in the background",
    "first_seen": "2026-12-09",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "no_test_reason": "a feel of speed on a phone; no machine measures it, filmed on the simulator",
+   "fixed_in": "58653f35b"
   },
   {
    "id": "ESC-2026-12-09-searching-city-after-city-on-the-map-sli",
@@ -1753,8 +1757,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift",
    "summary": "Searching city after city on the map slid jerkily across a continent and the list said No trees in view mid-way; far places are now flown to and the list holds the place",
    "first_seen": "2026-12-09",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "no_test_reason": "camera motion is judged by eye; filmed Amsterdam to Rome and Bologna on the simulator",
+   "fixed_in": "58653f35b"
   }
  ]
 }
