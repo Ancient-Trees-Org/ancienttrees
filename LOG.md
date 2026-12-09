@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 reader judge: Genoa's bunya pine gets its first photograph, two more of the Donnafugata figs
+
+- **Genoa, The Bunya Pine of Villa Groppallo (gnv_011)**: a reader's view straight up its ring-banded trunk into the crown, taken at our pin. The tree had no photograph; this one now leads until a fuller one comes. The reader is mailed.
+- **Ragusa, Moreton Bay Figs of Donnafugata Castle Park (rgs_001)**: one reader sent two May photographs, one of each fig (one 3 m from our pin, the other 44 m off by the castle stair). Both are in the gallery. The other reader's whole-tree photograph stays the lead.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits, tips or feedback. The 33 `lead` rows in _sightings.json are all our own account's. The pin catch-up in sightings_publish could not read coordinates (HTTPError). It touches no pin here: gnv_011 was photographed at its pin and rgs_001's pin is already confirmed.
+- No season_seen recorded: both species are evergreen. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-09 reader judge: one mail reply, nothing else waiting
 
 - No copyright notices, no photographs in the queue, no open reports, no note checks, no edits by readers, no unjudged tips. The 33 leads in _sightings.json still at `lead` are all our own account's (`mine`), not readers' work.

@@ -4276,7 +4276,26 @@
   },
   "p_2c71763432822329e61d99d4": {
    "last": "2026-12-08",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
+     "tree_id": "rgs_001",
+     "tree_name": "Moreton Bay Figs of Donnafugata Castle Park",
+     "city": "Ragusa",
+     "city_slug": "ragusa",
+     "display_name": null,
+     "live": "2026-12-09"
+    },
+    {
+     "sighting_id": "3c77a74b-5f6c-48fb-87a6-801988d59255",
+     "tree_id": "rgs_001",
+     "tree_name": "Moreton Bay Figs of Donnafugata Castle Park",
+     "city": "Ragusa",
+     "city_slug": "ragusa",
+     "display_name": null,
+     "live": "2026-12-09"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c9d82ec2-f9e2-4ab9-9b18-8e9de52a357f",
@@ -4328,6 +4347,21 @@
      "mailed": "2026-12-09"
     }
    ]
+  },
+  "p_780445c3ad6d6d05c3b63329": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "6522b4c5-0e72-44e8-8cc3-0ed3962a3f3a",
+     "tree_id": "gnv_011",
+     "tree_name": "The Bunya Pine of Villa Groppallo",
+     "city": "Genoa",
+     "city_slug": "genoa",
+     "display_name": null,
+     "live": "2026-12-09"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

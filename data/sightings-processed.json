@@ -10686,6 +10686,42 @@
   "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd": {
    "outcome": "published",
    "date": "2026-12-09"
+  },
+  "6522b4c5-0e72-44e8-8cc3-0ed3962a3f3a": {
+   "outcome": "published",
+   "date": "2026-12-09",
+   "tree_id": "gnv_011",
+   "city_slug": "genoa",
+   "file": "gnv_011-the-bunya-pine-of-villa-groppallo.jpg",
+   "reason": "A view straight up a massive bunya pine trunk into its crown, daylight and blue sky, photographed at our pin (0 m). The tree had no photograph; a view up the trunk is better than nothing and leads until a fuller one comes. Species seen: thick column trunk with ring-banded, warty bark and whorled, up",
+   "lat": 44.382628,
+   "lon": 9.043436,
+   "extras": 0,
+   "pin_checked": "2026-12-09"
+  },
+  "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72": {
+   "outcome": "added",
+   "date": "2026-12-09",
+   "tree_id": "rgs_001",
+   "city_slug": "ragusa",
+   "file": "rgs_001-moreton-bay-figs-of-donnafugata-castle-park-f0cbe9e5.jpg",
+   "reason": "The whole fig from below inside its dry-stone ring by the castle wall, buttress roots spreading, limbs fanning out; 3 m from our pin. Same trunk as the current lead from another reader, which stays the lead; this goes in the gallery. Species seen: large leathery oval leaves, smooth grey bark, plank ",
+   "lat": 36.8820133333333,
+   "lon": 14.5646383333333,
+   "extras": 0,
+   "pin_checked": "2026-12-09"
+  },
+  "3c77a74b-5f6c-48fb-87a6-801988d59255": {
+   "outcome": "added",
+   "date": "2026-12-09",
+   "tree_id": "rgs_001",
+   "city_slug": "ragusa",
+   "file": "rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b.jpg",
+   "reason": "The second of the two figs, 44 m from our pin, its buttress roots snaking over the ground in front of the castle's grand stair; the entry covers both figs. Gallery, behind the current lead. Species seen: large leathery oval leaves, smooth grey bark, long surface buttress roots: Ficus macrophylla. Fi",
+   "lat": 36.8816916666667,
+   "lon": 14.56497,
+   "extras": 0,
+   "pin_checked": "2026-12-09"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

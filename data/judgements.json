@@ -183,6 +183,72 @@
    "agreed": null
   },
   {
+   "id": "sight:6522b4c5-0e72-44e8-8cc3-0ed3962a3f3a",
+   "seen": "2026-12-09",
+   "kind": "photo of a tree we map",
+   "tree": "The Bunya Pine of Villa Groppallo",
+   "city": "Genoa",
+   "species": "Bunya Pine (Araucaria bidwillii)",
+   "photo": "out/sightings/6522b4c5-0e72-44e8-8cc3-0ed3962a3f3a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bunya Pine (Araucaria bidwillii)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: a view up the bunya pine's huge ring-banded trunk at our pin; the tree had no photograph, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:3c77a74b-5f6c-48fb-87a6-801988d59255",
+   "seen": "2026-12-09",
+   "kind": "photo of a tree we map",
+   "tree": "Moreton Bay Figs of Donnafugata Castle Park",
+   "city": "Ragusa",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/3c77a74b-5f6c-48fb-87a6-801988d59255.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 44,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the second Donnafugata fig, buttress roots before the castle stair; in the gallery behind the current reader lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
+   "seen": "2026-12-09",
+   "kind": "photo of a tree we map",
+   "tree": "Moreton Bay Figs of Donnafugata Castle Park",
+   "city": "Ragusa",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/f0cbe9e5-22b6-4b28-8213-2aa7ce938e72.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 3,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole fig in its dry-stone ring by the castle wall, 3 m from our pin; in the gallery behind the current reader lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:b31f6a24-5bc4-4964-ab57-8bd63084dcd8",
    "seen": "2026-12-08",
    "kind": "a tree we do not map",
