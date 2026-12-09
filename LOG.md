@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: iOS CI red was the layout check, not the app
+
+- **Breakage:** ios.yml failed on the map's pin card (both phones): DRIFT and TRAIL on an Image at 9.5 against the page's 16. Cause: the card's photo turned 3:2 today (12b41ac9c), so a wide photograph is now cropped at its sides, and XCUITest reports the picture's uncropped width. The screenshot (appsweep artifact) shows it sitting exactly in the card. appfit already excused such a crop from CLIPPED since 2026-10-10; DRIFT and TRAIL now use the same `cropped_by_its_card()`. Test: scripts/test_appfit_cropped.py, which reproduces CI's finding on the old check. No app change.
+
 ## 2026-12-09 session: a wide photo inside a tall hero frame loads sharp; Peter in Trate answered
 
 - **Product:** a photo swiped inside the tree page's hero whose shape is wider than the frame (the Cmurek linden's 16:9 summer photo in the 4:5 frame of its portrait lead) was loaded at screen width and stretched over twice its pixels. Hidde saw both options in a mock (drafts/design-2026-12-09-photo-ratio/) and picked option 2: keep the crop, load the size it needs. Web: `coverSizes()` in images.ts widens the phone `sizes` by the photo's shape over the frame's. Phones: the feed's `hero` asks for 1920 for such a photo (`WIDER_THAN_FRAME` in app-feed.ts), which for our own photographs is the 1600 original; qa's original-in-the-app check lets that through. Ruling in CONVENTIONS.md under "A portrait photograph as the lead on a phone".

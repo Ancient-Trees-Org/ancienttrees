@@ -429,6 +429,22 @@ def centred_in_button(el, els):
     return False
 
 
+def cropped_by_its_card(el, W):
+    """A `.fill` photograph wider than the card that clips it (2026-10-10).
+
+    XCUITest reports the size the picture wants, not the crop a person sees,
+    so a wide photo in a card reads as hanging past the card on both sides.
+    Overflow nobody can see is not a fault: only an Image, only inside a
+    parent that itself fits the screen. Used by CLIPPED and, since 2026-12-09,
+    by DRIFT and TRAIL too: the map's pin card turned 3:2 that day and a wide
+    photograph in it read as starting at 9.5 against the page's 16, while the
+    screenshot showed it sitting exactly in the card.
+    """
+    return (el.type == "Image" and el.parent is not None
+            and el.parent.x >= -SAME and el.parent.right <= W + SAME
+            and el.w > el.parent.w)
+
+
 def check(screen, large=False):
     findings = []
     W = screen["w"]
@@ -484,9 +500,7 @@ def check(screen, large=False):
         # tile around it, which is what clips it, sat exactly on the edge.
         # The same reasoning as the shelf exemption: overflow nobody can see
         # is not a fault. Only an Image, only inside a parent that itself fits.
-        if (el.type == "Image" and el.parent is not None
-                and el.parent.x >= -SAME and el.parent.right <= W + SAME
-                and el.w > el.parent.w):
+        if cropped_by_its_card(el, W):
             continue
 
         if el.right > W + SAME and not in_shelf(el):
@@ -695,6 +709,7 @@ def edge_drift(screen, els, side):
                 and el.ident not in FLOATS_OVER_PAGES and el.ident not in ON_A_PHOTO
                 and not inside(el, NOT_OURS, NOT_OURS_IDS) and not centred(el, W)
                 and not centred_in_button(el, els)
+                and not cropped_by_its_card(el, W)
                 and not (side == "right" and ragged(el, els, W))):
             lefts[round(e * 2) / 2].append(el)
     findings = []

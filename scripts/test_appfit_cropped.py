@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""appfit's DRIFT and TRAIL rules and a photograph cropped by its own card
+(ios.yml red on 2026-12-09: the map's pin card turned 3:2, and a wide
+photograph in it measured 9.5 from both edges against the page's 16, while the
+screenshot showed it sitting exactly inside the card).
+
+    python3 scripts/test_appfit_cropped.py
+"""
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import appfit  # noqa: E402
+
+
+def dump(*rows):
+    lines = ["<<<SWEEP map-pin 375x667",
+             "Window, 0x1, {{0.0, 0.0}, {375.0, 667.0}}"]
+    lines += ["  " + r for r in rows]
+    lines.append("SWEEP>>>")
+    return "\n".join(lines)
+
+
+PAGE = (
+    "StaticText, 0x2, {{16.0, 360.0}, {343.0, 40.0}}, label: 'Dąb Fabrykant'",
+    "StaticText, 0x3, {{16.0, 410.0}, {343.0, 20.0}}, label: 'Pedunculate Oak · 150-200 years'",
+    "Other, 0x4, {{16.0, 600.0}, {343.0, 40.0}}",
+    "StaticText, 0x5, {{16.0, 620.0}, {343.0, 20.0}}, label: 'Something else on the margin'",
+)
+
+
+def drift(*rows):
+    screen = appfit.parse(dump(*PAGE, *rows))[0]
+    return [f for f in appfit.check(screen) if f[0] in ("DRIFT", "TRAIL")]
+
+
+def test_a_wide_photo_cropped_by_its_card_is_not_a_drift():
+    got = drift(
+        "Button, 0x6, {{16.0, 470.0}, {343.0, 229.0}}, identifier: 'place-card'",
+        "  Image, 0x7, {{9.5, 470.0}, {356.0, 229.0}}")
+    assert not got, got
+
+
+def test_a_photo_off_the_margin_with_nothing_clipping_it_still_drifts():
+    got = drift(
+        "Button, 0x6, {{9.5, 470.0}, {356.0, 229.0}}, identifier: 'place-card'",
+        "  Image, 0x7, {{9.5, 470.0}, {356.0, 229.0}}")
+    assert any(f[0] == "DRIFT" for f in got), got
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            fn()
+            print("ok", name)
