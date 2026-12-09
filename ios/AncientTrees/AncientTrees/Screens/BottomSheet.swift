@@ -381,7 +381,6 @@ struct BottomSheet<Header: View, Content: View>: View {
     /// What a swipe up on a tapped tree's card does: open its page.
     @Environment(\.sheetCardOpen) private var cardOpen
     @Environment(\.sheetCardID) private var cardID
-    @Environment(\.pinZoom) private var pinZoom
     /// A results list over a map, Airbnb's (sheetResults).
     @Environment(\.sheetResults) private var results
     /// ONE TAPPED TREE RAISES NO FURTHER (Hidde, 2026-11-06: "als ik een pin
@@ -737,8 +736,6 @@ struct BottomSheet<Header: View, Content: View>: View {
             // sheet has become the screen; glass below that, as before.
             .background(Color(.systemBackground).opacity(progress))
             .clipShape(.rect(topLeadingRadius: 16 * (1 - progress), topTrailingRadius: 16 * (1 - progress)))
-            // Where a tapped tree's page grows from and goes back into (PinRise).
-            .pinRiseSource(cardID.map(PinRise.sourceID), in: pinZoom)
             .shadow(color: .black.opacity(0.12 * (1 - progress)), radius: 10, y: -3)
             .frame(maxHeight: .infinity, alignment: .bottom)
             // simultaneous, not exclusive: the scroll view has to keep working
@@ -775,6 +772,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                             // the finger up (PinRise): the sheet grows under it,
                             // as Google Maps' place card does, never past the top.
                             if cardFits, cardOpen != nil, value.translation.height < 0 {
+                                // The map and the card as they stand now: what
+                                // the page slides back down over (PinRisePage).
+                                if drag == 0 { PinRise.capture(cardTop: geo.size.height - (h + bottom)) }
                                 drag = max(value.translation.height, -(page - target))
                             } else {
                                 drag = max(0, value.translation.height)
@@ -799,15 +799,21 @@ struct BottomSheet<Header: View, Content: View>: View {
                         if cardFits, height == .card, let open = cardOpen,
                            CardSwipe.opens(drag: value.translation.height,
                                            velocity: value.velocity.height) {
-                            // The page grows out of the sheet where the finger
-                            // left it; the sheet goes back to the card under the
-                            // page, so a pull down on the page returns into it.
+                            // Google Maps: the sheet carries on up to the top,
+                            // straight up, and there it IS the page. Then the
+                            // page is pushed without a movement of its own and
+                            // fades in over the sheet; the sheet goes back to
+                            // the card underneath, which is what a pull down
+                            // on the page returns to.
                             PinRise.pending = cardID
-                            open()
-                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                            withAnimation(.spring(duration: 0.24)) {
+                                drag = -(page - target)
+                            } completion: {
                                 var t = Transaction(); t.disablesAnimations = true
-                                withTransaction(t) { drag = 0 }
-                                PinRise.pending = nil
+                                PinRise.still { withTransaction(t) { open() } }
+                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
+                                    withTransaction(t) { drag = 0 }
+                                }
                             }
                             return
                         }
@@ -956,68 +962,137 @@ extension EnvironmentValues {
     /// The tapped tree's id, so the sheet can be the place its page grows out
     /// of (PinRise); set by PinSelection with sheetCardOpen.
     @Entry var sheetCardID: String? = nil
-    /// The app's one namespace for a tree page growing out of a pin's card
-    /// (ContentView), nil outside the tab stacks.
-    @Entry var pinZoom: Namespace.ID? = nil
 }
 
 /// THE CARD GROWS INTO THE PAGE (Hidde, 2026-12-09: "De overgang als je de pin
 /// omhoog swiped is vreselijk, beter als je de boompagina als een soort van
-/// lijst naar boven trekt"; "die moet wss ook bij ios verbeterd"). Google Maps
-/// and Apple Maps: the place card is the top of a sheet that follows the
-/// finger up and becomes the place's page; pulled down, the page goes back
-/// into the card. Ours: the card follows the finger 1:1, and the page grows
-/// out of the sheet with iOS's own zoom transition, whose swipe down returns
-/// it into the card. The page is pushed as before, so back, deep links and
-/// tree_opened are unchanged; only the movement between the two is new.
+/// lijst naar boven trekt"). Google Maps and Apple Maps: the place card is the
+/// top of a sheet that follows the finger up and becomes the place's page;
+/// pulled down, the page goes back down into the card. Up and down only.
+///
+/// NOT iOS's zoom transition, which the first version used (same day): its
+/// pull back follows the finger in two directions and shrinks the page as it
+/// goes, a photograph being put away, and Hidde on his phone: "hij sleept, hij
+/// maakt het geheel kleiner ... naar links of naar rechts ... heel buggy".
+///
+/// So: the sheet rises to the top (BottomSheet), the page is pushed with no
+/// movement of its own and fades in over it; pulled down from its top, the
+/// page slides straight down over a picture of the map and the card as they
+/// stood when the card started rising, to where the card's top was, and is
+/// popped there, so the real card takes its place. Still a pushed page:
+/// back, its edge swipe, deep links and tree_opened are as before.
 enum PinRise {
     /// The tree whose page is being opened from a pin's card, read once by
     /// the page it opens (PinRisePage) and cleared there.
     static var pending: String?
+    /// The screen as it stood when the card started rising.
+    static var backdrop: UIView?
+    /// Where the card's top stood then, from the top of the screen.
+    static var cardTop: CGFloat = 0
 
-    static func sourceID(_ id: String) -> String { "pin-card-" + id }
+    /// A push or pop with no slide of its own. SwiftUI's transaction does not
+    /// reach UINavigationController's slide (the first try still slid in from
+    /// the side, 2026-12-09), so UIKit's animations are off for that one step.
+    static func still(_ change: () -> Void) {
+        UIView.setAnimationsEnabled(false)
+        change()
+        DispatchQueue.main.async { UIView.setAnimationsEnabled(true) }
+    }
+
+    static func capture(cardTop: CGFloat) {
+        let window = UIApplication.shared.connectedScenes
+            .compactMap { ($0 as? UIWindowScene)?.keyWindow }.first
+        backdrop = window?.snapshotView(afterScreenUpdates: false)
+        self.cardTop = cardTop
+    }
 }
 
-/// The pushed page's side: zoom out of the card when it was opened from one,
-/// the ordinary push otherwise. Decided once, when the page is made, so a
-/// later redraw never changes how it leaves.
+/// Whether the page's own scroll is at its top, and whether a pull down has
+/// taken the finger, so the two never move the page at once.
+@Observable final class PinPull {
+    var atTop = true
+    var pulling = false
+}
+
+/// The pushed page's side. Decided once, when the page is made, so a later
+/// redraw never changes how it leaves.
 struct PinRisePage<Content: View>: View {
     let id: String
-    let ns: Namespace.ID
     @ViewBuilder let content: Content
     @State private var fromCard: Bool
+    @State private var backdrop: UIView?
+    @State private var cardTop: CGFloat
+    @State private var pull = PinPull()
+    @State private var offset: CGFloat = 0
+    @State private var shown = false
+    @Environment(\.dismiss) private var dismiss
 
-    init(id: String, ns: Namespace.ID, @ViewBuilder content: () -> Content) {
+    init(id: String, @ViewBuilder content: () -> Content) {
         self.id = id
-        self.ns = ns
         self.content = content()
-        _fromCard = State(initialValue: PinRise.pending == id)
+        let from = PinRise.pending == id
+        _fromCard = State(initialValue: from)
+        _backdrop = State(initialValue: from ? PinRise.backdrop : nil)
+        _cardTop = State(initialValue: PinRise.cardTop)
+        if from { PinRise.backdrop = nil }
     }
 
     var body: some View {
         if fromCard {
-            content
-                .navigationTransition(.zoom(sourceID: PinRise.sourceID(id), in: ns))
-                .onAppear { if PinRise.pending == id { PinRise.pending = nil } }
+            ZStack(alignment: .top) {
+                if let backdrop, offset > 0 {
+                    Backdrop(view: backdrop).ignoresSafeArea()
+                }
+                content
+                    .environment(pull)
+                    .offset(y: offset)
+                    .opacity(shown ? 1 : 0)
+            }
+            .toolbarVisibility(offset > 0 ? .hidden : .automatic, for: .navigationBar)
+            .simultaneousGesture(
+                DragGesture(minimumDistance: 18)
+                    .onChanged { v in
+                        if !pull.pulling {
+                            guard backdrop != nil, pull.atTop, v.translation.height > 0,
+                                  v.translation.height > abs(v.translation.width) else { return }
+                            pull.pulling = true
+                        }
+                        offset = max(0, v.translation.height)
+                    }
+                    .onEnded { v in
+                        guard pull.pulling else { return }
+                        pull.pulling = false
+                        if CardSwipe.closes(drag: v.translation.height, velocity: v.velocity.height) {
+                            withAnimation(.spring(duration: 0.26)) {
+                                offset = cardTop
+                            } completion: {
+                                var t = Transaction(); t.disablesAnimations = true
+                                PinRise.still { withTransaction(t) { dismiss() } }
+                            }
+                        } else {
+                            withAnimation(.spring(duration: 0.26)) { offset = 0 }
+                        }
+                    }
+            )
+            .onAppear {
+                if PinRise.pending == id { PinRise.pending = nil }
+                withAnimation(.easeOut(duration: 0.18)) { shown = true }
+            }
         } else {
             content
         }
     }
 }
 
-
-extension View {
-    /// The sheet as the place a tree's page grows from (PinRise). Always the
-    /// same modifier, so the sheet keeps its identity whether a tree is chosen
-    /// or not; without a namespace (a sheet outside the tab stacks) nothing.
-    @ViewBuilder
-    func pinRiseSource(_ id: String?, in ns: Namespace.ID?) -> some View {
-        if let ns {
-            matchedTransitionSource(id: id ?? "pin-card-none", in: ns) { src in
-                src.clipShape(.rect(cornerRadius: 16))
-            }
-        } else {
-            self
-        }
+/// A picture of the screen, shown under the page while it is pulled down.
+private struct Backdrop: UIViewRepresentable {
+    let view: UIView
+    func makeUIView(context: Context) -> UIView {
+        let box = UIView()
+        view.frame = box.bounds
+        view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        box.addSubview(view)
+        return box
     }
+    func updateUIView(_ uiView: UIView, context: Context) {}
 }

@@ -27,6 +27,8 @@ struct TreeDetail: View {
     @Environment(Saved.self) private var saved
     @Environment(Sightings.self) private var sightings
     @Environment(\.dismiss) private var dismiss
+    /// Set when the page rose out of a pin's card (PinRisePage): its pull down.
+    @Environment(PinPull.self) private var pinPull: PinPull?
     /// The page this tree was opened on, for tree_opened (Kit/TreeSource.swift).
     @Environment(\.treeFrom) private var treeFrom
     @State private var editing: EditableField?
@@ -414,6 +416,14 @@ struct TreeDetail: View {
             // navigation bar's own area doing nothing.
             .ignoresSafeArea(edges: .top)
             .modifier(HeroBarBackground())
+            // A page that rose out of a pin's card goes back down from its
+            // top (PinRisePage): the scroll stands still while it does.
+            .scrollDisabled(pinPull?.pulling == true)
+            .onScrollGeometryChange(for: Bool.self) {
+                $0.contentOffset.y <= -$0.contentInsets.top + 1
+            } action: { _, top in
+                pinPull?.atTop = top
+            }
             actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
                 .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { barHeight = $0 }

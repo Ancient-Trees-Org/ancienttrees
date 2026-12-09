@@ -67,7 +67,6 @@ struct ContentView: View {
     /// caught it; nothing in a screenshot could have.
     @State private var mapPath: [Route] = []
     /// Where a tree's page grows out of a pin's card (PinRise, BottomSheet.swift).
-    @Namespace private var pinZoom
     /// The tree the near-a-tree banner is showing, and the ones it has shown
     /// since launch. In memory only: once per tree per launch, never stored.
     @State private var nearby: (tree: Tree, meters: Int)?
@@ -443,7 +442,6 @@ struct ContentView: View {
                                    @ViewBuilder root: () -> Root) -> some View {
         NavigationStack(path: path(id)) {
             root()
-                .environment(\.pinZoom, pinZoom)
                 // The native bar is off everywhere: TabBar.swift draws ours,
                 // because iOS puts its capsule around icon AND label and the
                 // reference puts it behind the icon alone.
@@ -485,7 +483,7 @@ struct ContentView: View {
                 // environment (Sightings.ofTree, see its own doc comment for
                 // the 2026-09-11 bug this fixed): `yourShots`/`heroOwnShot`
                 // fill the slot only where we have no picture of our own.
-                PinRisePage(id: id, ns: pinZoom) {
+                PinRisePage(id: id) {
                     TreeDetail(tree: t, catalogue: cat, origin: origin)
                 }
             } else {
