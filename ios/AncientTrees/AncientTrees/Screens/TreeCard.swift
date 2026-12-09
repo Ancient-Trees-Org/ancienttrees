@@ -54,6 +54,11 @@ struct TreeCard: View {
     /// set three sizes larger reads as a stamp rather than as a photograph, and
     /// the name under it was clipped at two lines besides.
     @ScaledMetric(relativeTo: .headline) private var imageHeight: CGFloat = 190
+    /// The photograph's shape instead of the fixed height: the map's pin card
+    /// is 3:2 (Hidde, 2026-12-09: "de verhouding van de foto hier voelt ook
+    /// raar"; the 190 strip was about 2:1 on a phone and cut a tall tree in
+    /// half). Google Maps' place photo is about 3:2, AllTrails' card 4:3.
+    var photoRatio: CGFloat? = nil
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -101,7 +106,7 @@ struct TreeCard: View {
     @ViewBuilder private var image: some View {
         if let own = ownPhoto {
             Color.clear
-                .frame(height: imageHeight)
+                .photoBox(imageHeight, photoRatio)
                 .overlay { Image(uiImage: own).resizable().aspectRatio(contentMode: .fill) }
                 .clipped()
                 .accessibilityHidden(true)
@@ -114,7 +119,7 @@ struct TreeCard: View {
             // width its own picture wants, and a card that does that makes the
             // page it sits on wider than the phone.
             Color.clear
-                .frame(height: imageHeight)
+                .photoBox(imageHeight, photoRatio)
                 .overlay {
                     TreePhoto(url: url) {
                         placeholder.overlay(ProgressView().tint(.white))
@@ -140,7 +145,7 @@ struct TreeCard: View {
             // CC BY or BY-SA picture with no credit anywhere at all, which is
             // what shipped once before and is the reason this comment exists.
         } else {
-            noPhoto.frame(height: imageHeight)
+            noPhoto.photoBox(imageHeight, photoRatio)
         }
     }
 
@@ -256,5 +261,13 @@ struct SeenTag: View {
             .overlay { Capsule().strokeBorder(Color.black.opacity(0.06), lineWidth: 1) }
             .shadow(color: .black.opacity(0.15), radius: 2, y: 1)
             .accessibilityIdentifier("tree-card-seen")
+    }
+}
+
+private extension View {
+    /// A fixed height, or a shape that follows the card's width.
+    @ViewBuilder func photoBox(_ height: CGFloat, _ ratio: CGFloat?) -> some View {
+        if let ratio { frame(maxWidth: .infinity).aspectRatio(ratio, contentMode: .fit) }
+        else { frame(height: height) }
     }
 }

@@ -424,6 +424,9 @@ struct TreeDetail: View {
             } action: { _, top in
                 pinPull?.atTop = top
             }
+            .onScrollGeometryChange(for: CGFloat.self) { $0.contentInsets.top } action: { _, v in
+                pinPull?.insetTop = v
+            }
             actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
                 .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { barHeight = $0 }

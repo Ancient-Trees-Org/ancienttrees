@@ -184,7 +184,7 @@ struct TreePlaceBody: View {
         // moving under the finger; on iOS 26 that push froze the app in a
         // layout loop between the sheet and the map. tapUnlessDragged fires
         // only when the finger stayed still, as SheetLink does for the list.
-        TreeCard(tree: tree, showHeart: ownPhoto == nil && !isOwn, ownPhoto: ownPhoto, showText: false)
+        TreeCard(tree: tree, showHeart: ownPhoto == nil && !isOwn, ownPhoto: ownPhoto, showText: false, photoRatio: 3.0 / 2.0)
             .tapUnlessDragged(onOpen)
             // One element with the button trait, as SheetLink makes of a list
             // card, so VoiceOver and the UI tests still find one "place-card"

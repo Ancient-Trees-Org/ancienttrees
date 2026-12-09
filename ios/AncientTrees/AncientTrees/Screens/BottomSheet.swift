@@ -799,21 +799,18 @@ struct BottomSheet<Header: View, Content: View>: View {
                         if cardFits, height == .card, let open = cardOpen,
                            CardSwipe.opens(drag: value.translation.height,
                                            velocity: value.velocity.height) {
-                            // Google Maps: the sheet carries on up to the top,
-                            // straight up, and there it IS the page. Then the
-                            // page is pushed without a movement of its own and
-                            // fades in over the sheet; the sheet goes back to
-                            // the card underneath, which is what a pull down
-                            // on the page returns to.
+                            // Google Maps: the page itself rises from where the
+                            // card stands under the finger, straight up, at once.
+                            // No empty sheet first (the frames of 2026-12-09
+                            // showed a white sheet growing before the page came).
+                            // The sheet goes back to the card underneath, which
+                            // is what every way back returns to.
+                            PinRise.captureRise(top: geo.size.height - (h + bottom))
                             PinRise.pending = cardID
-                            withAnimation(.spring(duration: 0.24)) {
-                                drag = -(page - target)
-                            } completion: {
-                                var t = Transaction(); t.disablesAnimations = true
-                                PinRise.still { withTransaction(t) { open() } }
-                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
-                                    withTransaction(t) { drag = 0 }
-                                }
+                            var t = Transaction(); t.disablesAnimations = true
+                            PinRise.still { withTransaction(t) { open() } }
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                                withTransaction(t) { drag = 0 }
                             }
                             return
                         }
@@ -989,6 +986,10 @@ enum PinRise {
     static var backdrop: UIView?
     /// Where the card's top stood then, from the top of the screen.
     static var cardTop: CGFloat = 0
+    /// The screen at the moment of letting go, and where the sheet's top was:
+    /// what the page rises over and from.
+    static var riseBackdrop: UIView?
+    static var riseFrom: CGFloat = 0
 
     /// A push or pop with no slide of its own. SwiftUI's transaction does not
     /// reach UINavigationController's slide (the first try still slid in from
@@ -1001,6 +1002,13 @@ enum PinRise {
         backdrop = window?.snapshotView(afterScreenUpdates: false)
         self.cardTop = cardTop
     }
+
+    static func captureRise(top: CGFloat) {
+        let window = UIApplication.shared.connectedScenes
+            .compactMap { ($0 as? UIWindowScene)?.keyWindow }.first
+        riseBackdrop = window?.snapshotView(afterScreenUpdates: false)
+        riseFrom = top
+    }
 }
 
 /// Whether the page's own scroll is at its top, and whether a pull down has
@@ -1008,6 +1016,9 @@ enum PinRise {
 @Observable final class PinPull {
     var atTop = true
     var pulling = false
+    /// The page scroll's top inset, which shrinks when the bar's buttons go:
+    /// the page would jump up by that much unless the slide takes it over.
+    var insetTop: CGFloat = 0
 }
 
 /// The pushed page's side. Decided once, when the page is made, so a later
@@ -1019,8 +1030,11 @@ struct PinRisePage<Content: View>: View {
     @State private var backdrop: UIView?
     @State private var cardTop: CGFloat
     @State private var pull = PinPull()
-    @State private var offset: CGFloat = 0
-    @State private var shown = false
+    @State private var offset: CGFloat
+    @State private var rising: UIView?
+    /// The bar's buttons wait until the page stands at the top: they live in
+    /// the navigation bar, which does not move with the page.
+    @State private var barShown: Bool
     @Environment(\.dismiss) private var dismiss
 
     init(id: String, @ViewBuilder content: () -> Content) {
@@ -1030,21 +1044,49 @@ struct PinRisePage<Content: View>: View {
         _fromCard = State(initialValue: from)
         _backdrop = State(initialValue: from ? PinRise.backdrop : nil)
         _cardTop = State(initialValue: PinRise.cardTop)
-        if from { PinRise.backdrop = nil }
+        _rising = State(initialValue: from ? PinRise.riseBackdrop : nil)
+        _offset = State(initialValue: from ? PinRise.riseFrom : 0)
+        _barShown = State(initialValue: !from)
+        if from { PinRise.backdrop = nil; PinRise.riseBackdrop = nil }
+    }
+
+    /// Every way back from a page that rose out of the card goes down into
+    /// it again: a pull from the top and the back arrow alike (Hidde,
+    /// 2026-12-09: the arrow slid the page off sideways, "make it
+    /// conventional"; Google Maps' place sheet goes back down to its card).
+    private func close() {
+        barShown = false
+        // After the bar has gone and its jump is taken into the offset.
+        DispatchQueue.main.async {
+            withAnimation(.spring(duration: 0.3, bounce: 0)) {
+                offset = cardTop
+            } completion: {
+                var t = Transaction(); t.disablesAnimations = true
+                PinRise.still { withTransaction(t) { dismiss() } }
+            }
+        }
     }
 
     var body: some View {
         if fromCard {
             ZStack(alignment: .top) {
-                if let backdrop, offset > 0 {
-                    Backdrop(view: backdrop).ignoresSafeArea()
+                if let shot = rising ?? backdrop, offset > 0 {
+                    Backdrop(view: shot).ignoresSafeArea()
+                        .id(rising == nil ? 1 : 0)
                 }
                 content
                     .environment(pull)
                     .offset(y: offset)
-                    .opacity(shown ? 1 : 0)
             }
-            .toolbarVisibility(offset > 0 ? .hidden : .automatic, for: .navigationBar)
+            .toolbar(barShown ? .automatic : .hidden, for: .navigationBar)
+            .navigationBarBackButtonHidden(true)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button { close() } label: { Image(systemName: "chevron.left") }
+                        .accessibilityLabel("Back")
+                        .accessibilityIdentifier("pin-page-back")
+                }
+            }
             .simultaneousGesture(
                 DragGesture(minimumDistance: 18)
                     .onChanged { v in
@@ -1053,26 +1095,37 @@ struct PinRisePage<Content: View>: View {
                                   v.translation.height > abs(v.translation.width) else { return }
                             pull.pulling = true
                         }
+                        barShown = false
                         offset = max(0, v.translation.height)
                     }
                     .onEnded { v in
                         guard pull.pulling else { return }
                         pull.pulling = false
                         if CardSwipe.closes(drag: v.translation.height, velocity: v.velocity.height) {
-                            withAnimation(.spring(duration: 0.26)) {
-                                offset = cardTop
-                            } completion: {
-                                var t = Transaction(); t.disablesAnimations = true
-                                PinRise.still { withTransaction(t) { dismiss() } }
-                            }
+                            close()
                         } else {
-                            withAnimation(.spring(duration: 0.26)) { offset = 0 }
+                            withAnimation(.spring(duration: 0.26)) { offset = 0 } completion: { barShown = true }
                         }
                     }
             )
+            // The bar going lifts the page's scroll by its height; the page
+            // is moved down by as much in the same frame, so nothing jumps.
+            .onChange(of: pull.insetTop) { old, new in
+                guard old > new, !barShown else { return }
+                var t = Transaction(); t.disablesAnimations = true
+                withTransaction(t) { offset += old - new }
+            }
             .onAppear {
                 if PinRise.pending == id { PinRise.pending = nil }
-                withAnimation(.easeOut(duration: 0.18)) { shown = true }
+                // From the next frame: the first one is the page standing at
+                // the card, so the whole rise is seen, never its end alone (the
+                // frames showed it arrive two thirds of the way up).
+                DispatchQueue.main.async {
+                    withAnimation(.spring(duration: 0.34, bounce: 0)) { offset = 0 } completion: {
+                        rising = nil
+                        withAnimation(.easeOut(duration: 0.15)) { barShown = true }
+                    }
+                }
             }
         } else {
             content
