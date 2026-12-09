@@ -717,6 +717,58 @@
       "address_hmac": [
         "f79067ea92a5ccc609dfe1f3e70d7611d2dcc3a4d409179b12c2684943277c67"
       ]
+    },
+    {
+      "user_id": null,
+      "place_slug": "newtown",
+      "place_name": "Newtown",
+      "public": true,
+      "since": "2026-12-09",
+      "display_name": "Rob McBride",
+      "source": "mail, granted by Hidde",
+      "address_hmac": [
+        "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
+        "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
+      ]
+    },
+    {
+      "user_id": null,
+      "place_slug": "chirk",
+      "place_name": "Chirk",
+      "public": true,
+      "since": "2026-12-09",
+      "display_name": "Rob McBride",
+      "source": "mail, granted by Hidde",
+      "address_hmac": [
+        "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
+        "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
+      ]
+    },
+    {
+      "user_id": null,
+      "place_slug": "wrexham",
+      "place_name": "Wrexham",
+      "public": true,
+      "since": "2026-12-09",
+      "display_name": "Rob McBride",
+      "source": "mail, granted by Hidde",
+      "address_hmac": [
+        "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
+        "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
+      ]
+    },
+    {
+      "user_id": null,
+      "place_slug": "llangernyw",
+      "place_name": "Llangernyw",
+      "public": true,
+      "since": "2026-12-09",
+      "display_name": "Rob McBride",
+      "source": "mail, granted by Hidde",
+      "address_hmac": [
+        "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
+        "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
+      ]
     }
   ],
   "invited": [

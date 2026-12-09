@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: Rob McBride is ambassador for Wales; the Brimmon Oak page carries his facts
+
+- Rob McBride (tree hunter, who named the Chirk oak) wrote to Hidde on LinkedIn; Hidde told him he would be ambassador. Granted by name for Newtown, Chirk, Wrexham and Llangernyw (`--grant-named`, both his addresses linked as hashes so the badge finds his account the day he signs in). Shropshire not granted: our only Shropshire place, Stanton upon Hine Heath, has a reader invited.
+- The Brimmon Oak (newtown/brm_001): the petition and Facebook group started by the farming family with Rob's help, a pull-in on the Sarn road about 100 m from the tree (the story had said nowhere to pull in), and visits to the trunk by arrangement with the owner or through Rob. His address stays off the page: qa refuses a personal mail address in the public repo, so the page names him and his address is not shown. Intro, context and FAQ follow.
+- For Hidde: the call with Rob is 29 December 10:30; his questions were about importing data (CSV, Excel, databases) and whether the app stays free.
+
 ## 2026-12-09 session: iOS CI red was the layout check, not the app
 
 - **Breakage:** ios.yml failed on the map's pin card (both phones): DRIFT and TRAIL on an Image at 9.5 against the page's 16. Cause: the card's photo turned 3:2 today (12b41ac9c), so a wide photograph is now cropped at its sides, and XCUITest reports the picture's uncropped width. The screenshot (appsweep artifact) shows it sitting exactly in the card. appfit already excused such a crop from CLIPPED since 2026-10-10; DRIFT and TRAIL now use the same `cropped_by_its_card()`. Test: scripts/test_appfit_cropped.py, which reproduces CI's finding on the old check. No app change.
