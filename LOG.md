@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09 session: the release check walks the sign-in wall, and screen readers meet only the wall
+
+- **What changed in the product:** with the wall up, TalkBack (Android) and VoiceOver (iPhone) no longer reach the tabs and map behind it. Nothing visible changes. Found by the new walk: every walk until now launched with -no-wall, so nothing walked the first screen every new person meets.
+- **Release check:** new stages ios-wall and android-wall (wall shows, nothing behind it, email through to check-your-email with the send stubbed, never shown signed in). ios-fit-small is now required, because CI's look and floor fail on the same findings and release.py refuses a build while CI is red.
+- Verified locally: ios-build, ios-depth, ios-wall, ios-signed-out; android-unit, android-wall, android-rapid, android-cold-start, android-feed-tiles, android-card-swipe.
+- **Still open, his word:** "Collected" in ButtonWalk's quiet list, and the iOS button walk's 40-minute limit (Android has 180). Until then the iOS verdict stays "nee". Also open: "Back to the map" on My trees still reaches VoiceOver at half height (night of 12-08 notes).
+- iOS CI's red on Explore: the discover-shelf fix (b96c20e95) is running in CI; judge by that run.
+
 ## 2026-12-09 session: build 50's contents, the pin card grows into the page, the tab is Profile
 
 - **iPhone, live on main for build 50**: a tapped pin's card follows the finger up and the tree page grows out of it (iOS's zoom transition); a pull down on the page (below the photo, whose carousel keeps the drag) returns it into the card. Hidde: "De overgang als je de pin omhoog swiped is vreselijk". CardSwipeUpWalk checks both ways. Android owes it (map-parity row).
