@@ -567,6 +567,15 @@
    "status": "one-sided",
    "owed": "nothing",
    "why": "a speed fix inside Android's own code; what the search finds and shows is the same on all three"
+  },
+  {
+   "what": "The map's search bar opens where it stands: no second bar sliding up, the white comes in behind it, the same bar and look as Discover's",
+   "since": "2026-12-09",
+   "web": "the map's search is a field typed into in place already (search-form.ts); nothing owed",
+   "ios": "SearchBar in MapSearch.swift: one face for Map, Discover and the open field; opens without a slide, white fades in behind",
+   "android": "MapSearch.kt still opens its own screen with its own field",
+   "status": "open",
+   "owed": "android: the search opens on the tapped bar with white behind it, one bar for Map and Discover, as SearchBar on iOS"
   }
  ]
 }
