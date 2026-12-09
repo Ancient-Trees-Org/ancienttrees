@@ -594,6 +594,14 @@
    "android": "MapLibre Android's animateCamera eases there",
    "status": "open",
    "owed": "android and web: fly to a far searched place the same way (MapLibre's flyTo on web, a fly-style camera on Android), and hold the list on the place during it"
+  },
+  {
+   "what": "The search over the map and Discover opens at once: its index is built ahead, once per catalogue, not in the frame the search rises",
+   "since": "2026-12-09",
+   "web": "the website search reads a prebuilt index file; nothing to build on opening",
+   "ios": "MapSearch.swift: one shared index, built in the background 1.5 s after the catalogue arrives (dfedbcdf0)",
+   "android": "MapSearch.kt SearchIndex.of(catalogue): one shared index, warmed by Discover and the map tab (SearchIndexTest)",
+   "status": "done"
   }
  ]
 }
