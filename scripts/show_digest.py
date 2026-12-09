@@ -382,7 +382,7 @@ h2{font-size:17px;margin:28px 0 8px;padding-top:12px;border-top:1px solid #e3e3d
 .row i{font-style:normal;color:#8a8f84;width:12px;transition:transform .15s}.row[open]>summary i{transform:rotate(90deg)}
 .row>div{padding:0 4px 12px}
 .days td:nth-child(n+2):nth-child(-n+7),.days th:nth-child(n+2):nth-child(-n+7){color:#a3a89c}
-.days td:nth-child(8){font-weight:600}.odd{color:#a5481f;font-weight:600}
+.days td:nth-child(8){font-weight:600}.odd{color:#a5481f;font-weight:600}.muted{color:#5d6457;font-weight:400;font-size:13px}.note{border-top:1px solid #ecebe4;padding:8px 0}.note p{margin:2px 0}
 </style></head><body><h1>Daily digest %(day)s</h1>
 %(body)s</body></html>"""
 
@@ -696,7 +696,9 @@ def anomaly(text, cols, names):
     """One plain line: does the newest complete day stand out from the days
     before it? (Hidde, 2026-12-08, on Google and Bing: "openklikbaar ... maar
     ik zou wel aangeven als jij er een anomaly in ziet"). Odd means under half
-    or over double the average of the earlier days, on a base of 5 or more."""
+    or over double the average of the earlier days, on a base of 20 or more
+    (5 flagged Google for 6 clicks against 12, noise; Hidde 2026-12-09: "you
+    said to look at google but nothing is happening")."""
     rows = _rows(text, cols)
     if len(rows) < 4:
         return None, "too few days to judge"
@@ -705,7 +707,7 @@ def anomaly(text, cols, names):
     for i, name in enumerate(names):
         before = [v[i] for _, v in rows[:-1]]
         avg = sum(before) / len(before)
-        if avg >= 5 and (last[i] < avg / 2 or last[i] > avg * 2):
+        if avg >= 20 and (last[i] < avg / 2 or last[i] > avg * 2):
             odd.append("%s %d on %s against %.0f a day before" % (name, last[i], day, avg))
     if odd:
         return True, "look at this: " + "; ".join(odd)
@@ -776,6 +778,45 @@ def _mails_html(mails):
     return "".join(parts)
 
 
+def tree_notes_html(last_look):
+    """Readers' notes on trees, written out, newest first, for one openable
+    row (Hidde, 2026-12-09: "kun je een section in de dd maken thats openable
+    that has the notes added to trees written out"). Since he last looked, at
+    most a week back; ours left out. Returns (count, html)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import glob
+    import inbox
+    from daily_digest import is_ours
+    key = inbox.load_key()
+    if not key:
+        return "?", "<p>no database key on this Mac</p>"
+    week = (datetime.datetime.now(datetime.timezone.utc)
+            - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%S")
+    since = max(last_look or week, week)
+    rows = [r for r in inbox.get("/rest/v1/tree_notes?select=user_id,tree_id,body,hidden,created_at"
+                                 "&created_at=gte.%s&order=created_at.desc" % urllib.parse.quote(since), key) or []
+            if not is_ours(r.get("user_id"))]
+    names = {}
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        try:
+            doc = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        place = doc.get("city") or os.path.basename(path)[:-5]
+        for t in doc.get("trees") or []:
+            names[t.get("id")] = "%s, %s" % (t.get("name") or t.get("id"), place)
+    if not rows:
+        return 0, None
+    out = []
+    for r in rows:
+        tree = names.get(r.get("tree_id")) or r.get("tree_id") or "?"
+        out.append('<div class="note"><p><b>%s</b> <span class="muted">%s%s</span></p><p>%s</p></div>'
+                   % (html.escape(tree), html.escape(r["created_at"][:16].replace("T", " ")),
+                      " · hidden" if r.get("hidden") else "",
+                      html.escape(r.get("body") or "").replace("\n", "<br>")))
+    return len(rows), "".join(out)
+
+
 def compose(md, star_html, last_look):
     """His page (Hidde, 2026-12-08, on the first rebuild: "less is more, ik heb
     fucking overload ... ik wil alleen essentiële tekst zien, en dan nummers,
@@ -829,6 +870,11 @@ def compose(md, star_html, last_look):
                          inner=render(p), odd=True))
     else:
         rows.append(_row("Press and mentions", "nothing new"))
+    try:
+        n_notes, notes_inner = tree_notes_html(last_look)
+        rows.append(_row("Notes on trees", n_notes, inner=notes_inner))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Notes on trees", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     rd = get("readers")
     rows.append(_row("New reader photographs", _n(r"have not seen: (\d+)", rd),
                      href="http://127.0.0.1:8766/photos.html"))
