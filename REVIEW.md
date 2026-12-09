@@ -18,6 +18,13 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-09
+
+Web half: the last 24 hours were reader-judge, release-check, digest and log commits; no tree or page content changed. No em dashes or banned words in site/dist HTML. Standing from 2026-12-07/08 (grep today, still present):
+- WARN site/dist/miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy narrates process; replacement as in the 2026-11-21 entry).
+- WARN site/dist/collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html, api/browse.json (also api/trees.json, miami.gpx, key-west.gpx) "every coordinate verified": hard rule 2, about 1,860 pins are approximate.
+- WARN data/cities/bryn-coed.json bco_001: causal "so it grew out instead of up" and the ungrammatical "so even in bare winter that the crown" from 2026-12-08, not yet changed.
+
 ## 2026-12-08 compliance
 
 Nothing new. No open rows. Checked this week's changes: the copyright notice route (privacy page names what is stored, five years, never shown; terms name the sender's confirmation and take-down; the public ledger data/copyright-claims.json holds no claimant name, address or words), the Bcc copy of replies to info+verstuurd@ (our own inbox, covered by the privacy page's mail sentence), translated stories on the phone (named), the digest clock (no reader data). Privacy and terms dated 6 December 2026.
