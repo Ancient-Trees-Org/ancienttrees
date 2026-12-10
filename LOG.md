@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: five Welsh and Czech trees get their first photographs
+
+- Live: the Wales ambassador (the tree hunter, signed in since yesterday) sent eight of his own photographs from five tree pages that had none: the Brimmon Oak (newtown/brm_001, measuring the trunk in August, plus the whole tree under a rainbow in the gallery), the Oak at the Gate of the Dead (chirk/chr_001, the split bole in May with a walking group, a second shot in the gallery), Overton Yews (overton-on-dee/ovr_001, the propped hollow yew in its railings, a second side in the gallery), the Gresford Yew (gresford/gfd_001, people stretching round the trunk) and the Mrákotín pear (mrakotin/mrk_001, bare in February). People stand in most of them; our terms leave that to the sender. The rainbow photo carries his own name and handle, so it is his, but its caption keeps it out of the lead.
+- Pins unchanged: the photographs were sent from the pages, so their coordinates are our own pins.
+- The Mrákotín story lost a colon reveal that preflight flagged once the page had a photograph. Its verdict stub was missing (judgement.py --scan did not make one for a photo already published), so it was added by hand.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback, further photographs or unquoted notes.
+
 ## 2026-12-10 session: AI search refused too; the terms say the collection is ours
 
 - **Product**: robots.txt now refuses AI search as well as AI training (ChatGPT search, Claude, Perplexity), the AllTrails line; Google, Bing, Apple and DuckDuckGo stay welcome. Reason: 4 of 1,068 sessions since 11-24 came from ChatGPT, and an AI answer replaces the visit. /terms gets AllTrails' restrictions: personal non-commercial use, a "What is ours" section (no bulk copying, scrapers, AI use or commercial use without a written licence; search engines within robots.txt; the EU text and data mining reservation). No prices. DECISIONS.md 2026-12-10.

@@ -218,6 +218,160 @@
    "agreed": null
   },
   {
+   "id": "sight:afb2e0c0-8c5b-420d-9b5a-dd30d21d0af3",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Brimmon Oak",
+   "city": "Newtown",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/afb2e0c0-8c5b-420d-9b5a-dd30d21d0af3.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Brimmon Oak page: the fluted hollowing trunk in August leaf in its field, the sender measuring it with a friend.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:67095dd4-e1ef-4fb0-9349-57f5665aa867",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Brimmon Oak",
+   "city": "Newtown",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/67095dd4-e1ef-4fb0-9349-57f5665aa867.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery of the Brimmon Oak: the whole tree under a rainbow; his own name and caption on it, so not the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ee23967e-c7e5-4a5c-ba51-88109d8ad0d8",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak at the Gate of the Dead",
+   "city": "Chirk",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/ee23967e-c7e5-4a5c-ba51-88109d8ad0d8.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery of the Chirk oak: three people before the split trunk and its fallen half, same day as the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f8016e04-65f9-477e-844a-7f12da60d070",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak at the Gate of the Dead",
+   "city": "Chirk",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/f8016e04-65f9-477e-844a-7f12da60d070.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Chirk oak page: the split bole and fresh May crown, a walking group in front.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1f0807e9-8117-45c0-9565-792c34910c2a",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "Overton Yews",
+   "city": "Overton-on-Dee",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/1f0807e9-8117-45c0-9565-792c34910c2a.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Overton Yews page: the propped, hollow old yew inside its railings by the church, as the recognition line says.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a636a738-3155-49fe-ac19-87462ef38507",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "Overton Yews",
+   "city": "Overton-on-Dee",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/a636a738-3155-49fe-ac19-87462ef38507.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery of the Overton Yews: the same yew's fluted bole through the railings.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:11b7178e-f125-4a6f-b9e1-32ce8bcadbc5",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "Gresford Yew",
+   "city": "Gresford",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/11b7178e-f125-4a6f-b9e1-32ce8bcadbc5.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Gresford Yew page: the huge red trunk in its ring of railings, two people stretching round it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",
@@ -41323,6 +41477,28 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a23fd916-6acd-48b8-b44f-fffa67f00280",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Pear Tree in the Middle of the Field",
+   "city": "Mrákotín",
+   "species": "European Pear (Pyrus communis)",
+   "photo": "out/sightings/a23fd916-6acd-48b8-b44f-fffa67f00280.jpg",
+   "reader_note": "Photograph sent from this tree's page on the website.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "not measured"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Mrákotín pear page: the lone bare pear in its field in February, one heavy limb pushed out to the side, four visitors with flags before it.",
    "hidde": null,
    "agreed": null
   }

@@ -56,10 +56,17 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gfd_001-gresford-yew.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1064,
+        "taken_month": 10,
+        "source": "contributor",
+        "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+        "sighting_id": "11b7178e-f125-4a6f-b9e1-32ce8bcadbc5",
+        "note": "Photographed by a reader and sent through the app (2009-10-30); a viewing pass approved it on 2026-12-10: The Gresford Yew: an enormous red trunk inside a ring of iron railings in the churchyard, church window behind, two men stretching their arms round it and others beyond. The trunk dwarfs them, as nearly nine metres should. Species seen: red-brown yew bark, yew needles, yew litter on the ground. Fits the description: a churchyard yew far bigger than anything around it, inside railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     }
   ]

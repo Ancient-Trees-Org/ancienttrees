@@ -53,10 +53,18 @@
       "curation_status": "flagged",
       "story": "A dual carriageway was bent around this tree. In 2015 the A483 Newtown bypass was drawn straight through the field where it stands, and the farming family who have worked that land for generations started a petition and a Facebook group, with help from tree hunter Rob McBride. Five thousand signatures and a hearing at the Senedd later, the route shifted about 15 metres and the oak stayed put.\n\nWales made it Welsh Tree of the Year, Britain made it UK Tree of the Year 2016, and in the 2017 European Tree of the Year it finished second across the whole continent on 16,203 votes, the best result a British tree has managed in that award.\n\nIt is a pollarded oak with a girth of 6.80 metres, recorded by the Woodland Trust's Ancient Tree Inventory. The age everyone quotes is around 500 years, a repeated round figure rather than a measurement, so take it broadly: four to six centuries of Powys weather. A photograph from 1901 shows a wedding party gathered under its branches, which says how long it has been the local landmark rather than simply an old tree.\n\nIt grows on working private farmland, fenced inside a protected root zone. You see it from the roadside, and there is a pull-in on the Sarn road about 100 metres from the tree. To stand at the trunk, ask first: visits can be arranged with the owner or through Rob McBride.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/brm_001-the-brimmon-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 8,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+        "sighting_id": "afb2e0c0-8c5b-420d-9b5a-dd30d21d0af3",
+        "note": "Photographed by a reader and sent through the app (2015-08-05); a viewing pass approved it on 2026-12-10: The Brimmon Oak in August leaf: a huge fluted, hollowing trunk under a spreading crown in an open field with hedges behind; two men hold a tape round it, the sender among them. Leads. Species seen: lobed oak leaves in clusters, deeply furrowed grey bark, broad pollard crown. Fits the description: pollarded oak with a girth near seven metres standing alone in a farm field.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its pollarded crown and 6.8-metre girth, fenced in its own field. It stands beside the A483 bypass that was rerouted around it, on Brimmon Lane.",
       "best_time": {
@@ -71,7 +79,23 @@
         "name": "Ancient Tree Inventory (Woodland Trust)",
         "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=96586"
       },
-      "verify_notes": "2026-12-09: Rob McBride (tree hunter, Woodland Trust recorder) wrote to Hidde on LinkedIn: the farming family, with his help, started the petition and a Facebook group (5,000 signatures); a pull-in 100 m from the tree on the Sarn road; visits arranged via the owner or him; he asked for his address on the page and said he does not mind it being public."
+      "verify_notes": "2026-12-09: Rob McBride (tree hunter, Woodland Trust recorder) wrote to Hidde on LinkedIn: the farming family, with his help, started the petition and a Facebook group (5,000 signatures); a pull-in 100 m from the tree on the Sarn road; visits arranged via the owner or him; he asked for his address on the page and said he does not mind it being public.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/brm_001-the-brimmon-oak-67095dd4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1024,
+          "height": 576,
+          "taken_month": 10,
+          "season_seen": "green",
+          "source": "contributor",
+          "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+          "sighting_id": "67095dd4-e1ef-4fb0-9349-57f5665aa867",
+          "note": "Photographed by a reader and sent through the app (2016-10-12); a viewing pass approved it on 2026-12-10: The whole oak under a rainbow, fenced field and bypass works behind. Carries the sender's own name and handle in the corners and a caption; the account is his (Wales ambassador, both addresses linked), so it is his photograph. The caption keeps it out of the lead; it goes in the gallery. Species seen: rounded dense oak crown, short massive trunk. Fits the description: lone pollarded oak in its own fenced field beside the new road works.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }

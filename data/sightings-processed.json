@@ -10786,6 +10786,102 @@
   "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a": {
    "outcome": "published",
    "date": "2026-12-10"
+  },
+  "afb2e0c0-8c5b-420d-9b5a-dd30d21d0af3": {
+   "outcome": "published",
+   "date": "2026-12-10",
+   "tree_id": "brm_001",
+   "city_slug": "newtown",
+   "file": "brm_001-the-brimmon-oak.jpg",
+   "reason": "The Brimmon Oak in August leaf: a huge fluted, hollowing trunk under a spreading crown in an open field with hedges behind; two men hold a tape round it, the sender among them. Leads. Species seen: lobed oak leaves in clusters, deeply furrowed grey bark, broad pollard crown. Fits the description: po",
+   "lat": 52.512423,
+   "lon": -3.293123,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "67095dd4-e1ef-4fb0-9349-57f5665aa867": {
+   "outcome": "added",
+   "date": "2026-12-10",
+   "tree_id": "brm_001",
+   "city_slug": "newtown",
+   "file": "brm_001-the-brimmon-oak-67095dd4.jpg",
+   "reason": "The whole oak under a rainbow, fenced field and bypass works behind. Carries the sender's own name and handle in the corners and a caption; the account is his (Wales ambassador, both addresses linked), so it is his photograph. The caption keeps it out of the lead; it goes in the gallery. Species see",
+   "lat": 52.512423,
+   "lon": -3.293123,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "f8016e04-65f9-477e-844a-7f12da60d070": {
+   "outcome": "published",
+   "date": "2026-12-10",
+   "tree_id": "chr_001",
+   "city_slug": "chirk",
+   "file": "chr_001-the-oak-at-the-gate-of-the-dead.jpg",
+   "reason": "The Chirk oak in May: the massive split trunk with fresh foliage, a fallen limb to the left, a walking group of about twenty-five in front. Shows the tree best of the two. Leads. Species seen: lobed oak leaves, deeply fissured bark, broken split bole. Fits the description: trunk split in two halves,",
+   "lat": 52.931469,
+   "lon": -3.095358,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "ee23967e-c7e5-4a5c-ba51-88109d8ad0d8": {
+   "outcome": "added",
+   "date": "2026-12-10",
+   "tree_id": "chr_001",
+   "city_slug": "chirk",
+   "file": "chr_001-the-oak-at-the-gate-of-the-dead-ee23967e.jpg",
+   "reason": "Same oak, same day: three people in front of the split bole with the great fallen half on the left. 1024 px, but the same camera day as his 1600 px group photograph and the sender is in both, a photograph of his party; it goes in the gallery. Species seen: oak leaves, fissured bark. Fits the descrip",
+   "lat": 52.931469,
+   "lon": -3.095358,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "1f0807e9-8117-45c0-9565-792c34910c2a": {
+   "outcome": "published",
+   "date": "2026-12-10",
+   "tree_id": "ovr_001",
+   "city_slug": "overton-on-dee",
+   "file": "ovr_001-overton-yews.jpg",
+   "reason": "The old Overton yew: hollow, broken trunk held up by timber props inside new black railings, sandstone church wall and door behind. Exactly the recognition line. Leads. Species seen: flat dark needles in sprays, red flaking yew bark. Fits the description: props and railings round a hollow broken tru",
+   "lat": 52.97007,
+   "lon": -2.93481,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "a636a738-3155-49fe-ac19-87462ef38507": {
+   "outcome": "added",
+   "date": "2026-12-10",
+   "tree_id": "ovr_001",
+   "city_slug": "overton-on-dee",
+   "file": "ovr_001-overton-yews-a636a738.jpg",
+   "reason": "Same yew the same day from the other side: the fluted, split bole through the railings. Gallery. Species seen: yew needles, red-brown fluted bark. Fits the description: hollow broken trunk inside the railings.",
+   "lat": 52.97007,
+   "lon": -2.93481,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "11b7178e-f125-4a6f-b9e1-32ce8bcadbc5": {
+   "outcome": "published",
+   "date": "2026-12-10",
+   "tree_id": "gfd_001",
+   "city_slug": "gresford",
+   "file": "gfd_001-gresford-yew.jpg",
+   "reason": "The Gresford Yew: an enormous red trunk inside a ring of iron railings in the churchyard, church window behind, two men stretching their arms round it and others beyond. The trunk dwarfs them, as nearly nine metres should. Species seen: red-brown yew bark, yew needles, yew litter on the ground. Fits",
+   "lat": 53.08792,
+   "lon": -2.97749,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
+  },
+  "a23fd916-6acd-48b8-b44f-fffa67f00280": {
+   "outcome": "published",
+   "date": "2026-12-10",
+   "tree_id": "mrk_001",
+   "city_slug": "mrakotin",
+   "file": "mrk_001-the-pear-tree-in-the-middle-of-the-field.jpg",
+   "reason": "The Mrákotín pear bare in February: a lone tree in a wide field, one heavy limb pushed out to the side, farmhouses across the field; four people with a British and a Czech flag in front. Species seen: dark blocky bark, twiggy crown of a pear, bare. Fits the description: solitary lopsided tree alone ",
+   "lat": 49.81975,
+   "lon": 15.96243,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

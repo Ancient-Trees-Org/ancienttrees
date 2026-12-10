@@ -43,7 +43,7 @@
         "longitude": 15.96243,
         "neighbourhood": "Mrákotín (okres Chrudim)"
       },
-      "story": "Most Czechs can sing about this tree before they ever see it. The folk song \"Stojí hruška v širém poli\", a pear tree stands in the open field, belongs to this one: a solitary pear in arable land north of Mrákotín, with nothing else on the horizon.\n\nAt roughly 110 years it is old for its species, which rarely passes 200. It has outlived most of what the twentieth century did to the fields around it: collectivisation, the consolidation of smallholdings into large blocks, drainage works that took water out of the ground it stands in, and some inexpert pruning. Protected status arrived on 11 April 1996, late in its life.\n\nThe wind did the shaping. Nothing stands between it and the west, so the crown grew lopsided, and from a distance it reads as a tree leaning away from something. Eight metres tall and 183 centimetres round: small, and the only thing in view for a field's width in any direction. In late April it flowers white, which in an otherwise empty field you can see from the road long before you reach it.\n\nIn 2023 it won the Czech Tree of the Year vote with 6,433 votes and went on to the European final. A pear tree in a field, elected.",
+      "story": "Most Czechs can sing about this tree before they ever see it. The folk song \"Stojí hruška v širém poli\", a pear tree stands in the open field, belongs to this one, a solitary pear in arable land north of Mrákotín, with nothing else on the horizon.\n\nAt roughly 110 years it is old for its species, which rarely passes 200. It has outlived most of what the twentieth century did to the fields around it: collectivisation, the consolidation of smallholdings into large blocks, drainage works that took water out of the ground it stands in, and some inexpert pruning. Protected status arrived on 11 April 1996, late in its life.\n\nThe wind did the shaping. Nothing stands between it and the west, so the crown grew lopsided, and from a distance it reads as a tree leaning away from something. Eight metres tall and 183 centimetres round: small, and the only thing in view for a field's width in any direction. In late April it flowers white, which in an otherwise empty field you can see from the road long before you reach it.\n\nIn 2023 it won the Czech Tree of the Year vote with 6,433 votes and went on to the European final. A pear tree in a field, elected.",
       "verified_sources": [
         "https://cs.wikipedia.org/wiki/Hru%C5%A1e%C5%88_u_Mr%C3%A1kot%C3%ADna",
         "https://www.kudyznudy.cz/aktivity/mrakotinska-hruska-v-sirem-poli",
@@ -55,10 +55,18 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/mrk_001-the-pear-tree-in-the-middle-of-the-field.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 2,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+        "sighting_id": "a23fd916-6acd-48b8-b44f-fffa67f00280",
+        "note": "Photographed by a reader and sent through the app (2023-02-03); a viewing pass approved it on 2026-12-10: The Mrákotín pear bare in February: a lone tree in a wide field, one heavy limb pushed out to the side, farmhouses across the field; four people with a British and a Czech flag in front. Species seen: dark blocky bark, twiggy crown of a pear, bare. Fits the description: solitary lopsided tree alone in open field with houses opposite.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by the lopsided crown, pushed out of shape by the west wind, and by the fact that it is the only tree there. It stands alone in the field north of Mrákotín, opposite the farmstead on the road to Malinné.",
       "best_time": {

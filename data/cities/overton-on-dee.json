@@ -58,11 +58,33 @@
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ovr_001-overton-yews.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1600,
+        "height": 1064,
+        "taken_month": 10,
+        "source": "contributor",
+        "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+        "sighting_id": "1f0807e9-8117-45c0-9565-792c34910c2a",
+        "note": "Photographed by a reader and sent through the app (2009-10-07); a viewing pass approved it on 2026-12-10: The old Overton yew: hollow, broken trunk held up by timber props inside new black railings, sandstone church wall and door behind. Exactly the recognition line. Leads. Species seen: flat dark needles in sprays, red flaking yew bark. Fits the description: props and railings round a hollow broken trunk beside the church.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ovr_001-overton-yews-a636a738.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1064,
+          "taken_month": 10,
+          "source": "contributor",
+          "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+          "sighting_id": "a636a738-3155-49fe-ac19-87462ef38507",
+          "note": "Photographed by a reader and sent through the app (2009-10-07); a viewing pass approved it on 2026-12-10: Same yew the same day from the other side: the fluted, split bole through the railings. Gallery. Species seen: yew needles, red-brown fluted bark. Fits the description: hollow broken trunk inside the railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }
