@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 reader judge: one mail reply, nothing else waiting
+
+- Nothing new from readers: 0 copyright notices, 0 photographs in the sighting queue, 0 open reports, 0 note checks, 0 edits to readers' own trees, no unjudged tips, nothing late in reader_backlog. The 33 leads still at `lead` in _sightings.json are all our own account's test photographs (`mine`), never published by a run.
+- Feedback 2374 (mail reply from the New Orleans ambassador): no to switching to New Mexico, he keeps posting on Louisiana live oaks. Closed `handled`; the New Orleans badge stays.
+
 ## 2026-12-10 session: Android visitors to Google Play, prepared (off)
 
 - **Ready, not live**: `PLAY_LIVE = false` in site/src/lib/site-config.ts. On: every "Get the app" tap on an Android phone goes straight to Play (as iPhone to the App Store), the waitlist goes, /app and shared trees give Android a plain button to Play, /open and /get send Android to Play, /app says "Free on iPhone and Android". **Live now**: the laptop QR encodes ancienttrees.app/get, which sends each phone to its own store (Android to /app until the flip), so no store badges anywhere (Hidde: the QR should just be smart, as AllTrails'). Mock-up: drafts/design-2026-12-10-play-link.
