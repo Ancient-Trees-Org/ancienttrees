@@ -1639,6 +1639,23 @@
     "species": "European Beech"
    }
   },
+  "4a43a291-97a7-4c40-8bf9-c183b1f07830": {
+   "seen_at": "2026-12-10T05:32:56",
+   "tree": "perth/per_007",
+   "values": {
+    "age": "130",
+    "girth_cm": null,
+    "lat": -31.899387,
+    "lng": 115.9675,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Sugar Gum in Guildford",
+    "note": null,
+    "species": "Sugar Gum"
+   }
+  },
   "4a800dc5-825c-4742-831f-61059aa5201c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "zierenberg/zbg_001",
