@@ -54,6 +54,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Leads: the oldest bur oak (406 cm) and the bent marker oak, waiting for the photos. His photos came as Google Drive links behind a sign-in, four never uploaded; the reply asks for attachments.
 - For Hidde: drafts/reply-steve-union-ridge-2026-12-10.md waits for your yes (photos, pin check, ambassador for Chicago).
 
+## 2026-12-10 session: Play listing checked, reviewers can sign in again
+
+- **Found and fixed**: Play's sign-in details for the new app said browsing needs no account (untrue since the wall) and offered only "any Google account", while Google's reviewers may not create accounts. The reviewer Gmail made on 2026-11-17 for the old Play app had never been carried over. Now: "Reviewer Google account" with that address and its password (typed by Hidde, only in Play Console > App content > Sign-in details) and new instructions (Continue with Google, then the whole app is open). The account exists on our side, email confirmed, not banned; a Google sign-in with the same address joins it.
+- Store listing checked: text as approved (drafts/play-store-listing.md, play_listing_check.py clean, 8 languages), five Android screenshots and the feature graphic in place. Small: one screenshot still says "Autumn is here"; the feature graphic is the logo alone.
+- Crashes: Android none in 14 days; iPhone one new SIGKILL on build 48 (2026-12-08, one phone, same main() stall as the earlier hangs, answered in crashes.py).
+
 ## 2026-12-10 session: Android build 13 in review for the closed test
 
 - Build 13 sent to Google for review on the Alpha closed-test track, notes in nine languages. In it: the map and Discover search open at once (one index built ahead), every language reaches every phone (no language split, so Android's per-app language works), email sign-in alone with a back arrow (same as the iPhone).
