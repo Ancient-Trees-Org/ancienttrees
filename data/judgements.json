@@ -550,6 +550,34 @@
    "agreed": null
   },
   {
+   "id": "lead:e3672597-d815-4327-8c18-c227e777f3c6",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "Olivo",
+   "city": null,
+   "species": "Olea europea",
+   "photo": "p_c7888e5194e0e11582b4d28f/E3672597-D815-4327-8C18-C227E777F3C6.jpg",
+   "reader_note": "It is part of the Virgen del Rocío hospital; the tree is a symbol of health.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olea europea"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the same polished, possibly generated image as b7540fe6, sent again as an olive at the Hospital Virgen del Rocio in Seville; no camera date and nothing to compare it with; asked whether they took it, and a yes puts it live at their pin",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

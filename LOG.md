@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 reader judge: the same olive photograph comes back as a tree in Seville, held for a yes
+
+- Nothing changed on the site. One tree waited: "Olivo" (app sighting e3672597), from the Seville ambassador's account. It is pinned by hand on the grounds of the Hospital Virgen del Rocío, and their note says the tree is a symbol of health there. The photograph is the same image this account sent earlier today for the Trephina ghost gum (b7540fe6). It has the same stock or generated polish: a flawless sky, even HDR sharpness, a perfectly centred crown and no camera date. Held `doubt_photo`. This time the tree came with a submissions row, so the standard mail asking whether they took it goes at the next knock (hold_reply, row 2385). If they say yes, it goes live at their pin (approximate, placed by hand), and that answer settles b7540fe6 too.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, unjudged tips or unquoted notes.
+
 ## 2026-12-10 reader judge: a photo sent for the Trephina ghost gum is held, it shows an olive elsewhere
 
 - Nothing changed on the site. One photograph waited (app sighting b7540fe6, from the Seville ambassador's account). It was sent for the Ghost Gum of Trephina Gorge (tgg_001), but it shows a broad olive in a planted bed of red-flowering shrubs, with a stone kerb and a road in front. That is a Mediterranean park, not the outback. So the verdict is `other_tree`: it became a lead, and the lead is held as `doubt_photo`. The image has a stock or generated polish, there is no camera date, and the account has no other photograph to compare it with. Its coordinate is our Trephina pin, not where it was taken. The ghost gum's page is unchanged.
