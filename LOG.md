@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 night run (third attempt): nothing left on the ladder, no trees
+
+- Pulled, no claims stood, 0 READY leads. The 384 "awaiting a writer" trees in `prepare.py --status` are phantom: `passcheck.py --pending` shows them as published under other ids (duplicates), id clashes with live trees, or stale files. Not written, to avoid overwriting live trees.
+- Health green, enrich and recognise empty, reader words 0, code-audit has 0 open rows, pagegaps only strict-cut species and parks. Own research is paused, so no verify pass. Nothing shipped.
+
 ## 2026-12-10 night run (second attempt): one app SPEED row fixed, no trees
 
 - No claims stood, 0 READY leads, enrich and recognise empty, health green. Own research is paused, so no trees.
