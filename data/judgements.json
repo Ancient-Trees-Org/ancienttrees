@@ -96,6 +96,34 @@
    "agreed": null
   },
   {
+   "id": "lead:4a43a291-97a7-4c40-8bf9-c183b1f07830",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "Sugar Gum in Guildford",
+   "city": null,
+   "species": "Sugar Gum",
+   "photo": "p_4a3e8be0cafb822ba00b39d3/4A43A291-97A7-4C40-8BF9-C183B1F07830.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sugar Gum"
+   },
+   "verdict": "publish",
+   "reason": "Photo viewed: a tall pale-barked sugar gum, whole tree, daylight, on James Street, Guildford; photo GPS fix; heritage-listed line (City of Swan inventory 640, inHerit 07097), planted late 1890s. Live as perth/per_007. Second photo a screenshot of a history page, left off (screenshot).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

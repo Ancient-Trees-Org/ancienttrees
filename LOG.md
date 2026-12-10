@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: a Guildford sugar gum into Perth
+
+- **Live**: perth/per_007, The Guildford Sugar Gum, sent through the app with the photograph's own location (163 James Street, Guildford). The whole pale-barked gum in daylight; one of the James Street line on the City of Swan heritage inventory (inHerit 07097, probably planted late 1890s; Echo News ties it to the 1897 jubilee and the 1999 campaign that saved the gums). Reader's 130 years in the story. Placed in Perth (Guildford is a Perth suburb), not a new place; Perth intro and two FAQ answers now count it.
+- Their second photograph, a screenshot of a printed history page, left off as `screenshot`; its facts checked against inHerit and Echo instead.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or reader words open.
+
 ## 2026-12-10 night shift (Mac): QA, Android button walk partly fixed, iOS red was GitHub's
 
 - **Evening item**: no bounces at all in INBOX or Spam since 2026-12-08, so send-email's example.com refusal took. Closed.

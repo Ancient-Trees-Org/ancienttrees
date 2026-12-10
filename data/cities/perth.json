@@ -3,7 +3,7 @@
   "country": "Australia",
   "status": "needs_curation",
   "oldest_tree_id": "per_001",
-  "intro": "Perth has an old tree that arrived by road. Gija Jumulu, a boab of more than 750 years, was dug out of the Kimberley in 2008 and driven 3200 kilometres south to Kings Park, where it now stands beside a red flowering gum that is the last of a hundred planted in 1929. The other four are where they grew: two enormous figs in the city centre, a third in Fremantle, and a ringbarked jarrah out in Armadale that refused to die.",
+  "intro": "Perth has an old tree that arrived by road. Gija Jumulu, a boab of more than 750 years, was dug out of the Kimberley in 2008 and driven 3200 kilometres south to Kings Park, where it now stands beside a red flowering gum that is the last of a hundred planted in 1929. The other five are where they grew: two enormous figs in the city centre, a third in Fremantle, a ringbarked jarrah out in Armadale that refused to die, and a sugar gum on Guildford's James Street, planted when the railway left it in the 1890s.",
   "meta_description": "Perth's remarkable trees: a 750 year old boab moved 3200km to Kings Park, a fig with a 9.4 metre trunk, and a jarrah that survived ringbarking.",
   "question_answer": "The oldest tree in Perth is Gija Jumulu in Kings Park, a boab reckoned to be over 750 years old, but it has only stood there since July 2008, when it was lifted from beside Telegraph Creek near Warmun and driven 3200 kilometres south. The oldest tree that actually grew where you find it is the Old Jarrah in Armadale, estimated at 400 to 800 years.",
   "question_meta": "Gija Jumulu in Kings Park, a boab of over 750 years, is Perth's oldest tree, though it was moved 3200km from the Kimberley in 2008.",
@@ -15,11 +15,11 @@
     },
     {
       "q": "Which of Perth's trees are in one walk?",
-      "a": "Kings Park holds two, Gija Jumulu and the last red flowering gum of the 1929 Fraser Avenue planting. The two big figs are in the city centre, both a short walk from each other on and near St Georges Terrace. Fremantle and Armadale are separate trips."
+      "a": "Kings Park holds two, Gija Jumulu and the last red flowering gum of the 1929 Fraser Avenue planting. The two big figs are in the city centre, both a short walk from each other on and near St Georges Terrace. Fremantle, Guildford and Armadale are separate trips."
     },
     {
       "q": "Are they free to visit?",
-      "a": "All of them. Kings Park is open daily and free, the two city figs stand on public footpaths or an open forecourt, and the Proclamation Tree is in a public park in Fremantle. The Old Jarrah is beside a public carpark, though we cannot confirm whether you can walk right up to the trunk."
+      "a": "All of them. Kings Park is open daily and free, the two city figs stand on public footpaths or an open forecourt, and the Proclamation Tree is in a public park in Fremantle, and the Guildford sugar gum stands on a public street. The Old Jarrah is beside a public carpark, though we cannot confirm whether you can walk right up to the trunk."
     },
     {
       "q": "What happened to the Proclamation Tree?",
@@ -332,6 +332,56 @@
         "url": "https://trusttrees.org.au/tree/WA/West_Perth/1082_Kings_Park_Road"
       },
       "height_m": 11
+    },
+    {
+      "id": "per_007",
+      "name": "The Guildford Sugar Gum",
+      "species": "Sugar Gum (Eucalyptus cladocalyx)",
+      "age_estimate": "about 125 to 130 years; probably planted in the late 1890s",
+      "age_min": 125,
+      "age_max": 130,
+      "age_basis": "source",
+      "location": {
+        "address": "James Street, beside the Guildford railway station car park, Guildford",
+        "latitude": -31.8993866666667,
+        "longitude": 115.9675,
+        "neighbourhood": "Guildford"
+      },
+      "story": "Guildford asked for its railway to be moved, and got trees as well. When the line through this old river town east of Perth was duplicated in 1897, it was taken out of the middle of James Street, where steam trains had been frightening the horses, and new trees were planted along the street. Many of them were sugar gums, and a reader sent us this one, standing between James Street and the railway car park.\n\nThe City of Swan's heritage inventory lists the line of sugar gums on James Street as a landmark that helps define the town, probably planted in the late 1890s, and notes how few places around Perth have let these gums grow to their full height. The local Echo newspaper ties the planting to Queen Victoria's golden jubilee that same year. In 1999 the shire wanted the old gums down, the town protested, and the council agreed to keep them; Guildford still holds a Sugar Gum Day.\n\nIn the reader's photograph the trunk rises pale and smooth, splits low into long white limbs and spreads an open crown far above the cars. The reader puts it at about 130 years, which fits the records.\n\nStand on the far side of James Street to take in the whole line.",
+      "how_to_recognise": "On James Street by the railway car park: the tallest of a line of pale-barked gums behind a low red brick wall, its smooth white trunk splitting low into long limbs.",
+      "verified_sources": [
+        "https://inherit.dplh.wa.gov.au/public/inventory/details/e440cc97-9590-4ddc-a6ca-6a991822bf70 (inHerit, Heritage Council of Western Australia: Sugar Gum Trees, James Street, Guildford, place 07097; City of Swan Municipal Inventory no. 640; first sugar gums planted in Guildford in 1874, the James Street line probably in the late 1890s; a landmark that helps define the town)",
+        "https://echonewspaper.com.au/news/guildfords-gums-in-the-magical-spotlight/ (Echo News, 2024-10-10: Guildford's sugar gums planted in 1897 to mark Queen Victoria's golden jubilee; the shire agreed to keep them in 1999 after a community protest)"
+      ],
+      "access": "Free. On the public footpath of James Street, beside the railway station car park.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "found_by_reader": {
+        "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
+        "date": "2026-12-10"
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
+        "moved_m": 0,
+        "date": "2026-12-10",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-10 reader judge: sent by a reader through the app (sighting 4a43a291-97a7-4c40-8bf9-c183b1f07830), named 'Sugar Gum in Guildford', species 'Sugar Gum', age '130' (theirs, in the story), no note, pin from the photograph's own location. Photograph viewed: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Second photograph: a screenshot of a printed history page, 'Guildford's Sugar Gum Trees' (railway moved out of James Street in 1897, new plantings in James Street, around the south of Stirling Square and an avenue from Meadow Street to St Matthew's Church; 'It is believed that many of these trees are the sugar gums that stand today'; Swan Street 1902, Hill Street 1904), author not shown, so not on the page; its facts checked against inHerit and Echo News instead. Reverse geocode at the pin: 163 James Street, Guildford, matching inHerit's James Street line. inHerit says the line mixes sugar gums, flooded gums and a lemon-scented gum; the reader's sugar gum kept (smooth pale bark fits). No register entry within 100 m in our imported registers. Placed in Perth (Guildford is a Perth suburb, City of Swan) rather than a new place.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_007-guildford-sugar-gum.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+        "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ]
 }

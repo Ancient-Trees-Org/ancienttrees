@@ -1138,6 +1138,17 @@
    },
    "tree": "wellfleet/wfl_001"
   },
+  "4a43a291-97a7-4c40-8bf9-c183b1f07830": {
+   "extras": {
+    "1": {
+     "date": "2026-12-10",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a screenshot of a printed history page about Guildford's sugar gums, text and a 1920s street photo; its facts went into verify_notes"
+    }
+   },
+   "tree": "perth/per_007"
+  },
   "4ab330f7-194f-4b5f-92ae-de2882d2e31c": {
    "extras": {
     "1": {

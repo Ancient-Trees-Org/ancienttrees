@@ -18342,6 +18342,43 @@
    "seen": "2026-12-10",
    "published_as": "taunggyi/tgy_001",
    "judged": "2026-12-10"
+  },
+  {
+   "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
+   "user_id": "p_4a3e8be0cafb822ba00b39d3",
+   "mine": false,
+   "name": "Sugar Gum in Guildford",
+   "unsure_among": null,
+   "species": "Sugar Gum",
+   "age": "130",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -31.8993866666667,
+   "longitude": 115.9675,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_4a3e8be0cafb822ba00b39d3/4A43A291-97A7-4C40-8BF9-C183B1F07830.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/4a43a291-97a7-4c40-8bf9-c183b1f07830-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-10: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Live as perth/per_007 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-10",
+   "judged": "2026-12-10",
+   "published_as": "perth/per_007"
   }
  ]
 }
