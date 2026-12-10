@@ -12,6 +12,10 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+
+## 2026-12-10 (night run, window from 12:51 UTC)
+
+Rung 2: the smoke test was red on its signed-in save round trip (the real test session did not paint the page signed in). It had alternated green and red all morning, in step with overlapping pushes: Android, iOS, deploy and smoke each sign the one test account in and reset its password, which probably ends a session minted minutes earlier. I could not rerun the failed run (no permission) and could not prove the cause. Change: smoke_test.py now mints one fresh session and tries the round trip once more; two reds in a row still fail. The retry only runs when the step has SUPABASE_SERVICE_KEY: smoke.yml's "Smoke test in headless Chrome" step needs `env: SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}`, which this runner's token may not push (workflows permission refused). For Hidde: add those two lines to that step. Until then the retry does nothing. Own research is paused and the reader backlog is empty, so nothing else was taken.
 <!-- archive-index -->
 ## 2026-12-10 reader judge: three autumn photographs on the Villa Sciarra ginkgo in Rome
 

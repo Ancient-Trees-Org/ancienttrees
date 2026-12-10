@@ -1192,6 +1192,19 @@ setTimeout(function(){
 
     # And a REAL session can write, and the server keeps it (2026-11-08).
     real = signed_in_save_round_trip(chrome, base, f"/{city.stem}/{tree.name}")
+    if real and os.environ.get("SUPABASE_SERVICE_KEY"):
+        # Android, iOS, deploy and smoke all sign the one test account in and
+        # reset its password on every push (2026-12-10: smoke alternated green
+        # and red as pushes overlapped), which can end a session minted
+        # minutes earlier. One fresh session, one more try; a second red stays red.
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import test_session
+            a, rf, uid, _ = test_session.sign_in(os.environ["SUPABASE_SERVICE_KEY"])
+            os.environ["AT_WEB_SESSION"] = "%s|%s|%s|%s" % (a, rf, uid, test_session.EMAIL)
+            real = signed_in_save_round_trip(chrome, base, f"/{city.stem}/{tree.name}")
+        except BaseException as e:
+            print("SMOKE NOTE: the second try could not get a new session: %s" % e)
     for line in real:
         print("SMOKE FAIL: %s" % line)
     failures += real
