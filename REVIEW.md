@@ -18,6 +18,16 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10
+
+Thursday, no Monday duties. Last 24 hours: reader-judge (Taunggyi Min Kyaung fig, Orchha baobab, Alexandria sweet gum plaque), Android CI and log commits. No em dashes or banned words in site/dist/taunggyi.html. Standing from 12-07 to 12-09 (grep today, still present, replacements as in the 2026-11-21 entry):
+- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html (and miami.gpx, key-west.gpx) "writer must not invent any": public copy narrates process.
+- WARN site/dist/collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html, api/trees.json, api/browse.json "every coordinate verified": hard rule 2, about 1,860 pins are approximate.
+- WARN data/cities/bryn-coed.json bco_001: causal "so it grew out instead of up" and "so even in bare winter that the crown" (12-08), unchanged.
+- WARN data/cities/taunggyi.json tgy_001 story: "the leaves ... look to us more like a sacred fig" is our own species judgement from one photograph, with no source (hard rule 2, no bridge claims); the page still names it only as a fig, so cut the sentence or attribute it as a guess to the reader-facing ask only.
+- NOTE same page: "about 25 metres round" is the reader's figure and is stated as theirs; fine.
+- NOTE APP city.png (Aachen): "The one tree" heading and "1 tree" header repeat each other; the "Help create Ancient Trees Plus" row is cut by the tab bar (scrolls). Look only.
+- NOTE APP collect-away.png, collect-identify.png: no contradiction; copy and the 325 m count agree. collect-describe.png and collect-compare.png are the same states as 12-09 (empty hero block still standing as WARN there).
 ## 2026-12-09
 
 Web half: the last 24 hours were reader-judge, release-check, digest and log commits; no tree or page content changed. No em dashes or banned words in site/dist HTML. Standing from 2026-12-07/08 (grep today, still present):
