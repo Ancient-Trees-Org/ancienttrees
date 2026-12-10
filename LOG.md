@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 (night run, second attempt, same window)
+
+Nothing shipped, and nothing was left to ship. No claims standing, `leads.py --ready` is 0, `enrich.py --next` has nothing, `recognise.py --stuck` is empty, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). Own research is paused, so the verify and register lanes stay shut. The only open page gaps are 3 park pages (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens) and 3 species; both sit under the Google strict cut, so I left them. Smoke is still red on the last overlapping-push run; the newest run was skipped and the retry fix needs the two env lines from the entry below (I could not dispatch smoke.yml, 403). For Hidde: those two lines in smoke.yml.
+
 ## 2026-12-10 (night run, window from 12:51 UTC)
 
 Rung 2: the smoke test was red on its signed-in save round trip (the real test session did not paint the page signed in). It had alternated green and red all morning, in step with overlapping pushes: Android, iOS, deploy and smoke each sign the one test account in and reset its password, which probably ends a session minted minutes earlier. I could not rerun the failed run (no permission) and could not prove the cause. Change: smoke_test.py now mints one fresh session and tries the round trip once more; two reds in a row still fail. The retry only runs when the step has SUPABASE_SERVICE_KEY: smoke.yml's "Smoke test in headless Chrome" step needs `env: SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}`, which this runner's token may not push (workflows permission refused). For Hidde: add those two lines to that step. Until then the retry does nothing. Own research is paused and the reader backlog is empty, so nothing else was taken.
