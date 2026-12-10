@@ -7,11 +7,11 @@
   "meta_description": "Chicago's remarkable trees: prairie bur oaks older than the city, and Cook County's forest preserve champions, from 40-metre cottonwoods to white oaks.",
   "question_meta": "Chicago's oldest trees are the bur oaks of Union Ridge Cemetery, estimated at 325 to 375 years. Their story, and 37 more remarkable trees.",
   "question_answer": "Chicago's oldest known trees are the bur oaks of the Union Ridge Cemetery savanna in Norwood Park, estimated by one expert survey at 325 to 375 years, older than the United States. The most storied is the bur oak on the Midway Plaisance in Hyde Park, which stood before the 1893 World's Fair was laid out around it.",
-  "question_context": "Chicago's relationship with old trees is mostly a story of what the prairie kept. The city itself is young, incorporated in 1837, and it burned in 1871, so almost nothing planted stands out for age. What survives is what was already here: bur oaks, the prairie's fire-resistant veterans, in the few corners the city never quite got around to flattening. The best known of them, the bur oak at Lincoln Park Zoo that generations called Chicago's oldest tree, was cut down in May 2023 after it died, which quietly promoted the others. The Midway oak in Hyde Park carries a genuine dispute, one university account says it was planted for the 1893 fair, others say the fair was built around it, and its page gives both versions. The Union Ridge savanna's ages rest on a single expert's estimate and say so. That honesty matters here more than in most cities, because the register Illinois keeps for its champion trees records size, not age, and so does the county's own; a champion is not automatically ancient.",
+  "question_context": "Chicago's relationship with old trees is mostly a story of what the prairie kept. The city itself is young, incorporated in 1837, and it burned in 1871, so almost nothing planted stands out for age. What survives is what was already here: bur oaks, the prairie's fire-resistant veterans, in the few corners the city never quite got around to flattening. The best known of them, the bur oak at Lincoln Park Zoo that generations called Chicago's oldest tree, was cut down in May 2023 after it died, which quietly promoted the others. The Midway oak in Hyde Park carries a genuine dispute, one university account says it was planted for the 1893 fair, others say the fair was built around it, and its page gives both versions. The Union Ridge savanna's ages rest on girth, and the estimates disagree, which its page says. That honesty matters here more than in most cities, because the register Illinois keeps for its champion trees records size, not age, and so does the county's own; a champion is not automatically ancient.",
   "faq": [
     {
       "q": "What is the oldest tree in Chicago?",
-      "a": "The bur oaks of the Union Ridge Cemetery savanna in Norwood Park, estimated at 325 to 375 years by the one expert survey that dated them. The estimate is diameter-based rather than core-based, and the page says so."
+      "a": "The bur oaks of the Union Ridge Cemetery savanna in Norwood Park, The biggest is about 331 years old by the cemetery's own girth measurement, and one expert put it at 325 to 375. Both are based on trunk size rather than a ring core, another expert guessed closer to 200, and the page says so."
     },
     {
       "q": "What happened to the famous oak at Lincoln Park Zoo?",
@@ -101,19 +101,20 @@
       "id": "chi_003",
       "name": "The Bur Oak Savanna of Union Ridge Cemetery",
       "species": "Bur Oak (Quercus macrocarpa)",
-      "age_estimate": "the oldest estimated at 325 to 375 years, based on trunk size",
+      "age_estimate": "the oldest about 331 years by the cemetery's girth measurement; expert guesses run from about 200 to 375",
       "age_min": 300,
       "age_max": 375,
       "location": {
         "address": "Union Ridge Cemetery, 6700 W Higgins Ave, Chicago, IL 60656",
-        "latitude": 41.9722,
-        "longitude": -87.8156,
+        "latitude": 41.9799,
+        "longitude": -87.7952,
         "neighbourhood": "Norwood Park"
       },
-      "story": "The oldest oak in this grove has been estimated at 325 to 375 years, which would make it roughly two centuries older than the city around it. It was already a mature prairie tree when Chicago was a portage and a fort. The figure comes from Scott Carlini, quoted in a 2016 hunt for the city's oldest tree, and it is based on trunk diameter rather than a ring core, so treat it as directional. We found no second independent estimate, which is why this entry stays flagged. What is solid is the setting. Union Ridge took its first burial in 1841 and is described by the Norwood Park Historical Society as the oldest continuously operating cemetery in Chicago. The ground was open prairie before it was platted, and what stands here is a genuine relict bur oak savanna: widely spaced, heavy limbed trees with daylight between them, which is what oaks look like when they grow up in grassland rather than in forest. Bur oak's thick corky bark let it survive the fires that kept that prairie open, and the graves that arrived in 1841 put an end to both the fires and the plough. It is a working cemetery, so come during posted visiting hours and behave like a guest. The pin is the entrance; the old section and its oaks are inside the grounds.",
+      "story": "The cemetery's own trustees count nine bur oaks here over 200 years old, and they measure the biggest at 160 inches round, about 4.06 metres, which by their reckoning makes her about 331 years old, more than a century older than Chicago. Three more follow close behind at 148, 146 and 144 inches, one of them perched on top of the glacial ridge the cemetery is named after. Those ages come from girth, not from a ring core, and the experts do not agree. Scott Carlini, quoted in a 2016 hunt for the city's oldest tree, put the oldest at 325 to 375 years on its trunk size, while Ed Hedborn of the Morton Arboretum guessed in the same piece that the trees are closer to 200.\n\nWhat is solid is the setting. Union Ridge took its first burial in 1841 and is described by the Norwood Park Historical Society as the oldest continuously operating cemetery in Chicago. The ground was open prairie before it was platted, and what stands in the original section is a relict bur oak savanna, widely spaced, heavy limbed trees with daylight between them, which is how oaks grow up in grassland. Bur oak's thick corky bark let it survive the fires that kept that prairie open, and the graves put an end to both the fires and the plough. It is a working cemetery, so come during posted visiting hours and behave like a guest. The oaks stand in its oldest part.",
       "verified_sources": [
         "https://www.dnainfo.com/chicago/20160829/norwood-park/is-chicagos-oldest-tree-rooted-citys-oldest-operating-cemetery/",
-        "https://unionridgecemetery.org/our-story"
+        "https://unionridgecemetery.org/our-story",
+        "Union Ridge Cemetery, measurements by one of its trustees, sent to Ancient Trees by mail on 2026-12-10"
       ],
       "access": "Free, cemetery grounds open to visitors during posted hours",
       "transport": "Metra Union Pacific Northwest Line to Norwood Park station, about 22 minutes from Ogilvie Transportation Center downtown, then a short walk",
@@ -133,7 +134,11 @@
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
-      "how_to_recognise": "You are looking for a savanna rather than one tree, widely spaced bur oaks with heavy limbs and daylight between them, which is how oaks grow up in grassland. They stand in Union Ridge Cemetery."
+      "how_to_recognise": "You are looking for a savanna rather than one tree, widely spaced bur oaks with heavy limbs and daylight between them in the cemetery's original section. The biggest trunk is about 4 metres round.",
+      "pin_source": "OpenStreetMap cemetery outline (way 32502797), centre; the trustee said on 2026-12-10 that our earlier pin, 1.7 km west, was off",
+      "age_basis": "derived",
+      "girth_cm": 406,
+      "verify_notes": "2026-12-10: a trustee of the cemetery (mail, private) gave girths of the four biggest oaks, 160, 148, 146 and 144 inches (406, 376, 371, 366 cm), ages by their reckoning 331, 306, 302 and 298 years, nine oaks over 200 in all, in the original section; the 146-inch oak stands on top of the glacial ridge. The DNAinfo piece gives no girths and, beside Carlini's 325 to 375, quotes Ed Hedborn (Morton Arboretum) at 'closer to 200'. Pin moved from 41.9722,-87.8156 (1.7 km west, outside the grounds) to the OSM cemetery centre."
     },
     {
       "id": "chi_004",
