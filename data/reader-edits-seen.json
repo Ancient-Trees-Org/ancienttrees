@@ -5353,6 +5353,22 @@
     "species": "Ginkgo"
    }
   },
+  "e3672597-d815-4327-8c18-c227e777f3c6": {
+   "seen_at": "2026-12-10T22:21:49",
+   "tree": "seville/sev_045",
+   "values": {
+    "age": "~ 100 years old",
+    "girth_cm": null,
+    "lat": 37.36186,
+    "lng": -5.9802,
+    "months": [
+     12
+    ],
+    "name": "Olivo",
+    "note": "77e948808fd689fa",
+    "species": "Olea europea"
+   }
+  },
   "e40c2304-4b99-404c-90fa-f07b5f959b27": {
    "seen_at": "2026-12-07T20:01:43",
    "tree": "denver/dnv_002",
