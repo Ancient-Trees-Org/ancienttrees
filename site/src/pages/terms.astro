@@ -11,6 +11,15 @@
 // from everything but a handful of marketing pages, so the convention copied
 // here is the shared one rather than theirs specifically.
 //
+// "Using it" and "What is ours" (Hidde, 2026-12-10, "doe gewoon alltrails na";
+// "onze database is het meest waardevolle wat er is dat mag niet iemand
+// zomaar gebruiken") follow AllTrails' terms of 2025-12-17, read that day:
+// personal non-commercial use (2.1), no scraping or mining (4.1 vii), search
+// spiders within robots.txt but no caching or archiving, commercial use only
+// with a written licence (5.1), breach ends the right to use it (5.1, 4.5).
+// No prices and no penalty sum, as theirs has none. The AI line is ours: their
+// robots.txt says it, ours now does too (DECISIONS.md 2026-12-10).
+//
 // NOT reviewed by a lawyer. Hidde knows; it is his name on it.
 import Base from "../layouts/Base.astro";
 import { BASE_URL } from "../lib/schema";
@@ -24,7 +33,19 @@ const canonical = `${BASE_URL}/terms`;
     <p>Ancient Trees maps remarkable old trees and the walks that string them together. These terms cover using the site and the app, and what happens to anything you send us. They are written to be read, not to be survived.</p>
 
     <h2>Using it</h2>
-    <p>The map, the trees and their stories are yours to read, walk and share, with or without an account. To copy the site wholesale or reuse the data, ask us first. And treat the trees, and the people who look after them, with care.</p>
+    <p>The map, the trees and their stories are yours to read, walk and share, with or without an account, for your own non-commercial use. Sending a tree to a friend or posting it on social media is exactly what it is for. And treat the trees, and the people who look after them, with care.</p>
+
+    <h2>What is ours</h2>
+    <p>Ancient Trees owns the site, the app, the stories and the collection of trees: which trees are in it, how each one was checked, and where its pin stands. The collection is protected by copyright and by the database right. Facts about a tree belong to nobody, and photographs belong to their photographers, as the <a href="/sources">sources page</a> sets out.</p>
+    <p>Without our written permission you may not:</p>
+    <ul>
+      <li>copy, download or republish the trees, stories or data in bulk, from the pages, the app, the files they load or our code;</li>
+      <li>use robots, scrapers or other automated tools to collect or mine anything from the site or the app;</li>
+      <li>use any of it to train or feed an AI model or assistant;</li>
+      <li>use any of it commercially, or to build a product or service.</li>
+    </ul>
+    <p>Search engines may index the pages within what our <a href="/robots.txt">robots.txt</a> allows, but may not copy or archive the collection. We reserve text and data mining of everything here, as EU law allows.</p>
+    <p>For research, conservation or a link to us, mail <a href="mailto:info@ancienttrees.app">info@ancienttrees.app</a> and you can expect a yes. Any other use needs a written licence from us. Breaking these terms ends your right to use Ancient Trees at once, and you may be liable for the damage it causes.</p>
 
     <h2>Your account</h2>
     <p>You need to be 16 or older to have an account. An account is your email address and the trees you keep, with no password. Every account has a profile with a name, which you can change, so other people can find you and follow you; it does not have to be your real name or face. Profiles are public unless you switch that off in Settings, and the <a href="/privacy">privacy page</a> says what a public profile shows. You can delete the account at any time from your account page, and deleting it removes your address and everything about you; the trees you sent stay, unlinked (see Removing things).</p>

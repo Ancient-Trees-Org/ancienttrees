@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: AI search refused too; the terms say the collection is ours
+
+- **Product**: robots.txt now refuses AI search as well as AI training (ChatGPT search, Claude, Perplexity), the AllTrails line; Google, Bing, Apple and DuckDuckGo stay welcome. Reason: 4 of 1,068 sessions since 11-24 came from ChatGPT, and an AI answer replaces the visit. /terms gets AllTrails' restrictions: personal non-commercial use, a "What is ours" section (no bulk copying, scrapers, AI use or commercial use without a written licence; search engines within robots.txt; the EU text and data mining reservation). No prices. DECISIONS.md 2026-12-10.
+- **Not done, on purpose**: licence prices, an RSL line, a penalty sum, Cloudflare (only once a real scraper shows).
+
 ## 2026-12-10 night run, fourth attempt: nothing to publish
 
 - Claims: none. READY: 0. Verified files under data/research/ are almost all stale (already published); alp_001/002 are duplicates of apj_001/002 and wait for a hand check. Own research paused, so no verify dispatch; enrich and recognise have nothing.
