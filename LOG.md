@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: Union Ridge trustee answered the archive ask
+
+- Live: chi_003's pin moved 1.7 km east onto the cemetery (it stood off the grounds, as the trustee wrote); story and Chicago FAQ carry the cemetery's girths (160, 148, 146, 144 in) beside the two 2016 estimates.
+- Leads: the oldest bur oak (406 cm) and the bent marker oak, waiting for the photos. His photos came as Google Drive links behind a sign-in, four never uploaded; the reply asks for attachments.
+- For Hidde: drafts/reply-steve-union-ridge-2026-12-10.md waits for your yes (photos, pin check, ambassador for Chicago).
+
 ## 2026-12-10 session: Android build 13 in review for the closed test
 
 - Build 13 sent to Google for review on the Alpha closed-test track, notes in nine languages. In it: the map and Discover search open at once (one index built ahead), every language reaches every phone (no language split, so Android's per-app language works), email sign-in alone with a back arrow (same as the iPhone).
