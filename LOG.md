@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 reader judge: a photo sent for the Trephina ghost gum is held, it shows an olive elsewhere
+
+- Nothing changed on the site. One photograph waited (app sighting b7540fe6, from the Seville ambassador's account). It was sent for the Ghost Gum of Trephina Gorge (tgg_001), but it shows a broad olive in a planted bed of red-flowering shrubs, with a stone kerb and a road in front. That is a Mediterranean park, not the outback. So the verdict is `other_tree`: it became a lead, and the lead is held as `doubt_photo`. The image has a stock or generated polish, there is no camera date, and the account has no other photograph to compare it with. Its coordinate is our Trephina pin, not where it was taken. The ghost gum's page is unchanged.
+- No mail went: the sighting was only collected, so there is no submissions row (`hold_reply.py` said so). If a session wants to ask, the question is whether they took it, and then where it stands.
+- Nothing else waited: no copyright notices, no reports, no note checks, no reader edits, no feedback, no unquoted notes. The 33 leads in _sightings.json still at `lead` are our own account's test photographs (`mine`), not readers'.
+
 ## 2026-12-10 session: 27 trees in rich countries before big-name press
 
 **What changed in the product:** Zurich 6 to 14 trees (the Enge walk: Escher's sequoia, the Belvoirpark thuja and walnut, the Rieterpark wingnut and Wesendonck beech), Basel is a new place with 5 (the Pfalz chestnuts behind the Münster, a cornelian cherry of about 250 years, the Spalentor sequoia, the Wenkenpark grove), Luxembourg City 10 to 17 (the Bridel linden now its oldest; place copy rewritten so it stays true, French overlay too), Stockholm 9 to 14 (the two Kungseken, the Karl Johan oaks with the 1821 silver spoons, Lidingö's natural monument, Blockhusudden), Oslo 7 (the Ris church oak), Lucerne 1 (the Schweizerhofquai linden, survival asked of readers). In the app at once; 25 have web pages from this deploy (data/app-first-released.json), Oslo's and Lucerne's on a later day under the pace.

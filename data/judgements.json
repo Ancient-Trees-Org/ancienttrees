@@ -507,6 +507,49 @@
    "agreed": null
   },
   {
+   "id": "sight:b7540fe6-ae24-4b17-92e6-d357c1b92375",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Ghost Gum of Trephina Gorge",
+   "city": "Trephina Gorge",
+   "species": "Ghost Gum (Corymbia aparrerinja)",
+   "photo": "out/sightings/b7540fe6-ae24-4b17-92e6-d357c1b92375.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ghost Gum (Corymbia aparrerinja)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: sent for the Trephina ghost gum but shows a Mediterranean olive behind a kerb, with a stock or generated polish and no camera date; became a lead and is held until they say they took it. Collection-only sighting, so no mail route.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b7540fe6-ae24-4b17-92e6-d357c1b92375",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Trephina Gorge",
+   "species": null,
+   "photo": "p_c7888e5194e0e11582b4d28f/B7540FE6-AE24-4B17-92E6-D357C1B92375.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_photo: an olive in a planted Mediterranean bed with a stock or generated polish and no camera date, coordinate is our Trephina pin not where it was taken; waits for their word that they took it and where it stands.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

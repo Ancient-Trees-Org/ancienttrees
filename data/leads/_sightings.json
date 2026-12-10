@@ -18445,6 +18445,31 @@
    "seen": "2026-12-10",
    "judged": "2026-12-10",
    "published_as": "copenhagen/cop_059"
+  },
+  {
+   "sighting_id": "b7540fe6-ae24-4b17-92e6-d357c1b92375",
+   "user_id": "p_c7888e5194e0e11582b4d28f",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -23.5297333333333,
+   "longitude": 134.37158,
+   "near": "Trephina Gorge",
+   "photo": "p_c7888e5194e0e11582b4d28f/B7540FE6-AE24-4B17-92E6-D357C1B92375.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 0,
+   "sent_for": "tgg_001",
+   "status": "held",
+   "hold": "doubt_photo",
+   "judged": "2026-12-10",
+   "why": "sent as a photograph of tgg_001 (the Ghost Gum of Trephina Gorge), but it shows a different tree: a broad grey-green olive with a twisted, fluted trunk in a planted bed of red-flowering shrubs behind a stone kerb and a road, a Mediterranean park setting. Held doubt_photo: the image has a stock or generated polish (saturated flawless sky, even HDR sharpness over the whole frame, a perfectly centred symmetric crown), no camera date, and this account has no other photograph on file to compare. Its coordinate is our Trephina pin from the collect flow, not where it was taken, so if they say they took it the next question is where it stands. Mail asks whether they took it (hold_reply doubt_photo).",
+   "seen": "2026-12-10"
   }
  ]
 }
