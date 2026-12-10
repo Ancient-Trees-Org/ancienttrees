@@ -263,7 +263,11 @@ jobs:
           ram-size: 4096M
           disable-animations: true
           working-directory: android
-          script: ./gradlew --no-daemon connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=app.ancienttrees.ButtonWalk
+          # THE DEAD TAP'S PICTURES COME HOME (night QA, 2026-12-10): ButtonWalk.kt
+          # leaves a before and after screenshot of every dead button in
+          # /data/local/tmp/walk, which died with the emulator, so a red night had
+          # only names. Pulled before the emulator goes, whatever the verdict.
+          script: ./gradlew --no-daemon connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=app.ancienttrees.ButtonWalk || { adb pull /data/local/tmp/walk app/build/reports/androidTests/connected/dead-taps || true; exit 1; }
 
       - name: Keep the walk's report
         if: always()
