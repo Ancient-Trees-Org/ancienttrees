@@ -353,10 +353,9 @@
    "what": "The pin map for your own tree moves it on your account, and opens on a country when its start is only the no-fix guess (ESC-2026-11-28, a reader in Ferrara)",
    "since": "2026-11-29",
    "web": "nothing to change: the website adds no trees with a pin map of its own",
-   "ios": "owed: PlacePin only sends a correction, and the place step opens on 400 m at the Dam-square guess (CA-2026-11-29-ios-own-pin)",
+   "ios": "EditTree.swift's Move the pin: PlacePin opens with PinStart's opening (CollectSheet.opening, your country without a fix) and Save moves the tree on your account (Sightings.update at:); found already in place 2026-12-10",
    "android": "PlacePin onPlaced, PinStart.span, MyTrees.update(at =) (2026-11-29)",
-   "status": "open",
-   "owed": "ios: copy PinStart and the own-tree Move the pin from Android (CA-2026-11-29-ios-own-pin)"
+   "status": "done"
   },
   {
    "what": "One place head on every web map (Hidde, 2026-11-29: \"de titel etc moet zo worden als de stadspagina\"): the map's own head (/explore, and a place's panel once you move the map) is a place head, \"The ancient tree <em>map</em>\" with the world's tree count above, written by the one function placeTitleHtml (place-head.ts) that PlaceHead.astro and every map script use",
@@ -444,9 +443,8 @@
    "since": "2026-12-03",
    "web": "the website's map pages have no tab bar over the list sheet; their empty state is their own",
    "ios": "MapTab.swift draws the same Text with .padding(.top, 30), but in this state it does not show at all: only the header",
-   "android": "MapTab.kt: the line moved from 30 to 8 below the header, so at peek it clears the tab bar instead of hiding half under it (CA-2026-11-29-walk1-species-empty, seen on the emulator before and after)",
-   "status": "open",
-   "owed": "decide which is right: Android drops the line as the iPhone does, or the iPhone gets it back; until then Android's line is at least readable"
+   "android": "MapTab.kt (2026-12-10): with a filter on, the header alone, as the iPhone shows it; the line stays without a filter on both",
+   "status": "done"
   },
   {
    "what": "The words on the map tab and map search (filter chips, sheet headings, empty states, distance labels) in the phone's own language, eight languages",
@@ -553,9 +551,8 @@
    "since": "2026-12-09",
    "web": "the phone website keeps Airbnb's tap on its floating card (the 2026-12-04 row); nothing changes",
    "ios": "BottomSheet.swift PinRise: the card follows the finger 1:1, the page grows out of the sheet with iOS's zoom transition and pulls back into it",
-   "android": "MapSheet.kt still nudges a third and pushes the page; owed: the same growth from the card before Android's next release",
-   "status": "open",
-   "owed": "android: the card grows into the tree page (MapSheet.kt), as PinRise on iOS",
+   "android": "TreeRise.kt with MapSheet.kt (cardFollow, cardBack) and MainActivity's TreeRiseLayer (2026-12-10): the page rides the finger from the card's top, a tap rises it, system back, its back arrow and a pull down at its top (nested scroll) take it into the card; the tab bar steps away while it covers; walked on the emulator. Your own trees push their page on both phones' lists; on Android their pins open the page directly, no card",
+   "status": "done",
    "why": "Hidde asked for it on iOS first so build 50 can carry it (2026-12-09); Android follows in its next build"
   },
   {
@@ -573,27 +570,25 @@
    "since": "2026-12-09",
    "web": "the map's search is a field typed into in place already (search-form.ts); nothing owed",
    "ios": "SearchBar in MapSearch.swift: one face for Map, Discover and the open field; opens without a slide, white fades in behind; since 2026-12-09 a layer over the map tab (an overlay, no full-screen cover), so closing it fades out with no second bar flying in",
-   "android": "MapSearch.kt still opens its own screen with its own field",
-   "status": "open",
-   "owed": "android: the search opens and closes on the tapped bar with white behind it, a layer over the map, one bar for Map and Discover, as SearchBar on iOS"
+   "android": "MapSearch.kt (2026-12-10): the field stands on the tapped bar (Discover's rises from its place, fromY), the white and the suggestions fade in behind it and out again; Map, Discover and the open field share searchBarFace; walked on the emulator",
+   "status": "done"
   },
   {
    "what": "A tapped pin's card and its tree page are one sheet on the map: the page follows the finger up out of the card and goes back down into it by its back arrow or a pull down, no pushed page",
    "since": "2026-12-09",
    "web": "the phone website keeps Airbnb's tap on the floating card (row above)",
    "ios": "TreeRise.swift with BottomSheet.swift and MapTab.swift: the page waits laid out under the card, rides the finger, its own back, share and report ride with it (a tree you added: back and Edit tree, since the evening of 2026-12-09); the fall eases out and the tab bar returns as it starts; other ways to a tree still push",
-   "android": "the card's swipe up still opens the pushed tree page",
-   "status": "open",
-   "owed": "android: the same one sheet, the page growing out of the card and back into it"
+   "android": "TreeRise.kt with MapSheet.kt (cardFollow, cardBack) and MainActivity's TreeRiseLayer (2026-12-10): the page rides the finger from the card's top, a tap rises it, system back, its back arrow and a pull down at its top (nested scroll) take it into the card; the tab bar steps away while it covers; walked on the emulator. Your own trees push their page on both phones' lists; on Android their pins open the page directly, no card",
+   "status": "done"
   },
   {
    "what": "A searched place far off is flown to (out, across, in) rather than slid to, and the list under the map stays on the place asked for during the flight",
    "since": "2026-12-09",
    "web": "MapLibre GL's fitBounds eases there; its flight is not yet asked for",
    "ios": "TreeMap.go: near moves still ease (setVisibleCoordinateBounds), a move over 1.5 screens flies (MLNMapView.fly, 1.1 to 2 s by distance); camera reports are held from the request until landing",
-   "android": "MapLibre Android's animateCamera eases there",
+   "android": "TreeMapView.kt fit() (2026-12-10): easeCamera within one and a half screens, MapLibre's animateCamera (a fly) further, 1.1 to 2 s by distance; the list already waited for the camera to rest",
    "status": "open",
-   "owed": "android and web: fly to a far searched place the same way (MapLibre's flyTo on web, a fly-style camera on Android), and hold the list on the place during it"
+   "owed": "web: fly to a far searched place the same way (MapLibre GL's flyTo)"
   },
   {
    "what": "The search over the map and Discover opens at once: its index is built ahead, once per catalogue, not in the frame the search rises",
