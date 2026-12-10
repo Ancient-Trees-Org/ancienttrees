@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-08",
+ "google_data_through": "2026-12-09",
  "tagged_pages_shown": 1016,
- "impressions": 4365,
+ "impressions": 4371,
  "clicks": 87,
  "pages": [
   {
@@ -2083,6 +2083,51 @@
    "last_day": "2026-11-04"
   },
   {
+   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
+   "impressions": 10,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-08"
+  },
+  {
+   "path": "/de/zurich",
+   "impressions": 10,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-14",
+    "2026-12-09"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-09"
+  },
+  {
+   "path": "/it/cagliari/ficus-of-piazza-matteotti",
+   "impressions": 10,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-08"
+  },
+  {
    "path": "/kanazawa/raised-root-pine",
    "impressions": 10,
    "clicks": 0,
@@ -2244,21 +2289,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
-   "impressions": 9,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-13",
-    "2026-11-15",
-    "2026-11-22"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-22"
-  },
-  {
    "path": "/de/vienna/field-elm-of-burggasse",
    "impressions": 9,
    "clicks": 0,
@@ -2270,19 +2300,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/de/zurich",
-   "impressions": 9,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-14"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-14"
   },
   {
    "path": "/flinders-ranges/cazneaux-tree",
@@ -2331,20 +2348,6 @@
    "days": [
     "2026-11-02",
     "2026-11-03",
-    "2026-11-09",
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-10"
-  },
-  {
-   "path": "/it/cagliari/ficus-of-piazza-matteotti",
-   "impressions": 9,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
     "2026-11-09",
     "2026-11-10"
    ],
@@ -3375,6 +3378,18 @@
    "last_day": "2026-11-03"
   },
   {
+   "path": "/de/graz/panoramagasse-oak-no-54",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-11-14",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-12-08"
+  },
+  {
    "path": "/de/vienna",
    "impressions": 5,
    "clicks": 0,
@@ -4016,18 +4031,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-18"
-  },
-  {
-   "path": "/de/graz/panoramagasse-oak-no-54",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-09",
-    "2026-11-14",
-    "2026-12-08"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-12-08"
   },
   {
    "path": "/de/vienna/judas-tree-of-the-altes-akh",
@@ -5143,6 +5146,18 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/granada/horse-chestnuts-of-the-alhambra-forest",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-05",
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "first_day": "2026-11-05",
+   "last_day": "2026-12-08"
   },
   {
    "path": "/guerneville/parson-jones-tree",
@@ -6301,6 +6316,17 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/dordrecht/plane-at-sorghvliet",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-09",
+    "2026-12-09"
+   ],
+   "first_day": "2026-11-09",
+   "last_day": "2026-12-09"
+  },
+  {
    "path": "/dublin/holm-oak-avenue",
    "impressions": 2,
    "clicks": 0,
@@ -6650,17 +6676,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/granada/horse-chestnuts-of-the-alhambra-forest",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-05",
-    "2026-12-02"
-   ],
-   "first_day": "2026-11-05",
-   "last_day": "2026-12-02"
   },
   {
    "path": "/graz",
@@ -8626,16 +8641,6 @@
    "last_day": "2026-11-02"
   },
   {
-   "path": "/dordrecht/plane-at-sorghvliet",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/dordrecht/plane-trees-of-the-dordrechts-museum-garden",
    "impressions": 1,
    "clicks": 0,
@@ -10496,16 +10501,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/perth/port-jackson-fig-the-cloisters",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-09",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/perth/proclamation-tree",
    "impressions": 1,
    "clicks": 0,
@@ -10714,6 +10709,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/regensburg/herzogspark-plane",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-09"
+   ],
+   "first_day": "2026-12-09",
+   "last_day": "2026-12-09"
   },
   {
    "path": "/riga",
