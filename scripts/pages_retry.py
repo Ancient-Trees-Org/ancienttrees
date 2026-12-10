@@ -8,8 +8,13 @@ second attempt in deploy.yml ran actions/deploy-pages again, which names the
 deployment after the commit (pages_build_version = GITHUB_SHA); the first
 attempt had just cancelled a deployment of that name, and the second got an
 empty status until it timed out too, seven times out of seven. The action has
-no input for the version, so this script makes the same API calls itself with
-"<sha>-retry<n>" as the version, which GitHub treats as a new deployment.
+no input for the version, so this script makes the same API calls itself
+under another name. GitHub only takes an existing commit as the name (a made-up
+"<sha>-retry1" or a random hash gets 404, found in the first real stall on
+2026-12-10), so the retries are named after the commits just before this one.
+The content is this run's artifact all the same; only the label in the
+environment's history points one commit back. rollback.yml shows that a name
+which went live before is taken again.
 
 Runs only inside the deploy job (needs id-token: write and pages: write):
 
@@ -61,9 +66,18 @@ def artifact_id():
     return arts[0]["id"]
 
 
+def earlier_commits(sha, n):
+    rows = api(f"/repos/{REPO}/commits?sha={sha}&per_page={n + 1}")
+    return [r["sha"] for r in rows if r.get("sha") != sha][:n]
+
+
 def attempt(art, version, timeout):
-    made = api(f"/repos/{REPO}/pages/deployments",
+    try:
+        made = api(f"/repos/{REPO}/pages/deployments",
                {"artifact_id": art, "pages_build_version": version, "oidc_token": oidc_token()})
+    except urllib.error.HTTPError as e:
+        print(f"pages_retry: creating {version} refused: {e.code} {e.read()[:300]!r}", flush=True)
+        return "", False
     dep = made.get("id") or version
     print(f"pages_retry: deployment {dep} for artifact {art}", flush=True)
     start, status = time.time(), ""
@@ -94,14 +108,14 @@ def main():
     args = ap.parse_args()
     art = artifact_id()
     sha = os.environ.get("GITHUB_SHA", "build")
-    for n in range(1, args.tries + 1):
-        url, ok = attempt(art, f"{sha}-retry{n}-{os.environ.get('GITHUB_RUN_ATTEMPT', '1')}", args.timeout)
+    for version in earlier_commits(sha, args.tries):
+        url, ok = attempt(art, version, args.timeout)
         if ok:
             out = os.environ.get("GITHUB_OUTPUT")
             if out:
                 with open(out, "a") as fh:
                     fh.write(f"page_url={url}\n")
-            print("pages_retry: live")
+            print(f"pages_retry: live (named {version[:9]}, content of {sha[:9]})")
             return 0
     print("::error::pages_retry: GitHub Pages did not take the site in %d fresh attempts; "
           "the live site stays on the previous build until the next deploy" % args.tries)
