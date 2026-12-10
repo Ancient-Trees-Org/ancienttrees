@@ -1805,7 +1805,8 @@
       "summary": "Since the one-sheet rebuild a full TreeDetail is built hidden under the card the moment any pin is chosen, and its .task blocks (notes.load at 2485, loadPhotoAuthors at 274, translation.prepare at 2109) are not gated by treePageShown, so tapping through pins fires requests for pages never opened.",
       "fix": "Gate those .task bodies on pageShown (include it in the task id), as the tree_opened task at 728 already is.",
       "first_seen": "2026-12-10",
-      "status": "open"
+      "status": "fixed",
+      "fixed_in": "24682a4e9"
     }
   ]
 }
