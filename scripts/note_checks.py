@@ -278,6 +278,14 @@ def main():
         return 0
     if "--close" in a:
         i = a.index("--close")
+        # An answer only when something on the page was wrong and is now
+        # right (Hidde, 2026-12-10, on "Thank you. The page now says it stands
+        # in front of the bridge": "alleen als er echt iets verbeterd moet
+        # worden"). A detail added, a doubt that holds, a question: no answer.
+        if "--answer" in a and a[i + 2] not in ("fixed", "retired"):
+            print("note checks: --answer only with fixed or retired (a real correction); "
+                  "close without --answer")
+            return 1
         doc = load()
         k = close(a[i + 1], a[i + 2], a[i + 3], doc)
         save(doc)

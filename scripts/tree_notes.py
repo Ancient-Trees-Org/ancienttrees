@@ -17,6 +17,7 @@ read them afterwards. This is that reader.
   python3 scripts/tree_notes.py --show <code> <tree_id>
                                                  put it back
   python3 scripts/tree_notes.py --answer <code> <tree_id> "<our words>"
+  python3 scripts/tree_notes.py --unanswer <code> <tree_id>
                                                  our answer under that note, shown as
                                                  "Ancient Trees" on web and app (2026-12-08)
   python3 scripts/tree_notes.py --push-answers   push answers Supabase does not have yet
@@ -249,6 +250,28 @@ def answer(code, tree_id, text):
     return 0
 
 
+def unanswer(code, tree_id):
+    """Take our answer off a note (Hidde, 2026-12-10, on the Trate linden:
+    "deze voelt echt n beetje nutteloos toch haal weg"): from Supabase and
+    from data/note-answers.json."""
+    doc = load_answers()
+    key = f"{code}|{tree_id}"
+    uid = people.uid(code)
+    if not uid:
+        print(f"tree notes: no account behind code {code}")
+        return 1
+    got = supa(f"/rest/v1/tree_notes?select=id&user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(tree_id)}")
+    if got and got[0].get("id"):
+        h = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Prefer": "return=minimal"}
+        req = urllib.request.Request(SUPA + f"/rest/v1/note_answers?note_id=eq.{got[0]['id']}",
+                                     method="DELETE", headers=h)
+        urllib.request.urlopen(req, timeout=30).read()
+    doc.get("answers", {}).pop(key, None)
+    save_answers(doc)
+    print(f"tree notes: answer on {key} taken off")
+    return 0
+
+
 def push_answers(doc=None):
     """Push every answer Supabase does not have yet. Returns how many landed."""
     if not KEY:
@@ -340,6 +363,9 @@ def main():
     if "--answer" in a:
         i = a.index("--answer")
         return answer(a[i + 1], a[i + 2], a[i + 3] if len(a) > i + 3 else "")
+    if "--unanswer" in a:
+        i = a.index("--unanswer")
+        return unanswer(a[i + 1], a[i + 2])
     if "--push-answers" in a:
         print(f"tree notes: {push_answers()} answer(s) pushed")
         return 0
