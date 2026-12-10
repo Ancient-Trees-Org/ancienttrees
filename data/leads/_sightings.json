@@ -18304,6 +18304,44 @@
    "seen": "2026-12-10",
    "judged": "2026-12-10",
    "published_as": "orchha/orc_001"
+  },
+  {
+   "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07",
+   "user_id": "p_a7b2bc6a0f0c24bfd2549580",
+   "mine": false,
+   "name": "A giant Banyan ficus in Taunggyi's Min Kyaung monastery",
+   "unsure_among": null,
+   "species": "Indian Banyan",
+   "age": "400 years",
+   "girth_cm": 2500,
+   "girth_hugs": null,
+   "note": "One of the biggest I saw in Southern Shan State, right in the middle of the capital city of the State.",
+   "latitude": 20.7890831318345,
+   "longitude": 97.034697496534,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a7b2bc6a0f0c24bfd2549580/DB821AE5-9C30-4722-8D1B-D4A660FF7F07-extra-1.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/db821ae5-9c30-4722-8d1b-d4a660ff7f07-extra-1.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed: a huge fig of many fused pale stems inside Min Kyaung monastery's wall, seen from the street, daylight; the second photo is the monastery gate naming the site. Special in its setting; hand-placed pin, approximate. Live as taunggyi/tgy_001.",
+   "seen": "2026-12-10",
+   "published_as": "taunggyi/tgy_001",
+   "judged": "2026-12-10"
   }
  ]
 }

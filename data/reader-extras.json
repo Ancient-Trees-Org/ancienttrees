@@ -3799,6 +3799,17 @@
    },
    "tree": "los-angeles/lax_033"
   },
+  "db821ae5-9c30-4722-8d1b-d4a660ff7f07": {
+   "extras": {
+    "1": {
+     "date": "2026-12-10",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "the monastery's street gate with its name in Burmese; no tree of its own in frame (its text is in the tree's verify_notes and sources)"
+    }
+   },
+   "tree": "taunggyi/tgy_001"
+  },
   "dbd699ab-cf16-49cf-a847-8159da83dbac": {
    "extras": {
     "1": {

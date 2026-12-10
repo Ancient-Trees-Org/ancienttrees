@@ -1,0 +1,76 @@
+{
+  "city": "Taunggyi",
+  "country": "Myanmar",
+  "status": "needs_curation",
+  "intro": "Taunggyi is the capital of Shan State in eastern Myanmar, a hill town on a ridge above the plain of Inle Lake. In its centre, inside the wall of Min Kyaung monastery, grows a huge fig of many fused stems that a reader photographed from the street and sent to us as one of the biggest trees they saw in southern Shan State. We have not measured it, and we would like to know more.",
+  "meta_description": "A huge fig at Min Kyaung monastery in Taunggyi, Shan State, sent by a reader: what it is, how to recognise it and where it stands.",
+  "hero_tree_id": "tgy_001",
+  "oldest_tree_id": "tgy_001",
+  "question_meta": "A huge fig at Min Kyaung monastery in Taunggyi, Shan State, sent by a reader: what it is, how to recognise it and where it stands.",
+  "question_answer": "The Great Fig of Min Kyaung Monastery grows inside the monastery's wall in central Taunggyi, the capital of Shan State in Myanmar. Its crown can be seen over the low wall from the street.",
+  "question_context": "Taunggyi is the capital of Shan State, a hill town on a ridge in eastern Myanmar above the plain where Inle Lake lies. In the middle of the town stands Min Kyaung monastery, its street gate lettered with the monastery's name in Burmese. Inside its low whitewashed wall grows a fig that a reader photographed in December 2026 and sent to us, writing that it was one of the biggest trees they saw in southern Shan State. It is a bundle of pale grey stems fused together, twisting apart into heavy limbs, with one old stem died back to bare wood. The reader called it an Indian banyan and puts it at about 400 years old and some 25 metres round; we have not checked either figure. The photograph shows no hanging roots, and its leaves look more like a sacred fig's, so we name it only as a fig. Our pin is the spot the reader placed on the map, so it marks the monastery rather than the exact trunk.",
+  "faq": [
+    {
+      "q": "Is there a big old tree in Taunggyi?",
+      "a": "Yes. A huge fig of many fused stems grows inside the wall of Min Kyaung monastery in central Taunggyi; a reader photographed it and sent it to us."
+    },
+    {
+      "q": "How old is the fig at Min Kyaung monastery?",
+      "a": "Nobody has published a measured age. The reader who sent it puts it at about 400 years."
+    },
+    {
+      "q": "Can I see the Min Kyaung monastery tree?",
+      "a": "Yes. It stands just inside the monastery's low wall and its crown can be seen from the street. We do not know the monastery's opening hours."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tgy_001",
+      "name": "The Great Fig of Min Kyaung Monastery",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "about 400 years by a reader's estimate",
+      "age_min": 400,
+      "age_max": 400,
+      "age_basis": "source",
+      "location": {
+        "address": "Min Kyaung monastery, central Taunggyi, Shan State",
+        "latitude": 20.7890831318345,
+        "longitude": 97.034697496534,
+        "neighbourhood": "Taunggyi"
+      },
+      "story": "\"One of the biggest I saw in Southern Shan State, right in the middle of the capital city of the State,\" wrote the reader who sent us this tree from Taunggyi, the hill town that is the capital of Shan State in Myanmar.\n\nIt grows inside the wall of Min Kyaung monastery, whose gate on the street carries the monastery's name in Burmese script. In the reader's photograph the tree rises from behind a low whitewashed wall lettered with Burmese inscriptions. It is not one trunk but a bundle of pale grey stems fused together, which twist apart above head height into heavy limbs that fill the sky. One old stem on the left has died back to bare, split wood, and the living ones have grown on around it.\n\nThe reader sent it as an Indian banyan and puts it at about 400 years old and some 25 metres round. Those are their figures, not measurements we have checked. The photograph shows no hanging roots, and the leaves with their long drawn-out tips look to us more like a sacred fig, the tree Buddhists honour as the bodhi tree, so we name it only as a fig for now. If you know which it is, tell us.\n\nIts crown can be seen over the wall from the street outside the monastery.",
+      "how_to_recognise": "A huge fig of many pale grey fused stems behind the low whitewashed wall of Min Kyaung monastery, the wall's panels lettered in Burmese, one bare dead stem leaning out on the left of the cluster.",
+      "verified_sources": [
+        "Gate of the monastery, photographed by a reader on 2026-12-10: 'တောင်ကြီးမြို့ မင်းကျောင်းတိုက်' (Taunggyi Min Kyaung monastery), naming the site where the tree stands"
+      ],
+      "access": "Inside the wall of Min Kyaung monastery in central Taunggyi; the tree can be seen over the low wall from the street. We do not know the monastery's opening hours; as at any monastery, dress modestly and take shoes off where asked.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "found_by_reader": {
+        "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07",
+        "date": "2026-12-10"
+      },
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07",
+        "date": "2026-12-10",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-10 reader judge: sent by a reader through the app (sighting db821ae5-9c30-4722-8d1b-d4a660ff7f07), named 'A giant Banyan ficus in Taunggyi's Min Kyaung monastery', species 'Indian Banyan', age '400 years', girth 2500 cm (theirs, kept in the story, not in girth_cm), note quoted in the story, pin placed by hand. Photograph viewed: the whole lower tree from the street in bright sun: a bundle of pale grey fused stems rising from behind a low whitewashed wall with Burmese-lettered panels, twisting apart into heavy limbs under a full green crown; one stem on the left died back to bare split wood; no hanging aerial roots; colour, daylight. Second photograph: the monastery's street gate, lettered 'တောင်ကြီးမြို့ မင်းကျောင်းတိုက်' (Taunggyi Min Kyaung monastery) with Burmese-era numerals either side (not read with confidence, so not used); the donor panels on the wall in front of the tree are too small to read. Species ours as the genus: no aerial roots and long-tipped leaves look more like Ficus religiosa than F. benghalensis; the reader's 'banyan' is named in the story. No register entry within 100 m. Myanmar is out of focus for our own research only, never for a reader's tree. Visible over the wall from the street.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgy_001-great-fig-of-min-kyaung-monastery.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_a7b2bc6a0f0c24bfd2549580",
+        "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole lower tree from the street in bright sun: a bundle of pale grey fused stems rising from behind a low whitewashed wall with Burmese-lettered panels, twisting apart into heavy limbs under a full green crown; one stem on the left died back to bare split wood; no hanging aerial roots; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

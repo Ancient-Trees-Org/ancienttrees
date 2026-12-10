@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: a monastery fig in Taunggyi, Myanmar
+
+- **New tree, Taunggyi (Myanmar), taunggyi/tgy_001 The Great Fig of Min Kyaung Monastery**: a reader sent "a giant Banyan ficus" inside Min Kyaung monastery, "one of the biggest I saw in Southern Shan State". The photograph shows a huge fig of many fused pale stems behind the monastery's low wall, seen from the street; their second photo is the gate, lettered "တောင်ကြီးမြို့ မင်းကျောင်းတိုက်" (Taunggyi Min Kyaung monastery), which names the site and is the cited source. No hanging roots and long-tipped leaves, so it is published as Fig (Ficus sp.), with their "banyan" named in the story. Their 400 years is on the page as a reader's estimate, and their 25 m girth is in the story only. The pin was placed by hand, so it is approximate. The gate photo stays off the gallery (`no_tree`). This is a new one-tree place with an intro, question texts and three FAQ, and Myanmar is a new country (its names in other languages were added by country_names.py). The congratulation mail waits for the deploy.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback or unquoted words.
+
 ## 2026-12-10 reader judge: a baobab in Orchha, and a plaque gives the Alexandria sweet gum its age
 
 - **New tree, Orchha (India), orchha/orc_001**: a reader sent an "Indian Banyan" in a field; the photograph shows a huge lone baobab (bottle trunk, no prop roots), so it is live as Baobab (Adansonia digitata) with their note quoted and their "banyan" named in the story. Hand-placed pin, approximate; seen from beyond a wire fence, so the access line says only that. A Tripoto travel account of a lone baobab in Orchha is the cited source; its "brought by the Mughals 500 years ago" is stated as local belief. New one-tree place with intro, question texts and three FAQ. Congratulation mail waits for the deploy (tree_approved.py on the next knock).

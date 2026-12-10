@@ -68,6 +68,34 @@
    "agreed": null
   },
   {
+   "id": "lead:db821ae5-9c30-4722-8d1b-d4a660ff7f07",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "A giant Banyan ficus in Taunggyi's Min Kyaung monastery",
+   "city": null,
+   "species": "Indian Banyan",
+   "photo": "p_a7b2bc6a0f0c24bfd2549580/DB821AE5-9C30-4722-8D1B-D4A660FF7F07-extra-1.jpg",
+   "reader_note": "One of the biggest I saw in Southern Shan State, right in the middle of the capital city of the State.",
+   "reader_girth_cm": 2500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Banyan"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge fig of many fused pale stems inside Min Kyaung monastery's wall in central Taunggyi, seen from the street in daylight; the second photo is the gate naming the monastery. Stands out in its setting, can be seen from public ground. Hand-placed pin, approximate. Live as taunggyi/tgy_001, species as the genus (no aerial roots, leaves look like a sacred fig's), the reader's age and girth in the story as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",
