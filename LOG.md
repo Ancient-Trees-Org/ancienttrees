@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 night run (second attempt, same window): nothing to do, shipped nothing
+
+Re-checked after the early-stop note: no claims standing, leads.py --ready 0, health.py clear, sightings queue empty, enrich and recognise at zero, reader_words 0 (3 mail sentences wait for the sender's yes). The "awaiting a writer" shelf is stale files, duplicates of live trees or id clashes, not writable. Only open audit row is the Swift APP-SPEED one, which needs a Mac.
+
 ## 2026-12-10 night run (15:10 window): nothing to do, shipped nothing
 
 No trees, no site change. health.py was clear (rung 2). Reader notes: one new note (Mrákotín pear tree, harmless), marked seen. The ladder found nothing else for a night run:
