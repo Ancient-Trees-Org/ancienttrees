@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 (night run, fourth attempt, same window)
+
+Shipped nothing; same findings as the third attempt (no claims, 0 READY, no enrich work, 0 reader notes to quote, every pending research file stale or clashing with live ids). Smoke is still red from the run before the retry fix, and I still cannot dispatch it (403), so the fix stays unproven until a push that actually runs it.
+
 ## 2026-12-10 (night run, third attempt, same window)
 
 Shipped nothing. Own research is paused and the shelf holds nothing to write. `leads.py --ready` is 0, `enrich.py --next` has nothing, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). The `passcheck.py --pending` files are all stale, or have id clashes or duplicates within 50 m of live trees, so a write pass would overwrite live trees or double them. No claims stood. Health rung 2: the smoke failure (signed-in save on /aarhus/black-locust-on-moesgards-mound) was run 48549665641 on 7dbac0b, before f8a884a added the one-retry-with-a-fresh-session fix. The two runs since were skipped. The fix is not yet proven. If the next smoke run that actually runs still fails on that line, treat it as the page's fault and reproduce it live first (CLAUDE.md QA 2).
