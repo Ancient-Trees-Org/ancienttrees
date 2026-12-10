@@ -13,7 +13,12 @@ on:
   # readers without waiting for somebody to open a terminal.
   schedule:
     - cron: "20 */3 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      retry_test:
+        description: "Also run the fresh-name retry after a good deploy (proves scripts/pages_retry.py)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -247,18 +252,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      # TEN MINUTES IS ALL WE GET, SO A STALL IS TRIED AGAIN (2026-12-08).
-      # The thirty minutes asked for here on 2026-11-30 never applied: the
-      # action logs "timeout value is greater than the allowed maximum" and
-      # waits 600000 ms, which is also GitHub's own limit ("deployments will
-      # timeout if they take longer than 10 minutes"). With the site at 3.2 GB
-      # (the 800 and 1200 photo copies of that day) four of nine deploys
-      # stalled in "syncing_files" and timed out, while the five others took
-      # two to five minutes with the very same artifact: GitHub's sync stalls
-      # now and then, and a stall left the live site on an older build. A
-      # failed first attempt is cancelled by the action itself, so the second
-      # starts clean from the same artifact. The real cure is a smaller site
-      # (scripts/dist_size.py, the build step "What the site weighs").
+      # TEN MINUTES IS ALL WE GET, SO A STALL IS TRIED AGAIN (2026-12-08,
+      # repaired 2026-12-10). GitHub's Pages sync stalls now and then in
+      # "syncing_files" until the ten-minute limit (four of nine deploys at
+      # 3.2 GB on 12-08, seven of 24 at 0.85 GB on 12-09, clustered in the US
+      # afternoon), while other deploys of the same artifact take one to four
+      # minutes. The first retry ran deploy-pages again, which names the
+      # deployment after the commit: the name the first attempt had just
+      # cancelled, so it failed seven times of seven. scripts/pages_retry.py
+      # deploys the same artifact under a fresh name ("<sha>-retry<n>"), up to
+      # two times. A dispatched run with retry_test true runs it after a good
+      # first attempt too, to prove the route (it only republishes the site).
       - name: Deploy to GitHub Pages
         id: first
         continue-on-error: true
@@ -266,17 +270,24 @@ jobs:
         with:
           timeout: 600000
 
-      - name: Deploy to GitHub Pages, second attempt
-        id: second
-        if: steps.first.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+      - name: Fetch the retry script
+        if: steps.first.outcome == 'failure' || inputs.retry_test == true
+        uses: actions/checkout@v4
         with:
-          timeout: 600000
+          sparse-checkout: scripts/pages_retry.py
+          sparse-checkout-cone-mode: false
+
+      - name: Deploy to GitHub Pages again, under a fresh name
+        id: second
+        if: steps.first.outcome == 'failure' || inputs.retry_test == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/pages_retry.py --tries 2 --timeout 540
 
       - name: The page address
         id: deployment
         if: always()
-        run: echo "page_url=${{ steps.first.outputs.page_url || steps.second.outputs.page_url }}" >> "$GITHUB_OUTPUT"
+        run: echo "page_url=${{ steps.first.outputs.page_url || steps.second.outputs.page_url || 'https://ancienttrees.app/' }}" >> "$GITHUB_OUTPUT"
 
       # The reader mail runs in its own workflow (tell-readers.yml), started
       # here once the site is live. It used to be a job of this run, so the
