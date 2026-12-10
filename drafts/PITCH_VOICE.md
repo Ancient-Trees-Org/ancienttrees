@@ -288,6 +288,26 @@ belongs in Helpful Details or nowhere.
 - NO: "They send a photo and a GPS fix of a tree they found, write what they know, and it goes on the map for the next person. A few now look after a whole city as its ambassador."
 - YES: "It gives people a reason to go outside: enjoy nature, learn about trees and their stories, be outside."
 
+**asking from fear (begging to keep it alive) instead of from strength (introducing Plus, inviting people in)** (added 2026-12-04)
+
+- NO: "Help keep Ancient Trees going. Making Ancient Trees costs money. If you'd like to support it, you can take Plus already."
+- YES: "Ancient Trees Plus. Hi, my name is Hidde, I live in Baarn... I'm introducing Plus. Most features aren't ready yet, but I'm building them and want your input."
+
+**praise that fits any article ('loved your piece on X') reads as a template** (added 2026-12-10)
+
+- NO: "Hi Lindsey, loved your piece on the Angel Oak."
+- YES: "One line that shows I read their piece: its own subject or a tree we share, as 'mooi stuk over de bomen die uit de wijken verdwijnen' did for Natalia"
+
+**'great piece on' plus their own subject, like 'mooi stuk over'; 'read your piece' and 'loved your piece' read as slimy or generic** (added 2026-12-10)
+
+- NO: "Hi Lindsey, read your piece on the Angel Oak, one of the trees on our map."
+- YES: "Hi Lindsey, great piece on the Angel Oak."
+
+**to a stranger, say honestly how you found them instead of praising their work; 'great piece' reads as flattery** (added 2026-12-10)
+
+- NO: "Hi Destinee, great piece on the bonsai that survived Hiroshima."
+- YES: "Hi Destinee, I found you through the bonsai that survived Hiroshima piece."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**
