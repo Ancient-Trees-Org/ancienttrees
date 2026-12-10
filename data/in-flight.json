@@ -22,24 +22,10 @@
       "trees_at_claim": null
     },
     {
-      "target": "bern",
-      "kind": "verify",
-      "by": "session-d530f30d",
-      "claimed_at": "2026-12-10T19:22:14+00:00",
-      "trees_at_claim": null
-    },
-    {
       "target": "lucerne",
       "kind": "verify",
       "by": "session-d530f30d",
       "claimed_at": "2026-12-10T19:22:14+00:00",
-      "trees_at_claim": null
-    },
-    {
-      "target": "lugano",
-      "kind": "verify",
-      "by": "session-d530f30d",
-      "claimed_at": "2026-12-10T19:22:18+00:00",
       "trees_at_claim": null
     },
     {
@@ -48,6 +34,13 @@
       "by": "session-d530f30d",
       "claimed_at": "2026-12-10T19:22:18+00:00",
       "trees_at_claim": 6
+    },
+    {
+      "target": "luxembourg-city",
+      "kind": "verify",
+      "by": "session-d530f30d",
+      "claimed_at": "2026-12-10T19:28:31+00:00",
+      "trees_at_claim": 10
     }
   ]
 }
