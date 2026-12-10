@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run, fourth attempt: nothing shipped
+
+Same picture: no claims, 0 READY, the "awaiting a writer" list is id collisions with live trees or stale files (not safe to write without reassigning ids by hand), reader_words 0, recognise --stuck 0, enrich nothing. iOS CI runs (schedule and push) are in progress again. Nothing left on the ladder while own research is paused.
+
 ## 2026-12-10 night run, third attempt: nothing shipped
 
 Re-checked: no claims, 0 READY, shelf is stale or duplicate files (see the entry below). health.py rung 2 is only the iOS run, whose newest scheduled and push runs are still in progress (earlier red was the missing macOS runner). Reader words: 0 waiting, 3 mail sentences wait for the sender's yes. Own research paused, nothing else on the ladder.
