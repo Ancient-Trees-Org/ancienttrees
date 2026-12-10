@@ -2107,6 +2107,22 @@
     "species": "Black Mulberry"
    }
   },
+  "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a": {
+   "seen_at": "2026-12-10T10:25:03",
+   "tree": "copenhagen/cop_058",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.739114,
+    "lng": 12.573551,
+    "months": [
+     12
+    ],
+    "name": "Tulip Tree in Copenhagen",
+    "note": "7292610f33948242",
+    "species": "Tulip Tree"
+   }
+  },
   "5f8c7e20-07a5-4a6d-bb4c-f6ccdb4809d3": {
    "seen_at": "2026-12-07T01:34:02",
    "tree": "brisbane/bne_024",
