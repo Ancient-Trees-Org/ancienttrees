@@ -1,6 +1,17 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 session: 27 trees in rich countries before big-name press
+
+**What changed in the product:** Zurich 6 to 14 trees (the Enge walk: Escher's sequoia, the Belvoirpark thuja and walnut, the Rieterpark wingnut and Wesendonck beech), Basel is a new place with 5 (the Pfalz chestnuts behind the Münster, a cornelian cherry of about 250 years, the Spalentor sequoia, the Wenkenpark grove), Luxembourg City 10 to 17 (the Bridel linden now its oldest; place copy rewritten so it stays true, French overlay too), Stockholm 9 to 14 (the two Kungseken, the Karl Johan oaks with the 1821 silver spoons, Lidingö's natural monument, Blockhusudden), Oslo 7 (the Ris church oak), Lucerne 1 (the Schweizerhofquai linden, survival asked of readers). In the app at once; 25 have web pages from this deploy (data/app-first-released.json), Oslo's and Lucerne's on a later day under the pace.
+
+- Why: Hidde, "zwitserland en noorwegen en zweden doen daar is money", "en luxemburg": rich countries were thin before big-name press there. The 11-24 research pause lifts for these four only (`RESEARCH_OPEN_COUNTRIES`, findable.py; DECISIONS.md).
+- Lesson, with numbers: register-led passes delivered (Zurich 8, Basel 5, Luxembourg 7, Stockholm 9 verified), from-zero passes did not (Bern 0, Lugano 0, Oslo 1, Lucerne 1). About 1.86M tokens for 27 trees (~69k a tree, far over the 15k target, mostly the four from-zero walls). Next passes in these countries go only where a register is: Gothenburg (316 candidates, CC0), more of Stockholm.
+- New register: Sweden's Länsstyrelsen "skyddsvärda träd" layers for Stockholm and Västra Götaland (OPEN_DATA_SURVEY.md), finding aids only, no dots.
+- Geneva refused a verify claim (21 trees against a target of 20); not raised.
+- Four Stockholm register giants (sto_015 to sto_018, 6.4 to 7.5 m) went to data/leads/stockholm.json: nothing tells a visitor which trunk; a reader photo or GPS fix ships them.
+- Waiting: Luxembourg's six Commons photographs (CC BY-SA 4.0 / CC BY 4.0) need a look at the pixels before approval; Oslo and Lucerne web release; Gothenburg verify pass.
+
 ## 2026-12-10 night run (fourth attempt): same state, no trees
 
 - No claims, 0 READY, health green, enrich/recognise/reader words empty, code-audit 0 open, pagegaps only parks (strict cut) and non-species. Own research paused. Nothing shipped; 3 mail-quote sentences wait for the senders' yes.
