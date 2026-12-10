@@ -271,7 +271,10 @@ struct TreeDetail: View {
                         }
                         .padding(.top, -12)
                         .padding(.bottom, -4)
-                        .task(id: tree.id + (account.session?.userId ?? "")) { await loadPhotoAuthors() }
+                        .task(id: tree.id + (account.session?.userId ?? "") + (pageShown ? "+" : "")) {
+                            guard pageShown else { return }
+                            await loadPhotoAuthors()
+                        }
                     }
                     // TYPE-ERASED SECTIONS (2026-12-01, build 47 crashed twice on a stranger's
                     // phone opening a tree: SIGBUS on the stack in TreeDetail.body, Swift
@@ -2106,7 +2109,10 @@ struct TreeDetail: View {
             }
         }
         // Here rather than on the page's body, which is at the compiler's limit.
-        .task(id: tree.id) { await translation.prepare(translatedTexts) }
+        .task(id: tree.id + (pageShown ? "+" : "")) {
+            guard pageShown else { return }
+            await translation.prepare(translatedTexts)
+        }
         .translationTask(translation.config) { session in
             await translation.run(session, translatedTexts)
         }
@@ -2482,7 +2488,8 @@ struct TreeDetail: View {
                         .padding(.top, 2)
                 }
             }
-            .task(id: tree.id + (account.session?.userId ?? "")) {
+            .task(id: tree.id + (account.session?.userId ?? "") + (pageShown ? "+" : "")) {
+                guard pageShown else { return }
                 await notes.load(tree: tree.id, near: [], token: await account.freshToken())
             }
             .sheet(isPresented: $writingNote) {
