@@ -1,7 +1,7 @@
 {
  "_note": "What the last build released on Google Play asks of a phone. Written by scripts/android_requirements.py --record <versionCode> when a build is released; a new build may not ask more (release check stage android-requirements).",
- "build": 11,
- "recorded": "2026-12-07",
+ "build": 13,
+ "recorded": "2026-12-10",
  "required_features": [
   "android.hardware.faketouch",
   "android.hardware.location",
