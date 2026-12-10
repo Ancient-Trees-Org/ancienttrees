@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: Android build 13 in review for the closed test
+
+- Build 13 sent to Google for review on the Alpha closed-test track, notes in nine languages. In it: the map and Discover search open at once (one index built ahead), every language reaches every phone (no language split, so Android's per-app language works), email sign-in alone with a back arrow (same as the iPhone).
+- Release check on the final bundle: READY, 15 of 15 (out/release-check/2026-12-09-1940-android). Play's one warning is the usual missing native debug symbols; no devices lost.
+- Still Android-side: flying to a far searched place (iPhone has it, data/map-parity.json row open).
+- For Hidde: today is day 14 of the closed test, so production access can be requested. Once Play delivers 13, uninstall the copy installed by hand once (other signing key). Once Play has released 13 to testers, 13 goes into data/android-releases.json "released".
+- The 2026-12-09 "For Hidde: add a Supabase redirect for old apps" line is void: he decided the test apps are replaced, no redirect needed.
 ## 2026-12-10 night run, fourth attempt: nothing shipped
 
 Same picture: no claims, 0 READY, the "awaiting a writer" list is id collisions with live trees or stale files (not safe to write without reassigning ids by hand), reader_words 0, recognise --stuck 0, enrich nothing. iOS CI runs (schedule and push) are in progress again. Nothing left on the ladder while own research is paused.
