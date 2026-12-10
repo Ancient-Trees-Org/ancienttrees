@@ -41,8 +41,8 @@ GROUND = af.GROUNDS["sage"]
 CAPTION_TOP = 112
 CAPTION_SIZE = 58
 LINE_GAP = 10
-DEVICE_TOP = 400
-DEVICE_WIDTH = 860
+DEVICE_TOP = 360
+DEVICE_WIDTH = 680
 BEZEL = 16
 RAIL = 6
 CORNER = 40
@@ -84,6 +84,16 @@ def android(shot):
 
 
 def panel(raw_path, caption):
+    # A CONVENTIONAL PHONE, NEVER A SQUAT ONE (Hidde, 2026-12-10, the second time:
+    # "je hebt echt een raar formaat telefoon gekozen", "kun je onthouden dat je een
+    # conventioneel formaat telefoon pakt"). The screen is shot at the phone's own
+    # shape (1080x2400, 20:9) and the whole phone stands on the panel, narrower, as on
+    # the iPhone listing. Play's 2:1 limit is the canvas's, never the phone's: a screen
+    # squeezed to 9:16 draws a phone nobody owns. Refused here, so it cannot come back.
+    with Image.open(raw_path) as probe:
+        if probe.height / probe.width < 2.0:
+            sys.exit(f"{raw_path.name} is {probe.width}x{probe.height}: shoot at the phone's own "
+                     "shape (about 20:9), never squeezed to 9:16")
     canvas = Image.new("RGB", (W, H), GROUND[0])
     draw = ImageDraw.Draw(canvas)
     y = CAPTION_TOP
@@ -129,9 +139,12 @@ def hero(photo_path, line):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     made = []
-    if HERO_PHOTO.exists():
-        hero(HERO_PHOTO, af.HERO_LINE).save(OUT / "0-hero.png")
-        made.append("0-hero.png")
+    # No opener panel on Play (Hidde, 2026-12-10: "ik ben een beetje klaar met het
+    # splashscreen doe maar zonder"): the listing starts on the map. hero() stays for
+    # the day he wants it back.
+    stale = OUT / "0-hero.png"
+    if stale.exists():
+        stale.unlink()
     for pos, (name, caption) in enumerate(PANELS, start=1):
         raw = RAW / f"{name}.png"
         if not raw.exists():

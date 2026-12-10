@@ -4,7 +4,7 @@
 Play takes 2 to 8 phone screenshots with sides between 320 and 3840 px and the
 long side at most twice the short one; 1080 by 1920 (9:16) also qualifies for
 Play's larger placements. A phone emulator is 1080 by 2400, past the 2:1 limit,
-so the screen is set to 1080x1920 for the shots and set back afterwards.
+so the canvas, not the screen, is 9:16: play_frames.py stands the whole phone on it (2026-12-10).
 
 The scenes are the iPhone listing's (scripts/appstore_shots.py, his choices of
 2026-08-29 and 2026-10-14): the map in Rome, the Ficus of Alameda Apodaca in
@@ -56,7 +56,7 @@ def main():
             sys.exit("install failed")
         adb("shell", "pm", "grant", PKG, "android.permission.ACCESS_FINE_LOCATION")
         adb("shell", "pm", "grant", PKG, "android.permission.ACCESS_COARSE_LOCATION")
-        adb("shell", "wm", "size", "1080x1920")
+        # The phone keeps its own shape (1080x2400); play_frames.py refuses a squeezed screen.
         try:
             for name, (lat, lng), how, wait in SCENES:
                 adb("shell", "am", "force-stop", PKG)
