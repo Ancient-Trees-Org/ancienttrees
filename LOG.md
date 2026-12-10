@@ -17,6 +17,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - Rung 1: one new tree note (Trate linden, Cmurek castle), read and kept, marked seen; no note checks open, no reader backlog over 24h, 6 reader photos wait for the reader judge (it owns them).
 - Rung 2: health red on Build and deploy and iOS app. The deploy failure (48519479503) was GitHub Pages' 404 on the retry step; a pages_retry fix is already on main and a newer deploy was running when checked, so nothing to add. The iOS failure was not opened. The one open code-audit row (APP-SPEED-hidden-tree-page-fetches-on-every-pin) is Swift, not buildable on this runner.
+- Second attempt (same window): no claims standing, 0 READY, passcheck --pending holds only stale or duplicate/id-clash files (needs a by-hand fold, not a write pass), enrich/recognise/reader_words empty. Deploy failure predates the pages_retry fix; a deploy with the fix was pending. Still nothing to ship.
 - Rungs 5 to 9: own research paused, 0 READY leads, nothing in enrich, recognise --stuck or reader_words; pagegaps shows only species and park gaps below a real need. No trees made.
 
 ## 2026-12-10 reader judge: a tulip tree in Hellerup
