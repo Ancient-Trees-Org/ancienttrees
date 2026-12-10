@@ -308,6 +308,11 @@ belongs in Helpful Details or nowhere.
 - NO: "Hi Destinee, great piece on the bonsai that survived Hiroshima."
 - YES: "Hi Destinee, I found you through the bonsai that survived Hiroshima piece."
 
+**Naming the article like a title reads fake; a nonchalant summary of what it was about sounds human (Hidde, 2026-12-10)** (added 2026-12-10)
+
+- NO: "I found you through the Old Survivor article."
+- YES: "I found you through the article about Oakland's last redwood."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**
