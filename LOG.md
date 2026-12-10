@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run, second attempt: nothing shipped, state read
+
+No claims standing, 0 READY leads. Of the "awaiting a writer" shelf only taiwan (1) and wexford (1) are real; the rest are stale files or entries that duplicate live trees under another id (alpujarras, cardiff, cyprus, croatia, granada and others; hard rule 3 forbids merging them as-is), so no write pass was dispatched (under six). Own research is paused, so no verify pass. iOS CI red (3 scheduled runs): the log says GitHub never acquired a macOS runner ("capacity constraints"), not a code failure; nothing to fix, it passes when run by hand. For Hidde: the stale `*-verified.json` files and id collisions on the research shelf want a tidy session.
+
 ## 2026-12-10 night run: Trending row retries after a failed load; iOS CI red left for a Mac
 
 - Rung 2 only. Fixed the one open app BUG (Home.swift: a failed Trending load was remembered as loaded, so the row stayed empty for the whole session; it now asks again at the next appearance). Row marked fixed in data/code-audit.json (d8efc5ead). Not built or tested here: the runner has no Xcode, so CI is the check.
