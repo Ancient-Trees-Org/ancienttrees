@@ -31,6 +31,7 @@ Names that answered nothing: mail, api, app, auth, links, click, email, em, boun
 - Step 1 done: DNSSEC off, DS gone at the .app registry, 1.1.1.1 and 8.8.8.8.
 - Step 2 done: zone added (Free), the 5 missing records added by the session in Hidde's Chrome; `out/tmp/dns_compare.py` found 0 differences between ns1.transip.nl and dolly.ns.cloudflare.com for every mail and name record.
 - Cloudflare's nameservers: dolly.ns.cloudflare.com, duke.ns.cloudflare.com.
+- Steps 3 to 5 done: nameservers switched, zone active, SSL Full, AI training and agents blocked, /api/ rate limit (50 per 10 s), DNSSEC back on with Cloudflare's key (tag 2371), DS verified at the registry.
 
 ## Steps
 

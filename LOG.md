@@ -5,7 +5,7 @@
 
 - **Product**: the site now runs through Cloudflare (free plan). AI crawlers and agents that ignore robots.txt are blocked there, and the app feed and data files under /api/ take at most 50 requests per 10 seconds from one address. Google, Bing and readers are not affected. The privacy page names Cloudflare. DECISIONS.md 2026-12-10.
 - **How**: DNSSEC off at TransIP, zone added at Cloudflare, the 5 records its scan missed added by hand (rsend, send, open, verification, google._domainkey), every record compared with TransIP (0 differences), then the nameservers switched. Checklist CLOUDFLARE_MOVE.md.
-- **Still open**: Cloudflare marks the zone active within hours; then check the site through its edge and switch DNSSEC back on (Cloudflare gives a DS record for TransIP; that paste is Hidde's or a session's in his Chrome).
+- **Finished the same afternoon**: Cloudflare active after ~5 minutes; through its edge the site, /terms, the feed and www answer, GPTBot gets 403, Googlebot 200, mail records unchanged. DNSSEC back on (key tag 2371, alg 13), the registry's DS matches Cloudflare's and 1.1.1.1 and 8.8.8.8 resolve. Cloudflare also prepends its own AI-bot list to robots.txt; ours follows intact and theirs only refuses more.
 
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
