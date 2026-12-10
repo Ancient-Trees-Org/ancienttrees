@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run: build 50 crashes answered, one enrichment pass that closed nothing
+
+- **Rung 2, app crashes**: nine unanswered reports from one phone (30C4EDEF, build 50, 2026-12-09 17:56 to 18:02, French then Japanese, tab switches into the Feed). Read together with Hidde's fix on main, fca28c121 (the ja "Photographed %lld trees in %@" placeholder order, now guarded by a qa check). Recorded in data/crash-fixes.json against build 51; the SIGSEGV trace was not symbolicated here (no Mac), so a repeat on build 51 rings again. For Hidde: next build carries the fix for "exit on screen after tab" and "SIGSEGV @ AncientTrees+0x4a0d4".
+- **Rung 2, still red, not touched**: smoke test (signed-in check on /aarhus/black-locust-on-moesgards-mound.html, run 48376413173, 2026-12-09 18:46) and the scheduled iOS app run. No site change sits between the green 18:16 smoke run and the red one (only vendored photos and iPhone/Android code), and the daily signed-in walk was green 6 hours ago, so the smoke failure looks like a flaky test session. Every later push run was skipped (LOG-only commits), so nothing has re-tested it. `gh workflow run smoke.yml` is refused here (HTTP 403), so I could not re-run it. The next scheduled smoke run decides; if it is red again it is the page's fault until proven otherwise.
+- **Enrichment**: rome+london+dresden (3 trees, 6 gaps) through one verify agent, about 72k tokens. Nothing closed: no register record or measurement found for the Piazza Vittorio and Hadley Common cedars, and the Dresden beech's Wikidata pin equals ours, so it is no independent evidence. All dead-ended for 90 days. `enrich.py --next` says nothing to do anywhere.
+- Other lanes empty: reader_words 0 notes, recognise --stuck 0, no open rows in data/code-audit.json, pagegaps left only species and parks under the strict cut (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens, plus unknown-species rows), own research paused, mail batches still open so no sourcing.
+
 ## 2026-12-09 reader judge: Genoa's bunya pine gets its first photograph, two more of the Donnafugata figs
 
 - **Genoa, The Bunya Pine of Villa Groppallo (gnv_011)**: a reader's view straight up its ring-banded trunk into the crown, taken at our pin. The tree had no photograph; this one now leads until a fuller one comes. The reader is mailed.
