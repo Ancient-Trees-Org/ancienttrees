@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: three more photographs of the Cmurek castle linden in its gallery
+
+- The reader who added the Castle Linden of Cmurek (trate/trt_001) sent the promised photographs: the tree in snow (January), on a frosty November morning, and in full summer leaf from the castle bridge. All three are the same tree (benches, information board, the low split of the trunk) and are now in its gallery behind the lead, which is their own bare-tree photo and still the best view. Each one is filed by what it shows (snow, bare, green). The light score called the snow shot colourless, but that's the snow, so it went up anyway. The information board can't be read in any of them, so it is still unread.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips or feedback. The 33 leads still at `lead` are old ones that already have verdicts, mostly photographs from our own account.
+
 ## 2026-12-10 reader judge: one mail reply filed, nothing on the site changed
 
 - The reader who added the Castle Linden of Cmurek (trate/trt_001) replied by mail: more photographs and an old cypress are coming, and a friend will photograph the information board. Nothing to act on yet, so feedback 2359 is closed `handled`, and in reader_words it is marked as not a note to quote. When the board photograph arrives it gets read into the tree (BRIEF_READER_JUDGE.md "A sign in their photographs").

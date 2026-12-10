@@ -124,6 +124,72 @@
    "agreed": null
   },
   {
+   "id": "sight:81e28b8e-3cde-4f1e-8ba7-48dd6d2ded5d",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Castle Linden of Cmurek",
+   "city": "Trate",
+   "species": "Lime (Tilia sp.)",
+   "photo": "out/sightings/81e28b8e-3cde-4f1e-8ba7-48dd6d2ded5d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lime (Tilia sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The Cmurek castle linden in snow, the reader's own photo: benches, board and the low split of the trunk match. In the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ff54b248-60ff-4e3a-b2f0-bbf6bcdb5532",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Castle Linden of Cmurek",
+   "city": "Trate",
+   "species": "Lime (Tilia sp.)",
+   "photo": "out/sightings/ff54b248-60ff-4e3a-b2f0-bbf6bcdb5532.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lime (Tilia sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The Cmurek castle linden on a frosty November morning, whole tree in frame, benches and board at its foot. In the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8b562269-af70-44e0-af41-9665cac95da0",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Castle Linden of Cmurek",
+   "city": "Trate",
+   "species": "Lime (Tilia sp.)",
+   "photo": "out/sightings/8b562269-af70-44e0-af41-9665cac95da0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lime (Tilia sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The Cmurek castle linden in summer leaf from the castle bridge, the information board at its foot. In the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

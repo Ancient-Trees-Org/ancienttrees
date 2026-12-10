@@ -4315,7 +4315,35 @@
   },
   "p_295caeff712bf82da1299717": {
    "last": "2026-12-09",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "81e28b8e-3cde-4f1e-8ba7-48dd6d2ded5d",
+     "tree_id": "trt_001",
+     "tree_name": "The Castle Linden of Cmurek",
+     "city": "Trate",
+     "city_slug": "trate",
+     "display_name": null,
+     "live": "2026-12-10"
+    },
+    {
+     "sighting_id": "ff54b248-60ff-4e3a-b2f0-bbf6bcdb5532",
+     "tree_id": "trt_001",
+     "tree_name": "The Castle Linden of Cmurek",
+     "city": "Trate",
+     "city_slug": "trate",
+     "display_name": null,
+     "live": "2026-12-10"
+    },
+    {
+     "sighting_id": "8b562269-af70-44e0-af41-9665cac95da0",
+     "tree_id": "trt_001",
+     "tree_name": "The Castle Linden of Cmurek",
+     "city": "Trate",
+     "city_slug": "trate",
+     "display_name": null,
+     "live": "2026-12-10"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c67ed8d0-1c7e-488f-9435-c011357f2b4e",
