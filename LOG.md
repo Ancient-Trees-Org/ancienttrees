@@ -15,8 +15,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 ## 2026-12-10 session: Android visitors to Google Play, prepared (off)
 
-- **Ready, not live**: `PLAY_LIVE = false` in site/src/lib/site-config.ts. On: every "Get the app" tap on an Android phone goes straight to Play (as iPhone to the App Store), the waitlist sheet goes, /app and shared trees show Google's Play badge, a laptop gets a QR to the new /get (each phone to its own store) with both badges, /open sends Android to Play, /app says "Free on iPhone and Android". AllTrails read with an Android user agent: same split. Mock-up: drafts/design-2026-12-10-play-link (preview "play-link"). Convention: CONVENTIONS.md "The store a visitor is sent to, iPhone or Android".
-- **Before the flip**: Google's badge files into site/public/assets/googleplay/<lang>.png (8 languages), and the same /open change in Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app still sends everyone to the App Store).
+- **Ready, not live**: `PLAY_LIVE = false` in site/src/lib/site-config.ts. On: every "Get the app" tap on an Android phone goes straight to Play (as iPhone to the App Store), the waitlist goes, /app and shared trees give Android a plain button to Play, /open and /get send Android to Play, /app says "Free on iPhone and Android". **Live now**: the laptop QR encodes ancienttrees.app/get, which sends each phone to its own store (Android to /app until the flip), so no store badges anywhere (Hidde: the QR should just be smart, as AllTrails'). Mock-up: drafts/design-2026-12-10-play-link.
+- **Before the flip**: the same /open change in Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app/open still sends everyone to the App Store).
 
 ## 2026-12-10 session: mail in Spam is named to Hidde on top
 
