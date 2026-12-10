@@ -413,9 +413,11 @@ struct HomeView: View {
             // Once per catalogue, not every time Discover comes back into view:
             // a `.task` runs again on each return, and the row was fetched and
             // laid in again under the reader (Hidde, 2026-12-09).
-            if trendingFor == catalogue.version, trendingLoaded { return }
-            trendingFor = catalogue.version
+            // A load that came back empty (offline, server error) is not
+            // remembered, so the next appearance asks again.
+            if trendingFor == catalogue.version { return }
             let t = await Trending.load(token: nil) { catalogue.tree($0) }
+            if !t.isEmpty { trendingFor = catalogue.version }
             withAnimation(Self.arrive) { trending = t; trendingLoaded = true }
         }
         // The search's index, built once Discover has settled rather than on
