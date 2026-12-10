@@ -1017,8 +1017,9 @@ def record_wall(target, kind):
 def do_claim(target, kind, by, deepen=None, outside_us=None, country=None, retry=None, tip=None):
     doc, live = load_inflight()
 
-    from findable import OWN_RESEARCH_PAUSED
-    if OWN_RESEARCH_PAUSED and kind == "verify" and not tip:
+    from findable import OWN_RESEARCH_PAUSED, RESEARCH_OPEN_COUNTRIES
+    open_here = (country or country_of(target)) in RESEARCH_OPEN_COUNTRIES
+    if OWN_RESEARCH_PAUSED and kind == "verify" and not tip and not open_here:
         print(f"REFUSED: own research is paused (OWN_RESEARCH_PAUSED in findable.py, Hidde")
         print("  2026-11-24): readers bring the new trees now. A verify pass only finishes a")
         print("  tip a reader or ambassador sent:")

@@ -166,6 +166,12 @@ SUPPLY_PAUSED = False
 # already verified on the shelf, reader work, outreach and depth go on.
 # False lifts it.
 OWN_RESEARCH_PAUSED = True
+# Open again for these countries only (Hidde, 2026-12-10: "zwitserland en
+# noorwegen en zweden doen daar is money", "en luxemburg"): rich countries
+# with thin coverage (Zurich 6 trees, Basel/Bern/Lucerne/Lugano none, Norway
+# 7), filled before big-name press there. Their new trees also get web
+# pages (data/app-first-released.json), as the UK's did before the Guardian.
+RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
