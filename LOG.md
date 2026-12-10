@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 night run (fourth attempt, same window): nothing to do, shipped nothing
+
+Same again: no claims, READY 0, health clear, enrich and recognise zero, pagegaps only parks. Only taiwan and wexford hold one unwritten tree each (under the pass floor). The Swift APP-SPEED row needs a Mac.
+
 ## 2026-12-10 night run (third attempt, same window): nothing to do, shipped nothing
 
 Same finding a third time: no claims, READY 0, health clear (iOS run green again), enrich and recognise at zero, pagegaps only parks and unknown species. passcheck --pending: only taiwan and wexford (1 tree each, under the six-candidate floor) are real; the rest of the 384 are stale or duplicate files. Own research is paused, so no verify pass.
