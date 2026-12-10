@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run, fourth attempt: nothing to publish
+
+- Claims: none. READY: 0. Verified files under data/research/ are almost all stale (already published); alp_001/002 are duplicates of apj_001/002 and wait for a hand check. Own research paused, so no verify dispatch; enrich and recognise have nothing.
+- Deploy red in health: the latest runs were cancelled by newer pushes, one is pending (48527275853). No build error seen. iOS red is Swift and not buildable here.
+
 ## 2026-12-10 night run, third attempt: three species intros
 
 - Rung 9: wrote species intros for Black Alder, Algerian Oak and Myrtle Beech from our own trees (data/species/). Every figure comes from a tree page of ours. Preflight clean. No trees made; the species pages stay under the strict cut, so nothing new for Google. Left: park intros (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens) and "species not established".
