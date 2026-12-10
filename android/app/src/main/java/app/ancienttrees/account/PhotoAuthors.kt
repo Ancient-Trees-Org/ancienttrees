@@ -21,7 +21,8 @@ object PhotoAuthors {
                 val o = a.getJSONObject(i)
                 fun s(k: String) = o.optString(k).takeIf { it.isNotEmpty() && it != "null" }
                 val name = s("author_name") ?: return@mapNotNull null
-                Row(o.getString("photo_id"), name, s("author_avatar"), s("author_id"), s("published_at"))
+                if (DemoNames.on) Row(o.getString("photo_id"), DemoNames.author, null, null, s("published_at"))
+                else Row(o.getString("photo_id"), name, s("author_avatar"), s("author_id"), s("published_at"))
             }.associateBy { it.photoId }
         }.getOrDefault(emptyMap())
     }

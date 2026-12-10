@@ -114,7 +114,11 @@ object FeedPosts {
         // A session the server no longer accepts still gets the public feed (FeedPosts.page in ios).
         if ((r.code == 401 || r.code == 403) && token != null) return page(after, null, n)
         if (!r.ok) return null
-        return parse(r.body)
+        val rows = parse(r.body) ?: return null
+        if (DemoNames.on) return rows.mapIndexed { i, p ->
+            p.copy(authorName = DemoNames.feed[i % DemoNames.feed.size], authorAvatar = null, authorId = null)
+        }
+        return rows
     }
 
     /** Whose post this is, asked again signed in: the post before it is the cursor that returns exactly it. */

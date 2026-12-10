@@ -129,7 +129,11 @@ object NewFromVisitors {
                 cursor = list.last()
             }
         }
-        return rows.distinctBy { it.sightingId }
+        val kept = rows.distinctBy { it.sightingId }
+        if (DemoNames.on) return kept.mapIndexed { i, row ->
+            row.copy(authorName = DemoNames.visitors[i % DemoNames.visitors.size], authorAvatar = null, authorId = null)
+        }
+        return kept
     }
 }
 
