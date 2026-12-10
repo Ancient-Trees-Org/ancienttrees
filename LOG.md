@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 night run (fourth attempt): same state, no trees
+
+- No claims, 0 READY, health green, enrich/recognise/reader words empty, code-audit 0 open, pagegaps only parks (strict cut) and non-species. Own research paused. Nothing shipped; 3 mail-quote sentences wait for the senders' yes.
+
 ## 2026-12-10 night run (third attempt): nothing left on the ladder, no trees
 
 - Pulled, no claims stood, 0 READY leads. The 384 "awaiting a writer" trees in `prepare.py --status` are phantom: `passcheck.py --pending` shows them as published under other ids (duplicates), id clashes with live trees, or stale files. Not written, to avoid overwriting live trees.
