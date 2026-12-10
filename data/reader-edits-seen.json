@@ -1399,6 +1399,22 @@
     "species": "Populus nigra (Black poplar)"
    }
   },
+  "42ead15f-82df-420d-bc02-b2c9d6b27dfe": {
+   "seen_at": "2026-12-10T01:46:43",
+   "tree": "orchha/orc_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 25.364882,
+    "lng": 78.644102,
+    "months": [
+     12
+    ],
+    "name": "Indian Banyan in Orchha",
+    "note": "72f4ae7bb57dca98",
+    "species": "Indian Banyan"
+   }
+  },
   "42f66634-36d7-46df-8a02-739114680321": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tokyo/tok_024",
