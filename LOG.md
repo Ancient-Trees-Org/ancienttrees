@@ -48,6 +48,13 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Taunggyi tgy_001's second photograph (the monastery gate its story names) put in the gallery; the fig stays the lead.
 - Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback or unquoted notes.
 
+## 2026-12-10 session: iOS CI red since 12-09, two causes fixed
+
+- **A real app crash, caught before any build shipped it:** TreeRiseLayer (12-09) builds a PinPull on every redraw, and its MainActor deinit aborts the app ("pointer being freed was not allocated", the 11-16 SheetDragClock crash). It took down a different unit test each run. PinPull and TreeRise now carry `nonisolated deinit {}`; qa's check for this missed them because `@Observable` stood on the class line, and now reads attributes.
+- **appfit's map-pin red was the check:** it judged the pin card at Apple Maps' 16 against the tree page laid out under the screen (drawn ahead since 12b41ac9c). Elements below the screen no longer vote; tab-feed joined the floating bar; SweepFrames waits for the card to stop moving (the BURIED header was the sheet still rising). Test: scripts/test_appfit_below_screen.py.
+- Not touched: AmbassadorAskWalk and testPanningTheMapMovesTheList failed once each in the 09:22 run; judge them by the next run.
+- Also today: Steve's reply sent (Union Ridge, Chicago): photos as attachments, ambassador ask.
+
 ## 2026-12-10 session: Union Ridge trustee answered the archive ask
 
 - Live: chi_003's pin moved 1.7 km east onto the cemetery (it stood off the grounds, as the trustee wrote); story and Chicago FAQ carry the cemetery's girths (160, 148, 146, 144 in) beside the two 2016 estimates.
