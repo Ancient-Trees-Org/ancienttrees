@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: Android callback allowed, send list cleaned
+
+- **Supabase**: Hidde added `app.ancienttrees.map://auth-callback` to the redirect allow-list (done 2026-12-10), so build 13's sign-in link opens the new app only. The 12-09 "For Hidde" line is answered.
+- **Send list**: sent_drafts.py now drops rows for draft files that no longer exist and closes a batch file by `"status": "closed"`; 18 drafts marked sent, the rest closed with a reason. Open: Steve (Union Ridge), reader 1000195, the Android launch mail.
+- Replies sent on his word: William (New Orleans, asks to switch his ambassadorship to New Mexico), Peter (Trate), Andrew (Denver), Hugo (Lisbon).
+
 ## 2026-12-10 reader judge: five Welsh and Czech trees get their first photographs
 
 - Live: the Wales ambassador (the tree hunter, signed in since yesterday) sent eight of his own photographs from five tree pages that had none: the Brimmon Oak (newtown/brm_001, measuring the trunk in August, plus the whole tree under a rainbow in the gallery), the Oak at the Gate of the Dead (chirk/chr_001, the split bole in May with a walking group, a second shot in the gallery), Overton Yews (overton-on-dee/ovr_001, the propped hollow yew in its railings, a second side in the gallery), the Gresford Yew (gresford/gfd_001, people stretching round the trunk) and the Mrákotín pear (mrakotin/mrk_001, bare in February). People stand in most of them; our terms leave that to the sender. The rainbow photo carries his own name and handle, so it is his, but its caption keeps it out of the lead.
