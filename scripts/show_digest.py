@@ -565,12 +565,36 @@ def north_star_html(today):
                                  encoding="utf-8")).get("ambassadors") or []
         except Exception:  # noqa: BLE001
             return ""
-        since = [a.get("since") or "" for a in amb]
-        vals = [sum(1 for s in since if s < c) for c in cuts]
-        new = ["%s (%s)" % (a.get("display_name") if a.get("public") and a.get("display_name") else "a reader",
-                            a.get("place_name") or a.get("place_slug"))
-               for a in amb if (a.get("since") or "") == yday.isoformat()]
+        # People, not places (Hidde, 2026-12-10: "gaat het meer om de persoon
+        # dan de plaatsen"): one person with four places, held once under the
+        # account and once under the mail grant linked to it, counted 8 times.
+        def person(a):
+            hm = a.get("address_hmac")
+            return (a.get("linked_user_id") or a.get("user_id")
+                    or (hm[0] if isinstance(hm, list) and hm else hm) or id(a))
+        first, places, names = {}, {}, {}
+        for a in amb:
+            p, s = person(a), a.get("since") or ""
+            first[p] = min(first.get(p, s), s)
+            if s == yday.isoformat():
+                pl = a.get("place_name") or a.get("place_slug")
+                if pl and pl not in places.setdefault(p, []):
+                    places[p].append(pl)
+                if a.get("public") and a.get("display_name"):
+                    names[p] = a["display_name"]
+        vals = [sum(1 for s in first.values() if s < c) for c in cuts]
+        new = ["%s (%s)" % (names.get(p, "a reader"), ", ".join(pl))
+               for p, pl in places.items() if first[p] == yday.isoformat()]
         return tile("Ambassadors", vals, ("New yesterday: " + "; ".join(new)) if new else "")
+
+    def active_yesterday():
+        # New and returning together (Hidde, 2026-12-10: "maar 3 mensen die
+        # hebben gepost ... of waren er veel mensen die al hadden gepost?"):
+        # the tile's +N counts first uploads only.
+        day = cuts[-3]
+        on = [d for d in days.values() if day in d]
+        fresh = sum(1 for d in on if d[0] == day)
+        return "%d people sent something yesterday, %d of them for the first time" % (len(on), fresh)
 
     style = ('<style>.ns{display:flex;gap:10px;flex-wrap:nowrap;margin:6px 0 22px}'
              '.ns-tile{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:12px 14px 8px;flex:1 1 0;min-width:0}'
@@ -581,7 +605,7 @@ def north_star_html(today):
              '.ns-tile svg{display:block;margin-top:8px;width:100%;height:auto}'
              '.ns-axis{display:flex;justify-content:space-between;font-size:11px;color:#5d6457;margin-top:2px}</style>')
     return (style + '<div class="ns">'
-            + tile("People who uploaded a tree or photo", series(0))
+            + tile("People who uploaded a tree or photo", series(0), active_yesterday())
             + tile("... and did it on more than one day", series(1)) + photo_tile()
             + ambassador_tile() + "</div>")
 
