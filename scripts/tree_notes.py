@@ -260,8 +260,10 @@ def unanswer(code, tree_id):
     if not uid:
         print(f"tree notes: no account behind code {code}")
         return 1
-    got = supa(f"/rest/v1/tree_notes?select=id&user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(tree_id)}")
-    if got and got[0].get("id"):
+    import supa_page
+    got = supa_page.read_all(
+        supa, f"/rest/v1/tree_notes?select=id&user_id=eq.{uid}&tree_id=eq.{urllib.parse.quote(tree_id)}")
+    if isinstance(got, list) and got and got[0].get("id"):
         h = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Prefer": "return=minimal"}
         req = urllib.request.Request(SUPA + f"/rest/v1/note_answers?note_id=eq.{got[0]['id']}",
                                      method="DELETE", headers=h)
