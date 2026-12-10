@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 night run (third attempt, same window): nothing to do, shipped nothing
+
+Same finding a third time: no claims, READY 0, health clear (iOS run green again), enrich and recognise at zero, pagegaps only parks and unknown species. passcheck --pending: only taiwan and wexford (1 tree each, under the six-candidate floor) are real; the rest of the 384 are stale or duplicate files. Own research is paused, so no verify pass.
+
 ## 2026-12-10 night run (second attempt, same window): nothing to do, shipped nothing
 
 Re-checked after the early-stop note: no claims standing, leads.py --ready 0, health.py clear, sightings queue empty, enrich and recognise at zero, reader_words 0 (3 mail sentences wait for the sender's yes). The "awaiting a writer" shelf is stale files, duplicates of live trees or id clashes, not writable. Only open audit row is the Swift APP-SPEED one, which needs a Mac.
