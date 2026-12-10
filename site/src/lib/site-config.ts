@@ -129,16 +129,15 @@ export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 //   - a phone tap on any "Get the app" control: Android goes straight to Play,
 //     as iOS goes straight to the App Store (AppDownloadModal), instead of the
 //     waitlist sheet;
-//   - /app and the shared-tree page: Android sees Google's Play badge;
-//     a laptop sees the QR plus BOTH badges, because there we cannot know
-//     which phone the visitor carries (AllTrails' footer and komoot's /app);
-//   - the QR stops encoding the App Store and encodes /get, which sends
-//     each phone to its own store (AllTrails' alltrails.io links do this);
-//   - /open (the "Open in app" fallback) sends Android to Play.
-// Convention: CONVENTIONS.md "The store a visitor is sent to, iPhone or
-// Android". Before flipping: the Play badge files in
-// site/public/assets/googleplay/<lang>.png (Google's own artwork) and the same
-// change in Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app/open).
+//   - /app and the shared-tree page: Android gets a plain button to Play
+//     instead of the waitlist;
+//   - /get sends Android to Play instead of /app; /open sends Android to Play.
+// The laptop's QR encodes /get already, ON NOW: /get sends each phone to its
+// own store, as AllTrails' QR does (alltrails.io), so no store badges are
+// needed anywhere (Hidde, 2026-12-10: "dan hoef je natuurlijk nergens die
+// playbutton te zetten"). Convention: CONVENTIONS.md "The store a visitor is
+// sent to, iPhone or Android". Before flipping: the same /open change in
+// Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app/open).
 export const PLAY_LIVE = false;
 export const PLAY_PACKAGE = "app.ancienttrees.map";
 export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}`;

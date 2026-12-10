@@ -33,13 +33,12 @@
  * right.
  */
 /* ANDROID ON PLAY (PLAY_LIVE, site-config.ts, prepared 2026-12-10): the
- * Android block becomes Google's Play badge instead of the waitlist, and the
- * laptop block shows both badges under a QR that sends each phone to its own
- * store (/get). Two badges only where we cannot know the phone; a phone sees
- * its own store's badge alone. */
+ * Android block becomes a plain button straight to Google Play instead of the
+ * waitlist. The laptop's QR encodes /get (live since 2026-12-10), which sends
+ * each phone to its own store, so no store badges sit under it (Hidde: "dan
+ * hoef je natuurlijk nergens die playbutton te zetten"). */
 import AppStoreBadge from "./AppStoreBadge.astro";
-import GooglePlayBadge from "./GooglePlayBadge.astro";
-import { SUPABASE_URL, SUPABASE_KEY, PLAY_LIVE } from "../lib/site-config";
+import { SUPABASE_URL, SUPABASE_KEY, PLAY_LIVE, PLAY_STORE_URL } from "../lib/site-config";
 import { ui } from "../lib/i18n";
 
 interface Props {
@@ -58,7 +57,7 @@ const t = ui(lang);
   </div>
   {PLAY_LIVE ? (
     <div class="app-getter-android">
-      <GooglePlayBadge lang={lang} ev={`${ev}-play`} />
+      <a class="go-btn" href={PLAY_STORE_URL} data-ev={`${ev}-play`} target="_blank" rel="noopener">{t.getTheApp}</a>
     </div>
   ) : (
     <div class="app-getter-android">
@@ -71,14 +70,8 @@ const t = ui(lang);
     </div>
   )}
   <div class="app-getter-desktop">
-    <img src={PLAY_LIVE ? "/assets/appstore/qr-get.svg" : "/assets/appstore/qr-app.svg"} width="150" height="150" alt="" class="app-getter-qr">
+    <img src="/assets/appstore/qr-get.svg" width="150" height="150" alt="" class="app-getter-qr">
     <p class="app-getter-note">{t.scanToOpen}</p>
-    {PLAY_LIVE && (
-      <div class="app-getter-badges">
-        <AppStoreBadge lang={lang} ev={ev} />
-        <GooglePlayBadge lang={lang} ev={`${ev}-play`} />
-      </div>
-    )}
   </div>
 </div>
 <script define:vars={{ SB: SUPABASE_URL, SBK: SUPABASE_KEY }}>

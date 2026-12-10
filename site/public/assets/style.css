@@ -1377,9 +1377,6 @@ button.profile-avatar.profile-edit { border: 0; padding: 0; cursor: pointer; }
 .app-getter-qr { border: 1px solid var(--cream-dark); border-radius: 10px; padding: 8px;
   background: #fff; }
 .app-getter-desktop .app-getter-note { margin-top: 0.6rem; }
-/* Both store badges under the QR on a laptop, once Android is on Play
-   (PLAY_LIVE, 2026-12-10): side by side, the same visible height. */
-.app-getter-badges { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 0.9rem; }
 /* A page-specific line that follows the widget rather than living inside it
    (app.astro's iOS version requirement). Shown only in the iOS state, via the
    sibling combinator, since it says nothing useful under the Android or
