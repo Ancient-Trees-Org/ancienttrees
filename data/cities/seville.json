@@ -5,7 +5,7 @@
   "intro": "Seville's grandest trees are mostly not ancient at all. They are the product of two specific bursts of civic ambition: centuries of orange trees planted for scent rather than fruit in Andalusi and Christian gardens alike, and a wave of botanical experimentation around the 1929 Ibero-American Exposition that filled Parque de María Luisa with Australian figs, American eucalyptus and Asian ginkgos never native to this soil. A handful of trees here predate all of that. Most are free to see, and the ones that aren't are inside places worth the ticket anyway.",
   "meta_description": "Seville's remarkable trees range from a 500-year ombu tied to Columbus's son to the city's tallest tree, a hidden 50-metre eucalyptus.",
   "question_answer": "Seville's oldest documented tree is the ombu at the Monasterio de la Cartuja, roughly 500 years old and said to have grown from South American seeds brought back by Hernando Colon, son of Christopher Columbus, around 1529. It stands in the grounds of what is now the CAAC contemporary art museum on Isla de la Cartuja, reachable by tram from the city centre.",
-  "question_meta": "Seville's oldest tree is a 500-year-old ombu at a former monastery, tied to Columbus's own son. Where it stands, and forty-three more remarkable trees.",
+  "question_meta": "Seville's oldest tree is a 500-year-old ombu at a former monastery, tied to Columbus's own son. Where it stands, and forty-four more remarkable trees.",
   "question_context": "The ombu at the Monasterio de la Cartuja has a stronger claim to age than anything else documented in Seville: local tradition holds that Hernando Colon, Christopher Columbus's son, planted it from seeds gathered in South America around 1529, in his own private arboretum, and that the tree or its seed passed to the neighbouring Carthusian monks after his death. If the date holds, it may be the first ombu ever grown in Europe. The tree nearly died in the early 1990s when a botched restoration sealed cavities in its trunk with polyurethane foam, trapping moisture that fed the fungus already damaging the wood; Expo '92 technicians removed the foam just in time, though the removal caused its own damage; the tree has been left untouched since. It grows on the grounds of the former monastery, which today houses the Centro Andaluz de Arte Contemporaneo (CAAC), on Isla de la Cartuja across the river from central Seville. Most other candidates for Seville's oldest tree turn out to be twentieth-century arrivals: the city's famous fig and eucalyptus trees mostly date to the 1910s and 1920s, and the orange trees in the cathedral's Patio de los Naranjos were replanted within living memory.",
   "faq": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "q": "Are Seville's remarkable trees free to visit?",
-      "a": "Thirty-one of the forty-three trees on this list stand in free public parks, streets or squares. Twelve are inside sites that charge admission: the Real Alcazar, the Monasterio de la Cartuja (CAAC), and Seville Cathedral's Patio de los Naranjos, all UNESCO-listed or nationally protected monuments worth the ticket regardless of the trees."
+      "a": "Thirty-three of the forty-five trees on this list stand in free public parks, streets or squares. Twelve are inside sites that charge admission: the Real Alcazar, the Monasterio de la Cartuja (CAAC), and Seville Cathedral's Patio de los Naranjos, all UNESCO-listed or nationally protected monuments worth the ticket regardless of the trees."
     },
     {
       "q": "Why are so many of Seville's biggest trees Australian or American imports rather than native Spanish species?",
@@ -1725,6 +1725,50 @@
           "live_first_on": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": "sev_045",
+      "name": "The Olive of the Virgen del Rocío Hospital",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Grounds of the Hospital Universitario Virgen del Rocío, Avenida Manuel Siurot, Seville",
+        "latitude": 37.3618603727026,
+        "longitude": -5.98019959998162,
+        "neighbourhood": "Bermejales"
+      },
+      "how_to_recognise": "A broad olive alone on a lawn: a short, deeply twisted grey trunk flaring into roots, under a wide silvery crown, with a bed of red-flowering shrubs behind it and a low pale kerb in front.",
+      "access": "In the grounds of the Hospital Universitario Virgen del Rocío; the reader photographed it from beside the road. Seen from the pavement; please keep to the paths of a working hospital.",
+      "verified_sources": [],
+      "story": "\"The tree is a symbol of health,\" wrote the reader who sent us this olive from the grounds of the Hospital Universitario Virgen del Rocío, on the south side of Seville. \"It is part of the Virgen del Rocío hospital.\"\n\nWhat their photograph shows is an olive that has been given room to become itself. The trunk is short and enormously twisted, its grey wood running in ropes and folds as if someone had wrung it, and at the foot it flares into roots that grip the lawn. Almost at once the limbs open into a wide, silvery dome, broader than it is tall, above a bed of red-flowering shrubs and a low pale kerb along the road.\n\nThe reader puts it at about a hundred years old. That is their estimate; we have no record of when it was planted, or of who chose an olive, the old Mediterranean tree of peace and long life, for a hospital garden. An olive's wrung trunk often looks older than it is, so if you know its story, tell us here.\n\nLook for it from the pavement beside the hospital gardens, where the whole crown fits in one view.",
+      "found_by_reader": {
+        "sighting_id": "e3672597-d815-4327-8c18-c227e777f3c6",
+        "date": "2026-12-10"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "e3672597-d815-4327-8c18-c227e777f3c6",
+        "date": "2026-12-10",
+        "note": "The reader placed this pin on the map in the app, on the hospital grounds; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-10 reader judge: sent by a reader through the app (e3672597-d815-4327-8c18-c227e777f3c6), first held doubt_photo the same day (a polished look, no camera date, the same image sent earlier for tgg_001 as b7540fe6-ae24-4b17-92e6-d357c1b92375). The reader replied by mail (feedback 2386): they took the photograph themselves; that yes puts it up (BRIEF_READER_JUDGE.md). Photograph viewed: the whole olive on a lawn, a short deeply twisted grey trunk flaring into roots under a wide silvery crown, red-flowering shrubs behind and a pale stone kerb and road in front, daylight, colour. The reader's own figures: name 'Olivo', species 'Olea europea', age '~ 100 years old'; their note: 'It is part of the Virgen del Rocío hospital; the tree is a symbol of health.'. Every figure on the page is stated as theirs. Not for Instagram: the pin is hand-placed, no GPS fix.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sev_045-olive-of-the-virgen-del-roc-o-hospital.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 901,
+        "source": "contributor",
+        "contributor_user_id": "p_c7888e5194e0e11582b4d28f",
+        "sighting_id": "e3672597-d815-4327-8c18-c227e777f3c6",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10 after the reader confirmed by mail that they took it: the whole olive on a lawn, a short deeply twisted grey trunk flaring into roots under a wide silvery crown, red-flowering shrubs behind and a pale stone kerb and road in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

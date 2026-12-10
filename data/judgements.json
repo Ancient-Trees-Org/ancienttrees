@@ -544,8 +544,8 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": "hold",
-   "reason": "doubt_photo: an olive in a planted Mediterranean bed with a stock or generated polish and no camera date, coordinate is our Trephina pin not where it was taken; waits for their word that they took it and where it stands.",
+   "verdict": "publish",
+   "reason": "Same image as the Seville hospital olive, not tgg_001; the reader confirmed they took it. Live once, as seville/sev_045 (this copy unused as a duplicate).",
    "hidde": null,
    "agreed": null
   },
@@ -572,8 +572,8 @@
     "score": null,
     "note": "nothing measurable about Olea europea"
    },
-   "verdict": "hold",
-   "reason": "doubt_photo: the same polished, possibly generated image as b7540fe6, sent again as an olive at the Hospital Virgen del Rocio in Seville; no camera date and nothing to compare it with; asked whether they took it, and a yes puts it live at their pin",
+   "verdict": "publish",
+   "reason": "Live as seville/sev_045: a broad twisted olive on the Virgen del Rocio hospital grounds; the doubt_photo hold lifted on the reader's mailed yes that they took it. Approximate, hand-placed pin.",
    "hidde": null,
    "agreed": null
   },

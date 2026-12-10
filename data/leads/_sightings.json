@@ -18465,11 +18465,12 @@
    "extra_files": [],
    "nearest_published_m": 0,
    "sent_for": "tgg_001",
-   "status": "held",
-   "hold": "doubt_photo",
+   "status": "published",
    "judged": "2026-12-10",
-   "why": "sent as a photograph of tgg_001 (the Ghost Gum of Trephina Gorge), but it shows a different tree: a broad grey-green olive with a twisted, fluted trunk in a planted bed of red-flowering shrubs behind a stone kerb and a road, a Mediterranean park setting. Held doubt_photo: the image has a stock or generated polish (saturated flawless sky, even HDR sharpness over the whole frame, a perfectly centred symmetric crown), no camera date, and this account has no other photograph on file to compare. Its coordinate is our Trephina pin from the collect flow, not where it was taken, so if they say they took it the next question is where it stands. Mail asks whether they took it (hold_reply doubt_photo).",
-   "seen": "2026-12-10"
+   "why": "The same image as e3672597-d815-4327-8c18-c227e777f3c6 (the Seville hospital olive, not tgg_001); the reader confirmed they took it. Live once, as seville/sev_045.",
+   "seen": "2026-12-10",
+   "published_as": "seville/sev_045",
+   "photo_unused": "duplicate"
   },
   {
    "sighting_id": "e3672597-d815-4327-8c18-c227e777f3c6",
@@ -18498,11 +18499,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Sent as a new tree, 'Olivo', at the Hospital Virgen del Rocio in Seville (pin placed by hand, which matches the hospital grounds; their note says the tree is a symbol of health there). The photograph is the same image this account sent earlier today for tgg_001 (lead b7540fe6, held doubt_photo): a broad olive with a twisted, fluted trunk in a bed of red-flowering shrubs behind a stone kerb. The tree would be special enough, but the image has a stock or generated polish (flawless saturated sky, even HDR sharpness across the frame, a perfectly centred symmetric crown), no camera date, and no other photograph from this account to compare. Held doubt_photo: the mail asks whether they took it. Their yes puts it live at their pin on the hospital grounds (approximate, hand-placed) and settles b7540fe6 too.",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-10: the whole olive on a lawn, a short deeply twisted grey trunk flaring into roots under a wide silvery crown, red-flowering shrubs behind and a pale stone kerb and road in front, daylight, colour. First held doubt_photo; the reader confirmed by mail the same day that they took it (feedback 2386). Live as seville/sev_045 at their hand-placed pin on the hospital grounds (approximate).",
    "seen": "2026-12-10",
-   "hold": "doubt_photo",
-   "judged": "2026-12-10"
+   "judged": "2026-12-10",
+   "published_as": "seville/sev_045"
   }
  ]
 }
