@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 night run (15:10 window): nothing to do, shipped nothing
+
+No trees, no site change. health.py was clear (rung 2). Reader notes: one new note (Mrákotín pear tree, harmless), marked seen. The ladder found nothing else for a night run:
+- Own research is paused, and READY leads, enrich and recognise are all at zero.
+- pagegaps shows only parks and "unknown species", which the strict cut keeps out of Google anyway.
+- Outreach has 18 drafts open, so sourcing stays paused.
+- The one open code-audit row (APP-SPEED hidden TreeDetail fetches, TreeDetail.swift:2485) is Swift, and this Linux runner cannot build or test it, so it waits for a Mac session.
+- The "awaiting a writer" shelf (384) is stale or held files, not writable.
+- The session-start note about iOS failing on its schedule is out of date: ios.yml was green 1.0h ago.
+
 ## 2026-12-10 reader judge: one mail reply, nothing else waiting
 
 - Nothing new from readers: 0 copyright notices, 0 photographs in the sighting queue, 0 open reports, 0 note checks, 0 edits to readers' own trees, no unjudged tips, nothing late in reader_backlog. The 33 leads still at `lead` in _sightings.json are all our own account's test photographs (`mine`), never published by a run.
