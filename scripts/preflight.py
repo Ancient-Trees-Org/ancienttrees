@@ -3756,6 +3756,36 @@ def check_photo_fields_reach_the_site():
             for k, tid in sorted(seen.items())]
 
 
+def check_posed_people_never_lead_over_the_tree(cities_dir=None):
+    """People posing in front of a tree (photo field `people_subject`) may lead
+    a page only while no photograph of the tree itself is on file (Hidde,
+    2026-12-10, Rob McBride's group shots: "mss is het prima voor nu maar als
+    opvulling", "nooit als header tenzij als eerste"). Fix with
+    `lead_photo.py --swap <city> <tree id> <n> "tree as the subject"`."""
+    # Only a photograph unique to us counts: a reader's lead is never swapped
+    # for a stock one (lead_photo.py refuses it, CLAUDE.md "The best photograph leads").
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from lead_photo import is_unique
+    out = []
+    for path in sorted(glob.glob(os.path.join(cities_dir or os.path.join("data", "cities"), "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            city = json.load(fh)
+        slug = os.path.splitext(os.path.basename(path))[0]
+        for t in city.get("trees") or []:
+            lead = t.get("photo") or {}
+            if not lead.get("people_subject"):
+                continue
+            better = [i for i, x in enumerate(t.get("photos") or [], 1)
+                      if x and x.get("url") and not x.get("people_subject") and is_unique(x)
+                      and x.get("status") in (None, "approved")]
+            if better:
+                out.append(f"FAIL {slug}/{t.get('id')}: the lead shows people posing in front of the "
+                           f"tree while gallery photograph {better[0]} shows the tree itself. Run "
+                           f"python3 scripts/lead_photo.py --swap {slug} {t.get('id')} {better[0]} "
+                           f"\"tree as the subject\".")
+    return out
+
+
 # A park page's count promises, mirrored from checkParkCountPromises() in
 # site/src/lib/count-promises.ts. Added 2026-10-10: a night run retired 45 Dutch
 # trees, preflight said 0 problems, and Park Sonsbeek and the Vosseparkje still
@@ -4266,6 +4296,7 @@ def main():
                 + check_no_orphan_photos()
                 + check_a_vendored_copy_is_the_same_picture()
                 + check_photo_fields_reach_the_site()
+                + check_posed_people_never_lead_over_the_tree()
                 + check_app_first_fields_reach_the_site()
                 + check_every_us_place_has_a_state()
                 + check_register_leads_carry_no_contact_data()

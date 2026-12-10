@@ -204,7 +204,7 @@ def credit_name(display_name):
     return name if name else FALLBACK_NAME
 
 
-def photo_block(entry, width, height, reason, today, fname=None, season_seen=None):
+def photo_block(entry, width, height, reason, today, fname=None, season_seen=None, people_subject=False):
     """The photo dict the tree gets. Pure, so it can be tested without a file."""
     # NO NAME ON IT (Hidde, 2026-09-04: "laten we niet mensen hun naam noemen,
     # laten we alleen hun fotos gebruiken als ze goed zijn, het kan mensen
@@ -242,6 +242,10 @@ def photo_block(entry, width, height, reason, today, fname=None, season_seen=Non
         # turning), from the verdict: it files the photo by season before its
         # month does (scripts/season_seen.py; Hidde, 2026-12-08).
         **({"season_seen": season_seen} if season_seen else {}),
+        # People posing in front of the tree are the subject: a stand-in lead
+        # on a page with nothing else, never the lead beside a photograph of
+        # the tree itself, never on the feed (Hidde, 2026-12-10).
+        **({"people_subject": True} if people_subject else {}),
         "source": "contributor",
         "contributor_user_id": people.ref(entry["user_id"]),
         "sighting_id": entry["sighting_id"],
@@ -1204,6 +1208,14 @@ def main():
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: season_seen {look!r} is not "
                   f"one of {', '.join(seasons_seen.states())}. Left in the queue.")
             continue
+        # POSED PEOPLE NEVER TAKE THE LEAD FROM THE TREE (Hidde, 2026-12-10:
+        # "nooit als header tenzij als eerste"): `add` would make it the lead,
+        # so beside a lead it goes to the gallery instead.
+        posed = bool(r.get("people_subject"))
+        if posed and verdict == "add":
+            verdict = "strip"
+            print(f"  POSED   {entry['tree_id']} {entry['tree_name'][:40]}: people as the subject, "
+                  f"into the gallery behind the lead")
         if withheld(entry):
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: this reader asked "
                   f"for none of their photographs on the site (data/photos-withheld.json).")
@@ -1257,7 +1269,8 @@ def main():
         except Exception as e:
             print(f"  {sid}: could not write the image ({e.__class__.__name__}: {str(e)[:80]})")
             continue
-        block = photo_block(entry, w, h, reason, today, fname=fname, season_seen=look)
+        block = photo_block(entry, w, h, reason, today, fname=fname, season_seen=look,
+                            people_subject=posed)
         old_url = apply_to_city(entry, block, as_extra=verdict == "add", as_strip=verdict == "strip")
         dropped = drop_vendored(old_url) if old_url and old_url != block["url"] else 0
         done[sid] = {"outcome": "added" if extra else "published", "date": today,
