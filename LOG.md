@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: Brimmon Oak caption photo off; text over a photo keeps it off the page
+
+- Hidde, on the Brimmon Oak (Newtown): "deze zou ik offline halen met tekst erop". The rainbow shot with a caption, @thetreehunter and a name in the corners came out of the gallery (`sightings_publish.py --unstrip 67095dd4...`). New rule in BRIEF_READER_JUDGE.md and CLAUDE.md "Photos": text laid over a photograph keeps it off the page, lead and gallery alike. No mail to the reader.
+- Open, for Hidde: the four posed-people leads from the same reader this morning (Gresford, Mrákotín, Chirk, Brimmon) stay up: he is not sure they should all come off (2026-12-10). No rule yet on people as the subject of a lead.
+
 ## 2026-12-10 reader judge: the Trate linden named a large-leaved lime
 
 - **Trate (trt_001)**: the reader who added the Castle Linden of Cmurek suggested the species Large-leaved Lime (report 1000197). It is their tree, and their May photographs (large heart-shaped leaves) do not contradict it, so the species is now Large-leaved Lime (Tilia platyphyllos). The story no longer says we do not know which lime it is. Trate has no translations.
