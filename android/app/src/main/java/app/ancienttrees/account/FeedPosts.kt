@@ -108,11 +108,32 @@ object FeedPosts {
 
     /** The posts after [after], newest first, by the server's keyset paging. Null when it did not answer. */
     suspend fun page(after: Post?, token: String?, n: Int = PAGE_SIZE): List<Post>? {
+        if (DemoNames.on && DemoNames.pick.isNotEmpty()) return if (after != null) emptyList() else picked(token)
+        return fetch(after, token, n)
+    }
+
+    /** -demo-pick: the chosen trees' newest posts, in the chosen order (DemoNames.pick). */
+    private suspend fun picked(token: String?): List<Post>? {
+        val want = DemoNames.pick
+        val found = LinkedHashMap<String, Post>()
+        var cursor: Post? = null
+        for (i in 0 until DemoNames.PICK_PAGES) {
+            val list = fetch(cursor, token, 48) ?: break
+            list.forEach { p -> p.treeId?.takeIf { it in want && it !in found && p.photoUrl != null }?.let { found[it] = p } }
+            if (found.size == want.size || list.size < 48) break
+            cursor = list.last()
+        }
+        return want.mapNotNull { found[it] }.mapIndexed { i, p ->
+            p.copy(authorName = DemoNames.feed[i % DemoNames.feed.size], authorAvatar = null, authorId = null)
+        }
+    }
+
+    private suspend fun fetch(after: Post?, token: String?, n: Int): List<Post>? {
         val body = JSONObject().put("n", n)
         if (after != null) body.put("before_at", after.publishedAt).put("before_key", after.key)
         val r = Supa.send("/rest/v1/rpc/feed", token = token, body = body.toString())
         // A session the server no longer accepts still gets the public feed (FeedPosts.page in ios).
-        if ((r.code == 401 || r.code == 403) && token != null) return page(after, null, n)
+        if ((r.code == 401 || r.code == 403) && token != null) return fetch(after, null, n)
         if (!r.ok) return null
         val rows = parse(r.body) ?: return null
         if (DemoNames.on) return rows.mapIndexed { i, p ->

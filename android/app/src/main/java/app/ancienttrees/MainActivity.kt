@@ -135,6 +135,8 @@ class MainActivity : ComponentActivity() {
         app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
         app.ancienttrees.ui.ContentTranslation.fake = "-fake-translate" in launch.args
         app.ancienttrees.account.DemoNames.on = "-demo-names" in launch.args
+        app.ancienttrees.account.DemoNames.pick = launch.args.firstOrNull { it.startsWith("-demo-pick=") }
+            ?.removePrefix("-demo-pick=")?.split("+")?.filter { it.isNotBlank() }.orEmpty()
         launch.locale?.let { java.util.Locale.setDefault(it) }
         // Kilometres or miles, for every distance on screen (Units.now), after the
         // launch's locale so the parity frames read km as the iPhone's do.

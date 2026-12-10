@@ -129,6 +129,19 @@ object NewFromVisitors {
                 cursor = list.last()
             }
         }
+        if (DemoNames.on && DemoNames.pick.isNotEmpty()) {
+            // -demo-pick: the chosen trees' photographs first, from as far back as they lie.
+            val want = DemoNames.pick
+            var cursor: Row? = null
+            for (i in 0 until DemoNames.PICK_PAGES) {
+                if (want.all { w -> rows.any { it.treeId == w } }) break
+                val list = page(cursor, token, n = 48) ?: break
+                rows += list
+                if (list.size < 48) break
+                cursor = list.last()
+            }
+            rows.sortBy { r -> want.indexOf(r.treeId).let { if (it < 0) Int.MAX_VALUE else it } }
+        }
         val kept = rows.distinctBy { it.sightingId }
         if (DemoNames.on) return kept.mapIndexed { i, row ->
             row.copy(authorName = DemoNames.visitors[i % DemoNames.visitors.size], authorAvatar = null, authorId = null)
