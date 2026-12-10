@@ -168,6 +168,10 @@
     "2026-12-08": {
       "note": "Postbox dispatched; deploy dispatched at the end of the window",
       "at": "2026-12-08T01:18:25+00:00"
+    },
+    "2026-12-10": {
+      "note": "Trending retry bug fixed d8efc5ead; iOS scheduled runs fail at the Does-it-line-up steps (macOS runner, log not readable from here), left for a Mac session",
+      "at": "2026-12-10T08:18:12+00:00"
     }
   }
 }

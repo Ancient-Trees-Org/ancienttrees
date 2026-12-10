@@ -1794,7 +1794,8 @@
       "summary": "Trending.load returns [] on any network failure and the task then sets trendingLoaded = true, so the new once-per-catalogue guard (trendingFor == version, trendingLoaded) never fetches again: a phone offline or erroring at first open shows an empty Trending row for the whole session.",
       "fix": "Mark the catalogue as loaded only when the load returned rows (or make Trending.load report failure), so a failed load is retried on the next appearance.",
       "first_seen": "2026-12-10",
-      "status": "open"
+      "status": "fixed",
+      "fixed_in": "d8efc5ead"
     },
     {
       "id": "APP-SPEED-hidden-tree-page-fetches-on-every-pin",
