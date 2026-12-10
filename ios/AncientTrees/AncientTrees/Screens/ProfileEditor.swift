@@ -115,6 +115,7 @@ struct ProfileEditor: View {
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Cancel") { dismiss() }
+                        .accessibilityIdentifier("profile-editor-cancel")
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     Button(saving ? "Saving" : "Save") { save() }

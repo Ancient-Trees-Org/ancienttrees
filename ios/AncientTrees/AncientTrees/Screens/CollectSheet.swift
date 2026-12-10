@@ -1322,6 +1322,7 @@ struct CollectSheet: View {
                 withAnimation(.snappy) { stage = .identify }
             }
             .buttonStyle(SheetButtonStyle(kind: .quiet))
+            .accessibilityIdentifier("collect-back-to-list")
             .padding(.top, 12)
 
             if t.precision == .approximate {

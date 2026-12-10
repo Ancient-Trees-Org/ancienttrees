@@ -446,7 +446,7 @@ struct TreeDetail: View {
                                 if let m = live { sightings.remove(m.id) }
                                 leave()
                             },
-                            .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
+                            .secondary(String(localized: "Keep editing"), id: "draft-keep-editing") { confirmingDiscard = false },
                         ])
                 }
         }

@@ -725,7 +725,7 @@ struct PersonActions: ViewModifier {
                 BrandSheet(
                     title: String(localized: "Why are you reporting this?"),
                     buttons: Moderation.Reason.allCases.map { r in
-                        .secondary(r.label) { send(r) }
+                        .secondary(r.label, id: "report-reason-\(r)") { send(r) }
                     })
             }
         }

@@ -833,6 +833,7 @@ struct ProfileView: View {
                 .contentShape(.rect)
             }
             .buttonStyle(.plain)
+            .accessibilityIdentifier("settings-signout")
             // ON THE BUTTON, not on the page. iOS anchors a confirmation to
             // whatever it is attached to, so attaching this to the whole screen
             // put it up near the top with an arrow pointing at nothing (Hidde,

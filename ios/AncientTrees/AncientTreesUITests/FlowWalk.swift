@@ -106,7 +106,7 @@ final class FlowWalk: XCTestCase {
             Flow(name: "settings", args: ["-tab=2"] + signedIn, steps: [
                 Step(name: "gear") { Self.tap($0, "mytrees-settings") },
                 Step(name: "your-own-card") { Self.tap($0, "profile-signin") },
-                Step(name: "cancel-the-editor") { Self.tap($0, "Cancel") },
+                Step(name: "cancel-the-editor") { Self.tap($0, "profile-editor-cancel") },
                 Step(name: "back-to-my-trees") { back($0) },
             ]),
 
@@ -193,7 +193,7 @@ final class FlowWalk: XCTestCase {
                  // so the list leads and "I'm not sure which" is there.
                  args: ["-collect", "-collect-identify", "-at=52.3666,4.9084"] + signedIn, steps: [
                 Step(name: "compare-a-candidate") { Self.tap($0, "collect-compare-0") },
-                Step(name: "back-to-the-list") { Self.tap($0, "Back to the list") },
+                Step(name: "back-to-the-list") { Self.tap($0, "collect-back-to-list") },
                 Step(name: "compare-it-again") { Self.tap($0, "collect-compare-0") },
                 Step(name: "say-it-is-the-one") { Self.tap($0, "collect-this-is-the-one") },
                 // Then Done. "I am not sure it was this one" is gone since
@@ -208,7 +208,7 @@ final class FlowWalk: XCTestCase {
             Flow(name: "add-a-tree-draft",
                  args: ["-collect", "-collect-describe"] + signedIn, steps: [
                 Step(name: "try-to-leave") { Self.tap($0, "draft-back") },
-                Step(name: "keep-editing") { Self.tap($0, "Keep editing") },
+                Step(name: "keep-editing") { Self.tap($0, "draft-keep-editing") },
                 Step(name: "save-it") { Self.tap($0, "draft-save") },
                 // The confirmation in between (2026-10-14), then the page.
                 Step(name: "confirmed") { Self.tap($0, "saved-done") },
@@ -271,11 +271,11 @@ final class FlowWalk: XCTestCase {
             Flow(name: "report-and-block",
                  args: ["-tab=2", "-people", "-people-demo"] + signedIn, steps: [
                 Step(name: "open-the-ellipsis") { Self.tap($0, "person-more") },
-                Step(name: "choose-report") { Self.tap($0, "Report this person") },
+                Step(name: "choose-report") { Self.tap($0, "person-report") },
                 // The literal string, not Moderation.Reason: a UI test runs in
                 // its own process and cannot see the app's types at all.
                 Step(name: "pick-a-reason") {
-                    Self.tap($0, "An offensive name or picture")
+                    Self.tap($0, "report-reason-offensive")
                 },
                 Step(name: "close-the-thank-you") { Self.tap($0, "report-thanks-done") },
             ]),
@@ -358,7 +358,7 @@ final class FlowWalk: XCTestCase {
 
             Flow(name: "settings-bottom", args: ["-tab=2", "-settings"] + signedIn, steps: [
                 Step(name: "scroll-to-the-bottom") { $0.swipeUp(); $0.swipeUp() },
-                Step(name: "sign-out-asks-first") { Self.tap($0, "Sign out") },
+                Step(name: "sign-out-asks-first") { Self.tap($0, "settings-signout") },
                 Step(name: "cancel") { Self.tap($0, "signout-cancel") },
             ]),
         ]
