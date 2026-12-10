@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 session: mail in Spam is named to Hidde on top
+
+- **A person's mail that lands in Hidde's Spam now opens the morning page**, with "mark as Not spam", even when the reader judge already handled it. Rebecca's reply to "Your Hiroshima badge" (12-07) sat in Spam; the scripts had read it there and the badge came off the same day, but the morning mail list only said "(It was in Spam)" among the answered mails, so to him it looked missed. Changed: the nacht-ochtendpakket and nacht-ochtendpagina task prompts, and one line in CLAUDE.md. The scripts already read INBOX and Spam (`BOXES` in outreach_inbox.py, also used by reader_mail_replies.py).
+
 ## 2026-12-10 (night run, fourth attempt, same window)
 
 Shipped nothing; same findings as the third attempt (no claims, 0 READY, no enrich work, 0 reader notes to quote, every pending research file stale or clashing with live ids). Smoke is still red from the run before the retry fix, and I still cannot dispatch it (403), so the fix stays unproven until a push that actually runs it.
