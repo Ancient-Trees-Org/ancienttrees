@@ -263,6 +263,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val firstTab = if (launch.tab == 1 || launch.tab == 2 || launch.tab == app.ancienttrees.ui.Feed.TAB) launch.tab!! else 0
     val nav = androidx.compose.runtime.saveable.rememberSaveable(saver = app.ancienttrees.ui.navSaver(firstTab)) { app.ancienttrees.ui.Nav(firstTab) }
     fun openTree(t: Tree) = nav.push(app.ancienttrees.ui.Page.TreePage(t.id))
+    // A pin's card grows into its tree's page on the map (ui/TreeRise.kt).
+    val rise = remember { app.ancienttrees.ui.TreeRise() }
     /** A place on the map: the map's stack empties and the map tab shows (navigator.searchOnMap). */
     // A PLACE LINK ON A PAGE IN ANOTHER TAB goes to the map, and back comes home to
     // that page, as Android's back follows where you came from (the user walk,
@@ -815,6 +817,14 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             else -> Unit
         }
     }
+    // The page that grew out of a pin's card counts as opened once it stands.
+    LaunchedEffect(rise.standing) {
+        val t = rise.tree
+        if (rise.standing && t != null) {
+            Measure.event("tree_opened", mapOf("tree" to t.id, "near" to nearOf(t.lat, t.lng),
+                "from" to app.ancienttrees.ui.TreeSource.take(app.ancienttrees.ui.TreeSource.page(0, emptyList()))))
+        }
+    }
     val origin = here ?: DAM_SQUARE
     val located = here != null
     // THE PHOTOGRAPH ANDROID KILLED US OVER (Collector.rescueShot; report 1686,
@@ -948,7 +958,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
 
     // A TREE PAGE on any stack.
     @Composable
-    fun TreePage(tree: Tree) {
+    fun TreePage(tree: Tree, onBack: () -> Unit = { nav.pop() }) {
         TreeDetail(
             tree = tree,
             account = account,
@@ -961,7 +971,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             openPhotoAtStart = launch.photo,
             openCollectAtStart = "-collectsheet" in launch.args,
             actions = TreePageActions(
-                onBack = { nav.pop() },
+                onBack = onBack,
                 onHeart = { heart(tree) },
                 onCollect = { collect(tree) },
                 onShare = { share(context, tree, "tree", "${tree.name}, ${tree.city}.") },
@@ -1218,11 +1228,15 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             snackShowing = snack != null,
                             raise = raise,
                             go = go,
+                            rise = rise,
                         )
+                        // The page a pin's card grows into, over the map and its chrome.
+                        app.ancienttrees.ui.TreeRiseLayer(rise, backEnabled = nav.stacks[0].isEmpty()) { tree, close -> TreePage(tree, onBack = close) }
                     }
                     // Also while the catalogue loads: the other tabs' roots wait for it.
                     }
-                    if (nav.tab == 0 || catalogue == null) Bar()
+                    // The tab bar steps away while the page covers the map, and is back as it falls.
+                    if ((nav.tab == 0 || catalogue == null) && !rise.covers) Bar()
                 },
             )
         }

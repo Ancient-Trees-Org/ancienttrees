@@ -101,6 +101,8 @@ class SheetState(initial: SheetHeight) {
     var screen by mutableFloatStateOf(0f)
     /** The half stop in px, for the map's parallax. */
     var halfPx by mutableFloatStateOf(0f)
+    /** The sheet's top edge in px from the top of the screen (TreeRise's card top). */
+    var topPx by mutableFloatStateOf(0f)
 }
 
 /**
@@ -117,6 +119,13 @@ fun MapSheet(
     cardFits: Boolean = false,
     /** A swipe up on a tapped tree's card opens its page (BottomSheet.swift sheetCardOpen). */
     cardOpen: (() -> Unit)? = null,
+    /**
+     * THE PAGE FOLLOWS THE FINGER (TreeRise.kt): a swipe up on the card moves the
+     * tree's page with the finger (its travel, negative up) instead of stretching
+     * the card; a release that does not open it sends it back with [cardBack].
+     */
+    cardFollow: ((Float) -> Unit)? = null,
+    cardBack: (() -> Unit)? = null,
     /**
      * The half stop grows to show the whole content when that is short (signed-out
      * My trees on a small phone at big text put Sign in under the tab bar, round 2,
@@ -200,6 +209,7 @@ fun MapSheet(
             state.screen = total
             state.halfPx = fitHalf
             state.pageProgress = ((h - fitHalf) / maxOf(page - fitHalf, 1f)).coerceIn(0f, 1f)
+            state.topPx = total - h - bottom
         }
 
         var dragging by remember { mutableStateOf(false) }
@@ -208,6 +218,9 @@ fun MapSheet(
         // only gives a third of it, so the swipe up is read from this.
         var raw by remember { mutableFloatStateOf(0f) }
         val openNow by rememberUpdatedState(cardOpen)
+        val followNow by rememberUpdatedState(cardFollow)
+        val backNow by rememberUpdatedState(cardBack)
+        var followed by remember { mutableStateOf(false) }
 
         fun settle(velocity: Float) {
             // No drag ever started (under the 18 points): nothing to settle.
@@ -216,6 +229,8 @@ fun MapSheet(
             dragging = false
             held = 0f
             raw = 0f
+            val wasFollowing = followed
+            followed = false
             if (!wasDragging) return
             val open = openNow
             if (cardFits && state.height == SheetHeight.CARD && open != null &&
@@ -225,6 +240,7 @@ fun MapSheet(
                 open()
                 return
             }
+            if (wasFollowing) backNow?.invoke()
             // Where the flick would end, not where the finger let go: SwiftUI's
             // predictedEndTranslation, a quarter of a second of the release speed.
             val now = anim.value
@@ -263,7 +279,13 @@ fun MapSheet(
             // Locked stops raising, never lowering; a card that opens its tree gives
             // a third of a swipe up, at most 40, so the swipe is felt (BottomSheet.swift).
             var next = anim.value - by
-            if (isLocked) {
+            val follow = followNow
+            if (cardFits && state.height == SheetHeight.CARD && follow != null && (raw < 0 || followed)) {
+                // The card holds still; the page rides the finger from the card's top.
+                followed = true
+                follow(raw)
+                next = minOf(next, latestTarget)
+            } else if (isLocked) {
                 val give = if (cardFits && openNow != null && raw < 0)
                     minOf(-raw / 3f, with(density) { 40.dp.toPx() }) else 0f
                 next = minOf(next, latestTarget + give)

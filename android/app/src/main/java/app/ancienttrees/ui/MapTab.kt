@@ -49,6 +49,8 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -191,12 +193,27 @@ fun MapTab(
     onMine: (String) -> Unit = {},
     /** The store your trees' photographs come from, for the Collected shelf's tiles. */
     myTrees: app.ancienttrees.account.MyTrees? = null,
+    /** The page a pin's card grows into (TreeRise.kt); null pushes the page as before. */
+    rise: TreeRise? = null,
 ) {
     val brand = Brand.colors
     val density = LocalDensity.current
     val marks = LocalTreeMarks.current
     val sheet = remember { SheetState(launch.sheet) }
     var selected by remember { mutableStateOf<Tree?>(null) }
+    val riseScope = rememberCoroutineScope()
+    // The page waits for the chosen tree; another pin or a closed card lets it go.
+    LaunchedEffect(selected?.id) {
+        if (rise != null && rise.tree?.id != selected?.id) { rise.reset(); rise.tree = selected }
+    }
+    if (rise != null && selected != null) SideEffect { if (!rise.standing && rise.top == null) rise.cardTop = sheet.topPx }
+    fun openCard(t: Tree) {
+        TreeSource.mark("map/pin")
+        if (rise == null) { onOpen(t); return }
+        rise.tree = t
+        rise.cardTop = sheet.topPx
+        rise.rise(riseScope)
+    }
     var before by remember { mutableStateOf<SheetHeight?>(null) }
     // THE ONE DROPPED PIN (MapTab.swift dropped; DroppedPin.swift): a tree and a
     // pin are never chosen together.
@@ -553,7 +570,9 @@ fun MapTab(
             fullInset = if (searchBottom > 0) searchBottom + with(density) { 10.dp.toPx() } else 0f,
             cardFits = selected != null,
             // A swipe up on the tapped tree's card opens it, as a tap does (2026-12-04).
-            cardOpen = selected?.let { t -> { TreeSource.mark("map/pin"); onOpen(t) } },
+            cardOpen = selected?.let { t -> { openCard(t) } },
+            cardFollow = if (rise != null && selected != null) { raw -> rise.follow(raw) } else null,
+            cardBack = if (rise != null) { { rise.fall(riseScope) } } else null,
             // Airbnb's results list (Hidde, 2026-11-08, build 42; MapTab.swift sheetResults).
             results = true,
             header = {
@@ -578,7 +597,7 @@ fun MapTab(
             val t = selected
             val d = dropped
             if (t != null) {
-                TreePlaceBody(t, onOpen = { TreeSource.mark("map/pin"); onOpen(t) })
+                TreePlaceBody(t, onOpen = { openCard(t) })
             } else if (d != null) {
                 DroppedPinBody(d, onAdd = {
                     clearDropped()
