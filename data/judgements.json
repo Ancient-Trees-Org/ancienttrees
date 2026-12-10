@@ -463,6 +463,50 @@
    "agreed": null
   },
   {
+   "id": "sight:98867ef2-287d-413d-960e-f1178fb41693",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Dragon Tree of the Estrela Garden",
+   "city": "Lisbon",
+   "species": "Dragon Tree (Dracaena draco)",
+   "photo": "out/sightings/98867ef2-287d-413d-960e-f1178fb41693.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree (Dracaena draco)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Estrela dragon tree in daylight, umbrella crown of blue-green blades with fruit, 16 m from our pin; leads the page now, the Commons photo moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:84f56d2f-080e-4edb-981f-d9be65ead7ac",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Dragon Tree of the Estrela Garden",
+   "city": "Lisbon",
+   "species": "Dragon Tree (Dracaena draco)",
+   "photo": "out/sightings/84f56d2f-080e-4edb-981f-d9be65ead7ac.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree (Dracaena draco)"
+   },
+   "verdict": "publish",
+   "reason": "Same reader, the same dragon tree from the path, its forking branches under the crown; in the gallery beside their other photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

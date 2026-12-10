@@ -523,18 +523,46 @@
       "access": "Free, open daily 07:00 to midnight",
       "transport": "Tram 25E or 28E to Estrela (Basílica), then about 2 min walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lisbon%2C_Jardim_da_Estrela%2C_Canary_Islands_dragon_tree.JPG",
-        "license": "CC BY 4.0",
-        "attribution": "Dguendel, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/lis_012-the-dragon-tree-of-the-estrela-garden-98867ef2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2764,
-        "height": 1843,
-        "taken_month": 1
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_88a1eaab63985ccb12452255",
+        "sighting_id": "98867ef2-287d-413d-960e-f1178fb41693",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-10: The same dragon tree from the other side of the path, landscape, the full umbrella crown in frame in daylight; the best frame of the two for the card crop, so it leads. Species seen: umbrella crown of stiff blue-green sword blades with orange fruit clusters on a thick gnarled trunk: Dracaena draco. Fits the description: a broad umbrella of blades on a forking trunk beside a path in Jardim da Estrela, bench, lamp post and white statue matching the other photograph.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "No published age exists and dragon trees cannot be aged by rings; the range is bounded only by the garden's 1852 opening. Not in the ICNF register. Pin is a 12-observation iNaturalist centroid with under 19m spread, all with stated accuracy of 10m or better, so the individual is identifiable on the ground.",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by a trunk forking into a tight umbrella of stiff blue-green blades; cut the bark and the sap runs red. It stands among the palms near the centre of Jardim da Estrela."
+      "how_to_recognise": "You can recognise it by a trunk forking into a tight umbrella of stiff blue-green blades; cut the bark and the sap runs red. It stands among the palms near the centre of Jardim da Estrela.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lis_012-the-dragon-tree-of-the-estrela-garden-84f56d2f.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_88a1eaab63985ccb12452255",
+          "sighting_id": "84f56d2f-080e-4edb-981f-d9be65ead7ac",
+          "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-10: The whole dragon tree in daylight from the path, its forked branches and blue-green blade rosettes with fruit clusters, bench and lamp post beside it; plainly this trunk, sent 16 m from our pin. Species seen: stiff blue-green sword blades in dense rosettes at the tips of repeatedly forking smooth grey branches, orange fruit clusters: Dracaena draco. Fits the description: a trunk forking into a tight umbrella of blades among the garden's palms and shrubs, white statue behind, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lisbon%2C_Jardim_da_Estrela%2C_Canary_Islands_dragon_tree.JPG",
+          "license": "CC BY 4.0",
+          "attribution": "Dguendel, via Wikimedia Commons",
+          "status": "approved",
+          "width": 2764,
+          "height": 1843,
+          "taken_month": 1
+        }
+      ]
     },
     {
       "id": "lis_013",

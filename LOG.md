@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 reader judge: two reader photographs on the Estrela dragon tree
+
+- **Product**: the Dragon Tree of the Estrela Garden (Lisbon, lis_012) now leads with a reader's photograph: the whole umbrella crown in daylight, sent from the app 16 m from our pin. Their second photograph (the forking branches under the crown) and the old Commons photo sit in its gallery. Reader mailed by sightings_publish.py.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits to readers' own trees, no new trees or tips, no feedback.
+- Preflight 0 problems, qa source checks clean, i18ncheck clean, season check clean (evergreen, no season set).
+
 ## 2026-12-10 session: Cloudflare in front of ancienttrees.app
 
 - **Product**: the site now runs through Cloudflare (free plan). AI crawlers and agents that ignore robots.txt are blocked there, and the app feed and data files under /api/ take at most 50 requests per 10 seconds from one address. Google, Bing and readers are not affected. The privacy page names Cloudflare. DECISIONS.md 2026-12-10.
