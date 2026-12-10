@@ -86,6 +86,50 @@
           "width": 3000,
           "height": 4000,
           "taken_month": 11
+        },
+        {
+          "url": "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "turning",
+          "source": "contributor",
+          "contributor_user_id": "p_1a2f7f4d571a22292dd4499f",
+          "sighting_id": "6e1298e1-93a5-48ca-85c2-ae7205cbfc25",
+          "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-10: The Villa Sciarra ginkgo seen from its foot, looking up a tall furrowed trunk into a crown of yellow autumn fans against blue sky, evergreen shrubbery around the base; daylight and colour, 13 m from our pin. A view up the trunk, so it goes in the gallery behind the lead, another reader's whole-tree shot from the lawn. Species seen: ginkgo: fan-shaped leaves in short-shoot clusters turning gold, grey corky furrowed bark, widely spreading near-horizontal limbs. Fits the description: a single tall ginkgo with a stout trunk rising above the evergreen shrubs of the hillside, the dominant tree in the frame.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_1a2f7f4d571a22292dd4499f",
+          "sighting_id": "6e1298e1-93a5-48ca-85c2-ae7205cbfc25-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-10 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_1a2f7f4d571a22292dd4499f",
+          "sighting_id": "6e1298e1-93a5-48ca-85c2-ae7205cbfc25-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-10 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
         }
       ]
     },

@@ -10892,6 +10892,18 @@
    "date": "2026-12-10",
    "tree_id": "trt_001",
    "reason": "No tree in frame: a flat image of the tree's information board (Slovene, English and German text, two old engravings, the logo of the Institute of the Republic of Slovenia for Nature Conservation), straight-on with no perspective, like a screenshot of the board's file rather than a photograph at the"
+  },
+  "6e1298e1-93a5-48ca-85c2-ae7205cbfc25": {
+   "outcome": "added",
+   "date": "2026-12-10",
+   "tree_id": "rom_001",
+   "city_slug": "rome",
+   "file": "rom_001-the-ginkgo-of-villa-sciarra-6e1298e1.jpg",
+   "reason": "The Villa Sciarra ginkgo seen from its foot, looking up a tall furrowed trunk into a crown of yellow autumn fans against blue sky, evergreen shrubbery around the base; daylight and colour, 13 m from our pin. A view up the trunk, so it goes in the gallery behind the lead, another reader's whole-tree ",
+   "lat": 41.88388,
+   "lon": 12.4636883333333,
+   "extras": 2,
+   "pin_checked": "2026-12-10"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

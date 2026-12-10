@@ -441,6 +441,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6e1298e1-93a5-48ca-85c2-ae7205cbfc25",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of Villa Sciarra",
+   "city": "Rome",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/6e1298e1-93a5-48ca-85c2-ae7205cbfc25.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs of the Villa Sciarra ginkgo in autumn gold, 13 m from our pin, looking up its furrowed trunk: all in the gallery behind the other reader's whole-tree lead, filed as autumn.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: three autumn photographs on the Villa Sciarra ginkgo in Rome
+
+- A reader sent three photographs of the Ginkgo of Villa Sciarra (rom_001, sighting 6e1298e1, 13 m from our pin), all looking up its furrowed trunk into a gold autumn crown. Species and description match. They went into the gallery (`strip` plus reader_extras, none left off). Another reader's whole-tree shot from the lawn stays the lead because it shows more of the tree. All three are filed `season_seen` turning, month 12, and season_seen --check is clean.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips or feedback. The 33 `lead` rows are still our own account's. The pin catch-up in sightings_publish could not read coordinates (HTTPError); the pin is confirmed, so nothing moved. qa source checks, preflight and i18ncheck are clean.
+
 ## 2026-12-10 reader judge: the Trate reader's mail filed, nothing else waiting
 
 - The Trate reader replied by mail (feedback 2369) that they had uploaded the full information board and updated the species in the app. The earlier run today had already done both: the board image (sighting 6b0de605, three languages, the 1910 postcard and Reichert's 1864 engraving) is read into `verify_notes` and the story, and the species is Large-leaved Lime. Closed `handled`, and in reader_words closed as not for quoting. No mail from a run. Splitting the board into two images is not needed.

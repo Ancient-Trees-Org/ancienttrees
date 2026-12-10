@@ -4441,6 +4441,21 @@
      "mailed": "2026-12-10"
     }
    ]
+  },
+  "p_1a2f7f4d571a22292dd4499f": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "6e1298e1-93a5-48ca-85c2-ae7205cbfc25",
+     "tree_id": "rom_001",
+     "tree_name": "The Ginkgo of Villa Sciarra",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2026-12-10"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
