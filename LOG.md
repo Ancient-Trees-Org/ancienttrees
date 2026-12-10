@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: the Trate linden named a large-leaved lime
+
+- **Trate (trt_001)**: the reader who added the Castle Linden of Cmurek suggested the species Large-leaved Lime (report 1000197). It is their tree, and their May photographs (large heart-shaped leaves) do not contradict it, so the species is now Large-leaved Lime (Tilia platyphyllos). The story no longer says we do not know which lime it is. Trate has no translations.
+- **Script and brief disagree**: the brief says to close a suggested edit that changed the page as `changed`, but `tree_reports.py --close` refuses `changed` and only allows it through `--thank pin|dead`. Report 1000197 is closed `holds`, which still clears the reader's "pending", even though the page did change. For a session: let `--close <id> changed` through for `suggested edit` rows. contributor_reply.py already holds a `changed` correction that has no reply_text, so no mail would go.
+- Nothing else waited: no copyright notices, queue photographs, note checks, reader edits, tips, feedback, readers' words or late items. The 33 `lead` rows are still our own account's. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-10 session: Android callback allowed, send list cleaned
 
 - **Supabase**: Hidde added `app.ancienttrees.map://auth-callback` to the redirect allow-list (done 2026-12-10), so build 13's sign-in link opens the new app only. The 12-09 "For Hidde" line is answered.

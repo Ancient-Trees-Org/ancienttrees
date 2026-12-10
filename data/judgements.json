@@ -372,6 +372,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a23fd916-6acd-48b8-b44f-fffa67f00280",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Pear Tree in the Middle of the Field",
+   "city": "Mrákotín",
+   "species": "European Pear (Pyrus communis)",
+   "photo": "out/sightings/a23fd916-6acd-48b8-b44f-fffa67f00280.jpg",
+   "reader_note": "Photograph sent from this tree's page on the website.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "not measured"
+   },
+   "verdict": "publish",
+   "reason": "Leads the Mrákotín pear page: the lone bare pear in its field in February, one heavy limb pushed out to the side, four visitors with flags before it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",
@@ -41477,28 +41499,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:a23fd916-6acd-48b8-b44f-fffa67f00280",
-   "seen": "2026-12-10",
-   "kind": "photo of a tree we map",
-   "tree": "The Pear Tree in the Middle of the Field",
-   "city": "Mrákotín",
-   "species": "European Pear (Pyrus communis)",
-   "photo": "out/sightings/a23fd916-6acd-48b8-b44f-fffa67f00280.jpg",
-   "reader_note": "Photograph sent from this tree's page on the website.",
-   "reader_girth_cm": null,
-   "match": "app",
-   "distance_m": 0,
-   "current_photo": "none",
-   "measure": {
-    "score": null,
-    "note": "not measured"
-   },
-   "verdict": "publish",
-   "reason": "Leads the Mrákotín pear page: the lone bare pear in its field in February, one heavy limb pushed out to the side, four visitors with flags before it.",
    "hidde": null,
    "agreed": null
   }
