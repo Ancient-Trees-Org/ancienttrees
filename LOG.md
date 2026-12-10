@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 later attempt: red lights read, nothing shipped
+
+- **Shelf**: no claims standing, 0 READY leads, enrich says nothing to do, own research paused. Nothing to write or dispatch.
+- **Smoke (run 48376413173)**: one failure, signed-in checks only, on the "search opens at once" commit. Runs before it were green, the live signed-in walk (19:07) is green, and the deploy since succeeded, so it reads as a flake of the test session, not the page. I could not re-dispatch it (403 from this run's token); the next push that touches the site reruns it.
+- **iOS scheduled run (48377612735)**: failed because GitHub never got a macOS runner ("job was not acquired", capacity), not a code fault. The push run 48375806033 (1h19m) was not read.
+- Reader words: 0 waiting, 3 mail sentences wait for the sender's yes.
+
 ## 2026-12-10 night run: build 50 crashes answered, one enrichment pass that closed nothing
 
 - **Rung 2, app crashes**: nine unanswered reports from one phone (30C4EDEF, build 50, 2026-12-09 17:56 to 18:02, French then Japanese, tab switches into the Feed). Read together with Hidde's fix on main, fca28c121 (the ja "Photographed %lld trees in %@" placeholder order, now guarded by a qa check). Recorded in data/crash-fixes.json against build 51; the SIGSEGV trace was not symbolicated here (no Mac), so a repeat on build 51 rings again. For Hidde: next build carries the fix for "exit on screen after tab" and "SIGSEGV @ AncientTrees+0x4a0d4".
