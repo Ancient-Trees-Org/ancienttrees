@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: the Cmurek linden's note answered, its spot by the castle bridge in the recognition line
+
+- The reader who added the Castle Linden of Cmurek (trate/trt_001) left a note under it, flagged `given`. Most of it was already on the page: the 500-year figure (theirs), the 12th-century castle and the cliff down to the Mura. One new detail was useful: the tree stands in front of the bridge to the castle entrance. That is now in the recognition line and in verify_notes. The note check is closed `fixed`, with a short answer of ours under the note. The castle museum's award is not about the tree, so it was left out.
+- Nothing else waited: no copyright notices, queue photographs, reports, reader edits, tips, feedback or late items. The 33 leads at `lead` are our own account's photographs (`mine`) or old ones that already have verdicts.
+
 ## 2026-12-10 reader judge: three more photographs of the Cmurek castle linden in its gallery
 
 - The reader who added the Castle Linden of Cmurek (trate/trt_001) sent the promised photographs: the tree in snow (January), on a frosty November morning, and in full summer leaf from the castle bridge. All three are the same tree (benches, information board, the low split of the trunk) and are now in its gallery behind the lead, which is their own bare-tree photo and still the best view. Each one is filed by what it shows (snow, bare, green). The light score called the snow shot colourless, but that's the snow, so it went up anyway. The information board can't be read in any of them, so it is still unread.

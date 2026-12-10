@@ -778,7 +778,10 @@
    ],
    "updated_at": "2026-12-10T08:01:18+00:00",
    "flagged": "2026-12-10T08:02:58",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "note from the reader who added it: age and cliff already on the page; its spot in front of the castle bridge added to the recognition line",
+   "closed": "2026-12-10"
   }
  }
 }
