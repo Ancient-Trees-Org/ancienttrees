@@ -253,6 +253,36 @@
       "what": "Build 48, 2026-12-04 19:09, iOS 27: five tree opens from pin taps in Ottawa inside two minutes (ott_005, ott_006, ott_005, ott_001), then the process gone and app_open nine seconds later. Same shape as the 14:57 crash (quick push and pop of tree pages, pins tapped in a row), so read as the missing-Account environment crash that build 49 fixes (.appObjects(self) on every navigationDestination). No report or trace to prove it; a repeat on build 49 rings again.",
       "first_fixed_build": "49",
       "answered_at": "2026-12-04"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after tab",
+      "builds": [
+        "50"
+      ],
+      "what": "Build 50, 2026-12-09 18:00 to 18:02, one iOS 27 phone switching tabs in French then Japanese (Feed, Discover, Map, Profile), the app gone after each Feed tab and reopened. Read as the Japanese Feed crash: the ja string 'Photographed %lld trees in %@' had no position numbers, so the number landed in the text slot. Fixed on main by fca28c121 (%2$@ / %1$lld, plus qa check_app_translations_keep_their_placeholders), for the next build. Not verified on a device from this runner.",
+      "first_fixed_build": "51",
+      "answered_at": "2026-12-10"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after tree_opened",
+      "builds": [
+        "50"
+      ],
+      "what": "Build 50, 2026-12-09 17:57, the same phone (30C4EDEF) as the 18:00 tab-switch exits, three minutes earlier, in French: Feed and Discover tabs flipped, a Discover row opened lon_058, the process gone and relaunched 49 seconds later. No trace of its own. The same session of language testing as the Japanese Feed crash (fca28c121), so read together with it; a repeat on build 51 with a trace rings again.",
+      "first_fixed_build": "51",
+      "answered_at": "2026-12-10"
+    },
+    {
+      "platform": "ios",
+      "signature": "SIGSEGV @ AncientTrees+0x4a0d4",
+      "builds": [
+        "50"
+      ],
+      "what": "Same phone and minutes as the tab-switch exits above (2026-12-09 18:00 to 18:02, SEGV_MAPERR at address 4, a null-ish read on the way into the Feed in Japanese). Answered by the same fix, fca28c121 (the ja placeholder order), for the next build; not symbolicated here, a repeat on build 51 rings again.",
+      "first_fixed_build": "51",
+      "answered_at": "2026-12-10"
     }
   ]
 }
