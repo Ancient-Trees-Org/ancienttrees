@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run, third attempt: three species intros
+
+- Rung 9: wrote species intros for Black Alder, Algerian Oak and Myrtle Beech from our own trees (data/species/). Every figure comes from a tree page of ours. Preflight clean. No trees made; the species pages stay under the strict cut, so nothing new for Google. Left: park intros (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens) and "species not established".
+- Orientation found no claims, 0 READY, nothing for enrich or recognise. Own research stays paused.
+
 ## 2026-12-10 night run (10:30 window): nothing to publish
 
 - Rung 1: one new tree note (Trate linden, Cmurek castle), read and kept, marked seen; no note checks open, no reader backlog over 24h, 6 reader photos wait for the reader judge (it owns them).
