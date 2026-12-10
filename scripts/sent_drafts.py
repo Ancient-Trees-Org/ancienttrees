@@ -185,7 +185,15 @@ def scan(drafts, skip):
 
 def closed(path):
     """A draft that will never go, marked by a line 'CLOSED: <why>' in its
-    first ten lines (a .md draft), so it stops counting as waiting."""
+    first ten lines (a .md draft), so it stops counting as waiting. A batch
+    file is closed by `"status": "closed"` (Hidde, 2026-12-10, "kun je de
+    verzendlijst opschonen": half-sent Android invitation waves of the old
+    app had no way off the list); outreach_send never sends a closed batch."""
+    if path.endswith(".json"):
+        try:
+            return json.load(open(path, encoding="utf-8")).get("status") == "closed"
+        except (OSError, ValueError, AttributeError):
+            return False
     try:
         with open(path, encoding="utf-8") as fh:
             head = [next(fh, "") for _ in range(10)]
