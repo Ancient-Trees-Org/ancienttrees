@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 night run (17:30 window): nothing to build, one note read
+
+- Rung 2 clear (health.py: iOS app green 3.3h ago, so the scheduled-failure warning at session start was already past; no BLOCKER). Rung 1: one reader note (Mrákotín pear, kind) read and marked seen; nothing waited over 24h.
+- Own research is paused and the shelf has 0 READY leads; the `passcheck.py --pending` files are stale or held duplicates. `recognise.py --stuck` empty, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). `pagegaps.py` shows only 3 species and 3 park gaps, all under the strict cut. No tree, no code change this window.
+- For Hidde: the drafts listed at session start are still unsent (Android launch mail, reader replies to Hans-Erik, Steve and Simon). Two Dependabot branches (astro 7.4.14, supabase-js 2.120.0) are open for a session to merge by hand.
+
 ## 2026-12-10 reader judge: two reader photographs on the Estrela dragon tree
 
 - **Product**: the Dragon Tree of the Estrela Garden (Lisbon, lis_012) now leads with a reader's photograph: the whole umbrella crown in daylight, sent from the app 16 m from our pin. Their second photograph (the forking branches under the crown) and the old Commons photo sit in its gallery. Reader mailed by sightings_publish.py.
