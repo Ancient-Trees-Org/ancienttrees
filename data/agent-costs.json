@@ -9,6 +9,86 @@
         "tokens": 72000,
         "trees": 0,
         "note": "3 trees, 6 gaps, none closable (no register record or measurement found for rom_033 and lon_058; dre_007's Wikidata pin equals ours, not independent); all dead-ended 90 days"
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "zurich",
+        "tokens": 164787,
+        "trees": 8,
+        "note": "Baumkataster CC0; 8 flagged. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "basel+lucerne",
+        "tokens": 203280,
+        "trees": 6,
+        "note": "Basel 5 register-led, Lucerne 1 from zero. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "bern+lugano",
+        "tokens": 151590,
+        "trees": 0,
+        "note": "From zero, no tree-level register; wall. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "oslo",
+        "tokens": 164479,
+        "trees": 1,
+        "note": "From zero; Naturbase layers not readable; wall. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "luxembourg-city",
+        "tokens": 222919,
+        "trees": 7,
+        "note": "ANF register; Commons 4.0 photos seen for 6. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "verify",
+        "target": "stockholm",
+        "tokens": 173534,
+        "trees": 5,
+        "note": "New Lansstyrelsen register; 9 verified, 4 to leads (unfindable). Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "register",
+        "target": "sweden",
+        "tokens": 175219,
+        "trees": 0,
+        "note": "Lansstyrelsen skyddsvarda trad imported for Stockholm and Vastra Gotaland. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "write",
+        "target": "zurich+basel+lucerne+oslo+luxembourg-city",
+        "tokens": 184924,
+        "trees": 22,
+        "note": "Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "write",
+        "target": "stockholm",
+        "tokens": 140814,
+        "trees": 5,
+        "note": "9 stories, 5 shipped. Measured."
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "translate",
+        "target": "de/zurich+fr/luxembourg-city",
+        "tokens": 276328,
+        "trees": 0,
+        "note": "15 trees into two overlays plus Luxembourg copy fixes. Measured."
       }
     ],
     "2026-11-29": [

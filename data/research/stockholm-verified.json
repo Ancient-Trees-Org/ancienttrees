@@ -1,238 +1,142 @@
 [
- {
-  "id": "sto_010",
-  "name": "Kungseken (Djurgården)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "roughly 400 years",
-  "age_min": 350,
-  "age_max": 450,
-  "girth_cm": 700,
-  "location": {
-   "address": "Corner of Manillavägen and Djurgårdsvägen, east of Manillaskolan",
-   "latitude": 59.3233,
-   "longitude": 18.1347,
-   "neighbourhood": "Södra Djurgården"
+  {
+    "id": "sto_010",
+    "name": "Kungseken (Djurgården)",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "roughly 400 years",
+    "age_min": 350,
+    "age_max": 450,
+    "girth_cm": 700,
+    "location": {
+      "address": "Corner of Manillavägen and Djurgårdsvägen, east of Manillaskolan",
+      "latitude": 59.3233,
+      "longitude": 18.1347,
+      "neighbourhood": "Södra Djurgården"
+    },
+    "verified_sources": [
+      "https://sv.wikipedia.org/wiki/Kungseken,_Djurg%C3%A5rden",
+      "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007514, 702 cm)"
+    ],
+    "official_register": {
+      "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+      "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+    },
+    "access": "Free, open public roadside on Royal Djurgården, no hours",
+    "location_precision": "approximate",
+    "curation_status": "flagged",
+    "story": "On 10 October 2016 the King's Oak caught fire. The fire brigade was quick, and the tree came through without major damage, which is the latest dated news of it we have found.\n\nIts name comes from a turning point. In the 19th century the royal carriages out on their Djurgården drive turned round at this oak, and Stockholm's citizens, following the court, turned round here too. For years it marked the far end of the First of May promenade. An illustration from 1864 shows it beside the newly built Manillaskolan, the school that still stands just to its west.\n\nThe trunk measured 7.0 metres round at one metre above the ground in 2011, and the county's register of valuable trees gives 702 centimetres and records it as healthy. That places it among the hundred thickest oaks in Stockholm. The usual age quoted is about 400 years, but the source behind that number is not named, so take it as a broad estimate rather than a count of rings.\n\nThree more big oaks, each around six metres round, stand within about 300 metres of it, none of them with a name. This is the one the carriages turned at. If you pass it, tell us how it looks after the fire.",
+    "how_to_recognise": "You can recognise it by the trunk, about 7 metres round, thicker than the other big oaks nearby. It stands at the corner of Manillavägen and Djurgårdsvägen, just east of Manillaskolan."
   },
-  "verified_sources": [
-   "https://sv.wikipedia.org/wiki/Kungseken,_Djurg%C3%A5rden",
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007514, 702 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+  {
+    "id": "sto_011",
+    "name": "Kungseken (Hjorthagen)",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "roughly 600 years",
+    "age_min": 500,
+    "age_max": 700,
+    "girth_cm": 610,
+    "location": {
+      "address": "Outside the main entrance of Värtaverket, Hjorthagen",
+      "latitude": 59.3523,
+      "longitude": 18.1019,
+      "neighbourhood": "Hjorthagen"
+    },
+    "verified_sources": [
+      "https://sv.wikipedia.org/wiki/Kungseken,_Hjorthagen",
+      "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007130, 610 cm)"
+    ],
+    "official_register": {
+      "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+      "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+    },
+    "access": "View from the public road outside the Värtaverket power-plant entrance; do not enter the plant grounds. Wikipedia places the tree on the plant's plot; verify the public viewing spot on the ground",
+    "location_precision": "approximate",
+    "curation_status": "flagged",
+    "story": "This oak stands in a stone well outside the gates of a power station, and the local heritage trail says it took root in the 1400s.\n\nThe well came with the traffic. When the access road to Värtaverket was widened, the ground around the tree was raised, and a stone-edged well with a railing was built round the trunk. So the oak now rises out of its own small enclosure in front of the plant's main entrance, 6.1 metres round and recorded as healthy in the county's register of valuable trees.\n\nStockholm has at least two King's Oaks, and this is the one in Hjorthagen. The name probably comes from King Oscar II, who made spring outings out to Hjorthagen to see it. The King's Oak on Djurgården earned its name from royal carriages turning round beside it.\n\nThe age of about 600 years comes from the Hjorthagen nature and culture trail, put together by the district administration. Nobody has published a measurement or a ring count behind it, so read it as a local tradition with a wide margin rather than a date.\n\nThe tree stands on the plant's own plot. Look at it from the public road outside the main entrance and stay off the plant grounds. If you have been recently, tell us where the best view of it is.",
+    "how_to_recognise": "You can recognise it by the stone-edged well with a railing round its trunk, 6.1 metres round. It stands outside the main entrance of Värtaverket, seen from the public road."
   },
-  "access": "Free, open public roadside on Royal Djurgården, no hours",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "On 10 October 2016 the King's Oak caught fire. The fire brigade was quick, and the tree came through without major damage, which is the latest dated news of it we have found.\n\nIts name comes from a turning point. In the 19th century the royal carriages out on their Djurgården drive turned round at this oak, and Stockholm's citizens, following the court, turned round here too. For years it marked the far end of the First of May promenade. An illustration from 1864 shows it beside the newly built Manillaskolan, the school that still stands just to its west.\n\nThe trunk measured 7.0 metres round at one metre above the ground in 2011, and the county's register of valuable trees gives 702 centimetres and records it as healthy. That places it among the hundred thickest oaks in Stockholm. The usual age quoted is about 400 years, but the source behind that number is not named, so take it as a broad estimate rather than a count of rings.\n\nThree more big oaks, each around six metres round, stand within about 300 metres of it, none of them with a name. This is the one the carriages turned at. If you pass it, tell us how it looks after the fire.",
-  "how_to_recognise": "You can recognise it by the trunk, about 7 metres round, thicker than the other big oaks nearby. It stands at the corner of Manillavägen and Djurgårdsvägen, just east of Manillaskolan."
- },
- {
-  "id": "sto_011",
-  "name": "Kungseken (Hjorthagen)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "roughly 600 years",
-  "age_min": 500,
-  "age_max": 700,
-  "girth_cm": 610,
-  "location": {
-   "address": "Outside the main entrance of Värtaverket, Hjorthagen",
-   "latitude": 59.3523,
-   "longitude": 18.1019,
-   "neighbourhood": "Hjorthagen"
+  {
+    "id": "sto_012",
+    "name": "Karl Johans-ekarna (Villa Diorama)",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "girth_cm": 682,
+    "location": {
+      "address": "Sollidsbacken, by Villa Diorama, Djurgårdsslätten",
+      "latitude": 59.32382,
+      "longitude": 18.10376,
+      "neighbourhood": "Södra Djurgården"
+    },
+    "verified_sources": [
+      "https://sv.wikipedia.org/wiki/Karl_Johans-ekarna",
+      "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60008033, 682 cm)"
+    ],
+    "official_register": {
+      "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+      "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+    },
+    "access": "Free, open lawn on Royal Djurgården beside Villa Diorama",
+    "location_precision": "approximate",
+    "curation_status": "flagged",
+    "location_site": {
+      "name": "Villa Diorama oaks, Sollidsbacken",
+      "radius_m": 40
+    },
+    "story": "In the 1930s a dozen silver spoons turned up inside one of these oaks. They were dated 1821 and stamped Kungl. Husgerådskammaren, the mark of the royal household, and they lay in a hollow left by a rotten branch. No source we have found explains how they got there.\n\nThe royal connection runs through the name. These are the Karl Johan oaks, after King Karl XIV Johan, who by tradition rested beneath them in the 1820s. Villa Diorama was built beside them in 1846 and still stands beside them on Sollidsbacken.\n\nSeveral old oaks share the lawn, and the biggest is the one to look for. The county's register of valuable trees measured it at 6.82 metres round and records it as healthy. A second oak about 25 metres away, 6.16 metres round, is listed as damaged, and a third further west is recorded as dying. The most recent sighting, on iNaturalist in August 2026, shows the group still standing.\n\nNobody has published an age for these trees. The 800 years that appears near them in one list of Stockholm trees belongs to another tree, the Birger Jarl oak. If you know how old the Karl Johan oaks are, tell us.",
+    "how_to_recognise": "You can recognise it by the trunk, about 6.8 metres round, the biggest of the old oaks on the lawn by Villa Diorama. A second oak, about 6.2 metres round, stands some 25 metres away."
   },
-  "verified_sources": [
-   "https://sv.wikipedia.org/wiki/Kungseken,_Hjorthagen",
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007130, 610 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+  {
+    "id": "sto_013",
+    "name": "The protected oak at Ekbacken, Lidingö",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "girth_cm": 705,
+    "location": {
+      "address": "Along Elfviksleden at northern Kyrkviken, Lidingö",
+      "latitude": 59.36855,
+      "longitude": 18.16595,
+      "neighbourhood": "Lidingö"
+    },
+    "verified_sources": [
+      "https://skyddadnatur.naturvardsverket.se/sknat/?nvrid=2003340",
+      "https://sv.wikipedia.org/wiki/Wikipedia:Projekt_naturgeografi/WLE/Naturminnen_i_Stockholms_l%C3%A4n",
+      "https://www.naturkartan.se/sv/stockholms-lan/elfviksleden?guide_id=80",
+      "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.30004110, 705 cm)"
+    ],
+    "official_register": {
+      "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+      "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+    },
+    "access": "Free, public trail (Elfviksleden); bus from Ropsten metro to Lidingö, roughly 10 to 20 minutes",
+    "location_precision": "approximate",
+    "curation_status": "flagged",
+    "story": "Sweden has made this Lidingö oak a natural monument, and the county measured its trunk at 7.05 metres round.\n\nIt has no famous name. The state's register of protected nature lists it by its city block, Ekbacken, which means oak hill. The county's register of valuable trees records the same trunk about 30 metres from the state's pin, notes that it is a natural monument, and gives its vitality as damaged. So it is a giant on two official lists, and not in perfect health.\n\nWhat we know and what we infer are worth keeping apart. Lidingö's own description of the Elfviksleden, a nine kilometre trail along the north shore of Kyrkviken, says the route passes a protected giant oak. It does not say where. The protected oak in both registers stands on that stretch of shore, so it is very probably the trail's giant, though no source puts the two together in writing. Photographs from 2021 filed under Lidingö's protected oak show two trees, a larger and a smaller one, and the 7.05 metre trunk should be the larger.\n\nThe bus from Ropsten crosses to Lidingö in ten to twenty minutes. Nobody has published an age for the oak. If you know it, or you walk the trail and find the tree, tell us.",
+    "how_to_recognise": "You can recognise it by the trunk, about 7 metres round, probably the larger of two protected oaks here. It stands by the Elfviksleden trail at the north end of Kyrkviken on Lidingö."
   },
-  "access": "View from the public road outside the Värtaverket power-plant entrance; do not enter the plant grounds. Wikipedia places the tree on the plant's plot; verify the public viewing spot on the ground",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "This oak stands in a stone well outside the gates of a power station, and the local heritage trail says it took root in the 1400s.\n\nThe well came with the traffic. When the access road to Värtaverket was widened, the ground around the tree was raised, and a stone-edged well with a railing was built round the trunk. So the oak now rises out of its own small enclosure in front of the plant's main entrance, 6.1 metres round and recorded as healthy in the county's register of valuable trees.\n\nStockholm has at least two King's Oaks, and this is the one in Hjorthagen. The name probably comes from King Oscar II, who made spring outings out to Hjorthagen to see it. The King's Oak on Djurgården earned its name from royal carriages turning round beside it.\n\nThe age of about 600 years comes from the Hjorthagen nature and culture trail, put together by the district administration. Nobody has published a measurement or a ring count behind it, so read it as a local tradition with a wide margin rather than a date.\n\nThe tree stands on the plant's own plot. Look at it from the public road outside the main entrance and stay off the plant grounds. If you have been recently, tell us where the best view of it is.",
-  "how_to_recognise": "You can recognise it by the stone-edged well with a railing round its trunk, 6.1 metres round. It stands outside the main entrance of Värtaverket, seen from the public road."
- },
- {
-  "id": "sto_012",
-  "name": "Karl Johans-ekarna (Villa Diorama)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 682,
-  "location": {
-   "address": "Sollidsbacken, by Villa Diorama, Djurgårdsslätten",
-   "latitude": 59.32382,
-   "longitude": 18.10376,
-   "neighbourhood": "Södra Djurgården"
-  },
-  "verified_sources": [
-   "https://sv.wikipedia.org/wiki/Karl_Johans-ekarna",
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60008033, 682 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, open lawn on Royal Djurgården beside Villa Diorama",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "location_site": {
-   "name": "Villa Diorama oaks, Sollidsbacken",
-   "radius_m": 40
-  },
-  "story": "In the 1930s a dozen silver spoons turned up inside one of these oaks. They were dated 1821 and stamped Kungl. Husgerådskammaren, the mark of the royal household, and they lay in a hollow left by a rotten branch. No source we have found explains how they got there.\n\nThe royal connection runs through the name. These are the Karl Johan oaks, after King Karl XIV Johan, who by tradition rested beneath them in the 1820s. Villa Diorama was built beside them in 1846 and still stands beside them on Sollidsbacken.\n\nSeveral old oaks share the lawn, and the biggest is the one to look for. The county's register of valuable trees measured it at 6.82 metres round and records it as healthy. A second oak about 25 metres away, 6.16 metres round, is listed as damaged, and a third further west is recorded as dying. The most recent sighting, on iNaturalist in August 2026, shows the group still standing.\n\nNobody has published an age for these trees. The 800 years that appears near them in one list of Stockholm trees belongs to another tree, the Birger Jarl oak. If you know how old the Karl Johan oaks are, tell us.",
-  "how_to_recognise": "You can recognise it by the trunk, about 6.8 metres round, the biggest of the old oaks on the lawn by Villa Diorama. A second oak, about 6.2 metres round, stands some 25 metres away."
- },
- {
-  "id": "sto_013",
-  "name": "The protected oak at Ekbacken, Lidingö",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 705,
-  "location": {
-   "address": "Along Elfviksleden at northern Kyrkviken, Lidingö",
-   "latitude": 59.36855,
-   "longitude": 18.16595,
-   "neighbourhood": "Lidingö"
-  },
-  "verified_sources": [
-   "https://skyddadnatur.naturvardsverket.se/sknat/?nvrid=2003340",
-   "https://sv.wikipedia.org/wiki/Wikipedia:Projekt_naturgeografi/WLE/Naturminnen_i_Stockholms_l%C3%A4n",
-   "https://www.naturkartan.se/sv/stockholms-lan/elfviksleden?guide_id=80",
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.30004110, 705 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, public trail (Elfviksleden); bus from Ropsten metro to Lidingö, roughly 10 to 20 minutes",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "Sweden has made this Lidingö oak a natural monument, and the county measured its trunk at 7.05 metres round.\n\nIt has no famous name. The state's register of protected nature lists it by its city block, Ekbacken, which means oak hill. The county's register of valuable trees records the same trunk about 30 metres from the state's pin, notes that it is a natural monument, and gives its vitality as damaged. So it is a giant on two official lists, and not in perfect health.\n\nWhat we know and what we infer are worth keeping apart. Lidingö's own description of the Elfviksleden, a nine kilometre trail along the north shore of Kyrkviken, says the route passes a protected giant oak. It does not say where. The protected oak in both registers stands on that stretch of shore, so it is very probably the trail's giant, though no source puts the two together in writing. Photographs from 2021 filed under Lidingö's protected oak show two trees, a larger and a smaller one, and the 7.05 metre trunk should be the larger.\n\nThe bus from Ropsten crosses to Lidingö in ten to twenty minutes. Nobody has published an age for the oak. If you know it, or you walk the trail and find the tree, tell us.",
-  "how_to_recognise": "You can recognise it by the trunk, about 7 metres round, probably the larger of two protected oaks here. It stands by the Elfviksleden trail at the north end of Kyrkviken on Lidingö."
- },
- {
-  "id": "sto_014",
-  "name": "Plommonbacken oak (Blockhusudden)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 675,
-  "location": {
-   "address": "Near Plommonbacken, Blockhusudden, Djurgården",
-   "latitude": 59.32223,
-   "longitude": 18.15074,
-   "neighbourhood": "Södra Djurgården"
-  },
-  "verified_sources": [
-   "https://sv.wikipedia.org/wiki/K%C3%A4nda_tr%C3%A4d_i_Stockholm",
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007403, 675 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, public east tip of Royal Djurgården",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "The poet Anders Österling wrote a poem about the great oak at Plommonbacken, and this is very probably the tree he meant.\n\nProbably, because the link is ours to make. Stockholm's list of well-known trees names the big oak at Plommonbacken on Blockhusudden and cites the poem, but gives no measurement and no exact spot. The county's register of valuable trees, inventoried in the years around 2010, has a healthy oak 6.75 metres round about 55 metres from Plommonbacken, the nearest big register oak to the named place. Put the two together and this trunk is the obvious candidate. No source says in so many words that the register's oak and the poet's oak are one tree, and if you know otherwise, we would like to hear it.\n\nBlockhusudden is the eastern tip of Royal Djurgården, the far end of the island from the city. Österling's poem is in print, if you want to bring it along and read it under the tree it most likely describes.\n\nNobody has published an age for this oak, and we have no recent report of it. If you walk out to the point, tell us whether it still stands, how it looks, and how old you think it is.",
-  "how_to_recognise": "You can recognise it by the trunk, about 6.75 metres round, the big oak by Plommonbacken. It stands at Blockhusudden, the eastern tip of Djurgården."
- },
- {
-  "id": "sto_015",
-  "name": "Norra Djurgården giant oak (7.0 m)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 698,
-  "location": {
-   "address": "Norra Djurgården, near Lill-Jansskogen",
-   "latitude": 59.352815,
-   "longitude": 18.085092,
-   "neighbourhood": "Norra Djurgården"
-  },
-  "verified_sources": [
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60006992, 698 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "This oak measures 6.98 metres round, within two centimetres of seven metres, and it has no recorded name.\n\nIt is known only as a line in the county's register of valuable trees, which inventoried Stockholm's old trunks between 2008 and 2011 and gave this one a clean bill of health. That puts it in the same class of girth as the city's named giants, the King's Oak on Djurgården included, without any of their fame. No king turned his carriage here, no poet wrote about it, no spoons were found in it.\n\nSouth of it the register lists a scatter of further oaks, four to five and a half metres round, and a group of some thirty more stands one to one and a half kilometres away. Norra Djurgården, by the Lill-Jansskogen woods, is part of the Royal National City Park. Among the nearby ones this is the biggest that is still recorded as healthy.\n\nAn iNaturalist observation from June 2026, logged close to the pin, is the latest sign of life. The register's pin is approximate, so finding the right trunk takes some looking. If you track it down, a photograph would help the next visitor, and if you know its age, tell us."
- },
- {
-  "id": "sto_016",
-  "name": "Djurgården oak above Fridhemsbacken, 6.55 m",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 655,
-  "location": {
-   "address": "Djurgården, north side near Djurgårdsbrunnsviken",
-   "latitude": 59.338673,
-   "longitude": 18.119602,
-   "neighbourhood": "Djurgården"
-  },
-  "verified_sources": [
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60007227, 655 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "Two oaks of nearly the same size stand about 60 metres apart here, 6.55 and 6.37 metres round, and neither has a name.\n\nThe county's register of valuable trees found them both in its inventory of 2008 to 2011 and recorded both as healthy. This page is for the larger of the pair, but on the ground the difference is eighteen centimetres of girth, which nobody can see by eye. On the north side of Djurgården, near the water of Djurgårdsbrunnsviken, you meet them as a pair rather than as a single landmark.\n\nThey are not the only giants on this part of the island. About a kilometre to the west the register lists two more big oaks, 6.3 and 5.1 metres round. All four stand on the parkland of Royal Djurgården.\n\nThe register gives only an approximate position, nobody has published an age, and we have no recent report of either tree. If you walk this stretch, a photograph of the pair, with the bigger one marked, would help everyone after you find them. If you know how old they are, tell us."
- },
- {
-  "id": "sto_017",
-  "name": "Rosendal oak (7.5 m)",
-  "species": "Pedunculate Oak (Quercus robur)",
-  "age_estimate": "not documented",
-  "girth_cm": 749,
-  "location": {
-   "address": "Djurgården near Rosendal",
-   "latitude": 59.323477,
-   "longitude": 18.108759,
-   "neighbourhood": "Södra Djurgården"
-  },
-  "verified_sources": [
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60008046, 749 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "This oak near Rosendal is 7.49 metres round, thicker than the King's Oaks of both Djurgården and Hjorthagen, and it has no name.\n\nThe measurement comes from the county's register of valuable trees, whose inventory of 2008 to 2011 recorded it as healthy. The King's Oak on Djurgården, the one the royal carriages turned at, measures 7.02 metres in the same register. The one at Hjorthagen measures 6.10. Both are smaller than this trunk, and the fame went to them anyway.\n\nIt stands on the same walk as the Karl Johan oaks by Villa Diorama, about 330 metres to their east, the oaks where a dozen royal silver spoons were once found in a hollow. Its nearest big neighbour, 5.90 metres round, is recorded as damaged. On the register's figures this trunk is the larger by about 1.6 metres of girth.\n\nThat is as far as the sources go. The register gives only an approximate position, nobody has published an age, and we have no recent report of the tree. So the thickest trunk on this walk is, for now, the least known. If you walk out past Rosendal and find it, a photograph would help everyone after you, and if you know how old it is, tell us."
- },
- {
-  "id": "sto_018",
-  "name": "Ash at Karlbergs slottspark (6.4 m)",
-  "species": "Common Ash (Fraxinus excelsior)",
-  "age_estimate": "not documented",
-  "girth_cm": 637,
-  "location": {
-   "address": "Karlbergs slottspark area, Kungsholmen west",
-   "latitude": 59.341168,
-   "longitude": 18.021317,
-   "neighbourhood": "Kungsholmen"
-  },
-  "verified_sources": [
-   "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60005982, 637 cm)"
-  ],
-  "official_register": {
-   "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
-   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
-  },
-  "access": "Park area (OSM leisure=park Karlbergs slottspark) at 60 m; public access not confirmed from a source",
-  "location_precision": "approximate",
-  "curation_status": "flagged",
-  "story": "An ash 6.37 metres round is exceptional for the species, and this one, at the edge of Karlbergs slottspark, was recorded as healthy.\n\nThe only source that records it is the county's register of valuable trees, from its inventory of 2008 to 2011. It has no name, no story attached to it, and no published age.\n\nIt also has a big neighbour. About 120 metres away the same register lists an oak 7.33 metres round, larger still, but recorded as damaged. Both stand at the western end of Kungsholmen, close enough to look for on one walk.\n\nThe register places the ash within about 60 metres of Karlbergs slottspark, the park of Karlberg Palace. Its position is approximate, and no source we found says whether the ground it stands on is open to the public, so keep to paths that are plainly public. We have no recent report of the tree. If you find it, a photograph and a word on how to reach it would help everyone after you. If you know its age, tell us."
- }
+  {
+    "id": "sto_014",
+    "name": "Plommonbacken oak (Blockhusudden)",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "girth_cm": 675,
+    "location": {
+      "address": "Near Plommonbacken, Blockhusudden, Djurgården",
+      "latitude": 59.32223,
+      "longitude": 18.15074,
+      "neighbourhood": "Södra Djurgården"
+    },
+    "verified_sources": [
+      "https://sv.wikipedia.org/wiki/K%C3%A4nda_tr%C3%A4d_i_Stockholm",
+      "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB.60007403, 675 cm)"
+    ],
+    "official_register": {
+      "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+      "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+    },
+    "access": "Free, public east tip of Royal Djurgården",
+    "location_precision": "approximate",
+    "curation_status": "flagged",
+    "story": "The poet Anders Österling wrote a poem about the great oak at Plommonbacken, and this is very probably the tree he meant.\n\nProbably, because the link is ours to make. Stockholm's list of well-known trees names the big oak at Plommonbacken on Blockhusudden and cites the poem, but gives no measurement and no exact spot. The county's register of valuable trees, inventoried in the years around 2010, has a healthy oak 6.75 metres round about 55 metres from Plommonbacken, the nearest big register oak to the named place. Put the two together and this trunk is the obvious candidate. No source says in so many words that the register's oak and the poet's oak are one tree, and if you know otherwise, we would like to hear it.\n\nBlockhusudden is the eastern tip of Royal Djurgården, the far end of the island from the city. Österling's poem is in print, if you want to bring it along and read it under the tree it most likely describes.\n\nNobody has published an age for this oak, and we have no recent report of it. If you walk out to the point, tell us whether it still stands, how it looks, and how old you think it is.",
+    "how_to_recognise": "You can recognise it by the trunk, about 6.75 metres round, the big oak by Plommonbacken. It stands at Blockhusudden, the eastern tip of Djurgården."
+  }
 ]
