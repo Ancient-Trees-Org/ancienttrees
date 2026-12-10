@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 night run (second attempt): one app SPEED row fixed, no trees
+
+- No claims stood, 0 READY leads, enrich and recognise empty, health green. Own research is paused, so no trees.
+- App: a hidden TreeDetail (built under the card when a pin is chosen) no longer fires notes, photo-authors or translation requests until the page is shown (`pageShown` gate, 24682a4e9). Code-audit row set fixed. Not built here (Linux); ios.yml on main is the check. For Hidde: next build carries it.
+
 ## 2026-12-10 night run (17:30 window): nothing to build, one note read
 
 - Rung 2 clear (health.py: iOS app green 3.3h ago, so the scheduled-failure warning at session start was already past; no BLOCKER). Rung 1: one reader note (Mrákotín pear, kind) read and marked seen; nothing waited over 24h.
