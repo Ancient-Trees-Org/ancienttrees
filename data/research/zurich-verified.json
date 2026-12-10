@@ -1,0 +1,244 @@
+[
+ {
+  "id": "zur_005",
+  "name": "The Giant Thuja of Belvoirpark",
+  "species": "Western Red Cedar (Thuja plicata)",
+  "age_estimate": "over a century",
+  "age_min": 125,
+  "age_max": 170,
+  "location": {
+   "address": "Belvoirpark, Seestrasse 125, 8002 Zürich",
+   "latitude": 47.357493,
+   "longitude": 8.533754,
+   "neighbourhood": "Enge"
+  },
+  "verified_sources": [
+   "https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/gartendenkmal-belvoirpark.pdf",
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park open daily (city garden monument)",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "Zürich's own tree register dates this giant thuja to 1815, almost forty years before the species reached Europe. The register is wrong, and the city's garden brochure shows why. On a postcard from around 1900 the thuja stands young and slight at the centre of the lower park room of Belvoirpark. The same brochure now calls it mighty, and its crown spreads 19 metres across.\n\nThat sets its real age between about 125 and 170 years, fixed by two facts rather than a count of rings. Western red cedar arrived in Europe in 1853, and this one was still a young tree around 1900.\n\nThe species comes from the Pacific coast of North America, and Belvoirpark was made for imports like it. The Escher family laid the park out around 1830 on the slope above the lake and planted exotic American trees, and the city now protects the grounds as a garden monument.\n\nIt keeps good company. Alfred Escher's giant sequoia stands about 100 metres away, and a black walnut with a 36 metre crown grows about 50 metres off, so the three make one short walk across the same park.\n\nNobody has published the thuja's girth. If you measure it at chest height, tell us what you find.",
+  "how_to_recognise": "You can recognise it by its place at the centre of the lower park room and a crown about 19 metres across. It stands in Belvoirpark, roughly 100 metres from Alfred Escher's giant sequoia."
+ },
+ {
+  "id": "zur_006",
+  "name": "The Black Walnut of Belvoirpark",
+  "species": "Black Walnut (Juglans nigra)",
+  "age_estimate": "about two centuries (register)",
+  "age_min": 150,
+  "age_max": 230,
+  "location": {
+   "address": "Belvoirpark, Seestrasse 125, 8002 Zürich",
+   "latitude": 47.357206,
+   "longitude": 8.533292,
+   "neighbourhood": "Enge"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/gartendenkmal-belvoirpark.pdf"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park open daily (city garden monument)",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "Zürich's tree register gives this black walnut a crown 36 metres across. For a walnut that is exceptional, and it is the reason to come.\n\nThe same register gives it a planting year of 1800. Treat that as the register's estimate. Heinrich Escher bought this hill in 1826, and the family laid out Belvoirpark around 1830, filling it with exotic American trees. A walnut of 1800 would be older than the park around it. That is not impossible, since the register lists two beeches here with the same year, but nobody has dated this tree, so we give it a broad 150 to 230 years.\n\nThere is a second open question, and it is a good one to take with you. The register calls the tree a black walnut. Another list of notable trees records a bitternut hickory, a related American species, at about this spot, and the papers cannot settle which is right. The tree can. A black walnut drops round nuts in yellow-green husks in October, and the husks stain dark. If you stand under it and know the difference, tell us.\n\nYou will not have to walk far for more. Alfred Escher's giant sequoia and the park's giant thuja both stand about 50 metres away, a three-tree circuit in one park.",
+  "how_to_recognise": "You can recognise it by the crown, about 36 metres across, far wider than the giant thuja's 19. It stands in Belvoirpark about 50 metres from both Alfred Escher's giant sequoia and that thuja."
+ },
+ {
+  "id": "zur_007",
+  "name": "The Caucasian Wingnut of Rieterpark",
+  "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+  "age_estimate": "over a century",
+  "age_min": 100,
+  "age_max": 140,
+  "location": {
+   "address": "Rieterpark, Gablerstrasse 13-15, 8002 Zürich",
+   "latitude": 47.358587,
+   "longitude": 8.531267,
+   "neighbourhood": "Enge"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/gartendenkmal-rieterpark.pdf",
+   "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/rieterpark.html"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park, open to the public since 1945 (city)",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "When storm Lothar crossed Zürich in 1999, it felled about 50 of Rieterpark's old solitary trees. This Caucasian wingnut was not one of them.\n\nThe city's tree register dates its planting to 1902, which makes it about 125 years old, and measures its crown at 35 metres across. That is a large spread even for a species known for going wide rather than tall. Wingnuts tend to grow from several stems into one broad crown, so expect a green dome over the lawn rather than a column.\n\nThe tree is older than the public park around it. Rieterpark opened to everyone in 1945, and the city still owns it and keeps it free. Before that it was the garden of a private estate, laid out from 1851 on the land of Otto Wesendonck.\n\nCome in late summer. Long green chains of winged nutlets hang from every branch then, and on a crown this size they are the whole show.\n\nThe register is our only source for the species and the year, so both are its word rather than a second opinion. If you know this tree's history, tell us.\n\nThe three old trees of Belvoirpark, among them Alfred Escher's giant sequoia, are a 400 metre walk away, which makes this an easy second stop.",
+  "how_to_recognise": "You can recognise it by its broad crown, about 35 metres across, hung with long green seed chains in late summer. It stands in Rieterpark in Enge, about 400 metres from the trees of Belvoirpark.",
+  "best_time": {
+   "months": [
+    8,
+    9
+   ],
+   "kind": "fruit",
+   "label": "late summer, when long green chains of winged nutlets hang from every branch"
+  }
+ },
+ {
+  "id": "zur_008",
+  "name": "The Wesendonck Beeches of Rieterpark",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "about 170 years",
+  "age_min": 150,
+  "age_max": 190,
+  "location": {
+   "address": "Rieterpark, Gablerstrasse 13-15, 8002 Zürich",
+   "latitude": 47.357744,
+   "longitude": 8.531223,
+   "neighbourhood": "Enge"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.cityparks.ch/rieterpark/",
+   "https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/gartendenkmal-rieterpark.pdf"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park, open to the public since 1945 (city)",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "If Zürich's tree register is right, these two trees are older than the park they stand in. It gives this European beech a planting year of 1832, and the London plane 15 metres away 1826. Rieterpark itself was only laid out from 1851, on the estate of Otto Wesendonck.\n\nThe park guide cityparks.ch says some of Rieterpark's trees date from Wesendonck's time and are around 170 years old. Guide and register agree on the era, if not the year, so we give the pair a band of 150 to 190 years and treat the exact dates as the register's estimates.\n\nTheir crowns match, each about 24 metres across. One is a native beech, the other a hybrid plane, and here they have grown side by side for well over a century.\n\nThey came through a bad night in 1999. Storm Lothar felled about 50 of the park's old solitary trees. These two stayed up.\n\nThe park has been public since 1945 and is free. Come in October or November, when the beech turns copper and russet.\n\nWe chose these trunks from the register's points rather than from a plaque. If you find an older tree nearby, tell us.",
+  "how_to_recognise": "You can recognise them as a pair, a European beech and a London plane about 15 metres apart, each with a crown around 24 metres wide. They stand in Rieterpark in Enge.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "October into November, when the beech turns copper and russet"
+  }
+ },
+ {
+  "id": "zur_009",
+  "name": "The Copper Beech of Zürichhorn",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "age_estimate": "about two centuries (register)",
+  "age_min": 120,
+  "age_max": 200,
+  "location": {
+   "address": "Zürichhorn, Bellerivestrasse, 8008 Zürich",
+   "latitude": 47.356557,
+   "longitude": 8.549439,
+   "neighbourhood": "Seefeld"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/zuerichhorn.html"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park, always open",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "The Zürichhorn was shaped around its trees rather than cleared for them. The city describes the lakeside park as laid out with care for the trees already growing there, and this copper beech is one of the trees that were already there to keep.\n\nZürich's tree register gives it a planting year of 1822 and a crown 23 metres across. Copper beeches were in cultivation by then, so the date is possible, but it is the register's estimate and no second source dates the trunk. We give it a broad band of 120 to 200 years.\n\nA copper beech is a form of the common European beech with purple leaves. They open purple in spring, darken through summer and turn copper before they fall, which makes this the dark crown among the green ones by the water.\n\nIts nearest big neighbour is a common ash about 140 metres to the east, which the register dates to 1900. The ash's crown is wider, at 27 metres, though by the register's count it is nearly eighty years younger.\n\nThe park is free and always open, and the walk along the shore from Bellevue is a good way in.\n\nNobody has published the beech's girth. A measurement at chest height would tell us more about its age than the register can, so if you take one, tell us.",
+  "how_to_recognise": "You can recognise it by its purple leaves from spring to autumn and a crown about 23 metres across. It stands in the Zürichhorn park; a common ash with a wider crown grows about 140 metres east.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "October into November, when the purple leaves turn copper before they fall"
+  }
+ },
+ {
+  "id": "zur_010",
+  "name": "The Oak Group of the Arboretum",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 125 years",
+  "age_min": 110,
+  "age_max": 140,
+  "location": {
+   "address": "Arboretum, Mythenquai 1, 8002 Zürich",
+   "latitude": 47.362655,
+   "longitude": 8.535871,
+   "neighbourhood": "Enge"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/arboretum.html",
+   "https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/gartendenkmal-arboretum.pdf"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public lakeside park, always open",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "Every oak in this group grows on ground that was part of Lake Zürich until the 1880s. The Arboretum was built on fill between 1883 and 1887 as a scientific tree collection, planned to a concept by the botanist Carl Schröter, and the city's garden brochure still names an oak group within it.\n\nThe tree register puts the oaks' planting at 1900, a round number that reads like an estimate. The park itself was planted in 1887. So we give them 110 to 140 years and do not pretend to know the year.\n\nSeveral oaks with the same register year stand within about 20 metres of each other. Together they are the point rather than any single trunk, and the largest crown among them measures 28 metres across. They are pedunculate oaks, the common oak of the European lowlands, here growing a short walk from the water on land made for a tree collection.\n\nThe brochure carries a warning worth knowing. Many of the Arboretum's trees have reached a critical age, and renewal is under way, so the collection you see is changing around its oldest members.\n\nThe park lies along the Mythenquai, free and always open, and it makes an easy start to a walk south to the old trees of Belvoirpark and Rieterpark in Enge.\n\nIf you know which of these oaks is the oldest, tell us.",
+  "how_to_recognise": "You can recognise them as a cluster of pedunculate oaks within about 20 metres of each other, the largest with a crown around 28 metres wide. They stand in the Arboretum by the Mythenquai."
+ },
+ {
+  "id": "zur_011",
+  "name": "The Wych Elm of Klingenanlage",
+  "species": "Wych Elm (Ulmus glabra)",
+  "age_estimate": "about 125 years (register)",
+  "age_min": 100,
+  "age_max": 150,
+  "location": {
+   "address": "Klingenanlage, Limmatstrasse, 8005 Zürich",
+   "latitude": 47.382332,
+   "longitude": 8.535675,
+   "neighbourhood": "Gewerbeschule (Kreis 5)"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public city park (Anlage), always open",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "Dutch elm disease has made big elms a rarity across Europe, which is why this one in the Klingenanlage deserves a detour. Zürich's tree register lists it as a wych elm planted in 1900, with a crown 34 metres across.\n\nThat is a crown to match its neighbours. The small park off the Limmatstrasse also holds London planes from the same register year, with crowns of 30 to 36 metres, all within about 100 metres. Elms of this size have mostly gone, killed by a fungus carried from tree to tree by bark beetles, so in a park full of big planes, the elm is the rare one.\n\nThe register is our only source here. It gives the species, the size and the year, and nobody else has written this tree up, so we treat 1900 as an estimate and give the elm 100 to 150 years. A second opinion would help. Elm leaves are lopsided at the base, one side starting lower on the stalk than the other, and wych elm carries large winged seeds that ripen in late spring. If the tree you find matches, tell us, and send its girth if you have a tape.\n\nThe park is free and always open, in the middle of Kreis 5.",
+  "how_to_recognise": "You can recognise it as the elm among the big London planes of the Klingenanlage, with leaves lopsided at the base and a crown about 34 metres across. It stands off the Limmatstrasse."
+ },
+ {
+  "id": "zur_012",
+  "name": "The Atlas Cedar of Seeburgpark",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "age_estimate": "about 175 years (register)",
+  "age_min": 120,
+  "age_max": 190,
+  "location": {
+   "address": "Seeburgpark, Zollikerstrasse, 8008 Zürich",
+   "latitude": 47.359979,
+   "longitude": 8.5565,
+   "neighbourhood": "Mühlebach (Riesbach)"
+  },
+  "verified_sources": [
+   "https://data.stadt-zuerich.ch/dataset/geo_baumkataster",
+   "https://www.nzz.ch/zuerich/zuerich-abbruch-der-villa-seeburg-als-akt-der-barbarei-gesehen-ld.1560581"
+  ],
+  "official_register": {
+   "name": "Baumkataster Stadt Zürich (Grün Stadt Zürich, CC0, updated Dec 2026)",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_baumkataster"
+  },
+  "access": "Free, public park owned by the city (bought 1989)",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "Villa Seeburg was demolished in 1970. Its garden survived the house, and so did this Atlas cedar.\n\nThe city bought the site in 1989 and keeps what remains as Seeburgpark, a free public park off the Zollikerstrasse in Riesbach. When the NZZ looked back at the loss of the villa, it called the park's old trees valuable as a garden monument, and the cedar is the one to look for.\n\nZürich's tree register gives it a planting year of 1850 and a crown 25 metres across. The year is the register's estimate, so we give the cedar a band of 120 to 190 years. Atlas cedars come from the mountains of North Africa, and this one has spent its life watching a private estate turn into a public lawn.\n\nIt has old company. The register lists European beeches from the same year in the park, with crowns of 26 metres, and a silver maple from 1900. The NZZ also mentions a giant copper beech near the upper entrance that we could not match to any register entry. If you find it, tell us where it stands.\n\nThe cedar looks much the same in every season, so any day will do. It is a short walk from the lake and from the trees of the Zürichhorn.",
+  "how_to_recognise": "You can recognise it as the cedar among the park's old beeches, its needles in tufts, with a crown about 25 metres across. It stands in Seeburgpark off the Zollikerstrasse in Riesbach."
+ }
+]

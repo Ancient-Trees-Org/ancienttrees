@@ -1,0 +1,53 @@
+{
+ "city": "oslo",
+ "leads": [
+  {
+   "name": "Weeping beech (Hengebok), Dronningparken",
+   "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+   "location_hint": "Dronningparken, Slottsparken, Oslo (59.9163,10.7253 area)",
+   "reason": "Two sources name it (Oslo kommune 'Trar i Oslo' magazine, May 2022, 'trolsk hengebok', item 16 on its map; Treets Venner's Trevennen no. 7 cover photo: 'typical of the 1800s parks', Slottsparken laid out 1838-60). No age, girth or exact spot; park level pin only, no photo or recognition line in reach: not findable."
+  },
+  {
+   "name": "Copper beech (Blodbok), Var Frelsers gravlund",
+   "species": "Copper Beech (Fagus sylvatica 'Purpurea')",
+   "location_hint": "Var Frelsers gravlund, Oslo",
+   "reason": "Single source (Oslo kommune 'Trar i Oslo' map item 21, selected large tree). No measurement, no exact spot in a 86-decare cemetery, nothing else found."
+  },
+  {
+   "name": "Kongeeikene (four oaks by Nes farm, Maridalen)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Beside the lakeside road at Nes gard, Maridalen, on the left after the river between Dausjoen and Maridalsvannet",
+   "reason": "Only ut.no walk text (one blog-like source) names four oaks and a legend of a buried king; no age, girth or coordinates; no second source. Worth a pin from a reader or Naturbase lookup (hul eik sites)."
+  },
+  {
+   "name": "Walnut, Birkelunden",
+   "species": "Walnut (Juglans regia)",
+   "location_hint": "Birkelunden, Gruner lokka",
+   "reason": "Oslo kommune magazine captions 'valnott i Birkelunden med en tung, utstrakt arm' (single source, no measurement or spot)."
+  },
+  {
+   "name": "Pyramid oak avenue, Botanisk hage (Soyleeikalle)",
+   "species": "Fastigiate English Oak (Quercus robur 'Fastigiata')",
+   "location_hint": "Botanisk hage, Toyen",
+   "reason": "An avenue, not one collectible point; listed in Oslo kommune's map (item 36). Park it unless a single standing spot is sourced."
+  },
+  {
+   "name": "Giant poplar (Kjempepoppel), Botanisk hage and three poplars, Prinsessealleen",
+   "species": "Poplar (Populus sp.)",
+   "location_hint": "Botanisk hage; Prinsessealleen (Oslo kommune map items 37 and 1, 'perhaps the city's tallest')",
+   "reason": "Only the municipal map names them, no height or girth; poplars are short-lived and unmeasured here."
+  },
+  {
+   "name": "Husebyskogen oaks",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Husebyskogen, public free area, Oslo (Naturbase sites 2519, 2638 etc.)",
+   "reason": "Public land but only 230-245 cm girth, regrown since the 1950s: not worth the walk."
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Oaks and pine on residential lots (Holmenveien 77A c.320 yr, Aspehaugveien 2 fredet 1929, Risalleen 8B 260-310 yr, Ekebergveien 161 pine, Ekelyveien 3 and 5 oaks, Risbakken 6 elm 455 cm)",
+   "reason": "Standing in private gardens (BioFokus 2022-72 and Oslo kommune magazine); not visible from public ground as far as the sources say. Holmenveien 77A is 320 years per Oslo kommune. Never ship without a viewing spot."
+  }
+ ]
+}

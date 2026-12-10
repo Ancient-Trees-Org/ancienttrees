@@ -1,5 +1,5 @@
 {
- "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\".",
+ "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\". Third exception, Hidde 2026-12-10, rich countries before big-name press (\"zwitserland en noorwegen en zweden doen daar is money\", \"en luxemburg\"): the new Zurich, Basel, Luxembourg City and Stockholm trees, 25, within the day's pace; Oslo and Lucerne follow on a later day.",
  "released": "2026-11-06",
  "ids": [
   "adl_001",
@@ -186,6 +186,31 @@
   "skp_001",
   "skp_002",
   "tnw_001",
-  "wtf_001"
+  "wtf_001",
+  "zur_005",
+  "zur_006",
+  "zur_007",
+  "zur_008",
+  "zur_009",
+  "zur_010",
+  "zur_011",
+  "zur_012",
+  "bsl_001",
+  "bsl_002",
+  "bsl_003",
+  "bsl_004",
+  "bsl_005",
+  "lux_011",
+  "lux_012",
+  "lux_013",
+  "lux_014",
+  "lux_015",
+  "lux_016",
+  "lux_017",
+  "sto_010",
+  "sto_011",
+  "sto_012",
+  "sto_013",
+  "sto_014"
  ]
 }

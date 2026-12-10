@@ -317,6 +317,42 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare"
       }
+    },
+    {
+      "id": "osl_007",
+      "name": "The Oaks of Ris Church",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 330,
+      "location": {
+        "address": "Ris kirke churchyard, Ekelyveien, Ris, Vestre Aker, Oslo",
+        "latitude": 59.94753,
+        "longitude": 10.70116,
+        "neighbourhood": "Ris, Vestre Aker"
+      },
+      "location_site": {
+        "name": "Ris kirke churchyard",
+        "radius_m": 50
+      },
+      "story": "Seventeen oaks in the churchyard at Ris are more than two metres round. That is enough for Norwegian nature law to treat each of them as a hollow oak, a protected habitat, whether it is hollow or not.\n\nA survey for Oslo's city environment agency mapped them in March 2022. The thickest, which the survey calls Ris kirke VII, measures 330 centimetres round at chest height. Its bark is fissured 2.5 centimetres deep and carries moss and lichen. It shows no hollow yet. Some rot is starting at old pruning wounds, and there is some dead wood, the slow business of an old oak getting older.\n\nWhat sets VII apart is its shape. Most of the churchyard's oaks have had their lowest branches cut away. This one keeps a wide crown, with several branches set low on the trunk.\n\nThe churchyard is kept like a park, with lawn under the trees, and among the big oaks stand many smaller ones, an ash and a maple. Ris kirke itself was built in 1932, but that date says nothing about the trees, and no source we know of dates them. So we will not guess. If you know when these oaks were planted, or whether they stood here before the church, tell us.\n\nRis lies about six kilometres north-west of the centre of Oslo. The churchyard is open ground and free.",
+      "how_to_recognise": "You can recognise the thickest by its wide crown, with several branches set low on the trunk where the other oaks have had theirs cut away. It stands in Ris kirke churchyard.",
+      "verified_sources": [
+        "https://lager.biofokus.no/biofokus-rapport/biofokusrapport2022-072.pdf (BioFokus report 2022-72 for Bymiljoetaten, Oslo kommune: Naturbase site 1106 Ris kirke, value B; tree site 3293 'Ris kirke VII', surveyed 8 March 2022)",
+        "https://lokalhistoriewiki.no/wiki/Ris_kirkegård (Ris kirkegard, the churchyard at Ris kirke, urn graves)"
+      ],
+      "official_register": {
+        "name": "Naturbase / Miljodirektoratet, Store gamle trær (eik), site BN00064160 Ris kirke, with 8 individual oak sites 3247-3250, 3291-3294",
+        "url": "https://lager.biofokus.no/biofokus-rapport/biofokusrapport2022-072.pdf"
+      },
+      "access": "Public churchyard (Ris kirkegard) beside Ris kirke; open grounds, no ticket. Opening hours not found; assume daylight.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

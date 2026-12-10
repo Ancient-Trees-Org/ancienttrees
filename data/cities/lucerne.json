@@ -1,0 +1,62 @@
+{
+  "city": "Lucerne",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "The one old tree we map in Lucerne stands on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell. It is a large-leaved lime of more than a hundred years and about 20 metres tall. In 2021 the city's gardeners said its end was foreseeable, and then set out to save it anyway. We have no record of how it has fared since. If you walk the quay, look up at it and tell us whether it still stands and how its crown looks.",
+  "meta_description": "An old large-leaved lime on Lucerne's Schweizerhofquai, more than a century old, that the city's gardeners set out to save in 2021.",
+  "hero_tree_id": "lzn_001",
+  "oldest_tree_id": "lzn_001",
+  "question_meta": "An old large-leaved lime on Lucerne's Schweizerhofquai, more than a century old, that the city's gardeners set out to save in 2021.",
+  "question_answer": "The old tree we map in Lucerne is a large-leaved lime on the Schweizerhofquai, more than 100 years old by the city's count and about 20 metres tall. In 2021 the city said its end was foreseeable and began a rescue; we have no later record.",
+  "question_context": "Lucerne's lakefront quays are lined with trees, and the one we map is a large-leaved lime on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell. The city's gardening office counts it at more than 100 years old and about 20 metres tall, and lists it among the city's own protected trees. In March 2021 the gardeners announced that the end of the tree was foreseeable, because the tree was in poor condition, and then started a trial to save it, a rescue the city's own documents describe as running from 2021 into 2024. The ground around the trunk is fenced off to protect its roots, so the tree is seen from the promenade, and a large-leaved lime is told by its broad, heart-shaped leaves, softly hairy underneath. We have not found a record of how the tree has done since, so we cannot promise it still stands. The quay is a public promenade, free at every hour. If you pass it, a photograph and a word on how it looks would help us and the next visitor.",
+  "faq": [
+    {
+      "q": "Where is the old linden on Lucerne's Schweizerhofquai?",
+      "a": "On the lakefront promenade of the Schweizerhofquai, level with the ship restaurant Wilhelm Tell; the ground around the trunk is fenced off to protect its roots."
+    },
+    {
+      "q": "Is the Schweizerhofquai linden still alive?",
+      "a": "The last record we found is from 2021, when the city said its end was foreseeable and began a rescue. If you have seen it since, tell us."
+    },
+    {
+      "q": "How old is the linden?",
+      "a": "More than 100 years by the city's count. We have no exact planting date."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lzn_001",
+      "name": "Schweizerhofquai linden",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "over a century",
+      "age_min": 100,
+      "age_max": 150,
+      "height_m": 20,
+      "location": {
+        "address": "Schweizerhofquai, level with the ship restaurant Wilhelm Tell, 6002 Luzern",
+        "latitude": 47.0543,
+        "longitude": 8.3115,
+        "neighbourhood": "Altstadt, lakefront"
+      },
+      "location_site": {
+        "name": "Schweizerhofquai at the Wilhelm Tell ship restaurant",
+        "radius_m": 40
+      },
+      "story": "In March 2021 Lucerne's city gardeners announced that the end of this linden was foreseeable. Then they set out to save it anyway.\n\nThe large-leaved lime stands on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell, more than 100 years old by the city's count and about 20 metres tall. The city counts it among the trees that define Lucerne's townscape, and it is protected, which in the city's words means kept for as long as possible.\n\nIts trouble started underground. Around 2009 and 2010, utility works took away the open soil around it and laid a gravel and marl surface over the roots. A fungus moved into the crown, and the tree put out fewer leaves each year.\n\nThe rescue plan, written by the Stadtgärtnerei in January 2021, ran from 2021 to 2024 and cost about 15,000 francs. It used radial trenching around the roots, the first time Lucerne had tried the method, with help from the arborist Naomi Zurcher of Arbor Aegis. The root zone was fenced off to a radius of 15 metres. After the trial, the city would decide again.\n\nWe have not found what it decided. The last firm record of the tree we have is from 2021, so we cannot promise it is still there. If you walk the quay, tell us whether the linden stands, and send a photograph if you can.",
+      "how_to_recognise": "You can recognise it by the fenced-off ground around its trunk, kept free for the roots. It stands on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell.",
+      "verified_sources": [
+        "https://www.stadtluzern.ch/_doc/3031598",
+        "https://www.stadtluzern.ch/_docn/3030089/Sanierungskonzept_Linde_Schweizerhofquai_210110.pdf"
+      ],
+      "access": "Free, public lakefront promenade (Schweizerhofquai) beside Lake Lucerne; the ground around the trunk is fenced off for root protection.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

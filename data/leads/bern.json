@@ -1,0 +1,35 @@
+{
+ "leads": [
+  {
+   "name": "Rosengarten oldest linden (Tilia), near the northern entrance",
+   "reason": "One news source only (Plattform J, 2024-03-19: about 150 years, 25 m, quoting Peter Kuhn of Stadtgruen Bern); no girth, no coordinate, sawn into by vandals in March 2024 and survival unconfirmed; 150 years is not remarkable. No photo or exact pin in reach."
+  },
+  {
+   "name": "Elfenau beech (Fagus sylvatica), above the Elfenau reserve",
+   "reason": "bern.ch press release 2020-11-24: about 270 years, died June 2020, left standing as deadwood tree. Standing-dead exception needs a photograph showing it standing and a GPS fix; none in hand, and it may since have fallen. Revisit with a photograph."
+  },
+  {
+   "name": "Giant sequoias: botanical garden (about 5.5 m girth) and Muristalden (about 8.5 m girth)",
+   "reason": "Figures only from monumentaltrees.com search summary, never a source; site 403s automation. Needs an own source and alive check. Muristalden one is a real candidate (Sequoiadendron giganteum, Bern's largest on that list)."
+  },
+  {
+   "name": "Linden at Schloss Muri (Muri bei Bern), about 32 ft girth per monumentaltrees summary",
+   "reason": "Cross-check only, unverified, no second source found; Muri is a Bern suburb on tram/bus (check access)."
+  },
+  {
+   "name": "Plane tree on the Grosse Schanze (many-armed)",
+   "reason": "Mentioned in a Der Bund snippet only; no measurement or source fetched."
+  },
+  {
+   "name": "Beech in Bremgartenfriedhof",
+   "reason": "Named in an espazium caption (documentation of Baumriesen), no age or size."
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Four planes, Bogenschuetzenstrasse/Burgerspital",
+   "reason": "Fell to fungus per Der Bund snippet; planes at Laupenstrasse/Murtenstrasse felled 2020-21 (internally rotten, bern.ch 2020-11-24)."
+  }
+ ],
+ "notes": "Verify pass 2026-12-10: no naming body found for Bern (no Naturdenkmal or champion list; Baumschutz is by trunk girth over 30 or 80 cm, no list; map.bern.ch Baumschutzzonen is a zone map). 0 trees verified. Hosts: monumentaltrees.com 403/Cloudflare; bauinventar.bern.ch Elfenau PDF has no tree text. Next angle: Stadtgruen Bern 'stadtbaum' tree cadastre or a request to Peter Kuhn; WSL/Pro Arbor lists; a photograph-led reader route."
+}

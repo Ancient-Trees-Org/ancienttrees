@@ -76,6 +76,120 @@
    "lat": 49.615452,
    "lng": 6.129388,
    "position_basis": "recovered from the lead's own `coordinates` field (field, lat/lng swapped)"
+  },
+  {
+   "name": "Senningen castle park group (6 register trees)",
+   "species": "Giant Sequoia, Coast Redwood, Incense Cedar, Atlas Cedar, 2 limes",
+   "reason": "ANF register ids 150-155 (B de Senningen), 'dimensions exceptionnelles / rarete' for sequoia and redwood, all tied to the 1880 castle. The Chateau de Senningen belongs to the state and serves official government use; one guide says closed to the public. Held back on access (hard rule 10) until public opening is evidenced. Parc de l'Europe in Oberanven (niederanven.lu) is a separate public park with 37 labelled trees and a giant sequoia, not yet matched to a register tree.",
+   "lat": 49.6465809,
+   "lng": 6.2343789,
+   "coordinates": [
+    6.2343789,
+    49.6465809
+   ],
+   "sources": [
+    "https://www.info-lux.com/chateau-de-senningen-la-demeure-du-xixe-siecle-au-service-de-letat/pays/luxembourg-belgique/canton-luxembourg/niederanven/",
+    "https://niederanven.lu/en/discover/presentation-of-the-commune/parc-de-leurope"
+   ]
+  },
+  {
+   "name": "Hobich bei Walfer (Walferdange hornbeam)",
+   "species": "Common Hornbeam (Carpinus betulus)",
+   "reason": "ANF register 'dimensions exceptionnelles' (Walferdange, section B), Wikidata Q132705704, no lb Wikipedia article, no photograph, no measurements found; exact spot and access unknown. Needs a pin source.",
+   "lat": 49.6511375,
+   "lng": 6.1394447,
+   "coordinates": [
+    6.1394447,
+    49.6511375
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q132705704"
+   ]
+  },
+  {
+   "name": "Platan zu Aansebuerg (Ansembourg plane)",
+   "species": "London Plane (Platanus x hispanica)",
+   "reason": "ANF register 'dimensions exceptionnelles', castle garden of Ansembourg, Wikidata Q13104617 with photos. About 11.6 km, likely over 30 minutes by bus; castle gardens' open hours not checked.",
+   "lat": 49.7015554,
+   "lng": 6.0489796,
+   "coordinates": [
+    6.0489796,
+    49.7015554
+   ],
+   "sources": [
+    "https://lb.wikipedia.org/wiki/Platan_zu_Aansebuerg",
+    "https://www.wikidata.org/wiki/Q13104617"
+   ]
+  },
+  {
+   "name": "Bourglinster castle sequoias (2)",
+   "species": "Giant Sequoia",
+   "reason": "ANF register 'dimensions exceptionnelles' x2, Bourglinster castle park, about 12 km; no research done on access or transport time.",
+   "lat": 49.701423,
+   "lng": 6.2218538,
+   "coordinates": [
+    6.2218538,
+    49.701423
+   ],
+   "sources": [
+    "ANF register luxembourg-anf.json ids 94, 95"
+   ]
+  },
+  {
+   "name": "Eech am Mouerbesch (Leudelange oak with giant canker)",
+   "species": "Oak (Quercus sp.)",
+   "reason": "On ANF list since 2023 for an exceptional bark canker; girth 2.89 m, height 28.9 m (2023), Commons photo winter 2024. It stands in a forest about 80 m off the forest edge after an 800 m track from CR163 at Schleiwenhaff; no marked path, so hard to find and not a clear walk. Kept as lead.",
+   "lat": 49.58197,
+   "lng": 6.04625,
+   "coordinates": [
+    6.04625,
+    49.58197
+   ],
+   "sources": [
+    "https://lb.wikipedia.org/wiki/Eech_am_Mouerb%C3%ABsch"
+   ]
+  },
+  {
+   "name": "Purple beech beside the synagogue, Avenue Monterey",
+   "species": "Copper Beech (Fagus sylvatica 'Purpurea')",
+   "reason": "Wikidata Q124387385, Commons category 'Remarkable European beech next to Luxembourg Synagogue' but only a 2016 photo under CC BY-SA 3.0 lu (old licence, unusable); no measurements or lb Wikipedia article; not on the 2025 register. Street tree, easy to see; needs a source with a size before shipping.",
+   "lat": 49.609453,
+   "lng": 6.121745,
+   "coordinates": [
+    6.121745,
+    49.609453
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q124387385"
+   ]
+  },
+  {
+   "name": "Chene remarquable a Bridel (oak, Rue Nic-Goedert)",
+   "species": "Oak (Quercus sp.)",
+   "reason": "Lb Wikipedia names it with the Bridel linden and pine ('Eech um Briddel'); Commons has a January 2024 photo. Not researched; no register id found.",
+   "lat": null,
+   "lng": null,
+   "coordinates": [
+    null,
+    null
+   ],
+   "sources": [
+    "https://lb.wikipedia.org/wiki/Lann_um_Briddel"
+   ]
+  },
+  {
+   "name": "Hobuch zu Conter / Eech zu Conter / Eech bei Miedingen",
+   "species": "Hornbeam and oaks",
+   "reason": "ANF register trees at Contern ('dimensions exceptionnelles'), no lb Wikipedia article, no measurements, no photo found. Contern is about 7 km east.",
+   "lat": 49.5872763,
+   "lng": 6.2344495,
+   "coordinates": [
+    6.2344495,
+    49.5872763
+   ],
+   "sources": [
+    "ANF register luxembourg-anf.json ids 46, 47"
+   ]
   }
  ],
  "blocked": [
@@ -98,6 +212,21 @@
    "coordinates": null,
    "sources": [
     "https://lb.wikipedia.org/wiki/Sequoiaen_am_Amaliepark"
+   ]
+  },
+  {
+   "name": "Hobuch op der Kinnekswiss (Kinnekswiss hornbeam)",
+   "species": "Common Hornbeam (Carpinus betulus)",
+   "reason": "DEAD since 2016: leafless in spring 2016 (drought and two invasive fungi); lb Wikipedia says the dead trunk was left standing as habitat (Feb 2017) and young trees grown from its cuttings planted around it; a Commons photo of the remains dates from 2019. Formerly 22 m, girth 1.77 m, crown 300 sq m, said to be the most imposing hornbeam in Luxembourg. A standing dead trunk is not a striking subject; never ship as a living tree.",
+   "coordinates": [
+    6.12576,
+    49.61494
+   ],
+   "lat": 49.61494,
+   "lng": 6.12576,
+   "sources": [
+    "https://lb.wikipedia.org/wiki/Hobuch_op_der_Kinnekswiss_zu_L%C3%ABtzebuerg",
+    "https://www.wikidata.org/wiki/Q13103040"
    ]
   }
  ]

@@ -602,6 +602,20 @@
       "Barium",
       "Bare"
     ],
+    "basel": [
+      "Bazel",
+      "Bâle",
+      "Basilea",
+      "Basileia",
+      "バーゼル",
+      "Bazylea",
+      "Basilej",
+      "Bazilej",
+      "Bazelis",
+      "Bāzele",
+      "Bazeli",
+      "Baasel"
+    ],
     "bataszek": [
       "Batasek"
     ],
@@ -3813,6 +3827,19 @@
       "Luka",
       "Locca",
       "Luko"
+    ],
+    "lucerne": [
+      "Luzern",
+      "Lucerna",
+      "ルツェルン",
+      "Lucern",
+      "Liucerna",
+      "Luzerna",
+      "Lucerni",
+      "Canton Lucerne",
+      "Lucerno",
+      "Lutsèrna",
+      "Lütsern"
     ],
     "lulin": [
       "Révolte des Lulins",
@@ -7209,6 +7236,7 @@
     "bargischow": "Bargischow",
     "bari": "Bari",
     "barmstedt": "Barmstedt",
+    "basel": "Basel",
     "bataszek": "Bátaszék",
     "batenburg": "Batenburg",
     "bath": "Bath, Somerset",
@@ -7722,6 +7750,7 @@
     "loughcrew": "Loughcrew",
     "lozorno": "Lozorno",
     "lucca": "Lucca",
+    "lucerne": "Lucerne",
     "lue": "Luë",
     "luis-correia": "Luís Correia",
     "lulin": "Lulin",

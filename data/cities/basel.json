@@ -1,0 +1,220 @@
+{
+  "city": "Basel",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Basel keeps its oldest trees in its old town. On the Pfalz terrace behind the Münster stand horse chestnuts first planted in 1734, when the species was still a rarity in Central Europe, and the garden of the Old University holds a cornelian cherry the city counts among the oldest of its kind in the canton. A giant sequoia rises over the botanical garden at the Spalentor, a plane on Theaterstrasse may be older than every building around it, and out in Riehen five sequoias stand together in Wenkenpark.",
+  "meta_description": "Old trees in Basel: the Pfalz horse chestnuts behind the Münster, a 250-year-old cornelian cherry, the Spalentor sequoia and the Wenkenpark grove.",
+  "hero_tree_id": "bsl_001",
+  "oldest_tree_id": "bsl_001",
+  "question_meta": "The oldest trees in Basel: the Pfalz horse chestnuts behind the Münster, planted from 1734, and a cornelian cherry of about 250 years.",
+  "question_answer": "The oldest trees we map in Basel are the horse chestnuts on the Pfalz behind the Münster, first planted in 1734, which Basel's tree book puts at nearly 300 years and the city's register at about 156. The cornelian cherry in the garden of the Old University, planted in 1770 by the same book, is the other contender.",
+  "question_context": "Basel's oldest trees stand in the old town on the Rhine. In 1734 the city cut down a rotten linden on the Pfalz, the terrace behind the Münster, and planted ten young horse chestnuts, then still a rarity in Central Europe. Basel und seine Bäume, the 2022 book written with the city's gardeners, says the trees there today descend from that planting and are nearly 300 years old; the city's open tree register gives about 156 years, and we carry both. In the garden of the Old University a cornelian cherry, which the city calls one of the oldest of its kind in the canton, was planted in 1770 by the book's account, though the register dates it differently. A giant sequoia in the botanical garden at the Spalentor was probably planted when the garden was laid out in 1898. A London plane on Theaterstrasse was planted around 1875, and in Wenkenpark in Riehen five giant sequoias of about 110 years stand within a few metres of each other. If you know a measurement for any of them, tell us.",
+  "faq": [
+    {
+      "q": "How old are the horse chestnuts on the Pfalz in Basel?",
+      "a": "The first were planted in 1734. Basel und seine Bäume puts the trees there today at nearly 300 years; the city's tree register gives about 156. We give both until a measurement settles it."
+    },
+    {
+      "q": "Can I visit the trees on the Pfalz and in the Old University garden?",
+      "a": "Yes. The Pfalz is an open terrace behind the Münster, and the garden of the Old University on the Rheinsprung is a public garden on the Rhine terrace; the city publishes no hours, so go in the daytime."
+    },
+    {
+      "q": "Where are the giant sequoias in Basel?",
+      "a": "One stands in the botanical garden of the University at the Spalentor, free to enter in opening hours. Five more stand together in Wenkenpark in Riehen, a public park on the edge of the city."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bsl_001",
+      "name": "Pfalz horse chestnuts",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "roughly 150 to 300 years",
+      "age_min": 150,
+      "age_max": 300,
+      "location": {
+        "address": "Pfalz, Münsterplatz, 4051 Basel",
+        "latitude": 47.5568,
+        "longitude": 7.5928,
+        "neighbourhood": "Grossbasel Altstadt"
+      },
+      "location_site": {
+        "name": "Pfalz terrace behind the Basel Minster",
+        "radius_m": 30
+      },
+      "story": "In 1734 Basel cut down the linden that had stood on the Pfalz since the fifteenth century, because its trunk had rotted through, and planted ten young horse chestnuts in its place. Horse chestnuts were still a great rarity in Central Europe. Samuel Burckhardt had planted some in his park at the Bäumlihof only two years before.\n\nThree old chestnuts stand on the terrace behind the Minster today, high above the Rhine. Basel und seine Bäume, the 2022 book by city gardener Emanuel Trueb and Helen Liebendörfer, says they are survivors of that planting, grown from seed rather than grafted, nearly 300 years old and among the oldest trees in Basel. Steel supports and many cables now hold their crowns together.\n\nThe city's own tree register disagrees. It gives the three an age of about 156 years, which would put their planting in the 1870s and make them replacements for the chestnuts of 1734. Nobody has settled it, so we give both, and an age somewhere between 150 and 300 years, depending on which record you trust.\n\nThe linden they replaced had been trained into a bower, and a Merian engraving still shows it.\n\nCome in May, when white candles stand upright over the crowns.",
+      "how_to_recognise": "You can recognise them as the three oldest horse chestnuts on the Pfalz terrace behind the Minster, their crowns held together with steel supports and cables. Younger chestnuts stand nearby.",
+      "verified_sources": [
+        "https://www.basel-baeume.ch/baeume-im-portraet/pfalz/",
+        "https://onlinereports.ch/a/auf-papier-und-online-eine-feine-ode-an-die-basler-stadtbaume-20794",
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt (BS014865, BS014866, BS014870 on the Pfalz, protected under the Baumschutzgesetz)",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free, open terrace beside the Münster above the Rhine; public square, no hours.",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "May, when white candles stand upright over the old crowns"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_002",
+      "name": "Giant sequoia of the Botanical Garden",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "roughly 125 years",
+      "age_min": 120,
+      "age_max": 135,
+      "location": {
+        "address": "Botanischer Garten der Universität Basel, Spalengraben 8, 4051 Basel",
+        "latitude": 47.55886,
+        "longitude": 7.58171,
+        "neighbourhood": "Vorstädte / Spalentor"
+      },
+      "story": "Basel's botanical garden was laid out at the Spalentor in 1898, and this giant sequoia was probably planted as part of that work. Basel und seine Bäume, the 2022 portrait of the city's trees, calls it one of the most impressive mammoth trees in Basel.\n\nProbably is the book's word, and we keep it. The garden's date is firm. The tree's is a good guess resting on that date, which puts it at roughly 125 years old.\n\nFor its species that is young. Giant sequoias in the Sierra Nevada live for thousands of years. This one has spent its first century beside a medieval city gate, in the garden of Switzerland's oldest university.\n\nThe garden belongs to the University of Basel and is free to enter. It opens from 8.00 to 18.00 between April and October and closes at 17.00 in winter, so this is a tree for the daytime. The greenhouses open from 9.00 to 17.00.\n\nThe pin marks the garden rather than the trunk. A giant sequoia is not hard to pick out in a collection, but if you find it, a photograph and the spot where you took it would help others.\n\nNobody has published its girth or height. If you know them, tell us.",
+      "how_to_recognise": "You can recognise it as the giant sequoia of the University of Basel's botanical garden by the Spalentor, a big conifer with thick, soft, red-brown bark. The pin marks the garden, not the trunk.",
+      "verified_sources": [
+        "https://www.basel-baeume.ch/baeume-im-portraet/mammutbaum/",
+        "https://botgarten.unibas.ch/en",
+        "https://www.bs.ch/themen/kultur-sport-und-freizeit/parks-und-rhein/parks-und-gruenanlagen/botanische-gaerten"
+      ],
+      "access": "Free garden; open April to October 8:00-18:00, November to March 8:00-17:00 (botgarten.unibas.ch). Greenhouses 9:00-17:00 daily.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_003",
+      "name": "Cornelian cherry of the Garden of the Old University",
+      "species": "Cornelian Cherry (Cornus mas)",
+      "age_estimate": "roughly 250 years",
+      "age_min": 200,
+      "age_max": 270,
+      "location": {
+        "address": "Rheinsprung, Garten der Alten Universität, 4051 Basel",
+        "latitude": 47.55855,
+        "longitude": 7.58976,
+        "neighbourhood": "Grossbasel Altstadt"
+      },
+      "location_site": {
+        "name": "Garden of the Old University, Rheinsprung",
+        "radius_m": 40
+      },
+      "story": "The city of Basel calls this cornelian cherry one of the oldest of its kind in the canton, and its own records cannot agree on how old that is. Basel und seine Bäume, written with the city's gardeners, says it was planted in 1770 and adds that the tree register dates it wrongly. The register gives 266 years and files the tree as a replacement planting. So the honest answer is roughly 250 years, disputed.\n\nThe ground under it is older still. Caspar Bauhin kept a medicinal garden here from 1589 until it closed in 1692. In 1695 Hans Franz Sarasin made it a pleasure garden. From 1867 the university kept the stables of its zoology department on the site. When the city's gardeners redesigned the garden in 2017, they kept the cherry, and the garden reopened to the public.\n\nDespite the name, a cornelian cherry is a dogwood, not a cherry. It flowers before almost anything else in the year, with clusters of small yellow flowers on bare twigs in late winter, and later carries red fruit. On an old tree that early yellow is the reason to come in February.\n\nThe garden sits on the Rheinsprung, on the terrace above the Rhine, a short walk from the Minster and the chestnuts of the Pfalz. The city publishes no opening hours, so check before you go.",
+      "how_to_recognise": "You can recognise it as the old cornelian cherry in the Garden of the Old University on the Rheinsprung, covered in small yellow flowers on bare twigs in late winter.",
+      "verified_sources": [
+        "https://www.basel-baeume.ch/baeume-im-portraet/tierlibaum/",
+        "https://www.bs.ch/themen/kultur-sport-und-freizeit/parks-und-rhein/parks-und-gruenanlagen/garten-der-alten-universitaet",
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt BS041233",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Public garden on the Rhine terrace, reopened 2017 (no hours published on the city page; verify on site).",
+      "best_time": {
+        "months": [
+          2,
+          3
+        ],
+        "kind": "flowers",
+        "label": "late February into March, when small yellow flowers cover the bare twigs"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_004",
+      "name": "Theaterstrasse plane tree",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "roughly 150 years",
+      "age_min": 90,
+      "age_max": 160,
+      "location": {
+        "address": "Theaterstrasse, in front of Theater Basel, 4051 Basel",
+        "latitude": 47.553544,
+        "longitude": 7.590009,
+        "neighbourhood": "Grossbasel Altstadt"
+      },
+      "story": "If Basel's city gardener is right, this plane tree is older than every building around it. Basel und seine Bäume, the 2022 book by Emanuel Trueb and Helen Liebendörfer, says it was planted around 1875, when the old Stadttheater went up, and that its roots may reach down into the hollow of the Birsig, the stream that runs beneath this part of the city.\n\nThe city's own tree register disagrees by more than half a century. It gives the tree an age of 92 years, which would make it a twentieth-century planting. We cannot settle it, so we give a range of about 90 to 160 years and both versions with it.\n\nWhichever is right, it has become a landmark. When the book was presented in 2022 it was called the giant plane by the Theater, standing on one of the busiest traffic axes in Basel.\n\nIts life is not easy. The city gardeners are watching it for Massaria, a fungus that kills off plane branches, and for plane wilt, so it may lose limbs in the years ahead.\n\nNobody has published its girth or height. If you know them, or know which of the two ages is right, tell us.",
+      "how_to_recognise": "You can recognise it as the big London plane on the Theaterstrasse, right in front of Theater Basel, with the mottled, peeling bark of its kind.",
+      "verified_sources": [
+        "https://www.basel-baeume.ch/baeume-im-portraet/platane/",
+        "https://onlinereports.ch/a/auf-papier-und-online-eine-feine-ode-an-die-basler-stadtbaume-20794",
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt BS009412",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free, street tree on a public square beside Theater Basel.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_005",
+      "name": "Wenkenpark giant sequoias",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "roughly 110 years",
+      "age_min": 100,
+      "age_max": 125,
+      "location": {
+        "address": "Wenkenpark, Wenkenstrasse, 4125 Riehen",
+        "latitude": 47.57308,
+        "longitude": 7.65168,
+        "neighbourhood": "Riehen"
+      },
+      "location_site": {
+        "name": "Wenkenpark West sequoia group",
+        "radius_m": 30
+      },
+      "story": "Five giant sequoias stand within about 15 metres of each other in Wenkenpark, close enough to read as one grove. Basel-Stadt's open tree register lists all five and counts them as standing about 107 years, which puts their planting near 1919 and their age at roughly 110.\n\nThat is young for a species that lives for thousands of years in California. Here they grew up as a group, and they are best taken as one.\n\nWenkenpark is the English landscape garden of the Wenkenhof estate, about 7.4 hectares of lawn and old trees on the edge of the canton. The municipality of Riehen owns it and the park is open to the public. The formal French garden of the Neue Wenkenhof next door is a different matter and opens on Sundays only. Tram 6 runs from the centre of Basel to Riehen.\n\nThe register is our only source for these trees. Nobody has published their heights or girths. A photograph from your visit, with all five in it, would be welcome, as would a tape measure round the biggest.\n\nTwo more sequoias of about the same age stand on school grounds along the Wenkenstrasse. Do not count on getting in there.",
+      "how_to_recognise": "You can recognise them as a tight group of five giant sequoias, all within about 15 metres of each other, in the western part of Wenkenpark in Riehen.",
+      "verified_sources": [
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0)",
+        "https://www.swiss-spectator.ch/der-wenkenhof-und-der-englische-park-in-riehen/"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt, Wenkenpark West (BR002746-BR002750, Sequoiadendron giganteum, standing about 107 years)",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free public park owned by the municipality of Riehen (Alter Wenkenhof gifted to Basel 1932, park open to the public per Swiss Spectator). Riehen is within the canton of Basel-Stadt, reached by tram 6 from Basel centre in roughly 20 minutes (check timetable).",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

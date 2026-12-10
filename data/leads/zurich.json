@@ -23,8 +23,86 @@
    },
    "reason": "Single protected trees at residential addresses (Zuerichberg villa streets and elsewhere). No evidence of public access or view from the street; hard rule 10 holds them. No photo or exact pin evidence in reach; register id range in data/registers/zurich-geschuetzte-einzelbaeume.json.",
    "source": "https://data.stadt-zuerich.ch/dataset/geo_geschuetzte_einzelbaeume"
+  },
+  {
+   "name": "Zedernstrasse Lebanon cedar",
+   "location": {
+    "address": "Plattenstrasse 19 / Zederstrasse, Fluntern",
+    "latitude": null,
+    "longitude": null
+   },
+   "reason": "NZZ (2009) and alt-zueri.ch describe a tall Lebanon cedar at the corner Plattenstrasse/Zederstrasse that gave the street its name in 1904; no planting year, alt-zueri page not fetchable, no cadastre row (private ground?) so no pin or access evidence. Needs coordinates and a view-from-street check."
+  },
+  {
+   "name": "Pestalozzianlage Japanese pagoda trees",
+   "location": {
+    "address": "Pestalozzianlage, Bahnhofstrasse",
+    "latitude": null,
+    "longitude": null
+   },
+   "reason": "NZZ names the Schnurbaeume as over a century old; no coordinates fetched, not checked against the cadastre."
+  },
+  {
+   "name": "Bleicherweg giant sequoias (Hochhaus zur Palme)",
+   "location": {
+    "address": "Bleicherweg 33, Enge",
+    "latitude": 47.3669,
+    "longitude": 8.533681
+   },
+   "reason": "Two giant sequoias; Limmattaler Zeitung reports one infected with Botryosphaeria dothidea and its future uncertain; cadastre lists one planted 1905 crown 13 m at 47.3669,8.53368. Alive status unclear, a street tree pair; recheck before use."
+  },
+  {
+   "name": "Untere Zaeune copper beech",
+   "location": {
+    "address": "Untere Zaeune, Rathaus quarter",
+    "latitude": 47.371973,
+    "longitude": 8.545673
+   },
+   "reason": "Cadastre: Blut-Buche planting 1826, crown 18 m (47.371973,8.545673) but category Parkbaum on what may be a courtyard; access not established, lifecheck OLD (2010)."
+  },
+  {
+   "name": "Altstetterplatz plane",
+   "location": {
+    "address": "Altstetterplatz 11, Altstetten",
+    "latitude": 47.391437,
+    "longitude": 8.488079
+   },
+   "reason": "Cadastre: plane 1850, crown 25 m (47.391437,8.488079); street tree, no second source or story; lifecheck RECENT 2024."
+  },
+  {
+   "name": "Yews of Seestrasse 120",
+   "location": {
+    "address": "Seestrasse 120, Enge",
+    "latitude": 47.356723,
+    "longitude": 8.531597
+   },
+   "reason": "Cadastre: two yews planted 1796 and 1831 (47.356723,8.531597 / 47.356705,8.531677), crown 12-15 m; the ground at Seestrasse 120 may be private and access is unestablished. A 1796 yew would be notable if viewable."
+  },
+  {
+   "name": "Mythenquai Kaiser-Linde (register oddity)",
+   "location": {
+    "address": "Mythenquai, Enge",
+    "latitude": 47.356413,
+    "longitude": 8.535768
+   },
+   "reason": "Cadastre lists Kaiser-Linde (Tilia x europaea cultivar) planting 1665, crown 9 m (47.356413,8.535768). 1665 looks like a data error or estimate and no source for a Kaiserlinde at Mythenquai exists (all Kaiserlinde hits are in eastern Switzerland); not shipped."
   }
  ],
- "blocked": [],
+ "blocked": [
+  {
+   "name": "Sihlpromenade planes",
+   "location": {
+    "address": "Sihlpromenade, Enge"
+   },
+   "reason": "Avenue of about 60 planes planted 1900 (cadastre crowns 22-26 m); an avenue is not one collectible point."
+  },
+  {
+   "name": "Klingenanlage, Kinderhaus Artergut and school plane groups",
+   "location": {
+    "address": "various"
+   },
+   "reason": "Rows of 1900 planes at schools and kindergartens; groups, school grounds access unproven."
+  }
+ ],
  "notes": "Zurich DEEPEN verify pass 2026-11-17: all 27 register rows (ids geschuetzteeinzelbaeume.1-27, covered by the three leads above) rejected, 0 delivered. Reasons: the register has no girth, height or age; lifecheck.py returns NONE at both clusters (47.3771,8.5177 and 47.4141,8.5234), so no alive evidence; Erismannstrasse 45-55 is a heritage-listed city housing estate whose courtyard playground is public (spielplatz-portal.ch) but no source ties the protected lindens or beeches to it and the ABZ Seebahn-Hoefe public-courtyard statement concerns a neighbouring project; Binzmuehlestrasse 370 has no source on what stands there or access; the single-address rows are villa plots. Next angle if revisited: Gruen Stadt Zuerich Baumkataster, the Kanton 1980 inventory, or a reader's photo with GPS. Earlier note: Zurich scouting pass 2026-11-15. Register data/registers/zurich-geschuetzte-einzelbaeume.json (27 rows, CC0, no dimensions). Nothing verified: no row has a girth, age or access statement, and none reaches the two-source or access bar in a 40 minute pass."
 }

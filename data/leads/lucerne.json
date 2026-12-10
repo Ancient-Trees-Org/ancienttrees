@@ -1,0 +1,36 @@
+{
+ "city": "Lucerne",
+ "leads": [
+  {
+   "name": "Bergmammutbaum Luzern (thickest tree in Switzerland)",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "register_girth_cm": 1448,
+   "height_m": 39,
+   "reason": "Blick (2019 measurement, expert Lukas Wieser): girth 14.48 m at 1 m, almost 39 m tall, 101 m3 wood; a blog says it stands on private ground at Horwerstrasse. No fetched source gives the address, public visibility or age; no coordinate. Needs exact location and proof it is seen from public ground before shipping. High value if found.",
+   "source_url": "https://www.blick.ch/life/wissen/klima/uralt-hoch-dick-die-verruecktesten-baeume-der-schweiz-id16095970.html"
+  },
+  {
+   "name": "Eichwald veteran oaks (Luzern city forest)",
+   "species": "Oak",
+   "reason": "Luzerner Zeitung: oldest trees of the city forest are about 300-year-old oaks in the Eichwald; a wood, no individual tree or coordinate: not a collectible point. Seen via search summary only.",
+   "source_url": "https://www.luzernerzeitung.ch/zentralschweiz/luzern/1412-hektaren-wald-32-baumarten-10-angestellte-zwoelf-fakten-zum-wald-in-der-stadt-luzern-ld.1163204"
+  },
+  {
+   "name": "Urweltmammutbaum Kreuzbuchstrasse",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "register_girth_cm": 540,
+   "reason": "Search summary only: about 80 years, girth 5.40 m (zentralplus, vandalism case). Not fetched; location Kreuzbuchstrasse unverified for public access. Lead.",
+   "source_url": "https://www.zentralplus.ch/gesellschaft/urweltmammutbaum-der-wiederholten-sachbeschaedigung-schuldig-677921/"
+  },
+  {
+   "name": "Hofkirche, Dreilindenpark, Gütsch, Friedhof Friedental, Tribschen (parks searched)",
+   "reason": "No tree-level source found for these in this pass (no city tree inventory is public; the Stadtgrün Baumkataster is not shown online, contact Michael Sigrist, Leiter Stadtbäume, Stadtgrün Luzern). Not researched further inside time box."
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Mammutbaum Kapuzinerweg / Sonnenrain",
+   "reason": "City release (via search summary): the second sequoia there has died and is being replaced. Dead, never ship."
+  }
+ ]
+}

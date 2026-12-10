@@ -1,0 +1,150 @@
+{
+  "leads": [
+    {
+      "name": "Nyckelviken naturminne oaks (Nacka)",
+      "location": {
+        "address": "Stora Nyckelviken, Nacka",
+        "latitude": 59.323175,
+        "longitude": 18.188867
+      },
+      "reason": "Naturvardsverket naturminne 2003333 matches register LstAB.30003751 (476 cm); cluster of ~15 naturminne oaks 4.0 to 5.8 m around 59.322,18.186-18.192; a CC0 Commons photo of the large Nyckelviken oak dated 2025-11-16 exists; could not tell which trunk is the large one, so no single pin."
+    },
+    {
+      "name": "Haga/Ulriksdal oak 6.3 m (LstAB.60003902)",
+      "location": {
+        "address": "Hagaparken north",
+        "latitude": 59.374082,
+        "longitude": 18.037485
+      },
+      "reason": "Register-only Skadat oak, iNaturalist RECENT 2025-04-20, but no name or landmark and no park-level access source read."
+    },
+    {
+      "name": "Rosendal/Kungseken area oaks 6.0 to 6.2 m",
+      "location": {
+        "address": "Djurgarden east",
+        "latitude": 59.3261,
+        "longitude": 18.1339
+      },
+      "reason": "Register LstAB.60007516/60007536/60007517, unnamed, folded into Kungseken notes."
+    },
+    {
+      "id": "sto_015",
+      "name": "Norra Djurgården giant oak (7.0 m)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 698,
+      "location": {
+        "address": "Norra Djurgården, near Lill-Jansskogen",
+        "latitude": 59.352815,
+        "longitude": 18.085092,
+        "neighbourhood": "Norra Djurgården"
+      },
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60006992, 698 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "story": "This oak measures 6.98 metres round, within two centimetres of seven metres, and it has no recorded name.\n\nIt is known only as a line in the county's register of valuable trees, which inventoried Stockholm's old trunks between 2008 and 2011 and gave this one a clean bill of health. That puts it in the same class of girth as the city's named giants, the King's Oak on Djurgården included, without any of their fame. No king turned his carriage here, no poet wrote about it, no spoons were found in it.\n\nSouth of it the register lists a scatter of further oaks, four to five and a half metres round, and a group of some thirty more stands one to one and a half kilometres away. Norra Djurgården, by the Lill-Jansskogen woods, is part of the Royal National City Park. Among the nearby ones this is the biggest that is still recorded as healthy.\n\nAn iNaturalist observation from June 2026, logged close to the pin, is the latest sign of life. The register's pin is approximate, so finding the right trunk takes some looking. If you track it down, a photograph would help the next visitor, and if you know its age, tell us.",
+      "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+    },
+    {
+      "id": "sto_016",
+      "name": "Djurgården oak above Fridhemsbacken, 6.55 m",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 655,
+      "location": {
+        "address": "Djurgården, north side near Djurgårdsbrunnsviken",
+        "latitude": 59.338673,
+        "longitude": 18.119602,
+        "neighbourhood": "Djurgården"
+      },
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60007227, 655 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "story": "Two oaks of nearly the same size stand about 60 metres apart here, 6.55 and 6.37 metres round, and neither has a name.\n\nThe county's register of valuable trees found them both in its inventory of 2008 to 2011 and recorded both as healthy. This page is for the larger of the pair, but on the ground the difference is eighteen centimetres of girth, which nobody can see by eye. On the north side of Djurgården, near the water of Djurgårdsbrunnsviken, you meet them as a pair rather than as a single landmark.\n\nThey are not the only giants on this part of the island. About a kilometre to the west the register lists two more big oaks, 6.3 and 5.1 metres round. All four stand on the parkland of Royal Djurgården.\n\nThe register gives only an approximate position, nobody has published an age, and we have no recent report of either tree. If you walk this stretch, a photograph of the pair, with the bigger one marked, would help everyone after you find them. If you know how old they are, tell us.",
+      "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+    },
+    {
+      "id": "sto_017",
+      "name": "Rosendal oak (7.5 m)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 749,
+      "location": {
+        "address": "Djurgården near Rosendal",
+        "latitude": 59.323477,
+        "longitude": 18.108759,
+        "neighbourhood": "Södra Djurgården"
+      },
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60008046, 749 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, public ground on Royal Djurgården or Ekoparken (park); no source states access",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "story": "This oak near Rosendal is 7.49 metres round, thicker than the King's Oaks of both Djurgården and Hjorthagen, and it has no name.\n\nThe measurement comes from the county's register of valuable trees, whose inventory of 2008 to 2011 recorded it as healthy. The King's Oak on Djurgården, the one the royal carriages turned at, measures 7.02 metres in the same register. The one at Hjorthagen measures 6.10. Both are smaller than this trunk, and the fame went to them anyway.\n\nIt stands on the same walk as the Karl Johan oaks by Villa Diorama, about 330 metres to their east, the oaks where a dozen royal silver spoons were once found in a hollow. Its nearest big neighbour, 5.90 metres round, is recorded as damaged. On the register's figures this trunk is the larger by about 1.6 metres of girth.\n\nThat is as far as the sources go. The register gives only an approximate position, nobody has published an age, and we have no recent report of the tree. So the thickest trunk on this walk is, for now, the least known. If you walk out past Rosendal and find it, a photograph would help everyone after you, and if you know how old it is, tell us.",
+      "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+    },
+    {
+      "id": "sto_018",
+      "name": "Ash at Karlbergs slottspark (6.4 m)",
+      "species": "Common Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 637,
+      "location": {
+        "address": "Karlbergs slottspark area, Kungsholmen west",
+        "latitude": 59.341168,
+        "longitude": 18.021317,
+        "neighbourhood": "Kungsholmen"
+      },
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60005982, 637 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Park area (OSM leisure=park Karlbergs slottspark) at 60 m; public access not confirmed from a source",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "story": "An ash 6.37 metres round is exceptional for the species, and this one, at the edge of Karlbergs slottspark, was recorded as healthy.\n\nThe only source that records it is the county's register of valuable trees, from its inventory of 2008 to 2011. It has no name, no story attached to it, and no published age.\n\nIt also has a big neighbour. About 120 metres away the same register lists an oak 7.33 metres round, larger still, but recorded as damaged. Both stand at the western end of Kungsholmen, close enough to look for on one walk.\n\nThe register places the ash within about 60 metres of Karlbergs slottspark, the park of Karlberg Palace. Its position is approximate, and no source we found says whether the ground it stands on is open to the public, so keep to paths that are plainly public. We have no recent report of the tree. If you find it, a photograph and a word on how to reach it would help everyone after you. If you know its age, tell us.",
+      "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+    }
+  ],
+  "blocked": [
+    {
+      "name": "TV-eken (Radiohuseken)",
+      "location": {
+        "address": "Oxenstiernsgatan, Ostermalm",
+        "latitude": 59.33583,
+        "longitude": 18.10111
+      },
+      "reason": "Felled 25 November 2011 (sv.wikipedia Kanda trad i Stockholm); dead."
+    },
+    {
+      "name": "Karl XII:s ek",
+      "location": {
+        "address": "Stockholm"
+      },
+      "reason": "Now a dead oak ruin per sv.wikipedia photo caption."
+    }
+  ],
+  "notes": "Stockholm verification pass 2026-12-10 from the Lansstyrelsen Stockholm register; see data/research/stockholm-verified.json."
+}

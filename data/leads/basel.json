@@ -1,0 +1,57 @@
+{
+ "city": "Basel",
+ "leads": [
+  {
+   "name": "Petersplatz lindens",
+   "species": "Linden (Tilia spp.)",
+   "latitude": 47.5594,
+   "longitude": 7.5834,
+   "reason": "basel-baeume.ch: city's oldest green space, oldest tree maybe early 18th century, 'collection dated 1850'; but the city register's Petersplatz lindens are only 33-63 yrs (BS000268, 274-276, 78, 1732), i.e. replantings. A square of many lindens, no single trunk. Lead for a flea-market-square entry; needs a source on a specific old tree."
+  },
+  {
+   "name": "Sommer-Linde Münsterplatz BS028912",
+   "species": "Large-leaved Lime",
+   "latitude": 47.556681,
+   "longitude": 7.590652,
+   "reason": "Register-only age 267 yrs (standing 258), protected; not described by any other source, age may be a register class (it also lists the disputed Kornelkirsche at 266). Needs a second source."
+  },
+  {
+   "name": "Platane Freiburgerstrasse BS022670",
+   "species": "London Plane",
+   "latitude": 47.575254,
+   "longitude": 7.601333,
+   "reason": "Register-only age 211 yrs (standing 197), the oldest plane in the register; no other source; location is a public green space (Freiburgerstrasse)."
+  },
+  {
+   "name": "Atlas cedar Margarethenpark BS035132",
+   "species": "Blue Atlas Cedar",
+   "latitude": 47.542431,
+   "longitude": 7.582843,
+   "reason": "Register-only 176 yrs (standing 167). Needs second source."
+  },
+  {
+   "name": "Rosskastanien and Winter-Linde, St. Alban-Kirchrain",
+   "species": "Chestnut and lime",
+   "latitude": 47.5546,
+   "longitude": 7.5998,
+   "reason": "Register-only ages 191 yrs (BS013859 red chestnut, BS013860 lime) beside St. Alban church old churchyard (basel-baeume portraits 'Winter-Linden/Rotblühende Rosskastanien, St. Alban-Kirche alter Kirchhof' exist, no age figures fetched). Small site, good candidate for a second pass."
+  },
+  {
+   "name": "Stiel-Eiche St. Alban-Anlage",
+   "species": "Pedunculate Oak",
+   "reason": "basel-baeume.ch: planted 1860 with the first Effner-designed moat gardens (about 166 yrs standing); no register match or coordinate found; no girth. Lead needing pin."
+  },
+  {
+   "name": "Wenkenstrasse school sequoias BR006092, BR006096",
+   "species": "Giant Sequoia",
+   "latitude": 47.5808,
+   "longitude": 7.6529,
+   "reason": "Register 117 yrs standing on a school ground (Riehen); access unverified, schools need evidence grounds are open."
+  },
+  {
+   "name": "Basel register note",
+   "reason": "Baumkataster ages (ba_baumalter, ba_standjahr) are an estimate; their dating of the Kornelkirsche is called wrong by basel-baeume.ch, and the three Pfalz chestnuts are 156 yrs vs the book's c. 290. Treat register ages as approximate. Register is CC BY 4.0 + OSM at data.bs.ch dataset 100052; has no girth field."
+  }
+ ],
+ "blocked": []
+}

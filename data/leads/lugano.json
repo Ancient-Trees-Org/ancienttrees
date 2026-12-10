@@ -1,0 +1,23 @@
+{
+ "leads": [
+  {
+   "name": "Parco Ciani signed valuable trees: ginkgo, giant sequoia, bald cypress",
+   "reason": "Lugano has put name signs on valuable trees (Ticinonews, with Museo cantonale di scienze naturali and arborist Daniele Reinhart) and the species ginkgo, sequoia, bald cypress surface in snippets, but no individual tree, age, size or coordinate fetched (lugano.ch page truncated; ticinonews URL 404). Next: visit-less route via the lugano.ch page text past offset 100000 or Museo di storia naturale; OSM natural=tree nodes in the park."
+  },
+  {
+   "name": "Sonvico monumental chestnuts (now Lugano quartiere), San Martino chestnut belusciora",
+   "reason": "WSL census 1999-2004 (Krebs, Conedera) of 305 monumental chestnuts, 7 m girth minimum; Sonvico dated about 300 to 750 years (Azione snippet). The WSL 102-tree overview PDF holds none in Lugano communes. Needs the WSL per-tree record, a coordinate and access; also the Amici del torchio di Sonvico book."
+  },
+  {
+   "name": "Brusino-Arsizio chestnuts (Gigante del Grotto dell'Alpe, 10.66 m girth per Azione 2026-05-07, 12 m tall)",
+   "reason": "In WSL overview PDF (2 trees, scheda numbers in out/tmp/wsl.txt). Outside the 30-minute public-transport radius (ferry plus bus), so not Lugano; could seed a Brusino or Monte San Giorgio lead."
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Parco Ciani lakefront horse chestnuts and prostrate spruce",
+   "reason": "Chestnuts felled late 2024 (old and dying, replaced by 58 silver lindens); spruce cut end of September 2025 (tio.ch)."
+  }
+ ],
+ "notes": "Verify pass 2026-12-10: no cantonal open list of monumental trees found beyond the WSL chestnut census; Parco Ciani and Parco San Michele pages (patrimonio.luganocultura.ch) name no individual trees. 0 trees verified."
+}
