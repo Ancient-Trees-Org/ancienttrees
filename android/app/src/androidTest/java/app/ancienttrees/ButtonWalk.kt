@@ -183,6 +183,14 @@ class ButtonWalk {
             Thread.sleep(100)
         }
         Thread.sleep(300)
+        // A FRESH LAUNCH IS A FRESH PROCESS (night QA, 2026-12-10): the iPhone's walk
+        // starts a new app for every tap, so nothing a tap left in memory reaches the
+        // next screen. Here every screen runs in one process, and the open "which maps
+        // app" question (DirectionsAsk.pending, set by Take me there on map-pin) stood
+        // over My trees and the Feed, where its Close and Google Maps read as dead
+        // (CI's nightly ButtonWalk, red since 2026-12-04; reproduced locally with
+        // map-pin,my-trees,feed in one instrument call). Cleared as a cold start does.
+        InstrumentationRegistry.getInstrumentation().runOnMainSync { app.ancienttrees.ui.DirectionsAsk.pending = null }
         val at = if (args.any { it.startsWith("-at=") }) emptyList() else listOf(ORIGIN)
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", (base + at + args).toTypedArray())
