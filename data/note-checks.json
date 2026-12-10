@@ -769,6 +769,16 @@
    "outcome": "holds",
    "what": "already on the page: the age the note gives is the tree's age_estimate, by a reader's estimate, from the same reader who added it",
    "closed": "2026-12-08"
+  },
+  "p_295caeff712bf82da1299717|trt_001": {
+   "tree_id": "trt_001",
+   "city": "trate",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-10T08:01:18+00:00",
+   "flagged": "2026-12-10T08:02:58",
+   "status": "open"
   }
  }
 }
