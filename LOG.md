@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 fourth attempt: shelf unchanged, nothing shipped
+
+- Pulled, no claims, 0 READY, pending list is only stale or id-clashing research files (no clean write batch), reader_words 0, own research paused. Shipped 0 trees; left the clashing files untouched since merging them would overwrite live trees.
+
 ## 2026-12-10 third attempt: same shelf, still nothing to write
 
 - Re-checked: no claims, 0 READY, `passcheck.py --pending` holds only stale or id-clashing files (bristol bri_013/bri_017, cardiff car_001 clash with live trees; alpujarras, cardiff, coimbra entries duplicate live ones), enrich and recognise empty, reader_words 0. Own research stays paused. Smoke still red from run 48376413173 (signed-in only, looks like a flake; live signed-in walk green); dispatch is 403 for this token. Shipped 0 trees.
