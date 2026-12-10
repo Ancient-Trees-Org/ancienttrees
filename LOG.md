@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: one mail reply filed, nothing on the site changed
+
+- The reader who added the Castle Linden of Cmurek (trate/trt_001) replied by mail: more photographs and an old cypress are coming, and a friend will photograph the information board. Nothing to act on yet, so feedback 2359 is closed `handled`, and in reader_words it is marked as not a note to quote. When the board photograph arrives it gets read into the tree (BRIEF_READER_JUDGE.md "A sign in their photographs").
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, reader edits or tips. The 33 leads still at `lead` are our own account's photographs.
+
 ## 2026-12-10 reader judge: a Guildford sugar gum into Perth
 
 - **Live**: perth/per_007, The Guildford Sugar Gum, sent through the app with the photograph's own location (163 James Street, Guildford). The whole pale-barked gum in daylight; one of the James Street line on the City of Swan heritage inventory (inHerit 07097, probably planted late 1890s; Echo News ties it to the 1897 jubilee and the 1999 campaign that saved the gums). Reader's 130 years in the story. Placed in Perth (Guildford is a Perth suburb), not a new place; Perth intro and two FAQ answers now count it.
