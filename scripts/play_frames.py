@@ -41,8 +41,8 @@ GROUND = af.GROUNDS["sage"]
 CAPTION_TOP = 112
 CAPTION_SIZE = 58
 LINE_GAP = 10
-DEVICE_TOP = 360
-DEVICE_WIDTH = 680
+DEVICE_TOP = 400
+DEVICE_WIDTH = 860
 BEZEL = 16
 RAIL = 6
 CORNER = 40
@@ -87,8 +87,8 @@ def panel(raw_path, caption):
     # A CONVENTIONAL PHONE, NEVER A SQUAT ONE (Hidde, 2026-12-10, the second time:
     # "je hebt echt een raar formaat telefoon gekozen", "kun je onthouden dat je een
     # conventioneel formaat telefoon pakt"). The screen is shot at the phone's own
-    # shape (1080x2400, 20:9) and the whole phone stands on the panel, narrower, as on
-    # the iPhone listing. Play's 2:1 limit is the canvas's, never the phone's: a screen
+    # shape (1080x2400, 20:9) and the phone runs off the bottom of the panel, as on
+    # the iPhone listing and at AllTrails, komoot, PictureThis (appstore_frames.py). Play's 2:1 limit is the canvas's, never the phone's: a screen
     # squeezed to 9:16 draws a phone nobody owns. Refused here, so it cannot come back.
     with Image.open(raw_path) as probe:
         if probe.height / probe.width < 2.0:
