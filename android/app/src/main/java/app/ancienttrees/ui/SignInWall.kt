@@ -42,6 +42,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.layout.size
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -63,7 +66,8 @@ fun SignInWall(account: Account) {
         Measure.signInAsk = ask
         Measure.event("signin_shown", ask.toMap())
     }
-    PlainText {
+    val emailOpen = remember { androidx.compose.runtime.mutableStateOf(false) }
+    PlainText { Box(Modifier.fillMaxSize()) {
         Column(
             Modifier
                 .fillMaxSize()
@@ -101,9 +105,26 @@ fun SignInWall(account: Account) {
                     is SignIn.SignedIn -> Box(Modifier.fillMaxWidth().padding(vertical = 30.dp), contentAlignment = Alignment.Center) {
                         CircularProgressIndicator(color = brand.inkSoft)
                     }
-                    else -> Ask(account, SignInReason.General, wall = true)
+                    else -> Ask(account, SignInReason.General, wall = true, wallEmail = emailOpen)
                 }
             }
         }
-    }
+        // THE EMAIL STEP'S WAY BACK, top left of the whole screen, where a
+        // full screen keeps its back (SignInWall.swift). System back does the same (Ask).
+        val onAsk = account.state !is SignIn.LinkSent && account.state !is SignIn.SignedIn
+        if (emailOpen.value && onAsk) {
+            val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
+            val back = stringResource(R.string.back)
+            Box(
+                Modifier.statusBarsPadding().padding(start = 4.dp, top = 4.dp).size(48.dp)
+                    .clip(androidx.compose.foundation.shape.CircleShape)
+                    .clickable(role = androidx.compose.ui.semantics.Role.Button) { focusManager.clearFocus(); emailOpen.value = false }
+                    .semantics { contentDescription = back }
+                    .testTag("signin-email-back"),
+                contentAlignment = Alignment.Center,
+            ) {
+                androidx.compose.material3.Icon(Sym.ArrowBack, null, tint = brand.ink, modifier = Modifier.size(24.dp))
+            }
+        }
+    } }
 }

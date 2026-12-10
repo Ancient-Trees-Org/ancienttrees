@@ -537,7 +537,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // quiet restore at launch): ContentView's onChange(of: isSignedIn).
     LaunchedEffect(signedIn) {
         if (signedIn && (asking || Measure.signInAsk?.get("from") == "wall")) {
-            snack = app.ancienttrees.ui.Snack(signedInText, icon = app.ancienttrees.ui.SignedInIcon)
+            // NOT AFTER THE WALL (Hidde, 2026-12-10, ContentView.swift): the wall
+            // going away is the confirmation; the sheet's sign-in still says so.
+            if (Measure.signInAsk?.get("from") != "wall")
+                snack = app.ancienttrees.ui.Snack(signedInText, icon = app.ancienttrees.ui.SignedInIcon)
             // The sheet's ask, closed (SignIn.kt "signin_shown"; SignIn.swift finishIfSignedIn).
             Measure.signInAsk?.let { Measure.event("signin_done", it.toMap() + ("method" to (it["method"] ?: "?"))) }
             Measure.signInAsk = null

@@ -31,6 +31,10 @@ struct SignInSheet: View {
     /// sheet: the same buttons, steps and events, without the cross, the
     /// handle, the detents or the headline the photograph above already says.
     var wall = false
+    /// The wall draws the email step's back arrow itself, top left of the
+    /// whole screen (Hidde, 2026-12-10: "doe gewoon conventie en links boven
+    /// het totale scherm"); this tells it when, and its tap comes back here.
+    var emailShown: Binding<Bool>? = nil
 
     @Environment(Account.self) private var account
     @Environment(Saved.self) private var saved
@@ -95,6 +99,10 @@ struct SignInSheet: View {
     /// cross, nothing to swipe away. Inset 24, the measured sheet's number.
     private var wallBody: some View {
         steps
+            .onChange(of: emailStep) { _, v in emailShown?.wrappedValue = v }
+            .onChange(of: emailShown?.wrappedValue ?? false) { _, v in
+                if !v, emailOpen { focus = nil; withAnimation(.snappy) { emailOpen = false } }
+            }
             .padding(.horizontal, 24)
             .padding(.top, 24)
             .padding(.bottom, 12)
@@ -237,9 +245,7 @@ struct SignInSheet: View {
                 // knop toe te voegen"): Apple and Google step aside and a back
                 // arrow brings them back. In the wall the arrow stands here; in
                 // the sheet it takes the corner opposite the cross.
-                if emailOpen {
-                    if wall { backButton.frame(maxWidth: .infinity, alignment: .leading) }
-                } else {
+                if !emailOpen {
                 // A CUSTOM Sign in with Apple button, which Apple's guidelines
                 // allow (HIG, Sign in with Apple, "Creating a custom button":
                 // their logo, "Continue with Apple", black or white). The

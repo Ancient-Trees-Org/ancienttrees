@@ -213,15 +213,21 @@ fun SignInSheet(account: Account, reason: SignInReason, onDismiss: () -> Unit) {
 
 /** AllTrails' and Airbnb's sheet: the icon, a title and a line, the pills, the terms. */
 @Composable
-internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) {
+internal fun Ask(
+    account: Account, reason: SignInReason, wall: Boolean = false,
+    // The wall holds this and draws the back arrow top left of the whole screen
+    // (SignInWall.kt; Hidde, 2026-12-10: "links boven het totale scherm").
+    wallEmail: androidx.compose.runtime.MutableState<Boolean>? = null,
+) {
     val context = LocalContext.current
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     // "Use a different address" brings the field back open with the address in it.
     val toFix = account.addressToFix
-    var emailOpen by remember { mutableStateOf(toFix != null) }
+    val ownEmail = remember { mutableStateOf(toFix != null) }
+    var emailOpen by (wallEmail ?: ownEmail)
     var address by remember { mutableStateOf(toFix ?: "") }
-    LaunchedEffect(toFix) { if (toFix != null) account.addressToFix = null }
+    LaunchedEffect(toFix) { if (toFix != null) { emailOpen = true; account.addressToFix = null } }
     // The address a "Did you mean ...?" was held for on a Send (EmailSuggest.kt):
     // the first Send with a suggestion holds once, the second goes out as typed.
     var heldFor by remember { mutableStateOf<String?>(null) }
@@ -268,7 +274,7 @@ internal fun Ask(account: Account, reason: SignInReason, wall: Boolean = false) 
             // No X on Android, so the arrow stands at the head of the group.
             androidx.activity.compose.BackHandler(enabled = emailOpen) { focusManager.clearFocus(); emailOpen = false }
             if (emailOpen) {
-                Box(
+                if (wallEmail == null) Box(
                     Modifier.size(44.dp).clip(CircleShape)
                         .clickable(role = Role.Button) { focusManager.clearFocus(); emailOpen = false }
                         .semantics { contentDescription = context.getString(R.string.back) }

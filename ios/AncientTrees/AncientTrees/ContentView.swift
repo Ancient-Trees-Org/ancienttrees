@@ -763,8 +763,12 @@ struct ContentView: View {
         // screen (his 2026-08-25 ruling), one line at the foot, for
         // every route in: Apple, Google, and the emailed link, which
         // arrives from outside the app with nothing else to show.
+        // NOT AFTER THE WALL (Hidde, 2026-12-10: "voelt de je bent ingelogd
+        // warning nu een beetje overbodig en gek geplaatst"): the wall going
+        // away is the confirmation. With the wall switched off the sheet's
+        // sign-in still says so.
         .onChange(of: account.isSignedIn) { was, now in
-            if !was && now {
+            if !was && now && !AppSwitches.shared.signInWall {
                 withAnimation(.easeOut(duration: 0.2)) {
                     navigator.snack = .init(text: String(localized: "You are signed in"), symbol: "checkmark.circle.fill")
                 }

@@ -20,6 +20,8 @@
 import SwiftUI
 
 struct SignInWall: View {
+    @State private var emailShown = false
+
     var body: some View {
         VStack(spacing: 0) {
             Spacer(minLength: 24)
@@ -38,10 +40,29 @@ struct SignInWall: View {
             }
             .padding(.horizontal, 28)
             Spacer(minLength: 24)
-            SignInSheet(reason: .general, wall: true)
+            SignInSheet(reason: .general, wall: true, emailShown: $emailShown)
                 .frame(maxWidth: .infinity)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        // THE EMAIL STEP'S WAY BACK, where iOS puts back on a full screen: the
+        // chevron top left, as the navigation bar draws it (TreeDetail's draft
+        // back). Brings Apple and Google again.
+        .overlay(alignment: .topLeading) {
+            if emailShown {
+                Button { withAnimation(.snappy) { emailShown = false } } label: {
+                    Image(systemName: "chevron.left")
+                        .font(.system(size: 20, weight: .semibold))
+                        .foregroundStyle(Brand.ink)
+                        .frame(width: 44, height: 44)
+                        .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .padding(.leading, 8)
+                .accessibilityLabel("Back")
+                .accessibilityIdentifier("signin-email-back")
+                .transition(.opacity)
+            }
+        }
         .brandGround()
     }
 }
