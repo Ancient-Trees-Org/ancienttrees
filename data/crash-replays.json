@@ -106,6 +106,18 @@
       "not_reproducible": "No trace, no report; most likely the watchdog during the first launch after an update. UpgradeTests and the cold-start walk are the net."
     },
     {
+      "id": "ios-ja-feed-placeholder-order",
+      "platform": "ios",
+      "what": "Build 50: the Feed in Japanese crashed on opening; the ja 'Photographed %lld trees in %@' put the place first with no position numbers, so the number landed in the text slot. One phone testing French and Japanese, 2026-12-09. The SIGSEGV and the exits after a tree open from the same phone and minutes are read as the same session, not proven separately.",
+      "signatures": [
+        {"signature": "exit on screen after tab", "builds": ["50"]},
+        {"signature": "exit on screen after tree_opened", "builds": ["50"]},
+        {"signature": "SIGSEGV @ AncientTrees+0x4a0d4", "builds": ["50"]}
+      ],
+      "caught_by": ["ios:source:test_app_translation_placeholders"],
+      "not_reproducible": "The scan proves no translation reorders a slot unnumbered; it was not run against a device. A repeat on build 51 rings again (crashes.py)."
+    },
+    {
       "id": "android-unexplained-early-builds",
       "platform": "android",
       "what": "Builds 1 to 3 (old app): eleven Java crashes PostHog never delivered a trace for, signed in and collecting.",
