@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run: Trending row retries after a failed load; iOS CI red left for a Mac
+
+- Rung 2 only. Fixed the one open app BUG (Home.swift: a failed Trending load was remembered as loaded, so the row stayed empty for the whole session; it now asks again at the next appearance). Row marked fixed in data/code-audit.json (d8efc5ead). Not built or tested here: the runner has no Xcode, so CI is the check.
+- iOS CI is still red on its schedule (3 in a row). The 12-09 push run fails in `BackKeepsPlaceWalk.swift:47`: "Failed to swipe up feed ScrollView: Timed out". The 12-10 scheduled run failed the "Does it line up" steps. A UI-test or layout problem that needs the simulator, so left for a Mac session. The open SPEED row (hidden tree page fetches on every pin) is not a night run's.
+- No reader work waiting (reader judge ran 0.1h before). Own research is paused and nothing is ready to write. Page gaps are only noindexed species pages and three park pages, so skipped. The morning package and QA markers are the Mac shift's, not touched.
+- For Hidde: the iOS schedule failure above, and the ios.yml run in progress may show more.
+
 ## 2026-12-10 reader judge: the Cmurek linden's note answered, its spot by the castle bridge in the recognition line
 
 - The reader who added the Castle Linden of Cmurek (trate/trt_001) left a note under it, flagged `given`. Most of it was already on the page: the 500-year figure (theirs), the 12th-century castle and the cliff down to the Mura. One new detail was useful: the tree stands in front of the bridge to the castle entrance. That is now in the recognition line and in verify_notes. The note check is closed `fixed`, with a short answer of ours under the note. The castle museum's award is not about the tree, so it was left out.
