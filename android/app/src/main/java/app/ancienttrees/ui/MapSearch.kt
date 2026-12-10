@@ -60,6 +60,11 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -164,6 +169,12 @@ fun MapSearch(
     onQuery: (String) -> Unit = {},
     /** Back from a result: the results are already there, no rise and no keyboard. */
     instant: Boolean = false,
+    /**
+     * Where the tapped bar's top stands, px from the top of the screen (Discover's
+     * bar stands lower than where the field rests): the field opens on it and
+     * rises from there. Null: the map's bar, already where the field rests.
+     */
+    fromY: Float? = null,
 ) {
     val brand = Brand.colors
     var query by remember { mutableStateOf(initial) }
@@ -174,22 +185,28 @@ fun MapSearch(
     val index = remember(catalogue) { SearchIndex.of(catalogue) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { if (!instant) runCatching { focus.requestFocus() } }
-    // A FULL-SCREEN COVER (MapTab.swift:728, Home.swift:355): it slides up over the
-    // map and down again on the way out.
+    // THE BAR YOU TAP IS THE BAR YOU TYPE IN (MapSearch.swift SearchBar; Hidde,
+    // 2026-12-09, "dat de zoekbalk die inklikt blijft staan en wordt gebruikt, maar
+    // dat er een witte achtergrond achter komt"): no screen sliding up; the field
+    // stands on the tapped bar, the white and the suggestions fade in behind it,
+    // and on the way out fade away again with the field back on its bar.
     val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
-    val rise = remember { androidx.compose.animation.core.Animatable(if (instant) 1f else 0f) }
+    val appear = remember { androidx.compose.animation.core.Animatable(if (instant) 1f else 0f) }
     val leaveScope = rememberCoroutineScope()
     var leaving by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) { rise.animateTo(1f, Motion.push()) }
+    LaunchedEffect(Unit) { appear.animateTo(1f, tween(220, easing = Motion.EaseOut)) }
     fun leave(then: () -> Unit) {
         if (leaving) return
         leaving = true
         keyboard?.hide()
         leaveScope.launch {
-            rise.animateTo(0f, Motion.push())
+            appear.animateTo(0f, tween(180, easing = androidx.compose.animation.core.FastOutLinearInEasing))
             then()
         }
     }
+    val density = androidx.compose.ui.platform.LocalDensity.current
+    val restY = WindowInsets.statusBars.getTop(density) + with(density) { SearchBarSpec.TOP.toPx() }
+    val lift = fromY?.let { it - restY } ?: 0f
     BackHandler { leave(onBack) }
     // The keyboard goes as soon as the results move (.scrollDismissesKeyboard(.immediately)).
     val dropKeyboard = remember {
@@ -269,37 +286,35 @@ fun MapSearch(
     Column(
         Modifier
             .fillMaxSize()
-            .graphicsLayer { translationY = (1f - rise.value) * size.height }
-            .background(brand.ground)
+            .drawBehind { drawRect(brand.ground.copy(alpha = appear.value)) }
             .statusBarsPadding()
             .imePadding()
             .testTag("map-search"),
     ) {
-        // The field: a back arrow, the words, a clear button once there is text.
+        // The field: the map's bar, typed into, with Back where the glass was.
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            horizontalArrangement = Arrangement.spacedBy(SearchBarSpec.GAP),
             modifier = Modifier
+                .graphicsLayer { translationY = (1f - appear.value) * lift }
                 .padding(horizontal = 16.dp)
-                .padding(top = 6.dp, bottom = 10.dp)
+                .padding(top = SearchBarSpec.TOP, bottom = 10.dp)
                 .fillMaxWidth()
-                .height(54.dp)
-                .shadow(6.dp, RoundedCornerShape(50), ambientColor = Color.Black.copy(alpha = 0.06f), spotColor = Color.Black.copy(alpha = 0.06f))
-                .background(brand.surface, RoundedCornerShape(50))
-                .border(1.dp, brand.hairline, RoundedCornerShape(50))
-                .padding(horizontal = 6.dp),
+                .searchBarFace(),
         ) {
             Box(
                 contentAlignment = Alignment.Center,
-                modifier = Modifier.size(44.dp).clip(CircleShape).clickable { leave(onBack) }.semantics { contentDescription = backSaid },
+                modifier = Modifier.size(width = 22.dp, height = SearchBarSpec.HEIGHT)
+                    .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { leave(onBack) }
+                    .semantics { contentDescription = backSaid },
             ) { Icon(Sym.ArrowBack, null, tint = brand.ink, modifier = Modifier.size(22.dp)) }
             Box(Modifier.weight(1f)) {
-                if (query.isEmpty()) Text(stringResource(R.string.discover_search), fontSize = 17.sp, fontWeight = FontWeight.Medium, color = brand.inkSoft, maxLines = 1)
+                if (query.isEmpty()) Text(stringResource(R.string.discover_search), fontSize = 16.sp, fontWeight = FontWeight.Medium, color = brand.inkSoft, maxLines = 1)
                 BasicTextField(
                     value = query,
                     onValueChange = { query = it },
                     singleLine = true,
-                    textStyle = sfStyle(fontSize = 17.sp, fontWeight = FontWeight.Medium, color = brand.ink),
+                    textStyle = sfStyle(fontSize = 16.sp, fontWeight = FontWeight.Medium, color = brand.ink),
                     // The app's tint, as the iPhone's caret is (review 2026-11-11: a moss caret
                     // after "lis" on the iPhone). It blinks on both phones, so a frame can miss it.
                     cursorBrush = SolidColor(brand.moss),
@@ -312,10 +327,12 @@ fun MapSearch(
             if (query.isNotEmpty()) {
                 Box(
                     contentAlignment = Alignment.Center,
-                    modifier = Modifier.size(44.dp).clickable { query = "" }.semantics { contentDescription = clearSaid },
+                    modifier = Modifier.size(width = 28.dp, height = SearchBarSpec.HEIGHT).clickable { query = "" }.semantics { contentDescription = clearSaid },
                 ) { Icon(Sym.CancelFill, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp)) }
             }
         }
+        // The chips and the suggestions come in with the white.
+        Column(Modifier.fillMaxSize().graphicsLayer { alpha = appear.value }) {
         if (query.length >= 2) {
             Row(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -476,6 +493,7 @@ fun MapSearch(
                 }
             }
             item { Spacer(Modifier.height(24.dp)) }
+        }
         }
     }
 }
@@ -708,4 +726,31 @@ private fun demoRecent(c: Catalogue, idx: SearchIndex): List<RecentSearches.Entr
         }
     }
     return out
+}
+
+
+/**
+ * THE ONE SEARCH BAR (MapSearch.swift `enum SearchBar`; Hidde, 2026-12-09, "ik zou
+ * deze hetzelfde opbouwen ... mn voorkeur gaat uit naar de opmaak van de map
+ * zoekbalk"): the map's bar, Discover's bar and the open field wear these numbers.
+ */
+object SearchBarSpec {
+    val HEIGHT = 50.dp
+    val TOP = 6.dp
+    val GAP = 8.dp
+}
+
+/** The bar's capsule: the same on Map, Discover and while typing; [onClick] ripples inside it. */
+@Composable
+fun Modifier.searchBarFace(onClick: (() -> Unit)? = null): Modifier {
+    val brand = Brand.colors
+    val shape = RoundedCornerShape(50)
+    return this
+        .height(SearchBarSpec.HEIGHT)
+        .shadow(8.dp, shape, ambientColor = Color.Black.copy(alpha = 0.10f), spotColor = Color.Black.copy(alpha = 0.10f))
+        .background(brand.surface, shape)
+        .border(1.dp, brand.hairline, shape)
+        .clip(shape)
+        .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
+        .padding(horizontal = 16.dp)
 }

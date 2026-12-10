@@ -973,12 +973,7 @@ private fun SearchField(place: String?, onOpen: () -> Unit, onClear: () -> Unit,
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             modifier = Modifier
                 .fillMaxWidth()
-                .height(50.dp)
-                .shadow(8.dp, RoundedCornerShape(50), ambientColor = Color.Black.copy(alpha = 0.10f), spotColor = Color.Black.copy(alpha = 0.10f))
-                .background(brand.surface, RoundedCornerShape(50))
-                .border(1.dp, brand.hairline, RoundedCornerShape(50))
-                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current, onClick = onOpen)
-                .padding(horizontal = 16.dp),
+                .searchBarFace(onOpen),
         ) {
             Icon(Sym.SearchSemibold, null, tint = brand.ink, modifier = Modifier.size(22.dp))
             Text(

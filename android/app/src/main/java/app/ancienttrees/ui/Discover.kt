@@ -73,6 +73,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
@@ -221,6 +223,8 @@ fun DiscoverScreen(
     }
     LaunchedEffect(openCollection) { openCollection?.let { act.openPage(DiscoverPage.Collection(it.second)) } }
     var searching by remember { mutableStateOf(false) }
+    // Where Discover's bar stands, so the search field opens on it (SearchBar).
+    var barY by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }
     // The search index is built while Discover is read, never at the tap (2026-12-09).
     LaunchedEffect(catalogue) { warmSearch(catalogue) }
     LaunchedEffect(searching) { act.searching(searching) }
@@ -339,7 +343,7 @@ fun DiscoverScreen(
                 )
                 // The bell moved to the Feed (2026-11-26, Instagram's and Strava's place).
             }
-            SearchField { searching = true }
+            SearchField(Modifier.onGloballyPositioned { barY = it.positionInRoot().y }) { searching = true }
         }
         // While the header is away, the status bar keeps a solid strip.
         Box(
@@ -373,6 +377,7 @@ fun DiscoverScreen(
             onBack = { searching = false; resumed = false },
             onQuery = { lastQuery = it },
             instant = resumed,
+            fromY = barY,
         )
     }
 }
@@ -396,23 +401,16 @@ private fun keyIndex(deck: Shelves, rows: List<NewFromVisitors.Row>, c: Catalogu
 
 /** Home.swift's search field, a button that opens MapSearch. */
 @Composable
-private fun SearchField(onClick: () -> Unit) {
+private fun SearchField(modifier: Modifier = Modifier, onClick: () -> Unit) {
     val brand = Brand.colors
+    // THE MAP'S BAR (MapSearch.kt searchBarFace; Hidde, 2026-12-09: Map and
+    // Discover one component, the map's look).
     Row(
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        horizontalArrangement = Arrangement.spacedBy(SearchBarSpec.GAP),
         verticalAlignment = Alignment.CenterVertically,
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
-            .height(50.dp)
-            // The iPhone's soft drop (black 6%, radius 6, y 2). Android scales a
-            // shadow colour down again by its own ambient and spot alpha, so the
-            // same visible softness needs stronger numbers here (measured 2026-11-10).
-            .shadow(6.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.18f), spotColor = Color.Black.copy(alpha = 0.32f))
-            .background(brand.surface, CircleShape)
-            .border(1.dp, brand.hairline, CircleShape)
-            .clip(CircleShape)
-            .clickable(onClick = onClick)
-            .padding(horizontal = 16.dp)
+            .searchBarFace(onClick)
             .testTag("explore-search"),
     ) {
         Icon(Sym.SearchSemibold, null, tint = brand.ink, modifier = Modifier.size(22.dp))
