@@ -444,8 +444,13 @@
   {
    "place": "Sweden",
    "country": "Sweden",
-   "status": "stalled",
-   "note": "Naturvaardsverket naturvaardsregistret covers naturminne and advertises WMS/WFS/REST, but the geoserver answers 'Service WFS is disabled'. Next: the REST route, untried."
+   "status": "imported",
+   "note": "2026-12-10: the national naturvardsregistret stays shut (WFS disabled, REST 403), but the county inventories of skyddsvarda trad in Lansstyrelsernas geodatakatalog are open downloads. Vastra Gotaland (LstO, CC0 1.0 on record 97d7c820-f382-458c-aeb8-89ca6a519f34) and Stockholm (LstAB, INSPIRE noConditionsApply on record 076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3, plus the Lansstyrelse open-data page: copy, adapt, distribute free, credit Lansstyrelsen) imported into data/registers/sweden-vastra-gotaland-skyddsvarda-trad.json (1,501 rows) and sweden-stockholm-skyddsvarda-trad.json (3,511 rows), publish_dots False: authority inventories, not designations. Girth in cm, no names, ages or access field. Other counties: F, D, X CC0 and E, K CC BY 4.0 (importable on demand); N 'Licens behovs' and C Artportalen 'Villkor okanda' blocked. Proving sentences in OPEN_DATA_SURVEY.md.",
+   "covers": [
+    "Stockholm",
+    "Gothenburg"
+   ],
+   "retried": "2026-12-10"
   },
   {
    "place": "Saxony",
