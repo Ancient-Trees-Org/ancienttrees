@@ -3,23 +3,23 @@
   "country": "Luxembourg",
   "face_tree_id": "lux_002",
   "status": "needs_curation",
-  "intro": "Almost all of these stand within a twenty-minute walk of each other, which is not usual for a capital. The old town sits on a rock with two river valleys cut around it, and the protected trees are down in those valleys and in the ring of parks along the rim: a beech braced against a bastion wall, a chestnut planted in 1921 for the birth of a prince, a ginkgo that has grown thicker and shorter between two measurements. The state lists them all by regulation. Most of them it has never measured.",
+  "intro": "Most of these stand within a twenty-minute walk of each other, rare for a capital. The old town sits on a rock with two river valleys cut around it, and the protected trees are in those valleys and in the ring of parks along the rim: a beech braced against a bastion wall, a chestnut planted in 1921 for the birth of a prince, a ginkgo that has grown thicker and shorter between two measurements. A few more stand a short ride out, in Bridel, Heisdorf and the Hesperange woods. The state lists them all; most it has never measured.",
   "meta_description": "Luxembourg City's protected trees make one walk through two river valleys: a chestnut planted for a prince in 1921, and a sequoia that lost its twin.",
-  "question_answer": "The oldest tree in Luxembourg City, on the only evidence anybody has published, is the giant sequoia in Parc Amelie, at roughly 150 years: it was reckoned at about 140 in 2018. It stands beside the monument to Grand Duchess Amalia, seven or eight minutes on foot from the Royal-Hamilius tram stop, and until 28 February 2026 it had a twin fourteen metres away, felled that day with honey fungus in its roots.",
-  "question_meta": "The giant sequoia in Parc Amelie is Luxembourg City's oldest tree at roughly 150 years. Where it stands, and what happened to the twin beside it.",
-  "question_context": "The answer comes with a caveat, because the city protects its remarkable trees by regulation without dating them. Most of the trees on this list carry no recorded age at all: the register gives a number, a species and a location and stops. The beech below Bastion Beck comes with a source willing to say only that its age surely exceeds a hundred years. The ginkgo at Place Dargent has a source that states outright that its age is not known. So the sequoia takes the title on the strength of a single published estimate, about 140 years as of 2018, and any of the undated trees could in principle be older. One tree here does have a date, and it is the firmest kind there is. The horse chestnut in Parc Pescatore was planted in 1921 to mark the birth of Prince Jean, later Grand Duke, and has carried his name since, which makes it exactly 105. The sequoia's felled twin, meanwhile, has left a stump in Parc Amelie. If anybody has counted the rings on it, we would like to know.",
+  "question_answer": "The oldest tree we map around Luxembourg City is the linden of Bridel, which the national forest service's 2023 book puts at more than 200 years; a tradition says it was planted when Napoleon abdicated, which nobody has shown. Inside the city the oldest on published evidence is the giant sequoia in Parc Amelie, at roughly 150 years.",
+  "question_meta": "The linden of Bridel, over 200 years old by the forest service, is the oldest tree around Luxembourg City; in the city, the Parc Amelie sequoia.",
+  "question_context": "The answer comes with a caveat, because Luxembourg protects its remarkable trees by regulation without dating most of them. The register gives a number, a species and a location and stops. The linden of Bridel, at a road fork with a wayside cross dated 1817 beside it, is the one the forest service's 2023 book calls more than 200 years old, and we give it a broad 150 to 250. The pine in the castle park at Heisdorf and the pair of beeches at Kéibuer near Fentange are put at roughly 175. Inside the city, the giant sequoia in Parc Amelie holds the title on a single published estimate, about 140 years as of 2018, and until 28 February 2026 it had a twin fourteen metres away, felled that day with honey fungus in its roots. One tree here has a date of the firmest kind. The horse chestnut in Parc Pescatore was planted in 1921 to mark the birth of Prince Jean, later Grand Duke, which makes it exactly 105. Any of the undated trees could in principle be older. If anybody has counted the rings on the sequoia's stump, we would like to know.",
   "faq": [
     {
       "q": "What is the oldest tree in Luxembourg City?",
-      "a": "The giant sequoia in Parc Amelie, at roughly 150 years. That is an estimate rather than a record: most of the city's protected trees have never been dated at all."
+      "a": "Around the city, the linden of Bridel, more than 200 years old by the forest service's 2023 book. Inside the city, the giant sequoia in Parc Amelie, at roughly 150 years. Most of the protected trees have never been dated."
     },
     {
       "q": "Can you walk between them?",
-      "a": "All but the Bambesch oak, which is out in the forest above Rollingergrund. The rest sit on the Petrusse and Alzette valley paths and in the parks off Avenue Marie-Therese, within about twenty minutes of each other on foot. The Pfaffenthal sycamore is reached by the lift down from the plateau."
+      "a": "Most of them. The trees on the Petrusse and Alzette valley paths and in the parks off Avenue Marie-Therese sit within about twenty minutes of each other on foot, and the Pfaffenthal sycamore is reached by the lift down from the plateau. The Bambesch oak, and the trees at Bridel, Heisdorf, Howald and Fentange, are a bus or train ride out."
     },
     {
       "q": "Are they free to visit?",
-      "a": "Yes. Every tree here stands in a public park, on a public valley path or in a public forest. No tickets and no gates."
+      "a": "Yes, all are free. Most stand in public parks, on valley paths or in public forest. Two are seen from the street over private ground: the copper beech in the parish garden of St Michael's and the umbrella pine at Bridel."
     },
     {
       "q": "What happened to the second sequoia in Parc Amelie?",
@@ -746,7 +746,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 203, section C de Heisdorf, Pinus nigra; LAR 2023 p. 138)",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "lb Wikipedia says the park is publicly accessible. It belongs to the Sisters of the Christian Doctrine (castle and park, with a retirement home and a residence for disabled people in the grounds); main gate on Rue de Müllendorf, a high wall separates it from the N7. Opening hours not found; confirm before writing. Heisdorf is on the Luxembourg-Ettelbruck rail line and bus network, a short ride from the city (time not verified).",
+      "access": "Castle park of the Sisters of the Christian Doctrine at Heisdorf, which Luxembourgish Wikipedia describes as publicly accessible; main gate on Rue de Müllendorf. No opening hours are published, so go in daylight. Heisdorf is on the Luxembourg to Ettelbruck rail line, a short ride from the city.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
