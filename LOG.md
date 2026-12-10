@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 session: a stalled deploy now goes live on its own
+
+- **What changed:** when GitHub Pages hangs on a deploy, the site now goes live on a second try. On 2026-12-09, 7 of 24 deploys hung in "syncing_files" until the ten-minute limit, and the built-in second attempt failed all seven times. It reused the commit as the deployment's name, the same name the first attempt had just cancelled.
+- **How it works:** `scripts/pages_retry.py` deploys the same artifact again through the Pages API. It runs only when the first attempt fails, or when the deploy is dispatched with `-f retry_test=true`. GitHub accepts only an existing commit as the name: a made-up name returned 404 in the first real stall today (run 48519479503). So the retry is named after the commit before this one, then the one before that. The content is this run's build; only the label in the deploy history points one commit back.
+- **Proved:** run 48535162695 with `retry_test`. The first deploy went live, then the retry went live as well under the name 871043422, in 92 s.
+- **Breakage on the way:** a species intro added today (myrtle-beech) had a 163-character meta description. The build refuses anything over 155, so every deploy from about 10:40 failed in the build until the shorter line went in (49e555bb6). No check before the push catches this today.
+
 ## 2026-12-10 reader judge: a Dyrehaven oak live, the Cmurek linden's board read
 
 - New tree: **The Broad Oak by Vildthusvej** (copenhagen/cop_059), a squat, furrowed veteran oak on the open grass of Jægersborg Dyrehave. The reader sent it from the app with their phone's location, and it stands 308 m from Raunkiaer's Oak, so it is a different trunk. The reader gave no species, so it is listed as Oak (Quercus sp.). Their photograph leads (December, bare).
