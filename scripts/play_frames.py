@@ -32,7 +32,9 @@ OUT = RAW / "framed"
 HERO_PHOTO = ROOT / "out" / "appstore" / "0-hero.jpg"
 
 W, H = 1080, 1920
-GROUND = af.GROUNDS["cream"]
+# Sage since 2026-12-10, the ground of the iPhone listing he called good that day
+# ("kijk even naar de laatste screenshot die we voor ios hebben gebruikt die zijn goed").
+GROUND = af.GROUNDS["sage"]
 
 # The iPhone panels' numbers scaled to this canvas, then given the air the
 # shorter canvas needs: 9:16 has less height under the caption than 6.9 inch.
@@ -45,13 +47,17 @@ BEZEL = 16
 RAIL = 6
 CORNER = 40
 
-# His captions and his order (appstore_frames.PANELS, 1.0.3), for the screens
-# Android has today; My trees and Add join when play_shots.py takes them.
+# The iPhone listing's order and captions (2026-12-10): Rome, the Himalayan cedar,
+# a collection under a made-up name, Discover, the Feed. Signed in, debug build past
+# the wall, -demo-names (out/tmp/play_shots_signed_in.py took them). Discover's
+# caption names what Android's Discover shows in December, "Trending this month",
+# because no seasonal row should date the listing (Hidde: "dit is zo snel niet meer actueel").
 PANELS = [
     ("phone-1-map", "Find remarkable old trees\nwherever you are"),
     ("phone-2-tree", "Read what makes it\nworth the walk"),
-    ("phone-4-discover", "See which trees are\nat their best this month"),
-    ("phone-3-city", "See every old tree\nin a city"),
+    ("phone-3-my-trees", "Collect the trees\nyou have stood in front of"),
+    ("phone-4-discover", "See which trees\npeople visit this month"),
+    ("phone-5-feed", "See the old trees\nothers just found"),
 ]
 
 
