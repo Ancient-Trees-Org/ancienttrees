@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night run (10:30 window): nothing to publish
+
+- Rung 1: one new tree note (Trate linden, Cmurek castle), read and kept, marked seen; no note checks open, no reader backlog over 24h, 6 reader photos wait for the reader judge (it owns them).
+- Rung 2: health red on Build and deploy and iOS app. The deploy failure (48519479503) was GitHub Pages' 404 on the retry step; a pages_retry fix is already on main and a newer deploy was running when checked, so nothing to add. The iOS failure was not opened. The one open code-audit row (APP-SPEED-hidden-tree-page-fetches-on-every-pin) is Swift, not buildable on this runner.
+- Rungs 5 to 9: own research paused, 0 READY leads, nothing in enrich, recognise --stuck or reader_words; pagegaps shows only species and park gaps below a real need. No trees made.
+
 ## 2026-12-10 reader judge: a tulip tree in Hellerup
 
 - Live: copenhagen/cop_058, the Twin-Stemmed Tulip Tree of Øregårdsparken, from a reader's app photo (bare in December, two tall stems from one trunk, the tallest tree in its lawn); pin is the phone's fix inside the public park, so confirmed; photo filed December, `season_seen` bare.
