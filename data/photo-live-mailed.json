@@ -4458,28 +4458,20 @@
    "sent": []
   },
   "p_88a1eaab63985ccb12452255": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-10",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "84f56d2f-080e-4edb-981f-d9be65ead7ac",
      "tree_id": "lis_012",
-     "tree_name": "The Dragon Tree of the Estrela Garden",
-     "city": "Lisbon",
-     "city_slug": "lisbon",
-     "display_name": null,
-     "live": "2026-12-10"
+     "mailed": "2026-12-10"
     },
     {
      "sighting_id": "98867ef2-287d-413d-960e-f1178fb41693",
      "tree_id": "lis_012",
-     "tree_name": "The Dragon Tree of the Estrela Garden",
-     "city": "Lisbon",
-     "city_slug": "lisbon",
-     "display_name": null,
-     "live": "2026-12-10"
+     "mailed": "2026-12-10"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
