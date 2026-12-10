@@ -2837,6 +2837,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/chr_001-the-oak-at-the-gate-of-the-dead.jpg": {
+   "base": "chr_001-the-oak-at-the-gate-of-the-dead",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chr_001-the-oak-at-the-gate-of-the-dead-ee23967e.jpg": {
+   "base": "chr_001-the-oak-at-the-gate-of-the-dead-ee23967e",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/59/2023-09-13_Takeshi_Kaneshiro_Tree_01.jpg": {
    "base": "csg_001-the-takeshi-kaneshiro-tree",
    "widths": [
@@ -3381,6 +3393,18 @@
   },
   "https://ancienttrees.app/photos/cop_057-yews-over-the-henrichsen-grave.jpg": {
    "base": "cop_057-yews-over-the-henrichsen-grave",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_058-twin-stemmed-tulip-tree-of-oregardsparken.jpg": {
+   "base": "cop_058-twin-stemmed-tulip-tree-of-oregardsparken",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_059-broad-oak-by-vildthusvej.jpg": {
+   "base": "cop_059-broad-oak-by-vildthusvej",
    "widths": [
     500
    ]
@@ -5051,6 +5075,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gnv_011-the-bunya-pine-of-villa-groppallo.jpg": {
+   "base": "gnv_011-the-bunya-pine-of-villa-groppallo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gnv_012-the-cedar-of-lebanon-of-acquasanta.jpg": {
    "base": "gnv_012-the-cedar-of-lebanon-of-acquasanta",
    "widths": [
@@ -5363,6 +5393,12 @@
   },
   "https://ancienttrees.app/photos/grn_001-the-giant-of-mount-horne.jpg": {
    "base": "grn_001-the-giant-of-mount-horne",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gfd_001-gresford-yew.jpg": {
+   "base": "gfd_001-gresford-yew",
    "widths": [
     500
    ]
@@ -7291,6 +7327,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/97/Lisbon%2C_Jardim_da_Estrela%2C_Moreton_Bay_fig.JPG": {
    "base": "lis_011-the-fig-of-the-estrela-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lis_012-the-dragon-tree-of-the-estrela-garden-98867ef2.jpg": {
+   "base": "lis_012-the-dragon-tree-of-the-estrela-garden-98867ef2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lis_012-the-dragon-tree-of-the-estrela-garden-84f56d2f.jpg": {
+   "base": "lis_012-the-dragon-tree-of-the-estrela-garden-84f56d2f",
    "widths": [
     500
    ]
@@ -9290,6 +9338,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mrk_001-the-pear-tree-in-the-middle-of-the-field.jpg": {
+   "base": "mrk_001-the-pear-tree-in-the-middle-of-the-field",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mdf_001-mudeford-wood-oak.jpg": {
    "base": "mdf_001-mudeford-wood-oak",
    "widths": [
@@ -10016,6 +10070,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/brm_001-the-brimmon-oak.jpg": {
+   "base": "brm_001-the-brimmon-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ngh_001-plane-of-stewart-reid-memorial-park.jpg": {
    "base": "ngh_001-plane-of-stewart-reid-memorial-park",
    "widths": [
@@ -10270,6 +10330,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/orc_001-baobab-in-the-field-at-orchha.jpg": {
+   "base": "orc_001-baobab-in-the-field-at-orchha",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/obc_001-the-fairchild-oak-0adac3f1.jpg": {
    "base": "obc_001-the-fairchild-oak-0adac3f1",
    "widths": [
@@ -10374,6 +10440,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/02/D-6-74-139-23_T%C3%BCrkenlinde_Ottendorf_%285-2026%29_%282%29.jpg": {
    "base": "otd_001-t-rkenlinde-von-ottendorf",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ovr_001-overton-yews.jpg": {
+   "base": "ovr_001-overton-yews",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ovr_001-overton-yews-a636a738.jpg": {
+   "base": "ovr_001-overton-yews-a636a738",
    "widths": [
     500
    ]
@@ -10967,6 +11045,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_007-guildford-sugar-gum.jpg": {
+   "base": "per_007-guildford-sugar-gum",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pgi_006-the-holm-oaks-of-giardini-del-frontone.jpg": {
    "base": "pgi_006-the-holm-oaks-of-giardini-del-frontone",
    "widths": [
@@ -11383,6 +11467,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-f0cbe9e5.jpg": {
+   "base": "rgs_001-moreton-bay-figs-of-donnafugata-castle-park-f0cbe9e5",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b.jpg": {
+   "base": "rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/47/St-Ramsau-Bergahorn-1.jpg": {
    "base": "ram_001-ahorn-feistererhof-ramsau-am-dachstein",
    "widths": [
@@ -11520,6 +11616,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roma_-_ginko_-_202109220753.jpg": {
    "base": "rom_001-the-ginkgo-of-villa-sciarra",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1.jpg": {
+   "base": "rom_001-the-ginkgo-of-villa-sciarra-6e1298e1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x1.jpg": {
+   "base": "rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x2.jpg": {
+   "base": "rom_001-the-ginkgo-of-villa-sciarra-6e1298e1-x2",
    "widths": [
     500
    ]
@@ -12875,6 +12989,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tgy_001-great-fig-of-min-kyaung-monastery.jpg": {
+   "base": "tgy_001-great-fig-of-min-kyaung-monastery",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgy_001-the-great-fig-of-min-kyaung-monastery-db821ae5-x2.jpg": {
+   "base": "tgy_001-the-great-fig-of-min-kyaung-monastery-db821ae5-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/tgr_001-bald-cypress-of-faulkner-park.jpg": {
    "base": "tgr_001-bald-cypress-of-faulkner-park",
    "widths": [
@@ -13293,6 +13419,24 @@
   },
   "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-c67ed8d0.jpg": {
    "base": "trt_001-the-castle-linden-of-cmurek-c67ed8d0",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-81e28b8e.jpg": {
+   "base": "trt_001-the-castle-linden-of-cmurek-81e28b8e",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-ff54b248.jpg": {
+   "base": "trt_001-the-castle-linden-of-cmurek-ff54b248",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/trt_001-the-castle-linden-of-cmurek-8b562269.jpg": {
+   "base": "trt_001-the-castle-linden-of-cmurek-8b562269",
    "widths": [
     500
    ]
@@ -14341,6 +14485,12 @@
   },
   "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum.jpg": {
    "base": "wdc_040-alexandria-bicentennial-sweet-gum",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum-29439757.jpg": {
+   "base": "wdc_040-alexandria-bicentennial-sweet-gum-29439757",
    "widths": [
     500
    ]
