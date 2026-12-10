@@ -18,7 +18,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Build 13 sent to Google for review on the Alpha closed-test track, notes in nine languages. In it: the map and Discover search open at once (one index built ahead), every language reaches every phone (no language split, so Android's per-app language works), email sign-in alone with a back arrow (same as the iPhone).
 - Release check on the final bundle: READY, 15 of 15 (out/release-check/2026-12-09-1940-android). Play's one warning is the usual missing native debug symbols; no devices lost.
 - Still Android-side: flying to a far searched place (iPhone has it, data/map-parity.json row open).
-- For Hidde: today is day 14 of the closed test, so production access can be requested. Once Play delivers 13, uninstall the copy installed by hand once (other signing key). Once Play has released 13 to testers, 13 goes into data/android-releases.json "released".
+- Production access requested 2026-12-10 10:01 (answers as sent, longer drafts in drafts/play-production-access-2026-12-10.md; installs 10k to 100k). Google mails the account owner, usually within 7 days.
+- For Hidde: Once Play delivers 13, uninstall the copy installed by hand once (other signing key). Once Play has released 13 to testers, 13 goes into data/android-releases.json "released".
 - The 2026-12-09 "For Hidde: add a Supabase redirect for old apps" line is void: he decided the test apps are replaced, no redirect needed.
 ## 2026-12-10 night run, fourth attempt: nothing shipped
 
