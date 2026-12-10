@@ -413,6 +413,11 @@ def main():
 
     for rel in [k for k in drafts if os.path.basename(k) in NOT_DRAFTS]:
         del drafts[rel]
+    # A draft whose file is gone is no longer waiting (Hidde, 2026-12-10,
+    # after a cleaned list came back: the private store's older copy of this
+    # status file brought 47 rows for drafts that no longer exist).
+    for rel in [k for k in drafts if not os.path.exists(os.path.join(ROOT, k))]:
+        del drafts[rel]
     reader_ids = {int(m.group(1)) for m in (READER_DRAFT.match(os.path.basename(k)) for k in drafts) if m}
     replied = reader_replied(reader_ids)
     addresses = reader_addresses(reader_ids) or {}
