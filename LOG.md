@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: a tulip tree in Hellerup
+
+- Live: copenhagen/cop_058, the Twin-Stemmed Tulip Tree of Øregårdsparken, from a reader's app photo (bare in December, two tall stems from one trunk, the tallest tree in its lawn); pin is the phone's fix inside the public park, so confirmed; photo filed December, `season_seen` bare.
+- Taunggyi tgy_001's second photograph (the monastery gate its story names) put in the gallery; the fig stays the lead.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback or unquoted notes.
+
 ## 2026-12-10 session: Union Ridge trustee answered the archive ask
 
 - Live: chi_003's pin moved 1.7 km east onto the cemetery (it stood off the grounds, as the trustee wrote); story and Chicago FAQ carry the cemetery's girths (160, 148, 146, 144 in) beside the two 2016 estimates.

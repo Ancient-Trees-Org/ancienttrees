@@ -190,6 +190,34 @@
    "agreed": null
   },
   {
+   "id": "lead:5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "Tulip Tree in Copenhagen",
+   "city": null,
+   "species": "Tulip Tree",
+   "photo": "p_a08f4af5b4315b49066afc94/5F7FC7FF-EC73-4D70-8775-0FB3CB670C8A.jpg",
+   "reader_note": "Large and mostly uncut",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tulip Tree"
+   },
+   "verdict": "publish",
+   "reason": "Live as copenhagen/cop_058. Photograph viewed: a tall twin-stemmed tulip tree, bare in December, standing above an oak on the lawn of Øregårdsparken, a public park in Hellerup; device GPS fix inside the park, so a confirmed pin. Somewhat special: the tallest tree in its setting, uncut, two stems from one trunk.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

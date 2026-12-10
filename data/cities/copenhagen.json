@@ -2883,6 +2883,53 @@
         "taken_month": 11,
         "taken_month_basis": "sent in November and the photograph shows late-autumn leaves around the yews"
       }
+    },
+    {
+      "id": "cop_058",
+      "name": "The Twin-Stemmed Tulip Tree of Øregårdsparken",
+      "species": "Tulip Tree (Liriodendron tulipifera)",
+      "location": {
+        "address": "Øregårdsparken, near Tranegårdsvej, Hellerup, Gentofte",
+        "latitude": 55.7391139912007,
+        "longitude": 12.573550706741,
+        "neighbourhood": "Hellerup (Gentofte)"
+      },
+      "how_to_recognise": "On the open lawn: a tall tree whose single furrowed trunk splits low into two straight stems climbing side by side, with a broad oak spreading a few metres to its right and dark yews behind.",
+      "access": "Free. Øregårdsparken is a public park.",
+      "story": "\"Large and mostly uncut,\" wrote the reader who sent us this tulip tree from Øregårdsparken in Hellerup, and the photograph shows what they mean. Nobody has trimmed it into a tidy park shape. From one broad, furrowed base the trunk divides low into two straight stems that climb side by side, then break into a high, open crown of crooked limbs, taller than the oak spreading beside it on the lawn.\n\nThe tulip tree, Liriodendron tulipifera, comes from the forests of eastern North America, where it is among the tallest broadleaf trees. It is a cousin of the magnolias, named for its green and orange flowers in early summer, and its leaves look as if someone cut the tip off with scissors. The reader saw it in December, bare, and even then it gives itself away: its upright seed clusters stay on the twig tips all winter like small candles.\n\nØregårdsparken is the landscape park around Øregaard, a country house built in 1806 to 1808 north of Copenhagen and now a museum. We do not know when this tree was planted, how tall it is or how wide its trunk is at the base. If you know, tell us here.\n\nCome in June for the flowers, high up in the crown, or in October, when the whole tree turns butter yellow.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/4302253 (OpenStreetMap: Øregårdsparken, a public park in Hellerup, Gentofte; the reader's pin falls inside it)",
+        "https://en.wikipedia.org/wiki/%C3%98regaard (Øregaard: country house in Hellerup built 1806 to 1808, now a museum, in its landscape park)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a",
+        "date": "2026-12-10"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a",
+        "moved_m": 0,
+        "date": "2026-12-10",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-10 reader judge: sent by a reader (5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a, through the app). Photograph viewed: the whole tall tulip tree, bare in December, on a park lawn: one broad furrowed trunk splitting low into two straight stems that climb side by side into a high open crown, the upright seed clusters at the twig tips, a spreading oak to its right and yews behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The pin falls inside Øregårdsparken (OpenStreetMap way 4302253, a public park). The reader's own figures: name 'Tulip Tree in Copenhagen', species 'Tulip Tree', no age or girth. Species agrees with the photograph (upright persistent seed clusters at the twig tips).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_058-twin-stemmed-tulip-tree-of-oregardsparken.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10: the whole tall tulip tree, bare in December, on a park lawn: one broad furrowed trunk splitting low into two straight stems that climb side by side into a high open crown, the upright seed clusters at the twig tips, a spreading oak to its right and yews behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

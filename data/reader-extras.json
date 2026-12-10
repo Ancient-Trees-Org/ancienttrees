@@ -3817,6 +3817,11 @@
      "reason": "no_tree",
      "verdict": "left_out",
      "what": "the monastery's street gate with its name in Burmese; no tree of its own in frame (its text is in the tree's verify_notes and sources)"
+    },
+    "2": {
+     "date": "2026-12-10",
+     "file": "tgy_001-the-great-fig-of-min-kyaung-monastery-db821ae5-x2.jpg",
+     "verdict": "published"
     }
    },
    "tree": "taunggyi/tgy_001"

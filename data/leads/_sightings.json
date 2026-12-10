@@ -18379,6 +18379,39 @@
    "seen": "2026-12-10",
    "judged": "2026-12-10",
    "published_as": "perth/per_007"
+  },
+  {
+   "sighting_id": "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "Tulip Tree in Copenhagen",
+   "unsure_among": null,
+   "species": "Tulip Tree",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Large and mostly uncut",
+   "latitude": 55.7391139912007,
+   "longitude": 12.573550706741,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a08f4af5b4315b49066afc94/5F7FC7FF-EC73-4D70-8775-0FB3CB670C8A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-10: the whole tall tulip tree, bare in December, on a park lawn: one broad furrowed trunk splitting low into two straight stems that climb side by side into a high open crown, the upright seed clusters at the twig tips, a spreading oak to its right and yews behind, overcast daylight, colour. Live as copenhagen/cop_058 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-10",
+   "judged": "2026-12-10",
+   "published_as": "copenhagen/cop_058"
   }
  ]
 }

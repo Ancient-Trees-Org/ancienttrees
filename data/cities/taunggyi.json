@@ -70,7 +70,23 @@
         "contributor_user_id": "p_a7b2bc6a0f0c24bfd2549580",
         "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07",
         "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole lower tree from the street in bright sun: a bundle of pale grey fused stems rising from behind a low whitewashed wall with Burmese-lettered panels, twisting apart into heavy limbs under a full green crown; one stem on the left died back to bare split wood; no hanging aerial roots; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tgy_001-the-great-fig-of-min-kyaung-monastery-db821ae5-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_a7b2bc6a0f0c24bfd2549580",
+          "sighting_id": "db821ae5-9c30-4722-8d1b-d4a660ff7f07-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-10 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
