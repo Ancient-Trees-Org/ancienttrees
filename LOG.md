@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 night shift (Mac): QA, Android button walk partly fixed, iOS red was GitHub's
+
+- **Evening item**: no bounces at all in INBOX or Spam since 2026-12-08, so send-email's example.com refusal took. Closed.
+- **iOS red**: the scheduled run never got a GitHub Mac; the push run's one failure (BackKeepsPlaceWalk, a UI-query timeout in the Feed) passes on the simulator on current main, both variants. No app change.
+- **Android walk and spacing red**: both passed on a fresh dispatched CI run (48454746125), and the sign-in form walk passes locally. Flakes, nothing changed.
+- **Android nightly button walk** (red since at least 12-04): the which-maps-app question from Take me there stayed open into the next screens in CI's one process, so its Close and Google Maps read as dead on My trees and the Feed. Reproduced locally, fixed in the walk (1a80c5869), green. Still open: Take me there on a pin card and two Discover tree cards read dead on CI only (API 35, no Maps app); CI now keeps the dead-tap screenshots (eec17f9fd) so tonight's run shows them. Report: out/night/2026-12-10/qa.md.
+
 ## 2026-12-10 reader judge: a monastery fig in Taunggyi, Myanmar
 
 - **New tree, Taunggyi (Myanmar), taunggyi/tgy_001 The Great Fig of Min Kyaung Monastery**: a reader sent "a giant Banyan ficus" inside Min Kyaung monastery, "one of the biggest I saw in Southern Shan State". The photograph shows a huge fig of many fused pale stems behind the monastery's low wall, seen from the street; their second photo is the gate, lettered "တောင်ကြီးမြို့ မင်းကျောင်းတိုက်" (Taunggyi Min Kyaung monastery), which names the site and is the cited source. No hanging roots and long-tipped leaves, so it is published as Fig (Ficus sp.), with their "banyan" named in the story. Their 400 years is on the page as a reader's estimate, and their 25 m girth is in the story only. The pin was placed by hand, so it is approximate. The gate photo stays off the gallery (`no_tree`). This is a new one-tree place with an intro, question texts and three FAQ, and Myanmar is a new country (its names in other languages were added by country_names.py). The congratulation mail waits for the deploy.
