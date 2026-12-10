@@ -584,11 +584,10 @@
   {
    "what": "A searched place far off is flown to (out, across, in) rather than slid to, and the list under the map stays on the place asked for during the flight",
    "since": "2026-12-09",
-   "web": "MapLibre GL's fitBounds eases there; its flight is not yet asked for",
+   "web": "fly-to-city-js.ts atFlyFit (2026-12-10): fitBounds was already MapLibre GL's flight (4.7.1 _fitInternal: flyTo unless linear), at a fixed 1.4 s; now within one and a half screens it eases (linear, 0.5 s), further it flies 1.1 to 2 s by distance, as on the phones; the city page swaps in when it lands (moveend)",
    "ios": "TreeMap.go: near moves still ease (setVisibleCoordinateBounds), a move over 1.5 screens flies (MLNMapView.fly, 1.1 to 2 s by distance); camera reports are held from the request until landing",
    "android": "TreeMapView.kt fit() (2026-12-10): easeCamera within one and a half screens, MapLibre's animateCamera (a fly) further, 1.1 to 2 s by distance; the list already waited for the camera to rest",
-   "status": "open",
-   "owed": "web: fly to a far searched place the same way (MapLibre GL's flyTo)"
+   "status": "done"
   },
   {
    "what": "The search over the map and Discover opens at once: its index is built ahead, once per catalogue, not in the frame the search rises",

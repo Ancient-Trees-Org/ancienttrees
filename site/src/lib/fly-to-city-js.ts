@@ -26,6 +26,23 @@ var _FLY_HAS = ${JSON.stringify(has)};
 function atFlyToCityPage(slug) {
   return _FLY_LANG !== 'en' && _FLY_HAS[slug] ? '/' + _FLY_LANG + '/' + slug : '/' + slug;
 }
+// NEAR EASES, FAR FLIES (TreeMap.go on the iPhone, TreeMapView.kt fit() on
+// Android; map-parity 2026-12-09): fitBounds is MapLibre's flight, but at one
+// fixed length a hop next door zoomed out and in, and a continent rushed past.
+// Within one and a half screens it eases (linear); further it flies, 1.1 to 2 s
+// by distance, as on the phones.
+function atFlyFit(map, to, opts) {
+  var here = map.getCenter();
+  var metres = here.distanceTo(maplibregl.LngLat.convert(to));
+  var bb = map.getBounds();
+  var seen = bb.getNorthWest().distanceTo(bb.getSouthEast());
+  if (metres < Math.max(seen, 1) * 1.5) { opts.linear = true; opts.duration = 500; }
+  else {
+    var secs = 0.8 + Math.log10(Math.max(metres / 1000, 1)) * 0.4;
+    opts.duration = Math.round(Math.min(2, Math.max(1.1, secs)) * 1000);
+  }
+  return opts;
+}
 function atFlyToCity(map, slug) {
   var page = atFlyToCityPage(slug);
   if (_FLY_LANG !== 'en' && !_FLY_HAS[slug]) { location.href = page; return; }
@@ -65,7 +82,7 @@ function atFlyToCity(map, slug) {
     function land() { if (done) { return; } done = true; go(); }
     map.once('moveend', land);
     setTimeout(land, 3000);
-    map.fitBounds(b, { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 13, duration: 1400 });
+    map.fitBounds(b, atFlyFit(map, b.getCenter(), { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 13 }));
   }
   if (atFlyToCity.rows) { fly(atFlyToCity.rows); return; }
   fetch('/api/pins.json').then(function(r) { return r.json(); })
