@@ -600,3 +600,8 @@ The draft to Hans Erik answered his 12-04 mail as if it were the whole conversat
 ## 2026-12-09: an intro sent on another channel counts (Natalia Toret, NRC)
 
 Hidde had introduced himself and Ancient Trees on LinkedIn; she answered "Kan je me mailen". My mail repeated the intro and the Guardian link. His verdict: **"ze kent de intro al"**. A mail that continues a contact begun elsewhere (LinkedIn, a call, a form) is a reply, not a first mail: no intro, no link she already had, only the next step. Read what he sent on the other channel (drafts/OUTREACH.md) before writing, and never set `intro-asked` because someone asked for a mail.
+
+
+## 2026-12-10: the ambassador ask to someone who just gave a lot needs no way out (Steve, Union Ridge, Chicago)
+
+The trustee of Union Ridge sent girths, ages, the marker tree's story and photos. My reply asked "would you be interested in being our ambassador for Chicago?" and closed with "Completely fine if it's not your thing." His verdict: **"deze zin hoeft niet"**. The no-pressure line belongs to the Jakob answer (someone who asked what the role involves and is hesitating); to an enthusiast who just gave this much, the question is already light, and the way out only makes it smaller.
