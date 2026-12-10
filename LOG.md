@@ -16,7 +16,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-10 session: Brimmon Oak caption photo off; text over a photo keeps it off the page
 
 - Hidde, on the Brimmon Oak (Newtown): "deze zou ik offline halen met tekst erop". The rainbow shot with a caption, @thetreehunter and a name in the corners came out of the gallery (`sightings_publish.py --unstrip 67095dd4...`). New rule in BRIEF_READER_JUDGE.md and CLAUDE.md "Photos": text laid over a photograph keeps it off the page, lead and gallery alike. No mail to the reader.
-- Open, for Hidde: the four posed-people leads from the same reader this morning (Gresford, Mrákotín, Chirk, Brimmon) stay up: he is not sure they should all come off (2026-12-10). No rule yet on people as the subject of a lead.
+- Open, for Hidde: the four posed-people leads from the same reader this morning (Gresford, Mrákotín, Chirk, Brimmon) stay up as stand-ins ("mss is het prima voor nu maar als opvulling"): the first photograph with the tree as its subject takes the lead from them (BRIEF_READER_JUDGE.md, under "The best photograph leads"). Never on the feed ("dus niet op de feed zetten"): photo field `people_subject` on the five posed shots, skipped by feed_publish.py, which hides the rows already up at its next run.
 
 ## 2026-12-10 reader judge: the Trate linden named a large-leaved lime
 

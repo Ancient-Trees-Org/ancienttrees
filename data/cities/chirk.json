@@ -64,7 +64,8 @@
         "source": "contributor",
         "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
         "sighting_id": "f8016e04-65f9-477e-844a-7f12da60d070",
-        "note": "Photographed by a reader and sent through the app (2011-05-13); a viewing pass approved it on 2026-12-10: The Chirk oak in May: the massive split trunk with fresh foliage, a fallen limb to the left, a walking group of about twenty-five in front. Shows the tree best of the two. Leads. Species seen: lobed oak leaves, deeply fissured bark, broken split bole. Fits the description: trunk split in two halves, very old oak among nettles near Chirk Castle.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2011-05-13); a viewing pass approved it on 2026-12-10: The Chirk oak in May: the massive split trunk with fresh foliage, a fallen limb to the left, a walking group of about twenty-five in front. Shows the tree best of the two. Leads. Species seen: lobed oak leaves, deeply fissured bark, broken split bole. Fits the description: trunk split in two halves, very old oak among nettles near Chirk Castle.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_subject": true
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -81,7 +82,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
           "sighting_id": "ee23967e-c7e5-4a5c-ba51-88109d8ad0d8",
-          "note": "Photographed by a reader and sent through the app (2011-05-13); a viewing pass approved it on 2026-12-10: Same oak, same day: three people in front of the split bole with the great fallen half on the left. 1024 px, but the same camera day as his 1600 px group photograph and the sender is in both, a photograph of his party; it goes in the gallery. Species seen: oak leaves, fissured bark. Fits the description: the split trunk with its fallen half.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2011-05-13); a viewing pass approved it on 2026-12-10: Same oak, same day: three people in front of the split bole with the great fallen half on the left. 1024 px, but the same camera day as his 1600 px group photograph and the sender is in both, a photograph of his party; it goes in the gallery. Species seen: oak leaves, fissured bark. Fits the description: the split trunk with its fallen half.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_subject": true
         }
       ]
     }

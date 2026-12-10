@@ -188,7 +188,7 @@ def collect(places=None, mine=None, ok=None):
                 sid = fbr.get("sighting_id")
                 lead = next((p for p in pics if sid and p.get("sighting_id") == sid), None) \
                     or next((p for p in pics if p.get("source") == "contributor"), None)
-                if lead and lead.get("contributor_user_id") not in mine:
+                if lead and lead.get("contributor_user_id") not in mine and not lead.get("people_subject"):
                     key = sid or f"tree:{t['id']}"
                     rows[key] = dict(base, key=key, kind="tree", sighting_id=sid,
                                      _photo=lead, _day=fbr.get("date") or ok.get(sid)
@@ -202,6 +202,10 @@ def collect(places=None, mine=None, ok=None):
                 if "-extra-" in sid:
                     continue
                 if p.get("contributor_user_id") in mine or p.get("unlinked"):
+                    continue
+                # People posing in front of the tree are a stand-in on the
+                # page, never a post (Hidde, 2026-12-10: "dus niet op de feed zetten").
+                if p.get("people_subject"):
                     continue
                 if p.get("live_first_on") and sid not in ok:
                     continue

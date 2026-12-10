@@ -3736,9 +3736,11 @@ def check_photo_fields_reach_the_site():
     # permission: the maker's yes to a photo given by mail {words, date}, kept
     # in the data and never shown (CLAUDE.md Photos, 2026-11-10), read by qa's
     # check_a_given_photo_records_the_yes().
+    # people_subject: people posing are the subject; a stand-in lead only,
+    # read by feed_publish.py to keep it off the feed (Hidde, 2026-12-10).
     bookkeeping = {"sighting_id", "held_reason", "caption", "commons_file",
                    "approved_by", "approved_on", "live_first_on", "permission", "taken_month_basis",
-                   "lead_since"}
+                   "lead_since", "people_subject"}
     seen = {}
     for path in sorted(glob.glob(os.path.join("data", "cities", "*.json"))):
         with open(path, encoding="utf-8") as fh:
