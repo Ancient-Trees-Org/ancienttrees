@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-10 session: Cloudflare in front of ancienttrees.app
+
+- **Product**: the site now runs through Cloudflare (free plan). AI crawlers and agents that ignore robots.txt are blocked there, and the app feed and data files under /api/ take at most 50 requests per 10 seconds from one address. Google, Bing and readers are not affected. The privacy page names Cloudflare. DECISIONS.md 2026-12-10.
+- **How**: DNSSEC off at TransIP, zone added at Cloudflare, the 5 records its scan missed added by hand (rsend, send, open, verification, google._domainkey), every record compared with TransIP (0 differences), then the nameservers switched. Checklist CLOUDFLARE_MOVE.md.
+- **Still open**: Cloudflare marks the zone active within hours; then check the site through its edge and switch DNSSEC back on (Cloudflare gives a DS record for TransIP; that paste is Hidde's or a session's in his Chrome).
+
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 

@@ -29,7 +29,7 @@ const canonical = `${BASE_URL}/privacy`;
     <p>Ancient Trees is a small independent project in the Netherlands, and it decides what happens with the data on this page. You can reach us at <a href="mailto:info@ancienttrees.app">info@ancienttrees.app</a> or with a <a href="/contribute?kind=privacy">privacy request</a>, which needs no account.</p>
 
     <h2>Browsing</h2>
-    <p>Every page works without an account. The site is served by GitHub Pages, most photographs load from our storage at Supabase (in the EU) and a few from Wikimedia Commons, and the map tiles load from OpenFreeMap; like any web server, theirs see your IP address when your browser asks for a file.</p>
+    <p>Every page works without an account. The site is served by GitHub Pages through Cloudflare, which keeps out automated copying and sees your IP address to do so, most photographs load from our storage at Supabase (in the EU) and a few from Wikimedia Commons, and the map tiles load from OpenFreeMap; like any web server, theirs see your IP address when your browser asks for a file.</p>
 
     <h2 id="cookies">Cookies and Google Analytics</h2>
     <p>On your first visit the site asks whether it may use Google Analytics. <strong>Until you press Accept, nothing is loaded from Google and no analytics cookie is set.</strong> If you accept, Google Analytics sets its own cookies (named <code>_ga</code>) and records which pages you look at, roughly where you are (country and city, from your IP address, which Google does not store), your device and browser, the page that sent you here, and which buttons you use. We use it to see how people find and use the site, and whether they come back. Google signals and ad personalisation are switched off, and we do not send Google your account, your email address or anything you have saved. Google keeps this data for 14 months and may process it outside the EU under the EU-US Data Privacy Framework.</p>
@@ -71,7 +71,7 @@ const canonical = `${BASE_URL}/privacy`;
     <p><strong>If we wrote to you first</strong>, we found your address on your own website or that of your organisation, and we keep your name, organisation, address and that page in a private list, only to write to you about Ancient Trees. Tell us you would rather not hear from us and we stop and take you off the list.</p>
 
     <h2>Who handles the data for us</h2>
-    <p>Supabase (accounts and everything stored with them, and the photographs on the site and in the app, EU), PostHog (app use and crash reports, EU), Google (Analytics after you accept, sign-in with Google, our mail inbox, and the translation model on Android), Apple (sign-in with Apple and crash reports), Resend and ImprovMX (mail), GitHub (hosting the site, and an encrypted weekly backup of the database kept for 90 days) and OpenFreeMap (map tiles). Where one of them works outside the EU, it does so under the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+    <p>Supabase (accounts and everything stored with them, and the photographs on the site and in the app, EU), PostHog (app use and crash reports, EU), Google (Analytics after you accept, sign-in with Google, our mail inbox, and the translation model on Android), Apple (sign-in with Apple and crash reports), Resend and ImprovMX (mail), GitHub (hosting the site, and an encrypted weekly backup of the database kept for 90 days), Cloudflare (between your browser and the site, to keep out automated copying) and OpenFreeMap (map tiles). Where one of them works outside the EU, it does so under the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
 
     <h2>Why we may use it</h2>
     <p>Your account, profile, collection, sightings, notes and the mails about them: because you asked for the service, and these terms are how it works. Google Analytics, and our weekly tree mail and product updates: only with your consent, which you can withdraw. App use, crash and error reports, mail to people whose address their organisation publishes, and backups: our legitimate interest in running a working service and telling people about it, kept as small as the job allows. Anything we must keep by law: because the law says so.</p>
@@ -88,7 +88,7 @@ const canonical = `${BASE_URL}/privacy`;
 
     <h2>Changes</h2>
     <p>When this page changes, the date below changes with it.</p>
-    <p><em>Last updated: 9 December 2026</em></p>
+    <p><em>Last updated: 10 December 2026</em></p>
   </div>
 </main>
 </Base>
