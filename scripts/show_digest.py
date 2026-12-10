@@ -912,7 +912,13 @@ def compose(md, star_html, last_look):
             '<b class=""></b>', '<b>%s</b>' % quality.lights(q), 1))
     except Exception:  # noqa: BLE001
         rows.append(_row("Quality", "?", inner=quality_html()))
-    c = get("crashes")
+    # Computed now, not read from the stored entry, so a crash that no longer
+    # rings leaves the page at once (Hidde, 2026-12-10).
+    try:
+        import daily_digest
+        c = daily_digest.app_crashes_section() or ""
+    except Exception:  # noqa: BLE001
+        c = get("crashes")
     if c:
         rows.append(_row("App crashes without a fix", c.count("no code fix"), inner=_table_only(c),
                          odd=c.count("no code fix") > 0))

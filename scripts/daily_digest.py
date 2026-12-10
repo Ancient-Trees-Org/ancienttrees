@@ -4073,7 +4073,13 @@ def app_crashes_section(_today=None):
     if sigs is None:
         return head + "\n\n- %s; the crash table is skipped." % stores
     live = [s for s in sigs if crashes.is_store(s["build"], stores)]
-    other = [s for s in sigs if not crashes.is_store(s["build"], stores)]
+    # Only what still asks for work (Hidde, 2026-12-10: "zorg dat je niet meer
+    # irrelevant crashes meldt", on two one-phone build 48 reports already
+    # looked into): the signatures crashes.assess() rings for, the same set
+    # health.py acts on. A short single hang or an answered report stays out
+    # until it repeats or reaches a second phone.
+    ringing = [a for a in crashes.assess(live, stores) if a["level"] != "waiting"]
+    live = [a["s"] for a in ringing]
     out = [head, ""]
     if live:
         out.append("| Crashes | Kind | Build | Where | Phones | Last | Fix |")
@@ -4086,13 +4092,8 @@ def app_crashes_section(_today=None):
         # Silent on a clean week (2026-10-19, the digest cut): the block only
         # earns its place when a reader's phone actually crashed.
         return None
-    if other:
-        out.append("- Builds not from the App Store (Xcode or review): %d report(s) "
-                   "on build %s." % (sum(s["count"] for s in other),
-                                     ", ".join(sorted({s["build"] for s in other}))))
-    for a in crashes.assess(live, stores):
-        if a["level"] != "waiting":
-            out.append("- **%s** (rung 2): %s" % (a["level"], crashes.message(a)))
+    for a in ringing:
+        out.append("- **%s** (rung 2): %s" % (a["level"], crashes.message(a)))
     return "\n".join(out)
 
 
