@@ -59,6 +59,10 @@ BIG_NEW = ("iPhone 17 Pro iOS 26.5", "C3B37B9B-73D1-4F62-992B-CD3A2A233DE3")
 
 MIN = 60
 
+# The app's languages besides English (Localizable.xcstrings).
+LANGUAGES = [("nl", "Dutch"), ("de", "German"), ("fr", "French"), ("es", "Spanish"),
+             ("it", "Italian"), ("pt", "Portuguese"), ("ja", "Japanese")]
+
 
 def xcode(action, device, only=None, skip=None, env=None):
     cmd = ["xcodebuild", action, "-project", str(PROJECT), "-scheme", "AncientTrees",
@@ -143,6 +147,15 @@ def ios_stages():
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AmbassadorAskWalk")]), 40 * MIN),
+    ] + [
+        # EVERY LANGUAGE (Hidde, 2026-12-10, after build 50 crashed in French and
+        # Japanese): the random walk and every flow again with the app in that language.
+        stage(f"ios-lang-{code}", f"ninety random actions and every flow with the app in {name}",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/StressWalk", f"{ui}/FlowWalk"],
+                    env={"TEST_RUNNER_AT_LANG": code}), 20 * MIN,
+              ["ios:walk:StressWalk", "ios:walk:FlowWalk"])
+        for code, name in LANGUAGES
+    ] + [
         stage("ios-rapid-big", "trees opened in a row, big new iPhone",
               xcode("test", BIG_NEW, only=[f"{ui}/RapidTreeOpensWalk"]), 30 * MIN,
               ["ios:walk:RapidTreeOpensWalk"]),
