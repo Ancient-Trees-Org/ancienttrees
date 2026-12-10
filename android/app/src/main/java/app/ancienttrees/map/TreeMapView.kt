@@ -528,7 +528,23 @@ private fun fit(map: MapLibreMap, box: ViewBox, h: MapHolder, animate: Boolean) 
     val bounds = LatLngBounds.from(b.north, b.east, b.south, b.west)
     val pos = map.getCameraForLatLngBounds(bounds, intArrayOf(0, h.padTop.toInt(), 0, h.padBottom.toInt())) ?: return
     val update = CameraUpdateFactory.newCameraPosition(pos)
-    if (animate) map.animateCamera(update, 600) else map.moveCamera(update)
+    if (!animate) { map.moveCamera(update); return }
+    // NEAR EASES, FAR FLIES (TreeMap.go on the iPhone; Hidde, 2026-12-09, city to city
+    // "niet heel soepel"). MapLibre's animateCamera is already a fly (out, across, in),
+    // but at 0.6 s for every move a continent rushed past and a hop next door zoomed
+    // out and in. Within one and a half screens it eases; further it flies, 1.1 to
+    // 2 s by distance. The list waits for the camera to come to rest (idle) as before.
+    val here = map.cameraPosition.target
+    val there = pos.target
+    if (here == null || there == null) { map.animateCamera(update, 600); return }
+    val metres = here.distanceTo(there)
+    val seen = map.projection.visibleRegion.let { it.farLeft?.distanceTo(it.nearRight ?: it.farLeft!!) } ?: 0.0
+    if (metres < maxOf(seen, 1.0) * 1.5) {
+        map.easeCamera(update, 500)
+    } else {
+        val secs = (0.8 + kotlin.math.log10(maxOf(metres / 1000.0, 1.0)) * 0.4).coerceIn(1.1, 2.0)
+        map.animateCamera(update, (secs * 1000).toInt())
+    }
 }
 
 /** Slide the map by a screen shift, keeping its zoom (iOS TreeMap.nudge). */
