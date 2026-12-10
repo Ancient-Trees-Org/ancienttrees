@@ -18412,6 +18412,39 @@
    "seen": "2026-12-10",
    "judged": "2026-12-10",
    "published_as": "copenhagen/cop_058"
+  },
+  {
+   "sighting_id": "f9798b26-4ea5-4329-ba4d-83e711125a5f",
+   "user_id": "p_83b252f779cc6037a8bb01c4",
+   "mine": false,
+   "name": "A tree in Copenhagen",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 55.7893928230007,
+   "longitude": 12.5824128872286,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_83b252f779cc6037a8bb01c4/F9798B26-4EA5-4329-BA4D-83E711125A5F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 308,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-10: the whole bare oak on open grass in Jægersborg Dyrehave in December: a short, enormously thick furrowed trunk with a dark hole in it, heavy limbs twisting out and up, one long limb reaching out almost level, a wide crown of crooked twigs, a second old oak just behind it, a gravel track at the left and bare woodland beyond, overcast daylight, colour. Live as copenhagen/cop_059 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-10",
+   "judged": "2026-12-10",
+   "published_as": "copenhagen/cop_059"
   }
  ]
 }

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: a Dyrehaven oak live, the Cmurek linden's board read
+
+- New tree: **The Broad Oak by Vildthusvej** (copenhagen/cop_059), a squat, furrowed veteran oak on the open grass of Jægersborg Dyrehave. The reader sent it from the app with their phone's location, and it stands 308 m from Raunkiaer's Oak, so it is a different trunk. The reader gave no species, so it is listed as Oak (Quercus sp.). Their photograph leads (December, bare).
+- Trate, the Castle Linden of Cmurek (trt_001): the reader who added it sent an image of the tree's information board, put up by Slovenia's nature conservation institute (ZRSVN). It is a flat image of the board, not a photograph of the tree, so it stays off the page (rejected: no tree in frame). Its text is now the page's source: 780 cm girth measured in 2023 (`girth_cm`), "thickest castle linden in Slovenia", probably planted in the first half of the 16th century (age 475 to 525 by the board, beside the reader's 500), the viewing platform in its crown from before WWI until about 1985, the concrete filling of 1954, and its status as a natural monument. The story, question_context and age FAQ were rewritten. The board's English text is in `verify_notes`.
+- No copyright notices, reports, note checks, reader edits, further photographs or open feedback. preflight 0 problems, qa source checks clean, i18ncheck clean.
+
 ## 2026-12-10 session: Brimmon Oak caption photo off; text over a photo keeps it off the page
 
 - Hidde, on the Brimmon Oak (Newtown): "deze zou ik offline halen met tekst erop". The rainbow shot with a caption, @thetreehunter and a name in the corners came out of the gallery (`sightings_publish.py --unstrip 67095dd4...`). New rule in BRIEF_READER_JUDGE.md and CLAUDE.md "Photos": text laid over a photograph keeps it off the page, lead and gallery alike. No mail to the reader.

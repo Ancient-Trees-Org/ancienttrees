@@ -10884,8 +10884,14 @@
    "pin_checked": "2026-12-10"
   },
   "f9798b26-4ea5-4329-ba4d-83e711125a5f": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-10"
+  },
+  "6b0de605-da12-440a-9881-f30ab33d62fc": {
+   "outcome": "rejected",
+   "date": "2026-12-10",
+   "tree_id": "trt_001",
+   "reason": "No tree in frame: a flat image of the tree's information board (Slovene, English and German text, two old engravings, the logo of the Institute of the Republic of Slovenia for Nature Conservation), straight-on with no perspective, like a screenshot of the board's file rather than a photograph at the"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

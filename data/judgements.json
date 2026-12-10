@@ -394,6 +394,53 @@
    "agreed": null
   },
   {
+   "id": "sight:6b0de605-da12-440a-9881-f30ab33d62fc",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "The Castle Linden of Cmurek",
+   "city": "Trate",
+   "species": "Large-leaved Lime (Tilia platyphyllos)",
+   "photo": "out/sightings/6b0de605-da12-440a-9881-f30ab33d62fc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Large-leaved Lime (Tilia platyphyllos)"
+   },
+   "verdict": "hold",
+   "reason": "Not a photograph of the tree: a flat image of trt_001's information board (no tree in frame, screenshot-like), so it stays off the page (wrong_subject). Its text was read and used: girth 780 cm measured 2023, probably planted in the first half of the 16th century, large-leaved lime, natural monument, all now on the page as the board's.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f9798b26-4ea5-4329-ba4d-83e711125a5f",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Copenhagen",
+   "city": null,
+   "species": null,
+   "photo": "p_83b252f779cc6037a8bb01c4/F9798B26-4EA5-4329-BA4D-83E711125A5F.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big veteran oak, bare in December, on open grass beside the Vildthusvej track in Jaegersborg Dyrehave: short enormously thick furrowed trunk with a hole, heavy twisting limbs, a second old oak behind. Phone GPS fix, 308 m from our nearest tree (Raunkiaer's Oak), so another trunk. Live as copenhagen/cop_059, species left at genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

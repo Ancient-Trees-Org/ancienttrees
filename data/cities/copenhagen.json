@@ -2930,6 +2930,53 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10: the whole tall tulip tree, bare in December, on a park lawn: one broad furrowed trunk splitting low into two straight stems that climb side by side into a high open crown, the upright seed clusters at the twig tips, a spreading oak to its right and yews behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
+    },
+    {
+      "id": "cop_059",
+      "name": "The Broad Oak by Vildthusvej",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Beside Vildthusvej, Jægersborg Dyrehave, Taarbæk, Lyngby-Taarbæk Kommune",
+        "latitude": 55.7893928230007,
+        "longitude": 12.5824128872286,
+        "neighbourhood": "Jaegersborg Dyrehave"
+      },
+      "how_to_recognise": "On the open grass beside the Vildthusvej track: a squat, deeply furrowed oak trunk with a dark hole in it, one long limb reaching out almost level, and a second old oak standing just behind it.",
+      "access": "Free, open daily; Jægersborg Dyrehave is a public royal deer park.",
+      "story": "A reader walking in the deer park north of Copenhagen in December stopped at this oak on the open grass beside Vildthusvej, one of the gravel tracks that cross Jægersborg Dyrehave, and sent us its photograph.\n\nIt has the shape of an oak that has had room around it for a very long time. The trunk is short and enormously thick, its bark furrowed and lumpy, with a dark hole where a limb once left it. Not far above the ground it breaks into heavy branches that twist out and up, one of them reaching far to the side almost level with the grass, and over them spreads a wide crown of crooked twigs. Just behind it stands a second old oak with a squat trunk of its own, and the bare wood rises beyond the meadow.\n\nDyrehaven is a royal deer park, part of the par force hunting landscape of North Zealand that UNESCO listed in 2015, and it is famous for its veteran oaks. A few hundred metres to the north-west stands Raunkiaer's Oak, one of the thickest in Denmark. We do not know this one's girth, its age or whether it has a name of its own. If you do, tell us here.\n\nCome in May, when the new leaves fill the crown, and look out for the deer that graze the grass around it.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/318481252 (OpenStreetMap: Vildthusvej, a track in Jægersborg Dyrehave, Taarbæk, Lyngby-Taarbæk; the reader's pin lies on it)",
+        "https://en.wikipedia.org/wiki/J%C3%A6gersborg_Dyrehave (Jægersborg Dyrehave: royal deer park north of Copenhagen, part of the UNESCO World Heritage par force hunting landscape in North Zealand)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "f9798b26-4ea5-4329-ba4d-83e711125a5f",
+        "date": "2026-12-10"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f9798b26-4ea5-4329-ba4d-83e711125a5f",
+        "moved_m": 0,
+        "date": "2026-12-10",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-10 reader judge: sent by a reader (f9798b26-4ea5-4329-ba4d-83e711125a5f, through the app, phone GPS fix). Photograph viewed: the whole bare oak on open grass in Jægersborg Dyrehave in December: a short, enormously thick furrowed trunk with a dark hole in it, heavy limbs twisting out and up, one long limb reaching out almost level, a wide crown of crooked twigs, a second old oak just behind it, a gravel track at the left and bare woodland beyond, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Nearest tree of ours is cop_023 (Raunkiaer's Oak, register pin 308 m to the north-west), so this is another trunk. OSM reverse lookup: Vildthusvej, Taarbæk, Lyngby-Taarbæk. The reader gave no name, species, age or girth; species left at genus (bare crooked crown and furrowed bark read as oak; pedunculate or sessile not told from a winter photograph).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_059-broad-oak-by-vildthusvej.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+        "sighting_id": "f9798b26-4ea5-4329-ba4d-83e711125a5f",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10: the whole bare oak on open grass in Jægersborg Dyrehave in December: a short, enormously thick furrowed trunk with a dark hole in it, heavy limbs twisting out and up, one long limb reaching out almost level, a wide crown of crooked twigs, a second old oak just behind it, a gravel track at the left and bare woodland beyond, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }
