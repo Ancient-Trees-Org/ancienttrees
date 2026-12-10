@@ -638,7 +638,11 @@ fun MapTab(
                                 }
                             }
                         }
-                    } else if (listed.isEmpty()) {
+                    } else if (listed.isEmpty() && !filters.isOn) {
+                        // WITH A FILTER ON, THE HEADER ALONE, as the iPhone shows it
+                        // (map-parity 2026-12-03, settled 2026-12-10): "No trees in
+                        // view" already says it, and the fifty-kilometre line was about
+                        // all our trees, not the species filtered for.
                         val lookingAtYou = region == null || Geo.km(focus.lat, focus.lng, origin.lat, origin.lng) < 3
                         Text(
                             stringResource(if (lookingAtYou) R.string.map_none_within_fifty else R.string.map_none_in_view),
