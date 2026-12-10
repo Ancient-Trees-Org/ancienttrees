@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: the Trate reader's mail filed, nothing else waiting
+
+- The Trate reader replied by mail (feedback 2369) that they had uploaded the full information board and updated the species in the app. The earlier run today had already done both: the board image (sighting 6b0de605, three languages, the 1910 postcard and Reichert's 1864 engraving) is read into `verify_notes` and the story, and the species is Large-leaved Lime. Closed `handled`, and in reader_words closed as not for quoting. No mail from a run. Splitting the board into two images is not needed.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, reader edits, tips or late items. The 33 `lead` rows are still our own account's. qa source checks, preflight and i18ncheck are clean.
+
 ## 2026-12-10 session: a stalled deploy now goes live on its own
 
 - **What changed:** when GitHub Pages hangs on a deploy, the site now goes live on a second try. On 2026-12-09, 7 of 24 deploys hung in "syncing_files" until the ten-minute limit, and the built-in second attempt failed all seven times. It reused the commit as the deployment's name, the same name the first attempt had just cancelled.
