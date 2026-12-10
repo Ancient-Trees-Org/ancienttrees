@@ -4358,19 +4358,15 @@
    ]
   },
   "p_780445c3ad6d6d05c3b63329": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-10",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "6522b4c5-0e72-44e8-8cc3-0ed3962a3f3a",
      "tree_id": "gnv_011",
-     "tree_name": "The Bunya Pine of Villa Groppallo",
-     "city": "Genoa",
-     "city_slug": "genoa",
-     "display_name": null,
-     "live": "2026-12-09"
+     "mailed": "2026-12-10"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
