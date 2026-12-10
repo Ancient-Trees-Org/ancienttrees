@@ -6541,6 +6541,22 @@
     "species": "Southern Magnolia"
    }
   },
+  "f9798b26-4ea5-4329-ba4d-83e711125a5f": {
+   "seen_at": "2026-12-10T12:15:02",
+   "tree": "copenhagen/cop_059",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.789393,
+    "lng": 12.582413,
+    "months": [
+     12
+    ],
+    "name": "A tree in Copenhagen",
+    "note": null,
+    "species": null
+   }
+  },
   "fa0eca37-16b1-434f-b012-6bfe32a4ed4b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "oxford/oxf_008",
