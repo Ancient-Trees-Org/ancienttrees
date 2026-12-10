@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 
+## 2026-12-10 (night run, third attempt, same window)
+
+Shipped nothing. Own research is paused and the shelf holds nothing to write. `leads.py --ready` is 0, `enrich.py --next` has nothing, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). The `passcheck.py --pending` files are all stale, or have id clashes or duplicates within 50 m of live trees, so a write pass would overwrite live trees or double them. No claims stood. Health rung 2: the smoke failure (signed-in save on /aarhus/black-locust-on-moesgards-mound) was run 48549665641 on 7dbac0b, before f8a884a added the one-retry-with-a-fresh-session fix. The two runs since were skipped. The fix is not yet proven. If the next smoke run that actually runs still fails on that line, treat it as the page's fault and reproduce it live first (CLAUDE.md QA 2).
+
 ## 2026-12-10 (night run, second attempt, same window)
 
 Nothing shipped, and nothing was left to ship. No claims standing, `leads.py --ready` is 0, `enrich.py --next` has nothing, `recognise.py --stuck` is empty, `reader_words.py` has 0 notes to quote (3 mail sentences wait for the sender's yes). Own research is paused, so the verify and register lanes stay shut. The only open page gaps are 3 park pages (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens) and 3 species; both sit under the Google strict cut, so I left them. Smoke is still red on the last overlapping-push run; the newest run was skipped and the retry fix needs the two env lines from the entry below (I could not dispatch smoke.yml, 403). For Hidde: those two lines in smoke.yml.
