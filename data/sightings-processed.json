@@ -10724,8 +10724,20 @@
    "pin_checked": "2026-12-09"
   },
   "42ead15f-82df-420d-bc02-b2c9d6b27dfe": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-10"
+  },
+  "29439757-b4bf-420f-9e65-6516ccb234e8": {
+   "outcome": "added",
+   "date": "2026-12-10",
+   "tree_id": "wdc_040",
+   "city_slug": "washington-dc",
+   "file": "wdc_040-alexandria-bicentennial-sweet-gum-29439757.jpg",
+   "reason": "The tree's own plaque on its furrowed trunk: 'Alexandria Bicentennial Tree, Liquidambar styraciflua, Sweet Gum, Estimated age 200 years, December 1976', with the American Revolution Bicentennial and City of Alexandria seals. A sign close-up, so it goes in the gallery behind the reader's whole-tree l",
+   "lat": 38.802258,
+   "lon": -77.058602,
+   "extras": 0,
+   "pin_checked": "2026-12-10"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

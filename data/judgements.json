@@ -18,6 +18,56 @@
    "agreed": null
   },
   {
+   "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
+   "seen": "2026-12-10",
+   "kind": "photo of a tree we map",
+   "tree": "Alexandria Bicentennial Sweet Gum",
+   "city": "Washington DC",
+   "species": "Sweet Gum (Liquidambar styraciflua)",
+   "photo": "out/sightings/29439757-b4bf-420f-9e65-6516ccb234e8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Gum (Liquidambar styraciflua)"
+   },
+   "verdict": "publish",
+   "reason": "The tree's own City of Alexandria Bicentennial plaque on its sweet gum bark (Liquidambar styraciflua, estimated age 200 years, December 1976): into the gallery behind the reader's whole-tree lead; the plaque's age now on the page (about 250 years by the plaque), the story's 'no number' paragraph rewritten from it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:42ead15f-82df-420d-bc02-b2c9d6b27dfe",
+   "seen": "2026-12-10",
+   "kind": "a tree we do not map",
+   "tree": "Indian Banyan in Orchha",
+   "city": null,
+   "species": "Indian Banyan",
+   "photo": "p_918c7d770d0649bf84500c74/42EAD15F-82DF-420D-BC02-B2C9D6B27DFE.jpg",
+   "reader_note": "Huge girth. Majestic, solid - just ‘sitting’ there in the field in all its glory. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Banyan"
+   },
+   "verdict": "publish",
+   "reason": "A huge lone baobab (bottle trunk, no prop roots, so not the banyan the reader named) in a fenced field at Orchha, seen at sunset from beyond a wire fence: special, photo plus hand-placed pin, a travel account names a lone baobab in Orchha. Live as orchha/orc_001, approximate pin, access says only what we know.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
    "seen": "2026-12-09",
    "kind": "photo on a reader's new tree",

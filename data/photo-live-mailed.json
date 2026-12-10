@@ -3949,6 +3949,15 @@
      "city_slug": "washington-dc",
      "display_name": null,
      "live": "2026-12-06"
+    },
+    {
+     "sighting_id": "29439757-b4bf-420f-9e65-6516ccb234e8",
+     "tree_id": "wdc_040",
+     "tree_name": "Alexandria Bicentennial Sweet Gum",
+     "city": "Washington DC",
+     "city_slug": "washington-dc",
+     "display_name": null,
+     "live": "2026-12-10"
     }
    ],
    "sent": [

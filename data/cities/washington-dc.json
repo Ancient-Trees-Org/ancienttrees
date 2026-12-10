@@ -1281,7 +1281,10 @@
       "id": "wdc_040",
       "name": "Alexandria Bicentennial Sweet Gum",
       "species": "Sweet Gum (Liquidambar styraciflua)",
-      "age_estimate": "not documented",
+      "age_estimate": "about 250 years, by the plaque at its foot (200 years in December 1976)",
+      "age_min": 240,
+      "age_max": 260,
+      "age_basis": "source",
       "location": {
         "address": "Alexandria National Cemetery, 1450 Wilkes Street, Alexandria, VA 22314",
         "latitude": 38.802258,
@@ -1293,12 +1296,13 @@
         "name": "Alexandria National Cemetery, below the flagpole",
         "radius_m": 50
       },
-      "story": "In the 1970s, as the United States prepared for its two-hundredth birthday, the City of Alexandria went looking for trees old enough to have stood through the Revolution. It found seventeen, gave each a plaque, and called them Living Witnesses of the American Revolution. By the city's own count, only two of the originals still stand on public land. This sweet gum, below the flagpole in Alexandria National Cemetery, is one of them. The other is a willow oak on the Holmes Run Trail.\n\nThe witnesses have been dropping out for decades. A local newspaper counted six of the seventeen still standing in 2004. Today the city names just two on public land.\n\nWhat the paperwork does not give is a number. No source we have seen publishes this sweet gum's girth or height, and the city's page puts no age on it. The Revolutionary title says the people who chose it believed it was alive in the 1770s, but that belief comes without a measurement behind it, so treat it as the designation it is rather than a dated fact. If you have measured the tree or know its history, tell us.\n\nThe cemetery is open daily from sunrise to sunset, and King St-Old Town Metro is about ten minutes away on foot. Visit quietly. It is a national cemetery, and the tree stands among the graves.",
-      "how_to_recognise": "You can recognise it as the sweet gum at the foot of the flagpole in Alexandria National Cemetery, the tree the city names as standing below the flag. It stands off Wilkes Street.",
+      "story": "In the 1970s, as the United States prepared for its two-hundredth birthday, the City of Alexandria went looking for trees old enough to have stood through the Revolution. It found seventeen, gave each a plaque, and called them Living Witnesses of the American Revolution. By the city's own count, only two of the originals still stand on public land. This sweet gum, below the flagpole in Alexandria National Cemetery, is one of them. The other is a willow oak on the Holmes Run Trail.\n\nThe witnesses have been dropping out for decades. A local newspaper counted six of the seventeen still standing in 2004. Today the city names just two on public land.\n\nThe plaque on its trunk does give a number. Put up by the city in December 1976, it reads \"Estimated age 200 years\", which by the plaque's own reckoning makes the sweet gum about 250 years old now and places its start around 1776. The plaque does not say how the estimate was made, and no source we have seen publishes the tree's girth or height. If you have measured it, tell us.\n\nThe cemetery is open daily from sunrise to sunset, and King St-Old Town Metro is about ten minutes away on foot. Visit quietly. It is a national cemetery, and the tree stands among the graves.",
+      "how_to_recognise": "The sweet gum below the flagpole in Alexandria National Cemetery, off Wilkes Street, with the city's silver Bicentennial plaque of December 1976 on its trunk.",
       "verified_sources": [
         "https://www.alexandriava.gov/go/6881",
         "http://www.connectionnewspapers.com/news/2004/mar/23/local-youth-discover-ancient-landmarks",
-        "https://www.nps.gov/nr/travel/national_cemeteries/Virginia/Alexandria_National_Cemetery.html"
+        "https://www.nps.gov/nr/travel/national_cemeteries/Virginia/Alexandria_National_Cemetery.html",
+        "Plaque at the tree by the City of Alexandria (Alexandria Bicentennial Tree, December 1976), photographed by a reader 2026-12-05"
       ],
       "official_register": {
         "name": "City of Alexandria Bicentennial Tree Project (one of the 17 original 1970s trees)",
@@ -1308,7 +1312,7 @@
       "transport": "King St-Old Town Metro (Blue and Yellow lines), roughly 8 to 10 minutes on foot to the cemetery on Wilkes Street.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "verify_notes": "Single source for the tree itself (City of Alexandria page, current: calls it a surviving original Bicentennial Project tree, located below the American flag in Alexandria National Cemetery off Wilkes Street); the Connection Newspapers piece of 2004-03-23 repeats the location and says six of the original seventeen trees still stood then. The city page says only two originals remain on public land, this and the willow oak (see dc-suburbs-rejects.json, Holmes Run). No size is published by any source seen. Age: the city page gives no age; I did not fetch the other age figures a search summary mentioned (about 200 years at the 1980 designation per a cemetery document, nearly 250 per a news article), so none is recorded. Bicentennial Tree Project: 17 trees identified in the 1970s as 'Living Witnesses of the American Revolution', each with a plaque. Pin: the flagpole in the cemetery is an OSM node at 38.80183,-77.05820; the city says the tree is below the flag, so this pin is the flagpole, not the trunk; approximate. 2026-12-05: a reader moved the pin 58 m north-west to 38.802258,-77.058602 (report 1000190, hand-placed, no GPS fix); taken, still approximate. Same day, the reader replied by mail (feedback 2180) that they had not meant to send a pin and that the tree they saw stood close to a stream in the cemetery; their spot lies west of the flagpole, toward Hooffs Run. Not enough to call it another trunk or to move the pin again, so it stays approximate and the city's 'below the flag' stays the recognition line. What tells it apart: the sweet gum at the foot of the flagpole hill. Alive: the city page is current and describes it as surviving; no dated photograph seen. Whether it is spectacular is unknown: no girth published, so the writer should keep it modest and rest it on the Bicentennial designation.",
+      "verify_notes": "Single source for the tree itself (City of Alexandria page, current: calls it a surviving original Bicentennial Project tree, located below the American flag in Alexandria National Cemetery off Wilkes Street); the Connection Newspapers piece of 2004-03-23 repeats the location and says six of the original seventeen trees still stood then. The city page says only two originals remain on public land, this and the willow oak (see dc-suburbs-rejects.json, Holmes Run). No size is published by any source seen. Age: the city page gives no age; I did not fetch the other age figures a search summary mentioned (about 200 years at the 1980 designation per a cemetery document, nearly 250 per a news article), so none is recorded. Bicentennial Tree Project: 17 trees identified in the 1970s as 'Living Witnesses of the American Revolution', each with a plaque. Pin: the flagpole in the cemetery is an OSM node at 38.80183,-77.05820; the city says the tree is below the flag, so this pin is the flagpole, not the trunk; approximate. 2026-12-05: a reader moved the pin 58 m north-west to 38.802258,-77.058602 (report 1000190, hand-placed, no GPS fix); taken, still approximate. Same day, the reader replied by mail (feedback 2180) that they had not meant to send a pin and that the tree they saw stood close to a stream in the cemetery; their spot lies west of the flagpole, toward Hooffs Run. Not enough to call it another trunk or to move the pin again, so it stays approximate and the city's 'below the flag' stays the recognition line. What tells it apart: the sweet gum at the foot of the flagpole hill. Alive: the city page is current and describes it as surviving; no dated photograph seen. Whether it is spectacular is unknown: no girth published, so the writer should keep it modest and rest it on the Bicentennial designation. 2026-12-10: a reader's photograph of the plaque on the trunk (sighting 29439757, sent for this tree): 'ALEXANDRIA BICENTENNIAL TREE / Liquidambar styraciflua / SWEET GUM / ESTIMATED AGE 200 YEARS / DECEMBER 1976', with the American Revolution Bicentennial 1776-1976 and City of Alexandria, Virginia seals. Age now about 250 by the plaque (range 240 to 260 kept broad); the plaque also confirms the species and that this trunk carries the city's Bicentennial plaque. Story paragraph on age rewritten from it.",
       "photo": {
         "url": "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1322,7 +1326,22 @@
         "sighting_id": "04cba529-82c1-46a7-91a2-89556056e691",
         "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-06: The whole tree in frame in daylight: a tall single grey trunk with a broad, wide-branched crown standing at the edge of rows of white headstones beside a cemetery road, a few late red-purple leaves still on it and star-shaped leaves on the asphalt. Sent from the tree's own pin; the page has no photograph yet. Species seen: deeply furrowed grey bark, star-shaped fallen leaves and the last red-purple autumn leaves in the crown, the habit of an old sweet gum. Fits the description: a big veteran standing among the rows of headstones of Alexandria National Cemetery, by the cemetery road, matching the pin and the cemetery setting the story names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "season_seen": "bare"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wdc_040-alexandria-bicentennial-sweet-gum-29439757.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_82e83785d717321d4934dd0e",
+          "sighting_id": "29439757-b4bf-420f-9e65-6516ccb234e8",
+          "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-10: The tree's own plaque on its furrowed trunk: 'Alexandria Bicentennial Tree, Liquidambar styraciflua, Sweet Gum, Estimated age 200 years, December 1976', with the American Revolution Bicentennial and City of Alexandria seals. A sign close-up, so it goes in the gallery behind the reader's whole-tree lead; the light score reads POOR only because grey bark and a silver plate have no colour. Species seen: deeply furrowed grey sweet gum bark, and the plaque itself names Liquidambar styraciflua. Fits the description: the City of Alexandria Bicentennial Tree plaque of December 1976 that the story describes, sent from the tree's pin in Alexandria National Cemetery.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "wdc_041",

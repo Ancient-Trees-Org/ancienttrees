@@ -1,0 +1,72 @@
+{
+  "city": "Orchha",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Orchha is a small town on the Betwa river in Madhya Pradesh, once the capital of the Bundela kings, its palaces, temples and riverside cenotaphs a short drive from Jhansi. In a fenced field north of the centre stands a lone baobab, the African tree with the bottle-shaped trunk, which a reader photographed at sunset and sent to us. We do not know its girth or age yet, and we would like to.",
+  "meta_description": "A lone baobab in a field at Orchha, Madhya Pradesh, sent by a reader: what it is, how to recognise it and where it stands.",
+  "hero_tree_id": "orc_001",
+  "oldest_tree_id": "orc_001",
+  "question_meta": "A lone baobab in a field at Orchha, Madhya Pradesh, sent by a reader: what it is, how to recognise it and where it stands.",
+  "question_answer": "The Baobab in the Field at Orchha stands alone in a fenced field north of the centre of Orchha, Madhya Pradesh. A reader saw it from beyond the wire fence; we do not know whether a path leads closer.",
+  "question_context": "Orchha was the capital of the Bundela kings and is now a small town on the Betwa river in Madhya Pradesh, known for its palaces, temples and the cenotaphs along the river, a short drive from Jhansi. North of the centre, alone in a fenced field, stands a baobab. A reader sent us its photograph at sunset, naming it an Indian banyan and writing of its huge girth, but the picture shows no hanging roots, only one enormous swollen trunk splitting into thick twisting limbs, the shape of a baobab, Adansonia digitata. Baobabs are not native to India; the few old ones in the country came from Africa. A travel writer who saw a lone baobab in Orchha reports a local belief that the Mughals brought it some five hundred years ago, which nobody has measured, and we have no girth or age for it yet. The reader saw it from beyond a wire fence, and our pin is the spot they placed on the map, so it marks the area rather than the trunk.",
+  "faq": [
+    {
+      "q": "Is there a baobab tree in Orchha?",
+      "a": "Yes. A lone baobab stands in a fenced field north of Orchha's centre; a reader photographed it and sent it to us."
+    },
+    {
+      "q": "How old is the Orchha baobab?",
+      "a": "Nobody has published a measured age. A travel writer reports a local belief that the Mughals brought it about five hundred years ago."
+    },
+    {
+      "q": "Can I visit the baobab in Orchha?",
+      "a": "It stands in a fenced field. The reader saw it from beyond the wire fence; we do not know whether a path leads closer."
+    }
+  ],
+  "trees": [
+    {
+      "id": "orc_001",
+      "name": "The Baobab in the Field at Orchha",
+      "species": "Baobab (Adansonia digitata)",
+      "location": {
+        "address": "A fenced field north of the town centre, Orchha, Madhya Pradesh",
+        "latitude": 25.3648815073524,
+        "longitude": 78.6441018597655,
+        "neighbourhood": "Orchha"
+      },
+      "story": "\"Huge girth. Majestic, solid - just ‘sitting’ there in the field in all its glory,\" wrote the reader who sent us this tree from Orchha, the old Bundela capital on the Betwa river in Madhya Pradesh.\n\nThey sent it as an Indian banyan, but the photograph shows a baobab, Adansonia digitata, the African tree with the bottle-shaped trunk. There are no hanging roots, only one enormous swollen column that splits into thick limbs and twists out into a broad, knotted crown. In the reader's picture it stands alone in a fenced field at sunset, the sky gone orange behind it, and dwarfs the trees and low buildings beside it. If you think it is something else, tell us.\n\nBaobabs are not native to India, and the few old ones in the country were brought from Africa. A travel writer who saw a lone baobab in Orchha, very likely this one, reports that people there believe the Mughals brought it some five hundred years ago. That is local belief, not a date anyone has measured, and we have no girth or age for the tree yet. If you have measured it, tell us here.\n\nThe reader photographed it from beyond a wire fence, and that is the way we know to see it.",
+      "how_to_recognise": "A single huge baobab standing alone in a fenced field: a swollen grey bottle of a trunk, no hanging roots, and thick limbs twisting out into a wide knotted crown above the low trees and buildings around it.",
+      "verified_sources": [
+        "https://www.tripoto.com/madhya-pradesh/trips/this-hidden-town-in-madhya-pradesh-has-a-majestic-lone-madagascar-tree-that-will-leave-you-stunned-610fcd52cadee (Tripoto travel account: a lone baobab, 'Madagascar tree', in Orchha near Jhansi; local belief that the Mughals brought it about 500 years ago)"
+      ],
+      "access": "In a fenced field north of Orchha's centre. The reader saw it from beyond the wire fence; we do not know whether a path leads closer.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "found_by_reader": {
+        "sighting_id": "42ead15f-82df-420d-bc02-b2c9d6b27dfe",
+        "date": "2026-12-10"
+      },
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "42ead15f-82df-420d-bc02-b2c9d6b27dfe",
+        "date": "2026-12-10",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-10 reader judge: sent by a reader through the app (sighting 42ead15f-82df-420d-bc02-b2c9d6b27dfe), named 'Indian Banyan in Orchha', species 'Indian Banyan', no age or girth, note quoted in the story, pin placed by hand. Photograph viewed: the whole tree at sunset from beyond a chain-link fence: one enormous swollen bottle trunk splitting into thick twisting limbs and a broad knotted crown, alone in a fenced dry field with low buildings behind, no aerial roots, so a baobab and not a banyan; silhouetted against an orange sky, colour. The species is ours from the photograph (bottle trunk, no prop roots), the reader's 'banyan' named in the story. A web search found a Tripoto travel account of a lone baobab in Orchha (cited; same tree very likely, not proven), whose 'Mughals brought it 500 years ago' is local belief and is stated as such, not as an age. No register entry within 100 m. India is out of focus for our own research only, never for a reader's tree. Visible from beyond a fence, so live with an honest access line (Hidde, 2026-12-07: 'we horen het wel').",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/orc_001-baobab-in-the-field-at-orchha.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 736,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_918c7d770d0649bf84500c74",
+        "sighting_id": "42ead15f-82df-420d-bc02-b2c9d6b27dfe",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole tree at sunset from beyond a chain-link fence: one enormous swollen bottle trunk splitting into thick twisting limbs and a broad knotted crown, alone in a fenced dry field with low buildings behind, no aerial roots, so a baobab and not a banyan; silhouetted against an orange sky, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

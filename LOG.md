@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 reader judge: a baobab in Orchha, and a plaque gives the Alexandria sweet gum its age
+
+- **New tree, Orchha (India), orchha/orc_001**: a reader sent an "Indian Banyan" in a field; the photograph shows a huge lone baobab (bottle trunk, no prop roots), so it is live as Baobab (Adansonia digitata) with their note quoted and their "banyan" named in the story. Hand-placed pin, approximate; seen from beyond a wire fence, so the access line says only that. A Tripoto travel account of a lone baobab in Orchha is the cited source; its "brought by the Mughals 500 years ago" is stated as local belief. New one-tree place with intro, question texts and three FAQ. Congratulation mail waits for the deploy (tree_approved.py on the next knock).
+- **Washington DC, wdc_040 Alexandria Bicentennial Sweet Gum**: a reader's photograph of its plaque ("Estimated age 200 years, December 1976") is in the gallery behind their whole-tree lead. Its age is on the page now, about 250 years by the plaque (age_basis source), the story's "the paperwork gives no number" paragraph is rewritten from it, plaque text in verify_notes and the plaque in verified_sources; recognition line names the plaque.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback or unquoted words. The 33 other waiting leads are our own photos (`mine`), not readers'.
+
 ## 2026-12-10 fourth attempt: shelf unchanged, nothing shipped
 
 - Pulled, no claims, 0 READY, pending list is only stale or id-clashing research files (no clean write batch), reader_words 0, own research paused. Shipped 0 trees; left the clashing files untouched since merging them would overwrite live trees.
