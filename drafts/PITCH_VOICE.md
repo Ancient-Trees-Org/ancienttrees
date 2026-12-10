@@ -313,6 +313,11 @@ belongs in Helpful Details or nowhere.
 - NO: "I found you through the Old Survivor article."
 - YES: "I found you through the article about Oakland's last redwood."
 
+**Two openers only: 'I found you through the article about ...' or '... which felt like your territory'; the on-our-map opener reads wrong (Hidde, 2026-12-10)** (added 2026-12-10)
+
+- NO: "Hi Angie, the Doerner Fir from your article is on our map too."
+- YES: "Hi Angie, I found you through the article about the Doerner Fir fire."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**
