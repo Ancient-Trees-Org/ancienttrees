@@ -18,6 +18,13 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-10 code
+
+- APP-BUG-trending-never-retries-after-failed-load, Home.swift:416: a failed Trending load returns [] and still counts as loaded, so the once-per-catalogue guard never retries it this session.
+- APP-SPEED-hidden-tree-page-fetches-on-every-pin, TreeDetail.swift:2485: the page built hidden under a pin's card runs its notes, photo-author and translation tasks for every pin tapped, opened or not.
+
+Read: the last seven days of iPhone (TreeRise, search, map flight, photo cache), Android (search index, sign-in, state search) and web photo changes. Nothing else new.
+
 ## 2026-12-10
 
 Thursday, no Monday duties. Last 24 hours: reader-judge (Taunggyi Min Kyaung fig, Orchha baobab, Alexandria sweet gum plaque), Android CI and log commits. No em dashes or banned words in site/dist/taunggyi.html. Standing from 12-07 to 12-09 (grep today, still present, replacements as in the 2026-11-21 entry):
