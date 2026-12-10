@@ -8,6 +8,14 @@ import { BASE_URL } from "../lib/schema";
 import { imgSrcset } from "../lib/images";
 import AppGetter from "../components/AppGetter.astro";
 import { icon } from "../lib/icons";
+import { PLAY_LIVE } from "../lib/site-config";
+// Once Android is on Play the page stops calling itself the iOS app
+// (PLAY_LIVE, 2026-12-10: a decision that changes what the product does
+// changes what it says, in the same change).
+const pageDesc = PLAY_LIVE
+  ? "The app for the walk, on iPhone and Android: find the old trees near you and tick off the ones you visit."
+  : "The iOS app for the walk: find the old trees near you and tick off the ones you visit.";
+const chip = PLAY_LIVE ? "Free on iPhone and Android" : "Free on the App Store";
 
 const canonical = `${BASE_URL}/app`;
 const applandImg = imgSrcset(
@@ -16,18 +24,19 @@ const applandImg = imgSrcset(
   "100vw",
 );
 ---
-<Base title="The Ancient Trees app" description="The iOS app for the walk: find the old trees near you and tick off the ones you visit." canonical={canonical}>
+<Base title="The Ancient Trees app" description={pageDesc} canonical={canonical}>
 <div class="appland">
   <!-- Taylor Cole, Unsplash License (no on-page credit required; recorded here
        per hard rule 4). -->
   <img class="appland-bg" {...applandImg} alt="">
   <div class="appland-card">
     <div class="appland-left">
-      <span class="chip gold">Free on the App Store</span>
+      <span class="chip gold">{chip}</span>
       <h1>Find the old trees around you</h1>
       <p class="appland-sub">Wherever you are, you see the remarkable old trees within walking distance, a walk past the best of them, and the story of each one when you get there. Every tree you visit joins your collection.</p>
       <AppGetter ev="app-page-badge" source="app-page" />
       <p class="waitlist-note app-getter-ios-note">Needs an iPhone running iOS 18 or later.</p>
+      {PLAY_LIVE && <p class="waitlist-note app-getter-android-note">Needs Android 8 or later.</p>}
     </div>
     <div class="appland-right">
       <h2>What you can do</h2>

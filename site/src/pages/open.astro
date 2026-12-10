@@ -26,29 +26,35 @@
 // be a bad search result in any language.
 import Base from "../layouts/Base.astro";
 import { BASE_URL } from "../lib/schema";
-import { APP_STORE_URL } from "../lib/site-config";
+import { APP_STORE_URL, PLAY_STORE_URL, PLAY_LIVE } from "../lib/site-config";
 
 const canonical = `${BASE_URL}/open`;
+// Once Android is on Play (PLAY_LIVE, 2026-12-10) the store depends on the
+// phone, so the meta refresh, which cannot read the phone, moves inside
+// <noscript> and the script picks. The same change goes by hand into
+// Ancient-Trees-Org/ancienttrees-open, which serves open.ancienttrees.app/open.
+const refresh = `<meta http-equiv="refresh" content="0; url=${APP_STORE_URL}">`;
 ---
 <Base
   title="Opening the app"
   description="Continue in the Ancient Trees app."
   canonical={canonical}
   headExtra={'<meta name="robots" content="noindex, nofollow">'
-    + `<meta http-equiv="refresh" content="0; url=${APP_STORE_URL}">`}
+    + (PLAY_LIVE ? `<noscript>${refresh}</noscript>` : refresh)}
 >
 <main class="content-page">
   <h1>Opening the app</h1>
   <div class="prose-block">
     <p>If nothing happens, the app is not on this device yet.</p>
-    <p><a class="go-btn" href={APP_STORE_URL}>Get Ancient Trees</a></p>
+    <p><a class="go-btn" href={PLAY_LIVE ? "/get" : APP_STORE_URL}>Get Ancient Trees</a></p>
     <p class="signin-fine">Already have it? Open the app and carry on there.</p>
   </div>
 </main>
-<script is:inline define:vars={{ STORE: APP_STORE_URL }}>
+<script is:inline define:vars={{ STORE: APP_STORE_URL, PLAY: PLAY_STORE_URL, PLAY_LIVE }}>
   // The app did not take this URL, so the store is the honest destination.
   // replace() rather than href, so Back returns to the tree rather than
-  // bouncing through here again.
-  setTimeout(function () { location.replace(STORE); }, 50);
+  // bouncing through here again. An Android phone gets Play once it is live.
+  var dest = (PLAY_LIVE && /Android/.test(navigator.userAgent || "")) ? PLAY : STORE;
+  setTimeout(function () { location.replace(dest); }, 50);
 </script>
 </Base>

@@ -122,6 +122,30 @@ export const SPONSOR_URL = "https://ko-fi.com/ancienttrees";
 // knows this domain and that app are the same product.
 export const APP_STORE_ID = "6806177833";
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+// THE ANDROID APP ON GOOGLE PLAY (prepared 2026-12-10, Hidde: "dat iedereen
+// die met een Android binnenkomt ook de App Store link naar Google Play
+// krijgt", "klaarzetten voor als hij live is"). False until the app is public
+// in production on Play; flipping it is his call. What it changes:
+//   - a phone tap on any "Get the app" control: Android goes straight to Play,
+//     as iOS goes straight to the App Store (AppDownloadModal), instead of the
+//     waitlist sheet;
+//   - /app and the shared-tree page: Android sees Google's Play badge;
+//     a laptop sees the QR plus BOTH badges, because there we cannot know
+//     which phone the visitor carries (AllTrails' footer and komoot's /app);
+//   - the QR stops encoding the App Store and encodes /get, which sends
+//     each phone to its own store (AllTrails' alltrails.io links do this);
+//   - /open (the "Open in app" fallback) sends Android to Play.
+// Convention: CONVENTIONS.md "The store a visitor is sent to, iPhone or
+// Android". Before flipping: the Play badge files in
+// site/public/assets/googleplay/<lang>.png (Google's own artwork) and the same
+// change in Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app/open).
+export const PLAY_LIVE = false;
+export const PLAY_PACKAGE = "app.ancienttrees.map";
+export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}`;
+/** The one link that picks the store by phone: the QR and anything a
+ *  laptop visitor might send to their phone. */
+export const GET_APP_URL = "https://ancienttrees.app/get";
+
 /** Where "Open in app" points: a domain of its own, so iOS hands the tap to
  *  the app (github.com/Ancient-Trees-Org/ancienttrees-open). */
 export const OPEN_APP_URL = "https://open.ancienttrees.app/open";

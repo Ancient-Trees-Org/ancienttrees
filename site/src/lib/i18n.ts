@@ -306,6 +306,9 @@ export interface UIStrings {
    * the control DOES, because a screen reader announcing "Download on the App
    * Store badge" describes a picture rather than an action. */
   appStoreBadge: string;
+  /** The alt text on Google's Play badge (2026-12-10), the same job as
+   * appStoreBadge: what the control does. */
+  playBadge: string;
   /** The three-way "get the app" widget, added 2026-09-03 on Hidde's ask: an
    * Android visitor sees a waitlist (there is no Android app), a desktop
    * visitor sees a QR code (the AllTrails convention), an iOS visitor sees
@@ -889,6 +892,7 @@ const EN: UIStrings = {
   photoNext: "Next photograph",
   photoNumber: (n, total) => `Photograph ${n} of ${total}`,
   appStoreBadge: "Get Ancient Trees on the App Store",
+  playBadge: "Get Ancient Trees on Google Play",
   openInApp: "Open in the app",
   androidTitle: "We are working on the Android app",
   androidNote: "There is no Android app yet. Leave your email and we'll let you know the day there is one.",
@@ -1653,6 +1657,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Fotografía siguiente",
     photoNumber: (n, total) => `Fotografía ${n} de ${total}`,
     appStoreBadge: "Consigue Ancient Trees en el App Store",
+    playBadge: "Consigue Ancient Trees en Google Play",
     openInApp: "Abrir en la app",
     androidTitle: "Estamos trabajando en la app de Android",
     androidNote: "Todavía no hay una app para Android. Deja tu correo y te escribiremos el día que la haya.",
@@ -2115,6 +2120,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Fotografia successiva",
     photoNumber: (n, total) => `Fotografia ${n} di ${total}`,
     appStoreBadge: "Scarica Ancient Trees su App Store",
+    playBadge: "Scarica Ancient Trees su Google Play",
     openInApp: "Apri nella app",
     androidTitle: "Stiamo lavorando alla app per Android",
     androidNote: "Non c'è ancora una app per Android. Lascia la tua email e ti scriveremo il giorno in cui ci sarà.",
@@ -2577,6 +2583,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Volgende foto",
     photoNumber: (n, total) => `Foto ${n} van ${total}`,
     appStoreBadge: "Download Ancient Trees in de App Store",
+    playBadge: "Download Ancient Trees op Google Play",
     openInApp: "Openen in de app",
     androidTitle: "We werken aan de Android-app",
     androidNote: "Er is nog geen Android-app. Laat je e-mailadres achter en we schrijven je op de dag dat hij er is.",
@@ -3039,6 +3046,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Nächstes Foto",
     photoNumber: (n, total) => `Foto ${n} von ${total}`,
     appStoreBadge: "Ancient Trees im App Store laden",
+    playBadge: "Ancient Trees bei Google Play laden",
     openInApp: "In der App öffnen",
     androidTitle: "Wir arbeiten an der Android-App",
     androidNote: "Es gibt noch keine Android-App. Hinterlasse deine E-Mail-Adresse und wir schreiben dir, sobald es sie gibt.",
@@ -3501,6 +3509,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Fotografia seguinte",
     photoNumber: (n, total) => `Fotografia ${n} de ${total}`,
     appStoreBadge: "Obter Ancient Trees na App Store",
+    playBadge: "Obter Ancient Trees no Google Play",
     openInApp: "Abrir na app",
     androidTitle: "Estamos a trabalhar na app para Android",
     androidNote: "Ainda não existe uma app para Android. Deixe o seu email e escrevemos-lhe no dia em que houver.",
@@ -3963,6 +3972,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "Photographie suivante",
     photoNumber: (n, total) => `Photographie ${n} sur ${total}`,
     appStoreBadge: "Télécharger Ancient Trees sur l'App Store",
+    playBadge: "Télécharger Ancient Trees sur Google Play",
     openInApp: "Ouvrir dans l'app",
     androidTitle: "Nous travaillons sur l'application Android",
     androidNote: "Il n'y a pas encore d'application Android. Laissez votre email et nous vous écrirons le jour où elle existera.",
@@ -4424,6 +4434,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoNext: "次の写真",
     photoNumber: (n, total) => `写真 ${n}/${total}`,
     appStoreBadge: "App StoreでAncient Treesを入手",
+    playBadge: "Google PlayでAncient Treesを入手",
     openInApp: "アプリで開く",
     androidTitle: "Android版を開発中です",
     androidNote: "Android版はまだありません。メールアドレスを残していただければ、公開日にお知らせします。",

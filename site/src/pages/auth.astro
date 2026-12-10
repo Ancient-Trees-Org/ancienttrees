@@ -38,7 +38,7 @@
 // which is what lets a page nothing links to exist on purpose.
 import Base from "../layouts/Base.astro";
 import { BASE_URL } from "../lib/schema";
-import { APP_STORE_URL } from "../lib/site-config";
+import { APP_STORE_URL, PLAY_LIVE } from "../lib/site-config";
 
 const canonical = `${BASE_URL}/auth`;
 ---
@@ -55,7 +55,7 @@ const canonical = `${BASE_URL}/auth`;
     <p id="auth-no" hidden>This link did not carry a sign-in. It may already have been used, or it may have expired: a sign-in link works once and lasts fifteen minutes. You can ask for a new one.</p>
     <p id="auth-wait">One moment.</p>
     <p><a class="go-btn" href="/account">Your trees</a></p>
-    <p class="signin-fine">Signing in on your phone instead? <a href={APP_STORE_URL}>Get the app</a>.</p>
+    <p class="signin-fine">Signing in on your phone instead? <a href={PLAY_LIVE ? "/get" : APP_STORE_URL}>Get the app</a>.</p>
   </div>
 </main>
 <script is:inline>

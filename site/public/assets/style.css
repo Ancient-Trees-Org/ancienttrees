@@ -1377,12 +1377,17 @@ button.profile-avatar.profile-edit { border: 0; padding: 0; cursor: pointer; }
 .app-getter-qr { border: 1px solid var(--cream-dark); border-radius: 10px; padding: 8px;
   background: #fff; }
 .app-getter-desktop .app-getter-note { margin-top: 0.6rem; }
+/* Both store badges under the QR on a laptop, once Android is on Play
+   (PLAY_LIVE, 2026-12-10): side by side, the same visible height. */
+.app-getter-badges { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 0.9rem; }
 /* A page-specific line that follows the widget rather than living inside it
    (app.astro's iOS version requirement). Shown only in the iOS state, via the
    sibling combinator, since it says nothing useful under the Android or
    desktop blocks. */
 .app-getter-ios-note { display: none; }
 .app-getter[data-device="ios"] + .app-getter-ios-note { display: block; }
+.app-getter-android-note { display: none; }
+.app-getter[data-device="android"] ~ .app-getter-android-note { display: block; }
 
 /* The AllTrails-style download overlay (AppDownloadModal.astro, 2026-09-03).
    Read directly off their own desktop dialog rather than approximated: a

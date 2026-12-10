@@ -1,0 +1,33 @@
+---
+// ONE LINK, EACH PHONE TO ITS OWN STORE (prepared 2026-12-10). What the QR on
+// a laptop encodes once PLAY_LIVE is on: an iPhone goes to the App Store, an
+// Android phone to Google Play, anything else to /app. AllTrails' QR and
+// footer badges do the same through their own short links (alltrails.io),
+// read 2026-12-10. replace() so Back does not land here again. noindex, out
+// of the sitemap: there is nothing to find here.
+import Base from "../layouts/Base.astro";
+import { BASE_URL } from "../lib/schema";
+import { APP_STORE_URL, PLAY_STORE_URL, PLAY_LIVE } from "../lib/site-config";
+
+const canonical = `${BASE_URL}/get`;
+---
+<Base
+  title="Get the app"
+  description="Get the Ancient Trees app."
+  canonical={canonical}
+  headExtra={'<meta name="robots" content="noindex, nofollow">'}
+>
+<main class="content-page">
+  <h1>Get the app</h1>
+  <div class="prose-block">
+    <p><a class="go-btn" href="/app">Get Ancient Trees</a></p>
+  </div>
+</main>
+<script is:inline define:vars={{ IOS: APP_STORE_URL, PLAY: PLAY_STORE_URL, PLAY_LIVE }}>
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua)
+    || (ua.indexOf("Macintosh") > -1 && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(ua);
+  location.replace(isIOS ? IOS : (isAndroid && PLAY_LIVE ? PLAY : "/app"));
+</script>
+</Base>

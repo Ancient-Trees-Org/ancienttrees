@@ -60,6 +60,10 @@
             "exclude": true
           },
           {
+            "/": "/get",
+            "exclude": true
+          },
+          {
             "/": "/account",
             "exclude": true
           },

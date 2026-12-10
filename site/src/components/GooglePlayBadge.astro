@@ -1,0 +1,37 @@
+---
+/* The Google Play button, Google's own artwork and never ours (prepared
+ * 2026-12-10; shown only once PLAY_LIVE is on, site-config.ts).
+ *
+ * The twin of AppStoreBadge.astro and for the same reason: a store button is
+ * recognised in a tenth of a second, so it is the file Google serves, localised
+ * per language from Google's badge generator
+ * (play.google.com/intl/<lang>/badges), stored as
+ * /assets/googleplay/<lang>.png. Google's guidelines: never redrawn, nothing
+ * over it, and the badge the same height as the App Store badge beside it.
+ * Google's PNG carries a transparent margin around the badge itself, so the
+ * image is drawn taller and pulled in with a negative margin until the visible
+ * badge stands at Apple's 40.
+ */
+import { PLAY_STORE_URL } from "../lib/site-config";
+import { ui } from "../lib/i18n";
+
+interface Props {
+  lang?: string;
+  ev?: string;
+  class?: string;
+}
+const { lang = "en", ev = "app-cta-play", class: klass = "" } = Astro.props;
+const badges = new Set(["en", "es", "it", "nl", "de", "pt", "fr", "ja"]);
+const file = badges.has(lang) ? lang : "en";
+const t = ui(lang);
+---
+<a class:list={["play-badge", klass]} href={PLAY_STORE_URL} data-ev={ev}
+   target="_blank" rel="noopener">
+  <img src={`/assets/googleplay/${file}.png`} alt={t.playBadge} width="155" height="60" />
+</a>
+<style>
+  .play-badge { display: inline-block; line-height: 0; }
+  /* Google's file: 646 x 250 with about 10% clear space on each side, so a
+     60 tall image shows a badge of about 40, Apple's height. */
+  .play-badge img { height: 60px; width: auto; margin: -10px -10px; }
+</style>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock-up: Android naar Google Play</title>
+<style>
+  :root { --ink:#1c1a18; --ink-light:#6b665f; --cream:#f6f2ea; --cream-dark:#e4ddd0; --moss:#33593a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.45 -apple-system, system-ui, sans-serif; color: var(--ink); background:#eeeae2; }
+  header.top { max-width: 1180px; margin: 0 auto; padding: 28px 20px 8px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .lead { color: var(--ink-light); margin: 0 0 4px; max-width: 760px; }
+  .row { max-width: 1180px; margin: 0 auto; padding: 16px 20px; display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-start; }
+  .case { display:flex; flex-direction:column; gap:10px; }
+  .label { font-weight: 700; font-size: 14px; }
+  .label small { display:block; font-weight: 400; color: var(--ink-light); max-width: 300px; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:99px; background:#dfe9dc; color:var(--moss); margin-left:6px; }
+  .tag.same { background:#ece7dd; color:var(--ink-light); }
+
+  /* phones */
+  .phone { width: 300px; height: 600px; border-radius: 38px; background:#111; padding: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  .screen { width:100%; height:100%; border-radius: 30px; overflow:hidden; background:#fff; position:relative; display:flex; flex-direction:column; }
+  .bar { height: 54px; display:flex; align-items:center; gap:8px; padding: 18px 12px 0; }
+  .bar img { width:26px; height:26px; border-radius:6px; }
+  .bar b { font-size: 15px; flex:1; }
+  .pill { background: var(--moss); color:#fff; font-weight:700; font-size: 13px; padding: 8px 12px; border-radius: 99px; position:relative; }
+  .pill.tap::after { content:""; position:absolute; inset:-8px; border-radius:99px; border:3px solid #e2a33b; }
+  .burger { width: 20px; height: 14px; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); position:relative; }
+  .burger::after { content:""; position:absolute; left:0; right:0; top:4px; border-top:2px solid var(--ink); }
+  .hero { margin: 10px 12px; height: 220px; border-radius: 16px; background: linear-gradient(160deg,#6d8a5a,#33593a); color:#fff; padding: 16px; display:flex; flex-direction:column; justify-content:flex-end; font-weight:700; font-size: 22px; }
+  .card { margin: 0 12px; height: 70px; border-radius: 12px; background: var(--cream); }
+  .arrow { text-align:center; font-size: 26px; color: var(--ink-light); }
+
+  /* store pages */
+  .store { padding: 30px 16px; }
+  .store .app { display:flex; gap:12px; align-items:center; }
+  .store .app img { width: 64px; height: 64px; border-radius: 14px; border:1px solid #ddd; }
+  .store h3 { margin:0; font-size: 18px; }
+  .store p { margin: 2px 0 0; color: #5f6368; font-size: 13px; }
+  .gp-btn { margin-top: 18px; background:#01875f; color:#fff; text-align:center; padding: 10px; border-radius: 8px; font-weight: 600; }
+  .as-btn { margin-top: 18px; background:#0a84ff; color:#fff; text-align:center; padding: 8px; border-radius: 99px; font-weight: 700; width: 80px; }
+  .store-name { font-size: 12px; color:#5f6368; margin-bottom: 18px; }
+
+  /* desktop */
+  .desk { width: 560px; height: 420px; border-radius: 12px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.14); overflow:hidden; position:relative; }
+  .desk .dim { position:absolute; inset:0; background: rgba(28,26,24,.45); display:flex; align-items:center; justify-content:center; }
+  .sheet { background:#fff; border-radius: 16px; width: 330px; padding: 24px 22px 22px; text-align:center; position:relative; }
+  .sheet .x { position:absolute; right:12px; top:12px; width:30px; height:30px; border-radius:99px; background:#eee; }
+  .qr { width: 160px; height:160px; border:1px solid var(--cream-dark); border-radius:10px; padding:8px; display:block; margin: 0 auto 12px; }
+  .sheet h3 { margin: 0 0 4px; font-size: 19px; }
+  .sheet p { margin:0; color: var(--ink-light); font-size: 14px; }
+  .badges { display:flex; gap:12px; justify-content:center; align-items:center; margin-top: 16px; }
+  .badges .apple { height: 40px; }
+  .badges .gp-wrap { line-height:0; }
+  .badges .gp { height: 60px; margin: -10px; }
+
+  table { border-collapse: collapse; background:#fff; border-radius: 10px; overflow:hidden; }
+  th, td { text-align:left; padding: 9px 14px; border-bottom: 1px solid #eee; font-size: 14px; vertical-align: top; }
+  th { background: var(--cream); }
+  .note { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; color: var(--ink-light); font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Android naar Google Play</h1>
+  <p class="lead">Wat de website doet zodra de schakelaar <code>PLAY_LIVE</code> aan gaat. Op een telefoon weten we altijd of het een iPhone of Android is, dus daar één winkel. Twee badges alleen waar we de telefoon niet kennen: op de laptop.</p>
+</header>
+
+<div class="row">
+  <div class="case">
+    <div class="label">Android-telefoon tikt "Get the app" <span class="tag">nieuw</span><small>Nu: een wachtlijst-blad "We are working on the Android app". Straks: direct naar Google Play, geen blad ertussen.</small></div>
+    <div class="phone"><div class="screen">
+      <div class="bar"><img src="app-icon.png" alt=""><b>Ancient Trees</b><span class="pill tap">Get the app</span><span class="burger"></span></div>
+      <div class="hero">Find the old trees around you</div>
+      <div class="card"></div>
+    </div></div>
+  </div>
+  <div class="arrow" style="align-self:center">→</div>
+  <div class="case">
+    <div class="label">Google Play opent<small>play.google.com/store/apps/details?id=app.ancienttrees.map</small></div>
+    <div class="phone"><div class="screen"><div class="store">
+      <div class="store-name">Google Play</div>
+      <div class="app"><img src="app-icon.png" alt=""><div><h3>Ancient Trees</h3><p>Ancient Trees</p></div></div>
+      <div class="gp-btn">Install</div>
+    </div></div></div>
+  </div>
+  <div class="case">
+    <div class="label">iPhone tikt dezelfde knop <span class="tag same">blijft zo</span><small>Direct naar de App Store, zoals nu.</small></div>
+    <div class="phone"><div class="screen"><div class="store">
+      <div class="store-name">App Store</div>
+      <div class="app"><img src="app-icon.png" alt=""><div><h3>Ancient Trees</h3><p>Find the old trees near you</p></div></div>
+      <div class="as-btn">Get</div>
+    </div></div></div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="case">
+    <div class="label">Laptop: het downloadblad <span class="tag">nieuw</span><small>De QR stuurt elke telefoon naar zijn eigen winkel (ancienttrees.app/get). Eronder beide badges, want de laptop weet niet welke telefoon iemand heeft. AllTrails toont hun twee badges net zo, in de footer.</small></div>
+    <div class="desk"><div class="dim"><div class="sheet">
+      <span class="x"></span>
+      <img class="qr" src="qr-get.svg" alt="">
+      <h3>Open in the app</h3>
+      <p>Scan with your phone's camera.</p>
+      <div class="badges">
+        <img class="apple" src="en.svg" alt="App Store">
+        <span class="gp-wrap"><img class="gp" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play"></span>
+      </div>
+    </div></div></div>
+  </div>
+  <div class="case">
+    <div class="label">Waar wat staat</div>
+    <table>
+      <tr><th>Plek</th><th>iPhone</th><th>Android</th><th>Laptop</th></tr>
+      <tr><td>"Get the app" in de balk, menu, homepage, footer</td><td>App Store</td><td><b>Google Play</b></td><td>blad: QR + 2 badges</td></tr>
+      <tr><td>/app en de gedeelde-boompagina</td><td>App Store-badge</td><td><b>Play-badge</b>, "Needs Android 8 or later"</td><td>QR + 2 badges</td></tr>
+      <tr><td>"Open in app" op een boom, app er niet op</td><td>App Store</td><td><b>Google Play</b></td><td>App Store (als nu)</td></tr>
+      <tr><td>/app-tekst</td><td colspan="3">"Free on the App Store" wordt "Free on iPhone and Android"</td></tr>
+      <tr><td>Wachtlijst-blad voor Android</td><td colspan="3">verdwijnt</td></tr>
+    </table>
+  </div>
+</div>
+<p class="note">Niet overgenomen van AllTrails: hun volle Android-blad "Continue in app / Continue in Chrome" bij aankomst. Dat is de interstitial die we in september weigerden, omdat Google hem afstraft en zoeken ons kanaal is. De Play-badge hier is voor de mock-up direct bij Google geladen; voor de site komen Google's eigen bestanden in assets/googleplay/.</p>
+</body>
+</html>
