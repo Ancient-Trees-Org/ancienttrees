@@ -25,6 +25,7 @@ import SwiftUI
 /// Where the rising page stands. Shared by the sheet (which moves it with the
 /// finger during a swipe up on the card) and the map tab (which draws it).
 @Observable final class TreeRise {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     /// The chosen tree, whose page waits built and hidden under its card.
     var tree: Tree?
     /// The page's top from the top of the screen; nil while it waits hidden.

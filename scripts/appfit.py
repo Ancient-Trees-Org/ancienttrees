@@ -136,7 +136,9 @@ NOT_OURS_IDS = ("UIContinuousPathIntroductionView",)
 # satisfies all three, so matching one means failing the other two forever.
 # Moving the bar from 16 to 20 that evening silenced six findings and created
 # seven.
-FLOATS_OVER_PAGES = ("tab-map", "tab-discover", "tab-my-trees", "tab-collect")
+# tab-feed joined 2026-12-10: the Feed tab came after this list, so its button
+# was judged as page content and its centre-ish right edge read as a TRAIL.
+FLOATS_OVER_PAGES = ("tab-map", "tab-discover", "tab-feed", "tab-my-trees", "tab-collect")
 
 # THE PILLS ON A PHOTOGRAPH are inset from the photograph's corner, not set on
 # the page's margin: Airbnb's one top-left badge, our TreeCard tag row
@@ -672,6 +674,31 @@ def edge_of(el, W, side):
     return el.x if side == "left" else W - el.right
 
 
+def waiting_below_the_screen(el, H):
+    """True for an element inside a container whose top is at or below the
+    screen's bottom edge.
+
+    A PAGE DRAWN AHEAD IS NOT THE GRID (2026-12-10). Since 12b41ac9c the tree
+    page is laid out under the screen while a pin's card shows, so it can rise
+    from the card at once. Its ten lines at the 20 point margin outvoted the
+    card at Apple Maps' 16 and appfit called the card the drift, on every run.
+    Nobody can see that page until it rises, and then it is measured as the
+    "tree" screen. Judged on the container rather than the element itself, so a
+    long page that merely runs on past the fold is still measured as before.
+    """
+    # Its pinned bar ("Take me there", the heart) hangs under the screen too,
+    # outside any scroll view: something that cannot scroll and starts below
+    # the screen is not on it.
+    if el.y >= H - SAME and not inside(el, ("ScrollView", "Table", "CollectionView")):
+        return True
+    p = el.parent
+    while p is not None:
+        if p.type in ("ScrollView", "Other", "Table", "CollectionView") and p.y >= H - SAME:
+            return True
+        p = p.parent
+    return False
+
+
 def edge_drift(screen, els, side):
     """DRIFT on one edge, or TRAIL on the other (2026-10-20).
 
@@ -710,6 +737,7 @@ def edge_drift(screen, els, side):
                 and not inside(el, NOT_OURS, NOT_OURS_IDS) and not centred(el, W)
                 and not centred_in_button(el, els)
                 and not cropped_by_its_card(el, W)
+                and not waiting_below_the_screen(el, screen["h"])
                 and not (side == "right" and ragged(el, els, W))):
             lefts[round(e * 2) / 2].append(el)
     findings = []

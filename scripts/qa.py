@@ -3053,7 +3053,10 @@ def check_a_state_class_dies_without_an_actor_hop():
     out = []
     for name in sorted(built):
         for f, text in texts.items():
-            m = re.search(r"^([ \t]*)((?:\w+\s+)*)class\s+%s\b[^{]*\{" % name, text, re.M)
+            # Attributes before the class count too: `@Observable final class
+            # PinPull` was missed by `\w+\s+` alone and aborted CI the same way
+            # (2026-12-10, under TreeRiseLayer).
+            m = re.search(r"^([ \t]*)((?:@?\w+(?:\([^)\n]*\))?\s+)*)class\s+%s\b[^{]*\{" % name, text, re.M)
             if not m:
                 continue
             body = text[m.end():m.end() + 400]

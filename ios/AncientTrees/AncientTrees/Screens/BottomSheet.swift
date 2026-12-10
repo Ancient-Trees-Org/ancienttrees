@@ -980,6 +980,10 @@ extension EnvironmentValues {
 /// Whether the page's own scroll is at its top, and whether a pull down has
 /// taken the finger, so the two never move the page at once.
 @Observable final class PinPull {
+    // TreeRiseLayer's @State builds one on every init of the layer's struct;
+    // its MainActor hop on the way out aborted CI from 2026-12-09
+    // (AncientTrees-2026-12-10-083026.ips). SheetDragClock says why.
+    nonisolated deinit {}
     var pulling = false
     /// Only a page standing at the top can be pulled down.
     var canPull = false

@@ -107,6 +107,10 @@ final class SweepFrames: XCTestCase {
         ("early-adopter-sheet", ["-tab=2", "-signed-in", "-earlyadoptersheet"], "early-adopter-sheet"),
     ]
 
+    /// Screens whose sheet arrives after launch, and the button to wait on
+    /// until its frame stops moving.
+    private static let settleOn: [String: String] = ["map-pin": "place-card"]
+
     /// The file appfit.py goes looking for.
     static let dumpName = "appfit-frames.txt"
 
@@ -151,6 +155,24 @@ final class SweepFrames: XCTestCase {
                               + "argument rather than the assertion.")
             }
             Thread.sleep(forTimeInterval: 1.5)
+            // A SHEET THAT RISES AFTER LAUNCH is measured once it has stopped
+            // (2026-12-10). -select opens the pin's card only after the
+            // catalogue and the map are up, so 1.5 seconds after the first
+            // text sometimes caught the sheet still rising, its header 38
+            // points under the tab bar, and appfit called it BURIED on some
+            // runs and not on others.
+            if let id = Self.settleOn[name] {
+                let el = app.buttons[id].firstMatch
+                XCTAssertTrue(el.waitForExistence(timeout: 10),
+                              "\(name): \(id) never appeared, so the card did not open")
+                var last = el.frame
+                for _ in 0..<20 {
+                    Thread.sleep(forTimeInterval: 0.25)
+                    let now = el.frame
+                    if now == last { break }
+                    last = now
+                }
+            }
 
             let size = app.frame.size
             // The root's name travels in the header and appfit.py keeps only
