@@ -106,8 +106,8 @@
       "age_max": 375,
       "location": {
         "address": "Union Ridge Cemetery, 6700 W Higgins Ave, Chicago, IL 60656",
-        "latitude": 41.9799,
-        "longitude": -87.7952,
+        "latitude": 41.98178,
+        "longitude": -87.79541,
         "neighbourhood": "Norwood Park"
       },
       "story": "The cemetery's own trustees count nine bur oaks here over 200 years old, and they measure the biggest at 160 inches round, about 4.06 metres, which by their reckoning makes her about 331 years old, more than a century older than Chicago. Three more follow close behind at 148, 146 and 144 inches, one of them perched on top of the glacial ridge the cemetery is named after. Those ages come from girth, not from a ring core, and the experts do not agree. Scott Carlini, quoted in a 2016 hunt for the city's oldest tree, put the oldest at 325 to 375 years on its trunk size, while Ed Hedborn of the Morton Arboretum guessed in the same piece that the trees are closer to 200.\n\nWhat is solid is the setting. Union Ridge took its first burial in 1841 and is described by the Norwood Park Historical Society as the oldest continuously operating cemetery in Chicago. The ground was open prairie before it was platted, and what stands in the original section is a relict bur oak savanna, widely spaced, heavy limbed trees with daylight between them, which is how oaks grow up in grassland. Bur oak's thick corky bark let it survive the fires that kept that prairie open, and the graves put an end to both the fires and the plough. It is a working cemetery, so come during posted visiting hours and behave like a guest. The oaks stand in its oldest part.",
@@ -133,12 +133,54 @@
         "season_seen": "green"
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "how_to_recognise": "You are looking for a savanna rather than one tree, widely spaced bur oaks with heavy limbs and daylight between them in the cemetery's original section. The biggest trunk is about 4 metres round.",
-      "pin_source": "OpenStreetMap cemetery outline (way 32502797), centre; the trustee said on 2026-12-10 that our earlier pin, 1.7 km west, was off",
+      "pin_source": {
+        "kind": "GPS in the trustee's photograph",
+        "date": "2026-12-11",
+        "note": "GPS of the trustee's photo of the oaks (2026-06-13); the earlier pin 41.9799, -87.7952 was the cemetery's street address, about 200 m south of the original section."
+      },
       "age_basis": "derived",
       "girth_cm": 406,
-      "verify_notes": "2026-12-10: a trustee of the cemetery (mail, private) gave girths of the four biggest oaks, 160, 148, 146 and 144 inches (406, 376, 371, 366 cm), ages by their reckoning 331, 306, 302 and 298 years, nine oaks over 200 in all, in the original section; the 146-inch oak stands on top of the glacial ridge. The DNAinfo piece gives no girths and, beside Carlini's 325 to 375, quotes Ed Hedborn (Morton Arboretum) at 'closer to 200'. Pin moved from 41.9722,-87.8156 (1.7 km west, outside the grounds) to the OSM cemetery centre."
+      "verify_notes": "2026-12-10: a trustee of the cemetery (mail, private) gave girths of the four biggest oaks, 160, 148, 146 and 144 inches (406, 376, 371, 366 cm), ages by their reckoning 331, 306, 302 and 298 years, nine oaks over 200 in all, in the original section; the 146-inch oak stands on top of the glacial ridge. The DNAinfo piece gives no girths and, beside Carlini's 325 to 375, quotes Ed Hedborn (Morton Arboretum) at 'closer to 200'. Pin moved from 41.9722,-87.8156 (1.7 km west, outside the grounds) to the OSM cemetery centre.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-1.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 6,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Sent by mail by a trustee of Union Ridge Cemetery on 2026-12-10 (taken 2026-06-13, GPS 41.98178, -87.79541), in answer to our ask for photos. Looked at before approval: two big bur oaks either side of the bent marker oak, wide spacing over a mown cemetery lawn, the savanna the page describes, daylight, colour. Not an open licence: ask before reuse elsewhere. No name printed.",
+          "permission": {
+            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
+            "date": "2026-12-10",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+          },
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-2.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "note": "Shared by the same trustee as a Google Drive link in his mail of 2026-12-10 (no date or location in the file). Looked at before approval: one of the savanna's bur oaks bare in late autumn, its whole crown against a blue sky, gravestones in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name printed.",
+          "permission": {
+            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
+            "date": "2026-12-10",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+          },
+          "season_seen": "bare",
+          "taken_month_basis": "the bare crown and the trustee's mail of 2026-12-10, which says the leafless photos are recent"
+        }
+      ]
     },
     {
       "id": "chi_004",
@@ -2069,6 +2111,73 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "chi_065",
+      "name": "The Marker Oak of Union Ridge Cemetery",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "about 195 years by girth, probably older because it was bent as a sapling (the cemetery's trustee)",
+      "age_min": 195,
+      "age_basis": "source",
+      "girth_cm": 239,
+      "location": {
+        "address": "Union Ridge Cemetery, 6700 W Higgins Ave, Chicago, IL 60656",
+        "latitude": 41.981697,
+        "longitude": -87.795478,
+        "neighbourhood": "Norwood Park"
+      },
+      "story": "This bur oak grew up bent. Its trunk leaves the ground at a lean and swings low into a long elbow before the crown rises, and the trustees of Union Ridge Cemetery, who look after it, say it was pulled over as a sapling and held there.\n\nBy their measurement the trunk is 94 inches round, about 2.39 metres. Girth alone would put it at about 195 years, but a trustee points out that a tree bent young grows more slowly than one standing straight, so it is probably older than its trunk suggests.\n\nWhy was it bent? Trail marker tree experts and Native American visitors have looked at it with the trustee. Their view, as he reports it, is that this is not how the Native Americans of this area shaped their trees, but that it is a marker tree of some kind, bent more than 200 years ago to mark or point to something. What it pointed at, nobody has said.\n\nIt stands in the cemetery's original section among the old bur oaks of the savanna, three of them over 300 years old by the cemetery's own count. Union Ridge took its first burial in 1841 and is still a working cemetery, so come during visiting hours and walk among the graves as a guest. If you know what the oak once pointed to, tell us.",
+      "how_to_recognise": "You can recognise it by its trunk, which leans out low and bends into a long elbow before the crown rises, unlike the straight trunks of the oaks around it. It stands among the graves of the cemetery's original section.",
+      "verified_sources": [
+        "Union Ridge Cemetery, measurements and history by one of its trustees, sent to Ancient Trees by mail on 2026-12-09 and 2026-12-10"
+      ],
+      "access": "Free, cemetery grounds open to visitors during posted hours",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "GPS in the trustee's photograph",
+        "date": "2026-12-11",
+        "note": "GPS of the lead photograph (taken 2026-06-15), a few metres from the trunk; the second photo's fix is 30 m west, from the other side."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-11 session: from the Union Ridge trustee's mails of 2026-12-09 (girth 94 in, ~195 years, bent as a sapling, marker tree view of trail marker tree experts and Native American visitors) and 2026-12-10 (four photographs attached in answer to our ask). Single source: the cemetery itself. Which photo shows which tree read from the bent trunk, which only this tree has.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/chi_065-the-marker-oak-of-union-ridge-cemetery.jpg",
+        "license": "Provided by Union Ridge Cemetery by mail, with permission",
+        "source": "mail",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 6,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Sent by mail by a trustee of Union Ridge Cemetery on 2026-12-10 (taken 2026-06-15, GPS 41.98170, -87.79548), in answer to our ask for photos. Looked at before approval: the whole trunk leaning out from the ground and bending into a long low elbow under a full summer crown, gravestones on mown grass around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name printed.",
+        "permission": {
+          "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
+          "date": "2026-12-10",
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+        },
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/chi_065-the-marker-oak-of-union-ridge-cemetery-2.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 6,
+          "taken_month_basis": "the photograph's own date",
+          "note": "The trustee's second photograph of the marker oak, 2026-12-10 (taken 2026-06-15, GPS 41.98160, -87.79580): the bent trunk from the other side, its long horizontal limb running over the graves. Not an open licence: ask before reuse elsewhere. No name printed.",
+          "permission": {
+            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
+            "date": "2026-12-10",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+          },
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }
