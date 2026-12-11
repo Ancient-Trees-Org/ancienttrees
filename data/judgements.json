@@ -255,6 +255,64 @@
    "agreed": null
   },
   {
+   "id": "lead:494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "Another Propped Cedar",
+   "city": null,
+   "species": "Cedar",
+   "photo": "p_64c558cfea32eeed57eb5a1b/494B1C18-FC82-44A4-92F2-1EDE76F1C7B0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar"
+   },
+   "verdict": "publish",
+   "reason": "A huge propped cedar behind a clipped yew hedge at Hadley Common, seen from the public path; a different trunk from lon_058, 83 m along the road, sent by the same reader as another one. Live as london/lon_059 with all three photographs; approximate pin (no location kind recorded).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+   "seen": "2026-12-11",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/494b1c18-fc82-44a4-92f2-1ede76f1c7b0.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-11 (reader judge): the whole propped cedar along the road behind its clipped yew hedge, the leaning limb and timber posts, another cedar beside it, winter sun, colour; the lead of london/lon_059.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-1",
+   "seen": "2026-12-11",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-1.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-11 (reader judge): the same cedar from the path along the road, a walker looking up at it, the red-brick house behind; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-2",
+   "seen": "2026-12-11",
+   "kind": "photo on a reader's new tree",
+   "photo": "out/sightings/494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-2.jpg",
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-11 (reader judge): closer under the crown over the hedge, the ridged trunk and a timber prop strapped under a limb; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

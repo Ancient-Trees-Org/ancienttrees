@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: a second propped cedar on Hadley Common
+
+- **Live**: london/lon_059, The Second Propped Cedar of Hadley Common, sent through the app as "Another Propped Cedar" by the same reader who sent lon_058 two days ago. All three of their photographs are on it: the whole tree from the road leads, and two more are in the gallery. It is a big cedar behind a clipped yew hedge, one heavy limb leaning low, its outer limbs on timber posts. Checked against lon_058's photographs (brick wall, looping mossy limb): a different trunk, 83 m along the road. It stands in private grounds but is plainly seen from the public path, so the access line says to look from the path. Their age (250) and girth (500 cm) are stated as theirs. The pin is approximate because the app recorded no location kind. taken_month 12; evergreen, so no season_seen.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-11 session: own research opens in Australia
 
 - **Changed**: Australia joins `RESEARCH_OPEN_COUNTRIES` (findable.py). Verify passes for Australian trees of our own may be claimed again; app first, under the pace. Hidde: "Alleen Australië", after a country table (871 new Australian phones in 30 days, 123 trees, almost no press). The UK stays closed. Why in DECISIONS.md.

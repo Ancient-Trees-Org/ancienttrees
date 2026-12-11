@@ -18562,6 +18562,42 @@
    "judged": "2026-12-11",
    "why": "sent as a photograph of vlc_016 (the register palm at the centre of the Palacio de Pineda's inner courtyard), but it shows another tree: a mid-sized date palm in a shrub bed on Plaza del Carmen, in front of the palace facade (door no. 4, the UIMP sign), photographed from the square 44 m from our pin, with more palms beside it. As a new tree it is an ordinary planted square palm, smaller than the 13.6 m register palm and not standing out in its setting: not_special. Our courtyard palm still has no photograph.",
    "seen": "2026-12-11"
+  },
+  {
+   "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+   "user_id": "p_64c558cfea32eeed57eb5a1b",
+   "mine": false,
+   "name": "Another Propped Cedar",
+   "unsure_among": null,
+   "species": "Cedar",
+   "age": "250",
+   "girth_cm": 500,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.6597116666667,
+   "longitude": -0.189463333333333,
+   "location_kind": null,
+   "near": null,
+   "taken_month": null,
+   "photo": "p_64c558cfea32eeed57eb5a1b/494B1C18-FC82-44A4-92F2-1EDE76F1C7B0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-1.jpg",
+    "out/sightings/494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-2.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 83,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-11: a huge cedar by the road at Hadley Common behind a long clipped yew hedge, a dark ridged trunk with one heavy limb leaning out from low down towards the hedge, its outer limbs on timber posts, another old cedar beside it, white posts and chains along the verge, a path along the road, winter sun, colour. The further photographs show the same tree from the path, a red-brick house across the lawn behind it, and closer under the crown with a timber prop strapped under a limb. Live as london/lon_059 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-11",
+   "judged": "2026-12-11",
+   "published_as": "london/lon_059"
   }
  ]
 }

@@ -3135,6 +3135,78 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "lon_059",
+      "name": "The Second Propped Cedar of Hadley Common",
+      "species": "Cedar (Cedrus sp.)",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Hadley Common, Monken Hadley, High Barnet, London EN5",
+        "latitude": 51.6597116666667,
+        "longitude": -0.189463333333333,
+        "neighbourhood": "High Barnet"
+      },
+      "how_to_recognise": "By the road at Hadley Common, a short walk from the other propped cedar: a big cedar behind a long clipped yew hedge, one heavy limb leaning low towards the hedge, its outer limbs on timber posts, a red-brick house behind it.",
+      "access": "Seen from the path along the road at Hadley Common, at all hours. The tree stands in private grounds behind a hedge; look from the path.",
+      "story": "\"Another Propped Cedar,\" the reader called it. They had already sent us the propped cedar on Hadley Common, on the northern edge of Barnet, then walked on along the road and found a second one a few dozen metres away.\n\nIt stands behind a long clipped yew hedge on the lawn of a red-brick house, and it is every bit as big as its neighbour. A dark, deeply ridged trunk rises into a crown of flat, layered sprays of blue-green needles, the shape a cedar takes when nothing crowds it. Low on the road side one great limb leaves the trunk at a lean and swings out towards the hedge, and further limbs reach so far over the lawn that timber posts have been set under them to carry the weight. Beside it stands another old cedar, so from the verge the two read almost as one dark wall of green.\n\nThe reader puts it at about 250 years old and its trunk at 500 centimetres round. Those figures are theirs; we have no measurement or planting record of our own. Whether it is a cedar of Lebanon or an Atlas cedar, we would like a reader to tell us.\n\nThe grounds are private, but the hedge is low enough to see over. Walk the path along the road past the white posts and chains and look for the leaning limb.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+        "date": "2026-12-11"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+        "date": "2026-12-11",
+        "note": "The app recorded no location kind for this pin, so it is not counted as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-11 reader judge: sent by a reader through the app (494b1c18-fc82-44a4-92f2-1ede76f1c7b0), the same reader who sent lon_058. Photographs viewed: a huge cedar by the road at Hadley Common behind a long clipped yew hedge, a dark ridged trunk with one heavy limb leaning out from low down towards the hedge, its outer limbs on timber posts, another old cedar beside it, white posts and chains along the verge, a path along the road, winter sun, colour. The further photographs show the same tree from the path, a red-brick house across the lawn behind it, and closer under the crown with a timber prop strapped under a limb. Compared with lon_058's photographs (brick wall under the hedge, a mossy limb looping down almost to it, the house to the left): a different trunk, 83 m along the road, and the reader named it 'Another Propped Cedar'. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Private grounds but plainly seen from the public path, so it ships with the pin on the viewing side (hard rule 10). The reader's own figures: name 'Another Propped Cedar', species 'Cedar' (the photographs show a cedar: flat tiered sprays of short blue-green needles, so Cedrus sp.), age '250', girth 500 cm; all stated as theirs. No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_059-second-propped-cedar-of-hadley-common.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "bare deciduous trees beside the evergreen cedar, agreeing with the day it was sent (December)",
+        "source": "contributor",
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0",
+        "note": "Photographed by a reader and sent through the app (2026-12-11); viewed and approved on 2026-12-11: a huge cedar by the road at Hadley Common behind a long clipped yew hedge, a dark ridged trunk with one heavy limb leaning out from low down towards the hedge, its outer limbs on timber posts, another old cedar beside it, white posts and chains along the verge, a path along the road, winter sun, colour. The further photographs show the same tree from the path, a red-brick house across the lawn behind it, and closer under the crown with a timber prop strapped under a limb. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-11 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-11 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
