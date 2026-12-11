@@ -151,6 +151,7 @@ def main(argv):
     print(f"sightings_link: {len(rows)} sighting(s) behind published photographs, {fixed} linked")
     tick_collected(dry)
     mark_added(dry)
+    mark_held(dry)
     drop_public_copies_of_gone_accounts(dry)
     return 0
 
@@ -200,6 +201,42 @@ def drop_public_copies_of_gone_accounts(dry):
         call("/storage/v1/object/shared-sightings", "DELETE", {"prefixes": gone})
     print("sightings_link: %d public copie(s) of deleted accounts %s"
           % (len(gone), "would go (dry)" if dry else "taken down"))
+
+
+def held_to_mark(leads, rows):
+    """Ids of sightings the judge held as a lead whose row still says mine or
+    sent. feed() (supabase/feed-live.sql) shows mine/sent/published shares as
+    "just shared", and a hold is meant to take a post down (status checking,
+    as sightings_publish.VERDICT_STATUS writes for a hold on one of our
+    trees). The other-tree route and a held new tree never wrote it, so a
+    held palm stayed in the app's Feed for hours while the website, which
+    shows checked posts only, never had it (Hidde, 2026-12-11: "ik zie geen
+    palm"). A lead that later goes live is linked to published by main()."""
+    held = {l.get("sighting_id") for l in leads
+            if l.get("status") == "held" and l.get("sighting_id")}
+    return sorted(r["id"] for r in rows
+                  if r.get("id") in held and r.get("status") in ("mine", "sent"))
+
+
+def mark_held(dry):
+    try:
+        with open(os.path.join(ROOT, "data", "leads", "_sightings.json"), encoding="utf-8") as fh:
+            leads = json.load(fh).get("leads") or []
+    except (OSError, ValueError):
+        return
+    ids = sorted({l.get("sighting_id") for l in leads if l.get("status") == "held"
+                  and re.fullmatch(r"[0-9a-fA-F-]{36}", l.get("sighting_id") or "")})
+    rows = []
+    for i in range(0, len(ids), 100):
+        rows += _req("/rest/v1/sightings?select=id,status&id=in.(%s)" % ",".join(ids[i:i + 100])) or []
+    todo = held_to_mark(leads, rows)
+    if todo and not dry:
+        now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f+00:00")
+        for i in range(0, len(todo), 100):
+            q = urllib.parse.urlencode({"id": "in.(%s)" % ",".join(todo[i:i + 100])})
+            _req("/rest/v1/sightings?%s" % q, "PATCH", {"status": "checking", "updated_at": now})
+    print("sightings_link: %d held lead(s), %d taken out of the feed%s"
+          % (len(rows), len(todo), " (dry)" if dry else ""))
 
 
 def mark_added(dry):
