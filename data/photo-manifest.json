@@ -1054,6 +1054,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bcn_062-llerins-winter.jpg": {
+   "base": "bcn_062-llerins-winter",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bcn_062-llerins-sign.jpg": {
+   "base": "bcn_062-llerins-sign",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bcn_063-roped-black-locust-of-the-ciutadella.jpg": {
    "base": "bcn_063-roped-black-locust-of-the-ciutadella",
    "widths": [
@@ -2843,6 +2855,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x3.jpg": {
+   "base": "chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/453398767/medium.jpeg": {
    "base": "chi_023-the-bur-oak-of-harms-woods",
    "widths": [
@@ -3429,6 +3447,30 @@
   },
   "https://ancienttrees.app/photos/cop_059-broad-oak-by-vildthusvej.jpg": {
    "base": "cop_059-broad-oak-by-vildthusvej",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_060-lone-plane-of-vestre-kirkegard.jpg": {
+   "base": "cop_060-lone-plane-of-vestre-kirkegard",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_061-broad-oak-of-vestre-kirkegard.jpg": {
+   "base": "cop_061-broad-oak-of-vestre-kirkegard",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_062-black-walnut-of-vestre-kirkegard.jpg": {
+   "base": "cop_062-black-walnut-of-vestre-kirkegard",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cop_063-tall-oak-of-vestre-kirkegard.jpg": {
+   "base": "cop_063-tall-oak-of-vestre-kirkegard",
    "widths": [
     500
    ]
@@ -8183,6 +8225,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lon_059-second-propped-cedar-of-hadley-common.jpg": {
+   "base": "lon_059-second-propped-cedar-of-hadley-common",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x1.jpg": {
+   "base": "lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x2.jpg": {
+   "base": "lon_059-the-second-propped-cedar-of-hadley-common-494b1c18-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/LAHCM_19_-_Moreton_Bay_Fig_Tree_%28Los_Angeles%2C_California%29.jpg": {
    "base": "lax_003-the-moreton-bay-fig-at-st-johns-presbyterian-chu",
    "widths": [
@@ -9964,6 +10024,18 @@
   },
   "https://ancienttrees.app/photos/nol_010-the-long-limbed-oak-of-the-old-grove.jpg": {
    "base": "nol_010-the-long-limbed-oak-of-the-old-grove",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_011-the-oaks-on-the-city-park-train-line.jpg": {
+   "base": "nol_011-the-oaks-on-the-city-park-train-line",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nol_011-the-oaks-on-the-city-park-train-line-pair.jpg": {
+   "base": "nol_011-the-oaks-on-the-city-park-train-line-pair",
    "widths": [
     500
    ]
@@ -13859,6 +13931,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/46/Ginkgo_del_jard%C3%AD_de_Monfort_de_Val%C3%A8ncia.jpg": {
    "base": "vlc_003-the-ginkgo-of-jard-n-de-monforte",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vlc_011-the-ficus-of-plaza-centenar-de-la-ploma.jpg": {
+   "base": "vlc_011-the-ficus-of-plaza-centenar-de-la-ploma",
    "widths": [
     500
    ]
