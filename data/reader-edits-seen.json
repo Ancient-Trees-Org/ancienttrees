@@ -1046,6 +1046,22 @@
     "species": "Taxus baccata (European yew)"
    }
   },
+  "2d0e0e29-80f3-4a10-91cc-efe446b61ab7": {
+   "seen_at": "2026-12-11T14:11:06",
+   "tree": "copenhagen/cop_061",
+   "values": {
+    "age": null,
+    "girth_cm": 400,
+    "lat": 55.654678,
+    "lng": 12.529442,
+    "months": [
+     12
+    ],
+    "name": "Pedunculate Oak in Copenhagen",
+    "note": "35545540dea5982e",
+    "species": "Pedunculate Oak"
+   }
+  },
   "2dbab77d-6bcf-46e9-aa36-00369790ac15": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "barmstedt/bms_001",
