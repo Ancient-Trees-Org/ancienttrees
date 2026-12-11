@@ -18,6 +18,13 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-11
+
+Friday, no Monday duties. Last 24 hours: reader tree nyc_146 (Osage oranges, Central Park West), nine READY leads (Stockholm, Basel, Luxembourg, app-only), enrichment, release-check and log commits. No em dashes in site/dist new-york.html; no banned words in any built page. Standing from 12-07 to 12-10 (grep today, still present, replacements as in the 2026-11-21 entry): "writer must not invent any" on miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html (WARN, public copy narrates process); "every coordinate verified" on the two collections pages and api/browse.json, api/trees.json (WARN, hard rule 2, pins are approximate); bryn-coed bco_001 "so it grew out instead of up" (WARN, causal claim, no source).
+- WARN data/cities/new-york.json nyc_146 story: "Settlers later planted it by the million as living hedges ... before barbed wire, and from those hedges it spread east to city parks" and "prized for hunting bows" have no source (verified_sources is empty) and "spread east to city parks" is a bridge claim that these two trees are descendants of the hedge story. Hard rule 2 and no bridge claims. Cut the spread clause or source the species history.
+- NOTE same story opens with the reader's raw note in quotes ("2 Osage orange trees .. edge of park") as the first line; readable, but an indexable page leading with a typo-level fragment reads thin. Look only.
+- NOTE data/cities/stockholm.json sto_018 story gives metro stations ("a walk from the metro at Stadshagen or Sankt Eriksplan"); transport is no longer written (blueprint v1.27). The stations are not in a source line either.
+- NOTE stockholm.json sto_017 "the fame went to them anyway" and the silver-spoons aside are not covered by the one register source listed; unsourced colour on an app-only page.
 ## 2026-12-10 code
 
 - APP-BUG-trending-never-retries-after-failed-load, Home.swift:416: a failed Trending load returns [] and still counts as loaded, so the once-per-catalogue guard never retries it this session.
