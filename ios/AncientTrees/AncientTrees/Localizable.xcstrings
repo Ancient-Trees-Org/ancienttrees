@@ -7,13 +7,13 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": " folgt"
+            "value": " Gefolgt"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": " siguiendo"
+            "value": " seguidos"
           }
         },
         "fr": {
@@ -2449,13 +2449,13 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "**%lld** folgt"
+            "value": "**%lld** Gefolgt"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "**%lld** siguiendo"
+            "value": "**%lld** seguidos"
           }
         },
         "fr": {
@@ -33104,6 +33104,60 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deste um coração a esta nota"
+          }
+        }
+      }
+    },
+    "follow-list.following": {
+      "comment": "title of the list of people you follow (Instagram's profile word per language)",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefolgt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Following"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguidos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abonnements"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguiti"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フォロー中"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volgend"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A seguir"
           }
         }
       }

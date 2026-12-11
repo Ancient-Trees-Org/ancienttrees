@@ -241,7 +241,7 @@ struct PeopleView: View {
     var body: some View {
         page
             .navigationTitle(source == .search ? String(localized: "Find people")
-                             : source == .followers ? String(localized: "Followers") : String(localized: "Following", comment: "title: the people you follow"))
+                             : source == .followers ? String(localized: "Followers") : String(localized: "follow-list.following", defaultValue: "Following", comment: "title: the people you follow"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar(.visible, for: .navigationBar)
             // ADD PEOPLE FROM YOUR OWN FOLLOWING LIST (Hidde, 2026-11-30: "moet

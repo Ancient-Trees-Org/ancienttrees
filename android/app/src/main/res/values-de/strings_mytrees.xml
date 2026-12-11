@@ -12,7 +12,7 @@
         <item quantity="one">Follower</item>
         <item quantity="other">Follower</item>
     </plurals>
-    <string name="mt_following">folge ich</string>
+    <string name="mt_following">Gefolgt</string>
     <string name="mt_settings">Einstellungen</string>
     <string name="mt_find_people">Leute finden</string>
     <string name="mt_edit_profile">Profil bearbeiten</string>
