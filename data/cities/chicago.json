@@ -181,6 +181,25 @@
           },
           "season_seen": "bare",
           "taken_month_basis": "the bare crown and the trustee's mail of 2026-12-10, which says the leafless photos are recent"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x3.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date (2026-11-30)",
+          "note": "Attached by the same trustee to his mail of 2026-12-10 (taken 2026-11-30, no GPS in the file), in answer to our ask for photos. Looked at before approval: a big bare bur oak among the graves of the original section late on a November afternoon, its whole crown against a blue sky with the low sun behind the trunk, more old oaks across the lawn behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name printed.",
+          "permission": {
+            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
+            "date": "2026-12-10",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
+          },
+          "season_seen": "bare"
         }
       ]
     },

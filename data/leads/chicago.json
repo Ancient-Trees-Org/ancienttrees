@@ -1269,7 +1269,11 @@
    "location_precision": "approximate",
    "girth_cm": 406,
    "age_note": "about 331 years by the cemetery's girth measurement (160 inches)",
-   "status": "waiting: which trunk is the ol' girl. The trustee's attached photos (2026-12-10) show the marker oak and the savanna; his Drive links IMG_1279/1280/1281 still need a sign-in. Two others went into chi_003's gallery 2026-12-11",
+   "status": "waiting: which trunk is the ol' girl. The trustee's attached photos (2026-12-10) show the marker oak and the savanna; his Drive links IMG_1279/1280/1281 still need a sign-in (retried 2026-12-11 afternoon: still the sign-in page). Three of his photos are in chi_003's gallery (IMG_1287 added 2026-12-11 afternoon, it had been received and left out). IMG_1250 (Drive, a 932x1081 PNG with no camera data, a summer oak in leaf) is held: it looks like a screenshot or a video still, so his next reply asks whether he took it. Our 12-11 reply has gone; the next one carries both questions",
+   "pending_photos": [
+    {"file": "out/mail-photos/unionridgecemetery/drive/IMG_1250.bin", "why": "possibly not his (screenshot or video still); ask", "since": "2026-12-11"},
+    {"file": "drive:IMG_1279, IMG_1280, IMG_1281", "why": "Drive sign-in; ask him to set the links to anyone with the link, or attach", "since": "2026-12-10"}
+   ],
    "sources": [
     "Union Ridge Cemetery, measurements by one of its trustees, sent to Ancient Trees by mail on 2026-12-10",
     "https://www.dnainfo.com/chicago/20160829/norwood-park/is-chicagos-oldest-tree-rooted-citys-oldest-operating-cemetery/"

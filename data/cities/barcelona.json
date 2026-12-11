@@ -2780,6 +2780,35 @@
             "date": "2026-11-15"
           },
           "note": "The hollow trunk with the city sign, 22-02-2014; same mail and permission as the lead."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bcn_062-llerins-winter.jpg",
+          "license": "Used with permission from Ricard Llerins Bonet; credit required",
+          "source": "mail",
+          "attribution": "Ricard Llerins Bonet",
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "note": "Sent by mail by Ricard Llerins Bonet on 2026-11-15 with the photographs already on this page (taken 2014-02-22); saved then and left out by mistake, placed 2026-12-11. The bare winter crown of the plane, daylight. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Et passo algun arbre, un en cada correu. (reply, with the photographs attached, to our ask 'Tindries fotos d'aquests arbres que poguessim fer servir, amb el teu nom al costat?')",
+            "date": "2026-11-15"
+          },
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bcn_062-llerins-sign.jpg",
+          "license": "Used with permission from Ricard Llerins Bonet; credit required",
+          "source": "mail",
+          "attribution": "Ricard Llerins Bonet",
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "note": "Sent by mail by Ricard Llerins Bonet on 2026-11-15 (taken 2015-01-10): the city's sign for the tree, whose catalogue number and date are in the sources. Placed in the gallery 2026-12-11. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Et passo algun arbre, un en cada correu. (reply, with the photographs attached, to our ask 'Tindries fotos d'aquests arbres que poguessim fer servir, amb el teu nom al costat?')",
+            "date": "2026-11-15"
+          }
         }
       ],
       "how_to_recognise": "You can recognise it by the trunk, hollow and open on one side, with the city's green Arbre d'interes local sign (0129-10-97) in the tree pit and a tall date palm beside it.",

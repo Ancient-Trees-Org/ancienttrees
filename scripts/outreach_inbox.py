@@ -169,6 +169,63 @@ def part_name(part, n):
     return None
 
 
+SERVICE_LOCAL = ("noreply", "no-reply", "no_reply", "donotreply", "do-not-reply", "do_not_reply",
+                 "notifications", "notify", "invoice", "security", "support", "welcome", "sales",
+                 "stories-recap", "aanmeldservice", "developer", "appleid", "leserservice", "service",
+                 "mailer-daemon", "postmaster")
+SERVICE_DOMAINS = ("apple.com", "anthropic.com", "stripe.com", "transip.nl", "supabase.com",
+                   "resend.com", "posthog.com", "linkedin.com", "lastpass.com", "instagram.com",
+                   "vandebron.nl", "gaslicht.com", "odido.nl", "github.com", "google.com",
+                   "cloudflare.com", "ahrefs.com")
+
+
+def is_person(frm):
+    """A mail from a person, whose attachments we keep (2026-12-11), not a service's."""
+    local, _, domain = (frm or "").lower().partition("@")
+    if not domain:
+        return False
+    if any(local.startswith(s) or local.split("+")[0] == s for s in SERVICE_LOCAL):
+        return False
+    return not any(domain == d or domain.endswith("." + d) for d in SERVICE_DOMAINS)
+
+
+def photo_links(text):
+    """Share links to photographs in a mail's text (Drive, iCloud, Dropbox, ...).
+
+    Added 2026-12-11: the Union Ridge trustee sent his photos as Google Drive
+    links, three of them behind a sign-in, and no list anywhere said they were
+    still owed."""
+    from mail_photos import LINK_HOSTS
+    found = []
+    for u in re.findall(r"https?://[^\s<>\"')\]]+", text or ""):
+        u = u.rstrip(".,;")
+        if any(h in u for h in LINK_HOSTS) and u not in found:
+            found.append(u)
+    return found
+
+
+def record_links(links, frm, date, subj):
+    """Append new photo links to out/mail-photos/_links.jsonl (out/ is never committed)."""
+    import datetime as _dt
+    from mail_photos import LINKS
+    os.makedirs(LINKS.parent, exist_ok=True)
+    have = set()
+    if LINKS.exists():
+        for line in LINKS.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                have.add(json.loads(line)["url"])
+    with open(LINKS, "a", encoding="utf-8") as f:
+        for u in links:
+            if u in have:
+                continue
+            try:
+                seen = email.utils.parsedate_to_datetime(date).replace(tzinfo=None).isoformat()
+            except Exception:
+                seen = _dt.datetime.now().isoformat()
+            f.write(json.dumps({"url": u, "folder": frm.split("@")[0], "seen": seen,
+                                "subject": subj[:80]}) + "\n")
+
+
 def save_attachments(msg, folder, date):
     """Write a matched sender's attachments to out/mail-photos/<sender>/.
 
@@ -189,6 +246,11 @@ def save_attachments(msg, folder, date):
             continue
         safe = "".join(c if c.isalnum() or c in ".-_" else "_" for c in fn)
         path = os.path.join(folder, f"{stamp}-{safe}")
+        # The same mail read again writes nothing new (since 2026-12-11 every
+        # read saves, so a second read must not make a "-2" copy).
+        if os.path.exists(path) and open(path, "rb").read() == data:
+            out.append(path)
+            continue
         k = 2
         while os.path.exists(path):
             stem, ext = os.path.splitext(os.path.join(folder, f"{stamp}-{safe}"))
@@ -434,9 +496,27 @@ def main():
                 for line in body_of(msg).splitlines():
                     print("    " + line)
                 names = attachment_names(msg)
-                if names and save_from and frm == save_from:
-                    print(f"    ATTACHMENTS ({len(names)}), saved to {save_dir}:")
-                    for p in save_attachments(msg, save_dir, date):
+                # Since 2026-12-11 every person's attachments are saved, not
+                # only those of an address named with --save-from (Hidde: "je
+                # foto's vergeet"; the Union Ridge trustee's IMG_1287 and six
+                # others from three senders sat unplaced). Each saved file and
+                # each photo link then needs an outcome in
+                # data/mail-photos.json (scripts/mail_photos.py), and
+                # health.py rings for one without after a day.
+                links = photo_links(body_of(msg, limit=100000))
+                if links:
+                    record_links(links, frm, date, subj)
+                    print(f"    PHOTO LINKS ({len(links)}), recorded for scripts/mail_photos.py:")
+                    for u in links:
+                        print(f"      {u}")
+                auto_dir = (os.path.join(os.path.dirname(os.path.abspath(__file__)), "..",
+                                         "out", "mail-photos", frm.split("@")[0])
+                            if not save_from and is_person(frm) else None)
+                if names and (save_from and frm == save_from or auto_dir):
+                    target = save_dir if (save_from and frm == save_from) else auto_dir
+                    print(f"    ATTACHMENTS ({len(names)}), saved to {target}; give each an "
+                          "outcome with scripts/mail_photos.py --set:")
+                    for p in save_attachments(msg, target, date):
                         print(f"      {p}")
                 elif names:
                     print(f"    ATTACHMENTS ({len(names)}), not read here:")

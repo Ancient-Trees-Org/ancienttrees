@@ -1,0 +1,299 @@
+{
+ "items": {
+  "0233b3b8c3756ad0": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "037a26a52d33049e": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Oak on the Tracks: asked him where it stands (2026-11-30); ships with both photos on his answer"
+  },
+  "04fb09e0dc79c4d0": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "089a94450bf93b09": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "his painted-texture art print (he sells them); the black-and-white version is live on new-orleans/nol_002"
+  },
+  "0bc2083be1fe4c78": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "vienna/vie_005"
+  },
+  "0c60613986cc0b10": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_003"
+  },
+  "1166247ce2c66b43": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "barcelona/bcn_062"
+  },
+  "16a65e3657858016": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "new-orleans/nol_002"
+  },
+  "1881a6c9ae049f41": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_001"
+  },
+  "1c3190e4e6866626": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "not a photo: 1999 tour brochure, used as a source in new-orleans.json"
+  },
+  "2499d0106ec67016": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "sardinia/sar_006"
+  },
+  "2e5044bd2d27f7d5": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_003"
+  },
+  "2ed7cd8eeab51f35": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_003"
+  },
+  "38d056696ccb68a4": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_008"
+  },
+  "3b89f87f7420301d": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "scarborough/sca_002"
+  },
+  "3d6f70e285662903": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "the Forge Valley board: its drawing is the board maker's artwork, not his; text used as a source on scarborough/sca_002"
+  },
+  "45810f384553f728": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
+  },
+  "49f4ab2cb3554a62": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "superseded: the full-size copy of this frame came through the app and leads scarborough/sca_001"
+  },
+  "4a5fb13546df8413": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "barcelona/bcn_062"
+  },
+  "4cc57c7a0acb1118": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "the Forge Valley board: its drawing is the board maker's artwork, not his; text used as a source on scarborough/sca_002"
+  },
+  "542292d76bc7444e": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_005"
+  },
+  "581a9eb82b9e4a86": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "Google Earth screenshot, used as pin evidence for djanet/djn_001; Google imagery is never published"
+  },
+  "5d36a64fed1fec97": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "5fd11d9c59fdbf69": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "barcelona/bcn_062"
+  },
+  "612c845fecc78752": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "sardinia/sar_007"
+  },
+  "637f277360155cec": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "new-orleans/nol_008"
+  },
+  "63d7a78aa70fc3e0": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "688e4bb760c8965d": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
+  },
+  "6a18dd2ac31989b5": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "the stump of the felled 1848 holm oak, lead moved to blocked"
+  },
+  "6df67c004a2fbbe0": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "79e56550133e5f98": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "new-orleans/nol_008"
+  },
+  "7a62f80f884cbb3c": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "sardinia/sar_007"
+  },
+  "83a8260dde277770": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "8cc4a9f6b11af5c2": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Oak on the Tracks: asked him where it stands (2026-11-30); ships with both photos on his answer"
+  },
+  "8e20098e90ce5022": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_003"
+  },
+  "8fd24f278bfb10bd": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "97aa44408500e06c": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_008"
+  },
+  "9ac611ed7af9347c": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "a0ab84a88f97f580": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "his painted-texture art print (he sells them); the black-and-white version is live on new-orleans/nol_001"
+  },
+  "a1f65894ce53279c": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "calvos/clv_001"
+  },
+  "a204d073967d3f16": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "not a photo: book entry, used as a source on sardinia/sar_007"
+  },
+  "a3361a23c5f17435": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "edinburgh/edi_003"
+  },
+  "b844d8a342583da2": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "montreal/mtl_015"
+  },
+  "b8cc0eb7368cae4f": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_003"
+  },
+  "bf8f1fe08a800fbf": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "new-orleans/nol_001"
+  },
+  "bf96f56afb298aae": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_014"
+  },
+  "bff64c8e26fdf135": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "near-identical twin of 18B001EE, which is in edi_003's gallery"
+  },
+  "ca7bf4aef169befe": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "ce5d9179e8093b72": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "painted-looking group of oaks round a fountain, no single tree"
+  },
+  "d808c56331b83525": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "leamington-spa/lsp_006"
+  },
+  "de419dc6f3b92b25": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_003"
+  },
+  "dfe4ac290f966c77": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "a 932x1081 PNG with no camera data, maybe a screenshot or video still: ask him whether he took it (next reply)"
+  },
+  "dffe59707f40d4cd": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "scarborough/sca_001"
+  },
+  "e620da90666e40d9": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_013"
+  },
+  "eaa197a4dd250142": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "las-vegas/lvg_012"
+  },
+  "efd3ff313096acc1": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_003"
+  },
+  "f0b3b9b0fc431744": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "new-orleans/nol_010"
+  },
+  "f1eacf37273aed9e": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "not a photo: book entry, used as a source on sardinia/sar_006"
+  },
+  "f7bc702bca87a3d4": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "barcelona/bcn_062"
+  }
+ }
+}

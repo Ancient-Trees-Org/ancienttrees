@@ -439,6 +439,21 @@ def drafts_not_sent(out):
         out += ["  %s  %s" % (k, n) for k, n in rows] + [""]
 
 
+def mailed_photos_open(out):
+    """Photographs and photo links people mailed that have no outcome yet
+    (scripts/mail_photos.py; Hidde, 2026-12-11: "je foto's vergeet")."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import mail_photos
+        late = mail_photos.late()
+    except Exception:
+        return
+    if late:
+        out.append(f"MAILED PHOTOS WITHOUT AN OUTCOME ({len(late)}), rung 1 work: put each live "
+                   "or record why not (python3 scripts/mail_photos.py --open, then --set):")
+        out += [f"  {l}" for l in late[:8]] + [""]
+
+
 def morning_package(out):
     """The last reserve of the Mac's night shift (scripts/night_shift.py).
 
@@ -481,6 +496,7 @@ def main():
     bundled_catalogue_drift(out)
     work_stranded_on_branches(out)
     drafts_not_sent(out)
+    mailed_photos_open(out)
 
     # Cities and trees
     try:

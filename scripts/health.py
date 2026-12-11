@@ -950,6 +950,24 @@ def main():
     except Exception as e:
         unknown.append("reader backlog (%s)" % str(e)[:40])
 
+    # Every photograph or photo link a person mailed us has an outcome per
+    # file (Hidde, 2026-12-11: "je foto's vergeet"). Only where the mail
+    # folder exists, the Mac; CI never holds mail.
+    try:
+        import mail_photos
+        if mail_photos.FOLDER.exists():
+            late_mail = mail_photos.late()
+            if late_mail:
+                print(f"  {'Mailed photos':20s} {'LATE':10s} {len(late_mail)} without an outcome")
+                problems.append("%d photograph(s) or photo link(s) people mailed have no outcome after "
+                                "%dh, or wait on an answer nobody chased (python3 scripts/mail_photos.py "
+                                "--open): %s. Put each live, or record why not, with --set."
+                                % (len(late_mail), mail_photos.MAX_HOURS, "; ".join(late_mail[:3])))
+            else:
+                print(f"  {'Mailed photos':20s} {'ok':10s} every one has an outcome")
+    except Exception as e:
+        unknown.append("mailed photos (%s)" % str(e)[:40])
+
     if unknown:
         print(f"\n  could not check: {', '.join(unknown)} "
               "(gh missing, unauthenticated, or the file is absent)")
