@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: a lone plane in Vestre Kirkegård
+
+- **Live**: copenhagen/cop_060, The Lone Plane of Vestre Kirkegård. A reader sent it through the app as "London Plane in Copenhagen" with the note "Large symetric fullcrowned sulitert". Their photograph leads: the whole tree, bare, alone among graves, its even crown lit orange by low December sun. The pin is confirmed because the photograph carries its own GPS fix. There is no register entry within 100 m. Their 150 cm girth is stated as theirs. Access comes from Københavns Kommune's cemetery page. taken_month 12, season_seen bare. Copenhagen's FAQ said "Forty-one of them are in or beside the city", a count already stale at 59 trees; it now says "Most of them".
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback, further photographs or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-11 session: build 51's one exit on screen, no crash on record
 
 - **Rung 2, app crashes**: one open report, build 51 (TestFlight), Hidde's iPhone in French at 13:54: the app ended just after the Sorèze beech (sor_001) opened from a pin. The phone's own logs, read over devicectl, hold no crash report of ours that day and no memory kill; the only memory event (13:57) shows the app alive and the largest process at 531 MB. Recorded in data/crash-fixes.json as no fault found; a second phone or a report rings again. Build 13 on Android: no crash or error since it went out.

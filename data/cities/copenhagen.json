@@ -16,7 +16,7 @@
     },
     {
       "q": "Are all of these trees in Copenhagen?",
-      "a": "Forty-one of them are in or beside the city. Eight are not: Skovfogedegen stands at the edge of Jaegersborg Dyrehave at Klampenborg, six named oaks stand inside the deer park (Englaenderegen, Trepileegen, Kuppelegen, Vorteegen, Raunkiaer's Oak and Fortunegen), and Klopstocks Eg is in Lyngby Aamose. Each of them is reachable by S-train in about 20 minutes, then 8 to 40 minutes on foot, so treat them as a half day out rather than part of a city walk."
+      "a": "Most of them are in or beside the city. Eight are not: Skovfogedegen stands at the edge of Jaegersborg Dyrehave at Klampenborg, six named oaks stand inside the deer park (Englaenderegen, Trepileegen, Kuppelegen, Vorteegen, Raunkiaer's Oak and Fortunegen), and Klopstocks Eg is in Lyngby Aamose. Each of them is reachable by S-train in about 20 minutes, then 8 to 40 minutes on foot, so treat them as a half day out rather than part of a city walk."
     },
     {
       "q": "Which is the thickest tree on this list?",
@@ -2984,6 +2984,53 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10: the whole bare oak on open grass in Jægersborg Dyrehave in December: a short, enormously thick furrowed trunk with a dark hole in it, heavy limbs twisting out and up, one long limb reaching out almost level, a wide crown of crooked twigs, a second old oak just behind it, a gravel track at the left and bare woodland beyond, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "cop_060",
+      "name": "The Lone Plane of Vestre Kirkegård",
+      "species": "London Plane (Platanus x acerifolia)",
+      "location": {
+        "address": "Vestre Kirkegård (cemetery), Valby, Copenhagen",
+        "latitude": 55.656375,
+        "longitude": 12.5275966666667,
+        "neighbourhood": "Valby (Vestre Kirkegård)"
+      },
+      "story": "\"Large symetric fullcrowned,\" wrote the reader who sent us this London plane from Vestre Kirkegård, Copenhagen's largest cemetery, on a December afternoon. The last word of their note, \"sulitert\", we read as solitary, and the photograph shows why both fit.\n\nThe tree stands on its own among the graves, with nothing near enough to crowd it, and it has used the room. A straight trunk, patched in the flaking bark every plane wears, rises a few metres and then opens into a dozen great limbs that spread evenly to every side, forking and curving until the bare crown is nearly as wide as it is tall. In the reader's picture the low winter sun has turned every branch orange, and the round seed balls still hang among the twigs.\n\nThe reader gives its girth as 150 centimetres. That figure is theirs; we have no register entry, height or planting date for this tree yet. If you know when it was planted, or have measured it, tell us here and we will add it.\n\nThe same cemetery holds two more trees we map, a Caucasian oak and a red oak, a short walk to the north. Come late on a winter afternoon, as the reader did, when the sun lies low across the graves.",
+      "how_to_recognise": "Alone on a lawn among the graves: a plane with a pale, patchy trunk that opens a few metres up into a dozen even limbs, its crown spread wide and symmetrical on every side.",
+      "verified_sources": [
+        "Photograph at the tree by a reader, sent through the app 2026-12-11 (sighting 5963442d-6a40-4761-a90b-8ee813a8b117)",
+        "Kobenhavns Kommune's own page on Vestre Kirkegard, confirming it is open to the public year-round (07:00-19:00 in winter, 07:00-22:00 in summer): https://www.kk.dk/brug-byen/byens-groenne-oaser/koebenhavns-kirkegaarde/vestre-kirkegaard"
+      ],
+      "access": "Free. Vestre Kirkegård is a public cemetery, open daily (07:00 to 19:00 in winter, to 22:00 in summer).",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5963442d-6a40-4761-a90b-8ee813a8b117",
+        "moved_m": 0,
+        "date": "2026-12-11",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "5963442d-6a40-4761-a90b-8ee813a8b117",
+        "date": "2026-12-11"
+      },
+      "verify_notes": "2026-12-11 reader judge: sent by a reader (5963442d-6a40-4761-a90b-8ee813a8b117, through the app). Photograph viewed: the whole bare plane from the graves at its foot to the top of its crown, a pale patchy trunk opening into a dozen even limbs, seed balls hanging, low winter sun turning the branches orange, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'London Plane in Copenhagen', species 'London Plane', girth 150 cm, note 'Large symetric fullcrowned sulitert'. No register entry within 100 m (corroborate.py). Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_060-lone-plane-of-vestre-kirkegard.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "5963442d-6a40-4761-a90b-8ee813a8b117",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare plane from the graves at its foot to the top of its crown, a pale patchy trunk opening into a dozen even limbs, seed balls hanging, low winter sun turning the branches orange, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
     }
   ]

@@ -18598,6 +18598,39 @@
    "seen": "2026-12-11",
    "judged": "2026-12-11",
    "published_as": "london/lon_059"
+  },
+  {
+   "sighting_id": "5963442d-6a40-4761-a90b-8ee813a8b117",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "London Plane in Copenhagen",
+   "unsure_among": null,
+   "species": "London Plane",
+   "age": null,
+   "girth_cm": 150,
+   "girth_hugs": null,
+   "note": "Large symetric fullcrowned sulitert",
+   "latitude": 55.656375,
+   "longitude": 12.5275966666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a08f4af5b4315b49066afc94/5963442D-6A40-4761-A90B-8EE813A8B117.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 355,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-11: the whole bare plane from the graves at its foot to the top of its crown, a pale patchy trunk opening into a dozen even limbs, seed balls hanging, low winter sun turning the branches orange, daylight, colour. Live as copenhagen/cop_060 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-11",
+   "judged": "2026-12-11",
+   "published_as": "copenhagen/cop_060"
   }
  ]
 }
