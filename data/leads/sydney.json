@@ -75,6 +75,62 @@
   {
    "candidate": "Southern Mahogany (Eucalyptus botryoides), Royal National Park (NRBT 1235, 413 pts); Port Jackson fig and Cook pine, Kurnell (NRBT 1253, 1251, 1258); Kauri pine, Woollahra (NRBT 988); hoop pine, Chatswood (NRBT 608); forest red gum, North Parramatta (NRBT 1469)",
    "reason": "Register rows only. Searches this pass found no second source that names these individual trees (no Kurnell, Chatswood or North Parramatta tree on any council or heritage page found); rows give town but no street or park, so unplaceable. Re-try with the register's listing pages in a browser for the location text."
+  },
+  {
+   "candidate": "Port Jackson fig, Royal Botanic Garden (NRBT 951, 397 pts, girth 7.34 m, height 25 m)",
+   "reason": "Register point at -33.85950,151.21426 near the Conservatorium end; the only iNaturalist observation within 15 m names Ficus macrophylla, not rubiginosa, so species is in doubt and no second source names the tree. Not delivered."
+  },
+  {
+   "candidate": "Holm oak, Royal Botanic Garden (NRBT 482, 318 pts, girth 6.10 m)",
+   "reason": "Register point near the Palace Garden lawn; no iNaturalist observation or owner page naming it found. Needs a second source."
+  },
+  {
+   "candidate": "London plane, Royal Botanic Garden (NRBT 20, 302 pts, girth 4.72 m, 27 m)",
+   "reason": "No second source found for existence; plane trees are common in the garden, so a species-level observation would not place this one."
+  },
+  {
+   "candidate": "Cape plum, Royal Botanic Garden (NRBT 9, 341 pts, girth 6.70 m)",
+   "reason": "No iNaturalist observation or owner page found for this specimen."
+  },
+  {
+   "candidate": "Pepperberry (Cryptocarya obovata, NRBT 1187), Pride of Bolivia rosewood (Tipuana, NRBT 590), water oak (Quercus nigra, NRBT 350), Montezuma-area Bumby ash (NRBT 349), African olive (NRBT 19), watergum (NRBT 10), Canary Island pine (NRBT 952), diamond leaf pittosporum (NRBT 17), Mexican fan palm, bloodwood and ironbark group (NRBT 69 to 72), yellowwood (NRBT 339), coolamon (NRBT 587, Royal Botanic Garden)",
+   "reason": "Register points only; no second source for any of them found in this pass (iNaturalist near each point returned nothing within 15 m of the right species, or only a different species). Young ornamentals or mid-size trees with 110 to 300 points: leads, not deliveries. The giant watergum and hoop pine of c.1820-28 in the Palm Grove (a 2012 Indian Link article quoting the garden; the page refused the fetch) would be the strongest story if an owner page names them."
+  },
+  {
+   "candidate": "Paperbark Grove, Parkes Drive, Centennial Park (broad-leaved paperbark, NRBT 208, girth 4.31 m)",
+   "reason": "Centennial Parklands says the grove was planted in 1899 and forms an avenue along a watercourse; the register's single tree inside it cannot be told apart from the rest on any source. Avenue rule: not a collectible point."
+  },
+  {
+   "candidate": "Outeniqua yellowwood, Centennial Park (NRBT 210, girth 4.63 m, height 11 m)",
+   "reason": "Register only; owner pages name no yellowwood. Lead."
+  },
+  {
+   "candidate": "Canary Island date palm, Centennial Park (NRBT 395) and the Moreton Bay fig trail stops 1 and 3 of Pete's trail",
+   "reason": "Palm: register only. Figs: already recorded as leads from pass 2."
+  },
+  {
+   "candidate": "Hoop pine, Redleaf by Council Chambers, Double Bay (Woollahra Double Bay Tree Trail, 26 m, 130+ years) and Moreton Bay fig on Williams Street, Double Bay (24 to 25 m, 130+ years)",
+   "reason": "Council's own named trail trees (https://www.woollahra.nsw.gov.au/Recreation/Walks-In-Woollahra/Double-Bay-Tree-Trail); no coordinates readable (the trail map is an embedded Google map), so only a place-level pin is possible. Hoop pine is seen from the terrace of Council Chambers at Redleaf. Deliver with the kauri (syd_022) after a map read. Also on the trail: Norfolk Island pine 27 m at the Redleaf gates, Chir pine 15 m."
+  },
+  {
+   "candidate": "Spotted gum, Angophora Reserve, Avalon Beach (NRBT 643, 336 pts, girth 4.34 m, height 45 m)",
+   "reason": "Public bushland reserve; iNaturalist research-grade Corymbia maculata observations lie 38 to 41 m from the register point, so the species is certain but not the trunk. 45 m height unconfirmed by any other page. The reserve's famous giant angophora is dead or fallen (Northern Beaches Council, Pittwater Online News 2022): do not confuse. Lead: needs a source naming this gum."
+  },
+  {
+   "candidate": "Bangalay, Avalon Beach (NRBT 644, 320 pts)",
+   "reason": "Register point lands at Ruskin Rowe, a residential street. Private-garden risk; no second source."
+  },
+  {
+   "candidate": "Blackbutt Killara (NRBT 202), turpentine Warrawee (200), tulip tree, bald cypress, Chinese elm, Cook pine, lilly pilly and others in Wahroonga (NRBT 199, 213, 215, 749, 607, 1065), lemon-scented gum Gordon (201), peppermint Turramurra (767), fried egg Roseville (493), hoop pine Chatswood (608, 43 m)",
+   "reason": "Register points fall on residential streets (Illeroy Avenue, Cooper Crescent, Cleveland Street, Gilda Avenue, Bangalla Street and so on): private gardens, some perhaps seen from the street, but no second source names any of them. Hoop pine Chatswood: Willoughby's Natural Heritage Register Chatswood schedule not read. Leads only; view-only from the street needs a source for the exact tree."
+  },
+  {
+   "candidate": "Pitt Town peppercorn (NRBT 226, 5.94 m) and Pitt Town paulownia, Richmond palm, pecan and black bean, Windsor box (Hawkesbury, 40 to 50 km out)",
+   "reason": "Hawkesbury points: peppercorn at St James, Bathurst Street, Pitt Town (church ground?), about 45 km from the centre. Outside the day-trip bound unless a source ties it to a walkable site. Pecan at Hobartville (Richmond) had two iNaturalist observations 21 to 28 m away (2021, 2023, casual, species Carya illinoinensis): the most promising of the group, needs an owner or heritage source."
+  },
+  {
+   "candidate": "Wollongong woollybutt 'Mr Fat' (NRBT 1002, girth 8.07 m, Camden Park), Gymea weeping lilly pilly (568), Kurnell Cook pine and Port Jackson fig (1251, 1253), Avalon and Manly Cook pines, Mosman palms (477, 478), Coogee swamp mahogany (675), Manly Argyle apple (799) and bloodwood (570)",
+   "reason": "Register points only. Camden Park is a private estate; Kurnell's Port Jackson fig (girth 7.40 m) sits on Monument Track in a national park, an iNaturalist obs lies 46 m from the Cook pine point only; Manly points are on residential streets. No second source. Kurnell fig remains the best of these if a Parks or heritage page names it."
   }
  ],
  "blocked": [

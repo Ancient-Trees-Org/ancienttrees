@@ -17311,6 +17311,14 @@
       "tokens": 190665,
       "trees": 4,
       "note": "Measured. National Register of Big Trees as finding aid; listing pages empty to curl (a browser reads them); 4 approximate-pin trees from RBG Talking Plants and Centennial Parklands' trail via Wayback; no tree-level pins; 6 leads."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "sydney-register-points",
+      "tokens": 211877,
+      "trees": 9,
+      "note": "Measured. National Register of Big Trees map points as pins, iNaturalist and owner pages as second source; 9 trees (5 in the Royal Botanic Garden, one confirmed), 13 leads."
     }
   ]
 }

@@ -161,5 +161,267 @@
   "location_precision": "approximate",
   "curation_status": "flagged",
   "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS: stop 7 of the trail, 'Grand Drive east': a champion tree and one of the largest Port Jackson figs, planted 1897, growing within the road surrounds; roots probably tap the nearby ponds; sealed surfaces meet the trunk and cars have parked on its roots for over half a century; swollen protuberances around the base 'reflect its old age'. Wikipedia (SHR text) independently: from 1897 the head gardener Forsyth replaced elms, poplars and pines along Grand Drive with a formal pattern of Port Jackson figs, holm oak and Norfolk Island pine, so the planting year fits the drive but the Wikipedia text does not name this tree; age is derived from the arborist's 1897 planting date only. Risk: roots on a drive, parking pressure; confirm still standing before shipping."
+ },
+ {
+  "id": "syd_016",
+  "name": "Montezuma Cypress, Royal Botanic Garden",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "not documented",
+  "girth_cm": 722,
+  "height_m": 32,
+  "location": {
+   "address": "Farm Cove side, Royal Botanic Garden Sydney, Mrs Macquaries Road, Sydney NSW",
+   "latitude": -33.86241667,
+   "longitude": 151.21638889,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=348",
+   "https://www.inaturalist.org/observations/152827987",
+   "https://www.inaturalist.org/observations/232855074",
+   "https://www.inaturalist.org/observations/333776384",
+   "https://www.inaturalist.org/observations/323794869"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 348 (413 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=348"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "REGISTER: National Register of Big Trees listing 348 (413 points): girth 7.22 m, height 32 m, crown 30 m; figures only, register is all rights reserved, listing page not fetched. INDEPENDENT SECOND SOURCE: five iNaturalist observations by different users on this species at the point: 2018-02-04 (9 m from the register point), 2023-03-29 (5 m), 2024-07-31 (11 m), 2025-10-27 (7 m), 2026-01-03 (10 m); all graded casual because garden trees count as cultivated, species named Taxodium mucronatum by observers on three of them. ALIVE: a dated observation in January 2026. PIN: register point plus five observations all inside ~11 m, so the trunk is placed: confirmed. It stands a few metres from the Children's Fig (syd_012), same small stretch of lawn west of Farm Cove. AGE: none found for this specimen, left empty; no planting record seen. Montezuma cypress is the Mexican ahuehuete; a 32 m, 7.2 m girth specimen is large for Australia (register says one of its big trees). NOT FOUND: any RBG or heritage page that names this tree (owner pages searched twice, nothing). Flagged for that reason.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_017",
+  "name": "Strangler Fig, Royal Botanic Garden",
+  "species": "Watkin's Fig (Ficus watkinsiana)",
+  "age_estimate": "not documented",
+  "girth_cm": 740,
+  "height_m": 24,
+  "location": {
+   "address": "Lower Garden near the Palm Grove edge, Royal Botanic Garden Sydney, Sydney NSW",
+   "latitude": -33.86336111,
+   "longitude": 151.21697222,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=367",
+   "https://www.inaturalist.org/observations/383513485",
+   "https://www.inaturalist.org/observations/258009996",
+   "https://www.inaturalist.org/observations/232865110"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 367 (395 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=367"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "REGISTER: listing 367 (395 points): girth 7.40 m, height 24 m, crown 30 m (figures only; listing page not fetched). SECOND SOURCE: iNaturalist observations naming Ficus watkinsiana at the point: 2026-07-21 (12 m away, needs_id), 2025-01-08 (22 m, casual), 2024-07-31 (28 m, casual); a Royal Botanic Gardens Victoria herbarium record lists the species as present at RBG Sydney (hortflora.rbg.vic.gov.au, no bed given). Distances above 15 m, so the point is not upgraded: approximate. ALIVE: observation July 2026. Hemi-epiphytic fig, a strangler by habit; girth is a buttressed or fused mass, stem count not given. Centennial Parklands' own 2019 piece on figs describes a Sydney strangler over a Palm Grove tank stream, but names Ficus macrophylla and F. henneana on a Melaleuca, a different tree: do not mix. AGE: none found; empty. Flagged: register plus citizen observations only; no owner page names it.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_018",
+  "name": "Altissima Fig, Royal Botanic Garden",
+  "species": "Council Tree (Ficus altissima)",
+  "age_estimate": "not documented",
+  "girth_cm": 520,
+  "height_m": 12,
+  "location": {
+   "address": "Middle Garden, Royal Botanic Garden Sydney, Sydney NSW",
+   "latitude": -33.86463889,
+   "longitude": 151.21430556,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=589",
+   "https://www.inaturalist.org/observations/267147406",
+   "https://www.inaturalist.org/observations/266956510"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 589 (264 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=589"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "REGISTER: listing 589 (264 points): girth 5.20 m, height only 12 m, crown 24 m (figures only). The height is low for the girth: a broad, low spreading crown. SECOND SOURCE: iNaturalist 2025-03-27 Ficus altissima 4 m from the register point (casual), and a second Ficus observation 2025-03-05 at 10 m. Kept approximate because only one observation names the species within 15 m and the species ID was not research grade. ALIVE: March 2025. Sits 200 m from the Port Jackson fig cluster and the holm oak (leads). AGE: none found. Flagged.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_019",
+  "name": "Black Booyong, Royal Botanic Garden",
+  "species": "Black Booyong (Heritiera actinophylla)",
+  "age_estimate": "not documented",
+  "girth_cm": 480,
+  "height_m": 19,
+  "location": {
+   "address": "Lower Garden, Royal Botanic Garden Sydney, Sydney NSW",
+   "latitude": -33.86497222,
+   "longitude": 151.21555556,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=11",
+   "https://www.inaturalist.org/observations/333694998"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 11 (269 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=11"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "REGISTER: listing 11 (269 points; register spells Heritiera actinophylia): girth 4.80 m, height 19 m, crown 24 m. SECOND SOURCE: one iNaturalist observation 2026-01-06, 6 m from the point, named Argyrodendron actinophyllum (the older name of the same species), casual. A rainforest tree from northern NSW and Queensland with plank buttresses. ALIVE: January 2026. Thin: register plus one observation, hence flagged and approximate. AGE: none. Lower priority than the figs and cypress: a lead-grade tree that is delivered because a walk of RBG trees (syd_012, 016, 017, 018, 019, 020) sits within about 300 m.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_020",
+  "name": "Weeping Lilly Pilly, Palm Grove",
+  "species": "Weeping Lilly Pilly (Waterhousea floribunda)",
+  "age_estimate": "not documented",
+  "girth_cm": 444,
+  "height_m": 20,
+  "location": {
+   "address": "Palm Grove, Royal Botanic Garden Sydney, Sydney NSW",
+   "latitude": -33.86538056,
+   "longitude": 151.21658333,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=1188",
+   "https://botanicgardens.org.au/royal-botanic-garden-sydney/garden-highlights/palm-grove",
+   "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 1188 (257 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=1188"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "REGISTER: listing 1188 (257 points): girth 4.44 m, height 20 m, crown 20 m (figures only). OWNER: the Botanic Gardens of Sydney Palm Grove page says many old rainforest trees survive from the experimental garden, naming Weeping Lillypilly (Waterhousea floribunda), Hoop Pine and Flindersia xanthoxyla, collected by Charles Fraser and Allan Cunningham at the Brisbane River in 1824. The NSW State Heritage Register text (via Wikipedia, CC BY-SA) says Fraser's plantings of 1827-28 survive and include weeping lilly pillies on the eastern side of the Palm Grove. Neither says THIS trunk is one of those: do not bridge. Nothing identifies which of the Palm Grove weeping lilly pillies is the registered one; the 4.44 m girth is big, so it could be an original, but that is a reader's question. Garden Explorer (rbgsydney.gardenexplorer.org, owner database) has no tree-level page found. ALIVE: owner pages say the species survives in the Palm Grove; no dated photo seen. Flying-fox roosting killed trees in the Palm Grove after 2011 (Wikipedia); no mention of this one. Flagged: no dated sighting of this individual. AGE empty. NOTE the Palm Grove, planted from 1862, and the 1820s rainforest trees are an easy story for the writer: state it as the owner does.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_021",
+  "name": "Tuckeroo, Centennial Park",
+  "species": "Tuckeroo (Cupaniopsis anacardioides)",
+  "age_estimate": "not documented",
+  "girth_cm": 340,
+  "height_m": 10,
+  "location": {
+   "address": "Dickens Drive, west of the horse track, Centennial Park, Sydney NSW",
+   "latitude": -33.89621111,
+   "longitude": 151.23142778,
+   "neighbourhood": "Centennial Park"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=392",
+   "https://web.archive.org/web/2024/https://www.centennialparklands.com.au/stories/2023/significant-trees-of-centennial-park"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 392 (183 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=392"
+  },
+  "access": "Free. Centennial Park is open daily (gates roughly sunrise to sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "OWNER: Centennial Parklands' 'Significant trees' National Tree Day page (2023, read via Wayback; the live URL redirects to a generic page) names this Tuckeroo, 'Horse track west, Dickens Drive', as the favourite tree of the park's arboriculture team, earned a place on the National Register of Big Trees, 'among the privileged five' Parklands trees on it. REGISTER: listing 392 (183 points): girth 3.40 m, height 10 m, crown 21 m. A broad, low crown, 21 m across, on 10 m of height: shade tree. The register point (Centennial Park, near the horse track west of Dickens Drive) agrees with the owner's description. Park is 130+ years old (opened 1888) but no planting date for this tree. AGE empty. ALIVE: owner page 2023, register measured by 2020s; no dated photo seen. Flagged. Tuckeroo is a Queensland and NSW native coastal tree, so a big old one inland of the coast is unusual.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_022",
+  "name": "Kauri Pine, Double Bay",
+  "species": "Queensland Kauri (Agathis robusta)",
+  "age_estimate": "over 130 years",
+  "age_min": 130,
+  "age_max": 180,
+  "girth_cm": 660,
+  "height_m": 31,
+  "location": {
+   "address": "New South Head Road at Ocean Avenue, Double Bay, Sydney NSW",
+   "latitude": -33.87218889,
+   "longitude": 151.24753333,
+   "neighbourhood": "Double Bay"
+  },
+  "verified_sources": [
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=988",
+   "https://www.woollahra.nsw.gov.au/Recreation/Walks-In-Woollahra/Double-Bay-Tree-Trail",
+   "https://www.inaturalist.org/observations/266828248",
+   "https://www.inaturalist.org/observations/137016832"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 988 (385 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=988"
+  },
+  "access": "Free. Seen from the public footpath on Woollahra's Double Bay Tree Trail; the council says most trees on the trail have signs.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "OWNER/COUNCIL: Woollahra Council's Double Bay Tree Trail lists a Queensland Kauri Pine (Agathis robusta), height 31 m, spread 22 m, age 130+ years, 'listed on the National Register of Big Trees as one of the largest known living trees of this species'. REGISTER: listing 988 (385 points): girth 6.60 m, height 31 m, crown 29 m; height agrees with the council's 31 m, so same tree. SECOND SOURCE: two iNaturalist observations of Agathis (2022-02-13, 2025-03-25), 62 m and about 70 m from the register point, needs_id. PIN: the register point sits beside New South Head Road near Ocean Avenue; the trail starts at Redleaf/Blackburn Gardens and heads up Ocean Avenue, but the trail's online map was not readable, so the pin is the register's: approximate and may be off by tens of metres. AGE: council's '130+ years' only, broad; no planting record. Woollahra's Significant Tree Register is the council's own list (also named in the council's news item 'Five of our most splendid Significant Trees', not read in full). ALIVE: observation March 2025. Flagged.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
+ },
+ {
+  "id": "syd_023",
+  "name": "Macarthur's Olives, Elizabeth Farm",
+  "species": "European Olive (Olea europaea)",
+  "age_estimate": "over 200 years",
+  "age_min": 200,
+  "age_max": 225,
+  "location": {
+   "address": "Elizabeth Farm garden, 70 Alice Street, Rosehill (Parramatta), Sydney NSW",
+   "latitude": -33.821281,
+   "longitude": 151.017907,
+   "neighbourhood": "Rosehill, Parramatta"
+  },
+  "verified_sources": [
+   "https://mhnsw.au/stories/general/oiling-wheels-patronage",
+   "https://en.wikipedia.org/wiki/Elizabeth_Farm"
+  ],
+  "official_register": {
+   "name": "NSW State Heritage Register, Elizabeth Farm (via Wikipedia, CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Farm"
+  },
+  "access": "Paid house museum run by Museums of History NSW: open Friday and Saturday 10am to 4pm (Monday to Saturday in NSW school holidays), closed Good Friday and Christmas Day (mhnsw.au/visit-us/elizabeth-farm, read Dec 2026). Whether the garden can be entered without a house ticket was not confirmed.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Elizabeth Farm garden",
+   "radius_m": 50
+  },
+  "curation_status": "flagged",
+  "verify_notes": "OWNER: Museums of History NSW (Gary Crockett, 'Oiling the wheels of patronage', 6 Jul 2018): 'An old, bedraggled, pair of grey-leafed olives survives in the garden at Elizabeth Farm. They are believed to be the oldest olive trees in Australia, planted either in 1805 or 1817.' Same page: John Macarthur brought olives in 1805; a tree was healthy in 1808; in 1825 Bougainville saw a 'very fine 20-year-old olive tree laden with fruit'. SHR text (Wikipedia) lists the 1805 European olive among the earliest European plantings surviving in the garden. A pair: one place to stand. Do not state 1805 as fact: the owner says 1805 or 1817. NO GPS FIX for the pair: the coordinate is the estate's own (Wikipedia coord, house), so the pin is site level; the page says the olives are in the garden. location_site radius 50 m is a generous reading: the garden is larger, flagged. ALIVE: owner page 2018 says it survives; it is the subject of recent exhibitions; no dated photo seen. AGE: broad, from the two possible planting years, as the owner states.",
+  "pin_source": "Estate coordinate from Wikipedia (Elizabeth Farm); no tree-level point"
+ },
+ {
+  "id": "syd_024",
+  "name": "Chinese Elm, Elizabeth Farm",
+  "species": "Chinese Elm (Ulmus parvifolia)",
+  "age_estimate": "roughly 175 years",
+  "age_min": 150,
+  "age_max": 190,
+  "location": {
+   "address": "Elizabeth Farm garden, 70 Alice Street, Rosehill (Parramatta), Sydney NSW",
+   "latitude": -33.821281,
+   "longitude": 151.017907,
+   "neighbourhood": "Rosehill, Parramatta"
+  },
+  "verified_sources": [
+   "https://mhnsw.au/stories/plant-your-history/incredible-chinese-elm-tree-elizabeth-farm",
+   "https://en.wikipedia.org/wiki/Elizabeth_Farm"
+  ],
+  "official_register": {
+   "name": "NSW State Heritage Register, Elizabeth Farm (via Wikipedia, CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Farm"
+  },
+  "access": "Paid house museum run by Museums of History NSW: open Friday and Saturday 10am to 4pm (Monday to Saturday in NSW school holidays). Whether the garden can be entered without a house ticket was not confirmed.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Elizabeth Farm garden",
+   "radius_m": 50
+  },
+  "curation_status": "flagged",
+  "verify_notes": "OWNER: Museums of History NSW, Cameron Allan, 'The incredible Chinese elm tree at Elizabeth Farm' (20 Aug 2020): 'believed to have been planted around 1850', possibly by Elizabeth Macarthur or one of her sons; one of the oldest mid-century European plantings in Australia and named in Elizabeth Farm's NSW Heritage Register statement of significance. It began to lean in the 1970s; in the 1980s arborist Ralph Clark proposed timber props and a heavy canopy reduction, 'we believe the first time a tree was propped up in this way in Australia'. Spiral fractures healed over time; in 2017 heavy rain and wind split a spiral fracture and a heavy limb came to rest on the ground; new steel props and selective pruning followed. No girth or height given. AGE: owner says 'believed' c.1850 and 'survived 150 years'; broad range kept. Site-level pin only (the estate's coordinate, Wikipedia): the elm's spot in the garden is not given; approximate. ALIVE: owner page 2020 after the 2017 failure: 'should continue to enjoy a strong healthy life'; no newer sighting. Flagged.",
+  "pin_source": "Estate coordinate from Wikipedia (Elizabeth Farm); no tree-level point"
  }
 ]
