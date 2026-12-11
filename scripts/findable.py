@@ -171,7 +171,11 @@ OWN_RESEARCH_PAUSED = True
 # with thin coverage (Zurich 6 trees, Basel/Bern/Lucerne/Lugano none, Norway
 # 7), filled before big-name press there. Their new trees also get web
 # pages (data/app-first-released.json), as the UK's did before the Guardian.
-RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg"}
+# Australia joined 2026-12-11 (Hidde: "Alleen Australië", after the country
+# table showed 871 new phones in 30 days against 123 trees and almost no
+# press). App first as usual: its new trees are in the app at once, web
+# pages only when a reader adds to them.
+RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

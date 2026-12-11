@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 session: own research opens in Australia
+
+- **Changed**: Australia joins `RESEARCH_OPEN_COUNTRIES` (findable.py). Verify passes for Australian trees of our own may be claimed again; app first, under the pace. Hidde: "Alleen Australië", after a country table (871 new Australian phones in 30 days, 123 trees, almost no press). The UK stays closed. Why in DECISIONS.md.
+- Next for a run: Australian cities with demand first (Sydney, Melbourne, Brisbane, Perth, Adelaide by PostHog phones), register-led where a state register exists.
+
 ## 2026-12-11 reader judge: the Plaza Centenar de la Ploma fig has its first photograph
 
 - **Live**: sighting 03230d43 on The Ficus of Plaza Centenar de la Ploma (valencia/vlc_011). It is that tree: fused aerial-root trunks behind the low root fence, glossy fig leaves, the plaza's street sign on the corner wall, taken 15 m from our confirmed pin. It is the first photograph of this tree, so it leads (taken_month 12; evergreen, so no season_seen). The reader is mailed through sightings_publish --send.

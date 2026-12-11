@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-11: own research opens again in Australia (the UK stays closed)
+
+Hidde asked where to aim: users, tree supply, downloads, press already tried, money. The per-country table (PostHog new phones over 30 days, trees live, press mails sent) showed Australia with 871 new phones, 32 per million people, against only 123 trees and about four press mails (ABC Overnights, aired at night). The UK has the same gap (2,868 phones, 387 trees), but when asked whether to open both, he answered "Alleen Australië". So `RESEARCH_OPEN_COUNTRIES` in findable.py gains Australia; app first as usual (no web release list, unlike the four press countries of 12-10), under the pace. The rest of the pause holds. **Look again when**: Australian trees pass about 300, or Australia's new phones fall back to a trickle.
+
 ## 2026-12-11: AI search and agents stay blocked, beside AI training
 
 Hidde, after weighing training against search: "tja als we er twee kliks uit halen is het niet echt de moeite toch". The digests show 2 visits from chatgpt.com, measured while AI search was still open, so the gain in visits is negligible; the case for opening (being named in AI answers, the blueprint's citation aim) is real but unmeasurable. robots.txt and Cloudflare keep training, search and agents blocked; Googlebot (which also feeds Google's AI answers) stays allowed. One switch reverses it. **Look again when**: AI referrals at comparable sites clearly grow, or before Plus.
