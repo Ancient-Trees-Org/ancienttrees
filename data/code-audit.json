@@ -1825,7 +1825,7 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "android/app/src/main/java/app/ancienttrees/ui/CollectSheet.kt",
-   "summary": "Android place step: a GPS fix arriving after the reader panned the map flew it back to her own position (followFix ignored a finger)",
+   "summary": "Android place step: a GPS fix arriving after the reader panned the map flew it back to her own position (followFix ignored a finger). Not reproduced as the reader described it (emulator 2026-12-11: map opened on her fix and held through a pan and five new fixes, old build and new); her exact route still unknown",
    "first_seen": "2026-12-11",
    "status": "fixed",
    "found_by": "reader",

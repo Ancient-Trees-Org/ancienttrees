@@ -605,3 +605,7 @@ Hidde had introduced himself and Ancient Trees on LinkedIn; she answered "Kan je
 ## 2026-12-10: the ambassador ask to someone who just gave a lot needs no way out (Steve, Union Ridge, Chicago)
 
 The trustee of Union Ridge sent girths, ages, the marker tree's story and photos. My reply asked "would you be interested in being our ambassador for Chicago?" and closed with "Completely fine if it's not your thing." His verdict: **"deze zin hoeft niet"**. The no-pressure line belongs to the Jakob answer (someone who asked what the role involves and is hesitating); to an enthusiast who just gave this much, the question is already light, and the way out only makes it smaller.
+
+## 2026-12-11: no workaround in a reader mail until it is seen working (Michèle, Android)
+
+My reply told her to wait until the map had jumped to her, then move it: a fix reasoned from the code, never run. Hidde: **"weet je het zeker het klinkt alsof ze jou suggestie oplossing al heeft geprobeerd"**. He was right; on the emulator her case did not even reproduce. A step we ask a reader to take is tried first; when we cannot make the fault happen, the mail says so and asks what she did and for a screenshot.
