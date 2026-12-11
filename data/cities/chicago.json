@@ -2181,7 +2181,10 @@
           },
           "season_seen": "green"
         }
-      ]
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-09"
+      }
     }
   ]
 }
