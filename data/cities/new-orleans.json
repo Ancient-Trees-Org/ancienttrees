@@ -2,8 +2,8 @@
   "city": "New Orleans",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Seven of these nine stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
-  "meta_description": "Nine remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
+  "intro": "Eight of these ten stand in City Park, which holds more registered live oaks than any other place on earth, and the three oldest sit on a strip between City Park Avenue and Bayou Metairie that never flooded, not even in 2005. The bayou spent centuries dropping silt and raised that ground a metre above the rest of the park, which is why the city's oldest oaks are the ones on the high ground. Two are reckoned between seven and nine hundred years old and one stands on wooden crutches. The other two are uptown by the zoo.",
+  "meta_description": "Ten remarkable trees in New Orleans: a 700-year live oak on crutches, the last duelling oak, an oak hung with wind chimes, and the Tree of Life.",
   "question_meta": "New Orleans's oldest tree is the McDonogh Oak in City Park, reckoned at 700 to 800 years. Where it stands, and eight more worth the walk.",
   "question_answer": "The oldest tree in New Orleans is the McDonogh Oak, a southern live oak in the Old Grove of City Park, between City Park Avenue and Bayou Metairie. City Park puts it at 700 to 800 years and other accounts stretch to 900, which would make it older than the city by five centuries. The trunk is over eight metres round and the crown reaches about forty six metres across, wide enough that the longest branches now rest on wooden crutches. The Anseman Oak, a few hundred metres west in the same grove, is given the same range and by some accounts is the older of the two. Nobody has cored either, so the honest answer is that they are the two oldest and the order between them is not settled.",
   "question_context": "Ages here are estimates from City Park and from the Old-Growth Forest Network, which added this grove in 2018 as the first site in Louisiana. None comes from a core sample. Live oak is difficult to date because it grows fast when young, slows unpredictably and often hollows, so a range of two centuries is the honest width. Girths are firmer: the trunk figures come from measured surveys and from the Live Oak Society, which has registered live oaks since 1934 and now lists over ten thousand across fourteen states. Two hundred and forty nine of them stand in City Park, more registered live oaks than anywhere else on earth. That society is a garden club rather than a government body, so it is used here to find and cross-check trees rather than as a register in its own right. Where a pin is marked approximate it means the street or the grove is known and the trunk is not, which in a grove of hundreds of old oaks is worth saying plainly.",
@@ -24,7 +24,7 @@
     },
     {
       "q": "Are these free to visit?",
-      "a": "Seven of the nine. City Park and Audubon Park are open public parks with no entry charge, and the Tree of Life stands outside the zoo fence, so no ticket is needed for it. Two, though, sit behind a ticket: the Martha Washington Oak is inside Audubon Zoo and the Enrique Alferez Oak is inside City Park's Botanical Garden, both of which charge their own admission."
+      "a": "Eight of the ten. City Park and Audubon Park are open public parks with no entry charge, and the Tree of Life stands outside the zoo fence, so no ticket is needed for it. Two, though, sit behind a ticket: the Martha Washington Oak is inside Audubon Zoo and the Enrique Alferez Oak is inside City Park's Botanical Garden, both of which charge their own admission."
     }
   ],
   "trees": [
@@ -535,6 +535,72 @@
       },
       "girth_cm": 574,
       "height_m": 15.2
+    },
+    {
+      "id": "nol_011",
+      "name": "The Oaks on the City Park Train Line",
+      "species": "Southern Live Oak (Quercus virginiana)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Old Grove, City Park, beside the miniature train track by the lagoon, between the Anseman Oak and the Allard Oak",
+        "latitude": 29.9843,
+        "longitude": -90.09839,
+        "neighbourhood": "City Park"
+      },
+      "story": "Nobody has given these two live oaks a name, and City Park's miniature train runs right beneath them. The park's ambassador, who has photographed its oaks for years, sent them to us with directions: they grow beside the narrow-gauge track and the lagoon, between the Anseman Oak and the Allard Oak, the second about a hundred feet from the first toward the Anseman.\n\nThat puts them in the Old Grove, the strip of high ground along the lagoon that was once Bayou Metairie, where the park's oldest live oaks grow. Their neighbours have names and measurements. The park's 1999 walking tour put the Anseman Oak at 23 feet 7 inches round, and the Allard Oak, named for Louis Allard Jr., whose plantation became the park, at 22 feet 8 inches.\n\nThese two are not on that tour, and nobody has measured them. In the photographs one rises on a broad trunk that splits low into heavy limbs, and the other sends long limbs furred with resurrection fern out over the rails, a palmetto at its foot. The fern curls brown in dry weather and turns green again after rain.\n\nWalk the track from the Anseman Oak toward the lagoon and you pass under them. If you measure either trunk, or know an older name for them, tell us.",
+      "how_to_recognise": "Two live oaks right beside the miniature train track near the lagoon, a short walk from the Anseman Oak; one reaches long fern-covered limbs over the rails above a palmetto.",
+      "verified_sources": [
+        "William Guion (100 Oaks project, New Orleans ambassador), mail and two photographs to Ancient Trees, 2026-11-27, with their place: along the miniature train tracks and lagoon between the Anseman and Allard oaks",
+        "City Park, 'City Park's Historic Live Oak Trees: A Visitor's Walking Tour' (Friends of City Park, 1999 measurements; scan sent by the city's ambassador): the Anseman Oak (no. 49) and the Allard Oak (no. 80)"
+      ],
+      "access": "Free. Public city park, open daily. Do not walk on the train track while the train runs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nol_011-the-oaks-on-the-city-park-train-line.jpg",
+        "license": "Provided by William Guion with permission, credit required",
+        "attribution": "William Guion",
+        "attribution_url": "https://100oaks.wordpress.com/",
+        "status": "approved",
+        "width": 1600,
+        "height": 1027,
+        "taken_month": 4,
+        "taken_month_basis": "the photographs' own date (2019-04-09)",
+        "note": "Sent by mail by William Guion, photographer of City Park's oaks and our New Orleans ambassador, on 2026-11-27 (file 'Oak on Tracks study 2', infrared, taken 2019-04-09), captioned as the unnamed oak on the mini-train tracks about a hundred feet toward the Anseman Oak. Looked at before approval: the whole oak, long fern-furred limbs over the narrow-gauge rails, a palmetto at the trunk, black and white. Not an open licence: ask him before reuse elsewhere.",
+        "permission": {
+          "words": "Here are a couple of images to add to your City Park post",
+          "date": "2026-11-27"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nol_011-the-oaks-on-the-city-park-train-line-2.jpg",
+          "license": "Provided by William Guion with permission, credit required",
+          "attribution": "William Guion",
+          "attribution_url": "https://100oaks.wordpress.com/",
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 4,
+          "taken_month_basis": "the photographs' own date (2019-04-09)",
+          "note": "Sent with the lead on 2026-11-27 (file 'Oak on the tracks City Park 2', infrared, 2019-04-09), captioned as the unnamed oaks along the mini-train tracks and lagoon between the Anseman and Allard oaks: the other oak of the pair, a broad trunk splitting low into heavy mossy limbs, black and white. Not an open licence: ask him before reuse elsewhere.",
+          "permission": {
+            "words": "Here are a couple of images to add to your City Park post",
+            "date": "2026-11-27"
+          }
+        }
+      ],
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "the photographer's directions",
+        "date": "2026-12-11",
+        "note": "His caption places them on the miniature train line by the lagoon, between the Anseman Oak (no. 49) and the Allard Oak (no. 80), the second about 100 feet from the first toward the Anseman. No coordinate for the Allard Oak, so the pin is our confirmed Anseman Oak pin, which these stand close to: approximate. A reader's fix at the trunk moves it."
+      },
+      "verify_notes": "2026-11-29: held as a lead (no_location) because no file carries a location. 2026-12-11: his mail of 2026-11-27 did place them, in the captions under the images (\"Unnamed oaks - growing along mini train tracks and lagoon between the Anseman and Allard oaks\"; \"Another unnamed oak - also on the mini-train tracks just a hundred feet or so toward the Anseman Oak from the previous photo\"); the run had read only the file names. Two trees about 30 m apart seen from one stretch of track, kept as one entry. Anseman 23'7\" and Allard 22'8\" from the 1999 tour. No girth or age for these two.",
+      "found_by_reader": {
+        "tip": "mail, 2026-11-27"
+      }
     }
   ]
 }
