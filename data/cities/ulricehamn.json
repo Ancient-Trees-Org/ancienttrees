@@ -58,7 +58,9 @@
         "attribution": "Håkan Skogsjö",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
         "status": "found_needs_check",
-        "note": "geotagged at the tree but taken 1973: viewing pass must judge whether it still looks like this"
+        "note": "geotagged at the tree but taken 1973: viewing pass must judge whether it still looks like this",
+        "width": 5373,
+        "height": 8082
       },
       "curation_status": "flagged",
       "verify_notes": "Girth 8.5 m per sv.wikipedia; the 1940 decision PDF could not be read (binary), so the figure is single-sourced and its measuring date is unknown. Pin: Commons photo geotag (57.798259, 13.234968) and komoot highlight (57.798301, 13.235016) agree within about 5 m. Svenska kyrkan page says the tree is thought to descend from late medieval times. ALIVE NOT CONFIRMED by a dated recent observation (komoot lists it with 5.0 from 7 ratings, undated). Flagged. Write pass 2026-12-11: the late-medieval line is stated as the Church of Sweden page's belief, not as an age; age fields stay empty; the story asks readers whether it still stands. 'West of Ulricehamn' is read from the pin. The Svenska kyrkan page is named in these notes but its URL is not in verified_sources; a merge may want to add it.",

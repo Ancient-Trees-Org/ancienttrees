@@ -61,7 +61,9 @@
         "attribution": "Johan Jönsson (Julle)",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
         "status": "found_needs_check",
-        "note": "file found by text search 'Bosjöklostereken'; NOT confirmed to show the oak itself, a viewing pass must look. Not geotagged."
+        "note": "file found by text search 'Bosjöklostereken'; NOT confirmed to show the oak itself, a viewing pass must look. Not geotagged.",
+        "width": 4896,
+        "height": 3264
       },
       "curation_status": "flagged",
       "verify_notes": "Girth 9 m (1982 inventory) and 9.26 m (2002) at breast height per sv.wikipedia. Age: called 'tusenårseken' but sv.wikipedia says that age is uncertain; the castle page only says it would have been young in the convent's early days; a search summary said about 600 yrs (unverified). Hollow, interior burnt to prolong life. Coordinate is the Wikipedia article's (park-level), hence approximate. Alive evidence: owner page presents it, no dated observation found; flagged. Write pass 2026-12-11: re-fetched bosjokloster.se/en/park-gardens; it says 'open all days all year', names 'the thousand-year old oak' with rhododendron and azalea below it, says it stands at the entrance to the park, and mentions the ruins of the nuns' chapel. It states no park entry fee (only boat hire, 100 kr an hour), so paid_entry is not set and the story says only that a fee may apply. The 600-year search summary is left out of the prose.",
