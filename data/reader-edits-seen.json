@@ -1639,6 +1639,22 @@
     "species": "European Beech"
    }
   },
+  "494b1c18-fc82-44a4-92f2-1ede76f1c7b0": {
+   "seen_at": "2026-12-11T13:17:25",
+   "tree": "london/lon_059",
+   "values": {
+    "age": "250",
+    "girth_cm": 500,
+    "lat": 51.659712,
+    "lng": -0.189463,
+    "months": [
+     12
+    ],
+    "name": "Another Propped Cedar",
+    "note": null,
+    "species": "Cedar"
+   }
+  },
   "4a43a291-97a7-4c40-8bf9-c183b1f07830": {
    "seen_at": "2026-12-10T05:32:56",
    "tree": "perth/per_007",
