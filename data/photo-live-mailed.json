@@ -4459,6 +4459,30 @@
      "mailed": "2026-12-10"
     }
    ]
+  },
+  "p_c012131bf04247df547791e5": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "20c30e14-d12e-4a57-a5ad-985463e83d08",
+     "tree_id": "fuk_006",
+     "tree_name": "The Great Camphor of Dazaifu",
+     "city": "Fukuoka",
+     "city_slug": "fukuoka",
+     "display_name": null,
+     "live": "2026-12-11"
+    },
+    {
+     "sighting_id": "59a9368d-2efb-4034-936b-3dd4f9a3d3fd",
+     "tree_id": "fuk_003",
+     "tree_name": "The Flying Plum of Dazaifu Tenmangu",
+     "city": "Fukuoka",
+     "city_slug": "fukuoka",
+     "display_name": null,
+     "live": "2026-12-11"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

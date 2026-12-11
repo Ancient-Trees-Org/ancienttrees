@@ -58,6 +58,116 @@
    "agreed": null
   },
   {
+   "id": "sight:20c30e14-d12e-4a57-a5ad-985463e83d08",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Camphor of Dazaifu",
+   "city": "Fukuoka",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/20c30e14-d12e-4a57-a5ad-985463e83d08.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-11 (reader judge): the Great Camphor's fluted, buttressed trunk under its 1924 natural-monument board; the first photograph on a page that had none, now its lead, with the reader's whole-tree view in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:59a9368d-2efb-4034-936b-3dd4f9a3d3fd",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Flying Plum of Dazaifu Tenmangu",
+   "city": "Fukuoka",
+   "species": "Japanese Apricot (Prunus mume)",
+   "photo": "out/sightings/59a9368d-2efb-4034-936b-3dd4f9a3d3fd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 22,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Apricot (Prunus mume)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-11 (reader judge): Tobiume's twisted, propped stems in their new enclosure before the main hall, winter-bare; leads the page over the Commons photo, which moves to the gallery with the reader's shot of the sacred-tree board. Pin moved 22 m to their fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0ee9e7a6-9cf6-4976-9c43-1f7e8e8f529b",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Flying Plum of Dazaifu Tenmangu",
+   "city": "Fukuoka",
+   "species": "Japanese Apricot (Prunus mume)",
+   "photo": "out/sightings/0ee9e7a6-9cf6-4976-9c43-1f7e8e8f529b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 22,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Apricot (Prunus mume)"
+   },
+   "verdict": "reject",
+   "reason": "Viewed 2026-12-11 (reader judge): byte-identical to sighting 59a9368d, sent twice; left out as a duplicate, the picture is on the page through 59a9368d.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:92bf8923-68b2-4319-acfe-a3a2e7acc5b4",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Flying Plum of Dazaifu Tenmangu",
+   "city": "Fukuoka",
+   "species": "Japanese Apricot (Prunus mume)",
+   "photo": "out/sightings/92bf8923-68b2-4319-acfe-a3a2e7acc5b4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Apricot (Prunus mume)"
+   },
+   "verdict": "reject",
+   "reason": "Viewed 2026-12-11 (reader judge): the same two photographs as sighting 59a9368d in the other order; left out as a duplicate, both are on the page through 59a9368d.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5e205210-380a-4e4a-9fdb-97071d1d2207",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Flying Plum of Dazaifu Tenmangu",
+   "city": "Fukuoka",
+   "species": "Japanese Apricot (Prunus mume)",
+   "photo": "out/sightings/5e205210-380a-4e4a-9fdb-97071d1d2207.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Apricot (Prunus mume)"
+   },
+   "verdict": "reject",
+   "reason": "Viewed 2026-12-11 (reader judge): byte-identical to sighting 92bf8923, itself the pair of 59a9368d; left out as a duplicate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

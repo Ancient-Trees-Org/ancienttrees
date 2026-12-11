@@ -10944,6 +10944,48 @@
   "a0c2d721-3b5e-46da-924a-44fc64913b4d": {
    "outcome": "published",
    "date": "2026-12-11"
+  },
+  "20c30e14-d12e-4a57-a5ad-985463e83d08": {
+   "outcome": "published",
+   "date": "2026-12-11",
+   "tree_id": "fuk_006",
+   "city_slug": "fukuoka",
+   "file": "fuk_006-the-great-camphor-of-dazaifu.jpg",
+   "reason": "The Great Camphor itself: the huge fluted, moss-covered trunk forking into two leaders, roped off on raked sand beside the shrine buildings, with the roofed 1924 Ministry of Education natural-monument board in front. Fills the frame in daylight; closes a page with no photograph. Species seen: evergr",
+   "lat": 33.521175,
+   "lon": 130.534286666667,
+   "extras": 1,
+   "pin_checked": "2026-12-11"
+  },
+  "59a9368d-2efb-4034-936b-3dd4f9a3d3fd": {
+   "outcome": "added",
+   "date": "2026-12-11",
+   "tree_id": "fuk_003",
+   "city_slug": "fukuoka",
+   "file": "fuk_003-the-flying-plum-of-dazaifu-tenmangu-59a9368d.jpg",
+   "reason": "Tobiume in its new fenced enclosure in front of the main hall: the twisted, moss-covered base splitting into separate stems, propped on poles, winter-bare, with the shrine's tag asking visitors not to tie omikuji to the plum's branches. A reader's own photograph beats the Commons lead; the second sh",
+   "lat": 33.5213466666667,
+   "lon": 130.534941666667,
+   "extras": 1,
+   "pin_checked": "2026-12-11"
+  },
+  "0ee9e7a6-9cf6-4976-9c43-1f7e8e8f529b": {
+   "outcome": "rejected",
+   "date": "2026-12-11",
+   "tree_id": "fuk_003",
+   "reason": "duplicate: byte-identical to sighting 59a9368d (same file, same extra), sent twice"
+  },
+  "92bf8923-68b2-4319-acfe-a3a2e7acc5b4": {
+   "outcome": "rejected",
+   "date": "2026-12-11",
+   "tree_id": "fuk_003",
+   "reason": "duplicate: its photograph is the extra of sighting 59a9368d (the Tobiume board shot) and its extra is 59a9368d's lead, so both pictures already go on the page through that sighting"
+  },
+  "5e205210-380a-4e4a-9fdb-97071d1d2207": {
+   "outcome": "rejected",
+   "date": "2026-12-11",
+   "tree_id": "fuk_003",
+   "reason": "duplicate: byte-identical to sighting 92bf8923, itself the pair of 59a9368d"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

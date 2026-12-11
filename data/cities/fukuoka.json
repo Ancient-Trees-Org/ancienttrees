@@ -121,29 +121,35 @@
       "age_max": 1125,
       "location": {
         "address": "Dazaifu Tenmangu, 4-7-1 Saifu, Dazaifu, Fukuoka 818-0195",
-        "latitude": 33.521528,
-        "longitude": 130.534861,
+        "latitude": 33.521347,
+        "longitude": 130.534942,
         "neighbourhood": "Saifu, Dazaifu (day trip from central Fukuoka)"
       },
       "story": "When the courtier Sugawara no Michizane was exiled from Kyoto in 901, legend says three trees in his garden reacted differently. The cherry withered from grief, the pine tried to follow him and only made it as far as modern Kobe before giving up, and the plum flew the whole distance overnight to take root in front of him at Dazaifu. Michizane had written it a farewell poem asking it to keep sending its scent east even with its master gone, and the plum, so the story goes, closed the distance itself instead. Whatever actually happened, this tree has been called Tobiume, the Flying Plum, ever since, and it blooms earliest of the roughly six thousand plum trees planted across these grounds, usually from late January. Its base splits into three separate stems, evidence of centuries dying back and regrowing from the root rather than one continuous trunk, and it originally stood at a different shrine on the site of Michizane's actual residence before being moved here when Dazaifu Tenmangu was built around him. Michizane became the god of scholarship after his death, and this is the tree students touch for luck before an exam season most of them will not personally remember choosing. Dazaifu sits a short train ride from central Fukuoka, roughly thirty minutes on the direct express from Tenjin.",
       "verified_sources": [
         "https://ja.wikipedia.org/wiki/飛梅",
         "https://www.dazaifutenmangu.or.jp/kigan/tobiume",
-        "https://jinjafan.jp/4002576/spots/1164/"
+        "https://jinjafan.jp/4002576/spots/1164/",
+        "Board at the tree by Dazaifu Tenmangu, photographed by a reader 2026-12-11"
       ],
       "access": "Free to enter the shrine grounds; some inner buildings and treasure halls charge admission",
       "transport": "Nishitetsu Dazaifu Station, 5 min walk to the shrine; about 29 min by direct express train from Nishitetsu Fukuoka (Tenjin) Station, longer with a transfer on some weekday services",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Plum_tree_%22Tobiume%22_in_front_of_Gohonden_of_Dazaifu_Temman_Shrine.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "そらみみ, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/fuk_003-the-flying-plum-of-dazaifu-tenmangu-59a9368d.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4032,
-        "height": 3024,
-        "taken_month": 2
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "59a9368d-2efb-4034-936b-3dd4f9a3d3fd",
+        "note": "Photographed by a reader and sent through the app (2026-12-11); a viewing pass approved it on 2026-12-11: Tobiume in its new fenced enclosure in front of the main hall: the twisted, moss-covered base splitting into separate stems, propped on poles, winter-bare, with the shrine's tag asking visitors not to tie omikuji to the plum's branches. A reader's own photograph beats the Commons lead; the second shot (the sacred-tree board) goes in the gallery. Species seen: old Prunus mume: gnarled mossy stems, thin straight one-year shoots with small flower buds, bare in December. Fits the description: multi-stemmed base, poles and enclosure right before the vermilion and gold main hall; matches 'base splitting into three separate stems' at Dazaifu Tenmangu.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "best_time": {
         "months": [
           1,
@@ -153,7 +159,41 @@
         "kind": "flowers"
       },
       "notes": "Age is legendary, tied to the 901 exile of Sugawara no Michizane. The tree's three-stemmed base suggests centuries of dying back and regrowing from the root rather than one continuous trunk since a single planting. Dazaifu is a separate city from Fukuoka; included under the project's day-trip rule and labelled honestly as such throughout.",
-      "how_to_recognise": "You can recognise it by its base splitting into three separate stems, and by blooming earliest of the shrine's six thousand plums, from late January. It stands at Dazaifu Tenmangu."
+      "how_to_recognise": "You can recognise it by its base splitting into three separate stems, and by blooming earliest of the shrine's six thousand plums, from late January. It stands at Dazaifu Tenmangu.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Plum_tree_%22Tobiume%22_in_front_of_Gohonden_of_Dazaifu_Temman_Shrine.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "そらみみ, via Wikimedia Commons",
+          "status": "approved",
+          "width": 4032,
+          "height": 3024,
+          "taken_month": 2
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fuk_003-the-flying-plum-of-dazaifu-tenmangu-59a9368d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "59a9368d-2efb-4034-936b-3dd4f9a3d3fd-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-11 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ],
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "59a9368d-2efb-4034-936b-3dd4f9a3d3fd",
+        "moved_m": 22,
+        "date": "2026-12-11",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "verify_notes": "Signs in a reader's photographs, 2026-12-11 (sightings 59a9368d, 92bf8923). Board before the tree: '御神木 飛梅 天神様(菅原道真公)が都をお発ちの時 庭前の梅に別れを惜しまれて、東風吹かば にほひおこせよ 梅の花 あるじなしとて 春な忘れそ と詠まれました この梅は天神様を慕って一夜のうちに飛来したという有名な飛梅です この御神木の梅実で奉製しました「飛梅御守」は一代守として古来より深く信仰されています' (sacred tree Tobiume; Michizane's farewell poem; the plum flew here in one night; the Tobiume amulet is made from its fruit). Tag hung in its branches: '梅の枝におみくじを結ばないで下さい' (please do not tie omikuji to the plum's branches). The tree now stands in a new wooden-railed enclosure, its stems propped on poles."
     },
     {
       "id": "fuk_004",
@@ -237,10 +277,17 @@
       "access": "Free, open shrine grounds",
       "transport": "Nishitetsu from Tenjin via Futsukaichi, about 35 min and 400 yen, then 10 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/fuk_006-the-great-camphor-of-dazaifu.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_c012131bf04247df547791e5",
+        "sighting_id": "20c30e14-d12e-4a57-a5ad-985463e83d08",
+        "note": "Photographed by a reader and sent through the app (2026-12-11); a viewing pass approved it on 2026-12-11: The Great Camphor itself: the huge fluted, moss-covered trunk forking into two leaders, roped off on raked sand beside the shrine buildings, with the roofed 1924 Ministry of Education natural-monument board in front. Fills the frame in daylight; closes a page with no photograph. Species seen: evergreen camphor: glossy oval leaves, furrowed grey-brown bark, broad buttressed base. Fits the description: enormous fluted, hollow-based trunk, west of a shrine hall, under its natural-monument board; matches the recognition line and the 11.7 m girth.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Age estimates run from 300 to 2,000 depending on source; the range covers the defensible span and the entry quotes the official marker's own hedging rather than picking a number. The 1922 designation covers several camphors; the municipal register records this as the largest.",
@@ -251,7 +298,24 @@
         "url": "https://www.city.dazaifu.lg.jp/site/bunkazai/2380.html"
       },
       "girth_cm": 1170,
-      "height_m": 28.5
+      "height_m": 28.5,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fuk_006-the-great-camphor-of-dazaifu-20c30e14-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_c012131bf04247df547791e5",
+          "sighting_id": "20c30e14-d12e-4a57-a5ad-985463e83d08-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-11 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ],
+      "verify_notes": "Sign in a reader's photograph, 2026-12-11 (sighting 20c30e14): the roofed board before the trunk is headed '大宰府楠 天然記念物' and signed '文部省', dated Taisho 13 (1924); the body text is too small in the photo to read in full."
     },
     {
       "id": "fuk_007",

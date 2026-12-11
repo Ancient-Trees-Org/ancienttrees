@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-11 reader judge: two Dazaifu trees get a reader's photographs
+
+- **The Great Camphor of Dazaifu (fukuoka/fuk_006)** gets its first photograph: a stranger's view of the fluted trunk under its 1924 natural-monument board. Their whole-tree view is in the gallery.
+- **The Flying Plum, Tobiume (fukuoka/fuk_003)**: the same reader's winter-bare view of the propped stems before the main hall now leads, ahead of the Commons photo. Their shot of the sacred-tree board is in the gallery. The pin moved 22 m to their fix and is now confirmed. The board's text and the "please do not tie omikuji to its branches" tag were copied into verify_notes, and the board is named as a source.
+- Three more sightings of the plum were the same two files sent again. They were rejected as duplicates, since both pictures are already on the page.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or readers' words. The 33 open leads in _sightings.json are all our own (`mine`), so they are not reader work.
+
 ## 2026-12-11 06:05 release check iOS: ready to release
 
 **26 of 26 stages passed**, including all seven languages. No app crash anywhere. The report is at out/release-check/2026-12-10-1952-ios/report.html and the notes are in notes.md beside it.

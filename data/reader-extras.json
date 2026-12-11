@@ -556,6 +556,16 @@
    },
    "tree": "new-york/nyc_013"
   },
+  "20c30e14-d12e-4a57-a5ad-985463e83d08": {
+   "extras": {
+    "1": {
+     "date": "2026-12-11",
+     "file": "fuk_006-the-great-camphor-of-dazaifu-20c30e14-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "fukuoka/fuk_006"
+  },
   "216338b4-a159-48ae-a60a-676e2a9122fb": {
    "extras": {
     "1": {
@@ -1356,6 +1366,16 @@
     }
    },
    "tree": "gavardo/gav_001"
+  },
+  "59a9368d-2efb-4034-936b-3dd4f9a3d3fd": {
+   "extras": {
+    "1": {
+     "date": "2026-12-11",
+     "file": "fuk_003-the-flying-plum-of-dazaifu-tenmangu-59a9368d-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "fukuoka/fuk_003"
   },
   "59a9bf8f-4d59-4c58-b206-3ecc2a7f7ea8": {
    "extras": {
