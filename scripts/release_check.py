@@ -41,6 +41,8 @@ import subprocess
 import sys
 import time
 
+import heavy_lock
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "out" / "release-check"
 HISTORY = ROOT / "data" / "release-checks.json"
@@ -578,9 +580,16 @@ def main():
         chosen = [s for s in all_stages if done.get(s["name"], {}).get("status") != "pass"]
 
     print(f"release check {platform} -> {folder}", flush=True)
+    # ONE HEAVY JOB AT A TIME (2026-12-11): nacht-qa started an emulator and a
+    # Gradle build beside this check at 03:00 and the iOS test runner fell over.
+    # The lock is held until 07:00 when started in the evening, so the fixing
+    # between stages is covered too; freed once every stage passed.
+    heavy_lock.wait("release-check")
     for s in chosen:
         run_stage(s, folder)
     summary = summarise(folder, platform)
+    if summary["ready"]:
+        heavy_lock.free("release-check")
     print(("READY" if summary["ready"] else "NOT READY") + f": {summary['passed']} of {summary['stages']} passed; "
           f"failed {summary['failed'] or 'none'}; not run {summary['not_run'] or 'none'}")
     print(folder / "report.html")

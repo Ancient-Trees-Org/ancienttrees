@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-11 session: one heavy job on the Mac, and a ButtonWalk idea that did not pay
+
+- **Live**: `scripts/heavy_lock.py` (test: scripts/test_heavy_lock.py). The release check holds it until 07:00, or until every stage passes. nacht-qa takes it before any CI-red simulator work and skips that work when it is held (its scheduled task says so now). Last night nacht-qa started an emulator at 03:00 beside the check and knocked over its iOS test runner. A holder that dies leaves no block: the lock runs out at its time.
+- **Tried and not kept**: ButtonWalk starting the app again only when a tap left the screen. Measured on the SE: 281 buttons needed 274 launches, because almost every tap opens something. The walk took 100 minutes signed out, so the change went back. The signed-in side failed on "Timed out while synthesizing event" in a swipe on the map. Last night that side passed, so this looks like the simulator under load; it is not a dead button. Still open: about 20 s per button, too long for buttonwalk.yml's 3 hours. The likely cost is the two settle reads per tap, each a full `debugDescription` of the app; that is not measured yet.
 ## 2026-12-11 session: the inbox's photos live before the drafts
 
 - **The Marker Oak of Union Ridge Cemetery (chicago/chi_065)** is a new page. The cemetery trustee mailed photos of the bur oak that was bent as a sapling; his photo leads, and the pin comes from its GPS. The page counts as a tip by mail (`found_by_reader.tip`), so it has a web page and is not app-only.
