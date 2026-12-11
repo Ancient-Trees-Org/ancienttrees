@@ -366,7 +366,7 @@
    "behaviour": "the /search endpoint (e.g. /search?state=QLD&region=Brisbane) hangs, no response at all (curl -m 20, exit 28, both plain and browser UA); individual /tree/QLD/<suburb>/<slug> pages load fine via plain curl, and WebFetch also succeeded on the search URL where curl did not",
    "seen": "2026-08-28",
    "cost": "burned one 20s timeout during a Brisbane deepen verify pass",
-   "workaround": "use WebFetch instead of curl for the /search form, or better, avoid the search form entirely and go straight to known /tree/QLD/<suburb>/<slug> URLs (findable via WebSearch) or WebSearch itself"
+   "workaround": "Single-tree pages load with plain curl at /tree/<STATE>/<Suburb>/<address_with_underscores> (Perth pass, 2026-12-11); search and some pages still time out."
   },
   "lite.duckduckgo.com": {
    "behaviour": "serves an anomaly/bot-challenge page (\"Unfortunately, bots use DuckDuckGo too\") instead of search results, consistently, regardless of query",
@@ -650,6 +650,12 @@
    "host": "www.environment.nsw.gov.au",
    "what": "/heritageapp State Heritage Register item pages: 302 then hang past curl -m 20, twice (2026-12-11, Sydney pass).",
    "workaround": "Wikipedia articles carry the SHR listing text with the citation; or a browser session.",
+   "date": "2026-12-11"
+  },
+  "inherit.dplh.wa.gov.au": {
+   "host": "inherit.dplh.wa.gov.au",
+   "what": "WA State heritage database: HTTP 500 or timeout on every page (2026-12-11, Perth pass).",
+   "workaround": "Wikipedia's article on the place, or the National Trust WA listing.",
    "date": "2026-12-11"
   }
  }

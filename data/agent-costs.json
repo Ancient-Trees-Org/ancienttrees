@@ -17359,6 +17359,14 @@
       "tokens": 158287,
       "trees": 11,
       "note": "Measured. 11 stories plus the new Victoria place file; no best_time; species canonicalised (Coast Douglas-fir, Western Red Cedar)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "perth",
+      "tokens": 181002,
+      "trees": 2,
+      "note": "Measured. Only 14 big-tree register points in greater Perth, five of them one place point on Fraser Avenue; 2 trees, 13 leads. Perth is thin on tree-level pins: no further pass without one."
     }
   ]
 }

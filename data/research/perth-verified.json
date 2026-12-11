@@ -1,0 +1,64 @@
+[
+ {
+  "id": "per_008",
+  "name": "The Old Observatory Moreton Bay Figs",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "about 130 years",
+  "age_min": 120,
+  "age_max": 135,
+  "girth_cm": 942,
+  "height_m": 17,
+  "location": {
+   "address": "The Old Observatory, 4 Havelock Street, West Perth (north-west edge of the front car park and lawn)",
+   "latitude": -31.95247,
+   "longitude": 115.84461,
+   "neighbourhood": "West Perth"
+  },
+  "verified_sources": [
+   "https://trusttrees.org.au/tree/WA/West_Perth/The_Old_Observatory_4_Havelock_Street",
+   "https://nominatim.openstreetmap.org/ (OpenStreetMap way 44038961, Old Perth Observatory, 4 Havelock Street, building position only)"
+  ],
+  "official_register": {
+   "name": "National Trust of Australia (WA) Register of Significant Trees (listed significance: State)",
+   "url": "https://trusttrees.org.au/tree/WA/West_Perth/The_Old_Observatory_4_Havelock_Street"
+  },
+  "access": "National Trust listing gives access as unrestricted; the trees stand on the front lawn beside the car park of the Old Observatory, 4 Havelock Street, within the Parliamentary Precinct. Opening hours not found; view from the Havelock Street frontage if the grounds are closed.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Old Observatory front lawn and car park",
+   "radius_m": 50
+  },
+  "curation_status": "flagged",
+  "verify_notes": "FLAGGED: one source (National Trust WA register listing, classified 18 Mar 2014, measured 17 Mar 2014). Trust says the trees were planted as landscaping when the WA State Observatory and Astronomer's Residence were built in 1896 (architect George Temple Poole); a pair of Moreton Bay figs ('Moreton Bay Pair') forming one very large mass of greenery on top of a small hill, spectacular to view up close. Trust figures: age approx 130 yrs, 1 entry for the pair, diameter 3 m (girth 942 cm is that diameter times pi, for the pair as one mass), height 17 m, condition Good as of 2014. Trust places them on the north western edge of the current front car park, i.e. what is now the front lawn (previously the back lawn). The pin is the OSM building point of the Old Perth Observatory (-31.95247, 115.84461); the trees are within roughly 50 m of it. inHerit (State heritage record for the Old Observatory, place 02240, built from 1897) could not be read this pass (host returned 500/timeouts), so the 1896 planting date is the Trust's alone. No iNaturalist observations found (radius 80 m, genus Ficus). Alive check: Trust 2014 only, no recent dated photo found. Nearby, same species, separately listed: per_002 Royal Perth Hospital fig."
+ },
+ {
+  "id": "per_009",
+  "name": "The Ceremonial Walk River Red Gum",
+  "species": "River Red Gum (Eucalyptus camaldulensis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 502,
+  "height_m": 29,
+  "location": {
+   "address": "Beside Ceremonial Walk, Kings Park, Perth",
+   "latitude": -31.96075,
+   "longitude": 115.84364,
+   "neighbourhood": "Kings Park"
+  },
+  "verified_sources": [
+   "National Register of Big Trees, WA location map (point for this tree), listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=322 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations/272977085 (25 Apr 2025, 'river redgum', GPS accuracy 5 m, within about 1 m of the register point, cultivated)",
+   "https://www.inaturalist.org/observations/149790968 (20 Feb 2023, same species, 'Kings Park and Botanic Garden', about 12 m from the register point)"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees (Australia)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=322"
+  },
+  "access": "Free. Kings Park is open to walkers at all hours; Ceremonial Walk is a public footpath inside the park.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, WA location map (point for this tree)",
+  "verify_notes": "FLAGGED: register measurements plus two casual-grade iNaturalist observations (cultivated, so not research grade). Register: girth 5.02 m, height 29 m, crown 26 m, 314 points. iNaturalist: two observations of Eucalyptus camaldulensis at the same spot (3 and 5 photos; the 2025 one is recent proof the tree stands). OSM names the footway at the point as Ceremonial Walk, Kings Park. The pin matches an observation to about 1 m but the observation is not research grade, so precision stays approximate. Context only, not claimed as the same tree: Kings Park's own memorial records (via search, not fetched here) say the Queen's Tree, a river red gum planted by Queen Elizabeth II in March 1954 (spade inscription gives 1 April 1954), stands by the entry to the War Memorial Concourse, with the Duke's Tree beside it (the Duke's was lost in a storm, replaced 1962, replaced again 2011 with a seedling of the Queen's tree). Whether this register tree is the Queen's Tree is NOT established; a Kings Park source naming it would give an age (a 1954 planting would make it about 72 years). Two other register points sit within 25 m (Peppermint, Canary Island Date Palm) and are leads. No age source."
+ }
+]
