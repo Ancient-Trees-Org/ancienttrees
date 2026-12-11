@@ -56,6 +56,8 @@
 
 ## 2026-12-11 session: own research opens in Australia
 
+- **Live in the app: 10 new Adelaide trees and 2 Perth trees** (Adelaide 3 to 13, Perth 7 to 9), stories by one Opus write pass (174,907 tokens), merged by scripts/build_au_2026_12_11.py, app first, claims released. Australia's own research ends here for now (Hidde agreed the next step is Australian press, which he cleared to find and send): about 1.3M tokens for 38 trees today, the cheap register-placed trees are used up.
+
 - **Perth verify pass, thin**: 2 trees (per_008 Old Observatory Moreton Bay figs, per_009 Kings Park river red gum), 13 leads, 181,002 tokens. The big-tree register has only 14 points around Perth and five share one place point on Fraser Avenue, so they place nothing; the Fred Jacoby Park oak at Mundaring fell in January 2024 (blocked lead). No further Perth pass without a tree-level pin source. Also fixed the red deploy: the reader judge's cop_062 story said "a page of its own" (qa: our rule told to the reader).
 
 - **Adelaide verify pass with the register's SA map points** (3 trees live, 54 new phones in 30 days): 10 trees on the shelf (ads_004 to ads_013): seven in the Adelaide Botanic Garden (kauri, Queensland bottle tree with a confirmed pin, entrance peppercorn, flooded gum, hoop pine, an 1868 New Caledonia pine of Araucaria Avenue, red cedar), the 1897 giant sequoia and a coast redwood in Belair National Park, and the Brownhill Creek stone pine. 24 leads, best the Moreton Bay figs, the Creswell Gardens Memorial Oak and the Willawilla Kaurna shelter red gum, all without a tree-level pin. 203,293 tokens. Claim held until the write pass merges them. trusttrees.org.au times out (blocklist).

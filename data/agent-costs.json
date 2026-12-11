@@ -17367,6 +17367,14 @@
       "tokens": 181002,
       "trees": 2,
       "note": "Measured. Only 14 big-tree register points in greater Perth, five of them one place point on Fraser Avenue; 2 trees, 13 leads. Perth is thin on tree-level pins: no further pass without one."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "write",
+      "target": "adelaide+perth",
+      "tokens": 174907,
+      "trees": 12,
+      "note": "Measured. Opus, 12 stories plus recognition lines, 3 species names aligned; no best_time."
     }
   ]
 }

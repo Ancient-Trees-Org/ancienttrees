@@ -8,20 +8,6 @@
   "expire_hours_note": "The number above is a fallback only and is not read at runtime: scripts/passcheck.py's night_run_expiry_hours() greps timeout-minutes straight out of .github/workflows/nightly.yml (currently 120) and overrides this field every time, so do not trust this file's own number, trust the workflow. This field previously said 'killed at 60 minutes' after the workflow moved to 120 (2026-08-17/19) and stayed wrong for days; that is why this note now points at the source instead of restating it. Sessions keep the four hours, because a session legitimately pauses.",
   "claims": [
     {
-      "target": "adelaide",
-      "kind": "verify",
-      "by": "session-2026-12-11-au",
-      "claimed_at": "2026-12-11T14:35:02+00:00",
-      "trees_at_claim": 3
-    },
-    {
-      "target": "perth",
-      "kind": "verify",
-      "by": "session-2026-12-11-au",
-      "claimed_at": "2026-12-11T17:11:26+00:00",
-      "trees_at_claim": 7
-    },
-    {
       "target": "toronto",
       "kind": "verify",
       "by": "session canada-open 2026-12-11 pass 2",
