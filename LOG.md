@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-11 late attempt, window run
+
+Nothing to publish. No claims stand, READY is 0, and health.py is green. The reader backlog is empty and there are no new notes. The 384 trees listed as awaiting a writer are stale research files or id and 50 m collisions with live trees. Writing them would overwrite indexed trees, so I left them for a hand check. Own research is paused, so I dispatched no verify or write pass.
+
 ## 2026-12-11 01:05 UTC, window run
 
 Nothing to publish this window. health.py is green and no reader input waits (no new notes, backlog empty). Own research is paused and READY leads are 0, so no verify or write pass was dispatched. reader_words has 0 notes to quote (3 mail sentences still wait for the sender's yes). recognise --stuck is empty. pagegaps only names three non-species species gaps and three parks (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens). All three sit under the strict Google cut, so I left them. No tool call was refused.
