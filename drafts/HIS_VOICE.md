@@ -609,3 +609,7 @@ The trustee of Union Ridge sent girths, ages, the marker tree's story and photos
 ## 2026-12-11: no workaround in a reader mail until it is seen working (Michèle, Android)
 
 My reply told her to wait until the map had jumped to her, then move it: a fix reasoned from the code, never run. Hidde: **"weet je het zeker het klinkt alsof ze jou suggestie oplossing al heeft geprobeerd"**. He was right; on the emulator her case did not even reproduce. A step we ask a reader to take is tried first; when we cannot make the fault happen, the mail says so and asks what she did and for a screenshot.
+
+## 2026-12-11: read what they published before asking them (Waste Magazine, El Abuelo)
+
+Waste added a chestnut, El Abuelo, to their article on our trees. My reply asked "Do you know exactly where it stands?". Hidde: **"weet je zeker dat je hier niks vraagt wat in het artikel staat?"** Their own linked report gave the coordinates to the second. Before any question to a writer, press or a site, read what they published on it, linked pages included; ask only what it does not answer (here: may we use their photo).
