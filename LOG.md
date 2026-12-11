@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-11 session: the inbox's photos live before the drafts
+
+- **The Marker Oak of Union Ridge Cemetery (chicago/chi_065)** is a new page. The cemetery trustee mailed photos of the bur oak that was bent as a sapling; his photo leads, and the pin comes from its GPS. The page counts as a tip by mail (`found_by_reader.tip`), so it has a web page and is not app-only.
+- **The Bur Oak Savanna of Union Ridge (chi_003)**: two more of his photos are in the gallery, and the pin moved about 200 m from the street address to the GPS fix at the oaks. The ol' girl waits as a lead: no photo shows which trunk she is, and three of his Drive links need a sign-in. His draft asks him for one photo of her.
+- **The night mail package now does the work before the draft** (Hidde: "can you do these things yourself before setting drafts in dd?"). Step 3a of the nacht-ochtendpakket task: photos are put live, trees published, pins moved and badges granted, and links are checked on the live site, all before a reply is drafted. Only his own consoles, money and calls stay as notes.
+- **The inspect page and the stop hook** no longer show a hold when a later verdict put the same photograph live. The Trephina "ghost gum" was the Seville olive (sev_045), live once; the Feed shows it once.
+- Drafts: Michèle's reply changed on Hidde's word (she is not added to the test; she gets mailed when the app is in the store). New: Simon's Blue Tree reply (his mail sat in Spam).
+
 ## 2026-12-11 reader judge: Valencia's First Ficus of the Glorieta gets a reader's photograph
 
 - **The First Ficus of the Glorieta (valencia/vlc_014)** now leads with a reader's photograph: the whole fig in clear December daylight beside the Palacio de Justicia. It was taken 39 m from our pin, and this is the nearest of the three Glorieta figs. Before this the page showed no photograph, because its Commons photo was held over which of the three it showed. The confirmed pin stays where it is.
