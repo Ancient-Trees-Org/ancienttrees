@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-09",
+ "google_data_through": "2026-12-10",
  "tagged_pages_shown": 1016,
- "impressions": 4371,
+ "impressions": 4374,
  "clicks": 87,
  "pages": [
   {
@@ -1955,6 +1955,23 @@
    "last_day": "2026-11-15"
   },
   {
+   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
+   "impressions": 11,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-09"
+  },
+  {
    "path": "/es/malaga/tallest-araucaria-in-the-province",
    "impressions": 11,
    "clicks": 0,
@@ -2083,22 +2100,6 @@
    "last_day": "2026-11-04"
   },
   {
-   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
-   "impressions": 10,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-13",
-    "2026-11-15",
-    "2026-11-22",
-    "2026-12-08"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-12-08"
-  },
-  {
    "path": "/de/zurich",
    "impressions": 10,
    "clicks": 0,
@@ -2180,6 +2181,21 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/pelham/comfort-maple",
+   "impressions": 10,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-03",
+    "2026-11-29",
+    "2026-12-05",
+    "2026-12-09",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/perth/moreton-bay-fig-tree-royal-perth-hospital",
@@ -2612,19 +2628,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/pelham/comfort-maple",
-   "impressions": 8,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-03",
-    "2026-11-29",
-    "2026-12-05"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-12-05"
   },
   {
    "path": "/prague/oak-on-the-dam-of-libocky-pond",
