@@ -18,6 +18,46 @@
    "agreed": null
   },
   {
+   "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "The Osage Oranges by Central Park West",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/A0C2D721-3B5E-46DA-924A-44FC64913B4D.jpg",
+   "reader_note": "2 Osage orange trees .. edge of park",
+   "verdict": "publish",
+   "reason": "Photograph viewed: park-edge Osage oranges inside the wall along Central Park West near W 100th St; lead photo of nyc_146.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a0c2d721-3b5e-46da-924a-44fc64913b4d",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "Osage Orange in New York",
+   "city": null,
+   "species": "Osage Orange",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/A0C2D721-3B5E-46DA-924A-44FC64913B4D.jpg",
+   "reader_note": "2 Osage orange trees .. edge of park",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Osage Orange"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: park-edge trees inside the wall along Central Park West near W 100th St, crooked dark limbs, yellow-green leaves hanging on, daylight, colour. Osage oranges are uncommon in Manhattan and the brief says live when in doubt; hand-placed pin, approximate. Live as new-york/nyc_146.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

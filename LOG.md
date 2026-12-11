@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: Osage oranges in Central Park live
+
+- A reader's tree went live: the two Osage oranges just inside the park wall on Central Park West near West 100th Street (new-york/nyc_146), with their photograph as the lead. The pin is approximate because the reader placed it by hand. It is the same reader who sent the North Meadow elm. The photo shows the park edge without picking out one trunk, so the recognition line describes the species' bark, thorns and fruit. I called it live under the brief's "when you hesitate, it goes live". The Central Park park page now counts nine trees and mentions them.
+- Nothing else was waiting: no copyright notices, reports, note checks, readers' edits, feedback, unjudged tips or extra photographs.
+
 ## 2026-12-11 fifth late attempt, window run
 
 Nothing to publish. No claims stand, READY is 0, health.py is green (rung 2 clear), enrich --next, recognise --stuck and reader_words have nothing, and no SPEED, CODE or BUG rows are open. pagegaps names only three park pages (Arnold Arboretum, Royal Botanic Gardens Victoria, Jephson Gardens). Parks sit under the strict cut, so I left them. Own research is paused, so I dispatched no pass.

@@ -18504,6 +18504,39 @@
    "seen": "2026-12-10",
    "judged": "2026-12-10",
    "published_as": "seville/sev_045"
+  },
+  {
+   "sighting_id": "a0c2d721-3b5e-46da-924a-44fc64913b4d",
+   "user_id": "p_a94e34ccafeeffaec7bf9e05",
+   "mine": false,
+   "name": "Osage Orange in New York",
+   "unsure_among": null,
+   "species": "Osage Orange",
+   "age": "Over 50 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "2 Osage orange trees .. edge of park",
+   "latitude": 40.7947772329101,
+   "longitude": -73.9621615585019,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a94e34ccafeeffaec7bf9e05/A0C2D721-3B5E-46DA-924A-44FC64913B4D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 415,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-11: a stand of park-edge trees inside the low wall along Central Park West, the middle one with dark, crooked, twisting limbs, the others still holding narrow yellow-green leaves, dried meadow plants in front, apartment buildings across the avenue, blue sky, daylight, colour. Live as new-york/nyc_146 under the closed list (Hidde, 2026-11-17); when in doubt it goes live (BRIEF_READER_JUDGE.md).",
+   "seen": "2026-12-11",
+   "judged": "2026-12-11",
+   "published_as": "new-york/nyc_146"
   }
  ]
 }
