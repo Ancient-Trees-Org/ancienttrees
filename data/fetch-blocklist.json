@@ -645,6 +645,12 @@
   },
   "powerscourt.com": "403 / Cloudflare 'Just a moment' to curl and WebFetch (2026-11-03); fast fail. Wayback copies via curl -A browser UA http://web.archive.org/web/2025/<url> load (trees, tree-trail, visit-us pages); archive.org/wayback/available 429s quickly.",
   "mountushergardens.ie": "ECONNREFUSED to curl and WebFetch (2026-11-03); fast fail. Wayback copy loads but the tree-trail page holds no tree names.",
-  "journal.societyofirishforesters.ie": "TLS certificate expired (2026-11-03); curl -k returns an HTML page, not the PDF."
+  "journal.societyofirishforesters.ie": "TLS certificate expired (2026-11-03); curl -k returns an HTML page, not the PDF.",
+  "www.environment.nsw.gov.au": {
+   "host": "www.environment.nsw.gov.au",
+   "what": "/heritageapp State Heritage Register item pages: 302 then hang past curl -m 20, twice (2026-12-11, Sydney pass).",
+   "workaround": "Wikipedia articles carry the SHR listing text with the citation; or a browser session.",
+   "date": "2026-12-11"
+  }
  }
 }

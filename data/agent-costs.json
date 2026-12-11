@@ -17295,6 +17295,14 @@
       "tokens": 161822,
       "trees": 0,
       "note": "19 place headers for new Irish places. Measured."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "sydney",
+      "tokens": 191860,
+      "trees": 2,
+      "note": "Measured. City of Sydney significant-tree register is all rights reserved, so lead-only; Bland Oak and Prince Alfred Square bunya delivered flagged; 7 leads; NSW heritage app hangs."
     }
   ]
 }

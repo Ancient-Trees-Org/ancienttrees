@@ -1,0 +1,62 @@
+[
+ {
+  "id": "syd_010",
+  "name": "Bland Oak",
+  "species": "Southern Live Oak (Quercus virginiana)",
+  "age_estimate": "roughly 170 to 185 years",
+  "age_min": 170,
+  "age_max": 185,
+  "height_m": 13,
+  "location": {
+   "address": "Oakdene Park, Bland Street, Carramar NSW",
+   "latitude": -33.8797,
+   "longitude": 150.9617,
+   "neighbourhood": "Carramar"
+  },
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Bland_Oak",
+   "https://www.fairfieldcity.nsw.gov.au/Your-Council/Fairfield-City-Council/Mayors-Message/Bland-Oak-receives-national-status",
+   "https://honisoit.com/2024/03/thirteen-trees-of-sydney/",
+   "https://www.wikidata.org/wiki/Q56290806"
+  ],
+  "official_register": {
+   "name": "National Trusts of Australia Register of Significant Trees (listed 2018 per Fairfield City Council)",
+   "url": "https://www.fairfieldcity.nsw.gov.au/Your-Council/Fairfield-City-Council/Mayors-Message/Bland-Oak-receives-national-status"
+  },
+  "access": "Free, in Oakdene Park, a public park on Bland Street; the tree stands close beside the street. Carramar station (Cumberland line) is roughly 30 to 40 minutes by train from Central, then a short walk.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Sources: Wikipedia (Bland Oak), Fairfield City Council mayor's page (fetched: 'planted around 1850 by Dr William Bland', listed on National Register of Significant Trees after council voted 17 April 2018 to apply; 'all that remains of the lavish lodge' The Mark Lodge), Honi Soit 2024 (largest tree of its kind in Sydney, in Oakdene Park, sits closely beside the street). DATE CONFLICT: Wikipedia says planted 1842, council says c.1850; age range 170-185 covers both (do not sharpen). Wikipedia: split in two by a storm on New Year's Day 1941 (council says lightning in the 1940s; a search snippet of a 1939 SMH item 'Historic oak tree' mentions a 1930 storm: causes/dates disagree, say 'split by a storm in the early 1940s' only if keeping it vague). Was 'largest tree in Australia' before the split per Wikipedia (single-source claim, do not repeat as fact). Size per Wikipedia: ~13 m tall, crown over 30 m wide (not seen on a second page; crown spread not recorded in schema). No girth found (trusttrees.org.au record not reached). On Fairfield City's coat of arms. Council has grown new 'Bland Oaks' from its acorns (2020). Alive: lifecheck RECENT, iNaturalist observation 2025-08-29 at the coordinate (inaturalist.org/observations/309881969), plus 2024 Honi Soit. Pin: Wikipedia/Wikidata 4-decimal coordinate for the tree, no tree-level geotag found on Commons (4 files, none geotagged), so approximate; one big oak in a small suburban park, beside the street. Distance: 23 km from the centre, the far edge of the day-trip boundary; flag travel time in the story."
+ },
+ {
+  "id": "syd_011",
+  "name": "Bunya Pine, Prince Alfred Square",
+  "species": "Bunya Pine (Araucaria bidwillii)",
+  "age_estimate": "roughly 150 years",
+  "age_min": 140,
+  "age_max": 160,
+  "location": {
+   "address": "Corner of Market Street and Marist Place, Prince Alfred Square, Parramatta NSW",
+   "latitude": -33.8097,
+   "longitude": 151.0038,
+   "neighbourhood": "Parramatta"
+  },
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Prince_Alfred_Square",
+   "https://nationaltreeday.org.au/documents/doc-1066-parramatta-trees.pdf",
+   "https://www.environment.nsw.gov.au/heritageapp/ViewHeritageItemDetails.aspx?ID=5053902"
+  ],
+  "official_register": {
+   "name": "NSW State Heritage Register, Prince Alfred Square (listed 28 August 2017)",
+   "url": "https://www.environment.nsw.gov.au/heritageapp/ViewHeritageItemDetails.aspx?ID=5053902"
+  },
+  "access": "Free, open public square in central Parramatta (City of Parramatta Council), always open. A short walk from Parramatta station.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Prince Alfred Square, south-west corner",
+   "radius_m": 40
+  },
+  "curation_status": "flagged",
+  "verify_notes": "SHR entry (via Wikipedia article, text derived from the NSW State Heritage Register under CC BY 4.0): 'the large bunya pine on the south-west corner near the Old King's School' is among the earliest surviving plantings; the square was planted on 'Gaol Green' in September 1869 by a tree-planting committee of councillors and local schoolchildren, and the bunya pine, pepper tree, camphor laurels and Moreton Bay figs 'were probably planted at this time or soon after' (so age is derived from a probable planting, c.1869-1870s, broad: 140-160 years; do not sharpen). Second source: Stuart Read, Australian Garden History Society, 'Parramatta tree treasures' (National Tree Day PDF, 28 July 2013, fetched): 'magnificent sentinel ... visible from blocks away, rising like a vegetable rocket from a prominent corner site' at cnr Market St and Marist Place; bunya nuts and the Aboriginal gatherings ('governments') at ripe-cone seasons; propagated chiefly by William Macarthur at Camden Park, exported from 1850. Cones are huge cannonball size (hazard in cone season; do not invite anyone to stand under it). ALIVE: thin. Both sources 2013/2017; lifecheck returned NONE and iNaturalist has no dated bunya observation here. Flagged for alive; no dated photo seen. PIN: south-west corner of the square taken from the two sources plus Nominatim's bounding box of the square (lat -33.80986 to -33.80858, lon 151.00356 to 151.00517), not an individually mapped crown, so approximate with a small named site. Same square also holds six or seven large Moreton Bay figs on the western and southern boundaries (recorded as a lead, not delivered as separate point), plus a large camphor laurel near St Patrick's, and avenues of Canary Island date palms. Neighbouring Old King's School site: huge Moreton Bay fig near the weir/Marsden Street bridge and two massive camphor laurels (at least 1880s) straddling the path to Marist Place (AGHS 2013). Walkable cluster with Lennox Bridge and Parramatta Park."
+ }
+]

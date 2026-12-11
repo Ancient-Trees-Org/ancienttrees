@@ -4,6 +4,8 @@
 
 - **Changed**: Australia joins `RESEARCH_OPEN_COUNTRIES` (findable.py). Verify passes for Australian trees of our own may be claimed again; app first, under the pace. Hidde: "Alleen Australië", after a country table (871 new Australian phones in 30 days, 123 trees, almost no press). The UK stays closed. Why in DECISIONS.md.
 - Next for a run: Australian cities with demand first (Sydney, Melbourne, Brisbane, Perth, Adelaide by PostHog phones), register-led where a state register exists.
+- **Sydney verify pass, first under the opening** (Sydney: 293 new phones in 30 days, 9 trees): 2 trees verified, flagged and approximate, in data/research/sydney-verified.json, on the shelf for the next write pass (the claim stays until they are merged): the Bland Oak (Carramar, c.1842 to 1850) and the Prince Alfred Square bunya pine (Parramatta). 7 leads in data/leads/sydney.json, best the two Parramatta Park observatory chir pines (possibly 1821, no pin yet). Notes in data/research/sydney-pass-2026-12-11.md. 191,860 tokens for 2 trees, far over target.
+- **Why so little**: the City of Sydney Register of Significant Trees is "All rights reserved", so no import and no coordinates from it, and its individual rows are mostly 1890s to 1930s plantings. The NSW heritage app hangs (fetch-blocklist). Sydney is a weak research city; next Australian pass should go where an open register with points exists (Melbourne's exceptional tree register is the one to check first), not another Sydney web sweep.
 
 ## 2026-12-11 reader judge: the Plaza Centenar de la Ploma fig has its first photograph
 

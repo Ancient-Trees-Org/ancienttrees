@@ -23,6 +23,34 @@
     {
       "candidate": "Bunya Pine (Araucaria bidwillii) and Port Jackson Fig group, the Domain, near Hospital Road (LandArc heritage report)",
       "reason": "Found this pass while reading the Domain heritage PDF in full: 'two old rainforest specimens near Hospital Road - Podocarpus elatus (plum pine) and emergent Araucaria bidwillii (bunya pine)... likely to be early components of the 1850s-1870s planting scheme rather than later infill planting under Maiden. Both trees are identified in Jones 1903 plan and are assessed as having high individual significance.' Reads as a pair/group rather than one clean collectible point, and is single-sourced (the same LandArc report already used for the white fig outlier above); no lawn/bed number or coordinate extracted from the text. Not pursued further this pass for time; worth a second source and a location fix in a future pass, and a decision on whether the bunya pine alone (rather than the pair) is the collectible point."
+    },
+    {
+      "candidate": "Parramatta Observatory marker trees: two Himalayan chir pines (Pinus roxburghii) south of Governor Brisbane's observatory transit stones, Parramatta Park",
+      "reason": "Strong story and a documented source: NSW State Heritage Register (via en.wikipedia 'Old Government House, Parramatta', SHR-derived CC BY 4.0, and search-seen SHR text 'two Pinus roxburghii marker trees, possibly planted by Brisbane in 1821... still stand to the south of the transit stones'). Park open, free, World Heritage area (Australian Convict Sites). Not delivered because no coordinate could be found: SHR pages (environment.nsw.gov.au/heritageapp, ID 4681027 and 5051462) hang on curl -m 20 (new hang host), Commons/Wikidata/Nominatim have no point for the stones, parrapark.com.au observatory brochure URL 404s. Needs the transit stones' coordinates (a browser read of the SHR page ID 4681027, or OSM) then ships as 'approximate' near the stones; 1821 planting is 'possibly', so age 'roughly 200 years' derived and broad. A second pair stands near the Southern Domain gatehouse on the same meridian. Fetch the 2007 Conservation and Management Plan PDF (parrapark.com.au/assets/Uploads/Resources/plans-of-management/PPT-Conservation-and-Management-Plan-Final-v2-2007.pdf) for the figures."
+    },
+    {
+      "candidate": "Moreton Bay figs, Prince Alfred Square, Parramatta (six or seven, western and southern boundaries, planted c.1869)",
+      "reason": "SHR (Wikipedia derived) and AGHS 2013 (Stuart Read, National Tree Day PDF) agree on 6 to 7 large Moreton Bay figs, c.1869-70s; an ensemble around a boundary, no single place to stand, so not delivered. The bunya pine in the same square is delivered as syd_011. Could be delivered as one entry only if one fig is singled out by a source or a photo."
+    },
+    {
+      "candidate": "Old King's School Moreton Bay fig by the weir and Marsden Street bridge, plus two massive camphor laurels straddling the path to Marist Place (at least 1880s), Parramatta",
+      "reason": "AGHS 2013 (Stuart Read) names them as 'marvellous old trees'; one source, an informal guide, the fig is described as a bird-dropped seedling cannibalising the retaining wall (so age unknown) and the heading labels it Ficus rubiginosa while the text says Moreton Bay fig (species conflict). No coordinates. Camphor laurels are a weed species in NSW; lead only. Same walk as syd_011."
+    },
+    {
+      "candidate": "Forest red gums and narrow-leaved ironbarks of Parramatta Park, some with Aboriginal carved/scarred trunks, said to be 300-700 years old",
+      "reason": "Single informal source (AGHS 2013) and the SHR-derived text mentions scarred trees generally; no individual tree is named or located. The scarred-tree locations are likely protected and may be withheld; never publish a scar tree location without a source that publishes it. Needs the park trust's own tree walk or a named tree."
+    },
+    {
+      "candidate": "Rose Bay fig (Site of Ficus superba var. henneana tree, 3-4 Fernleigh Gardens, SHR 00578, planted c.1827 per the SHR, identification later revised to white fig Ficus virens)",
+      "reason": "Checked this pass via the SHR-derived Wikipedia article: spread c.36 m, stems over 2 m combined diameter, 'one of the most important trees in Woollahra'. But it stands on private residential lots (20 Rawson Road, 3 and 3A Fernleigh Gardens); no evidence it is seen from a public street. Hard rule 10: not shipped. Species is white fig, not Port Hacking fig; do not repeat the old name. A session with street-view evidence could decide view-only."
+    },
+    {
+      "candidate": "University of Sydney main quadrangle jacaranda (planted 1928-31)",
+      "reason": "The original died 28 Oct 2016; the tree there now is a graft clone replanted July 2017 (Wikipedia 'Jacaranda, University of Sydney'; Honi Soit 2024). Under 10 years old as a tree; a 'famous but young' tree, not shipped as an ancient tree. Fame is a story, not a reason to walk."
+    },
+    {
+      "candidate": "City of Sydney Register of Significant Trees, Individual rows (199 of 2,504) and rows over 25 m tall: Victoria Barracks Moreton Bay fig c.1850-70 (Oxford Street, Paddington), Bunya Pine c.1876 (Ithaca Road/The Esplanade, Elizabeth Bay, 35 m), Hills Weeping Fig c.1890s (same park), Moreton Bay figs along Anzac Parade c.1868 (avenue), London Plane c.1930s Waratah St (SHR-listed park)",
+      "reason": "LICENCE: the City of Sydney's Register of Significant Trees services (services1.arcgis.com/cNVyNtjGVZybOQWZ, Register_of_Significant_Trees_view and RST_Existing) carry 'All rights reserved ... may not be copied, harvested, or redistributed' (item description seen via hub.arcgis.com/api/v3/datasets). Not an import source and its coordinates must not be copied; the 2,504 rows were read once for judgement only, nothing stored. The different CC-BY-4.0 'Sydney Trees' layer (services.arcgis.com/ue9rwulIoeLEI9bj, Sydney_Trees) is a street-tree inventory, not a monumental list. Reading of the register: most rows are 1890s-1930s avenues and rows (young by our bar); the single outstanding items are the Elizabeth Bay bunya pine (c.1876, 35 m, in a small public park at The Esplanade, same park as the Queensland kauri lead) and the Victoria Barracks fig (c.1850-1870, public reserve on Oxford Street). Both need a second source and a pin from a non-register source (Commons geotag, OSM, a photo) before they can ship; the Elizabeth Bay bunya is a promising public-park alternative to the private-apartment kauri lead."
     }
   ],
   "blocked": [
