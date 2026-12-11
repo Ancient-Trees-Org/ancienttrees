@@ -1815,9 +1815,10 @@
    "file": "",
    "summary": "Sign-in sheet: tapping Continue with Google greys the Apple button as if it were pressed (build 51 on Hidde's phone)",
    "first_seen": "2026-12-11",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "qa.py check_sign_in_buttons_never_grey_while_one_works"
+   "test": "qa.py check_sign_in_buttons_never_grey_while_one_works",
+   "fixed_in": "0bb413519"
   }
  ]
 }
