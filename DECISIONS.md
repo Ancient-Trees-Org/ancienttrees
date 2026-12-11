@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-11: AI search and agents stay blocked, beside AI training
+
+Hidde, after weighing training against search: "tja als we er twee kliks uit halen is het niet echt de moeite toch". The digests show 2 visits from chatgpt.com, measured while AI search was still open, so the gain in visits is negligible; the case for opening (being named in AI answers, the blueprint's citation aim) is real but unmeasurable. robots.txt and Cloudflare keep training, search and agents blocked; Googlebot (which also feeds Google's AI answers) stays allowed. One switch reverses it. **Look again when**: AI referrals at comparable sites clearly grow, or before Plus.
+
 ## 2026-12-10: own research opens again in Switzerland, Norway, Sweden and Luxembourg, before big-name press there
 
 Hidde wants big-name press in countries with rich readers (the Plus audience later): "zwitserland en noorwegen en zweden doen daar is money", then "en luxemburg". Coverage was thin: Switzerland 45 trees (Zurich 6; Basel, Bern, Lucerne, Lugano none), Norway 7, Sweden 24, Luxembourg 11. A journalist at NZZ or Aftenposten looks at their own city first. So the 2026-11-24 research pause lifts for these four countries only (`RESEARCH_OPEN_COUNTRIES` in findable.py, read by passcheck --claim). Their new trees get web pages through data/app-first-released.json, as the UK's (2026-11-06) and Ireland's (2026-12-05) did before press, released within the pace of 25 a day so preflight holds. Cost said beforehand: two verify passes and a writing pass, about 600k tokens for roughly 40 to 60 trees. Press in these countries starts once the cities are filled and build 51 is in the App Store. The rest of the pause holds.
