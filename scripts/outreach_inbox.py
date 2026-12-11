@@ -179,6 +179,31 @@ SERVICE_DOMAINS = ("apple.com", "anthropic.com", "stripe.com", "transip.nl", "su
                    "cloudflare.com", "ahrefs.com")
 
 
+def text_of(part):
+    """A part's text in its own charset, or utf-8 then latin-1 when Python does
+    not know that charset (the East Hampton Star wrote in ansi_x3.110-1983 and
+    the mail was printed as unreadable for two weeks; scripts/test_answers_newest.py)."""
+    raw = part.get_payload(decode=True) or b""
+    for cs in (part.get_content_charset(), "utf-8", "latin-1"):
+        if not cs:
+            continue
+        try:
+            return raw.decode(cs, "strict" if cs == "utf-8" else "replace")
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return raw.decode("latin-1", "replace")
+
+
+def answers_newest(newest_mid, irt, refs=""):
+    """A reply of ours that names the message it answers counts only when that
+    is their newest mail; one that names nothing keeps the subject rule
+    (Waste Magazine, 2026-11-29; scripts/test_answers_newest.py)."""
+    named = " ".join(x for x in (irt, refs) if x)
+    if not named.strip() or not newest_mid:
+        return True
+    return newest_mid in named
+
+
 def is_person(frm):
     """A mail from a person, whose attachments we keep (2026-12-11), not a service's."""
     local, _, domain = (frm or "").lower().partition("@")
@@ -283,22 +308,19 @@ def body_of(msg, limit=4000):
             kind = part.get_content_type()
             if kind == "text/plain":
                 try:
-                    return part.get_payload(decode=True).decode(
-                        part.get_content_charset() or "utf-8", "replace")[:limit]
+                    return text_of(part)[:limit]
                 except Exception:
                     continue
             if kind == "text/html" and html_part is None:
                 html_part = part
         if html_part is not None:
             try:
-                return html_to_text(html_part.get_payload(decode=True).decode(
-                    html_part.get_content_charset() or "utf-8", "replace"))[:limit]
+                return html_to_text(text_of(html_part))[:limit]
             except Exception:
                 pass
         return "(no plain-text part)"
     try:
-        text = msg.get_payload(decode=True).decode(
-            msg.get_content_charset() or "utf-8", "replace")
+        text = text_of(msg)
         if msg.get_content_type() == "text/html":
             text = html_to_text(text)
         return text[:limit]
@@ -400,7 +422,7 @@ def main():
         if i[0] != current:
             d.select(folder(d, i[0]), readonly=True)
             current = i[0]
-        ok, hdr = d.fetch(i[1], "(BODY.PEEK[HEADER.FIELDS (FROM TO CC DATE SUBJECT)])")
+        ok, hdr = d.fetch(i[1], "(BODY.PEEK[HEADER.FIELDS (FROM TO CC DATE SUBJECT MESSAGE-ID)])")
         if ok != "OK" or not hdr or not hdr[0]:
             continue
         h = email.message_from_bytes(hdr[0][1])
@@ -462,7 +484,8 @@ def main():
                        and not by_subject and not to_project):
             skipped += 1                       # never opened, never printed
             continue
-        matched.append((i, frm, decode(h.get("Subject")), h.get("Date", "")))
+        matched.append((i, frm, decode(h.get("Subject")), h.get("Date", ""),
+                        " ".join((h.get("Message-ID") or "").split())))
 
     print(f"inbox since {since}: {len(ids)} messages, {len(matched)} from "
           f"addresses we wrote to, {skipped} never opened.\n")
@@ -471,7 +494,7 @@ def main():
         for subj, date in bounces:
             print(f"  {date}  {subj[:70]}")
         print()
-    for i, frm, subj, date in matched:
+    for i, frm, subj, date, _mid in matched:
         if only_from and frm not in only_from.split(","):
             continue
         where = "  (IN SPAM: mark it Not spam)" if i[0] == SPAM else ""
@@ -540,18 +563,28 @@ def main():
     # reply drafted for him never went out. A sent mail answers somebody only
     # when it is a reply (Re:/Aw:/Antw: or an In-Reply-To) on the same subject.
     import email.utils as eu
-    incoming, in_subj = {}, {}
-    for i, frm, subj, date in matched:
+    #
+    # And to their NEWEST mail (2026-12-11, Hidde: "de waste mail is mij ook
+    # nooit ter ogen gekomen"). Waste Magazine wrote on 11-29 that the article
+    # was out; minutes later our scheduled reminder, a reply to their 11-24
+    # mail, went into the same thread and their news counted as answered. A
+    # reply that names the message it answers (In-Reply-To, References) counts
+    # only when that is their newest mail; replies without those headers keep
+    # the subject rule.
+    incoming, in_subj, in_mid = {}, {}, {}
+    for i, frm, subj, date, mid in matched:
         t = aware(date)
         if t and (frm not in incoming or t > incoming[frm]):
             incoming[frm] = t
             in_subj[frm] = strip_prefixes(subj or "")
+            in_mid[frm] = mid
+
     answered = {}
     try:
         d.select(folder(d, '"[Gmail]/Sent Mail"'), readonly=True)   # the space needs the quotes
         ok, sdata = d.search(None, f'(SINCE {int(dd)}-{month}-{y})')
         for i in sdata[0].split():
-            ok, hdr = d.fetch(i, "(BODY.PEEK[HEADER.FIELDS (TO DATE SUBJECT IN-REPLY-TO)])")
+            ok, hdr = d.fetch(i, "(BODY.PEEK[HEADER.FIELDS (TO DATE SUBJECT IN-REPLY-TO REFERENCES)])")
             if ok != "OK" or not hdr or not hdr[0]:
                 continue
             h = email.message_from_bytes(hdr[0][1])
@@ -565,7 +598,8 @@ def main():
             for _, to in eu.getaddresses([h.get("To", "")]):
                 to = to.lower()
                 same_thread = is_reply and strip_prefixes(sent_subj) == in_subj.get(to)
-                if to in incoming and t > incoming[to] and same_thread:
+                if (to in incoming and t > incoming[to] and same_thread
+                        and answers_newest(in_mid.get(to), h.get("In-Reply-To") or "", h.get("References") or "")):
                     if to not in answered or t < answered[to][0]:
                         answered[to] = (t, decode(h.get("Subject")))
     except Exception as e:
@@ -584,7 +618,8 @@ def main():
             is_reply = bool(r.get("in_reply_to")) or bool(
                 re.match(r"\s*(re|aw|antw|sv|r)\s*:", subj, re.I))
             if (is_reply and strip_prefixes(subj) == in_subj.get(to)
-                    and (r.get("date") or "") >= f"{incoming[to]:%Y-%m-%d}"):
+                    and (r.get("date") or "") >= f"{incoming[to]:%Y-%m-%d}"
+                    and answers_newest(in_mid.get(to), r.get("in_reply_to") or "")):
                 answered[to] = (incoming[to], subj + " (send log)")
     except (OSError, ValueError) as e:
         print(f"(send log not read: {e})")

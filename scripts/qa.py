@@ -1162,6 +1162,30 @@ def check_ambassador_requests_reach_hidde():
     return []
 
 
+def check_nothing_mailed_is_lost():
+    """What people mail us is never lost: every mailed photo gets an outcome
+    per file, and their newest mail is not counted as answered by a reply of
+    ours to an older one.
+
+    Hidde, 2026-12-11: "wat gaat er systematisch mis ... ik merk dat je foto's
+    vergeet" and "de waste mail is mij ook nooit ter ogen gekomen". Runs
+    scripts/test_mail_photos.py and scripts/test_answers_newest.py (no network,
+    under a second), and fails when the digest page stops showing the mailed
+    photos row. Removing this check needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for t in ("test_mail_photos.py", "test_answers_newest.py"):
+        r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True,
+                           text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (t, (r.stdout + r.stderr).strip().splitlines()[-1:]))
+    src = (root / "scripts" / "show_digest.py").read_text(encoding="utf-8")
+    if "rows.append(mailed_photos_row())" not in src:
+        out.append("show_digest.py no longer shows the Mailed photos row on Hidde's digest page")
+    return out
+
+
 def check_fixed_bugs_reach_the_digest():
     """The digest shows what was fixed since Hidde last looked, and every
     fixed bug names the commit that fixed it (the date the table goes by).
@@ -6106,6 +6130,7 @@ def main():
         check_fixed_bugs_reach_the_digest,
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
+        check_nothing_mailed_is_lost,
         check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,
