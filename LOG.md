@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: the Plaza Centenar de la Ploma fig has its first photograph
+
+- **Live**: sighting 03230d43 on The Ficus of Plaza Centenar de la Ploma (valencia/vlc_011). It is that tree: fused aerial-root trunks behind the low root fence, glossy fig leaves, the plaza's street sign on the corner wall, taken 15 m from our confirmed pin. It is the first photograph of this tree, so it leads (taken_month 12; evergreen, so no season_seen). The reader is mailed through sightings_publish --send.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or further photographs. The 33 `lead` rows are still our own account's and September's retired Nara rows. The pin catch-up hit HTTPError again; no pin needed to move, since this one is confirmed. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-11 reader judge: the Valencia palm photo shows another palm
 
 - **Sighting aa38fbcf**, sent for The Palm of the Palacio de Pineda (valencia/vlc_016). I looked at the photo. It shows a mid-sized date palm in a shrub bed on Plaza del Carmen, in front of the palace facade (door no. 4, the UIMP sign), taken from the square 44 m from our pin. Our palm is register no. 2366 at the centre of the inner courtyard, among the cafe tables. A guide also places "the palm tree and cafe terrace" in that courtyard. So the verdict was `other_tree`. Judged as a new tree, it is held `not_special`: a planted palm among others in a square bed, smaller than the 13.6 m register palm. No mail goes for that reason. vlc_016 still has no photograph.

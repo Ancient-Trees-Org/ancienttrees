@@ -4487,6 +4487,15 @@
      "city_slug": "valencia",
      "display_name": null,
      "live": "2026-12-11"
+    },
+    {
+     "sighting_id": "03230d43-a938-49a8-8f37-7613dd3bc4a0",
+     "tree_id": "vlc_011",
+     "tree_name": "The Ficus of Plaza Centenar de la Ploma",
+     "city": "Valencia",
+     "city_slug": "valencia",
+     "display_name": null,
+     "live": "2026-12-11"
     }
    ],
    "sent": []

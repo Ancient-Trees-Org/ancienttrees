@@ -427,10 +427,17 @@
       "access": "Free, public plaza. The trunk area is fenced to protect the root plate, but the tree is fully visible and approachable from the plaza.",
       "transport": "10 min walk from Angel Guimera metro station, in the Barrio del Carmen",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/vlc_011-the-ficus-of-plaza-centenar-de-la-ploma.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_303ebb660b722fa4a48892b3",
+        "sighting_id": "03230d43-a938-49a8-8f37-7613dd3bc4a0",
+        "note": "Photographed by a reader and sent through the app (2026-12-11); a viewing pass approved it on 2026-12-11: The plaza's giant fig in daylight: glossy oval evergreen leaves, a mass of fused aerial-root trunks behind the low green mesh fence, the Placa del Centenar de la Ploma street sign on the corner wall, GPS 15 m from our pin. First photograph for this tree. Species seen: large glossy oval leathery leaves, grey smooth bark, aerial roots fused into many secondary trunks: Ficus macrophylla. Fits the description: fused multi-trunked base behind a low fence protecting the roots, in Plaza Centenar de la Ploma (street sign visible), huge crown.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
