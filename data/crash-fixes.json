@@ -283,6 +283,15 @@
       "what": "Same phone and minutes as the tab-switch exits above (2026-12-09 18:00 to 18:02, SEGV_MAPERR at address 4, a null-ish read on the way into the Feed in Japanese). Answered by the same fix, fca28c121 (the ja placeholder order), for the next build; not symbolicated here, a repeat on build 51 rings again.",
       "first_fixed_build": "51",
       "answered_at": "2026-12-10"
+    },
+    {
+      "platform": "ios",
+      "signature": "exit on screen after tree_opened",
+      "builds": [
+        "51"
+      ],
+      "what": "TestFlight build 51, 2026-12-11 13:54 CET, Hidde's own iPhone 17 (iOS 27.2.1, app in French) during the five-minute TestFlight check: pins vgs_001 then sor_001 tapped two seconds apart, sor_001's page opened, the process gone and the app reopened 27 seconds later. The phone's own logs, read over devicectl the same afternoon: no AncientTrees crash report that day (the four of 12-09 19:00 to 19:02 are the Japanese Feed crash, fixed in 51) and no memory kill of ours; the one JetsamEvent, 13:57, three minutes later, killed kbd and shows the app alive, frontmost and the largest process on the phone at 531 MB (lifetime peak about 580 MB). Twelve further pin taps and tree opens at 14:06 ended normally. So no crash or kill on record: read as an exit with no fault of the app's we can see (a swipe away while a sheet animated, or the system without a log). Not a fix; the 531 MB is worth a look on its own. A second phone, or this one again with a report, rings again.",
+      "answered_at": "2026-12-11"
     }
   ]
 }

@@ -118,6 +118,16 @@
       "not_reproducible": "The scan proves no translation reorders a slot unnumbered; it was not run against a device. A repeat on build 51 rings again (crashes.py)."
     },
     {
+      "id": "ios-build51-exit-after-pin-open",
+      "platform": "ios",
+      "what": "Build 51 (TestFlight), 2026-12-11, Hidde's iPhone in French: the app ended just after sor_001 opened from a pin tapped two seconds after another. The phone's own logs hold no crash report and no memory kill of ours; the app was alive at 531 MB three minutes later.",
+      "signatures": [
+        {"signature": "exit on screen after tree_opened", "builds": ["51"]}
+      ],
+      "caught_by": ["ios:walk:RapidTreeOpensWalk", "ios:walk:StressWalk"],
+      "not_reproducible": "No crash or kill on record to replay; the release check's rapid tree opens and random walk passed in French the night before. A report or a second phone rings again."
+    },
+    {
       "id": "android-unexplained-early-builds",
       "platform": "android",
       "what": "Builds 1 to 3 (old app): eleven Java crashes PostHog never delivered a trace for, signed in and collecting.",

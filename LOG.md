@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 session: build 51's one exit on screen, no crash on record
+
+- **Rung 2, app crashes**: one open report, build 51 (TestFlight), Hidde's iPhone in French at 13:54: the app ended just after the Sorèze beech (sor_001) opened from a pin. The phone's own logs, read over devicectl, hold no crash report of ours that day and no memory kill; the only memory event (13:57) shows the app alive and the largest process at 531 MB. Recorded in data/crash-fixes.json as no fault found; a second phone or a report rings again. Build 13 on Android: no crash or error since it went out.
+- For Hidde: if the app closed by itself on you there, say so and it gets a closer look before submit; 531 MB is high for this app and worth a memory pass either way.
+
 ## 2026-12-11 reader judge: a second propped cedar on Hadley Common
 
 - **Live**: london/lon_059, The Second Propped Cedar of Hadley Common, sent through the app as "Another Propped Cedar" by the same reader who sent lon_058 two days ago. All three of their photographs are on it: the whole tree from the road leads, and two more are in the gallery. It is a big cedar behind a clipped yew hedge, one heavy limb leaning low, its outer limbs on timber posts. Checked against lon_058's photographs (brick wall, looping mossy limb): a different trunk, 83 m along the road. It stands in private grounds but is plainly seen from the public path, so the access line says to look from the path. Their age (250) and girth (500 cm) are stated as theirs. The pin is approximate because the app recorded no location kind. taken_month 12; evergreen, so no season_seen.
