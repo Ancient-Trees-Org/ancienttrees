@@ -1882,6 +1882,35 @@ def check_a_given_photo_records_the_yes():
     return out
 
 
+def check_sign_in_buttons_never_grey_while_one_works():
+    """While one sign-in route works, the other sign-in pills keep their look.
+
+    Hidde, 2026-12-11, build 51 on his phone: "het lijkt alsof de knop van
+    apple ingedrukt is als je google knop indrukt". Both pills carried
+    `.disabled(account.state == .working)`, which dims a plain button, so the
+    black Apple pill turned grey, as if pressed, while Google's page opened.
+    A second tap is refused with `.allowsHitTesting` and a guard in the
+    action instead. Escaped bug; removing this check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    f = root / "ios" / "AncientTrees" / "AncientTrees" / "Screens" / "SignIn.swift"
+    try:
+        src = f.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    out = []
+    for ident in ("signin-apple", "signin-google"):
+        i = src.find('.accessibilityIdentifier("%s")' % ident)
+        if i < 0:
+            out.append("SignIn.swift: no %s button found; the sign-in pills moved, "
+                       "check_sign_in_buttons_never_grey_while_one_works() must follow them" % ident)
+            continue
+        tail = src[i:i + 600]
+        if ".disabled(" in tail.split("\n\n")[0] or ".disabled(account.state" in tail[:300]:
+            out.append("SignIn.swift: %s uses .disabled while signing in, which greys it as if "
+                       "pressed (build 51, 2026-12-11); use .allowsHitTesting and a guard" % ident)
+    return out
+
+
 def check_a_reader_photo_is_filed_by_season():
     """A month we know never stays off the photograph: when a reader's lead
     carries `taken_month` (the photo's own date, from the app or the tip
@@ -6077,6 +6106,7 @@ def main():
         check_fixed_bugs_reach_the_digest,
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
+        check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,
         check_no_old_cc_photo,
@@ -6332,6 +6362,7 @@ def main():
     failures += check_fixed_bugs_reach_the_digest()
     failures += check_the_privacy_page_names_what_we_store()
     failures += check_a_given_photo_records_the_yes()
+    failures += check_sign_in_buttons_never_grey_while_one_works()
     failures += check_the_copyright_route_holds()
     failures += check_an_old_cc_photo_keeps_its_credit()
     failures += check_no_old_cc_photo()

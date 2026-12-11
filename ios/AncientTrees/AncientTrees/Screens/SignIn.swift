@@ -260,6 +260,7 @@ struct SignInSheet: View {
                     // keyboard and says nothing about it; Google opens a web
                     // page and was never affected. Close the field, let the
                     // keyboard go, then ask.
+                    guard account.state != .working else { return }
                     let typing = focus != nil
                     focus = nil
                     DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
@@ -273,9 +274,15 @@ struct SignInSheet: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("signin-apple")
-                .disabled(account.state == .working)
+                // BUSY WITHOUT GREYING (Hidde, 2026-12-11, build 51 on his
+                // phone: "het lijkt alsof de knop van apple ingedrukt is als je
+                // google knop indrukt"): .disabled dims a plain button, and the
+                // black Apple pill dimmed to grey looked pressed while Google's
+                // page opened. A second tap is still refused, without the look.
+                .allowsHitTesting(account.state != .working)
 
                 GoogleSignInButton {
+                    guard account.state != .working else { return }
                     focus = nil
                     Task {
                         method = "google"
@@ -283,7 +290,8 @@ struct SignInSheet: View {
                         await finishIfSignedIn()
                     }
                 }
-                .disabled(account.state == .working)
+                .accessibilityIdentifier("signin-google")
+                .allowsHitTesting(account.state != .working)
                 }
 
                 if Launch.emailSignIn { emailRoute }
