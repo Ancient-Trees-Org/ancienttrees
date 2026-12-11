@@ -17,6 +17,30 @@
         "tokens": 258459,
         "trees": 9,
         "note": "17 READY leads read, 9 written (sto_016-019, bsl_006-008, lux_018-019), 8 held with reasons; app-only. Measured."
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "scout",
+        "target": "norway+switzerland",
+        "tokens": 318538,
+        "trees": 0,
+        "note": "Open-data scouting for a national top 100; candidates in out/tmp. Measured."
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "verify",
+        "target": "sweden-giants",
+        "tokens": 183890,
+        "trees": 3,
+        "note": "34 candidates, 6 passed, 3 of them already live; register giants on farmland fail. Measured."
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "write",
+        "target": "sweden-giants",
+        "tokens": 151168,
+        "trees": 3,
+        "note": "3 stories + 3 place headers. Measured."
       }
     ],
     "2026-12-10": [
