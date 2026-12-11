@@ -55,6 +55,11 @@
    "outcome": "live",
    "tree": "sardinia/sar_006"
   },
+  "2672b43ee8995144": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "Jephson Gardens tree walks leaflet, used as a source in Leamington; not a photograph"
+  },
   "2e5044bd2d27f7d5": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -64,6 +69,16 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "edinburgh/edi_003"
+  },
+  "33e95db3eb100eee": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
+  "37013c701d9997cc": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "the certificate on the tree: text read and used as a source on warlingham/wrl_001; not a photo of the tree"
   },
   "38d056696ccb68a4": {
    "date": "2026-12-11",
@@ -80,10 +95,20 @@
    "outcome": "declined",
    "why": "the Forge Valley board: its drawing is the board maker's artwork, not his; text used as a source on scarborough/sca_002"
   },
+  "3e11b3e88be0bbbd": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "screenshot of a government page: used as a source on shanghai/sha_002; not our photo to publish"
+  },
   "45810f384553f728": {
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "chicago/chi_065"
+  },
+  "45bdd2e3a58e62a9": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
   },
   "49f4ab2cb3554a62": {
    "date": "2026-12-11",
@@ -99,6 +124,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "the Forge Valley board: its drawing is the board maker's artwork, not his; text used as a source on scarborough/sca_002"
+  },
+  "5181964ddaa1424e": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "calendar invite for the call on 28 Dec, not a photograph"
   },
   "542292d76bc7444e": {
    "date": "2026-12-11",
@@ -130,10 +160,20 @@
    "outcome": "live",
    "tree": "new-orleans/nol_008"
   },
+  "63a4f991e2ef171e": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "screenshot of our app for a bug report, handled"
+  },
   "63d7a78aa70fc3e0": {
    "date": "2026-12-11",
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "65f4ec65b352e97e": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "Blue Tree Project: a dead tree painted blue, not a tree we map (draft reply-simon-bluetree-2026-12-11)"
   },
   "688e4bb760c8965d": {
    "date": "2026-12-11",
@@ -150,6 +190,16 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "712e4c6620a1cdb5": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
+  "7311728e1f8be531": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
   "79e56550133e5f98": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -159,6 +209,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "sardinia/sar_007"
+  },
+  "7d21f3f69a90886a": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
   },
   "83a8260dde277770": {
    "date": "2026-12-11",
@@ -170,6 +225,11 @@
    "outcome": "live",
    "tree": "new-orleans/nol_011"
   },
+  "8d158ecbba4a8163": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "Blue Tree Project: a dead tree painted blue, not a tree we map (draft reply-simon-bluetree-2026-12-11)"
+  },
   "8e20098e90ce5022": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -180,6 +240,11 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "942618c272e7f190": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "council map screenshot, used as pin evidence in Leamington; not a photograph"
+  },
   "97aa44408500e06c": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -189,6 +254,21 @@
    "date": "2026-12-11",
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "9b3a7d6a0da40b46": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
+  "9e59fe5c2388a79c": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "calendar invite for the interview, not a photograph"
+  },
+  "a0034530308384be": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
   },
   "a0ab84a88f97f580": {
    "date": "2026-12-11",
@@ -220,6 +300,11 @@
    "outcome": "live",
    "tree": "chicago/chi_003"
   },
+  "bc5a8bb8a4c2bb59": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
   "bf8f1fe08a800fbf": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -245,10 +330,20 @@
    "outcome": "declined",
    "why": "painted-looking group of oaks round a fountain, no single tree"
   },
+  "cf24b5c7fded5c98": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
   "d808c56331b83525": {
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "leamington-spa/lsp_006"
+  },
+  "db169df91e5ecc9e": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
   },
   "de419dc6f3b92b25": {
    "date": "2026-12-11",
@@ -290,10 +385,65 @@
    "outcome": "declined",
    "why": "not a photo: book entry, used as a source on sardinia/sar_006"
   },
+  "f6b6146058fee7e4": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "logo or icon in an e-mail signature, not a photograph"
+  },
   "f7bc702bca87a3d4": {
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "barcelona/bcn_062"
+  },
+  "url-11272dc353d5aeca": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "IMG_1250, possibly a screenshot or video still: ask Steve whether he took it (next reply)"
+  },
+  "url-4485a6f1d8ba2d78": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_003"
+  },
+  "url-5777218ce72feabd": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "our own WeTransfer to Inspiring News, quoted in their reply"
+  },
+  "url-772dac140441cdfa": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+  },
+  "url-a123035e17a7ede5": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
+  },
+  "url-b4364fa09b1488ad": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+  },
+  "url-c33c3392621698cb": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_065"
+  },
+  "url-c5efeda7008dd57c": {
+   "date": "2026-12-11",
+   "outcome": "waiting",
+   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+  },
+  "url-d976fc5f3fa64bf5": {
+   "date": "2026-12-11",
+   "outcome": "live",
+   "tree": "chicago/chi_003"
+  },
+  "url-ee727914a22737c0": {
+   "date": "2026-12-11",
+   "outcome": "declined",
+   "why": "our own WeTransfer to Inspiring News, quoted in their reply"
   }
  }
 }

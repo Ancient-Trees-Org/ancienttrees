@@ -802,6 +802,38 @@ def _mails_html(mails):
     return "".join(parts)
 
 
+def mailed_photos_row():
+    """Every photo or photo link people mailed, per file (scripts/mail_photos.py;
+    Hidde, 2026-12-11: "ik heb graag dat ik elke ochtend in dd dingen bijwerk
+    zodat we dan rond zijn"). The number is what has no outcome yet; inside,
+    those files and the `waiting` rows, each with what we still have to ask."""
+    import mail_photos
+    got = mail_photos.received()
+    items = mail_photos.load()["items"]
+    open_ = [(k, r) for k, r in got.items() if k not in items]
+    waiting = [(k, items[k], got.get(k)) for k in items if items[k]["outcome"] == "waiting"]
+    parts = []
+    if open_:
+        parts.append("<p><b>No outcome yet</b></p><ul>%s</ul>" % "".join(
+            "<li>%s (%s, %.0fh)</li>" % (html.escape(r["paths"][0].split("/")[0]), r["kind"], r["age_h"])
+            for _k, r in open_))
+    people = {}
+    if waiting:
+        # One line per person: what we still have to ask them (a file and its
+        # link are the same question, so they fold together).
+        for _k, row, r in waiting:
+            who = (r or {}).get("from") or ((r or {}).get("paths") or ["?"])[0].split("/")[0]
+            who = who.replace("unionridge", "unionridgecemetery").replace("cemeterycemetery", "cemetery")
+            whys = people.setdefault(who, [])
+            short = row.get("why", "").split(":")[0].split(";")[0].strip()
+            if short and short not in whys:
+                whys.append(short)
+        parts.append("<p><b>Waiting on an answer</b></p><ul>%s</ul>" % "".join(
+            "<li>%s: %s</li>" % (html.escape(w), html.escape("; ".join(y))) for w, y in people.items()))
+    value = "%d open, waiting on %d %s" % (len(open_), len(people), "person" if len(people) == 1 else "people")
+    return _row("Mailed photos", value, inner="".join(parts) or None, odd=bool(open_))
+
+
 def tree_notes_html(last_look):
     """Readers' notes on trees, written out, newest first, for one openable
     row (Hidde, 2026-12-09: "kun je een section in de dd maken thats openable
@@ -881,6 +913,10 @@ def compose(md, star_html, last_look):
                          odd=bool(mails)))
     except Exception as e:  # noqa: BLE001
         rows.append(_row("Mails ready for you", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
+    try:
+        rows.append(mailed_photos_row())
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Mailed photos", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     if found.get("amb"):
         a = get("amb")
         rows.append(_row("Ambassador requests", _n(r"\((\d+) ", a), inner=render(a), odd=True))

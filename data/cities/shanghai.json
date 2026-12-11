@@ -78,19 +78,21 @@
       "id": "sha_002",
       "name": "The Twin Ginkgos of Jiao Tong University",
       "species": "Ginkgo (Ginkgo biloba)",
-      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_estimate": "about 200 years (Changning District People's Government; the reader's figure too)",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
       "location": {
-        "address": "Planted bed before a campus building, Shanghai Jiao Tong University, Shanghai",
+        "address": "Shanghai Jiao Tong University, 535 Fahua Town Road (Fahuazhen Lu), Changning, Shanghai",
         "latitude": 31.2074333333333,
         "longitude": 121.42128,
         "neighbourhood": "Shanghai Jiao Tong University"
       },
-      "story": "A reader sent us these two ginkgos from a campus of Shanghai Jiao Tong University in November, just as their leaves were beginning to turn.\n\nThey stand side by side in a planted bed in front of a white six-storey building, their trunks painted white at the foot, as campus and street trees often are in China, each with a small round plate set in the ground beside it. In front of them lies a long pale stone carved with an inscription and the university's red seal, and a lamp post by the path carries the university's banners. The two trees climb nearly as high as the building, their crowns open and airy, the fan-shaped leaves still mostly green with the first yellow coming through.\n\nThe ginkgo is a living fossil, the last of a family that goes back to the age of the dinosaurs, and in China it has long been planted beside temples and schools. The reader puts these two at about 200 years. That figure is theirs; we have not seen a record, and we would like to know what the stone in front of them says. If you can read it, tell us here.\n\nCome in late November, when ginkgos turn butter yellow almost all at once.",
+      "story": "A reader sent us these two ginkgos from a campus of Shanghai Jiao Tong University in November, just as their leaves were beginning to turn.\n\nThey stand side by side in a planted bed in front of a white six-storey building, their trunks painted white at the foot, as campus and street trees often are in China, each with a small round plate set in the ground beside it. In front of them lies a long pale stone carved with an inscription and the university's red seal, and a lamp post by the path carries the university's banners. The two trees climb nearly as high as the building, their crowns open and airy, the fan-shaped leaves still mostly green with the first yellow coming through.\n\nThe ginkgo is a living fossil, the last of a family that goes back to the age of the dinosaurs, and in China it has long been planted beside temples and schools. Changning district's government puts them at about 200 years and places them at 535 Fahua Town Road, taller than the six-storey building beside them. We would still like to know what the stone in front of them says. If you can read it, tell us here.\n\nCome in late November, when ginkgos turn butter yellow almost all at once.",
       "how_to_recognise": "Two tall ginkgos side by side in a bed in front of a white six-storey building, their trunks painted white at the foot, with a long pale inscribed stone bearing the university's red seal before them.",
-      "verified_sources": [],
+      "verified_sources": [
+        "Shanghai Changning District People's Government website (shcn.gov.cn): two 200-year-old ginkgos at Shanghai Jiao Tong University, 535 Fahua Town Road (page screenshot mailed by the reader, 2026-11-24)"
+      ],
       "access": "On a Shanghai Jiao Tong University campus; the reader tells us the grounds can be entered from the street. The trees stand in a planted bed beside the path.",
       "found_by_reader": {
         "sighting_id": "2beaef82-d143-42ab-96f8-0da147aa5ffa",
@@ -105,7 +107,7 @@
         "date": "2026-11-24",
         "note": "The pin marks where a reader stood to photograph these trees; the photograph was checked to show them."
       },
-      "verify_notes": "2026-11-24 reader judge: sent by a reader through the app (2beaef82-d143-42ab-96f8-0da147aa5ffa), name 'Ginkgo in Shanghai', species 'Ginkgo', age '200', location from the photograph. Photograph viewed: two tall ginkgos side by side in a planted bed before a white six-storey campus building, trunks whitewashed at the foot, a long inscribed stone with the university's red seal in front, Shanghai Jiao Tong University banners on a lamp post, leaves green turning yellow, overcast daylight, colour. Held not_public on 2026-11-23; the reader answered by mail (feedback row 1570) that it stands on university grounds that can be entered from the street, so live under the closed list (Hidde, 2026-11-17). The age is the reader's figure.",
+      "verify_notes": "2026-11-24 reader judge: sent by a reader through the app (2beaef82-d143-42ab-96f8-0da147aa5ffa), name 'Ginkgo in Shanghai', species 'Ginkgo', age '200', location from the photograph. Photograph viewed: two tall ginkgos side by side in a planted bed before a white six-storey campus building, trunks whitewashed at the foot, a long inscribed stone with the university's red seal in front, Shanghai Jiao Tong University banners on a lamp post, leaves green turning yellow, overcast daylight, colour. Held not_public on 2026-11-23; the reader answered by mail (feedback row 1570) that it stands on university grounds that can be entered from the street, so live under the closed list (Hidde, 2026-11-17). The age is the reader's figure. 2026-12-11: the reader's mailed screenshot (never opened before) is the Changning District People's Government page: 'There are two 200-year-old ginkgo trees in Shanghai Jiao Tong University at 535 Fahua Town Road. They are even taller than a 6-storey building next to them.' Age now sourced, address added.",
       "photo": {
         "url": "https://ancienttrees.app/photos/sha_002-twin-ginkgos-of-jiao-tong-university.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
