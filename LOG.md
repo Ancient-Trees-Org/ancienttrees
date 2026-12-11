@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: a broad oak in Vestre Kirkegård
+
+- **Live**: copenhagen/cop_061, The Broad Oak of Vestre Kirkegård, from the same reader who sent the plane cop_060 (~220 m to the north) earlier today. They sent it through the app as "Pedunculate Oak in Copenhagen" with the note "Magestic large symetric full crown". Their photograph leads: the whole bare oak beside a path among graves, its broad and even crown lit copper by low sun. The pin is confirmed from the photograph's own GPS fix. There is no register entry within 100 m. Their 400 cm girth is given in the story as their figure and is not in `girth_cm`. Access comes from Københavns Kommune's cemetery page. taken_month 12, season_seen bare.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback, tree notes, further photographs or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-11 reader judge: a lone plane in Vestre Kirkegård
 
 - **Live**: copenhagen/cop_060, The Lone Plane of Vestre Kirkegård. A reader sent it through the app as "London Plane in Copenhagen" with the note "Large symetric fullcrowned sulitert". Their photograph leads: the whole tree, bare, alone among graves, its even crown lit orange by low December sun. The pin is confirmed because the photograph carries its own GPS fix. There is no register entry within 100 m. Their 150 cm girth is stated as theirs. Access comes from Københavns Kommune's cemetery page. taken_month 12, season_seen bare. Copenhagen's FAQ said "Forty-one of them are in or beside the city", a count already stale at 59 trees; it now says "Most of them".

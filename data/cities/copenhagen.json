@@ -3032,6 +3032,53 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare plane from the graves at its foot to the top of its crown, a pale patchy trunk opening into a dozen even limbs, seed balls hanging, low winter sun turning the branches orange, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "cop_061",
+      "name": "The Broad Oak of Vestre Kirkegård",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Vestre Kirkegård (cemetery), Valby, Copenhagen",
+        "latitude": 55.6546783333333,
+        "longitude": 12.5294416666667,
+        "neighbourhood": "Valby (Vestre Kirkegård)"
+      },
+      "story": "\"Magestic large symetric full crown,\" wrote the reader who sent us this pedunculate oak from Vestre Kirkegård, Copenhagen's largest cemetery, on a clear December afternoon. The same reader also sent us the lone plane that stands a couple of hundred metres to the north, and the two trees are built on the same generous plan.\n\nThe oak stands beside a paved path between lawns of graves. A thick, straight trunk rises clear for several metres before it breaks into heavy limbs, and those limbs climb and twist outwards to every side until the bare winter crown is broad, rounded and remarkably even, far wider than the dark pines and clipped yews around it. In the reader's photograph the low sun has turned the whole crown copper against a blue sky.\n\nThe reader gives its girth as 400 centimetres. That figure is theirs; we have no register entry, height or planting date for this tree yet. If you know when it was planted, or have measured it yourself, tell us here and we will add it.\n\nThe same cemetery holds three more trees we map, the plane, a Caucasian oak and a red oak. Come late on a clear winter afternoon, as the reader did, when the sun lies low across the graves.",
+      "how_to_recognise": "Beside a paved path among the graves: an oak with a straight, pale grey trunk that splits several metres up into heavy twisting limbs, its broad crown spread evenly to every side above the pines and clipped yews around it.",
+      "verified_sources": [
+        "Photograph at the tree by a reader, sent through the app 2026-12-11 (sighting 2d0e0e29-80f3-4a10-91cc-efe446b61ab7)",
+        "Kobenhavns Kommune's own page on Vestre Kirkegard, confirming it is open to the public year-round (07:00-19:00 in winter, 07:00-22:00 in summer): https://www.kk.dk/brug-byen/byens-groenne-oaser/koebenhavns-kirkegaarde/vestre-kirkegaard"
+      ],
+      "access": "Free. Vestre Kirkegård is a public cemetery, open daily (07:00 to 19:00 in winter, to 22:00 in summer).",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2d0e0e29-80f3-4a10-91cc-efe446b61ab7",
+        "moved_m": 0,
+        "date": "2026-12-11",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "2d0e0e29-80f3-4a10-91cc-efe446b61ab7",
+        "date": "2026-12-11"
+      },
+      "verify_notes": "2026-12-11 reader judge: sent by a reader (2d0e0e29-80f3-4a10-91cc-efe446b61ab7, through the app). Photograph viewed: the whole bare oak from the path at its foot to the top of its crown, a straight pale grey trunk breaking several metres up into heavy twisting limbs, a broad, even crown lit copper by low sun against a clear blue sky, pines and clipped yews among graves around it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak in Copenhagen', species 'Pedunculate Oak', girth 400 cm, note 'Magestic large symetric full crown'. No register entry within 100 m (corroborate.py). Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_061-broad-oak-of-vestre-kirkegard.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "2d0e0e29-80f3-4a10-91cc-efe446b61ab7",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare oak from the path at its foot to the top of its crown, a straight pale grey trunk breaking several metres up into heavy twisting limbs, a broad, even crown lit copper by low sun against a clear blue sky, pines and clipped yews among graves around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

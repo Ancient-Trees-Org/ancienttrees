@@ -342,6 +342,35 @@
    "agreed": null
   },
   {
+   "id": "lead:2d0e0e29-80f3-4a10-91cc-efe446b61ab7",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Copenhagen",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_a08f4af5b4315b49066afc94/2D0E0E29-80F3-4A10-91CC-EFE446B61AB7.jpg",
+   "reader_note": "Magestic large symetric full crown",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.02,
+    "via": "girth",
+    "note": "102% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad, even, bare pedunculate oak beside a path among graves in Vestre Kirkegard, low sun, the reader's own photo with its GPS fix. Live as copenhagen/cop_061.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",
