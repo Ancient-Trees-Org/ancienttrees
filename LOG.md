@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-11 night shift (Mac): QA
+
+The evening list was empty. iPhone CI is green on main; the scheduled reds of 12-10 were GitHub having no Mac runners free, and the tests that did run passed. The nightly Android button walk was cancelled at 2 h 30: the signed-in half named three dead Discover tiles, then the signed-out half hung 75 minutes. Each half now has a 65-minute limit (653eab921), so a hang fails by name and the dead-tap pictures come home. On the Mac, Discover signed in passes, and map-pin and the Feed pass signed out and signed in. The hang reproduced twice locally inside Android's own window graphics (`HardwareRenderer.nSetName`) before our code ran. A cold emulator restart cleared it, so it is the emulator, not the app. The dead tiles were seen only on CI; tonight's run brings pictures if they are real. Report: out/night/2026-12-11/qa.md.
+
 ## 2026-12-11 reader judge: Osage oranges in Central Park live
 
 - A reader's tree went live: the two Osage oranges just inside the park wall on Central Park West near West 100th Street (new-york/nyc_146), with their photograph as the lead. The pin is approximate because the reader placed it by hand. It is the same reader who sent the North Meadow elm. The photo shows the park edge without picking out one trunk, so the recognition line describes the species' bark, thorns and fruit. I called it live under the brief's "when you hesitate, it goes live". The Central Park park page now counts nine trees and mentions them.
