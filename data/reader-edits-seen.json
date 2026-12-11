@@ -3428,6 +3428,22 @@
     "species": null
    }
   },
+  "a0c2d721-3b5e-46da-924a-44fc64913b4d": {
+   "seen_at": "2026-12-11T03:08:50",
+   "tree": "new-york/nyc_146",
+   "values": {
+    "age": "Over 50 years",
+    "girth_cm": null,
+    "lat": 40.794777,
+    "lng": -73.962162,
+    "months": [
+     12
+    ],
+    "name": "Osage Orange in New York",
+    "note": "16da9acceabcd9df",
+    "species": "Osage Orange"
+   }
+  },
   "a0f1f73d-ff2f-4a30-b958-2bb1acf20a1b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "manaccan/mnc_002",
