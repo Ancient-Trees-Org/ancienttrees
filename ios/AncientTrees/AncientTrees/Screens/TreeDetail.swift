@@ -196,7 +196,9 @@ struct TreeDetail: View {
 
     var body: some View {
         ZStack(alignment: .bottom) {
-            ScrollView {
+            // THE PAGE AND ITS BAR ERASED AS WHOLES (2026-12-11, build 51's
+            // release.py: ScreenDepthTests crashed building TreeDetail on iOS 26).
+            AnyView(ScrollView {
                 // A RHYTHM, not one gap repeated (Hidde, 2026-08-26: "de
                 // spacing op een detailpagina is helemaal vreselijk, kijk daar
                 // eens naar conventies hoe je zo'n pagina opbouwt").
@@ -426,8 +428,8 @@ struct TreeDetail: View {
             // buttons floating on it; the white band above our photo was the
             // navigation bar's own area doing nothing.
             .ignoresSafeArea(edges: .top)
-            .modifier(HeroBarBackground())
-            actionBar
+            .modifier(HeroBarBackground()))
+            AnyView(actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
                 .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { barHeight = $0 }
                 .preference(key: SnackLift.self, value: barHeight)
@@ -448,7 +450,7 @@ struct TreeDetail: View {
                             },
                             .secondary(String(localized: "Keep editing"), id: "draft-keep-editing") { confirmingDiscard = false },
                         ])
-                }
+                })
         }
         .brandGround()
         // ITS OWN BUTTONS ON THE MAP (TreeRise): back, share and report ride
