@@ -67,8 +67,32 @@ def tally(stdout):
     return sent, held
 
 
+OFFICE_START, OFFICE_END = 8, 17   # Amsterdam hours, every day (weekend too)
+
+
+def office_hours(now=None):
+    """True between 08:00 and 17:00 Amsterdam time, any day of the week.
+
+    Hidde, 2026-12-11, when the Sweden press batch's last two and the Swiss,
+    Norwegian and Luxembourg batches were left to the night run: "I dont think
+    its a good idea to send them in the middle of the night". A mail from a
+    person arrives in working hours; one stamped 03:00 reads as a machine. So
+    the knock continues approved batches only in the daytime ("in the weekend
+    during the day is ok but not at night", the same day), and a knock
+    outside them leaves every batch as it is for the next one inside."""
+    from zoneinfo import ZoneInfo
+    import datetime
+    now = (now or datetime.datetime.now(datetime.timezone.utc)).astimezone(
+        ZoneInfo("Europe/Amsterdam"))
+    return OFFICE_START <= now.hour < OFFICE_END
+
+
 def main():
     really = "--send" in sys.argv
+    if really and not office_hours():
+        print("outside daytime (08:00-17:00 Amsterdam): "
+              "approved batches wait for a knock inside them")
+        return 0
     touched = 0
     for path in sorted(glob.glob(os.path.join(ROOT, "drafts", "batches", "*.json"))):
         try:

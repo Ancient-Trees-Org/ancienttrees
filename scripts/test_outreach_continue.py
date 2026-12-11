@@ -35,6 +35,18 @@ def test_only_rest_week_left_keeps_the_batch_open():
     assert (sent, held) == (0, 1)
 
 
+def test_office_hours_only():
+    import datetime
+    utc = datetime.timezone.utc
+    # Thursday 2026-12-10: 03:00 UTC is 04:00 in Amsterdam, 09:00 UTC is 10:00
+    assert not outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 3, 0, tzinfo=utc))
+    assert outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 9, 0, tzinfo=utc))
+    assert not outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 16, 30, tzinfo=utc))
+    # Saturday 2026-12-12: midday sends, night does not
+    assert outreach_continue.office_hours(datetime.datetime(2026, 12, 12, 11, 0, tzinfo=utc))
+    assert not outreach_continue.office_hours(datetime.datetime(2026, 12, 12, 23, 0, tzinfo=utc))
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
