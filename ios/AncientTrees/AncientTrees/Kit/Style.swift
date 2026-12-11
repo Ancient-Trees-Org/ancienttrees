@@ -403,6 +403,11 @@ struct HeaderDisc: View {
     var dot = false
     var body: some View {
         Image(systemName: symbol)
+            // THE SAME IN A NAVIGATION BAR (Hidde, 2026-12-11, build 51: the
+            // followers list's disc "net iets anders ... net minder mooi" than
+            // the Feed's): a toolbar sets its own image scale, so iOS 26 drew
+            // the glyph larger there. Fixed here, for every place it stands.
+            .imageScale(.medium)
             .font(.system(size: 18, weight: .medium))
             .foregroundStyle(Brand.ink)
             .frame(width: 44, height: 44)
