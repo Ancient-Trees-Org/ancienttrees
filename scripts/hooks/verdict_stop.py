@@ -92,8 +92,14 @@ def pending(today=None):
     since = (today - datetime.timedelta(days=DAYS)).isoformat()
     rows = json.load(open(os.path.join(ROOT, "data/judgements.json"), encoding="utf-8"))
     out = []
+    # A later publish verdict on the same photograph settles an earlier hold
+    # (inspect_readers.settled_sightings; the Trephina olive, 2026-12-11).
+    settled = {str(j.get("id", "")).split(":", 1)[-1].lower()
+               for j in rows.get("judgements", []) if j.get("verdict") == "publish"}
     for j in rows.get("judgements", []):
         if j.get("hidde"):
+            continue
+        if j.get("verdict") != "publish" and str(j.get("id", "")).split(":", 1)[-1].lower() in settled:
             continue
         if any(str(d) >= since for d in (j.get("shown") or [])):
             out.append(j)

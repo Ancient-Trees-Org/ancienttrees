@@ -124,6 +124,14 @@ def obvious_hold(j):
     return any(has(c) for c in OBVIOUS) and not any(has(c) for c in SOFT)
 
 
+def settled_sightings(rows):
+    """Sighting ids that some judgement row put live (verdict publish), under
+    any prefix (`sight:`, `lead:`): an earlier hold on the same photograph is
+    settled by it."""
+    return {str(j.get("id", "")).split(":", 1)[-1].lower()
+            for j in rows if j.get("verdict") == "publish"}
+
+
 def selection(include_answered=False, live=None, fresh_days=2):
     """[(sighting id, judgement row, how many sightings of the same tree)],
     strangers only, one row per tree, newest first as judgements.json keeps them.
@@ -148,9 +156,16 @@ def selection(include_answered=False, live=None, fresh_days=2):
         if j.get("hidde") and j.get("tree"):
             k = (j["tree"].lower(), (j.get("city") or "").lower())
             answered[k] = max(answered.get(k, ""), str(j.get("seen") or ""))
+    # A LATER VERDICT ON THE SAME PHOTOGRAPH SETTLES IT (2026-12-11, the
+    # Trephina "ghost gum": held as `sight:` for showing a Seville olive, then
+    # put live as `lead:` once the reader said they took it; the page kept
+    # showing the hold, and Hidde asked why a held photo was on the Feed).
+    settled = settled_sightings(rows)
     by_tree, out = {}, []
     for j in rows:
         sid = str(j.get("id", "")).split(":", 1)[-1].lower()
+        if not include_answered and j.get("verdict") != "publish" and sid in settled:
+            continue
         uid = sender(sid, j, who)
         if uid and ours.is_ours(uid):
             continue
