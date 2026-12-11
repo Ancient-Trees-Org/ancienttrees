@@ -4475,6 +4475,21 @@
      "mailed": "2026-12-11"
     }
    ]
+  },
+  "p_303ebb660b722fa4a48892b3": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "3e499fa5-693c-4ca8-b159-93eb4d7b0aa7",
+     "tree_id": "vlc_014",
+     "tree_name": "The First Ficus of the Glorieta",
+     "city": "Valencia",
+     "city_slug": "valencia",
+     "display_name": null,
+     "live": "2026-12-11"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

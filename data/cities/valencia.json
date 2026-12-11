@@ -494,21 +494,31 @@
       "access": "Free, public garden bordering the Palace of Justice",
       "transport": "5 min walk from Xativa / Estacio del Nord (metro/train), same stop as El Titan",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/159_Ficus_macrophylla%2C_jardins_de_la_Glorieta_%28Val%C3%A8ncia%29.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Enric, via Wikimedia Commons",
-        "status": "held",
-        "note": "excellent Glorieta fig, right species and garden, but the Glorieta holds three catalogued Ficus macrophylla and nothing here says which one this is",
-        "width": 2816,
-        "height": 2112,
-        "taken_month": 11
+        "url": "https://ancienttrees.app/photos/vlc_014-the-first-ficus-of-the-glorieta.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_303ebb660b722fa4a48892b3",
+        "sighting_id": "3e499fa5-693c-4ca8-b159-93eb4d7b0aa7",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-11: The whole fig in clear December daylight from the street corner, the pink Palacio de Justicia beside it; the reader chose this tree and their camera stood 39 m from its pin, the nearest of the three Glorieta figs. The tree's own Commons photo is only held, so this one leads. Species seen: a vast dome of leathery, glossy evergreen leaves over a buttressed, root-fused fig trunk: Moreton Bay fig. Fits the description: a giant fig in the Jardin de la Glorieta next to the Palacio de Justicia, buttress roots at its foot, a second Glorieta fig trunk behind it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "girth_cm": 968,
       "how_to_recognise": "You can recognise it as one of three giant figs in the Glorieta, its trunk 9.7 metres round, a minute's walk from El Titan across the road. It stands in the Jardin de la Glorieta, next to the Palacio de Justicia.",
       "height_m": 26.0,
-      "verify_notes": "Height from Catálogo de Árboles Monumentales y Singulares de la Comunitat Valenciana (Generalitat Valenciana) no. 681 (data/registers/valencia-arboles-monumentales.json), matched on our pin at 0 m (register_match.py, 2026-10-12)."
+      "verify_notes": "Height from Catálogo de Árboles Monumentales y Singulares de la Comunitat Valenciana (Generalitat Valenciana) no. 681 (data/registers/valencia-arboles-monumentales.json), matched on our pin at 0 m (register_match.py, 2026-10-12).",
+      "photo_replaced": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/159_Ficus_macrophylla%2C_jardins_de_la_Glorieta_%28Val%C3%A8ncia%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Enric, via Wikimedia Commons",
+        "status": "held"
+      }
     },
     {
       "id": "vlc_015",

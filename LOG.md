@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: Valencia's First Ficus of the Glorieta gets a reader's photograph
+
+- **The First Ficus of the Glorieta (valencia/vlc_014)** now leads with a reader's photograph: the whole fig in clear December daylight beside the Palacio de Justicia. It was taken 39 m from our pin, and this is the nearest of the three Glorieta figs. Before this the page showed no photograph, because its Commons photo was held over which of the three it showed. The confirmed pin stays where it is.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips or readers' words. The 33 open leads in _sightings.json are still all our own (`mine`).
+
 ## 2026-12-11 reader judge: two Dazaifu trees get a reader's photographs
 
 - **The Great Camphor of Dazaifu (fukuoka/fuk_006)** gets its first photograph: a stranger's view of the fluted trunk under its 1924 natural-monument board. Their whole-tree view is in the gallery.

@@ -10986,6 +10986,18 @@
    "date": "2026-12-11",
    "tree_id": "fuk_003",
    "reason": "duplicate: byte-identical to sighting 92bf8923, itself the pair of 59a9368d"
+  },
+  "3e499fa5-693c-4ca8-b159-93eb4d7b0aa7": {
+   "outcome": "published",
+   "date": "2026-12-11",
+   "tree_id": "vlc_014",
+   "city_slug": "valencia",
+   "file": "vlc_014-the-first-ficus-of-the-glorieta.jpg",
+   "reason": "The whole fig in clear December daylight from the street corner, the pink Palacio de Justicia beside it; the reader chose this tree and their camera stood 39 m from its pin, the nearest of the three Glorieta figs. The tree's own Commons photo is only held, so this one leads. Species seen: a vast dom",
+   "lat": 39.47267,
+   "lon": -0.370061666666667,
+   "extras": 0,
+   "pin_checked": "2026-12-11"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
