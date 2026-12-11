@@ -14,6 +14,10 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-11 third late attempt: same finding
+
+- Pulled, no claims, 0 READY, health green, enrich --next, recognise --stuck, reader_words (0 notes; 3 mail sentences await the sender's yes) and pagegaps unchanged. The pending list is stale or duplicate files only. Shipped nothing.
+
 ## 2026-12-11 second late attempt: same finding
 
 - Re-checked after the "window unspent" prompt: no claims, 0 READY, health green (the session hook's "iOS fails on schedule" is not in health.py: iOS app success 2.8h ago), enrich, recognise, reader_words, pagegaps (new page types, strict cut) and open code-audit rows all empty. Only two verified files hold unwritten trees (taiwan 1, wexford 1), under the six-candidate floor. Shipped nothing.
