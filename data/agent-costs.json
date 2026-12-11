@@ -17327,6 +17327,14 @@
       "tokens": 168804,
       "trees": 14,
       "note": "Measured. 14 stories; syd_010 Bland Oak dropped as a duplicate of live syd_007. No best_time. Species canonicalised: Olive, Lacebark Elm."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "adelaide",
+      "tokens": 203293,
+      "trees": 10,
+      "note": "Measured. National Register of Big Trees SA map points plus iNaturalist, the Park Lands trail guide and National Trust SA listings; 1 confirmed pin, 9 approximate, 24 leads."
     }
   ]
 }

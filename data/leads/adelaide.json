@@ -1,5 +1,102 @@
 {
-  "leads": [],
+  "leads": [
+    {
+      "candidate": "White Fig (Ficus virens), Adelaide Botanic Garden, 8.96 m circumference, 454 register points",
+      "reason": "Register point plus one 2008 casual iNaturalist observation 42 m away; no owner or second page found. Needs a Botanic Gardens page or recent observation."
+    },
+    {
+      "candidate": "Moreton Bay Fig, Sir Edwin Smith Avenue and War Memorial Drive, Red Gum Park (Park 12)",
+      "reason": "Park Lands Association (2026) says planted about 1875, the widest in the Park Lands and oldest outside the Botanic Garden. Strong, public. No pin: iNaturalist and Nominatim gave no tree-level point. Needs a pin from a map or photograph."
+    },
+    {
+      "candidate": "Memorial Oak (Quercus robur), Creswell Gardens, Park Lands",
+      "reason": "State Heritage Register oak planted 1914 for first-month WWI dead, over 14 m tall, 27 m canopy (Park Lands Association 2026); National Trust SA also lists a Creswell Gardens oak. No pin in reach (Nominatim empty); needs coordinates, then ships."
+    },
+    {
+      "candidate": "Willawilla Karra Kuu, Kaurna shelter tree (River Red Gum), entrance to Brownhill Creek Recreation Park",
+      "reason": "450+ years (Green Adelaide, InDaily 2026), on the Wirraparinga Loop Trail, revived 2018 to 2023. Strong. No coordinate found (Nominatim empty, iNaturalist has no labelled observation); the 2003 park plan gave about 300 years, so age is disputed. Needs a pin."
+    },
+    {
+      "candidate": "Moreton Bay Fig, Gurner's Reserve, Rostrevor",
+      "reason": "InDaily 2026: believed planted by Charles Sturt after 1838, broad canopy, buttress roots, public park beside Fourth Creek. No pin or second source."
+    },
+    {
+      "candidate": "River Red Gum, Kenton Avenue Reserve, Marion (about 500 years)",
+      "reason": "InDaily 2026 only, plus a second Marion red gum at Warriparinga Wetlands. Needs a second source and a pin."
+    },
+    {
+      "candidate": "Moreton Bay Fig, Tintinara Winery, McLaren Vale (14.96 m, 698 register points)",
+      "reason": "Dean Nicolle's gallery 14.95 m, 25 m, one of the largest in SA. On winery grounds: access (cellar door hours) not established; 55 minutes by car, no public transport."
+    },
+    {
+      "candidate": "Moreton Bay Fig, Glen Osmond (15.10 m, 699 points)",
+      "reason": "Register point only, on a private residence per the one web mention; skip unless a public viewing spot exists."
+    },
+    {
+      "candidate": "Apple Rough-barked (Angophora floribunda), Belair, 3.95 m, 35 m",
+      "reason": "Belair National Park area register point; one 2013 iNaturalist observation 70 m away, no park page. Needs a second source."
+    },
+    {
+      "candidate": "Horse Chestnut and Atlas Cedar, Belair, Heritage Tree Walk",
+      "reason": "Walking SA names horse chestnut among the heritage trees planted late 1890s to 1920s; register points for both at one spot (3.87 m and 3.29 m). Walk page names species not trunks; no observation. Needs a trunk-level second source."
+    },
+    {
+      "candidate": "Hackney Camphor Laurel, Pine Canary Island and others at Hackney",
+      "reason": "Register points at Hackney (likely St Peter's College grounds); school grounds, no evidence they are open."
+    },
+    {
+      "candidate": "Moreton Bay Fig avenue (Murdoch Avenue, planted 1866) and Araucaria Avenue, Adelaide Botanic Garden",
+      "reason": "Avenues, not collectible points. Standout single figs in the avenue could ship with a pin from a photograph."
+    },
+    {
+      "candidate": "London Plane (Platanus x hispanica), Botanic Garden, 4.38 m, crown 33 m",
+      "reason": "Register point, two casual iNaturalist observations 22 and 66 m away; Plane Tree Drive is the story but trunk not settled."
+    },
+    {
+      "candidate": "Bunya Pine (Araucaria bidwillii), Australian Forest, Botanic Garden",
+      "reason": "Park Lands Association guide: 'huge trunk of a Bunya Pine' beside the path; no register point within the garden, no pin. Needs a coordinate."
+    },
+    {
+      "candidate": "Old Oak, Stangate House, Aldgate (England oak planted 1864, SA's largest per National Trust SA)",
+      "reason": "Trust-owned but access marked restricted on the Trust page, so not a public tree; register point (6.61 m, 376 points) is the same area."
+    },
+    {
+      "candidate": "Redwood, Algerian Oak and Cedar at 15 and 17 Laurel Road, Stirling (register points 6.25 m, 51 m tall; National Trust SA lists both addresses)",
+      "reason": "Private house addresses on the Trust listing; not visible from public ground as far as known."
+    },
+    {
+      "candidate": "Mylor group: Atlas, Deodar and Lebanon cedars, Silver Poplar, Norway Spruce, oak, plane, cork oak, Bunya at Rockford (Strathalbyn Road, Mylor)",
+      "reason": "Rockford is a private estate; National Trust SA lists the group. Cellar door access unknown, not a collectible single point."
+    },
+    {
+      "candidate": "Mountain White Gum (E. dalrympleana) and Messmate Stringybark, Bridgewater (7.12 m, 43 m)",
+      "reason": "iNaturalist research-grade observation 51 m from the register point (2009). Mt Lofty Ranges site is not a named public reserve; the Trust lists several mountain gums at Aldgate Rubida Reserve and Mt George Rd. Needs one named public site."
+    },
+    {
+      "candidate": "Mount Lofty House estate sequoias (Arthur Hardy, about 170 years, one coast redwood 12 m in diameter per a hotel feature)",
+      "reason": "On a hotel's grounds, hotel marketing source only, unmeasured; lead for a visit check."
+    },
+    {
+      "candidate": "Liquidambar, Stirling (2.80 m, 25 m)",
+      "reason": "Same measurement in Dean Nicolle's gallery, no street or site; register point only. Needs a named place."
+    },
+    {
+      "candidate": "Blue Gums (Eucalyptus leucoxylon) at Cockatoo Valley, Erindale, Williamstown (7.07 m, 6.91 m, 6.05 m)",
+      "reason": "Large, but no iNaturalist observation or second page; Erindale is a suburb street/reserve unknown. Needs a named public site."
+    },
+    {
+      "candidate": "Peppercorn, Lyndoch (11 m circumference, 492 points)",
+      "reason": "Highest-scoring peppercorn in the register; 60 km north, no iNaturalist match, access unknown."
+    },
+    {
+      "candidate": "Monterey Cypress, Kangarilla (9.69 m, 498 points)",
+      "reason": "Register point only, rural, access unknown; about 45 minutes by car."
+    },
+    {
+      "candidate": "Waite Arboretum trees, Urrbrae (Gum Slaty, Box Thozet, Blue Box, Dragon tree, Wilga, Bloodwood)",
+      "reason": "University of Adelaide campus arboretum; points are many small test trees. Campus: needs evidence of open access (Waite Arboretum is public by day on its own site, not read this pass)."
+    }
+  ],
   "blocked": [
     {
       "wikidata_id": "Q3108007",

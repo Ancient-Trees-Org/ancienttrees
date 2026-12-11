@@ -1,0 +1,279 @@
+[
+ {
+  "id": "ads_004",
+  "name": "Kauri Pine, Adelaide Botanic Garden",
+  "species": "Kauri Pine (Agathis robusta)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 635,
+  "height_m": 37,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide (North Terrace end of the Garden)",
+   "latitude": -34.92056,
+   "longitude": 138.61139,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://www.adelaide-parklands.asn.au/park-11-botanic-garden-tour",
+   "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=220 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations?lat=-34.92056&lng=138.61139&radius=0.05&taxon_name=Agathis+robusta"
+  ],
+  "official_register": {
+   "name": "National Trust of South Australia Significant Tree Register (listed, significance National)",
+   "url": "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0"
+  },
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Adelaide Park Lands Association's Park 11 trail guide: 'an even bigger Kauri specimen at the North Terrace end of the Botanic Garden, with good space all around it', girth around 9 m, over 25 m tall, 'by far the largest tree by mass in the Botanic Garden' (its figure; a smaller kauri stands in the Australian Forest). Register figures 6.35 m circumference (cm 635), height 37 m, crown 24 m, 391 points; conflict with the trail's 9 m (probably a different measuring height or buttressing), both given. National Trust SA register lists a Kauri Pine, North Terrace Adelaide, significance National (listing page only, tree page host trusttrees.org.au tree pages timed out). iNaturalist casual observations of Agathis robusta 6 m and 39 m from the register point (2008-08-22, 2019-04-09): existence, species and aliveness; pin is the register point, approximate. Native Queensland species, planting date not found."
+ },
+ {
+  "id": "ads_005",
+  "name": "Queensland Bottle Tree, Australian Forest",
+  "species": "Queensland Bottle Tree (Brachychiton rupestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 464,
+  "height_m": 18,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide, Australian Forest, at the junction of three paths",
+   "latitude": -34.91661,
+   "longitude": 138.61183,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://www.adelaide-parklands.asn.au/park-11-botanic-garden-tour",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=470 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations?lat=-34.91661&lng=138.61183&radius=0.03&taxon_name=Brachychiton+rupestris"
+  ],
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree) plus iNaturalist observations 5 m (2024-01-10) and 9 m (2024-12-04) from it, 27 m (2025-06-04)",
+  "verify_notes": "Park Lands Association trail guide (stop in the Australian Forest): at a major intersection of three paths, 'the spectacular bottle-shaped tree' in front of you, a Queensland Bottle Tree, 'a favourite stopping point for many visitors'; behind it a towering kauri. Register: circumference 4.64 m, height 18 m, crown 14 m, 263 points. Pin confirmed because the register point and two dated iNaturalist observations of the same species within 9 m agree and the trail guide names the junction. Alive: observations from 2024 and 2025."
+ },
+ {
+  "id": "ads_006",
+  "name": "Peppercorn Tree at the Botanic Garden entrance",
+  "species": "Peppercorn Tree (Schinus molle)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 762,
+  "height_m": 16,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide, main entrance gate",
+   "latitude": -34.92083,
+   "longitude": 138.61056,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=219 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations/376725153"
+  ],
+  "official_register": {
+   "name": "National Trust of South Australia Significant Tree Register (a pepper-tree listed at the Adelaide Botanic Garden main entrance, North Terrace)",
+   "url": "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0"
+  },
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 7.62 m, height 16 m, crown 17 m, 363 points. National Trust SA register listing: Schinus areira pepper-tree, Adelaide Botanic Garden main entrance, North Terrace (listing only). iNaturalist Schinus areira observations 10 m (2008-08-22) and 21 m (2026-12-05, needs_id) from the register point, the latter six days ago: alive. Pin is the register point at the entrance, approximate. Planting date not found."
+ },
+ {
+  "id": "ads_007",
+  "name": "Flooded Gum, Adelaide Botanic Garden",
+  "species": "Flooded Gum (Eucalyptus grandis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 508,
+  "height_m": 34,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide (western side, near the North Terrace end)",
+   "latitude": -34.9175,
+   "longitude": 138.61194,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=162 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations?lat=-34.9175&lng=138.61194&radius=0.05&taxon_name=Eucalyptus+grandis"
+  ],
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 5.08 m, height 34 m, crown 20 m, 328 points. iNaturalist casual observations of Eucalyptus grandis 6 m (2025-02-17) and 25 m (2026-08-28) from the point: alive, species consistent. A tall eucalypt of a Queensland and New South Wales species, far outside its range. Flagged: register plus citizen observations only, no owner page found."
+ },
+ {
+  "id": "ads_008",
+  "name": "Giant Sequoia, Belair National Park",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "roughly 130 years",
+  "age_min": 120,
+  "age_max": 135,
+  "girth_cm": 498,
+  "height_m": 41,
+  "location": {
+   "address": "Belair National Park, Belair, near the Heritage Tree Walk",
+   "latitude": -35.02,
+   "longitude": 138.66667,
+   "neighbourhood": "Belair"
+  },
+  "verified_sources": [
+   "https://www.dn.com.au/Big_Famous_Trees_gallery/pages/Sequoiadendron-giganteum-giant-sequoia.html",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=53 (register point and measurements, cited as the register's)",
+   "https://www.walkingsa.org.au/walk/find-a-place-to-walk/heritage-tree-walk-belair-national-park/",
+   "https://www.parks.sa.gov.au/parks/belair-national-park"
+  ],
+  "access": "Entry on foot or by bike free; vehicles pay a fee, paid before entry (parks.sa.gov.au). Open 8am to 9pm in daylight saving, 8am to 7pm otherwise; closed on Catastrophic Fire Danger days. Train to Belair station, then walk in (about 30 minutes from the city by train).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Arborist Dean Nicolle's Big and Famous Trees gallery: giant sequoia in Belair National Park, circumference 4.98 m, height 41.0 m, planted 1897, 'the largest known specimen of the species in S.A.' (same figures as the register, so one measurement, two publications; his planting year is the only independent fact). Age derived from that 1897 planting (documented for this specimen by that page, not bridged). iNaturalist casual observation of the species 31 m from the register point (2010-06-12). NPWS Walking SA page for the Heritage Tree Walk (1 km, 20 min) names sequoia among heritage trees planted late 1890s to 1920s. Flagged: the park point is approximate, the newest observation is from 2010, the Nicolle page is undated. Separate 1960s sequoia plantation on the RSL Walk is not this tree."
+ },
+ {
+  "id": "ads_009",
+  "name": "Coast Redwood, Belair National Park",
+  "species": "Coast Redwood (Sequoia sempervirens)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 515,
+  "height_m": 38,
+  "location": {
+   "address": "Belair National Park, Belair",
+   "latitude": -35.01611,
+   "longitude": 138.67389,
+   "neighbourhood": "Belair"
+  },
+  "verified_sources": [
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=903 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations/345628908",
+   "https://www.inaturalist.org/observations/190764152",
+   "https://www.inaturalist.org/observations/180881150",
+   "https://www.parks.sa.gov.au/parks/belair-national-park"
+  ],
+  "access": "Entry on foot or by bike free; vehicles pay a fee, paid before entry (parks.sa.gov.au). Open 8am to 9pm in daylight saving, 8am to 7pm otherwise; closed on Catastrophic Fire Danger days.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 5.15 m, height 38 m, crown 18 m, 342 points. Four iNaturalist observations of Sequoia sempervirens within 5 to 27 m of the register point, labelled Belair National Park or Belair (2013-11-17, 2023-08-03, 2023-11-12, 2026-03-28): existence, species, alive in March 2026. Pin kept approximate because only one observation is within about 15 m. Planting date not found; do not bridge to the 1897 giant sequoia or the 1960s RSL Walk plantation."
+ },
+ {
+  "id": "ads_010",
+  "name": "Stone Pine, Brownhill Creek Recreation Park",
+  "species": "Stone Pine (Pinus pinea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 638,
+  "height_m": 23,
+  "location": {
+   "address": "Brownhill Creek Recreation Park, Brownhill Creek Road, Brown Hill Creek",
+   "latitude": -34.99139,
+   "longitude": 138.6325,
+   "neighbourhood": "Brownhill Creek"
+  },
+  "verified_sources": [
+   "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=167 (register point and measurements, cited as the register's)"
+  ],
+  "official_register": {
+   "name": "National Trust of South Australia Significant Tree Register (Stone Pine within Brown Hill Creek Recreation Park, Mitcham; a separate group of four 'Seven Pines' is also listed)",
+   "url": "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0"
+  },
+  "access": "Brownhill Creek Recreation Park (NPWS South Australia) is a public park with a walking trail; no entry fee found on the pages read.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 6.38 m, height 23 m, crown 26 m, 348 points. National Trust SA register lists Stone Pines in Brownhill Creek Recreation Park (listing page only; the tree pages on trusttrees.org.au timed out for curl and WebFetch, so the Trust's own height and the avenue wording seen in a search summary are not recorded). iNaturalist has a Pinus pinea 73 m away (2008), too far to place it. Flagged: two registers, neither says alive recently; the Trust listing and the register may describe the Seven Pines group or this single avenue pine, so the exact trunk is not settled; pin approximate."
+ },
+ {
+  "id": "ads_011",
+  "name": "Hoop Pine, Adelaide Botanic Garden",
+  "species": "Hoop Pine (Araucaria cunninghamii)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 394,
+  "height_m": 43,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide (near the Araucaria Avenue)",
+   "latitude": -34.92028,
+   "longitude": 138.61083,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://www.adelaide-parklands.asn.au/park-11-botanic-garden-tour",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=155 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations?lat=-34.92028&lng=138.61083&radius=0.05&taxon_name=Araucaria+cunninghamii"
+  ],
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 3.94 m, height 43 m, crown 10 m, 279 points (the tallest of the register's Botanic Garden entries). Park Lands Association guide lists Hoop Pine among the Araucaria in the Garden (general, not this tree). iNaturalist casual observation 16 m from the point (2025-05-13) and one 39 m (2008): alive. Flagged: park-level pin, owner page for this specimen not found."
+ },
+ {
+  "id": "ads_012",
+  "name": "New Caledonia Pine, Araucaria Avenue",
+  "species": "New Caledonia Pine (Araucaria columnaris)",
+  "age_estimate": "roughly 150 years",
+  "age_min": 140,
+  "age_max": 160,
+  "girth_cm": 330,
+  "height_m": 38,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide, Araucaria Avenue",
+   "latitude": -34.91889,
+   "longitude": 138.61028,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://www.adelaide-parklands.asn.au/park-11-botanic-garden-tour",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=52 (register point and measurements, cited as the register's)",
+   "https://www.inaturalist.org/observations?lat=-34.91889&lng=138.61028&radius=0.03&taxon_name=Araucaria+columnaris"
+  ],
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Park Lands Association guide: four New Caledonia Pines stand in the Garden's Araucaria Avenue, all planted in 1868 (with 12 Norfolk Island Pines, 'excellent opportunity to observe the differences'); column-like canopy, often misidentified as Norfolk Island pine. Register: circumference 3.30 m, height 38 m, crown 7 m, 261 points, one tree, point at the avenue. iNaturalist casual observation 8 m from the point (2014-11-01). Age derived: the guide says the four were planted 1868; this one is presumed to be one of the four because Araucaria columnaris is the register species at the avenue, which is not independently shown. Delivered as one standout trunk, the avenue itself is not a collectible point. Flagged."
+ },
+ {
+  "id": "ads_013",
+  "name": "Red Cedar, Adelaide Botanic Garden",
+  "species": "Australian Red Cedar (Toona ciliata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 397,
+  "height_m": 22,
+  "location": {
+   "address": "Adelaide Botanic Garden, North Terrace, Adelaide",
+   "latitude": -34.92,
+   "longitude": 138.61139,
+   "neighbourhood": "Adelaide"
+  },
+  "verified_sources": [
+   "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0",
+   "National Register of Big Trees, listing https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=473 (register point and measurements, cited as the register's)"
+  ],
+  "official_register": {
+   "name": "National Trust of South Australia Significant Tree Register (an Australian Red Cedar listed at the Adelaide Botanic Garden)",
+   "url": "https://trusttrees.org.au/search?criteria=0&fromDate=&keywords=&level=0&location=Adelaide&toD=&type=0"
+  },
+  "access": "Free. Adelaide Botanic Garden is open every day of the year; Apr to Sep Mon-Fri 7:15am-5:30pm, weekends and public holidays 9am-5:30pm; Oct to Mar closes 6:30pm (botanicgardens.sa.gov.au). No dogs.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "pin_source": "National Register of Big Trees, SA location map (point for this tree)",
+  "verify_notes": "Register: circumference 3.97 m, height 22 m, crown 28 m, 251 points. National Trust SA lists a Toona ciliata at the Adelaide Botanic Garden (listing only). No iNaturalist observation within 80 m. Flagged: two registers, no recent photograph or observation, may be a deciduous tree out of leaf in winter. Pin approximate."
+ }
+]
