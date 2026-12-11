@@ -63,6 +63,8 @@
 
 ## 2026-12-11 session: own research opens in Australia
 
+- **Australian press batch drafted** (drafts/batches/press-au-2026-12-11.json, status draft, mailcheck clean, every tree link 200): 10 mails in his Guardian text, three tiers: Guardian Australia (Petra Stock, Graham Readfearn), Broadsheet, Australian Traveller, the Canberra Times' Tim the Yowie Man, Australian Geographic's Peter Solness, InReview's Walter Marsh, and the SBS, Newcastle Herald and West Australian desks. Skipped as already mailed: SMH, The Age, Brisbane Times (live thread with Felicity), Nine, Wild, Gardening Australia. ABC and News Corp titles publish no address we could read (forms, 403). Waits for his yes on the text.
+
 - **Live in the app: 10 new Adelaide trees and 2 Perth trees** (Adelaide 3 to 13, Perth 7 to 9), stories by one Opus write pass (174,907 tokens), merged by scripts/build_au_2026_12_11.py, app first, claims released. Australia's own research ends here for now (Hidde agreed the next step is Australian press, which he cleared to find and send): about 1.3M tokens for 38 trees today, the cheap register-placed trees are used up.
 
 - **Perth verify pass, thin**: 2 trees (per_008 Old Observatory Moreton Bay figs, per_009 Kings Park river red gum), 13 leads, 181,002 tokens. The big-tree register has only 14 points around Perth and five share one place point on Fraser Avenue, so they place nothing; the Fred Jacoby Park oak at Mundaring fell in January 2024 (blocked lead). No further Perth pass without a tree-level pin source. Also fixed the red deploy: the reader judge's cop_062 story said "a page of its own" (qa: our rule told to the reader).
