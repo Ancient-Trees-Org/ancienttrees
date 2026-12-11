@@ -58,5 +58,106 @@
   },
   "curation_status": "flagged",
   "verify_notes": "SHR entry (via Wikipedia article, text derived from the NSW State Heritage Register under CC BY 4.0): 'the large bunya pine on the south-west corner near the Old King's School' is among the earliest surviving plantings; the square was planted on 'Gaol Green' in September 1869 by a tree-planting committee of councillors and local schoolchildren, and the bunya pine, pepper tree, camphor laurels and Moreton Bay figs 'were probably planted at this time or soon after' (so age is derived from a probable planting, c.1869-1870s, broad: 140-160 years; do not sharpen). Second source: Stuart Read, Australian Garden History Society, 'Parramatta tree treasures' (National Tree Day PDF, 28 July 2013, fetched): 'magnificent sentinel ... visible from blocks away, rising like a vegetable rocket from a prominent corner site' at cnr Market St and Marist Place; bunya nuts and the Aboriginal gatherings ('governments') at ripe-cone seasons; propagated chiefly by William Macarthur at Camden Park, exported from 1850. Cones are huge cannonball size (hazard in cone season; do not invite anyone to stand under it). ALIVE: thin. Both sources 2013/2017; lifecheck returned NONE and iNaturalist has no dated bunya observation here. Flagged for alive; no dated photo seen. PIN: south-west corner of the square taken from the two sources plus Nominatim's bounding box of the square (lat -33.80986 to -33.80858, lon 151.00356 to 151.00517), not an individually mapped crown, so approximate with a small named site. Same square also holds six or seven large Moreton Bay figs on the western and southern boundaries (recorded as a lead, not delivered as separate point), plus a large camphor laurel near St Patrick's, and avenues of Canary Island date palms. Neighbouring Old King's School site: huge Moreton Bay fig near the weir/Marsden Street bridge and two massive camphor laurels (at least 1880s) straddling the path to Marist Place (AGHS 2013). Walkable cluster with Lennox Bridge and Parramatta Park."
+ },
+ {
+  "id": "syd_012",
+  "name": "Children's Fig",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "roughly 150 years",
+  "age_min": 130,
+  "age_max": 180,
+  "girth_cm": 1475,
+  "height_m": 24,
+  "location": {
+   "address": "Farm Cove side, Royal Botanic Garden Sydney, Mrs Macquaries Road, Sydney NSW",
+   "latitude": -33.8639,
+   "longitude": 151.2169,
+   "neighbourhood": "Royal Botanic Garden Sydney"
+  },
+  "verified_sources": [
+   "https://talkingplants.blogspot.com/2009/07/kids-fig-p4p.html",
+   "https://talkingplants.blogspot.com/2010/04/great-moreton-bay-fig.html",
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=347"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 347 (696 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=347"
+  },
+  "access": "Free. Royal Botanic Garden Sydney is open every day with free entry; the tree is fenced, so it is seen from the fence.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "SOURCES: Tim Entwisle, Royal Botanic Gardens Sydney's 'Talking Plants' blog, 8 Jul 2009 (fetched): west side of Farm Cove, enclosed by a green fence; named when Plunket Street Public School pupils became its custodians on Arbour Day 1983; children used to play in its buttress and aerial roots, now lean on the fence; 'we don't know the age', presumably one of Charles Moore's plantings (Director 1848-1896). Second post 2010-04 (fetched): Walter Froggatt, Sydney Morning Herald 1935, broadest spreading Moreton Bay fig in Sydney, trunk 27 ft round at 3 ft, shade radius 80 ft, never pruned; author accepts planting c.1855; ground is reclaimed harbour land (silt and sand dredged from Circular Quay, planting waited until the salt leached out); Joseph Maiden showed it to visiting botanists. Measurements quoted from Derek McIntosh, National Register of Big Trees: 24 m high, 14.75 m girth, 44 m crown (register is all rights reserved: figures only; listing page itself not reachable by curl, 302 and empty body twice). Girth discrepancy for the writer: 1935 27 ft (about 8.2 m) vs 14.75 m now; blog says bulk roughly doubled; buttressed mass. AGE: derived and broad: Froggatt 1935 'at least 80 years', blog c.1855, Moore era 1848-1896. Do not sharpen. ALIVE: thin; sources 2009/2010, no dated photo seen; flagged. PIN: only 'west side of Farm Cove' documented; no tree-level coordinate found (iNaturalist, Commons geosearch, Nominatim, Garden Explorer GIS all failed to name it), so the coordinate is the garden's own (Wikipedia 33 51 50 S 151 13 01 E), approximate at garden level. Recognition: green fence, low broad spreading crown with buttress roots. Central Avenue fig avenue stays blocked; this is a single named tree."
+ },
+ {
+  "id": "syd_013",
+  "name": "Southern Live Oak, Musgrave Pond",
+  "species": "Southern Live Oak (Quercus virginiana)",
+  "age_estimate": "about a century",
+  "age_min": 95,
+  "age_max": 110,
+  "location": {
+   "address": "East side of Musgrave Pond, Centennial Park, Sydney NSW",
+   "latitude": -33.8978,
+   "longitude": 151.2339,
+   "neighbourhood": "Centennial Park"
+  },
+  "verified_sources": [
+   "https://www.centennialparklands.com.au/stories/2019/pete-s-top-10-tree-trail",
+   "https://www.centennialparklands.com.au/stories/2023/significant-trees-of-centennial-park",
+   "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=334"
+  ],
+  "official_register": {
+   "name": "National Register of Big Trees, listing 334 (403 points; measurements only)",
+   "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=334"
+  },
+  "access": "Free, Centennial Park is public and open daily (gates open early to sunset).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS (owner's words, restated): east side of Musgrave Pond, 'Musgrave Pond East'; 99 years old at the 2023 story (so planted c.1920s; also the 2019 page says 99, so the park's figure is loose: use 95-110); the park's largest evergreen oak, a champion tree, one of 5 Centennial Park trees on the National Register of Big Trees, scoring 403 points there; sits in a quiet corner of the Musgrave precinct, unlike the Grand Drive oaks; branches touch the ground and close the space under it. Not ancient, but a visually striking champion. NRBT girth/height not read (listing unreachable), do not invent. Recognition: huge low spreading oak whose boughs reach the ground, beside a pond away from Grand Drive."
+ },
+ {
+  "id": "syd_014",
+  "name": "Queens Park Moreton Bay Fig",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "older than 1888",
+  "age_min": 135,
+  "age_max": 200,
+  "location": {
+   "address": "Queens Park (north), Centennial Parklands, Sydney NSW",
+   "latitude": -33.901,
+   "longitude": 151.248,
+   "neighbourhood": "Queens Park"
+  },
+  "verified_sources": [
+   "https://www.centennialparklands.com.au/stories/2019/pete-s-top-10-tree-trail",
+   "https://www.centennialparklands.com.au/stories/2023/significant-trees-of-centennial-park",
+   "https://en.wikipedia.org/wiki/Centennial_Parklands"
+  ],
+  "access": "Free, Queens Park is public parkland.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS: stop 2 of the arborist's trail, 'Queen's Park North': one of three giant Moreton Bay figs estimated to be older than the park (opened 1888), the biggest in the Parklands because they have room to grow unimpeded; this one sprawls on a natural sand dune with prominent buttress roots; the other two stand not far away along the park's eastern border (a three-tree group, treat as one collectible point if the writer wants an ensemble). Wikipedia (text from the NSW State Heritage Register, CC BY 4.0) independently says Queens Park's first plantings in the late 1880s and early 1890s were open woodland of Moreton Bay and Port Jackson figs, Monterey pine, araucarias and holm oak; this does not date the three giants, and age stays 'older than the park' only (the age_max 200 is only a ceiling, no source). PIN: Wikipedia's Queen's Park infobox coordinate (-33.901, 151.248) is park-level; I could not check it against a map this pass. Check the park position before publishing."
+ },
+ {
+  "id": "syd_015",
+  "name": "Grand Drive Port Jackson Fig",
+  "species": "Port Jackson Fig (Ficus rubiginosa)",
+  "age_estimate": "about 130 years",
+  "age_min": 120,
+  "age_max": 140,
+  "location": {
+   "address": "Grand Drive (east), Centennial Park, Sydney NSW",
+   "latitude": -33.8978,
+   "longitude": 151.2339,
+   "neighbourhood": "Centennial Park"
+  },
+  "verified_sources": [
+   "https://www.centennialparklands.com.au/stories/2019/pete-s-top-10-tree-trail",
+   "https://en.wikipedia.org/wiki/Centennial_Parklands"
+  ],
+  "access": "Free, beside the Grand Drive in Centennial Park (a loop road with a path).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS: stop 7 of the trail, 'Grand Drive east': a champion tree and one of the largest Port Jackson figs, planted 1897, growing within the road surrounds; roots probably tap the nearby ponds; sealed surfaces meet the trunk and cars have parked on its roots for over half a century; swollen protuberances around the base 'reflect its old age'. Wikipedia (SHR text) independently: from 1897 the head gardener Forsyth replaced elms, poplars and pines along Grand Drive with a formal pattern of Port Jackson figs, holm oak and Norfolk Island pine, so the planting year fits the drive but the Wikipedia text does not name this tree; age is derived from the arborist's 1897 planting date only. Risk: roots on a drive, parking pressure; confirm still standing before shipping."
  }
 ]

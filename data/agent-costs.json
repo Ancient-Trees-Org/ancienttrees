@@ -17303,6 +17303,14 @@
       "tokens": 191860,
       "trees": 2,
       "note": "Measured. City of Sydney significant-tree register is all rights reserved, so lead-only; Bland Oak and Prince Alfred Square bunya delivered flagged; 7 leads; NSW heritage app hangs."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "sydney-big-trees",
+      "tokens": 190665,
+      "trees": 4,
+      "note": "Measured. National Register of Big Trees as finding aid; listing pages empty to curl (a browser reads them); 4 approximate-pin trees from RBG Talking Plants and Centennial Parklands' trail via Wayback; no tree-level pins; 6 leads."
     }
   ]
 }
