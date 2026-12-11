@@ -74,6 +74,16 @@ Nothing to publish this window. health.py is green and no reader input waits (no
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-11 session: Sweden's biggest trees, first pass (3 new) and what the registers are worth
+
+**What changed in the product:** three Swedish giants in the app: Bosjöklostereken (Höör, 9.26 m oak at the Bosjökloster park gate), Trogareds ek (Ulricehamn, a 1940 natural monument by the chapel) and Hjälmseryds lind (Nässjö, called Sweden's thickest lime). Kvilleken, Ekebyhovseken and Old Tjikko were already live.
+
+- Why: Hidde, "kunnen we zweden niet gewoon vullen met de 100 vetste bomen ongeacht welke plek", then "Alleen Zweden" after the three-country scouting.
+- Yield: 6 of 34 passed; all 18 county-inventory giants failed (farmland, manors, nothing to tell the trunk apart). ~335k tokens for 3 new trees. The county inventories (now 7 counties, 70k trees over 3 m, out/tmp/se_all/) are a finding aid for farmland, not for visits; a next Swedish pass starts from named natural monuments (naturminne) instead.
+- Norway and Switzerland scouted only (Hidde chose Sweden): Switzerland has 620 candidates (Geneva, Fribourg, Jura open data plus famous chestnuts and larches), Norway 245 with almost no girths. Candidates in out/tmp/ch_scout and out/tmp/no_scout.
+- **Next run (2026-12-12 or later):** add hor_001, ulh_001, nsj_001, osl_007 and lzn_001 to data/app-first-released.json (today's pace was full at 30 with yesterday's 25).
+- To check: eke_001 (Ekebyhovseken) tells people how to reach it, but this pass found no source for a public path; Kvilleken (rkm_001) could take the 2016 Skogforsk grafting fact. Old Tjikko stays: the claim that keepers see visitors as a threat came from a Wikipedia paraphrase, and the park signs the way to it.
+
 ## 2026-12-11 third late attempt: same finding
 
 - Pulled, no claims, 0 READY, health green, enrich --next, recognise --stuck, reader_words (0 notes; 3 mail sentences await the sender's yes) and pagegaps unchanged. The pending list is stale or duplicate files only. Shipped nothing.
