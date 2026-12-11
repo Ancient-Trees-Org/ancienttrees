@@ -44,7 +44,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NIGHT = os.path.join(ROOT, "out", "night")
 QUEUE = os.path.join(NIGHT, "queue.json")
-PARTS = ["ochtendpakket", "qa"]          # what the watcher checks, in order
+PARTS = ["ochtendpakket", "qa", "pers"]  # what the watcher checks, in order (pers: the press machine, 2026-12-11)
 TRIES = 2                                # the first run plus one from the watcher
 URL = "http://127.0.0.1:8827/night/%s/morning.html"
 

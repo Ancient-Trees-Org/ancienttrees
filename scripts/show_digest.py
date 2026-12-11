@@ -913,6 +913,14 @@ def compose(md, star_html, last_look):
                          odd=bool(mails)))
     except Exception as e:  # noqa: BLE001
         rows.append(_row("Mails ready for you", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
+    # The press machine (Hidde, 2026-12-11: "make this a habit machine not
+    # randomly"): lists the night task made, what went, LinkedIn due, the score.
+    try:
+        import press_markets
+        for label, value, inner, odd in press_markets.digest_parts():
+            rows.append(_row(label, value, inner=inner, odd=odd))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Press machine", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     try:
         rows.append(mailed_photos_row())
     except Exception as e:  # noqa: BLE001

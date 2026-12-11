@@ -59,6 +59,7 @@ MOVED = [
     "drafts/ambassador-prospects.md",
     "drafts/batches/*.json",
     "drafts/batch-*-preview.md",
+    "drafts/linkedin-log.json",
     "drafts/batch-licence-asks.md",
     "drafts/backlinks-parks.md",
     "drafts/bomenstichting-permission.md",
