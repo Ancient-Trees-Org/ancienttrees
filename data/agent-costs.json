@@ -17375,6 +17375,30 @@
       "tokens": 174907,
       "trees": 12,
       "note": "Measured. Opus, 12 stories plus recognition lines, 3 species names aligned; no best_time."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "toronto",
+      "tokens": 189462,
+      "trees": 2,
+      "note": "Measured. Ontario Heritage Tree Program leads plus from-zero (Toronto named by Hidde); 2 trees, Silverthorn five held, several leads out on transit time, 1 felled elm recorded."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "victoria",
+      "tokens": 45000,
+      "trees": 2,
+      "note": "Estimated, session step. 39 registry Garry oaks within 20 km checked against iNaturalist; 2 with a dated observation at the point, the rest leads."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "write",
+      "target": "toronto+victoria",
+      "tokens": 130008,
+      "trees": 4,
+      "note": "Measured. 4 stories; the acorn best_time on tro_011 dropped (phenology rates it nice), one programme line in tro_010 reworded."
     }
   ]
 }

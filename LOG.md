@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-11 session: Canada pass 2, Victoria's Garry oaks and Toronto
+
+- **Live in the app: 4 new trees.** Victoria: vic_008, the Falkland Road Garry oak, the thickest of the 39 registry Garry oaks around the city (BC #6, 5.75 m round, confirmed pin); vic_009, the Cuthbert Holmes Park oak in Saanich (BC #19, crown 26 m, confirmed pin). Toronto: tro_010, St. Cuthbert's white oak in Leaside (about 190 years by the Ontario Heritage Tree Program's estimate; the programme's own point was 9 km off); tro_011, the grandfather white oaks of Queen's Park North (two to four centuries by expert estimate, no trunk named, approximate). All flagged, app first. Victoria now 9 trees, Toronto 11. Merged by scripts/build_bc_2026_12_11.py.
+- **Why so few**: Garry oaks are street and park trees that iNaturalist barely covers. Only 2 of 39 had a dated observation at the point, so Kings Park (#16, #22, behind a city fence), the Oaklands Park group and the Oaklands Elementary oaks (school grounds) are leads. The 2014 Oak Bay News "about 400 years" for the Falkland oak could not be read (its URL now serves a listing page) and is not used. In Toronto the Silverthorn five are a woodlot with no placeable trunk, the Woodbridge, Kleinburg and Ajax trees are too far by transit, and Mount Pleasant, Spadina, Casa Loma and Allan Gardens named no single tree. The Barton Avenue elm was felled in June 2025 (recorded as dead).
+- **Cost**: about 365k tokens for 4 trees (Toronto verify 189k for 2, session oak step about 45k for 2, write 130k). Far over target: both cities are thin for a pass of this kind.
+- **Next for Canada**: Toronto's best lead list is the "Big Trees of Toronto" map by Eric Davies (U of T Forestry); its export is private, so it needs a browser look or a mail. The cheap wins left are in BC's export with iNaturalist (Port Renfrew, Tofino, Stanley Park #482 and #475), Quebec City's CC BY register, and Calgary's heritage-tree PDF. The Victoria and Toronto lead lists are worked out for now.
+
 ## 2026-12-11 session: own research opens in Canada, first pass in British Columbia
 
 - **Changed**: Canada joins `RESEARCH_OPEN_COUNTRIES` (findable.py), app first like Australia: new trees go to the app at once, no web page until a reader adds to one, and they do not count against the 25-a-day pace. Hidde: "ja open canada" (318 new phones in 30 days, 71 trees, 11 photos, mostly Ottawa). Why in DECISIONS.md.

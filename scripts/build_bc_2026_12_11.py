@@ -82,12 +82,15 @@ def merge(path, trees, base=None):
 def main():
     van, b1 = load_trees("vancouver")
     vic, b2 = load_trees("victoria")
+    # Pass 2 the same day: two Victoria Garry oaks and two Toronto white oaks.
+    tro, b3 = load_trees("toronto")
     city = json.load(open(os.path.join(ROOT, "data", "research", "victoria-city.json"), encoding="utf-8"))
     city.pop("trees", None)
-    if b1 or b2 or "--check" in sys.argv:
-        sys.exit(1 if (b1 or b2) else 0)
+    if b1 or b2 or b3 or "--check" in sys.argv:
+        sys.exit(1 if (b1 or b2 or b3) else 0)
     merge(os.path.join(ROOT, "data", "cities", "vancouver.json"), van)
     merge(os.path.join(ROOT, "data", "cities", "victoria.json"), vic, base=city)
+    merge(os.path.join(ROOT, "data", "cities", "toronto.json"), tro)
 
 
 if __name__ == "__main__":

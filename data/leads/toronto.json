@@ -17,7 +17,8 @@
       "register_id": "Red Oak, Ajax, HT-2013-001",
       "why": "This large Red Oak that was 200 years old at nomination in 2013, was once a part of a 5,000 acre parcel of land originally awarded to Major John Smith in 1792 for his loyal service to his Majesty's Forces, during the American Revolution. The Red Oak is inspiring, peaceful, strong and defiant having survived fierce storms such as Hurricane Hazel. Its large and beautiful crown provides habitat for s [TRANSIT CHECK RESOLVED 2026-08-27, verify pass: GO Transit's Lakeshore East line runs Union Station to Ajax GO direct in 48 minutes (every 30 min, per GO's own schedules and corroborated by rome2rio), and that is before any onward walk or bus to the actual park, whose register address is only \"Town of Ajax Public Park\" with no street given. 48+ minutes of train alone is beyond even the loosened 30-40 minute day-trip boundary. NOT shippable as a Toronto-page entry; remains a lead, could be revisited as its own Ajax city page later.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "lead",
+      "reason": "Pass 2026-12-11: only iNaturalist obs 73806347 (2021, Quercus rubra, 26 m from point, accuracy 71 m, research grade); park unnamed (\"Town of Ajax Public Park\"); transit stays 48+ min. Still a lead."
     },
     {
       "name": "Freeman Maple, Etobicoke, HT-2017-194-199",
@@ -30,7 +31,8 @@
       "register_id": "Freeman Maple, Etobicoke, HT-2017-194-199",
       "why": "Nominated in 2017 when it was 100 years old, this Freeman Maple is one of five Heritage Trees recognized in Silverthorn Forest. This group of Heritage Trees are strongly linked to the settlement history of western Etobicoke. The forest in which these trees now stand is part of the traditional territories of the Algonquin First Nations. First Nations peoples settled this area and traversed what is  [RE-CHECKED 2026-08-26, verify pass: Millwood Park (Silverthorne Bush Drive / Bloor St W near Mill Rd) is a 4.2-hectare (about 10-acre) park with an old-growth forest plus two baseball diamonds, three tennis courts, a gazebo and a playground; no source gives individual coordinates for the five named trees within it. Upholding the prior leads.py judgement: this is a spread-out naturalized forest around a multi-use park, not one obvious place to stand, and the register's shared 43.632,-79.578 point is almost certainly the park centroid rather than five surveyed tree positions (the same pitfall already caught at Lambton Park). Leaving as leads rather than promoting; would need per-tree coordinates or a documented walking route linking them to reconsider.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "held",
+      "reason": "Silverthorn Forest five (Freeman maple, shagbark hickory, red oak, silver maple, bur oak): trees in Millwood Park woodlot, a wood not one collectible point; register points are coordinates of a woodlot, no iNaturalist observation with the species within 50 m, no source found that names an individual trunk (only that Millwood Park keeps Silverthorn bush). Kept as lead, no pin or photo in reach."
     },
     {
       "name": "Shagbark Hickory, Etobicoke, HT-2017-187-206",
@@ -43,7 +45,8 @@
       "register_id": "Shagbark Hickory, Etobicoke, HT-2017-187-206",
       "why": "Nominated in 2017 when it was 100 years old, this Shagbark Hickory is one of five Heritage Trees recognized in Silverthorn Forest. This group of Heritage Trees are strongly linked to the settlement history of western Etobicoke. The forest in which these trees now stand is part of the traditional territories of the Algonquin First Nations. First Nations peoples settled this area and traversed what  [RE-CHECKED 2026-08-26, verify pass: Millwood Park (Silverthorne Bush Drive / Bloor St W near Mill Rd) is a 4.2-hectare (about 10-acre) park with an old-growth forest plus two baseball diamonds, three tennis courts, a gazebo and a playground; no source gives individual coordinates for the five named trees within it. Upholding the prior leads.py judgement: this is a spread-out naturalized forest around a multi-use park, not one obvious place to stand, and the register's shared 43.632,-79.578 point is almost certainly the park centroid rather than five surveyed tree positions (the same pitfall already caught at Lambton Park). Leaving as leads rather than promoting; would need per-tree coordinates or a documented walking route linking them to reconsider.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "held",
+      "reason": "See Freeman Maple row: Silverthorn woodlot group, no individual trunk placeable."
     },
     {
       "name": "Red Oak, Etobicoke, HT-2017-193-198",
@@ -56,7 +59,8 @@
       "register_id": "Red Oak, Etobicoke, HT-2017-193-198",
       "why": "Nominated in 2017 when it was 80 years old, this Red Oak is one of five Heritage Trees recognized in Silverthorn Forest. This group of Heritage Trees are strongly linked to the settlement history of western Etobicoke. The forest in which these trees now stand is part of the traditional territories of the Algonquin First Nations. First Nations peoples settled this area and traversed what is now the [RE-CHECKED 2026-08-26, verify pass: Millwood Park (Silverthorne Bush Drive / Bloor St W near Mill Rd) is a 4.2-hectare (about 10-acre) park with an old-growth forest plus two baseball diamonds, three tennis courts, a gazebo and a playground; no source gives individual coordinates for the five named trees within it. Upholding the prior leads.py judgement: this is a spread-out naturalized forest around a multi-use park, not one obvious place to stand, and the register's shared 43.632,-79.578 point is almost certainly the park centroid rather than five surveyed tree positions (the same pitfall already caught at Lambton Park). Leaving as leads rather than promoting; would need per-tree coordinates or a documented walking route linking them to reconsider.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "held",
+      "reason": "See Freeman Maple row: Silverthorn woodlot group, no individual trunk placeable."
     },
     {
       "name": "Silver Maple, Etobicoke, HT-2017-192-197",
@@ -69,7 +73,8 @@
       "register_id": "Silver Maple, Etobicoke, HT-2017-192-197",
       "why": "Nominated in 2017 when it was 100 years old, this Silver Maple is one of five Heritage Trees recognized in Silverthorn Forest. This group of Heritage Trees are strongly linked to the settlement history of western Etobicoke. The forest in which these trees now stand is part of the traditional territories of the Algonquin First Nations. First Nations peoples settled this area and traversed what is n [RE-CHECKED 2026-08-26, verify pass: Millwood Park (Silverthorne Bush Drive / Bloor St W near Mill Rd) is a 4.2-hectare (about 10-acre) park with an old-growth forest plus two baseball diamonds, three tennis courts, a gazebo and a playground; no source gives individual coordinates for the five named trees within it. Upholding the prior leads.py judgement: this is a spread-out naturalized forest around a multi-use park, not one obvious place to stand, and the register's shared 43.632,-79.578 point is almost certainly the park centroid rather than five surveyed tree positions (the same pitfall already caught at Lambton Park). Leaving as leads rather than promoting; would need per-tree coordinates or a documented walking route linking them to reconsider.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "held",
+      "reason": "See Freeman Maple row: Silverthorn woodlot group, no individual trunk placeable."
     },
     {
       "name": "Bur Oak, Etobicoke, HT-2017-178-208",
@@ -82,7 +87,8 @@
       "register_id": "Bur Oak, Etobicoke, HT-2017-178-208",
       "why": "Nominated in 2017 when it was 120 years old, this Bur Oak is one of five Heritage Trees recognized in Silverthorn Forest. This group of Heritage Trees are strongly linked to the settlement history of western Etobicoke. The forest in which these trees now stand is part of the traditional territories of the Algonquin First Nations. First Nations peoples settled this area and traversed what is now th [RE-CHECKED 2026-08-26, verify pass: Millwood Park (Silverthorne Bush Drive / Bloor St W near Mill Rd) is a 4.2-hectare (about 10-acre) park with an old-growth forest plus two baseball diamonds, three tennis courts, a gazebo and a playground; no source gives individual coordinates for the five named trees within it. Upholding the prior leads.py judgement: this is a spread-out naturalized forest around a multi-use park, not one obvious place to stand, and the register's shared 43.632,-79.578 point is almost certainly the park centroid rather than five surveyed tree positions (the same pitfall already caught at Lambton Park). Leaving as leads rather than promoting; would need per-tree coordinates or a documented walking route linking them to reconsider.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "held",
+      "reason": "See Freeman Maple row: Silverthorn woodlot group, no individual trunk placeable."
     },
     {
       "name": "Red Oak, Etobicoke, HT-2017-211-233",
@@ -272,7 +278,8 @@
       "register_id": "Northern Catalpa, Toronto, HT-2014-99-105",
       "why": "Nominated in 2014, this Northern Catalpa tree was more than 125 years old and was planted around 1887 on the Bull Family property. The Regal Heights neighbourhood\u2019s first settler of the land was Bartholomew Bull from Tipperary, Ireland. He came to this area in 1818. Bull founded the Davenport Road Methodist Church in 1830. This church started in his house and was called \u201cSpringmount\u201d. The first sc [ACCESS CHECK 2026-08-26, verify pass: register address 1390 Davenport Road sits in a dense residential/mixed strip (Corso Italia area, near Dufferin St); no evidence found either way whether the tree stands on a public-facing street verge or inside a private lot. Cannot confirm hard rule 10 test 3 (not somebody's home). Needs a street-level (Street View / on-the-ground) check before it can ship; leaving as a lead rather than blocked because the doubt is about missing evidence, not a confirmed private yard.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "lead",
+      "reason": "Pass 2026-12-11: iNat 123214516 (2022-06-24, Catalpa speciosa, 31 m from point, acc 12 m, needs_id) shows a catalpa alive near 1390 Davenport; still no evidence it is seen from public ground. Lead."
     },
     {
       "name": "English Oak, Toronto, HT-2015-49-116",
@@ -299,7 +306,8 @@
       "register_id": "White Oak, Toronto, HT-2016-117-122",
       "why": "Nominated in 2016 when it was 180 years old, this White Oak stands steadfast today - a testament to the pioneers who first settled Leaside. In 1890, William Lea, a member of the founding family for which Leaside is named, designated a half-acre of his land to erect Leaside Mission. Decades later, St. Cuthbert\u2019s Anglican Church replaced the small wooden structure. As the only public building in the",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "promoted",
+      "reason": "Verified as tro_010 (St. Cuthbert's, Leaside). Programme point 43.7831,-79.3918 is wrong; real site 43.70203,-79.37309."
     },
     {
       "name": "Bur Oak, Vaughan, HT-2017-158-219",
@@ -338,7 +346,8 @@
       "register_id": "Sugar Maple, Woodbridge, HT-2010-136",
       "why": "Nominated in 2010 when it was 350 years old, this Sugar Maple has seen many changes occur to the land around it throughout its life. For the last 35 years, it has been one of the focal points of the Toronto and Region Conservation Authority\u2019s maple syrup programs at Kortright Centre. This tree is known as \u201cGrandpa Maple\u201d and has been visited by approximately 1 million people. [TRANSIT CHECK RESOLVED 2026-08-27, verify pass: trip planners (rome2rio) give roughly 2h23m to 3h14m from downtown Toronto to Kortright Centre for Conservation (9550 Pine Valley Dr) by public transit, requiring 2-3 transfers (subway/GO bus to Finch or Rutherford GO, then local route 6 or 85 to Major Mackenzie Dr/Pine Valley Dr, still a walk from there). Far beyond the roughly 30-40 minute day-trip boundary; this is a car-only destination from Toronto. NOT shippable as a Toronto-page entry; remains a lead.]",
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
-      "status": "lead"
+      "status": "lead",
+      "reason": "Pass 2026-12-11: only the programme text and treebee.ca (a blog) name Grandpa Maple; TRCA pages searched do not name it; no iNaturalist observation within 100 m. Not verified; a TRCA/Kortright source is needed. Still a lead."
     },
     {
       "name": "Red Oak, Toronto, HT-2021-255-266",
@@ -353,6 +362,60 @@
       "source": "Forests Canada / Ontario Urban Forest Council Heritage Tree Program",
       "status": "promoted",
       "promoted_to": "tro_001"
+    },
+    {
+      "name": "Barton Avenue American Elm (Seaton Village)",
+      "lat": 43.6676,
+      "lng": -79.418,
+      "species": "Elm, American",
+      "city": "Toronto",
+      "status": "dead",
+      "reason": "Felled in June 2025 after dying (CBC Toronto, Toronto Barton Ave elm seed program, fetched); 40 m tall, 5.5 m girth measured by U of T before removal. Never deliver; seeds kept in the Tree Seed Diversity Program. Coordinates approximate (Barton Ave near Christie)."
+    },
+    {
+      "name": "Annex Bur Oak (Spadina Rd at Dupont)",
+      "lat": 43.6735,
+      "lng": -79.406,
+      "species": "Oak, Bur",
+      "city": "Toronto",
+      "status": "held",
+      "reason": "Often called Toronto's oldest tree, 350 to 400 years (Annex Residents' Association, blogs); iNaturalist 160431823 (2023-05-07, 2 m, acc 14 m) places it. ARA says it stands on private property sheltering six homes, backyard; no evidence it is seen from public ground. not_public until a viewing spot is found."
+    },
+    {
+      "name": "Sunnybrook Park cottonwood",
+      "lat": 43.72041,
+      "lng": -79.35656,
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "city": "Toronto",
+      "status": "lead",
+      "reason": "iNaturalist 71084923 (2021-03-12, acc 6 m, observer: very tall very large cottonwood read about in an article of Toronto's largest trees). Public park. No article found or measurement; needs a sourced size."
+    },
+    {
+      "name": "Taylor Creek Park heritage cottonwood",
+      "lat": 43.69931,
+      "lng": -79.30541,
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "city": "Toronto",
+      "status": "lead",
+      "reason": "iNaturalist 282481674 (2025-05-19, acc 19 m): observer note 'heritage tree, likely larger than 100 cm DBH'. Public ravine park; no second source or measurement."
+    },
+    {
+      "name": "High Park Hawk Hill black oak",
+      "lat": 43.64673,
+      "lng": -79.46542,
+      "species": "Black Oak (Quercus velutina)",
+      "city": "Toronto",
+      "status": "lead",
+      "reason": "iNaturalist 92013375 (2021-08-13, acc 4 m): a massive stag-headed black oak at the top of Hawk Hill, High Park oak savannah. No source on age or size; the savanna's black oaks are described as 50 to 200 years old (Natural Areas Journal 2015 fire-history study, summary only). Candidate for a High Park entry if a source names it."
+    },
+    {
+      "name": "Queens Park white oaks, 2017 observations",
+      "lat": 43.6654,
+      "lng": -79.3931,
+      "species": "White Oak (Quercus alba)",
+      "city": "Toronto",
+      "status": "promoted",
+      "reason": "Folded into tro_011."
     }
   ],
   "blocked": [

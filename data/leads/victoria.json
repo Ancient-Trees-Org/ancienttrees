@@ -20,14 +20,16 @@
    "latitude": 48.414444,
    "longitude": -123.320278,
    "reason": "1.83 m diameter, BC #6 Garry oak; Oak Bay News 29 Oct 2014 reportedly quotes the parks manager at over 400 years old on the Falkland Road boulevard, but I saw that only in search summaries (issuu page unreadable). Registry coordinates look rounded. Retry with the article text.",
-   "source": "https://issuu.com/blackpress/docs/i20141029050405705"
+   "source": "https://issuu.com/blackpress/docs/i20141029050405705",
+   "status": "promoted: vic_008"
   },
   {
    "name": "Garry oaks, North Park / Oaklands Park / Ryan Street Greenway, Victoria and Saanich (registry #1913, #1911, #1912, #1886, #1880)",
    "latitude": 48.430766,
    "longitude": -123.350414,
-   "reason": "1.2 to 1.5 m diameter oaks on park or boulevard ground; no second source found, many others stand in Oaklands Elementary grounds (skipped, school).",
-   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+   "reason": "1.2 to 1.5 m diameter oaks on park or boulevard ground; no second source found, many others stand in Oaklands Elementary grounds (skipped, school). PASS 2 (2026-12-11): checked against iNaturalist. Kings Park pair #1913/#1911 (BC #16, #22, measured Oct 2025) stand behind a city fence in a back corner, one observation 27 m off: no second source, access unsettled. Oaklands Park group (#1886, #1880 and five more, measured June 2025): no observation within 30 m. Oaklands Elementary oaks (#1869, #1876, observed 2024 at 6 to 8 m) are on school grounds, held until a source says the grounds are open.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "lead"
   },
   {
    "name": "Witty's Lagoon arbutus (registry #177)",
@@ -51,6 +53,14 @@
    "reason": "2.27 and 2.11 m diameter, same park as Heritage Grove; registry only.",
    "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
    "status": "promoted: vic_003 (#1828; #1800 stays a lead)"
+  },
+  {
+   "name": "Cuthbert Holmes Park Garry oak (registry #1857)",
+   "latitude": 48.456008,
+   "longitude": -123.396571,
+   "reason": "Promoted as vic_009.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "promoted: vic_009"
   }
  ],
  "blocked": []

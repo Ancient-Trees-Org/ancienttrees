@@ -1,0 +1,60 @@
+[
+ {
+  "id": "tro_010",
+  "name": "The St. Cuthbert's White Oak",
+  "species": "White Oak (Quercus alba)",
+  "age_estimate": "roughly 190 years",
+  "age_min": 180,
+  "age_max": 220,
+  "location": {
+   "address": "St. Cuthbert's Anglican Church, 1399 Bayview Avenue",
+   "latitude": 43.70203,
+   "longitude": -79.37309,
+   "neighbourhood": "Leaside, Toronto"
+  },
+  "verified_sources": [
+   "https://beesweetnature.ca/knowledge-base/tree-sleuthing-in-leaside/",
+   "https://www.inaturalist.org/observations/404460580",
+   "https://stcuthbertsleaside.com/gardens-of-st-cuthberts/"
+  ],
+  "official_register": {
+   "name": "Ontario Heritage Tree Program (Forests Ontario / Ontario Urban Forest Council), HT-2016-117-122",
+   "url": "https://forestscanada.ca/en/trees"
+  },
+  "access": "Stands on the Bayview Avenue side of the church grounds; the church describes its gardens and 'Green' as open to join and visit. Visible from the street. No entry fee.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "St. Cuthbert's church grounds",
+   "radius_m": 30
+  },
+  "curation_status": "flagged",
+  "story": "St. Cuthbert's never built a steeple. It had a white oak instead. In 1890 the Lea family, one of the founding families of Leaside, gave land for a mission church on what is now Bayview Avenue, and that mission grew into St. Cuthbert's Anglican Church. According to the Ontario Heritage Tree Program, which lists this tree, the oak was already standing on the ground, and with no spire going up it became the church's landmark. For a church with no spire, the tree became the thing you steer by.\n\nWhen the tree was nominated in 2016, the programme estimated it at 180 years old, which makes it roughly 190 now. That figure is the programme's estimate, not a ring count, and nobody has published a firmer one. If it holds, the oak was around fifty when the Leas made their gift.\n\nThe parish takes the job seriously. A local naturalist's account from 2019 describes the church gardeners keeping watch whenever Hydro or city crews come to prune, and seed collectors asking the church's permission before gathering acorns. That is a fair hint for visitors too. The oak stands on the Bayview Avenue side of the grounds and shows well from the pavement, with no fee and no gate to pass. Stand there and look up at a crown that has been doing a steeple's work for more than a century.",
+  "how_to_recognise": "You can recognise it as the large white oak on the Bayview Avenue side of St. Cuthbert's Anglican Church, the church's landmark in place of a steeple. It stands at 1399 Bayview Avenue, in plain view from the pavement."
+ },
+ {
+  "id": "tro_011",
+  "name": "The Grandfather White Oaks of Queen's Park North",
+  "species": "White Oak (Quercus alba)",
+  "age_estimate": "several hundred years",
+  "age_min": 200,
+  "age_max": 400,
+  "location": {
+   "address": "Queen's Park North, north of the Ontario Legislative Building",
+   "latitude": 43.66515,
+   "longitude": -79.39269,
+   "neighbourhood": "Queen's Park, Toronto"
+  },
+  "verified_sources": [
+   "https://www.oala.ca/ground-48-trees-first-queens-park-revisited",
+   "https://treefrogcreative.ca/university-of-toronto-students-gather-white-oak-acorns-at-queens-park-in-an-effort-to-preserve-native-trees/",
+   "https://www.inaturalist.org/observations/289694306",
+   "https://www.toronto.ca/wp-content/uploads/2025/10/982b-queens-park-north-revitalization-info-sheet-trees.pdf"
+  ],
+  "official_register": null,
+  "access": "Free, open city park (Queen's Park North, municipally operated park since 1860 per OALA); open at all hours as a public park.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "story": "A few of the oaks behind Ontario's parliament may be older than Toronto itself. Writing in the Ontario Association of Landscape Architects' magazine, Lorraine Johnson quoted the City's landscape architect and a Royal Ontario Museum botanist on Queen's Park North: some of its red oaks are around 350 years old, and its white oaks are approaching 400. They called them grandfather trees, remnants of the forest that stood here before any city did.\n\nTreat those numbers as what they are, an expert estimate rather than a ring count. Nobody has cored these trunks, and a neighbourhood group that cut a bench from one of the park's white oaks puts that tree at about 200. So the honest range runs from two to four centuries.\n\nThere are not many left. In 2025 the CBC reported on a University of Toronto forest ecologist and forestry students who gathered about six litres of acorns from a giant white oak here, which the report called one of four remaining large white oaks in the park. They are the biggest and oldest trees in the green spaces outside the Legislature, among more than 350 trees of 62 species that the City counts in Queen's Park North.\n\nThe ground has been a city park since 1860, and on any of those estimates these oaks were growing here before it was. It is free and open at all hours. No source says which trunk is which, so come for the group and stand among them.",
+  "how_to_recognise": "You can recognise them as the largest trees in the oak stand of Queen's Park North; only four big white oaks are left among the park's 350-plus trees. They stand north of the Ontario Legislative Building."
+ }
+]
