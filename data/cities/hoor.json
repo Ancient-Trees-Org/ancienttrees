@@ -1,0 +1,71 @@
+{
+  "city": "Höör",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The old tree we map in Höör is Bosjöklostereken, the thousand-year oak at the entrance to the castle park of Bosjökloster. Its trunk measured 9.26 metres round in 2002, one of the biggest in Skåne, and its hollow interior has been burnt on purpose to help it live longer. The thousand years is a name more than a date, and Swedish Wikipedia calls the age uncertain. The park is open every day of the year, and you pass the oak on the way in.",
+  "meta_description": "Bosjöklostereken, the thousand-year oak at the entrance to Bosjökloster park in Höör: 9.26 metres round, hollow, and protected since 1967.",
+  "question_answer": "The oldest tree we map in Höör is Bosjöklostereken, a hollow pedunculate oak at the entrance to the Bosjökloster castle park, 9.26 metres round in 2002. It is called the thousand-year oak, but its age is uncertain, somewhere between four centuries and a millennium.",
+  "question_meta": "Höör's oldest tree we map is Bosjöklostereken, a hollow oak 9.26 metres round at the Bosjökloster park entrance, called the thousand-year oak.",
+  "question_context": "Bosjöklostereken stands at the entrance to the park of Bosjökloster, the castle estate in Höör municipality that began as a convent; the ruins of the nuns' chapel still stand in the park. The oak is known as tusenårseken, the thousand-year oak, and the castle uses that name too, but Swedish Wikipedia calls the age uncertain, and the castle itself says only that the oak would have been young in the convent's early days. An honest range runs from about four hundred years to the full thousand. Its size is better recorded. An inventory in 1982 measured the trunk at 9.00 metres round at chest height, and a measurement in 2002 found 9.26, which makes it one of the biggest trees in Skåne. The trunk is hollow, and its interior has been burnt on purpose to extend the tree's life. It has been a protected natural monument since 27 November 1967. The oak stands inside a signed stone wall with rhododendrons and azaleas below it. The park is open every day of the year; an entry fee for the grounds may apply, so check before you go.",
+  "faq": [
+    {
+      "q": "Where is the thousand-year oak at Bosjökloster?",
+      "a": "At the entrance to the Bosjökloster castle park in Höör, inside a signed stone wall with rhododendrons and azaleas below it."
+    },
+    {
+      "q": "Is the Bosjökloster oak really a thousand years old?",
+      "a": "Nobody knows. The name says a thousand years, Swedish Wikipedia calls that uncertain, and the castle says only that it was young in the convent's early days. Somewhere between four hundred and a thousand years is the honest range."
+    },
+    {
+      "q": "When can I visit Bosjökloster park?",
+      "a": "The castle says the park is open every day of the year. An entry fee for the grounds may apply, so check before you go."
+    }
+  ],
+  "hero_tree_id": "hor_001",
+  "oldest_tree_id": "hor_001",
+  "trees": [
+    {
+      "id": "hor_001",
+      "name": "Bosjöklostereken (Thousand Year Oak)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "several centuries, name says 1,000 years",
+      "age_min": 400,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 926,
+      "height_m": null,
+      "location": {
+        "address": "Bosjökloster castle park, at the park entrance, Höör",
+        "latitude": 55.87711,
+        "longitude": 13.51432,
+        "neighbourhood": "Bosjökloster"
+      },
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Bosjökloster park entrance",
+        "radius_m": 50
+      },
+      "story": "The hollow inside this oak has been burnt on purpose, to help the tree live longer.\n\nIt sounds like vandalism and is meant as care. According to Swedish Wikipedia, the interior of the trunk was burnt to extend the oak's life, and the tree still stands at the entrance to the park of Bosjökloster in Höör, inside a stone wall, with rhododendrons and azaleas growing beneath it.\n\nIts name is tusenårseken, the thousand-year oak, and the name is the shakiest thing about it. Swedish Wikipedia calls that age uncertain. The castle's own page uses the name too, then adds only that the oak would have been a young tree in the early days of the convent, whose nuns' chapel still stands in ruins in the park. Somewhere between four hundred years and the full thousand is the honest range.\n\nThe tape measure is surer. An inventory in 1982 found 9.00 metres round at chest height, and a measurement in 2002 found 9.26, twenty-six centimetres more in twenty years. That puts it among the biggest trees in Skåne. It has been a protected natural monument since 27 November 1967.\n\nThe park is open every day of the year, and because the oak stands at the entrance, you meet it on the way in. Entry to the grounds may carry a fee, so check before you go.",
+      "verified_sources": [
+        "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken",
+        "https://www.bosjokloster.se/en/park-gardens"
+      ],
+      "official_register": {
+        "name": "Naturminne since 27 Nov 1967 (Länsstyrelsen Skåne), per sv.wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken"
+      },
+      "access": "Castle park open every day all year (Bosjökloster). An entry fee for the grounds may apply; check before you go. The oak stands at the park entrance inside a signed stone wall.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Johan Jönsson (Julle)",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+        "status": "found_needs_check",
+        "note": "file found by text search 'Bosjöklostereken'; NOT confirmed to show the oak itself, a viewing pass must look. Not geotagged."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 9 m (1982 inventory) and 9.26 m (2002) at breast height per sv.wikipedia. Age: called 'tusenårseken' but sv.wikipedia says that age is uncertain; the castle page only says it would have been young in the convent's early days; a search summary said about 600 yrs (unverified). Hollow, interior burnt to prolong life. Coordinate is the Wikipedia article's (park-level), hence approximate. Alive evidence: owner page presents it, no dated observation found; flagged. Write pass 2026-12-11: re-fetched bosjokloster.se/en/park-gardens; it says 'open all days all year', names 'the thousand-year old oak' with rhododendron and azalea below it, says it stands at the entrance to the park, and mentions the ruins of the nuns' chapel. It states no park entry fee (only boat hire, 100 kr an hour), so paid_entry is not set and the story says only that a fee may apply. The 600-year search summary is left out of the prose.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, about 9 metres round, with a large cavity on one side, inside a signed stone wall. It stands at the entrance to the Bosjökloster park, with rhododendrons and azaleas below it."
+    }
+  ]
+}

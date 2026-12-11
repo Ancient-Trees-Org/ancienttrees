@@ -1,0 +1,124 @@
+[
+ {
+  "id": "",
+  "place": "hoor",
+  "place_name": "Höör (Bosjökloster)",
+  "name": "Bosjöklostereken (Thousand Year Oak)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "several centuries, name says 1,000 years",
+  "age_min": 400,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 926,
+  "height_m": null,
+  "location": {
+   "address": "Bosjökloster castle park, at the park entrance, Höör",
+   "latitude": 55.87711,
+   "longitude": 13.51432,
+   "neighbourhood": "Bosjökloster"
+  },
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Bosjökloster park entrance",
+   "radius_m": 50
+  },
+  "story": "The hollow inside this oak has been burnt on purpose, to help the tree live longer.\n\nIt sounds like vandalism and is meant as care. According to Swedish Wikipedia, the interior of the trunk was burnt to extend the oak's life, and the tree still stands at the entrance to the park of Bosjökloster in Höör, inside a stone wall, with rhododendrons and azaleas growing beneath it.\n\nIts name is tusenårseken, the thousand-year oak, and the name is the shakiest thing about it. Swedish Wikipedia calls that age uncertain. The castle's own page uses the name too, then adds only that the oak would have been a young tree in the early days of the convent, whose nuns' chapel still stands in ruins in the park. Somewhere between four hundred years and the full thousand is the honest range.\n\nThe tape measure is surer. An inventory in 1982 found 9.00 metres round at chest height, and a measurement in 2002 found 9.26, twenty-six centimetres more in twenty years. That puts it among the biggest trees in Skåne. It has been a protected natural monument since 27 November 1967.\n\nThe park is open every day of the year, and because the oak stands at the entrance, you meet it on the way in. Entry to the grounds may carry a fee, so check before you go.",
+  "recognise": "You can recognise it by the hollow trunk, about 9 metres round, with a large cavity on one side, inside a signed stone wall. It stands at the entrance to the Bosjökloster park, with rhododendrons and azaleas below it.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken",
+   "https://www.bosjokloster.se/en/park-gardens"
+  ],
+  "official_register": {
+   "name": "Naturminne since 27 Nov 1967 (Länsstyrelsen Skåne), per sv.wikipedia",
+   "url": "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken"
+  },
+  "access": "Castle park open every day all year (Bosjökloster). An entry fee for the grounds may apply; check before you go. The oak stands at the park entrance inside a signed stone wall.",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Johan Jönsson (Julle)",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+   "status": "found_needs_check",
+   "note": "file found by text search 'Bosjöklostereken'; NOT confirmed to show the oak itself, a viewing pass must look. Not geotagged."
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Girth 9 m (1982 inventory) and 9.26 m (2002) at breast height per sv.wikipedia. Age: called 'tusenårseken' but sv.wikipedia says that age is uncertain; the castle page only says it would have been young in the convent's early days; a search summary said about 600 yrs (unverified). Hollow, interior burnt to prolong life. Coordinate is the Wikipedia article's (park-level), hence approximate. Alive evidence: owner page presents it, no dated observation found; flagged. Write pass 2026-12-11: re-fetched bosjokloster.se/en/park-gardens; it says 'open all days all year', names 'the thousand-year old oak' with rhododendron and azalea below it, says it stands at the entrance to the park, and mentions the ruins of the nuns' chapel. It states no park entry fee (only boat hire, 100 kr an hour), so paid_entry is not set and the story says only that a fee may apply. The 600-year search summary is left out of the prose."
+ },
+ {
+  "id": "",
+  "place": "ulricehamn",
+  "place_name": "Ulricehamn (Södra Ving)",
+  "name": "Trogareds ek",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 850,
+  "height_m": null,
+  "location": {
+   "address": "Trogared chapel, Södra Ving parish, above Lake Tolken",
+   "latitude": 57.798259,
+   "longitude": 13.234968,
+   "neighbourhood": "Trogared"
+  },
+  "location_precision": "confirmed",
+  "story": "When the county board made this oak a natural monument on 11 October 1940, it wrote in one exception. Nobody may fell it or damage it, but dry branches that endanger the traffic may come off.\n\nThat clause tells you where it stands. Trogareds ek grows beside the road at Trogared chapel in Södra Ving parish, west of Ulricehamn, above Lake Tolken and with a view over the water. Its trunk is 8.5 metres round by Swedish Wikipedia's figure, a figure that carries no date.\n\nIt was worth writing down long before the law reached it. The tree was already noted in 1878, more than sixty years before the protection order, and the Church of Sweden's local page says it is thought to go back to the late Middle Ages. That is a belief, not a count. Nobody has dated this oak, so its age stays an open question, and if you know of a measurement or a record that settles it, tell us.\n\nThere is a second open question. We have found no dated sighting from recent years, so we cannot promise the oak still stands. Walkers on komoot rate the spot highly without saying when they were there. If you pass the chapel, tell us how the tree looks, and send a photograph if you can.",
+  "recognise": "You can recognise it by the trunk, about 8.5 metres round. It stands beside the road at Trogared chapel, looking out over Lake Tolken.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Trogareds_ek",
+   "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf",
+   "https://www.komoot.com/highlight/3394968"
+  ],
+  "official_register": {
+   "name": "Naturminne decision 1940 (Länsstyrelsen Västra Götaland)",
+   "url": "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf"
+  },
+  "access": "Beside the road at Trogared chapel, a church site; no access restriction found.",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Håkan Skogsjö",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+   "status": "found_needs_check",
+   "note": "geotagged at the tree but taken 1973: viewing pass must judge whether it still looks like this"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Girth 8.5 m per sv.wikipedia; the 1940 decision PDF could not be read (binary), so the figure is single-sourced and its measuring date is unknown. Pin: Commons photo geotag (57.798259, 13.234968) and komoot highlight (57.798301, 13.235016) agree within about 5 m. Svenska kyrkan page says the tree is thought to descend from late medieval times. ALIVE NOT CONFIRMED by a dated recent observation (komoot lists it with 5.0 from 7 ratings, undated). Flagged. Write pass 2026-12-11: the late-medieval line is stated as the Church of Sweden page's belief, not as an age; age fields stay empty; the story asks readers whether it still stands. 'West of Ulricehamn' is read from the pin. The Svenska kyrkan page is named in these notes but its URL is not in verified_sources; a merge may want to add it."
+ },
+ {
+  "id": "",
+  "place": "nassjo",
+  "place_name": "Nässjö (Hjälmseryd)",
+  "name": "Hjälmseryds lind",
+  "species": "Lime (Tilia sp.)",
+  "age_estimate": "roughly 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 900,
+  "height_m": null,
+  "location": {
+   "address": "Hjälmseryd, Nässjö municipality",
+   "latitude": 57.45988,
+   "longitude": 14.64296,
+   "neighbourhood": "Hjälmseryd"
+  },
+  "location_precision": "approximate",
+  "story": "A few years ago lightning struck what the county's outdoor guide calls the largest lime in Sweden. The tree is still standing.\n\nHjälmseryds lind grows in Hjälmseryd, in Nässjö municipality in Småland, and it is listed as a stop on the Höglandsleden walking trail. Its numbers come from that local trail listing on Naturkartan, the outdoor guide the county boards publish on, which gives it about 9 metres round and about 500 years. Both are round figures and should be read that way. We have found no other measurement we trust, and no date from rings or records, so its claim to be the country's largest lime rests on that one listing.\n\nNo source we have read says whether it is a small-leaved or a large-leaved lime either, so we list it simply as a lime. The two are told apart by their leaves, which is a question anyone standing under it in summer could answer.\n\nThe pin is approximate, taken from the trail guide's directions, so expect to look around once you reach Hjälmseryd. If you walk the Höglandsleden past it, tell us which lime it is and how it looks since the lightning, and send a photograph if you can. We have none of it yet.",
+  "recognise": "You can recognise it by its size, about 9 metres round, and the lightning damage it took a few years ago. It stands in Hjälmseryd, Nässjö municipality, as a listed stop on the Höglandsleden trail.",
+  "verified_sources": [
+   "https://www.naturkartan.se/en/jonkopings-lan/hjalmsryds-lind",
+   "https://www.isander.se/stora_traed.html"
+  ],
+  "access": "Listed as a stop on the Höglandsleden trail (Nässjö kommun); no access restriction found. Ownership of the ground is not stated.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Naturkartan (Länsstyrelsen platform) says Sweden's largest lime, about 9 m, about 500 years, hit by lightning a few years ago but still standing; coordinates from its directions link. isander.se (a hobbyist site, a pointer only) gives 9.6 m girth for a Hjälmseryd lime. Species not stated; verify. No Commons photo found. The Nässjö trail PDF returned 404, so access evidence is only the trail-guide mention in search results. One source plus a pointer: flagged, 'one tourism source'. Needs a viewing pass for pin and recognition. Write pass 2026-12-11: species set to 'Lime (Tilia sp.)' on the dispatcher's instruction (was 'Large-leaved or Small-leaved Lime (Tilia sp.)'), the canonical form used across data/cities. The superlative is attributed to Naturkartan in the prose; no other page of ours claims Sweden's largest lime (grep 2026-12-11). The isander 9.6 m figure is left out of the prose (pointer only). No best_time: no phenology file for Tilia sp. and the species is unknown."
+ }
+]

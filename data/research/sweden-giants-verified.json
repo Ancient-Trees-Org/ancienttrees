@@ -1,0 +1,261 @@
+[
+ {
+  "id": "",
+  "place": "vimmerby",
+  "place_name": "Vimmerby",
+  "name": "Kvilleken (Rumskulla Oak)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 850 to 1,000 years",
+  "age_min": 750,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 1300,
+  "height_m": 14,
+  "location": {
+   "address": "Kvill nature reserve, Rumskulla, about 20 km north-west of Vimmerby",
+   "latitude": 57.73472,
+   "longitude": 15.62889,
+   "neighbourhood": "Rumskulla / Norra Kvill"
+  },
+  "location_precision": "approximate",
+  "access": "Free. Car park with toilet at Kvill nature reserve, about 125 m by a wheelchair-accessible path. Fenced with a chain and wooden barrier; do not enter the fence, climbing banned (Lansstyrelsen Kalmar).",
+  "verified_sources": [
+   "https://www.lansstyrelsen.se/kalmar/besoksmal/naturreservat/kvill.html",
+   "https://sv.wikipedia.org/wiki/Kvilleken",
+   "https://www.svt.se/nyheter/lokalt/smaland/annu-ett-ar-med-liv-i-kvilleken-men-klonerna-vantar-fortfarande"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Kalmar, naturreservatet Kvill (naturminne since 1928)",
+   "url": "https://www.lansstyrelsen.se/kalmar/besoksmal/naturreservat/kvill.html"
+  },
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:The_Kvill_Oak_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Borjanne",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:The_Kvill_Oak_01.jpg",
+   "alt_candidates": [
+    "File:MJK_53265_Kvilleken.jpg (Martin Kraft, CC BY-SA 4.0, 2019)",
+    "File:Kvilleken.jpg (Borjanne, CC BY-SA 4.0, 2016)"
+   ]
+  },
+  "recognise": "A huge hollow oak ringed by a chain fence and wooden barrier, signed from the Kvill car park.",
+  "curation_status": "flagged",
+  "verify_notes": "Same tree as 'Rumskulla oak' / Rumskullaeken (one entry; the second lead is a duplicate). Girth sources differ: 13 m at breast height (SVT 2023, Vimmerby tourist office, county reserve document) vs 14 m (Lansstyrelsen visitor page); recorded 1300. Height 14 m, volume ~60 m3 per sv.wikipedia. Age: late-1930s study ~950 yrs; 2014 calculation 850 +/- 100 (Lansstyrelsen). Alive but dying: hollow, one branch in leaf (SVT May 2023; sv.wiki says one branch leafed in 2025). Pin is the Wikipedia coordinate (approx; single fenced tree, car park 125 m away). Pin not checked against OSM.",
+  "story_facts": [
+   "Natural monument since 1928 (Lansstyrelsen Kalmar via search summary of its page; page fetched confirms nature reserve Kvill).",
+   "First described in 1772 by Magnus Gabriel Craelius (sv.wikipedia).",
+   "Steel band put round trunk in the 1950s, cut by someone in 2005, replaced with cables in 2012 (sv.wikipedia).",
+   "Climbing banned since 1998 (sv.wikipedia).",
+   "A scene of Vilgot Sjoman's film Jag ar nyfiken gul was shot in the tree (sv.wikipedia).",
+   "2016 grafting project with Skogforsk to keep its genes; grafts not yet root-true as of 2023 (SVT)."
+  ]
+ },
+ {
+  "id": "",
+  "place": "hoor",
+  "place_name": "Höör (Bosjökloster)",
+  "name": "Bosjöklostereken (Thousand Year Oak)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "several centuries, name says 1,000 years",
+  "age_min": 400,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 926,
+  "height_m": null,
+  "location": {
+   "address": "Bosjökloster castle park, at the park entrance, Höör",
+   "latitude": 55.87711,
+   "longitude": 13.51432,
+   "neighbourhood": "Bosjökloster"
+  },
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Bosjökloster park entrance",
+   "radius_m": 50
+  },
+  "access": "Castle park open every day all year per bosjokloster.se; an entrance fee for the area was reported by a search summary (not seen on the fetched page), so check. Tree is signed and ringed by a stone wall.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken",
+   "https://www.bosjokloster.se/en/park-gardens"
+  ],
+  "official_register": {
+   "name": "Naturminne since 27 Nov 1967 (Länsstyrelsen Skåne), per sv.wikipedia",
+   "url": "https://sv.wikipedia.org/wiki/Bosj%C3%B6klostereken"
+  },
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Johan Jönsson (Julle)",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Bosj%C3%B6kloster,_parken,_2021-07-16_07.jpg",
+   "note": "file found by text search 'Bosjöklostereken'; NOT confirmed to show the oak itself, a viewing pass must look. Not geotagged."
+  },
+  "recognise": "The hollow oak with a large cavity on one side, ringed by a stone wall and signed, at the park entrance with rhododendrons beneath it.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 9 m (1982 inventory) and 9.26 m (2002) at breast height per sv.wikipedia. Age: called 'tusenårseken' but sv.wikipedia says that age is uncertain; the castle page only says it would have been young in the convent's early days; a search summary said about 600 yrs (unverified). Hollow, interior burnt to prolong life. Coordinate is the Wikipedia article's (park-level), hence approximate. Alive evidence: owner page presents it, no dated observation found; flagged.",
+  "story_facts": [
+   "Natural monument since 27 Nov 1967 (sv.wikipedia).",
+   "One of Skåne's biggest trees (sv.wikipedia).",
+   "Interior of the hollow trunk has been burnt to extend its life (sv.wikipedia).",
+   "Girth 9.00 m in 1982, 9.26 m in 2002 (sv.wikipedia)."
+  ]
+ },
+ {
+  "id": "",
+  "place": "ekero",
+  "place_name": "Ekerö",
+  "name": "Ekebyhovseken (Ekeröjätten)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 1050,
+  "height_m": 17,
+  "location": {
+   "address": "Field south of Ekebyhov castle, Ekerö",
+   "latitude": 59.279735,
+   "longitude": 17.820145,
+   "neighbourhood": "Ekebyhov"
+  },
+  "location_precision": "confirmed",
+  "access": "UNCONFIRMED: stands solitary on a field south of the castle on Ekerö municipality land (sv.wikipedia says the estate is municipal-owned); no source found about a public path to the tree. A viewing pass should check the Ekerö kommun PDF 'Vård av gamla träd i Ekebyhov'.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Ekebyhovseken",
+   "https://en.wikipedia.org/wiki/Ekeby_oak_tree",
+   "https://commons.wikimedia.org/wiki/File:Ekebyhovseken,_2017.jpg"
+  ],
+  "official_register": {
+   "name": "Naturminne 1956 (Länsstyrelsen Stockholm, Naturminnen i Stockholms län, Rapport 2005:01 per sv.wikipedia)",
+   "url": "https://sv.wikipedia.org/wiki/Ekebyhovseken"
+  },
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:Ekebyhovseken,_2017.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Holger.Ellgaard",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Ekebyhovseken,_2017.jpg",
+   "note": "geotagged 59.279735, 17.820145, taken 2017-10-18; second CC BY-SA 4.0 option File:Ekebyhov-Ek1.jpg (Annelie123456, 2011)"
+  },
+  "recognise": "Solitary huge oak on open farmland just south of Ekebyhov castle, crown damaged and stunted.",
+  "curation_status": "flagged",
+  "verify_notes": "Sweden's largest living broadleaf tree by volume: about 84 m3, girth 10.5 m, height 17 m, measured 2008 (sv.wikipedia; en.wikipedia agrees on largest by volume). Pin confirmed from the photo geotag (2017) which matches the Wikipedia coordinate within metres. Alive as of 2017 photo; no later dated observation found. Compare Kvilleken 60 m3 and Prins Eugens ek 45 m3 per same article. Age 'about 500' is unsourced estimate in sv.wikipedia.",
+  "story_facts": [
+   "Largest living deciduous tree in Sweden by volume (84 m3), measured 2008.",
+   "Natural monument since 1956.",
+   "Crown is damaged, so it was once much taller (sv.wikipedia).",
+   "Stands alone on a field, grew without competition."
+  ]
+ },
+ {
+  "id": "",
+  "place": "ulricehamn",
+  "place_name": "Ulricehamn (Södra Ving)",
+  "name": "Trogareds ek",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 850,
+  "height_m": null,
+  "location": {
+   "address": "Trogared chapel, Södra Ving parish, above Lake Tolken",
+   "latitude": 57.798259,
+   "longitude": 13.234968,
+   "neighbourhood": "Trogared"
+  },
+  "location_precision": "confirmed",
+  "access": "Next to Trogared chapel (a church-run site) beside the road; no access restriction found.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Trogareds_ek",
+   "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf",
+   "https://www.komoot.com/highlight/3394968"
+  ],
+  "official_register": {
+   "name": "Naturminne decision 1940 (Länsstyrelsen Västra Götaland)",
+   "url": "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf"
+  },
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Håkan Skogsjö",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+   "note": "geotagged at the tree but taken 1973: viewing pass must judge whether it still looks like this"
+  },
+  "recognise": "The oak beside Trogared chapel with a view over Lake Tolken.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 8.5 m per sv.wikipedia; the 1940 decision PDF could not be read (binary), so the figure is single-sourced and its measuring date is unknown. Pin: Commons photo geotag (57.798259, 13.234968) and komoot highlight (57.798301, 13.235016) agree within about 5 m. Svenska kyrkan page says the tree is thought to descend from late medieval times. ALIVE NOT CONFIRMED by a dated recent observation (komoot lists it with 5.0 from 7 ratings, undated). Flagged.",
+  "story_facts": [
+   "Protected as a natural monument by the county board on 11 Oct 1940; the decision forbids felling or damaging it but allows removing dry branches that endanger traffic.",
+   "Noted already in 1878 (sv.wikipedia).",
+   "Stands by Trogared chapel with a view of Lake Tolken."
+  ]
+ },
+ {
+  "id": "",
+  "place": "nassjo",
+  "place_name": "Nässjö (Hjälmseryd)",
+  "name": "Hjälmseryds lind",
+  "species": "Large-leaved or Small-leaved Lime (Tilia sp.)",
+  "age_estimate": "roughly 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 900,
+  "height_m": null,
+  "location": {
+   "address": "Hjälmseryd, Nässjö municipality",
+   "latitude": 57.45988,
+   "longitude": 14.64296,
+   "neighbourhood": "Hjälmseryd"
+  },
+  "location_precision": "approximate",
+  "access": "On the Höglandsleden trail guide (item 15, Nässjö kommun); no restriction found, ownership not stated.",
+  "verified_sources": [
+   "https://www.naturkartan.se/en/jonkopings-lan/hjalmsryds-lind",
+   "https://www.isander.se/stora_traed.html"
+  ],
+  "photo": null,
+  "recognise": "Sweden's thickest lime, about 9 m round, with lightning damage, in Hjälmseryd.",
+  "curation_status": "flagged",
+  "verify_notes": "Naturkartan (Länsstyrelsen platform) says Sweden's largest lime, about 9 m, about 500 years, hit by lightning a few years ago but still standing; coordinates from its directions link. isander.se (a hobbyist site, a pointer only) gives 9.6 m girth for a Hjälmseryd lime. Species not stated; verify. No Commons photo found. The Nässjö trail PDF returned 404, so access evidence is only the trail-guide mention in search results. One source plus a pointer: flagged, 'one tourism source'. Needs a viewing pass for pin and recognition.",
+  "story_facts": [
+   "Described as Sweden's largest lime, about 9 m circumference, about 500 years (Naturkartan).",
+   "Struck by lightning some years ago and still stands (Naturkartan)."
+  ]
+ },
+ {
+  "id": "",
+  "place": "alvdalen",
+  "place_name": "Älvdalen (Fulufjället)",
+  "name": "Old Tjikko",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "root system about 9,550 years; trunk a few centuries",
+  "age_min": 9500,
+  "age_max": 9600,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": 4.5,
+  "location": {
+   "address": "Fulufjället plateau, Fulufjället National Park, Älvdalen, Dalarna",
+   "latitude": 61.63936,
+   "longitude": 12.676204,
+   "neighbourhood": "Fulufjället"
+  },
+  "location_precision": "approximate",
+  "access": "Free, in the national park. Day-hike on the plateau, no marked path to the end (signed only near the tree); a 10.8 km loop via Njupeskär waterfall is the usual route. Park authorities regard visitor wear as a threat to the tree, so the page must not encourage touching.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Old_Tjikko",
+   "https://www.komoot.com/highlight/449888"
+  ],
+  "photo": null,
+  "photo_note": "Only CC BY 3.0 / CC BY-SA 3.0 files on Commons (Karl Brodowsky): disallowed.",
+  "recognise": "A stunted spruce about 4-5 m tall on the Fulufjället plateau; top broke off in a winter storm of early 2023 and is displayed at Naturum Fulufjället.",
+  "curation_status": "flagged",
+  "verify_notes": "Umeå University carbon-14: root samples 375, 5,660, 9,000 and 9,550 years (+/- about 50), all one clone (sv.wikipedia). About 4.5 m tall in 2008; about 1 m of top broke in 2023 (sv.wikipedia). Komoot coordinate (61.63936, 12.676204) is user-curated, not authoritative; elevation given inconsistently (1,100 vs 910 m). Newest komoot tip July 2022. Alive status 2023 per sv.wikipedia. Official park page not read: a viewing/second pass should confirm location policy.",
+  "story_facts": [
+   "Clonal: the visible trunk is a few centuries old, the root system 9,550 years (Umeå Univ. radiocarbon).",
+   "Top broke in a storm in early 2023; the piece is shown at Naturum Fulufjället (sv.wikipedia).",
+   "Visitor attention is now considered a threat to the tree (sv.wikipedia)."
+  ]
+ }
+]

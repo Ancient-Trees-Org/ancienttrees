@@ -1,0 +1,68 @@
+{
+  "city": "Ulricehamn",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The old tree we map near Ulricehamn is Trogareds ek, an oak beside the road at Trogared chapel in Södra Ving, above Lake Tolken. Its trunk is 8.5 metres round, it was noted as early as 1878, and the county made it a natural monument in 1940, with one exception for dry branches over the traffic. Nobody has dated it. We have no recent sighting either, so if you pass the chapel, tell us whether it still stands.",
+  "meta_description": "Trogareds ek, an oak 8.5 metres round beside Trogared chapel above Lake Tolken near Ulricehamn, protected as a natural monument since 1940.",
+  "question_answer": "The old tree we map near Ulricehamn is Trogareds ek, an oak 8.5 metres round beside the road at Trogared chapel in Södra Ving, above Lake Tolken. It has been a natural monument since 1940; nobody has dated it, and we have no recent sighting.",
+  "question_meta": "Ulricehamn's old tree we map is Trogareds ek, an undated oak 8.5 metres round by Trogared chapel above Lake Tolken, protected since 1940.",
+  "question_context": "Trogareds ek grows beside the road at Trogared chapel in Södra Ving parish, west of Ulricehamn, above Lake Tolken and with a view over the water. Swedish Wikipedia gives its trunk as 8.5 metres round, without saying when that was measured. The tree was already noted in 1878, and on 11 October 1940 the county board made it a natural monument. The decision forbids felling or damaging it but allows dry branches that endanger the traffic to be taken off, a reminder of how close it stands to the road. The Church of Sweden's local page says the oak is thought to go back to the late Middle Ages. That is a belief rather than a dating, and nobody has counted or estimated its age from a measurement. We have found no dated sighting from recent years, so we cannot promise the oak still stands, although walkers on komoot rate the spot highly. The chapel is a church site by the road with no restriction we know of. If you pass it, a photograph and a word on how the tree looks would help us and the next visitor.",
+  "faq": [
+    {
+      "q": "Where is Trogareds ek?",
+      "a": "Beside the road at Trogared chapel in Södra Ving parish, west of Ulricehamn, above Lake Tolken."
+    },
+    {
+      "q": "How old is Trogareds ek?",
+      "a": "Nobody has dated it. It was noted in 1878, and the Church of Sweden's local page says it is thought to go back to the late Middle Ages. If you know of a measurement or record, tell us."
+    },
+    {
+      "q": "Is Trogareds ek still standing?",
+      "a": "We have found no dated sighting from recent years. If you have seen it, tell us how it looks."
+    }
+  ],
+  "hero_tree_id": "ulh_001",
+  "oldest_tree_id": "ulh_001",
+  "trees": [
+    {
+      "id": "ulh_001",
+      "name": "Trogareds ek",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": null,
+      "girth_cm": 850,
+      "height_m": null,
+      "location": {
+        "address": "Trogared chapel, Södra Ving parish, above Lake Tolken",
+        "latitude": 57.798259,
+        "longitude": 13.234968,
+        "neighbourhood": "Trogared"
+      },
+      "location_precision": "confirmed",
+      "story": "When the county board made this oak a natural monument on 11 October 1940, it wrote in one exception. Nobody may fell it or damage it, but dry branches that endanger the traffic may come off.\n\nThat clause tells you where it stands. Trogareds ek grows beside the road at Trogared chapel in Södra Ving parish, west of Ulricehamn, above Lake Tolken and with a view over the water. Its trunk is 8.5 metres round by Swedish Wikipedia's figure, a figure that carries no date.\n\nIt was worth writing down long before the law reached it. The tree was already noted in 1878, more than sixty years before the protection order, and the Church of Sweden's local page says it is thought to go back to the late Middle Ages. That is a belief, not a count. Nobody has dated this oak, so its age stays an open question, and if you know of a measurement or a record that settles it, tell us.\n\nThere is a second open question. We have found no dated sighting from recent years, so we cannot promise the oak still stands. Walkers on komoot rate the spot highly without saying when they were there. If you pass the chapel, tell us how the tree looks, and send a photograph if you can.",
+      "verified_sources": [
+        "https://sv.wikipedia.org/wiki/Trogareds_ek",
+        "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf",
+        "https://www.komoot.com/highlight/3394968"
+      ],
+      "official_register": {
+        "name": "Naturminne decision 1940 (Länsstyrelsen Västra Götaland)",
+        "url": "https://www.lansstyrelsen.se/download/18.230c6413184b3f2010d22cae/1670427555418/1940-333%20Naturminne%20Trogareds%20ek%20Ulricehamn.pdf"
+      },
+      "access": "Beside the road at Trogared chapel, a church site; no access restriction found.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Håkan Skogsjö",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Trogareds_ek_S%C3%B6dra_Ving_1973-06-21_image01.jpg",
+        "status": "found_needs_check",
+        "note": "geotagged at the tree but taken 1973: viewing pass must judge whether it still looks like this"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 8.5 m per sv.wikipedia; the 1940 decision PDF could not be read (binary), so the figure is single-sourced and its measuring date is unknown. Pin: Commons photo geotag (57.798259, 13.234968) and komoot highlight (57.798301, 13.235016) agree within about 5 m. Svenska kyrkan page says the tree is thought to descend from late medieval times. ALIVE NOT CONFIRMED by a dated recent observation (komoot lists it with 5.0 from 7 ratings, undated). Flagged. Write pass 2026-12-11: the late-medieval line is stated as the Church of Sweden page's belief, not as an age; age fields stay empty; the story asks readers whether it still stands. 'West of Ulricehamn' is read from the pin. The Svenska kyrkan page is named in these notes but its URL is not in verified_sources; a merge may want to add it.",
+      "how_to_recognise": "You can recognise it by the trunk, about 8.5 metres round. It stands beside the road at Trogared chapel, looking out over Lake Tolken."
+    }
+  ]
+}

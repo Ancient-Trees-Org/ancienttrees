@@ -1,0 +1,61 @@
+{
+  "city": "Nässjö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The old tree we map near Nässjö is Hjälmseryds lind, a lime in Hjälmseryd listed as a stop on the Höglandsleden walking trail. The county's outdoor guide calls it the largest lime in Sweden, about 9 metres round and about 500 years old, and says it was struck by lightning a few years ago and still stands. Those are the guide's round figures, and nobody has recorded which lime it is. If you walk past it, tell us.",
+  "meta_description": "Hjälmseryds lind near Nässjö, listed as Sweden's largest lime, about 9 metres round and 500 years old, still standing after a lightning strike.",
+  "question_answer": "The old tree we map near Nässjö is Hjälmseryds lind, a lime in Hjälmseryd that the county's outdoor guide calls the largest in Sweden. It is about 9 metres round and about 500 years old by that guide's figures, and it survived a lightning strike a few years ago.",
+  "question_meta": "Nässjö's old tree we map is Hjälmseryds lind, called Sweden's largest lime, about 9 metres round and 500 years old.",
+  "question_context": "Hjälmseryds lind grows in Hjälmseryd, in Nässjö municipality in Småland, and is listed as a stop on the Höglandsleden walking trail. Everything we know about its size comes from that trail listing on Naturkartan, the outdoor guide the county boards publish on. It calls the tree the largest lime in Sweden, gives its trunk as about 9 metres round and its age as about 500 years, and says lightning struck it a few years ago and it is still standing. Those are round figures from a single listing, and we treat them that way. We have found no other measurement we rely on and no date from rings or records. No source we have read says whether it is a small-leaved or a large-leaved lime, which the leaves would settle for anyone standing under it in summer. Our pin is approximate, taken from the guide's directions, so expect to look around once you reach Hjälmseryd. The trail listing names no access restriction. If you walk there, tell us which lime it is and how it has fared since the lightning, and send a photograph if you can.",
+  "faq": [
+    {
+      "q": "Where is Hjälmseryds lind?",
+      "a": "In Hjälmseryd, in Nässjö municipality, as a listed stop on the Höglandsleden walking trail. Our pin is approximate, so look around once you reach Hjälmseryd."
+    },
+    {
+      "q": "Is Hjälmseryds lind the largest lime in Sweden?",
+      "a": "The county's outdoor guide, Naturkartan, says so, at about 9 metres round. We have found no independent measurement to check it against."
+    },
+    {
+      "q": "What kind of lime is Hjälmseryds lind?",
+      "a": "No source we have read says whether it is a small-leaved or a large-leaved lime. If you have seen its leaves, tell us."
+    }
+  ],
+  "hero_tree_id": "nsj_001",
+  "oldest_tree_id": "nsj_001",
+  "trees": [
+    {
+      "id": "nsj_001",
+      "name": "Hjälmseryds lind",
+      "species": "Lime (Tilia sp.)",
+      "age_estimate": "roughly 500 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 900,
+      "height_m": null,
+      "location": {
+        "address": "Hjälmseryd, Nässjö municipality",
+        "latitude": 57.45988,
+        "longitude": 14.64296,
+        "neighbourhood": "Hjälmseryd"
+      },
+      "location_precision": "approximate",
+      "story": "A few years ago lightning struck what the county's outdoor guide calls the largest lime in Sweden. The tree is still standing.\n\nHjälmseryds lind grows in Hjälmseryd, in Nässjö municipality in Småland, and it is listed as a stop on the Höglandsleden walking trail. Its numbers come from that local trail listing on Naturkartan, the outdoor guide the county boards publish on, which gives it about 9 metres round and about 500 years. Both are round figures and should be read that way. We have found no other measurement we trust, and no date from rings or records, so its claim to be the country's largest lime rests on that one listing.\n\nNo source we have read says whether it is a small-leaved or a large-leaved lime either, so we list it simply as a lime. The two are told apart by their leaves, which is a question anyone standing under it in summer could answer.\n\nThe pin is approximate, taken from the trail guide's directions, so expect to look around once you reach Hjälmseryd. If you walk the Höglandsleden past it, tell us which lime it is and how it looks since the lightning, and send a photograph if you can. We have none of it yet.",
+      "verified_sources": [
+        "https://www.naturkartan.se/en/jonkopings-lan/hjalmsryds-lind",
+        "https://www.isander.se/stora_traed.html"
+      ],
+      "access": "Listed as a stop on the Höglandsleden trail (Nässjö kommun); no access restriction found. Ownership of the ground is not stated.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Naturkartan (Länsstyrelsen platform) says Sweden's largest lime, about 9 m, about 500 years, hit by lightning a few years ago but still standing; coordinates from its directions link. isander.se (a hobbyist site, a pointer only) gives 9.6 m girth for a Hjälmseryd lime. Species not stated; verify. No Commons photo found. The Nässjö trail PDF returned 404, so access evidence is only the trail-guide mention in search results. One source plus a pointer: flagged, 'one tourism source'. Needs a viewing pass for pin and recognition. Write pass 2026-12-11: species set to 'Lime (Tilia sp.)' on the dispatcher's instruction (was 'Large-leaved or Small-leaved Lime (Tilia sp.)'), the canonical form used across data/cities. The superlative is attributed to Naturkartan in the prose; no other page of ours claims Sweden's largest lime (grep 2026-12-11). The isander 9.6 m figure is left out of the prose (pointer only). No best_time: no phenology file for Tilia sp. and the species is unknown.",
+      "how_to_recognise": "You can recognise it by its size, about 9 metres round, and the lightning damage it took a few years ago. It stands in Hjälmseryd, Nässjö municipality, as a listed stop on the Höglandsleden trail."
+    }
+  ]
+}

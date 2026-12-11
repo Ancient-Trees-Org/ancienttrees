@@ -1,0 +1,259 @@
+{
+ "leads": [
+  {
+   "name": "Register ash, Kopparemåla (Kronoberg)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 590,
+   "lat": 56.937323,
+   "lon": 14.18425,
+   "source": "Länsstyrelsen Kronoberg inventory, naturminne",
+   "why": "roadside near Kopparemåla, Ljungby; no photo or second source in reach, no name"
+  },
+  {
+   "name": "Register ash, Rockarp (Ydre)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 741,
+   "lat": 57.96274,
+   "lon": 15.276499,
+   "source": "Länsstyrelsen Östergötland inventory (CC BY 4.0)",
+   "why": "thickest in the batch (741 cm) but sits at a farm/park plot by E563 at Rockarp; access unconfirmed, nothing to recognise it by; first to check with a viewing pass"
+  },
+  {
+   "name": "Register elm, Hov (Vadstena)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 700,
+   "lat": 58.369264,
+   "lon": 14.922358,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "private park_tomt at Hov, 180 m from Hovgården; Dutch elm disease risk, alive unknown, access unconfirmed"
+  },
+  {
+   "name": "Register elm, Naterstad (Linköping)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 700,
+   "lat": 58.372345,
+   "lon": 15.541216,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "private plot by E641 Slaka; alive unknown (elm disease), access unconfirmed"
+  },
+  {
+   "name": "Register goat willow, Fivelstad (Motala)",
+   "species": "Goat Willow (Salix caprea)",
+   "girth_cm": 670,
+   "lat": 58.429308,
+   "lon": 14.998052,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "farm plot at Fivelstad; access unconfirmed; unusual species, worth a pass"
+  },
+  {
+   "name": "Register ash at Svaneholm castle park (Skurup)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 659,
+   "lat": 55.50034,
+   "lon": 13.477569,
+   "source": "Länsstyrelsen Skåne inventory (park)",
+   "why": "coordinate is 60 m from Svaneholm castle (Commons photos of the castle within 65 m); castle park is public but no source names this ash; ash dieback risk"
+  },
+  {
+   "name": "Register ash, Kummelby (Mjölby)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 642,
+   "lat": 58.326439,
+   "lon": 15.047149,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "farm plot at Kummelby, Hogstad; access unconfirmed"
+  },
+  {
+   "name": "Register elm, Norsholm manor (Norrköping)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 636,
+   "lat": 58.513741,
+   "lon": 15.972913,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "53 m from Norsholms herrgård inside Norsholm nature reserve (park part is in the reserve); no source names the elm; elm disease risk, alive unknown"
+  },
+  {
+   "name": "Register ash, Bergsjöholm avenue (Ystad)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 628,
+   "lat": 55.448882,
+   "lon": 13.788481,
+   "source": "Länsstyrelsen Skåne inventory (avenue)",
+   "why": "avenue on Bergsjöholmsvägen, Hedeskoga; ash dieback risk, no photo, access of road verge unconfirmed"
+  },
+  {
+   "name": "Register ash, Havgård (Svedala)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 620,
+   "lat": 55.479309,
+   "lon": 13.367466,
+   "source": "Länsstyrelsen Skåne inventory",
+   "why": "22 m from Havgårds säteri (private manor); access not shown"
+  },
+  {
+   "name": "Register ash, Knutstorp (Svalöv)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 613,
+   "lat": 55.980001,
+   "lon": 13.132852,
+   "source": "Länsstyrelsen Skåne inventory (roadside)",
+   "why": "roadside 57 m from Knutstorp castle (Commons photos of the castle); no source for the ash itself"
+  },
+  {
+   "name": "Register elm, Åtvidsnäs (Åtvidaberg)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 609,
+   "lat": 58.191073,
+   "lon": 16.027029,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "Dutch elm disease killed almost all elms in Åtvidaberg's urban area in 2019 per a search summary of Naturkartan; alive unlikely, unverified"
+  },
+  {
+   "name": "Register elm, Gumlösa church (Hässleholm)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 595,
+   "lat": 56.173977,
+   "lon": 13.972329,
+   "source": "Länsstyrelsen Skåne inventory (park)",
+   "why": "42 m from Gumlösa church, probably in the churchyard (would pass access); no tree source found and elm disease risk, alive unknown; worth a pass with a Gumlösa churchyard source"
+  },
+  {
+   "name": "Register ash, Thorönsborg avenue (Söderköping)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 587,
+   "lat": 58.354637,
+   "lon": 16.738449,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "avenue at Thorönsborg castle; private estate access, ash dieback risk"
+  },
+  {
+   "name": "Register ash, Gedsholm (Bjuv)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 572,
+   "lat": 56.015006,
+   "lon": 12.938202,
+   "source": "Länsstyrelsen Skåne inventory",
+   "why": "191 m from Gedsholm manor park; access not shown"
+  },
+  {
+   "name": "Register ash, Glänås (Ödeshög)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 565,
+   "lat": 58.324126,
+   "lon": 14.83986,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "farm plot near Kyleberg; access unconfirmed"
+  },
+  {
+   "name": "Register elm, Rönneholmsparken (Malmö)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 553,
+   "lat": 55.594452,
+   "lon": 12.975897,
+   "source": "Länsstyrelsen Skåne inventory (stad)",
+   "why": "43 m from Rönneholmsparken, a public park in Malmö, and 79 m from Nappaträdet (the pacifier tree) per Commons geosearch; species of Nappaträdet not found; elm disease risk. Worth a pass (public, city already live)."
+  },
+  {
+   "name": "Register ash, Hallstad (Kinda)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 552,
+   "lat": 58.147044,
+   "lon": 15.660756,
+   "source": "Länsstyrelsen Östergötland inventory",
+   "why": "farm plot at Hallstad, Rimforsa; access unconfirmed"
+  },
+  {
+   "name": "Djursö ash (Söderköping)",
+   "species": "Common Ash (Fraxinus excelsior)",
+   "girth_cm": 997,
+   "source": "en.wikipedia List of superlative trees in Sweden; isander.se says 920 cm diameter",
+   "why": "stoutest ash in Sweden but no coordinate, access or alive evidence found, figure ambiguous (girth or diameter), ash dieback risk"
+  },
+  {
+   "name": "Nääs beech (Lerum)",
+   "species": "Common Beech (Fagus sylvatica)",
+   "girth_cm": 810,
+   "source": "en.wikipedia superlative list; isander.se 745 cm diameter",
+   "why": "stoutest beech in Sweden at Nääs castle; castle grounds have walking paths but no coordinate, photo or alive evidence found"
+  },
+  {
+   "name": "Bringetofta linden (Sävsjö)",
+   "species": "Lime (Tilia)",
+   "girth_cm": 820,
+   "source": "isander.se only",
+   "why": "single hobbyist source, no coordinate or alive evidence"
+  },
+  {
+   "name": "Humlegården elm (Stockholm)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "source": "isander.se",
+   "why": "Stockholm already has its own pass; elm disease risk; no verification done"
+  },
+  {
+   "name": "Lundagård horse chestnut (Lund)",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "source": "isander.se (538 cm diameter)",
+   "why": "no measurement or alive evidence found; the park is public and Lund lacks a Swedish place file check"
+  },
+  {
+   "name": "Lommarp elm (Vinslöv)",
+   "species": "Wych Elm (Ulmus glabra)",
+   "girth_cm": 600,
+   "source": "isander.se only",
+   "why": "single hobbyist source, elm disease risk, no coordinate"
+  },
+  {
+   "name": "Druvek (Slottsskogen, Gothenburg)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "girth_cm": 400,
+   "source": "isander.se only",
+   "why": "no Commons file or coordinate found; park is public so worth a pass in Gothenburg's file"
+  },
+  {
+   "name": "Kungseken on Hallands Väderö",
+   "species": "Oak",
+   "source": "sv.wikipedia category Enskilda ekar (article is a redirect to the island article)",
+   "why": "no tree-specific facts found in the time box"
+  },
+  {
+   "name": "Lojsta oak ground (Lojsta prästänge, Gotland)",
+   "species": "Oak",
+   "source": "sv.wikipedia list",
+   "why": "article describes the meadow not one tree; no verification done"
+  },
+  {
+   "name": "Luthereken",
+   "species": "Oak",
+   "source": "sv.wikipedia category Enskilda ekar",
+   "why": "no coordinates or facts retrieved in the time box"
+  },
+  {
+   "name": "Gädde-eken / Malsjöeken / Eken på E4",
+   "species": "Oak",
+   "source": "sv.wikipedia category Enskilda ekar",
+   "why": "not researched in the time box"
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Hagstaeken (Huddinge)",
+   "why": "felled for safety on 3 Dec 2025 after a government decision (sv.wikipedia): dead"
+  },
+  {
+   "name": "Kungseken (Uppsala, Flottsund)",
+   "why": "only the hollow skeleton remains, burned in 1962 and broken 1967 and 1969 (sv.wikipedia); a young oak planted 1980 beside it"
+  },
+  {
+   "name": "Gällstaöeken (Ekerö)",
+   "why": "stands in a private garden on Gällstaö 1:39; the county board is moving to revoke its naturminne because only a few living branches remain"
+  },
+  {
+   "name": "Berzelii ek (Danderyd)",
+   "why": "a high stump on private property Bojen 1 in a villa area"
+  },
+  {
+   "name": "Rumskulla oak",
+   "why": "duplicate of Kvilleken, delivered once"
+  }
+ ]
+}
