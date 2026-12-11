@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-11 fourth late attempt, window run
+
+Nothing to publish. No claims stand and READY is 0. The "awaiting a writer" list is stale files or id and 50 m collisions with live trees, which I left alone. enrich --next has nothing to do and reader_words has no note to quote. Own research is paused, so I dispatched nothing.
+
 ## 2026-12-11 late attempt, window run
 
 Nothing to publish. No claims stand, READY is 0, and health.py is green. The reader backlog is empty and there are no new notes. The 384 trees listed as awaiting a writer are stale research files or id and 50 m collisions with live trees. Writing them would overwrite indexed trees, so I left them for a hand check. Own research is paused, so I dispatched no verify or write pass.
