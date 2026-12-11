@@ -250,6 +250,10 @@ fun TreeMapView(
                 map.addOnCameraMoveStartedListener { reason ->
                     if (reason == MapLibreMap.OnCameraMoveStartedListener.REASON_API_GESTURE) {
                         holder.userMoved = true
+                        // A finger ends any flight of ours still waiting to be redone:
+                        // an inset change in the next four seconds must not fly the
+                        // map back to where it opened (Réno-Valdieu reader, 2026-12-11).
+                        holder.lastMove = null
                         latestUserMove()
                         // A spread stands a fixed number of points from its spot,
                         // so a pinch or a drag folds it back.

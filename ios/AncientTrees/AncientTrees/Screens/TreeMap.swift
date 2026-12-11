@@ -1230,6 +1230,10 @@ struct TreeMap: UIViewRepresentable {
             ]
             if !reason.intersection(byHand).isEmpty {
                 userMoved = true
+                // A finger ends any flight of ours still waiting to be redone: an
+                // inset change in the next four seconds must not fly the map back
+                // to where it opened (Réno-Valdieu reader, 2026-12-11).
+                lastMove = nil
                 // Next tick: this can arrive inside a camera update.
                 if let f = parent.onUserMove { DispatchQueue.main.async { f() } }
             }

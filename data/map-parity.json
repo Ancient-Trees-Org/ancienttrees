@@ -596,6 +596,14 @@
    "ios": "MapSearch.swift: one shared index, built in the background 1.5 s after the catalogue arrives (dfedbcdf0)",
    "android": "MapSearch.kt SearchIndex.of(catalogue): one shared index, warmed by Discover and the map tab (SearchIndexTest)",
    "status": "done"
+  },
+  {
+   "what": "A finger on the map cancels a flight of ours still waiting to be redone after an inset change, so a pin map never jumps back to where it opened",
+   "since": "2026-12-11",
+   "web": "no redo of a flight after an inset change on the website maps; nothing to cancel",
+   "ios": "TreeMap.swift regionWillChangeWith: a gesture sets lastMove = nil",
+   "android": "TreeMapView.kt OnCameraMoveStarted REASON_API_GESTURE: holder.lastMove = null",
+   "status": "done"
   }
  ]
 }
