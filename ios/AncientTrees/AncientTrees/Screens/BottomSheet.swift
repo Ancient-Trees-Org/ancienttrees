@@ -587,6 +587,10 @@ struct BottomSheet<Header: View, Content: View>: View {
                     .allowsHitTesting(barDepth > 0 && pageClose && progress > 0.9)
                     .accessibilityLabel("Back to the map")
                     .accessibilityIdentifier("sheet-page-close")
+                    // Invisible below full height, so not there for VoiceOver
+                    // either: the release check's ButtonWalk found it read out
+                    // and tappable-looking on a half sheet (2026-12-10).
+                    .accessibilityHidden(!(progress > 0.9))
                     }
                 }
                 .frame(maxWidth: .infinity)

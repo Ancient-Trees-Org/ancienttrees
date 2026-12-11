@@ -128,7 +128,7 @@ def ios_stages():
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FlowWalk"]), 40 * MIN,
               ["ios:walk:FlowWalk"]),
         stage("ios-buttons", "every button on the main screens answers, signed out and in",
-              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]), 40 * MIN),
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]), 120 * MIN),
         # Every other walk launches with -no-wall; this is the first screen every new
         # person meets (Hidde, 2026-12-09: "de harde inlogwall zit er bij beide in?").
         stage("ios-wall", "the sign-in wall: nothing behind it, email through to check-your-email, never signed in",

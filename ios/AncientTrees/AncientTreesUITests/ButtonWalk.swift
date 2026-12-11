@@ -37,6 +37,8 @@ final class ButtonWalk: XCTestCase {
     /// -at=, so the default is added only when a screen has none.
     private static let base = ["-no-wall", "-no-location-ask", "-reset-collection", "-reset-blocks", "-no-cover"]
     private static let origin = "-at=52.3731,4.8922"
+    /// How many buttons sharing one identifier are tapped per screen.
+    private static let perIdentifier = 3
 
     /// name, launch arguments. Each is walked signed out and signed in.
     private static let screens: [(String, [String])] = [
@@ -83,6 +85,12 @@ final class ButtonWalk: XCTestCase {
         "discover|tab-discover": "already on Discover, at the top",
         "discover-cadiz|tab-discover": "already on Discover, at the top",
         "my-trees|tab-my-trees": "already on My trees",
+        "my-trees|lane-collected": "Collected is the lane already chosen",
+        // Only there at full height: the walk raises the sheet to reach it, then
+        // its drag back to the middle lowers the sheet the button sits on, so
+        // the tap meets the grabber (release check, 2026-12-10). No walk taps
+        // the chevron at full height yet: an open gap, named in that night's notes.
+        "my-trees|sheet-page-close": "the walk's own drag lowers the sheet it stands on",
         "feed|tab-feed": "already on the Feed, at the top",
         "feed|feed-filter-everyone": "Everyone is the filter already on",
         "feed|feed-layout-grid": "the grid is the layout already on",
@@ -204,11 +212,28 @@ final class ButtonWalk: XCTestCase {
     private func walk(_ name: String, _ screen: String, _ args: [String]) {
         let first = launch(args)
         _ = settled(first)
-        let list = targets(first).filter { t in
+        var list = targets(first).filter { t in
             let k = (t.id + " " + t.label).lowercased()
             return !Self.neverTap.contains { k.contains($0) } && Self.quiet["\(screen)|\(key(t))"] == nil
         }
         first.terminate()
+        // THREE OF A KIND IS ENOUGH (release check, 2026-12-10): every save
+        // heart, every list row and every photo in a strip is its own target
+        // because its label carries the tree's name, so one list screen meant
+        // forty fresh launches of the same control, and the walk outgrew the
+        // release check's 40 minutes and buttonwalk.yml's three hours (every
+        // daily run cancelled since 2026-12-08). Same identifier, same code:
+        // the first three on a screen are tapped, the rest are counted.
+        var seen: [String: Int] = [:]
+        var skipped = 0
+        list = list.filter { t in
+            guard !t.id.isEmpty else { return true }
+            seen[t.id, default: 0] += 1
+            if seen[t.id]! <= Self.perIdentifier { return true }
+            skipped += 1
+            return false
+        }
+        if skipped > 0 { print("ButtonWalk \(name): \(skipped) more of the same identifier not tapped") }
         XCTAssertFalse(list.isEmpty, "\(name): no buttons found at all; did the screen open?")
 
         var dead: [String] = []
