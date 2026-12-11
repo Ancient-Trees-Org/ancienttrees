@@ -18664,6 +18664,33 @@
    "seen": "2026-12-11",
    "judged": "2026-12-11",
    "published_as": "copenhagen/cop_061"
+  },
+  {
+   "sighting_id": "7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "",
+   "species": "Black Walnut",
+   "age": null,
+   "girth_cm": 250,
+   "girth_hugs": null,
+   "note": "Beautiful. large. helthy",
+   "latitude": 55.66078,
+   "longitude": 12.5312583333333,
+   "near": "Copenhagen",
+   "photo": "p_a08f4af5b4315b49066afc94/7CF7913D-EC52-44DE-BF34-55CBAE22A9CB.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 12,
+   "sent_for": "cop_040",
+   "status": "published",
+   "why": "Sent for cop_040 but shows another tree. Photograph viewed 2026-12-11: the whole bare walnut from the path at its foot to the top of its crown, a straight grey trunk netted with diamond-shaped ridges, dividing a few metres up into several heavy limbs under a broad, open crown of stout zigzag twigs, lit by low sun against a clear blue sky, yews and cedars among graves around it, daylight, colour. No grafted base and no burr growth, so not the Caucasian oak cop_040 it was sent for. Live as copenhagen/cop_062 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-11",
+   "location_kind": "photo",
+   "taken_month": 12,
+   "judged": "2026-12-11",
+   "published_as": "copenhagen/cop_062"
   }
  ]
 }

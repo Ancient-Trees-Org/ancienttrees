@@ -371,6 +371,53 @@
    "agreed": null
   },
   {
+   "id": "sight:7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Caucasian Oak of Vestre Kirkegard",
+   "city": "Copenhagen",
+   "species": "Caucasian Oak (Quercus macranthera)",
+   "photo": "out/sightings/7cf7913d-ec52-44de-bf34-55cbae22a9cb.jpg",
+   "reader_note": "Beautiful. large. helthy",
+   "reader_girth_cm": 250,
+   "match": "distance",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": 0.936,
+    "via": "girth",
+    "note": "94% of the genus reference (267 cm, n=1, max 267)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "other_tree: sent for the Caucasian oak cop_040, but the photograph shows a walnut with a clean diamond-ridged grey trunk and no grafted, burred base. Not put on cop_040; judged as a new tree and live as copenhagen/cop_062.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Copenhagen",
+   "species": "Black Walnut",
+   "photo": "p_a08f4af5b4315b49066afc94/7CF7913D-EC52-44DE-BF34-55CBAE22A9CB.jpg",
+   "reader_note": "Beautiful. large. helthy",
+   "reader_girth_cm": 250,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Walnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad bare walnut (the reader's black walnut; bark and zigzag twigs fit) beside a path among graves in Vestre Kirkegard, low sun, the reader's own photo, pinned from the photograph's location. Live as copenhagen/cop_062.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

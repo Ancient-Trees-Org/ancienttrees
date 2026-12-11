@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: a black walnut in Vestre Kirkegård
+
+- **Live**: copenhagen/cop_062, The Black Walnut of Vestre Kirkegård. This is the third tree today from the reader who sent cop_060 and cop_061. They sent the photograph for our Caucasian oak cop_040, 12 m away, but it shows another tree: a clean, diamond-ridged grey trunk with no grafted, burred base. So the verdict was `other_tree` and it was judged as a new tree. They named it "Black Walnut" with the note "Beautiful. large. helthy". The bark and the stout zigzag twigs fit a walnut, but the photograph alone cannot tell black walnut from common walnut, so the story gives the species as the reader's word. Their photograph leads, and the pin is confirmed from the coordinate the app sent with the photograph. There is no register entry within 150 m. Their 250 cm girth appears in the story as theirs and is not in `girth_cm`. taken_month 12, season_seen bare. cop_040 keeps its own photographs.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, further photographs or readers' words. The 33 leads still marked `lead` without a hold are all `mine` (our own account) and were left as they are. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-11 reader judge: a broad oak in Vestre Kirkegård
 
 - **Live**: copenhagen/cop_061, The Broad Oak of Vestre Kirkegård, from the same reader who sent the plane cop_060 (~220 m to the north) earlier today. They sent it through the app as "Pedunculate Oak in Copenhagen" with the note "Magestic large symetric full crown". Their photograph leads: the whole bare oak beside a path among graves, its broad and even crown lit copper by low sun. The pin is confirmed from the photograph's own GPS fix. There is no register entry within 100 m. Their 400 cm girth is given in the story as their figure and is not in `girth_cm`. Access comes from Københavns Kommune's cemetery page. taken_month 12, season_seen bare.

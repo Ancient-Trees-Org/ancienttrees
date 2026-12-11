@@ -3079,6 +3079,53 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare oak from the path at its foot to the top of its crown, a straight pale grey trunk breaking several metres up into heavy twisting limbs, a broad, even crown lit copper by low sun against a clear blue sky, pines and clipped yews among graves around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "cop_062",
+      "name": "The Black Walnut of Vestre Kirkegård",
+      "species": "Black Walnut (Juglans nigra)",
+      "location": {
+        "address": "Vestre Kirkegård (cemetery), near section I, Valby, Copenhagen",
+        "latitude": 55.66078,
+        "longitude": 12.5312583333333,
+        "neighbourhood": "Valby (Vestre Kirkegård)"
+      },
+      "story": "\"Beautiful. large. helthy,\" wrote the reader who photographed this walnut in Vestre Kirkegård, Copenhagen's largest cemetery, on a clear December afternoon. They sent it for the Caucasian oak that stands about a dozen metres away, but the tree in their picture is a different one, and it deserves a page of its own.\n\nThe reader names it a black walnut, the nut tree of eastern North America. The bark fits that name, grey and cut into a close net of diamond-shaped ridges. A single straight trunk rises a few metres above the path and then divides into several heavy limbs, which climb and lean outwards into a broad, open crown of stout, zigzag twigs, wider than the dark yews and cedars around it.\n\nThe reader gives its girth as 250 centimetres. That figure is theirs; we have no register entry, height or planting date for this tree. If you know when it was planted, or have measured it yourself, tell us here and we will add it.\n\nLook for it beside the paved path a few steps from the grafted Caucasian oak with its knobbly base. Two very different trunks stand side by side, and the same reader's broad oak and lone plane are a few minutes' walk further south in the same cemetery.",
+      "how_to_recognise": "A few steps from the knobbly-based Caucasian oak: a walnut with a straight grey trunk netted with diamond-shaped ridges, dividing a few metres up into several heavy limbs under a broad, open crown.",
+      "verified_sources": [
+        "Photograph at the tree by a reader, sent through the app 2026-12-11 (sighting 7cf7913d-ec52-44de-bf34-55cbae22a9cb)",
+        "Kobenhavns Kommune's own page on Vestre Kirkegard, confirming it is open to the public year-round (07:00-19:00 in winter, 07:00-22:00 in summer): https://www.kk.dk/brug-byen/byens-groenne-oaser/koebenhavns-kirkegaarde/vestre-kirkegaard"
+      ],
+      "access": "Free. Vestre Kirkegård is a public cemetery, open daily (07:00 to 19:00 in winter, to 22:00 in summer).",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+        "moved_m": 0,
+        "date": "2026-12-11",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+        "date": "2026-12-11"
+      },
+      "verify_notes": "2026-12-11 reader judge: sent by a reader (7cf7913d-ec52-44de-bf34-55cbae22a9cb, through the app) as a photograph of cop_040, the Caucasian oak 12 m away; judged other_tree and published as a tree of its own. Photograph viewed: the whole bare walnut from the path at its foot to the top of its crown, a straight grey trunk netted with diamond-shaped ridges, dividing a few metres up into several heavy limbs under a broad, open crown of stout zigzag twigs, lit by low sun against a clear blue sky, yews and cedars among graves around it, daylight, colour. No grafted base and no burr growth, so not the Caucasian oak cop_040 it was sent for. Species is the reader's word ('Black Walnut'); the photograph agrees on a walnut (alternate branching, stout zigzag twigs, diamond-ridged grey bark) but cannot by itself tell black from common walnut. The reader's own figures: species 'Black Walnut', girth 250 cm, note 'Beautiful. large. helthy'. No register entry within 150 m. The coordinate is the one the app sent with the photograph (the photograph's own location, as for the same reader's cop_060 and cop_061). Every figure on the page that is not in verified_sources is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_062-black-walnut-of-vestre-kirkegard.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "7cf7913d-ec52-44de-bf34-55cbae22a9cb",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare walnut from the path at its foot to the top of its crown, a straight grey trunk netted with diamond-shaped ridges, dividing a few metres up into several heavy limbs under a broad, open crown of stout zigzag twigs, lit by low sun against a clear blue sky, yews and cedars among graves around it, daylight, colour. No grafted base and no burr growth, so not the Caucasian oak cop_040 it was sent for. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }
