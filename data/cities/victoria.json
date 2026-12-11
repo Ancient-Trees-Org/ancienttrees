@@ -1,0 +1,292 @@
+{
+  "city": "Victoria",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Victoria's biggest trees stand in forest parks just outside the city, a short drive or bus ride away. In Francis/King Regional Park in Saanich, the Heritage Grove holds Douglas-firs the park puts at around 500 years old, the tallest measured at 64.9 metres, beside a hollow, fire-scarred western red cedar. PKOLS / Mount Douglas Park lines its Whittaker Trail with big firs in very different shapes, one leaning hard, one spread wide, one grown from an old stump. In Colwood, the Royal Roads forest holds a fir whose trunk twists as it climbs.",
+  "meta_description": "Old-growth Douglas-firs around 500 years old, a hollow red cedar and a twisting fir in parks around Victoria, BC. Free trails, by car or bus.",
+  "question_meta": "Victoria's oldest mapped trees are the Douglas-firs of the Heritage Grove in Francis/King Regional Park, Saanich, put at around 500 years old by the park.",
+  "question_answer": "The oldest trees we map around Victoria are the Coastal Douglas-firs of the Heritage Grove in Francis/King Regional Park, Saanich. The Capital Regional District, which owns the park, puts them at around 500 years old, a round figure rather than a ring count.",
+  "question_context": "The Heritage Grove lies across Munn Road from the park's main car park, about twenty minutes from downtown Victoria by car. The BC BigTree Registry lists ten big Douglas-firs within about a hundred metres there, the tallest 64.9 metres, and the Ancient Forest Alliance calls them the largest Douglas-firs around Greater Victoria. A hollow western red cedar, open right through in places and burnt inside, stands about 65 metres away on the Grand Fir Trail. None of the other big trees we map around the city has a published age. That goes for the firs along the Whittaker Trail in PKOLS / Mount Douglas Park in Saanich, measured between 47 and 53 metres tall, and for the 58.8-metre Twirling Tower in the Royal Roads forest in Colwood. Mount Douglas Park is the easiest to reach without a car, about 25 minutes by bus from downtown; from the Cedar Hill Road trailhead the Whittaker Trail passes three of its firs within the first 650 metres. All of them are free to visit on public trails.",
+  "hero_tree_id": "vic_001",
+  "oldest_tree_id": "vic_001",
+  "faq": [
+    {
+      "q": "Where are the biggest trees near Victoria, BC?",
+      "a": "In three forest parks outside the city centre: the Heritage Grove in Francis/King Regional Park and PKOLS / Mount Douglas Park, both in Saanich, and the Royal Roads forest in Colwood. The tallest Douglas-fir we map, in the Heritage Grove, measures 64.9 metres."
+    },
+    {
+      "q": "How old are the Heritage Grove trees?",
+      "a": "The Capital Regional District, which owns Francis/King Regional Park, puts its old-growth Douglas-firs at around 500 years. Nobody has published a ring count, so read it as a broad estimate."
+    },
+    {
+      "q": "Can I reach them without a car?",
+      "a": "PKOLS / Mount Douglas Park is about 25 to 30 minutes by bus from downtown Victoria. Francis/King has no bus listed on its park page and is about 20 minutes by car. Royal Roads in Colwood is about 25 minutes by car, longer by bus."
+    },
+    {
+      "q": "Do the parks charge entry?",
+      "a": "No. All three are free, on public trails. Francis/King Regional Park is open from sunrise to sunset."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vic_001",
+      "name": "Heritage Grove Douglas-firs, Francis/King Regional Park",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "roughly 500 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 917,
+      "height_m": 49.5,
+      "location": {
+        "address": "Heritage Grove Trail, Francis/King Regional Park, across Munn Road from the main car park, Saanich, BC",
+        "latitude": 48.484723,
+        "longitude": -123.446675,
+        "neighbourhood": "Francis/King Regional Park, Saanich"
+      },
+      "story": "Five minutes from a car park in Saanich stand Douglas-firs that the regional park authority puts at around 500 years old. The Capital Regional District, which owns the ground, calls them among the tallest trees in the region, and the Ancient Forest Alliance names them the largest Douglas-firs around Greater Victoria.\n\nThe numbers back them up. The BC BigTree Registry lists ten giants within about a hundred metres of one another here. The one our pin marks, registry tree 262 on the Heritage Grove Trail, is 49.5 metres tall and 2.92 metres across, more than nine metres round. Three of its neighbours are slimmer and much taller, at 64.9, 64.5 and 61.4 metres. You do not come for one trunk. You come to stand among the lot.\n\nThat 500 is the owner's round figure, not a ring count, so read it as a few centuries either way rather than a birthday. Even at the low end, these firs were already old trees when Fort Victoria went up in the 1840s. No one has published an age for any single trunk here, and if you know of one, tell us.\n\nCross Munn Road from the main car park and the grove begins almost at once. It is free, open from sunrise to sunset, and about twenty minutes from downtown Victoria by car. The park lists no bus, so without a car, allow well over half an hour.",
+      "how_to_recognise": "You can recognise the grove by its height, ten registry Douglas-firs within about 100 m, the tallest 64.9 m. It stands on the Heritage Grove Trail, across Munn Road from the main car park.",
+      "verified_sources": [
+        "https://www.crd.ca/node/6654",
+        "https://ancientforestalliance.org/ancient-forests/hiking-guides/old-growth-forest-hikes-victoria-bc/",
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #262 (map point and single facts only), https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #262",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Capital Regional District park open sunrise to sunset. The grove is across Munn Road from the main car park, about a five minute walk. Around 20 minutes by car from downtown Victoria; the park page lists no transit, so by bus it is likely more than 30 minutes.",
+      "location_precision": "approximate",
+      "pin_source": "BC BigTree Registry point #262",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_002",
+      "name": "The Twirling Tower of Royal Roads",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 757,
+      "height_m": 58.8,
+      "location": {
+        "address": "Forest above the upper car park, Royal Roads University (Hatley Park), Colwood, BC",
+        "latitude": 48.435372,
+        "longitude": -123.480089,
+        "neighbourhood": "Royal Roads, Colwood"
+      },
+      "story": "This Douglas-fir grew with a twist in it. Its trunk turns visibly as it rises, before it opens into a full crown 25 metres wide, and the BC BigTree Registry, which measured it in February 2025, lists it as the Twirling Tower.\n\nThe twist is not its only claim. At 58.8 metres tall and 2.41 metres across, about seven and a half metres round, it is among the largest Douglas-firs around Victoria, though the province is so rich in them that the registry ranks it only 100th in British Columbia. It stands in the forest of Royal Roads in Colwood, the wooded grounds around the university at Hatley Park, on federal land crossed by public trails.\n\nPeople keep coming to look. Visitors have logged a dozen observations of Douglas-firs within 30 metres of it since 2023, one as recently as October 2025, and that visitor noted burn scars on the trunk, a sign that fire has passed through here at some point in its life. When, nobody has said.\n\nNobody has dated the tree either. Guesses circulate, but none rests on a ring count or a record, so we leave the age open. If you know it, tell us.\n\nFrom the university's upper car park it is a five to ten minute walk on unmarked woodland paths. Colwood is about 25 minutes from downtown Victoria by car, longer by bus.",
+      "how_to_recognise": "You can recognise it by the trunk, which twists visibly as it rises under a wide full crown. It stands in the forest above the upper car park at Royal Roads, 5 to 10 minutes in on woodland paths.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #2078 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/319454485",
+        "https://www.inaturalist.org/observations/320025737",
+        "https://www.inaturalist.org/observations/273985329"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #2078",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; the Royal Roads forest is federal land with public trails. From the university's upper car park, a 5 to 10 minute walk on unmarked woodland paths. Colwood is about 25 minutes by car from downtown Victoria, longer by bus.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #2078 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_003",
+      "name": "The Hollow Redcedar of Francis/King",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 713,
+      "height_m": 40.1,
+      "location": {
+        "address": "Grand Fir Trail, first junction marker across Munn Road from the main car park, Francis/King Regional Park, Saanich, BC",
+        "latitude": 48.484539,
+        "longitude": -123.447548,
+        "neighbourhood": "Francis/King Regional Park, Saanich"
+      },
+      "story": "You can see daylight through parts of this cedar's trunk, and it is still growing. When the BC BigTree Registry measured it in May 2025, the western red cedar was hollow, open clean through in places, charred on the inside where fire once got in, and judged healthy all the same. Several leaders branch from its top like the arms of a candelabra.\n\nThe numbers are 40.1 metres tall and 2.27 metres across, a little over seven metres round, under a crown 15 metres wide. For a Douglas-fir in this park that would be middling. For a cedar that has been burned and hollowed and is still standing, it is remarkable.\n\nIt stands about 65 metres from the Heritage Grove firs, on a different trail, so the two make an easy pair on one walk. Someone photographed it in March 2026, which is the most recent sign we have that it is upright.\n\nNobody knows when the fire came through, and nobody has dated the tree. Hollow cedars keep that secret well, because the oldest rings, the ones that would answer the question, are gone. If you know more, tell us.\n\nFrom the north end of the main car park, cross Munn Road onto the Grand Fir Trail, turn left at the first junction and walk about 150 metres to the marker where it stands.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, open right through in places and burnt inside, with several tops. It stands at the junction marker about 150 m along the left turn off the Grand Fir Trail.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #1828 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/348827942",
+        "https://www.crd.ca/node/6654"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #1828",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Capital Regional District park, open sunrise to sunset. From the north end of the main car park cross Munn Road onto the Grand Fir Trail, turn left at the first junction and walk about 150 m; the cedar stands at the junction marker. About 20 minutes by car from downtown Victoria.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #1828 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_004",
+      "name": "The Clear-Trunk Fir of Mount Douglas",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 581,
+      "height_m": 53,
+      "location": {
+        "address": "Whittaker Trail, about 650 m from the Cedar Hill Road trailhead, PKOLS / Mount Douglas Park, Saanich, BC",
+        "latitude": 48.490609,
+        "longitude": -123.347624,
+        "neighbourhood": "PKOLS / Mount Douglas Park, Saanich"
+      },
+      "story": "This Douglas-fir started out on the stump of an older tree, and it has since grown to 53 metres. The BC BigTree Registry, which measured it in December 2025, records it rising from that old stump with a trunk remarkably bare of big branches, a clean column running a long way up before the crown begins.\n\nThat is what makes it worth the walk. It is not the fattest tree on the mountain, at 1.85 metres across and a little under six metres round, and the registry ranks it 209th among British Columbia's Douglas-firs. But it stands at the foot of a slope of very tall firs on the west side of the Whittaker Trail in PKOLS / Mount Douglas Park, and that straight, uncluttered trunk is easy to pick out among them.\n\nWhat stood before it, and what took that earlier tree down, nobody has recorded. The stump says only that there was a tree here first, and that this one took its place. People photographed the fir in April 2025 and again in April 2026, so it is standing now.\n\nNobody has dated it either. If you know when the first tree fell, or how old this one is, tell us.\n\nFrom the Cedar Hill Road trailhead it is about 650 metres along the Whittaker Trail. The park is free, run by Saanich, and about 25 minutes by bus from downtown Victoria.",
+      "how_to_recognise": "You can recognise it by the long, clean trunk with almost no big branches below the crown, rising from an old stump. It stands right on the west side of the Whittaker Trail, about 650 m from the Cedar Hill Road trailhead.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #2154 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/349396454",
+        "https://www.inaturalist.org/observations/274962078"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #2154",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; a Saanich municipal park. From the Cedar Hill Road trailhead walk about 650 m along the Whittaker Trail; the fir stands right on its west side. About 25 minutes by bus from downtown Victoria.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #2154 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_005",
+      "name": "The Gully Fir of Mount Douglas",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 540,
+      "height_m": 47.5,
+      "location": {
+        "address": "Whittaker Trail, about 260 m north of the Cedar Hill Road trailhead, PKOLS / Mount Douglas Park, Saanich, BC",
+        "latitude": 48.488887,
+        "longitude": -123.343639,
+        "neighbourhood": "PKOLS / Mount Douglas Park, Saanich"
+      },
+      "story": "This Douglas-fir's crown is 22.7 metres wide, nearly half as wide as the tree is tall. Foresters have a name for a tree shaped like this, broad and heavy with branches. They call it a wolf, and it is the shape a fir takes when it grows up in the open rather than crowded by neighbours.\n\nThe BC BigTree Registry measured it in January 2026 at 47.5 metres tall and 1.72 metres across, about five and a half metres round, and described it as open-grown. It stands halfway up the edge of a gully above the fire road in PKOLS / Mount Douglas Park, just five metres west of the Whittaker Trail. Walk on another 400 metres or so to the clear-trunked fir further along the same trail and you have the two shapes of the species side by side in one short walk, the open-grown spreader and the forest-grown column.\n\nWhat open ground it grew up in, nobody has recorded. Someone photographed it in October 2024, the most recent sign we have that it stands.\n\nNobody has dated it. If you know its age, or what this slope looked like when it was young, tell us.\n\nIt is about 260 metres north of the Cedar Hill Road trailhead, in a free Saanich park about 25 minutes by bus from downtown Victoria.",
+      "how_to_recognise": "You can recognise it by its shape, a broad fir heavy with branches and a crown 22.7 m wide. It stands 5 m west of the Whittaker Trail on the edge of the gully, about 260 m north of the Cedar Hill Road trailhead.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #2185 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/247170604",
+        "https://www.inaturalist.org/observations/152788317"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #2185",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; a Saanich municipal park. From the Cedar Hill Road trailhead walk about 260 m north on the Whittaker Trail; the fir stands 5 m west of the trail on the edge of the gully. About 25 minutes by bus from downtown Victoria.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #2185 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_006",
+      "name": "The Leaning Sister of Mount Douglas",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 537,
+      "height_m": 52.5,
+      "location": {
+        "address": "Whittaker Trail, about 375 m north of the Cedar Hill Road trailhead, PKOLS / Mount Douglas Park, Saanich, BC",
+        "latitude": 48.489348,
+        "longitude": -123.345145,
+        "neighbourhood": "PKOLS / Mount Douglas Park, Saanich"
+      },
+      "story": "The top of this Douglas-fir stands more than 15 metres out from its base. It leans that hard and still reaches 52.5 metres, which is how the BC BigTree Registry found it when it measured the tree in January 2026.\n\nIt is one of a pair. Two sister firs grow side by side on the west edge of the Whittaker Trail where it runs along the gully in PKOLS / Mount Douglas Park, and this is the southern one, the one with the lean. Its trunk is 1.71 metres across, about five and a half metres round, under a narrow crown 14.4 metres wide.\n\nA tree this tall carrying its weight this far off centre is the kind of thing you stop and look up at for a while. People do, and they photographed it in December 2023 and again in February 2026, the latest sign we have that it stands.\n\nNobody has published an age for either sister, and nobody has recorded what set this one leaning. If you know, tell us.\n\nFrom the Cedar Hill Road trailhead walk about 375 metres north on the Whittaker Trail. The broad, open-grown Gully Fir stands a short way back toward the trailhead, and the clean-trunked fir that grew from a stump a little further on, so all three fit into one unhurried walk. The park is free and about 25 minutes by bus from downtown Victoria.",
+      "how_to_recognise": "You can recognise it by the hard lean, its top more than 15 m out from the base. It is the southern of two sister firs on the west side of the Whittaker Trail, about 375 m north of the Cedar Hill Road trailhead.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #2170 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/337031308",
+        "https://www.inaturalist.org/observations/192971311"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #2170",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; a Saanich municipal park. From the Cedar Hill Road trailhead walk about 375 m north on the Whittaker Trail; it is the southern one of a pair right on the west side of the trail. About 25 minutes by bus from downtown Victoria.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #2170 (verifier's GPS)",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vic_007",
+      "name": "The Lichen Fir of Mount Douglas",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 565,
+      "height_m": 48.2,
+      "location": {
+        "address": "Whittaker Trail, about 500 m south of the north end of the park, PKOLS / Mount Douglas Park, Saanich, BC",
+        "latitude": 48.497871,
+        "longitude": -123.345508,
+        "neighbourhood": "PKOLS / Mount Douglas Park, Saanich"
+      },
+      "story": "Somebody once fixed an old silver tag numbered 0503 to this Douglas-fir, and nobody has said who, or what the number counted. The registry still found it there in 2025, on a trunk coated in pale, powdery lichen.\n\nThe tree itself needs no label. When the BC BigTree Registry measured it in November 2025 it stood 48.2 metres tall, on a clear, straight trunk 1.80 metres across, a little under six metres round, under a deep crown 24.8 metres wide. On a trail in a suburban park in Saanich, it is a lot of tree.\n\nIt stands right on the Whittaker Trail in PKOLS / Mount Douglas Park, toward the north end, about a kilometre from the big firs near the Cedar Hill Road trailhead. Somebody photographed it in October 2025. The pin comes from the registry and that one observation, so look for the lichen and the tag rather than trusting the dot to the metre.\n\nNobody has dated the tree, and nobody has explained the tag. If you know either, tell us.\n\nFrom the bus stop at the park's north end, walk about 500 metres south on the Whittaker Trail. The park is free and about half an hour by bus from downtown Victoria.",
+      "how_to_recognise": "You can recognise it by the pale, powdery lichen on a clear, straight trunk and an old silver tag numbered 0503. It stands right on the Whittaker Trail, about 500 m south of the bus stop at the park's north end.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #1932 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/322672783"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #1932",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; a Saanich municipal park. From the bus stop at the park's north end walk about 500 m south on the Whittaker Trail; the fir stands right on the trail. About 30 minutes by bus from downtown Victoria.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #1932 (verifier's GPS)",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

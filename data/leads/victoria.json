@@ -1,0 +1,57 @@
+{
+ "leads": [
+  {
+   "name": "Royal Roads 'Twirling Tower' Douglas-fir (registry #2078)",
+   "latitude": 48.435372,
+   "longitude": -123.480089,
+   "reason": "58.8 m, 2.41 m diameter. Forest is Department of National Defence land with many public access points (Colwood page), but no source names this tree or places it; 'Magna Carta' tree and a 10th-largest Douglas-fir are blogged without directions. Registry point only.",
+   "source": "https://www.colwood.ca/node/879",
+   "status": "promoted: vic_002"
+  },
+  {
+   "name": "Mount Doug Fir, PKOLS / Mount Douglas Park (registry #1617)",
+   "latitude": 48.501415,
+   "longitude": -123.341988,
+   "reason": "46 m, 2.2 m diameter, Saanich park. No second source found; Saanich park sheet does not name it.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+  },
+  {
+   "name": "Falkland Road Garry oak, Oak Bay (registry #236)",
+   "latitude": 48.414444,
+   "longitude": -123.320278,
+   "reason": "1.83 m diameter, BC #6 Garry oak; Oak Bay News 29 Oct 2014 reportedly quotes the parks manager at over 400 years old on the Falkland Road boulevard, but I saw that only in search summaries (issuu page unreadable). Registry coordinates look rounded. Retry with the article text.",
+   "source": "https://issuu.com/blackpress/docs/i20141029050405705"
+  },
+  {
+   "name": "Garry oaks, North Park / Oaklands Park / Ryan Street Greenway, Victoria and Saanich (registry #1913, #1911, #1912, #1886, #1880)",
+   "latitude": 48.430766,
+   "longitude": -123.350414,
+   "reason": "1.2 to 1.5 m diameter oaks on park or boulevard ground; no second source found, many others stand in Oaklands Elementary grounds (skipped, school).",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+  },
+  {
+   "name": "Witty's Lagoon arbutus (registry #177)",
+   "latitude": 48.392353,
+   "longitude": -123.515892,
+   "reason": "28 m, 1.33 m diameter, BC rank 9 arbutus, CRD park in Metchosin; blogs only, and 18 km from Victoria so over 30 minutes by transit.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+  },
+  {
+   "name": "Mount Douglas Park big Douglas-firs (registry #2145, #2159, #2120, #2121, #2146)",
+   "latitude": 48.497637,
+   "longitude": -123.346485,
+   "reason": "1.9 to 2.04 m diameter, 44 to 57 m on Whittaker, Mercer, Irvine trails; registry points only.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "promoted: vic_004 to vic_007 took #2154, #2185, #2170, #1932; these stay leads"
+  },
+  {
+   "name": "Francis/King Regional Park western redcedars (#1828, #1800)",
+   "latitude": 48.484539,
+   "longitude": -123.447548,
+   "reason": "2.27 and 2.11 m diameter, same park as Heritage Grove; registry only.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "promoted: vic_003 (#1828; #1800 stays a lead)"
+  }
+ ],
+ "blocked": []
+}

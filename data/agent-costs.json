@@ -17335,6 +17335,30 @@
       "tokens": 203293,
       "trees": 10,
       "note": "Measured. National Register of Big Trees SA map points plus iNaturalist, the Park Lands trail guide and National Trust SA listings; 1 confirmed pin, 9 approximate, 24 leads."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "vancouver+victoria",
+      "tokens": 177100,
+      "trees": 2,
+      "note": "Measured. BC BigTree Registry points (finding aid) beside a second written source; 2 trees, 14 leads. Most candidates had only the registry plus a hobbyist site."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verify",
+      "target": "vancouver+victoria",
+      "tokens": 60000,
+      "trees": 9,
+      "note": "Estimated, session step. Registry points beside dated iNaturalist observations of the same species within 30 m (people as a source); 9 more trees, 8 confirmed pins."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "write",
+      "target": "vancouver+victoria",
+      "tokens": 158287,
+      "trees": 11,
+      "note": "Measured. 11 stories plus the new Victoria place file; no best_time; species canonicalised (Coast Douglas-fir, Western Red Cedar)."
     }
   ]
 }

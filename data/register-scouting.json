@@ -1248,6 +1248,24 @@
    "status": "stalled",
    "note": "ADDED 2026-11-20 on Hidde's word (\"add the register to our source base\"), after Abel Feher pointed us to it. dendromania.hu is Gyorgy Posfai's survey of Hungary's biggest trees (index.php?ful=terkep map, ful=reszletes tables), built on his book 'Magyarorszag legnagyobb fai - Dendromania' (Alexandra, 2005): about 1,300 trees with a girth over 6 m (lower bars for oaks, limes, chestnuts), each with GPS coordinates, girth measured as the smallest between ground and 130 cm, and the year of measurement; open to contributions. An enthusiast inventory, not an official designation. No licence stated on the site (checked ful=terkep and ful=tudnivalok): use it as a finding aid for facts, girths and pins (one source of two, like monumentaltrees), never copy its text or photos and never import it. Next: ask Posfai for permission to import or to use photos, and check the official Hungarian protected-tree list (termeszetvedelem.hu) as the register layer.",
    "source_url": "https://dendromania.hu/index.php?ful=terkep"
+  },
+  {
+   "place": "Victoria",
+   "country": "Canada",
+   "status": "found",
+   "note": "SCOUTED 2026-12-11 (Canada opening). The BC BigTree Registry (UBC Faculty of Forestry) is the source for Vancouver Island and the Lower Mainland: its own export (BCBT_Mar_24_2026.csv, 1,972 trees, verifier GPS points, height, DBH, BC rank, ownership) is republished at ngottlieb.github.io/bc-bigtree-registry (data/BCBT_Mar_24_2026.csv); bigtrees.forestry.ubc.ca sits behind a browser-verification gate we do not pass. No licence stated: used as a FINDING AID like Australia's big-tree register (one point and single facts per tree beside a second source, never its text, photos or nominators). 260 points within 30 km of Victoria (Garry oaks in Oaklands and North Park, old Douglas-firs in Francis/King and Thetis Lake parks, Royal Roads), 45 near Vancouver (Stanley Park's BC #1 to #3 bigleaf maples), 108 around Port Renfrew."
+  },
+  {
+   "place": "Calgary",
+   "country": "Canada",
+   "status": "stalled",
+   "note": "SCOUTED 2026-12-11. No heritage-tree dataset on the open-data portal (only the full public-tree inventory, which the semantic filter forbids). Lead: the City's 'Calgary's Urban Forestry History' PDF (calgary.ca/CSPS/Parks/Documents/Planning-and-Operations/Tree-Management/Calgarys-Urban-Foresty-History.pdf) reportedly ends with a list of 70+ designated heritage trees with locations; the Heritage Tree Foundation of Canada's 2008 'Heritage Trees of Alberta' names 73. Not read yet. Next pass: read that PDF, then verify single trees (the Victoria Park / Stampede elm is a known one)."
+  },
+  {
+   "place": "Halifax",
+   "country": "Canada",
+   "status": "empty",
+   "note": "SCOUTED 2026-12-11. HRM's heritage registry covers buildings and sites, trees are protected only by by-law T-600; no notable-tree list found. From-zero research only (Point Pleasant Park, the Public Gardens, Camp Hill and Old Burying Ground)."
   }
  ],
  "out_of_focus": {

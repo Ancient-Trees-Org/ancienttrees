@@ -1,0 +1,30 @@
+{
+  "city": "Victoria",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Victoria's biggest trees stand in forest parks just outside the city, a short drive or bus ride away. In Francis/King Regional Park in Saanich, the Heritage Grove holds Douglas-firs the park puts at around 500 years old, the tallest measured at 64.9 metres, beside a hollow, fire-scarred western red cedar. PKOLS / Mount Douglas Park lines its Whittaker Trail with big firs in very different shapes, one leaning hard, one spread wide, one grown from an old stump. In Colwood, the Royal Roads forest holds a fir whose trunk twists as it climbs.",
+  "meta_description": "Old-growth Douglas-firs around 500 years old, a hollow red cedar and a twisting fir in parks around Victoria, BC. Free trails, by car or bus.",
+  "question_meta": "Victoria's oldest mapped trees are the Douglas-firs of the Heritage Grove in Francis/King Regional Park, Saanich, put at around 500 years old by the park.",
+  "question_answer": "The oldest trees we map around Victoria are the Coastal Douglas-firs of the Heritage Grove in Francis/King Regional Park, Saanich. The Capital Regional District, which owns the park, puts them at around 500 years old, a round figure rather than a ring count.",
+  "question_context": "The Heritage Grove lies across Munn Road from the park's main car park, about twenty minutes from downtown Victoria by car. The BC BigTree Registry lists ten big Douglas-firs within about a hundred metres there, the tallest 64.9 metres, and the Ancient Forest Alliance calls them the largest Douglas-firs around Greater Victoria. A hollow western red cedar, open right through in places and burnt inside, stands about 65 metres away on the Grand Fir Trail. None of the other big trees we map around the city has a published age. That goes for the firs along the Whittaker Trail in PKOLS / Mount Douglas Park in Saanich, measured between 47 and 53 metres tall, and for the 58.8-metre Twirling Tower in the Royal Roads forest in Colwood. All of them are free to visit on public trails.",
+  "hero_tree_id": "vic_001",
+  "oldest_tree_id": "vic_001",
+  "faq": [
+    {
+      "q": "Where are the biggest trees near Victoria, BC?",
+      "a": "In three forest parks outside the city centre: the Heritage Grove in Francis/King Regional Park and PKOLS / Mount Douglas Park, both in Saanich, and the Royal Roads forest in Colwood. The tallest Douglas-fir we map, in the Heritage Grove, measures 64.9 metres."
+    },
+    {
+      "q": "How old are the Heritage Grove trees?",
+      "a": "The Capital Regional District, which owns Francis/King Regional Park, puts its old-growth Douglas-firs at around 500 years. Nobody has published a ring count, so read it as a broad estimate."
+    },
+    {
+      "q": "Can I reach them without a car?",
+      "a": "PKOLS / Mount Douglas Park is about 25 to 30 minutes by bus from downtown Victoria. Francis/King has no bus listed on its park page and is about 20 minutes by car. Royal Roads in Colwood is about 25 minutes by car, longer by bus."
+    },
+    {
+      "q": "Do the parks charge entry?",
+      "a": "No. All three are free, on public trails. Francis/King Regional Park is open from sunrise to sunset."
+    }
+  ]
+}

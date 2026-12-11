@@ -2,7 +2,7 @@
  "city": "Vancouver",
  "country": "Canada",
  "city_slug": "vancouver",
- "note": "Scouted 2026-08-23 (night run) from the City of Vancouver Heritage Register (opendata.vancouver.ca, dataset 'heritage-sites', category 'LANDSCAPE RESOURCES Trees'). 51 tree entries total, 25 carry a real street address and a named species (these leads); 26 are streetscape rows with no address and no single tree to point at (blocked). Licence: Open Government Licence - Vancouver (based on OGL-BC 2.0), free for any lawful use including commercial, attribution required. Vancouver is one of Hidde's 17 named cities (2026-08-19), so from-zero web research is allowed here if this shelf runs out. VERIFY PASS 2026-08-30 (foreground, after three prior background attempts died with no output): 4 of the 25 leads promoted to data/research/vancouver-verified.json (501 W 12th, 453 W 12th, 2020 Comox, 1100 Chestnut pair), clearing the 4-tree floor. Useful discovery for future passes: opendata.vancouver.ca's 'public-trees' dataset (the City's street-tree inventory, separate from 'heritage-sites') carries real tree-level coordinates and trunk diameter for many street trees and can upgrade an address-only lead straight to location_precision confirmed when the tree shows up there by address+genus; it does NOT cover park or private-yard trees, so absence from it is not proof of anything. The remaining 21 unresolved leads (mostly wide address ranges like '2200-4400 BOUNDARY RD' or '1201-1399 BARCLAY ST', hard to place at tree level) were not attempted this pass; two (5872 Wales St, both entries) were newly blocked as private land, one (7128 Adera St) flagged as an inconclusive semi-gated-development access question.",
+ "note": "Scouted 2026-08-23 (night run) from the City of Vancouver Heritage Register (opendata.vancouver.ca, dataset 'heritage-sites', category 'LANDSCAPE RESOURCES Trees'). 51 tree entries total, 25 carry a real street address and a named species (these leads); 26 are streetscape rows with no address and no single tree to point at (blocked). Licence: Open Government Licence - Vancouver (based on OGL-BC 2.0), free for any lawful use including commercial, attribution required. Vancouver is one of Hidde's 17 named cities (2026-08-19), so from-zero web research is allowed here if this shelf runs out. VERIFY PASS 2026-08-30 (foreground, after three prior background attempts died with no output): 4 of the 25 leads promoted to data/research/vancouver-verified.json (501 W 12th, 453 W 12th, 2020 Comox, 1100 Chestnut pair), clearing the 4-tree floor. Useful discovery for future passes: opendata.vancouver.ca's 'public-trees' dataset (the City's street-tree inventory, separate from 'heritage-sites') carries real tree-level coordinates and trunk diameter for many street trees and can upgrade an address-only lead straight to location_precision confirmed when the tree shows up there by address+genus; it does NOT cover park or private-yard trees, so absence from it is not proof of anything. The remaining 21 unresolved leads (mostly wide address ranges like '2200-4400 BOUNDARY RD' or '1201-1399 BARCLAY ST', hard to place at tree level) were not attempted this pass; two (5872 Wales St, both entries) were newly blocked as private land, one (7128 Adera St) flagged as an inconclusive semi-gated-development access question. PASS 2026-12-11 (Canada opening, BC BigTree Registry as finding aid): Stanley Park and UBC giants added below; registry points kept per lead, never the registry's text.",
  "leads": [
   {
    "name": "Giant Sequoia",
@@ -203,6 +203,58 @@
    "municipal_designation": "Yes",
    "status": "blocked",
    "why": "CHECKED 2026-08-30 (verify pass), BLOCKED under hard rule 10: private residential land, same reasoning and same source as register id 2553 (Douglas Firs) at this address, see that entry. Girth per Heritage Vancouver Society's 2006 newsletter: 80 cm trunk diameter."
+  },
+  {
+   "name": "Stanley Park Douglas-fir, Lees Trail near Bridle Path (registry #469)",
+   "latitude": 49.298423,
+   "longitude": -123.144792,
+   "reason": "60.1 m tall, 2.54 m diameter, largest Douglas-fir in the park per vancouversbigtrees.com; no dated sighting after 2022 for this trunk, looper clean-up hit Douglas-fir; alive-after-2022 not shown. Registry #469 point only.",
+   "source": "https://vancouversbigtrees.com/stanley-park/",
+   "status": "promoted: van_009"
+  },
+  {
+   "name": "Stanley Park Douglas-firs, Tall Tree Grove off Tunnel Trail (registry #475, #471, #472, #477, #478, #476)",
+   "latitude": 49.305199,
+   "longitude": -123.135292,
+   "reason": "#475 52.5 m, 2.2 m diameter per vancouversbigtrees.com (2016, access blocked by logs and blackberry). Same area has fallen and collapsed giants and stumps; alive and reachable after 2022 not shown.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "promoted: van_011 (#471, #472; #475 stays a lead)"
+  },
+  {
+   "name": "Stanley Park western redcedars (registry #481, #482)",
+   "latitude": 49.300569,
+   "longitude": -123.154633,
+   "reason": "#481 42.6 m, 3.21 m diameter; #482 51.6 m, 2.76 m. No second source names these trunks; an 800 to 900 year old cedar fell near Tatlow Walk/Lovers Walk (CBC 2023) and cedars were cut during the clean-up, so which still stand is unknown.",
+   "source": "https://amp.cbc.ca/lite/story/1.6909585",
+   "status": "promoted: van_010 (#481; #482 stays a lead)"
+  },
+  {
+   "name": "Stanley Park bigleaf maple #194 and #190",
+   "latitude": 49.30446,
+   "longitude": -123.15134,
+   "reason": "29.5 m, 2.95 m (2019) and 31.1 m, 2.30 m; about 130 m east of the champion pair; no second source.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+  },
+  {
+   "name": "Totem Giant grand fir, Totem Park Ravine, Pacific Spirit (registry #318)",
+   "latitude": 49.255997,
+   "longitude": -123.253119,
+   "reason": "64.4 m, BC #1 grand fir (registry year 2020); vancouversbigtrees.com describes a 64.5 m grand fir in Totem Ravine but the base is 20 m down a steep ravine, a closed trail is fenced, and the page advises against going off trail; access for visitors not settled, no dated alive report.",
+   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+  },
+  {
+   "name": "Wesbrook Ravine bigleaf maple (registry #448)",
+   "latitude": 49.244761,
+   "longitude": -123.234167,
+   "reason": "46.7 m, 1.2 m diameter, second tallest bigleaf maple in the registry per vancouversbigtrees.com, viewable a few metres from the road below Marine Drive west of Wesbrook Mall; that page is undated ('recently' on a tour) so alive-now rests on one undated hobbyist page. Worth a retry with a dated photo or iNaturalist record.",
+   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+  },
+  {
+   "name": "Stanley Park Douglas-fir #479 (63.7 m) and #471 (54 m)",
+   "latitude": 49.301631,
+   "longitude": -123.139904,
+   "reason": "No second source; not checked beyond the registry point.",
+   "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
   }
  ],
  "blocked": [

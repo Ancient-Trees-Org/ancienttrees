@@ -330,6 +330,153 @@
         "name": "City of Vancouver Heritage Register (Landscape Resources, Trees), no. 2535",
         "url": null
       }
+    },
+    {
+      "id": "van_008",
+      "name": "The Stanley Park Champion Bigleaf Maples",
+      "species": "Bigleaf Maple (Acer macrophyllum)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 1071,
+      "height_m": 29,
+      "location": {
+        "address": "Rawlings Trail, below the Hollow Tree, Stanley Park, Vancouver, BC",
+        "latitude": 49.304988,
+        "longitude": -123.152831,
+        "neighbourhood": "Stanley Park (western forest)"
+      },
+      "story": "The largest bigleaf maple ever recorded in British Columbia stands a short way off a Stanley Park trail, on a side path nobody signposts. The BC BigTree Registry measured it in 1992 at 29 metres tall with a trunk 3.41 metres across, which works out to more than ten metres round. About thirty metres away, right beside the trail, stands the runner-up, 29.5 metres tall and 3.19 metres across, named in Amanda Lewis's book Tracking Giants as the second-largest bigleaf maple in Canada. A hobbyist site that tracks Vancouver's big trees goes further and wonders whether the champion is the largest maple of any kind in the country, unless an Ontario sugar maple beats it. Nobody has settled that.\n\nBoth grow a few steps from the Hollow Tree, the famous western red cedar stump about 5.5 metres across, braced in 1962 and battered again in the 2006 windstorm. The stump gets the crowds. The two maples, broadleaf giants in a forest of conifers, mostly get walked past.\n\nThe most recent published account of the pair standing dates from 2023, and the pin is the registry's, so treat it as close rather than exact. The hemlock looper outbreak of 2022 to 2025 brought clean-up felling to the park, mostly of western hemlock; the Park Board says no old growth was removed, and no report of these maples coming down has surfaced. Nobody has dated either tree. If you know their age, or have stood under them lately, tell us.",
+      "how_to_recognise": "You can recognise them as the two huge maple trunks near the Hollow Tree. The runner-up stands right beside Rawlings Trail; the champion, the bigger of the two, is about 30 m away on an unsigned side path into the forest.",
+      "verified_sources": [
+        "https://montecristomagazine.com/impact/tracking-giants-amanda-lewis?amp=1",
+        "https://vancouversbigtrees.com/stanley-park/",
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #56 and #54 (map point and single facts only), https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), trees #56 and #54",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Stanley Park is open to the public. A short walk into the forest from Rawlings Trail, near the Hollow Tree; the champion stands on an unsigned side path some tens of metres off the trail. Check Vancouver Park Board notices for trail closures during the hemlock looper clean-up.",
+      "location_precision": "approximate",
+      "pin_source": "BC BigTree Registry point #56",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "van_009",
+      "name": "The Lees Trail Douglas-fir",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 798,
+      "height_m": 60.1,
+      "location": {
+        "address": "Lees Trail, about 40 m east of the Bridle Path, Stanley Park, Vancouver, BC",
+        "latitude": 49.298423,
+        "longitude": -123.144792,
+        "neighbourhood": "Stanley Park"
+      },
+      "story": "This Douglas-fir is 60.1 metres tall, and the BC BigTree Registry still ranks it only 81st among the province's Douglas-firs. That says more about British Columbia than about the tree. In a city park at the edge of downtown Vancouver, it is a giant.\n\nIt also asks nothing of you. The trunk stands right beside Lees Trail, about 40 metres east of where the trail meets the Bridle Path, so there is no scrambling into the undergrowth to find it. The registry measured it in May 2016 at 2.54 metres across, which makes it close to eight metres round, under a crown 18 metres wide. People still photograph it, and at least one of them has called it the biggest Douglas-fir in Stanley Park. We cannot confirm that ranking from any measured list, but few people standing at its foot will argue.\n\nWhat it has come through recently is easier to state than its age. From 2022 to 2025 a hemlock looper moth outbreak swept the park, hitting western hemlock hardest, and crews felled damaged trees in the clean-up that followed. An observation logged beside this trunk in September 2026 shows it still standing.\n\nNobody has published an age for it, and a tape measure cannot supply one. If you know how old it is, or have a source that does, tell us.",
+      "how_to_recognise": "You can recognise it by its size, a 60 m Douglas-fir right at the edge of Lees Trail. It stands about 40 m east of the junction with the Bridle Path.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #469 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/182732392",
+        "https://www.inaturalist.org/observations/399470525"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #469",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Stanley Park is open to the public. The trunk stands right beside Lees Trail, about 40 m east of where it meets the Bridle Path. Check Park Board notices for trail closures during the hemlock looper clean-up.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #469 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "van_010",
+      "name": "The Lovers Walk Redcedar",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 1008,
+      "height_m": 42.6,
+      "location": {
+        "address": "Lovers Walk, about 130 m east of the Rawlings Trail junction, Stanley Park, Vancouver, BC",
+        "latitude": 49.300569,
+        "longitude": -123.154633,
+        "neighbourhood": "Stanley Park"
+      },
+      "story": "In 2023 an old western red cedar, put by CBC's report at 800 to 900 years, fell over on its own near where Tatlow Walk meets Lovers Walk. Nobody cut it. This cedar, on the same trail, was still standing when people photographed it in 2024 and again in 2025.\n\nIt does not hide. The trunk stands on Lovers Walk itself, about 130 metres east of the Rawlings Trail junction, and the BC BigTree Registry measured it there in May 2016 at 42.6 metres tall and 3.21 metres across. Put a tape round it and you would need about ten metres. It carries a narrow crown, 12.5 metres across, on a base that would take several people with arms outstretched to circle.\n\nStanley Park has had a hard few years. A hemlock looper moth outbreak from 2022 to 2025 damaged trees across the forest, mostly western hemlock, and the clean-up brought many of them down. The fallen giant nearby is a reminder that old cedars go in their own time too. This one, for now, is upright beside a path anyone can walk.\n\nNobody has published an age for this trunk, and the fallen tree's age does not transfer to its neighbour. If you know how old it is, tell us.",
+      "how_to_recognise": "You can recognise it by the trunk, about 10 m round, a western red cedar standing right on Lovers Walk. It is about 130 m east of the junction with Rawlings Trail.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #481 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/240834906",
+        "https://www.inaturalist.org/observations/405371718"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #481",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Stanley Park is open to the public. The cedar stands on Lovers Walk itself, about 130 m east of the Rawlings Trail junction. Check Park Board notices for trail closures.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #481 (verifier's GPS), matched by an iNaturalist observation at the trunk",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "van_011",
+      "name": "The Pipeline Road Douglas-firs",
+      "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 751,
+      "height_m": 54,
+      "location": {
+        "address": "Off Pipeline Road, about 30 m north of the Tisdall Walk trailhead, Stanley Park, Vancouver, BC",
+        "latitude": 49.304785,
+        "longitude": -123.135525,
+        "neighbourhood": "Stanley Park (near the Eagle Tree)"
+      },
+      "story": "One of these two Douglas-firs is 54 metres tall, and you meet them both from a road rather than a trail. They stand about 30 metres into the forest east of Pipeline Road, a short way north of the Tisdall Walk trailhead and just south of the Eagle Tree, and no path reaches their bases. You look at them across the undergrowth and leave the forest floor to them.\n\nThe BC BigTree Registry measured both in 2016. The taller is 2.07 metres across. Its neighbour, about 25 metres away, is the fatter trunk at 2.39 metres across, roughly seven and a half metres round, though the registry gives no height for it. Together they make one stop, two columns rising out of the same patch of forest.\n\nThey have been through a rough stretch. A hemlock looper moth outbreak ran through the park from 2022 to 2025, hitting western hemlock hardest, and the clean-up that followed brought many damaged trees down. People have kept photographing Douglas-firs at this spot, the latest in June 2026, though those observations were made from a little distance and not at the trunks themselves, so the pin is close rather than exact.\n\nNobody has published an age for either tree. If you know when they took root, or have a source that says, tell us.",
+      "how_to_recognise": "You can recognise them as a pair of big Douglas-firs about 25 m apart, some 30 m into the forest east of Pipeline Road. Stand on the road about 30 m north of the Tisdall Walk trailhead.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #471, #472 (map point and single facts only)",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/371471408",
+        "https://www.inaturalist.org/observations/147167269"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #471, #472",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Stanley Park is open to the public. Seen from Pipeline Road about 30 m north of the Tisdall Walk trailhead; the trunks stand some 30 m into the forest to the east and their bases cannot be reached on a path.",
+      "location_precision": "confirmed",
+      "pin_source": "BC BigTree Registry point #471 (verifier's GPS)",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

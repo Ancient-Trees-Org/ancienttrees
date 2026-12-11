@@ -1,5 +1,11 @@
 # Decisions
 
+## 2026-12-11: own research opens in Canada, app first; the BC BigTree Registry as a finding aid
+
+Hidde, after Australia opened the same day: "ja open canada" (in a separate session). Canada had 318 new phones in 30 days, 8 per million people against Australia's 32, and 71 trees with 11 photographs, 27 of them in Ottawa, almost nothing in Vancouver, Toronto or British Columbia's old forests, nothing in Calgary or Halifax. He wants trees there before a new press round. So `RESEARCH_OPEN_COUNTRIES` in findable.py gains Canada, app first like Australia: its new trees are in the app at once, with no release list, and they do not count against the web pace. **Look again when**: Canadian trees pass about 250, or the new phones fall back to a trickle.
+
+**The BC BigTree Registry** (UBC Faculty of Forestry, 1,972 trees with verifier GPS points) states no licence, and its own site sits behind a browser check we do not pass, so its terms of use are unread. Its export is republished by a third-party map (ngottlieb.github.io/bc-bigtree-registry). It is used exactly as Australia's big-tree register is (entry below): one point and single facts per tree, beside a second source, never its notes, photos or people, never a bulk copy in the repository. The same reading holds in Canada: copyright protects a compilation only for skill and judgment in its selection or arrangement, and facts are free (Supreme Court of Canada, CCH Canadian v. Law Society of Upper Canada, 2004); Canada has no database right. An assessment, not legal advice. If the registry's terms turn out to forbid it, or its keepers object, the points come out and the trees keep what other sources give.
+
 ## 2026-12-11: the National Register of Big Trees' map points may place a tree, one at a time, on Claude's legal reading
 
 Two Sydney passes today found trees but no tree-level pins. The National Register of Big Trees (nationalregisterofbigtrees.com.au, 947 trees, "All rights reserved", no licence) links a Google My Map per state with a point per tree. Hidde asked whether using those points is defensible and, on Claude's answer, said: "Als jij zegt dat het juridisch verdedigbaar is... ja, dan moet het gewoon doen. Dan ga ik geen toestemming vragen. Maar dan moet je dat wel ergens op slaan dat je dat zegt."
