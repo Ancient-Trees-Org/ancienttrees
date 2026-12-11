@@ -18537,6 +18537,31 @@
    "seen": "2026-12-11",
    "judged": "2026-12-11",
    "published_as": "new-york/nyc_146"
+  },
+  {
+   "sighting_id": "aa38fbcf-05cf-45ca-af09-d2356b7b79b1",
+   "user_id": "p_303ebb660b722fa4a48892b3",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 39.4791009294329,
+   "longitude": -0.378621577943768,
+   "near": "Valencia",
+   "photo": "p_303ebb660b722fa4a48892b3/AA38FBCF-05CF-45CA-AF09-D2356B7B79B1.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 44,
+   "sent_for": "vlc_016",
+   "status": "held",
+   "hold": "not_special",
+   "judged": "2026-12-11",
+   "why": "sent as a photograph of vlc_016 (the register palm at the centre of the Palacio de Pineda's inner courtyard), but it shows another tree: a mid-sized date palm in a shrub bed on Plaza del Carmen, in front of the palace facade (door no. 4, the UIMP sign), photographed from the square 44 m from our pin, with more palms beside it. As a new tree it is an ordinary planted square palm, smaller than the 13.6 m register palm and not standing out in its setting: not_special. Our courtyard palm still has no photograph.",
+   "seen": "2026-12-11"
   }
  ]
 }

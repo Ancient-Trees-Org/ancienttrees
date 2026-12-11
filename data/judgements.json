@@ -190,6 +190,49 @@
    "agreed": null
   },
   {
+   "id": "sight:aa38fbcf-05cf-45ca-af09-d2356b7b79b1",
+   "seen": "2026-12-11",
+   "kind": "photo of a tree we map",
+   "tree": "The Palm of the Palacio de Pineda",
+   "city": "Valencia",
+   "species": "Canary Island Date Palm (Phoenix canariensis)",
+   "photo": "out/sightings/aa38fbcf-05cf-45ca-af09-d2356b7b79b1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 44,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Canary Island Date Palm (Phoenix canariensis)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_tree: looked at the photograph; it shows a date palm in a shrub bed on Plaza del Carmen outside the palace facade, not our register palm in the inner courtyard among cafe tables; went the other-tree route",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:aa38fbcf-05cf-45ca-af09-d2356b7b79b1",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Valencia",
+   "species": null,
+   "photo": "p_303ebb660b722fa4a48892b3/AA38FBCF-05CF-45CA-AF09-D2356B7B79B1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: looked at the photograph; a mid-sized planted date palm in a square's planting bed, one of several, not standing out in its setting",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: the Valencia palm photo shows another palm
+
+- **Sighting aa38fbcf**, sent for The Palm of the Palacio de Pineda (valencia/vlc_016). I looked at the photo. It shows a mid-sized date palm in a shrub bed on Plaza del Carmen, in front of the palace facade (door no. 4, the UIMP sign), taken from the square 44 m from our pin. Our palm is register no. 2366 at the centre of the inner courtyard, among the cafe tables. A guide also places "the palm tree and cafe terrace" in that courtyard. So the verdict was `other_tree`. Judged as a new tree, it is held `not_special`: a planted palm among others in a square bed, smaller than the 13.6 m register palm. No mail goes for that reason. vlc_016 still has no photograph.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or unquoted notes. The 33 `lead` rows are still our own account's. The pin catch-up in sightings_publish could not read coordinates (HTTPError); nothing needed to move. qa source checks, preflight and i18ncheck are clean.
+
 ## 2026-12-11 session: one heavy job on the Mac, and a ButtonWalk idea that did not pay
 
 - **Live**: `scripts/heavy_lock.py` (test: scripts/test_heavy_lock.py). The release check holds it until 07:00, or until every stage passes. nacht-qa takes it before any CI-red simulator work and skips that work when it is held (its scheduled task says so now). Last night nacht-qa started an emulator at 03:00 beside the check and knocked over its iOS test runner. A holder that dies leaves no block: the lock runs out at its time.
