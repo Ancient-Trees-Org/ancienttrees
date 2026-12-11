@@ -14,6 +14,10 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-11 late attempt: nothing left to dispatch
+
+- Pulled, no claims standing, leads.py --ready is 0, health green, enrich --next and recognise --stuck empty, reader_words 0 notes. The 384 "awaiting a writer" are stale or duplicate research files (same trees under other ids, ids clashing with live trees), so no write pass was briefed. Page gaps (3 species, 3 parks) are new page types under the strict cut, left alone. Own research stays paused. Shipped nothing; no claims left behind.
+
 ## 2026-12-11 night run: rungs 1 and 2 clear, one enrichment pass
 
 - Rung 1 had nothing: no photographs, tips or notes waiting. Health was green (all lights, no BLOCKER, no reader backlog), so rung 2 was clear too. prepare.py printed no 7-day visits line this run.
