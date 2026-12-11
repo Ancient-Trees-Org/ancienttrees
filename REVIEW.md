@@ -25,6 +25,8 @@ Friday, no Monday duties. Last 24 hours: reader tree nyc_146 (Osage oranges, Cen
 - NOTE same story opens with the reader's raw note in quotes ("2 Osage orange trees .. edge of park") as the first line; readable, but an indexable page leading with a typo-level fragment reads thin. Look only.
 - NOTE data/cities/stockholm.json sto_018 story gives metro stations ("a walk from the metro at Stadshagen or Sankt Eriksplan"); transport is no longer written (blueprint v1.27). The stations are not in a source line either.
 - NOTE stockholm.json sto_017 "the fame went to them anyway" and the silver-spoons aside are not covered by the one register source listed; unsourced colour on an app-only page.
+- WARN APP collect-send-waiting.png (SE): the sheet is titled "2 photos added to the Wilhelminalinde" while its own line says "Waiting for a connection. We'll send them automatically." and both thumbnails carry a clock; the title claims something not yet true. A session decides the wording (e.g. "2 photos ready for the Wilhelminalinde").
+- NOTE APP collect-voted.png: the note prompt "Leave a note: share something you'd like the next visitors to read about this tree" says the same thing twice; look only. collect-intro, collect-place, collect-ticked and collection-tab-full: no contradiction found (the Collected grid shows two identical placeholder tiles labelled only "Amsterdam", test data).
 ## 2026-12-10 code
 
 - APP-BUG-trending-never-retries-after-failed-load, Home.swift:416: a failed Trending load returns [] and still counts as loaded, so the once-per-catalogue guard never retries it this session.
