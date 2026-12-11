@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-11 session: nothing mailed is lost any more (photos per file, answered per newest mail)
+
+- **Why**: Hidde, "ik merk dat je foto's vergeet". Mailed photos were judged per thread ("we replied"), attachments were saved only when a session asked, and Drive/iCloud links were never seen.
+- **Live from the mailbox**: Steve's IMG_1287 on chicago/chi_003; Michael Roe's two Cammo ash photos on edinburgh/edi_003 (since 11-02); Ricard's winter photo and city sign on barcelona/bcn_062; new-orleans/nol_011 The Oaks on the City Park Train Line, from Bill Guion's infrared photos (his caption gave the place; held 12 days as no_location). Sources read from mailed images never opened: the 1998 Conservation Foundation certificate on warlingham/wrl_001 (2,400 years, signed Bellamy and Hardy), the Changning district page on shanghai/sha_002 (200 years, 535 Fahua Town Road).
+- **The system now**: `outreach_inbox.py --read` saves every person's attachments and records photo links; `scripts/mail_photos.py` gives each file an outcome (live, declined, waiting) in data/mail-photos.json (hashes only); health.py goes red and brief.py names it after 24 hours, a `waiting` nobody chased after 14 days comes back; the digest page has a "Mailed photos" row (open, and what to ask whom). The night task nacht-ochtendpakket ends only when `mail_photos.py --open` is clean.
+- **Inbox fixes**: a reply of ours now counts only when it answers their newest mail (Waste Magazine's "it is published" of 11-29 was hidden by our scheduled reminder to their older mail); an unknown charset no longer prints a mail as (unreadable) (East Hampton Star: an autoreply). qa `check_nothing_mailed_is_lost()` runs scripts/test_mail_photos.py and scripts/test_answers_newest.py.
+- **Sent on his word**: Waste Magazine (thanks, asked to use their El Abuelo photo; the chestnut is a Granada lead with their coordinates), Felicity at the Brisbane Times (reminder about her questions).
+- **Waiting**: Steve, on three Drive links that ask for a sign-in and whether IMG_1250 is his own (in his next reply).
+
 ## 2026-12-11 reader judge: the Vestre Kirkegård plane's girth, edited by its reader
 
 - **Changed**: copenhagen/cop_060, The Lone Plane of Vestre Kirkegård. The reader who added it edited the girth from 150 cm to 300 cm in Edit tree. It is their tree, so their word goes: the story now says 300 cm as their figure, `girth_cm` is 300 (BRIEF_READER_JUDGE.md "Edits to a reader's own tree"), and verify_notes records the edit. The page has no translations. Marked done with `reader_edits.py --done`, so their Pending clears after the next deploy.
