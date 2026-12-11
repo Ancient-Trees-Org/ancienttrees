@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-11 reader judge: the Vestre Kirkegård plane's girth, edited by its reader
+
+- **Changed**: copenhagen/cop_060, The Lone Plane of Vestre Kirkegård. The reader who added it edited the girth from 150 cm to 300 cm in Edit tree. It is their tree, so their word goes: the story now says 300 cm as their figure, `girth_cm` is 300 (BRIEF_READER_JUDGE.md "Edits to a reader's own tree"), and verify_notes records the edit. The page has no translations. Marked done with `reader_edits.py --done`, so their Pending clears after the next deploy.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, tips or feedback, and no readers' words to quote. The 33 leads still marked `lead` without a hold are our own account's (`mine`) and were left as they are. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-11 reader judge: a black walnut in Vestre Kirkegård
 
 - **Live**: copenhagen/cop_062, The Black Walnut of Vestre Kirkegård. This is the third tree today from the reader who sent cop_060 and cop_061. They sent the photograph for our Caucasian oak cop_040, 12 m away, but it shows another tree: a clean, diamond-ridged grey trunk with no grafted, burred base. So the verdict was `other_tree` and it was judged as a new tree. They named it "Black Walnut" with the note "Beautiful. large. helthy". The bark and the stout zigzag twigs fit a walnut, but the photograph alone cannot tell black walnut from common walnut, so the story gives the species as the reader's word. Their photograph leads, and the pin is confirmed from the coordinate the app sent with the photograph. There is no register entry within 150 m. Their 250 cm girth appears in the story as theirs and is not in `girth_cm`. taken_month 12, season_seen bare. cop_040 keeps its own photographs.

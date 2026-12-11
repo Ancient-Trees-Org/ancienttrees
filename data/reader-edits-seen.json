@@ -2009,12 +2009,11 @@
    }
   },
   "5963442d-6a40-4761-a90b-8ee813a8b117": {
-   "edit_since": "2026-12-11T14:17:16",
-   "seen_at": "2026-12-11T13:56:55",
+   "seen_at": "2026-12-11T14:18:08",
    "tree": "copenhagen/cop_060",
    "values": {
     "age": null,
-    "girth_cm": 150,
+    "girth_cm": 300,
     "lat": 55.656375,
     "lng": 12.527597,
     "months": [
