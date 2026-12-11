@@ -141,6 +141,10 @@
   {
    "candidate": "Hills Weeping Fig avenue, Elizabeth Street / College Street, Hyde Park (City of Sydney Register of Significant Trees, landuse=Public Park, ~20 individual register rows)",
    "reason": "City of Sydney's own ArcGIS Register of Significant Trees (services1.arcgis.com/.../Register_of_Significant_Trees_view) returns this as a large group of individually-listed street/avenue trees (Hills Weeping Fig, Hoop Pine, Moreton Bay Fig, Cooks Pine, Port Jackson Fig, London Plane, Jacaranda etc) lining Hyde Park's boundary streets and the Hay Street/Eddy Avenue and Cathedral/William Street corridors. None stood out as an individually named, singular collectible point on this pass; the group reads as street-avenue planting, blocked under the same ensemble rule as the Domain avenue and as the register's condition/access fields were not individually checked. NOTE: the City of Sydney register has NO import licence (their terms forbid reproducing content without written authorisation) and was used here only as a lead/verification source per the brief, never copied wholesale."
+  },
+  {
+   "candidate": "Bland Oak, Oakdene Park, Carramar (verified again as syd_010 on 2026-12-11)",
+   "reason": "Duplicate of live syd_007 (0 m apart, found by the write pass). Its new facts are an iNaturalist observation of 2025-08-29 at the tree (alive) and the 1842 vs c.1850 planting conflict; fold into syd_007 by hand if wanted."
   }
  ]
 }

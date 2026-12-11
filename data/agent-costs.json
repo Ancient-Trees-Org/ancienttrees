@@ -17319,6 +17319,14 @@
       "tokens": 211877,
       "trees": 9,
       "note": "Measured. National Register of Big Trees map points as pins, iNaturalist and owner pages as second source; 9 trees (5 in the Royal Botanic Garden, one confirmed), 13 leads."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "write",
+      "target": "sydney",
+      "tokens": 168804,
+      "trees": 14,
+      "note": "Measured. 14 stories; syd_010 Bland Oak dropped as a duplicate of live syd_007. No best_time. Species canonicalised: Olive, Lacebark Elm."
     }
   ]
 }
