@@ -162,7 +162,13 @@
           "status": "approved",
           "width": 480,
           "height": 640,
-          "note": "Sent by mail by Michael Roe (Friends of Cammo) on 2026-11-02 with the photographs already on this page; saved then and left out by mistake, placed 2026-12-11. The whole ash from the other side in autumn, daylight, colour. Not an open licence: ask before reuse elsewhere."
+          "note": "Sent by mail by Michael Roe (Friends of Cammo) on 2026-11-02 with the photographs already on this page; saved then and left out by mistake, placed 2026-12-11. The whole ash from the other side in autumn, daylight, colour. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "I will go and take a picture... (his mail, 2026-11-01, answering our ask for a photograph of the Cammo Ash) / five photographs of the ash taken that morning (his mail, 2026-11-02) / They're on the page now (our reply, 2026-11-02, unopposed)",
+            "date": "2026-11-02",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender, who went out that morning to take them"
+          }
         },
         {
           "url": "https://ancienttrees.app/photos/edi_003-cammo-roe-x4.jpg",
@@ -172,7 +178,13 @@
           "status": "approved",
           "width": 360,
           "height": 640,
-          "note": "Sent by mail by Michael Roe (Friends of Cammo) on 2026-11-02; saved then and left out by mistake, placed 2026-12-11. A low view of the ash across the long grass. Not an open licence: ask before reuse elsewhere."
+          "note": "Sent by mail by Michael Roe (Friends of Cammo) on 2026-11-02; saved then and left out by mistake, placed 2026-12-11. A low view of the ash across the long grass. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "I will go and take a picture... (his mail, 2026-11-01, answering our ask for a photograph of the Cammo Ash) / five photographs of the ash taken that morning (his mail, 2026-11-02) / They're on the page now (our reply, 2026-11-02, unopposed)",
+            "date": "2026-11-02",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender, who went out that morning to take them"
+          }
         }
       ],
       "curation_status": "flagged",
