@@ -1,5 +1,20 @@
 # LOG
 
+## 2026-12-11 06:05 release check iOS: ready to release
+
+**26 of 26 stages passed**, including all seven languages. No app crash anywhere. The report is at out/release-check/2026-12-10-1952-ios/report.html and the notes are in notes.md beside it.
+
+Fixed during the night, all on main:
+- FlowWalk tapped English labels, so every language stage failed. Six controls got identifiers and FlowWalk now taps those.
+- ButtonWalk now taps at most three of the same identifier per screen, and the stage limit is 120 min. CI's buttonwalk.yml had been cancelled at 3 h every day since 12-08 for the same reason.
+- Two my-trees controls are marked quiet, each with its reason.
+
+Still open:
+- No walk taps the sheet's close chevron at full height.
+- nacht-qa started Android work at 03:00 during the check. That knocked over the signed-out ButtonWalk runner; the app did not crash. The rerun at 04:30 passed.
+
+For Hidde: build 51 (1.0.7) can be archived. Then five minutes on your phone from TestFlight, and submit with phased release.
+
 ## 2026-12-11 night shift (Mac): QA
 
 The evening list was empty. iPhone CI is green on main; the scheduled reds of 12-10 were GitHub having no Mac runners free, and the tests that did run passed. The nightly Android button walk was cancelled at 2 h 30: the signed-in half named three dead Discover tiles, then the signed-out half hung 75 minutes. Each half now has a 65-minute limit (653eab921), so a hang fails by name and the dead-tap pictures come home. On the Mac, Discover signed in passes, and map-pin and the Feed pass signed out and signed in. The hang reproduced twice locally inside Android's own window graphics (`HardwareRenderer.nSetName`) before our code ran. A cold emulator restart cleared it, so it is the emulator, not the app. The dead tiles were seen only on CI; tonight's run brings pictures if they are real. Report: out/night/2026-12-11/qa.md.
