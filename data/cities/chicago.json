@@ -145,7 +145,7 @@
       "verify_notes": "2026-12-10: a trustee of the cemetery (mail, private) gave girths of the four biggest oaks, 160, 148, 146 and 144 inches (406, 376, 371, 366 cm), ages by their reckoning 331, 306, 302 and 298 years, nine oaks over 200 in all, in the original section; the 146-inch oak stands on top of the glacial ridge. The DNAinfo piece gives no girths and, beside Carlini's 325 to 375, quotes Ed Hedborn (Morton Arboretum) at 'closer to 200'. Pin moved from 41.9722,-87.8156 (1.7 km west, outside the grounds) to the OSM cemetery centre.",
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-1.jpg",
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x1.jpg",
           "license": "Provided by Union Ridge Cemetery by mail, with permission",
           "source": "mail",
           "attribution": null,
@@ -158,12 +158,13 @@
           "permission": {
             "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
             "date": "2026-12-10",
-            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
           },
           "season_seen": "green"
         },
         {
-          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-2.jpg",
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x2.jpg",
           "license": "Provided by Union Ridge Cemetery by mail, with permission",
           "source": "mail",
           "attribution": null,
@@ -175,7 +176,8 @@
           "permission": {
             "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
             "date": "2026-12-10",
-            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
           },
           "season_seen": "bare",
           "taken_month_basis": "the bare crown and the trustee's mail of 2026-12-10, which says the leafless photos are recent"
@@ -2154,13 +2156,14 @@
         "permission": {
           "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
           "date": "2026-12-10",
-          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+          "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
         },
         "season_seen": "green"
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/chi_065-the-marker-oak-of-union-ridge-cemetery-2.jpg",
+          "url": "https://ancienttrees.app/photos/chi_065-the-marker-oak-of-union-ridge-cemetery-x2.jpg",
           "license": "Provided by Union Ridge Cemetery by mail, with permission",
           "source": "mail",
           "attribution": null,
@@ -2173,7 +2176,8 @@
           "permission": {
             "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
             "date": "2026-12-10",
-            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)"
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
           },
           "season_seen": "green"
         }
