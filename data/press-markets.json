@@ -6,12 +6,18 @@
    "name": "United Kingdom",
    "kind": "country",
    "population_m": 69,
-   "last_sourced": "2026-11-18",
+   "last_sourced": "2026-12-12",
    "tree_pages": 353,
    "phones_30d": 2866,
    "web_30d": 86,
    "press_mails": 24,
-   "press_replies": 1
+   "press_replies": 1,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-gb-2026-12-12"
+    }
+   ]
   },
   {
    "id": "IT",
@@ -36,7 +42,7 @@
    "web_30d": 18,
    "press_mails": 8,
    "press_replies": 1,
-   "last_sourced": "2026-11-18"
+   "last_sourced": "2026-12-11"
   },
   {
    "id": "CA",
@@ -84,7 +90,13 @@
    "web_30d": 10,
    "press_mails": 1,
    "press_replies": 0,
-   "last_sourced": "2026-11-04"
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-fr-2026-12-12"
+    }
+   ]
   },
   {
    "id": "ES",
@@ -107,7 +119,14 @@
    "phones_30d": 156,
    "web_30d": 3,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "batch": "press-be-2026-12-12"
+    }
+   ]
   },
   {
    "id": "CH",
@@ -130,7 +149,14 @@
    "phones_30d": 124,
    "web_30d": 17,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "batch": "press-dk-2026-12-12"
+    }
+   ]
   },
   {
    "id": "IE",
@@ -142,7 +168,13 @@
    "web_30d": 6,
    "press_mails": 5,
    "press_replies": 0,
-   "last_sourced": "2026-11-18"
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-ie-2026-12-12"
+    }
+   ]
   },
   {
    "id": "SE",
@@ -165,7 +197,14 @@
    "phones_30d": 88,
    "web_30d": 7,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "batch": "press-nz-2026-12-12"
+    }
+   ]
   },
   {
    "id": "PT",
@@ -177,7 +216,13 @@
    "web_30d": 7,
    "press_mails": 5,
    "press_replies": 0,
-   "last_sourced": "2026-11-05"
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-pt-2026-12-12"
+    }
+   ]
   },
   {
    "id": "NO",
@@ -201,7 +246,13 @@
    "web_30d": 3,
    "press_mails": 3,
    "press_replies": 0,
-   "last_sourced": "2026-10-29"
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-at-2026-12-12"
+    }
+   ]
   },
   {
    "id": "JP",
@@ -212,7 +263,14 @@
    "phones_30d": 36,
    "web_30d": 1,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-jp-2026-12-12"
+    }
+   ]
   },
   {
    "id": "PL",
@@ -223,7 +281,14 @@
    "phones_30d": 34,
    "web_30d": 2,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-pl-2026-12-12"
+    }
+   ]
   },
   {
    "id": "LU",
@@ -279,7 +344,14 @@
    "phones_30d": 12,
    "web_30d": 2,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-gr-2026-12-12"
+    }
+   ]
   },
   {
    "id": "SI",
@@ -334,7 +406,14 @@
    "phones_30d": 30,
    "web_30d": 1,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-sg-2026-12-12"
+    }
+   ]
   },
   {
    "id": "ZA",
@@ -402,7 +481,7 @@
    "tree_pages": 25,
    "phones_30d": 41,
    "web_30d": 0,
-   "press_mails": 0,
+   "press_mails": 3,
    "press_replies": 0
   },
   {
@@ -516,7 +595,14 @@
    "phones_30d": 48,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "batch": "press-us-wa-2026-12-12"
+    }
+   ]
   },
   {
    "id": "US-AZ",
@@ -538,7 +624,14 @@
    "phones_30d": 51,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "batch": "press-us-ma-2026-12-12"
+    }
+   ]
   },
   {
    "id": "US-TN",
@@ -670,7 +763,14 @@
    "phones_30d": 38,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-us-or-2026-12-12"
+    }
+   ]
   },
   {
    "id": "US-OK",
@@ -804,7 +904,14 @@
    "phones_30d": 17,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "batch": "press-us-dc-2026-12-12"
+    }
+   ]
   }
  ],
  "refreshed": "2026-12-11"
