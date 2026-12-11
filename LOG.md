@@ -88,6 +88,11 @@ Nothing to publish this window. health.py is green and no reader input waits (no
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-11 session: press lists for Sweden, Norway, Switzerland and Luxembourg (drafted, nothing sent)
+
+- Hidde: "ga dan maar gewoon email adressen en namen klaarzetten per land om te benaderen de komende weken". 81 mails drafted in four private batch previews (drafts/batch-press-{se,no,ch,lu}-2026-12-11-preview.md, gitignored, in the private store): Sweden 27, Switzerland 28, Norway 17, Luxembourg 9, each in the three tiers plus nature magazines, LinkedIn notes for every dream name. mailcheck clean. Row in drafts/OUTREACH.md. About 770k tokens for the four searches.
+- Send in waves on his yes; dream names a week before LinkedIn. Not reachable by script: DN, Luxemburger Wort, RTL, Blick, CH Media, Tribune de Genève (a browser session could fill them).
+
 ## 2026-12-11 session: Sweden's biggest trees, first pass (3 new) and what the registers are worth
 
 **What changed in the product:** three Swedish giants in the app: Bosjöklostereken (Höör, 9.26 m oak at the Bosjökloster park gate), Trogareds ek (Ulricehamn, a 1940 natural monument by the chapel) and Hjälmseryds lind (Nässjö, called Sweden's thickest lime). Kvilleken, Ekebyhovseken and Old Tjikko were already live.
