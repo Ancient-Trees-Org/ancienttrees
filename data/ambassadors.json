@@ -3608,6 +3608,16 @@
         "The Great Fig of Min Kyaung Monastery"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_c012131bf04247df547791e5",
+      "place_slug": "fukuoka",
+      "place_name": "Fukuoka",
+      "date": "2026-12-11",
+      "trees": [
+        "The Great Camphor of Dazaifu"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
