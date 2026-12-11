@@ -2009,6 +2009,7 @@
    }
   },
   "5963442d-6a40-4761-a90b-8ee813a8b117": {
+   "edit_since": "2026-12-11T14:17:16",
    "seen_at": "2026-12-11T13:56:55",
    "tree": "copenhagen/cop_060",
    "values": {
@@ -2778,6 +2779,22 @@
     "name": "A tree near Copenhagen",
     "note": null,
     "species": null
+   }
+  },
+  "7cf7913d-ec52-44de-bf34-55cbae22a9cb": {
+   "seen_at": "2026-12-11T14:17:16",
+   "tree": "copenhagen/cop_062",
+   "values": {
+    "age": null,
+    "girth_cm": 250,
+    "lat": 55.66078,
+    "lng": 12.531258,
+    "months": [
+     12
+    ],
+    "name": "Black Walnut in Copenhagen",
+    "note": "45e75d7e5fa104b9",
+    "species": "Black Walnut"
    }
   },
   "7dfcce1e-c915-4665-904a-437ae50a19e3": {
