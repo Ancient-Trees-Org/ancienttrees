@@ -175,7 +175,10 @@ OWN_RESEARCH_PAUSED = True
 # table showed 871 new phones in 30 days against 123 trees and almost no
 # press). App first as usual: its new trees are in the app at once, web
 # pages only when a reader adds to them.
-RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia"}
+# Canada joined the same day (Hidde: "ja open canada"): 318 new phones in 30
+# days, 8 per million people against Australia's 32, and 71 trees with 11
+# photographs, mostly Ottawa. App first, like Australia.
+RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia", "Canada"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
