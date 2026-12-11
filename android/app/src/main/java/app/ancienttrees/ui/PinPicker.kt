@@ -77,8 +77,11 @@ fun PinPicker(
     modifier: Modifier = Modifier,
     /** Presses of a locate control drawn over it (PlacePin's arrow): back to the person. */
     recentre: Int = 0,
+    /** A finger moved the map, as opposed to a flight of ours (TreeMapView.onUserMove). */
+    onUserMove: () -> Unit = {},
 ) {
     val latest by rememberUpdatedState(onMove)
+    val userMoved by rememberUpdatedState(onUserMove)
     // TreeMap.swift zoom(forMeters:): the span is laid across 375 points whatever
     // the phone, so a wider screen shows proportionally more. Fitting the span to
     // this screen's own width opened about 10 percent closer than the iPhone
@@ -97,6 +100,7 @@ fun PinPicker(
             recentre = recentre,
             onView = { b -> latest(Here((b.south + b.north) / 2, (b.west + b.east) / 2)) },
             moveTo = move,
+            onUserMove = onUserMove,
             modifier = Modifier.matchParentSize(),
         )
         // Dead centre, hanging from its point like a map pin: the tip marks the spot.
@@ -113,6 +117,8 @@ fun PinPicker(
             onPick = { lat, lng ->
                 move = MoveRequest(move.token + 1, boxAround(lat, lng, spanMetres * widthDp / 375.0))
                 latest(Here(lat, lng))
+                // An address picked is an answer too: a fix arriving later leaves it.
+                userMoved()
             },
             modifier = Modifier.align(Alignment.TopCenter).padding(start = 16.dp, end = 16.dp, top = 12.dp),
         )

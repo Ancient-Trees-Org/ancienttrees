@@ -102,9 +102,15 @@ class CollectRulesTest {
 
     // Report 2026-11-28: location on, the place step opened on Amsterdam.
     @org.junit.Test fun aPlaceStepOpenedBeforeTheFixMovesToThePersonWhenItArrives() {
-        org.junit.Assert.assertTrue(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = true))
-        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = false))
-        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = false, located = true))
-        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = false, openedBlind = true, located = true))
+        org.junit.Assert.assertTrue(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = true, movedByHand = false))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = false, movedByHand = false))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = false, located = true, movedByHand = false))
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = false, openedBlind = true, located = true, movedByHand = false))
+    }
+
+    // A reader in Réno-Valdieu, 2026-12-11: she panned to a tree she was not
+    // standing at, the fix arrived, and the map flew back to her.
+    @org.junit.Test fun aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone() {
+        org.junit.Assert.assertFalse(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = true, movedByHand = true))
     }
 }

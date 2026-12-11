@@ -1819,6 +1819,18 @@
    "found_by": "hidde",
    "test": "qa.py check_sign_in_buttons_never_grey_while_one_works",
    "fixed_in": "3d7653ae4"
+  },
+  {
+   "id": "ESC-2026-12-11-android-place-step-a-gps-fix-arriving-af",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/CollectSheet.kt",
+   "summary": "Android place step: a GPS fix arriving after the reader panned the map flew it back to her own position (followFix ignored a finger)",
+   "first_seen": "2026-12-11",
+   "status": "open",
+   "found_by": "reader",
+   "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone",
+   "reader_line": "the map no longer jumps back to where you are while you move it to place a tree"
   }
  ]
 }

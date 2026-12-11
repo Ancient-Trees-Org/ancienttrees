@@ -17,9 +17,15 @@ object CollectRules {
      * Dam square), moves to the person now: only while it is the step on
      * screen, only once, and only when it was opened blind (a dropped pin or a
      * known fix is never overruled). Report 2026-11-28, "the pin went to Amsterdam".
+     *
+     * NEVER AFTER A FINGER (a reader in Réno-Valdieu, 2026-12-11: "when I move to
+     * the correct position, the app gets back to my actual position"). She was
+     * placing a tree she was not standing at; the fix arrived while she panned
+     * and the map flew back to her. A person who moved the map has answered the
+     * question, as TreeMap.shouldAim stops aiming once a finger moves it.
      */
-    fun followFix(onPlaceStep: Boolean, openedBlind: Boolean, located: Boolean): Boolean =
-        onPlaceStep && openedBlind && located
+    fun followFix(onPlaceStep: Boolean, openedBlind: Boolean, located: Boolean, movedByHand: Boolean): Boolean =
+        onPlaceStep && openedBlind && located && !movedByHand
 
     /** Where a coordinate came from (CollectSheet.Fix), written into the record. */
     enum class Fix(val note: String) {

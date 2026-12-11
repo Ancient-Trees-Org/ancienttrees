@@ -211,6 +211,8 @@ fun CollectSheet(
     // place" opens on the blue dot.
     var placedBlind by remember { mutableStateOf(false) }
     var follow by remember { mutableIntStateOf(0) }
+    // A finger moved the place step's map: the fix no longer moves it (followFix).
+    var placeMoved by remember { mutableStateOf(false) }
     var shot by remember { mutableStateOf<ByteArray?>(null) }
     var extras by remember { mutableStateOf<List<ByteArray>>(emptyList()) }
     // The month of each of extras, and whether the photo came off the library: a
@@ -230,7 +232,7 @@ fun CollectSheet(
     val known = start.knownTree?.let { catalogue.byId[it] }
 
     LaunchedEffect(located, stage, origin) {
-        if (CollectRules.followFix(stage is Stage.Place, placedBlind, located)) {
+        if (CollectRules.followFix(stage is Stage.Place, placedBlind, located, placeMoved)) {
             placing = origin
             placedBlind = false
             follow++
@@ -347,6 +349,7 @@ fun CollectSheet(
                     shot = image
                     placing = start.droppedAt ?: origin
                     placedBlind = start.droppedAt == null && !located
+                    placeMoved = false
                     stage = Stage.Place
                 }
             }
@@ -372,6 +375,7 @@ fun CollectSheet(
         } else {
             placing = start.droppedAt ?: origin
             placedBlind = start.droppedAt == null && !located
+            placeMoved = false
             stage = Stage.Place
         }
     }
@@ -494,7 +498,7 @@ fun CollectSheet(
                 shot = runCatching { context.resources.openRawResource(R.drawable.hero_1).use { it.readBytes() } }.getOrNull() ?: stand
                 stage = Stage.Identify
             }
-            launch.place -> { placing = origin; placedBlind = !located; stage = Stage.Place }
+            launch.place -> { placing = origin; placedBlind = !located; placeMoved = false; stage = Stage.Place }
             start.shotIn != null -> resolve(start.shotIn)
             start.pickedIn != null -> Collector.downsized(start.pickedIn.raw)?.let { picked(it, start.pickedIn, start.pickedMore, start.pickedMoreMonths) }
         }
@@ -588,6 +592,7 @@ fun CollectSheet(
                     follow = follow,
                     trees = trees,
                     onMove = { placing = it },
+                    onUserMove = { placeMoved = true },
                     // Never asked is not refused: the first tap asks (RecentreButton.recentre).
                     // ALLOWED BUT NO FIX YET (ESC-2026-11-28, a reader in Ferrara with
                     // location on): the arrow asked again for a permission already given,
@@ -808,6 +813,8 @@ private fun PlaceStep(
     follow: Int,
     trees: List<Tree>,
     onMove: (Here) -> Unit,
+    /** A finger moved the map (TreeMapView's onUserMove). */
+    onUserMove: () -> Unit,
     /** True when the map may go to the person; false when it asked instead. */
     onLocate: () -> Boolean,
     onConfirm: () -> Unit,
@@ -829,6 +836,7 @@ private fun PlaceStep(
                 trees = CollectRules.nearby(start.lat, start.lng, trees),
                 spanMetres = spanMetres,
                 onMove = onMove,
+                onUserMove = onUserMove,
                 modifier = Modifier.fillMaxSize(),
                 recentre = recentre + follow,
             )
