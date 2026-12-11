@@ -4,7 +4,7 @@
   {
    "run": "2026-12-10-1952-ios",
    "platform": "ios",
-   "commit": "f19f75a9e",
+   "commit": "ad47a9c7f",
    "ready": false,
    "passed": 25,
    "stages": 26,
@@ -12,7 +12,7 @@
     "ios-buttons"
    ],
    "not_run": [],
-   "finished": "2026-12-10T22:45:49"
+   "finished": "2026-12-11T03:06:08"
   },
   {
    "run": "2026-12-09-1940-android",
