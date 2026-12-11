@@ -1,5 +1,17 @@
 # Decisions
 
+## 2026-12-11: the National Register of Big Trees' map points may place a tree, one at a time, on Claude's legal reading
+
+Two Sydney passes today found trees but no tree-level pins. The National Register of Big Trees (nationalregisterofbigtrees.com.au, 947 trees, "All rights reserved", no licence) links a Google My Map per state with a point per tree. Hidde asked whether using those points is defensible and, on Claude's answer, said: "Als jij zegt dat het juridisch verdedigbaar is... ja, dan moet het gewoon doen. Dan ga ik geen toestemming vragen. Maar dan moet je dat wel ergens op slaan dat je dat zegt."
+
+**What Claude said, and its basis (recorded at his request; an assessment, not legal advice):**
+- Under Australian copyright law, a fact (where a tree stands, how big it is) is not protected; a compilation is protected only for original human authorship in its selection and arrangement (High Court, IceTV v Nine Network, 2009; Full Federal Court, Telstra v Phone Directories, 2010).
+- Australia has no separate database right, unlike the EU, so there is no protection for the effort of collecting the data as such.
+- So taking a single point to place a tree we confirm from other sources, and naming the register as source, takes facts, not their expression. That is defensible. "Defensible" means a reasonable reading with low risk, not a guarantee.
+- **What stays off limits**, because it would take their expression or their compilation: copying the map or the register as a whole (no layer, no bulk list in the repository), their descriptions and comments, their photographs, and their nominators' names. A site's terms of use could add a contractual limit; none was found on the pages read, and anyone acting later reads them again if they appear.
+
+**How it is used:** per tree, in a verify pass, as pin evidence beside a second source for existence and species; `verified_sources` names "National Register of Big Trees" with the listing URL; the measurements may be cited with that source. The KML is fetched to out/tmp/ (gitignored) for matching and never committed. If the register's keeper objects, the points come out and the trees keep only what other sources give. The permission mail is not sent (his choice).
+
 ## 2026-12-11: own research opens again in Australia (the UK stays closed)
 
 Hidde asked where to aim: users, tree supply, downloads, press already tried, money. The per-country table (PostHog new phones over 30 days, trees live, press mails sent) showed Australia with 871 new phones, 32 per million people, against only 123 trees and about four press mails (ABC Overnights, aired at night). The UK has the same gap (2,868 phones, 387 trees), but when asked whether to open both, he answered "Alleen Australië". So `RESEARCH_OPEN_COUNTRIES` in findable.py gains Australia; app first as usual (no web release list, unlike the four press countries of 12-10), under the pace. The rest of the pause holds. **Look again when**: Australian trees pass about 300, or Australia's new phones fall back to a trickle.

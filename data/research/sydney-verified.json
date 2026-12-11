@@ -70,8 +70,8 @@
   "height_m": 24,
   "location": {
    "address": "Farm Cove side, Royal Botanic Garden Sydney, Mrs Macquaries Road, Sydney NSW",
-   "latitude": -33.8639,
-   "longitude": 151.2169,
+   "latitude": -33.86283,
+   "longitude": 151.21644,
    "neighbourhood": "Royal Botanic Garden Sydney"
   },
   "verified_sources": [
@@ -86,7 +86,8 @@
   "access": "Free. Royal Botanic Garden Sydney is open every day with free entry; the tree is fenced, so it is seen from the fence.",
   "location_precision": "approximate",
   "curation_status": "flagged",
-  "verify_notes": "SOURCES: Tim Entwisle, Royal Botanic Gardens Sydney's 'Talking Plants' blog, 8 Jul 2009 (fetched): west side of Farm Cove, enclosed by a green fence; named when Plunket Street Public School pupils became its custodians on Arbour Day 1983; children used to play in its buttress and aerial roots, now lean on the fence; 'we don't know the age', presumably one of Charles Moore's plantings (Director 1848-1896). Second post 2010-04 (fetched): Walter Froggatt, Sydney Morning Herald 1935, broadest spreading Moreton Bay fig in Sydney, trunk 27 ft round at 3 ft, shade radius 80 ft, never pruned; author accepts planting c.1855; ground is reclaimed harbour land (silt and sand dredged from Circular Quay, planting waited until the salt leached out); Joseph Maiden showed it to visiting botanists. Measurements quoted from Derek McIntosh, National Register of Big Trees: 24 m high, 14.75 m girth, 44 m crown (register is all rights reserved: figures only; listing page itself not reachable by curl, 302 and empty body twice). Girth discrepancy for the writer: 1935 27 ft (about 8.2 m) vs 14.75 m now; blog says bulk roughly doubled; buttressed mass. AGE: derived and broad: Froggatt 1935 'at least 80 years', blog c.1855, Moore era 1848-1896. Do not sharpen. ALIVE: thin; sources 2009/2010, no dated photo seen; flagged. PIN: only 'west side of Farm Cove' documented; no tree-level coordinate found (iNaturalist, Commons geosearch, Nominatim, Garden Explorer GIS all failed to name it), so the coordinate is the garden's own (Wikipedia 33 51 50 S 151 13 01 E), approximate at garden level. Recognition: green fence, low broad spreading crown with buttress roots. Central Avenue fig avenue stays blocked; this is a single named tree."
+  "verify_notes": "SOURCES: Tim Entwisle, Royal Botanic Gardens Sydney's 'Talking Plants' blog, 8 Jul 2009 (fetched): west side of Farm Cove, enclosed by a green fence; named when Plunket Street Public School pupils became its custodians on Arbour Day 1983; children used to play in its buttress and aerial roots, now lean on the fence; 'we don't know the age', presumably one of Charles Moore's plantings (Director 1848-1896). Second post 2010-04 (fetched): Walter Froggatt, Sydney Morning Herald 1935, broadest spreading Moreton Bay fig in Sydney, trunk 27 ft round at 3 ft, shade radius 80 ft, never pruned; author accepts planting c.1855; ground is reclaimed harbour land (silt and sand dredged from Circular Quay, planting waited until the salt leached out); Joseph Maiden showed it to visiting botanists. Measurements quoted from Derek McIntosh, National Register of Big Trees: 24 m high, 14.75 m girth, 44 m crown (register is all rights reserved: figures only; listing page itself not reachable by curl, 302 and empty body twice). Girth discrepancy for the writer: 1935 27 ft (about 8.2 m) vs 14.75 m now; blog says bulk roughly doubled; buttressed mass. AGE: derived and broad: Froggatt 1935 'at least 80 years', blog c.1855, Moore era 1848-1896. Do not sharpen. ALIVE: thin; sources 2009/2010, no dated photo seen; flagged. PIN: only 'west side of Farm Cove' documented; no tree-level coordinate found (iNaturalist, Commons geosearch, Nominatim, Garden Explorer GIS all failed to name it), so the coordinate is the garden's own (Wikipedia 33 51 50 S 151 13 01 E), approximate at garden level. Recognition: green fence, low broad spreading crown with buttress roots. Central Avenue fig avenue stays blocked; this is a single named tree. Pin from the National Register of Big Trees' NSW map point for this listing (per-tree use, DECISIONS.md 2026-12-11); register measurement: girth 15.07 m, height 25 m, crown 26 m (measured 2014). Kept approximate: a nominator's point, not checked at the trunk.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
  },
  {
   "id": "syd_013",
@@ -97,8 +98,8 @@
   "age_max": 110,
   "location": {
    "address": "East side of Musgrave Pond, Centennial Park, Sydney NSW",
-   "latitude": -33.8978,
-   "longitude": 151.2339,
+   "latitude": -33.90228,
+   "longitude": 151.24114,
    "neighbourhood": "Centennial Park"
   },
   "verified_sources": [
@@ -113,7 +114,8 @@
   "access": "Free, Centennial Park is public and open daily (gates open early to sunset).",
   "location_precision": "approximate",
   "curation_status": "flagged",
-  "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS (owner's words, restated): east side of Musgrave Pond, 'Musgrave Pond East'; 99 years old at the 2023 story (so planted c.1920s; also the 2019 page says 99, so the park's figure is loose: use 95-110); the park's largest evergreen oak, a champion tree, one of 5 Centennial Park trees on the National Register of Big Trees, scoring 403 points there; sits in a quiet corner of the Musgrave precinct, unlike the Grand Drive oaks; branches touch the ground and close the space under it. Not ancient, but a visually striking champion. NRBT girth/height not read (listing unreachable), do not invent. Recognition: huge low spreading oak whose boughs reach the ground, beside a pond away from Grand Drive."
+  "verify_notes": "Centennial Parklands (the park's own senior arborist, Peter Butler) 'Pete's top 10 tree trail' 2019 page and 'Significant trees of Centennial Park' 2023 story, both read via Wayback copies because the live URLs now redirect to a generic page. Ground owner is the Centennial Park and Moore Park Trust, so one official source counts. PIN: the page gives only a named area, no coordinate; no tree-level geotag, iNaturalist or OSM node found (Overpass down, Nominatim does not know the pond names), so the coordinate below is a park-level point and approximate. A walking pin pass on site or a geotagged photo is needed before this is findable by pin alone; findable only by its recognition line. ALIVE: owner pages 2019 and 2023, lifecheck RECENT in the park (iNaturalist 2026-04-24, not on this trunk). FACTS (owner's words, restated): east side of Musgrave Pond, 'Musgrave Pond East'; 99 years old at the 2023 story (so planted c.1920s; also the 2019 page says 99, so the park's figure is loose: use 95-110); the park's largest evergreen oak, a champion tree, one of 5 Centennial Park trees on the National Register of Big Trees, scoring 403 points there; sits in a quiet corner of the Musgrave precinct, unlike the Grand Drive oaks; branches touch the ground and close the space under it. Not ancient, but a visually striking champion. NRBT girth/height not read (listing unreachable), do not invent. Recognition: huge low spreading oak whose boughs reach the ground, beside a pond away from Grand Drive. Pin from the National Register of Big Trees' NSW map point for this listing (per-tree use, DECISIONS.md 2026-12-11); register measurement: girth 8.00 m, height 18 m, crown 36 m. Kept approximate: a nominator's point, not checked at the trunk.",
+  "pin_source": "National Register of Big Trees, NSW location map (point for this tree)"
  },
  {
   "id": "syd_014",

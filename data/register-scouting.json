@@ -23,8 +23,8 @@
   {
    "place": "Australia (national)",
    "country": "Australia",
-   "status": "stalled",
-   "note": "SCOUTED 2026-10-16 on Hidde's question. National Register of Big Trees (nationalregisterofbigtrees.com.au): 923 trees, 366 species, circumference/height/crown spread per tree, downloadable PDF lists (tree-data page). Footer: '(c) 2026 National Register of Big Trees. All Rights Reserved.', no licence, so no import as a register layer. Usable now as a finding aid only (find, verify elsewhere, cite a measurement with its source). Next angle: Hidde mailed the register coordinator (address on the contact page; log in the private OUTREACH.md) the same day about the app; if he answers warmly, ask written permission to use the register in the reply."
+   "status": "finding_aid",
+   "note": "SCOUTED 2026-10-16 on Hidde's question. National Register of Big Trees (nationalregisterofbigtrees.com.au): 923 trees, 366 species, circumference/height/crown spread per tree, downloadable PDF lists (tree-data page). Footer: '(c) 2026 National Register of Big Trees. All Rights Reserved.', no licence, so no import as a register layer. Usable now as a finding aid only (find, verify elsewhere, cite a measurement with its source). Next angle: Hidde mailed the register coordinator (address on the contact page; log in the private OUTREACH.md) the same day about the app; if he answers warmly, ask written permission to use the register in the reply. UPDATE 2026-12-11: no reply to the 10-16 mail; Hidde chose not to ask again. Listing pages (listing_view.php) open only in a real browser (curl gets an empty 302 body) and give measurements and a text location. /pages/location-maps links a Google My Map per state with a point per tree (NSW: 317 points, 77 in greater Sydney; KML via google.com/maps/d/kml?mid=<id>&forcekml=1, kept in out/tmp only). Ruling (DECISIONS.md 2026-12-11): a point may place one tree at a time beside a second source, register named; never a bulk copy, its text, photos or nominators."
   },
   {
    "place": "San Juan",
