@@ -9,7 +9,9 @@
    },
    "reason": "Naturvardsverket naturminne 2003333 matches register LstAB.30003751 (476 cm); cluster of ~15 naturminne oaks 4.0 to 5.8 m around 59.322,18.186-18.192; a CC0 Commons photo of the large Nyckelviken oak dated 2025-11-16 exists; could not tell which trunk is the large one, so no single pin.",
    "species": "Oak (Quercus sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "published",
+   "note": "delivered as sto_019 on 2026-12-11"
   },
   {
    "name": "Haga/Ulriksdal oak 6.3 m (LstAB.60003902)",
@@ -20,7 +22,9 @@
    },
    "reason": "Register-only Skadat oak, iNaturalist RECENT 2025-04-20, but no name or landmark and no park-level access source read.",
    "species": "Oak (Quercus sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "held",
+   "why": "HELD 2026-12-11: The register pin falls in Stocksundstorp, Bergshamra (Solna), which sv.wikipedia describes as a villa district; no source shows the oak on public ground or visible from it (hard rule 10). Needs a reader's photo or GPS fix from public ground."
   },
   {
    "name": "Rosendal/Kungseken area oaks 6.0 to 6.2 m",
@@ -31,7 +35,9 @@
    },
    "reason": "Register LstAB.60007516/60007536/60007517, unnamed, folded into Kungseken notes.",
    "species": "Oak (Quercus sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "held",
+   "why": "HELD 2026-12-11: Already told on a published page: sto_010's story names the three unnamed oaks of about six metres within 300 m of the King's Oak. Three trunks, not one collectible point."
   },
   {
    "id": "sto_015",
@@ -81,7 +87,8 @@
    "location_precision": "approximate",
    "curation_status": "flagged",
    "story": "Two oaks of nearly the same size stand about 60 metres apart here, 6.55 and 6.37 metres round, and neither has a name.\n\nThe county's register of valuable trees found them both in its inventory of 2008 to 2011 and recorded both as healthy. This page is for the larger of the pair, but on the ground the difference is eighteen centimetres of girth, which nobody can see by eye. On the north side of Djurgården, near the water of Djurgårdsbrunnsviken, you meet them as a pair rather than as a single landmark.\n\nThey are not the only giants on this part of the island. About a kilometre to the west the register lists two more big oaks, 6.3 and 5.1 metres round. All four stand on the parkland of Royal Djurgården.\n\nThe register gives only an approximate position, nobody has published an age, and we have no recent report of either tree. If you walk this stretch, a photograph of the pair, with the bigger one marked, would help everyone after you find them. If you know how old they are, tell us.",
-   "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+   "status": "published",
+   "note": "delivered as sto_016 on 2026-12-11"
   },
   {
    "id": "sto_017",
@@ -106,7 +113,8 @@
    "location_precision": "approximate",
    "curation_status": "flagged",
    "story": "This oak near Rosendal is 7.49 metres round, thicker than the King's Oaks of both Djurgården and Hjorthagen, and it has no name.\n\nThe measurement comes from the county's register of valuable trees, whose inventory of 2008 to 2011 recorded it as healthy. The King's Oak on Djurgården, the one the royal carriages turned at, measures 7.02 metres in the same register. The one at Hjorthagen measures 6.10. Both are smaller than this trunk, and the fame went to them anyway.\n\nIt stands on the same walk as the Karl Johan oaks by Villa Diorama, about 330 metres to their east, the oaks where a dozen royal silver spoons were once found in a hollow. Its nearest big neighbour, 5.90 metres round, is recorded as damaged. On the register's figures this trunk is the larger by about 1.6 metres of girth.\n\nThat is as far as the sources go. The register gives only an approximate position, nobody has published an age, and we have no recent report of the tree. So the thickest trunk on this walk is, for now, the least known. If you walk out past Rosendal and find it, a photograph would help everyone after you, and if you know how old it is, tell us.",
-   "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+   "status": "published",
+   "note": "delivered as sto_017 on 2026-12-11"
   },
   {
    "id": "sto_018",
@@ -131,7 +139,8 @@
    "location_precision": "approximate",
    "curation_status": "flagged",
    "story": "An ash 6.37 metres round is exceptional for the species, and this one, at the edge of Karlbergs slottspark, was recorded as healthy.\n\nThe only source that records it is the county's register of valuable trees, from its inventory of 2008 to 2011. It has no name, no story attached to it, and no published age.\n\nIt also has a big neighbour. About 120 metres away the same register lists an oak 7.33 metres round, larger still, but recorded as damaged. Both stand at the western end of Kungsholmen, close enough to look for on one walk.\n\nThe register places the ash within about 60 metres of Karlbergs slottspark, the park of Karlberg Palace. Its position is approximate, and no source we found says whether the ground it stands on is open to the public, so keep to paths that are plainly public. We have no recent report of the tree. If you find it, a photograph and a word on how to reach it would help everyone after you. If you know its age, tell us.",
-   "why": "Register giant with nothing a visitor could tell it apart by: approximate pin, no photo, no recognition line. Ships when a reader's photo or GPS fix finds it."
+   "status": "published",
+   "note": "delivered as sto_018 on 2026-12-11"
   }
  ],
  "blocked": [

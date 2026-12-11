@@ -51,7 +51,9 @@
    },
    "reason": "Two giant sequoias; Limmattaler Zeitung reports one infected with Botryosphaeria dothidea and its future uncertain; cadastre lists one planted 1905 crown 13 m at 47.3669,8.53368. Alive status unclear, a street tree pair; recheck before use.",
    "species": "Giant Sequoia (Sequoiadendron sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "held",
+   "why": "HELD 2026-12-11: Alive status unresolved: one sequoia reported infected with Botryosphaeria and its future uncertain, and the current Baumkataster download timed out on 2026-12-11, so no life check. Recheck before use."
   },
   {
    "name": "Untere Zaeune copper beech",
@@ -62,7 +64,9 @@
    },
    "reason": "Cadastre: Blut-Buche planting 1826, crown 18 m (47.371973,8.545673) but category Parkbaum on what may be a courtyard; access not established, lifecheck OLD (2010).",
    "species": "Beech (Fagus sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "held",
+   "why": "HELD 2026-12-11: Access not established (cadastre category Parkbaum, possibly a courtyard; no source on public access or a view from the street) and the last life evidence is from 2010."
   },
   {
    "name": "Altstetterplatz plane",

@@ -215,6 +215,108 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "bsl_006",
+      "name": "Freiburgerstrasse plane tree",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 210 years (register estimate)",
+      "age_min": 196,
+      "age_max": 211,
+      "age_basis": "source",
+      "location": {
+        "address": "Public green beside the Freiburgerstrasse, 4057 Basel",
+        "latitude": 47.575254,
+        "longitude": 7.601333,
+        "neighbourhood": "Kleinhüningen"
+      },
+      "story": "Basel-Stadt's tree register holds more than 2,200 plane trees, and the oldest of them stands on a patch of public green beside the Freiburgerstrasse in Kleinhüningen.\n\nThe register says it went into the ground here in March 1830 and puts its age at 211 years, which would make it a nursery tree of about fourteen when it was planted. Both figures are the register's own, and we have found no second source for either. Read the planting date as the city's record and the age as its estimate.\n\nThe gap to the runners-up is a generation. Two planes, one on the Inselstrasse and one on the Kronenplatz, come next at 186 years. The famous plane in front of Theater Basel is younger again by the register's count, although a book by the city gardener makes that one older than the register does, which is a fair warning about how firm any of these numbers are.\n\nToday it stands with a small group of much younger trees, two oaks, two hornbeams and a sycamore maple, none of them older than about 86 years. The register lists it as protected because of the size of its trunk.\n\nIt is free to see at any hour. Nobody has published its girth or height. If you measure it, tell us.",
+      "how_to_recognise": "You can recognise it by the mottled, peeling bark of a plane, the only one in its small group of younger oaks, hornbeams and a sycamore. It stands on the public green beside the Freiburgerstrasse in Kleinhüningen.",
+      "verified_sources": [
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0; BS022670, Platanus x hispanica, planted 1830-03-01, age 211, 197 years at the site, protected by girth)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt BS022670",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free, on public green space (register group: Öffentliche Grünflächen) beside the Freiburgerstrasse, no hours",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_007",
+      "name": "Blue Atlas cedar of Margarethenpark",
+      "species": "Atlas Cedar (Cedrus atlantica 'Glauca')",
+      "age_estimate": "about 175 years (register estimate)",
+      "age_min": 166,
+      "age_max": 176,
+      "age_basis": "source",
+      "location": {
+        "address": "Margarethenpark, Basel",
+        "latitude": 47.542431,
+        "longitude": 7.582843,
+        "neighbourhood": "St. Margarethen"
+      },
+      "story": "Of the 53 cedars in Basel-Stadt's tree register, this blue Atlas cedar in Margarethenpark is the oldest. The register says it was planted here in 1860 and estimates its age at 176 years.\n\nThe park was there first. Karl Burckhardt-Thurneysen laid it out in 1823 as an English landscape garden around his country house, below the hill of St. Margarethen on the southern edge of the city. The ground around it belongs to the municipality of Binningen, but the canton of Basel-Stadt has owned the land since 1894. An artificial ice rink went in beside the park in 1933 and was the home ice of EHC Basel until 2002.\n\nThe cedar has old company. The register lists a Lebanon cedar and a second blue Atlas cedar in the park, both put at 131 years, and a plane at 161. The next oldest cedar in the whole register, an Atlas cedar in the Rosentalanlage, comes twenty years behind this one.\n\nA blue Atlas cedar is the grey-blue form of a conifer from the mountains of North Africa, and it keeps that colour all year, so any season will do. Here it stands among maples and a hornbeam, the only conifer in its corner of the park.\n\nThe dates are the register's, and we have found no second source for them. Nobody has published its girth or height. If you measure it, or know more of its story, tell us.",
+      "how_to_recognise": "You can recognise it by its grey-blue needles, the only conifer among the maples and hornbeam around it. It stands in Margarethenpark on the southern edge of Basel.",
+      "verified_sources": [
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0; BS035132, Cedrus atlantica 'Glauca', planted 1860-01-01, age 176, protected under the Baumschutzgesetz)",
+        "https://de.wikipedia.org/wiki/St._Margarethen_(Basel)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt BS035132",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free, public park (register group: Öffentliche Grünflächen)",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bsl_008",
+      "name": "Red horse chestnut of St. Alban's old churchyard",
+      "species": "Red Horse Chestnut (Aesculus x carnea)",
+      "age_estimate": "somewhere between about 190 and 245 years (sources disagree)",
+      "age_min": 181,
+      "age_max": 246,
+      "age_basis": "source",
+      "location": {
+        "address": "Old churchyard of St. Alban, St. Alban-Kirchrain, 4052 Basel",
+        "latitude": 47.554561,
+        "longitude": 7.599918,
+        "neighbourhood": "St. Alban"
+      },
+      "story": "The old churchyard of St. Alban is the last burial ground in Basel that still looks like the eighteenth-century churchyard it was, and its oldest trees were planted among the graves.\n\nThe Basel-Bäume tree portraits describe a striking red horse chestnut here, planted around 1790 and estimated at 246 years. The city's tree register gives the oldest red horse chestnut in the churchyard a planting year of 1845 and an age of 191. Whether both mean this trunk, no source says, and the two dates are half a century apart, so we give the range and both versions.\n\nThe same goes for its neighbour, a winter lime about 15 metres to the west. The register dates it to 1845 as well. The portrait says the churchyard's limes were first set as cemetery trees towards the end of the eighteenth century, and gives its own lime a planting year of 1872.\n\nWhat the trees have watched is easier to date. The church was built around 1270 for the Cluniac monastery of St. Alban, on a site with church buildings from about 1083. Burials ended in 1872, when the Wolfgottesacker cemetery opened. Melchior Berri, the well-known Basel architect of the nineteenth century, is buried here.\n\nThe red horse chestnut is a hybrid of the common horse chestnut from the Balkans and the red buckeye from North America, and its flowers are pink-red rather than white. If you know which of its two dates is right, tell us.",
+      "how_to_recognise": "You can recognise it as the red horse chestnut about 15 metres east of the churchyard's old winter lime, the one lime among the chestnuts. It stands in the old churchyard on the St. Alban-Kirchrain.",
+      "verified_sources": [
+        "https://www.basel-baeume.ch/baeume-im-portraet/rosskastanien/",
+        "https://www.basel-baeume.ch/baeume-im-portraet/linden/",
+        "https://data.bs.ch/explore/dataset/100052/ (Baumkataster Basel-Stadt, Baumbestand, CC BY 4.0; BS013859 Aesculus x carnea and BS013860 Tilia cordata, both planted 1845-01-01, age 191, protected by girth)"
+      ],
+      "official_register": {
+        "name": "Baumkataster Basel-Stadt BS013859",
+        "url": "https://data.bs.ch/explore/dataset/100052/"
+      },
+      "access": "Free, old churchyard on the public St. Alban-Kirchrain (register group: Öffentliche Grünflächen)",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

@@ -6,7 +6,9 @@
    "species": "Linden (Tilia spp.)",
    "latitude": 47.5594,
    "longitude": 7.5834,
-   "reason": "basel-baeume.ch: city's oldest green space, oldest tree maybe early 18th century, 'collection dated 1850'; but the city register's Petersplatz lindens are only 33-63 yrs (BS000268, 274-276, 78, 1732), i.e. replantings. A square of many lindens, no single trunk. Lead for a flea-market-square entry; needs a source on a specific old tree."
+   "reason": "basel-baeume.ch: city's oldest green space, oldest tree maybe early 18th century, 'collection dated 1850'; but the city register's Petersplatz lindens are only 33-63 yrs (BS000268, 274-276, 78, 1732), i.e. replantings. A square of many lindens, no single trunk. Lead for a flea-market-square entry; needs a source on a specific old tree.",
+   "status": "held",
+   "why": "HELD 2026-12-11: The register's Petersplatz limes are replantings of 33 to 63 years (BS000268 1994, BS000274 1984); no source names a single old trunk, so there is no tree to point a visitor at."
   },
   {
    "name": "Sommer-Linde Münsterplatz BS028912",
@@ -20,21 +22,27 @@
    "species": "London Plane",
    "latitude": 47.575254,
    "longitude": 7.601333,
-   "reason": "Register-only age 211 yrs (standing 197), the oldest plane in the register; no other source; location is a public green space (Freiburgerstrasse)."
+   "reason": "Register-only age 211 yrs (standing 197), the oldest plane in the register; no other source; location is a public green space (Freiburgerstrasse).",
+   "status": "published",
+   "note": "delivered as bsl_006 on 2026-12-11"
   },
   {
    "name": "Atlas cedar Margarethenpark BS035132",
    "species": "Blue Atlas Cedar",
    "latitude": 47.542431,
    "longitude": 7.582843,
-   "reason": "Register-only 176 yrs (standing 167). Needs second source."
+   "reason": "Register-only 176 yrs (standing 167). Needs second source.",
+   "status": "published",
+   "note": "delivered as bsl_007 on 2026-12-11"
   },
   {
    "name": "Rosskastanien and Winter-Linde, St. Alban-Kirchrain",
    "species": "Chestnut and lime",
    "latitude": 47.5546,
    "longitude": 7.5998,
-   "reason": "Register-only ages 191 yrs (BS013859 red chestnut, BS013860 lime) beside St. Alban church old churchyard (basel-baeume portraits 'Winter-Linden/Rotblühende Rosskastanien, St. Alban-Kirche alter Kirchhof' exist, no age figures fetched). Small site, good candidate for a second pass."
+   "reason": "Register-only ages 191 yrs (BS013859 red chestnut, BS013860 lime) beside St. Alban church old churchyard (basel-baeume portraits 'Winter-Linden/Rotblühende Rosskastanien, St. Alban-Kirche alter Kirchhof' exist, no age figures fetched). Small site, good candidate for a second pass.",
+   "status": "published",
+   "note": "delivered as bsl_008 on 2026-12-11"
   },
   {
    "name": "Stiel-Eiche St. Alban-Anlage",

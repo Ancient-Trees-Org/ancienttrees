@@ -563,6 +563,133 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "sto_016",
+      "name": "Lindarängen oak, Gärdet (6.55 m)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 655,
+      "location": {
+        "address": "Lindarängen, Ladugårdsgärdet, on the north shore of Djurgårdsbrunnsviken",
+        "latitude": 59.338673,
+        "longitude": 18.119602,
+        "neighbourhood": "Ladugårdsgärdet"
+      },
+      "story": "Two unnamed oaks stand about a hundred metres apart at Lindarängen, on the north shore of Djurgårdsbrunnsviken, 6.55 and 6.37 metres round. This page is for the larger one.\n\nBoth are known only from the county's register of valuable trees, which measured them in April 2010 and recorded both as healthy. That is still the latest date we have for either. Eighteen centimetres of girth separate them, which nobody can see by eye, so on the ground you meet them as a pair.\n\nThe register notes one thing about this trunk that its twin lacks. It carries a medium-sized hollow full of wood mould, the crumbly remains of rotted heartwood. Around the pair the same inventory lists smaller oaks, two of them recorded as dying.\n\nThe bigger company lies about a kilometre to the west, where the register counts five more oaks between 5.1 and 6.6 metres round, all healthy at their last inventory. All of it is parkland of Royal Djurgården, open to anyone on foot.\n\nNobody has published an age for this oak, and the register's pin is approximate. If you walk this shore, a photograph of the pair with the bigger one marked would help everyone after you. If you know how old they are, tell us.",
+      "how_to_recognise": "You can recognise it by the trunk, about 6.55 metres round, the larger of two big oaks about 100 metres apart. It stands at Lindarängen on Gärdet, on the north shore of Djurgårdsbrunnsviken.",
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60007227, 655 cm; neighbour LstAB.60007220, 637 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, open parkland of Ladugårdsgärdet on Royal Djurgården; no source gives a specific access note for this spot",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "sto_017",
+      "name": "Rosendal oak (7.5 m)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 749,
+      "location": {
+        "address": "Djurgården near Rosendal, by the Djurgårdsvägen",
+        "latitude": 59.323477,
+        "longitude": 18.108759,
+        "neighbourhood": "Södra Djurgården"
+      },
+      "story": "This oak near Rosendal is 7.49 metres round, thicker than the King's Oaks of both Djurgården and Hjorthagen, and it has no name.\n\nThe measurement comes from the county's register of valuable trees, whose inventory of May 2010 recorded it as healthy, standing free of other trees. The King's Oak on Djurgården, the one the royal carriages turned at, measures 7.02 metres in the same register. The one at Hjorthagen measures 6.10. Both are smaller than this trunk, and the fame went to them anyway.\n\nIt stands on the same walk as the Karl Johan oaks by Villa Diorama, about 300 metres to their east, the oaks where a dozen royal silver spoons were once found in a hollow. Within about a hundred metres of it the register lists four more old oaks, the biggest of them 5.90 metres round and recorded as damaged. On the register's figures this trunk is the larger by about 1.6 metres of girth.\n\nThat is as far as the sources go. The register gives only an approximate position, nobody has published an age, and we have no recent report of the tree. So the thickest trunk on this walk is, for now, the least known. If you walk out past Rosendal and find it, a photograph would help everyone after you, and if you know how old it is, tell us.",
+      "how_to_recognise": "You can recognise it by the trunk, about 7.5 metres round, far thicker than the four other old oaks within 100 metres of it. It stands near the Djurgårdsvägen, about 300 metres east of Villa Diorama.",
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60008046, 749 cm)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, open parkland of Royal Djurgården near the Djurgårdsvägen; no source gives a specific access note for this spot",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "sto_018",
+      "name": "Ash at Karlbergs slottspark (6.4 m)",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 637,
+      "location": {
+        "address": "Karlbergs slottspark, near Karlbergs slottsväg, Solna",
+        "latitude": 59.341168,
+        "longitude": 18.021317,
+        "neighbourhood": "Karlberg, Solna"
+      },
+      "story": "This ash measures 6.37 metres round, and it grows in a park better known for its oaks.\n\nThe county's register of valuable trees found it in Karlbergs slottspark in June 2009, healthy, standing free of other trees, with no hollow in the trunk. That is all the register says, and it is the only source we have. The tree has no name and no published age.\n\nIt keeps big company. About 90 metres away the same register lists an oak 7.33 metres round, the larger trunk of the two but recorded as damaged. A second ash, five metres round and healthy, stands about 130 metres off. Between them they make a short loop on foot.\n\nKarlberg Palace and its grounds are a military area and the palace itself stays closed, but the park is open to everyone, every day from six in the morning to ten at night. It lies just over the city line in Solna, a walk from the metro at Stadshagen or Sankt Eriksplan.\n\nThe register's pin is approximate, and its inventory is now more than fifteen years old, so we have no recent report of the tree. If you find it, a photograph would help everyone after you, and if you know how old it is, tell us.",
+      "how_to_recognise": "You can recognise it as the big ash among the park's oaks, 6.37 metres round. A second, smaller ash, about 5 metres round, stands some 130 metres away, and an oak of 7.33 metres about 90 metres off.",
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60005982, 637 cm)",
+        "https://www.naturkartan.se/sv/stockholms-lan/karlbergs-slott-ingegerdsleden"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free. Karlbergs slottspark is a military area open to the public every day, 06:00 to 22:00 (Naturkartan); the palace itself is closed",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "sto_019",
+      "name": "The naturminne oak of Nyckelviken",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 476,
+      "location": {
+        "address": "Nyckelviken nature reserve, near the Nyckelviksvägen, Nacka",
+        "latitude": 59.323175,
+        "longitude": 18.188867,
+        "neighbourhood": "Nyckelviken, Nacka"
+      },
+      "story": "This oak in Nacka is protected as a naturminne, a natural monument, and it shares the old manor land of Nyckelviken with more than a dozen other big oaks.\n\nThe trunk is 4.76 metres round. That is modest beside Stockholm's biggest oaks, which pass seven metres, and it is not even the largest oak here. A neighbour about 60 metres to the north-east measures 5.2 metres, and the county's register of valuable trees lists oaks of four to almost six metres all around. The register measured this one in March 2009 and recorded it as damaged, with a small hollow.\n\nThe setting is what makes it. The landscape around Stora Nyckelviken has been a nature reserve since 1993, 134 hectares of open meadow and woodland running down to the Saltsjön, and its old oaks are where tawny owls and stock doves nest.\n\nThe manor at its centre went up in the 1740s as a summer retreat for Herman Petersen, a director of the Swedish East India Company. Nacka municipality bought the estate in 1944 to give its residents somewhere to spend their free time, and the reserve is open to everyone.\n\nThe register's pin is approximate, and nobody has published an age for any of these oaks. If you have a photograph of this one, or know how old it is, tell us.",
+      "how_to_recognise": "You can recognise it by the trunk, about 4.8 metres round, one of several old oaks in the meadow. A bigger oak, about 5.2 metres round, stands some 60 metres to the north-east.",
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.30003751, 476 cm, comment names it a naturminne)",
+        "Naturvårdsverket naturminne 2003333",
+        "https://sv.wikipedia.org/wiki/Stora_Nyckelviken"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "access": "Free, Nyckelviken nature reserve, owned by Nacka municipality and open to the public",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

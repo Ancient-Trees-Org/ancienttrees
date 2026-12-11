@@ -104,7 +104,9 @@
    ],
    "sources": [
     "https://www.wikidata.org/wiki/Q132705704"
-   ]
+   ],
+   "status": "held",
+   "why": "HELD 2026-12-11: Register line only (species, 'dendrologique', cadastral section): no measurement, no access source, no description of the spot. Nothing to write a story from without inventing it."
   },
   {
    "name": "Platan zu Aansebuerg (Ansembourg plane)",
@@ -119,7 +121,9 @@
    "sources": [
     "https://lb.wikipedia.org/wiki/Platan_zu_Aansebuerg",
     "https://www.wikidata.org/wiki/Q13104617"
-   ]
+   ],
+   "status": "published",
+   "note": "delivered as lux_018 on 2026-12-11"
   },
   {
    "name": "Bourglinster castle sequoias (2)",
@@ -133,7 +137,9 @@
    ],
    "sources": [
     "ANF register luxembourg-anf.json ids 94, 95"
-   ]
+   ],
+   "status": "held",
+   "why": "HELD 2026-12-11: Register lines only (ids 94, 95, 59 m apart), no measurement, no age, no lb.wikipedia article and no access source for the castle park found 2026-12-11. Nothing to write a story from without inventing it."
   },
   {
    "name": "Eech am Mouerbesch (Leudelange oak with giant canker)",
@@ -147,7 +153,9 @@
    ],
    "sources": [
     "https://lb.wikipedia.org/wiki/Eech_am_Mouerb%C3%ABsch"
-   ]
+   ],
+   "status": "published",
+   "note": "delivered as lux_019 on 2026-12-11"
   },
   {
    "name": "Purple beech beside the synagogue, Avenue Monterey",
@@ -189,7 +197,9 @@
    ],
    "sources": [
     "ANF register luxembourg-anf.json ids 46, 47"
-   ]
+   ],
+   "status": "held",
+   "why": "HELD 2026-12-11: Two register trees about 800 m apart (ids 46, 47), not one collectible point; no measurements, photo or access source."
   }
  ],
  "blocked": [

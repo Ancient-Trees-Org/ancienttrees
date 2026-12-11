@@ -1,6 +1,24 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-11": [
+      {
+        "date": "2026-12-11",
+        "kind": "verify",
+        "target": "enrich: seville+copenhagen+oslo",
+        "tokens": 69538,
+        "trees": 0,
+        "note": "4 trees; one best_time added (cop_058), 9 gaps dead-ended. Measured."
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "write",
+        "target": "ready-leads-stockholm-basel-luxembourg-zurich",
+        "tokens": 258459,
+        "trees": 9,
+        "note": "17 READY leads read, 9 written (sto_016-019, bsl_006-008, lux_018-019), 8 held with reasons; app-only. Measured."
+      }
+    ],
     "2026-12-10": [
       {
         "date": "2026-12-10",

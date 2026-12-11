@@ -755,6 +755,78 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "lux_018",
+      "name": "The Plane of Ansembourg",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 220 years (estimate)",
+      "age_min": 190,
+      "age_max": 250,
+      "age_basis": "source",
+      "girth_cm": 650,
+      "height_m": 31.9,
+      "location": {
+        "address": "Castle park of Ansembourg, beside the Eisch, Ansembourg (Helperknapp)",
+        "latitude": 49.7015554,
+        "longitude": 6.0489796,
+        "neighbourhood": "Ansembourg, Helperknapp"
+      },
+      "story": "The thickest plane tree in Luxembourg grows beside the river Eisch at Ansembourg. Its trunk is about 6.5 metres round.\n\nThe country's forest service has been measuring it for more than forty years. In 1980 the trunk was 5.0 metres round at chest height. Around 2000 it was 6.65 metres, on a tree 36 metres tall. The survey for the 2023 book of Luxembourg's remarkable trees recorded 6.50 metres round and 31.9 metres tall. The two later surveys do not quite agree, so we give the newest figures.\n\nIts age is put at about 220 years. That is an estimate, not a planting record, so we keep it broad, at 190 to 250.\n\nIt stands in the extended part of the park of the castle at Ansembourg, along the Eisch. The state classifies it as a national monument, and the grand-ducal list of remarkable trees names it for its landscape, botanical and historical interest. A hornbeam on the same list stands about 100 metres away in the same park.\n\nThe castle buildings are generally closed to visitors, but the gardens are open to the public. Hours vary and we have not confirmed that the stretch by the river is open at all times, so check before you go. Ansembourg lies about 12 kilometres north-west of Luxembourg City in the Eisch valley.\n\nIf you visit, a photograph would tell us how it is doing.",
+      "how_to_recognise": "You can recognise it by the trunk, about 6.5 metres round, on a plane over 30 metres tall with mottled, peeling bark. It stands beside the Eisch in the extended part of the castle park at Ansembourg.",
+      "verified_sources": [
+        "https://lb.wikipedia.org/wiki/Platan_zu_Aansebuerg",
+        "https://www.wikidata.org/wiki/Q13104617",
+        "https://data.public.lu/en/datasets/remarkable-trees/",
+        "https://www.visitluxembourg.com/fr/attraction/jardins-baroques-du-nouveau-chateau-d-ansembourg"
+      ],
+      "official_register": {
+        "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 88, TC d'Ansembourg, Platanus x acerifolia, 'paysager / dendrologique / historique'; LAR 2023 pp. 82-84)",
+        "url": "https://data.public.lu/en/datasets/remarkable-trees/"
+      },
+      "access": "In the park of the castle at Ansembourg, beside the Eisch. Visit Luxembourg says the gardens are open to the public while the castle buildings generally are not; hours vary and were not confirmed for the riverside part of the park, so check before going. About 12 km north-west of Luxembourg City",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "lux_019",
+      "name": "The Canker Oak of the Mouerbësch",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 289,
+      "height_m": 28.9,
+      "location": {
+        "address": "Mouerbësch woodland, west of Schléiwenhaff, Leudelange; via the Akerheckwee from the CR163",
+        "latitude": 49.58197,
+        "longitude": 6.04625,
+        "neighbourhood": "Leudelange"
+      },
+      "story": "This oak joined Luxembourg's list of remarkable trees in 2023 because of a wound. Low on its trunk, a bark canker has swollen into a growth of exceptional size.\n\nA canker is the tree defending itself. Bacteria or fungi attack the bark, and the oak answers by building a barrier in the wood that walls the infected tissue off from the healthy and slows the spread. On this trunk the result is a swelling far beyond the usual.\n\nThe rest of the tree is a straight forest oak. The 2023 survey for the forest service's book of remarkable trees measured it at 2.89 metres round and 28.9 metres tall. The grand-ducal list names it for its biological and morphological interest, not for its size or age, and nobody has published how old it is or which species of oak it is.\n\nIt stands in the Mouerbësch, a wood west of the hamlet of Schléiwenhaff in the commune of Leudelange, just south-west of Luxembourg City. There is no marked path. From the CR163 at Schléiwenhaff, follow the Akerheckwee for about 800 metres to the edge of the wood. Where the tarmac ends, turn left along the ride that runs beside the forest edge, and after about 80 metres the oak is on your left.\n\nA photograph from the winter of 2024 shows it standing. If you go, tell us how the canker looks now, and if you can tell which oak it is, tell us that too.",
+      "how_to_recognise": "You can recognise it by the huge canker swelling low on its trunk, 2.89 metres round. It stands on your left about 80 metres along the ride by the forest edge, where the Akerheckwee's tarmac ends.",
+      "verified_sources": [
+        "https://lb.wikipedia.org/wiki/Eech_am_Mouerb%C3%ABsch",
+        "https://data.public.lu/en/datasets/remarkable-trees/",
+        "https://commons.wikimedia.org/wiki/Category:Remarkable_oak_in_Mouerb%C3%ABsch_(Leudelange)"
+      ],
+      "official_register": {
+        "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 122, A de Leudelange, Quercus sp., 'biologique / morphologique'; LAR 2023 pp. 156-157)",
+        "url": "https://data.public.lu/en/datasets/remarkable-trees/"
+      },
+      "access": "Free, in woodland with no marked path: from the CR163 at Schléiwenhaff follow the Akerheckwee about 800 m to the forest edge, then left along the ride beside the edge for about 80 m (directions from lb.wikipedia)",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }
