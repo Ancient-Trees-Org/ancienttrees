@@ -67,11 +67,15 @@ def tally(stdout):
     return sent, held
 
 
-OFFICE_START, OFFICE_END = 8, 17   # Amsterdam hours, every day (weekend too)
+OFFICE_START, OFFICE_END = 8, 17   # the recipients' own hours, every day (weekend too)
 
 
-def office_hours(now=None):
-    """True between 08:00 and 17:00 Amsterdam time, any day of the week.
+def office_hours(now=None, tz="Europe/Amsterdam"):
+    """True between 08:00 and 17:00 in the batch's time zone, any day of the week.
+
+    The zone is the batch's `tz` (an IANA name, e.g. "America/New_York"),
+    Amsterdam when it has none: the first version read Amsterdam for every
+    batch, which would have sent the US press batches at 02:00 their time.
 
     Hidde, 2026-12-11, when the Sweden press batch's last two and the Swiss,
     Norwegian and Luxembourg batches were left to the night run: "I dont think
@@ -83,16 +87,12 @@ def office_hours(now=None):
     from zoneinfo import ZoneInfo
     import datetime
     now = (now or datetime.datetime.now(datetime.timezone.utc)).astimezone(
-        ZoneInfo("Europe/Amsterdam"))
+        ZoneInfo(tz or "Europe/Amsterdam"))
     return OFFICE_START <= now.hour < OFFICE_END
 
 
 def main():
     really = "--send" in sys.argv
-    if really and not office_hours():
-        print("outside daytime (08:00-17:00 Amsterdam): "
-              "approved batches wait for a knock inside them")
-        return 0
     touched = 0
     for path in sorted(glob.glob(os.path.join(ROOT, "drafts", "batches", "*.json"))):
         try:
@@ -101,6 +101,11 @@ def main():
             print(f"skip {os.path.basename(path)}: unreadable ({e})")
             continue
         if batch.get("status") != "approved_by_hidde":
+            continue
+        tz = batch.get("tz") or "Europe/Amsterdam"
+        if really and not office_hours(tz=tz):
+            print(f"skip {os.path.basename(path)}: outside daytime (08:00-17:00 {tz}); "
+                  f"waits for a knock inside it")
             continue
         if not batch.get("approved_word") and not started(batch.get("batch", "")):
             print(f"skip {os.path.basename(path)}: approved but never started and no "

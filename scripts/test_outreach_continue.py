@@ -45,6 +45,10 @@ def test_office_hours_only():
     # Saturday 2026-12-12: midday sends, night does not
     assert outreach_continue.office_hours(datetime.datetime(2026, 12, 12, 11, 0, tzinfo=utc))
     assert not outreach_continue.office_hours(datetime.datetime(2026, 12, 12, 23, 0, tzinfo=utc))
+    # a US batch: 09:00 UTC is 04:00 in New York (night), 17:00 UTC is 12:00 there
+    ny = "America/New_York"
+    assert not outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 9, 0, tzinfo=utc), tz=ny)
+    assert outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 17, 0, tzinfo=utc), tz=ny)
 
 
 if __name__ == "__main__":
