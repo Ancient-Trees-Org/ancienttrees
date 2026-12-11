@@ -14,6 +14,10 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-11 second late attempt: same finding
+
+- Re-checked after the "window unspent" prompt: no claims, 0 READY, health green (the session hook's "iOS fails on schedule" is not in health.py: iOS app success 2.8h ago), enrich, recognise, reader_words, pagegaps (new page types, strict cut) and open code-audit rows all empty. Only two verified files hold unwritten trees (taiwan 1, wexford 1), under the six-candidate floor. Shipped nothing.
+
 ## 2026-12-11 late attempt: nothing left to dispatch
 
 - Pulled, no claims standing, leads.py --ready is 0, health green, enrich --next and recognise --stuck empty, reader_words 0 notes. The 384 "awaiting a writer" are stale or duplicate research files (same trees under other ids, ids clashing with live trees), so no write pass was briefed. Page gaps (3 species, 3 parks) are new page types under the strict cut, left alone. Own research stays paused. Shipped nothing; no claims left behind.
