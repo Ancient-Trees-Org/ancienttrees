@@ -1818,7 +1818,7 @@
    "status": "fixed",
    "found_by": "hidde",
    "test": "qa.py check_sign_in_buttons_never_grey_while_one_works",
-   "fixed_in": "0bb413519"
+   "fixed_in": "3d7653ae4"
   }
  ]
 }
