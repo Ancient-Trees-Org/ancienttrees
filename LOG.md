@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-11 session: Android app sent to Google for production
+
+- **Changed**: Google granted production access (the dashboard says so; requested 2026-12-10). Build 13 (0.1.0), live in the Alpha closed test since 10 Dec in 178 countries with 102 testers, was promoted to Production: full rollout, every country and "rest of the world", the same notes in 9 languages. Sent for review in Play Console on Hidde's word ("hem live gooien"). Managed publishing is off, so Play publishes it on its own once approved (usually within 7 days, often sooner).
+- Only warning: the usual missing native debug symbols. The release check of 12-09 was READY 15/15; no Android crash since 13 went out.
+- **Not done, on purpose**: `PLAY_LIVE` in site/src/lib/site-config.ts stays false until the store page is actually public, or Android visitors would land on a Play page that does not open yet. The Android launch mail (drafts/android-launch-mail-2026-12.md) stays unsent: it needs his yes.
+- For Hidde: once Play says the app is published, a session flips `PLAY_LIVE` and checks /get and /app on an Android phone.
+
 ## 2026-12-11 session: Canada pass 2, Victoria's Garry oaks and Toronto
 
 - **Live in the app: 4 new trees.** Victoria: vic_008, the Falkland Road Garry oak, the thickest of the 39 registry Garry oaks around the city (BC #6, 5.75 m round, confirmed pin); vic_009, the Cuthbert Holmes Park oak in Saanich (BC #19, crown 26 m, confirmed pin). Toronto: tro_010, St. Cuthbert's white oak in Leaside (about 190 years by the Ontario Heritage Tree Program's estimate; the programme's own point was 9 km off); tro_011, the grandfather white oaks of Queen's Park North (two to four centuries by expert estimate, no trunk named, approximate). All flagged, app first. Victoria now 9 trees, Toronto 11. Merged by scripts/build_bc_2026_12_11.py.
