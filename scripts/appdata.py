@@ -44,7 +44,11 @@ def fetch(name, source=None):
     """
     if source:
         return (pathlib.Path(source) / f"{name}.json").read_bytes()
-    with urllib.request.urlopen(f"{BASE}/{name}.json", timeout=60) as r:
+    # A NAME OF OUR OWN (2026-12-11, release of build 51): Cloudflare answers
+    # Python's default "Python-urllib" with 403, so all four feeds failed and
+    # release.py stopped the archive. curl and this name get 200.
+    req = urllib.request.Request(f"{BASE}/{name}.json", headers={"User-Agent": "AncientTrees-appdata/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
 
