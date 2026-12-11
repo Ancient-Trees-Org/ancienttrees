@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-11 reader judge: a tall Hungarian oak in Vestre Kirkegård (cop_063)
+
+- **Live**: copenhagen/cop_063, The Tall Oak of Vestre Kirkegård, from the same reader who sent the cemetery's plane, broad oak and walnut. Their own photograph leads (bare, December, the photo's own GPS, so the pin is confirmed). Species (Hungarian oak) and girth (350 cm) are stated as theirs. It is not the register red oak cop_048 104 m away: that one has a low, broad crown on a lawn, and this one stands tall among conifers beside a path.
+- Two older stories from the same cemetery (cop_060, cop_061) gave tree counts that went wrong as the reader added trees. They now say "more trees we map, among them ...".
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, further photographs or readers' words. The old own-account Japan and Baarn leads stay as they were (mine, not readers').
+
 ## 2026-12-11 session: nothing mailed is lost any more (photos per file, answered per newest mail)
 
 - **Why**: Hidde, "ik merk dat je foto's vergeet". Mailed photos were judged per thread ("we replied"), attachments were saved only when a session asked, and Drive/iCloud links were never seen.

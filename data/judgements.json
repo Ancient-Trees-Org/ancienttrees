@@ -418,6 +418,34 @@
    "agreed": null
   },
   {
+   "id": "lead:48ef653f-96b1-423d-b685-9050d6842010",
+   "seen": "2026-12-11",
+   "kind": "a tree we do not map",
+   "tree": "Hungarian Oak in Copenhagen",
+   "city": null,
+   "species": "Hungarian Oak",
+   "photo": "p_a08f4af5b4315b49066afc94/48EF653F-96B1-423D-B685-9050D6842010.jpg",
+   "reader_note": "Large",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hungarian Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as copenhagen/cop_063. Photograph viewed: a tall bare oak, straight grey trunk and long mossy limbs climbing into a high open crown, beside a path in Vestre Kirkegard; somewhat special in its setting, GPS from the photograph, reader's girth 350 cm. Not the register red oak cop_048 104 m away (low broad crown on a lawn).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:29439757-b4bf-420f-9e65-6516ccb234e8",
    "seen": "2026-12-10",
    "kind": "photo of a tree we map",

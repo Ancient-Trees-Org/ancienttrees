@@ -18691,6 +18691,39 @@
    "taken_month": 12,
    "judged": "2026-12-11",
    "published_as": "copenhagen/cop_062"
+  },
+  {
+   "sighting_id": "48ef653f-96b1-423d-b685-9050d6842010",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "Hungarian Oak in Copenhagen",
+   "unsure_among": null,
+   "species": "Hungarian Oak",
+   "age": null,
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "Large",
+   "latitude": 55.658925,
+   "longitude": 12.5292116666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a08f4af5b4315b49066afc94/48EF653F-96B1-423D-B685-9050D6842010.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 104,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-11: the whole bare oak from the shrubs at its foot to the top of its crown, a tall straight grey trunk with moss on its lower limbs, dividing high up into several long upright limbs under a tall, open crown of fine twigs, a cemetery path curving past on the left, beech in copper leaf at the left edge, dark conifers and evergreen shrubs around it, overcast daylight, colour. Live as copenhagen/cop_063 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-11",
+   "judged": "2026-12-11",
+   "published_as": "copenhagen/cop_063"
   }
  ]
 }
