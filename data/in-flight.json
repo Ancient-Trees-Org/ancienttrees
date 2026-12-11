@@ -20,6 +20,20 @@
       "by": "session-2026-12-11-au",
       "claimed_at": "2026-12-11T17:11:26+00:00",
       "trees_at_claim": 7
+    },
+    {
+      "target": "toronto",
+      "kind": "verify",
+      "by": "session canada-open 2026-12-11 pass 2",
+      "claimed_at": "2026-12-11T17:36:29+00:00",
+      "trees_at_claim": 9
+    },
+    {
+      "target": "victoria",
+      "kind": "verify",
+      "by": "session canada-open 2026-12-11 pass 2",
+      "claimed_at": "2026-12-11T17:36:30+00:00",
+      "trees_at_claim": 7
     }
   ]
 }
