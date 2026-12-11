@@ -50,12 +50,22 @@ import org.junit.After
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.Timeout
 import org.junit.runner.RunWith
+import java.util.concurrent.TimeUnit
 
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class ButtonWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    // A HUNG WALK ENDS WITH ITS NAME, NEVER WITH THE JOB'S CLOCK (night QA, 2026-12-11):
+    // CI's nightly run of 2026-12-10 sat 75 minutes with no output in the signed-out
+    // walk until GitHub cancelled the job at 2 h 30, so neither the hang's stack nor the
+    // dead taps' pictures came home. The watchdog's interrupt cannot free a test thread
+    // waiting in runOnMainSync (Android's SyncRunnable swallows it). Each walk takes 40
+    // to 52 minutes on CI; at 65 this fails with the stuck thread's stack, Gradle goes
+    // on, and the job pulls the pictures (two walks, 130 minutes, inside the job's 150).
+    @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(65, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
+    @get:Rule(order = 1) val rule = createEmptyComposeRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { watchdog?.interrupt(); scenario?.close() }
