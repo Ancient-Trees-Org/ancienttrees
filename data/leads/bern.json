@@ -10,7 +10,9 @@
   },
   {
    "name": "Giant sequoias: botanical garden (about 5.5 m girth) and Muristalden (about 8.5 m girth)",
-   "reason": "Figures only from monumentaltrees.com search summary, never a source; site 403s automation. Needs an own source and alive check. Muristalden one is a real candidate (Sequoiadendron giganteum, Bern's largest on that list)."
+   "reason": "Figures only from monumentaltrees.com search summary, never a source; site 403s automation. Needs an own source and alive check. Muristalden one is a real candidate (Sequoiadendron giganteum, Bern's largest on that list).",
+   "species": "Giant Sequoia (Sequoiadendron sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Linden at Schloss Muri (Muri bei Bern), about 32 ft girth per monumentaltrees summary",
@@ -18,11 +20,15 @@
   },
   {
    "name": "Plane tree on the Grosse Schanze (many-armed)",
-   "reason": "Mentioned in a Der Bund snippet only; no measurement or source fetched."
+   "reason": "Mentioned in a Der Bund snippet only; no measurement or source fetched.",
+   "species": "Plane (Platanus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Beech in Bremgartenfriedhof",
-   "reason": "Named in an espazium caption (documentation of Baumriesen), no age or size."
+   "reason": "Named in an espazium caption (documentation of Baumriesen), no age or size.",
+   "species": "Beech (Fagus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   }
  ],
  "blocked": [

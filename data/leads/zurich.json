@@ -49,7 +49,9 @@
     "latitude": 47.3669,
     "longitude": 8.533681
    },
-   "reason": "Two giant sequoias; Limmattaler Zeitung reports one infected with Botryosphaeria dothidea and its future uncertain; cadastre lists one planted 1905 crown 13 m at 47.3669,8.53368. Alive status unclear, a street tree pair; recheck before use."
+   "reason": "Two giant sequoias; Limmattaler Zeitung reports one infected with Botryosphaeria dothidea and its future uncertain; cadastre lists one planted 1905 crown 13 m at 47.3669,8.53368. Alive status unclear, a street tree pair; recheck before use.",
+   "species": "Giant Sequoia (Sequoiadendron sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Untere Zaeune copper beech",
@@ -58,7 +60,9 @@
     "latitude": 47.371973,
     "longitude": 8.545673
    },
-   "reason": "Cadastre: Blut-Buche planting 1826, crown 18 m (47.371973,8.545673) but category Parkbaum on what may be a courtyard; access not established, lifecheck OLD (2010)."
+   "reason": "Cadastre: Blut-Buche planting 1826, crown 18 m (47.371973,8.545673) but category Parkbaum on what may be a courtyard; access not established, lifecheck OLD (2010).",
+   "species": "Beech (Fagus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Altstetterplatz plane",

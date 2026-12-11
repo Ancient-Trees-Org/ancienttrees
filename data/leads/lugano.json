@@ -2,11 +2,15 @@
  "leads": [
   {
    "name": "Parco Ciani signed valuable trees: ginkgo, giant sequoia, bald cypress",
-   "reason": "Lugano has put name signs on valuable trees (Ticinonews, with Museo cantonale di scienze naturali and arborist Daniele Reinhart) and the species ginkgo, sequoia, bald cypress surface in snippets, but no individual tree, age, size or coordinate fetched (lugano.ch page truncated; ticinonews URL 404). Next: visit-less route via the lugano.ch page text past offset 100000 or Museo di storia naturale; OSM natural=tree nodes in the park."
+   "reason": "Lugano has put name signs on valuable trees (Ticinonews, with Museo cantonale di scienze naturali and arborist Daniele Reinhart) and the species ginkgo, sequoia, bald cypress surface in snippets, but no individual tree, age, size or coordinate fetched (lugano.ch page truncated; ticinonews URL 404). Next: visit-less route via the lugano.ch page text past offset 100000 or Museo di storia naturale; OSM natural=tree nodes in the park.",
+   "species": "Ginkgo (Ginkgo sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Sonvico monumental chestnuts (now Lugano quartiere), San Martino chestnut belusciora",
-   "reason": "WSL census 1999-2004 (Krebs, Conedera) of 305 monumental chestnuts, 7 m girth minimum; Sonvico dated about 300 to 750 years (Azione snippet). The WSL 102-tree overview PDF holds none in Lugano communes. Needs the WSL per-tree record, a coordinate and access; also the Amici del torchio di Sonvico book."
+   "reason": "WSL census 1999-2004 (Krebs, Conedera) of 305 monumental chestnuts, 7 m girth minimum; Sonvico dated about 300 to 750 years (Azione snippet). The WSL 102-tree overview PDF holds none in Lugano communes. Needs the WSL per-tree record, a coordinate and access; also the Amici del torchio di Sonvico book.",
+   "species": "Sweet Chestnut (Castanea sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Brusino-Arsizio chestnuts (Gigante del Grotto dell'Alpe, 10.66 m girth per Azione 2026-05-07, 12 m tall)",

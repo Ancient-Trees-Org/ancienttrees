@@ -2929,6 +2929,14 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-10, through the app); viewed and approved on 2026-12-10: the whole tall tulip tree, bare in December, on a park lawn: one broad furrowed trunk splitting low into two straight stems that climb side by side into a high open crown, the upright seed clusters at the twig tips, a spreading oak to its right and yews behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "Late October into November, when the leaves turn clear yellow",
+        "kind": "colour"
       }
     },
     {

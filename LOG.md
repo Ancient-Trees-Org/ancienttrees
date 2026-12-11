@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-11 night run: rungs 1 and 2 clear, one enrichment pass
+
+- Rung 1 had nothing: no photographs, tips or notes waiting. Health was green (all lights, no BLOCKER, no reader backlog), so rung 2 was clear too. prepare.py printed no 7-day visits line this run.
+- **One small change to the site: Copenhagen's cop_058 (Øregårdsparken tulip tree) now has a best time, late October into November, when the tulip tree leaves turn yellow.** I took it from the species' phenology file, where autumn colour is marked "worth the trip". It is a species-level call, not something seen on this tree. Say so if you want it stricter.
+- The pass covered sev_045, cop_058, cop_059 and osl_007 and found nothing else it could source: no register entry, no measured girth for the Dyrehaven oak, nothing for Seville's hospital olive, no striking season for Ris's oaks. The 9 other gaps are recorded as dead ends for 90 days. One thing stays unchecked: the Dansk Træregister entries for Raunkiærs eg and Strbeks Eg, which might match cop_059. Preflight: 0 problems. Claims released.
+- Not taken yet: the 17 READY leads and the trees awaiting a writer. Not pushed by me; the end-of-window step pushes local commits.
+
 ## 2026-12-10 reader judge: the Seville hospital olive goes live on its reader's yes
 
 - **New on the site: Seville's 45th tree, The Olive of the Virgen del Rocío Hospital (seville/sev_045).** The Seville ambassador replied to our question (feedback 2386): "the photo was taken by me". Under BRIEF_READER_JUDGE.md, that yes lifts the `doubt_photo` hold this run. The tree is live with their photograph leading, at their hand-placed pin on the hospital grounds (approximate, `pin_source` "reader's hand-placed pin"). Their note ("the tree is a symbol of health") is quoted unnamed, and the age of about 100 years is given as theirs. The story is in English and Spanish (Seville keeps its es overlay). The counts went up: the English question_meta now says "forty-four more", the English and Spanish FAQs say 33 of 45 are free, and the Spanish title and meta say 45. The same image, sent earlier for the Trephina ghost gum (b7540fe6), is settled as a duplicate of this tree, and the ghost gum's page is unchanged.
