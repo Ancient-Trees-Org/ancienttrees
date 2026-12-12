@@ -417,6 +417,50 @@
    "agreed": null
   },
   {
+   "id": "sight:a2ca4c62-ace2-4326-b4ca-b3a79cf769a6",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "Kongeegen (the King Oak)",
+   "city": "Jægerspris Nordskov",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/a2ca4c62-ace2-4326-b4ca-b3a79cf769a6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "the whole King Oak in summer leaf behind its viewing fence, hollow shell and supports visible; the reader's photograph now leads, the stock one moves to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:34dcb33a-5e1e-4237-93ad-f7fda62d69b9",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Hollow Black Poplar of Brook",
+   "city": "Brook",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/sightings/34dcb33a-5e1e-4237-93ad-f7fda62d69b9.jpg",
+   "reader_note": "A huge veteran Black Poplar with hollow trunk and supporting mistletoe. It's located in the village of Brook and is located next to a brook and public footpath. It is possibly an ancient boundary marker.",
+   "reader_girth_cm": 600,
+   "match": "distance",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar (Populus nigra)"
+   },
+   "verdict": "hold",
+   "reason": "duplicate: the same three photographs this reader sent with the Brook poplar earlier today, already its lead and gallery; their new age of about 300 years went on the page as their estimate",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

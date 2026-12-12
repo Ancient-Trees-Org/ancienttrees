@@ -715,6 +715,12 @@
    "status": "handled",
    "what": "five-star Play store review in Italian praising the app; nothing to fix, replies there are typed by Hidde in Play Console"
   },
+  "2423": {
+   "bug": "ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to-",
+   "date": "2026-12-12",
+   "status": "bug",
+   "what": "says moving the map to place a tree being added is hard; filed as an open app bug for the place step"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

@@ -11138,6 +11138,24 @@
   "cea1b296-72cf-4548-98ba-aa070cbfc572": {
    "outcome": "published",
    "date": "2026-12-12"
+  },
+  "a2ca4c62-ace2-4326-b4ca-b3a79cf769a6": {
+   "outcome": "added",
+   "date": "2026-12-12",
+   "tree_id": "jae_001",
+   "city_slug": "jaegerspris-nordskov",
+   "file": "jae_001-kongeegen-the-king-oak-a2ca4c62.jpg",
+   "reason": "The whole King Oak in summer leaf behind the wooden viewing fence with its information post: the broad hollow shell at the base, dark support poles beside it, a dead pale stem at its front and living limbs rising into a crown above the beech wood. Daylight, colour, the tree is the subject. A reader'",
+   "lat": 55.91035,
+   "lon": 11.98927,
+   "extras": 0,
+   "pin_checked": "2026-12-12"
+  },
+  "34dcb33a-5e1e-4237-93ad-f7fda62d69b9": {
+   "outcome": "rejected",
+   "date": "2026-12-12",
+   "tree_id": "bko_001",
+   "reason": "duplicate: the same three photographs (hollow trunk, field view, leaf spray) the same reader sent with the tree on 2026-12-12 (2c5fb43d), already its lead and gallery. Their new age of about 300 years goes on the page as their estimate."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

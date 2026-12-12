@@ -4524,6 +4524,21 @@
      "mailed": "2026-12-12"
     }
    ]
+  },
+  "p_317da8d4b57e92a31eab41eb": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "a2ca4c62-ace2-4326-b4ca-b3a79cf769a6",
+     "tree_id": "jae_001",
+     "tree_name": "Kongeegen (the King Oak)",
+     "city": "Jægerspris Nordskov",
+     "city_slug": "jaegerspris-nordskov",
+     "display_name": null,
+     "live": "2026-12-12"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

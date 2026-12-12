@@ -49,12 +49,18 @@
       "access": "Free, publicly accessible forest, but the tree itself is fenced off: visitors may not walk or ride up to the trunk, only view it from outside the protective fence, per the managing foundation's own current website. Reachable on foot through the North Forest; no ticket or booking needed.",
       "transport": "No train station in Jægerspris; reached by car or bicycle via Strandvejen north of the town, then on foot into the forest. Nearest larger town/station is Frederikssund, a short drive away.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Kongeegen2.jpg",
-        "license": "Public domain",
-        "attribution": "Leif Bolding, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/jae_001-kongeegen-the-king-oak-a2ca4c62.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 1000,
-        "height": 664
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 7,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_317da8d4b57e92a31eab41eb",
+        "sighting_id": "a2ca4c62-ace2-4326-b4ca-b3a79cf769a6",
+        "note": "Photographed by a reader and sent through the app (2024-07-24); a viewing pass approved it on 2026-12-12: The whole King Oak in summer leaf behind the wooden viewing fence with its information post: the broad hollow shell at the base, dark support poles beside it, a dead pale stem at its front and living limbs rising into a crown above the beech wood. Daylight, colour, the tree is the subject. A reader's photograph of the whole tree leads over the stock one. Species seen: lobed oak leaves in the crown, massive hollow oak trunk with rugged bark. Fits the description: hollow shell of a trunk held up by supports, seen only from outside a protective fence in the forest.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -75,7 +81,17 @@
         "source_name": "Kongeegen",
         "qid": "Q1781518",
         "views": 295
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Kongeegen2.jpg",
+          "license": "Public domain",
+          "attribution": "Leif Bolding, via Wikimedia Commons",
+          "status": "approved",
+          "width": 1000,
+          "height": 664
+        }
+      ]
     }
   ]
 }

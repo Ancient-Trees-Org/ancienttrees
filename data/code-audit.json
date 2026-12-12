@@ -1844,6 +1844,17 @@
    "found_by": "hidde",
    "test": "android/app/src/androidTest/java/app/ancienttrees/PinOverSheetWalk.kt the_pin_map_opens_over_the_edit_sheet",
    "fixed_in": "42c685c9d"
+  },
+  {
+   "id": "ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
+   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02)",
+   "first_seen": "2026-12-12",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "when you add a tree, moving the map to the spot where it stands is now easier"
   }
  ]
 }

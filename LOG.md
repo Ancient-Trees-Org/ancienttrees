@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-12 reader judge: a reader's photograph now leads the King Oak, and the Brook poplar has its reader's age
+
+- **Jægerspris Nordskov/jae_001, Kongeegen (the King Oak)**: a reader's photograph from July 2024 (sighting a2ca4c62) shows the whole tree in summer leaf behind its viewing fence. You can see the hollow shell, the support poles and the living crown above the beech wood. It is now the lead, and the stock photo moved to the gallery (`season_seen` green, month 7).
+- **Brook/bko_001**: the reader who added the poplar sent it again through the app (sighting 34dcb33a). The three photographs are the ones already on its page, so the sighting was rejected as a duplicate. This time they gave an age, about 300 years. It is now on the page as "about 300 years by a reader's estimate", and the story's line "we do not know its age" is rewritten (238 words).
+- **Feedback 2423** (from the app's profile screen): a reader finds it hard to move the map to the spot of a tree they are adding. Filed as open bug ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to- with a reader line. The platform is not known. The earlier pin bugs on iPhone and Android are both closed.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits by readers or readers' notes left to quote. The 33 waiting leads in _sightings.json are all our own account's (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean. The pin catch-up in sightings_publish could not read coordinates (HTTPError), so the next knock retries it.
+
 ## 2026-12-12 reader judge: a great hollow olive in the Alentejo goes live
 
 - **New**: Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio (sighting cea1b296, sent through the app with no note). It stands in pasture on the Herdade do Freixo do Meio estate in Montemor-o-Novo municipality. The trunk is short and vast, a knot of twisted grey ribs and hollows under a wide silver-green crown, with two smaller old olives beside it. The reader sent two photographs. The whole tree in low December sun is the lead. The trunk close-up is in the gallery. The reader gives a girth of about 700 cm, which stays in the story as theirs, not in `girth_cm`. The pin is the photo's GPS fix, so it is confirmed. The photo is filed as December, with no `season_seen` because olives are evergreen. Access is unknown, and the `access` line says to ask at the farm.
