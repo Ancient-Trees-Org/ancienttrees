@@ -3918,23 +3918,18 @@
    ]
   },
   "p_b1c2adb628ba9e82109fb468": {
-   "last": "2026-12-04",
-   "pending": [
-    {
-     "sighting_id": "e582164a-d1eb-4a3e-8350-f5a3fca27b86",
-     "tree_id": "pam_001",
-     "tree_name": "The Sequoia of the Palacio de Navarra",
-     "city": "Pamplona",
-     "city_slug": "pamplona",
-     "display_name": null,
-     "live": "2026-12-04"
-    }
-   ],
+   "last": "2026-12-12",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "a1fa02b6-d3f6-4935-8e93-c50f000550da",
      "tree_id": "pam_023",
      "mailed": "2026-12-04"
+    },
+    {
+     "sighting_id": "e582164a-d1eb-4a3e-8350-f5a3fca27b86",
+     "tree_id": "pam_001",
+     "mailed": "2026-12-12"
     }
    ]
   },
@@ -3982,27 +3977,8 @@
    ]
   },
   "p_ca474e91be243db9beb540be": {
-   "last": "2026-12-05",
-   "pending": [
-    {
-     "sighting_id": "a206ab1c-7201-44b6-bffb-fa582b693cf9",
-     "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-06"
-    },
-    {
-     "sighting_id": "7cef7950-82d8-4521-9eb6-01ea2fd7d532",
-     "tree_id": "ftl_017",
-     "tree_name": "The Fig on a Carpet of Roots",
-     "city": "Fort Lauderdale",
-     "city_slug": "fort-lauderdale",
-     "display_name": null,
-     "live": "2026-12-06"
-    }
-   ],
+   "last": "2026-12-12",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "906d8667-b0b7-4501-9426-5201e8869c24",
@@ -4038,6 +4014,16 @@
      "sighting_id": "91a7fe20-c09e-4fae-b02b-6f2f675adc61",
      "tree_id": "ftl_017",
      "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "a206ab1c-7201-44b6-bffb-fa582b693cf9",
+     "tree_id": "ftl_017",
+     "mailed": "2026-12-12"
+    },
+    {
+     "sighting_id": "7cef7950-82d8-4521-9eb6-01ea2fd7d532",
+     "tree_id": "ftl_017",
+     "mailed": "2026-12-12"
     }
    ]
   },
@@ -4477,28 +4463,20 @@
    ]
   },
   "p_303ebb660b722fa4a48892b3": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-12",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3e499fa5-693c-4ca8-b159-93eb4d7b0aa7",
      "tree_id": "vlc_014",
-     "tree_name": "The First Ficus of the Glorieta",
-     "city": "Valencia",
-     "city_slug": "valencia",
-     "display_name": null,
-     "live": "2026-12-11"
+     "mailed": "2026-12-12"
     },
     {
      "sighting_id": "03230d43-a938-49a8-8f37-7613dd3bc4a0",
      "tree_id": "vlc_011",
-     "tree_name": "The Ficus of Plaza Centenar de la Ploma",
-     "city": "Valencia",
-     "city_slug": "valencia",
-     "display_name": null,
-     "live": "2026-12-11"
+     "mailed": "2026-12-12"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
