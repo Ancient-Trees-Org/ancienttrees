@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 morning package (night)
+
+- **Changed**: Granada has a tenth tree, El Abuelo, the great chestnut on the Vereda de la Estrella above Güéjar Sierra (gra_013), live with Waste Magazine's photograph on their yes of 12-11 ("OK... sin problema"). Two sources (their report, the Sierra Nevada national park route guide), pin from their published coordinates, Spanish page too; meta now says ten.
+- Digest and inspect page built; no press spike without a source. Mail: one open (Waste, a thank-you with the link drafted), Dave's Dropbox unchanged; the rest answered on 12-11.
+
 ## 2026-12-12 night run: homepage photographs sized to the shelf card
 
 - **Changed**: the Web "Photos" light was red (photos-live.yml, 4 days running). Cause: the home page's shelf cards are 180 px wide on a phone (`.shelf-row-wide`), but their `sizes` said 72vw, so a phone fetched the 1200 copy (2.2 times the pixels shown, up to 950 KB). `sizes` is now `(max-width: 800px) 180px, 200px` on the three shelf card builders in HomePage.astro. Not rendered here (no build in this runner); the next hourly photos-live run is the proof.
