@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: the Freixo do Meio olive learns who dates it and when to visit
+
+- **Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio**: the reader who sent it replied by mail (feedback 2431). The estate's owners told them the olive is over 1,000 years old and plan to apply for its official listing. The estate is private but open to visitors every day, and its activities are booked ahead. All of this is now in the story, access, question answer, context and FAQ, written in our own words and not quoted, because a mail gives no yes to quote. The age stays "by a reader's estimate". The context was trimmed back to 200 words.
+- For Hidde: their mail also carries thanks and praise for the app. A suggested reply is in drafts/reply-reader-2431-2026-12-12.md. The row is closed `needs_hidde`.
+- Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits or tips. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: the Bruce Pit Giant gets its first photographs
 
 - Ottawa, ott_027 The Bruce Pit Giant: a reader's three summer photographs of the sugar maple on its Bruce Pit trail are live. The whole-tree view on the path leads; the trunk close-up and the sunlit side view sit in the gallery. All three are filed as July, look "green". The page had no photograph before. The pin moved 13 m to the photo's GPS fix and is now confirmed.
