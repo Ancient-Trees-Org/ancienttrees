@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-13 session: Android sign-in takes the code from the mail
+
+- **Changed (Android, next Play build)**: Check your email now has a field for the eight-digit code that the sign-in mail has carried since the send-email hook went live ("Type it in the app"). It works like the iPhone's code step: number pad, the eighth digit sends, Sign in, Send another code. The link in the mail still works when the phone hands it back. Commit 0a0c709b4; CodeStepTest plus SignInFormWalk.theCodeFromTheMailSignsIn, both green on the emulator; checked against the live server with a wrong code.
+- **Why**: two readers mailed on launch day (12 December), Bennie (Google) and Peter (email code, answering the Android launch mail). In both cases the server had signed them in (15:54 and 16:31 UTC), but no app event ever carried either account, so the session never got back to the app. Peter is the clear case: he had the code and nowhere to type it. Bug ESC-2026-12-13-android-sign-in-the-mail-says-type-the-c, fixed.
+- **For Hidde**: the fix reaches readers only with the next Android build to Play. The iPhone still ships its code field switched off (`Launch.emailCode`), while the mail tells iPhone users to type the code too. Recorded as owed in data/android-parity.json (signin-email). Flipping it renames the send button and two iOS walks move with it, so it waits for the next iOS build.
+- Not settled: what exactly broke Bennie's Google hand-back. His phone sent no analytics at all, so not even the platform is certain. The code route now gives him a way in, whatever the cause.
+
 ## 2026-12-12 reader judge: the Devonport sequoia's finder tells us who planted it
 
 - **Changed**: devonport-tasmania/dvt_001, The Fenton Street Sequoia. The reader who added it sent it again (sighting 16a375a7), this time with a note: they now name it a giant sequoia, call it "one of the southernmost examples of the species", put its girth at 450 cm, and say it was planted by the nuns of Our Lady of Lourdes. The story, place context and one FAQ entry now say all this as theirs. The coast-redwood question is gone, since reader and photograph now agree.
