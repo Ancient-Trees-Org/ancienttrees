@@ -3,6 +3,7 @@
 ## 2026-12-12 night run (second attempt): nothing to write, nothing shipped
 
 - Claims: none standing. READY leads: 0. Verified-unpublished: only taiwan(1) and wexford(1), under the six-candidate floor; the rest of the "awaiting a writer" count is stale research files of published trees or duplicates (alpujarras-rediam alp_001/002 sit on top of apj_001/002). Own research stays paused, so no verify pass.
+- Third attempt, same finding: claims none, READY 0, passcheck --pending shows only taiwan(1) and wexford(1) genuinely unpublished. The 08:35 iOS schedule failure is the same Discover CLIPPED (two Images at x=-21, on all four phone sizes this time, so not a one-phone flake); the Mac's nacht-qa should look at the Discover shelf images.
 - Rung 2 (iOS schedule red, one open app bug) both need the Mac and a simulator; not reproducible here, see the entry below. Cleaning the stale research files was not done this window.
 
 ## 2026-12-12 night run (17:50 window): Sydney enrichment, iOS red read
