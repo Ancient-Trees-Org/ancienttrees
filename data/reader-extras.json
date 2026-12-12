@@ -715,6 +715,21 @@
    },
    "tree": "madison/msn_006"
   },
+  "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681": {
+   "extras": {
+    "1": {
+     "date": "2026-12-12",
+     "file": "bko_001-the-hollow-black-poplar-of-brook-2c5fb43d-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-12",
+     "file": "bko_001-the-hollow-black-poplar-of-brook-2c5fb43d-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "brook-kent/bko_001"
+  },
   "2cbeafcc-400d-4069-a050-cee475026121": {
    "extras": {
     "1": {

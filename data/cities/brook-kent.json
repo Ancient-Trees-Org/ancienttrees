@@ -1,0 +1,104 @@
+{
+  "city": "Brook",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Brook is a small village in Kent at the foot of the North Downs, a few kilometres east of Ashford and close to Wye. We map one tree here, sent to us by a reader: a black poplar in a hedgerow whose huge trunk has split open at the base into a hollow you could stand in, with old ivy climbing its front. We do not yet know its age.",
+  "meta_description": "The hollow black poplar at Brook, near Ashford in Kent: a huge hedgerow trunk a reader photographed, where it stands and what we know.",
+  "question_meta": "Brook's one mapped tree is a hollow black poplar in a hedgerow, sent to us by a reader; its age is not yet known.",
+  "question_answer": "The only tree we map in Brook is the Hollow Black Poplar of Brook, a black poplar (Populus nigra) in a hedgerow near Troy Town Lane. Its age has not been recorded anywhere we know of, so we cannot yet say how old it is.",
+  "question_context": "A reader photographed this poplar in spring and sent it to us through the app, and that photograph is what we know of it so far. It shows the bottom of a very large trunk that has opened at the base into a wide hollow, its two sides standing apart with bare earth between them, while the grey bark outside is cut into deep ridges and climbed by old ivy. The reader measured it at about six metres round, which would make it a big tree for a black poplar, a native tree that has become rare in the English countryside and now survives mostly in hedges and beside ditches. Hollow trunks are common in old trees and do not mean the tree is dying, but they do make age hard to read, because the oldest rings are the ones that have rotted away. We have no register entry, no planting date and no written record of it. If you have measured it, or know what people in Brook say about it, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "bko_001",
+  "oldest_tree_id": "bko_001",
+  "faq": [
+    {
+      "q": "How old is the black poplar at Brook?",
+      "a": "We do not know yet. No register or source we know of gives its age, and its hollow trunk makes it hard to count. If you know, tell us on its page."
+    },
+    {
+      "q": "Where exactly does it stand?",
+      "a": "In a hedgerow near Troy Town Lane in Brook, a village east of Ashford in Kent. The pin marks the spot where the reader stood to photograph it."
+    },
+    {
+      "q": "Can you walk up to it?",
+      "a": "We do not know whether a public path passes it. If the ground is closed, look from the lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bko_001",
+      "name": "The Hollow Black Poplar of Brook",
+      "species": "Black Poplar (Populus nigra)",
+      "location": {
+        "address": "Hedgerow near Troy Town Lane, Brook, near Ashford, Kent",
+        "latitude": 51.1599583333333,
+        "longitude": 0.959580555555556,
+        "neighbourhood": "Brook"
+      },
+      "how_to_recognise": "A massive grey trunk in the hedgerow, split open at the base into a hollow wide enough to stand in, with thick twisting ivy stems climbing its front.",
+      "access": "In a hedgerow near Troy Town Lane in Brook, where a reader photographed it. We do not know whether a public path passes it; if the ground is closed, look from the lane.",
+      "story": "A reader walking near Brook, a small village at the foot of the North Downs east of Ashford, stopped at a hedgerow and sent us this black poplar, a tree that has plainly been growing for a very long time.\n\nIts trunk has split open at the base. The two sides stand apart like the walls of a doorway, and between them the tree is hollow down to the bare earth, a dark room inside the trunk with old wood peeling away around it. The bark outside is grey and cut into deep ridges, and ivy has climbed it in ropes as thick as a wrist, twisting up the front of the trunk and into the hedge. A hollow like this does not mean the tree is dying. Many old trees rot out at the heart and carry on living in the shell, which is often stronger for it.\n\nThe reader measured the trunk at about six metres round. That is their figure, and if it holds, this is a big tree for its kind. The native black poplar has become rare in the English countryside, and old ones like this survive mostly in hedges and along ditches where nobody cleared them.\n\nWe do not know its age, or whether a public path passes it. If you know this tree, tell us here and we will add what you know as yours.\n\nCome in spring, as the reader did, when the hedge around it is in fresh leaf.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
+        "date": "2026-12-12"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
+        "moved_m": 0,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader (2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681, 2026-12-12, through the app, no note; photo taken April). Photograph viewed: the base of a huge black poplar trunk split open into a wide hollow you could stand in, deeply furrowed grey bark, thick ivy stems climbing it, hedgerow and a wire fence around, daylight, colour. No register entry within 100 m and no article within 300 m (corroborate.py). Nearest road Troy Town Lane, Brook (OpenStreetMap). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a GPS fix and a photograph of a tree that stands out. The reader's own figures: species Populus nigra, girth 600 cm; kept in the story as theirs, not in girth_cm. Species is the reader's; the deeply ridged grey bark fits. Access unknown, said so on the page (Hidde, 2026-12-07: \"we horen het wel\").",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bko_001-the-hollow-black-poplar-of-brook-2c5fb43d-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "taken_month": 6,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_88ade295a887935630820c8f",
+        "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-12",
+          "why": "the reader's view from the field shows the whole tree, crown above the hedge; the hollow trunk shot goes to the gallery"
+        },
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bko_001-hollow-black-poplar-of-brook.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_88ade295a887935630820c8f",
+          "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
+          "taken_month": 4,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-12, through the app); viewed and approved on 2026-12-12: the base of a huge black poplar trunk split open into a wide hollow you could stand in, deeply furrowed grey bark, thick ivy stems climbing it, hedgerow and a wire fence around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bko_001-the-hollow-black-poplar-of-brook-2c5fb43d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_88ade295a887935630820c8f",
+          "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a hollow black poplar at Brook, Kent goes live
+
+- **New**: Brook (Kent)/bko_001, The Hollow Black Poplar of Brook (sighting 2c5fb43d, sent through the app with no note). It stands in a hedgerow near Troy Town Lane, east of Ashford. The reader sent three photographs. The lead is their June view from a field, showing the whole crown above the hedge (`green`). In the gallery are the April close-up of the trunk base, split open into a hollow you could stand in, and a sprig of poplar leaves that backs the reader's species. The reader gives a 600 cm girth, about 118% of the species reference. That figure stays in the story as theirs, not in `girth_cm`. The pin is the photo's GPS fix, so it is confirmed. No register entry within 100 m. Access is unknown and the `access` line says so. Brook is a new one-tree place, with an intro, question texts and three FAQ entries. Its id prefix is `bko`, because `brk` is Brecon's. city_names.py found no Wikipedia match for "Brook" (it is a disambiguation page), so the place has no translated names yet.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks, edits by readers, unjudged tips, open feedback or uncovered readers' notes. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: a reader's photograph now leads the Valentino plane in Turin
 
 - **Changed**: Turin/tor_008, The Plane of the Fontana dei Dodici Mesi, has a reader's photograph as its lead (sighting 32d3f4c3, sent from 21 m off our pin). It is a view up the forked trunk from behind the fountain's carved stone balustrade, with the crown in copper autumn colour. Species and setting match. The Commons photograph moved to the strip. The photo is filed as December and `turning`. Because it is unique to us, the page now counts as reader content. The pin was already confirmed, so it was not moved.

@@ -265,6 +265,47 @@
    "agreed": null
   },
   {
+   "id": "sight:2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "The Hollow Black Poplar of Brook",
+   "photo": "p_88ade295a887935630820c8f/2C5FB43D-1F1E-4A52-A7F4-5C1E59BAE681.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed: the base of a huge black poplar split open into a hollow, ivy climbing, hedgerow, daylight; lead photo of brook-kent/bko_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Populus nigra",
+   "city": null,
+   "species": "Populus nigra (Black poplar)",
+   "photo": "p_88ade295a887935630820c8f/2C5FB43D-1F1E-4A52-A7F4-5C1E59BAE681.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.183,
+    "via": "girth",
+    "note": "118% of the species reference (507 cm, n=224, max 975)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the base of a huge black poplar split open into a wide hollow, ivy climbing, hedgerow, daylight. Photo GPS fix, no register within 100 m; a tree that stands out, reader's 600 cm girth kept as theirs. Live as brook-kent/bko_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",
