@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-12 night run (second restart): nothing shipped, same state
+
+- No change on the site. Pulled, no claims, 0 READY leads, `passcheck.py --pending` only stale or id-colliding files, `reader_words.py` 0 notes waiting (3 mail sentences wait for the sender's yes), reader backlog empty, health red only for the iOS schedule failure and the one open Android place-step bug (feedback 2438, test NONE YET). Both still need the Mac: the iOS run fails inside the UI test job (xcresult artifact only), and the Android route is unknown. The Dependabot branches are still for a session.
+
 ## 2026-12-12 night run (restart after a 3-minute stop): nothing shipped, nothing was workable
 
 - No change on the site. Pulled, no claims standing, `leads.py --ready` empty (0 READY), and `passcheck.py --pending` holds only stale files or ids that collide with live trees, so no write pass exists to dispatch. Own research is paused, so no verify pass either.
