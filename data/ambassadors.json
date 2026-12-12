@@ -3668,6 +3668,16 @@
         "The Lone Oak of Zeddam"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_88ade295a887935630820c8f",
+      "place_slug": "brook-kent",
+      "place_name": "Brook",
+      "date": "2026-12-12",
+      "trees": [
+        "The Hollow Black Poplar of Brook"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
