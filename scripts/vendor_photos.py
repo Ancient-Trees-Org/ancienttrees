@@ -388,6 +388,13 @@ def small_copies():
                 continue
             src = os.path.join(OUT, "%s.jpg" % rec["base"])
             out = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], width))
+            if width == LARGE and not os.path.exists(src):
+                # A Wikimedia photograph has no original on disk, only the 500
+                # and the 1200 from the phone cache (photos.yml). Without an
+                # 800 a 180 pt card on a 3x phone (540 px) skipped the 500 and
+                # loaded the 1200, 450 KB to 950 KB (photocheck, home page,
+                # 2026-12-08 to 12-11 red). So the 800 comes from the 1200.
+                src = os.path.join(OUT, "%s-%d.jpg" % (rec["base"], PHONE))
             if os.path.exists(out) or not os.path.exists(src):
                 continue
             with open(src, "rb") as fh:

@@ -11,8 +11,9 @@ grey for what does not exist yet) the digest carries ONE line; otherwise the
 line plus a small table holding only the rows that are not green, each
 non-green cell with its reason.
 
-Three platforms, Web, iOS and Android (grey "not live yet" until an android/
-folder exists), and three rows:
+Three platforms, Web, iOS and Android (Android since 2026-12-12: android.yml,
+crashes from PostHog via app_crashes.py, bugs are the APP rows whose file is under
+android/), and three rows:
 
   Next version  the version about to go live: the newest CI verdict on main
                 (web: "Build and deploy site", deploy.yml, and whether the
@@ -280,8 +281,21 @@ def _ledger():
         return []
 
 
+def _on(row, surface):
+    """Which light a ledger row belongs to. APP rows were the iOS app until
+    Android got its own light (Hidde, 2026-12-12: "android kun je toevoegen
+    aan de kwaliteits check"): an APP row whose file sits under android/ is
+    Android's (escaped.py and qa.py know only APP and WEB)."""
+    s, f = row.get("surface"), str(row.get("file") or "")
+    if surface == "ANDROID":
+        return s == "APP" and f.startswith("android/")
+    if surface == "APP":
+        return s == "APP" and not f.startswith("android/")
+    return s == surface
+
+
 def bug_cell(surface, today):
-    open_ = [r for r in _ledger() if r.get("surface") == surface
+    open_ = [r for r in _ledger() if _on(r, surface)
              and r.get("kind") == "BUG" and r.get("status") == "open"]
     if not open_:
         return "green", "", 0, 0
@@ -349,6 +363,26 @@ def ios_live():
     if "waiting" in levels:
         return "orange", "crash fix waiting for the store build"
     return "green", ""
+
+
+def android_live():
+    """Crashes on strangers' Android phones, as the app reports them to
+    PostHog (scripts/app_crashes.py, the reader health.py already rings on).
+    Red while one is not answered in data/crash-fixes.json: one crash on a
+    stranger's phone is enough (CLAUDE.md rung 2). Grey without a key."""
+    try:
+        import app_crashes
+        rows = app_crashes.load(days=app_crashes.UNANSWERED_DAYS)
+    except Exception as e:
+        return "grey", "Android crash data unreadable (%s)" % str(e)[:50]
+    if rows is None:
+        return "grey", "Android crash data unreadable (no PostHog key)"
+    open_ = [r for r in app_crashes.open_crashes(rows) if r["platform"] == "android"]
+    if not open_:
+        return "green", ""
+    phones = len({r["install"] for r in open_})
+    return "red", ("%d Android crash(es) on %d phone(s) not looked into "
+                   "(python3 scripts/app_crashes.py --open)" % (len(open_), phones))
 
 
 def web_live():
@@ -576,8 +610,17 @@ def assess(now=None):
         "live": ios_live(),
         "bugs": ios_bugs[:2],
     }
-    why = "no checks wired yet" if android_exists() else "not live yet"
-    q["android"] = {k: ("grey", why) for k, _ in ROWS}
+    if android_exists():
+        # Android, public on Play since 2026-12-11: the same three rows as
+        # iOS (Hidde, 2026-12-12). android.yml on main (push and daily),
+        # the shared reviews and compliance, crashes from PostHog, its bugs.
+        q["android"] = {
+            "next": combine([ci_cell("android.yml", "Android build", now), code, fresh, legal]),
+            "live": android_live(),
+            "bugs": bug_cell("ANDROID", today)[:2],
+        }
+    else:
+        q["android"] = {k: ("grey", "not live yet") for k, _ in ROWS}
     q["backup"] = backup_cell(now)
     if q["backup"][0] == "grey" and re.search(UNKNOWN, q["backup"][1]):
         UNREAD.append(q["backup"][1])
@@ -593,7 +636,7 @@ def _unknown(q):
     """What should have answered and could not ("not connected yet" and "not
     live yet" are known states, not missing data): grey cells, and grey parts
     of cells that are green."""
-    out = [r for p in ("web", "ios") for c, r in q[p].values()
+    out = [r for p in PLATFORMS for c, r in q[p].values()
            if c == "grey" and re.search(UNKNOWN, r)]
     return out + [r for r in q.get("_unread", []) if r not in out]
 
@@ -665,7 +708,7 @@ def html(q, full=False):
     # A grey light says why it is grey (Hidde, 2026-12-08, on Android's grey
     # dot beside "nothing wrong seen").
     grey = [NAMES[p] for p in PLATFORMS if overall(q, p) == "grey"]
-    note = ("; grey: %s has no checks wired yet" % ", ".join(grey)) if grey else ""
+    note = ("; grey: %s could not be read" % ", ".join(grey)) if grey else ""
     if not bad and not backup_bad and not full:
         return '<p %s><strong>Quality</strong>&nbsp;&nbsp;%s&nbsp;&nbsp;%s</p>' % (
             style, heads, _h.escape(_tail(q) + note))
