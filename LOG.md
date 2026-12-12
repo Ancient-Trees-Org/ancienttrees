@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-12 night run (20:10 window): nothing shipped, one iOS finding named
+
+- Rung 1 empty (reader backlog: nothing over 24h). Rung 2: health.py red on the iOS app and one open app bug. Own research is paused, so no shelf work, and nothing else was on the ladder this run could do from a Linux runner.
+- **iOS scheduled runs fail 3 in a row** (12-11 21:49, 12-12 08:35). The 12-12 run: 397 tests passed, 0 failed, then `appfit`/sweep failed on iPhone SE iOS 18.6, screen `explore`: two `CLIPPED Image` findings, "starts at x=-21, so it hangs off the left edge". The only iOS commit since the last green push run is b74471cd5 (map flight), so this is probably an Explore image in a horizontal shelf that `in_shelf()` in scripts/appfit.py does not catch, or a timing-dependent scroll position. It needs the simulator and a worktree, so it is a Mac session's, not a Linux night run's. No test or allowlist was changed to quiet it.
+- **Open bug, no test yet** (data/code-audit.json via escaped.py, 12-12): a reader found it hard to move the map to where the tree stands when adding a tree; platform unknown. Needs the apps too.
+- vendor_photos.py: the 2 photographs (hor_001, ulh_001) could not be downscaled here (Pillow missing in this runner); the daily photos.yml does them.
+- Dependabot branches (supabase-js 2.120.0, astro 7.4.14) left alone by rule; a session merges by hand after CI.
+
 ## 2026-12-12 reader judge: a lone oak at Highworth, near Swindon, goes live
 
 - **New**: Highworth/hwt_001, The Valley Oak of Highworth (sighting 59024e28, sent through the app, no note). It is a broad old oak standing alone in a meadow at the south-west edge of Highworth, photographed at sunrise in November with frost on the grass. The species is given as the genus, Oak (Quercus sp.). "Valley Oak" is the reader's own name for the tree, not the Californian species. The reader's age (about 500 years) and girth (350 cm) are in the story as theirs, not in `girth_cm`. The reader placed the pin by hand, so it is approximate and the address says it marks the area. No register entry within 100 m. Access is unknown beyond the mown path in the photograph, and the `access` line says so. The photo is filed as November and `bare`. Highworth is a new one-tree place, with an intro, question texts and three FAQ entries.
