@@ -611,6 +611,22 @@
     "species": null
    }
   },
+  "1be15b17-e922-4b57-be5a-f15ba05a475f": {
+   "seen_at": "2026-12-12T23:24:59",
+   "tree": "devonport-tasmania/dvt_001",
+   "values": {
+    "age": "110",
+    "girth_cm": 400,
+    "lat": -41.179497,
+    "lng": 146.358483,
+    "months": [
+     9
+    ],
+    "name": "Costal Redwood",
+    "note": null,
+    "species": "Costal Redwood (Sequoiadendron sempervirens)"
+   }
+  },
   "1c528293-5004-4f58-9db6-1d635195b42a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tarragona/tgn_005",
