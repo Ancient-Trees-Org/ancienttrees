@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 night run (restart after a 3-minute stop): nothing shipped, nothing was workable
+
+- No change on the site. Pulled, no claims standing, `leads.py --ready` empty (0 READY), and `passcheck.py --pending` holds only stale files or ids that collide with live trees, so no write pass exists to dispatch. Own research is paused, so no verify pass either.
+- **Rung 2 still open, both need a Mac or a repro**: the iOS schedule failure is the same one logged above (failing step ends 10:27 with exit 1 after 397 passed, 0 failed; the one error line in the log is "Failed to terminate app" in testEveryPannableMapCarriesTheRecentreControl, the sweep's explore CLIPPED images remain the likely cause). The Android place-step bug (feedback 2438, a Pixel, pin ~50 km off) still has no test: the place step (CollectSheet.kt PlaceStep, followFix) was read again and shows no new cause, and nothing in it explains a 50 km miss without the reader's exact route. Left open, test NONE YET.
+- Not done: Dependabot branches (astro 7.4.14, supabase-js 2.120.0) are for a session to build and merge by hand.
+
 ## 2026-12-12 reader judge: the Brook poplar's reader writes back
 
 - No change on the site. The reader who added the Hollow Black Poplar of Brook (bko_001) replied by mail (feedback 2439). They have more veteran oaks in and around Brook to add, and they don't know the poplar's age or what its 6 m girth means for a poplar. They think they are not the right ambassador because they move away next year, so no badge was given. Their girth was already on the page. Their earlier app send gave about 300 years, which the page shows as their estimate. The draft lets them take that age off.
