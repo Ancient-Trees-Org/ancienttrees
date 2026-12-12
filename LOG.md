@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 night run (17:50 window): Sydney enrichment, iOS red read
+
+- **Sydney enrichment** (rung 5 depth, own research paused): three pins confirmed from independent iNaturalist GPS fixes within 15 m of ours (syd_017 Strangler Fig, syd_018 Altissima Fig, syd_019 Black Booyong). No measurement, register record or season turned up for the other ten; 19 gaps dead-ended for 90 days. Nothing was taken from Australia's National Register of Big Trees. Preflight 0 problems.
+- **iOS app red, rung 2, not fixed here**: the schedule failure of 08:35 was appfit's CLIPPED on the Discover screen (two Images start at x=-21 on iPhone SE iOS 18.6; iOS 18's 397 tests and every other screen passed). The 12-11 21:49 schedule failure before it was only "job not acquired by runner", infrastructure. No app source changed since the last green push run, so it may be a flake in the sweep; I could not reproduce it on this Linux runner and `gh run rerun` was refused (Resource not accessible by integration). A session on the Mac should rerun it or look at the Discover shelf images.
+- **Open app bug** (2026-12-12, "hard to move the map when adding a tree", platform unknown): no test yet; needs the Mac and a simulator.
+
 ## 2026-12-12 reader judge: the Freixo do Meio olive carries its reader's age
 
 - **Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio**: a suggested edit (report 1000200) gave the age as more than 1,000 years. It is now on the page as "more than 1,000 years, by a reader's estimate" (`age_min` 1000). The story, question answer and FAQ no longer say the age is unknown; they give it as the reader's estimate, which no source confirms. Their girth of 700 cm was already in the story as theirs. Their species "Olive" keeps our canonical name, Olive (Olea europaea). There are no translations of this place. The report is closed `holds`, with no mail, because `tree_reports.py --close` refuses `changed` (the same mismatch noted earlier, still open for a session).

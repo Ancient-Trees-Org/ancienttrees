@@ -5,6 +5,14 @@
       {
         "date": "2026-12-12",
         "kind": "verify",
+        "target": "enrich: sydney",
+        "tokens": 79709,
+        "trees": 0,
+        "note": "13 trees; 3 pins confirmed from iNaturalist GPS fixes (syd_017, 018, 019), 19 gaps dead-ended 90 days. Measured."
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "verify",
         "target": "enrich-five-cities",
         "tokens": 60000,
         "trees": 0,

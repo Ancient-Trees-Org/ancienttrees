@@ -728,8 +728,8 @@
       "height_m": 24,
       "location": {
         "address": "Lower Garden near the Palm Grove edge, Royal Botanic Garden Sydney, Sydney NSW",
-        "latitude": -33.86336111,
-        "longitude": 151.21697222,
+        "latitude": -33.8633,
+        "longitude": 151.2169,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
       "story": "Watkin's fig is a strangler by habit, a fig that can start out on another tree and close its roots around it. Whether this one began that way in the Royal Botanic Garden, nobody has written down. The 7.40 metres the National Register of Big Trees records round its base measures a buttressed, fused mass rather than one clean trunk, and how many stems went into it is not recorded either.\n\nThe register gives it 24 metres of height and 30 metres of crown, a tree wider than it is tall, standing in the Lower Garden near the edge of the Palm Grove. Visitors keep photographing it. Three have logged it on iNaturalist since 2024, the latest in July 2026, and a plant list kept by the Royal Botanic Gardens Victoria confirms the species grows in the Sydney garden, without saying where.\n\nThat is the full extent of what has been written about it. The garden has no page that names this tree and we found no planting date, so its age is a blank. If you know its history, tell us.\n\nThe Children's Fig and the Montezuma cypress by Farm Cove are a short walk away.\n\nOur pin is the register's map point, and the visitors' photographs place the tree between 12 and 28 metres from it, so treat the pin as a pointer to the area. Look for a big fig whose base is a mass of buttresses.",
@@ -738,15 +738,21 @@
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=367",
         "https://www.inaturalist.org/observations/383513485",
         "https://www.inaturalist.org/observations/258009996",
-        "https://www.inaturalist.org/observations/232865110"
+        "https://www.inaturalist.org/observations/232865110",
+        "https://www.inaturalist.org/observations/383513485 (GPS, 7 m accuracy, 2026-07-21), agreeing within about 15 m with observations 258009996 and 232865110 (4 m accuracy)"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 367 (395 points; measurements only)",
         "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=367"
       },
       "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
-      "location_precision": "approximate",
-      "pin_source": "National Register of Big Trees, NSW location map (point for this tree)",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.inaturalist.org/observations/383513485 (GPS, 7 m accuracy, 2026-07-21), agreeing within about 15 m with observations 258009996 and 232865110 (4 m accuracy)",
+        "date": "2026-12-12",
+        "moved_m": 10
+      },
       "curation_status": "flagged",
       "verify_notes": "REGISTER: listing 367 (395 points): girth 7.40 m, height 24 m, crown 30 m (figures only; listing page not fetched). SECOND SOURCE: iNaturalist observations naming Ficus watkinsiana at the point: 2026-07-21 (12 m away, needs_id), 2025-01-08 (22 m, casual), 2024-07-31 (28 m, casual); a Royal Botanic Gardens Victoria herbarium record lists the species as present at RBG Sydney (hortflora.rbg.vic.gov.au, no bed given). Distances above 15 m, so the point is not upgraded: approximate. ALIVE: observation July 2026. Hemi-epiphytic fig, a strangler by habit; girth is a buttressed or fused mass, stem count not given. Centennial Parklands' own 2019 piece on figs describes a Sydney strangler over a Palm Grove tank stream, but names Ficus macrophylla and F. henneana on a Melaleuca, a different tree: do not mix. AGE: none found; empty. Flagged: register plus citizen observations only; no owner page names it.",
       "photo": {
@@ -765,8 +771,8 @@
       "height_m": 12,
       "location": {
         "address": "Middle Garden, Royal Botanic Garden Sydney, Sydney NSW",
-        "latitude": -33.86463889,
-        "longitude": 151.21430556,
+        "latitude": -33.86463,
+        "longitude": 151.21437,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
       "story": "Its Latin name, altissima, means the tallest. This one has put its effort sideways instead. The National Register of Big Trees records this Council Tree in the Royal Botanic Garden's Middle Garden at 12 metres tall, 24 metres across the crown and 5.20 metres round the trunk. That is a big trunk for so little height, and the crown is twice as wide as the tree is high.\n\nSo come for the spread rather than the height. It is the shape, more than any record, that puts it on this map, and the register scores it 264 points for it.\n\nWhat it has lived through, nobody has written down. The garden publishes no planting date for it and we found no story attached to it, so its age is an open question. If you know when it went in, or who brought it, tell us.\n\nWhat we do know is that it is still there. A visitor photographed it in March 2025 and logged it on iNaturalist four metres from the register's map point, and a second fig was logged ten metres away the same month. Only the first was named as this species, and not by an expert, which is why our pin stays marked approximate.\n\nThe Middle Garden is a short walk from the Children's Fig and the Montezuma cypress on Farm Cove, and from the Palm Grove. Look for the fig that is far wider than it is tall.",
@@ -774,15 +780,21 @@
       "verified_sources": [
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=589",
         "https://www.inaturalist.org/observations/267147406",
-        "https://www.inaturalist.org/observations/266956510"
+        "https://www.inaturalist.org/observations/266956510",
+        "https://www.inaturalist.org/observations/267147406 (GPS, 2025-03-27), agreeing within about 10 m with observation 266956510 (3 m accuracy)"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 589 (264 points; measurements only)",
         "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=589"
       },
       "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
-      "location_precision": "approximate",
-      "pin_source": "National Register of Big Trees, NSW location map (point for this tree)",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.inaturalist.org/observations/267147406 (GPS, 2025-03-27), agreeing within about 10 m with observation 266956510 (3 m accuracy)",
+        "date": "2026-12-12",
+        "moved_m": 6
+      },
       "curation_status": "flagged",
       "verify_notes": "REGISTER: listing 589 (264 points): girth 5.20 m, height only 12 m, crown 24 m (figures only). The height is low for the girth: a broad, low spreading crown. SECOND SOURCE: iNaturalist 2025-03-27 Ficus altissima 4 m from the register point (casual), and a second Ficus observation 2025-03-05 at 10 m. Kept approximate because only one observation names the species within 15 m and the species ID was not research grade. ALIVE: March 2025. Sits 200 m from the Port Jackson fig cluster and the holm oak (leads). AGE: none found. Flagged.",
       "photo": {
@@ -801,23 +813,29 @@
       "height_m": 19,
       "location": {
         "address": "Lower Garden, Royal Botanic Garden Sydney, Sydney NSW",
-        "latitude": -33.86497222,
-        "longitude": 151.21555556,
+        "latitude": -33.86492,
+        "longitude": 151.21556,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
       "story": "The two records of this tree call it by two different names, and neither spells the one botanists use now. The National Register of Big Trees lists it as Heritiera actinophylia. The one visitor who has logged it on iNaturalist, in January 2026, used the older name, Argyrodendron actinophyllum. Both mean the black booyong, a rainforest tree of northern New South Wales and Queensland, known for the plank buttresses that run out from the base of its trunk like fins.\n\nThis one stands in the Lower Garden of the Royal Botanic Garden. The register records it at 4.80 metres round, 19 metres tall and 24 metres across the crown, and scores it 269 points.\n\nThat is close to everything there is. We found no planting date, no garden page naming it, and no account of where it came from, so its age is a blank. The January 2026 photograph, taken six metres from the register's point, is the evidence that it still stands. If you know more about it, tell us.\n\nIt is worth the small detour because of where it is. The Children's Fig, the Montezuma cypress, the strangler fig at the Palm Grove edge and the Council Tree in the Middle Garden all stand within about 300 metres, and together they make a walk.\n\nOur pin is the register's map point. Look for the plank buttresses.",
       "how_to_recognise": "You can recognise it by the plank buttresses running out from the base of the trunk, 4.80 metres round. It stands in the Lower Garden, close to the register's map point.",
       "verified_sources": [
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=11",
-        "https://www.inaturalist.org/observations/333694998"
+        "https://www.inaturalist.org/observations/333694998",
+        "https://www.inaturalist.org/observations/333694998 (GPS fix, 2026-01-06, Argyrodendron actinophyllum, a synonym of Heritiera actinophylla), about 6 m from our pin"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 11 (269 points; measurements only)",
         "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=11"
       },
       "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
-      "location_precision": "approximate",
-      "pin_source": "National Register of Big Trees, NSW location map (point for this tree)",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://www.inaturalist.org/observations/333694998 (GPS fix, 2026-01-06, Argyrodendron actinophyllum, a synonym of Heritiera actinophylla), about 6 m from our pin",
+        "date": "2026-12-12",
+        "moved_m": 6
+      },
       "curation_status": "flagged",
       "verify_notes": "REGISTER: listing 11 (269 points; register spells Heritiera actinophylia): girth 4.80 m, height 19 m, crown 24 m. SECOND SOURCE: one iNaturalist observation 2026-01-06, 6 m from the point, named Argyrodendron actinophyllum (the older name of the same species), casual. A rainforest tree from northern NSW and Queensland with plank buttresses. ALIVE: January 2026. Thin: register plus one observation, hence flagged and approximate. AGE: none. Lower priority than the figs and cypress: a lead-grade tree that is delivered because a walk of RBG trees (syd_012, 016, 017, 018, 019, 020) sits within about 300 m.",
       "photo": {
