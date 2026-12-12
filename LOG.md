@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: a reader's photograph now leads the Proclamation Tree in Fremantle
+
+- **Live**: a reader's photograph of the Proclamation Tree (per_004, Perth), taken under the crown with the tree's own plaque in front, 16 m from our pin. It leads now and the Commons photo moved to the gallery. Reader mailed by sightings_publish.py `--send`. I copied the plaque's text into `verify_notes` ("This plate was presented and erected by Fremantle Boys' School 15-12-30") and added the plaque as a source. It gives the same 1890 date as the heritage record.
+- **Nothing else open**: no copyright notices, no reports, no note checks, no edits. The 33 `lead` rows without a `hold` in data/leads/_sightings.json are all our own account's test photographs (`ours.is_ours`), so none is a reader's tree.
+- Pin catch-up step: "could not read coordinates (HTTPError)". The pin is already confirmed, so nothing moved.
+
 ## 2026-12-12 session: the Android app is public, the website sends Android to Play
 
 - **Live on Play**: Google approved build 13 for production on 2026-12-11 (Play Console: "App-update gepubliceerd"); the store page opens for anyone signed out.

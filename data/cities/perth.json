@@ -221,27 +221,44 @@
       },
       "verified_sources": [
         "https://inherit.dplh.wa.gov.au/public/inventory/printsinglerecord/57d5aa92-9420-4b54-bd88-41d3517e5aef",
-        "https://freopedia.org/Marmion_Memorial"
+        "https://freopedia.org/Marmion_Memorial",
+        "Plaque at the tree by Fremantle Boys' School (erected 1930), photographed by a reader 2026-12-12"
       ],
+      "verify_notes": "2026-12-12, reader photograph f8d89890 at the tree: plaque on two posts before the trunk reads 'PROCLAMATION TREE. This tree was planted on October 21st 1890 by His Excellency Sir W.F. Robinson, Governor, on the occasion of the granting of Responsible Government to the State of Western Australia by Her Majesty Queen Victoria.' Foot line: 'This plate was presented and erected by Fremantle Boys' School 15-12-30.' Agrees with the heritage record's date.",
       "access": "Free, public park (Mayor's Park / traffic island)",
       "transport": "Fremantle town centre; Fremantle train station approx. 700m walk. Fremantle is within the day-trip boundary, roughly 30 minutes by train from Perth CBD",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "The fig has grown over the monument it shares its corner with. Under the canopy stands the William Marmion Memorial, a Celtic cross unveiled in 1902, now partly hidden by a tree that was already twelve years in the ground when it arrived.\n\nThe planting is dated to the afternoon. On 21 October 1890 Governor Sir William Robinson put this Moreton Bay fig in to mark the granting of self-government to the Colony of Western Australia, and both the state heritage record and Fremantle's own local history give the same date, which makes the tree 136 years old and one of the few on this map whose birthday is known. It went in at the corner of Adelaide, Parry and Queen Victoria Streets, the point where everyone entering Fremantle's main streets passed by, and it has held that corner ever since. The corner is now a small park hemmed in by three roads.\n\nIt sits on the state Register of Heritage Places, was classified by the National Trust in 1980 and is on the City of Fremantle's heritage list. What nobody has published is a girth figure, and a fig of this age tends to have an interesting one. If you take a tape to it, tell us the number.\n\nFremantle is roughly half an hour by train from central Perth, and the tree is a 700 metre walk from the station.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Proclamation_tree.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Sam Wilson, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/per_004-the-proclamation-tree-f8d89890.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4000,
-        "height": 2096,
-        "taken_month": 2
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+        "sighting_id": "f8d89890-f3da-4d8f-a206-c2921087a558",
+        "note": "Photographed by a reader and sent through the app (2026-12-12); a viewing pass approved it on 2026-12-12: The Proclamation Tree itself: a broad Moreton Bay fig with its buttressed base and spreading limbs, photographed from beneath with its own black-and-white plaque ('Proclamation Tree, planted October 21st 1890 by Sir W.F. Robinson') in front. Daylight, colour, the whole crown in frame. A reader's photograph at the tree, 16 m from our pin; it leads over the Commons shot. Species seen: smooth grey fig bark, massive flaring buttress roots, glossy oval evergreen leaves: Ficus macrophylla. Fits the description: the tree's own plaque naming it the Proclamation Tree, planted 21 October 1890, at a street corner in Fremantle with traffic island ground and period buildings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its canopy grown over the Celtic cross memorial standing beneath it. It stands in Mayor's Park, at the corner of Adelaide, Parry and Queen Victoria Streets, Fremantle.",
       "official_register": {
         "name": "Heritage Council of WA Register of Heritage Places (Proclamation Tree and Marmion Memorial, place 00841), no. 00841",
         "url": "https://inherit.dplh.wa.gov.au/public/inventory/printsinglerecord/57d5aa92-9420-4b54-bd88-41d3517e5aef"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Proclamation_tree.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Sam Wilson, via Wikimedia Commons",
+          "status": "approved",
+          "width": 4000,
+          "height": 2096,
+          "taken_month": 2
+        }
+      ]
     },
     {
       "id": "per_005",

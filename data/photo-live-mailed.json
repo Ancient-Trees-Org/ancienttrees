@@ -968,6 +968,15 @@
      "city_slug": "perth",
      "display_name": null,
      "live": "2026-12-09"
+    },
+    {
+     "sighting_id": "f8d89890-f3da-4d8f-a206-c2921087a558",
+     "tree_id": "per_004",
+     "tree_name": "The Proclamation Tree",
+     "city": "Perth",
+     "city_slug": "perth",
+     "display_name": null,
+     "live": "2026-12-12"
     }
    ],
    "sent": [

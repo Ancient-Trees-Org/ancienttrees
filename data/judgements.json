@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Proclamation Tree",
+   "city": "Perth",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/f8d89890-f3da-4d8f-a206-c2921087a558.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "Reader's photograph of the Proclamation Tree (per_004, Fremantle) taken from beneath the crown with its 1930 plaque in front, 16 m from our pin; species and plaque match. Now the lead, the Commons photo moved to the gallery; plaque text copied into verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",
