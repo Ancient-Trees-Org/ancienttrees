@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-12 night run (later attempt): nothing shipped, state re-checked
+
+- Pulled, claims none, READY 0, `passcheck --pending` still only taiwan(1) and wexford(1), both under the six-candidate floor. reader_words: 0 notes waiting (3 mail sentences wait for the sender's yes). recognise --stuck: empty. health.py still red on the iOS schedule (Discover CLIPPED at x=-21) and the one open app bug (map hard to move when adding a tree); both need the Mac simulator. Stale `*-verified.json` files left alone (deleting data is not a run's call).
+
 ## 2026-12-12 night run (20:10 window): nothing shipped, one iOS finding named
 
 - Rung 1 empty (reader backlog: nothing over 24h). Rung 2: health.py red on the iOS app and one open app bug. Own research is paused, so no shelf work, and nothing else was on the ladder this run could do from a Linux runner.
