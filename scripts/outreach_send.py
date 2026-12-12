@@ -83,8 +83,10 @@ def html_twin(body):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SENT_PATH = os.path.join(ROOT, "data", "outreach-sent.json")
 # 50 -> 100 on 2026-11-18 (Hidde: "verhoog maximum", the day the Guardian press
-# round and its Gmail retries filled 50 by lunch).
-DAILY_CAP = int(os.environ.get("OUTREACH_DAILY_CAP", "100"))
+# round and its Gmail retries filled 50 by lunch). 100 -> 500 on 2026-12-12
+# (Hidde: "Ja, naar 500", the Android launch wave of 400 held at 49; Resend
+# Pro has no daily cap and the mail brake reads bounces and complaints).
+DAILY_CAP = int(os.environ.get("OUTREACH_DAILY_CAP", "500"))
 
 
 def load_sent():
