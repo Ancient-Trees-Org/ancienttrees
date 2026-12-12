@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 night run (second attempt): nothing to write, nothing shipped
+
+- Claims: none standing. READY leads: 0. Verified-unpublished: only taiwan(1) and wexford(1), under the six-candidate floor; the rest of the "awaiting a writer" count is stale research files of published trees or duplicates (alpujarras-rediam alp_001/002 sit on top of apj_001/002). Own research stays paused, so no verify pass.
+- Rung 2 (iOS schedule red, one open app bug) both need the Mac and a simulator; not reproducible here, see the entry below. Cleaning the stale research files was not done this window.
+
 ## 2026-12-12 night run (17:50 window): Sydney enrichment, iOS red read
 
 - **Sydney enrichment** (rung 5 depth, own research paused): three pins confirmed from independent iNaturalist GPS fixes within 15 m of ours (syd_017 Strangler Fig, syd_018 Altissima Fig, syd_019 Black Booyong). No measurement, register record or season turned up for the other ten; 19 gaps dead-ended for 90 days. Nothing was taken from Australia's National Register of Big Trees. Preflight 0 problems.
