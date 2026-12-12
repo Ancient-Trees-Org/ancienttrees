@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 session: Android build 14 set up, release check tonight
+
+- **Changed**: Android versionCode 14 (0.1.1) on main (50d7186a1). It carries the place-step fix of 12-11: a GPS fix that arrives after the reader panned the map no longer flies it back (Michèle, Réno-Valdieu, could not place the Lambonnière oak on build 13, which is the build now in the store; escaped bug closed with CollectRulesTest).
+- **Tonight**: the scheduled task Releasekeuring Android runs at 22:00 (Hidde: "Ja, vannacht"), report by 07:00, heavy lock held so nacht-qa starts no emulator. It never uploads: build 14 goes to Play (Alpha, then production) in a session on his word once the report says "Klaar om te releasen: ja".
+- Michèle still has not said whether her photo came from the camera or the gallery; her fix mail waits for build 14 in the store (fixed-mail order).
+
 ## 2026-12-12 reader judge: a five-star Play review filed, nothing else waiting
 
 - Feedback 2412 is a five-star Google Play review in Italian praising the app and its contributing. It was closed `handled`. Replies there are typed by Hidde in Play Console, so the run answered nothing.
@@ -17,6 +23,9 @@
 - New on the map: santiago-de-compostela/sdc_001, The Twin Redwood of Rúa de San Clemente (app tree, sighting 69a3368c). It is a coast redwood in a small public garden on the edge of the old town, much taller than the galleried houses around it, and its trunk splits at the foot into two stems. The phone's GPS put the pin at the tree, so the pin is confirmed. All three of the reader's photographs are on the page (the whole tree leads; the needles and the twin trunk are in the gallery). The 76 years is the reader's figure and is stated as theirs. We found no register entry within 100 m. Santiago de Compostela is a new one-tree place: it has its intro, question fields and three FAQ, plus names looked up in other languages.
 - Lausanne: one reader sent the first photographs of two trees in Parc de Mon Repos. Both are within 11 m of our pins. The giant sequoia (lsn_002) photo looks up its red trunk. The ginkgo (lsn_006) photo is a bare winter crown, filed as `bare`. Both were approved through sightings_publish.py. Its pin catch-up could not read coordinates (HTTPError); both pins were already within 11 m.
 - Nothing else was waiting: no copyright notices, reports on our trees, note checks or edits by readers to their own trees.
+## 2026-12-12 session: Play feature graphic centred
+
+- Play crops the sides of the feature graphic, so the listing showed the icon and headline flush against the edge. Rebuilt it centred (icon and name in one row, headline below, everything between ~240 and ~785 px of 1024; out/tmp/feature_graphic.py) and replaced it in the default store listing (every language inherits it). Sent for Google's review as the only change, AI label "not labelled" (a real photograph); managed publishing is off, so it goes live once approved.
 
 ## 2026-12-12 session: Android launch mail, all 50 out; who is in is now tracked
 
