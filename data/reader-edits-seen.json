@@ -2058,6 +2058,22 @@
     "species": "Downy Oak"
    }
   },
+  "59024e28-3567-4ac2-8203-aaa707914615": {
+   "seen_at": "2026-12-12T19:36:29",
+   "tree": "highworth/hwt_001",
+   "values": {
+    "age": "500 years",
+    "girth_cm": 350,
+    "lat": 51.621964,
+    "lng": -1.722132,
+    "months": [
+     11
+    ],
+    "name": "Valley Oak",
+    "note": null,
+    "species": "Oak"
+   }
+  },
   "5963442d-6a40-4761-a90b-8ee813a8b117": {
    "seen_at": "2026-12-11T14:18:08",
    "tree": "copenhagen/cop_060",
