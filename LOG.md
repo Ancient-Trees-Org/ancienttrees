@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 night run (fourth attempt): nothing to ship
+
+- Claims: none standing. READY leads: 0. `prepare.py --status`: enrich has nothing to do anywhere, own research paused. `passcheck.py --pending` shows only taiwan(1) and wexford(1) as genuinely unpublished, under the six-candidate floor. The other "awaiting a writer" files are stale or sit within 50 m of a live tree under another id.
+- Open and still the Mac's: the iOS schedule failure (Discover CLIPPED at x=-21) and the "hard to move the map when adding a tree" bug. Neither reproduces on this Linux runner.
+
 ## 2026-12-12 night run (second attempt): nothing to write, nothing shipped
 
 - Claims: none standing. READY leads: 0. Verified-unpublished: only taiwan(1) and wexford(1), under the six-candidate floor; the rest of the "awaiting a writer" count is stale research files of published trees or duplicates (alpujarras-rediam alp_001/002 sit on top of apj_001/002). Own research stays paused, so no verify pass.
