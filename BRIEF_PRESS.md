@@ -9,7 +9,7 @@ Hidde, 2026-12-11: "we need to make this a habit machine not randomly", and "bli
 ## 1. The recipe
 
 OUTREACH_STRATEGY.md "Press in a new country: the recipe" and "Three tiers per country". Per market:
-- **A, dream names (8 to 12)**: journalists at the biggest titles of that market (national or statewide dailies, public broadcaster online, big magazines incl. nature, outdoor, travel) who wrote about trees, nature, forests, hiking, gardens or travel in the last two years. Read the article itself for the byline. At most two people per outlet.
+- **A, dream names (8 to 12)**: journalists at the biggest titles of that market (national or statewide dailies, public broadcaster online, big magazines incl. nature, outdoor, travel) who wrote about trees, nature, forests, hiking, gardens or travel in the last two years. Read the article itself for the byline. At most two people per outlet. **Still there?** (Hidde, 2026-12-12, after Cannon Barnett: an intern whose Spokesman-Review staff page said he had left): check the outlet's author or staff page; a page saying they left, or no byline there in the last twelve months, drops them (into "Skipped" with the page as reason). An intern or student is not an A name. The same check runs again in the LinkedIn backfill below for people not yet mailed.
 - **B, every big desk**: the published newsroom or section inbox (news, nature or environment, travel, culture) of each big title. Skip a desk whose journalist is in A.
 - **C, four or five big regional papers** only where we have tree pages.
 - **N, up to six nature or outdoor magazines and sites** with a published editorial address.
