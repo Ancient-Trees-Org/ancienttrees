@@ -184,6 +184,28 @@
    "agreed": null
   },
   {
+   "id": "sight:f02bf4cd-e6e3-4438-9f90-8412b1830e64",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Wingnut of the Talmaplein",
+   "city": "Zaanstad",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/f02bf4cd-e6e3-4438-9f90-8412b1830e64.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "First photographs of the Talmaplein wingnut: the whole bare crown on its fenced island from two sides of the square, plus its Boom van het Jaar sign at the trunk. All three in the gallery, the first leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

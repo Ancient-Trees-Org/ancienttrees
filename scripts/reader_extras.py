@@ -199,6 +199,23 @@ def ahash(path):
     return sum(1 << i for i, v in enumerate(px) if v >= avg)
 
 
+def same_picture(a, b):
+    """True when two files are one photograph (a re-encode or resize). The
+    8x8 hash alone is a filter, never the verdict: on 2026-12-12 two different
+    shots of the Talmaplein wingnut, a bare crown against blue sky from either
+    side of the square, were 5 bits apart and the second was recorded as
+    already live. The same photograph re-encoded differs by under 1 grey level
+    a pixel at 32x32; those two shots by 31."""
+    if bin(ahash(a) ^ ahash(b)).count("1") > 6:
+        return False
+    from PIL import Image, ImageOps
+
+    def grey(p):
+        return list(ImageOps.exif_transpose(Image.open(p)).convert("L").resize((32, 32)).getdata())
+    pa, pb = grey(a), grey(b)
+    return sum(abs(x - y) for x, y in zip(pa, pb)) / len(pa) <= 6
+
+
 def tree_of(city, tid):
     path = os.path.join(ROOT, "data", "cities", f"{city}.json")
     doc = load(path, None)
@@ -275,9 +292,8 @@ def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
         return "withheld"
     # Already on the page under a hand-given name?
     try:
-        mine = ahash(path)
         for f in on_page_files(t):
-            if bin(mine ^ ahash(f)).count("1") <= 6:
+            if same_picture(path, f):
                 record(led, sid, city, tid, n, "already_live", file=os.path.basename(f))
                 return "already_live"
     except Exception as e:  # noqa: BLE001

@@ -4510,6 +4510,21 @@
     }
    ],
    "sent": []
+  },
+  "p_c2ac01f3ba84b4c76aaaf7a6": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "f02bf4cd-e6e3-4438-9f90-8412b1830e64",
+     "tree_id": "zaa_006",
+     "tree_name": "The Wingnut of the Talmaplein",
+     "city": "Zaanstad",
+     "city_slug": "zaanstad",
+     "display_name": null,
+     "live": "2026-12-12"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
