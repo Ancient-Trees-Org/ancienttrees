@@ -5267,6 +5267,22 @@
     "species": "Moreton Bay Fig"
    }
   },
+  "dae1c350-2795-4909-8911-4c890420f249": {
+   "seen_at": "2026-12-12T14:53:03",
+   "tree": "zeddam/zed_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.908224,
+    "lng": 6.257784,
+    "months": [
+     12
+    ],
+    "name": "Een boom in Zeddam",
+    "note": null,
+    "species": null
+   }
+  },
   "db821ae5-9c30-4722-8d1b-d4a660ff7f07": {
    "seen_at": "2026-12-10T03:19:11",
    "tree": "taunggyi/tgy_001",
