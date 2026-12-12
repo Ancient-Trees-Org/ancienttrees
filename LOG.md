@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 night shift (Mac): QA, nothing reproduced
+
+- Evening list empty. iOS red: the newest scheduled run's iOS 18 floor job never got a GitHub Mac. The run before it flagged two Discover images at x=-21 on iOS 18; appfit on today's main on the SE under iOS 18 gives 0 findings on 43 screens, so nothing changed.
+- Android red: ButtonWalk signed in found the Discover "More trees near you" tile dead on CI. The same test on the Mac emulator (discover, discover-cadiz) passed twice. No code changed, nothing uploaded. Report: out/night/2026-12-12/qa.md.
+
 ## 2026-12-12 morning package (night)
 
 - **Changed**: Granada has a tenth tree, El Abuelo, the great chestnut on the Vereda de la Estrella above Güéjar Sierra (gra_013), live with Waste Magazine's photograph on their yes of 12-11 ("OK... sin problema"). Two sources (their report, the Sierra Nevada national park route guide), pin from their published coordinates, Spanish page too; meta now says ten.
