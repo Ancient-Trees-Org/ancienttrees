@@ -278,6 +278,7 @@ fun EditTree(
     if (placing) {
         val start = PinStart.opening(lat, lng, false, PinStart.codes(), catalogue)
         val pinTree = remember(lat, lng) { live.copy(lat = lat, lng = lng).asTree() }
+        PlacePinWindow(onDismiss = { placing = false }) {
         PlacePin(
             tree = pinTree,
             account = null,
@@ -292,6 +293,7 @@ fun EditTree(
                 lng = ln
             },
         )
+        }
     }
     viewing?.let { which ->
         EditPhotoSheet(live, mine, extra = which.takeIf { it >= 0 }, onClose = { viewing = null })
@@ -527,6 +529,7 @@ fun SuggestEdit(
         )
     }
     if (placing) {
+        PlacePinWindow(onDismiss = { placing = false }) {
         PlacePin(
             tree = tree,
             account = null,
@@ -541,6 +544,7 @@ fun SuggestEdit(
                 lng = ln
             },
         )
+        }
     }
     if (discarding) {
         BrandSheet(

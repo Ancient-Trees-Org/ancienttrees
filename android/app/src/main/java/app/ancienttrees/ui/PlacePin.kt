@@ -43,11 +43,14 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -212,3 +215,36 @@ fun PlacePin(
         }
     }
 }
+
+/**
+ * THE PIN MAP OVER A SHEET (Hidde, 2026-12-12: "die knop doet het niet", Move the pin
+ * on Edit tree). EditTree and SuggestEdit are AppSheets, each its own window, and a
+ * PlacePin composed beside one is drawn in the activity's window underneath it: the
+ * tap set `placing` and nothing showed. From a sheet the map gets a window of its own,
+ * full screen, as the in-app camera does (InAppCamera.kt), the iPhone's fullScreenCover.
+ */
+@Composable
+fun PlacePinWindow(onDismiss: () -> Unit, content: @Composable () -> Unit) {
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = onDismiss,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
+    ) {
+        // The window's own status bar: dark icons on our light ground, as the app's
+        // (the dialog started with white ones, and the clock vanished on the bar).
+        val view = androidx.compose.ui.platform.LocalView.current
+        val light = Brand.colors.ground.luminance() > 0.5f
+        androidx.compose.runtime.SideEffect {
+            (view.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window?.let { w ->
+                androidx.core.view.WindowCompat.getInsetsController(w, view).apply {
+                    isAppearanceLightStatusBars = light
+                    isAppearanceLightNavigationBars = light
+                }
+            }
+        }
+        Box(Modifier.fillMaxSize().placePinTags()) { content() }
+    }
+}
+
+@OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
+private fun Modifier.placePinTags(): Modifier =
+    this.then(Modifier.semantics { testTagsAsResourceId = true })

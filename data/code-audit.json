@@ -1832,6 +1832,17 @@
    "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone",
    "reader_line": "the map no longer jumps back to where you are while you move it to place a tree",
    "fixed_in": "4e3ac1adf"
+  },
+  {
+   "id": "ESC-2026-12-12-android-edit-tree-move-the-pin-did-nothi",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/EditTree.kt",
+   "summary": "Android Edit tree: Move the pin did nothing; the pin map was drawn under the Edit tree sheet (also Suggest an edit)",
+   "first_seen": "2026-12-12",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/PinOverSheetWalk.kt the_pin_map_opens_over_the_edit_sheet"
   }
  ]
 }
