@@ -3648,6 +3648,16 @@
         "The Giant Sequoia of Parc de Mon Repos"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_b192fe838c55a9ece471cfc0",
+      "place_slug": "santiago-de-compostela",
+      "place_name": "Santiago de Compostela",
+      "date": "2026-12-12",
+      "trees": [
+        "The Twin Redwood of Rúa de San Clemente"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
