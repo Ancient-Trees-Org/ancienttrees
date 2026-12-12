@@ -1850,7 +1850,7 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
-   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02)",
+   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02). 2026-12-12 mail reply (feedback 2438): a reader on a Google Pixel (Android) kept trying to put an added tree on the map and could not, so their pin landed ~50 km off and they deleted the post",
    "first_seen": "2026-12-12",
    "status": "open",
    "found_by": "reader",

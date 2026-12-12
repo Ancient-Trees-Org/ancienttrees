@@ -18924,11 +18924,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Photograph viewed 2026-12-12: a huge old pedunculate oak, its trunk swollen with burrs, a person hugging it for scale, ivy at the foot, summer leaf, daylight. A tree well worth a page. But the image is a 540 px square with the heavy compression of a social-media repost and no camera data, so we cannot tell who took it: held as doubt_photo and the reader is asked whether it is theirs (hold_reply.py). Location: the note names the Pleasure Ground at Cobham Hall, the house near Gravesend in Kent (about 51.39, 0.40); the hand-placed pin (51.1475, 0.9774) is some 50 km south-east, near Brook, so on their yes the tree goes under Cobham on an approximate pin in the Pleasure Ground, not on this pin. Cobham Hall is a school: check the open days for access then. Their words: age 500 by their estimate, reputedly there when Elizabeth I visited the hall.",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-12: a huge pedunculate oak in summer leaf, its grey trunk swollen with burrs and marked high up by two round hollows, a person reaching up against it for scale, ivy thick at its foot, woodland around, daylight, colour. Held doubt_photo the same day; the reader's mail reply (feedback row 2438) says they took it while working at Cobham Hall, so it went live as cobham-kent/cob_001 at the named site on an approximate pin (their hand-placed pin was ~50 km off).",
    "seen": "2026-12-12",
-   "hold": "doubt_photo",
-   "judged": "2026-12-12"
+   "judged": "2026-12-12",
+   "published_as": "cobham-kent/cob_001"
   },
   {
    "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572",

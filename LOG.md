@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: the Cobham Hall oak goes live after its reader's yes
+
+- **New**: Cobham/cob_001, The Elizabethan Oak of Cobham Hall (sighting 297b5a3c, held `doubt_photo` earlier today because the photo is a 540 px square with no camera data). The reader replied by mail (feedback 2438) that they took it while working at Cobham Hall. That is the yes, so the tree is live with their photograph leading. It is a huge burred pedunculate oak in the hall's Pleasure Ground. The reader's age (about 500 years) and their "reputedly there when Elizabeth I visited" are on the page as theirs. Their hand-placed pin was about 50 km off, near Brook, so the tree has an approximate pin at Cobham Hall (OpenStreetMap). The access line comes from the hall's own page: a school whose house and grounds open on selected days for guided tours. A person poses at the trunk, so the photo carries `people_subject` and stays off the Feed. It is filed `green`, with no month. Cobham is a new one-tree place with an intro, question texts and three FAQ entries. city_names.py found no Wikipedia article for it.
+- **Bug, now known to be Android**: the same reply says they could not put the tree on the map on their Google Pixel and deleted the post. This is filed under the open place-step bug ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to- (summary updated), and feedback 2438 is closed `bug`. Mac/Android work.
+- Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits, tips or readers' words. The 33 `lead` rows are still our own account's. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-12 reader judge: one app tree in Hilversum held, not_public
 
 - One new tree from the app (sighting 6323d9ad, Hilversum, the note was a single word). The night photo shows the tree in an enclosed back garden: a brick garden wall, string lights on the trunk and a patio pergola. Nothing shows it can be seen from a street or path, so it is held `not_public`, with the evidence recorded on the lead. It is also slim (the reader gave 30 cm girth). The standard not_public mail asks whether it can be seen from public ground; it goes at the next knock.

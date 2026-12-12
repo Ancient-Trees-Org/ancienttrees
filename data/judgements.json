@@ -334,6 +334,18 @@
    "agreed": null
   },
   {
+   "id": "sight:297b5a3c-1075-4235-8832-e121b1c33af2",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "The Elizabethan Oak of Cobham Hall",
+   "photo": "p_88ade295a887935630820c8f/297B5A3C-1075-4235-8832-E121B1C33AF2.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge burred pedunculate oak with a person reaching up against it for scale; lead photo of cobham-kent/cob_001 after the reader confirmed by mail they took it (people_subject, so off the Feed).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:297b5a3c-1075-4235-8832-e121b1c33af2",
    "seen": "2026-12-12",
    "kind": "a tree we do not map",
@@ -356,8 +368,8 @@
     "score": null,
     "note": "nothing measurable about Pedunculate Oak"
    },
-   "verdict": "hold",
-   "reason": "doubt_photo: a huge burred pedunculate oak in the Pleasure Ground at Cobham Hall, Kent, well worth a page, but the photo is a 540 px square social-media repost with no camera data; the reader is asked whether they took it. The hand-placed pin is ~50 km off Cobham Hall; on their yes it goes live at Cobham on an approximate pin.",
+   "verdict": "publish",
+   "reason": "live as cobham-kent/cob_001: the reader's mail reply says they took the photo while working at Cobham Hall, the yes to our doubt_photo question; a huge burred pedunculate oak, at the named site (Pleasure Ground, Cobham Hall) on an approximate pin since their hand-placed pin was ~50 km off",
    "hidde": null,
    "agreed": null
   },
