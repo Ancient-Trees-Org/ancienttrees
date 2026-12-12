@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 session: Android launch mail, all 50 out; who is in is now tracked
+
+- Wave 1 of the Android launch mail (50 waitlist addresses, Resend) went out in two runs of 25 this morning. By midday 2 of the 50 had made an account; today's other new Android phones (14 by noon, normally 4 to 12) came mostly from Play itself.
+- Readers adding trees on Android works on build 13: four app trees today, all reached the reader judge (Fremantle lead photo, Velletri olive live, two Verona screenshots held).
+- New: `scripts/android_waitlist.py` (Hidde: "kunnen we bijhouden wie van de mailinglist al binnen is", "Ja, nu al"). `--status` counts per wave who made an account; `--wave` and `--remind` write on-hold batches that skip anybody with an account (matched by address), anybody in an Android batch before, anybody mailed in 7 days and do-not-contact. A reminder needs a "## Reminder" text in drafts/android-launch-mail-2026-12.md, which he sees first. Tests: scripts/test_android_waitlist.py.
+
 ## 2026-12-12 reader judge: an old olive near Velletri is live
 
 - New on the map: velletri/vlt_001, The Twisted Olive of Velletri, a reader's app tree (sighting 5448d534). The photograph shows a big, gnarled olive on mossy buttress roots, and the phone's GPS put the pin at the tree, so the pin is confirmed. Velletri is a new one-tree place: it has its intro, question fields and FAQ, but no place page.
