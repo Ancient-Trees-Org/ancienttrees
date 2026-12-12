@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-12 session: the Android app is public, the website sends Android to Play
+
+- **Live on Play**: Google approved build 13 for production on 2026-12-11 (Play Console: "App-update gepubliceerd"); the store page opens for anyone signed out.
+- **Changed**: `PLAY_LIVE = true` (Hidde: "zet de website om"). An Android phone tapping any "Get the app" goes straight to Play, /app and shared trees show a Play button instead of the waitlist, /get and /open send Android to Play, /app says "Free on iPhone and Android". open.ancienttrees.app/open (Ancient-Trees-Org/ancienttrees-open) changed the same way, live at once.
+- **Not done**: the Android launch mail stays unsent (Hidde: "mail niet").
+- **Downloads**: 6 phones new to the new app since 11 Dec (3 on the 11th, 3 on the 12th, PostHog, our own testing out); Play Console counts installs a day or two late.
+
 ## 2026-12-12 night shift (Mac): QA, nothing reproduced
 
 - Evening list empty. iOS red: the newest scheduled run's iOS 18 floor job never got a GitHub Mac. The run before it flagged two Discover images at x=-21 on iOS 18; appfit on today's main on the SE under iOS 18 gives 0 findings on 43 screens, so nothing changed.
