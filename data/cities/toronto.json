@@ -523,6 +523,35 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "tro_012",
+      "name": "The Sunnybrook Park Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "location": {
+        "address": "Sunnybrook Park, Toronto, ON",
+        "latitude": 43.72041,
+        "longitude": -79.35656,
+        "neighbourhood": "Sunnybrook Park"
+      },
+      "story": "In March 2021 someone walked into Sunnybrook Park to find this cottonwood because they had read that it was one of Toronto's largest trees. They found it, photographed it with a person standing at its foot, and logged it on iNaturalist as a very tall, very large cottonwood. That is most of what anyone has written down about it.\n\nThe photograph does the rest of the arguing. Beside the person at its base, the single stem climbs many times their height before it splits into several upright leads, and the crown stands above the bare woods on the slope behind.\n\nThe ground it stands on has a past of its own. Sunnybrook Park began as Sunnybrook Farm, about 71 hectares with horse stables, which Joseph and Alice Kilgour owned from the 1890s and which passed to the City of Toronto in 1928. Whether this cottonwood was already growing then, nobody can say.\n\nWe have not found the article the observer mentions, or any measurement of the trunk. The pin comes from the observer's phone GPS, and there is no sign, so look for the biggest trunk at that spot. Nobody has dated or measured this tree. If you know its girth, its age or that article, tell us.",
+      "how_to_recognise": "You can recognise it by its size, a single cottonwood trunk rising well above the woods around it before it splits into several upright leads. It stands in the woods of Sunnybrook Park, at the pin.",
+      "verified_sources": [
+        "https://www.inaturalist.org/observations/71084923",
+        "https://en.wikipedia.org/wiki/Sunnybrook_Park"
+      ],
+      "access": "Free; Sunnybrook Park is a City of Toronto park, open to the public.",
+      "location_precision": "confirmed",
+      "pin_source": "iNaturalist observation 71084923 (observer's GPS, accuracy 6 m, photographed from a short distance)",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

@@ -387,8 +387,8 @@
       "lng": -79.35656,
       "species": "Eastern Cottonwood (Populus deltoides)",
       "city": "Toronto",
-      "status": "lead",
-      "reason": "iNaturalist 71084923 (2021-03-12, acc 6 m, observer: very tall very large cottonwood read about in an article of Toronto's largest trees). Public park. No article found or measurement; needs a sourced size."
+      "status": "promoted: tro_012",
+      "reason": "iNaturalist 71084923 (2021-03-12, acc 6 m, observer: very tall very large cottonwood read about in an article of Toronto's largest trees). Public park. No article found or measurement; needs a sourced size. Written 2026-12-12 as tro_012 on the observer's photograph (a person at the base for scale shows a visibly big tree), flagged, size and age asked of readers."
     },
     {
       "name": "Taylor Creek Park heritage cottonwood",
@@ -405,8 +405,8 @@
       "lng": -79.46542,
       "species": "Black Oak (Quercus velutina)",
       "city": "Toronto",
-      "status": "lead",
-      "reason": "iNaturalist 92013375 (2021-08-13, acc 4 m): a massive stag-headed black oak at the top of Hawk Hill, High Park oak savannah. No source on age or size; the savanna's black oaks are described as 50 to 200 years old (Natural Areas Journal 2015 fire-history study, summary only). Candidate for a High Park entry if a source names it."
+      "status": "dead",
+      "reason": "Write pass 2026-12-12: the observation's own photograph shows a dead, broken-topped snag with no live crown, not a living oak ('this massive stag' is a standing dead trunk), and nothing since 2021 says it still stands. Not written. Earlier note: iNaturalist 92013375 (2021-08-13, acc 4 m): a massive stag-headed black oak at the top of Hawk Hill, High Park oak savannah. No source on age or size; the savanna's black oaks are described as 50 to 200 years old (Natural Areas Journal 2015 fire-history study, summary only). Candidate for a High Park entry if a source names it."
     },
     {
       "name": "Queens Park white oaks, 2017 observations",
