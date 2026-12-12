@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: the Brook poplar's reader writes back
+
+- No change on the site. The reader who added the Hollow Black Poplar of Brook (bko_001) replied by mail (feedback 2439). They have more veteran oaks in and around Brook to add, and they don't know the poplar's age or what its 6 m girth means for a poplar. They think they are not the right ambassador because they move away next year, so no badge was given. Their girth was already on the page. Their earlier app send gave about 300 years, which the page shows as their estimate. The draft lets them take that age off.
+- For Hidde: a suggested answer is in drafts/reply-reader-2439-2026-12-12.md (mailcheck clean). Feedback 2439 is closed `needs_hidde`.
+- Nothing else was waiting: no copyright notices, queued photographs, new readers' trees, reports, note checks, reader edits, tips or readers' words. The 33 `lead` rows are still our own account's. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: the Cobham Hall oak goes live after its reader's yes
 
 - **New**: Cobham/cob_001, The Elizabethan Oak of Cobham Hall (sighting 297b5a3c, held `doubt_photo` earlier today because the photo is a 540 px square with no camera data). The reader replied by mail (feedback 2438) that they took it while working at Cobham Hall. That is the yes, so the tree is live with their photograph leading. It is a huge burred pedunculate oak in the hall's Pleasure Ground. The reader's age (about 500 years) and their "reputedly there when Elizabeth I visited" are on the page as theirs. Their hand-placed pin was about 50 km off, near Brook, so the tree has an approximate pin at Cobham Hall (OpenStreetMap). The access line comes from the hall's own page: a school whose house and grounds open on selected days for guided tours. A person poses at the trunk, so the photo carries `people_subject` and stays off the Feed. It is filed `green`, with no month. Cobham is a new one-tree place with an intro, question texts and three FAQ entries. city_names.py found no Wikipedia article for it.
