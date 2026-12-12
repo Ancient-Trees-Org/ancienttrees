@@ -138,7 +138,9 @@ export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 // playbutton te zetten"). Convention: CONVENTIONS.md "The store a visitor is
 // sent to, iPhone or Android". Before flipping: the same /open change in
 // Ancient-Trees-Org/ancienttrees-open (open.ancienttrees.app/open).
-export const PLAY_LIVE = false;
+// ON since 2026-12-12 (Hidde: "zet de website om"): build 13 public on Play
+// in production since 2026-12-11; open.ancienttrees.app/open changed the same day.
+export const PLAY_LIVE = true;
 export const PLAY_PACKAGE = "app.ancienttrees.map";
 export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}`;
 /** The one link that picks the store by phone: the QR and anything a
