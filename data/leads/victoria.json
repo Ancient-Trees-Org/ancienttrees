@@ -37,6 +37,7 @@
    "longitude": -123.515892,
    "reason": "28 m, 1.33 m diameter, BC rank 9 arbutus, CRD park in Metchosin; blogs only, and 18 km from Victoria so over 30 minutes by transit.",
    "source": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+   "status": "promoted: vic_010",
    "species": "Strawberry Tree (Arbutus sp.)",
    "species_basis": "genus read from the tree's own name; ask the reader which species"
   },

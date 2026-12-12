@@ -359,6 +359,41 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "vic_010",
+      "name": "The Witty's Lagoon Arbutus",
+      "species": "Pacific Madrone (Arbutus menziesii)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 418,
+      "height_m": 28,
+      "location": {
+        "address": "Just inside the main entrance, Witty's Lagoon Regional Park, Metchosin Road, Metchosin, BC",
+        "latitude": 48.392353,
+        "longitude": -123.515892,
+        "neighbourhood": "Witty's Lagoon Regional Park, Metchosin"
+      },
+      "story": "The last time anyone wrote down this arbutus's size was February 1999. Hans Roemer measured it then for the BC BigTree Registry at 28 metres tall and 1.33 metres across, a little over four metres round, under a crown 21 metres wide. He noted it was healthy, with minor defects. The registry still ranks it ninth among British Columbia's arbutus, the name the province gives the Pacific madrone.\n\nYou do not have to walk far for it. The registry's note puts it just north of the trail immediately after you enter Witty's Lagoon Regional Park through the main entrance on Metchosin Road, so you meet it before the walk properly begins. From the car park the trail drops beside Bilston Creek to Sitting Lady Falls, a trickle in summer and a strong cascade in winter, and a 1.2 kilometre forest trail from the entrance reaches the beach.\n\nThe park is in Metchosin, about 18 kilometres from downtown Victoria, which makes this a day out rather than a detour. It is free and open from sunrise to sunset.\n\nTwenty-seven years is a long gap. We have found no dated report of this trunk since the registry measured it, though people still photograph arbutus elsewhere in the park. Nobody has published its age either. If you walk in and find it, or know when it took root, tell us.",
+      "how_to_recognise": "You can recognise it by the trunk, about 4 metres round, a big arbutus right at the start of the walk. It stands just north of the trail immediately after you come in through the park's main entrance.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #177 'Witty's Lagoon Arbutus' (map point and single facts only; last measured 1999-02-20), https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.crd.ca/node/6697"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #177",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Capital Regional District park open sunrise to sunset. The tree stands just north of the trail immediately inside the main entrance on Metchosin Road. About 18 km from downtown Victoria.",
+      "location_precision": "approximate",
+      "pin_source": "BC BigTree Registry point #177",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }
