@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-12 night run (fourth attempt): nothing shipped, state unchanged
+
+- Same picture: no claims, READY 0, only taiwan(1) and wexford(1) unwritten, reader_words and recognise empty, vendor_photos cannot make the two missing copies here (no Pillow on this runner: hor_001, ulh_001, the daily photos.yml or a Mac session will). health.py red only on the iOS schedule and the open app bug (hard to move the map when adding a tree), both Mac work. Nothing workable on Linux; no commit besides this entry.
+
 ## 2026-12-12 night run (third attempt): nothing shipped, same state
 
 - Pulled, no claims, READY 0, `--pending` has only stale or duplicate files (taiwan 1, wexford 1 under the floor), reader_words 0. health.py red only on the iOS schedule failure and the one open app bug, both needing the Mac simulator. Own research is paused. Nothing workable on Linux.
