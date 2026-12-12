@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: the Bruce Pit Giant gets its first photographs
+
+- Ottawa, ott_027 The Bruce Pit Giant: a reader's three summer photographs of the sugar maple on its Bruce Pit trail are live. The whole-tree view on the path leads; the trunk close-up and the sunlit side view sit in the gallery. All three are filed as July, look "green". The page had no photograph before. The pin moved 13 m to the photo's GPS fix and is now confirmed.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. The 33 `lead` rows without a hold in _sightings.json are still the owner account's own test photographs (`mine`), left as they are. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-12 night run (fourth attempt): nothing to ship
 
 - Claims: none standing. READY leads: 0. `prepare.py --status`: enrich has nothing to do anywhere, own research paused. `passcheck.py --pending` shows only taiwan(1) and wexford(1) as genuinely unpublished, under the six-candidate floor. The other "awaiting a writer" files are stale or sit within 50 m of a live tree under another id.

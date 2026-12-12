@@ -461,6 +461,28 @@
    "agreed": null
   },
   {
+   "id": "sight:34f4352a-dcd4-4018-bb29-3eabd61bd578",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Bruce Pit Giant",
+   "city": "Ottawa",
+   "species": "Sugar Maple (Acer saccharum)",
+   "photo": "out/sightings/34f4352a-dcd4-4018-bb29-3eabd61bd578.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sugar Maple (Acer saccharum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at all three: the Bruce Pit sugar maple, whole tree on its trail in summer; lead photo plus two in the gallery, pin moved 13 m to the photo's GPS fix and confirmed",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

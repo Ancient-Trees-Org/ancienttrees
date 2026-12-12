@@ -960,8 +960,8 @@
       "location": {
         "address": "Woods beside a trail in Bruce Pit, NCC Greenbelt, Ottawa",
         "neighbourhood": "Bruce Pit, NCC Greenbelt",
-        "latitude": 45.322434,
-        "longitude": -75.798856
+        "latitude": 45.322324,
+        "longitude": -75.798905
       },
       "how_to_recognise": "In the woods beside a Bruce Pit trail: a broad sugar maple whose trunk is about 1.2 metres across, 381 centimetres round by the reader's measure.",
       "access": "Free, on public National Capital Commission Greenbelt land at Bruce Pit, reached on foot by its trails.",
@@ -973,20 +973,62 @@
         "tip": "1885",
         "date": "2026-11-30"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's coordinate",
-        "date": "2026-11-30",
-        "note": "The coordinate the reader typed on their poster (45.322434, -75.798856); not a fix taken at the tree, so approximate."
+        "kind": "reader GPS fix",
+        "sighting_id": "34f4352a-dcd4-4018-bb29-3eabd61bd578",
+        "moved_m": 13,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-11-30 session: a reader's website tip (submission 1885, lead tip-1885), sent as a designed poster ('The Bruce Pit Giant') rather than a photograph. Held doubt_photo on 2026-11-29; Hidde 2026-11-30: \"laten we dan de pagina online zetten met de info en de schrijver mailen om locatie en foto\", \"use all the info of the poster for that page and his words as well\". The poster's own figures, stated on the page as the reader's: Sugar Maple (Acer saccharum, 'likely'), age 220 to 280 years (best estimate about 240), circumference 150 in (381 cm), DBH 47.7 in (121 cm), height 22 to 28 m and crown 24 to 28 m (both 'to be confirmed'), health good, at 45.322434, -75.798856 in Bruce Pit, NCC Greenbelt. Kept out of girth_cm and height_m (a reader's figures). The poster's pictures read as AI-made and are not used. No register entry within 100 m, no article within 300 m (2026-11-29). Their note quoted: 'This tree is a powerful symbol of resilience, history, and the heritage of Canada's National Capital Region.' The Bytown (1826) and Rideau Canal (1832) lines follow from their age, stated as conditional. Mail drafted asking for the spot and their own photographs: drafts/reply-reader-1885-2026-11-30.md.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ott_027-the-bruce-pit-giant.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 7,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_3414892e94497caafccee2fa",
+        "sighting_id": "34f4352a-dcd4-4018-bb29-3eabd61bd578",
+        "note": "Photographed by a reader and sent through the app (2026-07-25); a viewing pass approved it on 2026-12-12: The whole tree beside the Bruce Pit trail in summer daylight: a broad, gnarled, burred trunk splitting into several big limbs, one long low limb reaching across the path. 13 m from our pin; the page had no photograph. Species seen: palmate five-lobed maple leaves overhead, grey furrowed maple bark. Fits the description: a very broad old trunk on a woodland trail, far bigger than the young trees around it, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ott_027-the-bruce-pit-giant-34f4352a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3414892e94497caafccee2fa",
+          "sighting_id": "34f4352a-dcd4-4018-bb29-3eabd61bd578-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/ott_027-the-bruce-pit-giant-34f4352a-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3414892e94497caafccee2fa",
+          "sighting_id": "34f4352a-dcd4-4018-bb29-3eabd61bd578-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }

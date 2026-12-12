@@ -11156,6 +11156,18 @@
    "date": "2026-12-12",
    "tree_id": "bko_001",
    "reason": "duplicate: the same three photographs (hollow trunk, field view, leaf spray) the same reader sent with the tree on 2026-12-12 (2c5fb43d), already its lead and gallery. Their new age of about 300 years goes on the page as their estimate."
+  },
+  "34f4352a-dcd4-4018-bb29-3eabd61bd578": {
+   "outcome": "published",
+   "date": "2026-12-12",
+   "tree_id": "ott_027",
+   "city_slug": "ottawa",
+   "file": "ott_027-the-bruce-pit-giant.jpg",
+   "reason": "The whole tree beside the Bruce Pit trail in summer daylight: a broad, gnarled, burred trunk splitting into several big limbs, one long low limb reaching across the path. 13 m from our pin; the page had no photograph. Species seen: palmate five-lobed maple leaves overhead, grey furrowed maple bark. ",
+   "lat": 45.3223241997222,
+   "lon": -75.7989046997222,
+   "extras": 2,
+   "pin_checked": "2026-12-12"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
