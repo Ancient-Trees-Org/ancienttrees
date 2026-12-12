@@ -2476,6 +2476,24 @@
     "species": "Corymbia aparrerinja “Ghost Gum”"
    }
   },
+  "69a3368c-706a-4745-9b9c-a2a36eaeb9a5": {
+   "seen_at": "2026-12-12T12:51:52",
+   "tree": "santiago-de-compostela/sdc_001",
+   "values": {
+    "age": "76",
+    "girth_cm": null,
+    "lat": 42.877536,
+    "lng": -8.546369,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Coast Redwood in Santiago de Compostel·la",
+    "note": null,
+    "species": "Coast Redwood"
+   }
+  },
   "69be172d-cd73-4193-a6b9-d12df857d756": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "key-west/kyw_008",
