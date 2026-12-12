@@ -83,9 +83,11 @@ def fetch(key, since, get=_get):
     return rows
 
 
-def judge(rows, run_to=(), run_since=None):
+def judge(rows, run_to=(), run_since=None, week_complaints_ok=False):
     """The reason to stop, or None. `run_to` are the addresses this run sent
-    to since `run_since`."""
+    to since `run_since`. `week_complaints_ok` (a batch Hidde let past the
+    seven-day complaint share, 2026-12-12: "stuur gewoon nog 490 uit") drops
+    only that rule; a complaint on this run's own mail still stops it."""
     run_to = {a.lower() for a in run_to}
     if run_to:
         mine = [r for r in rows if set(r["to"]) & run_to
@@ -102,7 +104,7 @@ def judge(rows, run_to=(), run_since=None):
         complained = sum(r["event"] == "complained" for r in rows)
         if bounced / n >= WEEK_BOUNCE_STOP:
             return f"{bounced} of {n} mails bounced in seven days ({bounced / n:.1%})"
-        if complained / n >= WEEK_COMPLAINT_STOP:
+        if complained / n >= WEEK_COMPLAINT_STOP and not week_complaints_ok:
             return f"{complained} of {n} mails marked as spam in seven days ({complained / n:.2%})"
     return None
 
@@ -111,8 +113,9 @@ class Brake:
     """One per batch run. Call check() before each first mail and sent(to)
     after it; check() returns the reason to hold the rest, or None."""
 
-    def __init__(self, key=None, get=_get, sleep=time.sleep, now=None):
+    def __init__(self, key=None, get=_get, sleep=time.sleep, now=None, week_complaints_ok=False):
         self.key = key if key is not None else read_key()
+        self.week_complaints_ok = week_complaints_ok
         self._get, self._sleep = get, sleep
         self._now = now or (lambda: datetime.datetime.now(datetime.timezone.utc))
         self.start = self._now()
@@ -127,7 +130,7 @@ class Brake:
         except (urllib.error.URLError, OSError, ValueError) as e:
             # Cannot see: hold rather than send blind past the first step.
             return f"could not read Resend's delivery events ({type(e).__name__})"
-        return judge(rows, self.sent_to, self.start)
+        return judge(rows, self.sent_to, self.start, self.week_complaints_ok)
 
     def check(self):
         if self.stopped:

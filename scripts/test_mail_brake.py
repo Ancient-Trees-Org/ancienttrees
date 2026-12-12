@@ -123,5 +123,17 @@ got = mb.fetch("k", NOW - datetime.timedelta(days=7), FakeResend(long))
 expect("fetch reads across pages and stops at seven days", len(got), 250)
 
 print()
+# A batch Hidde let past the week's complaint share (2026-12-12): one old
+# complaint in 490 no longer holds it, but a complaint on its own mail does.
+old = [row(f"r{i}@x.org", "complained" if i == 0 else "delivered", 60 * 24 + i) for i in range(490)]
+b, _ = brake(old)
+expect("one complaint in 490 holds an ordinary batch", b.check(), "stop")
+b = mb.Brake(key="k", get=FakeResend(old), sleep=lambda s: None, now=lambda: NOW, week_complaints_ok=True)
+expect("the same week lets an allowed batch start", b.check(), None)
+fresh = [row("new@x.org", "complained", 1)] + old
+b = mb.Brake(key="k", get=FakeResend(fresh), sleep=lambda s: None, now=lambda: NOW - datetime.timedelta(minutes=3), week_complaints_ok=True)
+b.sent("new@x.org")
+expect("a complaint on its own mail still stops an allowed batch", b.last_look(), "stop")
+
 print("FAILED: " + ", ".join(fails) if fails else "all passed")
 sys.exit(1 if fails else 0)

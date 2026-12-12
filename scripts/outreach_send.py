@@ -177,7 +177,10 @@ def main():
 
     server = None
     results = []
-    brake = mail_brake.Brake()
+    # A batch may carry `brake_week_complaints_ok` (Hidde's words): the
+    # seven-day complaint share no longer holds it, every other stop does
+    # (a complaint or 3 bounces on this run's own mail, the week's bounces).
+    brake = mail_brake.Brake(week_complaints_ok=bool(batch.get("brake_week_complaints_ok")))
     routes_full = None  # set when a send found no route left: the rest waits
     for m in batch["mails"]:
         to = (m.get("to") or "").strip()
