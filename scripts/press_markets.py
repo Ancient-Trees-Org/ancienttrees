@@ -297,6 +297,14 @@ def sent_dates():
     return out
 
 
+def linkedin_search(name):
+    """LinkedIn's people search for a name: one tap for Hidde where web search found no profile
+    (2026-12-12: web search found 1 profile in 89 named journalists)."""
+    import urllib.parse
+    name = re.sub(r"\s*\(.*?\)", "", name).strip()
+    return "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(name)
+
+
 def linkedin_due(day=None):
     """Named people mailed LINKEDIN_AFTER+ days ago, no answer, no LinkedIn message yet."""
     day = datetime.date.fromisoformat(day or today())
@@ -379,7 +387,8 @@ def digest_parts():
         '<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;padding:8px 10px;border-radius:8px">%s</pre>'
         '</div>' % (h.escape(d["name"]), h.escape(d.get("outlet") or ""), h.escape(d["market"] or "?"),
                     d["mailed"], ('<a href="%s" target="_blank">profile</a>' % h.escape(d["linkedin_url"]))
-                    if d.get("linkedin_url") else "search LinkedIn for the name",
+                    if d.get("linkedin_url") else
+                    ('<a href="%s" target="_blank">find on LinkedIn</a>' % h.escape(linkedin_search(d["name"]))),
                     h.escape(d.get("note") or "(no note on file)")) for d in due) or None, bool(due)))
 
     sc = score()
@@ -438,7 +447,7 @@ def main(argv):
     if "--linkedin-due" in argv:
         for d in linkedin_due():
             print("%s, %s (%s), mailed %s, %s" % (d["name"], d.get("outlet"), d["market"], d["mailed"],
-                                                  d.get("linkedin_url") or "no profile on file"))
+                                                  d.get("linkedin_url") or linkedin_search(d["name"])))
         return 0
     if "--score" in argv:
         for mid, r in sorted(score().items(), key=lambda kv: str(kv[0])):
