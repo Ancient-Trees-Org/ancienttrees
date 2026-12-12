@@ -3628,6 +3628,16 @@
         "The First Ficus of the Glorieta"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_8011b5971cd0905ff8a63d47",
+      "place_slug": "velletri",
+      "place_name": "Velletri",
+      "date": "2026-12-12",
+      "trees": [
+        "The Twisted Olive of Velletri"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
