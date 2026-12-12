@@ -1928,6 +1928,22 @@
     "species": "Podocarpus hallii"
    }
   },
+  "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
+   "seen_at": "2026-12-12T11:07:02",
+   "tree": "velletri/vlt_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.687844,
+    "lng": 12.8309,
+    "months": [
+     12
+    ],
+    "name": "Olive",
+    "note": null,
+    "species": "Olive"
+   }
+  },
   "553f2448-0e51-4ae4-9f09-7553dc660819": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "florianopolis/fln_002",
