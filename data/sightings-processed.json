@@ -11066,8 +11066,34 @@
    "date": "2026-12-12"
   },
   "69a3368c-706a-4745-9b9c-a2a36eaeb9a5": {
-   "outcome": "lead",
-   "date": "2026-12-12"
+   "outcome": "published",
+   "date": "2026-12-12",
+   "tree": "santiago-de-compostela/sdc_001",
+   "judged": "2026-12-12"
+  },
+  "476737d3-56a9-4b4a-9a36-c53d2cd6a6a9": {
+   "outcome": "published",
+   "date": "2026-12-12",
+   "tree_id": "lsn_002",
+   "city_slug": "lausanne",
+   "file": "lsn_002-the-giant-sequoia-of-parc-de-mon-repos.jpg",
+   "reason": "Looking up the whole tree from its foot: a straight, thick, fibrous red-brown trunk with a lightning-conductor cable, rising through a tall conical crown of scale-leaved sprays. Daylight, colour, 11 m from our pin. The tree had no photograph. Species seen: spongy ridged red-brown bark, awl-like scal",
+   "lat": 46.5192711686037,
+   "lon": 6.6427797921935,
+   "extras": 0,
+   "pin_checked": "2026-12-12"
+  },
+  "c98a216e-1307-43ba-9155-3659d52f948a": {
+   "outcome": "published",
+   "date": "2026-12-12",
+   "tree_id": "lsn_006",
+   "city_slug": "lausanne",
+   "file": "lsn_006-the-ginkgo-of-parc-de-mon-repos.jpg",
+   "reason": "Looking up the bare winter crown from the trunk: grey furrowed bark, wide-angled limbs studded with the short spur shoots ginkgo carries, a building's roofline at the right edge. Daylight, colour, 6 m from our pin. The tree had no photograph. Species seen: bare winter crown with stubby spur shoots a",
+   "lat": 46.519229621431,
+   "lon": 6.64257327564493,
+   "extras": 0,
+   "pin_checked": "2026-12-12"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

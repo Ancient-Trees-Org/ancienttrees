@@ -1,0 +1,105 @@
+{
+  "city": "Santiago de Compostela",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Santiago de Compostela is the Galician city where the pilgrim routes of the Way of St James end, its granite old town gathered around the cathedral. On its edge, in a small garden beside Rúa de San Clemente, grows a coast redwood whose two stems rise from one base far above the rooftops. A reader sent us its photographs, and we would love to hear its story.",
+  "meta_description": "A twin-stemmed coast redwood in a small garden on the edge of Santiago de Compostela's old town, sent by a reader: where it stands and what we know.",
+  "hero_tree_id": "sdc_001",
+  "oldest_tree_id": "sdc_001",
+  "trees": [
+    {
+      "id": "sdc_001",
+      "name": "The Twin Redwood of Rúa de San Clemente",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "age_estimate": "about 76 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Garden beside Rúa de San Clemente, Santiago de Compostela, A Coruña",
+        "latitude": 42.877535637844,
+        "longitude": -8.54636930628764,
+        "neighbourhood": "O Ensanche"
+      },
+      "how_to_recognise": "A dark green conifer far taller than the galleried houses around it, in a small lawned garden crossed by a curving paved path; under the branches its trunk splits at the foot into two thick red-brown stems.",
+      "access": "Free. In a small public garden beside the street, open at all hours.",
+      "story": "A reader sent us this tree from the edge of Santiago de Compostela's old town, a few steps from Rúa de San Clemente, and it is not what most pilgrims expect to meet at the end of the Way. It is a coast redwood, the tree of the Californian fog belt, standing in a small garden among Galician houses with glass galleries and the tables of a café terrace.\n\nFrom the path it rises as one dark green column, far above the rooftops around it, its lower branches sweeping out almost to the lawn. Walk in under them and it turns out to be two trees in one: two thick stems of soft, ridged, red-brown bark rise side by side from a single base and climb together into the crown. Look up and you see the flat sprays of short needles that tell a coast redwood from its cousin, the giant sequoia, whose foliage is scaly like a cypress.\n\nSantiago is a city of rain blowing in off the Atlantic, which suits a tree that drinks fog at home, and it keeps its colour through the winter while the plane trees beside it stand bare.\n\nThe reader gives it 76 years. That is their figure; we have no girth, height or planting record for it yet, and if you know the garden's story, tell us here.\n\nStep off the path to stand between the two stems and look straight up.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
+        "date": "2026-12-12"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
+        "moved_m": 0,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader (69a3368c-706a-4745-9b9c-a2a36eaeb9a5, through the app, GPS from the device). Photograph viewed: the whole tree from a paved garden path, a dense dark-green conifer crown far taller than the galleried houses behind it, the trunk flaring into roots on a bed of bare earth, cafe terraces beyond, low winter sun, colour. Two further photographs: the flat redwood sprays from below, and the base, where two thick fibrous red-brown stems rise from one root plate. Street from OpenStreetMap reverse lookup at the pin (Rúa de San Clemente, O Ensanche). No register entry within 100 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Coast Redwood in Santiago de Compostel·la', species 'Coast Redwood', age '76'. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sdc_001-twin-redwood-of-rua-de-san-clemente.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_b192fe838c55a9ece471cfc0",
+        "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-12, through the app); viewed and approved on 2026-12-12: the whole tree from a paved garden path, a dense dark-green conifer crown far taller than the galleried houses behind it, the trunk flaring into roots on a bed of bare earth, cafe terraces beyond, low winter sun, colour. Two further photographs: the flat redwood sprays from below, and the base, where two thick fibrous red-brown stems rise from one root plate. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sdc_001-the-twin-redwood-of-r-a-de-san-clemente-69a3368c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b192fe838c55a9ece471cfc0",
+          "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sdc_001-the-twin-redwood-of-r-a-de-san-clemente-69a3368c-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b192fe838c55a9ece471cfc0",
+          "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A twin-stemmed coast redwood in a small garden on the edge of Santiago de Compostela's old town, sent by a reader: where it stands and what we know.",
+  "question_answer": "The Twin Redwood of Rúa de San Clemente grows in a small public garden beside Rúa de San Clemente, on the edge of Santiago de Compostela's old town. It is free to see at any hour.",
+  "question_context": "A reader sent us this tree from Santiago de Compostela, the Galician city where the pilgrim routes of the Way of St James end. It stands in a small lawned garden beside Rúa de San Clemente, on the edge of the old town, with galleried houses and café terraces around it. The tree is a coast redwood, Sequoia sempervirens, a native of the fog belt of northern California, and in the reader's photographs it is the tallest thing in sight: a dense dark green column rising far above the rooftops, its lower branches reaching out over the grass. Up close it turns out to be two stems, thick and soft-barked and red-brown, rising side by side from one root plate and climbing together into a single crown. The flat sprays of short needles set it apart from the giant sequoia, its cousin with scaly foliage. The reader puts it at 76 years old. That figure is theirs; we have found no register entry, measurement or planting record for it yet. It stands in a public garden, so it can be seen at any hour.",
+  "faq": [
+    {
+      "q": "Can I visit The Twin Redwood of Rúa de San Clemente?",
+      "a": "Yes. It grows in a small public garden beside Rúa de San Clemente, free and open at all hours."
+    },
+    {
+      "q": "What kind of tree is the big conifer by Rúa de San Clemente in Santiago?",
+      "a": "A coast redwood, Sequoia sempervirens, from northern California. You can tell it by its flat sprays of short needles and its soft red-brown bark."
+    },
+    {
+      "q": "How old is the redwood by Rúa de San Clemente?",
+      "a": "The reader who sent it to us puts it at about 76 years. We have no planting record yet; if you know one, tell us on the tree's page."
+    }
+  ]
+}

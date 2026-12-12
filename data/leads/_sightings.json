@@ -18757,6 +18757,45 @@
    "seen": "2026-12-12",
    "judged": "2026-12-12",
    "published_as": "velletri/vlt_001"
+  },
+  {
+   "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
+   "user_id": "p_b192fe838c55a9ece471cfc0",
+   "mine": false,
+   "name": "Coast Redwood in Santiago de Compostel·la",
+   "unsure_among": null,
+   "species": "Coast Redwood",
+   "age": "76",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 42.877535637844,
+   "longitude": -8.54636930628764,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b192fe838c55a9ece471cfc0/69A3368C-706A-4745-9B9C-A2A36EAEB9A5.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/69a3368c-706a-4745-9b9c-a2a36eaeb9a5-extra-1.jpg",
+    "out/sightings/69a3368c-706a-4745-9b9c-a2a36eaeb9a5-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-12: the whole tree from a paved garden path, a dense dark-green conifer crown far taller than the galleried houses behind it, the trunk flaring into roots on a bed of bare earth, cafe terraces beyond, low winter sun, colour. Two further photographs: the flat redwood sprays from below, and the base, where two thick fibrous red-brown stems rise from one root plate. Live as santiago-de-compostela/sdc_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-12",
+   "judged": "2026-12-12",
+   "published_as": "santiago-de-compostela/sdc_001"
   }
  ]
 }

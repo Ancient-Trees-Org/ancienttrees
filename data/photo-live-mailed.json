@@ -4486,6 +4486,30 @@
      "mailed": "2026-12-12"
     }
    ]
+  },
+  "p_68d908dc332a0188e32407a9": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "476737d3-56a9-4b4a-9a36-c53d2cd6a6a9",
+     "tree_id": "lsn_002",
+     "tree_name": "The Giant Sequoia of Parc de Mon Repos",
+     "city": "Lausanne",
+     "city_slug": "lausanne",
+     "display_name": null,
+     "live": "2026-12-12"
+    },
+    {
+     "sighting_id": "c98a216e-1307-43ba-9155-3659d52f948a",
+     "tree_id": "lsn_006",
+     "tree_name": "The Ginkgo of Parc de Mon Repos",
+     "city": "Lausanne",
+     "city_slug": "lausanne",
+     "display_name": null,
+     "live": "2026-12-12"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

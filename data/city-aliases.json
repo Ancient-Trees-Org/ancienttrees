@@ -5665,6 +5665,20 @@
       "Sand'Alfio",
       "Sant'Arfiu"
     ],
+    "santiago-de-compostela": [
+      "Santiago de Compostella",
+      "Saint-Jacques-de-Compostelle",
+      "Santiago di Compostela",
+      "サンティアゴ・デ・コンポステーラ",
+      "Santjago de Kompostela",
+      "Compostella",
+      "Compostèla",
+      "Santiago de Kompostela",
+      "Santiago-de-Kompostelo",
+      "Santiagu de Compostela",
+      "Santiaqo-de-Kompostela",
+      "Sen-ti-ya-ke"
+    ],
     "sao-paulo": [
       "San Paolo",
       "サンパウロ",
@@ -8061,6 +8075,7 @@
     "santa-fe": "Santa Fe, New Mexico",
     "santa-maria-del-tule": "Santa María del Tule",
     "santalfio": "Sant'Alfio",
+    "santiago-de-compostela": "Santiago de Compostela",
     "sao-bras-de-alportel": "São Brás de Alportel",
     "sao-paulo": "São Paulo",
     "sapporo": "Sapporo",

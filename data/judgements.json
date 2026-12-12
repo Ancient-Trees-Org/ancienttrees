@@ -112,6 +112,78 @@
    "agreed": null
   },
   {
+   "id": "sight:476737d3-56a9-4b4a-9a36-c53d2cd6a6a9",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Sequoia of Parc de Mon Repos",
+   "city": "Lausanne",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/476737d3-56a9-4b4a-9a36-c53d2cd6a6a9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 11,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photo: the whole sequoia from its foot, red fibrous trunk and scale-leaf crown, 11 m from our pin. Lead photograph of lsn_002, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c98a216e-1307-43ba-9155-3659d52f948a",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of Parc de Mon Repos",
+   "city": "Lausanne",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/c98a216e-1307-43ba-9155-3659d52f948a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photo: the bare ginkgo crown with its spur shoots, trunk and building edge, 6 m from our pin. Lead photograph of lsn_006, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Coast Redwood in Santiago de Compostel·la",
+   "city": null,
+   "species": "Coast Redwood",
+   "photo": "p_b192fe838c55a9ece471cfc0/69A3368C-706A-4745-9B9C-A2A36EAEB9A5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Redwood"
+   },
+   "verdict": "publish",
+   "reason": "Looked at all three photos: a twin-stemmed coast redwood towering over the houses of a small garden by Rua de San Clemente, phone GPS at the tree. Live as santiago-de-compostela/sdc_001 with all three photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

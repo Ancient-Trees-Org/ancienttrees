@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: a twin redwood in Santiago de Compostela, and Lausanne's sequoia and ginkgo get their first photos
+
+- New on the map: santiago-de-compostela/sdc_001, The Twin Redwood of Rúa de San Clemente (app tree, sighting 69a3368c). It is a coast redwood in a small public garden on the edge of the old town, much taller than the galleried houses around it, and its trunk splits at the foot into two stems. The phone's GPS put the pin at the tree, so the pin is confirmed. All three of the reader's photographs are on the page (the whole tree leads; the needles and the twin trunk are in the gallery). The 76 years is the reader's figure and is stated as theirs. We found no register entry within 100 m. Santiago de Compostela is a new one-tree place: it has its intro, question fields and three FAQ, plus names looked up in other languages.
+- Lausanne: one reader sent the first photographs of two trees in Parc de Mon Repos. Both are within 11 m of our pins. The giant sequoia (lsn_002) photo looks up its red trunk. The ginkgo (lsn_006) photo is a bare winter crown, filed as `bare`. Both were approved through sightings_publish.py. Its pin catch-up could not read coordinates (HTTPError); both pins were already within 11 m.
+- Nothing else was waiting: no copyright notices, reports on our trees, note checks or edits by readers to their own trees.
+
 ## 2026-12-12 session: Android launch mail, all 50 out; who is in is now tracked
 
 - Wave 1 of the Android launch mail (50 waitlist addresses, Resend) went out in two runs of 25 this morning. By midday 2 of the 50 had made an account; today's other new Android phones (14 by noon, normally 4 to 12) came mostly from Play itself.
