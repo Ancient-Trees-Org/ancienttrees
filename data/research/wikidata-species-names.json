@@ -5713,6 +5713,34 @@
    "Brachychiton populneus"
   ]
  },
+ "Brachychiton rupestris": {
+  "de": [
+   "Brachychiton rupestris"
+  ],
+  "en": [
+   "Brachychiton rupestris"
+  ],
+  "es": [
+   "Brachychiton rupestris",
+   "Delabechea rupestris"
+  ],
+  "fr": [
+   "Arbre bouteille australien",
+   "Brachychiton rupestris"
+  ],
+  "it": [
+   "Brachychiton rupestris"
+  ],
+  "ja": [
+   "カエデゴウシュウアオギリ"
+  ],
+  "nl": [
+   "Brachychiton rupestris"
+  ],
+  "pt": [
+   "Brachychiton rupestris"
+  ]
+ },
  "Brahea": {
   "en": [
    "Brahea",
@@ -17132,6 +17160,33 @@
    "Ficus virens"
   ]
  },
+ "Ficus watkinsiana": {
+  "en": [
+   "Ficus watkinsiana",
+   "Green Leaved Moreton Bay Fig",
+   "Watkins' Fig",
+   "Watkins' fig"
+  ],
+  "fr": [
+   "Ficus watkinsiana"
+  ],
+  "it": [
+   "Fico strangolatore",
+   "Ficus watkinsiana"
+  ],
+  "nl": [
+   "Ficus watkinsiana"
+  ],
+  "pt": [
+   "Ficus watkinsiana"
+  ],
+  "de": [
+   "Ficus watkinsiana"
+  ],
+  "es": [
+   "Ficus watkinsiana"
+  ]
+ },
  "Firmiana": {
   "de": [
    "Firmiana"
@@ -18654,6 +18709,29 @@
   ],
   "pt": [
    "Heritiera"
+  ]
+ },
+ "Heritiera actinophylla": {
+  "de": [
+   "Heritiera actinophylla"
+  ],
+  "es": [
+   "Heritiera actinophylla"
+  ],
+  "en": [
+   "Heritiera actinophylla"
+  ],
+  "fr": [
+   "Heritiera actinophylla"
+  ],
+  "it": [
+   "Heritiera actinophylla"
+  ],
+  "nl": [
+   "Heritiera actinophylla"
+  ],
+  "pt": [
+   "Heritiera actinophylla"
   ]
  },
  "Heritiera elata": {
@@ -35262,6 +35340,60 @@
    "Salso-chorão"
   ]
  },
+ "Salix caprea": {
+  "en": [
+   "Goat Willow",
+   "Salix caprea",
+   "goat willow",
+   "great sallow",
+   "pussy willow"
+  ],
+  "de": [
+   "Palm-Weide",
+   "Palmkätzchen",
+   "Saalweide",
+   "Sal-Weide",
+   "Salix caprea",
+   "Salweide"
+  ],
+  "pt": [
+   "Salgueiro",
+   "Salix caprea"
+  ],
+  "es": [
+   "Salce cabruno",
+   "Salce pomal",
+   "Saliquera",
+   "Salix bakko",
+   "Salix caprea",
+   "Salix coaetanea",
+   "Salix hultenii",
+   "Sargatillo,",
+   "Sauce cabruno",
+   "Sauce de cabras",
+   "Sauce menor",
+   "Zargatillo cabruno"
+  ],
+  "nl": [
+   "Salix caprea",
+   "Waterwilg",
+   "boswilg"
+  ],
+  "fr": [
+   "Salix caprea",
+   "Saule marsault",
+   "saule marsault"
+  ],
+  "it": [
+   "Salcio di montagna",
+   "Salice delle capre",
+   "Salicone",
+   "Salix caprea"
+  ],
+  "ja": [
+   "バッコヤナギ"
+  ]
+ },
  "Salix caroliniana": {
   "en": [
    "Salix caroliniana",
@@ -39598,6 +39730,79 @@
    "Tipuana tipu"
   ]
  },
+ "Toona": {
+  "en": [
+   "Toona",
+   "redcedar"
+  ],
+  "ja": [
+   "チャンチン属",
+   "香椿属"
+  ],
+  "de": [
+   "Toona"
+  ],
+  "es": [
+   "Toona"
+  ],
+  "fr": [
+   "Toona"
+  ],
+  "it": [
+   "Toona"
+  ],
+  "nl": [
+   "Toona"
+  ],
+  "pt": [
+   "Toona"
+  ]
+ },
+ "Toona ciliata": {
+  "en": [
+   "Indian Mahogany",
+   "Indian maghogany",
+   "Red cedar",
+   "Sandal neem",
+   "Toon tree",
+   "Toona ciliata"
+  ],
+  "es": [
+   "Cedrela kingii var. birmanica",
+   "Cedrela mollis",
+   "Cedrela toona var nepalensis",
+   "Cedrela toona var pubinervis",
+   "Cedrela toona var stracheyi",
+   "Cedrela toona var. gamblei",
+   "Cedrela toona var. nepalensis",
+   "Cedrela toona var. stracheyi",
+   "Cedrela toona var. sublaxiflora",
+   "Cedrela toona var. yunnanensis",
+   "Toona ciliata",
+   "Toona febrifuga var griffithiana",
+   "Toona febrifuga var. cochinchinensis",
+   "Toona kingii",
+   "Toona microcarpa",
+   "Toona mollis",
+   "Toona sureni var. cochinchinensis"
+  ],
+  "fr": [
+   "Cèdre rouge d'Australie",
+   "Toona ciliata"
+  ],
+  "de": [
+   "Toona ciliata"
+  ],
+  "it": [
+   "Toona ciliata"
+  ],
+  "nl": [
+   "Toona ciliata"
+  ],
+  "pt": [
+   "Toona ciliata"
+  ]
+ },
  "Torreya": {
   "en": [
    "Torreya",
@@ -41173,6 +41378,52 @@
   ],
   "pt": [
    "Washingtonia robusta"
+  ]
+ },
+ "Waterhousea": {
+  "de": [
+   "Waterhousea"
+  ],
+  "en": [
+   "Waterhousea"
+  ],
+  "es": [
+   "Waterhousea"
+  ],
+  "fr": [
+   "Waterhousea"
+  ],
+  "it": [
+   "Waterhousea"
+  ],
+  "nl": [
+   "Waterhousea"
+  ],
+  "pt": [
+   "Waterhousea"
+  ]
+ },
+ "Waterhousea floribunda": {
+  "de": [
+   "Waterhousea floribunda"
+  ],
+  "en": [
+   "Waterhousea floribunda"
+  ],
+  "es": [
+   "Waterhousea floribunda"
+  ],
+  "fr": [
+   "Waterhousea floribunda"
+  ],
+  "it": [
+   "Waterhousea floribunda"
+  ],
+  "nl": [
+   "Waterhousea floribunda"
+  ],
+  "pt": [
+   "Waterhousea floribunda"
   ]
  },
  "Wisteria": {

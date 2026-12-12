@@ -110,6 +110,14 @@
    "web_normal": 4
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "tag:google.com,2013:googlealerts/feed:6808841809854420269",
+   "title": "Cottesloe council to consider application to remove three mature street trees damaging ... - PerthNow",
+   "link": "https://www.perthnow.com.au/news/environment/cottesloe-council-to-consider-application-to-remove-three-mature-street-trees-damaging-a-boundary-wall-c-23274017",
+   "published": "2026-12-11",
+   "found": "2026-12-12"
+  }
+ ],
  "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments."
 }

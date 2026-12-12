@@ -715,6 +715,27 @@
    }
   },
   {
+   "common": "Australian Red Cedar",
+   "latin": "Toona ciliata",
+   "names": {
+    "en": [
+     "Indian Mahogany",
+     "Indian maghogany",
+     "Red cedar",
+     "Sandal neem"
+    ],
+    "es": [
+     "Cedrela kingii var. birmanica",
+     "Cedrela mollis",
+     "Cedrela toona var nepalensis",
+     "Cedrela toona var pubinervis"
+    ],
+    "fr": [
+     "Cèdre rouge d'Australie"
+    ]
+   }
+  },
+  {
    "common": "Australian Tea Tree",
    "latin": "Leptospermum laevigatum",
    "names": {
@@ -1342,6 +1363,15 @@
      "カスタノスペルマム",
      "カスタノスペルマム属",
      "グリーンジャック"
+    ]
+   }
+  },
+  {
+   "common": "Black Booyong",
+   "latin": "Heritiera actinophylla",
+   "names": {
+    "es": [
+     "Argyrodendron actinophyllum"
     ]
    }
   },
@@ -5999,6 +6029,19 @@
     ],
     "it": [
      "Albero del fuoco"
+    ]
+   }
+  },
+  {
+   "common": "Flooded Gum",
+   "latin": "Eucalyptus grandis",
+   "names": {
+    "en": [
+     "grand eucalyptus",
+     "rose gum"
+    ],
+    "ja": [
+     "ユーカリプタス・グランディス"
     ]
    }
   },
@@ -12346,6 +12389,21 @@
    }
   },
   {
+   "common": "Queensland Bottle Tree",
+   "latin": "Brachychiton rupestris",
+   "names": {
+    "fr": [
+     "Arbre bouteille australien"
+    ],
+    "pt": [
+     "Árvore-garrafa-de-queensland"
+    ],
+    "ja": [
+     "カエデゴウシュウアオギリ"
+    ]
+   }
+  },
+  {
    "common": "Queensland Kauri",
    "latin": "Agathis robusta",
    "names": {
@@ -15573,6 +15631,17 @@
    }
   },
   {
+   "common": "Tuckeroo",
+   "latin": "Cupaniopsis anacardioides",
+   "names": {
+    "en": [
+     "beach tamarind",
+     "carrotwood",
+     "green-leaved tamarind"
+    ]
+   }
+  },
+  {
    "common": "Tulip Tree",
    "latin": "Liriodendron tulipifera",
    "names": {
@@ -15918,6 +15987,19 @@
    }
   },
   {
+   "common": "Watkin's Fig",
+   "latin": "Ficus watkinsiana",
+   "names": {
+    "en": [
+     "Green Leaved Moreton Bay Fig",
+     "Watkins' Fig"
+    ],
+    "it": [
+     "Fico strangolatore"
+    ]
+   }
+  },
+  {
    "common": "Weeping Ash",
    "latin": "Fraxinus excelsior 'Pendula'",
    "names": {
@@ -16093,6 +16175,10 @@
      "ニガキ"
     ]
    }
+  },
+  {
+   "common": "Weeping Lilly Pilly",
+   "latin": "Waterhousea floribunda"
   },
   {
    "common": "Weeping Mulberry",
@@ -18731,19 +18817,6 @@
    }
   },
   {
-   "common": "Carrot Wood",
-   "latin": "Cupaniopsis anacardioides",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Tuckeroo",
-     "beach tamarind",
-     "carrotwood",
-     "green-leaved tamarind"
-    ]
-   }
-  },
-  {
    "common": "Nootka Cypress",
    "latin": "Cupressus nootkatensis",
    "mapped": false,
@@ -19047,20 +19120,6 @@
      "moorun",
      "mouarn",
      "tooart"
-    ]
-   }
-  },
-  {
-   "common": "Flooded Gum",
-   "latin": "Eucalyptus grandis",
-   "mapped": false,
-   "names": {
-    "en": [
-     "grand eucalyptus",
-     "rose gum"
-    ],
-    "ja": [
-     "ユーカリプタス・グランディス"
     ]
    }
   },
@@ -21419,6 +21478,47 @@
    "common": "Palm, Bay palmetto / Bayleaf palm / Cana rata",
    "latin": "Sabal yapa",
    "mapped": false
+  },
+  {
+   "common": "Goat Willow",
+   "latin": "Salix caprea",
+   "mapped": false,
+   "names": {
+    "en": [
+     "great sallow",
+     "pussy willow"
+    ],
+    "nl": [
+     "Waterwilg",
+     "boswilg"
+    ],
+    "de": [
+     "Palm-Weide",
+     "Palmkätzchen",
+     "Saalweide",
+     "Sal-Weide"
+    ],
+    "es": [
+     "Salce cabruno",
+     "Salce pomal",
+     "Saliquera",
+     "Sargatillo,"
+    ],
+    "it": [
+     "Salcio di montagna",
+     "Salice delle capre",
+     "Salicone"
+    ],
+    "fr": [
+     "Saule marsault"
+    ],
+    "pt": [
+     "Salgueiro"
+    ],
+    "ja": [
+     "バッコヤナギ"
+    ]
+   }
   },
   {
    "common": "WILLOW, Coastal Plains",
@@ -26451,6 +26551,17 @@
     "en": [
      "Rosewood",
      "Tipa"
+    ]
+   }
+  },
+  {
+   "common": "Redcedar",
+   "latin": "Toona",
+   "genus": true,
+   "names": {
+    "ja": [
+     "チャンチン属",
+     "香椿属"
     ]
    }
   },

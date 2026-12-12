@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-10",
- "tagged_pages_shown": 1016,
- "impressions": 4374,
+ "google_data_through": "2026-12-11",
+ "tagged_pages_shown": 1015,
+ "impressions": 4373,
  "clicks": 87,
  "pages": [
   {
@@ -1697,6 +1697,23 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/es/pamplona/oak-of-orkin",
+   "impressions": 14,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-26",
+    "2026-12-03",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-10"
+  },
+  {
    "path": "/ja/osaka",
    "impressions": 14,
    "clicks": 0,
@@ -1725,6 +1742,21 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-12-07"
+  },
+  {
+   "path": "/amsterdam/lomanstraat-cathedral-of-trees",
+   "impressions": 13,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-07",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/antwerp/park-trees-of-den-brandt",
@@ -1802,20 +1834,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/amsterdam/lomanstraat-cathedral-of-trees",
-   "impressions": 12,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-12-07"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-12-07"
-  },
-  {
    "path": "/es/alicante/ficus-of-parque-de-canalejas-south",
    "impressions": 12,
    "clicks": 0,
@@ -1841,35 +1859,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-26"
-  },
-  {
-   "path": "/es/pamplona/oak-of-orkin",
-   "impressions": 12,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-26",
-    "2026-12-03"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-12-03"
-  },
-  {
-   "path": "/fukuoka/flying-plum-of-dazaifu-tenmangu",
-   "impressions": 12,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/henrykow-lubanski/cis-henrykowski-the-henrykow-yew",
@@ -2617,6 +2606,20 @@
    "last_day": "2026-11-12"
   },
   {
+   "path": "/new-york/clove-lakes-colossus",
+   "impressions": 8,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-21",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-10"
+  },
+  {
    "path": "/nihonmatsu/sugisawa-no-o-sugi-sugisawas-great-cedar",
    "impressions": 8,
    "clicks": 0,
@@ -2830,6 +2833,20 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/gettysburg/copse-of-trees",
+   "impressions": 7,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-20",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-11"
+  },
+  {
    "path": "/ibiza",
    "impressions": 7,
    "clicks": 0,
@@ -2867,6 +2884,20 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-12-06"
+  },
+  {
+   "path": "/madeira/dragon-tree-grove-of-neves",
+   "impressions": 7,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-09",
+    "2026-11-25",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/naples/pine-of-posillipo",
@@ -2918,6 +2949,20 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/species/turkey-oak",
+   "impressions": 7,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-21",
+    "2026-11-23",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-11"
   },
   {
    "path": "/tokyo/meoto-kusu",
@@ -3101,19 +3146,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/gettysburg/copse-of-trees",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-20"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-20"
-  },
-  {
    "path": "/higashi-hiroshima/great-ginkgo-of-renko-ji",
    "impressions": 6,
    "clicks": 0,
@@ -3138,19 +3170,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/madeira/dragon-tree-grove-of-neves",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-25"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-25"
   },
   {
    "path": "/montreal/mcgill-law-ginkgo",
@@ -3294,19 +3313,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-04"
-  },
-  {
-   "path": "/species/turkey-oak",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-21",
-    "2026-11-23"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-23"
   },
   {
    "path": "/athens/olive-tree-of-pisistratus",
@@ -3487,6 +3493,19 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-13"
+  },
+  {
+   "path": "/fr/paris/sophora-by-the-lake",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/gdansk/ginkgo-of-park-oliwski",
@@ -3680,19 +3699,6 @@
    "last_day": "2026-11-08"
   },
   {
-   "path": "/new-york/clove-lakes-colossus",
-   "impressions": 5,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-21"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-21"
-  },
-  {
    "path": "/new-york/hangmans-elm",
    "impressions": 5,
    "clicks": 0,
@@ -3736,6 +3742,19 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/paris/sophora-by-the-lake",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-04",
+    "2026-11-28",
+    "2026-12-10"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/prague/oak-of-cisarsky-ostrov",
@@ -4204,18 +4223,6 @@
    "last_day": "2026-11-10"
   },
   {
-   "path": "/fr/paris/sophora-by-the-lake",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-09"
-  },
-  {
    "path": "/frankenthal-sachsen/pfarrlinde-frankenthal-sachsen",
    "impressions": 4,
    "clicks": 0,
@@ -4492,18 +4499,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/paris/sophora-by-the-lake",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-04",
-    "2026-11-28"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-28"
-  },
-  {
    "path": "/parks/parc-de-la-ciutadella-barcelona",
    "impressions": 4,
    "clicks": 0,
@@ -4723,6 +4718,18 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/barcelona/judas-trees-of-placa-joanic",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-11"
   },
   {
    "path": "/beijing/nine-dragon-cypress",
@@ -5104,17 +5111,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-03"
-  },
-  {
-   "path": "/fukuoka/great-camphor-of-dazaifu",
-   "impressions": 3,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/galenbeck/galenbeck-dance-linden-luisenlinde",
@@ -5916,17 +5912,6 @@
    "last_day": "2026-11-03"
   },
   {
-   "path": "/barcelona/judas-trees-of-placa-joanic",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-03"
-  },
-  {
    "path": "/barcelona/peruvian-pepper-tree-of-the-vil-la-amelia-gardens",
    "impressions": 2,
    "clicks": 0,
@@ -6593,6 +6578,17 @@
    ],
    "first_day": "2026-11-21",
    "last_day": "2026-11-24"
+  },
+  {
+   "path": "/fr/paris/sequoia-of-the-champs-elysees-gardens",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-11"
   },
   {
    "path": "/fr/paris/twin-planes-of-avenue-winston-churchill",
@@ -9064,16 +9060,6 @@
    "last_day": "2026-11-17"
   },
   {
-   "path": "/fr/paris/sequoia-of-the-champs-elysees-gardens",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-03"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-03"
-  },
-  {
    "path": "/france",
    "impressions": 1,
    "clicks": 0,
@@ -10522,6 +10508,16 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/portland/irvington-sycamore",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-10"
+   ],
+   "first_day": "2026-12-10",
+   "last_day": "2026-12-10"
   },
   {
    "path": "/portland/mount-tabor-sequoia",
