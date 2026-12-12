@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 reader judge: the Devonport sequoia's finder tells us who planted it
+
+- **Changed**: devonport-tasmania/dvt_001, The Fenton Street Sequoia. The reader who added it sent it again (sighting 16a375a7), this time with a note: they now name it a giant sequoia, call it "one of the southernmost examples of the species", put its girth at 450 cm, and say it was planted by the nuns of Our Lady of Lourdes. The story, place context and one FAQ entry now say all this as theirs. The coast-redwood question is gone, since reader and photograph now agree.
+- The main photograph is the exact file that already leads the tree, so it was rejected as a duplicate. Its further photograph, a small, blurred crop of the trunk (762 px), did not go up: reader_extras.py only reads published or added sightings, so a duplicate reject closes that route. For a session: decide whether this crop belongs in the gallery (it is plainly the same trunk and fence).
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback or uncovered readers' notes. The 33 waiting leads in _sightings.json are our own account's. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: a street-corner sequoia in Devonport, Tasmania goes live
 
 - **New**: devonport-tasmania/dvt_001, The Fenton Street Sequoia (sighting 1be15b17, sent through the app, no note). A big sequoia on a corner of Fenton Street in Devonport, with a bench at its foot. The whole tree is in frame, and the GPS fix comes from the photograph, so the pin is confirmed. The reader wrote "Costal Redwood (Sequoiadendron sempervirens)", which mixes two species. The photograph shows tufted foliage and a swollen, spongy trunk, so it is published as Giant Sequoia (Sequoiadendron giganteum), the genus the reader named. The story and an FAQ entry say the reader knows it as a coast redwood and ask readers to settle it. The reader's age (110 years) and girth (400 cm) are in the story as theirs. No register entry, article or web record found. The photo is filed as September (its own date) with no season_seen, since the tree is evergreen. Devonport is a new one-tree place with an intro, question texts and three FAQ entries, and its names were looked up with city_names.py.

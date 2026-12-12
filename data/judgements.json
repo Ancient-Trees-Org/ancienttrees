@@ -576,6 +576,28 @@
    "agreed": null
   },
   {
+   "id": "sight:16a375a7-4bc3-491b-8872-ab2071eed2e1",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Fenton Street Sequoia",
+   "city": "Devonport",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/16a375a7-4bc3-491b-8872-ab2071eed2e1.jpg",
+   "reader_note": "lovely shape and one of the southernmost examples of the species. planted by nuns of Our Lady of Lourdes",
+   "reader_girth_cm": 450,
+   "match": "distance",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate (wrong_subject not applicable): the same photograph already leads dvt_001; the reader's new note (planted by the nuns of Our Lady of Lourdes, about 450 cm round) put on the page as theirs",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

@@ -11180,6 +11180,12 @@
   "1be15b17-e922-4b57-be5a-f15ba05a475f": {
    "outcome": "published",
    "date": "2026-12-12"
+  },
+  "16a375a7-4bc3-491b-8872-ab2071eed2e1": {
+   "outcome": "rejected",
+   "date": "2026-12-12",
+   "tree_id": "dvt_001",
+   "reason": "duplicate: the same photograph (same frame, same light, same car and bench) already leads dvt_001, sent by the same reader as sighting 1be15b17. Their new note (planted by nuns of Our Lady of Lourdes, about 450 cm round, one of the southernmost of its kind) goes on the page as theirs."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
