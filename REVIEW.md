@@ -18,6 +18,15 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-12
+
+Saturday, no Monday duties. Last 24 hours: Granada El Abuelo (gra_013, live with Waste Magazine's photograph), home shelf card sizes, walk routes, photo vendoring, data and log commits. The El Abuelo page reads clean: no em dashes, permission recorded with their words, two sources, honest "Centuries old, never dated", precision confirmed. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
+- WARN miami/baobabs-of-collins-park.html "writer must not invent any": public copy narrates process.
+- WARN api/browse.json "every coordinate verified" (hard rule 2, pins are approximate); the same line opens the collection in the app, see APP below.
+- WARN bryn-coed/white-oak-of-bryn-coed.html "so it grew out instead of up": causal claim without a source.
+- WARN nyc_146 (12-11): unsourced hedge and "spread east to city parks" bridge claim still stand.
+- WARN APP collection.png (SE, "Europe's Ancient Oaks You Can Act..."): intro says "every coordinate verified", hard rule 2; the fix is in the collection data and reaches both surfaces. collection-tab, contribute, directions, early-adopter and early-adopter-sheet: no contradiction found.
+
 ## 2026-12-11
 
 Friday, no Monday duties. Last 24 hours: reader tree nyc_146 (Osage oranges, Central Park West), nine READY leads (Stockholm, Basel, Luxembourg, app-only), enrichment, release-check and log commits. No em dashes in site/dist new-york.html; no banned words in any built page. Standing from 12-07 to 12-10 (grep today, still present, replacements as in the 2026-11-21 entry): "writer must not invent any" on miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html (WARN, public copy narrates process); "every coordinate verified" on the two collections pages and api/browse.json, api/trees.json (WARN, hard rule 2, pins are approximate); bryn-coed bco_001 "so it grew out instead of up" (WARN, causal claim, no source).
