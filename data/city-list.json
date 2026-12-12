@@ -88,7 +88,7 @@
    "slug": "granada",
    "status": "published",
    "demand_views_90d": 86361,
-   "trees": 11
+   "trees": 12
   },
   {
    "city": "Cadiz",
@@ -288,14 +288,6 @@
    "trees": 0
   },
   {
-   "city": "Toronto",
-   "country": "Canada",
-   "slug": "toronto",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 11
-  },
-  {
    "city": "Funchal",
    "country": "Portugal",
    "slug": "funchal",
@@ -307,6 +299,14 @@
    "city": "Houston",
    "country": "United States",
    "slug": "houston",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 12
+  },
+  {
+   "city": "Toronto",
+   "country": "Canada",
+   "slug": "toronto",
    "status": "published",
    "demand_views_90d": null,
    "trees": 12
@@ -819,7 +819,7 @@
    "slug": "vancouver",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 11
+   "trees": 13
   },
   {
    "city": "Lyon",

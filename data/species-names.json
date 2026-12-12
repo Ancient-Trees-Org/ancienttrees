@@ -11304,6 +11304,25 @@
    }
   },
   {
+   "common": "Pacific Madrone",
+   "latin": "Arbutus menziesii",
+   "names": {
+    "en": [
+     "arbutus",
+     "bearberry",
+     "madrona",
+     "madrone"
+    ],
+    "de": [
+     "Amerikanischer Erdbeerbaum",
+     "Madrone"
+    ],
+    "ja": [
+     "マドローネ"
+    ]
+   }
+  },
+  {
    "common": "Paineira",
    "latin": "Ceiba crispiflora"
   },
@@ -17882,26 +17901,6 @@
      "Hercules' club",
      "devil's walking stick",
      "devil's walking-stick"
-    ]
-   }
-  },
-  {
-   "common": "Pacific Madrone",
-   "latin": "Arbutus menziesii",
-   "mapped": false,
-   "names": {
-    "en": [
-     "arbutus",
-     "bearberry",
-     "madrona",
-     "madrone"
-    ],
-    "de": [
-     "Amerikanischer Erdbeerbaum",
-     "Madrone"
-    ],
-    "ja": [
-     "マドローネ"
     ]
    }
   },

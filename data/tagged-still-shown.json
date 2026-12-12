@@ -3,7 +3,7 @@
  "since": "2026-11-01",
  "google_data_through": "2026-12-11",
  "tagged_pages_shown": 1015,
- "impressions": 4373,
+ "impressions": 4376,
  "clicks": 87,
  "pages": [
   {
@@ -2051,6 +2051,20 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/species/moreton-bay-fig",
+   "impressions": 11,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-11"
+  },
+  {
    "path": "/alicante",
    "impressions": 10,
    "clicks": 0,
@@ -2239,19 +2253,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/species/moreton-bay-fig",
-   "impressions": 10,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/boston/shaw-memorial-elms",
@@ -2913,6 +2914,20 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/ottawa/yellow-wood-of-majors-hill-park",
+   "impressions": 7,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-11-12",
+    "2026-12-01",
+    "2026-12-06",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-12-11"
+  },
+  {
    "path": "/pt/rio-de-janeiro/figueira-gigante-of-tijuca",
    "impressions": 7,
    "clicks": 0,
@@ -3212,19 +3227,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-22"
-  },
-  {
-   "path": "/ottawa/yellow-wood-of-majors-hill-park",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-08",
-    "2026-11-12",
-    "2026-12-01",
-    "2026-12-06"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-12-06"
   },
   {
    "path": "/philadelphia/bartrams-ginkgo",
@@ -7459,6 +7461,17 @@
    "last_day": "2026-11-02"
   },
   {
+   "path": "/pt/lisbon/plane-tree-of-travessa-do-arco-da-torre",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-12-11"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-12-11"
+  },
+  {
    "path": "/pt/lisbon/pohutukawa-of-the-jardim-da-parada",
    "impressions": 2,
    "clicks": 0,
@@ -10490,16 +10503,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/perth/proclamation-tree",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-10",
-   "last_day": "2026-11-10"
-  },
-  {
    "path": "/pittsburgh",
    "impressions": 1,
    "clicks": 0,
@@ -10598,16 +10601,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-01"
-  },
-  {
-   "path": "/pt/lisbon/plane-tree-of-travessa-do-arco-da-torre",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-08"
   },
   {
    "path": "/pt/lisbon/taxodium-of-the-jardim-da-parada",
@@ -10998,6 +10991,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/species/coast-redwood",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-11"
+   ],
+   "first_day": "2026-12-11",
+   "last_day": "2026-12-11"
   },
   {
    "path": "/species/date-palm",

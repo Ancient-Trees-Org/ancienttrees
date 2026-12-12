@@ -220,7 +220,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 15 | Reno | 18.19 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 16 | Des Moines | 18.11 | - | - | - | - | - | 20 | predicted (travel demand) |
 | 17 | Daytona Beach | 17.66 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 18 | Granada | 10.57 | 86,361 | 11 | 2 | 2 | 4 | 20 | measured |
+| 18 | Granada | 10.57 | 86,361 | 12 | 3 | 2 | 4 | 20 | measured |
 | 19 | Cadiz | 10.57 | 79,226 | 5 | 4 | 1 | - | 20 | measured |
 | 20 | London | 14.09 | 718,291 | 58 | 47 | 2 | - | 100 | measured |
 | 21 | Vienna | 10.57 | 283,090 | 62 | 12 | 7 | 365 | 60 | measured |
@@ -270,11 +270,11 @@ so qa.py fails the deploy when the table and the json disagree.
 | 65 | Zagreb | 6.42 | 122,890 | - | - | - | - | 30 | predicted (travel demand) |
 | 66 | Seattle | 6.22 | 398,724 | 30 | 1 | 4 | - | 30 | published, never ranked (may be uncrawled) |
 | 67 | Bogota | 6.39 | 1,623 | - | - | - | - | 100 | predicted (travel demand) |
-| 68 | Toronto | 5.96 | 411,011 | 11 | 3 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 69 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
-| 70 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 71 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 72 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 68 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
+| 69 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 70 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 71 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 72 | Toronto | 5.96 | 411,011 | 12 | 3 | 1 | - | 60 | published, never ranked (may be uncrawled) |
 | 73 | San Francisco | 4.04 | 361,111 | 12 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
 | 74 | Verona | 3.52 | 77,646 | 12 | 7 | 1 | 3 | 30 | measured |
 | 75 | Madeira | 3.52 | - | 13 | 4 | 1 | - | 30 | measured |
@@ -411,7 +411,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 206 | Cleveland | 2.44 | - | 5 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 207 | Faro | 1.62 | 55,645 | - | - | - | - | 20 | predicted (travel demand) |
 | 208 | Tallinn | 1.62 | 124,888 | 9 | 2 | 2 | 42 | 30 | published, never ranked (may be uncrawled) |
-| 209 | Vancouver | 2.37 | 351,552 | 11 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 209 | Vancouver | 2.37 | 351,552 | 13 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 210 | Capri | 1.60 | - | - | - | - | - | 10 | predicted (travel demand) |
 | 211 | Lyon | 1.60 | 136,951 | 34 | 5 | 6 | 178 | 30 | published, never ranked (may be uncrawled) |
 | 212 | Zurich | 1.59 | 140,788 | 14 | 1 | 2 | 26 | 30 | published, never ranked (may be uncrawled) |
