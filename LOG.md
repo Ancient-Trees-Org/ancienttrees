@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 night run, second attempt: nothing left to ship
+
+- Released the stale sydney enrich claim. READY leads: 0. The awaiting-a-writer pile is stale or duplicate-flagged files (checked `passcheck.py --pending`), nothing to write; own research stays paused.
+- health.py red only for iOS app: the 12-11 scheduled run again left no failed-step log (same macOS capacity pattern as the earlier answer); the 12-12 run is in progress.
+- Nothing dispatched, because no verified work exists on the shelf.
+
 ## 2026-12-12 night run (GitHub): four Canadian trees written, app-only
 
 - **Product**: Vancouver (The Totem Giant grand fir, The Wesbrook Ravine Bigleaf Maple) and Victoria (Witty's Lagoon arbutus) and Toronto (Sunnybrook Park cottonwood) are written from the five READY leads. All four are app-only (Canada is app first), no photograph, each story states its last measurement date and asks readers for a life check. The Hawk Hill black oak (Toronto) was held as a dead snag. About 95k tokens for four trees.
