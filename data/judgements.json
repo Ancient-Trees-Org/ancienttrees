@@ -511,6 +511,31 @@
    "agreed": null
   },
   {
+   "id": "lead:6323d9ad-aeea-419b-acb0-c187acab30f8",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Hilversum",
+   "city": null,
+   "species": null,
+   "photo": "p_86caa1fbf39dc587b9a47553/6323D9AD-AEEA-419B-ACB0-C187ACAB30F8.jpg",
+   "reader_note": "Emotie",
+   "reader_girth_cm": 30,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_public: the photo shows the tree inside an enclosed back garden behind a brick wall, string lights on the trunk; nothing shows it from a street or path",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

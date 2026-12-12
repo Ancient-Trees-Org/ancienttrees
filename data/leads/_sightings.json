@@ -18999,6 +18999,40 @@
    "seen": "2026-12-12",
    "published_as": "highworth/hwt_001",
    "judged": "2026-12-12"
+  },
+  {
+   "sighting_id": "6323d9ad-aeea-419b-acb0-c187acab30f8",
+   "user_id": "p_86caa1fbf39dc587b9a47553",
+   "mine": false,
+   "name": "A tree in Hilversum",
+   "unsure_among": null,
+   "species": null,
+   "age": "50",
+   "girth_cm": 30,
+   "girth_hugs": null,
+   "note": "Emotie",
+   "latitude": 52.2281259953897,
+   "longitude": 5.17492077604412,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_86caa1fbf39dc587b9a47553/6323D9AD-AEEA-419B-ACB0-C187ACAB30F8.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1073,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "not_public: the photograph, taken at night, shows the tree inside an enclosed back garden: a brick garden wall around it, string lights wound round the trunk, a patio pergola behind. Nothing shows it can be seen from a street or path. Also a slim tree (the reader gives 30 cm girth), so it would be a close call on special too.",
+   "seen": "2026-12-12",
+   "hold": "not_public",
+   "not_public_evidence": "brick garden wall enclosing a private back garden with a patio and string lights, in the reader's photograph",
+   "judged": "2026-12-12"
   }
  ]
 }

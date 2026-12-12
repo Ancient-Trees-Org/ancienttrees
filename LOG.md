@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: one app tree in Hilversum held, not_public
+
+- One new tree from the app (sighting 6323d9ad, Hilversum, the note was a single word). The night photo shows the tree in an enclosed back garden: a brick garden wall, string lights on the trunk and a patio pergola. Nothing shows it can be seen from a street or path, so it is held `not_public`, with the evidence recorded on the lead. It is also slim (the reader gave 30 cm girth). The standard not_public mail asks whether it can be seen from public ground; it goes at the next knock.
+- Nothing else was waiting: no copyright notices, photos in the queue, reports, note checks, reader edits, unjudged tips or feedback, and no reader words to quote.
+
 ## 2026-12-12 night run (fourth attempt): nothing shipped, state unchanged
 
 - Same picture: no claims, READY 0, only taiwan(1) and wexford(1) unwritten, reader_words and recognise empty, vendor_photos cannot make the two missing copies here (no Pillow on this runner: hor_001, ulh_001, the daily photos.yml or a Mac session will). health.py red only on the iOS schedule and the open app bug (hard to move the map when adding a tree), both Mac work. Nothing workable on Linux; no commit besides this entry.
