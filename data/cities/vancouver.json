@@ -477,6 +477,76 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "van_012",
+      "name": "The Totem Giant",
+      "species": "Grand Fir (Abies grandis)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 581,
+      "height_m": 64.4,
+      "location": {
+        "address": "Totem Park Ravine, off Old Marine Drive, Pacific Spirit Regional Park, Vancouver, BC",
+        "latitude": 49.255997,
+        "longitude": -123.253119,
+        "neighbourhood": "Pacific Spirit Regional Park (Totem Park Ravine, UBC)"
+      },
+      "story": "British Columbia's top-ranked grand fir lost its highest leaders in 2018 and simply carried on from the ones half a metre below, still alive though thinning at the last check. The BC BigTree Registry measured the Totem Giant in December 2020 at 64.4 metres tall and 1.85 metres across, close to six metres round, and puts it first among the province's grand firs on its combined score of height, trunk and crown.\n\nSome of that height is the ground playing tricks. The tree roots on the floor of Totem Park Ravine in Pacific Spirit Regional Park, so its crown clears neighbours that start higher up the slope. A local big-tree site describes a 64.5 metre grand fir in this ravine whose base sits about 20 metres below the trees beside it, plainly visible from the UBC Forestry Sciences Centre, and calls it the third tallest grand fir recorded in the province. The same site says an insect outbreak around the 1970s killed that tree's leading shoot and sent its branches growing upward into a complex crown.\n\nThe forest around it is part of the old growth that survived beside the UBC campus. Firefighters cut a dead Douglas-fir in this ravine during a small fire in 2011, and its stump showed 402 rings. That is a neighbour's age, not this tree's. Nobody has published one for the Totem Giant, and its last recorded measurement is from 2020. If you have seen it since, or know its age, tell us.",
+      "how_to_recognise": "You can recognise it by its crown, a grand fir top standing clear above the forest around it. It grows from the floor of Totem Park Ravine, its base about 20 m below the trees beside it.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #318 'Totem Giant' (map point and single facts only; last measured 2020-12-17), https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #318",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Pacific Spirit Regional Park is open to the public. The tree roots deep in Totem Park Ravine and no open path reaches its base: a trail into the ravine is closed and fenced about 20 m in from Old Marine Drive. Look for the crown from above, from open ground and trails.",
+      "location_precision": "approximate",
+      "pin_source": "BC BigTree Registry point #318",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "van_013",
+      "name": "The Wesbrook Ravine Bigleaf Maple",
+      "species": "Bigleaf Maple (Acer macrophyllum)",
+      "age_estimate": "not documented",
+      "age_basis": "source",
+      "girth_cm": 377,
+      "height_m": 46.7,
+      "location": {
+        "address": "Wesbrook Ravine, below SW Marine Drive west of Wesbrook Mall, Pacific Spirit Regional Park, Vancouver, BC",
+        "latitude": 49.244761,
+        "longitude": -123.234167,
+        "neighbourhood": "Pacific Spirit Regional Park (Wesbrook Ravine, UBC)"
+      },
+      "story": "This bigleaf maple is 46.7 metres tall, and a local big-tree site called it the second tallest of its kind recorded in British Columbia. The odd part is that its main stem snapped at about 30 metres. The height belongs to a secondary leader that reaches up into a gap in the canopy and carries thick foliage there.\n\nThe BC BigTree Registry measured it in October 2016 at 1.2 metres across, close to four metres round. Its notes describe a very upright stem for the species, with the first branch 18.7 metres off the ground, the shape of a maple that grew up inside a forest rather than in the open.\n\nThe neighbours are worth the walk too. Wesbrook Ravine, below Southwest Marine Drive west of Wesbrook Mall in Pacific Spirit Regional Park, holds ancient Douglas-firs and, near its mouth at sea level, a grand fir laser-measured at 59.6 metres. The site's author notes that of the 100,000 staff, students and residents of UBC, very few ever hike in.\n\nThe registry warns that the maple is not very notable until you see how high its top branch reaches. From the intersection of Wesbrook Mall and Marine Drive, look into the forest bowl to the south. It stands on the right-hand side, and the site says the view is good from a few metres in off the road. Nobody has published an age, and the last measurement is from 2016. If you have seen it lately, tell us.",
+      "how_to_recognise": "You can recognise it by its height, a maple whose top reaches up into a gap in the canopy, its main stem broken at about 30 m. It stands on the right-hand side of the ravine bowl south of Wesbrook Mall and Marine Drive.",
+      "verified_sources": [
+        "BC BigTree Registry (UBC Faculty of Forestry), tree #448 'Wesbrook Ravine Maple' (map point and single facts only; last measured 2016-10-30), https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (UBC Faculty of Forestry), tree #448",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free; Pacific Spirit Regional Park is open to the public. Seen from a few metres in off the road, in the ravine bowl south of the Wesbrook Mall and SW Marine Drive intersection; the ravine itself is steep.",
+      "location_precision": "approximate",
+      "pin_source": "BC BigTree Registry point #448 (WGS 84)",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-12": [
+      {
+        "date": "2026-12-12",
+        "kind": "write",
+        "target": "ready-leads-vancouver-toronto-victoria",
+        "tokens": 95000,
+        "trees": 4,
+        "note": "Estimated. 5 READY leads: 4 written (van_012, van_013, vic_010, tro_012), facts read from the BC BigTree Registry CSV and vancouversbigtrees.com; High Park Hawk Hill 'black oak' held as dead (its own iNaturalist photo shows a snag). No best_time; app-only."
+      }
+    ],
     "2026-12-11": [
       {
         "date": "2026-12-11",
