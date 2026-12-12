@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a five-star Play review filed, nothing else waiting
+
+- Feedback 2412 is a five-star Google Play review in Italian praising the app and its contributing. It was closed `handled`. Replies there are typed by Hidde in Play Console, so the run answered nothing.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks, edits by readers, unjudged tips, uncovered notes, or anything late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's test photographs and September's retired Nara rows. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: the Zaandam wingnut gets its first photographs, and a duplicate check that hid readers' photos is fixed
 
 - Zaanstad/zaa_006, The Wingnut of the Talmaplein (sighting f02bf4cd): this reader-tipped tree had no photograph until now. It now has the reader's three. The whole bare crown on its fenced island leads (`bare`, December). In the gallery are the trunk with its Boom van het Jaar sign and a second crown view from the other side of the square (`bare`). The sign's heading ("Noord-Holland, Zaandam | Vleugelnoot geeft lucht", Boom van het jaar verkiezing, SBNL Natuurfonds) is copied into verify_notes and named in verified_sources, and the recognition line now mentions the sign. The sign's body text is too small to read and stays unread. The pin was not moved: the reader's coordinate was our own pin, not a GPS fix.
