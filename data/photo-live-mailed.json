@@ -4488,43 +4488,31 @@
    ]
   },
   "p_68d908dc332a0188e32407a9": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-12",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "476737d3-56a9-4b4a-9a36-c53d2cd6a6a9",
      "tree_id": "lsn_002",
-     "tree_name": "The Giant Sequoia of Parc de Mon Repos",
-     "city": "Lausanne",
-     "city_slug": "lausanne",
-     "display_name": null,
-     "live": "2026-12-12"
+     "mailed": "2026-12-12"
     },
     {
      "sighting_id": "c98a216e-1307-43ba-9155-3659d52f948a",
      "tree_id": "lsn_006",
-     "tree_name": "The Ginkgo of Parc de Mon Repos",
-     "city": "Lausanne",
-     "city_slug": "lausanne",
-     "display_name": null,
-     "live": "2026-12-12"
+     "mailed": "2026-12-12"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_c2ac01f3ba84b4c76aaaf7a6": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-12",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "f02bf4cd-e6e3-4438-9f90-8412b1830e64",
      "tree_id": "zaa_006",
-     "tree_name": "The Wingnut of the Talmaplein",
-     "city": "Zaanstad",
-     "city_slug": "zaanstad",
-     "display_name": null,
-     "live": "2026-12-12"
+     "mailed": "2026-12-12"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

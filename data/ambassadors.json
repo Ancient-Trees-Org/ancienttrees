@@ -3638,6 +3638,16 @@
         "The Twisted Olive of Velletri"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_68d908dc332a0188e32407a9",
+      "place_slug": "lausanne",
+      "place_name": "Lausanne",
+      "date": "2026-12-12",
+      "trees": [
+        "The Giant Sequoia of Parc de Mon Repos"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
