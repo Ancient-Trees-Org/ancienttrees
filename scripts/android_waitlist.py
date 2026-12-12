@@ -46,6 +46,27 @@ OLD_OPT_OUT = "Rather not get mails like this? Reply and we'll take you off the 
 MIN_ACCOUNTS = 100  # fewer than this means the read went wrong
 
 
+# Plainly mistyped domains on the waitlist, corrected before choosing (Hidde, 2026-12-12: "can
+# you just fix the clear mistypes and use those email addresss", "and do this fix for the
+# entire list"). Only a typo with one obvious reading; "hotmail.co", "gmaj" and real domains
+# that merely look alike (ymail.com, live.it, email.com) are left as they are.
+CLEAR_TYPOS = {
+    "gmail": "gmail.com", "gmail.con": "gmail.com", "gmail.comm": "gmail.com",
+    "gmail.coma": "gmail.com", "gmail.comb": "gmail.com", "gmail.comc": "gmail.com",
+    "gmail.comf": "gmail.com", "gmail.comj": "gmail.com",
+    "protonmail.con": "protonmail.com", "prptonmail.com": "protonmail.com",
+    "libwro.it": "libero.it",
+}
+
+
+def fix_typo(address):
+    a = (address or "").strip().lower()
+    if "@" not in a:
+        return a
+    user, dom = a.rsplit("@", 1)
+    return f"{user}@{CLEAR_TYPOS.get(dom, dom)}"
+
+
 def blocked(address, do_not_contact):
     a = address.lower()
     return any(a == d.lower() or (d.startswith("@") and a.endswith(d.lower())) for d in do_not_contact)
@@ -58,7 +79,7 @@ def choose_wave(waitlist, accounts, sent, do_not_contact, today, size):
     recent = {s["to"].lower() for s in sent if s.get("to") and (s.get("date") or "") >= since}
     seen, pick = set(), []
     for e in waitlist:
-        e = (e or "").strip().lower()
+        e = fix_typo(e)
         if not e or e in seen or e.endswith("@ancienttrees.app"):
             continue
         seen.add(e)

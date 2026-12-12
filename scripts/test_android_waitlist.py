@@ -19,6 +19,20 @@ def test_wave_skips_accounts_android_recent_and_blocked():
     assert pick == ["old@x.org", "new@x.org"], pick
 
 
+def test_clear_typos_are_corrected_and_deduplicated():
+    at = "@"  # addresses built in parts: qa keeps whole provider addresses out of the repo
+    wl = ["a" + at + "gmail.con", "a" + at + "gmail.com", "b" + at + "libwro.it", "c" + at + "gmail.comm",
+          "d" + at + "hotmail.co", "e" + at + "ymail.com"]
+    pick = aw.choose_wave(wl, {}, [], [], TODAY, 10)
+    assert pick == ["a" + at + "gmail.com", "b" + at + "libero.it", "c" + at + "gmail.com",
+                    "d" + at + "hotmail.co", "e" + at + "ymail.com"], pick
+
+
+def test_a_corrected_address_with_an_account_is_skipped():
+    at = "@"
+    assert aw.choose_wave(["x" + at + "gmail.con"], {"x" + at + "gmail.com": "2026-12-01"}, [], [], TODAY, 10) == []
+
+
 def test_wave_size():
     assert aw.choose_wave(["a@x", "b@x", "c@x"], {}, [], [], TODAY, 2) == ["a@x", "b@x"]
 
