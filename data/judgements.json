@@ -40,6 +40,50 @@
    "agreed": null
   },
   {
+   "id": "sight:f96068b7-0bfa-4560-a0fe-16422d952ac2",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of Piazza Indipendenza",
+   "city": "Verona",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/f96068b7-0bfa-4560-a0fe-16422d952ac2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: a phone screenshot (status bar, navigation bar) of the Verona ginkgo in autumn gold; plainly this tree, but a screenshot waits for its maker's yes. Collection-only sighting, no submissions row, so no mail could go.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:9e7bb78d-da5b-4aa9-bd9a-1c6b58621386",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of Piazza Indipendenza",
+   "city": "Verona",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/9e7bb78d-da5b-4aa9-bd9a-1c6b58621386.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "hold",
+   "reason": "duplicate: the same screenshot as sighting f96068b7, sent twice; rejected from the queue.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

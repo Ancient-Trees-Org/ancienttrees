@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-12 reader judge: two screenshots of the Verona ginkgo held, nothing new live
+
+- **Held**: a reader's app photo of the Ginkgo of Piazza Indipendenza (ver_003, Verona) in full autumn gold. It is plainly this tree, but the image is a phone screenshot: a status bar with a Facebook icon and a navigation bar are in the frame. Under the screenshot rule it waits for the maker's yes (`doubt_photo`, season_seen `turning`). The tree keeps its current reader lead and gallery. The same reader sent the same screenshot a second time, so I rejected that one as a `duplicate`.
+- **No mail could go**: `hold_reply.py` says sighting f96068b7 was only added to the reader's own collection (no submissions row). If Hidde wants the question asked, a session can send the doubt_photo text to that account as a one-mail batch.
+- **Nothing else open**: no copyright notices, no reports, no note checks, no edits, no tips, no feedback, no readers' words to place. The 33 `lead` rows in _sightings.json are still our own account's test photos, and reader_backlog says nothing is late.
+- Pin catch-up step: "could not read coordinates (HTTPError)", as in the last run. Nothing needed to move.
+
 ## 2026-12-12 reader judge: a reader's photograph now leads the Proclamation Tree in Fremantle
 
 - **Live**: a reader's photograph of the Proclamation Tree (per_004, Perth), taken under the crown with the tree's own plaque in front, 16 m from our pin. It leads now and the Commons photo moved to the gallery. Reader mailed by sightings_publish.py `--send`. I copied the plaque's text into `verify_notes` ("This plate was presented and erected by Fremantle Boys' School 15-12-30") and added the plaque as a source. It gives the same 1890 date as the heritage record.

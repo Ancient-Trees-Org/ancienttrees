@@ -11048,6 +11048,18 @@
    "lon": 115.749925,
    "extras": 0,
    "pin_checked": "2026-12-12"
+  },
+  "f96068b7-0bfa-4560-a0fe-16422d952ac2": {
+   "outcome": "held",
+   "date": "2026-12-12",
+   "tree_id": "ver_003",
+   "reason": "doubt_photo: a phone screenshot (status bar with a Facebook icon, navigation bar) of the ginkgo in full autumn gold; plainly this tree (twin trunks behind the bench, register sign at the foot, Piazza Indipendenza railings), but a screenshot waits for its maker's yes. Reader asked with hold_reply.py "
+  },
+  "9e7bb78d-da5b-4aa9-bd9a-1c6b58621386": {
+   "outcome": "rejected",
+   "date": "2026-12-12",
+   "tree_id": "ver_003",
+   "reason": "duplicate: the same screenshot as sighting f96068b7, pixel for pixel (same 19:11 status bar), sent twice by the same reader"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
