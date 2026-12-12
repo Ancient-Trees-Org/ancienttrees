@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a street-corner sequoia in Devonport, Tasmania goes live
+
+- **New**: devonport-tasmania/dvt_001, The Fenton Street Sequoia (sighting 1be15b17, sent through the app, no note). A big sequoia on a corner of Fenton Street in Devonport, with a bench at its foot. The whole tree is in frame, and the GPS fix comes from the photograph, so the pin is confirmed. The reader wrote "Costal Redwood (Sequoiadendron sempervirens)", which mixes two species. The photograph shows tufted foliage and a swollen, spongy trunk, so it is published as Giant Sequoia (Sequoiadendron giganteum), the genus the reader named. The story and an FAQ entry say the reader knows it as a coast redwood and ask readers to settle it. The reader's age (110 years) and girth (400 cm) are in the story as theirs. No register entry, article or web record found. The photo is filed as September (its own date) with no season_seen, since the tree is evergreen. Devonport is a new one-tree place with an intro, question texts and three FAQ entries, and its names were looked up with city_names.py.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks, reader edits, unjudged tips, open feedback, further photographs or uncovered readers' notes. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 night run (third restart): nothing shipped, same state
 
 - No change on the site. Pulled, no claims, 0 READY leads, `passcheck.py --pending` stale or id-colliding only, `reader_words.py` 0 waiting, `recognise.py --stuck` empty, own research paused. Health red only for the iOS schedule failure and the one open Android app bug (needs the Mac). Dependabot branches still for a session.

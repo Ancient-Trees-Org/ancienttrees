@@ -19033,6 +19033,39 @@
    "hold": "not_public",
    "not_public_evidence": "brick garden wall enclosing a private back garden with a patio and string lights, in the reader's photograph",
    "judged": "2026-12-12"
+  },
+  {
+   "sighting_id": "1be15b17-e922-4b57-be5a-f15ba05a475f",
+   "user_id": "p_5cd7d3e99cd24a708c1dd6ff",
+   "mine": false,
+   "name": "Costal Redwood",
+   "unsure_among": null,
+   "species": "Costal Redwood (Sequoiadendron sempervirens)",
+   "age": "110",
+   "girth_cm": 400,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -41.1794972222222,
+   "longitude": 146.358483333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_5cd7d3e99cd24a708c1dd6ff/1BE15B17-E922-4B57-BE5A-F15BA05A475F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-12: a big sequoia on a street corner, the whole tree from the road: a flared, fibrous red-brown trunk rising from a stone-faced bank behind a low concrete wall, a wooden bench on the footpath at its foot, a dense conical crown of tufted foliage, a brick building behind a fence, overcast daylight, colour. Live as devonport-tasmania/dvt_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-12",
+   "judged": "2026-12-12",
+   "published_as": "devonport-tasmania/dvt_001"
   }
  ]
 }

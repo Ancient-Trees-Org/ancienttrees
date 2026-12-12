@@ -548,6 +548,34 @@
    "agreed": null
   },
   {
+   "id": "lead:1be15b17-e922-4b57-be5a-f15ba05a475f",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Costal Redwood",
+   "city": null,
+   "species": "Costal Redwood (Sequoiadendron sempervirens)",
+   "photo": "p_5cd7d3e99cd24a708c1dd6ff/1BE15B17-E922-4B57-BE5A-F15BA05A475F.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Costal Redwood (Sequoiadendron sempervirens)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big sequoia dominating a street corner in Devonport, Tasmania, flared red-brown trunk, bench at its foot, the whole tree in frame. GPS fix from the photo. Live as devonport-tasmania/dvt_001, a new one-tree place; species read from the photo as Giant Sequoia (the reader wrote coast redwood, asked on the page); the reader's age (110 years) and girth (400 cm) in the story as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",
