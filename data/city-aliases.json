@@ -6681,6 +6681,11 @@
       "Wielkie Borowe",
       "Nagyborove"
     ],
+    "velletri": [
+      "ヴェッレトリ",
+      "Veletris",
+      "Velitrae"
+    ],
     "velp": [
       "Station Arnhem Centraal",
       "Bahnhof Arnhem Centraal",
@@ -8226,6 +8231,7 @@
     "veliki-preslav": "Veliki Preslav",
     "velke-borove": "Veľké Borové",
     "velke-opatovice": "Velké Opatovice",
+    "velletri": "Velletri",
     "velp": "Arnhem Centraal railway station",
     "venice": "Venice",
     "venlo": "Venlo",

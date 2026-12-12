@@ -84,6 +84,34 @@
    "agreed": null
   },
   {
+   "id": "lead:5448d534-dcde-45d8-bc09-d6c316ef2ac0",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Olive",
+   "city": null,
+   "species": "Olive",
+   "photo": "p_8011b5971cd0905ff8a63d47/5448D534-DCDE-45D8-BC09-D6C316EF2AC0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge twisted olive on mossy buttress roots under a wide crown, daylight, colour; device GPS fix at the tree near Via Catalini, Velletri. Somewhat special (a visibly old olive). Seems to stand in a private yard; cannot tell whether it is seen from the lane, so live with an honest access line (2026-12-07 rule). Live as velletri/vlt_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

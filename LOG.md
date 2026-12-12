@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-12 reader judge: an old olive near Velletri is live
+
+- New on the map: velletri/vlt_001, The Twisted Olive of Velletri, a reader's app tree (sighting 5448d534). The photograph shows a big, gnarled olive on mossy buttress roots, and the phone's GPS put the pin at the tree, so the pin is confirmed. Velletri is a new one-tree place: it has its intro, question fields and FAQ, but no place page.
+- It seems to stand in a private yard beside a building off Via Catalini, and we cannot tell whether it can be seen from the lane. So it went live under the 2026-12-07 rule, with an access line that says this and asks visitors to look from the lane.
+- Nothing else was waiting: no copyright notices, queue photographs, reports, note checks, reader edits, feedback or further photographs. The older `lead` rows in _sightings.json are our own account's test photographs from September and October (mine), so they were left alone.
+- The reader's congratulation mail goes from tell-readers.yml after the deploy.
+
 ## 2026-12-12 night run, third attempt: nothing to ship, iOS red unchanged
 
 - Claims: none standing. READY leads: 0. Pending write files are all stale or flagged duplicate/id clashes; reader_words, recognise --stuck: nothing. Own research paused, so no verify dispatch.

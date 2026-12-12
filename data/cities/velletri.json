@@ -1,0 +1,71 @@
+{
+  "city": "Velletri",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Velletri is a hill town on the southern slopes of the Alban Hills, the Castelli Romani, about 40 kilometres south-east of Rome, with vineyards and olive groves running down from it towards the plain. In the countryside east of the town a reader found a big old olive with a twisting trunk on a spread of mossy roots, and sent us its photograph. We know little more about it yet, and would like to.",
+  "meta_description": "A big twisted olive in the countryside east of Velletri, in the Alban Hills south of Rome, sent by a reader: what it looks like and where it stands.",
+  "hero_tree_id": "vlt_001",
+  "oldest_tree_id": "vlt_001",
+  "question_meta": "The oldest tree in Velletri we map: a big, twisted olive off Via Catalini east of the town, sent to us by a reader. Its age is not yet known.",
+  "question_answer": "The tree we map in Velletri is a big olive with a twisting trunk off Via Catalini, east of the town. Its age is not recorded; a reader sent us its photograph in December 2026, and we are asking readers who know it.",
+  "question_context": "Velletri sits on the southern edge of the Alban Hills, the volcanic hills south-east of Rome that are known as the Castelli Romani for their string of small hill towns. Below the town, vineyards and olive groves cover the slopes, and olives have been grown in these hills for a very long time. The one tree we map here stands in the countryside east of the town, beside a building off Via Catalini, an unpaved lane. A reader photographed it in December. Its trunk is the reason to look: thick ribbed roots spread over the ground, mossy at the base, and gather into a trunk that twists and splits as it climbs into a wide silver-green crown. Olives are notoriously hard to date from their size, because their trunks hollow and twist with age, and we have no measurement or planting record for this one, so we do not give it an age. It appears to stand in a private yard: look from the lane. If you know the tree, its girth or its story, tell us on its page.",
+  "faq": [
+    {
+      "q": "Where is the old olive near Velletri?",
+      "a": "Beside a building off Via Catalini, an unpaved lane in the countryside east of Velletri, in the Alban Hills south-east of Rome."
+    },
+    {
+      "q": "How old is the Velletri olive?",
+      "a": "We do not know yet. No measurement or planting record has reached us, and olives are hard to date by size. If you know, tell us on its page."
+    },
+    {
+      "q": "Can you visit the olive near Velletri?",
+      "a": "It appears to stand in a private yard. Look at it from the lane, and do not go in without the owner's leave."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vlt_001",
+      "name": "The Twisted Olive of Velletri",
+      "species": "Olive (Olea europaea)",
+      "location": {
+        "address": "Off Via Catalini, east of Velletri, Rome",
+        "latitude": 41.6878443,
+        "longitude": 12.8309004,
+        "neighbourhood": "Velletri countryside"
+      },
+      "how_to_recognise": "A single big olive beside a building with a red-framed door: a gnarled, twisting trunk standing on a spread of mossy buttress roots, under a wide silver-green crown.",
+      "access": "It stands beside a building off Via Catalini, an unpaved lane east of Velletri, in what looks like a private yard. We do not know how well it can be seen from the lane; look from there and do not go in without the owner's leave.",
+      "verified_sources": [],
+      "story": "A reader sent us this olive from the countryside east of Velletri, on the southern slopes of the Alban Hills south of Rome, and it is the trunk that makes you stop.\n\nLow down it is enormous. Roots pour out of the ground in thick grey-brown ribs, green with moss where they meet the earth, and gather into a trunk that twists as it climbs, split and folded the way only old olives are. Higher up it breaks into a few crooked limbs and then into a mass of fine pale branches, and the whole crown is a silvery cloud against the winter sky, wide enough to shade the yard beneath it. Somebody looks after it, too, and has set a pot of pink heather among the roots.\n\nOlives grow slowly, and their trunks hollow and twist as they age, which makes them hard to date by size alone. We have no measurement, no record of its planting and no local name for this one, and we will not guess. If you know this tree, tell us here and we will add what you know to the page.\n\nIt stands beside a building off Via Catalini, a country lane, in what looks like a private yard. Look at it from the lane, and ask before you go any closer.",
+      "found_by_reader": {
+        "sighting_id": "5448d534-dcde-45d8-bc09-d6c316ef2ac0",
+        "date": "2026-12-12"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5448d534-dcde-45d8-bc09-d6c316ef2ac0",
+        "moved_m": 0,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader through the app (sighting 5448d534-dcde-45d8-bc09-d6c316ef2ac0). Photograph viewed: the whole olive from beside it: a huge twisted trunk on a spread of mossy grey-brown buttress roots, splitting into crooked limbs under a wide silver-green crown against a blue sky; a building with a red-framed door behind it on the right, a parked car at the left edge, a pot of pink heather among the roots, daylight, colour. No note, no further photographs, no sign in the frame. corroborate.py: no register entry within 100 m and no encyclopaedia article within 300 m. OSM reverse lookup: Via Catalini, an unpaved residential lane in the comune of Velletri, about 20 m from the pin. The building, car and potted plant suggest a private yard; whether the tree is seen from the lane is not known, so it goes live with an honest access line under the 2026-12-07 rule (when you cannot tell, it goes live; a reader's report takes it down). Published under the closed list for a reader's tree. The reader's own figures: name 'Olive', species 'Olive', no age, no girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vlt_001-twisted-olive-of-velletri.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_8011b5971cd0905ff8a63d47",
+        "sighting_id": "5448d534-dcde-45d8-bc09-d6c316ef2ac0",
+        "note": "Photographed by a reader and sent through the app (2026-12-12); viewed and approved on 2026-12-12: the whole olive from beside it: a huge twisted trunk on a spread of mossy grey-brown buttress roots, splitting into crooked limbs under a wide silver-green crown against a blue sky; a building with a red-framed door behind it on the right, a parked car at the left edge, a pot of pink heather among the roots, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}

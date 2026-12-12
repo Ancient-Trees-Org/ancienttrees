@@ -18724,6 +18724,39 @@
    "seen": "2026-12-11",
    "judged": "2026-12-11",
    "published_as": "copenhagen/cop_063"
+  },
+  {
+   "sighting_id": "5448d534-dcde-45d8-bc09-d6c316ef2ac0",
+   "user_id": "p_8011b5971cd0905ff8a63d47",
+   "mine": false,
+   "name": "Olive",
+   "unsure_among": null,
+   "species": "Olive",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.6878443,
+   "longitude": 12.8309004,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_8011b5971cd0905ff8a63d47/5448D534-DCDE-45D8-BC09-D6C316EF2AC0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-12: the whole olive from beside it: a huge twisted trunk on a spread of mossy grey-brown buttress roots, splitting into crooked limbs under a wide silver-green crown against a blue sky; a building with a red-framed door behind it on the right, a parked car at the left edge, a pot of pink heather among the roots, daylight, colour. Live as velletri/vlt_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-12",
+   "judged": "2026-12-12",
+   "published_as": "velletri/vlt_001"
   }
  ]
 }
