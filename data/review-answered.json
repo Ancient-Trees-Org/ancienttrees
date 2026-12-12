@@ -174,8 +174,8 @@
       "at": "2026-12-10T08:18:12+00:00"
     },
     "2026-12-12": {
-      "note": "iOS scheduled run 48883043927: floor job never acquired a macOS runner (GitHub capacity), look and test jobs green; not an app fault",
-      "at": "2026-12-12T00:35:37+00:00"
+      "note": "iOS app run 48883043927: the floor job was never acquired by a macOS runner (GitHub capacity); look and test jobs passed. Not a code fault, next scheduled run in progress.",
+      "at": "2026-12-12T09:12:50+00:00"
     }
   }
 }

@@ -4,6 +4,14 @@
     "2026-12-12": [
       {
         "date": "2026-12-12",
+        "kind": "verify",
+        "target": "enrich-five-cities",
+        "tokens": 60000,
+        "trees": 0,
+        "note": "8 trees (nyc_146, lon_059, nol_011, cop_060 to 063, chi_065), 22 gaps, 5 searches; no per-tree register record or measurement found, nothing applied, all dead-ended 90 days. Estimated."
+      },
+      {
+        "date": "2026-12-12",
         "kind": "write",
         "target": "ready-leads-vancouver-toronto-victoria",
         "tokens": 95000,
