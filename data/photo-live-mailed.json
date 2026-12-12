@@ -4537,19 +4537,15 @@
    ]
   },
   "p_3414892e94497caafccee2fa": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-12",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "34f4352a-dcd4-4018-bb29-3eabd61bd578",
      "tree_id": "ott_027",
-     "tree_name": "The Bruce Pit Giant",
-     "city": "Ottawa",
-     "city_slug": "ottawa",
-     "display_name": null,
-     "live": "2026-12-12"
+     "mailed": "2026-12-12"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
