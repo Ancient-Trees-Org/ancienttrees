@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-12 reader judge: a great hollow olive in the Alentejo goes live
+
+- **New**: Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio (sighting cea1b296, sent through the app with no note). It stands in pasture on the Herdade do Freixo do Meio estate in Montemor-o-Novo municipality. The trunk is short and vast, a knot of twisted grey ribs and hollows under a wide silver-green crown, with two smaller old olives beside it. The reader sent two photographs. The whole tree in low December sun is the lead. The trunk close-up is in the gallery. The reader gives a girth of about 700 cm, which stays in the story as theirs, not in `girth_cm`. The pin is the photo's GPS fix, so it is confirmed. The photo is filed as December, with no `season_seen` because olives are evergreen. Access is unknown, and the `access` line says to ask at the farm.
+  - No register entry within 100 m. ICNF KNJ1/602 is a wild olive at Monte do Zambujeiro in the same parish (8.5 m girth, 1,000 years by the register). It is registered about 1.6 km away, and register pins are approximate, so the story says we cannot tell whether it is this tree.
+  - Foros de Vale Figueira is a new one-tree place, with an intro, question texts and three FAQ entries. city_names.py found no Wikipedia article for it, so the place has no translated names.
+- tip:2418 was the app's own submission row for sighting bfec0562, the poplar twig held earlier today. It got the same verdict, `wrong_subject`.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks, edits by readers, open feedback or uncovered readers' notes. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-12 reader judge: the Velletri olive comes off, two Kent trees held, the Brook poplar gets its reader's words
 
 - **Removed**: Velletri/vlt_001, The Twisted Olive of Velletri, which went live this morning. Report 1000198 came from the account that sent the tree, saying in Italian that the tree is no longer there. That photograph was our only evidence, so the tree was retired the same day with `retire.py` and is now in data/leads/velletri.json. Its tree URL redirects. Velletri had no other tree, so data/cities/velletri.json is removed, and `["velletri", "rome"]` in RENAMED_CITY_SLUGS sends /velletri to Rome, 37 km away (the Rambynas pattern). The report contains the reader's own words, so it was closed `holds` with no mail. A suggested Italian reply is in drafts/reply-reader-1000198-2026-12-12.md.

@@ -18929,6 +18929,43 @@
    "seen": "2026-12-12",
    "hold": "doubt_photo",
    "judged": "2026-12-12"
+  },
+  {
+   "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572",
+   "user_id": "p_0ca44ad155ecd346c570f251",
+   "mine": false,
+   "name": "An olive tree at Herdade do Freixo do Meio",
+   "unsure_among": null,
+   "species": "Olive",
+   "age": null,
+   "girth_cm": 700,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 38.7016666666667,
+   "longitude": -8.32269666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_0ca44ad155ecd346c570f251/CEA1B296-72CF-4548-98BA-AA070CBFC572.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/cea1b296-72cf-4548-98ba-aa070cbfc572-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-12: the whole olive from the pasture, a short vast trunk of twisted grey ribs and hollows under a broad silver-green crown, two more old olives to its left, fences and fields behind, low winter sun, colour. Live as foros-de-vale-figueira/fvf_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-12",
+   "judged": "2026-12-12",
+   "published_as": "foros-de-vale-figueira/fvf_001"
   }
  ]
 }

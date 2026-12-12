@@ -1,0 +1,87 @@
+{
+  "city": "Foros de Vale Figueira",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Foros de Vale Figueira is a parish of Montemor-o-Novo in the Alentejo, about an hour east of Lisbon, a country of cork oaks, holm oaks and olives on open pasture. One tree is on our map here: a huge olive on the Herdade do Freixo do Meio estate, its trunk a knot of twisted ribs and hollows, which a reader photographed and sent us in December 2026.",
+  "meta_description": "The great olive of Herdade do Freixo do Meio, Alentejo: a hollow, twisted trunk a reader photographed, where it stands and what we know.",
+  "question_meta": "Foros de Vale Figueira's mapped tree is a huge hollow olive on the Herdade do Freixo do Meio estate, about seven metres round by a reader's measure.",
+  "question_answer": "The tree on our map in Foros de Vale Figueira is a great olive in the pastures of Herdade do Freixo do Meio, an estate in Montemor-o-Novo municipality. Its short trunk is a knot of twisted grey ribs and hollows under a wide crown, about seven metres round by the reader who sent it. Its age is not known.",
+  "question_context": "Foros de Vale Figueira lies in the western Alentejo, in Montemor-o-Novo municipality, where the land is mostly montado: open pasture under scattered cork oaks and holm oaks, with olives among them. Old olives in this country are often far older than the farms around them, and their trunks grow in a particular way: as the heartwood rots, the living wood divides into separate ribs that twist round a hollow centre, so the foot of the tree keeps widening while the middle disappears. The olive on our map shows exactly that. A reader photographed it on the Herdade do Freixo do Meio estate in December 2026 and gave its girth as about seven metres, their own figure. Portugal's national register of trees of public interest lists a wild olive about a kilometre and a half away, at Monte do Zambujeiro in the same parish, 8.5 metres round and put at a thousand years. We cannot yet say whether the reader's tree is that one or a neighbour. The olive stands on farmland, so ask at the farm before walking to it, and come in the low sun of morning or evening, when the hollows in the trunk show best.",
+  "faq": [
+    {
+      "q": "What is the oldest tree in Foros de Vale Figueira?",
+      "a": "We do not know its age yet. The tree on our map is a great olive at Herdade do Freixo do Meio, about seven metres round by a reader's measure; Portugal's register puts a wild olive nearby at Monte do Zambujeiro at a thousand years."
+    },
+    {
+      "q": "Can I visit the olive at Herdade do Freixo do Meio?",
+      "a": "It stands in pasture on a farm estate. We have not confirmed when visitors may walk the land, so ask at the farm before you go."
+    },
+    {
+      "q": "How big is the olive?",
+      "a": "The reader who sent it puts its girth at about seven metres. That is their figure; we have no official measurement of this tree."
+    }
+  ],
+  "hero_tree_id": "fvf_001",
+  "oldest_tree_id": "fvf_001",
+  "trees": [
+    {
+      "id": "fvf_001",
+      "name": "The Great Olive of Freixo do Meio",
+      "species": "Olive (Olea europaea)",
+      "location": {
+        "address": "Herdade do Freixo do Meio, Foros de Vale Figueira, Montemor-o-Novo, Évora District",
+        "latitude": 38.7016666666667,
+        "longitude": -8.32269666666667,
+        "neighbourhood": "Foros de Vale Figueira"
+      },
+      "how_to_recognise": "In open pasture: an olive whose short trunk is a knot of twisted grey ribs and dark hollows, far wider at the foot than a person can reach round, under a broad silver-green crown, with two smaller old olives just to one side.",
+      "access": "On the farm estate of Herdade do Freixo do Meio, in pasture where the reader walked to it. We have not confirmed when visitors may walk the land; ask at the farm before you go.",
+      "verified_sources": [],
+      "story": "A reader walking the pastures of Herdade do Freixo do Meio, an estate in the cork-oak country east of Lisbon, stopped at this olive and sent us two photographs.\n\nThe first shows why. The trunk is short and enormous, not one column but a knot of grey ribs and buttresses twisted round one another, split by dark hollows you could put an arm into, with stones and old roots heaped at its foot. Out of it rise a few heavy limbs, and above them a crown far wider than the tree is tall, silver-green against a December sky. Two more gnarled olives stand to its left, smaller, as if keeping their distance.\n\nThe reader puts its girth at about seven metres. That is their figure, not a measurement we have seen, and an olive this hollow and fluted is hard to measure. We do not know its age either. Portugal's national register lists a wild olive about a kilometre and a half away, at Monte do Zambujeiro, 8.5 metres round and put at a thousand years; whether this is that tree or a neighbour we cannot tell, and would love to know.\n\nWalk round to the shaded side to see the hollows.",
+      "found_by_reader": {
+        "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572",
+        "date": "2026-12-12"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572",
+        "moved_m": 0,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader (cea1b296-72cf-4548-98ba-aa070cbfc572, 2026-12-12, through the app). Photograph viewed: the whole olive from the pasture, a short vast trunk of twisted grey ribs and hollows under a broad silver-green crown, two more old olives to its left, fences and fields behind, low winter sun, colour. Second photograph: the trunk close, ribs and hollows, the photographer's shadow. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'An olive tree at Herdade do Freixo do Meio', species 'Olive', girth 700 cm (in the story as theirs, not in girth_cm). No register entry within 100 m (corroborate.py); ICNF KNJ1/602, a wild olive at Monte do Zambujeiro, Foros de Vale Figueira (girth 8.5 m, height 10 m, age 1000 by the register, 2011), is registered at 38.6885,-8.3152, about 1.6 km from this pin; register coordinates are approximate, so it may be this tree or another (lead in data/leads/evora.json). The story says so and claims neither.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fvf_001-great-olive-of-freixo-do-meio.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_0ca44ad155ecd346c570f251",
+        "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-12, through the app); viewed and approved on 2026-12-12: the whole olive from the pasture, a short vast trunk of twisted grey ribs and hollows under a broad silver-green crown, two more old olives to its left, fences and fields behind, low winter sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fvf_001-the-great-olive-of-freixo-do-meio-cea1b296-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_0ca44ad155ecd346c570f251",
+          "sighting_id": "cea1b296-72cf-4548-98ba-aa070cbfc572-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

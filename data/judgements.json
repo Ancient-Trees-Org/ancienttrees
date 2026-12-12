@@ -362,6 +362,61 @@
    "agreed": null
   },
   {
+   "id": "sight:cea1b296-72cf-4548-98ba-aa070cbfc572",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "The Great Olive of Freixo do Meio",
+   "photo": "p_0ca44ad155ecd346c570f251/CEA1B296-72CF-4548-98BA-AA070CBFC572.jpg",
+   "reader_note": "",
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole hollow olive in pasture at Herdade do Freixo do Meio; lead photo of foros-de-vale-figueira/fvf_001, the trunk close-up in its gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:cea1b296-72cf-4548-98ba-aa070cbfc572",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "An olive tree at Herdade do Freixo do Meio",
+   "city": null,
+   "species": "Olive",
+   "photo": "p_0ca44ad155ecd346c570f251/CEA1B296-72CF-4548-98BA-AA070CBFC572.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a vast hollow olive, trunk a knot of twisted ribs under a wide crown, about 7 m round by the reader; GPS from the photo. Live as foros-de-vale-figueira/fvf_001 under the closed list.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2418",
+   "seen": "2026-12-12",
+   "kind": "a tip without a photograph",
+   "tree": "BFEC0562-DD4E-42C5-B3CE-F2A869162196",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "hold",
+   "reason": "wrong_subject: this row is the app's record of sighting bfec0562 (a cut twig of poplar leaves indoors), already judged today as lead:bfec0562; not a separate tip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",
