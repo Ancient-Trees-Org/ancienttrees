@@ -240,14 +240,18 @@
    "latitude": 49.255997,
    "longitude": -123.253119,
    "reason": "64.4 m, BC #1 grand fir (registry year 2020); vancouversbigtrees.com describes a 64.5 m grand fir in Totem Ravine but the base is 20 m down a steep ravine, a closed trail is fenced, and the page advises against going off trail; access for visitors not settled, no dated alive report.",
-   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/",
+   "species": "Fir (Abies sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Wesbrook Ravine bigleaf maple (registry #448)",
    "latitude": 49.244761,
    "longitude": -123.234167,
    "reason": "46.7 m, 1.2 m diameter, second tallest bigleaf maple in the registry per vancouversbigtrees.com, viewable a few metres from the road below Marine Drive west of Wesbrook Mall; that page is undated ('recently' on a tour) so alive-now rests on one undated hobbyist page. Worth a retry with a dated photo or iNaturalist record.",
-   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/"
+   "source": "https://vancouversbigtrees.com/ubcs-forests-and-big-trees/",
+   "species": "Maple (Acer sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
   },
   {
    "name": "Stanley Park Douglas-fir #479 (63.7 m) and #471 (54 m)",

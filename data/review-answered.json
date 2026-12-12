@@ -172,6 +172,10 @@
     "2026-12-10": {
       "note": "Trending retry bug fixed d8efc5ead; iOS scheduled runs fail at the Does-it-line-up steps (macOS runner, log not readable from here), left for a Mac session",
       "at": "2026-12-10T08:18:12+00:00"
+    },
+    "2026-12-12": {
+      "note": "iOS scheduled run 48883043927: floor job never acquired a macOS runner (GitHub capacity), look and test jobs green; not an app fault",
+      "at": "2026-12-12T00:35:37+00:00"
     }
   }
 }

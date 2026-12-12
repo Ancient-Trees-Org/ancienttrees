@@ -1,115 +1,121 @@
 {
-  "leads": [
-    {
-      "name": "Boundary Tree, Baskerville (Swan Locations 4 and 5)",
-      "source": "Wikidata Q66974768 / inHerit dbce1c8d-c815-4860-8db2-e7c61ec47012",
-      "reason": "Flooded Gum (Eucalyptus rudis) marked by Gov. James Stirling and Surveyor General J.S. Roe from 1829, on the Swan River bank at Memorial Ave, Baskerville, ~25km from Perth centre. Alive (living, fresh growth despite fire/termite damage), WA State Heritage listed, but this pass found no coordinates, no confirmed public-transport route within the day-trip boundary, and no stated public access/ownership. Second source (ABC News) confirms age and heritage listing but not access. Needs a coordinate fix and an access check before it can ship."
-    },
-    {
-      "name": "Tum Tum Tree (Norfolk Island Hibiscus)",
-      "source": "National Trust WA Significant Tree Register (FRE06T), 130-135 High Street, Fremantle; inHerit a212263a-bef9-4d60-8e9a-ec9407fd1e06",
-      "reason": "Norfolk Island Hibiscus (Lagunaria patersonii), planted c.1950, no statutory heritage listing (Tree Society register 1997 and National Trust recognition only). inHerit describes it as standing in a car park serving an adjacent residential flat complex, which reads as access attached to private flats rather than confirmed open public ground; only condition data is from a 1997 streetscape survey. Needs a current access check (is the carpark/laneway genuinely open to the public, e.g. as Tum Tum Tree Lane) and a second independent source before it can ship."
-    },
-    {
-      "name": "Moreton Bay Fig, 1076 Hay Street / Harvest Terrace corner, West Perth",
-      "source": "National Trust WA Significant Tree Register (PER13T); trusttrees.org.au/tree/WA/West_Perth/1076_Hay_Street",
-      "reason": "Single tree, road reserve corner site (public land per search snippets, not yet confirmed by a direct fetch). National Trust register: diameter 2m, height 20m, age given as 150 yrs, classified 11 Mar 2015, condition good. Only one source found and directly confirmed this pass (National Trust); the inHerit record for this specific tree could not be located among several similarly-named Moreton Bay Fig records checked (Bassendean, Bunbury records found instead, both different trees). Needs a second independent source before it ships.",
-      "species": "Fig (Ficus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
-    },
-    {
-      "name": "Cork Oak, Karrakatta Cemetery, Karrakatta",
-      "source": "National Trust WA Significant Tree Register (NED01T)",
-      "reason": "Single tree, Karrakatta Cemetery is public land and generally open. Not researched beyond the register listing this pass due to time; no age, girth or second source gathered yet.",
-      "species": "Oak (Quercus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
-    },
-    {
-      "name": "Moreton Bay Fig Trees, King's Square (St John's Square), Fremantle",
-      "source": "National Trust WA Significant Tree Register (FRE03T, listed as 6 trees, St Johns Square); inHerit 7b0ffc3a-49b3-4b0d-b31d-31c2be040164; mysay.fremantle.wa.gov.au/figtrees",
-      "reason": "Register describes 6 Moreton Bay Figs planted 1890s by Philip Webster, linking St John's Church to Fremantle Town Hall, a compact civic-square ensemble that could pass the collectible-point test. But a 2018 council decision (confirmed via the council's own MySay Fremantle page) removed and replaced at least 2 of the original trees (the 'Christmas Fig' and Tree No.5) due to decline, with a London Plane and a new fig planted in their place. The register's '6 trees' description is stale. Needs a current on-the-ground count of how many original fig trees remain before this can ship as either a single ensemble or as individually verified survivors."
-    },
-    {
-      "name": "Kings Park Peppermint (Agonis flexuosa), Ceremonial Walk area",
-      "source": "NRBT WA map (listing 323); iNaturalist 2025/2022 casual obs",
-      "reason": "Register girth 6.10 m, height 12 m, crown 19 m. Two casual iNaturalist observations of Agonis flexuosa lie 18 m and 50 m from the register point, so the trunk is not pinned to one tree; no Kings Park source names it. Lead only; needs a Kings Park source or a tighter fix."
-    },
-    {
-      "name": "Kings Park Canary Island Date Palm (Phoenix canariensis), Ceremonial Walk area",
-      "source": "NRBT WA map (listing 324); iNaturalist 2025 casual obs",
-      "reason": "Register girth 2.26 m, height 16 m. A minor ornamental palm beside per_009's river red gum; one casual iNaturalist observation about 15 m away. Not worth the walk alone; lead."
-    },
-    {
-      "name": "Fraser Avenue Moreton Bay Fig, Stone Pine, Canary Island Pine and the C.A. Hendry Lemon-scented Gum, Kings Park",
-      "source": "NRBT WA map (listings 325, 326, 327, 328)",
-      "reason": "Four register entries (Moreton Bay Fig girth 14.40 m, crown 47 m, 681 points; Stone Pine 4.86 m; Canary Island Pine 5.08 m; lemon-scented gum 3.55 m, 'C.A. Hendry') carry one or two shared coordinates on Fraser Avenue, Kings Park, which is a place point, not a tree point. No second source for any of them found (no iNaturalist observation within 80 m, Kings Park pages read mention only Fraser Avenue's red-flowering gums of 1898 and lemon-scented gums of 1938, plaque trees). The 14.4 m fig would be exceptional if it stands; needs a Kings Park source and a walk-up fix."
-    },
-    {
-      "name": "Moreton Bay Fig, 1076 Hay Street / Harvest Terrace corner, West Perth (second pass)",
-      "source": "National Trust WA listing https://trusttrees.org.au/tree/WA/West_Perth/1076_Hay_Street",
-      "reason": "Now read directly: National Trust WA listing (local significance), Moreton Bay Fig, individual tree, condition Good (measured 9 Oct 2014, classified 11 Mar 2015), age about 150 years, diameter 2 m, height 20 m, in the road reserve on the north-east corner of Hay Street and Harvest Terrace, visible on a 1948 aerial photo with an extensive canopy. The listing says access 'Restricted', which for a road-reserve tree is unexplained. Not delivered because the pin is not placeable: Nominatim finds Harvest Terrace (-31.9521, 115.8463) but no Hay Street intersection point, so the corner is uncertain by 100 m or more. Needs a fix (OSM tree node or aerial imagery) and a recent photograph."
-    },
-    {
-      "name": "Fred Jacoby Park Oak, Mundaring (the old English oak)",
-      "source": "inHerit / Echo Newspaper Jan 2024",
-      "reason": "DEAD: Echo newspaper reports the heritage-listed oak (planted c.1870 or after 1882, girth 4.95 m, believed the oldest oak in Western Australia) fell in a storm on 16 January 2024; DBCA coordinating removal. Never ship; some tourism pages still describe it as standing."
-    },
-    {
-      "name": "King Jarrah, Sawyers Valley (King Jarrah Rise, State Forest)",
-      "source": "Shire of Mundaring Municipal Inventory place 153; inHerit King Jarrah & Sawpit; National Trust listing exists",
-      "reason": "Jarrah rated exceptional significance, about 500 m south of Great Eastern Highway on the western edge of Sawyers Valley, State Forest. About 35 km east of Perth, no public transport within 30 minutes, no girth found; inHerit and the Trust page returned errors or empty text this pass. Lead for a pass that can read the inHerit record."
-    },
-    {
-      "name": "Jarrah 'Reservoir', Mundaring Weir Road, Paulls Valley",
-      "source": "NRBT WA map (listing 975)",
-      "reason": "Register girth 10.0 m, height 32 m, crown 20 m, 515 points: the largest girth in the Perth set. Point sits on Mundaring Weir Road at the reservoir. No second source, no iNaturalist observation, no public viewing spot found in searches; possibly inside the Water Corporation catchment. Lead; needs access evidence."
-    },
-    {
-      "name": "Tuart 'Timeless', Baldivis",
-      "source": "NRBT WA map (listing 1011); iNaturalist 2026-02-21 research grade",
-      "reason": "Register girth 7.70 m, height 33 m. One research-grade iNaturalist tuart observation 37 m accuracy at the point (about 45 m away). About 40 km south of Perth, Baldivis, no evidence it is on public ground (suburban development); lead needing an access check."
-    },
-    {
-      "name": "Swamp Paperbark, Burrendah Boulevard, Willetton",
-      "source": "NRBT WA map (listing 972)",
-      "reason": "Register girth 6.08 m, height 15.7 m. Nominatim puts the point on Burrendah Boulevard; no second source or observation found; a searched paperbark of that size would stand on a council reserve or verge. Lead."
-    },
-    {
-      "name": "Lemon-scented Gums, Crawley (Park Avenue) and Alfred Cove (Canning Highway)",
-      "source": "NRBT WA map (listings 1356, 1233)",
-      "reason": "Register girths 4.15 m / 4.01 m, heights 26 m / 36 m. Street or verge locations (Park Avenue, Crawley; Canning Highway, Alfred Cove), no second source, no observation. Leads for a pass with aerial imagery."
-    },
-    {
-      "name": "Marri, Walliston (Dianella Road)",
-      "source": "NRBT WA map (listing 1346)",
-      "reason": "Register girth 7.37 m but height only 11 m, so a gnarled stag-headed veteran; Dianella Road, Walliston (Kalamunda). No second source; public access unknown. Lead."
-    },
-    {
-      "name": "Wandoo, Gidgegannup",
-      "source": "NRBT WA map (listing 1322); iNaturalist research grade 2019 (accuracy 82 m)",
-      "reason": "Register girth 5.20 m, height 29 m. About 45 km north-east of Perth; one research-grade wandoo observation 7 m from the point confirms species at the spot, but land tenure and access are not known. Lead."
-    },
-    {
-      "name": "Moreton Bay Figs, Kings Square, Fremantle (the two remaining 1890s figs)",
-      "source": "City of Fremantle history centre and mysay.fremantle.wa.gov.au/figtrees (search summaries and the document list)",
-      "reason": "Figs planted about 1890 by Philip Webster; local history records say four were removed for safety and two mature 1890s figs remain, while the City's engagement page indicates the two figs are slated for replacement. Alive status in flux, so not delivered; needs the City's current position."
-    }
-  ],
-  "blocked": [
-    {
-      "name": "Tree, 1 Bannister Street",
-      "source": "Wikidata Q66976526",
-      "reason": "Wikidata's own entry name states 'tree removed'; State Registered Place designation for a tree that no longer stands. Dead/gone, never ships."
-    },
-    {
-      "name": "Ellen's Brook Estate - Cape Lilac Tree",
-      "source": "Wikidata Q66975154",
-      "reason": "City of Swan Heritage List / site visit source states the tree was removed following a 2016 site visit. Dead/gone, never ships."
-    },
-    {
-      "name": "Webster's Fig Tree (Moreton Bay Fig), 195 High Street, Fremantle",
-      "source": "National Trust WA register (FRE04T); freotopia.org; fremantle.wa.gov.au",
-      "reason": "Well documented and alive (independent 2023 arborist report, active 2024 council protection dispute), but stands in the front garden of Cranworth Villa, a private residential property (now flanked by a commercial chemist building). Hard rule on private land: front gardens and private houses' grounds stay out whatever the register says, however fine the tree. Blocked on access, not on any factual doubt."
-    }
-  ]
+ "leads": [
+  {
+   "name": "Boundary Tree, Baskerville (Swan Locations 4 and 5)",
+   "source": "Wikidata Q66974768 / inHerit dbce1c8d-c815-4860-8db2-e7c61ec47012",
+   "reason": "Flooded Gum (Eucalyptus rudis) marked by Gov. James Stirling and Surveyor General J.S. Roe from 1829, on the Swan River bank at Memorial Ave, Baskerville, ~25km from Perth centre. Alive (living, fresh growth despite fire/termite damage), WA State Heritage listed, but this pass found no coordinates, no confirmed public-transport route within the day-trip boundary, and no stated public access/ownership. Second source (ABC News) confirms age and heritage listing but not access. Needs a coordinate fix and an access check before it can ship."
+  },
+  {
+   "name": "Tum Tum Tree (Norfolk Island Hibiscus)",
+   "source": "National Trust WA Significant Tree Register (FRE06T), 130-135 High Street, Fremantle; inHerit a212263a-bef9-4d60-8e9a-ec9407fd1e06",
+   "reason": "Norfolk Island Hibiscus (Lagunaria patersonii), planted c.1950, no statutory heritage listing (Tree Society register 1997 and National Trust recognition only). inHerit describes it as standing in a car park serving an adjacent residential flat complex, which reads as access attached to private flats rather than confirmed open public ground; only condition data is from a 1997 streetscape survey. Needs a current access check (is the carpark/laneway genuinely open to the public, e.g. as Tum Tum Tree Lane) and a second independent source before it can ship."
+  },
+  {
+   "name": "Moreton Bay Fig, 1076 Hay Street / Harvest Terrace corner, West Perth",
+   "source": "National Trust WA Significant Tree Register (PER13T); trusttrees.org.au/tree/WA/West_Perth/1076_Hay_Street",
+   "reason": "Single tree, road reserve corner site (public land per search snippets, not yet confirmed by a direct fetch). National Trust register: diameter 2m, height 20m, age given as 150 yrs, classified 11 Mar 2015, condition good. Only one source found and directly confirmed this pass (National Trust); the inHerit record for this specific tree could not be located among several similarly-named Moreton Bay Fig records checked (Bassendean, Bunbury records found instead, both different trees). Needs a second independent source before it ships.",
+   "species": "Fig (Ficus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Cork Oak, Karrakatta Cemetery, Karrakatta",
+   "source": "National Trust WA Significant Tree Register (NED01T)",
+   "reason": "Single tree, Karrakatta Cemetery is public land and generally open. Not researched beyond the register listing this pass due to time; no age, girth or second source gathered yet.",
+   "species": "Oak (Quercus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Moreton Bay Fig Trees, King's Square (St John's Square), Fremantle",
+   "source": "National Trust WA Significant Tree Register (FRE03T, listed as 6 trees, St Johns Square); inHerit 7b0ffc3a-49b3-4b0d-b31d-31c2be040164; mysay.fremantle.wa.gov.au/figtrees",
+   "reason": "Register describes 6 Moreton Bay Figs planted 1890s by Philip Webster, linking St John's Church to Fremantle Town Hall, a compact civic-square ensemble that could pass the collectible-point test. But a 2018 council decision (confirmed via the council's own MySay Fremantle page) removed and replaced at least 2 of the original trees (the 'Christmas Fig' and Tree No.5) due to decline, with a London Plane and a new fig planted in their place. The register's '6 trees' description is stale. Needs a current on-the-ground count of how many original fig trees remain before this can ship as either a single ensemble or as individually verified survivors."
+  },
+  {
+   "name": "Kings Park Peppermint (Agonis flexuosa), Ceremonial Walk area",
+   "source": "NRBT WA map (listing 323); iNaturalist 2025/2022 casual obs",
+   "reason": "Register girth 6.10 m, height 12 m, crown 19 m. Two casual iNaturalist observations of Agonis flexuosa lie 18 m and 50 m from the register point, so the trunk is not pinned to one tree; no Kings Park source names it. Lead only; needs a Kings Park source or a tighter fix."
+  },
+  {
+   "name": "Kings Park Canary Island Date Palm (Phoenix canariensis), Ceremonial Walk area",
+   "source": "NRBT WA map (listing 324); iNaturalist 2025 casual obs",
+   "reason": "Register girth 2.26 m, height 16 m. A minor ornamental palm beside per_009's river red gum; one casual iNaturalist observation about 15 m away. Not worth the walk alone; lead.",
+   "species": "Date Palm (Phoenix sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Fraser Avenue Moreton Bay Fig, Stone Pine, Canary Island Pine and the C.A. Hendry Lemon-scented Gum, Kings Park",
+   "source": "NRBT WA map (listings 325, 326, 327, 328)",
+   "reason": "Four register entries (Moreton Bay Fig girth 14.40 m, crown 47 m, 681 points; Stone Pine 4.86 m; Canary Island Pine 5.08 m; lemon-scented gum 3.55 m, 'C.A. Hendry') carry one or two shared coordinates on Fraser Avenue, Kings Park, which is a place point, not a tree point. No second source for any of them found (no iNaturalist observation within 80 m, Kings Park pages read mention only Fraser Avenue's red-flowering gums of 1898 and lemon-scented gums of 1938, plaque trees). The 14.4 m fig would be exceptional if it stands; needs a Kings Park source and a walk-up fix."
+  },
+  {
+   "name": "Moreton Bay Fig, 1076 Hay Street / Harvest Terrace corner, West Perth (second pass)",
+   "source": "National Trust WA listing https://trusttrees.org.au/tree/WA/West_Perth/1076_Hay_Street",
+   "reason": "Now read directly: National Trust WA listing (local significance), Moreton Bay Fig, individual tree, condition Good (measured 9 Oct 2014, classified 11 Mar 2015), age about 150 years, diameter 2 m, height 20 m, in the road reserve on the north-east corner of Hay Street and Harvest Terrace, visible on a 1948 aerial photo with an extensive canopy. The listing says access 'Restricted', which for a road-reserve tree is unexplained. Not delivered because the pin is not placeable: Nominatim finds Harvest Terrace (-31.9521, 115.8463) but no Hay Street intersection point, so the corner is uncertain by 100 m or more. Needs a fix (OSM tree node or aerial imagery) and a recent photograph."
+  },
+  {
+   "name": "Fred Jacoby Park Oak, Mundaring (the old English oak)",
+   "source": "inHerit / Echo Newspaper Jan 2024",
+   "reason": "DEAD: Echo newspaper reports the heritage-listed oak (planted c.1870 or after 1882, girth 4.95 m, believed the oldest oak in Western Australia) fell in a storm on 16 January 2024; DBCA coordinating removal. Never ship; some tourism pages still describe it as standing."
+  },
+  {
+   "name": "King Jarrah, Sawyers Valley (King Jarrah Rise, State Forest)",
+   "source": "Shire of Mundaring Municipal Inventory place 153; inHerit King Jarrah & Sawpit; National Trust listing exists",
+   "reason": "Jarrah rated exceptional significance, about 500 m south of Great Eastern Highway on the western edge of Sawyers Valley, State Forest. About 35 km east of Perth, no public transport within 30 minutes, no girth found; inHerit and the Trust page returned errors or empty text this pass. Lead for a pass that can read the inHerit record.",
+   "species": "Eucalyptus (Eucalyptus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Jarrah 'Reservoir', Mundaring Weir Road, Paulls Valley",
+   "source": "NRBT WA map (listing 975)",
+   "reason": "Register girth 10.0 m, height 32 m, crown 20 m, 515 points: the largest girth in the Perth set. Point sits on Mundaring Weir Road at the reservoir. No second source, no iNaturalist observation, no public viewing spot found in searches; possibly inside the Water Corporation catchment. Lead; needs access evidence."
+  },
+  {
+   "name": "Tuart 'Timeless', Baldivis",
+   "source": "NRBT WA map (listing 1011); iNaturalist 2026-02-21 research grade",
+   "reason": "Register girth 7.70 m, height 33 m. One research-grade iNaturalist tuart observation 37 m accuracy at the point (about 45 m away). About 40 km south of Perth, Baldivis, no evidence it is on public ground (suburban development); lead needing an access check."
+  },
+  {
+   "name": "Swamp Paperbark, Burrendah Boulevard, Willetton",
+   "source": "NRBT WA map (listing 972)",
+   "reason": "Register girth 6.08 m, height 15.7 m. Nominatim puts the point on Burrendah Boulevard; no second source or observation found; a searched paperbark of that size would stand on a council reserve or verge. Lead."
+  },
+  {
+   "name": "Lemon-scented Gums, Crawley (Park Avenue) and Alfred Cove (Canning Highway)",
+   "source": "NRBT WA map (listings 1356, 1233)",
+   "reason": "Register girths 4.15 m / 4.01 m, heights 26 m / 36 m. Street or verge locations (Park Avenue, Crawley; Canning Highway, Alfred Cove), no second source, no observation. Leads for a pass with aerial imagery."
+  },
+  {
+   "name": "Marri, Walliston (Dianella Road)",
+   "source": "NRBT WA map (listing 1346)",
+   "reason": "Register girth 7.37 m but height only 11 m, so a gnarled stag-headed veteran; Dianella Road, Walliston (Kalamunda). No second source; public access unknown. Lead."
+  },
+  {
+   "name": "Wandoo, Gidgegannup",
+   "source": "NRBT WA map (listing 1322); iNaturalist research grade 2019 (accuracy 82 m)",
+   "reason": "Register girth 5.20 m, height 29 m. About 45 km north-east of Perth; one research-grade wandoo observation 7 m from the point confirms species at the spot, but land tenure and access are not known. Lead."
+  },
+  {
+   "name": "Moreton Bay Figs, Kings Square, Fremantle (the two remaining 1890s figs)",
+   "source": "City of Fremantle history centre and mysay.fremantle.wa.gov.au/figtrees (search summaries and the document list)",
+   "reason": "Figs planted about 1890 by Philip Webster; local history records say four were removed for safety and two mature 1890s figs remain, while the City's engagement page indicates the two figs are slated for replacement. Alive status in flux, so not delivered; needs the City's current position.",
+   "species": "Fig (Ficus sp.)",
+   "species_basis": "genus read from the tree's own name; ask the reader which species"
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Tree, 1 Bannister Street",
+   "source": "Wikidata Q66976526",
+   "reason": "Wikidata's own entry name states 'tree removed'; State Registered Place designation for a tree that no longer stands. Dead/gone, never ships."
+  },
+  {
+   "name": "Ellen's Brook Estate - Cape Lilac Tree",
+   "source": "Wikidata Q66975154",
+   "reason": "City of Swan Heritage List / site visit source states the tree was removed following a 2016 site visit. Dead/gone, never ships."
+  },
+  {
+   "name": "Webster's Fig Tree (Moreton Bay Fig), 195 High Street, Fremantle",
+   "source": "National Trust WA register (FRE04T); freotopia.org; fremantle.wa.gov.au",
+   "reason": "Well documented and alive (independent 2023 arborist report, active 2024 council protection dispute), but stands in the front garden of Cranworth Villa, a private residential property (now flanked by a commercial chemist building). Hard rule on private land: front gardens and private houses' grounds stay out whatever the register says, however fine the tree. Blocked on access, not on any factual doubt."
+  }
+ ]
 }

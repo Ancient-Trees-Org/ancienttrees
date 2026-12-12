@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 night run: homepage photographs sized to the shelf card
+
+- **Changed**: the Web "Photos" light was red (photos-live.yml, 4 days running). Cause: the home page's shelf cards are 180 px wide on a phone (`.shelf-row-wide`), but their `sizes` said 72vw, so a phone fetched the 1200 copy (2.2 times the pixels shown, up to 950 KB). `sizes` is now `(max-width: 800px) 180px, 200px` on the three shelf card builders in HomePage.astro. Not rendered here (no build in this runner); the next hourly photos-live run is the proof.
+- iOS red: the scheduled run 48883043927 failed only because its "floor" job never got a macOS runner (GitHub capacity); look and test jobs were green. Answered in health.py.
+- The 5 READY leads (Canada) are under the six a write pass needs; own research stays paused.
+
 ## 2026-12-11 session: Android app sent to Google for production
 
 - **Changed**: Google granted production access (the dashboard says so; requested 2026-12-10). Build 13 (0.1.0), live in the Alpha closed test since 10 Dec in 178 countries with 102 testers, was promoted to Production: full rollout, every country and "rest of the world", the same notes in 9 languages. Sent for review in Play Console on Hidde's word ("hem live gooien"). Managed publishing is off, so Play publishes it on its own once approved (usually within 7 days, often sooner).
