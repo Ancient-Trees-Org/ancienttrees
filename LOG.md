@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: the Freixo do Meio olive carries its reader's age
+
+- **Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio**: a suggested edit (report 1000200) gave the age as more than 1,000 years. It is now on the page as "more than 1,000 years, by a reader's estimate" (`age_min` 1000). The story, question answer and FAQ no longer say the age is unknown; they give it as the reader's estimate, which no source confirms. Their girth of 700 cm was already in the story as theirs. Their species "Olive" keeps our canonical name, Olive (Olea europaea). There are no translations of this place. The report is closed `holds`, with no mail, because `tree_reports.py --close` refuses `changed` (the same mismatch noted earlier, still open for a session).
+- Nothing else was waiting: no copyright notices, photographs, note checks, reader edits, tips or feedback. The 33 `lead` rows in _sightings.json are our own account's and old retired ones, which `sightings_inbox.py` does not count as open. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: the Lone Oak of Zeddam moves to where its reader says it stands
 
 - **Zeddam/zed_001, The Lone Oak of Zeddam**: the reader who added it this afternoon reported (1000199, wrong location) that it stands a good deal further west, by Bosweg and Schapenweg. The earlier pin was where their phone was when they sent it (`location_kind` device). Their photo shows the oak only some tens of metres from the camera, so that was never a fix at the tree. Because the tree is theirs, their move is taken: the pin is now on the corner of Bosweg and Schapenweg (51.90665, 6.25089, from OpenStreetMap), about 505 m west-southwest. It is approximate, with `pin_source` recorded as the reader's own placing. The address, access line and FAQ now name the corner. Their report is in their own words, so it was closed `holds` with no mail; the digest shows him their sentence.
