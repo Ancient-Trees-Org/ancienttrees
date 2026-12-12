@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-12 night run (GitHub): four Canadian trees written, app-only
+
+- **Product**: Vancouver (The Totem Giant grand fir, The Wesbrook Ravine Bigleaf Maple) and Victoria (Witty's Lagoon arbutus) and Toronto (Sunnybrook Park cottonwood) are written from the five READY leads. All four are app-only (Canada is app first), no photograph, each story states its last measurement date and asks readers for a life check. The Hawk Hill black oak (Toronto) was held as a dead snag. About 95k tokens for four trees.
+- **Rung 1**: nothing waiting; one new note on the Verona ginkgo ("don't miss it, especially in autumn"), harmless, marked read.
+- **Rung 2**: health.py was red only for the iOS app: the scheduled run's `floor` job was never acquired by a macOS runner (GitHub capacity), look and test jobs passed. Answered in health.py, not a code fault.
+- **Shelf**: the awaiting-a-writer pile is mostly stale or duplicate-flagged files; only taiwan and wexford hold one story each. Next window: the enrich lane (new-york, london, new-orleans, copenhagen, chicago).
+- For Hidde: the Vancouver and Toronto city intros and FAQs undercount their trees by one or two; left alone.
+
 ## 2026-12-12 reader judge: two screenshots of the Verona ginkgo held, nothing new live
 
 - **Held**: a reader's app photo of the Ginkgo of Piazza Indipendenza (ver_003, Verona) in full autumn gold. It is plainly this tree, but the image is a phone screenshot: a status bar with a Facebook icon and a navigation bar are in the frame. Under the screenshot rule it waits for the maker's yes (`doubt_photo`, season_seen `turning`). The tree keeps its current reader lead and gallery. The same reader sent the same screenshot a second time, so I rejected that one as a `duplicate`.
