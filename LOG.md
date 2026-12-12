@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-12 night run, third attempt: nothing to ship, iOS red unchanged
+
+- Claims: none standing. READY leads: 0. Pending write files are all stale or flagged duplicate/id clashes; reader_words, recognise --stuck: nothing. Own research paused, so no verify dispatch.
+- iOS app: the 12-11 scheduled run's `floor` job was cancelled (look and test green), the 12-12 scheduled run is still in progress. Not a code fault from what the logs show; recheck once that run finishes.
+- For the next run: if iOS 12-12 also ends red with a failing step, that is rung 2.
+
 ## 2026-12-12 night run, second attempt: nothing left to ship
 
 - Released the stale sydney enrich claim. READY leads: 0. The awaiting-a-writer pile is stale or duplicate-flagged files (checked `passcheck.py --pending`), nothing to write; own research stays paused.
