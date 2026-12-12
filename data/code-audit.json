@@ -1840,9 +1840,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/EditTree.kt",
    "summary": "Android Edit tree: Move the pin did nothing; the pin map was drawn under the Edit tree sheet (also Suggest an edit)",
    "first_seen": "2026-12-12",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "android/app/src/androidTest/java/app/ancienttrees/PinOverSheetWalk.kt the_pin_map_opens_over_the_edit_sheet"
+   "test": "android/app/src/androidTest/java/app/ancienttrees/PinOverSheetWalk.kt the_pin_map_opens_over_the_edit_sheet",
+   "fixed_in": "42c685c9d"
   }
  ]
 }
