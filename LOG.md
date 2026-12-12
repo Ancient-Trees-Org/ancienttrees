@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a lone oak at Highworth, near Swindon, goes live
+
+- **New**: Highworth/hwt_001, The Valley Oak of Highworth (sighting 59024e28, sent through the app, no note). It is a broad old oak standing alone in a meadow at the south-west edge of Highworth, photographed at sunrise in November with frost on the grass. The species is given as the genus, Oak (Quercus sp.). "Valley Oak" is the reader's own name for the tree, not the Californian species. The reader's age (about 500 years) and girth (350 cm) are in the story as theirs, not in `girth_cm`. The reader placed the pin by hand, so it is approximate and the address says it marks the area. No register entry within 100 m. Access is unknown beyond the mown path in the photograph, and the `access` line says so. The photo is filed as November and `bare`. Highworth is a new one-tree place, with an intro, question texts and three FAQ entries.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks, edits by readers, unjudged tips, open feedback, unplaced mailed photos or uncovered readers' notes. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: the Freixo do Meio olive learns who dates it and when to visit
 
 - **Foros de Vale Figueira/fvf_001, The Great Olive of Freixo do Meio**: the reader who sent it replied by mail (feedback 2431). The estate's owners told them the olive is over 1,000 years old and plan to apply for its official listing. The estate is private but open to visitors every day, and its activities are booked ahead. All of this is now in the story, access, question answer, context and FAQ, written in our own words and not quoted, because a mail gives no yes to quote. The age stays "by a reader's estimate". The context was trimmed back to 200 words.

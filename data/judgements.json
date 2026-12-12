@@ -483,6 +483,34 @@
    "agreed": null
   },
   {
+   "id": "lead:59024e28-3567-4ac2-8203-aaa707914615",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Valley Oak",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_036f40ba23c5d0af5403ea6f/59024E28-3567-4AC2-8203-AAA707914615.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad old oak alone in a frosty meadow at sunrise, a mown path towards it. Stands out in its setting; pin placed by hand, so approximate. Live as highworth/hwt_001, a new one-tree place; the reader's age (500 years) and girth (350 cm) in the story as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

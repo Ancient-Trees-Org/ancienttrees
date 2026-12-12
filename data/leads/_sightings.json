@@ -18966,6 +18966,39 @@
    "seen": "2026-12-12",
    "judged": "2026-12-12",
    "published_as": "foros-de-vale-figueira/fvf_001"
+  },
+  {
+   "sighting_id": "59024e28-3567-4ac2-8203-aaa707914615",
+   "user_id": "p_036f40ba23c5d0af5403ea6f",
+   "mine": false,
+   "name": "Valley Oak",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": "500 years",
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.6219641219298,
+   "longitude": -1.72213236718135,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_036f40ba23c5d0af5403ea6f/59024E28-3567-4AC2-8203-AAA707914615.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "published: a broad old oak standing alone in a rough meadow white with frost, bare for winter, its crown of crooked limbs black against a sunrise, the sun behind the trunk, a mown path running through the grass in front, hedges and more trees on the skyline, daylight at dawn, colour.",
+   "seen": "2026-12-12",
+   "published_as": "highworth/hwt_001",
+   "judged": "2026-12-12"
   }
  ]
 }
