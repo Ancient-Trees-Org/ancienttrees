@@ -151,17 +151,17 @@ def load_accounts():
 
 def load_waitlist():
     import inbox
+    import supa_page
     key = inbox.load_key()
     h = {"apikey": key, "Authorization": "Bearer " + key}
-    rows, off = [], 0
-    while True:
-        req = urllib.request.Request(inbox.SUPA + f"/rest/v1/waitlist?select=email,source,created_at"
-                                     f"&order=created_at.desc&offset={off}&limit=1000", headers=h)
-        page = json.load(urllib.request.urlopen(req, timeout=30))
-        rows += page
-        if len(page) < 1000:
-            break
-        off += 1000
+
+    def fetch(path):
+        if supa_page.wants_paging(path):
+            return supa_page.read_all(fetch, path)
+        req = urllib.request.Request(inbox.SUPA + path, headers=h)
+        return json.load(urllib.request.urlopen(req, timeout=30))
+
+    rows = fetch("/rest/v1/waitlist?select=email,source,created_at&order=created_at.desc")
     return [r.get("email") for r in rows if r.get("source") != "chain-test"]
 
 
