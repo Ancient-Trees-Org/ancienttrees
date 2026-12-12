@@ -29,7 +29,7 @@ Under 300 characters, counted by a script, one of the two openers only:
 - with a tree or nature article of theirs: "Hi <first>, I found you through the article about <what it was about, said loosely, never its title>. I'm building Ancient Trees, a map of old trees worth a detour. The Guardian wrote about it: https://www.theguardian.com/environment/2026/nov/15/ancient-tree-worth-a-detour-digital-app- Would it be interesting to talk? Hidde"
 - without one: "Hi <first>, I'm making Ancient Trees, a map of old trees worth a detour, which felt like your territory. The Guardian wrote about it: <same link> Would it be interesting to talk? Hidde"
 - Italy only (Hidde, 2026-12-11): "Hi <first>, I'm Hidde, I'm making Ancient Trees, a map of old trees worth a detour. I've been surprised by how much Italy has picked it up: ... Would you like to do an interview some time? Hidde", with the claim re-checked against PostHog.
-Give the LinkedIn profile URL when a web search clearly matches the person and outlet; never log in to LinkedIn.
+**Every A name gets a profile search** (Hidde, 2026-12-12: "zoek ook profiellinks op in je nachtruns"): web search "<full name> <outlet> LinkedIn" (and "<full name> journalist LinkedIn" when that finds nothing); set `linkedin_url` (a linkedin.com/in/ address) only when the result's headline or snippet names the outlet or their beat, else leave it out, and always set `linkedin_searched: "<YYYY-MM-DD>"`. Never open, log in to or fetch linkedin.com itself; the search result is enough. **Backfill first**: before sourcing a new market, give every A name in drafts/batches/press-*.json without `linkedin_searched` the same search, mailed people first (`python3 scripts/press_markets.py --linkedin-due` names who is due).
 
 ## 5. Deliver
 
