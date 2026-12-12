@@ -3658,6 +3658,16 @@
         "The Twin Redwood of Rúa de San Clemente"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_88c227c08e0a1f0a0515622c",
+      "place_slug": "zeddam",
+      "place_name": "Zeddam",
+      "date": "2026-12-12",
+      "trees": [
+        "The Lone Oak of Zeddam"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
