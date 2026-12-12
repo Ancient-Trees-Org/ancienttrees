@@ -6,6 +6,7 @@
 - **Rung 1**: nothing waiting; one new note on the Verona ginkgo ("don't miss it, especially in autumn"), harmless, marked read.
 - **Rung 2**: health.py was red only for the iOS app: the scheduled run's `floor` job was never acquired by a macOS runner (GitHub capacity), look and test jobs passed. Answered in health.py, not a code fault.
 - **Shelf**: the awaiting-a-writer pile is mostly stale or duplicate-flagged files; only taiwan and wexford hold one story each. Next window: the enrich lane (new-york, london, new-orleans, copenhagen, chicago).
+- **Enrich pass (new-york, london, new-orleans, copenhagen, chicago)**: closed nothing. 8 trees, no per-tree register, measurement or better access line found; 22 gaps recorded as dead ends for 90 days with `enrich.py --done`. It was a quick pass (about a minute of agent time) that did not open the City Park walking-tour scan for nol_011 or the Danish inventories for Copenhagen, so those dead ends are thin and worth a deeper look with `enrich.py --brief` once the 90 days or a manual reset allow.
 - For Hidde: the Vancouver and Toronto city intros and FAQs undercount their trees by one or two; left alone.
 
 ## 2026-12-12 reader judge: two screenshots of the Verona ginkgo held, nothing new live
