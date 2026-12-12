@@ -16,7 +16,7 @@
     },
     {
       "q": "Where exactly does it stand?",
-      "a": "At the edge of an open field just outside Zeddam, between a pine wood and a broadleaved wood. The pin marks the spot where the reader stood to photograph it."
+      "a": "In an open field just outside Zeddam, near where Bosweg meets Schapenweg, between a pine wood and a broadleaved wood. The pin marks that corner; look for the one big oak standing alone in the field."
     },
     {
       "q": "Can you walk up to it?",
@@ -29,29 +29,30 @@
       "name": "The Lone Oak of Zeddam",
       "species": "Oak (Quercus sp.)",
       "location": {
-        "address": "Field edge on the outskirts of Zeddam, Montferland, Gelderland",
-        "latitude": 51.908224,
-        "longitude": 6.2577843,
+        "address": "Field by the corner of Bosweg and Schapenweg, Zeddam, Montferland, Gelderland",
+        "latitude": 51.90665,
+        "longitude": 6.25089,
         "neighbourhood": "Zeddam"
       },
       "how_to_recognise": "The one big oak standing alone in an open field between two woods, pines on one side and broadleaves on the other: a short, thick trunk under a broad round crown.",
-      "access": "At the edge of a field just outside Zeddam, where a reader photographed it. We do not know whether a path passes it; if the field is closed, look from its edge.",
+      "access": "In a field just outside Zeddam, near the corner of Bosweg and Schapenweg. We do not know whether a path passes it; if the field is closed, look from its edge.",
       "story": "A reader walking outside Zeddam on a December afternoon stopped in a field and sent us this oak, and the photograph shows why. It stands entirely on its own, with nothing near it to crowd its shape.\n\nZeddam is a village in the east of Gelderland, close to the German border, where farmland runs up to the wooded slopes of the Montferland hills. In the picture the woods close in on either side, pines dark on the right and bare broadleaves on the left, and in the open ground between them this single tree has grown the way an oak grows when it has room. A short, thick trunk splits low into a handful of great limbs, and those branch again and again into a crown almost as wide as it is tall, round as a drawn tree, every twig showing in winter.\n\nThat shape takes time. Oaks left alone in open fields spread out rather than up, and a crown this broad on a trunk this stout suggests a tree that has stood here for a good many generations. We do not know its age, its girth or which oak it is; the shape and bark say oak, but not whether it is pedunculate or sessile. If you know it, or have measured it, tell us here.\n\nCome late on a winter afternoon, as the reader did, when the low sun lights the sky behind the branches.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "dae1c350-2795-4909-8911-4c890420f249",
         "date": "2026-12-12"
       },
-      "location_precision": "confirmed",
+      "location_precision": "approximate",
       "pin_source": {
-        "kind": "reader GPS fix",
+        "kind": "reader's hand-placed pin",
+        "report": "reader report 1000199, the corner of Bosweg and Schapenweg",
         "sighting_id": "dae1c350-2795-4909-8911-4c890420f249",
-        "moved_m": 0,
+        "moved_m": 505,
         "date": "2026-12-12",
-        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+        "note": "The reader who added the tree reported it stands a good deal further west, by Bosweg and Schapenweg; the pin is on that road corner (OpenStreetMap), about 505 m west-southwest of the phone's position when the photo was sent. The photo shows the tree some tens of metres from the camera, so the send position was not at the tree."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-12 reader judge: sent by a reader (dae1c350-2795-4909-8911-4c890420f249, 2026-12-12, through the app, no note). Photograph viewed: one broad oak standing alone at the edge of a field, bare, its whole round crown against a cloudy winter sky, woods behind it on both sides, late daylight, colour. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a GPS fix and a photograph of a tree that stands out in its setting. Species left at genus: shape and silhouette are an oak's, the photo cannot tell pedunculate from sessile. Access unknown beyond the field edge, said so on the page (Hidde, 2026-12-07: \"we horen het wel\").",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader (dae1c350-2795-4909-8911-4c890420f249, 2026-12-12, through the app, no note). Photograph viewed: one broad oak standing alone at the edge of a field, bare, its whole round crown against a cloudy winter sky, woods behind it on both sides, late daylight, colour. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a GPS fix and a photograph of a tree that stands out in its setting. Species left at genus: shape and silhouette are an oak's, the photo cannot tell pedunculate from sessile. Access unknown beyond the field edge, said so on the page (Hidde, 2026-12-07: \"we horen het wel\"). 2026-12-12 reader report 1000199 (wrong location, from the account that added the tree): it stands a good deal further west, by Bosweg and Schapenweg. Pin moved about 505 m to that road corner (51.90665, 6.25089, OpenStreetMap), approximate; the earlier pin was the phone's position at sending (location_kind device), and the photo shows the tree tens of metres off, so it was not a fix at the tree.",
       "photo": {
         "url": "https://ancienttrees.app/photos/zed_001-lone-oak-of-zeddam.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",

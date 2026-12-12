@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: the Lone Oak of Zeddam moves to where its reader says it stands
+
+- **Zeddam/zed_001, The Lone Oak of Zeddam**: the reader who added it this afternoon reported (1000199, wrong location) that it stands a good deal further west, by Bosweg and Schapenweg. The earlier pin was where their phone was when they sent it (`location_kind` device). Their photo shows the oak only some tens of metres from the camera, so that was never a fix at the tree. Because the tree is theirs, their move is taken: the pin is now on the corner of Bosweg and Schapenweg (51.90665, 6.25089, from OpenStreetMap), about 505 m west-southwest. It is approximate, with `pin_source` recorded as the reader's own placing. The address, access line and FAQ now name the corner. Their report is in their own words, so it was closed `holds` with no mail; the digest shows him their sentence.
+- Nothing else was waiting: no copyright notices, photographs, note checks, edits by readers or feedback. The 33 waiting leads in _sightings.json are all our own account's (`mine`). qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: a reader's photograph now leads the King Oak, and the Brook poplar has its reader's age
 
 - **Jægerspris Nordskov/jae_001, Kongeegen (the King Oak)**: a reader's photograph from July 2024 (sighting a2ca4c62) shows the whole tree in summer leaf behind its viewing fence. You can see the hollow shell, the support poles and the living crown above the beech wood. It is now the lead, and the stock photo moved to the gallery (`season_seen` green, month 7).
