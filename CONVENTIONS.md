@@ -4689,3 +4689,12 @@ Hidde, 2026-12-09: "oke zoek naar conventies en kom met een advies", then "Ja, d
 - **The vendors split the names themselves**: OpenAI GPTBot (training) against OAI-SearchBot and ChatGPT-User; Anthropic ClaudeBot against Claude-SearchBot and Claude-User; Google-Extended against Googlebot (Google: no effect on Search, AI Overviews or AI Mode); Applebot-Extended against Applebot. The IETF AIPREF token `__usage_ai-training` is read by Google from early 2027.
 - **So, ours**: the Tripadvisor line. Training refused by name, every search crawler and the rest welcome, disallows written before `Allow: /` so first-match parsers read it as Google does. site/public/robots.txt; DECISIONS.md 2026-12-09.
 - **2026-12-10, AllTrails' line instead**: AI search refused too (4 of 1,068 sessions came from ChatGPT since 11-24), the search engines (Googlebot, Bingbot, Applebot, DuckDuckBot) welcome; the terms copy AllTrails' 2025-12-17 restrictions (2.1, 4.1 vii, 5.1). DECISIONS.md 2026-12-10.
+
+## The store a visitor is sent to, iPhone or Android (2026-12-10, looked at)
+
+Hidde: "dat iedereen die met een Android binnenkomt ook de App Store link naar Google Play krijgt ... moeten we ook op sommige punten 2 knoppen gaan laten zien?" **AllTrails, read 2026-12-10 in a browser with an Android phone's user agent**: its "Download the app" buttons carry no store link in the page, a script picks the store by phone; an Android phone gets a sheet of its own ("Continue in app" / "Continue in Chrome", Chrome's icon) where an iPhone gets the iOS one; the footer shows BOTH badges, Apple's and Google's own artwork, on every device, each linking through its own short link (alltrails.io) that routes by phone; a laptop gets the QR dialog (entry 2026-09-03 above).
+
+- **A phone sees one store**: we always know iPhone or Android from the user agent on a phone, so every "Get the app" tap goes straight to that phone's store, no sheet in between (AppDownloadModal).
+- **No store badges at all, the QR is smart**: a laptop sees only the QR, which encodes /get and sends each phone to its own store, as AllTrails' dialog (Hidde, 2026-12-10: "dan hoef je natuurlijk nergens die playbutton te zetten"). The badge in AllTrails' footer we do not copy.
+- **We do not copy the Android "Continue in Chrome" sheet**: it is the full-screen interstitial refused in "Sending a mobile visitor to the app" (search is our channel).
+- Built behind `PLAY_LIVE` in site-config.ts (false until the app is public on Play).
