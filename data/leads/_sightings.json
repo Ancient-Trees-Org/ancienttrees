@@ -18753,10 +18753,11 @@
     "nearest": []
    },
    "status": "published",
-   "why": "Photograph viewed 2026-12-12: the whole olive from beside it: a huge twisted trunk on a spread of mossy grey-brown buttress roots, splitting into crooked limbs under a wide silver-green crown against a blue sky; a building with a red-framed door behind it on the right, a parked car at the left edge, a pot of pink heather among the roots, daylight, colour. Live as velletri/vlt_001 under the closed list (Hidde, 2026-11-17).",
+   "why": "Photograph viewed 2026-12-12: the whole olive from beside it: a huge twisted trunk on a spread of mossy grey-brown buttress roots, splitting into crooked limbs under a wide silver-green crown against a blue sky; a building with a red-framed door behind it on the right, a parked car at the left edge, a pot of pink heather among the roots, daylight, colour. Live as velletri/vlt_001 under the closed list (Hidde, 2026-11-17). Retired the same day: the reader who sent it reported that the tree is no longer there (report 1000198); velletri/vlt_001 moved to data/leads/velletri.json.",
    "seen": "2026-12-12",
    "judged": "2026-12-12",
-   "published_as": "velletri/vlt_001"
+   "published_as": "velletri/vlt_001",
+   "photo_unused": "retired"
   },
   {
    "sighting_id": "69a3368c-706a-4745-9b9c-a2a36eaeb9a5",
@@ -18862,6 +18863,72 @@
    "seen": "2026-12-12",
    "judged": "2026-12-12",
    "published_as": "brook-kent/bko_001"
+  },
+  {
+   "sighting_id": "bfec0562-dd4e-42c5-b3ce-f2a869162196",
+   "user_id": "p_88ade295a887935630820c8f",
+   "mine": false,
+   "name": "Black Poplar",
+   "unsure_among": null,
+   "species": "Black Poplar",
+   "age": null,
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.1601861111111,
+   "longitude": 0.952772222222222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_88ade295a887935630820c8f/BFEC0562-DD4E-42C5-B3CE-F2A869162196.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 475,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photograph viewed 2026-12-12: a cut twig of poplar leaves lying on a white table indoors, no tree in the frame; the photo's GPS is where the twig lay, not a tree. Same reader, same species and the same 600 cm girth as the Hollow Black Poplar of Brook they sent today (brook-kent/bko_001, 475 m away), so most likely a twig of that tree sent to show its leaves. Not a new tree; the leaves are kept off bko_001's page because they were photographed away from the tree. No mail (wrong_subject).",
+   "seen": "2026-12-12",
+   "hold": "wrong_subject",
+   "judged": "2026-12-12"
+  },
+  {
+   "sighting_id": "297b5a3c-1075-4235-8832-e121b1c33af2",
+   "user_id": "p_88ade295a887935630820c8f",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "500",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "This oak is located in the Pleasures Ground at Cobham Hall and reputedly was there when Queen Elizabeth I paid a visit to the hall.",
+   "latitude": 51.1475181389079,
+   "longitude": 0.977424169384193,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_88ade295a887935630820c8f/297B5A3C-1075-4235-8832-E121B1C33AF2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photograph viewed 2026-12-12: a huge old pedunculate oak, its trunk swollen with burrs, a person hugging it for scale, ivy at the foot, summer leaf, daylight. A tree well worth a page. But the image is a 540 px square with the heavy compression of a social-media repost and no camera data, so we cannot tell who took it: held as doubt_photo and the reader is asked whether it is theirs (hold_reply.py). Location: the note names the Pleasure Ground at Cobham Hall, the house near Gravesend in Kent (about 51.39, 0.40); the hand-placed pin (51.1475, 0.9774) is some 50 km south-east, near Brook, so on their yes the tree goes under Cobham on an approximate pin in the Pleasure Ground, not on this pin. Cobham Hall is a school: check the open days for access then. Their words: age 500 by their estimate, reputedly there when Elizabeth I visited the hall.",
+   "seen": "2026-12-12",
+   "hold": "doubt_photo",
+   "judged": "2026-12-12"
   }
  ]
 }

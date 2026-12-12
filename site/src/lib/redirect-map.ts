@@ -57,6 +57,10 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
   // 2026-10-14: the Witch's Spruce, the only tree on the page, is reported dead
   // (bark beetle, 2024). Silale is the nearest published place in Lithuania.
   ["rambynas", "silale"],
+  // 2026-12-12: the Twisted Olive, the only tree, came off the same day it went
+  // live: the reader who sent it reported it is no longer there (report
+  // 1000198). Rome is the nearest place with a page, 37 km north-west.
+  ["velletri", "rome"],
 ];
 
 // A tree that gets renamed keeps its old URL resolving.
@@ -212,6 +216,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-12, scripts/retire.py: the reader who sent this tree (sighting 5448d534) reported the same day, report 1000198, t
+  ["velletri", "twisted-olive-of-velletri"],
   // 2026-12-07, scripts/retire.py: a reader's photograph at the tree shows a large cut stump (sighting 309768e5, 2026-12-06);
   ["paris", "horse-chestnut-of-square-louise-michel"],
   // 2026-12-05, scripts/retire.py: Reported dead or gone on 2026-12-05 (report 1000187) by the same reader who sent the tree,

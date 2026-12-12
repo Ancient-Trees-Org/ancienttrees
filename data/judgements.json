@@ -106,8 +106,8 @@
     "score": null,
     "note": "nothing measurable about Olive"
    },
-   "verdict": "publish",
-   "reason": "Photograph viewed: a huge twisted olive on mossy buttress roots under a wide crown, daylight, colour; device GPS fix at the tree near Via Catalini, Velletri. Somewhat special (a visibly old olive). Seems to stand in a private yard; cannot tell whether it is seen from the lane, so live with an honest access line (2026-12-07 rule). Live as velletri/vlt_001.",
+   "verdict": "hold",
+   "reason": "dead: published as velletri/vlt_001 this morning, retired the same afternoon after the reader who sent it reported the tree is no longer there (report 1000198).",
    "hidde": null,
    "agreed": null
   },
@@ -302,6 +302,62 @@
    },
    "verdict": "publish",
    "reason": "Photograph viewed: the base of a huge black poplar split open into a wide hollow, ivy climbing, hedgerow, daylight. Photo GPS fix, no register within 100 m; a tree that stands out, reader's 600 cm girth kept as theirs. Live as brook-kent/bko_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:bfec0562-dd4e-42c5-b3ce-f2a869162196",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Black Poplar",
+   "city": null,
+   "species": "Black Poplar",
+   "photo": "p_88ade295a887935630820c8f/BFEC0562-DD4E-42C5-B3CE-F2A869162196.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar"
+   },
+   "verdict": "hold",
+   "reason": "wrong_subject: a cut twig of poplar leaves on a table indoors, no tree in the frame; same reader, species and 600 cm girth as the Brook poplar (bko_001) sent today, so most likely its leaves. Not a new tree, no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:297b5a3c-1075-4235-8832-e121b1c33af2",
+   "seen": "2026-12-12",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_88ade295a887935630820c8f/297B5A3C-1075-4235-8832-E121B1C33AF2.jpg",
+   "reader_note": "This oak is located in the Pleasures Ground at Cobham Hall and reputedly was there when Queen Elizabeth I paid a visit to the hall.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: a huge burred pedunculate oak in the Pleasure Ground at Cobham Hall, Kent, well worth a page, but the photo is a 540 px square social-media repost with no camera data; the reader is asked whether they took it. The hand-placed pin is ~50 km off Cobham Hall; on their yes it goes live at Cobham on an approximate pin.",
    "hidde": null,
    "agreed": null
   },
