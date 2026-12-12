@@ -3688,6 +3688,16 @@
         "The Great Olive of Freixo do Meio"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_036f40ba23c5d0af5403ea6f",
+      "place_slug": "highworth",
+      "place_name": "Highworth",
+      "date": "2026-12-12",
+      "trees": [
+        "The Valley Oak of Highworth"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
