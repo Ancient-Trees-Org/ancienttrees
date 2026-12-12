@@ -1,0 +1,72 @@
+{
+  "city": "Zeddam",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Zeddam is a village in the municipality of Montferland, in the east of Gelderland close to the German border, where farmland meets the wooded Montferland hills. We map one tree here, sent to us by a reader: a broad oak standing alone in an open field between two woods, its round crown the shape an oak takes when nothing crowds it. We do not yet know its age or girth.",
+  "meta_description": "The lone oak of Zeddam in Montferland, Gelderland: a broad field oak a reader photographed between two woods, where it stands and what we know.",
+  "question_meta": "Zeddam's one mapped tree is a lone field oak outside the village, sent to us by a reader; its age is not yet known.",
+  "question_answer": "The only tree we map in Zeddam is the Lone Oak of Zeddam, an oak (Quercus) standing alone in a field on the edge of the village. Its age has not been measured or recorded anywhere we know of, so we cannot yet say how old it is.",
+  "question_context": "A reader photographed this oak on a December afternoon and sent it to us through the app, and that photograph is what we know of it so far. It shows a tree that has grown in the open for a long time: a short, thick trunk dividing low into a few heavy limbs, and a crown nearly as wide as it is tall. Oaks that grow alone in fields spread sideways in this way, while oaks in a wood are drawn up tall and narrow by their neighbours, so the shape says more about its life than its exact years. We have no girth, no planting date and no register entry for it, and we do not know whether it is a pedunculate or a sessile oak, the two native oaks of the Netherlands. The field lies between two woods on the edge of the Montferland hills, pines on one side and broadleaved trees on the other. If you have measured the trunk, or know what people in Zeddam say about the tree, tell us on its page and we will add your figures as yours.",
+  "hero_tree_id": "zed_001",
+  "oldest_tree_id": "zed_001",
+  "faq": [
+    {
+      "q": "How old is the oak at Zeddam?",
+      "a": "We do not know yet. No register or source we know of gives its age, and its broad, open-grown crown suggests an old tree rather than proving one. If you know, tell us on its page."
+    },
+    {
+      "q": "Where exactly does it stand?",
+      "a": "At the edge of an open field just outside Zeddam, between a pine wood and a broadleaved wood. The pin marks the spot where the reader stood to photograph it."
+    },
+    {
+      "q": "Can you walk up to it?",
+      "a": "We do not know whether a path passes it. The tree stands in farmland, so if the field is closed, look from its edge; it is easy to see from a distance."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zed_001",
+      "name": "The Lone Oak of Zeddam",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Field edge on the outskirts of Zeddam, Montferland, Gelderland",
+        "latitude": 51.908224,
+        "longitude": 6.2577843,
+        "neighbourhood": "Zeddam"
+      },
+      "how_to_recognise": "The one big oak standing alone in an open field between two woods, pines on one side and broadleaves on the other: a short, thick trunk under a broad round crown.",
+      "access": "At the edge of a field just outside Zeddam, where a reader photographed it. We do not know whether a path passes it; if the field is closed, look from its edge.",
+      "story": "A reader walking outside Zeddam on a December afternoon stopped in a field and sent us this oak, and the photograph shows why. It stands entirely on its own, with nothing near it to crowd its shape.\n\nZeddam is a village in the east of Gelderland, close to the German border, where farmland runs up to the wooded slopes of the Montferland hills. In the picture the woods close in on either side, pines dark on the right and bare broadleaves on the left, and in the open ground between them this single tree has grown the way an oak grows when it has room. A short, thick trunk splits low into a handful of great limbs, and those branch again and again into a crown almost as wide as it is tall, round as a drawn tree, every twig showing in winter.\n\nThat shape takes time. Oaks left alone in open fields spread out rather than up, and a crown this broad on a trunk this stout suggests a tree that has stood here for a good many generations. We do not know its age, its girth or which oak it is; the shape and bark say oak, but not whether it is pedunculate or sessile. If you know it, or have measured it, tell us here.\n\nCome late on a winter afternoon, as the reader did, when the low sun lights the sky behind the branches.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "dae1c350-2795-4909-8911-4c890420f249",
+        "date": "2026-12-12"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "dae1c350-2795-4909-8911-4c890420f249",
+        "moved_m": 0,
+        "date": "2026-12-12",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-12 reader judge: sent by a reader (dae1c350-2795-4909-8911-4c890420f249, 2026-12-12, through the app, no note). Photograph viewed: one broad oak standing alone at the edge of a field, bare, its whole round crown against a cloudy winter sky, woods behind it on both sides, late daylight, colour. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a GPS fix and a photograph of a tree that stands out in its setting. Species left at genus: shape and silhouette are an oak's, the photo cannot tell pedunculate from sessile. Access unknown beyond the field edge, said so on the page (Hidde, 2026-12-07: \"we horen het wel\").",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/zed_001-lone-oak-of-zeddam.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_88c227c08e0a1f0a0515622c",
+        "sighting_id": "dae1c350-2795-4909-8911-4c890420f249",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-12, through the app); viewed and approved on 2026-12-12: one broad oak standing alone at the edge of a field, bare, its whole round crown against a cloudy winter sky, woods behind it on both sides, late daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}

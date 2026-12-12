@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a lone field oak at Zeddam goes live
+
+- **New**: Zeddam/zed_001, The Lone Oak of Zeddam (sighting dae1c350, sent through the app with no note). The photograph shows a broad oak standing alone at the edge of a field between a pine wood and a broadleaf wood. It is bare in December, with its whole round crown against the sky. It is somewhat special because it stands out in its setting. The pin is the reader's phone GPS fix, so it is confirmed. The species is given only as "Oak (Quercus sp.)" because the photo cannot tell pedunculate from sessile. The `access` line says we do not know whether a path passes it (Hidde, 2026-12-07: "we horen het wel"). The photo is filed as December and `bare`. Zeddam is a new one-tree place, with an intro, question texts and three FAQ entries, so its place URL goes to the tree. No register entry within 100 m.
+- Nothing else was waiting: no copyright notices, open reports, note checks, edits by readers, unjudged tips, open feedback, new tree notes or uncovered readers' words. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 session: Android build 14 set up, release check tonight
 
 - **Changed**: Android versionCode 14 (0.1.1) on main (50d7186a1). It carries the place-step fix of 12-11: a GPS fix that arrives after the reader panned the map no longer flies it back (Michèle, Réno-Valdieu, could not place the Lambonnière oak on build 13, which is the build now in the store; escaped bug closed with CollectRulesTest).
