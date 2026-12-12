@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-12 night run (third attempt): nothing shipped, same state
+
+- Pulled, no claims, READY 0, `--pending` has only stale or duplicate files (taiwan 1, wexford 1 under the floor), reader_words 0. health.py red only on the iOS schedule failure and the one open app bug, both needing the Mac simulator. Own research is paused. Nothing workable on Linux.
+
 ## 2026-12-12 night run (later attempt): nothing shipped, state re-checked
 
 - Pulled, claims none, READY 0, `passcheck --pending` still only taiwan(1) and wexford(1), both under the six-candidate floor. reader_words: 0 notes waiting (3 mail sentences wait for the sender's yes). recognise --stuck: empty. health.py still red on the iOS schedule (Discover CLIPPED at x=-21) and the one open app bug (map hard to move when adding a tree); both need the Mac simulator. Stale `*-verified.json` files left alone (deleting data is not a run's call).
