@@ -43,7 +43,7 @@ sealed class SignIn {
 }
 
 /** Problems a person can act on, as resource-free codes the screens word. */
-enum class Problem { NOT_AN_EMAIL, COULD_NOT_SEND, LINK_USED, GOOGLE_OFF, APPLE_OFF }
+enum class Problem { NOT_AN_EMAIL, COULD_NOT_SEND, LINK_USED, GOOGLE_OFF, APPLE_OFF, CODE_SHORT, CODE_WRONG }
 
 class Account(context: Context) {
     private val prefs = context.applicationContext.getSharedPreferences("auth", Context.MODE_PRIVATE)
@@ -142,6 +142,26 @@ class Account(context: Context) {
         linkStep(clean, send = { Supa.send("/auth/v1/otp?redirect_to=$back", body = body).ok }) { s, p ->
             state = s
             problem = p
+        }
+    }
+
+    /**
+     * THE CODE FROM THE MAIL (Account.swift verify(code:email:)). The sign-in
+     * mail has carried the eight-digit code beside its button since the send-email
+     * hook went live, and says "Type it in the app"; Android had no field for it,
+     * so a person whose mail app could not hand the link back to us was stuck on
+     * Check your email with the code in their hand (two readers by mail on launch
+     * day, 2026-12-12: "I get the code but then there is nowhere to enter it").
+     */
+    suspend fun verify(code: String, email: String) {
+        codeStep(email, code, send = { digits ->
+            val r = Supa.send(
+                "/auth/v1/verify",
+                body = JSONObject().put("email", email).put("token", digits).put("type", "email").toString(),
+            )
+            if (r.ok) parse(r.body) else null
+        }) { s, p, fresh ->
+            if (fresh != null) store(fresh) else { state = s; problem = p }
         }
     }
 
@@ -316,6 +336,32 @@ class Account(context: Context) {
             set: (SignIn, Problem?) -> Unit,
         ) = withContext(NonCancellable) {
             if (send()) set(SignIn.LinkSent(clean), null) else set(SignIn.SignedOut, Problem.COULD_NOT_SEND)
+        }
+
+        /** The project's email OTP length (Account.swift codeLength, measured 2026-11-27). */
+        const val CODE_LENGTH = 8
+
+        /**
+         * One try of a typed code: too short says so and sends nothing; a refusal
+         * keeps Check your email up with the address, so they can fix a digit or
+         * ask again. Finishes whatever happens to the screen, as [linkStep] does.
+         */
+        internal suspend fun codeStep(
+            email: String,
+            code: String,
+            send: suspend (String) -> Session?,
+            set: (SignIn, Problem?, Session?) -> Unit,
+        ) = withContext(NonCancellable) {
+            val digits = code.filter(Char::isDigit)
+            if (digits.length < CODE_LENGTH) {
+                set(SignIn.LinkSent(email), Problem.CODE_SHORT, null)
+                return@withContext
+            }
+            // No Working here: Working shows the form, and the code step stays on
+            // Check your email while it asks (the button shows the wait).
+            val fresh = send(digits)
+            if (fresh != null) set(SignIn.SignedIn(fresh.email), null, fresh)
+            else set(SignIn.LinkSent(email), Problem.CODE_WRONG, null)
         }
 
         /** Supabase's authorize URL for one provider, coming back to the app's callback. */

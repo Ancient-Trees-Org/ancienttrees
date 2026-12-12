@@ -20,8 +20,8 @@
     <string name="signin_check_sub">Te hemos enviado un enlace para iniciar sesión.</string>
     <string name="signin_open_gmail">Abrir Gmail</string>
     <string name="signin_open_mail">Abrir Mail</string>
-    <string name="signin_again">Enviar otro enlace</string>
-    <string name="signin_check_sent_to">Hemos enviado un enlace de acceso a %1$s.</string>
+    <string name="signin_again">Enviar otro código</string>
+    <string name="signin_check_sent_to">Hemos enviado un código de inicio de sesión a %1$s.</string>
     <string name="signin_check_spam">¿No lo ves? Mira en la carpeta de spam.</string>
     <string name="signin_suggest">¿Querías decir %1$s?</string>
     <string name="signin_change">Usar otra dirección</string>
@@ -160,4 +160,7 @@
     <string name="perm_photos_body">Podemos leer dónde y cuándo se hizo una foto, para que el árbol quede en su sitio. También puedes colocar el pin tú.</string>
     <string name="perm_photos_decline">Mantener las fotos desactivadas</string>
     <string name="perm_photos_path">Ajustes › Aplicaciones › Ancient Trees › Permisos › Fotos y vídeos</string>
+    <string name="signin_code_go">Iniciar sesión</string>
+    <string name="problem_code_short">Ese código tiene 8 dígitos.</string>
+    <string name="problem_code_wrong">Ese código no ha funcionado. Revísalo o pide uno nuevo.</string>
 </resources>

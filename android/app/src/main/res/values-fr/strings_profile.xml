@@ -20,8 +20,8 @@
     <string name="signin_check_sub">Nous vous avons envoyé un lien de connexion.</string>
     <string name="signin_open_gmail">Ouvrir Gmail</string>
     <string name="signin_open_mail">Ouvrir Mail</string>
-    <string name="signin_again">Renvoyer un lien</string>
-    <string name="signin_check_sent_to">Nous avons envoyé un lien de connexion à %1$s.</string>
+    <string name="signin_again">Envoyer un autre code</string>
+    <string name="signin_check_sent_to">Nous avons envoyé un code de connexion à %1$s.</string>
     <string name="signin_check_spam">Introuvable ? Regardez dans vos spams.</string>
     <string name="signin_suggest">Vouliez-vous dire %1$s ?</string>
     <string name="signin_change">Utiliser une autre adresse</string>
@@ -160,4 +160,7 @@
     <string name="perm_photos_body">Nous pouvons lire où et quand une photo a été prise, pour placer l\'arbre au bon endroit. Vous pouvez aussi placer l\'épingle vous-même.</string>
     <string name="perm_photos_decline">Laisser les photos désactivées</string>
     <string name="perm_photos_path">Paramètres › Applications › Ancient Trees › Autorisations › Photos et vidéos</string>
+    <string name="signin_code_go">Se connecter</string>
+    <string name="problem_code_short">Ce code compte 8 chiffres.</string>
+    <string name="problem_code_wrong">Ce code n\'a pas fonctionné. Vérifie-le, ou demandes-en un nouveau.</string>
 </resources>

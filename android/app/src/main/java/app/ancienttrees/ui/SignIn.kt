@@ -143,6 +143,8 @@ private fun problemText(p: Problem): String = stringResource(
         Problem.LINK_USED -> R.string.problem_link
         Problem.GOOGLE_OFF -> R.string.problem_google
         Problem.APPLE_OFF -> R.string.problem_apple
+        Problem.CODE_SHORT -> R.string.problem_code_short
+        Problem.CODE_WRONG -> R.string.problem_code_wrong
     },
 )
 
@@ -416,12 +418,32 @@ private fun Terms() {
     Text(text, fontSize = 13.sp, color = brand.inkSoft, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
 }
 
-/** "Check your email": the same header as the first step, then Open Gmail or Mail and Send another link. */
+/**
+ * "Check your email": the same header as the first step, then the code from the
+ * mail, Sign in, and Send another code (SignIn.swift codeEntry with
+ * Launch.emailCode on). The mail carries the code and the link both; the link
+ * still signs in when the phone hands it back, the code works when it does not
+ * (two readers on launch day, 2026-12-12, stuck here with the code in hand).
+ */
 @Composable
 internal fun CheckYourEmail(account: Account, to: String) {
-    val context = LocalContext.current
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
+    var code by remember(to) { mutableStateOf("") }
+    var checking by remember { mutableStateOf(false) }
+    val focus = remember { FocusRequester() }
+    LaunchedEffect(to) { runCatching { focus.requestFocus() } }
+    val submit = {
+        if (!checking) {
+            checking = true
+            Measure.signInAsk?.put("method", "email")
+            scope.launch {
+                account.verify(code, to)
+                checking = false
+            }
+        }
+        Unit
+    }
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -447,12 +469,49 @@ internal fun CheckYourEmail(account: Account, to: String) {
         // Where a link that is not in the inbox usually is (Hidde, 2026-11-20).
         Text(stringResource(R.string.signin_check_spam), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center)
     }
-    account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }
+    // The eight digits, centred and large (SignIn.swift: title2, monospaced
+    // digits, semibold, a capsule on the muted surface); the eighth digit sends.
+    BasicTextField(
+        value = code,
+        onValueChange = { new ->
+            val digits = new.filter(Char::isDigit).take(Account.CODE_LENGTH)
+            code = digits
+            if (digits.length == Account.CODE_LENGTH) submit()
+        },
+        singleLine = true,
+        textStyle = sfStyle(fontSize = 22.sp, color = brand.ink).copy(
+            fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
+            fontFeatureSettings = "tnum", letterSpacing = 2.sp,
+        ),
+        cursorBrush = SolidColor(brand.moss),
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Go, autoCorrectEnabled = false),
+        keyboardActions = KeyboardActions(onGo = { submit() }),
+        modifier = Modifier.fillMaxWidth().focusRequester(focus).testTag("signin-code-field"),
+        decorationBox = { inner ->
+            Box(
+                Modifier.fillMaxWidth().height(56.dp).background(brand.surfaceMuted, RoundedCornerShape(50)).padding(horizontal = 18.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                if (code.isEmpty()) Text(
+                    "12345678", fontSize = 22.sp, fontWeight = FontWeight.SemiBold,
+                    color = brand.inkSoft.copy(alpha = 0.5f), textAlign = TextAlign.Center,
+                )
+                inner()
+            }
+        },
+    )
+    Box(
+        Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(50)).background(brand.moss.copy(alpha = if (checking) 0.5f else 1f))
+            .clickable(enabled = !checking, role = Role.Button) { submit() }.testTag("signin-code-send"),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (checking) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
+        else Text(stringResource(R.string.signin_code_go), color = brand.onMoss, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+    }
+    account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30), textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth()) }
     Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(top = 4.dp)) {
-        mailApp(context, to)?.let { (label, open) ->
-            SheetButtonView(SheetButton(stringResource(label), SheetKind.PRIMARY) { open() })
-        }
         SheetButtonView(SheetButton(stringResource(R.string.signin_again), SheetKind.SECONDARY) {
+            code = ""
             scope.launch { account.sendLink(to) }
         })
     }
@@ -464,24 +523,6 @@ internal fun CheckYourEmail(account: Account, to: String) {
         modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { account.useDifferentAddress() }
             .testTag("signin-change-address"),
     )
-}
-
-/**
- * The mail app to open, chosen by the ADDRESS rather than by what is installed
- * (Hidde, 2026-10-14): a Gmail address opens Gmail, anything else the phone's
- * mail app. Null when nothing on the phone opens mail.
- */
-private fun mailApp(context: Context, address: String): Pair<Int, () -> Unit>? {
-    val pm = context.packageManager
-    val a = address.lowercase()
-    if (a.endsWith("@gmail.com") || a.endsWith("@googlemail.com")) {
-        pm.getLaunchIntentForPackage("com.google.android.gm")?.let { i ->
-            return R.string.signin_open_gmail to { runCatching { context.startActivity(i) } }
-        }
-    }
-    val mail = Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_EMAIL).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    if (mail.resolveActivity(pm) != null) return R.string.signin_open_mail to { runCatching { context.startActivity(mail) } }
-    return null
 }
 
 /** The icon the home screen shows, 56 with radius 14 and a hairline, never a lookalike. */

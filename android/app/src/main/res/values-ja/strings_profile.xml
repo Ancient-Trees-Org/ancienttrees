@@ -20,8 +20,8 @@
     <string name="signin_check_sub">ログイン用のリンクを送りました。</string>
     <string name="signin_open_gmail">Gmailを開く</string>
     <string name="signin_open_mail">メールを開く</string>
-    <string name="signin_again">もう一度リンクを送る</string>
-    <string name="signin_check_sent_to">サインインのリンクを %1$s に送った。</string>
+    <string name="signin_again">もう一度コードを送る</string>
+    <string name="signin_check_sent_to">%1$s にサインインコードを送りました。</string>
     <string name="signin_check_spam">届いていなければ、迷惑メールフォルダを確認する。</string>
     <string name="signin_suggest">もしかして %1$s?</string>
     <string name="signin_change">別のアドレスを使う</string>
@@ -159,4 +159,7 @@
     <string name="perm_photos_body">撮影場所と日時を読み取り、木を正しい場所に置きます。ピンを自分で置くこともできます。</string>
     <string name="perm_photos_decline">写真をオフのままにする</string>
     <string name="perm_photos_path">設定 › アプリ › Ancient Trees › 権限 › 写真と動画</string>
+    <string name="signin_code_go">ログイン</string>
+    <string name="problem_code_short">コードは8桁です。</string>
+    <string name="problem_code_wrong">そのコードは使えませんでした。確認するか、新しいコードをリクエストしてください。</string>
 </resources>

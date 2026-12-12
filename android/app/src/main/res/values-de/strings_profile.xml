@@ -20,8 +20,8 @@
     <string name="signin_check_sub">Wir haben dir einen Anmeldelink geschickt.</string>
     <string name="signin_open_gmail">Gmail öffnen</string>
     <string name="signin_open_mail">Mail öffnen</string>
-    <string name="signin_again">Neuen Link senden</string>
-    <string name="signin_check_sent_to">Wir haben einen Anmeldelink an %1$s geschickt.</string>
+    <string name="signin_again">Neuen Code senden</string>
+    <string name="signin_check_sent_to">Wir haben einen Anmeldecode an %1$s geschickt.</string>
     <string name="signin_check_spam">Nicht da? Schau in deinen Spam-Ordner.</string>
     <string name="signin_suggest">Meintest du %1$s?</string>
     <string name="signin_change">Andere Adresse verwenden</string>
@@ -160,4 +160,7 @@
     <string name="perm_photos_body">Wir können lesen, wo und wann ein Foto entstand, damit der Baum am richtigen Ort landet. Du kannst die Nadel auch selbst setzen.</string>
     <string name="perm_photos_decline">Fotos aus lassen</string>
     <string name="perm_photos_path">Einstellungen › Apps › Ancient Trees › Berechtigungen › Fotos und Videos</string>
+    <string name="signin_code_go">Anmelden</string>
+    <string name="problem_code_short">Der Code hat 8 Ziffern.</string>
+    <string name="problem_code_wrong">Der Code hat nicht funktioniert. Prüf ihn oder fordere einen neuen an.</string>
 </resources>
