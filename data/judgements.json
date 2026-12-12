@@ -243,6 +243,28 @@
    "agreed": null
   },
   {
+   "id": "sight:32d3f4c3-5c58-4f69-aaaf-abf3fe46a80d",
+   "seen": "2026-12-12",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of the Fontana dei Dodici Mesi",
+   "city": "Turin",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/32d3f4c3-5c58-4f69-aaaf-abf3fe46a80d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's photograph of the Valentino plane from the fountain's parapet, in turning colour; it now leads the page, the Commons photo moved to the strip",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:a0c2d721-3b5e-46da-924a-44fc64913b4d",
    "seen": "2026-12-11",
    "kind": "a tree we do not map",

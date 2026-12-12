@@ -4513,6 +4513,21 @@
      "mailed": "2026-12-12"
     }
    ]
+  },
+  "p_29247cd3da8d9fcf640aeae9": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "32d3f4c3-5c58-4f69-aaaf-abf3fe46a80d",
+     "tree_id": "tor_008",
+     "tree_name": "The Plane of the Fontana dei Dodici Mesi",
+     "city": "Turin",
+     "city_slug": "turin",
+     "display_name": null,
+     "live": "2026-12-12"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

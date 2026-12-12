@@ -11110,6 +11110,18 @@
   "dae1c350-2795-4909-8911-4c890420f249": {
    "outcome": "published",
    "date": "2026-12-12"
+  },
+  "32d3f4c3-5c58-4f69-aaaf-abf3fe46a80d": {
+   "outcome": "added",
+   "date": "2026-12-12",
+   "tree_id": "tor_008",
+   "city_slug": "turin",
+   "file": "tor_008-the-plane-of-the-fontana-dei-dodici-mesi-32d3f4c3.jpg",
+   "reason": "A reader's own photograph of the plane, sent for it from 21 m off our pin: a view up the forked trunk and crown in turning colour, rising from behind the fountain's stone parapet. Their unique photograph leads; the Commons photo goes to the strip. Species seen: plane: mottled flaking grey-cream bark",
+   "lat": 45.0466294619216,
+   "lon": 7.68325567784978,
+   "extras": 0,
+   "pin_checked": "2026-12-12"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

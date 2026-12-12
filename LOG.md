@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-12 reader judge: a reader's photograph now leads the Valentino plane in Turin
+
+- **Changed**: Turin/tor_008, The Plane of the Fontana dei Dodici Mesi, has a reader's photograph as its lead (sighting 32d3f4c3, sent from 21 m off our pin). It is a view up the forked trunk from behind the fountain's carved stone balustrade, with the crown in copper autumn colour. Species and setting match. The Commons photograph moved to the strip. The photo is filed as December and `turning`. Because it is unique to us, the page now counts as reader content. The pin was already confirmed, so it was not moved.
+- Nothing else was waiting: no copyright notices, open reports, note checks, edits by readers, unjudged tips, open feedback, further photographs or uncovered readers' words. The 33 `lead` rows in _sightings.json are still our own account's photographs and September's retired Nara rows. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-12 reader judge: a lone field oak at Zeddam goes live
 
 - **New**: Zeddam/zed_001, The Lone Oak of Zeddam (sighting dae1c350, sent through the app with no note). The photograph shows a broad oak standing alone at the edge of a field between a pine wood and a broadleaf wood. It is bare in December, with its whole round crown against the sky. It is somewhat special because it stands out in its setting. The pin is the reader's phone GPS fix, so it is confirmed. The species is given only as "Oak (Quercus sp.)" because the photo cannot tell pedunculate from sessile. The `access` line says we do not know whether a path passes it (Hidde, 2026-12-07: "we horen het wel"). The photo is filed as December and `bare`. Zeddam is a new one-tree place, with an intro, question texts and three FAQ entries, so its place URL goes to the tree. No register entry within 100 m.
