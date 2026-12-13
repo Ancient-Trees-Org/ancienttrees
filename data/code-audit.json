@@ -1919,6 +1919,18 @@
    "found_by": "review",
    "fixed_in": "88071c92b",
    "test": "MyTreesTests.anAssetAtNullIslandIsNotACoordinate (iOS); CollectorTest.aClearedGpsBlockIsNoPlace (Android)"
+  },
+  {
+   "id": "ESC-2026-12-13-android-just-after-signing-in-switching-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "Android: just after signing in, switching tabs while the app is still loading makes the bottom tab bar flicker away now and then (Hidde's Samsung, 2026-12-13, build 15 debug)",
+   "first_seen": "2026-12-13",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt theMenuStaysOnAFirstTabSwitch",
+   "fixed_in": "439651b30"
   }
  ]
 }
