@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "Before a map's first frame, the empty map shows the page's ground colour, never a white or grey flash",
+   "since": "2026-12-13",
+   "web": "MapLibre GL draws into a canvas over the page's own background; no load colour of its own, nothing owed",
+   "ios": "MapKit draws its own tiles at once; no flash was reported and none is seen",
+   "android": "TreeMapView.kt: MapLibreMapOptions.foregroundLoadColor is Brand ground (tester, build 13: the bigger map flashed white)",
+   "status": "one-sided",
+   "owed": "",
+   "why": "Only Android's MapLibre paints a load colour of its own before the style arrives"
+  },
+  {
    "what": "A tapped tree's card header at the largest text: the name wraps to three lines and the species to two, instead of being cut between the share and close circles",
    "since": "2026-11-30",
    "web": "map-card-js.ts: the card's title is ordinary wrapping text in a card that grows, so nothing is cut; nothing owed",
