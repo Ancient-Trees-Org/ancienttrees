@@ -2,36 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-09-30T20:23:30+00:00",
-   "date": "2026-09-30",
-   "run_id": "36772255782",
-   "minutes": 10.3,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 63,
-   "denials": 7,
-   "denials_source": "permission_denials: Bash(cat ; import ; for ; second-largest ...), Bash(cd ; cat ; ? ; ? ...), Bash(cd ; for ; do | python3 ...), Bash(python3 ; import ; for ; def ...), Bash(rm), Bash(timeout | tail ; git ; rm)",
-   "ended": "success",
-   "tokens": 880460,
-   "claims_held": [
-    "Chicago"
-   ],
-   "commits": 4,
-   "cities_touched": 2,
-   "cities": [
-    {
-     "city": "alishan",
-     "trees": 1
-    },
-    {
-     "city": "lulin",
-     "trees": 1
-    }
-   ],
-   "trees": 2,
-   "logged": true
-  },
-  {
    "started": "2026-09-30T23:59:40+00:00",
    "date": "2026-10-01",
    "run_id": "36793864641",
@@ -14583,6 +14553,26 @@
    "trees": 2,
    "logged": true,
    "other_files": 18
+  },
+  {
+   "started": "2026-12-13T11:31:01+00:00",
+   "date": "2026-12-13",
+   "run_id": "49103899559",
+   "minutes": 5.3,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 70,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(gh | ? | ?)",
+   "ended": "success",
+   "tokens": 759629,
+   "claims_held": [],
+   "commits": 8,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 8
   }
  ],
  "schedule_changes": [
