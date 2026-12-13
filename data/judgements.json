@@ -346,6 +346,62 @@
    "agreed": null
   },
   {
+   "id": "lead:89b188ef-6d1a-42dd-b9b6-2af7ea9ad5d2",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Tree Yucca in Genoa",
+   "city": null,
+   "species": "Tree Yucca",
+   "photo": "p_e87a99b9cb6b568d432b33b5/89B188EF-6D1A-42DD-B9B6-2AF7EA9AD5D2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 800,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tree Yucca"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a dome of dozens of yucca heads on many grey arms with a swollen base, on a public verge by a footpath in Albaro, daylight; GPS fix from the photo. Somewhat special: a yucca grown into a tree wider than it is tall. Live as genoa/gnv_014, species as the genus with the reader asked.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a1cc7175-6472-47b7-9edb-2053cec7be85",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Tuart",
+   "city": null,
+   "species": "Tuart (Eucalyptus gomphocephala)",
+   "photo": "p_bf90bfc272642bdc75f51047/A1CC7175-6472-47B7-9EDB-2053CEC7BE85.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tuart (Eucalyptus gomphocephala)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big many-stemmed tuart in a public park in Morley, rough-barked stems in a new protected bed, broad crown, evening daylight; GPS fix from the phone. Stands out in its setting. Live as perth/per_011.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

@@ -3,7 +3,7 @@
   "country": "Italy",
   "status": "needs_curation",
   "meta_description": "Genoa's remarkable trees sit in five pockets, not one walk: a city hall courtyard, a villa park up the valley, a folly garden, and two outlying trees.",
-  "intro": "Genoa is long and thin against a hillside, and its remarkable trees are scattered the way the city is. These twelve sit in five pockets rather than one walk. Four stand within sixty metres of each other at Villa Serra di Comago, up the Polcevera valley. Two more grow in the folly garden at Villa Durazzo Pallavicini in Pegli. Two stand further out: a bunya pine in Nervi's seafront park, a cedar of Lebanon in Acquasanta's church square. The rest are single trees in the old town, including one in the courtyard of the city hall.",
+  "intro": "Genoa is long and thin against a hillside, and its trees are scattered the way the city is. These fourteen sit in a handful of pockets rather than one walk. Four stand within sixty metres of each other at Villa Serra di Comago, up the Polcevera valley. Three more grow in the folly garden at Villa Durazzo Pallavicini in Pegli. Two stand further out: a bunya pine in Nervi's seafront park, a cedar of Lebanon in Acquasanta's church square. The rest stand alone, one in the city hall courtyard, a giant yucca in Albaro.",
   "question_meta": "Genoa's oldest dated tree is a hop-hornbeam at Villa Serra, 160 to 170 years by Liguria's own register. Why almost nothing else here has an age.",
   "oldest_tree_id": "gnv_007",
   "question_answer": "The only tree in Genoa with an age anybody actually recorded is a European hop-hornbeam at Villa Serra di Comago, which Liguria's regional register puts at 160 to 170 years. Every other age on this list is worked back from trunk girth, because Italy's national monumental tree register has no age field at all. The thickest trunk in the old town belongs to a holm oak at San Pantaleo, and the largest anywhere in the city is a camphor on Via Romolo Gessi at 734 centimetres, though that figure rests on a single source.",
@@ -510,6 +510,53 @@
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 11/D969/GE/07",
         "url": null
+      }
+    },
+    {
+      "id": "gnv_014",
+      "name": "The Great Yucca of Albaro",
+      "species": "Yucca (Yucca sp.)",
+      "age_estimate": "30 to 40 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Via Tomaso Campanella, Albaro, Genoa",
+        "latitude": 44.3915416666667,
+        "longitude": 8.96793333333333,
+        "neighbourhood": "Albaro"
+      },
+      "how_to_recognise": "A dome of dozens of spiky yucca heads on many grey arms, wider than it is tall, on a lawn beside a tiled footpath with a curved stone kerb.",
+      "access": "Free. On a grass verge beside the footpath on Via Tomaso Campanella, seen from the pavement.",
+      "story": "A reader walking in Albaro, the seaside quarter of Genoa just up from Boccadasse, sent us this photograph of a yucca that has stopped behaving like a garden plant.\n\nMost yuccas in Ligurian gardens are a stem or two with a tuft of leaves on top. This one has kept branching until it became a dome. From a broad, low base the grey trunks split and split again, each arm ending in a starburst of stiff green leaves, dozens of them packed together into a crown wider than it is tall. Under the heads hang skirts of old dry leaves, the way yuccas keep their past, and at the foot the trunks swell into thick grey knees spreading over the grass. It stands on a lawn beside a tiled footpath, under a clear winter sky.\n\nThe reader puts it at 30 to 40 years old and its girth at about eight metres, which must take in the whole spread of the base; those figures are theirs. They call it a tree yucca. Its shape looks to us like the giant yucca of Central America, Yucca gigantea, planted all along the Riviera, but we would like someone who knows to tell us which it is.\n\nWalk slowly along the footpath and look in under the heads at the knees of the trunk.",
+      "verified_sources": [],
+      "age_basis": "source",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "89b188ef-6d1a-42dd-b9b6-2af7ea9ad5d2",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "89b188ef-6d1a-42dd-b9b6-2af7ea9ad5d2",
+        "date": "2026-12-13"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 89b188ef-6d1a-42dd-b9b6-2af7ea9ad5d2), location kind 'photo'. Photograph viewed: the whole yucca, a dome of dozens of spiky green heads on many grey arms, wider than it is tall, its swollen grey base on a lawn beside a tiled footpath and a curved stone kerb, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Tree Yucca in Genoa', species 'Tree Yucca', age '30-40 years old', girth 800 cm (in the story as theirs, not in girth_cm). No register entry within 100 m (corroborate.py). Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gnv_014-great-yucca-of-albaro.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e87a99b9cb6b568d432b33b5",
+        "sighting_id": "89b188ef-6d1a-42dd-b9b6-2af7ea9ad5d2",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13: the whole yucca, a dome of dozens of spiky green heads on many grey arms, wider than it is tall, its swollen grey base on a lawn beside a tiled footpath and a curved stone kerb, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
       }
     }
   ]

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: a giant yucca in Genoa and a many-stemmed tuart in Perth are live
+
+- **New on the site:** **the Great Yucca of Albaro** (genoa/gnv_014). It stands on a public verge on Via Tomaso Campanella, just up from Boccadasse. The yucca has branched into a dome of dozens of heads, wider than it is tall. Its pin comes from the photograph's GPS (confirmed). The species is given as the genus "Yucca (Yucca sp.)": the reader says tree yucca, and the shape looks like Yucca gigantea to us, so the story asks readers which it is. Their 30 to 40 years and 8 m girth are stated as theirs. Genoa's intro had said "twelve" while 14 trees now stand; it now says fourteen, Pegli's three and the yucca, in English and in the kept Italian overlay, and the overlay has the tree.
+- **New on the site:** **the Many-Stemmed Tuart of Morley** (perth/per_011). It stands in a park on Drake Way, Morley, with four or five rough-barked stems rising from one base inside a newly planted, bollarded bed. Its pin comes from the phone's GPS (confirmed). The reader's "70?" years and 7 m girth are stated as theirs.
+- Neither pin has a register entry within 100 m, and nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, further photographs or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 reader judge: a second photo of Highworth's Valley Oak now leads and sets its pin; Storkeegen held as dead
 
 - **The Valley Oak of Highworth** (highworth/hwt_001): the reader who added it yesterday sent a second photograph. This one is in daylight, close up, with the whole tree in frame and the same crown. It now leads, and their frosty sunrise photo moved to the gallery. The tree's first pin was placed by hand. This photo's location stands 662 m north of it, near the town's western edge, so it became the pin (confirmed). That is over sightings_publish's automatic 300 m, so I moved it by hand under "a photograph's GPS beats a pin placed by hand" and "their own tree". The address, intro, question answer and FAQ now say "western edge", and the recognition line names the hedge at its side.

@@ -525,6 +525,53 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-13, through the app); viewed and approved on 2026-12-13: the whole flooded gum from across the road, its dark, gnarled, lopped lower trunk opening into pale smooth limbs and a tall crown, a red-brick house with a white picket fence behind, a footpath and street signs in front, a small blue sign at its foot (too small to read), bright daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
+    },
+    {
+      "id": "per_011",
+      "name": "The Many-Stemmed Tuart of Morley",
+      "species": "Tuart (Eucalyptus gomphocephala)",
+      "age_estimate": "perhaps 70 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Park on Drake Way, Morley, Perth",
+        "latitude": -31.9053641,
+        "longitude": 115.8985477,
+        "neighbourhood": "Morley"
+      },
+      "how_to_recognise": "Four or five stems in dark, rough grey-brown bark rising together from one base inside a new garden bed ringed by low wooden bollards by the footpath, with a taller smooth white-barked gum standing to its right.",
+      "access": "Free. In a public park on Drake Way, Morley, beside the footpath.",
+      "story": "A reader in Morley, a suburb north-east of Perth's centre, sent us this tuart from a park on Drake Way, its trunks lit gold by a low evening sun.\n\nThe tuart, Eucalyptus gomphocephala, grows wild only on the coastal plain of Western Australia, a narrow strip of limestone and sand from around Jurien Bay south to Busselton, and much of its woodland has since given way to farms and suburbs. This one has grown from a single base into a cluster of stems, four or five of them climbing together in dark, rough grey-brown bark before they lean apart and carry a broad, open crown of narrow leaves high over the grass. Somebody clearly looks after it, too. A new garden bed of young plants circles its foot, ringed by low wooden bollards beside the footpath. To its right stands a taller gum with smooth white bark, which makes the tuart's rough coat easy to pick out.\n\nThe reader puts it at perhaps 70 years old and its girth at about seven metres, which will take in all its stems together. Those figures are theirs. If you know when this part of Morley was planted, or what stood here before the houses, tell us here.\n\nCome late in the day, as the reader did, when the sun reaches the trunks.",
+      "verified_sources": [],
+      "age_basis": "source",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a1cc7175-6472-47b7-9edb-2053cec7be85",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "a1cc7175-6472-47b7-9edb-2053cec7be85",
+        "date": "2026-12-13"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting a1cc7175-6472-47b7-9edb-2053cec7be85), location kind 'device'. Photograph viewed: the whole many-stemmed tuart from the footpath, four or five dark rough-barked stems rising from one base into a broad open crown lit by low evening sun, a new garden bed ringed by wooden bollards at its foot, a smooth white-barked gum to the right, park lawn and houses behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Tuart', species 'Tuart (Eucalyptus gomphocephala)', age '70?', girth 700 cm (in the story as theirs, not in girth_cm). No register entry within 100 m (corroborate.py). Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_011-many-stemmed-tuart-of-morley.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "a1cc7175-6472-47b7-9edb-2053cec7be85",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13: the whole many-stemmed tuart from the footpath, four or five dark rough-barked stems rising from one base into a broad open crown lit by low evening sun, a new garden bed ringed by wooden bollards at its foot, a smooth white-barked gum to the right, park lawn and houses behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }
