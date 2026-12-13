@@ -3748,6 +3748,26 @@
         "Moreton Bay Figs of Plaza de San Francisco"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_e87a99b9cb6b568d432b33b5",
+      "place_slug": "genoa",
+      "place_name": "Genoa",
+      "date": "2026-12-13",
+      "trees": [
+        "The Great Yucca of Albaro"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_bf90bfc272642bdc75f51047",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "date": "2026-12-13",
+      "trees": [
+        "The Many-Stemmed Tuart of Morley"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
