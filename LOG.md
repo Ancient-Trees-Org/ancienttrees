@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: Snoegen, the dead twisted oak of Jægerspris, live from a reader's photograph
+
+- New tree live: **Snoegen (the Twisted Oak)**, jaegerspris-nordskov/jae_002, sent through the app by the same reader whose photograph leads Kongeegen. The oak died in 1991 (the estate foundation's page; 600 to 700 years old). The reader's summer photograph shows its grey, spiralled shell still standing and striking, so it ships under the standing-dead exception (the Ochi chestnut rule). The story says plainly that it is dead. The pin is the photo's GPS, and Wikidata's coordinate is within about 15 m. In September it had been blocked as dead with no coordinate. The place now has two trees, so its intro and the FAQ "Are the other famous oaks still standing?" now say that Snoegen's trunk still stands.
+- The reader's note reads like pasted Wikipedia text (it has a "[1]" footnote), so it is not quoted. Its figures (8.90 m girth in 1990, a barrier that may have harmed the roots) are on the page as the reader's (reader_words `--done 2456`).
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, reader edits, tips or feedback. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 reader judge: a sacred fig pinned in Tennessee held, the reader asked where it stands
 
 - No change to the site. One tree came in through the app (lead b615c51f): a large sacred fig (Ficus religiosa) in full leaf on a raised stone plinth, inside a walled stone courtyard (a fort or temple precinct). The tree is plainly special. But the reader placed the pin by hand in Lexington, Tennessee, where a sacred fig cannot grow outdoors and trees are bare in December, and the photograph has no GPS. Nothing in the frame names the place, so it is held as `doubt_location`. The standard "where does it stand" mail is queued (submission 2455, next knock), and the tree goes live as soon as they answer.

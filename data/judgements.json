@@ -116,6 +116,35 @@
    "agreed": null
   },
   {
+   "id": "lead:fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Snoegen (Snogegen) in Jægerspris Nordskov",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_317da8d4b57e92a31eab41eb/FBC6B2CD-171D-4B1C-89E5-7D8AFE75CED6.jpg",
+   "reader_note": "Snoegen was an ancient pedunculate oak located in Jægerspris Nordskov, near the town Jægerspris in Denmark. Snoegen is located in the same forest as Kongeegen and Storkeegen. Snoegen died in 1991 after a few seasons of decreasing foliage, and following works to erect a wooden barrier around the tree that may have damaged the root zone. The trunk still stands. Snoegen is named after the twisted trunk. The trunk had a perimeter of 8.90 meters in 1990.\n\nIt is estimated that the tree is between the ",
+   "reader_girth_cm": 890,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 2.27,
+    "via": "girth",
+    "note": "227% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Snoegen, a standing dead oak in Jaegerspris Nordskov: the photo shows the whole twisted grey shell upright and striking, pin from the photo's GPS (Wikidata agrees within 15 m), dead since 1991 per the estate foundation. Live as jaegerspris-nordskov/jae_002 under the standing-dead exception, story says plainly it is dead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

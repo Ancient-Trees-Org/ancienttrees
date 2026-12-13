@@ -19132,6 +19132,39 @@
    "seen": "2026-12-13",
    "hold": "doubt_location",
    "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6",
+   "user_id": "p_317da8d4b57e92a31eab41eb",
+   "mine": false,
+   "name": "Snoegen (Snogegen) in Jægerspris Nordskov",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "600 - 700",
+   "girth_cm": 890,
+   "girth_hugs": null,
+   "note": "Snoegen was an ancient pedunculate oak located in Jægerspris Nordskov, near the town Jægerspris in Denmark. Snoegen is located in the same forest as Kongeegen and Storkeegen. Snoegen died in 1991 after a few seasons of decreasing foliage, and following works to erect a wooden barrier around the tree that may have damaged the root zone. The trunk still stands. Snoegen is named after the twisted trunk. The trunk had a perimeter of 8.90 meters in 1990.\n\nIt is estimated that the tree is between the ",
+   "latitude": 55.9043678997222,
+   "longitude": 11.9999488997222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 7,
+   "photo": "p_317da8d4b57e92a31eab41eb/FBC6B2CD-171D-4B1C-89E5-7D8AFE75CED6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 941,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole standing dead trunk from the forest floor: a grey, lichened, deeply twisted shell spiralling up to a split, splintered top with a round hollow near the crown, no leaves of its own, green beech and oak wood around it, summer daylight, colour. Plainly dead and plainly striking. Live as jaegerspris-nordskov/jae_002 under the standing-dead exception (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "jaegerspris-nordskov/jae_002"
   }
  ]
 }
