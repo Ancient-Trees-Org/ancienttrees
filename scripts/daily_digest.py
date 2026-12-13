@@ -4495,8 +4495,24 @@ def _hl_app(_today):
             """ % (a, b, and_ours), key, project)
         return int(r[0][0] or 0) if r else 0
 
+    def new_android(a, b):
+        # Play's own install count needs Play Console access we do not script
+        # (one door to Google), so Android is counted as phones that opened the
+        # new app (build 6+) for the first time, robots and our builds cut
+        # (Hidde, 2026-12-13: "voeg je android downloads toe aan de dd").
+        r = _posthog("""
+            SELECT count() FROM (
+              SELECT distinct_id, min(timestamp) AS first FROM events
+              WHERE properties.os LIKE 'Android%%'
+                    AND toString(properties.build_number) NOT IN ('', '1', '2', '3', '4', '5') %s
+              GROUP BY distinct_id)
+            WHERE first >= now() - INTERVAL %d DAY AND first < now() - INTERVAL %d DAY
+            """ % (and_ours, a, b), key, project)
+        return int(r[0][0] or 0) if r else 0
+
     nb, pb = back(38, 31), back(45, 38)
-    return {"collected": [collected(8, 1), collected(15, 8)],
+    return {"android_new": [new_android(8, 1), new_android(15, 8)],
+            "collected": [collected(8, 1), collected(15, 8)],
             "back30": [(nb[1], nb[0]), (pb[1], pb[0])],
             "shares_app": [shared(8, 1), shared(15, 8)]}
 
@@ -4553,7 +4569,8 @@ def headline_section(today):
         ("... from Google", "Google's recovery", web[2] if web else None),
         ("... from Bing", "Bing", web[3] if web else None),
         ("Website visitors who came back", "people who stay", web[4] if web else None),
-        ("App downloads (first-time)", "people", H.get("downloads")),
+        ("App downloads, iPhone (first-time)", "people", H.get("downloads")),
+        ("App downloads, Android (new phones)", "people", H.get("android_new")),
         ("New accounts", "people", H.get("accounts")),
         ("Phones back within 30 days", "people who stay", H.get("back30")),
         ("Trees saved to Want to go", "intent", H.get("saves")),
