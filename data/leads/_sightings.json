@@ -19066,6 +19066,39 @@
    "seen": "2026-12-12",
    "judged": "2026-12-12",
    "published_as": "devonport-tasmania/dvt_001"
+  },
+  {
+   "sighting_id": "294aa9e4-23e0-4812-a769-0d3015f40a69",
+   "user_id": "p_936f0d7e3042323eeecbbed1",
+   "mine": false,
+   "name": "Old Auction Tree",
+   "unsure_among": null,
+   "species": "Eucalyptus rudis",
+   "age": "200+",
+   "girth_cm": 215,
+   "girth_hugs": null,
+   "note": "The Old Auction Tree has a landmark quality, being situated on a prominent corner in Guildford and is a representative of native flora in the area prior to European settlement. The tree is likely several hundred years old and is an outstanding example of a WA flooded gum in good condition, despite significant lopping in the 1960s. The tree is associated with the operations of the Guildford Sales Yard in the late-nineteenth century, which was operated by well-known stock agent and auctioneer Jame",
+   "latitude": -31.9011314831628,
+   "longitude": 115.966593891425,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_936f0d7e3042323eeecbbed1/294AA9E4-23E0-4812-A769-0D3015F40A69.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 212,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole flooded gum from across the road, its dark, gnarled, lopped lower trunk opening into pale smooth limbs and a tall crown, a red-brick house with a white picket fence behind, a footpath and street signs in front, a small blue sign at its foot (too small to read), bright daylight, colour. Echo News 2026-08-06 confirms the tree and its corner. Live as perth/per_010 under the closed list.",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "perth/per_010"
   }
  ]
 }

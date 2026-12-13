@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: the Old Auction Tree in Guildford is live
+
+- **New on the map: The Old Auction Tree** (perth/per_010), a big flooded gum on the corner of Helena and Stephen Streets, Guildford. A reader sent it through the app with a photograph and a phone GPS fix. Echo News (2026-08-06) confirms it: the oldest and largest native tree in Guildford, saved this year when an application to cut it down was withdrawn. The reader's photograph leads.
+- Their note reads as copied from the National Trust of WA register, which it links. So it is not quoted as theirs; its facts (lopped in the 1960s, the Guildford Sales Yard, auctioneer James Morrison) are in the story as the reader's account. The National Trust page refused our fetch (403). The small blue sign at its foot is too small in the photo to read.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips or feedback. No further photographs.
+
 ## 2026-12-13 session: Android release check says ja, build with the sign-in code field
 
 - **Klaar om te releasen: ja**, 15 of 15 stages, commit f8d5ee135 (carries 0a0c709b4, the code field Bennie and Peter needed; no Android code changed on main since). Report: .claude/worktrees/keuring-android-2026-12-13/out/release-check/2026-12-13-0107-android/report.html.

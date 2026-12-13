@@ -18,6 +18,35 @@
    "agreed": null
   },
   {
+   "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Old Auction Tree",
+   "city": null,
+   "species": "Eucalyptus rudis",
+   "photo": "p_936f0d7e3042323eeecbbed1/294AA9E4-23E0-4812-A769-0D3015F40A69.jpg",
+   "reader_note": "The Old Auction Tree has a landmark quality, being situated on a prominent corner in Guildford and is a representative of native flora in the area prior to European settlement. The tree is likely several hundred years old and is an outstanding example of a WA flooded gum in good condition, despite significant lopping in the 1960s. The tree is associated with the operations of the Guildford Sales Yard in the late-nineteenth century, which was operated by well-known stock agent and auctioneer Jame",
+   "reader_girth_cm": 215,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.286,
+    "via": "girth",
+    "note": "29% of the genus reference (753 cm, n=38, max 1200)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole flooded gum on a Guildford street corner, gnarled lopped trunk under a tall crown, daylight; phone GPS fix; Echo News 2026-08-06 confirms it as the oldest and largest native tree in Guildford. Live as perth/per_010.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",
