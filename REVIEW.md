@@ -18,6 +18,15 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-13
+
+Sunday, no Monday duties. Last 24 hours: reader trees (Devonport dvt_001, Highworth, Brook, Zeddam, Freixo do Meio, Cobham Hall), Sydney pins, Toronto tro_012, Victoria vic_010, then log, digest and run-health commits. Read devonport-tasmania/fenton-street-sequoia.html and brook-kent/hollow-black-poplar-of-brook.html built: no em dashes, no banned words, the reader's figures are stated as theirs ("Those are their figures and their history; we have found no register entry"), pins and access honest. Standing from 12-12, grepped again, still present (replacements as in the 2026-11-21 entry): miami/baobabs-of-collins-park.html "writer must not invent any" (WARN, public copy narrates process); api/browse.json and the Europe's Ancient Oaks collection "every coordinate verified" (WARN, hard rule 2); bryn-coed "so it grew out instead of up" (WARN, causal claim); nyc_146 unsourced hedge and "spread east to city parks" bridge claim (WARN).
+- NOTE fenton-street-sequoia.html: "the reader who sent it now names it so too" is clumsy; consider "and the reader who sent it names it so too". Look only.
+- NOTE hollow-black-poplar-of-brook.html: "Come in spring, as the reader did" rests on one reader's visit with no phenology file for black poplar; harmless, look only.
+- NOTE APP explore.png (SE): the "Trending this month" rows are cut at the right edge by the next column (numbers 4, 5, 6 show as slivers); reads as a layout fault though it may be a paged list. A session decides whether the peek is intended.
+- NOTE APP map-pin.png (SE): the card title "Dąb Fabrykant (the Factory Owner's Oak, also called Jagosz)" runs to three lines and pushes the photograph under the tab bar; the aliases belong in a subtitle, not the title. Look only.
+- feed, feedback, map-bar, map-full: no contradiction found (map-full has the floating Map button crossing a list row, transient).
+
 ## 2026-12-12
 
 Saturday, no Monday duties. Last 24 hours: Granada El Abuelo (gra_013, live with Waste Magazine's photograph), home shelf card sizes, walk routes, photo vendoring, data and log commits. The El Abuelo page reads clean: no em dashes, permission recorded with their words, two sources, honest "Centuries old, never dated", precision confirmed. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
