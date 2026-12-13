@@ -3590,6 +3590,23 @@
     "species": "European Beech"
    }
   },
+  "a06abc0c-dbc4-4f30-8bae-e18560333102": {
+   "seen_at": "2026-12-13T09:27:34",
+   "tree": "daylesford/dyl_001",
+   "values": {
+    "age": "160 years",
+    "girth_cm": 100,
+    "lat": -37.343242,
+    "lng": 144.14975,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Wombat Hill Blue Atlas Cedar",
+    "note": "c08b2733cdf7947f",
+    "species": "Blue Atlas Cedar"
+   }
+  },
   "a0a706df-1db0-43cb-a96a-143f7a28eb5c": {
    "seen_at": "2026-12-08T06:10:34",
    "tree": "kotohira/kth_002",
@@ -4492,6 +4509,22 @@
     "name": "Pedunculate Oak",
     "note": null,
     "species": "Pedunculate Oak"
+   }
+  },
+  "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd": {
+   "seen_at": "2026-12-13T09:27:34",
+   "tree": "daylesford/dyl_002",
+   "values": {
+    "age": "130",
+    "girth_cm": 100,
+    "lat": -37.34327,
+    "lng": 144.149672,
+    "months": [
+     12
+    ],
+    "name": "Horse Chestnut in Wombat Hill",
+    "note": "bf3ec96ca74eaba3",
+    "species": "Horse Chestnut"
    }
   },
   "bc20d71a-11ea-4180-ad6f-78ec11b24d6b": {
