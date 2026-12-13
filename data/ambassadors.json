@@ -3698,6 +3698,26 @@
         "The Valley Oak of Highworth"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_88ade295a887935630820c8f",
+      "place_slug": "cobham-kent",
+      "place_name": "Cobham",
+      "date": "2026-12-13",
+      "trees": [
+        "The Elizabethan Oak of Cobham Hall"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_5cd7d3e99cd24a708c1dd6ff",
+      "place_slug": "devonport-tasmania",
+      "place_name": "Devonport",
+      "date": "2026-12-13",
+      "trees": [
+        "The Fenton Street Sequoia"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
