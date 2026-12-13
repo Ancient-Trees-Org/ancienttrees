@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-13 night run, fourth attempt: same state, nothing dispatched
+
+- No claims standing. Only READY lead was the reader's Conjoux lime, now live via the judge. Pending verified files are stale or duplicate ids. Own research paused. Nothing shippable.
+
 ## 2026-12-13 reader judge: the four-hundred-year lime of Conjoux is live
 
 - A reader sent the **Tilleul de Conjoux** from the app, a large-leaved lime at the Baraque de Conjoux crossroads near Ciney, Belgium. It is live as conjoux/cjx_001 with their summer photograph leading, on a new one-tree place page. French Wikipedia (after Arbres Monumentaux) and Wikidata Q2403284 name the tree at this spot: planted between 1590 and 1610, 8.81 m round and 24.4 m tall in 2014. Wikidata's coordinate is within a few metres of the reader's pin. The reader's 450 years is on the page as theirs. The pin was placed by hand, so it stays approximate. city_names.py found no Wikipedia article for the village.
