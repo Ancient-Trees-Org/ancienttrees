@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a duplicate Samoëns photograph turned down
+
+- No change to the site. The one photograph waiting was for The Gros Tilleul de Samoëns (samoens/smn_001). It is the same photograph from the same reader (sighting 03ce8f8e) as the one that started leading the page this morning (9d265493): same frame, same light, same date. It was rejected as a duplicate, so no mail went out.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or reader notes to quote. The 33 open leads are still our own account's (`mine`). qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 reader judge: a reader's photograph now leads the Gros Tilleul de Samoëns
 
 - **New lead photograph: The Gros Tilleul de Samoëns** (samoens/smn_001). A reader sent it through the app on 2026-10-20: the whole lime in Place du Gros Tilleul in daylight, its crown turning. Species and setting match. It now leads (filed under October, `turning`), and the old photograph moved to the gallery. The reader got the "on the page" mail. Its pin was already confirmed, so it stays put (the pin catch-up could not read coordinates, HTTPError, which made no difference here).
