@@ -35,7 +35,9 @@ concurrency:
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # 90, not 10 (2026-12-13): a batch of 1,700 in brake steps of 25 runs
+    # past ten minutes.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -58,12 +60,15 @@ jobs:
           RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
           RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+          # The mail brake reads Resend with it; without it a run is blind and
+          # sends at most 25 first mails.
+          RESEND_READ_KEY: ${{ secrets.RESEND_READ_KEY }}
         run: python3 scripts/outreach_send.py "${{ inputs.batch }}" --send
 
       # The record is the guard. An address sent here and not written back is an
       # address the never-mail-twice check will happily mail again tomorrow.
       - name: Record what went out
-        if: inputs.confirm == 'SEND'
+        if: always() && inputs.confirm == 'SEND'
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python3 scripts/private_store.py push
