@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-13 night run (20:30 window): nothing to publish, one app bug left open
+
+- Rung 1: no reader photographs waiting, nothing late in reader_backlog. One new note on bri_004 (Kings Weston oak, "not where shown") was already handled by note_checks (nothing open); marked read. reader_words: no note waits; 3 mail sentences wait for the sender's yes.
+- Rung 2: health.py showed "Build and deploy failure", but that run was cancelled by the newer push, and a deploy is running now (49159126004). Web errors are orange (a `json()` SyntaxError on a Response, 2 new types), below the red cut. One open APP bug (ESC-2026-12-12, Android pin map hard to move, Pixel reader, feedback 2438): not touched. Three earlier fixes already cover the opening span and late GPS fixes, the reader's exact route is unknown, and this runner has no phone or emulator to reproduce it. It needs a session with a device.
+- Rungs 5 to 9: the shelf is empty. Of the 390 "awaiting a writer" trees, only two are unpublished (taiwan 1, wexford 1); the rest are stale files or duplicates, so no write pass. recognise --stuck: 0. pagegaps: only 6 species and 5 park intros, which sit behind the strict cut. The only photo candidate (Kalaloch) is CC BY-SA 2.0, which we no longer use. PRODUCT_TODO has nothing unblocked and non-visual. Nothing was committed besides this entry.
+- For Hidde: the stale `data/research/*-verified.json` files (hundreds, all "ALREADY PUBLISHED") inflate prepare.py's "awaiting a writer" count; a cleanup run could delete them.
+
 ## 2026-12-13 reader judge: the Clove Lakes Colossus gets its first photograph
 
 - The Clove Lakes Colossus on Staten Island (nyc_007), New York's big tulip tree, now has a photograph, a reader's from today. It shows the whole bare tree in December daylight, a massive furrowed trunk standing over the park trees beside the paved path, as the recognition line says. The reader took it 21 m from our pin, which was already confirmed. season_seen `bare`, taken_month 12. The tree already had its web page (it was live before the freeze), so no counts change. The reader's mail went with `--send`. The pin catch-up could not read coordinates (HTTPError) again.
