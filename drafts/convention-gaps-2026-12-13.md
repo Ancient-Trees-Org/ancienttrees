@@ -1,6 +1,6 @@
-# Where we use our own route and the phone has a standard one (2026-12-13)
+# Standard flows on phones and the web, and the gaps
 
-Asked after the Android Google sign-in leak: find other places where Android, iOS or the website take a home-made or web route where the platform, or AllTrails, Airbnb, komoot, Google Maps or Strava, has a standard flow. Nothing here is built. Each change is visible, so each needs Hidde's yes.
+Phones and browsers have standard flows for signing in, autofill, links from mail and shared photos, and AllTrails, Airbnb, komoot, Google Maps and Strava use them. This list covers the places where Android, iOS or the website takes its own route instead, found after the Android Google sign-in leak. Nothing here is built. Each change is visible, so each needs the owner's yes.
 
 PostHog numbers are for the last 14 days. Android sends every sign-in step. The iPhone's store build sends almost none: 36 `signin_shown`, 27 `signin_done`, no `signin_step`. The website sends nothing to PostHog. So the counts below are Android's, and the iPhone and website rows say where we are blind.
 
@@ -20,7 +20,7 @@ PostHog numbers are for the last 14 days. Android sends every sign-in step. The 
 - **What we do**: the wall waits for a tap on Continue with Google, then asks with the button-flow option `GetSignInWithGoogleOption` (android/app/src/main/java/app/ancienttrees/account/GoogleOneTap.kt:76).
 - **The standard**: Google's implementation guide describes two requests. First, "Attempt a Google sign-in request" with `GetGoogleIdOption`, which shows the bottom sheet of the phone's accounts. Authorized accounts come first (`setFilterByAuthorizedAccounts(true)`, `setAutoSelectEnabled(true)`), then all accounts on the phone. The button flow is for when "The user dismissed the Credential Manager bottom sheet UI" (developer.android.com/identity/sign-in/credential-manager-siwg-implementation, read 2026-12-13). The guide does not say "on app launch". It says the sheet comes first and the button second. The overview page recommends implementing both.
 - **Evidence**: of 487 new Android phones that saw the wall, 393 got in. Of the 94 who did not, 66 never tapped any button, 22 were lost after opening Google, and 7 after the mail was sent. Many of those 22 came before today's account sheet.
-- **For us**: the wall stays as it is (Hidde, 2026-12-13). The sheet rises over it once, with the accounts already on the phone. If the person closes it, the wall's three buttons are still there. With auto-select, someone who reinstalls or gets a new phone is signed in with no tap at all.
+- **For us**: the wall stays as it is (ruled 2026-12-13). The sheet rises over it once, with the accounts already on the phone. If the person closes it, the wall's three buttons are still there. With auto-select, someone who reinstalls or gets a new phone is signed in with no tap at all.
 - **Rough gain**: if one in three of the people who tap nothing pick their account from a sheet, that is about 10 people a week.
 
 ### 2. The sign-in mail's link: our own address, checked by the app
@@ -31,7 +31,7 @@ PostHog numbers are for the last 14 days. Android sends every sign-in step. The 
   - The tap opens the app with no Safari or Chrome hop and no "Open in app?" question.
   - A link opened on a computer signs the computer's browser in. Today it goes to `ancienttrees://`, which a computer cannot open (Account.swift's own comment calls this "the cost").
   - A mail scanner that opens links ahead of the reader (Outlook, company filters) can no longer spend the one-time token. That is our inference: Supabase's page does not mention it.
-- **Evidence**: on Android, 102 people were sent a mail and 95 got in. 64 typed the code and 34 used the link. The link works there but loses ground to the code. On the iPhone there are no numbers. Hidde had two complaints: 2026-10-14, "the email sends me to the website, not the app", and 2026-11-27, "koppelt ie niet echt lekker naar de app".
+- **Evidence**: on Android, 102 people were sent a mail and 95 got in. 64 typed the code and 34 used the link. The link works there but loses ground to the code. On the iPhone there are no numbers. The owner reported it twice: 2026-10-14, "the email sends me to the website, not the app", and 2026-11-27, "koppelt ie niet echt lekker naar de app".
 - **Scope**: the hook (one URL), the `/auth` page on the website (verify the hash), and the `/auth` handler on both phones. This is server and app work in one change, so it waits for a build.
 
 ### 3. The website takes the code too
@@ -64,7 +64,7 @@ iNaturalist takes a shared photo from the gallery ("Share to iNaturalist"). We a
 - The share sheet uses the system's own on both phones and `navigator.share` on the website.
 - The camera, the splash screen, and Universal Links and App Links for content pages.
 - The iPhone's library picker is `PHPicker`. Android deliberately uses the documents picker instead of the photo picker, because the photo picker strips GPS (GalleryPick.kt, measured 2026-11-18). That decision stays.
-- Notifications: there are no pushes yet, so there is no permission timing to get wrong.
+- Push messages: there are none yet, so there is no permission timing to get wrong.
 
 ## How this was missed, and how to stop it
 
