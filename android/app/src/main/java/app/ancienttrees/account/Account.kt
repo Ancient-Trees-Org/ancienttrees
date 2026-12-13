@@ -273,7 +273,14 @@ class Account(context: Context) {
      * signs nobody in. False for a link that carries no tokens.
      */
     suspend fun handleCallback(uri: Uri): Boolean {
-        ownLinkHash(uri.toString())?.let { (hash, type) -> return spendHash(hash, type) }
+        ownLinkHash(uri.toString())?.let { (hash, type) ->
+            // ONCE PER HASH (Hidde's Samsung, 2026-12-13): the link reached this
+            // twice in one second; the first signed him in, the second was refused
+            // as used and put the wall back with "already used". Marked before the
+            // first suspension, on the main thread, so a second delivery stops here.
+            if (!spentHashes.add(hash)) return session != null
+            return spendHash(hash, type)
+        }
         // Supabase's own verify link, ending at MAIL_RETURN with the tokens in the
         // fragment: what this build gets while the hook still mails the old link
         // (Hidde's Samsung, 2026-12-13, the first try after the switch).
@@ -310,6 +317,9 @@ class Account(context: Context) {
      * handed to the app by its verified App Link, with no supabase.co hop. The
      * hash is spent here, once; a used or expired one says so as the old link did.
      */
+    /** Token hashes this run has already spent or is spending (in memory only). */
+    private val spentHashes = mutableSetOf<String>()
+
     private suspend fun spendHash(hash: String, type: String): Boolean = withContext(NonCancellable) {
         Measure.signInStep("came_back", mapOf("method" to "email_link"))
         state = SignIn.Working

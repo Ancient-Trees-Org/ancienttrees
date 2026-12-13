@@ -507,6 +507,9 @@ public final class Account {
         // mail, so iOS hands the Universal Link straight here (no supabase.co hop,
         // no redirect at the end for iOS to ignore). The hash is spent once.
         if let (hash, type) = Self.ownLinkHash(url) {
+            // Once per hash (Android, 2026-12-13: the link arrived twice in one
+            // second and the refused second spend put the sign-in back up).
+            guard spentHashes.insert(hash).inserted else { return session != nil }
             state = .working
             problem = nil
             let r = Supa.request("/auth/v1/verify", body: ["token_hash": hash, "type": type])
@@ -540,6 +543,9 @@ public final class Account {
     /// The sign-in mail's return (2026-12-13): the send-email hook reads "?app="
     /// and mails a link to our own /auth with the token hash. On Supabase's
     /// allow-list (admin/generate_link, the same day).
+    /// Token hashes this run has already spent or is spending (in memory only).
+    private var spentHashes = Set<String>()
+
     nonisolated public static let mailReturn = "https://ancienttrees.app/auth?app=ios"
 
     /// The token hash and its type from the mail's own link, or nil for any
