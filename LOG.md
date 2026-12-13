@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-13 night run (short): the one open app bug row closed, nothing else was the run's
+
+- Rung 1: the reader judge owns the two waiting photographs (Shamona Creek oak, Conjoux lime); nothing over 24 hours. Read two new tree notes (Amersfoort weeping lime: a reader says the translation is bad; Kings Weston oak: a reader doubts the pin), neither on the hide list, marked seen. The Kings Weston note is a `wrong_place` doubt for the reader judge's note-check.
+- Rung 2: the only red was one open BUG row (Android: a reader on a Pixel could not move the map to where their tree stands, pin ~50 km off). Its likely cause is already fixed and tested (4e3ac1adf, 2026-12-11: a late GPS fix flew the map back after a finger moved it; `aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone`). I could not reproduce her exact route on this runner (no emulator), so the row says so. Set to fixed. The reader's "fixed" mail goes out through bug_fixed_mail once a listed Android build carries it.
+- Web errors are orange only (a JSON parse error, new type, under the red threshold); left.
+- Own research is paused, so no verify, write or scout pass. Needs Hidde: nothing new. No tree work done.
+
 ## 2026-12-13 reader judge: a Chesterfield black poplar held for text over its photograph
 
 - A reader sent a **black poplar** from the app (lead:38e8ac42). The photo's GPS puts it south of Chesterfield. It is a multi-stemmed tree on a roadside verge, photographed in leaf in daylight. The photograph has the text "ant" laid over its bottom-left corner. This reader's Gozo pine had the same mark earlier today, and the Brimmon Oak rule says text over an image keeps it off the page. Held as `doubt_photo` with no mail. A clean copy would get a fresh look, though as a roadside poplar it sits near the not_special line.
