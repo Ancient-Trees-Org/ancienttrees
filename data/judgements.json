@@ -458,6 +458,34 @@
    "agreed": null
   },
   {
+   "id": "lead:3b94cd2e-2aa6-40f3-b273-d308e00aeef1",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_cdb0d828f3401c762bd1c268/3B94CD2E-2AA6-40F3-B273-D308E00AEEF1.jpg",
+   "reader_note": "The shape",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "hold",
+   "reason": "no_location: app sent 0,0 as the fix and the photo has no EXIF; a striking twisted veteran on parkland, goes live once placed; standard reply asks where it stands",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

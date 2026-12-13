@@ -824,6 +824,15 @@ struct WhenPermissionIsRefused {
         #expect(LibraryPicker.exifCoordinate(in: zeroed) == nil)
     }
 
+    /// The Photos asset can carry the same cleared 0,0 (an imported file):
+    /// it is no place either, and the EXIF fallback may still give one.
+    @Test func anAssetAtNullIslandIsNotACoordinate() {
+        let zero = CLLocation(latitude: 0, longitude: 0)
+        #expect(LibraryPicker.coordinate(assetLocation: zero, exif: nil) == nil)
+        let exif = CLLocationCoordinate2D(latitude: 51.5, longitude: -0.1)
+        #expect(LibraryPicker.coordinate(assetLocation: zero, exif: exif)?.latitude == 51.5)
+    }
+
     @Test func noGpsBlockAtAll() {
         #expect(LibraryPicker.exifCoordinate(in: [:]) == nil)
     }

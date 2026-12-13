@@ -94,6 +94,12 @@ object Collector {
         }
     }.getOrNull()
 
+    /** A photograph's own GPS, or null when it has none. 0,0 is what a cleared GPS
+     *  block reads as, a spot in the Atlantic, so it is no place (iOS
+     *  LibraryPicker.exifCoordinate; sighting 3b94cd2e, 2026-12-13). */
+    fun place(latLong: DoubleArray?): DoubleArray? =
+        latLong?.takeIf { it.size >= 2 && !(it[0] == 0.0 && it[1] == 0.0) }
+
     /** A library file read with its own GPS and date, when the picker left them in. */
     suspend fun read(context: Context, uri: Uri): Picked? = withContext(Dispatchers.IO) {
         runCatching {
@@ -110,7 +116,7 @@ object Collector {
             val raw = fromOriginal
                 ?: context.contentResolver.openInputStream(uri)?.use { it.readBytes() } ?: return@runCatching null
             val exif = ExifInterface(ByteArrayInputStream(raw))
-            val ll = exif.latLong
+            val ll = place(exif.latLong)
             val taken = exif.getAttribute(ExifInterface.TAG_DATETIME_ORIGINAL)?.let {
                 runCatching { SimpleDateFormat("yyyy:MM:dd HH:mm:ss", Locale.ROOT).parse(it) }.getOrNull()
             }

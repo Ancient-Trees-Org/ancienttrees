@@ -22,6 +22,14 @@ class CollectorTest {
         assertEquals("2025-11-10T12:00:00Z", r.getString("taken_at"))
     }
 
+    // Reader judge, 2026-12-13: a gallery photo with a cleared GPS block (0,0) went out as a
+    // photo fix and the reader's tree landed in the Atlantic (sighting 3b94cd2e).
+    @Test fun aClearedGpsBlockIsNoPlace() {
+        assertEquals(null, Collector.place(doubleArrayOf(0.0, 0.0)))
+        assertEquals(null, Collector.place(null))
+        assertEquals(51.5, Collector.place(doubleArrayOf(51.5, -0.1))!![0], 0.0)
+    }
+
     // Audit, 2026-11-20: a library photo without a date was filed at the moment it
     // was picked, unmarked, so a summer photo picked in November read as autumn.
     @Test fun aPickedMomentIsMarkedAsAFallback() {

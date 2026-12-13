@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: one app tree held for its place, both apps stop sending 0,0 as a GPS fix
+
+- One new reader's tree (lead 3b94cd2e): a striking twisted veteran alone on parkland grass, bare in December (sent as a Pedunculate Oak; bark and twigs look more like a chestnut, to check when placed). It would go live, but the app sent 0,0 as the photo's fix, the file has no EXIF and the reader has no other sightings, so it is held `no_location` and the standard reply asks where it stands (submission 2475, goes at the next knock).
+- Nothing else waiting: no copyright notices, queue photographs, reports, note checks, readers' edits, tips, feedback or readers' words.
+- Bug found and fixed (ESC-2026-12-13-a-library-photo-whose-photos-asset-locat): iOS dropped a cleared 0,0 GPS block from EXIF but not from the Photos asset's location, and Android had no check at all, so a gallery photo could put a tree in the Atlantic as a "photo" fix. Both now treat 0,0 as no place (LibraryPicker.coordinate and read on iOS, Collector.place on Android), each with a unit test; neither ran on this runner, so CI on main settles them. For Hidde: next build carries the fix.
+
 ## 2026-12-13 night run, fourth attempt (GitHub): nothing published, same finding
 
 - Pulled, no claims standing, READY 0, `passcheck.py --pending` shows only stale files, duplicates and id clashes (the two with a free story, taiwan and wexford, were already judged not worth a pass). `reader_words.py` 0. Own research paused, so no verify or scouting.

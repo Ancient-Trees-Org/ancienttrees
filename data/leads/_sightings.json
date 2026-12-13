@@ -19443,6 +19443,39 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "bloemendaal/bmd_001"
+  },
+  {
+   "sighting_id": "3b94cd2e-2aa6-40f3-b273-d308e00aeef1",
+   "user_id": "p_cdb0d828f3401c762bd1c268",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "The shape",
+   "latitude": 0,
+   "longitude": 0,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_cdb0d828f3401c762bd1c268/3B94CD2E-2AA6-40F3-B273-D308E00AEEF1.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "no_location: the app sent 0,0 as the photo's fix (a null value, not a place), the file carries no EXIF and the reader has no other sightings to place it by. The photograph shows a striking veteran with a twisted, leaning trunk alone on parkland grass, bare in December (bark and twigs suggest a chestnut rather than an oak; check when it is placed); it would go live once we know where it stands. Standard no_location reply sent (submission 2475).",
+   "seen": "2026-12-13",
+   "hold": "no_location",
+   "judged": "2026-12-13"
   }
  ]
 }

@@ -90,10 +90,16 @@ struct LibraryPicker: UIViewControllerRepresentable {
     /// The asset wins: it is the library's own record and it is right even for
     /// a photograph whose file has been stripped. EXIF is the fallback for the
     /// case where the asset cannot be read, which is a refused library. Neither
-    /// is an error when it comes back empty.
+    /// is an error when it comes back empty. An asset placed at 0,0 is a
+    /// photograph imported with a cleared GPS block (sighting 3b94cd2e,
+    /// 2026-12-13, landed in the Atlantic): no place, like the EXIF case.
     static func coordinate(assetLocation: CLLocation?,
                            exif: CLLocationCoordinate2D?) -> CLLocationCoordinate2D? {
-        if let l = assetLocation { return l.coordinate }
+        if let l = assetLocation,
+           !(l.coordinate.latitude == 0 && l.coordinate.longitude == 0) {
+            return l.coordinate
+        }
+        if let e = exif, e.latitude == 0 && e.longitude == 0 { return nil }
         return exif
     }
 
@@ -158,7 +164,9 @@ struct LibraryPicker: UIViewControllerRepresentable {
                let id = result.assetIdentifier {
                 let assets = PHAsset.fetchAssets(withLocalIdentifiers: [id], options: nil)
                 if let asset = assets.firstObject {
-                    assetLocation = asset.location
+                    assetLocation = asset.location.flatMap {
+                        $0.coordinate.latitude == 0 && $0.coordinate.longitude == 0 ? nil : $0
+                    }
                     taken = asset.creationDate
                 }
             }
