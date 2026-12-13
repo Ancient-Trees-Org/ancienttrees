@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, second attempt (GitHub): nothing published, nothing left to write
+
+- Pulled, no claims standing, READY is 0. Of the verified files only taiwan (1) and wexford (1) lack a story; the rest are stale or flagged as duplicates or id clashes, so no write pass was worth dispatching. Own research stays paused.
+- Health: iOS app red (the explore left-edge clip logged below, needs a Mac), three open Android bugs without a test (need an emulator), web errors orange. Reader backlog empty.
+
 ## 2026-12-13 night run (GitHub): nothing published, one red found and left for a Mac
 
 - Own research is paused and READY is 0, so no pass was dispatched. Reader inbox and backlog empty; the two new tree notes (Castlemaine, Samoëns) are friendly, kept, marked seen. Web errors orange only (one report of a `getCenter` TypeError, under threshold).
