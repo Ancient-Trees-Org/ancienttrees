@@ -19509,6 +19509,43 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "cranleigh/crn_001"
+  },
+  {
+   "sighting_id": "8c6ed139-9a7d-4fba-bf87-a4638979f07f",
+   "user_id": "p_72935fc6979e61079a0448aa",
+   "mine": false,
+   "name": "A tree I found",
+   "unsure_among": null,
+   "species": "Pedunculate Oak (Quercus robur)",
+   "age": null,
+   "girth_cm": 760,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.0369739,
+   "longitude": 1.1492543,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_72935fc6979e61079a0448aa/8C6ED139-9A7D-4FBA-BF87-A4638979F07F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8c6ed139-9a7d-4fba-bf87-a4638979f07f-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole trunk of a huge pollarded oak from its foot in woodland, a vast burred and fluted bole with roots spreading over a worn earth path, a ring of thick cut limbs breaking out on top, scots pines and birches behind, brown leaves on the ground and a few left on the twigs; overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. A second photograph shows the same tree from further back across bracken and bramble, its whole crown of long spreading limbs. Live as ipswich/ips_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "ipswich/ips_001"
   }
  ]
 }

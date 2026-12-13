@@ -514,6 +514,35 @@
    "agreed": null
   },
   {
+   "id": "lead:8c6ed139-9a7d-4fba-bf87-a4638979f07f",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "A tree I found",
+   "city": null,
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "p_72935fc6979e61079a0448aa/8C6ED139-9A7D-4FBA-BF87-A4638979F07F.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 760,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.939,
+    "via": "girth",
+    "note": "194% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Both photographs viewed: a huge pollarded pedunculate oak in woodland east of Bourne Park, Ipswich, burred bole and a ring of old cut limbs, phone GPS fix at the tree. Somewhat special by a wide margin (reader's girth 760 cm). Live as ipswich/ips_001 with both photographs; access unconfirmed, said so on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

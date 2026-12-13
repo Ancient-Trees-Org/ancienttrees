@@ -1,0 +1,88 @@
+{
+  "city": "Ipswich",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Ipswich is Suffolk's county town, at the head of the Orwell estuary. We map one tree here, sent to us by a reader: a huge pollarded oak in woodland on the slope just east of Bourne Park, on the south side of the town. Its trunk is a mass of burrs and folds, nearly eight metres round by the reader's measure, with a ring of old cut limbs at the top. We do not yet know its age.",
+  "meta_description": "The great pollard oak by Bourne Park in Ipswich: a huge burred trunk a reader photographed, where it stands and what we know.",
+  "question_meta": "Ipswich's one mapped tree is a huge pollarded oak in woodland by Bourne Park, sent to us by a reader.",
+  "question_answer": "The only tree we map in Ipswich is the Great Pollard Oak by Bourne Park, a pedunculate oak in woodland just east of the park, off Wherstead Road. A reader puts its girth at 760 centimetres; its age is not yet known and no register we have checked lists it.",
+  "question_context": "A reader photographed this oak in December and sent it to us through the app, with two photographs and a girth of 760 centimetres, and that is most of what we know about it. It stands in woodland on the slope east of Bourne Park, the council park on the south side of Ipswich, among Scots pines and birches. The trunk is short and enormously thick, covered in burrs and folds, and a bare earth path has been worn round its foot. At the top of the bole a ring of thick limbs breaks out all together, the sign of a pollard, a tree cut back again and again for wood above the reach of grazing animals. Pollarding can let an oak live far longer than one left alone, and nobody has cut this one for many years, so its limbs have grown into a wide crown. The girth is the reader's figure; we have not found a measurement, a register entry or a written record of the tree, so its age is open. If you know its history, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "ips_001",
+  "oldest_tree_id": "ips_001",
+  "faq": [
+    {
+      "q": "Where is the pollard oak at Bourne Park?",
+      "a": "In woodland on the slope just east of Bourne Park, off Wherstead Road on the south side of Ipswich. Our pin marks the spot the reader photographed it from."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We do not know yet. A reader measured its girth at 760 centimetres, which points to a great age, but no register or source we have checked gives one."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "A worn path runs round its foot, but we have not confirmed that a public path passes it. If you go, tell us how you got there."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ips_001",
+      "name": "The Great Pollard Oak by Bourne Park",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Woodland on the slope east of Bourne Park, off Wherstead Road, Ipswich, Suffolk",
+        "latitude": 52.0369739,
+        "longitude": 1.1492543,
+        "neighbourhood": "Stoke Park"
+      },
+      "story": "On the wooded slope just east of Bourne Park, on the south side of Ipswich, a reader stopped in December at this oak and sent us two photographs. They put its girth at 760 centimetres, nearly eight metres round, which would make it one of the biggest oaks in Suffolk. That figure is theirs; we have not seen it measured anywhere else.\n\nThe photographs make it easy to believe. The trunk is a mass of burrs, folds and swellings from the ground to about head height and beyond, its roots running out over a path worn bare round its foot. Then, at the top of the bole, it stops and a ring of thick limbs breaks out all at once. That is the mark of a pollard, a tree cut back again and again above the reach of grazing animals, for poles and firewood, which slows it down and can let it live far longer than an oak left alone. Nobody has cut this one for a long time, and the limbs have grown into a wide crown of their own among the pines and birches.\n\nThe reader names it a pedunculate oak, the common English oak, and the leaves round its feet agree. We know nothing yet of its age or history, and no register we have checked lists it. If you know what people in Ipswich say about it, tell us here.\n\nWalk the worn path all the way round the trunk.",
+      "how_to_recognise": "In woodland among pines and birches: a short, enormously thick oak trunk covered in burrs and folds, with a bare earth path worn round its foot and a ring of thick old limbs breaking out all together at the top.",
+      "verified_sources": [],
+      "access": "In woodland on the slope just east of Bourne Park, off Wherstead Road; a worn path runs round its foot. We do not know for certain whether a public path passes it.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8c6ed139-9a7d-4fba-bf87-a4638979f07f",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree (the phone's own fix); the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "8c6ed139-9a7d-4fba-bf87-a4638979f07f",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ips_001-great-pollard-oak-by-bourne-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_72935fc6979e61079a0448aa",
+        "sighting_id": "8c6ed139-9a7d-4fba-bf87-a4638979f07f",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole trunk of a huge pollarded oak from its foot in woodland, a vast burred and fluted bole with roots spreading over a worn earth path, a ring of thick cut limbs breaking out on top, scots pines and birches behind, brown leaves on the ground and a few left on the twigs; overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. A second photograph shows the same tree from further back across bracken and bramble, its whole crown of long spreading limbs. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 8c6ed139-9a7d-4fba-bf87-a4638979f07f), named 'A tree I found', species 'Pedunculate Oak (Quercus robur)', girth 760 cm by the reader, no age or note; location_kind device, so a GPS fix (confirmed). Photograph viewed: the whole trunk of a huge pollarded oak from its foot in woodland, a vast burred and fluted bole with roots spreading over a worn earth path, a ring of thick cut limbs breaking out on top, scots pines and birches behind, brown leaves on the ground and a few left on the twigs; overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. A second photograph shows the same tree from further back across bracken and bramble, its whole crown of long spreading limbs. No register entry within 100 m and no article within 300 m (corroborate.py). OpenStreetMap Nominatim puts the pin off Wherstead Road, Stoke, Ipswich IP2, about 180 m east of the mapped edge of Bourne Park (a council park, ipswich.gov.uk/content/bourne-park). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a giant old pollard that stands out in its wood. Access not confirmed; live with an honest access line (Hidde, 2026-12-07: 'we horen het wel'). The reader's girth stays in the story, not in girth_cm.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ips_001-the-great-pollard-oak-by-bourne-park-8c6ed139-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_72935fc6979e61079a0448aa",
+          "sighting_id": "8c6ed139-9a7d-4fba-bf87-a4638979f07f-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

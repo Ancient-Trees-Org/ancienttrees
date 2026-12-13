@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a giant pollard oak in Ipswich goes live
+
+- New place Ipswich (Suffolk) with one reader's tree, ipswich/ips_001 "The Great Pollard Oak by Bourne Park" (sighting 8c6ed139): a huge pollarded pedunculate oak in woodland just east of Bourne Park, its trunk covered in burrs with a ring of old cut limbs on top. The reader gives its girth as 760 cm, which the story states as theirs. Both of their December photographs are on the page (the trunk shot leads, the whole crown is in the gallery). The pin is the phone's GPS fix, so it is confirmed. We could not confirm a public path to it: the access line says so, and readers can tell us. No register entry or article nearby. The congratulation mail goes at the next knock.
+- Nothing else waiting: no copyright notices, queue photographs, reports, note checks, readers' edits, tips, feedback or readers' words.
+
 ## 2026-12-13 reader judge: one mail reply filed, nothing else waiting
 
 - Feedback 2479, a reader's mail reply holding only a link to a newspaper piece on a live documentary about trees, closed `handled` (no ask, nothing to change; the digest shows it whole).
