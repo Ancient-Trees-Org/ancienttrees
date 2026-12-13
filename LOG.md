@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run (second attempt, same window): nothing to write, nothing claimed
+
+- No claims standing, leads.py --ready 0, same as the 20:30 attempt. passcheck --pending: the only real unpublished entries are taiwan 1 and wexford 1 (under six, outside the open countries); everything else is stale or a duplicate by pin or id. Own research is paused, so no verify pass either. ios.yml: the scheduled run and a push run are in progress, the earlier scheduled failure was a 1h56m timeout; not touched.
+- Nothing shipped, nothing committed besides this entry.
+
 ## 2026-12-13 night run (20:30 window): nothing to publish, one app bug left open
 
 - Rung 1: no reader photographs waiting, nothing late in reader_backlog. One new note on bri_004 (Kings Weston oak, "not where shown") was already handled by note_checks (nothing open); marked read. reader_words: no note waits; 3 mail sentences wait for the sender's yes.
