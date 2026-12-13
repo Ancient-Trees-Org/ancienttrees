@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, fourth attempt (GitHub): nothing published, same finding
+
+- Pulled, no claims standing, READY 0, `passcheck.py --pending` shows only stale files, duplicates and id clashes (the two with a free story, taiwan and wexford, were already judged not worth a pass). `reader_words.py` 0. Own research paused, so no verify or scouting.
+- Open and not reachable from this runner: iOS app red on schedule, three Android bugs without a test (tree-page map white flash, Nearby header jerk, pin placement), `getCenter` web error. All need an emulator or a Mac.
+
 ## 2026-12-13 night run, third attempt (GitHub): nothing published, shelf and depth lanes empty
 
 - Pulled, no claims standing, READY 0. Checked every lane that is open while own research is paused: `enrich.py --next` (nothing anywhere), `recognise.py --stuck` (0), `reader_words.py` (0 notes; 3 mail sentences wait for the sender's yes), `pagegaps.py` (6 species, 5 park intros, all under the strict cut and no new page types, so left).
