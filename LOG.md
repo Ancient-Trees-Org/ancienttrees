@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a hollow veteran oak at Cranleigh goes live
+
+- New place Cranleigh (Surrey) with one reader's tree, cranleigh/crn_001 "The Hollow Oak of Smithwood Common Road" (sighting 6fb76094): a huge pedunculate oak on a roadside verge, short swollen trunk with a dark hollow below the fork, photographed in May (season `fresh_leaf`). Their photograph leads. The pin was placed by hand, so it stays approximate; it falls on Smithwood Common Road. No register entry or article nearby, and no age or girth yet: the page asks readers for them. The congratulation mail goes at the next knock.
+- Nothing else waiting: no copyright notices, queue photographs, reports, note checks, readers' edits, tips, feedback or readers' words.
+
 ## 2026-12-13 reader judge: one app tree held for its place, both apps stop sending 0,0 as a GPS fix
 
 - One new reader's tree (lead 3b94cd2e): a striking twisted veteran alone on parkland grass, bare in December (sent as a Pedunculate Oak; bark and twigs look more like a chestnut, to check when placed). It would go live, but the app sent 0,0 as the photo's fix, the file has no EXIF and the reader has no other sightings, so it is held `no_location` and the standard reply asks where it stands (submission 2475, goes at the next knock).

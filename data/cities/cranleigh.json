@@ -1,0 +1,71 @@
+{
+  "city": "Cranleigh",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Cranleigh is a large village in the Surrey Weald, south-east of Guildford, among farmland, commons and old woodland. We map one tree here, sent to us by a reader: a huge pedunculate oak on the verge of Smithwood Common Road just north of the village, its short trunk swollen and ridged, with a dark hollow in its side below a wide crown that reaches out over the lane. We do not yet know its girth or age.",
+  "meta_description": "The hollow oak on Smithwood Common Road, north of Cranleigh in Surrey: a huge old trunk a reader photographed, where it stands and what we know.",
+  "question_meta": "Cranleigh's one mapped tree is a huge hollow oak on the verge of Smithwood Common Road, sent to us by a reader.",
+  "question_answer": "The only tree we map in Cranleigh is the Hollow Oak of Smithwood Common Road, a huge pedunculate oak on the grass verge just north of the village. Its age and girth are not yet known; no register we have checked lists it.",
+  "question_context": "A reader photographed this oak on a bright day in May and sent it to us through the app, and that photograph is most of what we know about it. It stands on the grass verge of Smithwood Common Road, the lane that runs north out of Cranleigh, with a second old oak leaning in behind it. The trunk is short and very thick, swollen and twisting, its bark cut into deep ridges, and a dark hollow opens in its side below the main fork. Hollow trunks are common in old oaks, which lose their heartwood while the living outer shell keeps growing. The crown spreads wide over the verge and the lane. The reader names it a pedunculate oak, the common English oak. We have found no register entry, no measurement and no written record of it, so its age is open. Because it stands on a roadside verge, it can be seen from the lane at any time. If you know its girth or its history, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "crn_001",
+  "oldest_tree_id": "crn_001",
+  "faq": [
+    {
+      "q": "Where is the hollow oak at Cranleigh?",
+      "a": "On the grass verge of Smithwood Common Road, just north of Cranleigh in Surrey. Our pin marks the spot the reader put it, which may be a few metres off."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We do not know yet. No register or source we have checked gives its age or girth; if you have measured it, tell us on its page."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands on the roadside verge and can be seen from the lane at any time, free."
+    }
+  ],
+  "trees": [
+    {
+      "id": "crn_001",
+      "name": "The Hollow Oak of Smithwood Common Road",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Verge of Smithwood Common Road, north of Cranleigh, Surrey",
+        "latitude": 51.1533130577699,
+        "longitude": -0.48999106290978,
+        "neighbourhood": "Smithwood Common"
+      },
+      "story": "A reader on the lanes just north of Cranleigh, in the Surrey Weald, stopped on the verge of Smithwood Common Road on a bright day in May and sent us this oak.\n\nIt is the trunk that makes you stop. Short and enormously thick, it swells and twists as it rises, its bark cut into deep ridges, and a dark hollow opens in its side just below the point where the great limbs break away. Old oaks hollow as they age, the heartwood rotting out while the living shell keeps growing, and many of England's oldest oaks stand on trunks that are partly empty. Above it the crown spreads wide over the verge and the lane, in the reader's photograph full of fresh spring green against a blue sky. A second old oak leans in behind it on the left, and beyond, the lane curves past a mown green edged with white posts and an old brick wall.\n\nThe reader names it a pedunculate oak, the common English oak, and the leaves agree. We know nothing yet of its girth, its age or its history, and no register we have checked lists it. If you have measured it, or know what people in Cranleigh say about it, tell us here and we will add it as yours.\n\nStand on the verge at its foot and look up past the hollow into the crown.",
+      "how_to_recognise": "On the verge of Smithwood Common Road: a short, hugely thick oak trunk with a dark hollow below the main fork, a second old oak leaning in behind it.",
+      "verified_sources": [],
+      "access": "Free. On the grass verge of Smithwood Common Road, north of Cranleigh, seen from the lane.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "6fb76094-d18a-4707-b539-ae0922945bd5",
+        "date": "2026-12-13",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls on Smithwood Common Road (OpenStreetMap), which the photograph's verge and lane fit."
+      },
+      "found_by_reader": {
+        "sighting_id": "6fb76094-d18a-4707-b539-ae0922945bd5",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/crn_001-hollow-oak-of-smithwood-common-road.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 5,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "fresh_leaf",
+        "source": "contributor",
+        "contributor_user_id": "p_2b6f111ffd93ba944bd57d5f",
+        "sighting_id": "6fb76094-d18a-4707-b539-ae0922945bd5",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: a huge pedunculate oak on a grass verge, the whole tree in frame from its foot: a short, swollen, deeply ridged trunk with a dark hollow in its side below the main fork, a wide crown of fresh spring leaves over the lane, a second old oak leaning in behind it on the left, the lane curving right past a mown green with white posts, a wooden fence and a long brick wall; daylight, blue sky, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 6fb76094-d18a-4707-b539-ae0922945bd5), named 'Pedunculate Oak', species 'Pedunculate Oak', no age, girth or note; pin placed by hand (location_kind placed), so approximate. Photograph viewed: a huge pedunculate oak on a grass verge, the whole tree in frame from its foot: a short, swollen, deeply ridged trunk with a dark hollow in its side below the main fork, a wide crown of fresh spring leaves over the lane, a second old oak leaning in behind it on the left, the lane curving right past a mown green with white posts, a wooden fence and a long brick wall; daylight, blue sky, colour. 1600 px long edge, a phone photograph, no overlay or watermark. No register entry within 100 m and no article within 300 m (corroborate.py). The pin falls on Smithwood Common Road, Cranleigh, GU6 8QR (OpenStreetMap Nominatim). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a photograph of a big, hollow veteran oak that stands out on its verge. Species from the reader, which the lobed leaves fit. Roadside verge, so seen from public ground."
+    }
+  ]
+}

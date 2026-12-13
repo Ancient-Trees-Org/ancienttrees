@@ -486,6 +486,34 @@
    "agreed": null
   },
   {
+   "id": "lead:6fb76094-d18a-4707-b539-ae0922945bd5",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_2b6f111ffd93ba944bd57d5f/6FB76094-D18A-4707-B539-AE0922945BD5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge hollow pedunculate oak, whole tree in frame, on the verge of Smithwood Common Road north of Cranleigh; somewhat special, seen from the lane, hand-placed pin kept approximate. Live as cranleigh/crn_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

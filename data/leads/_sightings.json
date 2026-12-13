@@ -19476,6 +19476,39 @@
    "seen": "2026-12-13",
    "hold": "no_location",
    "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "6fb76094-d18a-4707-b539-ae0922945bd5",
+   "user_id": "p_2b6f111ffd93ba944bd57d5f",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.1533130577699,
+   "longitude": -0.48999106290978,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 5,
+   "photo": "p_2b6f111ffd93ba944bd57d5f/6FB76094-D18A-4707-B539-AE0922945BD5.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: a huge pedunculate oak on a grass verge, the whole tree in frame from its foot: a short, swollen, deeply ridged trunk with a dark hollow in its side below the main fork, a wide crown of fresh spring leaves over the lane, a second old oak leaning in behind it on the left, the lane curving right past a mown green with white posts, a wooden fence and a long brick wall; daylight, blue sky, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Live as cranleigh/crn_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "cranleigh/crn_001"
   }
  ]
 }
