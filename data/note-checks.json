@@ -791,7 +791,10 @@
    ],
    "updated_at": "2026-12-13T14:25:08+00:00",
    "flagged": "2026-12-13T14:32:12",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "pin moved from the house's general point to the Bristol Tree Forum survey grid reference ST 5400 7738, about 200 m south-west on a bank above a path; recognition line now says where and how big",
+   "closed": "2026-12-13"
   }
  }
 }

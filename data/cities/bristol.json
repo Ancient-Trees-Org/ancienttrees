@@ -171,8 +171,8 @@
       "age_max": 480,
       "location": {
         "address": "Kings Weston Estate, Kings Weston Lane, Bristol BS11 0UR",
-        "latitude": 51.494412,
-        "longitude": -2.661499,
+        "latitude": 51.493527,
+        "longitude": -2.663912,
         "neighbourhood": "Kings Weston"
       },
       "story": "Sir John Vanbrugh, the architect behind Blenheim Palace and Castle Howard, designed Kings Weston House for the politician Edward Southwell between 1712 and 1719, one of the grandest early 18th-century houses in the Bristol area. An oak growing in the estate's parkland predates that whole building project by well over a century, already an old, established tree when Vanbrugh's workmen were still laying foundations. At an estimated 450 years, it is the oldest tree recorded on the entire estate, a living link to the land before Southwell's family ever owned it. Kings Weston's grounds also hold a lime avenue planted alongside the house's construction around 1720, the oldest of its kind in the city, but the oak stands apart from that formal design, a survivor from an entirely different era of the landscape's history rather than a planned garden feature. Bristol City Council now manages the estate's parkland, keeping it free and open to walkers, cyclists and anyone tracing the boundary between what Southwell built and what was already standing when he arrived.",
@@ -198,10 +198,12 @@
         "status": "missing"
       },
       "curation_status": "flagged",
-      "notes": "Girth (600cm) and age (450 years) from the Bristol Tree Forum's veteran tree survey (grid reference ST5400 7738, 'Kings Weston Estate'), which also independently describes it as the estate's oldest tree, predating the house; a Bristol World feature on the estate corroborates the Vanbrugh/Southwell construction history (1712-1719) used for the comparison in the story. Coordinates are Kings Weston House's general point, not a surveyed position for the tree itself within the wider estate.",
+      "notes": "Girth (600cm) and age (450 years) from the Bristol Tree Forum's veteran tree survey (grid reference ST5400 7738, 'Kings Weston Estate'), which also independently describes it as the estate's oldest tree, predating the house; a Bristol World feature on the estate corroborates the Vanbrugh/Southwell construction history (1712-1719) used for the comparison in the story. Coordinates converted from the survey's grid reference ST 5400 7738 (2026-12-13); until then the pin was Kings Weston House's general point.",
       "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it by the age, 450 years and the oldest tree recorded on the whole estate. It stands out in the Kings Weston parkland, apart from the lime avenue planted along the house around 1720.",
-      "girth_cm": 600
+      "how_to_recognise": "You can recognise it as the biggest oak in the woods below the house, very tall, about 6 metres round, on a steep bank running down to a path; for its bulk it is surprisingly hard to spot.",
+      "girth_cm": 600,
+      "pin_source": "Bristol Tree Forum veteran tree survey, OS grid reference ST 5400 7738, converted OSGB36 to WGS84; two reader reports and a reader's tree note of 2026-12-13 said the old pin (Kings Weston House's general point) had no such oak",
+      "verify_notes": "2026-12-13: pin moved from 51.494412, -2.661499 (the house's general point, about 200 m north-east) to the Bristol Tree Forum's grid reference ST 5400 7738, after reports 1000201 and 1000202 and a tree note said no oak stood at the pin. The survey describes it as 'on a steep bank running down to a path, and is very tall and vigorous. It is surprisingly difficult to find given its huge bulk.' Kept approximate: a survey reference, not a fix at the trunk."
     },
     {
       "id": "bri_005",

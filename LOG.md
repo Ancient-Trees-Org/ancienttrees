@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: the Oak of Kings Weston moved to where the survey puts it
+
+- Bristol, bri_004 "The Oak of Kings Weston": two reader reports (1000201 wrong location, 1000202 "could not tell which tree") and a tree note all said no oak stands at our pin. They were right. The pin was the house's general point. It now sits on the Bristol Tree Forum's own grid reference for the tree, ST 5400 7738 (converted to WGS84, the converter checked against bri_003's pin), about 200 m south-west on a steep bank above a path in the woods below the house. It stays approximate, because a survey reference is not a fix at the trunk. The recognition line used to say "recognise it by the age"; it now says where the oak stands and how big it is, using the survey's own description ("surprisingly difficult to find given its huge bulk"). The note check is closed `fixed`, with our short answer under the note.
+- Both reports are closed `holds` with no standard mail: the same reader sent both in the same minute and wrote words of their own. For Hidde: a suggested reply is in drafts/reply-reader-1000202-2026-12-13.md.
+- Nothing else waiting: no copyright notices, queue photographs, readers' edits, tips, feedback or mailed photos. The 33 open leads in _sightings.json are our own account's photographs and the retired Nara rows, as before.
+
 ## 2026-12-13 reader judge: the Kings Weston Deodar gets its first photograph
 
 - Bristol, bri_021 "The Kings Weston Deodar" (sighting 765da6a1): a reader's December photograph of the whole cedar in daylight, its great limb leaving the trunk at ground level and running out sideways, as the recognition line says. The tree had no photograph, so theirs leads. The pin moved 32 m to the reader's fix and is now confirmed. The "on the page" mail went through sightings_publish.py.
