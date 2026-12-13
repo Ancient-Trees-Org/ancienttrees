@@ -972,6 +972,56 @@
    "agreed": null
   },
   {
+   "id": "sight:5a408805-452e-4139-8780-fdb0ba69b7dc",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Shamona Creek White Oak",
+   "city": "Exton",
+   "species": "White Oak (Quercus alba)",
+   "photo": "out/sightings/5a408805-452e-4139-8780-fdb0ba69b7dc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4783,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Oak (Quercus alba)"
+   },
+   "verdict": "hold",
+   "reason": "Viewed 2026-12-13: the Shamona Creek oak in summer leaf from across the creek, the same picture this reader sent on 2026-12-02 (sighting 45f70545), already in the tree's gallery. A duplicate, nothing added and no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:bf9b0664-4b49-41f8-adcc-aaac4b210cef",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Le Tilleuil de Conjoux (Large-leaved Lime)",
+   "city": null,
+   "species": "Large-leaved Lime",
+   "photo": "p_38504228c38359599b9ca909/BF9B0664-4B49-41F8-ADCC-AAAC4B210CEF.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Large-leaved Lime"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-13: the whole lower trunk of a huge large-leaved lime at a road junction, fluted buttresses, great limbs, summer daylight. Wikipedia and Wikidata Q2403284 name it at this spot (planted 1590 to 1610, 8.81 m round in 2014). Live as conjoux/cjx_001 with the reader's photo leading.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

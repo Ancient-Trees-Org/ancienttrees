@@ -1,0 +1,83 @@
+{
+  "city": "Conjoux",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Conjoux is a farming village on the Condroz plateau in the commune of Ciney, in the province of Namur. Outside it, where two country roads meet at a spot called the Baraque de Conjoux, stands a large-leaved lime planted around 1600, nearly nine metres round and counted among the largest limes in Belgium. A reader sent us its photograph, and a signed walk from the village leads to it.",
+  "meta_description": "The Tilleul de Conjoux near Ciney: a large-leaved lime planted around 1600, 8.81 metres round, at a country crossroads. Where it stands and how to see it.",
+  "question_meta": "The Tilleul de Conjoux near Ciney is a large-leaved lime planted between 1590 and 1610, 8.81 metres round and 24.4 metres tall in 2014.",
+  "question_answer": "The Tilleul de Conjoux stands on the grass at the Baraque de Conjoux, where the N919 and N982 meet outside the village of Conjoux in the commune of Ciney. It is free to see at any hour from the roadside.",
+  "question_context": "The tree is a large-leaved lime, Tilia platyphyllos, planted sometime between 1590 and 1610, which makes it about four hundred years old. A reader who sent us its photograph puts it at 450 years. In 2014 it measured 8.81 metres round at chest height and 24.4 metres tall, and an earlier measurement in 2007 gave 8.85 metres at a slightly greater height, so it is counted among the largest limes in Belgium. Its trunk has become a cluster of fluted, knotted buttresses, with young shoots sprouting from the burrs at its foot, and its great limbs climb together into a crown that hangs over both roads. White signposts to Chevetogne and Ronvaux stand in its shade. The village has a signed walking loop named after it, the Promenade du Tilleul, which passes the tree. It stands beside the road, so take care with traffic, and summer is the time to see the crown in full leaf.",
+  "faq": [
+    {
+      "q": "Can I visit the Tilleul de Conjoux?",
+      "a": "Yes. It stands on the grass at a road junction outside Conjoux, free to see at any hour. Watch for traffic."
+    },
+    {
+      "q": "How old is the Tilleul de Conjoux?",
+      "a": "It was planted between 1590 and 1610, so it is about 415 years old. A reader who sent us its photograph puts it at 450."
+    },
+    {
+      "q": "How big is the Tilleul de Conjoux?",
+      "a": "In 2014 it measured 8.81 metres round at chest height and 24.4 metres tall, among the largest limes in Belgium."
+    }
+  ],
+  "hero_tree_id": "cjx_001",
+  "oldest_tree_id": "cjx_001",
+  "trees": [
+    {
+      "id": "cjx_001",
+      "name": "The Tilleul de Conjoux",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 415 years (planted between 1590 and 1610); 450 by a reader's estimate",
+      "age_min": 410,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 881,
+      "height_m": 24.4,
+      "location": {
+        "address": "Baraque de Conjoux, junction of the N919 and N982, Conjoux, Ciney, Namur",
+        "latitude": 50.2367594821396,
+        "longitude": 5.06915948279706,
+        "neighbourhood": "Conjoux"
+      },
+      "story": "Sometime between 1590 and 1610, somebody planted a lime where two country roads meet outside the village of Conjoux, in the commune of Ciney, and it is still there. The spot is called the Baraque de Conjoux, and the tree is counted among the largest limes in Belgium.\n\nIt is a large-leaved lime, Tilia platyphyllos. Measured in 2014 it was 8.81 metres round at chest height and 24.4 metres tall. The reader who sent us its photograph gives it 450 years, a little more than the planting dates allow; either way it has stood at this crossroads for about four centuries.\n\nThe photograph shows what that does to a lime. The trunk is no longer a column but a cluster of swollen, fluted buttresses, knotted and fissured at the foot, with a fringe of young shoots sprouting from its burrs. Out of it several great limbs climb together into a crown that hangs over both roads, and the white signposts to Chevetogne and Ronvaux stand in its shade.\n\nWalkers know it well, and a signed loop from the village, the Promenade du Tilleul, is named after it.\n\nStand on the grass at the junction and look up through the limbs, then walk round the trunk to see how far its foot spreads.",
+      "how_to_recognise": "On the grass where two country roads meet outside Conjoux: a huge lime whose short trunk spreads into fluted, knotted buttresses under great upright limbs, with white signposts to Chevetogne and Ronvaux beneath its crown.",
+      "access": "Free. Beside the road at a country junction, open at all hours; watch for traffic.",
+      "verified_sources": [
+        "https://fr.wikipedia.org/wiki/Tilleul_de_Conjoux (Tilleul de Conjoux: Tilia platyphyllos at the Baraque de Conjoux, junction of the N919 and N982, Ciney; planted between 1590 and 1610; 8.81 m round at 1.30 m and 24.4 m tall in 2014, after Arbres Monumentaux)",
+        "https://www.wikidata.org/wiki/Q2403284 (Linden of Conjoux, Ciney: coordinate 50.23675, 5.069097, within a few metres of the reader's pin)",
+        "https://www.techno-science.net/fr/definitions/liste-des-arbres-remarquables-de-belgique (list of remarkable trees of Belgium: the large-leaved lime of Conjoux, 8.85 m round at 1.50 m in 2007)",
+        "https://www.sitytrail.com/en/trails/250678-ciney--cineyx-conjouxx-promenade-du-tilleul-de-conjoux/ (Promenade du Tilleul de Conjoux, a walking loop from the village to the tree at the Baraque de Conjoux)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-13 through the app (bf9b0664-4b49-41f8-adcc-aaac4b210cef): the tree at the junction, alive and in leaf"
+      ],
+      "found_by_reader": {
+        "sighting_id": "bf9b0664-4b49-41f8-adcc-aaac4b210cef",
+        "date": "2026-12-13"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "bf9b0664-4b49-41f8-adcc-aaac4b210cef",
+        "date": "2026-12-13",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. Wikidata's coordinate for the tree (Q2403284) lies within a few metres of it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (bf9b0664-4b49-41f8-adcc-aaac4b210cef), named 'Le Tilleuil de Conjoux', species 'Large-leaved Lime', age '450', pin placed by hand. Photograph viewed: the whole lower trunk and the start of the crown of a huge lime at a road junction: a short trunk spreading into fluted, knotted buttresses with young shoots on its burrs, great limbs rising from it, a fallen limb in the grass, road signs to Chevetogne and Ronvaux under the crown, summer, daylight, colour. Existence, species, age and measurements from French Wikipedia (after Arbres Monumentaux) and Wikidata Q2403284, whose coordinate matches the pin; a Belgian remarkable-tree list gives 8.85 m at 1.50 m in 2007. The reader's photograph is the life check. The 450 years is the reader's. No plaque is readable in the photograph (a small wooden post stands empty in front of the trunk). Bioul's lime keeps its own crown as Belgium's largest small-leaved lime; this page claims no superlative of its own.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cjx_001-tilleul-de-conjoux.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "source": "contributor",
+        "contributor_user_id": "p_38504228c38359599b9ca909",
+        "sighting_id": "bf9b0664-4b49-41f8-adcc-aaac4b210cef",
+        "taken_month": 7,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole lower trunk and the start of the crown of a huge lime at a road junction: a short trunk spreading into fluted, knotted buttresses with young shoots on its burrs, great limbs rising from it, a fallen limb in the grass, road signs to Chevetogne and Ronvaux under the crown, summer, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

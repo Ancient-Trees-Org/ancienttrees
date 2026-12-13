@@ -19923,9 +19923,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-13"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole lower trunk and the start of the crown of a huge lime at a road junction: a short trunk spreading into fluted, knotted buttresses with young shoots on its burrs, great limbs rising from it, a fallen limb in the grass, road signs to Chevetogne and Ronvaux under the crown, summer, daylight, colour. Live as conjoux/cjx_001: Wikipedia and Wikidata Q2403284 name the tree at this spot; the reader's photo leads.",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "conjoux/cjx_001"
   }
  ]
 }

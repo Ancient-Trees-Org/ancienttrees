@@ -11416,8 +11416,21 @@
    "date": "2026-12-13"
   },
   "bf9b0664-4b49-41f8-adcc-aaac4b210cef": {
-   "outcome": "lead",
-   "date": "2026-12-13"
+   "outcome": "published",
+   "date": "2026-12-13",
+   "tree_id": "cjx_001",
+   "city_slug": "conjoux"
+  },
+  "5a408805-452e-4139-8780-fdb0ba69b7dc": {
+   "outcome": "rejected",
+   "date": "2026-12-13",
+   "tree_id": "ext_001",
+   "city_slug": "exton",
+   "reason": "duplicate: the same picture the same reader sent on 2026-12-02 (sighting 45f70545), already in this tree's gallery; nothing added",
+   "lat": 40.03225,
+   "lon": -75.7271116666667,
+   "extras": 0,
+   "pin_checked": "2026-12-13"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
