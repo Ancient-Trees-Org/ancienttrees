@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 session: Android, a photo chosen in the gallery is no longer lost when Android ends the app
+
+- Tested on the emulator what a person sees after Android ends the app in the background (build 13: 4 of 65 phones, never on screen; build 5 was 31 of 69). Coming back to a tree, a tree on the map with its card open, the map over a city, the Feed and a city from Discover all return where they were. Small and left as is: the search text, the feed's scroll position and the tree page's map header are not kept.
+- Found and fixed: choosing a photo from the gallery to add a tree. The gallery is another app, so Android could end ours while a person chose; the chosen photo came back to an app that had forgotten what it was for, and was dropped. Every gallery pick now goes through one launcher that remembers which tree it was for (PendingPick.kt, Android's own saved state; the photo itself is never kept). Walked on the emulator: ended behind the gallery, picked, the flow opened at "Where does it stand?"; an ordinary pick still lands in the open sheet. Test PendingPickTest; bug row ESC-2026-12-13-android-add-a-tree-a-photo-chosen-in-the. Goes out with build 14, with the two map fixes and Move the pin.
+- The mail day cap is 500 (Hidde, 2026-12-12), and the brake lets a batch carrying `brake_week_complaints_ok` past the week's complaint share; its own complaints and bounces still stop it. Android wave 2 (400) is out.
+
 ## 2026-12-13 session: Android measures every sign-in step
 
 - **Changed (Android, next Play build)**: between "signin_shown" and "signin_done" the app now sends one "signin_step" event for each step: email_chosen, email_back, mail_sent, mail_again, code_tried, different_address, provider_opened (google/apple), came_back (from the mail's link or the browser), problem (with its code: not_an_email, could_not_send, link_used, google_off, apple_off, code_short, code_wrong) and closed. It carries the ask's reason, from and method, never an address or a code. MeasureTest.aSignInStepCarriesTheAskAndNothingPersonal; the account unit tests are green.

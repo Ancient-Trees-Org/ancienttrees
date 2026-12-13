@@ -1868,6 +1868,18 @@
    "test": "android/app/src/test/java/app/ancienttrees/account/CodeStepTest.kt + SignInFormWalk.theCodeFromTheMailSignsIn",
    "reader_line": "you can now type the sign-in code from the mail straight into the Android app",
    "reader_line_nl": "je kunt de inlogcode uit de mail nu gewoon in de Android-app typen"
+  },
+  {
+   "id": "ESC-2026-12-13-android-add-a-tree-a-photo-chosen-in-the",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/PendingPick.kt",
+   "summary": "Android add a tree: a photo chosen in the gallery while Android ended the app in the background was dropped (sheet and tree held in plain remember)",
+   "first_seen": "2026-12-13",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/test/java/app/ancienttrees/ui/PendingPickTest.kt aPhotoChosenAfterTheAppWasEndedOpensTheFlowForTheSameTree",
+   "fixed_in": "7e7ca33f3"
   }
  ]
 }
