@@ -37,7 +37,7 @@
       "platform": "ios",
       "what": "Build 48: tree pages opened from pins in a row (push, back, push) sometimes built a pushed page without the stack's environment: SwiftUI fatal error 'No Observable object of type Account found'.",
       "signatures": [
-        {"signature": "Fatal error @ main (AncientTreesApp.swift:0)", "builds": ["48"]},
+        {"signature": "Fatal error @ main (AncientTreesApp.swift:0)", "builds": ["48", "51"]},
         {"signature": "exit on screen after pin_tapped", "builds": ["48"]},
         {"signature": "exit on screen after tree_opened", "builds": ["48"]},
         {"signature": "exit on screen after nothing measured", "builds": ["48"]}
