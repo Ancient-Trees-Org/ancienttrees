@@ -4884,6 +4884,22 @@
     "species": null
    }
   },
+  "bf9b0664-4b49-41f8-adcc-aaac4b210cef": {
+   "seen_at": "2026-12-13T23:11:18",
+   "tree": "conjoux/cjx_001",
+   "values": {
+    "age": "450",
+    "girth_cm": null,
+    "lat": 50.236759,
+    "lng": 5.069159,
+    "months": [
+     7
+    ],
+    "name": "Le Tilleuil de Conjoux (Large-leaved Lime)",
+    "note": null,
+    "species": "Large-leaved Lime"
+   }
+  },
   "bfc89932-0e03-486f-9857-72e11af25298": {
    "seen_at": "2026-12-07T10:23:36",
    "tree": "stockholm/sto_009",
