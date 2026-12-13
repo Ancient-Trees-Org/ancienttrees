@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a winter photo of the Rosenvaenget plane in its gallery
+
+- Copenhagen's Plane Tree of Rosenvaenget (cop_033) has a reader's new photograph in its gallery. They took it today from the Rosenvaengets Alle pavement, 34 m from our confirmed pin. It shows the bare forked crown above the corner blocks, with plane bark and seed balls (season_seen `bare`). The permission photo by Hans Erik Lund, of the whole tree in leaf, stays the lead because it shows more of the tree. The reader's mail goes out through sightings_publish's weekly bundle. The pin catch-up could not read coordinates (HTTPError), so the next knock retries it.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, tips, feedback, further photographs or readers' words, and nothing late in reader_backlog. The 33 leads still at `lead` in _sightings.json are our own account's (`mine`) and were left as they are. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 night run, third attempt: nothing shippable, nothing claimed
 
 - No claims stood, `leads.py --ready` is 0, `prepare.py --status` names no enrich work. The only real unpublished verified entries are 1 in Taiwan and 1 in Wexford, under the six-candidate minimum for a pass. Own research stays paused. Same finding as the second attempt; the open Android bugs still need an emulator.

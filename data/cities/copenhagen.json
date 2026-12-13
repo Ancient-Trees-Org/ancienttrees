@@ -1649,7 +1649,23 @@
       "official_register": {
         "name": "Dansk Trærregister (Dendrologisk Forening)",
         "url": "https://www.dendron.dk/dtr/detaljer.asp?Individual_id=1259"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cop_033-the-plane-tree-of-rosenvaenget-555e8ea7.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_f1fa71dcb9e46093382f0068",
+          "sighting_id": "555e8ea7-0185-4e6b-bb88-a158344aebff",
+          "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-13: This plane in winter, from the Rosenvaengets Alle pavement 34 m from our confirmed pin: the big forked crown rises above the red-brick block on the corner, mottled plane bark on the trunk behind the hedge. A good reader's photo for the gallery; the permission photo of the whole tree in full leaf stays the lead, since it shows more of the tree. Species seen: plane: mottled grey-and-cream flaking bark, wide-spreading forked crown, last brown leaves and seed balls hanging. Fits the description: a very tall street tree standing in the pavement on a corner, crown level with the five-storey blocks around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "cop_034",

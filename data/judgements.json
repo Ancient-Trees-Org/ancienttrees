@@ -722,6 +722,28 @@
    "agreed": null
   },
   {
+   "id": "sight:555e8ea7-0185-4e6b-bb88-a158344aebff",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane Tree of Rosenvaenget",
+   "city": "Copenhagen",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/555e8ea7-0185-4e6b-bb88-a158344aebff.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Reader's winter photo of the Rosenvaenget plane, 34 m from our confirmed pin, bark and crown match: in the gallery behind the permission photo of the whole tree in leaf.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",
