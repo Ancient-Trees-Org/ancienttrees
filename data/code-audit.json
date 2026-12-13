@@ -1909,8 +1909,9 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/LibraryPicker.swift",
    "summary": "A library photo whose Photos-asset location (iOS) or EXIF GPS (Android) is a cleared 0,0 is sent as a photo GPS fix, so the reader's tree lands at 0,0 in the Atlantic; seen on sighting 3b94cd2e, 2026-12-13",
    "first_seen": "2026-12-13",
-   "status": "open",
+   "status": "fixed",
    "found_by": "review",
+   "fixed_in": "88071c92b",
    "test": "MyTreesTests.anAssetAtNullIslandIsNotACoordinate (iOS); CollectorTest.aClearedGpsBlockIsNoPlace (Android)"
   }
  ]
