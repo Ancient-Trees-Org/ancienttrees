@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: one pin report kept, nothing else waited
+
+- Report 1000204, a moved pin on the Westonbirt lime (westonbirt/wsb_001): the new spot is 58 km north, near Malvern. That is open country with no tree of ours within 5 km and no words, photo or GPS to back it, while the owner's pages and Geograph place the lime in Silk Wood. Pin kept, closed `holds` with no mail (the thank-you would say we acted on it).
+- Nothing else waited: no copyright notices, no photographs, no reader trees, no note checks, no edits by readers, no feedback, no tips.
+
 ## 2026-12-13 reader judge: a giant weeping willow in Castle Donington is live, a Gozo pine held
 
 - New reader's tree, live: **The Priest House Willow** (castle-donington/cdg_001, Leicestershire), from the app. The photograph shows a huge weeping willow whose curtain of shoots hides the trunk, over the outdoor tables of the Priest House Hotel on Park Lane (the site comes from an OpenStreetMap lookup at the pin). The pin is approximate because the app recorded no location kind. The species is given as golden weeping willow, and the page asks readers to correct it. The access line says honestly that the terrace is the hotel's. Castle Donington is a new one-tree place, so it gets no place page.
