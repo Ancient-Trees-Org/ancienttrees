@@ -274,7 +274,11 @@ class Account(context: Context) {
      */
     suspend fun handleCallback(uri: Uri): Boolean {
         ownLinkHash(uri.toString())?.let { (hash, type) -> return spendHash(hash, type) }
-        if (uri.scheme != "ancienttrees" || uri.host != "auth-callback") return false
+        // Supabase's own verify link, ending at MAIL_RETURN with the tokens in the
+        // fragment: what this build gets while the hook still mails the old link
+        // (Hidde's Samsung, 2026-12-13, the first try after the switch).
+        val ours = uri.scheme == "https" && uri.host == "ancienttrees.app" && uri.path == "/auth"
+        if (!ours && (uri.scheme != "ancienttrees" || uri.host != "auth-callback")) return false
         val f = fragment(uri.encodedFragment ?: uri.encodedQuery.orEmpty())
         val refresh = f["refresh_token"]
         // Back from the mail's link or the browser, with or without tokens (a refusal follows as a problem).
