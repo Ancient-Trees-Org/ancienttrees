@@ -336,25 +336,35 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     var collectStart by remember { mutableStateOf<app.ancienttrees.ui.CollectStart?>(null) }
     var draft by remember { mutableStateOf<Collector.Draft?>(null) }
     val shot = remember { Collector.shotFile(context.cacheDir) }
-    // The library: the flow reads the photograph's own place and date.
-    var choosingFor by remember { mutableStateOf<Tree?>(null) }
+    // The library: the flow reads the photograph's own place and date. EVERY gallery
+    // pick goes through this one launcher, and what it is for is kept in Android's
+    // saved state (PendingPick.kt, 2026-12-13): the gallery is another app, and a
+    // photo chosen while Android ended ours was dropped, its sheet and its tree gone.
+    var choosing by androidx.compose.runtime.saveable.rememberSaveable(stateSaver = app.ancienttrees.ui.PendingPick.saver) {
+        mutableStateOf<app.ancienttrees.ui.PendingPick?>(null)
+    }
+    // The open add sheet that asked, when it is still there to take the photos.
+    var sheetPick by remember { mutableStateOf<((List<android.net.Uri>) -> Unit)?>(null) }
     // My trees' empty state opens the camera or the library with no tree in mind
     // (Collect.swift openFlowWithPhoto, 2026-12-03).
     var addingAny by remember { mutableStateOf(false) }
     val library = app.ancienttrees.ui.rememberGalleryPick(1 + Collector.MAX_EXTRAS) { uris ->
-        val t = choosingFor
-        val any = addingAny
-        choosingFor = null
-        addingAny = false
-        if (uris.isEmpty() || (t == null && !any)) return@rememberGalleryPick
+        val pending = choosing
+        val back = sheetPick
+        choosing = null
+        sheetPick = null
+        if (uris.isEmpty() || pending == null) return@rememberGalleryPick
+        if (back != null) {
+            back(uris)
+            return@rememberGalleryPick
+        }
         scope.launch {
             val p = Collector.read(context, uris.first()) ?: return@launch
             // Each further one with the month its own file says (2026-11-20).
             val more = uris.drop(1).mapNotNull { u ->
                 Collector.read(context, u)?.let { m -> Collector.downsized(m.raw)?.let { it to Collector.month(m.taken) } }
             }
-            collectStart = app.ancienttrees.ui.CollectStart(about = t?.name, knownTree = t?.id, pickedIn = p,
-                pickedMore = more.map { it.first }, pickedMoreMonths = more.map { it.second })
+            collectStart = pending.start(p, more.map { it.first }, more.map { it.second })
         }
     }
     // From a tree page's own collect sheet: the camera first, then the flow opens
@@ -367,8 +377,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             val any = addingAny
             collecting = null
             if (t != null || any) {
-                choosingFor = t
-                addingAny = any
+                addingAny = false
+                choosing = app.ancienttrees.ui.PendingPick(about = t?.name, knownTree = t?.id)
                 library()
             }
         },
@@ -397,7 +407,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             asking = true
             return
         }
-        choosingFor = t
+        choosing = app.ancienttrees.ui.PendingPick(about = t.name, knownTree = t.id)
         library()
     }
     /** My trees' empty state: the camera or the library straight away, no tree in mind. */
@@ -409,9 +419,13 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             asking = true
             return
         }
-        addingAny = true
-        if (fromLibrary) library()
-        else runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+        if (fromLibrary) {
+            choosing = app.ancienttrees.ui.PendingPick()
+            library()
+        } else {
+            addingAny = true
+            runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+        }
     }
     fun collect(t: Tree) {
         if (!signedInNow()) {
@@ -1643,6 +1657,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         },
                         openDraft = { draft = it },
                         share = { t -> share(context, t, "collect", "${t.name}, ${t.city}.") },
+                        pickPhotos = { pending, back ->
+                            choosing = pending
+                            sheetPick = back
+                            library()
+                        },
                     ),
                     start = start,
                     launch = launch.collect,
