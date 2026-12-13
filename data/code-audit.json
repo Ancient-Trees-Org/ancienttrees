@@ -1889,10 +1889,11 @@
    "file": "",
    "summary": "Android tree page: tapping the small map, then tapping the map again to open it bigger, turns the whole screen white for a moment (tester by mail, 12 Dec, build 13)",
    "first_seen": "2026-12-13",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "test": "a one-frame flash before MapLibre's first frame, which no test reads; the map's load colour is now the page's ground (TreeMapView foregroundLoadColor)",
-   "reader_line": "Opening a tree's map bigger no longer flashes the screen white"
+   "reader_line": "Opening a tree's map bigger no longer flashes the screen white",
+   "fixed_in": "826478098"
   },
   {
    "id": "ESC-2026-12-13-android-feed-nearby-the-header-with-butt",
@@ -1901,10 +1902,11 @@
    "file": "",
    "summary": "Android Feed > Nearby: the header with buttons hides on scrolling down, but comes back jerky and rushed on scrolling up (tester by mail, 12 Dec, build 13)",
    "first_seen": "2026-12-13",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "test": "android/app/src/test/java/app/ancienttrees/ui/FeedHeaderTest.kt",
-   "reader_line": "The header on the Feed now moves smoothly with your finger when you scroll back up"
+   "reader_line": "The header on the Feed now moves smoothly with your finger when you scroll back up",
+   "fixed_in": "826478098"
   },
   {
    "id": "ESC-2026-12-13-a-library-photo-whose-photos-asset-locat",
