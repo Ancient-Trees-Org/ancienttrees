@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 night run, second attempt: nothing shippable on this runner
+
+- Claims: none standing. READY leads: one, and it is a reader's (Conjoux lime, `_sightings`), which the reader judge owns. Awaiting a writer: only Taiwan (1) and Wexford (1) are real; every other verified file is stale or a duplicate of a live id, so no write pass was dispatched (two trees do not pay for one).
+- Own research is paused (findable.py), so no verify pass.
+- Red, not fixed, needs the Mac: the scheduled iOS run failed again (12-13 19:48). Unit and UI tests 402 passed, 0 failed; only the layout sweep fails, `explore` on iPhone SE, two CLIPPED `Image` at x=-21. Same finding as the entries below. Nobody has run `scripts/appsweep.py` on `explore` on a simulator yet.
+
 ## 2026-12-13 night run (short): the one open app bug row closed, nothing else was the run's
 
 - Rung 1: the reader judge owns the two waiting photographs (Shamona Creek oak, Conjoux lime); nothing over 24 hours. Read two new tree notes (Amersfoort weeping lime: a reader says the translation is bad; Kings Weston oak: a reader doubts the pin), neither on the hide list, marked seen. The Kings Weston note is a `wrong_place` doubt for the reader judge's note-check.
