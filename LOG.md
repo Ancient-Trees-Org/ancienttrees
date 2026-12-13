@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: a second Morley tuart and a candelabra pine in the Bloemendaal dunes are live
+
+- **New on the site:** **the Tuart by the Picnic Shelter** (perth/per_012). It stands alone on a park lawn by Drake Way in Morley: one short, very thick trunk splitting low into many great limbs, with a picnic shelter beside it. The same reader sent per_011 this morning. This tree is 171 m from that one and is a different trunk in a different setting. Its pin comes from the phone's GPS (confirmed). The reader's "100?" years and 7.5 m girth are stated as theirs.
+- **New on the site:** **the Candelabra Pine of Bloemendaal** (bloemendaal/bmd_001), a new one-tree place, so it has no place page. It stands at the edge of an open dune field near Hoge Duin en Daalseweg, its trunk splitting into about seven stems that curve up like a candelabrum. Its pin comes from the photograph's GPS (confirmed). It is listed as "Austrian Pine (Pinus nigra)", our one canonical name for the species. The reader calls it a Spanish black pine; the story says so as their word, and gives their 80 to 120 years as theirs. Their note is quoted. Their second photograph is almost the same frame, so reader_extras recorded it as already live. Access says honestly that we do not know which path passes it.
+- Neither pin has a register entry within 100 m, and nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 reader judge: a giant yucca in Genoa and a many-stemmed tuart in Perth are live
 
 - **New on the site:** **the Great Yucca of Albaro** (genoa/gnv_014). It stands on a public verge on Via Tomaso Campanella, just up from Boccadasse. The yucca has branched into a dome of dozens of heads, wider than it is tall. Its pin comes from the photograph's GPS (confirmed). The species is given as the genus "Yucca (Yucca sp.)": the reader says tree yucca, and the shape looks like Yucca gigantea to us, so the story asks readers which it is. Their 30 to 40 years and 8 m girth are stated as theirs. Genoa's intro had said "twelve" while 14 trees now stand; it now says fourteen, Pegli's three and the yucca, in English and in the kept Italian overlay, and the overlay has the tree.

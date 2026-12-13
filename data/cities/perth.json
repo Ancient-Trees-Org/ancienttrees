@@ -572,6 +572,53 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "per_012",
+      "name": "The Tuart by the Picnic Shelter",
+      "species": "Tuart (Eucalyptus gomphocephala)",
+      "age_estimate": "perhaps 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Park on Drake Way, Morley, Perth",
+        "latitude": -31.9068092,
+        "longitude": 115.8991825,
+        "neighbourhood": "Morley"
+      },
+      "how_to_recognise": "Alone on a mown lawn beside Drake Way: one short, very thick grey trunk splitting low into many great limbs under a tall round crown, a small green picnic shelter just to its left.",
+      "access": "Free. In a public park beside Drake Way, Morley, on open lawn.",
+      "story": "A reader in Morley who had already sent us one tuart from a park on Drake Way walked a little further along the road and sent us this one too.\n\nThe tuart, Eucalyptus gomphocephala, grows wild only on the coastal plain of Western Australia, and this one has had a lawn to itself long enough to take the shape a tuart takes in the open. A short, enormously thick trunk in rough grey bark rises only a few metres before it breaks into a crowd of great limbs, some climbing straight up, others swinging out low over the grass. Together they hold up a tall, rounded crown of narrow leaves which, in the reader's photograph, catches the last of the evening sun while the shadows of the trunk run far across the mown lawn. A small picnic shelter stands in its shade, and timber bollards line the road beside it.\n\nThe reader puts its girth at about seven and a half metres and its age at perhaps a hundred years, question mark their own. Those figures are theirs; we have not seen a measurement or a record of its planting. If you know how old it is, or what grew here before the suburb, tell us here.\n\nBring something to eat and use the picnic table under it.",
+      "verified_sources": [],
+      "age_basis": "source",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8c0cc8c7-5374-4bed-81b2-be968d35e9ea",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "8c0cc8c7-5374-4bed-81b2-be968d35e9ea",
+        "date": "2026-12-13"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 8c0cc8c7-5374-4bed-81b2-be968d35e9ea), location kind 'device'. Photograph viewed: the whole tuart on a mown lawn, a short massive trunk splitting low into many great limbs under a tall rounded crown lit by low evening sun, long shadows on the grass, a picnic shelter and table beside it, timber bollards along the road, a 40 sign and houses to the right, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Tuart', species 'Tuart (Eucalyptus gomphocephala)', age '100?', girth 750 cm (in the story as theirs, not in girth_cm). No register entry within 100 m (corroborate.py). Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_012-tuart-by-the-picnic-shelter.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "8c0cc8c7-5374-4bed-81b2-be968d35e9ea",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13: the whole tuart on a mown lawn, a short massive trunk splitting low into many great limbs under a tall rounded crown lit by low evening sun, long shadows on the grass, a picnic shelter and table beside it, timber bollards along the road, a 40 sign and houses to the right, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

@@ -402,6 +402,62 @@
    "agreed": null
   },
   {
+   "id": "lead:8c0cc8c7-5374-4bed-81b2-be968d35e9ea",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Tuart",
+   "city": null,
+   "species": "Tuart (Eucalyptus gomphocephala)",
+   "photo": "p_bf90bfc272642bdc75f51047/8C0CC8C7-5374-4BED-81B2-BE968D35E9EA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 750,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tuart (Eucalyptus gomphocephala)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big tuart alone on a park lawn by Drake Way in Morley, one short massive trunk splitting low into many great limbs under a tall round crown, picnic shelter beside it, evening daylight; GPS fix from the phone. A second trunk, 171 m from per_011 by the same reader, not the same tree. Live as perth/per_012.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:558e282e-5538-4c42-a027-913b6a04520a",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Black pine in the dunes",
+   "city": null,
+   "species": "Spanish Black Pine",
+   "photo": "p_49f687df40365371e409beff/558E282E-5538-4C42-A027-913B6A04520A.jpg",
+   "reader_note": "Beautiful branche structure",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Spanish Black Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a black pine alone at the edge of an open dune field in Bloemendaal, short trunk splitting into about seven candelabrum stems under a broad crown, overcast daylight; GPS fix from the photo. Stands out in its setting. Species as Pinus nigra, the reader's Spanish subspecies kept as their word. Live as bloemendaal/bmd_001, a one-tree place (no place page).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

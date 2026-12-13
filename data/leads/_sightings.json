@@ -19373,6 +19373,76 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "perth/per_011"
+  },
+  {
+   "sighting_id": "8c0cc8c7-5374-4bed-81b2-be968d35e9ea",
+   "user_id": "p_bf90bfc272642bdc75f51047",
+   "mine": false,
+   "name": "Tuart",
+   "unsure_among": null,
+   "species": "Tuart (Eucalyptus gomphocephala)",
+   "age": "100?",
+   "girth_cm": 750,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -31.9068092,
+   "longitude": 115.8991825,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bf90bfc272642bdc75f51047/8C0CC8C7-5374-4BED-81B2-BE968D35E9EA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 171,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole tuart on a mown lawn, a short massive trunk splitting low into many great limbs under a tall rounded crown lit by low evening sun, long shadows on the grass, a picnic shelter and table beside it, timber bollards along the road, a 40 sign and houses to the right, daylight, colour. Live as perth/per_012 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "perth/per_012"
+  },
+  {
+   "sighting_id": "558e282e-5538-4c42-a027-913b6a04520a",
+   "user_id": "p_49f687df40365371e409beff",
+   "mine": false,
+   "name": "Black pine in the dunes",
+   "unsure_among": null,
+   "species": "Spanish Black Pine",
+   "age": "80-120 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Beautiful branche structure",
+   "latitude": 52.4128616666667,
+   "longitude": 4.6048,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_49f687df40365371e409beff/558E282E-5538-4C42-A027-913B6A04520A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/558e282e-5538-4c42-a027-913b6a04520a-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole black pine alone at the edge of an open dune field, a short dark trunk splitting low into about seven stems, the outer ones curving out and up like a candelabrum, a broad dark crown on top, a wood of pines and bare oaks behind, overcast daylight, colour. Live as bloemendaal/bmd_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "bloemendaal/bmd_001"
   }
  ]
 }

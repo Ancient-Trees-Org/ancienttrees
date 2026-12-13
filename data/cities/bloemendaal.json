@@ -1,0 +1,75 @@
+{
+  "city": "Bloemendaal",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Bloemendaal is a village on the edge of the coastal dunes just west of Haarlem, where woods, heath and open dune fields run between the houses and the North Sea. A reader sent us a black pine from the dunes here, a tree that splits low into some seven stems curving up like the arms of a candelabrum. They put it at 80 to 120 years old. If you know it, or another old tree nearby, tell us.",
+  "meta_description": "A many-stemmed black pine in the dunes at Bloemendaal, near Haarlem, sent by a reader: where it stands and what we know about it.",
+  "hero_tree_id": "bmd_001",
+  "oldest_tree_id": "bmd_001",
+  "trees": [
+    {
+      "id": "bmd_001",
+      "name": "The Candelabra Pine of Bloemendaal",
+      "species": "Austrian Pine (Pinus nigra)",
+      "age_estimate": "80 to 120 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Dunes near Hoge Duin en Daalseweg, Bloemendaal",
+        "latitude": 52.4128616666667,
+        "longitude": 4.6048,
+        "neighbourhood": "Bloemendaal"
+      },
+      "how_to_recognise": "Alone at the edge of an open dune field: a short dark trunk breaking into about seven stems, the outer ones curving out and up like the arms of a candelabrum, under one broad dark crown.",
+      "access": "At the edge of an open dune field near Hoge Duin en Daalseweg in Bloemendaal. We do not know which path passes it; keep to the paths the dunes allow.",
+      "story": "\"Beautiful branch structure,\" wrote the reader who sent us this black pine from the dunes at Bloemendaal, just west of Haarlem, and the photograph shows what they mean.\n\nThe tree stands alone at the edge of an open dune field, with a wood of pines and bare oaks behind it. Its trunk is short and dark, and not far above the sand it breaks into some seven stems. The outer ones swing out sideways and then turn sharply upward, like the arms of a candelabrum, while those in the middle climb straight and close together. All of them are studded with the short dead stubs of branches the tree shed as it grew, and only near the top do they open into a broad, dense crown of dark needles. A pine in a crowded plantation usually runs up one straight trunk; this one has grown many.\n\nBlack pines were planted widely in the Dutch coastal dunes from the late nineteenth century to hold the sand. The reader calls this one a Spanish black pine and puts it at 80 to 120 years old. Those are their words; we have not seen a record of its planting. If you know its story, tell us here.\n\nWalk slowly round it and watch the stems spread apart and line up again.",
+      "verified_sources": [],
+      "age_basis": "source",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "558e282e-5538-4c42-a027-913b6a04520a",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "558e282e-5538-4c42-a027-913b6a04520a",
+        "date": "2026-12-13"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 558e282e-5538-4c42-a027-913b6a04520a), location kind 'photo'. Photograph viewed: the whole black pine alone at the edge of an open dune field, a short dark trunk splitting low into about seven stems, the outer ones curving out and up like a candelabrum, a broad dark crown on top, a wood of pines and bare oaks behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Black pine in the dunes', species 'Spanish Black Pine', age '80-120 years', girth None cm (in the story as theirs, not in girth_cm). No register entry within 100 m (corroborate.py). Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bmd_001-candelabra-pine-of-bloemendaal.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_49f687df40365371e409beff",
+        "sighting_id": "558e282e-5538-4c42-a027-913b6a04520a",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13: the whole black pine alone at the edge of an open dune field, a short dark trunk splitting low into about seven stems, the outer ones curving out and up like a candelabrum, a broad dark crown on top, a wood of pines and bare oaks behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    }
+  ],
+  "question_meta": "A many-stemmed black pine in the dunes at Bloemendaal, near Haarlem, sent by a reader: where it stands and what we know about it.",
+  "question_answer": "The Candelabra Pine of Bloemendaal stands at the edge of an open dune field near Hoge Duin en Daalseweg in Bloemendaal, just west of Haarlem. We do not yet know which path passes it.",
+  "question_context": "A reader sent us this black pine from the dunes at Bloemendaal, the village on the edge of the coastal dunes just west of Haarlem, and wrote of its beautiful branch structure. It stands alone at the edge of an open dune field, near Hoge Duin en Daalseweg, with a wood of pines and bare oaks behind it. Its trunk is short and dark, and not far above the sand it breaks into some seven stems. The outer ones swing out sideways and then turn sharply upward, like the arms of a candelabrum, while those in the middle climb straight and close together, studded with the stubs of old branches, to a broad, dense crown of dark needles. Black pines were planted widely in the Dutch coastal dunes from the late nineteenth century to hold the sand. The reader calls this one a Spanish black pine and puts it at 80 to 120 years old; those figures are theirs, and we have not seen a record of its planting. We do not yet know which path passes it, so keep to the paths the dunes allow.",
+  "faq": [
+    {
+      "q": "Where is The Candelabra Pine of Bloemendaal?",
+      "a": "At the edge of an open dune field near Hoge Duin en Daalseweg in Bloemendaal, just west of Haarlem."
+    },
+    {
+      "q": "Can I visit The Candelabra Pine of Bloemendaal?",
+      "a": "It stands in the dunes at the edge of an open field. We do not yet know which path passes it, so keep to the paths the dunes allow."
+    },
+    {
+      "q": "How old is The Candelabra Pine of Bloemendaal?",
+      "a": "The reader who sent it to us puts it at 80 to 120 years old. We have not seen a record of its planting."
+    }
+  ]
+}
