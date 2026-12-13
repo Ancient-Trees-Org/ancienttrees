@@ -2125,6 +2125,22 @@
     "species": "Downy Oak"
    }
   },
+  "58702c1f-d55c-4893-9e9b-f9e57b853881": {
+   "seen_at": "2026-12-13T13:45:12",
+   "tree": "rye/rye_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.949746,
+    "lng": 0.73398,
+    "months": [
+     12
+    ],
+    "name": "A tree near Crowhurst",
+    "note": null,
+    "species": null
+   }
+  },
   "59024e28-3567-4ac2-8203-aaa707914615": {
    "seen_at": "2026-12-12T19:36:29",
    "tree": "highworth/hwt_001",
