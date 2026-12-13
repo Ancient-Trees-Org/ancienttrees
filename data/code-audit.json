@@ -1881,6 +1881,26 @@
    "found_by": "test",
    "test": "android/app/src/test/java/app/ancienttrees/ui/PendingPickTest.kt aPhotoChosenAfterTheAppWasEndedOpensTheFlowForTheSameTree",
    "fixed_in": "7e7ca33f3"
+  },
+  {
+   "id": "ESC-2026-12-13-android-tree-page-tapping-the-small-map-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "Android tree page: tapping the small map, then tapping the map again to open it bigger, turns the whole screen white for a moment (tester by mail, 12 Dec, build 13)",
+   "first_seen": "2026-12-13",
+   "status": "open",
+   "found_by": "reader"
+  },
+  {
+   "id": "ESC-2026-12-13-android-feed-nearby-the-header-with-butt",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "Android Feed > Nearby: the header with buttons hides on scrolling down, but comes back jerky and rushed on scrolling up (tester by mail, 12 Dec, build 13)",
+   "first_seen": "2026-12-13",
+   "status": "open",
+   "found_by": "reader"
   }
  ]
 }

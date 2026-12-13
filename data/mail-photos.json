@@ -200,6 +200,11 @@
    "outcome": "declined",
    "why": "logo or icon in an e-mail signature, not a photograph"
   },
+  "7786a85c9aac22c0": {
+   "date": "2026-12-13",
+   "outcome": "declined",
+   "why": "a screenshot of the Google sign-in screen sent as app feedback, not a tree"
+  },
   "79e56550133e5f98": {
    "date": "2026-12-11",
    "outcome": "live",
