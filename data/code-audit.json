@@ -1863,11 +1863,12 @@
    "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
    "summary": "Android sign-in: the mail says 'type the code in the app' but the Android app has no code field, and when the link's hand-off to the app fails (a mail app's own browser) the server signs them in and the app never hears it. Two readers by mail on launch day 2026-12-12 (Google route and email route).",
    "first_seen": "2026-12-13",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "test": "android/app/src/test/java/app/ancienttrees/account/CodeStepTest.kt + SignInFormWalk.theCodeFromTheMailSignsIn",
    "reader_line": "you can now type the sign-in code from the mail straight into the Android app",
-   "reader_line_nl": "je kunt de inlogcode uit de mail nu gewoon in de Android-app typen"
+   "reader_line_nl": "je kunt de inlogcode uit de mail nu gewoon in de Android-app typen",
+   "fixed_in": "0a0c709b4"
   },
   {
    "id": "ESC-2026-12-13-android-add-a-tree-a-photo-chosen-in-the",

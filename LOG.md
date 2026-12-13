@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, third attempt: closed a bug row, nothing else to do here
+
+- Closed the Android sign-in code row (ESC-2026-12-13-android-sign-in-the-mail-says-type-the-c) as fixed in 0a0c709b4; its code field and CodeStepTest had landed but the row stayed open, so health.py rang. One open app bug remains (Android add-a-tree pin move, test NONE YET), which needs the emulator.
+- Still no claims, READY 0, own research paused. The iOS schedule red is unchanged (appfit CLIPPED Image on explore at x=-21, iOS 18, run 49022795109); Mac simulator work for nacht-qa.
+
 ## 2026-12-13 night run, second attempt: confirmed there is nothing to dispatch
 
 - No claims standing, READY 0. Everything in `passcheck.py --pending` is stale, a duplicate of a live tree under another id, or an id clash (alpujarras, cardiff, cyprus, croatia, bristol, denver and others); none is writable without a hand check that needs a session. Own research stays paused, so no verify pass.
