@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 night run, second attempt: nothing shipped, what I found
+
+- No claims stood. `leads.py --ready` is 0, `enrich` has nothing to do, `recognise --stuck` is empty, `reader_words` has 0 waiting (3 mail sentences wait for their senders' yes). The "awaiting a writer" count of 390 is nearly all stale research files or entries within 50 m of a live tree under another id (Cardiff, Croatia, Cyprus, Bristol, Denver and New York also hold ids that clash with live trees). A session has to fold those by hand before any write pass.
+- Rung 2: three Android bugs readers found are still open without a test (2026-12-12 moving the map to place an added tree, 2026-12-13 white flash opening the bigger tree map, Feed Nearby header jerky on scroll up). I read TreeMapPage.kt and TreeMapView.kt for the white flash and found no cause I could confirm without an emulator, so I changed nothing. A guess would not have a test. Needs a session with the emulator.
+- Web errors orange: `null has no property 'getCenter'` on 1 page, 1 report. Many `map.getCenter()` call sites, no stack, so no fix.
+
 ## 2026-12-13 reader judge: the Cathedral Cedar of St Albans live
 
 - New place, St Albans (Hertfordshire), sta_001 "The Cathedral Cedar of St Albans". A reader sent three phone photographs at dusk of a big spreading cedar in the cathedral grounds, beside the cobbled lane to the Welcome Centre. The pin comes from the photograph's own location, so it is confirmed. Their note is quoted. Their Atlas cedar, about 350 years and about six metres round are on the page as their figures. No register entry or article was found near it. The first photograph (the whole tree from the lane) leads, and the other two are in the gallery. It is a one-tree place, so it has no place page, and its names in other languages have been looked up.
