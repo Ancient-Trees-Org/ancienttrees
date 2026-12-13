@@ -916,6 +916,34 @@
    "agreed": null
   },
   {
+   "id": "lead:59ff3fdc-ac5c-45e0-b94a-4707d7cca558",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "A tree I found",
+   "city": null,
+   "species": "English Oak",
+   "photo": "p_d49db74dd1cc77fdfaa26261/59FF3FDC-AC5C-45E0-B94A-4707D7CCA558.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 1000,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about English Oak"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the Major Oak, dead since June 2026 but standing and worth the walk; the photo is 960 px with no camera data where this reader's others are 1600 px phone shots, so we asked whether they took it",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

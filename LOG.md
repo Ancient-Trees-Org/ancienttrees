@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: the Major Oak sent from the app, photograph held until the reader says it is theirs
+
+- A reader sent "A tree I found" from the app (lead:59ff3fdc), and it is the **Major Oak** in Sherwood Forest. Their age is 800 years and their girth 10 m. The photograph shows the propped trunk and bare crown on a spring day. The RSPB declared the oak dead on 18 June 2026 and is keeping it standing as a monument. That makes it a standing dead tree still worth the walk (the Ochi chestnut rule), so it can go live on a photograph that shows it, with the page saying plainly that it is dead.
+- Held as `doubt_photo`. The photo is 720x960 with no camera data, the size a social-media save comes out at. This reader's other photos are 1600 px phone shots, and the pin was placed by hand. The standard doubt_photo mail asks whether they took it (submission 2516). If they say yes, it goes live the same run on the tree's published GPS (treeoftheyear.org), as a new Edwinstowe tree page.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback, no tips, no readers' words.
+
 ## 2026-12-13 reader judge: one pin report kept, nothing else waited
 
 - Report 1000204, a moved pin on the Westonbirt lime (westonbirt/wsb_001): the new spot is 58 km north, near Malvern. That is open country with no tree of ours within 5 km and no words, photo or GPS to back it, while the owner's pages and Geograph place the lime in Silk Wood. Pin kept, closed `holds` with no mail (the thank-you would say we acted on it).
