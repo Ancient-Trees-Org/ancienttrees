@@ -19688,6 +19688,42 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "rome/rom_034"
+  },
+  {
+   "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840",
+   "user_id": "p_64c558cfea32eeed57eb5a1b",
+   "mine": false,
+   "name": "Cathedral Cedar Tree, St Albans",
+   "unsure_among": null,
+   "species": "Atlas Cedar",
+   "age": "350",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "Ancient Cedar Tree in St. Albans Cathedral Grounds. ",
+   "latitude": 51.7500283333333,
+   "longitude": -0.341678333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_64c558cfea32eeed57eb5a1b/18350796-1AB7-4F8E-AA00-7CC4C3E05840.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-1.jpg",
+    "out/sightings/18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-2.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Live as st-albans/sta_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "st-albans/sta_001"
   }
  ]
 }

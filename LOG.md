@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-13 reader judge: the Cathedral Cedar of St Albans live
+
+- New place, St Albans (Hertfordshire), sta_001 "The Cathedral Cedar of St Albans". A reader sent three phone photographs at dusk of a big spreading cedar in the cathedral grounds, beside the cobbled lane to the Welcome Centre. The pin comes from the photograph's own location, so it is confirmed. Their note is quoted. Their Atlas cedar, about 350 years and about six metres round are on the page as their figures. No register entry or article was found near it. The first photograph (the whole tree from the lane) leads, and the other two are in the gallery. It is a one-tree place, so it has no place page, and its names in other languages have been looked up.
+- Held: a reader's photograph sent for the Queens Giant (nyc_005). It shows a winter woodland of slender bare trunks 63 m from our pin, with no giant trunk or fence in frame, so we cannot tell which tree it means (`wrong_tree`). The tree keeps its own photo. The sighting was only added to the reader's collection, so there is no submissions row and no mail.
+- Rubiana: the reader's app note on rub_001 is now on the page. Their naming of the beech "Custos", guardian of the Madonna della Bassa sanctuary, is quoted in Italian with our translation. Their summary of published ethnology (Bajuk, Dafni) is named, not quoted.
+- Nothing else waiting: no copyright notices, reports, note checks, readers' edits or feedback.
+
 ## 2026-12-13 reader judge: the Great Beech above Rubiana live on its reader's yes
 
 - New place, Rubiana (Piedmont, west of Turin), rub_001 "The Great Beech above Rubiana". This morning it was held as `doubt_photo`. The reader has now answered our mail (feedback 2494) that they took the photograph themselves, so it went up this run with their photo: a big beech at the edge of a leaf-covered track among golden larches. The pin is where they placed it in the app, so it is approximate. Their "circa 400 anni" is on the page as their estimate. The photo is filed under autumn by what it shows (`turning`). As a one-tree place it has no place page, and its names in other languages are looked up. Feedback closed `handled`. Their reply was thanks, so nothing to quote (`reader_words --done`).

@@ -511,6 +511,21 @@
    },
    "tree": "tsagarada/tsg_001"
   },
+  "18350796-1ab7-4f8e-aa00-7cc4c3e05840": {
+   "extras": {
+    "1": {
+     "date": "2026-12-13",
+     "file": "sta_001-the-cathedral-cedar-of-st-albans-18350796-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-13",
+     "file": "sta_001-the-cathedral-cedar-of-st-albans-18350796-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "st-albans/sta_001"
+  },
   "1ac97a72-073b-45cb-9bbf-b889c07bb49d": {
    "extras": {
     "1": {

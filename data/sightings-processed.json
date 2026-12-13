@@ -11332,8 +11332,14 @@
    "date": "2026-12-13"
   },
   "18350796-1ab7-4f8e-aa00-7cc4c3e05840": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-13"
+  },
+  "c8b45717-d7f9-4478-aef8-53b5be90d37e": {
+   "outcome": "held",
+   "date": "2026-12-13",
+   "tree_id": "nyc_005",
+   "reason": "wrong_tree (cannot tell which trunk): a winter woodland of many slender bare trunks in Alley Pond Park, 63 m from our pin, with no single subject; nothing in frame shows the Queens Giant's 5.7 m trunk or its fence, so we cannot tell which of the trees it means. Kept out of the strip; the tree keeps its lead."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

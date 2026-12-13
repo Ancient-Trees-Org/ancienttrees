@@ -672,6 +672,56 @@
    "agreed": null
   },
   {
+   "id": "sight:c8b45717-d7f9-4478-aef8-53b5be90d37e",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Queens Giant",
+   "city": "New York",
+   "species": "Tulip Tree (Liriodendron tulipifera)",
+   "photo": "out/sightings/c8b45717-d7f9-4478-aef8-53b5be90d37e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 63,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tulip Tree (Liriodendron tulipifera)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_tree (cannot tell which trunk): a winter woodland of slender bare trunks 63 m from the pin, no giant trunk or fence in frame; kept off the Queens Giant page, its lead photo stays.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:18350796-1ab7-4f8e-aa00-7cc4c3e05840",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Cathedral Cedar Tree, St Albans",
+   "city": null,
+   "species": "Atlas Cedar",
+   "photo": "p_64c558cfea32eeed57eb5a1b/18350796-1AB7-4F8E-AA00-7CC4C3E05840.jpg",
+   "reader_note": "Ancient Cedar Tree in St. Albans Cathedral Grounds. ",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Atlas Cedar"
+   },
+   "verdict": "publish",
+   "reason": "Three phone photographs of a big old spreading cedar in St Albans Cathedral grounds beside the lane to the Welcome Centre, photo GPS fix; live as st-albans/sta_001 with all three photographs, age and girth stated as the reader's.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

@@ -1,0 +1,99 @@
+{
+  "city": "St Albans",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "St Albans is a cathedral city in Hertfordshire, north of London, built around the abbey church on the hill above the ruins of Roman Verulamium. We map one tree here, sent to us by a reader: a big old cedar in the cathedral grounds, beside the lane to the Welcome Centre, its massive trunk splitting low into limbs that spread level over an old brick wall.",
+  "meta_description": "The big cedar in St Albans Cathedral grounds: a massive old tree a reader photographed, where it stands and what we know.",
+  "question_meta": "St Albans' one mapped tree is a big old cedar in the cathedral grounds, beside the lane to the Welcome Centre, sent to us by a reader.",
+  "question_answer": "The only tree we map in St Albans is the Cathedral Cedar, a cedar in the grounds of St Albans Cathedral beside the lane to the Welcome Centre. A reader puts it at about 350 years old; no register we have checked lists it yet.",
+  "question_context": "A reader photographed this cedar in December and sent it to us through the app, and their photographs and note are most of what we know about it. It grows in the cathedral grounds, on the cobbled lane that runs past an old brick wall to the Welcome Centre, with the flint and stone walls of the church rising beside it. The trunk is short and very thick, and it divides low into great limbs that spread almost level, one reaching out over the wall, under a broad crown built of flat, layered sprays. Several old limbs have been cut back over the years and their round scars show along the branches. The reader identifies it as an Atlas cedar, gives its age as about 350 years and its girth as around six metres; those are their figures, and we have found no register entry or published measurement to set beside them. If you know its history, or have measured the trunk, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "sta_001",
+  "oldest_tree_id": "sta_001",
+  "faq": [
+    {
+      "q": "Where is the cedar at St Albans Cathedral?",
+      "a": "In the cathedral grounds, beside the cobbled lane that leads past an old brick wall to the cathedral's Welcome Centre entrance."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The reader who sent it puts it at about 350 years. We have found no register entry or published measurement to confirm that yet."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands in the cathedral grounds beside the path visitors take to the Welcome Centre, free to walk past."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sta_001",
+      "name": "The Cathedral Cedar of St Albans",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "age_estimate": "about 350 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "St Albans Cathedral grounds, by the lane to the Welcome Centre, St Albans, Hertfordshire",
+        "latitude": 51.7500283333333,
+        "longitude": -0.341678333333333,
+        "neighbourhood": "Cathedral precinct"
+      },
+      "story": "A reader sent us this cedar in December from the grounds of St Albans Cathedral, with a note that says it plainly: \"Ancient Cedar Tree in St. Albans Cathedral Grounds.\"\n\nIt stands beside the cobbled lane that leads to the cathedral's Welcome Centre, between an old brick wall and the flint and stone of the church itself, and it is hard to walk past. The trunk is short and massive, dark and ridged, and splits low into great limbs that run out almost level, one of them reaching far over the wall towards the lane. Above them the crown builds up in the flat, layered sprays that cedars make when they have room, dark against the evening sky in the reader's photographs. Along the branches you can see the round scars where old limbs were taken off.\n\nThe reader identifies it as an Atlas cedar, puts it at about 350 years old and gives its girth as around six metres. Those figures are theirs; we have found no register entry or measurement of our own yet. If you know the cathedral's story of this tree, tell us here and we will add it.\n\nWalk round to the round brick building on its far side to see how far the limbs spread.",
+      "how_to_recognise": "On the cobbled lane to the cathedral's Welcome Centre: a big dark cedar whose short massive trunk splits low into limbs that run out level over an old brick wall, the cathedral's flint walls beside it.",
+      "verified_sources": [],
+      "access": "Free. In the grounds of St Albans Cathedral, beside the path visitors take to the Welcome Centre.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph's own location); the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sta_001-cathedral-cedar-of-st-albans.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "no date in the file; sent on 2026-12-13 and the Christmas trees at the Welcome Centre door in its other photographs agree",
+        "source": "contributor",
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 18350796-1ab7-4f8e-aa00-7cc4c3e05840), named 'Cathedral Cedar Tree, St Albans', species 'Atlas Cedar', age '350', girth 600 cm, note 'Ancient Cedar Tree in St. Albans Cathedral Grounds.'; location_kind photo, so a GPS fix (confirmed). Photograph viewed: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Two further photographs show the same tree from the Welcome Centre side and from the cathedral's west, a round brick building beside it. Species: flat layered sprays with a grey-blue cast fit the reader's Atlas cedar; a Cedar of Lebanon cannot be ruled out from dusk photographs, so readers may correct it. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a big old spreading cedar that stands out in the cathedral precinct. Age and girth are the reader's figures, kept in the story.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sta_001-the-cathedral-cedar-of-st-albans-18350796-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sta_001-the-cathedral-cedar-of-st-albans-18350796-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}
