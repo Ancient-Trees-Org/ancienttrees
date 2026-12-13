@@ -883,8 +883,8 @@
       "girth_cm": 430,
       "location": {
         "address": "Beside Kings Weston House, Kings Weston Lane, Bristol BS11 0UT",
-        "latitude": 51.49377,
-        "longitude": -2.66067,
+        "latitude": 51.494062,
+        "longitude": -2.660697,
         "neighbourhood": "Kings Weston"
       },
       "verified_sources": [
@@ -893,16 +893,30 @@
       ],
       "access": "Free to see from the parkland around the house (the Kings Weston estate parkland is open; the house itself is a conference and wedding venue). Opening hours not stated.",
       "transport": "Not checked; Kings Weston is about 7 km north-west of the centre (computed).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "how_to_recognise": "You can recognise it by the huge limb that leaves the trunk almost at ground level and runs out sideways. It stands beside Kings Weston House, a deodar cedar 4.3 metres round.",
       "age_basis": "none",
       "story": "Most cedars hold their great limbs well above your head. This one throws a huge branch out sideways almost at ground level, from so low on the trunk that the limb starts where most trees are still all trunk. The Bristol Tree Forum picked it as one of twenty remarkable Bristol trees that hold no national record, and that branch is the reason.\n\nThe tree is a deodar, the Himalayan cedar, with a trunk 4.3 metres round, and it grows right beside Kings Weston House. Sir John Vanbrugh designed it for Edward Southwell in the early 18th century, and it was remodelled between 1845 and 1850. Whether the cedar is as old as that remodelling, no source we have found says, and the Forum gives no age. So it stays undated here, and if you know when it was planted, tell us.\n\nThe parkland around the house is open to walk through, and the cedar can be seen from it. The house itself is a wedding and conference venue rather than a museum. The Oak of Kings Weston, older than Vanbrugh's house, stands in the same estate and makes the pair worth one walk.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bri_021-the-kings-weston-deodar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_7b2115b8e39fa3b6538f86e3",
+        "sighting_id": "765da6a1-1a7b-448f-b585-89fc022cd003",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-13: The Kings Weston deodar in daylight, whole tree in frame, taken 32 m from our pin in the park beside the house: closes the tree's photo gap. Species seen: cedar crown of drooping tiered sprays with a nodding leader, deodar habit; grey fissured trunk. Fits the description: a great limb leaves the trunk almost at ground level and runs out sideways to the right before turning up, the trait our recognition line names; big parkland cedar on open grass.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "765da6a1-1a7b-448f-b585-89fc022cd003",
+        "moved_m": 32,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: the Kings Weston Deodar gets its first photograph
+
+- Bristol, bri_021 "The Kings Weston Deodar" (sighting 765da6a1): a reader's December photograph of the whole cedar in daylight, its great limb leaving the trunk at ground level and running out sideways, as the recognition line says. The tree had no photograph, so theirs leads. The pin moved 32 m to the reader's fix and is now confirmed. The "on the page" mail went through sightings_publish.py.
+- Nothing else waiting: no copyright notices, reports, note checks, readers' edits, tips, feedback, further photographs or readers' words. The 33 open leads in _sightings.json are our own account's photographs (`mine`) and the Nara rows retired in September, not readers' trees.
+
 ## 2026-12-13 reader judge: a churchyard beech in Rye goes live
 
 - New place Rye (East Sussex) with one reader's tree, rye/rye_001 "The Churchyard Beech of Rye" (sighting 58702c1f): a big old European beech among the headstones of St Mary's churchyard on Church Square. Its short massive trunk splits into a dozen knotted stems, with the timber-framed houses of the square behind it. The app had called it "near Crowhurst", but that was the app's own guess; the phone's GPS fix and OpenStreetMap put it on Church Square. Their December photograph leads (bare crown, filed as winter). The pin is confirmed. No register entry or article nearby, and no age or girth yet. The congratulation mail goes at the next knock.

@@ -568,6 +568,28 @@
    "agreed": null
   },
   {
+   "id": "sight:765da6a1-1a7b-448f-b585-89fc022cd003",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Kings Weston Deodar",
+   "city": "Bristol",
+   "species": "Himalayan Cedar (Cedrus deodara)",
+   "photo": "out/sightings/765da6a1-1a7b-448f-b585-89fc022cd003.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 32,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar (Cedrus deodara)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photo: the Kings Weston deodar whole in daylight, its great limb leaving the trunk at ground level as our recognition line says; now the lead photo of bri_021 (it had none), pin moved 32 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",
