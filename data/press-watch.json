@@ -108,6 +108,16 @@
    "app_normal": 11,
    "web": 17,
    "web_normal": 4
+  },
+  {
+   "day": "2026-12-12",
+   "country": "GB",
+   "source": null,
+   "source_url": null,
+   "app": 54,
+   "app_normal": 5,
+   "web": 4,
+   "web_normal": 1
   }
  ],
  "alerts": [

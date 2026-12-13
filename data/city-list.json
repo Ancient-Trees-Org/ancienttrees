@@ -37,6 +37,13 @@
    "trees": 28
   },
   {
+   "city": "Lisbon",
+   "country": "Portugal",
+   "slug": "lisbon",
+   "status": "published",
+   "trees": 38
+  },
+  {
    "city": "New York",
    "country": "United States",
    "slug": "new-york",
@@ -53,11 +60,11 @@
    "trees": 19
   },
   {
-   "city": "Lisbon",
-   "country": "Portugal",
-   "slug": "lisbon",
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
    "status": "published",
-   "trees": 38
+   "trees": 63
   },
   {
    "city": "Palermo",
@@ -66,37 +73,6 @@
    "status": "published",
    "demand_views_90d": 124310,
    "trees": 27
-  },
-  {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
-  },
-  {
-   "city": "Bologna",
-   "country": "Italy",
-   "slug": "bologna",
-   "status": "published",
-   "demand_views_90d": 146161,
-   "trees": 16
-  },
-  {
-   "city": "Granada",
-   "country": "Spain",
-   "slug": "granada",
-   "status": "published",
-   "demand_views_90d": 86361,
-   "trees": 12
-  },
-  {
-   "city": "Cadiz",
-   "country": "Spain",
-   "slug": "cadiz",
-   "status": "published",
-   "demand_views_90d": 79226,
-   "trees": 5
   },
   {
    "city": "London",
@@ -121,26 +97,11 @@
    "trees": 24
   },
   {
-   "city": "Venice",
-   "country": "Italy",
-   "slug": "venice",
-   "status": "published",
-   "trees": 12
-  },
-  {
    "city": "Dublin",
    "country": "Ireland",
    "slug": "dublin",
    "status": "published",
    "trees": 20
-  },
-  {
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "slug": "dubai",
-   "status": "pending",
-   "demand_views_90d": null,
-   "trees": 0
   },
   {
    "city": "Kyoto",
@@ -158,6 +119,14 @@
    "slug": "copenhagen",
    "status": "published",
    "trees": 63
+  },
+  {
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "slug": "dubai",
+   "status": "pending",
+   "demand_views_90d": null,
+   "trees": 0
   },
   {
    "city": "Seville",
@@ -183,13 +152,6 @@
    "trees": 20
   },
   {
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "slug": "edinburgh",
-   "status": "published",
-   "trees": 22
-  },
-  {
    "city": "Bristol",
    "country": "United Kingdom",
    "slug": "bristol",
@@ -203,14 +165,6 @@
    "slug": "barcelona",
    "status": "published",
    "trees": 60
-  },
-  {
-   "city": "Breda",
-   "country": "Netherlands",
-   "slug": "breda",
-   "status": "published",
-   "demand_views_90d": 36579,
-   "trees": 11
   },
   {
    "city": "Dordrecht",
@@ -252,9 +206,9 @@
    "city": "Santiago de Compostela",
    "country": "Spain",
    "slug": "santiago-de-compostela",
-   "status": "pending",
+   "status": "published",
    "demand_views_90d": null,
-   "trees": 0
+   "trees": 1
   },
   {
    "city": "Prague",
@@ -270,6 +224,13 @@
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
+  },
+  {
+   "city": "Venice",
+   "country": "Italy",
+   "slug": "venice",
+   "status": "published",
+   "trees": 12
   },
   {
    "city": "Seattle",
@@ -328,11 +289,27 @@
    "trees": 12
   },
   {
+   "city": "Granada",
+   "country": "Spain",
+   "slug": "granada",
+   "status": "published",
+   "demand_views_90d": 86361,
+   "trees": 12
+  },
+  {
    "city": "Chicago",
    "country": "United States",
    "slug": "chicago",
    "status": "published",
    "trees": 56
+  },
+  {
+   "city": "Cadiz",
+   "country": "Spain",
+   "slug": "cadiz",
+   "status": "published",
+   "demand_views_90d": 79226,
+   "trees": 5
   },
   {
    "city": "Vilnius",
@@ -358,13 +335,6 @@
    "trees": 32
   },
   {
-   "city": "Milan",
-   "country": "Italy",
-   "slug": "milan",
-   "status": "published",
-   "trees": 30
-  },
-  {
    "city": "Munich",
    "country": "Germany",
    "slug": "munich",
@@ -378,6 +348,13 @@
    "status": "published",
    "demand_views_90d": 967821,
    "trees": 34
+  },
+  {
+   "city": "Milan",
+   "country": "Italy",
+   "slug": "milan",
+   "status": "published",
+   "trees": 30
   },
   {
    "city": "Kansas City",
@@ -529,6 +506,21 @@
    "trees": 6
   },
   {
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "slug": "edinburgh",
+   "status": "published",
+   "trees": 22
+  },
+  {
+   "city": "Ljubljana",
+   "country": "Slovenia",
+   "slug": "ljubljana",
+   "status": "published",
+   "demand_views_90d": 125046,
+   "trees": 4
+  },
+  {
    "city": "Bari",
    "country": "Italy",
    "slug": "bari",
@@ -560,21 +552,6 @@
    "trees": 38
   },
   {
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "status": "published",
-   "trees": 13
-  },
-  {
-   "city": "Ljubljana",
-   "country": "Slovenia",
-   "slug": "ljubljana",
-   "status": "published",
-   "demand_views_90d": 125046,
-   "trees": 4
-  },
-  {
    "city": "Antwerp",
    "country": "Belgium",
    "slug": "antwerp",
@@ -597,6 +574,14 @@
    "status": "published",
    "demand_views_90d": 118066,
    "trees": 8
+  },
+  {
+   "city": "Bologna",
+   "country": "Italy",
+   "slug": "bologna",
+   "status": "published",
+   "demand_views_90d": 146161,
+   "trees": 16
   },
   {
    "city": "Girona",
@@ -735,20 +720,20 @@
    "trees": 11
   },
   {
-   "city": "Maastricht",
-   "country": "Netherlands",
-   "slug": "maastricht",
-   "status": "published",
-   "demand_views_90d": 47763,
-   "trees": 16
-  },
-  {
    "city": "Hong Kong",
    "country": "China",
    "slug": "hong-kong",
    "status": "published",
    "demand_views_90d": 689212,
    "trees": 22
+  },
+  {
+   "city": "Maastricht",
+   "country": "Netherlands",
+   "slug": "maastricht",
+   "status": "published",
+   "demand_views_90d": 47763,
+   "trees": 16
   },
   {
    "city": "Utrecht",
@@ -844,6 +829,13 @@
    "status": "published",
    "demand_views_90d": 63714,
    "trees": 8
+  },
+  {
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
+   "status": "published",
+   "trees": 13
   },
   {
    "city": "Mumbai",
@@ -1089,6 +1081,14 @@
    "status": "published",
    "trees": 6,
    "note": "Opened 2026-08-31 from the Hitozato Kyoboku giant-tree database (Environment Ministry 2007 survey, per-tree coordinates) and Imada Hideki's 150 Giant and Notable Trees of Hokkaido (2018). A young city: no shrine here predates 1869, so the old trees are either Maruyama primeval forest remnants or settler imports."
+  },
+  {
+   "city": "Breda",
+   "country": "Netherlands",
+   "slug": "breda",
+   "status": "published",
+   "demand_views_90d": 36579,
+   "trees": 11
   },
   {
    "city": "Oxford",

@@ -12,33 +12,10 @@
  "cities": [
   {
    "rank": 1,
-   "city": "Malaga",
-   "country": "Spain",
-   "slug": "malaga",
-   "score": 52.84,
-   "demand": 117780,
-   "basis": "measured",
-   "status": "published",
-   "trees": 10,
-   "photos": 3,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 0,
-   "target": 30,
-   "impressions_10d": 15,
-   "clicks_10d": 0,
-   "ease": 1.5,
-   "work_score": 79.26,
-   "travel": 10030,
-   "wikidata": 0
-  },
-  {
-   "rank": 2,
    "city": "Tenerife",
    "country": "Spain",
    "slug": "tenerife",
-   "score": 49.32,
+   "score": 60.91,
    "demand": null,
    "basis": "measured",
    "status": "published",
@@ -49,12 +26,35 @@
    "ready": 0,
    "supply": 0,
    "target": 30,
-   "impressions_10d": 14,
+   "impressions_10d": 17,
    "clicks_10d": 0,
    "ease": 1.5,
-   "work_score": 73.98,
+   "work_score": 91.36,
    "travel": 3568,
    "kind": "island",
+   "wikidata": 0
+  },
+  {
+   "rank": 2,
+   "city": "Malaga",
+   "country": "Spain",
+   "slug": "malaga",
+   "score": 57.33,
+   "demand": 117780,
+   "basis": "measured",
+   "status": "published",
+   "trees": 10,
+   "photos": 3,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 0,
+   "target": 30,
+   "impressions_10d": 16,
+   "clicks_10d": 0,
+   "ease": 1.5,
+   "work_score": 86.0,
+   "travel": 10030,
    "wikidata": 0
   },
   {
@@ -62,7 +62,7 @@
    "city": "Montreal",
    "country": "Canada",
    "slug": "montreal",
-   "score": 52.85,
+   "score": 39.41,
    "demand": 315322,
    "basis": "measured",
    "status": "published",
@@ -73,10 +73,10 @@
    "ready": 0,
    "supply": 0,
    "target": 60,
-   "impressions_10d": 15,
+   "impressions_10d": 11,
    "clicks_10d": 1,
    "ease": 1.0,
-   "work_score": 52.85,
+   "work_score": 39.41,
    "travel": 22814,
    "wikidata": 0
   },
@@ -85,7 +85,7 @@
    "city": "Paris",
    "country": "France",
    "slug": "paris",
-   "score": 24.66,
+   "score": 21.5,
    "demand": 524268,
    "basis": "measured",
    "status": "published",
@@ -96,10 +96,10 @@
    "ready": 0,
    "supply": 159,
    "target": 60,
-   "impressions_10d": 7,
+   "impressions_10d": 6,
    "clicks_10d": 0,
    "ease": 1.5,
-   "work_score": 36.99,
+   "work_score": 32.25,
    "travel": 20126,
    "wikidata": 30
   },
@@ -108,7 +108,7 @@
    "city": "Amsterdam",
    "country": "Netherlands",
    "slug": "amsterdam",
-   "score": 14.09,
+   "score": 14.33,
    "demand": 294030,
    "basis": "measured",
    "status": "published",
@@ -122,16 +122,39 @@
    "impressions_10d": 4,
    "clicks_10d": 0,
    "ease": 2.0,
-   "work_score": 28.18,
+   "work_score": 28.66,
    "travel": 19146,
    "wikidata": 10
   },
   {
    "rank": 6,
+   "city": "Lisbon",
+   "country": "Portugal",
+   "slug": "lisbon",
+   "score": 14.33,
+   "demand": 201877,
+   "basis": "measured",
+   "status": "published",
+   "trees": 38,
+   "photos": 21,
+   "walks": 3,
+   "register": 67,
+   "ready": 0,
+   "supply": 95,
+   "target": 30,
+   "impressions_10d": 4,
+   "clicks_10d": 0,
+   "ease": 2.0,
+   "work_score": 28.66,
+   "travel": 12936,
+   "wikidata": 28
+  },
+  {
+   "rank": 7,
    "city": "New York",
    "country": "United States",
    "slug": "new-york",
-   "score": 21.14,
+   "score": 21.5,
    "demand": 1124326,
    "basis": "measured",
    "status": "published",
@@ -145,16 +168,16 @@
    "impressions_10d": 3,
    "clicks_10d": 0,
    "ease": 1.12,
-   "work_score": 23.68,
+   "work_score": 24.08,
    "travel": 21737,
    "wikidata": 2
   },
   {
-   "rank": 7,
+   "rank": 8,
    "city": "Fukuoka",
    "country": "Japan",
    "slug": "fukuoka",
-   "score": 14.09,
+   "score": 14.33,
    "demand": 77485,
    "basis": "measured",
    "status": "published",
@@ -168,16 +191,16 @@
    "impressions_10d": 4,
    "clicks_10d": 0,
    "ease": 1.54,
-   "work_score": 21.7,
+   "work_score": 22.07,
    "travel": 6159,
    "wikidata": 2
   },
   {
-   "rank": 8,
+   "rank": 9,
    "city": "Charleston",
    "country": "United States",
    "slug": "charleston",
-   "score": 21.14,
+   "score": 21.5,
    "demand": 155987,
    "basis": "measured",
    "status": "published",
@@ -189,7 +212,7 @@
    "supply": 1,
    "target": 20,
    "ease": 1.02,
-   "work_score": 21.56,
+   "work_score": 21.93,
    "article": "Charleston, South Carolina",
    "impressions_10d": 3,
    "clicks_10d": 0,
@@ -197,57 +220,11 @@
    "wikidata": 1
   },
   {
-   "rank": 9,
-   "city": "Lisbon",
-   "country": "Portugal",
-   "slug": "lisbon",
-   "score": 10.57,
-   "demand": 201877,
-   "basis": "measured",
-   "status": "published",
-   "trees": 38,
-   "photos": 21,
-   "walks": 3,
-   "register": 67,
-   "ready": 0,
-   "supply": 95,
-   "target": 30,
-   "impressions_10d": 3,
-   "clicks_10d": 0,
-   "ease": 2.0,
-   "work_score": 21.14,
-   "travel": 12936,
-   "wikidata": 28
-  },
-  {
    "rank": 10,
-   "city": "Palermo",
-   "country": "Italy",
-   "slug": "palermo",
-   "score": 10.57,
-   "demand": 124310,
-   "basis": "measured",
-   "status": "published",
-   "trees": 27,
-   "photos": 12,
-   "walks": 3,
-   "register": 38,
-   "ready": 0,
-   "supply": 44,
-   "target": 30,
-   "impressions_10d": 3,
-   "clicks_10d": 0,
-   "ease": 2.0,
-   "work_score": 21.14,
-   "travel": 4732,
-   "wikidata": 6
-  },
-  {
-   "rank": 11,
    "city": "Berlin",
    "country": "Germany",
    "slug": "berlin",
-   "score": 14.09,
+   "score": 14.33,
    "demand": 412181,
    "basis": "measured",
    "status": "published",
@@ -261,9 +238,32 @@
    "impressions_10d": 4,
    "clicks_10d": 0,
    "ease": 1.5,
-   "work_score": 21.13,
+   "work_score": 21.5,
    "travel": 21405,
    "wikidata": 593
+  },
+  {
+   "rank": 11,
+   "city": "Palermo",
+   "country": "Italy",
+   "slug": "palermo",
+   "score": 10.75,
+   "demand": 124310,
+   "basis": "measured",
+   "status": "published",
+   "trees": 27,
+   "photos": 12,
+   "walks": 3,
+   "register": 38,
+   "ready": 0,
+   "supply": 44,
+   "target": 30,
+   "impressions_10d": 3,
+   "clicks_10d": 0,
+   "ease": 2.0,
+   "work_score": 21.5,
+   "travel": 4732,
+   "wikidata": 6
   },
   {
    "city": "Long Beach",
@@ -316,29 +316,6 @@
    "clicks_10d": 0
   },
   {
-   "rank": 14,
-   "city": "Bologna",
-   "country": "Italy",
-   "slug": "bologna",
-   "score": 10.57,
-   "demand": 146161,
-   "basis": "measured",
-   "status": "published",
-   "trees": 16,
-   "photos": 11,
-   "walks": 1,
-   "register": 9,
-   "ready": 0,
-   "supply": 18,
-   "target": 30,
-   "impressions_10d": 3,
-   "clicks_10d": 1,
-   "ease": 1.86,
-   "work_score": 19.66,
-   "travel": 7616,
-   "wikidata": 9
-  },
-  {
    "city": "Reno",
    "country": "United States",
    "status": "pending",
@@ -348,7 +325,7 @@
    "score": 18.19,
    "basis": "predicted (travel demand)",
    "work_score": 18.19,
-   "rank": 15,
+   "rank": 14,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -371,7 +348,7 @@
    "score": 18.11,
    "basis": "predicted (travel demand)",
    "work_score": 18.11,
-   "rank": 16,
+   "rank": 15,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -394,7 +371,7 @@
    "score": 17.66,
    "basis": "predicted (travel demand)",
    "work_score": 17.66,
-   "rank": 17,
+   "rank": 16,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -408,57 +385,11 @@
    "clicks_10d": 0
   },
   {
-   "rank": 18,
-   "city": "Granada",
-   "country": "Spain",
-   "slug": "granada",
-   "score": 10.57,
-   "demand": 86361,
-   "basis": "measured",
-   "status": "published",
-   "trees": 12,
-   "photos": 3,
-   "walks": 2,
-   "register": 4,
-   "ready": 0,
-   "supply": 4,
-   "target": 20,
-   "impressions_10d": 3,
-   "clicks_10d": 0,
-   "ease": 1.58,
-   "work_score": 16.7,
-   "travel": 2387,
-   "wikidata": 0
-  },
-  {
-   "rank": 19,
-   "city": "Cadiz",
-   "country": "Spain",
-   "slug": "cadiz",
-   "score": 10.57,
-   "demand": 79226,
-   "basis": "measured",
-   "status": "published",
-   "trees": 5,
-   "photos": 4,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 3,
-   "target": 20,
-   "impressions_10d": 3,
-   "clicks_10d": 1,
-   "ease": 1.56,
-   "work_score": 16.49,
-   "travel": 3583,
-   "wikidata": 3
-  },
-  {
-   "rank": 20,
+   "rank": 17,
    "city": "London",
    "country": "United Kingdom",
    "slug": "london",
-   "score": 14.09,
+   "score": 14.33,
    "demand": 718291,
    "basis": "measured",
    "status": "published",
@@ -472,16 +403,16 @@
    "impressions_10d": 4,
    "clicks_10d": 0,
    "ease": 1.16,
-   "work_score": 16.34,
+   "work_score": 16.62,
    "travel": 26970,
    "wikidata": 8
   },
   {
-   "rank": 21,
+   "rank": 18,
    "city": "Vienna",
    "country": "Austria",
    "slug": "vienna",
-   "score": 10.57,
+   "score": 10.75,
    "demand": 283090,
    "basis": "measured",
    "status": "published",
@@ -495,7 +426,7 @@
    "impressions_10d": 3,
    "clicks_10d": 1,
    "ease": 1.5,
-   "work_score": 15.86,
+   "work_score": 16.12,
    "travel": 15481,
    "wikidata": 3
   },
@@ -510,7 +441,7 @@
    "score": 15.35,
    "basis": "predicted (travel demand)",
    "work_score": 15.35,
-   "rank": 22,
+   "rank": 19,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -533,7 +464,7 @@
    "score": 15.05,
    "basis": "predicted (travel demand)",
    "work_score": 15.05,
-   "rank": 23,
+   "rank": 20,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -556,7 +487,7 @@
    "score": 14.98,
    "basis": "predicted (travel demand)",
    "work_score": 14.98,
-   "rank": 24,
+   "rank": 21,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -580,7 +511,7 @@
    "score": 14.83,
    "basis": "predicted (travel demand)",
    "work_score": 14.83,
-   "rank": 25,
+   "rank": 22,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -594,11 +525,11 @@
    "clicks_10d": 0
   },
   {
-   "rank": 26,
+   "rank": 23,
    "city": "San Diego",
    "country": "United States",
    "slug": "san-diego",
-   "score": 14.09,
+   "score": 14.33,
    "demand": 214939,
    "basis": "measured",
    "status": "published",
@@ -610,18 +541,18 @@
    "supply": 0,
    "target": 60,
    "ease": 1.0,
-   "work_score": 14.09,
+   "work_score": 14.33,
    "impressions_10d": 2,
    "clicks_10d": 0,
    "travel": 5530,
    "wikidata": 0
   },
   {
-   "rank": 27,
+   "rank": 24,
    "city": "Tokyo",
    "country": "Japan",
    "slug": "tokyo",
-   "score": 7.05,
+   "score": 7.17,
    "demand": 394702,
    "basis": "measured",
    "status": "published",
@@ -635,12 +566,12 @@
    "impressions_10d": 2,
    "clicks_10d": 1,
    "ease": 1.82,
-   "work_score": 12.83,
+   "work_score": 13.05,
    "travel": 1928,
    "wikidata": 10
   },
   {
-   "rank": 28,
+   "rank": 25,
    "city": "Detroit",
    "country": "United States",
    "slug": "detroit",
@@ -663,30 +594,7 @@
    "wikidata": 0
   },
   {
-   "rank": 29,
-   "city": "Venice",
-   "country": "Italy",
-   "slug": "venice",
-   "score": 6.28,
-   "demand": 267527,
-   "basis": "published, never ranked (may be uncrawled)",
-   "status": "published",
-   "trees": 12,
-   "photos": 4,
-   "walks": 2,
-   "register": 4,
-   "ready": 0,
-   "supply": 16,
-   "target": 30,
-   "impressions_10d": 0,
-   "clicks_10d": 0,
-   "ease": 1.82,
-   "work_score": 11.43,
-   "travel": 25129,
-   "wikidata": 12
-  },
-  {
-   "rank": 30,
+   "rank": 26,
    "city": "Dublin",
    "country": "Ireland",
    "slug": "dublin",
@@ -709,7 +617,53 @@
    "wikidata": 0
   },
   {
-   "rank": 31,
+   "rank": 27,
+   "city": "Kyoto",
+   "country": "Japan",
+   "slug": "kyoto",
+   "score": 7.17,
+   "demand": 142353,
+   "basis": "measured",
+   "status": "published",
+   "trees": 21,
+   "photos": 13,
+   "walks": 2,
+   "register": 0,
+   "ready": 0,
+   "supply": 3,
+   "target": 60,
+   "impressions_10d": 2,
+   "clicks_10d": 0,
+   "ease": 1.56,
+   "work_score": 11.19,
+   "travel": 5488,
+   "wikidata": 3
+  },
+  {
+   "rank": 28,
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "slug": "copenhagen",
+   "score": 10.75,
+   "demand": 218621,
+   "basis": "measured",
+   "status": "published",
+   "trees": 63,
+   "photos": 58,
+   "walks": 8,
+   "register": 0,
+   "ready": 0,
+   "supply": 2,
+   "target": 30,
+   "impressions_10d": 3,
+   "clicks_10d": 0,
+   "ease": 1.04,
+   "work_score": 11.18,
+   "travel": 10483,
+   "wikidata": 2
+  },
+  {
+   "rank": 29,
    "city": "Jerusalem",
    "country": "Israel",
    "slug": "jerusalem",
@@ -732,7 +686,7 @@
    "wikidata": 0
   },
   {
-   "rank": 32,
+   "rank": 30,
    "city": "Dubai",
    "country": "United Arab Emirates",
    "slug": "dubai",
@@ -756,57 +710,11 @@
    "settled": "Verification pass, 2026-09-02, ~30 minutes, time-boxed per BRIEF_RESEARCH.md. VERDICT: Dubai has no publishable supply right now. Zero trees verified. This matches the pattern in BRIEF_RESEARCH.md's naming-body section: Dubai's tree culture is bulk municipal protection (a 2014-16 project numbered 10,000+ ghaf trees emirate-wide with barcodes and GPS tags) rather than individually storied specimens, so nobody has distinguished ONE tree from its neighbours the way a heritage decree or champion register does elsewhere. Checked: Dubai Municipality's Aged Trees Numbering Project (Gulf News 2014/2016/2016, Arabic press), the Zabeel 1 'first tagged' ghaf tree, Al Fahidi historical district (Local House restaurant courtyard sidr tree), Mushrif Park/Forest ghaf population, the Shabhana tree and Al Bateen Sidra tree (both turned out to be in Abu Dhabi, out of scope), Al Qudra/desert ghaf stands (out of reach without a car and permission, not searched further per the brief's own steer), Dubai Miracle Garden and Safa Park (not searched in depth: ornamental, near-certainly too young per the brief). Arabic search (شجرة الغاف دبي معمرة, أقدم شجرة غاف الزعبيل) surfaced the same municipal bulk-numbering story and no additional named specimen. Two candidates below are real leads worth a future pass revisiting IF Dubai Municipality's tree database (data.dubai.ae or a FOI request) ever becomes fetchable and gives per-tree coordinates; www.dubaipulse.gov.ae is on the blocklist (hangs) and was not attempted."
   },
   {
-   "rank": 33,
-   "city": "Kyoto",
-   "country": "Japan",
-   "slug": "kyoto",
-   "score": 7.05,
-   "demand": 142353,
-   "basis": "measured",
-   "status": "published",
-   "trees": 21,
-   "photos": 13,
-   "walks": 2,
-   "register": 0,
-   "ready": 0,
-   "supply": 3,
-   "target": 60,
-   "impressions_10d": 2,
-   "clicks_10d": 0,
-   "ease": 1.56,
-   "work_score": 11.0,
-   "travel": 5488,
-   "wikidata": 3
-  },
-  {
-   "rank": 34,
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "slug": "copenhagen",
-   "score": 10.57,
-   "demand": 218621,
-   "basis": "measured",
-   "status": "published",
-   "trees": 63,
-   "photos": 58,
-   "walks": 8,
-   "register": 0,
-   "ready": 0,
-   "supply": 2,
-   "target": 30,
-   "impressions_10d": 3,
-   "clicks_10d": 0,
-   "ease": 1.04,
-   "work_score": 10.99,
-   "travel": 10483,
-   "wikidata": 2
-  },
-  {
-   "rank": 35,
+   "rank": 31,
    "city": "Seville",
    "country": "Spain",
    "slug": "seville",
-   "score": 7.05,
+   "score": 7.17,
    "demand": 170545,
    "basis": "measured",
    "status": "published",
@@ -820,16 +728,39 @@
    "impressions_10d": 2,
    "clicks_10d": 0,
    "ease": 1.52,
-   "work_score": 10.72,
+   "work_score": 10.9,
    "travel": 4909,
    "wikidata": 1
   },
   {
-   "rank": 36,
+   "rank": 32,
+   "city": "Ottawa",
+   "country": "Canada",
+   "slug": "ottawa",
+   "score": 7.17,
+   "demand": null,
+   "basis": "measured",
+   "status": "published",
+   "trees": 27,
+   "photos": 2,
+   "walks": 3,
+   "register": 122,
+   "ready": 0,
+   "supply": 122,
+   "target": 60,
+   "impressions_10d": 2,
+   "clicks_10d": 0,
+   "ease": 1.5,
+   "work_score": 10.75,
+   "travel": 7621,
+   "wikidata": 0
+  },
+  {
+   "rank": 33,
    "city": "Portland",
    "country": "United States",
    "slug": "portland",
-   "score": 7.05,
+   "score": 7.17,
    "demand": 217222,
    "basis": "measured",
    "status": "published",
@@ -841,7 +772,7 @@
    "supply": 306,
    "target": 30,
    "ease": 1.5,
-   "work_score": 10.57,
+   "work_score": 10.75,
    "article": "Portland, Oregon",
    "impressions_10d": 1,
    "clicks_10d": 0,
@@ -858,7 +789,7 @@
    "score": 10.08,
    "basis": "predicted (travel demand)",
    "work_score": 10.48,
-   "rank": 37,
+   "rank": 34,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -885,7 +816,7 @@
    "score": 10.25,
    "basis": "predicted (travel demand)",
    "work_score": 10.25,
-   "rank": 38,
+   "rank": 35,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -908,7 +839,7 @@
    "score": 10.07,
    "basis": "predicted (travel demand)",
    "work_score": 10.07,
-   "rank": 39,
+   "rank": 36,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -931,7 +862,7 @@
    "score": 9.7,
    "basis": "predicted (travel demand)",
    "work_score": 9.7,
-   "rank": 40,
+   "rank": 37,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -945,7 +876,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 41,
+   "rank": 38,
    "city": "Las Vegas",
    "country": "United States",
    "slug": "las-vegas",
@@ -968,7 +899,7 @@
    "wikidata": 0
   },
   {
-   "rank": 42,
+   "rank": 39,
    "city": "Santorini",
    "country": "Greece",
    "slug": "santorini",
@@ -1002,7 +933,7 @@
    "score": 9.38,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 9.38,
-   "rank": 43,
+   "rank": 40,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -1016,7 +947,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 44,
+   "rank": 41,
    "city": "Edmonton",
    "country": "Canada",
    "slug": "edmonton",
@@ -1039,7 +970,7 @@
    "wikidata": 0
   },
   {
-   "rank": 45,
+   "rank": 42,
    "city": "Winnipeg",
    "country": "Canada",
    "slug": "winnipeg",
@@ -1062,7 +993,7 @@
    "wikidata": 0
   },
   {
-   "rank": 46,
+   "rank": 43,
    "city": "Tampere",
    "country": "Finland",
    "slug": "tampere",
@@ -1085,11 +1016,11 @@
    "wikidata": 0
   },
   {
-   "rank": 47,
+   "rank": 44,
    "city": "Oslo",
    "country": "Norway",
    "slug": "oslo",
-   "score": 7.05,
+   "score": 7.17,
    "demand": 181113,
    "basis": "measured",
    "status": "published",
@@ -1103,12 +1034,12 @@
    "impressions_10d": 2,
    "clicks_10d": 0,
    "ease": 1.14,
-   "work_score": 8.04,
+   "work_score": 8.17,
    "travel": 7046,
    "wikidata": 7
   },
   {
-   "rank": 48,
+   "rank": 45,
    "city": "Luang Prabang",
    "country": "Laos",
    "slug": "luang-prabang",
@@ -1131,7 +1062,7 @@
    "wikidata": 0
   },
   {
-   "rank": 49,
+   "rank": 46,
    "city": "Los Angeles",
    "country": "United States",
    "slug": "los-angeles",
@@ -1154,7 +1085,7 @@
    "wikidata": 1
   },
   {
-   "rank": 50,
+   "rank": 47,
    "city": "Bergen",
    "country": "Norway",
    "slug": "bergen",
@@ -1177,34 +1108,11 @@
    "wikidata": 0
   },
   {
-   "rank": 51,
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "slug": "edinburgh",
-   "score": 7.05,
-   "demand": 292981,
-   "basis": "measured",
-   "status": "published",
-   "trees": 22,
-   "photos": 7,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 1,
-   "target": 30,
-   "impressions_10d": 2,
-   "clicks_10d": 0,
-   "ease": 1.02,
-   "work_score": 7.19,
-   "travel": 8512,
-   "wikidata": 1
-  },
-  {
-   "rank": 52,
+   "rank": 48,
    "city": "Bristol",
    "country": "United Kingdom",
    "slug": "bristol",
-   "score": 7.05,
+   "score": 7.17,
    "demand": 163983,
    "basis": "measured",
    "status": "published",
@@ -1218,16 +1126,16 @@
    "impressions_10d": 2,
    "clicks_10d": 0,
    "ease": 1.0,
-   "work_score": 7.05,
+   "work_score": 7.17,
    "travel": 6082,
    "wikidata": 0
   },
   {
-   "rank": 53,
+   "rank": 49,
    "city": "Barcelona",
    "country": "Spain",
    "slug": "barcelona",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 346477,
    "basis": "measured",
    "status": "published",
@@ -1241,32 +1149,9 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 2.0,
-   "work_score": 7.04,
+   "work_score": 7.16,
    "travel": 10367,
    "wikidata": 261
-  },
-  {
-   "rank": 54,
-   "city": "Breda",
-   "country": "Netherlands",
-   "slug": "breda",
-   "score": 3.52,
-   "demand": 36579,
-   "basis": "measured",
-   "status": "published",
-   "trees": 11,
-   "photos": 1,
-   "walks": 2,
-   "register": 120,
-   "ready": 0,
-   "supply": 121,
-   "target": 20,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 2.0,
-   "work_score": 7.04,
-   "travel": 2561,
-   "wikidata": 1
   },
   {
    "city": "Dordrecht",
@@ -1281,11 +1166,11 @@
    "supply": 105,
    "target": 20,
    "ease": 2.0,
-   "work_score": 7.04,
-   "rank": 55,
+   "work_score": 7.16,
+   "rank": 50,
    "impressions_10d": 1,
    "clicks_10d": 0,
-   "score": 3.52,
+   "score": 3.58,
    "basis": "measured",
    "wikidata": 0,
    "travel": 2843,
@@ -1304,11 +1189,11 @@
    "supply": 196,
    "target": 20,
    "ease": 2.0,
-   "work_score": 7.04,
-   "rank": 56,
+   "work_score": 7.16,
+   "rank": 51,
    "impressions_10d": 1,
    "clicks_10d": 1,
-   "score": 3.52,
+   "score": 3.58,
    "basis": "measured",
    "wikidata": 1,
    "travel": 7972,
@@ -1327,22 +1212,22 @@
    "supply": 83,
    "target": 20,
    "ease": 2.0,
-   "work_score": 7.04,
-   "rank": 57,
+   "work_score": 7.16,
+   "rank": 52,
    "impressions_10d": 1,
    "clicks_10d": 0,
-   "score": 3.52,
+   "score": 3.58,
    "basis": "measured",
    "wikidata": 1,
    "travel": 1532,
    "slug": "enschede"
   },
   {
-   "rank": 58,
+   "rank": 53,
    "city": "Porto",
    "country": "Portugal",
    "slug": "porto",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 120415,
    "basis": "measured",
    "status": "published",
@@ -1356,16 +1241,16 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 2.0,
-   "work_score": 7.04,
+   "work_score": 7.16,
    "travel": 4924,
    "wikidata": 7
   },
   {
-   "rank": 59,
+   "rank": 54,
    "city": "Rome",
    "country": "Italy",
    "slug": "rome",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 358876,
    "basis": "measured",
    "status": "published",
@@ -1379,12 +1264,12 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 2.0,
-   "work_score": 7.04,
+   "work_score": 7.16,
    "travel": 10852,
    "wikidata": 5
   },
   {
-   "rank": 60,
+   "rank": 55,
    "city": "Gyeongju",
    "country": "South Korea",
    "slug": "gyeongju",
@@ -1407,7 +1292,7 @@
    "wikidata": 0
   },
   {
-   "rank": 61,
+   "rank": 56,
    "city": "Siena",
    "country": "Italy",
    "slug": "siena",
@@ -1430,16 +1315,16 @@
    "wikidata": 0
   },
   {
-   "rank": 62,
+   "rank": 57,
    "city": "Santiago de Compostela",
    "country": "Spain",
    "slug": "santiago-de-compostela",
    "score": 4.52,
    "demand": 93477,
    "basis": "predicted (travel demand)",
-   "status": "pending",
-   "trees": 0,
-   "photos": 0,
+   "status": "published",
+   "trees": 1,
+   "photos": 1,
    "walks": 0,
    "register": 0,
    "ready": 0,
@@ -1453,7 +1338,7 @@
    "wikidata": 0
   },
   {
-   "rank": 63,
+   "rank": 58,
    "city": "Frankfurt",
    "country": "Germany",
    "slug": "frankfurt",
@@ -1476,7 +1361,7 @@
    "wikidata": 48
   },
   {
-   "rank": 64,
+   "rank": 59,
    "city": "Prague",
    "country": "Czech Republic",
    "slug": "prague",
@@ -1499,7 +1384,7 @@
    "wikidata": 220
   },
   {
-   "rank": 65,
+   "rank": 60,
    "city": "Zagreb",
    "country": "Croatia",
    "slug": "zagreb",
@@ -1522,7 +1407,30 @@
    "wikidata": 1
   },
   {
-   "rank": 66,
+   "rank": 61,
+   "city": "Venice",
+   "country": "Italy",
+   "slug": "venice",
+   "score": 3.58,
+   "demand": 267527,
+   "basis": "measured",
+   "status": "published",
+   "trees": 12,
+   "photos": 4,
+   "walks": 2,
+   "register": 4,
+   "ready": 0,
+   "supply": 16,
+   "target": 30,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.82,
+   "work_score": 6.52,
+   "travel": 25129,
+   "wikidata": 12
+  },
+  {
+   "rank": 62,
    "city": "Seattle",
    "country": "United States",
    "slug": "seattle",
@@ -1545,7 +1453,7 @@
    "wikidata": 2
   },
   {
-   "rank": 67,
+   "rank": 63,
    "city": "Bogota",
    "country": "Colombia",
    "slug": "bogota",
@@ -1568,7 +1476,7 @@
    "wikidata": 0
   },
   {
-   "rank": 68,
+   "rank": 64,
    "city": "Funchal",
    "country": "Portugal",
    "slug": "funchal",
@@ -1595,7 +1503,7 @@
    }
   },
   {
-   "rank": 69,
+   "rank": 65,
    "city": "Hawaii",
    "country": "United States",
    "slug": "hawaii",
@@ -1620,7 +1528,7 @@
    "wikidata": 0
   },
   {
-   "rank": 70,
+   "rank": 66,
    "city": "Dallas",
    "country": "United States",
    "slug": "dallas",
@@ -1643,7 +1551,7 @@
    "wikidata": 0
   },
   {
-   "rank": 71,
+   "rank": 67,
    "city": "Houston",
    "country": "United States",
    "slug": "houston",
@@ -1666,7 +1574,7 @@
    "wikidata": 0
   },
   {
-   "rank": 72,
+   "rank": 68,
    "city": "Toronto",
    "country": "Canada",
    "slug": "toronto",
@@ -1689,7 +1597,7 @@
    "wikidata": 1
   },
   {
-   "rank": 73,
+   "rank": 69,
    "city": "San Francisco",
    "country": "United States",
    "slug": "san-francisco",
@@ -1712,11 +1620,11 @@
    "wikidata": 1
   },
   {
-   "rank": 74,
+   "rank": 70,
    "city": "Verona",
    "country": "Italy",
    "slug": "verona",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 77646,
    "basis": "measured",
    "status": "published",
@@ -1730,16 +1638,16 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 1.68,
-   "work_score": 5.91,
+   "work_score": 6.01,
    "travel": 1927,
    "wikidata": 6
   },
   {
-   "rank": 75,
+   "rank": 71,
    "city": "Madeira",
    "country": "Portugal",
    "slug": "madeira",
-   "score": 3.52,
+   "score": 3.58,
    "demand": null,
    "basis": "measured",
    "status": "published",
@@ -1753,13 +1661,13 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 1.66,
-   "work_score": 5.84,
+   "work_score": 5.94,
    "travel": 3096,
    "kind": "island",
    "wikidata": 8
   },
   {
-   "rank": 76,
+   "rank": 72,
    "city": "Alice Springs",
    "country": "Australia",
    "slug": "alice-springs",
@@ -1791,7 +1699,7 @@
    "score": 5.69,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 5.69,
-   "rank": 77,
+   "rank": 73,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -1805,7 +1713,30 @@
    "clicks_10d": 0
   },
   {
-   "rank": 78,
+   "rank": 74,
+   "city": "Granada",
+   "country": "Spain",
+   "slug": "granada",
+   "score": 3.58,
+   "demand": 86361,
+   "basis": "measured",
+   "status": "published",
+   "trees": 12,
+   "photos": 3,
+   "walks": 2,
+   "register": 4,
+   "ready": 0,
+   "supply": 4,
+   "target": 20,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.58,
+   "work_score": 5.66,
+   "travel": 2387,
+   "wikidata": 0
+  },
+  {
+   "rank": 75,
    "city": "Chicago",
    "country": "United States",
    "slug": "chicago",
@@ -1828,7 +1759,30 @@
    "wikidata": 0
   },
   {
-   "rank": 79,
+   "rank": 76,
+   "city": "Cadiz",
+   "country": "Spain",
+   "slug": "cadiz",
+   "score": 3.58,
+   "demand": 79226,
+   "basis": "measured",
+   "status": "published",
+   "trees": 5,
+   "photos": 4,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 3,
+   "target": 20,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.56,
+   "work_score": 5.58,
+   "travel": 3583,
+   "wikidata": 3
+  },
+  {
+   "rank": 77,
    "city": "Vilnius",
    "country": "Lithuania",
    "slug": "vilnius",
@@ -1851,7 +1805,7 @@
    "wikidata": 6
   },
   {
-   "rank": 80,
+   "rank": 78,
    "city": "Avignon",
    "country": "France",
    "slug": "avignon",
@@ -1874,7 +1828,7 @@
    "wikidata": 0
   },
   {
-   "rank": 81,
+   "rank": 79,
    "city": "Phuket",
    "country": "Thailand",
    "slug": "phuket",
@@ -1906,7 +1860,7 @@
    "score": 3.92,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 5.41,
-   "rank": 82,
+   "rank": 80,
    "photos": 0,
    "walks": 2,
    "register": 18,
@@ -1920,7 +1874,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 83,
+   "rank": 81,
    "city": "Rovaniemi",
    "country": "Finland",
    "slug": "rovaniemi",
@@ -1943,7 +1897,99 @@
    "wikidata": 0
   },
   {
+   "rank": 82,
+   "city": "Dresden",
+   "country": "Germany",
+   "slug": "dresden",
+   "score": 3.58,
+   "demand": 113624,
+   "basis": "measured",
+   "status": "published",
+   "trees": 32,
+   "photos": 18,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 177,
+   "target": 30,
+   "ease": 1.5,
+   "work_score": 5.37,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "travel": 6405,
+   "wikidata": 177
+  },
+  {
+   "rank": 83,
+   "city": "Graz",
+   "country": "Austria",
+   "slug": "graz",
+   "score": 3.58,
+   "demand": 65717,
+   "basis": "measured",
+   "status": "published",
+   "trees": 17,
+   "photos": 2,
+   "walks": 2,
+   "register": 87,
+   "ready": 0,
+   "supply": 87,
+   "target": 30,
+   "ease": 1.5,
+   "work_score": 5.37,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "travel": 4842,
+   "wikidata": 0
+  },
+  {
    "rank": 84,
+   "city": "Munich",
+   "country": "Germany",
+   "slug": "munich",
+   "score": 3.58,
+   "demand": 224067,
+   "basis": "measured",
+   "status": "published",
+   "trees": 63,
+   "photos": 32,
+   "walks": 8,
+   "register": 74,
+   "ready": 0,
+   "supply": 74,
+   "target": 60,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.5,
+   "work_score": 5.37,
+   "travel": 14048,
+   "wikidata": 0
+  },
+  {
+   "rank": 85,
+   "city": "Singapore",
+   "country": "Singapore",
+   "slug": "singapore",
+   "score": 3.58,
+   "demand": 967821,
+   "basis": "measured",
+   "status": "published",
+   "trees": 34,
+   "photos": 7,
+   "walks": 3,
+   "register": 165,
+   "ready": 0,
+   "supply": 165,
+   "target": 100,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.5,
+   "work_score": 5.37,
+   "travel": 24485,
+   "wikidata": 0
+  },
+  {
+   "rank": 86,
    "city": "Aarhus",
    "country": "Denmark",
    "slug": "aarhus",
@@ -1964,52 +2010,6 @@
    "clicks_10d": 0,
    "travel": 20920,
    "wikidata": 1
-  },
-  {
-   "rank": 85,
-   "city": "Dresden",
-   "country": "Germany",
-   "slug": "dresden",
-   "score": 3.52,
-   "demand": 113624,
-   "basis": "measured",
-   "status": "published",
-   "trees": 32,
-   "photos": 18,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 177,
-   "target": 30,
-   "ease": 1.5,
-   "work_score": 5.28,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "travel": 6405,
-   "wikidata": 177
-  },
-  {
-   "rank": 86,
-   "city": "Graz",
-   "country": "Austria",
-   "slug": "graz",
-   "score": 3.52,
-   "demand": 65717,
-   "basis": "measured",
-   "status": "published",
-   "trees": 17,
-   "photos": 2,
-   "walks": 2,
-   "register": 87,
-   "ready": 0,
-   "supply": 87,
-   "target": 30,
-   "ease": 1.5,
-   "work_score": 5.28,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "travel": 4842,
-   "wikidata": 0
   },
   {
    "rank": 87,
@@ -2060,75 +2060,6 @@
   },
   {
    "rank": 89,
-   "city": "Munich",
-   "country": "Germany",
-   "slug": "munich",
-   "score": 3.52,
-   "demand": 224067,
-   "basis": "measured",
-   "status": "published",
-   "trees": 63,
-   "photos": 32,
-   "walks": 8,
-   "register": 74,
-   "ready": 0,
-   "supply": 74,
-   "target": 60,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.5,
-   "work_score": 5.28,
-   "travel": 14048,
-   "wikidata": 0
-  },
-  {
-   "rank": 90,
-   "city": "Ottawa",
-   "country": "Canada",
-   "slug": "ottawa",
-   "score": 3.52,
-   "demand": null,
-   "basis": "measured",
-   "status": "published",
-   "trees": 27,
-   "photos": 1,
-   "walks": 3,
-   "register": 122,
-   "ready": 0,
-   "supply": 122,
-   "target": 60,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.5,
-   "work_score": 5.28,
-   "travel": 7621,
-   "wikidata": 0
-  },
-  {
-   "rank": 91,
-   "city": "Singapore",
-   "country": "Singapore",
-   "slug": "singapore",
-   "score": 3.52,
-   "demand": 967821,
-   "basis": "measured",
-   "status": "published",
-   "trees": 34,
-   "photos": 7,
-   "walks": 3,
-   "register": 165,
-   "ready": 0,
-   "supply": 165,
-   "target": 100,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.5,
-   "work_score": 5.28,
-   "travel": 24485,
-   "wikidata": 0
-  },
-  {
-   "rank": 92,
    "city": "Kansas City",
    "country": "United States",
    "slug": "kansas-city",
@@ -2151,7 +2082,7 @@
    "wikidata": 0
   },
   {
-   "rank": 93,
+   "rank": 90,
    "city": "Asheville",
    "country": "United States",
    "slug": "asheville",
@@ -2174,7 +2105,7 @@
    "wikidata": 0
   },
   {
-   "rank": 94,
+   "rank": 91,
    "city": "Lund",
    "country": "Sweden",
    "slug": "lund",
@@ -2197,7 +2128,7 @@
    "wikidata": 0
   },
   {
-   "rank": 95,
+   "rank": 92,
    "city": "Kobe",
    "country": "Japan",
    "slug": "kobe",
@@ -2229,7 +2160,7 @@
    "score": 5.07,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 5.07,
-   "rank": 96,
+   "rank": 93,
    "photos": 1,
    "walks": 1,
    "register": 0,
@@ -2243,7 +2174,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 97,
+   "rank": 94,
    "city": "Sydney",
    "country": "Australia",
    "slug": "sydney",
@@ -2266,7 +2197,7 @@
    "wikidata": 1
   },
   {
-   "rank": 98,
+   "rank": 95,
    "city": "Heraklion",
    "country": "Greece",
    "slug": "heraklion",
@@ -2289,7 +2220,7 @@
    "wikidata": 0
   },
   {
-   "rank": 99,
+   "rank": 96,
    "city": "Marseille",
    "country": "France",
    "slug": "marseille",
@@ -2321,7 +2252,7 @@
    "score": 4.61,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.89,
-   "rank": 100,
+   "rank": 97,
    "photos": 3,
    "walks": 1,
    "register": 2,
@@ -2335,7 +2266,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 101,
+   "rank": 98,
    "city": "Brisbane",
    "country": "Australia",
    "slug": "brisbane",
@@ -2369,7 +2300,7 @@
    "score": 4.56,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.74,
-   "rank": 102,
+   "rank": 99,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -2383,7 +2314,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 103,
+   "rank": 100,
    "city": "Ho Chi Minh City",
    "country": "Vietnam",
    "slug": "ho-chi-minh-city",
@@ -2415,7 +2346,7 @@
    "score": 4.7,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.7,
-   "rank": 104,
+   "rank": 101,
    "photos": 1,
    "walks": 0,
    "register": 0,
@@ -2438,7 +2369,7 @@
    "score": 4.57,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.57,
-   "rank": 105,
+   "rank": 102,
    "photos": 1,
    "walks": 0,
    "register": 0,
@@ -2461,7 +2392,7 @@
    "score": 3.95,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.5,
-   "rank": 106,
+   "rank": 103,
    "photos": 4,
    "walks": 1,
    "register": 7,
@@ -2475,7 +2406,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 107,
+   "rank": 104,
    "city": "Boston",
    "country": "United States",
    "slug": "boston",
@@ -2499,7 +2430,7 @@
    "wikidata": 2
   },
   {
-   "rank": 108,
+   "rank": 105,
    "city": "Florence",
    "country": "Italy",
    "slug": "florence",
@@ -2522,7 +2453,7 @@
    "wikidata": 3
   },
   {
-   "rank": 109,
+   "rank": 106,
    "city": "Valencia",
    "country": "Spain",
    "slug": "valencia",
@@ -2546,7 +2477,7 @@
    "wikidata": 0
   },
   {
-   "rank": 110,
+   "rank": 107,
    "city": "Tasmania",
    "country": "Australia",
    "slug": "tasmania",
@@ -2570,7 +2501,7 @@
    "wikidata": 0
   },
   {
-   "rank": 111,
+   "rank": 108,
    "city": "Glasgow",
    "country": "United Kingdom",
    "slug": "glasgow",
@@ -2593,7 +2524,7 @@
    "wikidata": 1
   },
   {
-   "rank": 112,
+   "rank": 109,
    "city": "Ravenna",
    "country": "Italy",
    "slug": "ravenna",
@@ -2617,7 +2548,7 @@
    "settled": "VERDICT: Ravenna has no publishable supply right now, checked 2026-09-17 (fifth time this has been checked and passed over: 2026-09-11, 2026-09-12, 2026-09-13, 2026-09-16, this pass). city_queue.py --next and passcheck.py --brief both list only 4 unmined MASAF register candidates within 20km of the city centre (44.4161,12.2017): a Platanus acerifolia 0.6km out at San Vitale (44.42069,12.19701, girth 4.8m), then a Populus alba, a Populus nigra and an Acer campestre all 17.2 to 19.0km away and un-clustered with each other or with the San Vitale plane. That is below the six-candidate floor for dispatching a verify pass, and even taken together the four are not a walkable cluster: one tree near the centre and three isolated trees 17km+ out in different directions, nothing like Cadiz or Setubal's tight groupings. The one Wikidata lead (Q55741430) is the same San Vitale plane, not a fifth candidate. Kept so nobody re-runs this hunt against Ravenna; re-open only if a new register or a walkable cluster of leads turns up near the city centre."
   },
   {
-   "rank": 113,
+   "rank": 110,
    "city": "Stockholm",
    "country": "Sweden",
    "slug": "stockholm",
@@ -2640,7 +2571,7 @@
    "wikidata": 10
   },
   {
-   "rank": 114,
+   "rank": 111,
    "city": "Sofia",
    "country": "Bulgaria",
    "slug": "sofia",
@@ -2663,7 +2594,7 @@
    "wikidata": 98
   },
   {
-   "rank": 115,
+   "rank": 112,
    "city": "San Sebastian",
    "country": "Spain",
    "slug": "san-sebastian",
@@ -2686,7 +2617,7 @@
    "wikidata": 0
   },
   {
-   "rank": 116,
+   "rank": 113,
    "city": "Perth",
    "country": "Australia",
    "slug": "perth",
@@ -2718,7 +2649,7 @@
    "score": 4.17,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.17,
-   "rank": 117,
+   "rank": 114,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -2732,7 +2663,30 @@
    "clicks_10d": 0
   },
   {
-   "rank": 118,
+   "rank": 115,
+   "city": "Stuttgart",
+   "country": "Germany",
+   "slug": "stuttgart",
+   "score": 3.58,
+   "demand": 112789,
+   "basis": "measured",
+   "status": "published",
+   "trees": 15,
+   "photos": 7,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 8,
+   "target": 30,
+   "ease": 1.16,
+   "work_score": 4.15,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "travel": 4085,
+   "wikidata": 8
+  },
+  {
+   "rank": 116,
    "city": "Tel Aviv",
    "country": "Israel",
    "slug": "tel-aviv",
@@ -2755,30 +2709,7 @@
    "wikidata": 0
   },
   {
-   "rank": 119,
-   "city": "Stuttgart",
-   "country": "Germany",
-   "slug": "stuttgart",
-   "score": 3.52,
-   "demand": 112789,
-   "basis": "measured",
-   "status": "published",
-   "trees": 15,
-   "photos": 7,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 8,
-   "target": 30,
-   "ease": 1.16,
-   "work_score": 4.08,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "travel": 4085,
-   "wikidata": 8
-  },
-  {
-   "rank": 120,
+   "rank": 117,
    "city": "Interlaken",
    "country": "Switzerland",
    "slug": "interlaken",
@@ -2801,7 +2732,7 @@
    "wikidata": 0
   },
   {
-   "rank": 121,
+   "rank": 118,
    "city": "Brussels",
    "country": "Belgium",
    "slug": "brussels",
@@ -2824,7 +2755,7 @@
    "wikidata": 111
   },
   {
-   "rank": 122,
+   "rank": 119,
    "city": "Washington DC",
    "country": "United States",
    "slug": "washington-dc",
@@ -2857,7 +2788,7 @@
    "score": 4.01,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 4.01,
-   "rank": 123,
+   "rank": 120,
    "photos": 1,
    "walks": 0,
    "register": 0,
@@ -2871,7 +2802,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 124,
+   "rank": 121,
    "city": "Osaka",
    "country": "Japan",
    "slug": "osaka",
@@ -2903,7 +2834,7 @@
    "score": 3.8,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.88,
-   "rank": 125,
+   "rank": 122,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -2917,7 +2848,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 126,
+   "rank": 123,
    "city": "Salt Lake City",
    "country": "United States",
    "slug": "salt-lake-city",
@@ -2940,7 +2871,7 @@
    "wikidata": 0
   },
   {
-   "rank": 127,
+   "rank": 124,
    "city": "Taormina",
    "country": "Italy",
    "slug": "taormina",
@@ -2964,7 +2895,7 @@
    "settled": "Scouted 2026-08-31 while opening ranked zero cities and NOT published. Every tree the national MASAF register holds inside the comune of Taormina stands in the grounds of one private hotel, which hard rule 10 blocks. Kept so nobody re-runs this hunt."
   },
   {
-   "rank": 128,
+   "rank": 125,
    "city": "Niagara Falls",
    "country": "Canada",
    "slug": "niagara-falls",
@@ -2987,7 +2918,7 @@
    "wikidata": 2
   },
   {
-   "rank": 129,
+   "rank": 126,
    "city": "Kuala Lumpur",
    "country": "Malaysia",
    "slug": "kuala-lumpur",
@@ -3010,7 +2941,30 @@
    "wikidata": 0
   },
   {
-   "rank": 130,
+   "rank": 127,
+   "city": "Regensburg",
+   "country": "Germany",
+   "slug": "regensburg",
+   "score": 3.58,
+   "demand": 51930,
+   "basis": "measured",
+   "status": "published",
+   "trees": 8,
+   "photos": 1,
+   "walks": 1,
+   "register": 3,
+   "ready": 0,
+   "supply": 3,
+   "target": 20,
+   "ease": 1.06,
+   "work_score": 3.79,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "travel": 1182,
+   "wikidata": 0
+  },
+  {
+   "rank": 128,
    "city": "Bratislava",
    "country": "Slovakia",
    "slug": "bratislava",
@@ -3033,27 +2987,50 @@
    "wikidata": 0
   },
   {
-   "rank": 131,
-   "city": "Regensburg",
+   "rank": 129,
+   "city": "Freiburg",
    "country": "Germany",
-   "slug": "regensburg",
-   "score": 3.52,
-   "demand": 51930,
+   "slug": "freiburg",
+   "score": 3.58,
+   "demand": 92752,
    "basis": "measured",
    "status": "published",
    "trees": 8,
-   "photos": 1,
+   "photos": 2,
    "walks": 1,
-   "register": 3,
+   "register": 0,
    "ready": 0,
-   "supply": 3,
+   "supply": 2,
    "target": 20,
-   "ease": 1.06,
-   "work_score": 3.73,
+   "ease": 1.04,
+   "work_score": 3.72,
    "impressions_10d": 1,
    "clicks_10d": 0,
-   "travel": 1182,
-   "wikidata": 0
+   "travel": 6178,
+   "wikidata": 2
+  },
+  {
+   "rank": 130,
+   "city": "Ghent",
+   "country": "Belgium",
+   "slug": "ghent",
+   "score": 3.58,
+   "demand": 82757,
+   "basis": "measured",
+   "status": "published",
+   "trees": 8,
+   "photos": 2,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 2,
+   "target": 30,
+   "ease": 1.04,
+   "work_score": 3.72,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "travel": 2356,
+   "wikidata": 2
   },
   {
    "city": "St. Louis",
@@ -3065,7 +3042,7 @@
    "score": 3.7,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.7,
-   "rank": 132,
+   "rank": 131,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -3079,7 +3056,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 133,
+   "rank": 132,
    "city": "Strasbourg",
    "country": "France",
    "slug": "strasbourg",
@@ -3102,7 +3079,7 @@
    "wikidata": 0
   },
   {
-   "rank": 134,
+   "rank": 133,
    "city": "Kauai",
    "country": "United States",
    "slug": "kauai",
@@ -3126,7 +3103,7 @@
    "wikidata": 0
   },
   {
-   "rank": 135,
+   "rank": 134,
    "city": "Wellington",
    "country": "New Zealand",
    "slug": "wellington",
@@ -3153,53 +3130,7 @@
    }
   },
   {
-   "rank": 136,
-   "city": "Freiburg",
-   "country": "Germany",
-   "slug": "freiburg",
-   "score": 3.52,
-   "demand": 92752,
-   "basis": "measured",
-   "status": "published",
-   "trees": 8,
-   "photos": 2,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 2,
-   "target": 20,
-   "ease": 1.04,
-   "work_score": 3.66,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "travel": 6178,
-   "wikidata": 2
-  },
-  {
-   "rank": 137,
-   "city": "Ghent",
-   "country": "Belgium",
-   "slug": "ghent",
-   "score": 3.52,
-   "demand": 82757,
-   "basis": "measured",
-   "status": "published",
-   "trees": 8,
-   "photos": 2,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 2,
-   "target": 30,
-   "ease": 1.04,
-   "work_score": 3.66,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "travel": 2356,
-   "wikidata": 2
-  },
-  {
-   "rank": 138,
+   "rank": 135,
    "city": "Naples",
    "country": "Italy",
    "slug": "naples",
@@ -3222,7 +3153,7 @@
    "wikidata": 4
   },
   {
-   "rank": 139,
+   "rank": 136,
    "city": "Bangkok",
    "country": "Thailand",
    "slug": "bangkok",
@@ -3245,6 +3176,52 @@
    "wikidata": 0
   },
   {
+   "rank": 137,
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "slug": "edinburgh",
+   "score": 3.58,
+   "demand": 292981,
+   "basis": "measured",
+   "status": "published",
+   "trees": 22,
+   "photos": 7,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 1,
+   "target": 30,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.02,
+   "work_score": 3.65,
+   "travel": 8512,
+   "wikidata": 1
+  },
+  {
+   "rank": 138,
+   "city": "Ljubljana",
+   "country": "Slovenia",
+   "slug": "ljubljana",
+   "score": 3.58,
+   "demand": 125046,
+   "basis": "measured",
+   "status": "published",
+   "trees": 4,
+   "photos": 0,
+   "walks": 1,
+   "register": 0,
+   "ready": 0,
+   "supply": 1,
+   "target": 30,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.02,
+   "work_score": 3.65,
+   "travel": 11929,
+   "wikidata": 1
+  },
+  {
    "city": "Monterey",
    "country": "United States",
    "status": "published",
@@ -3255,7 +3232,7 @@
    "score": 3.64,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.64,
-   "rank": 140,
+   "rank": 139,
    "photos": 1,
    "walks": 0,
    "register": 0,
@@ -3269,7 +3246,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 141,
+   "rank": 140,
    "city": "Bari",
    "country": "Italy",
    "slug": "bari",
@@ -3292,7 +3269,7 @@
    "wikidata": 1
   },
   {
-   "rank": 142,
+   "rank": 141,
    "city": "Melbourne",
    "country": "Australia",
    "slug": "melbourne",
@@ -3315,7 +3292,7 @@
    "wikidata": 3
   },
   {
-   "rank": 143,
+   "rank": 142,
    "city": "Rotterdam",
    "country": "Netherlands",
    "slug": "rotterdam",
@@ -3338,7 +3315,7 @@
    "wikidata": 0
   },
   {
-   "rank": 144,
+   "rank": 143,
    "city": "Warsaw",
    "country": "Poland",
    "slug": "warsaw",
@@ -3361,57 +3338,11 @@
    "wikidata": 36
   },
   {
-   "rank": 145,
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "score": 3.52,
-   "demand": 235429,
-   "basis": "measured",
-   "status": "published",
-   "trees": 13,
-   "photos": 8,
-   "walks": 2,
-   "register": 0,
-   "ready": 0,
-   "supply": 1,
-   "target": 30,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.02,
-   "work_score": 3.59,
-   "travel": 9244,
-   "wikidata": 1
-  },
-  {
-   "rank": 146,
-   "city": "Ljubljana",
-   "country": "Slovenia",
-   "slug": "ljubljana",
-   "score": 3.52,
-   "demand": 125046,
-   "basis": "measured",
-   "status": "published",
-   "trees": 4,
-   "photos": 0,
-   "walks": 1,
-   "register": 0,
-   "ready": 0,
-   "supply": 1,
-   "target": 30,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.02,
-   "work_score": 3.59,
-   "travel": 11929,
-   "wikidata": 1
-  },
-  {
-   "rank": 147,
+   "rank": 144,
    "city": "Antwerp",
    "country": "Belgium",
    "slug": "antwerp",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 128289,
    "basis": "measured",
    "status": "published",
@@ -3425,16 +3356,16 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 1.0,
-   "work_score": 3.52,
+   "work_score": 3.58,
    "travel": 5046,
    "wikidata": 0
   },
   {
-   "rank": 148,
+   "rank": 145,
    "city": "Rio de Janeiro",
    "country": "Brazil",
    "slug": "rio-de-janeiro",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 279431,
    "basis": "measured",
    "status": "published",
@@ -3448,39 +3379,16 @@
    "impressions_10d": 2,
    "clicks_10d": 0,
    "ease": 1.0,
-   "work_score": 3.52,
+   "work_score": 3.58,
    "travel": 12714,
    "wikidata": 0
   },
   {
-   "city": "Tampa",
-   "country": "United States",
-   "status": "published",
-   "trees": 1,
-   "travel": 7049,
-   "source": "pool_audit 2026-09-01",
-   "score": 3.52,
-   "basis": "published, never ranked (may be uncrawled)",
-   "work_score": 3.52,
-   "rank": 149,
-   "photos": 1,
-   "walks": 0,
-   "register": 0,
-   "ready": 0,
-   "wikidata": 0,
-   "supply": 0,
-   "target": 30,
-   "ease": 1.0,
-   "slug": "tampa",
-   "impressions_10d": 0,
-   "clicks_10d": 0
-  },
-  {
-   "rank": 150,
+   "rank": 146,
    "city": "York",
    "country": "United Kingdom",
    "slug": "york",
-   "score": 3.52,
+   "score": 3.58,
    "demand": 118066,
    "basis": "measured",
    "status": "published",
@@ -3494,13 +3402,59 @@
    "impressions_10d": 1,
    "clicks_10d": 0,
    "ease": 1.0,
-   "work_score": 3.52,
+   "work_score": 3.58,
    "article": "York",
    "travel": 6769,
    "wikidata": 0
   },
   {
-   "rank": 151,
+   "rank": 147,
+   "city": "Bologna",
+   "country": "Italy",
+   "slug": "bologna",
+   "score": 1.9,
+   "demand": 146161,
+   "basis": "published, never ranked (may be uncrawled)",
+   "status": "published",
+   "trees": 16,
+   "photos": 11,
+   "walks": 1,
+   "register": 9,
+   "ready": 0,
+   "supply": 18,
+   "target": 30,
+   "impressions_10d": 0,
+   "clicks_10d": 0,
+   "ease": 1.86,
+   "work_score": 3.53,
+   "travel": 7616,
+   "wikidata": 9
+  },
+  {
+   "city": "Tampa",
+   "country": "United States",
+   "status": "published",
+   "trees": 1,
+   "travel": 7049,
+   "source": "pool_audit 2026-09-01",
+   "score": 3.52,
+   "basis": "published, never ranked (may be uncrawled)",
+   "work_score": 3.52,
+   "rank": 148,
+   "photos": 1,
+   "walks": 0,
+   "register": 0,
+   "ready": 0,
+   "wikidata": 0,
+   "supply": 0,
+   "target": 30,
+   "ease": 1.0,
+   "slug": "tampa",
+   "impressions_10d": 0,
+   "clicks_10d": 0
+  },
+  {
+   "rank": 149,
    "city": "Montpellier",
    "country": "France",
    "slug": "montpellier",
@@ -3523,7 +3477,7 @@
    "wikidata": 0
   },
   {
-   "rank": 152,
+   "rank": 150,
    "city": "Canberra",
    "country": "Australia",
    "slug": "canberra",
@@ -3546,7 +3500,7 @@
    "wikidata": 0
   },
   {
-   "rank": 153,
+   "rank": 151,
    "city": "Rhodes",
    "country": "Greece",
    "slug": "rhodes",
@@ -3578,7 +3532,7 @@
    "score": 3.33,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.33,
-   "rank": 154,
+   "rank": 152,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -3601,7 +3555,7 @@
    "score": 3.32,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.32,
-   "rank": 155,
+   "rank": 153,
    "photos": 1,
    "walks": 1,
    "register": 0,
@@ -3615,7 +3569,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 156,
+   "rank": 154,
    "city": "Girona",
    "country": "Spain",
    "slug": "girona",
@@ -3638,7 +3592,7 @@
    "wikidata": 9
   },
   {
-   "rank": 157,
+   "rank": 155,
    "city": "Chania",
    "country": "Greece",
    "slug": "chania",
@@ -3670,7 +3624,7 @@
    "score": 3.28,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.28,
-   "rank": 158,
+   "rank": 156,
    "photos": 0,
    "walks": 2,
    "register": 0,
@@ -3684,7 +3638,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 159,
+   "rank": 157,
    "city": "Hilo",
    "country": "United States",
    "slug": "hilo",
@@ -3707,7 +3661,7 @@
    "wikidata": 0
   },
   {
-   "rank": 160,
+   "rank": 158,
    "city": "Delhi",
    "country": "India",
    "slug": "delhi",
@@ -3739,7 +3693,7 @@
    "score": 3.25,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.25,
-   "rank": 161,
+   "rank": 159,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -3753,7 +3707,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 162,
+   "rank": 160,
    "city": "Santiago",
    "country": "Chile",
    "slug": "santiago",
@@ -3777,7 +3731,7 @@
    "wikidata": 0
   },
   {
-   "rank": 163,
+   "rank": 161,
    "city": "Leipzig",
    "country": "Germany",
    "slug": "leipzig",
@@ -3800,7 +3754,7 @@
    "wikidata": 43
   },
   {
-   "rank": 164,
+   "rank": 162,
    "city": "Madrid",
    "country": "Spain",
    "slug": "madrid",
@@ -3823,7 +3777,7 @@
    "wikidata": 6
   },
   {
-   "rank": 165,
+   "rank": 163,
    "city": "Sarajevo",
    "country": "Bosnia and Herzegovina",
    "slug": "sarajevo",
@@ -3846,7 +3800,7 @@
    "wikidata": 0
   },
   {
-   "rank": 166,
+   "rank": 164,
    "city": "Krakow",
    "country": "Poland",
    "slug": "krakow",
@@ -3869,7 +3823,7 @@
    "wikidata": 0
   },
   {
-   "rank": 167,
+   "rank": 165,
    "city": "Miami",
    "country": "United States",
    "slug": "miami",
@@ -3892,7 +3846,7 @@
    "wikidata": 0
   },
   {
-   "rank": 168,
+   "rank": 166,
    "city": "Malmo",
    "country": "Sweden",
    "slug": "malmo",
@@ -3919,7 +3873,7 @@
    }
   },
   {
-   "rank": 169,
+   "rank": 167,
    "city": "Lille",
    "country": "France",
    "slug": "lille",
@@ -3942,7 +3896,7 @@
    "wikidata": 0
   },
   {
-   "rank": 170,
+   "rank": 168,
    "city": "Cologne",
    "country": "Germany",
    "slug": "cologne",
@@ -3974,7 +3928,7 @@
    "score": 3.01,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 3.01,
-   "rank": 171,
+   "rank": 169,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -3988,7 +3942,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 172,
+   "rank": 170,
    "city": "Corsica",
    "country": "France",
    "slug": "corsica",
@@ -4012,7 +3966,7 @@
    "wikidata": 0
   },
   {
-   "rank": 173,
+   "rank": 171,
    "city": "Mechelen",
    "country": "Belgium",
    "slug": "mechelen",
@@ -4035,7 +3989,7 @@
    "wikidata": 1
   },
   {
-   "rank": 174,
+   "rank": 172,
    "city": "The Hague",
    "country": "Netherlands",
    "slug": "the-hague",
@@ -4058,7 +4012,7 @@
    "wikidata": 4
   },
   {
-   "rank": 175,
+   "rank": 173,
    "city": "Turin",
    "country": "Italy",
    "slug": "turin",
@@ -4081,7 +4035,7 @@
    "wikidata": 14
   },
   {
-   "rank": 176,
+   "rank": 174,
    "city": "Chiang Mai",
    "country": "Thailand",
    "slug": "chiang-mai",
@@ -4104,7 +4058,7 @@
    "wikidata": 0
   },
   {
-   "rank": 177,
+   "rank": 175,
    "city": "Denver",
    "country": "United States",
    "slug": "denver",
@@ -4127,7 +4081,7 @@
    "wikidata": 0
   },
   {
-   "rank": 178,
+   "rank": 176,
    "city": "Nuremberg",
    "country": "Germany",
    "slug": "nuremberg",
@@ -4150,7 +4104,7 @@
    "wikidata": 14
   },
   {
-   "rank": 179,
+   "rank": 177,
    "city": "Bilbao",
    "country": "Spain",
    "slug": "bilbao",
@@ -4173,7 +4127,7 @@
    "wikidata": 0
   },
   {
-   "rank": 180,
+   "rank": 178,
    "city": "Philadelphia",
    "country": "United States",
    "slug": "philadelphia",
@@ -4196,7 +4150,7 @@
    "wikidata": 2
   },
   {
-   "rank": 181,
+   "rank": 179,
    "city": "Trieste",
    "country": "Italy",
    "slug": "trieste",
@@ -4229,7 +4183,7 @@
    "score": 2.85,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.85,
-   "rank": 182,
+   "rank": 180,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -4243,7 +4197,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 183,
+   "rank": 181,
    "city": "Groningen",
    "country": "Netherlands",
    "slug": "groningen",
@@ -4266,7 +4220,7 @@
    "wikidata": 1
   },
   {
-   "rank": 184,
+   "rank": 182,
    "city": "Helsinki",
    "country": "Finland",
    "slug": "helsinki",
@@ -4289,7 +4243,7 @@
    "wikidata": 0
   },
   {
-   "rank": 185,
+   "rank": 183,
    "city": "Poznan",
    "country": "Poland",
    "slug": "poznan",
@@ -4312,7 +4266,7 @@
    "wikidata": 3
   },
   {
-   "rank": 186,
+   "rank": 184,
    "city": "Sacramento",
    "country": "United States",
    "slug": "sacramento",
@@ -4344,7 +4298,7 @@
    "score": 2.66,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.77,
-   "rank": 187,
+   "rank": 185,
    "photos": 0,
    "walks": 1,
    "register": 2,
@@ -4358,7 +4312,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 188,
+   "rank": 186,
    "city": "Gdansk",
    "country": "Poland",
    "slug": "gdansk",
@@ -4381,7 +4335,7 @@
    "wikidata": 6
   },
   {
-   "rank": 189,
+   "rank": 187,
    "city": "Bled",
    "country": "Slovenia",
    "slug": "bled",
@@ -4404,7 +4358,7 @@
    "wikidata": 0
   },
   {
-   "rank": 190,
+   "rank": 188,
    "city": "Hamburg",
    "country": "Germany",
    "slug": "hamburg",
@@ -4427,7 +4381,31 @@
    "wikidata": 3
   },
   {
-   "rank": 191,
+   "rank": 189,
+   "city": "Hong Kong",
+   "country": "China",
+   "slug": "hong-kong",
+   "score": 1.79,
+   "demand": 689212,
+   "basis": "measured",
+   "status": "published",
+   "trees": 22,
+   "photos": 6,
+   "walks": 2,
+   "register": 505,
+   "ready": 0,
+   "supply": 506,
+   "target": 100,
+   "impressions_10d": 1,
+   "clicks_10d": 0,
+   "ease": 1.5,
+   "work_score": 2.69,
+   "article": "Central, Hong Kong",
+   "travel": 2136,
+   "wikidata": 1
+  },
+  {
+   "rank": 190,
    "city": "Maastricht",
    "country": "Netherlands",
    "slug": "maastricht",
@@ -4450,31 +4428,7 @@
    "wikidata": 8
   },
   {
-   "rank": 192,
-   "city": "Hong Kong",
-   "country": "China",
-   "slug": "hong-kong",
-   "score": 1.76,
-   "demand": 689212,
-   "basis": "measured",
-   "status": "published",
-   "trees": 22,
-   "photos": 6,
-   "walks": 2,
-   "register": 505,
-   "ready": 0,
-   "supply": 506,
-   "target": 100,
-   "impressions_10d": 1,
-   "clicks_10d": 0,
-   "ease": 1.5,
-   "work_score": 2.64,
-   "article": "Central, Hong Kong",
-   "travel": 2136,
-   "wikidata": 1
-  },
-  {
-   "rank": 193,
+   "rank": 191,
    "city": "Utrecht",
    "country": "Netherlands",
    "slug": "utrecht",
@@ -4497,7 +4451,7 @@
    "wikidata": 7
   },
   {
-   "rank": 194,
+   "rank": 192,
    "city": "Syracuse",
    "country": "Italy",
    "slug": "syracuse",
@@ -4520,7 +4474,7 @@
    "wikidata": 0
   },
   {
-   "rank": 195,
+   "rank": 193,
    "city": "Oahu",
    "country": "United States",
    "slug": "oahu",
@@ -4544,7 +4498,7 @@
    "wikidata": 0
   },
   {
-   "rank": 196,
+   "rank": 194,
    "city": "Seoul",
    "country": "South Korea",
    "slug": "seoul",
@@ -4567,7 +4521,7 @@
    "wikidata": 4
   },
   {
-   "rank": 197,
+   "rank": 195,
    "city": "Mexico City",
    "country": "Mexico",
    "slug": "mexico-city",
@@ -4590,7 +4544,7 @@
    "wikidata": 2
   },
   {
-   "rank": 198,
+   "rank": 196,
    "city": "Cartagena",
    "country": "Colombia",
    "slug": "cartagena",
@@ -4622,7 +4576,7 @@
    "score": 2.57,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.57,
-   "rank": 199,
+   "rank": 197,
    "photos": 1,
    "walks": 1,
    "register": 0,
@@ -4636,7 +4590,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 200,
+   "rank": 198,
    "city": "Padua",
    "country": "Italy",
    "slug": "padua",
@@ -4659,7 +4613,7 @@
    "wikidata": 6
   },
   {
-   "rank": 201,
+   "rank": 199,
    "city": "Budapest",
    "country": "Hungary",
    "slug": "budapest",
@@ -4682,7 +4636,7 @@
    "wikidata": 2
   },
   {
-   "rank": 202,
+   "rank": 200,
    "city": "Bern",
    "country": "Switzerland",
    "slug": "bern",
@@ -4705,7 +4659,7 @@
    "wikidata": 0
   },
   {
-   "rank": 203,
+   "rank": 201,
    "city": "Bali",
    "country": "Indonesia",
    "slug": "bali",
@@ -4729,7 +4683,7 @@
    "wikidata": 0
   },
   {
-   "rank": 204,
+   "rank": 202,
    "city": "Nice",
    "country": "France",
    "slug": "nice",
@@ -4752,7 +4706,7 @@
    "wikidata": 0
   },
   {
-   "rank": 205,
+   "rank": 203,
    "city": "Valletta",
    "country": "Malta",
    "slug": "valletta",
@@ -4784,7 +4738,7 @@
    "score": 2.44,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.44,
-   "rank": 206,
+   "rank": 204,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -4798,7 +4752,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 207,
+   "rank": 205,
    "city": "Faro",
    "country": "Portugal",
    "slug": "faro",
@@ -4821,7 +4775,7 @@
    "wikidata": 0
   },
   {
-   "rank": 208,
+   "rank": 206,
    "city": "Tallinn",
    "country": "Estonia",
    "slug": "tallinn",
@@ -4844,7 +4798,7 @@
    "wikidata": 7
   },
   {
-   "rank": 209,
+   "rank": 207,
    "city": "Vancouver",
    "country": "Canada",
    "slug": "vancouver",
@@ -4868,7 +4822,7 @@
    "wikidata": 1
   },
   {
-   "rank": 210,
+   "rank": 208,
    "city": "Capri",
    "country": "Italy",
    "slug": "capri",
@@ -4892,7 +4846,7 @@
    "wikidata": 0
   },
   {
-   "rank": 211,
+   "rank": 209,
    "city": "Lyon",
    "country": "France",
    "slug": "lyon",
@@ -4915,7 +4869,7 @@
    "wikidata": 0
   },
   {
-   "rank": 212,
+   "rank": 210,
    "city": "Zurich",
    "country": "Switzerland",
    "slug": "zurich",
@@ -4938,7 +4892,7 @@
    "wikidata": 2
   },
   {
-   "rank": 213,
+   "rank": 211,
    "city": "Brno",
    "country": "Czech Republic",
    "slug": "brno",
@@ -4961,7 +4915,30 @@
    "wikidata": 90
   },
   {
-   "rank": 214,
+   "rank": 212,
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
+   "score": 2.31,
+   "demand": 235429,
+   "basis": "published, never ranked (may be uncrawled)",
+   "status": "published",
+   "trees": 13,
+   "photos": 8,
+   "walks": 2,
+   "register": 0,
+   "ready": 0,
+   "supply": 1,
+   "target": 30,
+   "impressions_10d": 0,
+   "clicks_10d": 0,
+   "ease": 1.02,
+   "work_score": 2.36,
+   "travel": 9244,
+   "wikidata": 1
+  },
+  {
+   "rank": 213,
    "city": "Kilkenny",
    "country": "Ireland",
    "slug": "kilkenny",
@@ -4984,7 +4961,7 @@
    "wikidata": 1
   },
   {
-   "rank": 215,
+   "rank": 214,
    "city": "Cusco",
    "country": "Peru",
    "slug": "cusco",
@@ -5007,7 +4984,7 @@
    "wikidata": 0
   },
   {
-   "rank": 216,
+   "rank": 215,
    "city": "Limerick",
    "country": "Ireland",
    "slug": "limerick",
@@ -5030,7 +5007,7 @@
    "wikidata": 0
   },
   {
-   "rank": 217,
+   "rank": 216,
    "city": "Mumbai",
    "country": "India",
    "slug": "mumbai",
@@ -5053,7 +5030,7 @@
    "wikidata": 0
   },
   {
-   "rank": 218,
+   "rank": 217,
    "city": "Trier",
    "country": "Germany",
    "slug": "trier",
@@ -5077,7 +5054,7 @@
    "settled": "VERDICT: Trier has no publishable supply right now, checked 2026-09-17. city_queue.py --next lists 9 register rows and 4 Wikidata candidates within 20km, all pulled from data/registers/luxembourg-anf.json by raw distance. Read each row's own 'commune' field: every one sits in Rosport-Mompach, Mertert, Manternach, Echternach, Berdorf or Flaxweiler, all Luxembourg communes 10.7 to 21 km away, across the border. None of them is a Trier (Germany) tree; the queue's near() distance search does not know about the international boundary. This matches the exact mistake CLAUDE.md already records for Florence/Fiesole and Milan/wider-metropolitan-area register rows: distance is not the same question as jurisdiction. Kept so nobody re-runs this hunt against Trier. Not investigated as a possible Luxembourg-side city (Echternach or a Mullerthal-region cluster): the candidates share a real geographic cluster around Rosport-Mompach/Mertert/Manternach/Echternach/Berdorf and might be worth a fresh brief under one of those names, but that is a different city than Trier and out of scope for this note."
   },
   {
-   "rank": 219,
+   "rank": 218,
    "city": "Turku",
    "country": "Finland",
    "slug": "turku",
@@ -5100,7 +5077,7 @@
    "wikidata": 0
   },
   {
-   "rank": 220,
+   "rank": 219,
    "city": "Aix-en-Provence",
    "country": "France",
    "slug": "aix-en-provence",
@@ -5123,7 +5100,7 @@
    "wikidata": 0
   },
   {
-   "rank": 221,
+   "rank": 220,
    "city": "Manchester",
    "country": "United Kingdom",
    "slug": "manchester",
@@ -5146,7 +5123,7 @@
    "wikidata": 0
   },
   {
-   "rank": 222,
+   "rank": 221,
    "city": "Pisa",
    "country": "Italy",
    "slug": "pisa",
@@ -5169,7 +5146,7 @@
    "wikidata": 2
   },
   {
-   "rank": 223,
+   "rank": 222,
    "city": "Gothenburg",
    "country": "Sweden",
    "slug": "gothenburg",
@@ -5201,7 +5178,7 @@
    "score": 2.23,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.23,
-   "rank": 224,
+   "rank": 223,
    "photos": 1,
    "walks": 1,
    "register": 0,
@@ -5215,7 +5192,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 225,
+   "rank": 224,
    "city": "New Orleans",
    "country": "United States",
    "slug": "new-orleans",
@@ -5238,7 +5215,7 @@
    "wikidata": 0
   },
   {
-   "rank": 226,
+   "rank": 225,
    "city": "Istanbul",
    "country": "Turkey",
    "slug": "istanbul",
@@ -5261,7 +5238,7 @@
    "wikidata": 8
   },
   {
-   "rank": 227,
+   "rank": 226,
    "city": "Hanoi",
    "country": "Vietnam",
    "slug": "hanoi",
@@ -5293,7 +5270,7 @@
    "score": 2.14,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 2.14,
-   "rank": 228,
+   "rank": 227,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -5307,7 +5284,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 229,
+   "rank": 228,
    "city": "Nijmegen",
    "country": "Netherlands",
    "slug": "nijmegen",
@@ -5330,7 +5307,7 @@
    "wikidata": 1
   },
   {
-   "rank": 230,
+   "rank": 229,
    "city": "Cairo",
    "country": "Egypt",
    "slug": "cairo",
@@ -5353,7 +5330,7 @@
    "wikidata": 0
   },
   {
-   "rank": 231,
+   "rank": 230,
    "city": "Taipei",
    "country": "Taiwan",
    "slug": "taipei",
@@ -5376,7 +5353,7 @@
    "wikidata": 0
   },
   {
-   "rank": 232,
+   "rank": 231,
    "city": "Adelaide",
    "country": "Australia",
    "slug": "adelaide",
@@ -5399,7 +5376,7 @@
    "wikidata": 1
   },
   {
-   "rank": 233,
+   "rank": 232,
    "city": "Hiroshima",
    "country": "Japan",
    "slug": "hiroshima",
@@ -5422,7 +5399,7 @@
    "wikidata": 0
   },
   {
-   "rank": 234,
+   "rank": 233,
    "city": "Salamanca",
    "country": "Spain",
    "slug": "salamanca",
@@ -5445,7 +5422,7 @@
    "wikidata": 0
   },
   {
-   "rank": 235,
+   "rank": 234,
    "city": "La Gomera",
    "country": "Spain",
    "slug": "la-gomera",
@@ -5482,7 +5459,7 @@
    "target": 20,
    "ease": 2.0,
    "work_score": 2.06,
-   "rank": 236,
+   "rank": 235,
    "impressions_10d": 0,
    "clicks_10d": 0,
    "score": 1.03,
@@ -5492,7 +5469,7 @@
    "slug": "tilburg"
   },
   {
-   "rank": 237,
+   "rank": 236,
    "city": "Ischia",
    "country": "Italy",
    "slug": "ischia",
@@ -5530,7 +5507,7 @@
    "target": 20,
    "ease": 2.0,
    "work_score": 2.02,
-   "rank": 238,
+   "rank": 237,
    "impressions_10d": 0,
    "clicks_10d": 0,
    "score": 1.01,
@@ -5549,7 +5526,7 @@
    "score": 1.96,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 1.96,
-   "rank": 239,
+   "rank": 238,
    "photos": 1,
    "walks": 0,
    "register": 0,
@@ -5563,7 +5540,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 240,
+   "rank": 239,
    "city": "Izmir",
    "country": "Turkey",
    "slug": "izmir",
@@ -5587,7 +5564,7 @@
    "wikidata": 2
   },
   {
-   "rank": 241,
+   "rank": 240,
    "city": "Como",
    "country": "Italy",
    "slug": "como",
@@ -5610,7 +5587,7 @@
    "wikidata": 6
   },
   {
-   "rank": 242,
+   "rank": 241,
    "city": "Wroclaw",
    "country": "Poland",
    "slug": "wroclaw",
@@ -5633,7 +5610,7 @@
    "wikidata": 3
   },
   {
-   "rank": 243,
+   "rank": 242,
    "city": "Buenos Aires",
    "country": "Argentina",
    "slug": "buenos-aires",
@@ -5665,7 +5642,7 @@
    "score": 1.88,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 1.88,
-   "rank": 244,
+   "rank": 243,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -5692,7 +5669,7 @@
    "target": 20,
    "ease": 2.0,
    "work_score": 1.86,
-   "rank": 245,
+   "rank": 244,
    "impressions_10d": 0,
    "clicks_10d": 0,
    "score": 0.93,
@@ -5702,7 +5679,7 @@
    "slug": "hilversum"
   },
   {
-   "rank": 246,
+   "rank": 245,
    "city": "Bucharest",
    "country": "Romania",
    "slug": "bucharest",
@@ -5725,7 +5702,7 @@
    "wikidata": 0
   },
   {
-   "rank": 247,
+   "rank": 246,
    "city": "Hobart",
    "country": "Australia",
    "slug": "hobart",
@@ -5748,7 +5725,7 @@
    "wikidata": 0
   },
   {
-   "rank": 248,
+   "rank": 247,
    "city": "Austin",
    "country": "United States",
    "slug": "austin",
@@ -5772,7 +5749,7 @@
    "wikidata": 0
   },
   {
-   "rank": 249,
+   "rank": 248,
    "city": "Stirling",
    "country": "United Kingdom",
    "slug": "stirling",
@@ -5804,7 +5781,7 @@
    "score": 1.77,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 1.81,
-   "rank": 250,
+   "rank": 249,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -5818,7 +5795,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 251,
+   "rank": 250,
    "city": "Christchurch",
    "country": "New Zealand",
    "slug": "christchurch",
@@ -5841,7 +5818,7 @@
    "wikidata": 0
   },
   {
-   "rank": 252,
+   "rank": 251,
    "city": "Sardinia",
    "country": "Italy",
    "slug": "sardinia",
@@ -5865,7 +5842,7 @@
    "wikidata": 7
   },
   {
-   "rank": 253,
+   "rank": 252,
    "city": "Auckland",
    "country": "New Zealand",
    "slug": "auckland",
@@ -5888,7 +5865,7 @@
    "wikidata": 1
   },
   {
-   "rank": 254,
+   "rank": 253,
    "city": "Dijon",
    "country": "France",
    "slug": "dijon",
@@ -5911,7 +5888,7 @@
    "wikidata": 0
   },
   {
-   "rank": 255,
+   "rank": 254,
    "city": "Annecy",
    "country": "France",
    "slug": "annecy",
@@ -5934,7 +5911,7 @@
    "wikidata": 0
   },
   {
-   "rank": 256,
+   "rank": 255,
    "city": "Cagliari",
    "country": "Italy",
    "slug": "cagliari",
@@ -5958,7 +5935,7 @@
    "settled": "VERDICT: Cagliari's register pool near the city is fully exhausted, confirmed twice (2026-09-16, 2026-09-17): every unmined row resolves to an already-published tree by coordinate match or is already blocked (private land). Two open leads remain (Magnolia at Villa Marini/Sinnai, an Olea grove) but fail the two-source or collectible-point bar. Do not re-dispatch a register verify pass here without new supply (a new register import or a from-zero web angle)."
   },
   {
-   "rank": 257,
+   "rank": 256,
    "city": "Geneva",
    "country": "Switzerland",
    "slug": "geneva",
@@ -5981,7 +5958,7 @@
    "wikidata": 1
   },
   {
-   "rank": 258,
+   "rank": 257,
    "city": "Cambridge",
    "country": "United Kingdom",
    "slug": "cambridge",
@@ -6015,7 +5992,7 @@
    "score": 1.64,
    "basis": "predicted (travel demand)",
    "work_score": 1.64,
-   "rank": 259,
+   "rank": 258,
    "photos": 0,
    "walks": 0,
    "register": 0,
@@ -6029,7 +6006,7 @@
    "clicks_10d": 0
   },
   {
-   "rank": 260,
+   "rank": 259,
    "city": "Liverpool",
    "country": "United Kingdom",
    "slug": "liverpool",
@@ -6052,7 +6029,7 @@
    "wikidata": 0
   },
   {
-   "rank": 261,
+   "rank": 260,
    "city": "Shanghai",
    "country": "China",
    "slug": "shanghai",
@@ -6075,7 +6052,7 @@
    "wikidata": 0
   },
   {
-   "rank": 262,
+   "rank": 261,
    "city": "Mostar",
    "country": "Bosnia and Herzegovina",
    "slug": "mostar",
@@ -6098,7 +6075,7 @@
    "wikidata": 0
   },
   {
-   "rank": 263,
+   "rank": 262,
    "city": "Reykjavik",
    "country": "Iceland",
    "slug": "reykjavik",
@@ -6121,7 +6098,7 @@
    "wikidata": 7
   },
   {
-   "rank": 264,
+   "rank": 263,
    "city": "Quebec City",
    "country": "Canada",
    "slug": "quebec-city",
@@ -6144,7 +6121,7 @@
    "wikidata": 0
   },
   {
-   "rank": 265,
+   "rank": 264,
    "city": "Savannah",
    "country": "United States",
    "slug": "savannah",
@@ -6168,7 +6145,7 @@
    "wikidata": 0
   },
   {
-   "rank": 266,
+   "rank": 265,
    "city": "Delft",
    "country": "Netherlands",
    "slug": "delft",
@@ -6191,7 +6168,7 @@
    "wikidata": 2
   },
   {
-   "rank": 267,
+   "rank": 266,
    "city": "Cork",
    "country": "Ireland",
    "slug": "cork",
@@ -6214,7 +6191,7 @@
    "wikidata": 0
   },
   {
-   "rank": 268,
+   "rank": 267,
    "city": "Malta",
    "country": "Malta",
    "slug": "malta",
@@ -6238,7 +6215,7 @@
    "wikidata": 0
   },
   {
-   "rank": 269,
+   "rank": 268,
    "city": "Parma",
    "country": "Italy",
    "slug": "parma",
@@ -6261,7 +6238,7 @@
    "wikidata": 8
   },
   {
-   "rank": 270,
+   "rank": 269,
    "city": "Beijing",
    "country": "China",
    "slug": "beijing",
@@ -6284,7 +6261,7 @@
    "wikidata": 0
   },
   {
-   "rank": 271,
+   "rank": 270,
    "city": "Thessaloniki",
    "country": "Greece",
    "slug": "thessaloniki",
@@ -6307,7 +6284,7 @@
    "wikidata": 0
   },
   {
-   "rank": 272,
+   "rank": 271,
    "city": "Bruges",
    "country": "Belgium",
    "slug": "bruges",
@@ -6330,7 +6307,7 @@
    "wikidata": 0
   },
   {
-   "rank": 273,
+   "rank": 272,
    "city": "Galway",
    "country": "Ireland",
    "slug": "galway",
@@ -6353,7 +6330,7 @@
    "wikidata": 0
   },
   {
-   "rank": 274,
+   "rank": 273,
    "city": "Alicante",
    "country": "Spain",
    "slug": "alicante",
@@ -6389,7 +6366,7 @@
    "target": 20,
    "ease": 2.0,
    "work_score": 1.34,
-   "rank": 275,
+   "rank": 274,
    "impressions_10d": 0,
    "clicks_10d": 0,
    "score": 0.67,
@@ -6399,7 +6376,7 @@
    "slug": "amersfoort"
   },
   {
-   "rank": 276,
+   "rank": 275,
    "city": "Sapporo",
    "country": "Japan",
    "slug": "sapporo",
@@ -6422,7 +6399,7 @@
    "wikidata": 0
   },
   {
-   "rank": 277,
+   "rank": 276,
    "city": "Antalya",
    "country": "Turkey",
    "slug": "antalya",
@@ -6445,7 +6422,7 @@
    "wikidata": 0
   },
   {
-   "rank": 278,
+   "rank": 277,
    "city": "Cardiff",
    "country": "United Kingdom",
    "slug": "cardiff",
@@ -6478,7 +6455,7 @@
    "score": 1.29,
    "basis": "published, never ranked (may be uncrawled)",
    "work_score": 1.29,
-   "rank": 279,
+   "rank": 278,
    "photos": 0,
    "walks": 1,
    "register": 0,
@@ -6490,6 +6467,29 @@
    "slug": "santa-fe",
    "impressions_10d": 0,
    "clicks_10d": 0
+  },
+  {
+   "rank": 279,
+   "city": "Breda",
+   "country": "Netherlands",
+   "slug": "breda",
+   "score": 0.64,
+   "demand": 36579,
+   "basis": "published, never ranked (may be uncrawled)",
+   "status": "published",
+   "trees": 11,
+   "photos": 1,
+   "walks": 2,
+   "register": 120,
+   "ready": 0,
+   "supply": 121,
+   "target": 20,
+   "impressions_10d": 0,
+   "clicks_10d": 0,
+   "ease": 2.0,
+   "work_score": 1.28,
+   "travel": 2561,
+   "wikidata": 1
   },
   {
    "rank": 280,
@@ -6593,7 +6593,7 @@
    "basis": "published, never ranked (may be uncrawled)",
    "status": "published",
    "trees": 8,
-   "photos": 1,
+   "photos": 3,
    "walks": 1,
    "register": 0,
    "ready": 0,
@@ -9931,7 +9931,7 @@
    "trees": 4,
    "note": "staged 2026-08-22 from the Dutch LRMB register: candidates are READY in data/leads/ and the write-pass input is in data/research/. Needs only stories.",
    "status": "published",
-   "photos": 0,
+   "photos": 1,
    "walks": 0,
    "register": 86,
    "ready": 0,

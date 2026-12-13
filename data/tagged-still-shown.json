@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-11",
- "tagged_pages_shown": 1015,
- "impressions": 4376,
+ "google_data_through": "2026-12-12",
+ "tagged_pages_shown": 1014,
+ "impressions": 4370,
  "clicks": 87,
  "pages": [
   {
@@ -1834,6 +1834,24 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
+   "impressions": 12,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-12"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-12"
+  },
+  {
    "path": "/es/alicante/ficus-of-parque-de-canalejas-south",
    "impressions": 12,
    "clicks": 0,
@@ -1942,23 +1960,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-15"
-  },
-  {
-   "path": "/de/nuremberg/close-plane-of-kontumazgarten",
-   "impressions": 11,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-13",
-    "2026-11-15",
-    "2026-11-22",
-    "2026-12-08",
-    "2026-12-09"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-12-09"
   },
   {
    "path": "/es/malaga/tallest-araucaria-in-the-province",
@@ -2414,6 +2415,23 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/species/california-fan-palm",
+   "impressions": 9,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-15",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-30",
+    "2026-12-12"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-12"
+  },
+  {
    "path": "/species/holm-oak",
    "impressions": 9,
    "clicks": 0,
@@ -2558,17 +2576,6 @@
    "last_day": "2026-11-14"
   },
   {
-   "path": "/jaegerspris-nordskov/kongeegen-the-king-oak",
-   "impressions": 8,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-02"
-  },
-  {
    "path": "/kanazawa",
    "impressions": 8,
    "clicks": 0,
@@ -2687,22 +2694,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-08"
-  },
-  {
-   "path": "/species/california-fan-palm",
-   "impressions": 8,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-10",
-    "2026-11-15",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-22",
-    "2026-11-30"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-30"
   },
   {
    "path": "/species/pecan",
