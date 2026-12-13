@@ -431,7 +431,8 @@
       "story": "Nobody walks deeper into the Sierra Nevada on the Vereda de la Estrella without passing under this chestnut. The path runs right beneath its branches, about two kilometres in from where it leaves the river San Juan above Güéjar Sierra, and the national park's own route guide calls it a centuries-old chestnut with an enormous, twisted trunk, known as El Abuelo, the grandfather, and famous among mountaineers and locals alike.\n\nWaste Magazine, the Granada nature magazine whose report brought it to our map, describes a tree that over the decades has come to hang almost from its own roots above the path, propped for years by a low stone wall built to stop it falling. They put its height at about a dozen people and its shade at more than 300 square metres. Nobody has dated it. Waste calls it possibly a thousand years old; the park guide says centuries, and we know of no measurement behind either.\n\nIt has seen a lot of feet. Miners from the Estrella mines walked under it every day, shepherds still pass with their flocks on the way to the high pastures, and in the eighteenth century prisoners taken from Granada to Almería went this way, up the Cuesta de los Presidiarios that starts a kilometre further on.\n\nThe park guide recommends autumn, when the chestnuts and maples along the trail turn. Stand beside the trunk, look up and turn all the way round, as Waste suggests.",
       "verified_sources": [
         "https://wastemagazine.es/sierranevada-elabuelo.htm",
-        "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/vereda-estrella.html"
+        "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/vereda-estrella.html",
+        "https://wastemagazine.es/arbolessingulares.htm"
       ],
       "access": "Free, on the public Vereda de la Estrella hiking trail in the Sierra Nevada; the path passes under the tree about half an hour on foot (2.3 km) from the trailhead at the Barranco de San Juan, reached by road from Güéjar Sierra.",
       "how_to_recognise": "The trail runs right under it: a huge, twisted chestnut trunk with half-bare roots, leaning on a low dry-stone wall at the edge of the path.",
@@ -459,6 +460,14 @@
           "maker": "J. E. Gómez of Waste Magazine, credited on their report"
         },
         "season_seen": "green"
+      },
+      "height_m": 20.5,
+      "best_time": {
+        "months": [
+          10
+        ],
+        "label": "chestnuts in spiny burs, ripe in October",
+        "kind": "fruit"
       }
     }
   ]

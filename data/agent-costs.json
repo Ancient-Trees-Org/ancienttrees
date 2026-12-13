@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-13": [
+      {
+        "date": "2026-12-13",
+        "kind": "verify",
+        "target": "enrich: rome+granada",
+        "tokens": 70325,
+        "trees": 0,
+        "note": "2 trees; gra_013 got height 20.5 m and an October fruit best_time, rom_034 nothing (museum page did not resolve); 4 gaps dead-ended 90 days. Measured."
+      }
+    ],
     "2026-12-12": [
       {
         "date": "2026-12-12",
