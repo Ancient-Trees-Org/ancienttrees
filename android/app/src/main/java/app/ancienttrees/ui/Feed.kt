@@ -335,7 +335,6 @@ fun FeedScreen(
     // quick return): pinned over the list, away reading down, back on any scroll up.
     val density = androidx.compose.ui.platform.LocalDensity.current
     val staggered = androidx.compose.foundation.lazy.staggeredgrid.rememberLazyStaggeredGridState()
-    var headerHidden by remember { mutableStateOf(false) }
     // 0 until the header has measured: the lists wait for it, or the grid lays
     // out under a guessed top and starts with its first photograph behind the header.
     var headerPx by remember { mutableStateOf(0) }
@@ -345,7 +344,18 @@ fun FeedScreen(
             else list.firstVisibleItemIndex == 0 && list.firstVisibleItemScrollOffset < headerPx
         }
     }
-    LaunchedEffect(nearTop) { if (nearTop) headerHidden = false }
+    // THE HEADER FOLLOWS THE FINGER (tester, build 13: "comes back jerky and
+    // rushed"). It used to flip hidden or shown on any 1 px of scroll, so a finger
+    // turning round restarted the slide every frame. Now it moves with the list,
+    // pixel for pixel, and settles fully in or out when the finger lets go:
+    // Material's enterAlways top bar, the way Gmail and Google Photos do it.
+    val extraPx = with(density) { 80.dp.roundToPx() }
+    var shift by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }
+    val hideBy = { (headerPx + extraPx).toFloat() }
+    val headerHidden = shift < 0f
+    LaunchedEffect(nearTop) {
+        if (nearTop) androidx.compose.animation.core.animate(shift, 0f, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
+    }
     val quickReturn = remember {
         object : androidx.compose.ui.input.nestedscroll.NestedScrollConnection {
             override fun onPostScroll(
@@ -353,18 +363,24 @@ fun FeedScreen(
                 available: androidx.compose.ui.geometry.Offset,
                 source: androidx.compose.ui.input.nestedscroll.NestedScrollSource,
             ): androidx.compose.ui.geometry.Offset {
-                if (consumed.y < -1f && !nearTop) headerHidden = true
-                else if (consumed.y > 1f) headerHidden = false
+                if (consumed.y > 0f || !nearTop) shift = FeedHeader.follow(shift, consumed.y, hideBy())
                 return androidx.compose.ui.geometry.Offset.Zero
+            }
+
+            override suspend fun onPostFling(
+                consumed: androidx.compose.ui.unit.Velocity,
+                available: androidx.compose.ui.unit.Velocity,
+            ): androidx.compose.ui.unit.Velocity {
+                val target = FeedHeader.settle(shift, hideBy(), nearTop)
+                if (target != shift) androidx.compose.animation.core.animate(shift, target, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
+                return androidx.compose.ui.unit.Velocity.Zero
             }
         }
     }
-    val headerShift by androidx.compose.animation.core.animateIntAsState(
-        if (headerHidden) -(headerPx + with(density) { 80.dp.roundToPx() }) else 0,
-        Motion.snappy(0.25f),
-        label = "feed-header",
-    )
-    LaunchedEffect(scrollTop) { if (scrollTop > 0) headerHidden = false }
+    val headerShift = shift.toInt()
+    LaunchedEffect(scrollTop) {
+        if (scrollTop > 0) androidx.compose.animation.core.animate(shift, 0f, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
+    }
     // 16 from the layout row to the first post, as before.
     val listTop = with(density) { headerPx.toDp() } + 10.dp
     // A grid column's width, for where the grid breaks (FeedPosts.evenCut).

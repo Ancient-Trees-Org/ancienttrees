@@ -205,6 +205,26 @@ class Account(context: Context) {
         }
     }
 
+    /**
+     * Google's account sheet over the wall, once per start of the app (the
+     * caller keeps the once). Closing it leaves the wall; a phone that cannot
+     * show it shows nothing.
+     */
+    fun offerGoogle(context: Context) {
+        val activity = with(GoogleOneTap) { context.activity() } ?: return
+        scope.launch {
+            when (val o = GoogleOneTap.offer(activity)) {
+                is GoogleOneTap.Outcome.Token -> {
+                    Measure.signInAsk?.put("method", "google_sheet")
+                    lastProvider = "google"
+                    signInWithGoogleToken(o.idToken, o.rawNonce)
+                }
+                is GoogleOneTap.Outcome.Closed -> Measure.signInStep("closed", mapOf("method" to "google_sheet"))
+                else -> {}
+            }
+        }
+    }
+
     /** Spend Google's ID token with Supabase; only its yes signs anybody in. */
     internal suspend fun signInWithGoogleToken(idToken: String, rawNonce: String) = withContext(NonCancellable) {
         Measure.signInStep("came_back", mapOf("method" to "google"))

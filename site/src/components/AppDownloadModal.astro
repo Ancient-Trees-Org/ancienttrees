@@ -60,7 +60,7 @@ const t = ui(lang);
     <h3 class="at-sheet-h">{t.androidTitle}</h3>
     <p class="at-sheet-p">{t.androidNote}</p>
     <form class="app-getter-form at-sheet-btns" data-app-download-waitlist autocomplete="email">
-      <input type="email" class="ag-email" placeholder={t.emailLabel} aria-label={t.emailLabel} required>
+      <input type="email" autocomplete="email" class="ag-email" placeholder={t.emailLabel} aria-label={t.emailLabel} required>
       <button type="submit" class="sheet-b sheet-b--primary">{t.notifyMe}</button>
     </form>
     <p class="at-sheet-p app-getter-sent" hidden>{t.waitlistSent}</p>

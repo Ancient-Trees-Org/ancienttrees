@@ -24,6 +24,7 @@ import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import androidx.credentials.exceptions.GetCredentialException
+import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import org.json.JSONObject
@@ -69,11 +70,43 @@ object GoogleOneTap {
         return null
     }
 
-    /** Android's account sheet. Never throws. */
+    /** Android's account sheet after a tap on Continue with Google. Never throws. */
     suspend fun ask(activity: Activity): Outcome {
         if (WEB_CLIENT_ID.isEmpty()) return Outcome.Fallback("off")
         val raw = rawNonce()
-        val option = GetSignInWithGoogleOption.Builder(WEB_CLIENT_ID).setNonce(sha256(raw)).build()
+        return request(activity, raw, GetSignInWithGoogleOption.Builder(WEB_CLIENT_ID).setNonce(sha256(raw)).build())
+    }
+
+    // THE SHEET RISES WITH THE WALL (Hidde, 2026-12-13, "Yes, all four", after
+    // 66 of 487 new Android phones saw the wall and tapped nothing). Google's
+    // implementation guide asks first with GetGoogleIdOption, the bottom sheet of
+    // the accounts on the phone: accounts that signed in to us before first, with
+    // auto-select, so a reinstall or a new phone signs in with no tap; then every
+    // account on the phone. The button flow above is for after that sheet was
+    // closed (developer.android.com/identity/sign-in/credential-manager-siwg-implementation).
+    // Nothing here ever opens a Custom Tab: a phone that cannot show the sheet
+    // simply leaves the wall as it is.
+
+    /** The bottom sheet when the wall appears. Never throws; null = nothing to show. */
+    suspend fun offer(activity: Activity): Outcome? {
+        if (WEB_CLIENT_ID.isEmpty()) return null
+        for (returning in listOf(true, false)) {
+            val raw = rawNonce()
+            val option = GetGoogleIdOption.Builder()
+                .setServerClientId(WEB_CLIENT_ID)
+                .setFilterByAuthorizedAccounts(returning)
+                .setAutoSelectEnabled(returning)
+                .setNonce(sha256(raw))
+                .build()
+            when (val o = request(activity, raw, option)) {
+                is Outcome.Token, is Outcome.Closed -> return o
+                is Outcome.Fallback -> if (o.why != "NoCredentialException") return null
+            }
+        }
+        return null
+    }
+
+    private suspend fun request(activity: Activity, raw: String, option: androidx.credentials.CredentialOption): Outcome {
         val request = GetCredentialRequest.Builder().addCredentialOption(option).build()
         return try {
             val cred = CredentialManager.create(activity).getCredential(activity, request).credential

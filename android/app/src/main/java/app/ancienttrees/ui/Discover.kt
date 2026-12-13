@@ -262,32 +262,43 @@ fun DiscoverScreen(
     val density = LocalDensity.current
     // QUICK RETURN (Hidde, 2026-10-12): the header slides away reading down and
     // returns on any scroll up; near the top it is always there.
-    var headerHidden by remember { mutableStateOf(false) }
     var headerPx by remember { mutableIntStateOf(with(density) { 140.dp.roundToPx() }) }
     val nearTop by remember {
         derivedStateOf { list.firstVisibleItemIndex == 0 && list.firstVisibleItemScrollOffset < headerPx }
     }
-    LaunchedEffect(nearTop) { if (nearTop) headerHidden = false }
+    // It follows the finger and settles when let go, as the Feed's (FeedHeader.kt;
+    // tester build 13 found the flip jerky there, and this header flipped the same way).
+    val extraPx = with(density) { 80.dp.roundToPx() }
+    var shift by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }
+    val hideBy = { (headerPx + extraPx).toFloat() }
+    val headerHidden = shift < 0f
+    // .snappy(duration: 0.25) (Home.swift:261) for every settle.
+    LaunchedEffect(nearTop) {
+        if (nearTop) androidx.compose.animation.core.animate(shift, 0f, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
+    }
     val quickReturn = remember {
         object : NestedScrollConnection {
             override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
-                if (consumed.y < -1f && !nearTop) headerHidden = true
-                else if (consumed.y > 1f) headerHidden = false
+                if (consumed.y > 0f || !nearTop) shift = FeedHeader.follow(shift, consumed.y, hideBy())
                 return Offset.Zero
+            }
+
+            override suspend fun onPostFling(
+                consumed: androidx.compose.ui.unit.Velocity,
+                available: androidx.compose.ui.unit.Velocity,
+            ): androidx.compose.ui.unit.Velocity {
+                val target = FeedHeader.settle(shift, hideBy(), nearTop)
+                if (target != shift) androidx.compose.animation.core.animate(shift, target, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
+                return androidx.compose.ui.unit.Velocity.Zero
             }
         }
     }
-    val headerShift by animateIntAsState(
-        if (headerHidden) -(headerPx + with(density) { 80.dp.roundToPx() }) else 0,
-        // .snappy(duration: 0.25) (Home.swift:261).
-        Motion.snappy(0.25f),
-        label = "header",
-    )
+    val headerShift = shift.toInt()
     // Tapping Discover while on Discover scrolls back up.
     LaunchedEffect(scrollToTop) {
         if (scrollToTop > 0) {
             list.animateScrollToItem(0)
-            headerHidden = false
+            androidx.compose.animation.core.animate(shift, 0f, animationSpec = Motion.snappy(0.25f)) { v, _ -> shift = v }
         }
     }
     // -discoverto=species or -discoverto=tail scrolls there for the sweep.

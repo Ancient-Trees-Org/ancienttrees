@@ -55,6 +55,9 @@ import app.ancienttrees.account.Account
 import app.ancienttrees.account.Measure
 import app.ancienttrees.account.SignIn
 
+/** In memory only: the sheet is offered once per start of the app, never kept on the device. */
+private var sheetOffered = false
+
 @Composable
 fun SignInWall(account: Account) {
     val brand = Brand.colors
@@ -65,6 +68,12 @@ fun SignInWall(account: Account) {
         Measure.signInFrom = null
         Measure.signInAsk = ask
         Measure.event("signin_shown", ask.toMap())
+    }
+    // Google's account sheet rises over the wall, once per start of the app
+    // (GoogleOneTap.offer; Hidde 2026-12-13). Closed, the wall is there as before.
+    val context = LocalContext.current
+    LaunchedEffect(Unit) {
+        if (!sheetOffered) { sheetOffered = true; account.offerGoogle(context) }
     }
     val emailOpen = remember { androidx.compose.runtime.mutableStateOf(false) }
     PlainText { Box(Modifier.fillMaxSize()) {

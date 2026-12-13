@@ -72,6 +72,8 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.autofill.ContentType
+import androidx.compose.ui.semantics.contentType
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.shape.CircleShape
@@ -328,7 +330,11 @@ internal fun Ask(
                     cursorBrush = SolidColor(brand.moss),
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email, imeAction = ImeAction.Go, autoCorrectEnabled = false),
                     keyboardActions = KeyboardActions(onGo = { send() }),
+                    // The phone offers its saved addresses above the keyboard
+                    // (Android autofill, the iPhone's textContentType .emailAddress;
+                    // drafts/convention-gaps-2026-12-13.md #4).
                     modifier = Modifier.fillMaxWidth().focusRequester(focus)
+                        .semantics { contentType = ContentType.EmailAddress }
                         .onFocusChanged { fieldFocused = it.isFocused }.testTag("signin-email-field"),
                     decorationBox = { inner ->
                         Box(

@@ -49,6 +49,8 @@ import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.ln
 import org.maplibre.android.maps.MapLibreMap
+import org.maplibre.android.maps.MapLibreMapOptions
+import androidx.compose.ui.graphics.toArgb
 import org.maplibre.android.maps.MapView
 import org.maplibre.android.maps.Style
 import org.maplibre.android.style.expressions.Expression
@@ -223,9 +225,13 @@ fun TreeMapView(
         }
     }
 
+    val load = app.ancienttrees.ui.Brand.colors.ground.toArgb()
     val mapView = remember {
         MapLibre.getInstance(context)
-        MapView(context).also { view ->
+        // NO WHITE FLASH (tester, build 13: opening the bigger map turned the
+        // screen white for a moment). Until the style's first frame MapLibre
+        // paints its load colour, a light grey; ours is the page's own ground.
+        MapView(context, MapLibreMapOptions.createFromAttributes(context).foregroundLoadColor(load)).also { view ->
             view.onCreate(null)
             LiveMaps.add(view)
             view.getMapAsync { map ->

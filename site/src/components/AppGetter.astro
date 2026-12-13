@@ -63,7 +63,7 @@ const t = ui(lang);
     <div class="app-getter-android">
       <p class="app-getter-note">{t.androidNote}</p>
       <form class="app-getter-form" data-android-waitlist autocomplete="email">
-        <input type="email" class="ag-email" placeholder="you@example.com" aria-label={t.emailLabel} required>
+        <input type="email" autocomplete="email" class="ag-email" placeholder="you@example.com" aria-label={t.emailLabel} required>
         <button type="submit" class="go-btn">{t.notifyMe}</button>
       </form>
       <p class="app-getter-sent" hidden>{t.waitlistSent}</p>
