@@ -590,6 +590,88 @@
    "agreed": null
   },
   {
+   "id": "lead:44aec6e0-ae6d-4945-80bb-0b414d3a0261",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "European Beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_5f9c65865cbdb716d8ee3999/44AEC6E0-AE6D-4945-80BB-0B414D3A0261.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: photograph viewed, a beech by a forest track under golden larches; 1080x769, no camera data, a social-media crop with a landscape photographer's polish, an autumn scene sent in December. Standard mail asks whether they took it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:8a0b5aca-33e0-449b-ae6d-21644b72aada",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Kecamatan Sukawati",
+   "city": null,
+   "species": "Ceiba pentandra",
+   "photo": "p_499bc2e9c882494d7561bbdc/8A0B5ACA-33E0-449B-AE6D-21644B72AADA.jpg",
+   "reader_note": "You are looking at a giant kapok (Ceiba pentandra). It routinely towers 60–70 meters high with sweeping, plank-like buttress roots that make its base girth exceed 8–10 meters. In Bali, locals sometimes casually group giant sacred trees together or plant kapok near temple compounds (such as the massive specimen at Goa Gajah).",
+   "reader_girth_cm": 800,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.663,
+    "via": "girth",
+    "note": "66% of the species reference (1207 cm, n=5, max 1207)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: all three photographs viewed, Google Street View screenshots (Google label, capture dates, Aerial buttons) of a big kapok by a shrine wall in Sukawati, Bali. Standard friendly mail asks for a photo of their own.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:8279f67c-8968-4bc9-bad9-3ad2c89047a3",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_63d737cbabf75b9b0bda8822/8279F67C-8968-4BC9-BAD9-3AD2C89047A3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: the propped, hollow 'cypress of Michelangelo' in the great cloister of the Baths of Diocletian, living crown, daylight. None of the three trees the reader listed. Live as rome/rom_034; the second photo, the whole tree, leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

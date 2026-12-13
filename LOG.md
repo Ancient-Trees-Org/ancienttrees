@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: the Michelangelo cypress of the Baths of Diocletian, Rome, live
+
+- New in Rome, rom_034 "The Michelangelo Cypress of the Baths of Diocletian": a reader sent two photographs marked "not sure which tree" (report 1000203, among the Piazza Vittorio podocarp and cedar and the Colle Oppio pine). It is none of those. It is the propped, hollow old cypress beside the dolphin fountain in the great cloister of the Museo Nazionale Romano, which the museum itself calls the centuries-old "cypress of Michelangelo". The pin is the photograph's own location, and OpenStreetMap puts it on the cloister's colossal heads, which you can see in the shot. The second photograph, the whole tree from the trunk to the crown, leads. The first is in the gallery. Species left at genus. Paid entry. Italian overlay written. The Rome FAQ now says three trees need a ticket, and the Italian counts now read 33. Report closed `holds`, since the sighting settled it.
+- Held, each with the standard mail queued: a beech near Madonna della Bassa, Rubiana (Piedmont) as `doubt_photo`. The picture is 1080 by 769 with no camera data, a social-media crop with a landscape photographer's polish, and an autumn scene sent in December. The mail asks whether they took it. A big kapok in Sukawati, Bali as `not_theirs`: all three images are Google Street View screenshots. The mail asks for a photo of their own.
+- Nothing else waiting: no copyright notices, note checks, readers' edits, feedback or readers' words to quote.
+
 ## 2026-12-13 reader judge: one Play review, nothing else waiting
 
 - No product change this run. A five-star Google Play review ("a wonderful idea to enrich my walks") came in as feedback 2485 and is closed `handled`: there is nothing to act on, and a reply there is Hidde's to type in Play Console.

@@ -19579,6 +19579,115 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "rye/rye_001"
+  },
+  {
+   "sighting_id": "44aec6e0-ae6d-4945-80bb-0b414d3a0261",
+   "user_id": "p_5f9c65865cbdb716d8ee3999",
+   "mine": false,
+   "name": "European Beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": "Circa 400 anni",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.1591818498467,
+   "longitude": 7.40549875054653,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5f9c65865cbdb716d8ee3999/44AEC6E0-AE6D-4945-80BB-0B414D3A0261.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photograph viewed 2026-12-13: a big beech beside a leaf-covered forest track under golden larches, a dry-stone wall and wooden rail on the right, autumn light. The tree itself may well be worth a page, but the picture is 1080 by 769 px with no camera data, a social-media width and crop, with the polish of a landscape photographer's shot, and an autumn scene sent in December: we cannot tell who took it. doubt_photo, the standard mail asks whether they took it themselves. Pin hand-placed near Madonna della Bassa, Rubiana (TO); no register or article found for a monumental beech there.",
+   "seen": "2026-12-13",
+   "hold": "doubt_photo",
+   "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "8a0b5aca-33e0-449b-ae6d-21644b72aada",
+   "user_id": "p_499bc2e9c882494d7561bbdc",
+   "mine": false,
+   "name": "A tree in Kecamatan Sukawati",
+   "unsure_among": null,
+   "species": "Ceiba pentandra",
+   "age": "150-200",
+   "girth_cm": 800,
+   "girth_hugs": null,
+   "note": "You are looking at a giant kapok (Ceiba pentandra). It routinely towers 60–70 meters high with sweeping, plank-like buttress roots that make its base girth exceed 8–10 meters. In Bali, locals sometimes casually group giant sacred trees together or plant kapok near temple compounds (such as the massive specimen at Goa Gajah).",
+   "latitude": -8.59074078714235,
+   "longitude": 115.260841249328,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_499bc2e9c882494d7561bbdc/8A0B5ACA-33E0-449B-AE6D-21644B72AADA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8a0b5aca-33e0-449b-ae6d-21644b72aada-extra-1.jpg",
+    "out/sightings/8a0b5aca-33e0-449b-ae6d-21644b72aada-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photographs viewed 2026-12-13: all three are screenshots of Google Street View (the 'Google' label, 'May 2025' and 'Mar 2021' dates, the Aerial and navigation buttons over them) of a tall kapok-like tree by a shrine wall on Jl. Pasekan, Sukawati, Bali. A striking tree, but not their photographs, and the note reads as pasted from a chatbot. not_theirs: the standard friendly mail asks for a photograph of their own.",
+   "seen": "2026-12-13",
+   "hold": "not_theirs",
+   "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "8279f67c-8968-4bc9-bad9-3ad2c89047a3",
+   "user_id": "p_63d737cbabf75b9b0bda8822",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Podocarp of Piazza Vittorio (rom_019); The Cedar over the Planes of Piazza Vittorio (rom_033); The Chir Pine of Colle Oppio (rom_020)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.9043083333333,
+   "longitude": 12.4982833333333,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_63d737cbabf75b9b0bda8822/8279F67C-8968-4BC9-BAD9-3AD2C89047A3.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8279f67c-8968-4bc9-bad9-3ad2c89047a3-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 1095,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the old cypress in the great cloister of the Baths of Diocletian: a hollow, split lower trunk of weathered grey wood bound with metal bands and braced by a tall steel tripod, a living stem rising from its top into a dark dense crown, younger columnar cypresses beside it, the stone fountain, the cloister's arcades and colossal animal heads behind, overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not one of the three trees the reader named (Piazza Vittorio and Colle Oppio, over a kilometre away): the propped 'cypress of Michelangelo' in the great cloister of the Baths of Diocletian. Live as rome/rom_034 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "rome/rom_034"
   }
  ]
 }

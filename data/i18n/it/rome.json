@@ -1,11 +1,11 @@
 {
  "_note": "Italian overlay for Rome, hand-written 2026-08-22. Rendered from data/cities/rome.json, which stays the source of truth: every coordinate, photo, licence, age and access note lives there and none of it is changed here. The search terms are the one thing that is not a translation: Italy's legal and everyday term is 'alberi monumentali', so the title, meta description and question fields are written the way an Italian reader would search rather than as a literal rendering of the English.",
  "city": "Roma",
- "title": "Alberi monumentali di Roma: 32 giganti da vedere",
- "meta_description": "I 32 alberi più notevoli di Roma: Adone, platano di 425 anni a Villa Borghese, i cedri del Libano delle ville nobiliari e una palma messicana.",
- "intro": "Le famiglie nobili romane hanno usato gli alberi come simboli di status, come usavano le ville per esporre statue. Il giardiniere del cardinale Scipione Borghese piantò nel Seicento un filare di platani orientali che i forestali considerano oggi i più vecchi alberi vivi della città; i Pamphilj e i Mattei misero un cedro del Libano per giardino di collina. Roma conta 65 alberi monumentali tutelati per legge, più di ogni altra città italiana. Questi trentadue vanno da un platano di 425 anni a una palma del deserto messicano, e tutti tranne due si visitano gratis.",
+ "title": "Alberi monumentali di Roma: 33 giganti da vedere",
+ "meta_description": "I 33 alberi più notevoli di Roma: Adone, platano di 425 anni a Villa Borghese, i cedri del Libano delle ville nobiliari e una palma messicana.",
+ "intro": "Le famiglie nobili romane hanno usato gli alberi come simboli di status, come usavano le ville per esporre statue. Il giardiniere del cardinale Scipione Borghese piantò nel Seicento un filare di platani orientali che i forestali considerano oggi i più vecchi alberi vivi della città; i Pamphilj e i Mattei misero un cedro del Libano per giardino di collina. Roma conta 65 alberi monumentali tutelati per legge, più di ogni altra città italiana. Questi trentatré vanno da un platano di 425 anni a una palma del deserto messicano, e tutti tranne tre si visitano gratis.",
  "question_title": "Qual è l'albero più antico di Roma? (425 anni)",
- "question_meta": "Adone, platano orientale di 425 anni a Villa Borghese, è l'albero più antico di Roma con impianto documentato. Storia, posizione e altri 31 alberi.",
+ "question_meta": "Adone, platano orientale di 425 anni a Villa Borghese, è l'albero più antico di Roma con impianto documentato. Storia, posizione e altri 32 alberi.",
  "question_answer": "L'albero più antico di Roma è Adone, un platano orientale della Valle dei Platani a Villa Borghese, piantato all'inizio del Seicento dal giardiniere del cardinale Scipione Borghese e oggi intorno ai 425 anni. Si trova dentro Villa Borghese, a pochi minuti a piedi dall'ingresso di Via Pinciana.",
  "question_context": "Roma ha una leggenda più antica. La Quercia del Tasso, sul Gianicolo, è popolarmente detta millenaria e legata al poeta Torquato Tasso, che secondo la tradizione riposò alla sua ombra prima di morire nel 1595. Nessun dendrologo l'ha mai datata, e questo sito tratta quel numero come folclore e non come un fatto. Adone non ha questo problema. Il giardiniere del cardinale Scipione Borghese, Domenico Savini da Montepulciano, piantò un filare di platani orientali nel parco di caccia privato della villa all'inizio del Seicento, e l'impianto è documentato abbastanza bene perché i forestali italiani contino i superstiti, nove degli undici originari, come gli alberi più antichi accertati della città. Adone è il più grande di loro, un gigante cavo all'ingresso di quella che oggi si chiama Valle dei Platani. Nel 2021 il giardino lo ha clonato da una sola foglia sopravvissuta, per non ripetere la sorte di una quercia vicina della stessa epoca crollata nel 2018. Come arrivarci: si entra a Villa Borghese da Via Pinciana e si seguono le indicazioni per la Valle dei Platani.",
  "faq": [
@@ -19,7 +19,7 @@
   },
   {
    "q": "Gli alberi monumentali di Roma si visitano gratis?",
-   "a": "Ventinove dei trentuno di questa lista stanno in parchi e piazze pubbliche a ingresso libero. I due dentro l'Orto Botanico richiedono un biglietto."
+   "a": "La maggior parte sta in parchi e piazze pubbliche a ingresso libero. Tre richiedono un biglietto: i due dentro l'Orto Botanico e il cipresso nel Chiostro grande delle Terme di Diocleziano, dentro il Museo Nazionale Romano."
   },
   {
    "q": "Come tutela l'Italia i suoi alberi monumentali?",
@@ -281,6 +281,13 @@
    "species": "Cedro (Cedrus sp.)",
    "access": "Gratuito, nel giardino pubblico al centro di Piazza Vittorio Emanuele II (Giardino Nicola Calipari), aperto di giorno; la chioma si vede anche dalla cancellata, dalla piazza.",
    "story": "Un lettore che girava intorno a Piazza Vittorio Emanuele II in un grigio pomeriggio di dicembre si è fermato alla cancellata e ci ha mandato questo cedro: visto una volta nella fotografia, nella piazza non lo si perde più.\n\nIl giardino pubblico al centro di Piazza Vittorio, il Giardino Nicola Calipari, è fatto soprattutto di platani, e all'inizio dell'inverno sono un muro giallo e bruno. Il cedro sale dritto in mezzo a loro. Il tronco scuro si inclina un poco mentre cresce, si apre in una chioma piatta e a strati ben sopra i platani e allunga verso destra un grande ramo basso, con le fronde che ricadono sul giardino come una tenda pesante. Contro il cielo della sera è l'unica sagoma sempreverde della scena.\n\nNon sappiamo ancora di quale cedro si tratti, quanto sia alto o quando sia stato piantato. Nello stesso giardino cresce un podocarpo iscritto nell'elenco degli alberi monumentali d'Italia. Se conosci la circonferenza, la specie o la storia di questo cedro, scrivicelo qui e lo aggiungeremo con i tuoi dati.\n\nCammina lungo la cancellata del giardino e cerca, sopra i platani, la chioma piatta e scura."
+  },
+  "rom_034": {
+   "name": "Il cipresso di Michelangelo delle Terme di Diocleziano",
+   "species": "Cipresso (Cupressus sp.)",
+   "age_estimate": "Secolare, secondo la descrizione del Museo Nazionale Romano",
+   "access": "A pagamento: si trova nel Chiostro grande del Museo Nazionale Romano alle Terme di Diocleziano (ingresso da Viale Enrico de Nicola), dentro il museo. Controlla gli orari del museo prima di andare.",
+   "story": "Nel Chiostro grande delle Terme di Diocleziano, oggi parte del Museo Nazionale Romano, quattro cipressi circondano una fontana con delfini, e uno di loro è sorretto da una struttura di ferro. Il museo lo chiama il secolare cipresso di Michelangelo. Un lettore ci ha mandato la sua fotografia a dicembre.\n\nIl nome viene dal chiostro. Michelangelo, a 86 anni, trasformò le rovine delle terme dell'imperatore nella chiesa di Santa Maria degli Angeli, e secondo il museo suggerì probabilmente l'impianto della Certosa accanto e il disegno del suo grande chiostro. I lavori del chiostro cominciarono nel 1565, l'anno dopo la sua morte. Se abbia avuto a che fare con questo albero, nessuna fonte che abbiamo trovato lo dice.\n\nQuello che la fotografia mostra è un sopravvissuto. Il tronco inferiore è un guscio cavo e spaccato di legno grigio consumato, stretto da fasce di metallo e puntellato da un alto treppiede d'acciaio, e dalla sua cima sale un fusto vivo che si apre in una chioma scura e sana. Intorno stanno cipressi più giovani, sottili colonne verdi, e le teste colossali di animali in pietra che il museo tiene nel giardino.\n\nNon conosciamo la sua circonferenza né quando fu piantato. Se lo sai, scrivicelo qui.\n\nCerca la struttura accanto alla fontana e giraci tutto intorno."
   }
  }
 }

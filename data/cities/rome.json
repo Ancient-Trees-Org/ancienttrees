@@ -19,7 +19,7 @@
     },
     {
       "q": "Are Rome's remarkable trees free to visit?",
-      "a": "Twenty-eight of the thirty on this list stand in free public parks and squares. The two inside the Orto Botanico, Rome's botanical garden, require a paid ticket."
+      "a": "Most stand in free public parks and squares. Three need a ticket: the two inside the Orto Botanico, Rome's botanical garden, and the cypress in the great cloister of the Baths of Diocletian, inside the Museo Nazionale Romano."
     },
     {
       "q": "How does Italy protect its monumental trees?",
@@ -1498,6 +1498,76 @@
         "sighting_id": "28d3bde2-0d6b-4c29-bd35-b6ee01f6befd",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-09, through the app); viewed and approved on 2026-12-09: the whole cedar from the square, its dark leaning trunk and flat layered crown rising above yellowing plane trees, one long lower limb sweeping out to the right, the garden's iron railing and a lit kiosk at its foot, overcast late daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "rom_034",
+      "name": "The Michelangelo Cypress of the Baths of Diocletian",
+      "species": "Cypress (Cupressus sp.)",
+      "age_estimate": "Centuries old, by the Museo Nazionale Romano's description",
+      "age_basis": "source",
+      "location": {
+        "address": "Chiostro grande (Chiostro di Michelangelo), Museo Nazionale Romano, Terme di Diocleziano, Viale Enrico de Nicola 78, 00185 Roma",
+        "latitude": 41.9043083333333,
+        "longitude": 12.4982833333333,
+        "neighbourhood": "Castro Pretorio"
+      },
+      "story": "In the great cloister of the Baths of Diocletian, now part of the Museo Nazionale Romano, four cypresses stand round a fountain with dolphins, and one of them is held up by an iron frame. The museum calls it the centuries-old cypress of Michelangelo. A reader sent us its photograph in December.\n\nThe name comes from the cloister. Michelangelo, at 86, turned the ruins of the emperor's baths into the church of Santa Maria degli Angeli, and the museum says he probably suggested the layout of the Carthusian monastery beside it and the design of its great cloister. Building the cloister began in 1565, the year after he died. Whether he had anything to do with this tree itself, no source we have found says.\n\nWhat the photograph shows is a survivor. The lower trunk is a hollow, split shell of weathered grey wood, bound with metal bands and braced by a tall steel tripod, and out of the top of it a living stem climbs into a dark, healthy crown. Round it stand younger cypresses, slim green columns, and the colossal stone animal heads the museum keeps in the garden.\n\nWe do not know its girth or when it was planted. If you do, tell us here.\n\nLook for the frame beside the fountain, and walk all the way round it.",
+      "how_to_recognise": "In the middle of the great cloister, beside the dolphin fountain: a hollow, split grey trunk bound with metal bands and propped by a tall steel tripod, a living green crown growing out of its top.",
+      "verified_sources": [
+        "https://museonazionaleromano.beniculturali.it/en/?p=3705 (Museo Nazionale Romano, The Charterhouse of Santa Maria degli Angeli: the 1695 fountain with dolphins surrounded by four cypresses, one of them, supported by an iron structure, the centuries-old 'cypress of Michelangelo'; Michelangelo probably suggested the layout of the Charterhouse and the design of the great cloister; read through a search result 2026-12-13, the page itself did not resolve from our runner)",
+        "https://www.meer.com/it/72275-le-terme-di-diocleziano (Meer, Le Terme di Diocleziano: the Chiostro grande or Chiostro di Michelangelo, begun in 1565, its fountain surrounded by four cypresses, one the centuries-old 'cipresso di Michelangelo'; seven colossal animal heads in the garden)",
+        "Photograph by a reader at the tree, 2026-12-13 (sighting 8279f67c), showing it alive with its iron frame"
+      ],
+      "access": "Paid entry: it stands in the great cloister of the Museo Nazionale Romano at the Baths of Diocletian (entrance on Viale Enrico de Nicola), inside the museum. Check the museum's opening hours before you go.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8279f67c-8968-4bc9-bad9-3ad2c89047a3",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The photograph's own location (report 1000203: 'from the photograph's own location'); the photograph was checked to show the tree. OpenStreetMap puts it on 'le teste colossali', the colossal heads in the great cloister's garden, metres from the fountain."
+      },
+      "found_by_reader": {
+        "sighting_id": "8279f67c-8968-4bc9-bad9-3ad2c89047a3",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_034-the-michelangelo-cypress-of-the-baths-of-diocletian-8279f67c-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_63d737cbabf75b9b0bda8822",
+        "sighting_id": "8279f67c-8968-4bc9-bad9-3ad2c89047a3-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-13",
+          "why": "the whole tree from the hollow propped trunk to the crown, the cloister behind; the first is from below with the tripod across the trunk"
+        }
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 8279f67c-8968-4bc9-bad9-3ad2c89047a3) with 'not sure which tree' among rom_019, rom_033 and rom_020 (report 1000203); it is none of them (nearest of ours 1,095 m away). Photograph viewed: the old cypress in the great cloister of the Baths of Diocletian: a hollow, split lower trunk of weathered grey wood bound with metal bands and braced by a tall steel tripod, a living stem rising from its top into a dark dense crown, younger columnar cypresses beside it, the stone fountain, the cloister's arcades and colossal animal heads behind, overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. OpenStreetMap reverse lookup of the reader's point: 'le teste colossali', Museo Nazionale Romano, Castro Pretorio, which the photographs show behind the tree. Identified as the propped 'cypress of Michelangelo' the museum names beside the dolphin fountain. Species left at genus (its spreading crown differs from the columnar cypresses beside it; no source names the species). No age is sharpened beyond the museum's 'centuries-old'; the Michelangelo link is stated as the name and tradition, with the 1565 start of the cloister after his death. Living: green crown from the top of the old trunk. Paid entry (museum ticket). Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_034-michelangelo-cypress-of-the-baths-of-diocletian.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "source": "contributor",
+          "contributor_user_id": "p_63d737cbabf75b9b0bda8822",
+          "sighting_id": "8279f67c-8968-4bc9-bad9-3ad2c89047a3",
+          "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the old cypress in the great cloister of the Baths of Diocletian: a hollow, split lower trunk of weathered grey wood bound with metal bands and braced by a tall steel tripod, a living stem rising from its top into a dark dense crown, younger columnar cypresses beside it, the stone fountain, the cloister's arcades and colossal animal heads behind, overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
     }
   ],
   "hero_tree_id": "rom_001"
