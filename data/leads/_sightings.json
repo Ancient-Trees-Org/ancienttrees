@@ -19895,6 +19895,37 @@
    "seen": "2026-12-13",
    "hold": "doubt_photo",
    "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "bf9b0664-4b49-41f8-adcc-aaac4b210cef",
+   "user_id": "p_38504228c38359599b9ca909",
+   "mine": false,
+   "name": "Le Tilleuil de Conjoux (Large-leaved Lime)",
+   "unsure_among": null,
+   "species": "Large-leaved Lime",
+   "age": "450",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.2367594821396,
+   "longitude": 5.06915948279706,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 7,
+   "photo": "p_38504228c38359599b9ca909/BF9B0664-4B49-41F8-ADCC-AAAC4B210CEF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-13"
   }
  ]
 }
