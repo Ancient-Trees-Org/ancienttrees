@@ -91,6 +91,31 @@
    "agreed": null
   },
   {
+   "id": "lead:b615c51f-f0e0-4d55-a7fd-61e650e4c105",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Lexington",
+   "city": null,
+   "species": null,
+   "photo": "p_3f78575125d6b497415e8c1e/B615C51F-F0E0-4D55-A7FD-61E650E4C105.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "doubt_location: a sacred fig in leaf in a walled stone courtyard, pinned by hand in Lexington, Tennessee where it cannot grow; the reader is asked where it stands",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

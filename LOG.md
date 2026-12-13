@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a sacred fig pinned in Tennessee held, the reader asked where it stands
+
+- No change to the site. One tree came in through the app (lead b615c51f): a large sacred fig (Ficus religiosa) in full leaf on a raised stone plinth, inside a walled stone courtyard (a fort or temple precinct). The tree is plainly special. But the reader placed the pin by hand in Lexington, Tennessee, where a sacred fig cannot grow outdoors and trees are bare in December, and the photograph has no GPS. Nothing in the frame names the place, so it is held as `doubt_location`. The standard "where does it stand" mail is queued (submission 2455, next knock), and the tree goes live as soon as they answer.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, reader edits, tips, feedback, mailed photos or reader notes to quote. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 reader judge: the Cobham Hall reader's thanks filed
 
 - No change to the site. The one waiting item was a mail reply from the reader who added the Elizabethan Oak of Cobham Hall (cobham-kent): a thank-you that hopes people visit on an Open Day. The page's access line already points to the hall's open days, and the reply gives no girth and no ambassador yes, so it was closed `handled` (feedback 2454). No reply was drafted.
