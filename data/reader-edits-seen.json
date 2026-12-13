@@ -3319,6 +3319,23 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
+   "seen_at": "2026-12-13T13:16:28",
+   "tree": "ipswich/ips_001",
+   "values": {
+    "age": null,
+    "girth_cm": 760,
+    "lat": 52.036974,
+    "lng": 1.149254,
+    "months": [
+     12,
+     12
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": "Pedunculate Oak (Quercus robur)"
+   }
+  },
   "8e99752e-a501-45c2-8247-ab981c960467": {
    "seen_at": "2026-12-07T10:23:36",
    "tree": "caldas-da-rainha/cdr_001",
