@@ -48,7 +48,7 @@
    "country": "IT",
    "source": "Dove Viaggi (Corriere della Sera travel), article, no link",
    "source_url": "https://viaggi.corriere.it/",
-   "app": 436,
+   "app": 437,
    "app_normal": 6,
    "web": 33,
    "web_normal": 0,
@@ -112,12 +112,13 @@
   {
    "day": "2026-12-12",
    "country": "GB",
-   "source": null,
+   "source": "not found (Chrome unreachable, web search empty); 52 of the 54 new phones were Android on Play launch day, so most likely Play itself plus the waitlist mail, not a post",
    "source_url": null,
    "app": 54,
    "app_normal": 5,
    "web": 4,
-   "web_normal": 1
+   "web_normal": 1,
+   "source_found": "2026-12-13"
   }
  ],
  "alerts": [
