@@ -411,6 +411,32 @@ class FlowWalk {
         },
     )
 
+    // THE MENU NEVER LEAVES ON A FIRST TAB SWITCH (Hidde's Samsung, 2026-12-13: just
+    // after signing in, while the app still loaded, the bottom menu flickered away
+    // between tabs). Frame by frame, with the clock held: every frame after a tap on
+    // a tab not opened before still has the tab bar.
+    @Test fun theMenuStaysOnAFirstTabSwitch() {
+        // A fresh start for each tab: the paused clock leaves a tap's events behind,
+        // and the next tap could not be injected.
+        for (tab in listOf("tab-discover", "tab-feed", "tab-my-trees")) {
+            start(emptyList())
+            rule.waitUntil(walker.slow) { walker.exists("tab-map") }
+            rule.waitForIdle()
+            rule.mainClock.autoAdvance = false
+            rule.onNodeWithTag(tab).performClick()
+            repeat(6) { frame ->
+                rule.mainClock.advanceTimeByFrame()
+                val seen = listOf("tab-map", "tab-collect", tab).joinToString { t ->
+                    t + "=" + rule.onAllNodesWithTag(t, useUnmergedTree = true).fetchSemanticsNodes().size
+                }
+                assertTrue("frame ${frame + 1} after the first tap on $tab: no tab bar ($seen)",
+                    rule.onAllNodesWithTag("tab-map", useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty())
+            }
+            rule.mainClock.autoAdvance = true
+            rule.waitForIdle()
+        }
+    }
+
     // PEOPLE YOU MAY KNOW (FeedPeople.swift; Hidde 2026-11-29 missed it on Android):
     // Following with nobody followed opens on the row, a card follows and goes.
     @Test fun peopleYouMayKnow() = walk("people-you-may-know", listOf("-tab=4", "-people-demo") + signedIn,

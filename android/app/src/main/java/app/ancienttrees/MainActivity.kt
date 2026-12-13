@@ -31,6 +31,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
@@ -1164,6 +1165,14 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // A tab is composed from the first time it is shown, and stays (TabView keeps its tabs).
     var visited by remember { mutableStateOf(setOf(nav.tab)) }
     LaunchedEffect(nav.tab) { visited = visited + nav.tab }
+    // THE TAB ON SCREEN IS COMPOSED IN THE FRAME IT IS CHOSEN (Hidde's Samsung,
+    // 2026-12-13: switching tabs just after signing in, while the app still loads,
+    // the bottom menu flickered away). `visited` grows one frame late, after the
+    // effect above; a tab opened for the first time had no root that frame, so the
+    // bar, which lives on the root of the tab on screen, was nowhere until the next
+    // one, a long beat on a phone busy loading. Each root below also asks nav.tab,
+    // and `rooted` (tabs whose root has been laid out) says where the bar may stand.
+    var rooted by remember { mutableStateOf(setOf(0)) }
 
     Box(Modifier.fillMaxSize()) {
         val cat = catalogue
@@ -1258,7 +1267,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             )
         }
         // DISCOVER (Home.swift).
-        if (1 in visited && cat != null) {
+        if ((1 in visited || nav.tab == 1) && cat != null) {
             app.ancienttrees.ui.BackOnlyWhen(nav.tab == 1) {
                 app.ancienttrees.ui.PageStack(
                     entries = nav.stacks[1],
@@ -1310,14 +1319,15 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         )
                         }
                         }
-                        if (nav.tab == 1) Bar()
+                        SideEffect { if (1 !in rooted) rooted = rooted + 1 }
+                        if (nav.tab == 1 && 1 in rooted) Bar()
                     },
                 )
             }
         }
         // MY TREES (Collect.swift). The gear opens Settings, your face the profile
         // editor, the person-with-a-plus Find people, the counts the follow lists.
-        if (2 in visited && cat != null) {
+        if ((2 in visited || nav.tab == 2) && cat != null) {
             val mtSignedIn = signedIn || launch.signedIn
             app.ancienttrees.ui.BackOnlyWhen(nav.tab == 2) {
                 app.ancienttrees.ui.PageStack(
@@ -1377,13 +1387,14 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             }
                         }
                         }
-                        if (nav.tab == 2) Bar()
+                        SideEffect { if (2 !in rooted) rooted = rooted + 2 }
+                        if (nav.tab == 2 && 2 in rooted) Bar()
                     },
                 )
             }
         }
         // THE FEED (Feed.swift, 2026-11-26): every post from the server's feed().
-        if (app.ancienttrees.ui.Feed.TAB in visited && cat != null) {
+        if ((app.ancienttrees.ui.Feed.TAB in visited || nav.tab == app.ancienttrees.ui.Feed.TAB) && cat != null) {
             val feedTab = app.ancienttrees.ui.Feed.TAB
             app.ancienttrees.ui.BackOnlyWhen(nav.tab == feedTab) {
                 app.ancienttrees.ui.PageStack(
@@ -1453,11 +1464,16 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             )
                         }
                         }
-                        if (nav.tab == feedTab) Bar()
+                        SideEffect { if (feedTab !in rooted) rooted = rooted + feedTab }
+                        if (nav.tab == feedTab && feedTab in rooted) Bar()
                     },
                 )
             }
         }
+        // The frame a tab's root is first laid out, the bar stands here instead: that
+        // root is measured in its own pass (PageStack's BoxWithConstraints), so the bar
+        // could not move into it in the same frame and was on no tab at all.
+        if (cat != null && nav.tab != 0 && nav.tab !in rooted) Bar()
         app.ancienttrees.ui.ProfileSheets(
             routes = routes,
             settings = settingsHost,
