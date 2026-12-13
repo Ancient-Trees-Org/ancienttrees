@@ -12,7 +12,7 @@
   "faq": [
     {
       "q": "Do any of these trees charge entry?",
-      "a": "No. All nine stand in open squares, beside a church or in public parks, Parque García Sanabria and Parque de La Granja, and none of them charges admission."
+      "a": "No. Every one stands in an open square, beside a church or in a public park (Parque García Sanabria or Parque de La Granja), and none of them charges admission."
     },
     {
       "q": "How long does the walk take?",
@@ -83,8 +83,8 @@
       "girth_cm": 1427,
       "location": {
         "address": "Plaza de San Francisco, Santa Cruz de Tenerife",
-        "latitude": 28.46806,
-        "longitude": -16.24902,
+        "latitude": 28.467737,
+        "longitude": -16.24912,
         "neighbourhood": "Centro"
       },
       "location_site": {
@@ -107,14 +107,28 @@
       "transport": "Pedestrian city centre, about 5 minutes (300 m) on foot from Plaza de la Candelaria.",
       "how_to_recognise": "You can recognise them as four big figs in a row, about 20 metres apart, with buttressed trunks and hanging aerial roots over a patch of artificial lawn. They stand beside the Iglesia de San Francisco.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/stz_002-moreton-bay-figs-of-plaza-de-san-francisco.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_a7aaeab75e7a1cbce6cd093a",
+        "sighting_id": "6f5ded32-351e-4f6a-a23f-b596041bc826",
+        "note": "Photographed by a reader and sent through the app (2026-12-12); a viewing pass approved it on 2026-12-13: The whole lower tree of a huge fig: a buttressed trunk on a spreading mat of surface roots, aerial roots hanging, the white church front with its arched wooden door and stone steps behind, daylight, colour. GPS 37 m from our pin. Species seen: big fig: thick buttressed trunk, sprawling surface roots, hanging aerial roots, large dark leathery leaves. Fits the description: a big buttressed fig with hanging aerial roots beside the Iglesia de San Francisco.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "verify_notes": "Register rows FIC_MACR-1..4 folded (28.468353/-16.248961, 28.468186/-16.249006, 28.468008/-16.249032, 28.467838/-16.249062), four figs in a row about 20 m apart. Municipal catalogue per Diario de Avisos 2018: the figs of Plaza de San Francisco were already planted in 1914; the single biggest Ficus macrophylla of the plaza has 14.27 m girth at the base (largest girth after the cardon of El Chorrillo, 35.2 m); the catalogue authors asked for urgent action: fence them and remove the artificial lawn that surrounds them, bikes were parked on them, vandalism. girth_cm 1427 is the largest of the four and a base measurement (buttressed), not chest height; which of the four is not stated. Age: planted by 1914 means at least about 110 years; upper bound is conservative guess not sourced, so treat age as over a century. Species Ficus macrophylla stated in catalogue summary and register. Alive: lifecheck RECENT 2026-05-15 (iNaturalist observations 9 to 13 m from the pins, Ficus, casual): https://www.inaturalist.org/observations/362078230 and https://www.inaturalist.org/observations/346635794. Tenerife Weekly route piece: the fig tree in Bahia Moreton in the Plaza de San Francisco. Catalogue counts seven Ficus macrophylla across Santa Cruz; the other three (FIC_MACR-5/6 in Parque Garcia Sanabria, -7 Viera y Clavijo area) are elsewhere. One collectible point: one plaza, one place to stand."
+      "verify_notes": "Register rows FIC_MACR-1..4 folded (28.468353/-16.248961, 28.468186/-16.249006, 28.468008/-16.249032, 28.467838/-16.249062), four figs in a row about 20 m apart. Municipal catalogue per Diario de Avisos 2018: the figs of Plaza de San Francisco were already planted in 1914; the single biggest Ficus macrophylla of the plaza has 14.27 m girth at the base (largest girth after the cardon of El Chorrillo, 35.2 m); the catalogue authors asked for urgent action: fence them and remove the artificial lawn that surrounds them, bikes were parked on them, vandalism. girth_cm 1427 is the largest of the four and a base measurement (buttressed), not chest height; which of the four is not stated. Age: planted by 1914 means at least about 110 years; upper bound is conservative guess not sourced, so treat age as over a century. Species Ficus macrophylla stated in catalogue summary and register. Alive: lifecheck RECENT 2026-05-15 (iNaturalist observations 9 to 13 m from the pins, Ficus, casual): https://www.inaturalist.org/observations/362078230 and https://www.inaturalist.org/observations/346635794. Tenerife Weekly route piece: the fig tree in Bahia Moreton in the Plaza de San Francisco. Catalogue counts seven Ficus macrophylla across Santa Cruz; the other three (FIC_MACR-5/6 in Parque Garcia Sanabria, -7 Viera y Clavijo area) are elsewhere. One collectible point: one plaza, one place to stand.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "6f5ded32-351e-4f6a-a23f-b596041bc826",
+        "moved_m": 37,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "stz_003",
@@ -225,8 +239,8 @@
       "species": "Dragon Tree (Dracaena draco)",
       "location": {
         "address": "Plaza del Chicharro, Santa Cruz de Tenerife",
-        "latitude": 28.467616,
-        "longitude": -16.250793,
+        "latitude": 28.467563,
+        "longitude": -16.250855,
         "neighbourhood": "Centro"
       },
       "location_site": {
@@ -247,14 +261,28 @@
       "transport": "City centre, about 4 minutes (330 m) on foot from Plaza de la Candelaria.",
       "how_to_recognise": "You can recognise it by the dragon tree's stout trunk forking into a crown of sword-shaped leaves. It stands right beside the Chicharro monument, the fish sculpture in this small square.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/stz_006-dragon-tree-of-plaza-del-chicharro.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_a7aaeab75e7a1cbce6cd093a",
+        "sighting_id": "1f1d159f-835d-4bfa-b477-31e57f3a8921",
+        "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-13: The whole dragon tree in a small paved square: a stout trunk forking into dozens of grey branches, each ending in a rosette of sword-shaped leaves, orange berry clusters, cafe terraces and a tall building behind, blue sky, daylight, colour. GPS 8 m from our pin. Species seen: dragon tree: stout single trunk forking repeatedly, crown of sword-leaf rosettes, orange berries. Fits the description: a stout dragon tree trunk forking into a crown of sword-shaped leaves in a small square.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "Register DRA_DRA_dr-4 (28.467616,-16.250793). Tenerife Weekly (2022): the route of singular trees names the dragon tree in the Plaza del Chicharro; the catalogue lists seven dragon trees in the municipality. No age, girth, height or planting date found anywhere. The register is the tree-level source; iNaturalist Dracaena draco observations 4 to 16 m from the pin (2023 to 2026, casual): https://www.inaturalist.org/observations/353315066, https://www.inaturalist.org/observations/331021419. Alive: iNaturalist 2026-04-25. Small square taken in at one glance; the plaza has the Chicharro monument (Commons files geotagged 1 m away). Flag: register plus route listing, no dimensions or age."
+      "verify_notes": "Register DRA_DRA_dr-4 (28.467616,-16.250793). Tenerife Weekly (2022): the route of singular trees names the dragon tree in the Plaza del Chicharro; the catalogue lists seven dragon trees in the municipality. No age, girth, height or planting date found anywhere. The register is the tree-level source; iNaturalist Dracaena draco observations 4 to 16 m from the pin (2023 to 2026, casual): https://www.inaturalist.org/observations/353315066, https://www.inaturalist.org/observations/331021419. Alive: iNaturalist 2026-04-25. Small square taken in at one glance; the plaza has the Chicharro monument (Commons files geotagged 1 m away). Flag: register plus route listing, no dimensions or age.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1f1d159f-835d-4bfa-b477-31e57f3a8921",
+        "moved_m": 8,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "stz_007",

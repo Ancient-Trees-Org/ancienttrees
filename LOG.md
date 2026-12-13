@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-13 reader judge: first reader photographs of two Santa Cruz de Tenerife trees; the Daylesford pair was already live
+
+- Santa Cruz de Tenerife: first photographs, from one reader through the app, of **the Moreton Bay Figs of Plaza de San Francisco** (stz_002, the church door behind the fig) and **the Dragon Tree of Plaza del Chicharro** (stz_006). Their approximate pins moved 37 m and 8 m to the photos' GPS. Because two of the city's trees now have web pages, the FAQ's "All nine stand" became "Every one stands" (preflight count promise).
+- Held `wrong_tree`: the same reader's photo sent for the Indian Laurel Figs of Plaza del Príncipe (stz_001, sighting 3c859204). It is a good photograph of a big buttressed fig, but its GPS stands 147 m from our approximate pin and about 30 m from the San Francisco figs, so either of our trees could be it. The photo sits only in the reader's collection, so there is no submissions row and no mail could go; the question "which tree is this?" has no route from a run.
+- This run also wrote the two Daylesford trees, but the fourth night attempt pushed them first. On rebase its version was kept, and this run's duplicate was dropped. Added: Daylesford's search name (デイルズフォード) and its Wikipedia title "Daylesford, Victoria" (the town's own article, not Lake Daylesford) in data/city-aliases.json.
+- reader_words: the Snoegen note (pasted encyclopaedia text) and the Daylesford cedar's note (its register claim is on the page from the plaque) are closed with `--done`.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or feedback. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 fourth attempt: Daylesford is live, two readers' trees
 
 - **New on the site:** Daylesford, Victoria (Australia), a new place with two trees one reader sent from the Wombat Hill Botanic Gardens: the Blue Atlas Cedar (National Trust Register of Significant Trees of Victoria plaque, read and quoted; plaque photo in the gallery) and the Spreading Horse Chestnut. Both pins are the photographs' GPS (confirmed), ages are the reader's, the gardens' 1854 start and heritage listing come from the Victorian Heritage Database. The reader's 100 cm girth was a default and is not used. Verdicts written, preflight 0 problems; no site build on this runner, so qa.py was not run.

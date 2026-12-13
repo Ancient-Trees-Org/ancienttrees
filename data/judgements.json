@@ -145,6 +145,50 @@
    "agreed": null
   },
   {
+   "id": "sight:3c859204-738d-494e-8528-1b4cd6aa8d2f",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "Indian Laurel Figs of Plaza del Príncipe",
+   "city": "Santa Cruz de Tenerife",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": "out/sightings/3c859204-738d-494e-8528-1b4cd6aa8d2f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 147,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_tree: photograph viewed, a big buttressed fig with aerial roots, but its GPS stands 147 m from our Plaza del Principe pin and about 30 m from our Plaza de San Francisco figs (stz_002); two of ours could be it. Photo kept only in the reader's collection, no submissions row, so no mail could ask which.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6f5ded32-351e-4f6a-a23f-b596041bc826",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "Moreton Bay Figs of Plaza de San Francisco",
+   "city": "Santa Cruz de Tenerife",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/6f5ded32-351e-4f6a-a23f-b596041bc826.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 37,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the buttressed fig with hanging aerial roots in front of the Iglesia de San Francisco, daylight, colour. First photograph of stz_002; pin moved 37 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1f1d159f-835d-4bfa-b477-31e57f3a8921",
    "seen": "2026-12-13",
    "kind": "photo of a tree we map",
@@ -161,8 +205,8 @@
     "score": null,
     "note": "nothing measurable about Dragon Tree (Dracaena draco)"
    },
-   "verdict": null,
-   "reason": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole dragon tree in Plaza del Chicharro, stout trunk forking into sword-leaf rosettes with orange berries, blue sky. First photograph of stz_006; pin moved 8 m to the reader's fix.",
    "hidde": null,
    "agreed": null
   },
@@ -190,7 +234,7 @@
     "note": "nothing measurable about Blue Atlas Cedar"
    },
    "verdict": "publish",
-   "reason": "Whole blue Atlas cedar in daylight, photo GPS in Wombat Hill Botanic Gardens, plaque shows National Trust register listing. Live as daylesford/dyl_001.",
+   "reason": "Photograph viewed: the whole blue Atlas cedar on the lawn of the Wombat Hill Botanic Gardens, daylight. GPS fix from the photo. Live as daylesford/dyl_001, a new place; the reader's second photograph shows the National Trust plaque (Register of Significant Trees of Victoria), used as the source; the age is the reader's.",
    "hidde": null,
    "agreed": null
   },
@@ -218,7 +262,7 @@
     "note": "nothing measurable about Horse Chestnut"
    },
    "verdict": "publish",
-   "reason": "Spreading horse chestnut in full leaf, photo GPS in the same gardens, a visitor stands small beside it, the tree is the subject. Live as daylesford/dyl_002.",
+   "reason": "Photograph viewed: the whole wide horse chestnut beside a path in the Wombat Hill Botanic Gardens, many lichen-grey limbs under a deep green crown, a visitor at the edge for scale. GPS fix from the photo. Live as daylesford/dyl_002; the reader's age and words on the page as theirs.",
    "hidde": null,
    "agreed": null
   },

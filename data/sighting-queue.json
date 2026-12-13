@@ -1,53 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-13",
- "queue": [
-  {
-   "sighting_id": "1f1d159f-835d-4bfa-b477-31e57f3a8921",
-   "user_id": "p_a7aaeab75e7a1cbce6cd093a",
-   "tree_id": "stz_006",
-   "city_slug": "santa-cruz-de-tenerife",
-   "city": "Santa Cruz de Tenerife",
-   "tree_name": "Dragon Tree of Plaza del Chicharro",
-   "match": "app",
-   "distance_m": 8,
-   "mine": false,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Dragon Tree (Dracaena draco)",
-   "recognise": "You can recognise it by the dragon tree's stout trunk forking into a crown of sword-shaped leaves. It stands right beside the Chicharro monument, the fish sculpture in this small square.",
-   "tree_girth_cm": null,
-   "tree_height_m": null,
-   "story": "Santa Cruz lists only seven dragon trees in its catalogue of singular trees, and this one shares a small square with a monument to a fish. Plaza del Chicharro is named for the chicharro, and the fish sculpture stands right beside the tree, close enough that it can hide the trunk from the wrong side of the square.\n\nThe tree is on the city's register and on the municipal route of singular trees, and that is most of what is written about it. There is no recorded height, no girth and no planting date. With this species the gap has a reason beyond missing paperwork. A dragon tree lays down no annual rings, so nobody can count years in its trunk. The island's Cabildo estimates the age of its liste",
-   "name": "Dragon Tree of Plaza del Chicharro",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-10",
-   "photo_path": "p_a7aaeab75e7a1cbce6cd093a/1F1D159F-835D-4BFA-B477-31E57F3A8921.jpg",
-   "long_edge": 1600,
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": 28.4675633333333,
-   "longitude": -16.250855,
-   "file": "out/sightings/1f1d159f-835d-4bfa-b477-31e57f3a8921.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 85.7,
-    "contrast": 53.3,
-    "colour": 0.19,
-    "blown": 0.0,
-    "dark": 0.02,
-    "subject": 85.7,
-    "subject_colour": 0.19
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }

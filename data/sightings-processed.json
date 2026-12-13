@@ -11224,6 +11224,36 @@
   "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd": {
    "outcome": "published",
    "date": "2026-12-13"
+  },
+  "6f5ded32-351e-4f6a-a23f-b596041bc826": {
+   "outcome": "published",
+   "date": "2026-12-13",
+   "tree_id": "stz_002",
+   "city_slug": "santa-cruz-de-tenerife",
+   "file": "stz_002-moreton-bay-figs-of-plaza-de-san-francisco.jpg",
+   "reason": "The whole lower tree of a huge fig: a buttressed trunk on a spreading mat of surface roots, aerial roots hanging, the white church front with its arched wooden door and stone steps behind, daylight, colour. GPS 37 m from our pin. Species seen: big fig: thick buttressed trunk, sprawling surface roots",
+   "lat": 28.4677366666667,
+   "lon": -16.24912,
+   "extras": 0,
+   "pin_checked": "2026-12-13"
+  },
+  "1f1d159f-835d-4bfa-b477-31e57f3a8921": {
+   "outcome": "published",
+   "date": "2026-12-13",
+   "tree_id": "stz_006",
+   "city_slug": "santa-cruz-de-tenerife",
+   "file": "stz_006-dragon-tree-of-plaza-del-chicharro.jpg",
+   "reason": "The whole dragon tree in a small paved square: a stout trunk forking into dozens of grey branches, each ending in a rosette of sword-shaped leaves, orange berry clusters, cafe terraces and a tall building behind, blue sky, daylight, colour. GPS 8 m from our pin. Species seen: dragon tree: stout sing",
+   "lat": 28.4675633333333,
+   "lon": -16.250855,
+   "extras": 0,
+   "pin_checked": "2026-12-13"
+  },
+  "3c859204-738d-494e-8528-1b4cd6aa8d2f": {
+   "outcome": "held",
+   "date": "2026-12-13",
+   "tree_id": "stz_001",
+   "reason": "wrong_tree: a big fig with a buttressed trunk and hanging aerial roots, daylight, colour, a good photograph. But its GPS stands 147 m from our Plaza del Principe pin and about 30 m from our Moreton Bay figs of Plaza de San Francisco (stz_002), the same reader's photo there was taken 37 m away, and t"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
