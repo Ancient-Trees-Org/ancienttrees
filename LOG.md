@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, third attempt (GitHub): nothing published, shelf and depth lanes empty
+
+- Pulled, no claims standing, READY 0. Checked every lane that is open while own research is paused: `enrich.py --next` (nothing anywhere), `recognise.py --stuck` (0), `reader_words.py` (0 notes; 3 mail sentences wait for the sender's yes), `pagegaps.py` (6 species, 5 park intros, all under the strict cut and no new page types, so left).
+- Still red and needing a Mac or emulator: iOS explore left-edge clip, three open Android bugs, `getCenter` web error (1 page, orange). Nothing here could be reproduced on this runner.
+
 ## 2026-12-13 night run, second attempt (GitHub): nothing published, nothing left to write
 
 - Pulled, no claims standing, READY is 0. Of the verified files only taiwan (1) and wexford (1) lack a story; the rest are stale or flagged as duplicates or id clashes, so no write pass was worth dispatching. Own research stays paused.
