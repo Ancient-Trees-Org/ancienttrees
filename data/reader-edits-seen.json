@@ -131,6 +131,24 @@
     "species": "Olive"
    }
   },
+  "03121f36-bad6-4b94-a8d8-ee78ca0103c0": {
+   "seen_at": "2026-12-13T09:33:30",
+   "tree": "castlemaine/cmn_003",
+   "values": {
+    "age": "Over 500 years",
+    "girth_cm": 300,
+    "lat": -37.148936,
+    "lng": 144.163819,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "The Big Tree in Guildford",
+    "note": "f5641b28fa025087",
+    "species": "River Red Gum"
+   }
+  },
   "04cf3b8e-6eef-4ed2-a40a-d4443f49dd23": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "langwarrin/lwr_001",
