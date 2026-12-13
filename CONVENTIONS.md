@@ -4704,3 +4704,19 @@ Hidde: "dat iedereen die met een Android binnenkomt ook de App Store link naar G
 PostHog, 12 and 13 December: of new Android phones that tapped "Continue with Google", about 1 in 4 never came back from the Custom Tab (17 of the 59 who did not get past the wall). That page asks for an address and a password unless Chrome is already signed in. AllTrails and Airbnb on Android show Android's own sheet instead, the Google accounts already on the phone, one tap; Google's guidance is the same (developer.android.com/identity/sign-in/credential-manager-siwg, Credential Manager's Sign in with Google). Hidde, the same day: "ok wtf lets do it their way then".
 
 Built for Android (account/GoogleOneTap.kt): the sheet first, Supabase's id_token grant with the web client Supabase's Google provider already holds, and the Custom Tab whenever the phone cannot show the sheet. The iPhone keeps ASWebAuthenticationSession, where Safari's own Google session usually makes it one tap already.
+
+## Google's account sheet before the button, on Android (2026-12-13, read)
+
+Google's implementation guide (developer.android.com/identity/sign-in/credential-manager-siwg-implementation, read 2026-12-13) has two requests: first "attempt a Google sign-in request" with `GetGoogleIdOption`, the bottom sheet of the phone's accounts (authorized accounts with auto-select first, then all accounts), and the "Sign in with Google" button (`GetSignInWithGoogleOption`) when the person dismissed that sheet or has no account on the phone. Ours asks only after the button is tapped (GoogleOneTap.kt). PostHog, 14 days: 66 of 487 new Android phones saw the wall and tapped nothing. Not built; drafts/convention-gaps-2026-12-13.md #1.
+
+## The link in a sign-in mail points at our own address (2026-12-13, Supabase read, references from memory)
+
+Slack, Notion and Medium mail a link to their own domain, which the phone opens straight in the app because it is the tapped link itself (Universal Links and App Links are not honoured at the end of a redirect: Account.swift's 2026-10-14 note). Supabase documents the template: `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email`, spent with `verifyOtp({ token_hash, type })` (supabase.com/docs/guides/auth/auth-email-passwordless). Ours links to supabase.co's verify, which redirects to `ancienttrees://auth-callback` (send-email/index.ts), so a computer cannot open it. Not built; drafts/convention-gaps-2026-12-13.md #2.
+
+## The code from the mail works on the website too (2026-12-13, from memory)
+
+Slack, Notion and Airbnb's websites show a code field after sending a sign-in mail, so the code works on whichever device reads the mail. Our apps take the eight digits; the website waits only for the link. The field carries `autocomplete="one-time-code"` and `inputmode="numeric"`. Not built; drafts/convention-gaps-2026-12-13.md #3.
+
+## Autofill hints on an email field (2026-12-13, read)
+
+An email field names itself to the phone's autofill: `.textContentType(.emailAddress)` on the iPhone (ours has it), `Modifier.semantics { contentType = ContentType.EmailAddress }` in Compose (developer.android.com/develop/ui/compose/text/autofill; ours does not), `autocomplete="email"` on the `<input>` itself on the web (ours sits on the `<form>`, where only on and off count). Not built; drafts/convention-gaps-2026-12-13.md #4.
