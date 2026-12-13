@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-13 night run (GitHub): nothing published, one red found and left for a Mac
+
+- Own research is paused and READY is 0, so no pass was dispatched. Reader inbox and backlog empty; the two new tree notes (Castlemaine, Samoëns) are friendly, kept, marked seen. Web errors orange only (one report of a `getCenter` TypeError, under threshold).
+- **iOS app red, found not fixed:** the scheduled ios.yml has failed 4 runs in a row (12-11 21:49 to 12-13 06:44). The sweep says `explore` on the iPhone SE has two `Image` elements starting at x=-21 (CLIPPED, hangs off the left edge, not in a shelf, appfit.py:477). Nothing in the build changed that day apart from HeaderDisc, Discover and the sign-in sheet, so look there first. It needs the xcresult (406 MB artifact; `gh api` was refused here) or a simulator, so a Mac session should take it.
+- Three open app bugs without a test (Android pin move on add, white flash opening the big map, jerky Nearby header) need an emulator; not touched here.
+- Not done: the two Dependabot branches (a session merges them by hand). The brief's missing morning package belongs to the Mac.
+
 ## 2026-12-13 reader judge: a second Morley tuart and a candelabra pine in the Bloemendaal dunes are live
 
 - **New on the site:** **the Tuart by the Picnic Shelter** (perth/per_012). It stands alone on a park lawn by Drake Way in Morley: one short, very thick trunk splitting low into many great limbs, with a picnic shelter beside it. The same reader sent per_011 this morning. This tree is 171 m from that one and is a different trunk in a different setting. Its pin comes from the phone's GPS (confirmed). The reader's "100?" years and 7.5 m girth are stated as theirs.
