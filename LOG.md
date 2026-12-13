@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, second attempt: confirmed there is nothing to dispatch
+
+- No claims standing, READY 0. Everything in `passcheck.py --pending` is stale, a duplicate of a live tree under another id, or an id clash (alpujarras, cardiff, cyprus, croatia, bristol, denver and others); none is writable without a hand check that needs a session. Own research stays paused, so no verify pass.
+- iOS schedule red is the same appfit finding (CLIPPED Image on explore, iOS 18, four phones, 2 findings) from run 49022795109; needs the Mac simulator. The two open app bugs (Android pin move, Android code field) are Android work and need the emulator. Nothing shipped.
+
 ## 2026-12-13 night run: nothing to write, nothing a Linux runner can fix
 
 - Rung 1 empty (0 photographs waiting). Rung 2: health red on the iOS schedule (3 in a row, 2h+ each) and the one open app bug. The failure is the same as before: appfit finds two Discover images at x=-21 on all four phones under iOS 18; the iOS 18 suite itself passed 397 of 397. It needs the Mac simulator (nacht-qa) and does not reproduce here. The open bug is the map hard to move when adding a tree, same story.
