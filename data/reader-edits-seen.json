@@ -2044,6 +2044,23 @@
     "species": "Fig"
    }
   },
+  "558e282e-5538-4c42-a027-913b6a04520a": {
+   "seen_at": "2026-12-13T11:06:15",
+   "tree": "bloemendaal/bmd_001",
+   "values": {
+    "age": "80-120 years",
+    "girth_cm": null,
+    "lat": 52.412862,
+    "lng": 4.6048,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Black pine in the dunes",
+    "note": "74b7c8e0dfc5cc9a",
+    "species": "Spanish Black Pine"
+   }
+  },
   "573d898a-ee95-4065-8881-c949fb216be4": {
    "seen_at": "2026-12-08T10:50:55",
    "tree": "naples/nap_034",
@@ -3268,6 +3285,22 @@
     "name": "Ficus macrophylla near Naples",
     "note": null,
     "species": "Ficus macrophylla (Villa di)"
+   }
+  },
+  "8c0cc8c7-5374-4bed-81b2-be968d35e9ea": {
+   "seen_at": "2026-12-13T11:06:15",
+   "tree": "perth/per_012",
+   "values": {
+    "age": "100?",
+    "girth_cm": 750,
+    "lat": -31.906809,
+    "lng": 115.899182,
+    "months": [
+     12
+    ],
+    "name": "Tuart",
+    "note": null,
+    "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
   "8e99752e-a501-45c2-8247-ab981c960467": {
