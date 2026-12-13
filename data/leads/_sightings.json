@@ -19607,11 +19607,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Photograph viewed 2026-12-13: a big beech beside a leaf-covered forest track under golden larches, a dry-stone wall and wooden rail on the right, autumn light. The tree itself may well be worth a page, but the picture is 1080 by 769 px with no camera data, a social-media width and crop, with the polish of a landscape photographer's shot, and an autumn scene sent in December: we cannot tell who took it. doubt_photo, the standard mail asks whether they took it themselves. Pin hand-placed near Madonna della Bassa, Rubiana (TO); no register or article found for a monumental beech there.",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: a big beech at the edge of a leaf-covered forest track among golden larches, its short grey trunk splitting low into several tall limbs, a dry-stone wall and a wooden rail across the track, autumn light, colour. Held as doubt_photo the same day; the reader's mail reply (feedback row 2494) says they took it themselves, so it is live as rubiana/rub_001 under the closed list (Hidde, 2026-11-17).",
    "seen": "2026-12-13",
-   "hold": "doubt_photo",
-   "judged": "2026-12-13"
+   "judged": "2026-12-13",
+   "published_as": "rubiana/rub_001"
   },
   {
    "sighting_id": "8a0b5aca-33e0-449b-ae6d-21644b72aada",

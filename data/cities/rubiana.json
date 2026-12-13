@@ -1,0 +1,73 @@
+{
+  "city": "Rubiana",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Rubiana is a hill village in the Metropolitan City of Turin, on the slopes where the Susa valley opens towards the plain, about twenty kilometres west of the city. On a forest track above it grows a big beech that a reader puts at about four hundred years old, its short grey trunk splitting into several great stems over a path deep in leaves. A reader sent us its photograph in late autumn, the larches gold around it.",
+  "meta_description": "A big old beech on a forest track above Rubiana, west of Turin, sent by a reader: where it stands and what we know about it.",
+  "hero_tree_id": "rub_001",
+  "oldest_tree_id": "rub_001",
+  "question_meta": "A big old beech on a forest track above Rubiana, west of Turin, sent by a reader: where it stands and what we know about it.",
+  "question_answer": "A reader sent us a great beech beside a forest track on the slopes above Rubiana, near the Madonna della Bassa; they put it at about 400 years old.",
+  "question_context": "Rubiana sits in the hills at the mouth of the Susa valley, about twenty kilometres west of Turin, and its slopes are wooded with beech, chestnut and larch. A reader who walked a forest track there sent us a photograph of this beech and puts it at about four hundred years old. In their picture the track climbs between the trees, thick with fallen copper leaves, a dry-stone wall and a wooden rail along one side. The beech stands at the very edge of it on the other: a short, broad, pale grey trunk, scarred low down where old limbs came away, breaking a little above head height into several great stems that spread over the path. Golden larches stand all round it. The age is the reader's estimate, not a record or a measurement we have seen, and we have no girth for the tree yet. Our pin marks the area near the Madonna della Bassa, so look for the trunk right beside the track. Readers who know the tree, or have measured it, can tell us on its page.",
+  "faq": [
+    {
+      "q": "Where is the great beech above Rubiana?",
+      "a": "Beside a forest track on the slopes above Rubiana, near the Madonna della Bassa, west of Turin. Our pin marks the area."
+    },
+    {
+      "q": "How old is it?",
+      "a": "A reader puts it at about 400 years. That is their estimate; we have not seen a source for its age."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "The reader photographed it in late autumn, when the beech and the larches around it turn copper and gold."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rub_001",
+      "name": "The Great Beech above Rubiana",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "about 400 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Forest track near the Madonna della Bassa, above Rubiana, Metropolitan City of Turin",
+        "latitude": 45.1591818498467,
+        "longitude": 7.40549875054653,
+        "neighbourhood": "Rubiana"
+      },
+      "how_to_recognise": "A big beech standing right at the edge of a leaf-covered track among larches, its short pale trunk splitting low into several tall stems, with a dry-stone wall and a wooden rail across the track from it.",
+      "access": "Beside a forest track on the slopes above Rubiana, reached on foot; the reader walked it. Our pin marks the area, and we have not confirmed who keeps the track.",
+      "story": "\"Circa 400 anni,\" about four hundred years, is the age the reader gives this beech, which they sent us from the wooded slopes above Rubiana, a village in the hills west of Turin at the mouth of the Susa valley.\n\nTheir photograph shows why they stopped. A forest track runs uphill between the trees, deep in fallen copper leaves, with a dry-stone wall and a wooden rail along one side. On the other, right at the edge of the track, stands the beech. Its trunk is short and broad, pale grey and scarred low down where old limbs once came away, and a little above head height it breaks into several great stems that climb and spread far over the track. Around it the larches have gone gold, and the low sun lays long shadows across the path.\n\nFour centuries is the reader's estimate, not a measurement or a record we have seen, and we have no girth for it yet. If you walk this track and know more about the tree, or have measured it, tell us here and we will add it with your figures.\n\nOur pin marks the area. Go in late autumn, as the reader did, when the larches and the beech turn together.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "44aec6e0-ae6d-4945-80bb-0b414d3a0261",
+        "date": "2026-12-13"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "44aec6e0-ae6d-4945-80bb-0b414d3a0261",
+        "date": "2026-12-13",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (44aec6e0-ae6d-4945-80bb-0b414d3a0261). Photograph viewed: a big beech at the edge of a leaf-covered forest track among golden larches, its short grey trunk splitting low into several tall limbs, a dry-stone wall and a wooden rail across the track, autumn light, colour. Held earlier the same day as doubt_photo (1080 by 769 px, no camera data, an autumn scene sent in December); the reader answered our ask by mail (feedback row 2494) that they took the photograph themselves, which puts it up (BRIEF_READER_JUDGE.md \"A screenshot waits for its maker's yes\"). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'European Beech', species 'European Beech', age 'Circa 400 anni', girth None cm. Every figure on the page is stated as theirs. No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rub_001-great-beech-above-rubiana.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1080,
+        "height": 769,
+        "source": "contributor",
+        "contributor_user_id": "p_5f9c65865cbdb716d8ee3999",
+        "sighting_id": "44aec6e0-ae6d-4945-80bb-0b414d3a0261",
+        "note": "Photographed by a reader and sent through the app; viewed by the reader judge on 2026-12-13: a big beech at the edge of a leaf-covered forest track among golden larches, its short grey trunk splitting low into several tall limbs, a dry-stone wall and a wooden rail across the track, autumn light, colour. The reader confirmed by mail the same day that they took it themselves. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date as the app sent it",
+        "season_seen": "turning"
+      }
+    }
+  ]
+}

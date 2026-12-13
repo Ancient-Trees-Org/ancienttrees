@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: the Great Beech above Rubiana live on its reader's yes
+
+- New place, Rubiana (Piedmont, west of Turin), rub_001 "The Great Beech above Rubiana". This morning it was held as `doubt_photo`. The reader has now answered our mail (feedback 2494) that they took the photograph themselves, so it went up this run with their photo: a big beech at the edge of a leaf-covered track among golden larches. The pin is where they placed it in the app, so it is approximate. Their "circa 400 anni" is on the page as their estimate. The photo is filed under autumn by what it shows (`turning`). As a one-tree place it has no place page, and its names in other languages are looked up. Feedback closed `handled`. Their reply was thanks, so nothing to quote (`reader_words --done`).
+- Nothing else waiting: no copyright notices, queue photographs, reports, note checks, readers' edits or further photographs.
+
 ## 2026-12-13 reader judge: the Michelangelo cypress of the Baths of Diocletian, Rome, live
 
 - New in Rome, rom_034 "The Michelangelo Cypress of the Baths of Diocletian": a reader sent two photographs marked "not sure which tree" (report 1000203, among the Piazza Vittorio podocarp and cedar and the Colle Oppio pine). It is none of those. It is the propped, hollow old cypress beside the dolphin fountain in the great cloister of the Museo Nazionale Romano, which the museum itself calls the centuries-old "cypress of Michelangelo". The pin is the photograph's own location, and OpenStreetMap puts it on the cloister's colossal heads, which you can see in the shot. The second photograph, the whole tree from the trunk to the crown, leads. The first is in the gallery. Species left at genus. Paid entry. Italian overlay written. The Rome FAQ now says three trees need a ticket, and the Italian counts now read 33. Report closed `holds`, since the sighting settled it.
