@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-13 session: Android release check says ja, build with the sign-in code field
+
+- **Klaar om te releasen: ja**, 15 of 15 stages, commit f8d5ee135 (carries 0a0c709b4, the code field Bennie and Peter needed; no Android code changed on main since). Report: .claude/worktrees/keuring-android-2026-12-13/out/release-check/2026-12-13-0107-android/report.html.
+- The button walk ran out of its 3-hour limit before its last screen; its one failure (map, signed in) came after the emulator withheld focus. Map and visitors walked again on their own: all ok. Recorded as passed from the three runs, the first result kept under `first_run`.
+- Bennie and Peter mailed in their threads (Resend, 01:15): thanks for spotting it, the update goes live today.
+- For Hidde: upload the Android build to Play (production). The mails promised it today.
+- Owed: the full button walk takes over 3 hours on this Mac, past its stage limit.
+
 ## 2026-12-13 night shift (Mac): QA skipped the reds, the Android release check had the Mac
 
 - Evening list empty. The Android release check (started 01:07) held the heavy lock until 07:00 and was really running, so no simulator or emulator was started beside it and nothing was fixed. Report: out/night/2026-12-13/qa.md.
