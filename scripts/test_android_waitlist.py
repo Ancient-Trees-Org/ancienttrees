@@ -19,6 +19,13 @@ def test_wave_skips_accounts_android_recent_and_blocked():
     assert pick == ["old@x.org", "new@x.org"], pick
 
 
+def test_a_test_invitation_is_not_a_launch_mail():
+    sent = [{"to": "tester@x.org", "batch": "android-test-invite-2026-11-19", "date": "2026-11-19"},
+            {"to": "told@x.org", "batch": "android-launch-wave2", "date": "2026-12-12"}]
+    pick = aw.choose_wave(["tester@x.org", "told@x.org"], {}, sent, [], TODAY, 10)
+    assert pick == ["tester@x.org"], pick
+
+
 def test_clear_typos_are_corrected_and_deduplicated():
     at = "@"  # addresses built in parts: qa keeps whole provider addresses out of the repo
     wl = ["a" + at + "gmail.con", "a" + at + "gmail.com", "b" + at + "libwro.it", "c" + at + "gmail.comm",

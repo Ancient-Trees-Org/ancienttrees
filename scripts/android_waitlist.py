@@ -74,7 +74,10 @@ def blocked(address, do_not_contact):
 
 def choose_wave(waitlist, accounts, sent, do_not_contact, today, size):
     """waitlist: addresses newest first. sent: send-log rows. Returns the addresses to mail."""
-    android = {s["to"].lower() for s in sent if (s.get("batch") or "").startswith("android-")}
+    # Only a LAUNCH mail counts as told: November's test invitations asked people to
+    # join a closed test and never said the app was out (Hidde, 2026-12-13: "waarom
+    # niet de rest?", 1,413 test-invited addresses without an account had no launch mail).
+    android = {s["to"].lower() for s in sent if (s.get("batch") or "").startswith("android-launch")}
     since = (today - datetime.timedelta(days=REST_DAYS)).isoformat()
     recent = {s["to"].lower() for s in sent if s.get("to") and (s.get("date") or "") >= since}
     seen, pick = set(), []
