@@ -35,9 +35,9 @@ concurrency:
 jobs:
   send:
     runs-on: ubuntu-latest
-    # 90, not 10 (2026-12-13): a batch of 1,700 in brake steps of 25 runs
-    # past ten minutes.
-    timeout-minutes: 90
+    # 240, not 10 (2026-12-13): the brake waits 90 s after every 25, so a
+    # batch of 1,700 takes about two hours.
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
 
@@ -63,6 +63,10 @@ jobs:
           # The mail brake reads Resend with it; without it a run is blind and
           # sends at most 25 first mails.
           RESEND_READ_KEY: ${{ secrets.RESEND_READ_KEY }}
+          # mailer.py notes every send on the shared list at once and reads it
+          # before each mail (SentByAnotherRun): without this key it can do
+          # neither, and a second run could mail the same person again.
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python3 scripts/outreach_send.py "${{ inputs.batch }}" --send
 
       # The record is the guard. An address sent here and not written back is an
