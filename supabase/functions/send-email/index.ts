@@ -26,6 +26,8 @@ import nodemailer from "npm:nodemailer@6.9.16";
 
 const FROM = "Ancient Trees <info@ancienttrees.app>";
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
+// The landing of the apps' own sign-in link (see ownLink below).
+const OWN_AUTH = "https://ancienttrees.app/auth";
 // The same list as YAHOO_FAMILY in scripts/mailer.py (qa's
 // check_one_mail_route_rule() keeps them equal). Every mail this hook sends is
 // one the person asked for, so only these addresses go through Resend.
@@ -273,8 +275,19 @@ Deno.serve(async (req) => {
   }
 
   const kind = email_data.email_action_type;
-  const url = `${SUPABASE_URL}/auth/v1/verify?token=${encodeURIComponent(email_data.token_hash)}` +
-    `&type=${encodeURIComponent(kind)}&redirect_to=${encodeURIComponent(email_data.redirect_to || email_data.site_url || "https://ancienttrees.app")}`;
+  // OUR OWN LINK FOR THE APPS (2026-12-13, drafts/convention-gaps-2026-12-13.md
+  // #2): an app build that asks with redirect_to https://ancienttrees.app/auth?app=1
+  // gets a button to our own /auth with the hash (Supabase's documented
+  // {{ .SiteURL }}/auth/confirm?token_hash= template). The phone hands a TAPPED
+  // link to our domain to the installed app, which spends the hash itself; a
+  // computer or a phone without the app gets the /auth page, which spends it on
+  // the web. Every other caller (older app builds with ancienttrees://, the
+  // website with its page path) keeps Supabase's own verify link unchanged.
+  const ownLink = (email_data.redirect_to || "").startsWith(OWN_AUTH + "?app=");
+  const url = ownLink
+    ? `${OWN_AUTH}?token_hash=${encodeURIComponent(email_data.token_hash)}&type=${encodeURIComponent(kind)}`
+    : `${SUPABASE_URL}/auth/v1/verify?token=${encodeURIComponent(email_data.token_hash)}` +
+      `&type=${encodeURIComponent(kind)}&redirect_to=${encodeURIComponent(email_data.redirect_to || email_data.site_url || "https://ancienttrees.app")}`;
   const { subject, html } = render(kind, url, email_data.token, user.new_email || user.email);
   const to = user.email;
   // Only the mails a person waits on to get in; a password reset or invite to

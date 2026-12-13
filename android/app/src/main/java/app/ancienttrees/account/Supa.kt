@@ -18,6 +18,14 @@ object Supa {
     const val CALLBACK = "ancienttrees://auth-callback"
 
     /**
+     * The sign-in mail's return (2026-12-13): the send-email hook reads the "?app="
+     * and puts a link to our own /auth with the token hash in the mail, which the
+     * phone hands straight to this app. On Supabase's allow-list (checked with
+     * admin/generate_link the same day).
+     */
+    const val MAIL_RETURN = "https://ancienttrees.app/auth?app=android"
+
+    /**
      * A TEST'S ANSWER FOR ONE ENDPOINT (2026-12-08, the sign-in form walk): an
      * androidTest sets it so /auth/v1/otp answers 200 without a mail going out;
      * a null from it lets the request reach the network as usual. Only

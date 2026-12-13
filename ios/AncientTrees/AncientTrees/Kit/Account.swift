@@ -433,7 +433,12 @@ public final class Account {
         // callback Google sign-in uses, so it is already on Supabase's
         // allow-list. The cost: a link opened on a computer goes nowhere, and
         // this sheet is only ever reached from the phone.
-        let back = OAuth.callback
+        // OUR OWN LINK SINCE 2026-12-13: the hook sees mailReturn's "?app=" and
+        // puts https://ancienttrees.app/auth?token_hash=.. in the mail itself, a
+        // TAPPED Universal Link, which iOS does hand to the app (the 10-14
+        // failure was a Universal Link at the END of a redirect). A computer
+        // opening it is signed in by the /auth page.
+        let back = Self.mailReturn
         let escaped = back.addingPercentEncoding(
             withAllowedCharacters: .alphanumerics) ?? back
         var otp: [String: Any] = ["email": clean, "create_user": true]
@@ -497,6 +502,22 @@ public final class Account {
     /// for every other universal link this app receives.
     @discardableResult
     public func signInFromLink(_ url: URL) async -> Bool {
+        // THE MAIL'S OWN LINK (2026-12-13, drafts/convention-gaps-2026-12-13.md
+        // #2): https://ancienttrees.app/auth?token_hash=..&type=.., TAPPED in the
+        // mail, so iOS hands the Universal Link straight here (no supabase.co hop,
+        // no redirect at the end for iOS to ignore). The hash is spent once.
+        if let (hash, type) = Self.ownLinkHash(url) {
+            state = .working
+            problem = nil
+            let r = Supa.request("/auth/v1/verify", body: ["token_hash": hash, "type": type])
+            guard let parsed = await Self.send(r) else {
+                state = .signedOut
+                problem = String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one.")
+                return false
+            }
+            store(parsed)
+            return true
+        }
         // OAuth.fragment reads exactly this shape already, because Supabase
         // returns its tokens the same way to the Google callback as it does to
         // a magic link. Writing a second copy here is the mistake the comment
@@ -514,6 +535,22 @@ public final class Account {
         }
         store(parsed)
         return true
+    }
+
+    /// The sign-in mail's return (2026-12-13): the send-email hook reads "?app="
+    /// and mails a link to our own /auth with the token hash. On Supabase's
+    /// allow-list (admin/generate_link, the same day).
+    nonisolated public static let mailReturn = "https://ancienttrees.app/auth?app=ios"
+
+    /// The token hash and its type from the mail's own link, or nil for any
+    /// other address (our host over https, path /auth, a non-empty hash).
+    nonisolated public static func ownLinkHash(_ url: URL) -> (String, String)? {
+        guard url.scheme == "https", url.host == "ancienttrees.app", url.path == "/auth",
+              let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems,
+              let hash = items.first(where: { $0.name == "token_hash" })?.value, !hash.isEmpty
+        else { return nil }
+        let type = items.first(where: { $0.name == "type" })?.value ?? ""
+        return (hash, type.isEmpty ? "email" : type)
     }
 
     // MARK: - the Apple route

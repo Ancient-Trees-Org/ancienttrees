@@ -143,7 +143,7 @@ class Account(context: Context) {
         }
         state = SignIn.Working
         problem = null
-        val back = URLEncoder.encode(Supa.CALLBACK, "UTF-8")
+        val back = URLEncoder.encode(Supa.MAIL_RETURN, "UTF-8")
         val body = JSONObject().put("email", clean).put("create_user", true)
             .apply { if (mail != null) put("data", mail) }.toString()
         linkStep(clean, send = { Supa.send("/auth/v1/otp?redirect_to=$back", body = body).ok }) { s, p ->
@@ -273,6 +273,7 @@ class Account(context: Context) {
      * signs nobody in. False for a link that carries no tokens.
      */
     suspend fun handleCallback(uri: Uri): Boolean {
+        ownLinkHash(uri.toString())?.let { (hash, type) -> return spendHash(hash, type) }
         if (uri.scheme != "ancienttrees" || uri.host != "auth-callback") return false
         val f = fragment(uri.encodedFragment ?: uri.encodedQuery.orEmpty())
         val refresh = f["refresh_token"]
@@ -297,6 +298,28 @@ class Account(context: Context) {
         // After a restart there is no open ask to close (Measure.restartDone).
         Measure.restartDone(Measure.signInAsk, f["type"])?.let { Measure.event("signin_done", it) }
         return true
+    }
+
+    /**
+     * THE MAIL'S OWN LINK (2026-12-13, drafts/convention-gaps-2026-12-13.md #2):
+     * https://ancienttrees.app/auth?token_hash=..&type=.., tapped in the mail and
+     * handed to the app by its verified App Link, with no supabase.co hop. The
+     * hash is spent here, once; a used or expired one says so as the old link did.
+     */
+    private suspend fun spendHash(hash: String, type: String): Boolean = withContext(NonCancellable) {
+        Measure.signInStep("came_back", mapOf("method" to "email_link"))
+        state = SignIn.Working
+        problem = null
+        val r = Supa.send("/auth/v1/verify", body = hashBody(hash, type))
+        val fresh = if (r.ok) parse(r.body) else null
+        if (fresh == null) {
+            state = SignIn.SignedOut
+            problem = Problem.LINK_USED
+            return@withContext false
+        }
+        store(fresh)
+        Measure.restartDone(Measure.signInAsk, "email_link")?.let { Measure.event("signin_done", it) }
+        true
     }
 
     // MARK: a token that will still be accepted
@@ -387,6 +410,27 @@ class Account(context: Context) {
     }
 
     companion object {
+        /**
+         * The token hash and its type from the mail's own link
+         * (https://ancienttrees.app/auth?token_hash=..&type=..), or null for any
+         * other address. Only our own host over https: a look-alike signs nobody in
+         * anyway, since the server spends the hash, but it is never even sent.
+         */
+        fun ownLinkHash(url: String): Pair<String, String>? {
+            val u = runCatching { java.net.URI(url) }.getOrNull() ?: return null
+            if (u.scheme != "https" || u.host != "ancienttrees.app" || u.path != "/auth") return null
+            val q = (u.rawQuery ?: return null).split('&').mapNotNull {
+                val i = it.indexOf('=')
+                if (i <= 0) null else it.substring(0, i) to java.net.URLDecoder.decode(it.substring(i + 1), "UTF-8")
+            }.toMap()
+            val hash = q["token_hash"]?.takeIf { it.isNotBlank() } ?: return null
+            return hash to (q["type"]?.takeIf { it.isNotBlank() } ?: "email")
+        }
+
+        /** The body POST /auth/v1/verify takes for a token hash (Supabase's verifyOtp). */
+        fun hashBody(hash: String, type: String): String =
+            JSONObject().put("token_hash", hash).put("type", type).toString()
+
         private const val KEY_REFRESH = "session.refresh"
         const val STAND_IN_ID = "00000000-0000-0000-0000-000000000000"
 

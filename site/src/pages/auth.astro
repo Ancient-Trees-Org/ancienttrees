@@ -33,12 +33,22 @@
 // browser one: if the app had taken the link, this page would never have
 // rendered.
 //
+// OUR OWN LINK SINCE 2026-12-13 (Hidde: "start on the sign-in mail link
+// fix"; drafts/convention-gaps-2026-12-13.md #2). An app that asks with
+// redirect_to=/auth?app=1 gets a mail whose button is THIS page with
+// ?token_hash=...&type=..., Supabase's documented template, no supabase.co hop
+// and no redirect at the end. A tapped link to our own domain is what iOS and
+// Android hand to an installed app reliably, so the app opens and spends the
+// hash itself. When nothing takes it (a computer, a phone without the app),
+// this page spends it: POST /auth/v1/verify, then the same #access_token
+// landing every other link uses, so signin-js stores the session as always.
+//
 // noindex because it is a landing for a single-use token and there is nothing
 // here to find in a search. The orphan check in qa.py exempts noindex pages,
 // which is what lets a page nothing links to exist on purpose.
 import Base from "../layouts/Base.astro";
 import { BASE_URL } from "../lib/schema";
-import { APP_STORE_URL, PLAY_LIVE } from "../lib/site-config";
+import { APP_STORE_URL, PLAY_LIVE, SUPABASE_URL, SUPABASE_KEY } from "../lib/site-config";
 
 const canonical = `${BASE_URL}/auth`;
 ---
@@ -58,11 +68,42 @@ const canonical = `${BASE_URL}/auth`;
     <p class="signin-fine">Signing in on your phone instead? <a href={PLAY_LIVE ? "/get" : APP_STORE_URL}>Get the app</a>.</p>
   </div>
 </main>
+<script is:inline define:vars={{ SB: SUPABASE_URL, SBK: SUPABASE_KEY }}>
+// The mail's own link (above): spend the hash, then land on the fragment form,
+// which signin-js catches in the head exactly as a Supabase redirect.
+(function () {
+  var q = new URLSearchParams(location.search);
+  var hash = q.get('token_hash');
+  window.atAuthHash = !!hash;
+  if (!hash) return;
+  fetch(SB + '/auth/v1/verify', {
+    method: 'POST',
+    headers: { 'apikey': SBK, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ type: q.get('type') || 'email', token_hash: hash })
+  }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (j && j.access_token) {
+      location.replace('/auth#access_token=' + encodeURIComponent(j.access_token)
+        + '&refresh_token=' + encodeURIComponent(j.refresh_token || '')
+        + '&expires_in=' + encodeURIComponent(j.expires_in || 3600));
+    } else {
+      history.replaceState(null, '', '/auth');
+      document.getElementById('auth-wait').hidden = true;
+      document.getElementById('auth-no').hidden = false;
+      document.getElementById('auth-h').textContent = 'That link did not work';
+    }
+  }).catch(function () {
+    document.getElementById('auth-wait').hidden = true;
+    document.getElementById('auth-no').hidden = false;
+    document.getElementById('auth-h').textContent = 'That link did not work';
+  });
+})();
+</script>
 <script is:inline>
 // signin-js has already stored the session and cleaned the URL by the time
 // this runs, so the question here is only which sentence to show. Reading the
 // stored session rather than the hash is deliberate: the hash is gone.
 (function () {
+  if (window.atAuthHash) return;
   var ok = false;
   try {
     var s = JSON.parse(localStorage.getItem('ancienttrees_session') || 'null');
