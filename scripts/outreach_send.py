@@ -125,6 +125,12 @@ def main():
     sent_today = sum(1 for s in sent_log["sent"]
                      if s["date"] == today and s.get("via") == "outreach_send"
                      and not s.get("in_reply_to"))
+    # A batch may carry its own day cap, only with Hidde's words beside it
+    # (`daily_cap_ok`), as the brake's week-complaint lift does (Hidde,
+    # 2026-12-13, the Android wave 3 of 1,872: "gewoon gaan?").
+    day_cap = DAILY_CAP
+    if batch.get("daily_cap") and batch.get("daily_cap_ok"):
+        day_cap = int(batch["daily_cap"])
     already = {s["to"].lower() for s in sent_log["sent"]}
     dnc = {a.lower().strip() for a in sent_log.get("do_not_contact", [])}
 
@@ -272,8 +278,8 @@ def main():
             results.append(f"SKIP  {label}: {to} is on the do-not-contact list, "
                            f"which is never overridden")
             continue
-        if sent_today >= DAILY_CAP and not m.get("in_reply_to"):
-            results.append(f"HOLD  {label}: daily cap of {DAILY_CAP} reached, "
+        if sent_today >= day_cap and not m.get("in_reply_to"):
+            results.append(f"HOLD  {label}: daily cap of {day_cap} reached, "
                            f"re-run tomorrow")
             continue
         if routes_full:
