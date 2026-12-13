@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 night shift (Mac): QA skipped the reds, the Android release check had the Mac
+
+- Evening list empty. The Android release check (started 01:07) held the heavy lock until 07:00 and was really running, so no simulator or emulator was started beside it and nothing was fixed. Report: out/night/2026-12-13/qa.md.
+- iOS red (scheduled, since 12-09): only appfit's two Discover Images at x=-21, tests 397/397 green. The CI's sweep artifact holds no element list, so it needs a Mac run. Suspects: the 60-point trending thumbnails, or appfit checking the left edge before its own "photo cropped by its card" exemption. Not changed without proof.
+- Android red: ButtonWalk signed in (Discover tree card did nothing, 12-12 22:01) and on the 00:04 push the sign-in email walk timed out plus a spacing diff on Discover's trending rank. The running Android release check covers these walks; read its report.
+
 ## 2026-12-13 night run, fifth attempt: same picture, nothing to ship
 
 - prepare.py: READY 0, 390 trees awaiting a writer but none in a pass of six verified; own research paused. health.py rung 2: iOS schedule red and one open Android bug, both Mac-simulator work.
