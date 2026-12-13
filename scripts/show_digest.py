@@ -27,7 +27,10 @@ import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "out", "digest")
-PREVIEW = "/private/tmp/claude-501/-Users-hidde-Documents-Ancienttrees/preview/inspect"
+# Inside the repo (gitignored), never /private/tmp, which macOS clears. Served
+# always on 127.0.0.1:8766 by ~/Library/LaunchAgents/app.ancienttrees.preview.plist
+# (scripts/preview_servers.py --install), so the links keep working.
+PREVIEW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "out", "preview")
 WITHHELD = re.compile(r"^(\d+) chars, read it in the database$")
 
 
