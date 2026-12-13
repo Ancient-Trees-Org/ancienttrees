@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: one mail reply filed, nothing else waiting
+
+- Feedback 2479, a reader's mail reply holding only a link to a newspaper piece on a live documentary about trees, closed `handled` (no ask, nothing to change; the digest shows it whole).
+- Nothing else waiting: no copyright notices, queue photographs, readers' trees, reports, note checks, readers' edits, tips, mailed photos or readers' words. The 33 `lead` rows in _sightings.json are still our own account's. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 reader judge: a hollow veteran oak at Cranleigh goes live
 
 - New place Cranleigh (Surrey) with one reader's tree, cranleigh/crn_001 "The Hollow Oak of Smithwood Common Road" (sighting 6fb76094): a huge pedunculate oak on a roadside verge, short swollen trunk with a dark hollow below the fork, photographed in May (season `fresh_leaf`). Their photograph leads. The pin was placed by hand, so it stays approximate; it falls on Smithwood Common Road. No register entry or article nearby, and no age or girth yet: the page asks readers for them. The congratulation mail goes at the next knock.
