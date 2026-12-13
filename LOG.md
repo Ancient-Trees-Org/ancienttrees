@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-13 night run (third attempt, same window): shelf still empty
+
+- Pulled, no claims standing, leads.py --ready 0, passcheck --pending shows only taiwan 1 and wexford 1 as real unpublished entries (under six, taiwan also within 50 m of a live tree). Own research is paused, so no verify pass. Nothing claimed, nothing shipped.
+
 ## 2026-12-13 night run (second attempt, same window): nothing to write, nothing claimed
 
 - No claims standing, leads.py --ready 0, same as the 20:30 attempt. passcheck --pending: the only real unpublished entries are taiwan 1 and wexford 1 (under six, outside the open countries); everything else is stale or a duplicate by pin or id. Own research is paused, so no verify pass either. ios.yml: the scheduled run and a push run are in progress, the earlier scheduled failure was a 1h56m timeout; not touched.
