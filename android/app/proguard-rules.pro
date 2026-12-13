@@ -16,3 +16,10 @@
 # on any machine (account/ExitWatch.kt, Hidde 2026-11-20 after five crashes on
 # build 3 arrived with no line).
 -keepnames class app.ancienttrees.** { *; }
+
+# Credential Manager reaches Google Play services by reflection (account/GoogleOneTap.kt,
+# 2026-12-13; the rule developer.android.com gives for credentials-play-services-auth).
+-if class androidx.credentials.CredentialManager
+-keep class androidx.credentials.playservices.** {
+  *;
+}

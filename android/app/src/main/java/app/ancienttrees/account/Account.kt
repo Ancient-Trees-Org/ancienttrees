@@ -17,6 +17,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -178,7 +179,41 @@ class Account(context: Context) {
     /** Which provider the last Custom Tab was opened for, so a refusal names the right one. */
     private var lastProvider = "google"
 
-    fun openGoogle(context: Context) = openProvider(context, "google")
+    /** The account sheet's work outlives the screen that asked, as [linkStep] does. */
+    private val scope = kotlinx.coroutines.CoroutineScope(
+        kotlinx.coroutines.SupervisorJob() + kotlinx.coroutines.Dispatchers.Main.immediate)
+
+    /**
+     * Android's own Google account sheet first (GoogleOneTap.kt), the Custom Tab
+     * when the phone cannot show it.
+     */
+    fun openGoogle(context: Context) {
+        val activity = with(GoogleOneTap) { context.activity() }
+        if (activity == null) { openProvider(context, "google"); return }
+        problem = null
+        lastProvider = "google"
+        Measure.signInStep("provider_opened", mapOf("method" to "google"))
+        scope.launch {
+            when (val o = GoogleOneTap.ask(activity)) {
+                is GoogleOneTap.Outcome.Closed -> Measure.signInStep("closed", mapOf("method" to "google"))
+                is GoogleOneTap.Outcome.Fallback -> {
+                    Measure.signInStep("problem", mapOf("problem" to "sheet_" + o.why.lowercase().take(40)))
+                    openProvider(activity, "google")
+                }
+                is GoogleOneTap.Outcome.Token -> signInWithGoogleToken(o.idToken, o.rawNonce)
+            }
+        }
+    }
+
+    /** Spend Google's ID token with Supabase; only its yes signs anybody in. */
+    internal suspend fun signInWithGoogleToken(idToken: String, rawNonce: String) = withContext(NonCancellable) {
+        Measure.signInStep("came_back", mapOf("method" to "google"))
+        state = SignIn.Working
+        val r = Supa.send("/auth/v1/token?grant_type=id_token", body = GoogleOneTap.tokenBody(idToken, rawNonce))
+        val fresh = if (r.ok) parse(r.body) else null
+        if (fresh != null) store(fresh)
+        else { state = SignIn.SignedOut; problem = Problem.GOOGLE_OFF }
+    }
 
     /**
      * SIGN IN WITH APPLE ON ANDROID (2026-11-10): Supabase's ordinary Apple OAuth

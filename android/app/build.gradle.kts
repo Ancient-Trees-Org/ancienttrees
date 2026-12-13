@@ -161,6 +161,13 @@ dependencies {
     // Tree stories in the app's language, translated on the phone (ui/ContentTranslation.kt;
     // Hidde, 2026-12-04: "Ja, bouw het"). Google's own on-device translator, the platform's standard.
     implementation("com.google.mlkit:translate:17.0.3")
+    // GOOGLE SIGN-IN WITH THE PHONE'S OWN ACCOUNT CHOOSER (account/GoogleOneTap.kt;
+    // Hidde, 2026-12-13, "lets do it their way then"): Android's Credential
+    // Manager, the platform's standard, as AllTrails and Airbnb sign in. The web
+    // page in a Custom Tab lost 1 in 4 who tapped Google.
+    implementation("androidx.credentials:credentials:1.5.0")
+    implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
+    implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
     // Crash reports into the PostHog project the app already measures into
     // (account/CrashReporter.kt; Hidde, 2026-11-16: "laten we dat pad volgen
     // zet het in de volgende build en ook android"). Only its crash handler is on.
