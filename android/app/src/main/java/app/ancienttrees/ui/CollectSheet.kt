@@ -164,6 +164,12 @@ class CollectHost(
     val mine: MyTrees? = null,
     /** Opens your own tree's page (navigator.push = .mine), after a photo joins it. */
     val openMine: (String) -> Unit = {},
+    /**
+     * The gallery, through the root's one launcher (PendingPick.kt): the photos come
+     * back to [onPicked] while this sheet is open, or open the flow again for the
+     * same tree when Android ended the app while the person was choosing.
+     */
+    val pickPhotos: ((PendingPick, (List<android.net.Uri>) -> Unit) -> Unit)? = null,
 )
 
 /**
@@ -398,8 +404,8 @@ fun CollectSheet(
             if (jpeg != null) resolve(jpeg)
         }
     }
-    val library = rememberGalleryPick(1 + Collector.MAX_EXTRAS) { uris ->
-        if (uris.isEmpty()) return@rememberGalleryPick
+    fun takeIn(uris: List<android.net.Uri>) {
+        if (uris.isEmpty()) return
         reading = true
         scope.launch {
             val all = uris.mapNotNull { Collector.read(context, it) }
@@ -410,6 +416,12 @@ fun CollectSheet(
             reading = false
             if (first != null && firstJpeg != null) picked(firstJpeg, first, rest.map { it.first }, rest.map { it.second })
         }
+    }
+    // The sheet's own launcher only where no root takes the pick (previews, tests).
+    val ownLibrary = rememberGalleryPick(1 + Collector.MAX_EXTRAS) { takeIn(it) }
+    val library: () -> Unit = {
+        val viaRoot = host.pickPhotos
+        if (viaRoot != null) viaRoot(PendingPick.of(start)) { takeIn(it) } else ownLibrary()
     }
 
     fun openCamera() {
