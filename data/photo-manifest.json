@@ -1658,6 +1658,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bmd_001-candelabra-pine-of-bloemendaal.jpg": {
+   "base": "bmd_001-candelabra-pine-of-bloemendaal",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bot_001-the-tausendjaehrige-eiche-of-boetersheim.jpg": {
    "base": "bot_001-the-tausendjaehrige-eiche-of-boetersheim",
    "widths": [
@@ -2100,6 +2106,12 @@
   },
   "https://ancienttrees.app/photos/bri_018-the-wellingtonias-by-the-lower-pond-combe-dingle.jpg": {
    "base": "bri_018-the-wellingtonias-by-the-lower-pond-combe-dingle",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bri_021-the-kings-weston-deodar.jpg": {
+   "base": "bri_021-the-kings-weston-deodar",
    "widths": [
     500
    ]
@@ -2622,6 +2634,24 @@
   },
   "https://ancienttrees.app/photos/cmn_002-forked-stone-pine-of-castlemaine.jpg": {
    "base": "cmn_002-forked-stone-pine-of-castlemaine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmn_003-big-tree-of-guildford.jpg": {
+   "base": "cmn_003-big-tree-of-guildford",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-03121f36-x1.jpg": {
+   "base": "cmn_003-the-big-tree-of-guildford-03121f36-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-03121f36-x2.jpg": {
+   "base": "cmn_003-the-big-tree-of-guildford-03121f36-x2",
    "widths": [
     500
    ]
@@ -3241,6 +3271,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cop_033-the-plane-tree-of-rosenvaenget-555e8ea7.jpg": {
+   "base": "cop_033-the-plane-tree-of-rosenvaenget-555e8ea7",
+   "widths": [
+    500
+   ]
+  },
   "https://www.dendron.dk/dtr/photos/Populus_acuminata_Bispebjerg_Kirkeg%E5rd_HEL_MG_5078.JPG": {
    "base": "cop_034-the-lanceleaf-cottonwood-of-bispebjerg-kirkegard",
    "widths": [
@@ -3523,6 +3559,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/crn_001-hollow-oak-of-smithwood-common-road.jpg": {
+   "base": "crn_001-hollow-oak-of-smithwood-common-road",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cre_001-the-old-yew-of-cremines-if-millenaire.jpg": {
    "base": "cre_001-the-old-yew-of-cremines-if-millenaire",
    "widths": [
@@ -3669,6 +3711,24 @@
   },
   "https://ancienttrees.app/photos/drw_001-the-cavenagh-street-boab-de83aef2-x2.jpg": {
    "base": "drw_001-the-cavenagh-street-boab-de83aef2-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dyl_001-blue-atlas-cedar-of-wombat-hill.jpg": {
+   "base": "dyl_001-blue-atlas-cedar-of-wombat-hill",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dyl_001-blue-atlas-cedar-of-wombat-hill-x1.jpg": {
+   "base": "dyl_001-blue-atlas-cedar-of-wombat-hill-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dyl_002-spreading-horse-chestnut-of-wombat-hill.jpg": {
+   "base": "dyl_002-spreading-horse-chestnut-of-wombat-hill",
    "widths": [
     500
    ]
@@ -5213,6 +5273,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gnv_014-great-yucca-of-albaro.jpg": {
+   "base": "gnv_014-great-yucca-of-albaro",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gent_Muinkpark_Japanse_notenboom_-_180834_-_onroerenderfgoed.jpg": {
    "base": "gnt_002-the-ginkgo-of-muinkpark",
    "widths": [
@@ -5803,6 +5869,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hwt_001-the-valley-oak-of-highworth-7d994eb5.jpg": {
+   "base": "hwt_001-the-valley-oak-of-highworth-7d994eb5",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hwt_001-valley-oak-of-highworth.jpg": {
    "base": "hwt_001-valley-oak-of-highworth",
    "widths": [
@@ -6189,6 +6261,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ips_001-great-pollard-oak-by-bourne-park.jpg": {
+   "base": "ips_001-great-pollard-oak-by-bourne-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ips_001-the-great-pollard-oak-by-bourne-park-8c6ed139-x1.jpg": {
+   "base": "ips_001-the-great-pollard-oak-by-bourne-park-8c6ed139-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ise_001-kiyomori-camphor.jpg": {
    "base": "ise_001-kiyomori-camphor",
    "widths": [
@@ -6407,6 +6491,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/ad/Kongeegen2.jpg": {
    "base": "jae_001-kongeegen-the-king-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jae_002-snoegen.jpg": {
+   "base": "jae_002-snoegen",
    "widths": [
     500
    ]
@@ -11267,6 +11357,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_010-old-auction-tree.jpg": {
+   "base": "per_010-old-auction-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_011-many-stemmed-tuart-of-morley.jpg": {
+   "base": "per_011-many-stemmed-tuart-of-morley",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_012-tuart-by-the-picnic-shelter.jpg": {
+   "base": "per_012-tuart-by-the-picnic-shelter",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pgi_006-the-holm-oaks-of-giardini-del-frontone.jpg": {
    "base": "pgi_006-the-holm-oaks-of-giardini-del-frontone",
    "widths": [
@@ -11950,12 +12058,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rom_034-the-michelangelo-cypress-of-the-baths-of-diocletian-8279f67c-x1.jpg": {
+   "base": "rom_034-the-michelangelo-cypress-of-the-baths-of-diocletian-8279f67c-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_034-michelangelo-cypress-of-the-baths-of-diocletian.jpg": {
+   "base": "rom_034-michelangelo-cypress-of-the-baths-of-diocletian",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/rob_005-the-courtyard-lime-of-gut-burgstall.jpg": {
    "base": "rob_005-the-courtyard-lime-of-gut-burgstall",
    "widths": [
     500,
     1000,
     1280
+   ]
+  },
+  "https://ancienttrees.app/photos/rub_001-great-beech-above-rubiana.jpg": {
+   "base": "rub_001-great-beech-above-rubiana",
+   "widths": [
+    500
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/3b/2025-07_Rudy_%2810%29.jpg": {
@@ -12060,6 +12186,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rye_001-churchyard-beech-of-rye.jpg": {
+   "base": "rye_001-churchyard-beech-of-rye",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tanzlinde_Sachsenbrunn_1.jpg": {
    "base": "sac_001-tanzlinde-sachsenbrunn",
    "widths": [
@@ -12126,6 +12258,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/smn_001-the-gros-tilleul-de-samo-ns-9d265493.jpg": {
+   "base": "smn_001-the-gros-tilleul-de-samo-ns-9d265493",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/22/Gros_Tilleul_de_Samoens_1.jpg": {
    "base": "smn_001-the-gros-tilleul-de-samo-ns",
    "widths": [
@@ -12176,6 +12314,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6b/Moreton_Bay_Fig_Tree%2C_Santa_Barbara%2C_CA_-_June_2022.jpg": {
    "base": "sbr_001-the-moreton-bay-fig-of-santa-barbara",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/stz_002-moreton-bay-figs-of-plaza-de-san-francisco.jpg": {
+   "base": "stz_002-moreton-bay-figs-of-plaza-de-san-francisco",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/stz_006-dragon-tree-of-plaza-del-chicharro.jpg": {
+   "base": "stz_006-dragon-tree-of-plaza-del-chicharro",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/stz_007-dragon-tree-by-the-iglesia-de-la-concepci-n.jpg": {
+   "base": "stz_007-dragon-tree-by-the-iglesia-de-la-concepci-n",
    "widths": [
     500
    ]
@@ -12834,6 +12990,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Donja_Crkva%2C_Sremski_Karlovci_01.jpg": {
    "base": "srk_001-the-plane-of-the-lower-church",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sta_001-cathedral-cedar-of-st-albans.jpg": {
+   "base": "sta_001-cathedral-cedar-of-st-albans",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sta_001-the-cathedral-cedar-of-st-albans-18350796-x1.jpg": {
+   "base": "sta_001-the-cathedral-cedar-of-st-albans-18350796-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sta_001-the-cathedral-cedar-of-st-albans-18350796-x2.jpg": {
+   "base": "sta_001-the-cathedral-cedar-of-st-albans-18350796-x2",
    "widths": [
     500
    ]
