@@ -367,6 +367,14 @@ class _Server:
                     self._resend_left -= 1
                 return name
             except _REFUSED as e:
+                # ONE BAD ADDRESS IS NOT A FULL ROUTE (2026-12-13, Android
+                # wave 3: "donaldofirth@gmaj" stopped the batch after 174 of
+                # 1,872 and took Resend down for the rest of the run). A
+                # refusal of the recipient alone is about this address: the
+                # route stays open and the caller skips it.
+                if isinstance(e, smtplib.SMTPRecipientsRefused):
+                    print(f"mailer: {name} refused the address {to} ({str(e)[:120]}); route stays open")
+                    raise
                 print(f"mailer: {name} refused ({type(e).__name__} {str(e)[:120]}); trying the other route")
                 self._dead.add(name)
                 last_refusal = e

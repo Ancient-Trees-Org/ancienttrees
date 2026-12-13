@@ -371,6 +371,11 @@ def main():
         except mailer.SentByAnotherRun as e:
             print(f"  SKIP  {to}: {e}")
             continue
+        except smtplib.SMTPRecipientsRefused as e:
+            # A malformed or unknown address (2026-12-13, "...@gmaj"): skip it,
+            # the rest of the batch goes on.
+            results.append(f"SKIP  {label}: {to} refused as an address ({str(e)[:100]})")
+            continue
         except (mailer.ReserveKept, smtplib.SMTPResponseException,
                 smtplib.SMTPServerDisconnected) as e:
             routes_full = f"{type(e).__name__}: {str(e)[:100]}"
