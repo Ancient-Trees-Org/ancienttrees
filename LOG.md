@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: one Play review, nothing else waiting
+
+- No product change this run. A five-star Google Play review ("a wonderful idea to enrich my walks") came in as feedback 2485 and is closed `handled`: there is nothing to act on, and a reply there is Hidde's to type in Play Console.
+- Nothing else waiting: no copyright notices, queue photographs, readers' trees, reports, note checks, readers' edits, unjudged tips or readers' notes left to quote, and reader_backlog says nothing is late. The 33 open leads in _sightings.json are still our own account's photographs and the Nara rows retired in September.
+
 ## 2026-12-13 reader judge: the Oak of Kings Weston moved to where the survey puts it
 
 - Bristol, bri_004 "The Oak of Kings Weston": two reader reports (1000201 wrong location, 1000202 "could not tell which tree") and a tree note all said no oak stands at our pin. They were right. The pin was the house's general point. It now sits on the Bristol Tree Forum's own grid reference for the tree, ST 5400 7738 (converted to WGS84, the converter checked against bri_003's pin), about 200 m south-west on a steep bank above a path in the woods below the house. It stays approximate, because a survey reference is not a fix at the trunk. The recognition line used to say "recognise it by the age"; it now says where the oak stands and how big it is, using the survey's own description ("surprisingly difficult to find given its huge bulk"). The note check is closed `fixed`, with our short answer under the note.
