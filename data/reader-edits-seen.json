@@ -899,6 +899,22 @@
     "species": null
    }
   },
+  "294aa9e4-23e0-4812-a769-0d3015f40a69": {
+   "seen_at": "2026-12-13T05:00:04",
+   "tree": "perth/per_010",
+   "values": {
+    "age": "200+",
+    "girth_cm": 215,
+    "lat": -31.901131,
+    "lng": 115.966594,
+    "months": [
+     12
+    ],
+    "name": "Old Auction Tree",
+    "note": "6039fedeb98ee87f",
+    "species": "Eucalyptus rudis"
+   }
+  },
   "2aa7147b-3a7b-49eb-8b8a-da81f726eda1": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tangier/tng_001",
