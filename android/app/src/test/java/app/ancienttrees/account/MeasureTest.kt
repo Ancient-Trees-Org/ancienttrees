@@ -44,6 +44,13 @@ class MeasureTest {
         assertEquals("google", Measure.signInStepProps("provider_opened", null, mapOf("method" to "google"))["method"])
     }
 
+    /** A sign-in that lands in a restarted app is still counted (2026-12-13, 16 of 75 "stuck" were in). */
+    @Test fun aSignInAfterARestartIsCounted() {
+        assertEquals(mapOf("from" to "restart", "method" to "provider"), Measure.restartDone(null, null))
+        assertEquals(mapOf("from" to "restart", "method" to "email"), Measure.restartDone(null, "magiclink"))
+        assertEquals(null, Measure.restartDone(mapOf("from" to "wall"), null))
+    }
+
     @Test fun signedOutSendsNothingAccountShaped() {
         val p = body(signedIn = false, account = "u1").getJSONObject("properties")
         assertEquals("no", p.getString("signed_in"))

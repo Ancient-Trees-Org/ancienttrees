@@ -94,6 +94,26 @@ object Measure {
     internal fun signInStepProps(step: String, ask: Map<String, String>?, extra: Map<String, String>): Map<String, String> =
         (ask?.filterKeys { it in STEP_KEYS } ?: emptyMap()) + extra.filterKeys { it in STEP_EXTRA } + ("step" to step)
 
+    /**
+     * A SIGN-IN THAT CAME BACK TO A RESTARTED APP (2026-12-13): Android killed
+     * the app for memory while the Custom Tab or the mail app was in front, the
+     * callback started it again, and the ask that "signin_done" closes was gone
+     * with it, so 16 of 75 phones "stuck at the wall" were in fact in. With no
+     * open ask, the callback's own sign-in is recorded as from "restart"; the
+     * method is read from the callback (`type` magiclink/signup is a mail link).
+     * Null when an ask is open: MainActivity closes that one as before.
+     */
+    internal fun restartDone(open: Map<String, String>?, callbackType: String?): Map<String, String>? =
+        if (open != null) null
+        else mapOf(
+            "from" to "restart",
+            "method" to when (callbackType) {
+                "magiclink", "signup", "email", "invite" -> "email"
+                null, "" -> "provider"
+                else -> callbackType
+            },
+        )
+
     private val STEP_KEYS = setOf("reason", "from", "method")
     private val STEP_EXTRA = setOf("problem", "method")
 

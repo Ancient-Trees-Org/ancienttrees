@@ -239,6 +239,8 @@ class Account(context: Context) {
             return false
         }
         store(fresh)
+        // After a restart there is no open ask to close (Measure.restartDone).
+        Measure.restartDone(Measure.signInAsk, f["type"])?.let { Measure.event("signin_done", it) }
         return true
     }
 
