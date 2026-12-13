@@ -275,7 +275,7 @@ jobs:
             git config user.email "41898282+claude[bot]@users.noreply.github.com"
             git add data/ambassadors.json data/tree-approved-mailed.json data/photo-live-mailed.json data/signin-watch.json data/signin-last-call.json data/bug-fixed-mailed.json
             git commit -m "Contributor replies and ambassador invitations sent, log updated"
-            # Stash by hand: from 2026-12-05 `pull --rebase --autostash` refused
+            # Stash by hand: from 2026-12-05 a plain `pull --rebase` refused
             # here ("You have unstaged changes"), the push never happened, and
             # signin_watch.json was lost every knock, so the watcher re-sent the
             # sign-in mail to the same stuck people every two hours (11 in a day
