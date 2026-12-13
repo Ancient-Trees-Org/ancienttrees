@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a Chesterfield black poplar held for text over its photograph
+
+- A reader sent a **black poplar** from the app (lead:38e8ac42). The photo's GPS puts it south of Chesterfield. It is a multi-stemmed tree on a roadside verge, photographed in leaf in daylight. The photograph has the text "ant" laid over its bottom-left corner. This reader's Gozo pine had the same mark earlier today, and the Brimmon Oak rule says text over an image keeps it off the page. Held as `doubt_photo` with no mail. A clean copy would get a fresh look, though as a roadside poplar it sits near the not_special line.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback, no tips, no readers' words.
+
 ## 2026-12-13 reader judge: the Major Oak sent from the app, photograph held until the reader says it is theirs
 
 - A reader sent "A tree I found" from the app (lead:59ff3fdc), and it is the **Major Oak** in Sherwood Forest. Their age is 800 years and their girth 10 m. The photograph shows the propped trunk and bare crown on a spring day. The RSPB declared the oak dead on 18 June 2026 and is keeping it standing as a monument. That makes it a standing dead tree still worth the walk (the Ochi chestnut rule), so it can go live on a photograph that shows it, with the page saying plainly that it is dead.

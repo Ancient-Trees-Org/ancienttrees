@@ -19862,6 +19862,39 @@
    "seen": "2026-12-13",
    "hold": "doubt_photo",
    "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "38e8ac42-e8da-4134-9067-3a95057c6c30",
+   "user_id": "p_d49db74dd1cc77fdfaa26261",
+   "mine": false,
+   "name": "Black Poplar",
+   "unsure_among": null,
+   "species": "Black Poplar",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 53.1866472997222,
+   "longitude": -1.41738619972222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_d49db74dd1cc77fdfaa26261/38E8AC42-E8DA-4134-9067-3A95057C6C30.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photograph viewed 2026-12-13: a multi-stemmed black poplar on the grass verge of a wide road with a footpath and hedge, the photo's GPS south of Chesterfield, Derbyshire, in leaf, daylight and colour. The photograph carries the text 'ant' laid over the bottom-left corner, as this reader's Gozo pine did the same day, and text over an image keeps it off the page, lead and gallery alike (Hidde, 2026-12-10, the Brimmon Oak). No clean photograph, so held; no mail (BRIEF_READER_JUDGE.md). A clean copy puts it up for a fresh look; as a roadside poplar it is otherwise near the not_special line.",
+   "seen": "2026-12-13",
+   "hold": "doubt_photo",
+   "judged": "2026-12-13"
   }
  ]
 }
