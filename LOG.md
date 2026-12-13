@@ -7,6 +7,7 @@
 - **Crash, build 51, iPad:** "No Observable object of type Account found", the build 48 class again. Answered in data/crash-fixes.json with what was read. The candidate is the sign-in sheets in about ten files that lean on the presenter's environment. Not changed blind, no reproducing test possible here. For Hidde: a Mac session wraps them in `.appObjects(root)` and adds an iPad presentation test. A repeat rings again.
 - Web error orange: `null has no property 'getCenter'` (1 page, 1 report), not red. Own research stays paused and the two READY leads are readers' Daylesford trees.
 - For Hidde: the night's morning package (ochtendpakket, qa, pers) was missing at session start. Two Dependabot branches (supabase-js 2.120.0, astro 7.4.14) await a hand merge.
+- Later attempt, same window: no claims standing; `leads.py --ready` holds only the two readers' Daylesford trees (reader judge's); `passcheck.py --pending` lists only stale files, id clashes and duplicates of live trees (no write pass possible, own research paused). The iOS `explore` clip at x=-21 is not from the only iOS commit between the last green run and the first red one (b74471cd5, a map flight cancel), so it points at data or the bundled catalogue; a Mac session should check it with the sweep.
 
 ## 2026-12-13 reader judge: Snoegen, the dead twisted oak of Jægerspris, live from a reader's photograph
 
