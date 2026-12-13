@@ -19197,9 +19197,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-13"
+   "status": "published",
+   "why": "Photograph viewed: a blue Atlas cedar seen whole from its foot, a thick furrowed trunk dividing into wide level limbs under a tall blue-grey crown, on a lawn with shrubs behind, blue sky, daylight, colour.",
+   "seen": "2026-12-13",
+   "published_as": "daylesford/dyl_001",
+   "judged": "2026-12-13"
   },
   {
    "sighting_id": "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd",
@@ -19228,9 +19230,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-13"
+   "status": "published",
+   "why": "Photograph viewed: a horse chestnut with a short thick fluted trunk and a very wide crown, one long limb running out almost level at the right with a small label on it, a visitor standing beside, a path and an old gun on a plinth at the foot, daylight, colour, leaves in full green.",
+   "seen": "2026-12-13",
+   "published_as": "daylesford/dyl_002",
+   "judged": "2026-12-13"
   }
  ]
 }

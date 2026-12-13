@@ -145,6 +145,84 @@
    "agreed": null
   },
   {
+   "id": "sight:1f1d159f-835d-4bfa-b477-31e57f3a8921",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "Dragon Tree of Plaza del Chicharro",
+   "city": "Santa Cruz de Tenerife",
+   "species": "Dragon Tree (Dracaena draco)",
+   "photo": "out/sightings/1f1d159f-835d-4bfa-b477-31e57f3a8921.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree (Dracaena draco)"
+   },
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a06abc0c-dbc4-4f30-8bae-e18560333102",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Wombat Hill Blue Atlas Cedar",
+   "city": null,
+   "species": "Blue Atlas Cedar",
+   "photo": "p_5ad3b6676edab0c30c98329c/A06ABC0C-DBC4-4F30-8BAE-E18560333102.jpg",
+   "reader_note": "A magnificent Blue Atlas Cedar in the Wombat Hill Botanical Gardens in Daylesford. Recognised on the National Trust’s Register of Significant Trees.",
+   "reader_girth_cm": 100,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Blue Atlas Cedar"
+   },
+   "verdict": "publish",
+   "reason": "Whole blue Atlas cedar in daylight, photo GPS in Wombat Hill Botanic Gardens, plaque shows National Trust register listing. Live as daylesford/dyl_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:bb7d0c8c-f2ac-4015-930a-f10e0ce137bd",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Horse Chestnut in Wombat Hill",
+   "city": null,
+   "species": "Horse Chestnut",
+   "photo": "p_5ad3b6676edab0c30c98329c/BB7D0C8C-F2AC-4015-930A-F10E0CE137BD.jpg",
+   "reader_note": "A sprawling Horse Chestnut tree in the Wombat Hill Botanical Gardens, Daylesford. Delivering delightful shade in the Summer heat.",
+   "reader_girth_cm": 100,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Spreading horse chestnut in full leaf, photo GPS in the same gardens, a visitor stands small beside it, the tree is the subject. Live as daylesford/dyl_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

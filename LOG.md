@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 fourth attempt: Daylesford is live, two readers' trees
+
+- **New on the site:** Daylesford, Victoria (Australia), a new place with two trees one reader sent from the Wombat Hill Botanic Gardens: the Blue Atlas Cedar (National Trust Register of Significant Trees of Victoria plaque, read and quoted; plaque photo in the gallery) and the Spreading Horse Chestnut. Both pins are the photographs' GPS (confirmed), ages are the reader's, the gardens' 1854 start and heritage listing come from the Victorian Heritage Database. The reader's 100 cm girth was a default and is not used. Verdicts written, preflight 0 problems; no site build on this runner, so qa.py was not run.
+- The `city_names.py` lookup resolved Daylesford to "Lake Daylesford" on Wikipedia; that alias was wrong and was reverted, so Daylesford has no alias yet.
+- Still waiting for a look: the Dragon Tree photograph stz_006 (reader judge).
+
 ## 2026-12-13 night run: rung 2 read, one crash answered, nothing built (no Xcode on this runner)
 
 - No product change. Rung 1 left to the reader judge (a Dragon Tree photograph and two Daylesford trees wait there). Rung 2: health.py is red on the iOS schedule, an iPad crash and three open APP bug rows, none fixable on Linux.
