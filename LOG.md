@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-13 session: Android wave 3 sent whole, sign-in leaks fixed, one-tap Google for Android
+
+- **Android launch mail, wave 3: all 1,874 sent** (1,871 plus three typo guesses Hidde approved). It had stopped at 174: one malformed address crashed outreach_send and closed Resend for the run (now skipped alone, scripts/test_bad_address.py), the batch lacked the resend_reason for the 1,416 November testers, the brake read Resend too fast (now paced, 429 waited out), and our own 1,000-a-day Resend share held the rest (now 3,000; Hidde: "we dont have an actual limit"). About 25 people got it twice (a cancelled knock had sent them). Response: 437 new Android phones in two days, against 3 to 9 a day before.
+- **Fixed: sign-in mail re-sent every knock since 12-05.** The knock's bookkeeping commit failed on "unstaged changes", so signin_watch forgot its tries and mailed everyone stuck at sign-in again every two hours (one Harvard address bounced 9 times). nightly.yml and tell-readers.yml now rebase with --autostash.
+- **Login wall, measured:** 86% of new Android phones get in. 16 of the 75 counted as stuck were in after Android restarted the app mid sign-in; build 15 counts those (Measure.restartDone). Of the 59 who did not get in, 37 tapped nothing and 17 were lost in Google's web page.
+- **New, Android: Continue with Google opens the phone's own account sheet** (Credential Manager, account/GoogleOneTap.kt, the AllTrails and Airbnb way; Hidde: "lets do it their way then"), Custom Tab as fallback. Three Android OAuth clients created in Google Cloud on his word (Play key, previous Play key, debug key). Ships with the next Android build; not yet tried on a phone with a Google account.
+- New tools: mail_brake.py --bounced and mail-bounces.yml (bounced addresses into the private store, counts only in the public log); waitlist-mail.yml now has the brake key, the shared-list key and 240 minutes.
+
 ## 2026-12-13 reader judge: a winter photo of the Rosenvaenget plane in its gallery
 
 - Copenhagen's Plane Tree of Rosenvaenget (cop_033) has a reader's new photograph in its gallery. They took it today from the Rosenvaengets Alle pavement, 34 m from our confirmed pin. It shows the bare forked crown above the corner blocks, with plane bark and seed balls (season_seen `bare`). The permission photo by Hans Erik Lund, of the whole tree in leaf, stays the lead because it shows more of the tree. The reader's mail goes out through sightings_publish's weekly bundle. The pin catch-up could not read coordinates (HTTPError), so the next knock retries it.
