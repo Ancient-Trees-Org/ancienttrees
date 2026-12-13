@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: the Cobham Hall reader's thanks filed
+
+- No change to the site. The one waiting item was a mail reply from the reader who added the Elizabethan Oak of Cobham Hall (cobham-kent): a thank-you that hopes people visit on an Open Day. The page's access line already points to the hall's open days, and the reply gives no girth and no ambassador yes, so it was closed `handled` (feedback 2454). No reply was drafted.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, reader edits, tips or reader notes to quote. The 33 open leads are still our own account's (`mine`). qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-13 reader judge: a duplicate Samoëns photograph turned down
 
 - No change to the site. The one photograph waiting was for The Gros Tilleul de Samoëns (samoens/smn_001). It is the same photograph from the same reader (sighting 03ce8f8e) as the one that started leading the page this morning (9d265493): same frame, same light, same date. It was rejected as a duplicate, so no mail went out.
