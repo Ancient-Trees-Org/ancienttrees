@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-13 night run: rung 2 read, one crash answered, nothing built (no Xcode on this runner)
+
+- No product change. Rung 1 left to the reader judge (a Dragon Tree photograph and two Daylesford trees wait there). Rung 2: health.py is red on the iOS schedule, an iPad crash and three open APP bug rows, none fixable on Linux.
+- **iOS app, three scheduled runs in a row:** only the iOS 18 floor fails, on `explore` (two Images start at x=-21, hanging off the left edge) and `place-pin` (Button `tree-getting-there`, 366 by 38, under 44 by 44), on both phones and both 18.x runtimes. Needs a Mac session; each run also takes 1h56 to 2h22.
+- **Crash, build 51, iPad:** "No Observable object of type Account found", the build 48 class again. Answered in data/crash-fixes.json with what was read. The candidate is the sign-in sheets in about ten files that lean on the presenter's environment. Not changed blind, no reproducing test possible here. For Hidde: a Mac session wraps them in `.appObjects(root)` and adds an iPad presentation test. A repeat rings again.
+- Web error orange: `null has no property 'getCenter'` (1 page, 1 report), not red. Own research stays paused and the two READY leads are readers' Daylesford trees.
+- For Hidde: the night's morning package (ochtendpakket, qa, pers) was missing at session start. Two Dependabot branches (supabase-js 2.120.0, astro 7.4.14) await a hand merge.
+
 ## 2026-12-13 reader judge: Snoegen, the dead twisted oak of Jægerspris, live from a reader's photograph
 
 - New tree live: **Snoegen (the Twisted Oak)**, jaegerspris-nordskov/jae_002, sent through the app by the same reader whose photograph leads Kongeegen. The oak died in 1991 (the estate foundation's page; 600 to 700 years old). The reader's summer photograph shows its grey, spiralled shell still standing and striking, so it ships under the standing-dead exception (the Ochi chestnut rule). The story says plainly that it is dead. The pin is the photo's GPS, and Wikidata's coordinate is within about 15 m. In September it had been blocked as dead with no coordinate. The place now has two trees, so its intro and the FAQ "Are the other famous oaks still standing?" now say that Snoegen's trunk still stands.
