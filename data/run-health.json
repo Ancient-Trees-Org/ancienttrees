@@ -2,62 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-09-30T11:11:58+00:00",
-   "date": "2026-09-30",
-   "run_id": "36707010594",
-   "minutes": 18.3,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 64,
-   "denials": 5,
-   "denials_source": "permission_denials: Bash(cat ; import ; if ; for ...), Bash(cd ; ? ; ? | python3 ...), Bash(cd ; python3 ; python3 ; python3 ...), Bash(cd ; sed ; no ; reached ...), Bash(python3 | tail ; python3 | tail ...)",
-   "ended": "success",
-   "tokens": 438995,
-   "claims_held": [
-    "Houston",
-    "New Orleans",
-    "Chicago"
-   ],
-   "commits": 15,
-   "cities_touched": 8,
-   "cities": [
-    {
-     "city": "bataszek",
-     "trees": 1
-    },
-    {
-     "city": "daruvar",
-     "trees": 1
-    },
-    {
-     "city": "jarvselja",
-     "trees": 1
-    },
-    {
-     "city": "krka-national-park",
-     "trees": 1
-    },
-    {
-     "city": "melykut",
-     "trees": 1
-    },
-    {
-     "city": "tata",
-     "trees": 1
-    },
-    {
-     "city": "valdemarpils",
-     "trees": 1
-    },
-    {
-     "city": "viljandi",
-     "trees": 1
-    }
-   ],
-   "trees": 8,
-   "logged": true
-  },
-  {
    "started": "2026-09-30T14:23:44+00:00",
    "date": "2026-09-30",
    "run_id": "36728745249",
@@ -14620,6 +14564,26 @@
    "trees": 0,
    "logged": true,
    "other_files": 9
+  },
+  {
+   "started": "2026-12-13T00:30:20+00:00",
+   "date": "2026-12-13",
+   "run_id": "49045776597",
+   "minutes": 6.6,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 96,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 1882796,
+   "claims_held": [],
+   "commits": 6,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 5
   }
  ],
  "schedule_changes": [
