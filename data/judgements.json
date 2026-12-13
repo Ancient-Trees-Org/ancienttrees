@@ -766,6 +766,28 @@
    "agreed": null
   },
   {
+   "id": "sight:baee27ec-bf5a-46ba-9e55-90d71fca443b",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Yews by Summerhouse Lake",
+   "city": "London",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/baee27ec-bf5a-46ba-9e55-90d71fca443b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8614687,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "reject",
+   "reason": "wrong_subject: Android emulator's built-in camera scene with the emulator's default Mountain View location; no tree in frame, a test not a reader",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

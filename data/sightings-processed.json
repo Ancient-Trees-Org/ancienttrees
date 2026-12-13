@@ -11364,6 +11364,12 @@
    "lon": -16.2487783333333,
    "extras": 0,
    "pin_checked": "2026-12-13"
+  },
+  "baee27ec-bf5a-46ba-9e55-90d71fca443b": {
+   "outcome": "rejected",
+   "date": "2026-12-13",
+   "tree_id": "lon_057",
+   "reason": "wrong_subject: no tree in frame. The image is the Android emulator's built-in pixel-art camera scene (a green house under a hill), sent with the emulator's default location in Mountain View, California, 8,600 km from the London yews. A test from an emulator, not a reader's photograph."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

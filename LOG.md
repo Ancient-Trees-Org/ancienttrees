@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: one emulator test photo rejected, nothing from readers waiting
+
+- The one queued photograph, sent for The Yews by Summerhouse Lake (lon_057), was the Android emulator's built-in pixel-art camera scene (a green house under a hill), with the emulator's default location in Mountain View, 8,600 km from the yews. It shows no tree, so the verdict is reject (`wrong_subject`). It was never on the page. The account is not in data/our-accounts.json. If it is the Android test emulator, adding it there keeps its test sends out of this queue.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, tips, feedback or readers' words, and nothing late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean. The pin catch-up could not read coordinates (HTTPError) again.
+
 ## 2026-12-13 reader judge: the Santa Cruz dragon tree gets its first photograph
 
 - The Dragon Tree by the Iglesia de la Concepción in Santa Cruz de Tenerife (stz_007) now has a photograph, a reader's from today. It shows the whole tree from below in daylight: a smooth grey trunk forking into jointed branches with tufts of sword-shaped leaves, in the planted square with roses and a Canary palm. The reader took it 6 m from our pin, so the pin is now confirmed. No season_seen because the tree is evergreen. The pin catch-up could not read coordinates (HTTPError) again, so the next knock retries it.
