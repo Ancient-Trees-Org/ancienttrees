@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: the Big Tree of Guildford, a river red gum over 530 years old, is live
+
+- **New on the site:** **the Big Tree of Guildford** (castlemaine/cmn_003), a river red gum in the village of Guildford, about 12 km south-west of Castlemaine, Victoria. The same reader sent Castlemaine's oak and pine. Its pin comes from the photograph's GPS (confirmed). The National Trust sign at the tree was read and copied into verify_notes; its facts are in the story: already an ancient giant in the 1840s, a link to the Dja Dja Wurrung, roads re-routed in 1990, powerlines moved in 1991. Age (530+ years) and height (32 m) come from the National Trust's article naming it 2023 Victorian Tree of the Year, with its register entry and the Shire's page as further sources. The reader's note is quoted and their 300 cm girth is stated as theirs. The lead photo is the whole tree; the sign and a second view are in the gallery. Castlemaine's intro, meta and FAQ now include it. Place: it went under Castlemaine because trees into an existing place beat a one-tree place.
+- reader_words: the Daylesford cedar's "A magnificent Blue Atlas Cedar" is now quoted in its story, and the row is closed.
+- Nothing else waited: no copyright notices, reports, note checks or reader edits. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 reader judge: first reader photographs of two Santa Cruz de Tenerife trees; the Daylesford pair was already live
 
 - Santa Cruz de Tenerife: first photographs, from one reader through the app, of **the Moreton Bay Figs of Plaza de San Francisco** (stz_002, the church door behind the fig) and **the Dragon Tree of Plaza del Chicharro** (stz_006). Their approximate pins moved 37 m and 8 m to the photos' GPS. Because two of the city's trees now have web pages, the FAQ's "All nine stand" became "Every one stands" (preflight count promise).

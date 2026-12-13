@@ -2,8 +2,8 @@
   "city": "Castlemaine",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Castlemaine is a gold-rush town in central Victoria, about an hour and a half north-west of Melbourne. In its Botanical Gardens grows an English oak planted in 1863 to mark a royal wedding, the oldest planting in the gardens and the National Trust's Victorian Tree of the Year for 2021, and a short walk south of it a tall forked stone pine. A reader sent us both, with photographs of the two plaques at the oak's foot.",
-  "meta_description": "The 1863 English oak in Castlemaine Botanical Gardens, Victorian Tree of the Year 2021, and a forked stone pine nearby: where to find them.",
+  "intro": "Castlemaine is a gold-rush town in central Victoria, about an hour and a half north-west of Melbourne. In its Botanical Gardens grows an English oak planted in 1863 to mark a royal wedding, the National Trust's Victorian Tree of the Year for 2021, with a tall forked stone pine a short walk south. Twelve kilometres south-west, in the village of Guildford, stands the Big Tree, a river red gum the Trust puts at more than 530 years old. One reader sent us all three.",
+  "meta_description": "Castlemaine's 1863 English oak, a forked stone pine, and the Big Tree of Guildford, a river red gum over 530 years old: where to find them.",
   "hero_tree_id": "cmn_001",
   "oldest_tree_id": "cmn_001",
   "trees": [
@@ -153,6 +153,93 @@
           "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved by the reader judge on 2026-11-21: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
+    },
+    {
+      "id": "cmn_003",
+      "name": "The Big Tree of Guildford",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "age_estimate": "more than 530 years, by the National Trust's estimate",
+      "age_min": 530,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Fryers Street at the Midland Highway, Guildford, Victoria, about 12 km south-west of Castlemaine",
+        "latitude": -37.1489361666667,
+        "longitude": 144.1638195,
+        "neighbourhood": "Guildford"
+      },
+      "height_m": 32,
+      "how_to_recognise": "A huge pale-grey gum on a mulched bed by the road through Guildford, its burred base swelling out of the grasses and its limbs fused and crossing above, with an interpretive sign on green posts beside it.",
+      "access": "Free. It stands beside the road in Guildford village, seen and reached from public ground; about 15 minutes by road from Castlemaine.",
+      "verified_sources": [
+        "Interpretive sign at the tree (sources named: National Trust (Victoria), Vic Roads, Shire of Newstead Heritage Study), photographed by a reader 2026-12-13: State significance on the National Trust's Register of Significant Trees; already an ancient giant in the 1840s; roads re-routed 1990, powerlines moved 1991",
+        "https://www.nationaltrust.org.au/?p=120158 (National Trust of Australia, Victoria: Guildford's river red gum, 2023 Victorian Tree of the Year; estimated more than 530 years old, 32 metres tall, near Guildford on the Midland Highway)",
+        "https://trusttrees.org.au/tree/VIC/Guildford/Fryers_Street (National Trust Significant Tree Register: Fryers Street, Guildford)",
+        "https://www.mountalexander.vic.gov.au/Council/News-and-updates/Guildford-Big-Tree (Mount Alexander Shire Council: Guildford Big Tree, Fryers Street)"
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria), Significant Tree Register; 2023 Victorian Tree of the Year",
+        "url": "https://trusttrees.org.au/tree/VIC/Guildford/Fryers_Street"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+        "date": "2026-12-13"
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 03121f36-bad6-4b94-a8d8-ee78ca0103c0), photograph's own location. Photograph viewed: the whole river red gum from its swollen, burred base up into the crown, great grey limbs spreading left and right, mulched bed and native grasses round it, a road and houses behind, blue sky with cloud, daylight, colour. Two further pictures: the interpretive sign at the tree, and the tree from the other side with the road and power poles behind. Interpretive sign at the tree, photographed by the reader 2026-12: 'It is listed as a tree of State significance on the National Trust's Register of Significant Trees of Victoria for its \"outstanding size, curious fusion of branches, as an outstanding example of the species and as an important landmark\". ... Already an ancient giant when the first white settlers arrived in the 1840s, the Big Tree has played an important part in the cultural and social life of the Guildford community. This wonderful tree survives as an important symbol and a link between our community and its traditional owners, the Dja Dja Wurrung Aboriginal people. ... Due to its great age, numerous hollows have formed within the tree providing habitat for many creatures ... magpies, rosellas, lorikeets, parrots, kookaburras, wood ducks, boobook owls, honey eaters, numerous species of insects, native bees and possums. ... In 1990, two roads that crossed directly beneath the tree canopy, causing soil compaction were re-routed, and in 1991, extensive branch pruning was avoided by relocating existing powerlines.' Sources named on the sign: Frank Passalaqua, Tony Holland, Ian Huxley, National Trust (Victoria), Vic Roads, Shire of Newstead Heritage Study. The reader's own figures: name 'The Big Tree in Guildford', species 'River Red Gum', age 'Over 500 years', girth 300 cm (in the story as theirs, not in girth_cm). Age and height from the National Trust's 2023 Tree of the Year article. Published under the closed list for a reader's tree.",
+      "story": "\"Already an ancient giant when the first white settlers arrived in the 1840s,\" says the sign beside the Big Tree of Guildford, a river red gum in a small goldfields village south of Castlemaine. The National Trust estimates it at more than 530 years old and 32 metres tall, and in 2023 Victorians voted it their Tree of the Year.\n\nThe Trust lists it as a tree of State significance for its \"outstanding size, curious fusion of branches\", and the reader's photographs show what that means. The base swells out of a bed of mulch and grasses in great burrs and folds, and above it the trunk splits into grey limbs that bend, cross and grow back into one another before spreading wide over the road. The sign calls it a link between the village and its traditional owners, the Dja Dja Wurrung people, and a home for owls, rosellas, kookaburras and possums in its hollows.\n\nThe village has looked after it. In 1990, the sign says, two roads that ran under the canopy were moved to save its roots, and in 1991 the power lines were shifted rather than prune it hard. \"Has sustained some storm damage in recent years but is an outstanding example of an ancient Redgum,\" wrote the reader who sent it to us, putting its girth at about three metres.\n\nStand by the sign and look up into the fused limbs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cmn_003-big-tree-of-guildford.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+        "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-03121f36-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-03121f36-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
   "question_meta": "The oldest tree in Castlemaine Botanical Gardens: an English oak planted in 1863 for a royal wedding, Victorian Tree of the Year 2021.",
@@ -170,6 +257,10 @@
     {
       "q": "Why was it Victorian Tree of the Year?",
       "a": "In 2021 the National Trust of Australia (Victoria) ran a public vote and this English oak won. The Trust counts it among the largest and oldest English oaks in Victoria."
+    },
+    {
+      "q": "What is the Big Tree of Guildford?",
+      "a": "A river red gum in Guildford, about 12 km south-west of Castlemaine, which the National Trust estimates at more than 530 years old and 32 metres tall. Victorians voted it Tree of the Year in 2023, and it stands by the road, free to visit."
     }
   ]
 }

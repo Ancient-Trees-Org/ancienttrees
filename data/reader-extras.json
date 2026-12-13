@@ -83,6 +83,21 @@
    },
    "tree": "derby/der_001"
   },
+  "03121f36-bad6-4b94-a8d8-ee78ca0103c0": {
+   "extras": {
+    "1": {
+     "date": "2026-12-13",
+     "file": "cmn_003-the-big-tree-of-guildford-03121f36-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-13",
+     "file": "cmn_003-the-big-tree-of-guildford-03121f36-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "castlemaine/cmn_003"
+  },
   "0313e5e3-b4ab-4d1c-b4a8-2273023f2a3e": {
    "extras": {
     "1": {

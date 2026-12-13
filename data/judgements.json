@@ -267,6 +267,34 @@
    "agreed": null
   },
   {
+   "id": "lead:03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "The Big Tree in Guildford",
+   "city": null,
+   "species": "River Red Gum",
+   "photo": "p_5ad3b6676edab0c30c98329c/03121F36-BAD6-4B94-A8D8-EE78CA0103C0.jpg",
+   "reader_note": "One of the largest River Redgums in Victoria. Has sustained some storm damage in recent years but is an outstanding example of an ancient Redgum.\nListed on the National Trust’s Register of Significant Trees.",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole river red gum, burred base and fused limbs, daylight; GPS fix from the photo; the National Trust Significant Tree Register and its 2023 Victorian Tree of the Year confirm it (530+ years, 32 m). Live as castlemaine/cmn_003 with the sign at its foot read into verify_notes and the story.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

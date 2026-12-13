@@ -19235,6 +19235,45 @@
    "seen": "2026-12-13",
    "published_as": "daylesford/dyl_002",
    "judged": "2026-12-13"
+  },
+  {
+   "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+   "user_id": "p_5ad3b6676edab0c30c98329c",
+   "mine": false,
+   "name": "The Big Tree in Guildford",
+   "unsure_among": null,
+   "species": "River Red Gum",
+   "age": "Over 500 years",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "One of the largest River Redgums in Victoria. Has sustained some storm damage in recent years but is an outstanding example of an ancient Redgum.\nListed on the National Trust’s Register of Significant Trees.",
+   "latitude": -37.1489361666667,
+   "longitude": 144.1638195,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5ad3b6676edab0c30c98329c/03121F36-BAD6-4B94-A8D8-EE78CA0103C0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/03121f36-bad6-4b94-a8d8-ee78ca0103c0-extra-1.jpg",
+    "out/sightings/03121f36-bad6-4b94-a8d8-ee78ca0103c0-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole river red gum from its swollen, burred base up into the crown, great grey limbs spreading left and right, mulched bed and native grasses round it, a road and houses behind, blue sky with cloud, daylight, colour. Two further pictures: the interpretive sign at the tree, and the tree from the other side with the road and power poles behind. Live as castlemaine/cmn_003 under the closed list; the sign at its foot read and used.",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "castlemaine/cmn_003"
   }
  ]
 }
