@@ -1,0 +1,72 @@
+{
+  "city": "Rye",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Rye is a small hill town in East Sussex, above the marshes near the Channel coast, its old streets climbing to St Mary's Church. We map one tree here, sent to us by a reader: a big beech in St Mary's churchyard on Church Square, its short massive trunk splitting into a dozen smooth stems among the headstones, with timber-framed houses behind it. We do not yet know its age or girth.",
+  "meta_description": "The big beech in St Mary's churchyard, Rye: a many-stemmed old trunk a reader photographed, where it stands and what we know.",
+  "question_meta": "Rye's one mapped tree is a big many-stemmed beech in St Mary's churchyard on Church Square, sent to us by a reader.",
+  "question_answer": "The only tree we map in Rye is the Churchyard Beech, a European beech in St Mary's churchyard on Church Square, in the middle of the old town. Its age and girth are not yet known and no register we have checked lists it.",
+  "question_context": "A reader photographed this beech in December and sent it to us through the app, and their photograph is most of what we know about it. It stands among the headstones of St Mary's churchyard, the green at the top of Rye's hill, facing the black-and-white timber-framed houses of Church Square. The trunk is short and very thick, ribbed and folded at the foot, with roots running out over the grass. Just above head height it splits into a dozen or more smooth grey stems, each swollen with knots where old limbs were lost, and in winter the bare crown fans out over the graves. Beeches that have room to spread often grow like this, and a trunk this broad suggests a tree of some age, but we have found no measurement, register entry or written record of it, so its age stays open. If you know its history, or have put a tape round it, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "rye_001",
+  "oldest_tree_id": "rye_001",
+  "faq": [
+    {
+      "q": "Where is the beech in Rye churchyard?",
+      "a": "In St Mary's churchyard on Church Square, at the top of Rye's old town, among the headstones facing the timber-framed houses across the square."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We do not know yet. Its trunk is very broad, but no register or source we have checked gives an age or a girth."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands in the churchyard in the middle of the town, which you can walk through in daylight, free."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rye_001",
+      "name": "The Churchyard Beech of Rye",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "St Mary's churchyard, Church Square, Rye, East Sussex",
+        "latitude": 50.9497456,
+        "longitude": 0.7339797,
+        "neighbourhood": "Church Square"
+      },
+      "story": "In the churchyard of St Mary's, at the top of the hill town of Rye in East Sussex, a reader stopped in December at this beech and sent us its photograph.\n\nIt is the kind of tree a churchyard grows when nobody needs the space. The trunk is short and enormous, ribbed and folded at the foot, its roots spreading over the ground in thick grey fingers between the headstones. Little more than head height up it breaks into a crowd of smooth stems, a dozen or more, each one climbing on its own and swelling into knots where old limbs were lost. In winter the whole crown is bare, and the branches fan out over the graves like the ribs of an umbrella. Underneath, the ground is copper with the beech's own fallen leaves.\n\nBehind it, across the square, stand the black-and-white timber-framed houses that make Church Square one of the most photographed corners of the town. The beech is the reason to stand still in it for a while.\n\nWe do not yet know its girth or its age, or who planted it. If you know what the parish says about it, or you have measured the trunk, tell us here and we will add your figures as yours.\n\nWalk round it on the grass and count the stems.",
+      "how_to_recognise": "Among the headstones of St Mary's churchyard, facing the timber-framed houses of Church Square: a short, massive grey beech trunk that splits above head height into a dozen smooth knotted stems, its roots spreading over the grass.",
+      "verified_sources": [],
+      "access": "Free. In the churchyard of St Mary's Church on Church Square, in the middle of Rye's old town; open to walk through in daylight.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "58702c1f-d55c-4893-9e9b-f9e57b853881",
+        "moved_m": 0,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree (the phone's own fix); the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "58702c1f-d55c-4893-9e9b-f9e57b853881",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rye_001-churchyard-beech-of-rye.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_c695005252f3216c172ca070",
+        "sighting_id": "58702c1f-d55c-4893-9e9b-f9e57b853881",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole lower tree of a big beech in a churchyard, a short massive trunk that splits low into many smooth grey stems with swollen knots where old limbs were, roots flaring over ground covered in copper beech leaves, lichened headstones on either side, black-and-white timber-framed houses across the square behind, bare winter crown, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 58702c1f-d55c-4893-9e9b-f9e57b853881), named 'A tree near Crowhurst' (the app's guess, not the reader's word), no species, age, girth or note; location_kind device, so a GPS fix (confirmed). OpenStreetMap Nominatim puts the pin on Church Square, Rye, East Sussex TN31 7HE, at St Mary's churchyard. Photograph viewed: the whole lower tree of a big beech in a churchyard, a short massive trunk that splits low into many smooth grey stems with swollen knots where old limbs were, roots flaring over ground covered in copper beech leaves, lichened headstones on either side, black-and-white timber-framed houses across the square behind, bare winter crown, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Species from the photograph: smooth grey bark, beech leaves on the ground; a copper beech cannot be told from this winter photo, so European Beech. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a big old multi-stemmed beech that stands out in its churchyard."
+    }
+  ]
+}

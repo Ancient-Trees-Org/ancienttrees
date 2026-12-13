@@ -19546,6 +19546,39 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "ipswich/ips_001"
+  },
+  {
+   "sighting_id": "58702c1f-d55c-4893-9e9b-f9e57b853881",
+   "user_id": "p_c695005252f3216c172ca070",
+   "mine": false,
+   "name": "A tree near Crowhurst",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.9497456,
+   "longitude": 0.7339797,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c695005252f3216c172ca070/58702C1F-D55C-4893-9E9B-F9E57B853881.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole lower tree of a big beech in a churchyard, a short massive trunk that splits low into many smooth grey stems with swollen knots where old limbs were, roots flaring over ground covered in copper beech leaves, lichened headstones on either side, black-and-white timber-framed houses across the square behind, bare winter crown, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Live as rye/rye_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "rye/rye_001"
   }
  ]
 }

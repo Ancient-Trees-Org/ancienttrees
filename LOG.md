@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a churchyard beech in Rye goes live
+
+- New place Rye (East Sussex) with one reader's tree, rye/rye_001 "The Churchyard Beech of Rye" (sighting 58702c1f): a big old European beech among the headstones of St Mary's churchyard on Church Square. Its short massive trunk splits into a dozen knotted stems, with the timber-framed houses of the square behind it. The app had called it "near Crowhurst", but that was the app's own guess; the phone's GPS fix and OpenStreetMap put it on Church Square. Their December photograph leads (bare crown, filed as winter). The pin is confirmed. No register entry or article nearby, and no age or girth yet. The congratulation mail goes at the next knock.
+- Nothing else waiting: no copyright notices, queue photographs, reports, note checks, readers' edits, tips, feedback, tree notes or readers' words.
+
 ## 2026-12-13 reader judge: a giant pollard oak in Ipswich goes live
 
 - New place Ipswich (Suffolk) with one reader's tree, ipswich/ips_001 "The Great Pollard Oak by Bourne Park" (sighting 8c6ed139): a huge pollarded pedunculate oak in woodland just east of Bourne Park, its trunk covered in burrs with a ring of old cut limbs on top. The reader gives its girth as 760 cm, which the story states as theirs. Both of their December photographs are on the page (the trunk shot leads, the whole crown is in the gallery). The pin is the phone's GPS fix, so it is confirmed. We could not confirm a public path to it: the access line says so, and readers can tell us. No register entry or article nearby. The congratulation mail goes at the next knock.
