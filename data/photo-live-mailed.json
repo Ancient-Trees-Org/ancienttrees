@@ -1402,18 +1402,8 @@
    ]
   },
   "p_7b2115b8e39fa3b6538f86e3": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "765da6a1-1a7b-448f-b585-89fc022cd003",
-     "tree_id": "bri_021",
-     "tree_name": "The Kings Weston Deodar",
-     "city": "Bristol",
-     "city_slug": "bristol",
-     "display_name": null,
-     "live": "2026-12-13"
-    }
-   ],
+   "last": "2026-12-13",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "1b2096fe-4e2d-41f0-9517-b288ef04b372",
@@ -1444,6 +1434,11 @@
      "sighting_id": "920ac8bc-3e37-4657-a7fd-2dcc94111a96",
      "tree_id": "bri_013",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "765da6a1-1a7b-448f-b585-89fc022cd003",
+     "tree_id": "bri_021",
+     "mailed": "2026-12-13"
     }
    ]
   },
