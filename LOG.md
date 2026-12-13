@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 session: Android measures every sign-in step
+
+- **Changed (Android, next Play build)**: between "signin_shown" and "signin_done" the app now sends one "signin_step" event for each step: email_chosen, email_back, mail_sent, mail_again, code_tried, different_address, provider_opened (google/apple), came_back (from the mail's link or the browser), problem (with its code: not_an_email, could_not_send, link_used, google_off, apple_off, code_short, code_wrong) and closed. It carries the ask's reason, from and method, never an address or a code. MeasureTest.aSignInStepCarriesTheAskAndNothingPersonal; the account unit tests are green.
+- **Why**: launch day (12 December) brought 127 new Android phones. 104 got in (59 email, 46 Google) and 18 stayed on the wall, 7 of whom came back 2 or 3 times. Nothing showed whether they tried and failed or simply left (Hidde: "Ja, meet het").
+- **Owed**: the iPhone and the website still measure only shown and done.
+
 ## 2026-12-13 session: Android sign-in takes the code from the mail
 
 - **Changed (Android, next Play build)**: Check your email now has a field for the eight-digit code that the sign-in mail has carried since the send-email hook went live ("Type it in the app"). It works like the iPhone's code step: number pad, the eighth digit sends, Sign in, Send another code. The link in the mail still works when the phone hands it back. Commit 0a0c709b4; CodeStepTest plus SignInFormWalk.theCodeFromTheMailSignsIn, both green on the emulator; checked against the live server with a wrong code.

@@ -80,6 +80,24 @@ object Measure {
     @Volatile var signInAsk: MutableMap<String, String>? = null
 
     /**
+     * EVERY STEP BETWEEN THE ASK AND THE YES (Hidde, 2026-12-13, "Ja, meet het",
+     * after launch day: 127 new phones, 104 in, 18 stuck on the wall, and only
+     * "signin_shown" and "signin_done" to tell them apart). One event,
+     * "signin_step", with `step` (email_chosen, email_back, mail_sent,
+     * mail_again, code_tried, different_address, provider_opened, came_back,
+     * problem, closed), the ask's reason, from and method, and for a problem its
+     * code. Never the address, never the code.
+     */
+    fun signInStep(step: String, extra: Map<String, String> = emptyMap()) =
+        event("signin_step", signInStepProps(step, signInAsk, extra))
+
+    internal fun signInStepProps(step: String, ask: Map<String, String>?, extra: Map<String, String>): Map<String, String> =
+        (ask?.filterKeys { it in STEP_KEYS } ?: emptyMap()) + extra.filterKeys { it in STEP_EXTRA } + ("step" to step)
+
+    private val STEP_KEYS = setOf("reason", "from", "method")
+    private val STEP_EXTRA = setOf("problem", "method")
+
+    /**
      * Once, at launch. THE LINE IS THE EMULATOR, NOT THE BUILD (Measure.swift's
      * simulator rule): every parity shot, flow walk and CI run happens on an
      * emulator and no real person is ever on one, so an emulator stays silent

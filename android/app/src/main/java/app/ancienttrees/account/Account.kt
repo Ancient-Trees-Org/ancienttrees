@@ -51,8 +51,14 @@ class Account(context: Context) {
 
     var state by mutableStateOf<SignIn>(SignIn.Checking)
         private set
-    var problem by mutableStateOf<Problem?>(null)
-        private set
+    private var problemState by mutableStateOf<Problem?>(null)
+    /** Every problem a person meets is also one "signin_step" (Measure.signInStep). */
+    var problem: Problem?
+        get() = problemState
+        private set(v) {
+            if (v != null) Measure.signInStep("problem", mapOf("problem" to v.name.lowercase()))
+            problemState = v
+        }
     var session: Session? = null
         private set
 
@@ -142,6 +148,7 @@ class Account(context: Context) {
         linkStep(clean, send = { Supa.send("/auth/v1/otp?redirect_to=$back", body = body).ok }) { s, p ->
             state = s
             problem = p
+            if (s is SignIn.LinkSent) Measure.signInStep("mail_sent")
         }
     }
 
@@ -154,6 +161,7 @@ class Account(context: Context) {
      * day, 2026-12-12: "I get the code but then there is nowhere to enter it").
      */
     suspend fun verify(code: String, email: String) {
+        Measure.signInStep("code_tried")
         codeStep(email, code, send = { digits ->
             val r = Supa.send(
                 "/auth/v1/verify",
@@ -193,6 +201,7 @@ class Account(context: Context) {
     private fun openProvider(context: Context, provider: String) {
         problem = null
         lastProvider = provider
+        Measure.signInStep("provider_opened", mapOf("method" to provider))
         val url = Uri.parse(authorizeUrl(provider))
         runCatching {
             androidx.browser.customtabs.CustomTabsIntent.Builder().setShowTitle(true).build().apply {
@@ -212,6 +221,8 @@ class Account(context: Context) {
         if (uri.scheme != "ancienttrees" || uri.host != "auth-callback") return false
         val f = fragment(uri.encodedFragment ?: uri.encodedQuery.orEmpty())
         val refresh = f["refresh_token"]
+        // Back from the mail's link or the browser, with or without tokens (a refusal follows as a problem).
+        Measure.signInStep("came_back")
         if (refresh.isNullOrEmpty()) {
             if (f.containsKey("error") || f.containsKey("error_description")) {
                 state = SignIn.SignedOut
@@ -281,6 +292,7 @@ class Account(context: Context) {
      */
     fun useDifferentAddress() {
         val sent = state as? SignIn.LinkSent ?: return
+        Measure.signInStep("different_address")
         problem = null
         addressToFix = sent.email
         state = SignIn.SignedOut

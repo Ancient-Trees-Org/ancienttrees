@@ -170,7 +170,10 @@ fun SignInSheet(account: Account, reason: SignInReason, onDismiss: () -> Unit) {
     AppSheet(
         // Fitted, and a drag up grows it to the full height (BrandSheet.swift:193, SignIn.swift:148).
         grows = true,
-        onDismissRequest = { account.dismissProblem(); onDismiss() },
+        onDismissRequest = {
+            if (account.state !is SignIn.SignedIn) Measure.signInStep("closed")
+            account.dismissProblem(); onDismiss()
+        },
         // SOLID, not glass, and the system's own ground (SignIn.swift presentationBackground).
         containerColor = brand.ground,
         modifier = Modifier.testTag("signin-sheet"),
@@ -274,11 +277,11 @@ internal fun Ask(
             // ONCE EMAIL IS CHOSEN, EMAIL ALONE (SignIn.swift; Hidde, 2026-12-09, AllTrails):
             // Google and Apple step aside, a back arrow and the system back bring them back.
             // No X on Android, so the arrow stands at the head of the group.
-            androidx.activity.compose.BackHandler(enabled = emailOpen) { focusManager.clearFocus(); emailOpen = false }
+            androidx.activity.compose.BackHandler(enabled = emailOpen) { Measure.signInStep("email_back"); focusManager.clearFocus(); emailOpen = false }
             if (emailOpen) {
                 if (wallEmail == null) Box(
                     Modifier.size(44.dp).clip(CircleShape)
-                        .clickable(role = Role.Button) { focusManager.clearFocus(); emailOpen = false }
+                        .clickable(role = Role.Button) { Measure.signInStep("email_back"); focusManager.clearFocus(); emailOpen = false }
                         .semantics { contentDescription = context.getString(R.string.back) }
                         .testTag("signin-email-back"),
                     contentAlignment = Alignment.Center,
@@ -293,6 +296,7 @@ internal fun Ask(
             }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_email), loud = false, enabled = true, tag = "signin-email") {
+                    Measure.signInStep("email_chosen")
                     emailOpen = true
                 }
             } else {
@@ -512,6 +516,7 @@ internal fun CheckYourEmail(account: Account, to: String) {
     Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(top = 4.dp)) {
         SheetButtonView(SheetButton(stringResource(R.string.signin_again), SheetKind.SECONDARY) {
             code = ""
+            Measure.signInStep("mail_again")
             scope.launch { account.sendLink(to) }
         })
     }

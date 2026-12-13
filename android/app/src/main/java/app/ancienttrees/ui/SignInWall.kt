@@ -118,7 +118,7 @@ fun SignInWall(account: Account) {
             Box(
                 Modifier.statusBarsPadding().padding(start = 4.dp, top = 4.dp).size(48.dp)
                     .clip(androidx.compose.foundation.shape.CircleShape)
-                    .clickable(role = androidx.compose.ui.semantics.Role.Button) { focusManager.clearFocus(); emailOpen.value = false }
+                    .clickable(role = androidx.compose.ui.semantics.Role.Button) { Measure.signInStep("email_back"); focusManager.clearFocus(); emailOpen.value = false }
                     .semantics { contentDescription = back }
                     .testTag("signin-email-back"),
                 contentAlignment = Alignment.Center,

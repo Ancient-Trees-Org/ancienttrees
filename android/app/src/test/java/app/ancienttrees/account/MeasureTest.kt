@@ -32,6 +32,18 @@ class MeasureTest {
         assertEquals("u1", p.getString("account"))
     }
 
+    /** A sign-in step carries the ask and the step, never an address or a code (2026-12-13). */
+    @Test fun aSignInStepCarriesTheAskAndNothingPersonal() {
+        val ask = mapOf("reason" to "general", "from" to "wall", "method" to "email", "email" to "x@y.z")
+        val p = Measure.signInStepProps("problem", ask, mapOf("problem" to "code_wrong", "code" to "12345678"))
+        assertEquals(
+            mapOf("reason" to "general", "from" to "wall", "method" to "email", "problem" to "code_wrong", "step" to "problem"),
+            p,
+        )
+        assertEquals(mapOf("step" to "came_back"), Measure.signInStepProps("came_back", null, emptyMap()))
+        assertEquals("google", Measure.signInStepProps("provider_opened", null, mapOf("method" to "google"))["method"])
+    }
+
     @Test fun signedOutSendsNothingAccountShaped() {
         val p = body(signedIn = false, account = "u1").getJSONObject("properties")
         assertEquals("no", p.getString("signed_in"))
