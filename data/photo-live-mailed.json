@@ -3903,17 +3903,7 @@
   },
   "p_eab0659dbaa0823acc829928": {
    "last": "2026-12-02",
-   "pending": [
-    {
-     "sighting_id": "5a408805-452e-4139-8780-fdb0ba69b7dc",
-     "tree_id": "ext_001",
-     "tree_name": "The Shamona Creek White Oak",
-     "city": "Exton",
-     "city_slug": "exton",
-     "display_name": null,
-     "live": "2026-12-13"
-    }
-   ],
+   "pending": [],
    "sent": [
     {
      "sighting_id": "45f70545-acfd-4fa6-a770-134d272b4908",
