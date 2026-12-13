@@ -3848,6 +3848,16 @@
         "The Priest House Willow"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_38504228c38359599b9ca909",
+      "place_slug": "conjoux",
+      "place_name": "Conjoux",
+      "date": "2026-12-13",
+      "trees": [
+        "The Tilleul de Conjoux"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
