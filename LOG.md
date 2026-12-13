@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run: nothing to write, nothing a Linux runner can fix
+
+- Rung 1 empty (0 photographs waiting). Rung 2: health red on the iOS schedule (3 in a row, 2h+ each) and the one open app bug. The failure is the same as before: appfit finds two Discover images at x=-21 on all four phones under iOS 18; the iOS 18 suite itself passed 397 of 397. It needs the Mac simulator (nacht-qa) and does not reproduce here. The open bug is the map hard to move when adding a tree, same story.
+- READY 0, own research paused, 390 trees awaiting a writer are all below the six-candidate floor or held. Ran vendor_photos.py: one small copy made; two photographs (hor_001, ulh_001) still not written because Pillow is missing on this runner.
+
 ## 2026-12-13 session: Android, a photo chosen in the gallery is no longer lost when Android ends the app
 
 - Tested on the emulator what a person sees after Android ends the app in the background (build 13: 4 of 65 phones, never on screen; build 5 was 31 of 69). Coming back to a tree, a tree on the map with its card open, the map over a city, the Feed and a city from Discover all return where they were. Small and left as is: the search text, the feed's scroll position and the tree page's map header are not kept.
