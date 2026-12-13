@@ -11370,6 +11370,18 @@
    "date": "2026-12-13",
    "tree_id": "lon_057",
    "reason": "wrong_subject: no tree in frame. The image is the Android emulator's built-in pixel-art camera scene (a green house under a hill), sent with the emulator's default location in Mountain View, California, 8,600 km from the London yews. A test from an emulator, not a reader's photograph."
+  },
+  "6500e18a-9757-4699-bda7-8e0a89063620": {
+   "outcome": "published",
+   "date": "2026-12-13",
+   "tree_id": "nyc_078",
+   "city_slug": "new-york",
+   "file": "nyc_078-the-willow-oak-of-clove-lake.jpg",
+   "reason": "The whole tree in frame in daylight: a big bare oak on the Clove Lake shore with its twin trunk just behind it, geese on the water, the path and park lamp to the right. 24 m from our pin. Species seen: bare winter crown of a large oak, upright ascending limbs and fine twigs, furrowed grey-brown bark",
+   "lat": 40.6158115677785,
+   "lon": -74.1059649296167,
+   "extras": 0,
+   "pin_checked": "2026-12-13"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

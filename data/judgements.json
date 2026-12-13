@@ -788,6 +788,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6500e18a-9757-4699-bda7-8e0a89063620",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Oak of Clove Lake",
+   "city": "New York",
+   "species": "Willow Oak (Quercus phellos)",
+   "photo": "out/sightings/6500e18a-9757-4699-bda7-8e0a89063620.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 24,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willow Oak (Quercus phellos)"
+   },
+   "verdict": "publish",
+   "reason": "Approved as the lead photograph of nyc_078: the whole oak on the Clove Lake shore with its twin trunk behind, bare in December daylight, 24 m from our pin; the tree had no photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

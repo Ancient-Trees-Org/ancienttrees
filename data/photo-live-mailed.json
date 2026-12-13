@@ -3814,7 +3814,17 @@
   },
   "p_cf6da535e398a2e75a957235": {
    "last": "2026-12-08",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "6500e18a-9757-4699-bda7-8e0a89063620",
+     "tree_id": "nyc_078",
+     "tree_name": "The Willow Oak of Clove Lake",
+     "city": "New York",
+     "city_slug": "new-york",
+     "display_name": null,
+     "live": "2026-12-13"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
