@@ -23,6 +23,13 @@
   "2047": {
    "bug": "ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone",
    "coming": "2026-12-03"
+  },
+  "2423": {
+   "bug": "ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to-",
+   "date": "2026-12-13"
+  },
+  "2438": {
+   "bug": "ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to-"
   }
  }
 }
