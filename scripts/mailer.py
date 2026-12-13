@@ -414,7 +414,10 @@ class _Server:
 # spread over its days; strangers still get only part of it, so a wave can
 # never take the room sign-in mail needs.
 RESEND_DAY = 1600           # 50,000 a month / 31
-RESEND_FOR_STRANGERS = 1000 # the rest stays for sign-in and other expected mail
+# 3,000, was 1,000 (Hidde, 2026-12-13: "we dont have an actual limit right",
+# when the Android wave 3 stopped at 998 of 1,871; December had used about
+# 1,750 of the 50,000). Only a guard against a runaway run now.
+RESEND_FOR_STRANGERS = 3000
 
 
 def resend_left_for_strangers(sent_log, today):
