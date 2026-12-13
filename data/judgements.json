@@ -832,6 +832,34 @@
    "agreed": null
   },
   {
+   "id": "lead:7ad87823-c204-4e6c-884d-1d6aa1031888",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Olive",
+   "city": null,
+   "species": "Olive",
+   "photo": "p_23560197a165b863646f4ce5/7AD87823-C204-4E6C-884D-1D6AA1031888.jpg",
+   "reader_note": "Umay Nine Ağacı Olive. Approximately 1800 years old. Situated inside Teos ruins.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive twisted old olive in the Teos ruins in full August sun, the whole tree in frame, plainly special. Kultur Envanteri no. 195501 lists it as the monumental tree Umay Nine Agaci of Teos; pin from the inventory (reader's hand-placed pin 440 m east), approximate. Age 1,800 stated as the reader's. Live as seferihisar/sfh_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

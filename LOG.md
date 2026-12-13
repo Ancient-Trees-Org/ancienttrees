@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: an olive in the ruins of Teos is live
+
+- New reader's tree, live: **The Umay Nine Olive of Teos** (seferihisar/sfh_001, Turkey), from the app. The photograph shows a massive twisted olive in a paved octagon with benches among the ruins, so plainly special. Turkey's heritage inventory (Kültür Envanteri no. 195501, also on Wikidata) lists it as the monumental tree Umay Nine Ağacı of Teos Antik Kent. The pin uses the inventory's coordinate, marked approximate: the reader placed theirs by hand about 440 m east. The age of 1,800 years is given as the reader's estimate, and the story quotes their whole note. Seferihisar is a new one-tree place, so it gets no place page.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback, and no further photographs.
+
 ## 2026-12-13 night run (fourth attempt, same window): still nothing to write
 
 - Pulled, no claims, leads.py --ready 0, passcheck --pending only duplicates, id collisions and stale files (taiwan 1, wexford 1 real, under six). reader_words 0 waiting (3 mail sentences wait for the sender's yes). health.py: the deploy "failure" is concurrency cancels, a deploy is building; web errors ORANGE (a json SyntaxError in an inline script, 2 new types, not looked into); one open app bug, the Android add-a-tree pin (feedback 2438), no device here to reproduce, followFix/placeMoved in CollectSheet.kt read and left as is. Nothing shipped.

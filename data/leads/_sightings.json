@@ -19724,6 +19724,39 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "st-albans/sta_001"
+  },
+  {
+   "sighting_id": "7ad87823-c204-4e6c-884d-1d6aa1031888",
+   "user_id": "p_23560197a165b863646f4ce5",
+   "mine": false,
+   "name": "Olive",
+   "unsure_among": null,
+   "species": "Olive",
+   "age": "1800",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Umay Nine Ağacı Olive. Approximately 1800 years old. Situated inside Teos ruins.",
+   "latitude": 38.1758257445398,
+   "longitude": 26.7916500213694,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 8,
+   "photo": "p_23560197a165b863646f4ce5/7AD87823-C204-4E6C-884D-1D6AA1031888.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole olive in bright August sun, a massive twisted grey trunk flaring at the foot inside a paved octagon of setts and timber with benches, a wide silver-green crown, fallen marble blocks of the ruins in dry grass behind, daylight, colour. Live as seferihisar/sfh_001 under the closed list; pin from Kültür Envanteri no. 195501.",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "seferihisar/sfh_001"
   }
  ]
 }

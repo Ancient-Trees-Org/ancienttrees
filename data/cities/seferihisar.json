@@ -1,0 +1,77 @@
+{
+  "city": "Seferihisar",
+  "country": "Turkey",
+  "status": "needs_curation",
+  "intro": "Seferihisar is a district on İzmir's Aegean coast, and at its edge, by the harbour village of Sığacık, lie the ruins of Teos, once one of the cities of Ionia. Among the fallen marble stands an olive with a massive twisted trunk, listed in Turkey's heritage inventory as a monumental tree under the name Umay Nine Ağacı. A reader sent us its photograph and puts it at about 1,800 years old.",
+  "meta_description": "The Umay Nine olive in the ruins of Teos near Sığacık, Seferihisar: a monumental tree a reader puts at 1,800 years, where it stands and how to find it.",
+  "hero_tree_id": "sfh_001",
+  "oldest_tree_id": "sfh_001",
+  "question_meta": "The oldest tree we map in Seferihisar is the Umay Nine olive in the Teos ruins, about 1,800 years old by a reader's estimate.",
+  "question_answer": "The Umay Nine Olive of Teos stands inside the ruins of the ancient city of Teos near Sığacık in Seferihisar. A reader who photographed it puts it at about 1,800 years old; Turkey's heritage inventory lists it as a monumental tree.",
+  "question_context": "A reader who visited the ruins of Teos, on the coast by Sığacık in the Seferihisar district of İzmir, sent us a photograph of this olive and a short note: it is called Umay Nine Ağacı, it is approximately 1,800 years old, and it stands inside the ancient city. Turkey's cultural heritage inventory, Kültür Envanteri, lists a monumental tree of that name and ties it to Teos, though it records neither a species nor an age, so the age on our page is the reader's figure. The name joins Umay, the mother figure of old Turkic belief, with nine, the Turkish word for grandmother. The photograph shows a short, massive trunk of twisted grey wood under a wide silver-green crown, standing in a paved octagon of stone setts and timber with wooden benches around it, and the white blocks of the ruined city lying in the grass beyond. Very old olives rarely keep a readable set of rings, which is why ages like this one are estimates. The site lists the tree as open to visitors; check the ancient city's opening hours and any entry charge before you go.",
+  "faq": [
+    {
+      "q": "Where is the Umay Nine olive?",
+      "a": "Inside the ruins of the ancient city of Teos, near the harbour village of Sığacık in Seferihisar, İzmir. It stands in a paved octagon with benches around it."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 1,800 years by the estimate of the reader who sent it to us. Turkey's heritage inventory lists it as a monumental tree but gives no age."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands inside the Teos archaeological site, which the heritage inventory lists as open to visitors. Check the site's hours and any entry fee before you go."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sfh_001",
+      "name": "The Umay Nine Olive of Teos",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 1,800 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Teos Ancient City, Sığacık, Seferihisar, İzmir",
+        "latitude": 38.1769676,
+        "longitude": 26.7869015,
+        "neighbourhood": "Sığacık"
+      },
+      "story": "\"Umay Nine Ağacı Olive. Approximately 1800 years old. Situated inside Teos ruins.\" That is the whole note of the reader who sent us this olive from Teos, the ruined Ionian city on the coast by Sığacık, south-west of İzmir. Turkey's cultural heritage inventory lists a monumental tree of that name belonging to the ancient city. Umay is the mother figure of old Turkic belief; nine is Turkish for grandmother.\n\nThe photograph, taken on a bright August day, shows why it earned a name. The trunk is a short, massive column of twisted grey wood, knotted and furrowed, flaring at its foot into a skirt of roots. Above it the crown spreads wide and silver-green, dense enough to throw a full circle of shade. Someone has laid an octagon of stone setts and old timber around it and set wooden benches at its edge, and beyond them the white blocks of fallen buildings lie in the dry grass.\n\nThe age is the reader's figure. The inventory gives none, and an old olive's trunk rarely keeps the rings that would settle it. If you know more about this tree, tell us here.\n\nCome in the heat of the day, take a bench in its shade and look out over the ruins.",
+      "verified_sources": [
+        "https://kulturenvanteri.com/yer/?p=195501 (Kültür Envanteri, no. 195501: Umay Nine Ağacı, a monumental tree (anıt ağaç) in Sığacık, Seferihisar, linked to Teos Antik Kent, accessible)",
+        "https://www.wikidata.org/wiki/Q139432294 (Wikidata: Umay Nine Ağacı, monumental tree in Seferihisar, with the inventory's coordinate)"
+      ],
+      "access": "Inside the Teos ancient city site near Sığacık, which the heritage inventory lists as open to visitors. Check the site's opening hours and whether it charges entry before you go.",
+      "how_to_recognise": "A lone big olive among the ruins, its thick twisted grey trunk standing in a paved octagon of stone setts edged with timber, with wooden benches around it.",
+      "found_by_reader": {
+        "sighting_id": "7ad87823-c204-4e6c-884d-1d6aa1031888",
+        "date": "2026-12-13"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official inventory coordinate",
+        "sighting_id": "7ad87823-c204-4e6c-884d-1d6aa1031888",
+        "date": "2026-12-13",
+        "note": "Coordinate of Kültür Envanteri no. 195501 (Umay Nine Ağacı), also on Wikidata and on a Commons photograph. The reader placed their pin by hand on the map about 440 m east (38.175826, 26.791650). The inventory names the tree, so its point is used; approximate until a phone's position from the trunk reaches us."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-13 reader judge: sent by a reader (7ad87823-c204-4e6c-884d-1d6aa1031888, 2026-12-13, through the app). Photograph viewed: the whole olive in bright August sun, a massive twisted grey trunk flaring at the foot inside a paved octagon of setts and timber with benches, a wide silver-green crown, fallen marble blocks of the ruins in dry grass behind, daylight, colour. Published under the closed list for a reader's tree. The reader's own words: name 'Olive', species 'Olive', age '1800'; their note says it stands inside the Teos ruins. Kültür Envanteri (CC BY-SA 4.0 data) lists Umay Nine Ağacı as a monumental tree, group natural asset, access 'Erişilebilir', related asset Teos Antik Kent; it gives no species or age. The age on the page is the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sfh_001-umay-nine-olive-of-teos.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_23560197a165b863646f4ce5",
+        "sighting_id": "7ad87823-c204-4e6c-884d-1d6aa1031888",
+        "taken_month": 8,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-13, through the app); viewed and approved on 2026-12-13: the whole olive in bright August sun, a massive twisted grey trunk flaring at the foot inside a paved octagon of setts and timber with benches, a wide silver-green crown, fallen marble blocks of the ruins in dry grass behind, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
