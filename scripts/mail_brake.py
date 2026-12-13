@@ -55,11 +55,22 @@ def _when(s):
     return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
 
 
-def _get(key, url):
+def _get(key, url, sleep=time.sleep):
+    """One page. RESEND ALLOWS ABOUT TWO REQUESTS A SECOND (2026-12-13: a
+    week of ~1,000 mails is a dozen pages back to back, and the 429 that
+    followed held the whole Android wave 3 before its first mail), so every
+    page waits a little and a 429 is waited out, up to five times."""
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {key}",
                                                "User-Agent": "ancienttrees-mail-brake"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+    for attempt in range(6):
+        sleep(0.6)
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 5:
+                raise
+            sleep(2 * (attempt + 1))
 
 
 def fetch(key, since, get=_get):
@@ -129,7 +140,7 @@ class Brake:
             rows = fetch(self.key, since, self._get)
         except (urllib.error.URLError, OSError, ValueError) as e:
             # Cannot see: hold rather than send blind past the first step.
-            return f"could not read Resend's delivery events ({type(e).__name__})"
+            return f"could not read Resend's delivery events ({type(e).__name__} {getattr(e, 'code', '')})"
         return judge(rows, self.sent_to, self.start, self.week_complaints_ok)
 
     def check(self):
