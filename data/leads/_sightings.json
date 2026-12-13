@@ -19165,6 +19165,72 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "jaegerspris-nordskov/jae_002"
+  },
+  {
+   "sighting_id": "a06abc0c-dbc4-4f30-8bae-e18560333102",
+   "user_id": "p_5ad3b6676edab0c30c98329c",
+   "mine": false,
+   "name": "Wombat Hill Blue Atlas Cedar",
+   "unsure_among": null,
+   "species": "Blue Atlas Cedar",
+   "age": "160 years",
+   "girth_cm": 100,
+   "girth_hugs": null,
+   "note": "A magnificent Blue Atlas Cedar in the Wombat Hill Botanical Gardens in Daylesford. Recognised on the National Trust’s Register of Significant Trees.",
+   "latitude": -37.3432416666667,
+   "longitude": 144.14975,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5ad3b6676edab0c30c98329c/A06ABC0C-DBC4-4F30-8BAE-E18560333102.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a06abc0c-dbc4-4f30-8bae-e18560333102-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-13"
+  },
+  {
+   "sighting_id": "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd",
+   "user_id": "p_5ad3b6676edab0c30c98329c",
+   "mine": false,
+   "name": "Horse Chestnut in Wombat Hill",
+   "unsure_among": null,
+   "species": "Horse Chestnut",
+   "age": "130",
+   "girth_cm": 100,
+   "girth_hugs": null,
+   "note": "A sprawling Horse Chestnut tree in the Wombat Hill Botanical Gardens, Daylesford. Delivering delightful shade in the Summer heat.",
+   "latitude": -37.34327,
+   "longitude": 144.149672166667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5ad3b6676edab0c30c98329c/BB7D0C8C-F2AC-4015-930A-F10E0CE137BD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-13"
   }
  ]
 }
