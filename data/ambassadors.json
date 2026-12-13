@@ -3778,6 +3778,16 @@
         "The Hollow Oak of Smithwood Common Road"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_72935fc6979e61079a0448aa",
+      "place_slug": "ipswich",
+      "place_name": "Ipswich",
+      "date": "2026-12-13",
+      "trees": [
+        "The Great Pollard Oak by Bourne Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
