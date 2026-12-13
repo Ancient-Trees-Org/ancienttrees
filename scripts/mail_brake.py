@@ -182,6 +182,20 @@ def main():
         count[r["event"]] = count.get(r["event"], 0) + 1
     print(f"mail brake: {len(rows)} mails in seven days: "
           + ", ".join(f"{k or '?'} {v}" for k, v in sorted(count.items())))
+    # --bounced (2026-12-13, Hidde: "i can probably fix the bounce emails by
+    # guessing them"): the bounced and complained addresses go to the private
+    # file data/outreach-bounced.json (gitignored, synced by private_store),
+    # never to the log, which is public.
+    if "--bounced" in sys.argv:
+        out = [{"to": r["to"], "event": r["event"],
+                "at": r["at"].isoformat() if r["at"] else None}
+               for r in rows if r["event"] in ("bounced", "complained")]
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "outreach-bounced.json")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump({"read": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                       "rows": out}, fh, ensure_ascii=False, indent=1)
+        print(f"mail brake: {len(out)} bounced or complained written to data/outreach-bounced.json")
     reason = judge(rows)
     print("verdict: " + (f"STOP, {reason}" if reason else "go"))
     return 1 if reason else 0

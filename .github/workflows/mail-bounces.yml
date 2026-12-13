@@ -1,0 +1,27 @@
+name: Mail bounces
+
+# Reads Resend's last seven days with the brake's read key and stores the
+# bounced and complained addresses in the private store
+# (data/outreach-bounced.json), so a session can look at them. Counts only in
+# this log: the repository and its logs are public. Fired by hand.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read Resend and store the bounces
+        env:
+          RESEND_READ_KEY: ${{ secrets.RESEND_READ_KEY }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          python3 scripts/private_store.py pull
+          python3 scripts/mail_brake.py --bounced || true
+          python3 scripts/private_store.py push
