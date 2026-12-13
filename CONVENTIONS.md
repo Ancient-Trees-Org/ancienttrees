@@ -4698,3 +4698,9 @@ Hidde: "dat iedereen die met een Android binnenkomt ook de App Store link naar G
 - **No store badges at all, the QR is smart**: a laptop sees only the QR, which encodes /get and sends each phone to its own store, as AllTrails' dialog (Hidde, 2026-12-10: "dan hoef je natuurlijk nergens die playbutton te zetten"). The badge in AllTrails' footer we do not copy.
 - **We do not copy the Android "Continue in Chrome" sheet**: it is the full-screen interstitial refused in "Sending a mobile visitor to the app" (search is our channel).
 - Built behind `PLAY_LIVE` in site-config.ts (false until the app is public on Play).
+
+## Signing in with Google on Android: the phone's own account sheet (2026-12-13)
+
+PostHog, 12 and 13 December: of new Android phones that tapped "Continue with Google", about 1 in 4 never came back from the Custom Tab (17 of the 59 who did not get past the wall). That page asks for an address and a password unless Chrome is already signed in. AllTrails and Airbnb on Android show Android's own sheet instead, the Google accounts already on the phone, one tap; Google's guidance is the same (developer.android.com/identity/sign-in/credential-manager-siwg, Credential Manager's Sign in with Google). Hidde, the same day: "ok wtf lets do it their way then".
+
+Built for Android (account/GoogleOneTap.kt): the sheet first, Supabase's id_token grant with the web client Supabase's Google provider already holds, and the Custom Tab whenever the phone cannot show the sheet. The iPhone keeps ASWebAuthenticationSession, where Safari's own Google session usually makes it one tap already.
