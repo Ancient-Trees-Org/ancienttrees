@@ -295,6 +295,57 @@
    "agreed": null
   },
   {
+   "id": "sight:7d994eb5-e883-42de-94a8-9ac593051827",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Valley Oak of Highworth",
+   "city": "Highworth",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/7d994eb5-e883-42de-94a8-9ac593051827.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 662,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the same reader's Valley Oak close up in daylight, whole tree in frame, same crown as their sunrise photo. Leads now, the sunrise photo in the gallery; its location 662 m north of the hand-placed pin became the confirmed pin of highworth/hwt_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d613c1fb-0220-41a8-8fd0-c32bee1721b1",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Storkeegen in Jægerspris Nordskov",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_317da8d4b57e92a31eab41eb/D613C1FB-0220-41A8-8FD0-C32BEE1721B1.jpg",
+   "reader_note": "All that remains of the ancient oak is a piece of the trunk. In 1974 the trunk broke just above the lowest branch at a height of four meters. Because the lowest branch survived, the tree managed to live on until 1981, when it was killed by a hurricane. It is estimated that the tree was 800 years old.\n\nStorkeegen is named after the nest of a white stork that built its nest in the tree sometime during the nineteenth century. In 1843, the painter Peter Christian Thamsen Skovgaard painted Storkeegen",
+   "reader_girth_cm": 1050,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 2.679,
+    "via": "girth",
+    "note": "268% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "hold",
+   "reason": "dead: photograph viewed, the remains of Storkeegen in Jægerspris Nordskov, a broken hollow trunk stub and fallen trunk sections with no living crown; the reader's note says it died in 1981. A stump or fallen trunk never ships.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

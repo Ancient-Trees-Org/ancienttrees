@@ -11260,8 +11260,20 @@
    "date": "2026-12-13"
   },
   "d613c1fb-0220-41a8-8fd0-c32bee1721b1": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-13"
+  },
+  "7d994eb5-e883-42de-94a8-9ac593051827": {
+   "outcome": "added",
+   "date": "2026-12-13",
+   "tree_id": "hwt_001",
+   "city_slug": "highworth",
+   "file": "hwt_001-the-valley-oak-of-highworth-7d994eb5.jpg",
+   "reason": "Photograph viewed: the same reader's Valley Oak in daylight, close up, the whole tree in frame: a short stout trunk splitting low into several twisting limbs under a broad bare dome, at the edge of a rough meadow with a hedge on the right and a path in front. Same crown as their frosty sunrise photo",
+   "lat": 51.6277069,
+   "lon": -1.7196096,
+   "extras": 0,
+   "pin_checked": "2026-12-13"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
