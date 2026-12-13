@@ -6137,6 +6137,62 @@
       ],
       "since": "2026-12-05",
       "mailed": []
+    },
+    "cimadolmo": {
+      "trees": [
+        "cmd_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "nashville": {
+      "trees": [
+        "nsh_001",
+        "nsh_002",
+        "nsh_003",
+        "nsh_004",
+        "nsh_005",
+        "nsh_006",
+        "nsh_007",
+        "nsh_008"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "trate": {
+      "trees": [
+        "trt_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "llangernyw": {
+      "trees": [
+        "lgy_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "wrexham": {
+      "trees": [
+        "wrx_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "chirk": {
+      "trees": [
+        "chr_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
+    },
+    "newtown": {
+      "trees": [
+        "brm_001"
+      ],
+      "since": "2026-12-13",
+      "mailed": []
     }
   },
   "keep_ask": [
