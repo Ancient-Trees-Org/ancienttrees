@@ -810,6 +810,28 @@
    "agreed": null
   },
   {
+   "id": "sight:6ef6427c-bad9-43f6-ab29-7c159c2f57e9",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Clove Lakes Colossus",
+   "city": "New York",
+   "species": "Tulip Tree (Liriodendron tulipifera)",
+   "photo": "out/sightings/6ef6427c-bad9-43f6-ab29-7c159c2f57e9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tulip Tree (Liriodendron tulipifera)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of the Clove Lakes Colossus (nyc_007): the whole tulip tree in winter daylight, a huge furrowed trunk dwarfing the park trees beside the paved path, 21 m from our pin; now its lead photo.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

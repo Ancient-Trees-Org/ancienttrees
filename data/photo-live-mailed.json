@@ -3823,6 +3823,15 @@
      "city_slug": "new-york",
      "display_name": null,
      "live": "2026-12-13"
+    },
+    {
+     "sighting_id": "6ef6427c-bad9-43f6-ab29-7c159c2f57e9",
+     "tree_id": "nyc_007",
+     "tree_name": "The Clove Lakes Colossus",
+     "city": "New York",
+     "city_slug": "new-york",
+     "display_name": null,
+     "live": "2026-12-13"
     }
    ],
    "sent": [

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: the Clove Lakes Colossus gets its first photograph
+
+- The Clove Lakes Colossus on Staten Island (nyc_007), New York's big tulip tree, now has a photograph, a reader's from today. It shows the whole bare tree in December daylight, a massive furrowed trunk standing over the park trees beside the paved path, as the recognition line says. The reader took it 21 m from our pin, which was already confirmed. season_seen `bare`, taken_month 12. The tree already had its web page (it was live before the freeze), so no counts change. The reader's mail went with `--send`. The pin catch-up could not read coordinates (HTTPError) again.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, tips, further photographs or readers' words. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 reader judge: the Clove Lake willow oaks get their first photograph
 
 - The Willow Oak of Clove Lake on Staten Island (nyc_078) now has a photograph, a reader's from today. It shows the whole bare oak on the lake shore in December daylight, with its twin trunk just behind it as the recognition line says and geese on the water. The reader took it 24 m from our pin, which was already confirmed. season_seen `bare`, taken_month 12. The tree was app-only and now has reader content, so it gets its web page. New York's question_meta and meta_description counts now say 35 trees ("34 more", "thirty-three more"). The FAQ line "Twenty-eight of the thirty-two stand in free public parks" was already out of date before this run and still is. It needs a recount of the free trees, which I left for a later pass. The pin catch-up could not read coordinates (HTTPError) again.

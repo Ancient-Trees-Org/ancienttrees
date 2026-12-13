@@ -295,10 +295,18 @@
       "access": "Free, public park",
       "transport": "Staten Island Railway to Clove Road area, or S61/S62 bus, 10 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/nyc_007-the-clove-lakes-colossus.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_cf6da535e398a2e75a957235",
+        "sighting_id": "6ef6427c-bad9-43f6-ab29-7c159c2f57e9",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-13: A huge single trunk filling the frame from root flare to a wide bare crown in daylight, a paved path and playground behind it in a park; taken 21 m from our pin. Closes a gap: the tree had no photograph. Species seen: bare in winter; a tall straight columnar trunk with tight interlacing furrowed bark and high spreading limbs, consistent with a tulip tree. Fits the description: a massive trunk that plainly dwarfs the trees around it, beside a paved path in a park, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Sourcing for this specific tree is thinner than the others on this list: the height and circumference figures come from secondary coverage rather than a dedicated NYC Parks Great Trees entry found in this search. Age presented as a wide range and the tree flagged for a stronger primary source in a future pass. Location resolved 2026-07-27 via NYC Open Data's Forestry Tree Points dataset: the only Liriodendron tulipifera record citywide with a 93-inch DBH, an exact match to the Colossus's own reported circumference, sitting right at the park's mapped northern boundary off Forest Avenue. An independent iNaturalist observation of the same species sits about 10m away, corroborating the point rather than just the park. Re-confirmed 2026-07-29: NYC Parks' own Great Trees page for this specific listing (great-trees/62) links directly to the same Tree Map objectid this pin was already built on, closing the loop with an official source rather than just a DBH-matching inference.",
