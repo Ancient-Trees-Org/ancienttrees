@@ -6868,6 +6868,22 @@
     "species": null
    }
   },
+  "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6": {
+   "seen_at": "2026-12-13T09:01:28",
+   "tree": "jaegerspris-nordskov/jae_002",
+   "values": {
+    "age": "600 - 700",
+    "girth_cm": 890,
+    "lat": 55.904368,
+    "lng": 11.999949,
+    "months": [
+     7
+    ],
+    "name": "Snoegen (Snogegen) in Jægerspris Nordskov",
+    "note": "f580d2a26422275d",
+    "species": "Pedunculate Oak"
+   }
+  },
   "fbdff0d4-6a3b-4bdc-9e85-3a5af160d7df": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "willistown/wtn_001",
