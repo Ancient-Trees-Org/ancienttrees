@@ -429,18 +429,8 @@
    ]
   },
   "p_f1fa71dcb9e46093382f0068": {
-   "last": "2026-11-23",
-   "pending": [
-    {
-     "sighting_id": "555e8ea7-0185-4e6b-bb88-a158344aebff",
-     "tree_id": "cop_033",
-     "tree_name": "The Plane Tree of Rosenvaenget",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-12-13"
-    }
-   ],
+   "last": "2026-12-13",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "fcdce151-c9a5-4421-8781-585b038bb4a3",
@@ -501,6 +491,11 @@
      "sighting_id": "ca38515b-5cfe-4ffd-8287-3a9de66bef46",
      "tree_id": "cop_035",
      "mailed": "2026-11-23"
+    },
+    {
+     "sighting_id": "555e8ea7-0185-4e6b-bb88-a158344aebff",
+     "tree_id": "cop_033",
+     "mailed": "2026-12-13"
     }
    ]
   },
