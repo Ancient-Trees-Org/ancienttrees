@@ -3818,6 +3818,16 @@
         "The Great Beech above Rubiana"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_64c558cfea32eeed57eb5a1b",
+      "place_slug": "st-albans",
+      "place_name": "St Albans",
+      "date": "2026-12-13",
+      "trees": [
+        "The Cathedral Cedar of St Albans"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
