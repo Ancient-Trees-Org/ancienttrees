@@ -782,6 +782,16 @@
    "outcome": "fixed",
    "what": "note from the reader who added it: age and cliff already on the page; its spot in front of the castle bridge added to the recognition line",
    "closed": "2026-12-10"
+  },
+  "p_7b2115b8e39fa3b6538f86e3|bri_004": {
+   "tree_id": "bri_004",
+   "city": "bristol",
+   "kinds": [
+    "wrong_place"
+   ],
+   "updated_at": "2026-12-13T14:25:08+00:00",
+   "flagged": "2026-12-13T14:32:12",
+   "status": "open"
   }
  }
 }
