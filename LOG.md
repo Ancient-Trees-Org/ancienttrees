@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-13 night run, third attempt: nothing shippable, nothing claimed
+
+- No claims stood, `leads.py --ready` is 0, `prepare.py --status` names no enrich work. The only real unpublished verified entries are 1 in Taiwan and 1 in Wexford, under the six-candidate minimum for a pass. Own research stays paused. Same finding as the second attempt; the open Android bugs still need an emulator.
+
 ## 2026-12-13 night run, second attempt: nothing shipped, what I found
 
 - No claims stood. `leads.py --ready` is 0, `enrich` has nothing to do, `recognise --stuck` is empty, `reader_words` has 0 waiting (3 mail sentences wait for their senders' yes). The "awaiting a writer" count of 390 is nearly all stale research files or entries within 50 m of a live tree under another id (Cardiff, Croatia, Cyprus, Bristol, Denver and New York also hold ids that clash with live trees). A session has to fold those by hand before any write pass.
