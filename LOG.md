@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: a reader's photograph now leads the Gros Tilleul de Samoëns
+
+- **New lead photograph: The Gros Tilleul de Samoëns** (samoens/smn_001). A reader sent it through the app on 2026-10-20: the whole lime in Place du Gros Tilleul in daylight, its crown turning. Species and setting match. It now leads (filed under October, `turning`), and the old photograph moved to the gallery. The reader got the "on the page" mail. Its pin was already confirmed, so it stays put (the pin catch-up could not read coordinates, HTTPError, which made no difference here).
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or reader notes to quote. The 33 leads still open in _sightings.json are all from our own account (`mine`). They never publish by themselves, so they were left as they are.
+
 ## 2026-12-13 reader judge: the Old Auction Tree in Guildford is live
 
 - **New on the map: The Old Auction Tree** (perth/per_010), a big flooded gum on the corner of Helena and Stephen Streets, Guildford. A reader sent it through the app with a photograph and a phone GPS fix. Echo News (2026-08-06) confirms it: the oldest and largest native tree in Guildford, saved this year when an application to cut it down was withdrawn. The reader's photograph leads.

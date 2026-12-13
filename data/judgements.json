@@ -47,6 +47,28 @@
    "agreed": null
   },
   {
+   "id": "sight:9d265493-c407-4cd3-8257-2248e8745997",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "The Gros Tilleul de Samoëns",
+   "city": "Samoëns",
+   "species": "Large-leaved Lime (Tilia platyphyllos)",
+   "photo": "out/sightings/9d265493-c407-4cd3-8257-2248e8745997.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Large-leaved Lime (Tilia platyphyllos)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Gros Tilleul from Place du Gros Tilleul in daylight, crown turning; species and setting match; added as the lead, the old photograph to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

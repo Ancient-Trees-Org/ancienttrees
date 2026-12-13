@@ -58,13 +58,18 @@
       "access": "Free, in the open village square at all times",
       "transport": "No train station in Samoens; regular bus from Cluses SNCF station (approx 30-40 min), or by car",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gros_Tilleul_de_Samoens_1.jpg",
-        "license": "Public domain",
-        "attribution": "Tangopaso, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/smn_001-the-gros-tilleul-de-samo-ns-9d265493.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3312,
-        "height": 4416,
-        "taken_month": 9
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_acc903657af56efdb8d7c7e1",
+        "sighting_id": "9d265493-c407-4cd3-8257-2248e8745997",
+        "note": "Photographed by a reader and sent through the app (2026-10-20); a viewing pass approved it on 2026-12-13: The whole lime from the square in daylight: one massive low trunk in a round stone-edged bed with a rope fence and bollards, a broad crown just turning, the Place du Gros Tilleul houses and market hall behind. The reader's own photograph, so it leads. Species seen: lime: heart-shaped leaves, yellowing at the edges, dark ridged bark on a short heavy bole forking into big low limbs. Fits the description: a heavy low-framed crown about twenty metres tall, alone in the open village square of Samoens.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -75,7 +80,18 @@
         "source_name": "Gros Tilleul de Samoëns",
         "qid": "Q16508214",
         "views": 173
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gros_Tilleul_de_Samoens_1.jpg",
+          "license": "Public domain",
+          "attribution": "Tangopaso, via Wikimedia Commons",
+          "status": "approved",
+          "width": 3312,
+          "height": 4416,
+          "taken_month": 9
+        }
+      ]
     }
   ]
 }
