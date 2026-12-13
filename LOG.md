@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-13 night run (fourth attempt, same window): still nothing to write
+
+- Pulled, no claims, leads.py --ready 0, passcheck --pending only duplicates, id collisions and stale files (taiwan 1, wexford 1 real, under six). reader_words 0 waiting (3 mail sentences wait for the sender's yes). health.py: the deploy "failure" is concurrency cancels, a deploy is building; web errors ORANGE (a json SyntaxError in an inline script, 2 new types, not looked into); one open app bug, the Android add-a-tree pin (feedback 2438), no device here to reproduce, followFix/placeMoved in CollectSheet.kt read and left as is. Nothing shipped.
+
 ## 2026-12-13 night run (third attempt, same window): shelf still empty
 
 - Pulled, no claims standing, leads.py --ready 0, passcheck --pending shows only taiwan 1 and wexford 1 as real unpublished entries (under six, taiwan also within 50 m of a live tree). Own research is paused, so no verify pass. Nothing claimed, nothing shipped.
