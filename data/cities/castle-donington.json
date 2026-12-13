@@ -1,0 +1,73 @@
+{
+  "city": "Castle Donington",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Castle Donington is a small town in the north-west corner of Leicestershire, close to the county borders with Derbyshire and Nottinghamshire. We map one tree here, sent to us by a reader: an enormous weeping willow beside the outdoor tables of the Priest House Hotel on Park Lane, its curtain of hanging shoots so dense that the trunk cannot be seen at all. We do not know its age yet, and we would like to.",
+  "meta_description": "The huge weeping willow at the Priest House Hotel in Castle Donington, Leicestershire: a tree a reader photographed, where it stands and what we know.",
+  "question_meta": "Castle Donington's one mapped tree is a huge weeping willow at the Priest House Hotel on Park Lane, sent to us by a reader.",
+  "question_answer": "The only tree we map in Castle Donington is the Priest House Willow, a big weeping willow beside the outdoor tables of the Priest House Hotel on Park Lane. We do not know its age yet; no register we have checked lists it.",
+  "question_context": "A reader photographed this willow in October and sent it to us through the app, and their photograph is most of what we know about it. It stands at the Priest House Hotel on Park Lane, at the edge of Castle Donington, beside the hotel's outdoor tables and benches, with a white building on one side and a low wooden fence running beneath its crown. It is a weeping willow of unusual size, far wider than the building beside it is tall, and its long thin shoots hang so thickly from the rounded crown that the trunk is hidden entirely. In the photograph the leaves are just beginning to turn yellow. Most big weeping willows in Britain are the golden weeping willow, a hybrid, and the yellowish shoots fit that, but readers may know better. We have found no register entry, measurement or planting date for it. If you know its story, or have measured its trunk, tell us on its page and we will add what you know as yours.",
+  "hero_tree_id": "cdg_001",
+  "oldest_tree_id": "cdg_001",
+  "faq": [
+    {
+      "q": "Where is the big willow in Castle Donington?",
+      "a": "At the Priest House Hotel on Park Lane, beside the hotel's outdoor tables and benches."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We do not know yet. No register we have checked lists it, and nobody has sent us a measurement or a planting date."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It stands on the hotel's terrace, where the reader who sent it stood. We have not confirmed whether people who are not guests may walk in, so ask at the hotel."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cdg_001",
+      "name": "The Priest House Willow",
+      "species": "Golden Weeping Willow (Salix x sepulcralis)",
+      "location": {
+        "address": "The Priest House Hotel, Park Lane, Castle Donington, Leicestershire",
+        "latitude": 52.8430453682899,
+        "longitude": -1.38172241446431,
+        "neighbourhood": "Park Lane"
+      },
+      "story": "A reader sent us this weeping willow from Castle Donington, in the north-west corner of Leicestershire, and in their photograph it is the whole show, one tree whose curtain of branches hangs over the outdoor tables of the Priest House Hotel on Park Lane.\n\nWeeping willows are common enough beside English water, but few grow this big. This one is far wider than the white building beside it is tall. Its long, thin shoots fall straight down from a high, rounded crown, so dense that the trunk disappears completely and the tree looks like a green haystack, or a waterfall stopped in mid-air. In the reader's October picture the leaves are just starting to turn yellow at the edges, and on the right the curtain parts to show a dark doorway into the shade underneath.\n\nWe do not yet know its age or girth, and we are not certain which willow it is. Most big weeping willows in Britain are the golden weeping willow, a hybrid, and the yellowish shoots here fit that. If you know this tree, or have measured its trunk, tell us here and we will add your figures as yours.\n\nGo on a breezy day, when the whole curtain moves.",
+      "how_to_recognise": "Beside the outdoor tables of the Priest House Hotel: one enormous weeping willow whose hanging shoots reach almost to the gravel and hide its trunk entirely, a white building on its left and a low wooden fence beneath the crown.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/node/859740768 (OpenStreetMap: The Priest House Hotel, Park Lane, Castle Donington, the site at the reader's pin)"
+      ],
+      "access": "On the terrace of the Priest House Hotel, among its outdoor tables, where the reader stood. The terrace belongs to the hotel; we have not confirmed whether people who are not guests may walk in.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "ea7cc404-6641-42fa-b5e6-537ea4903607",
+        "date": "2026-12-13",
+        "note": "The reader's pin from the app, with no location kind recorded; treated as placed by hand, not a GPS fix."
+      },
+      "found_by_reader": {
+        "sighting_id": "ea7cc404-6641-42fa-b5e6-537ea4903607",
+        "date": "2026-12-13"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cdg_001-priest-house-willow.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1444,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+        "sighting_id": "ea7cc404-6641-42fa-b5e6-537ea4903607",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole willow from the gravel in front of it, a vast rounded curtain of hanging shoots hiding the trunk, outdoor tables and benches of the hotel terrace beneath it, a white building on the left and a low wooden fence under the crown, blue sky, the first yellow in the leaves, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting ea7cc404-6641-42fa-b5e6-537ea4903607), named 'A tree in Castle Donington' (the app's guess), species 'Weeping Willow', no age, girth or note; location_kind empty, so an approximate pin. Photograph viewed: the whole willow from the gravel in front of it, a vast rounded curtain of hanging shoots hiding the trunk, outdoor tables and benches of the hotel terrace beneath it, a white building on the left and a low wooden fence under the crown, blue sky, the first yellow in the leaves, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. The pin falls on The Priest House Hotel, Park Lane (OpenStreetMap reverse lookup). No register entry within 100 m and no article within 300 m (corroborate.py). Species: the yellowish hanging shoots fit the golden weeping willow (Salix x sepulcralis), the usual big weeping willow in Britain; readers may correct it. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a huge weeping willow that fills its setting. Terrace of a hotel: open as far as we know, said honestly in access (Hidde, 2026-12-07: when you cannot tell, it goes live)."
+    }
+  ]
+}

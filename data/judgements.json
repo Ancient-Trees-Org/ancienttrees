@@ -860,6 +860,62 @@
    "agreed": null
   },
   {
+   "id": "lead:ea7cc404-6641-42fa-b5e6-537ea4903607",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Castle Donington",
+   "city": null,
+   "species": "Weeping Willow",
+   "photo": "p_d49db74dd1cc77fdfaa26261/EA7CC404-6641-42FA-B5E6-537EA4903607.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Weeping Willow"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge weeping willow whose curtain of shoots hides its trunk, over the outdoor tables of the Priest House Hotel, Castle Donington. Somewhat special, a photograph and a placeable site: live as castle-donington/cdg_001 with an approximate pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e6ed1301-a73c-4b38-a726-eb5815c7ff60",
+   "seen": "2026-12-13",
+   "kind": "a tree we do not map",
+   "tree": "Aleppo Pine",
+   "city": null,
+   "species": "Aleppo Pine",
+   "photo": "p_d49db74dd1cc77fdfaa26261/E6ED1301-A73C-4B38-A726-EB5815C7FF60.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Aleppo Pine"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: a striking looped Aleppo pine on the Citadel of Victoria, Gozo (photo GPS), but all three photographs carry the text 'ant' over the corner, and text over an image keeps it off the page (Hidde, 2026-12-10). No clean photo to lead; no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

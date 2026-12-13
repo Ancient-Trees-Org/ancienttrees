@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 reader judge: a giant weeping willow in Castle Donington is live, a Gozo pine held
+
+- New reader's tree, live: **The Priest House Willow** (castle-donington/cdg_001, Leicestershire), from the app. The photograph shows a huge weeping willow whose curtain of shoots hides the trunk, over the outdoor tables of the Priest House Hotel on Park Lane (the site comes from an OpenStreetMap lookup at the pin). The pin is approximate because the app recorded no location kind. The species is given as golden weeping willow, and the page asks readers to correct it. The access line says honestly that the terrace is the hotel's. Castle Donington is a new one-tree place, so it gets no place page.
+- Held: an Aleppo pine on the Citadel of Victoria, Gozo, from the same reader, `doubt_photo`. It is plainly worth a page: its trunk bends into a full loop that frames the hills, and the photo carries a GPS fix. But all three photographs have the text "ant" over the bottom-left corner, and text over an image keeps it off the page (Brimmon Oak rule, 2026-12-10). No mail, per the brief. For Hidde: if you would accept the pine with that small corner mark, or want it cropped off, say so. Otherwise it goes live when a clean copy arrives.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback, no tips, no readers' words.
+
 ## 2026-12-13 reader judge: an olive in the ruins of Teos is live
 
 - New reader's tree, live: **The Umay Nine Olive of Teos** (seferihisar/sfh_001, Turkey), from the app. The photograph shows a massive twisted olive in a paved octagon with benches among the ruins, so plainly special. Turkey's heritage inventory (Kültür Envanteri no. 195501, also on Wikidata) lists it as the monumental tree Umay Nine Ağacı of Teos Antik Kent. The pin uses the inventory's coordinate, marked approximate: the reader placed theirs by hand about 440 m east. The age of 1,800 years is given as the reader's estimate, and the story quotes their whole note. Seferihisar is a new one-tree place, so it gets no place page.

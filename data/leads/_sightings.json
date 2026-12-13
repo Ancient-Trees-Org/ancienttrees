@@ -19757,6 +19757,78 @@
    "seen": "2026-12-13",
    "judged": "2026-12-13",
    "published_as": "seferihisar/sfh_001"
+  },
+  {
+   "sighting_id": "ea7cc404-6641-42fa-b5e6-537ea4903607",
+   "user_id": "p_d49db74dd1cc77fdfaa26261",
+   "mine": false,
+   "name": "A tree in Castle Donington",
+   "unsure_among": null,
+   "species": "Weeping Willow",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.8430453682899,
+   "longitude": -1.38172241446431,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 10,
+   "photo": "p_d49db74dd1cc77fdfaa26261/EA7CC404-6641-42FA-B5E6-537EA4903607.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13: the whole willow from the gravel in front of it, a vast rounded curtain of hanging shoots hiding the trunk, outdoor tables and benches of the hotel terrace beneath it, a white building on the left and a low wooden fence under the crown, blue sky, the first yellow in the leaves, daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Live as castle-donington/cdg_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-13",
+   "judged": "2026-12-13",
+   "published_as": "castle-donington/cdg_001"
+  },
+  {
+   "sighting_id": "e6ed1301-a73c-4b38-a726-eb5815c7ff60",
+   "user_id": "p_d49db74dd1cc77fdfaa26261",
+   "mine": false,
+   "name": "Aleppo Pine",
+   "unsure_among": null,
+   "species": "Aleppo Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 36.0457760997222,
+   "longitude": 14.2387861997222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_d49db74dd1cc77fdfaa26261/E6ED1301-A73C-4B38-A726-EB5815C7FF60.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/e6ed1301-a73c-4b38-a726-eb5815c7ff60-extra-1.jpg",
+    "out/sightings/e6ed1301-a73c-4b38-a726-eb5815c7ff60-extra-2.jpg"
+   ],
+   "extra_months": [
+    11,
+    11
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photographs viewed 2026-12-13: a striking Aleppo pine on a paved terrace with benches inside stone walls, the GPS of the photo on the Citadel of Victoria, Gozo; its trunk bends into a full loop that frames the hills, a cone close-up, and the whole crown over the benches. Plainly worth a page, but all three photographs carry the text 'ant' laid over the bottom-left corner, and text over an image keeps it off the page, lead and gallery alike (Hidde, 2026-12-10, the Brimmon Oak). No clean photograph to lead, so held; no mail (BRIEF_READER_JUDGE.md). A clean copy of the loop or crown photograph puts it live at once.",
+   "seen": "2026-12-13",
+   "hold": "doubt_photo",
+   "judged": "2026-12-13"
   }
  ]
 }
