@@ -2787,6 +2787,22 @@
     "species": "Sawara Cypress (Chamaecyparis pisifera)"
    }
   },
+  "6fb76094-d18a-4707-b539-ae0922945bd5": {
+   "seen_at": "2026-12-13T12:23:50",
+   "tree": "cranleigh/crn_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.153313,
+    "lng": -0.489991,
+    "months": [
+     5
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "72bb031f-c5bd-4bc8-977e-4420760280c5": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "split/spl_006",
