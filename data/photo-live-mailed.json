@@ -4565,7 +4565,17 @@
   },
   "p_a7aaeab75e7a1cbce6cd093a": {
    "last": "2026-12-13",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "37a7421b-dce4-447e-b07a-18a706155db4",
+     "tree_id": "stz_007",
+     "tree_name": "Dragon Tree by the Iglesia de la Concepción",
+     "city": "Santa Cruz de Tenerife",
+     "city_slug": "santa-cruz-de-tenerife",
+     "display_name": null,
+     "live": "2026-12-13"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "6f5ded32-351e-4f6a-a23f-b596041bc826",

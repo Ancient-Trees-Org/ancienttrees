@@ -744,6 +744,28 @@
    "agreed": null
   },
   {
+   "id": "sight:37a7421b-dce4-447e-b07a-18a706155db4",
+   "seen": "2026-12-13",
+   "kind": "photo of a tree we map",
+   "tree": "Dragon Tree by the Iglesia de la Concepción",
+   "city": "Santa Cruz de Tenerife",
+   "species": "Dragon Tree (Dracaena draco)",
+   "photo": "out/sightings/37a7421b-dce4-447e-b07a-18a706155db4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree (Dracaena draco)"
+   },
+   "verdict": "publish",
+   "reason": "The whole dragon tree in daylight, 6 m from our pin: smooth trunk forking into jointed branches with sword-leaf tufts, in the planted square. Its first photograph; pin now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:f8d89890-f3da-4d8f-a206-c2921087a558",
    "seen": "2026-12-12",
    "kind": "photo of a tree we map",

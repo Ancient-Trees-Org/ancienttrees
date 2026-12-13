@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 reader judge: the Santa Cruz dragon tree gets its first photograph
+
+- The Dragon Tree by the Iglesia de la Concepción in Santa Cruz de Tenerife (stz_007) now has a photograph, a reader's from today. It shows the whole tree from below in daylight: a smooth grey trunk forking into jointed branches with tufts of sword-shaped leaves, in the planted square with roses and a Canary palm. The reader took it 6 m from our pin, so the pin is now confirmed. No season_seen because the tree is evergreen. The pin catch-up could not read coordinates (HTTPError) again, so the next knock retries it.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, tips, feedback, further photographs or readers' words, and nothing late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-13 session: Android wave 3 sent whole, sign-in leaks fixed, one-tap Google for Android
 
 - **Android launch mail, wave 3: all 1,874 sent** (1,871 plus three typo guesses Hidde approved). It had stopped at 174: one malformed address crashed outreach_send and closed Resend for the run (now skipped alone, scripts/test_bad_address.py), the batch lacked the resend_reason for the 1,416 November testers, the brake read Resend too fast (now paced, 429 waited out), and our own 1,000-a-day Resend share held the rest (now 3,000; Hidde: "we dont have an actual limit"). About 25 people got it twice (a cancelled knock had sent them). Response: 437 new Android phones in two days, against 3 to 9 a day before.

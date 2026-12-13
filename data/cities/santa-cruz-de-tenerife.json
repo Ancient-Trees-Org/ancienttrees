@@ -290,8 +290,8 @@
       "species": "Dragon Tree (Dracaena draco)",
       "location": {
         "address": "Calle Santo Domingo, Iglesia de Nuestra Senora de la Concepcion, Santa Cruz de Tenerife",
-        "latitude": 28.464795,
-        "longitude": -16.248726,
+        "latitude": 28.464772,
+        "longitude": -16.248778,
         "neighbourhood": "Centro"
       },
       "location_site": {
@@ -313,14 +313,28 @@
       "transport": "City centre, about 5 minutes (400 m) on foot from Plaza de la Candelaria.",
       "how_to_recognise": "You can recognise it by the dragon tree's stout trunk forking into a crown of sword-shaped leaves. It stands beside the bell tower of the Iglesia de la Concepción, with two laurel figs and an Australian pine in the same square.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/stz_007-dragon-tree-by-the-iglesia-de-la-concepci-n.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_a7aaeab75e7a1cbce6cd093a",
+        "sighting_id": "37a7421b-dce4-447e-b07a-18a706155db4",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-13: The whole dragon tree in daylight from a low angle: a single smooth grey trunk forking into many jointed branches, each ending in a tuft of sword-shaped leaves, in a fenced garden square with roses, a Canary palm and old houses behind. Taken 6 m from our pin; it fills the frame and the tree had no photograph. Species seen: smooth pale trunk forking into jointed, swollen branches ending in rosettes of stiff sword-shaped leaves, with red berry sprays: Dracaena draco. Fits the description: stout trunk forking into a crown of sword-shaped leaves, in a planted square in old Santa Cruz, 6 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "Register DRA_DRA_dr-5 (28.464795,-16.248727), beside the Concepcion church bell tower (Commons geotagged 7 m). Tenerife Weekly 2022: the fourth singular-tree route covers the Guimera Theatre and the Church of La Concepcion, naming the dragon tree, the Australian pine (CAS_EQU-1), the crest plant (EUP_LAC-1) and the Indian laurels (FIC_MIC-3/4, same square) around the church. iNaturalist research-grade Dracaena draco 6 m from the pin (2023-08-21, accuracy 23 m): https://www.inaturalist.org/observations/179531299. Alive: lifecheck RECENT 2026-09-03. No age or dimensions anywhere. Flag: register plus route listing. Square ring includes the two Indian laurels FIC_MIC-3/4 and the casuarina, possible companion trees if the writer wants a small group; catalogue says the church laurels are century-old centenarians only in general (the council says most Santa Cruz laurels are centenarian)."
+      "verify_notes": "Register DRA_DRA_dr-5 (28.464795,-16.248727), beside the Concepcion church bell tower (Commons geotagged 7 m). Tenerife Weekly 2022: the fourth singular-tree route covers the Guimera Theatre and the Church of La Concepcion, naming the dragon tree, the Australian pine (CAS_EQU-1), the crest plant (EUP_LAC-1) and the Indian laurels (FIC_MIC-3/4, same square) around the church. iNaturalist research-grade Dracaena draco 6 m from the pin (2023-08-21, accuracy 23 m): https://www.inaturalist.org/observations/179531299. Alive: lifecheck RECENT 2026-09-03. No age or dimensions anywhere. Flag: register plus route listing. Square ring includes the two Indian laurels FIC_MIC-3/4 and the casuarina, possible companion trees if the writer wants a small group; catalogue says the church laurels are century-old centenarians only in general (the council says most Santa Cruz laurels are centenarian).",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "37a7421b-dce4-447e-b07a-18a706155db4",
+        "moved_m": 6,
+        "date": "2026-12-13",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "stz_008",
