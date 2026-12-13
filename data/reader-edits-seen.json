@@ -3092,6 +3092,23 @@
     "species": "Cedar of Lebanon"
    }
   },
+  "8279f67c-8968-4bc9-bad9-3ad2c89047a3": {
+   "seen_at": "2026-12-13T15:22:52",
+   "tree": "rome/rom_034",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.904308,
+    "lng": 12.498283,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Podocarp of Piazza Vittorio",
+    "note": null,
+    "species": null
+   }
+  },
   "8350d39b-7429-41c8-b1e6-18f499d6df51": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "yellowstone/yel_001",
