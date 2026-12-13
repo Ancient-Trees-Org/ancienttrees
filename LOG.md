@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-13 night run, fourth attempt: re-checked every lane, nothing to ship
+
+- Pulled, no claims, READY 0. The only unwritten verified trees are taiwan (1) and wexford (1), under the six-tree minimum for a pass; own research paused.
+- Depth lanes all empty: `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), `recognise.py --stuck` 0, `enrich.py --next` nothing, no SPEED or CODE rows open. `pagegaps.py` names 6 species and 5 park pages, but under the strict cut they would carry the googlebot noindex, so they do not collect people or data now; left.
+- iOS schedule red is the same appfit finding: two CLIPPED Images at x=-21 on explore on all four phones. It reproduces only on the scheduled run, so live feed data is the likely cause. The log gives no parent or label for the Images, and it needs a Mac simulator run (`appfit.py` on explore). Open Android bug (pin move while adding a tree) needs the emulator. Nothing shipped.
+
 ## 2026-12-13 night run, third attempt: closed a bug row, nothing else to do here
 
 - Closed the Android sign-in code row (ESC-2026-12-13-android-sign-in-the-mail-says-type-the-c) as fixed in 0a0c709b4; its code field and CodeStepTest had landed but the row stayed open, so health.py rang. One open app bug remains (Android add-a-tree pin move, test NONE YET), which needs the emulator.
