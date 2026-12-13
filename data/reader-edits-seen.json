@@ -1547,6 +1547,22 @@
     "species": "White Oak"
    }
   },
+  "44aec6e0-ae6d-4945-80bb-0b414d3a0261": {
+   "seen_at": "2026-12-13T15:55:02",
+   "tree": "rubiana/rub_001",
+   "values": {
+    "age": "Circa 400 anni",
+    "girth_cm": null,
+    "lat": 45.159182,
+    "lng": 7.405499,
+    "months": [
+     12
+    ],
+    "name": "European Beech",
+    "note": "9f9d36ae17fd4467",
+    "species": "European Beech"
+   }
+  },
   "4504258b-6e45-4eac-8a8f-f4d3fdfc951a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tortworth/ttw_001",
