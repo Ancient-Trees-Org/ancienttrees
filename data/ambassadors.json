@@ -3728,6 +3728,26 @@
         "The Old Auction Tree"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_317da8d4b57e92a31eab41eb",
+      "place_slug": "jaegerspris-nordskov",
+      "place_name": "Jægerspris Nordskov",
+      "date": "2026-12-13",
+      "trees": [
+        "Snoegen (the Twisted Oak)"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a7aaeab75e7a1cbce6cd093a",
+      "place_slug": "santa-cruz-de-tenerife",
+      "place_name": "Santa Cruz de Tenerife",
+      "date": "2026-12-13",
+      "trees": [
+        "Moreton Bay Figs of Plaza de San Francisco"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [

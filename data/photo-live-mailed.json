@@ -4554,28 +4554,20 @@
    ]
   },
   "p_a7aaeab75e7a1cbce6cd093a": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-13",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "6f5ded32-351e-4f6a-a23f-b596041bc826",
      "tree_id": "stz_002",
-     "tree_name": "Moreton Bay Figs of Plaza de San Francisco",
-     "city": "Santa Cruz de Tenerife",
-     "city_slug": "santa-cruz-de-tenerife",
-     "display_name": null,
-     "live": "2026-12-13"
+     "mailed": "2026-12-13"
     },
     {
      "sighting_id": "1f1d159f-835d-4bfa-b477-31e57f3a8921",
      "tree_id": "stz_006",
-     "tree_name": "Dragon Tree of Plaza del Chicharro",
-     "city": "Santa Cruz de Tenerife",
-     "city_slug": "santa-cruz-de-tenerife",
-     "display_name": null,
-     "live": "2026-12-13"
+     "mailed": "2026-12-13"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
