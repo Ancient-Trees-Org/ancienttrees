@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-13 night run, third attempt: same state, nothing dispatched
+
+- Pulled, no claims standing. READY leads: still only the reader's Conjoux lime (reader judge's). `passcheck.py --pending` lists stale or duplicate verified files; no real write pass. Own research paused. Nothing shippable; iOS explore sweep red on SE still needs the Mac.
+
 ## 2026-12-13 night run, second attempt: nothing shippable on this runner
 
 - Claims: none standing. READY leads: one, and it is a reader's (Conjoux lime, `_sightings`), which the reader judge owns. Awaiting a writer: only Taiwan (1) and Wexford (1) are real; every other verified file is stale or a duplicate of a live id, so no write pass was dispatched (two trees do not pay for one).
