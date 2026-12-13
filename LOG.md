@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-13 night run, fifth attempt: same picture, nothing to ship
+
+- prepare.py: READY 0, 390 trees awaiting a writer but none in a pass of six verified; own research paused. health.py rung 2: iOS schedule red and one open Android bug, both Mac-simulator work.
+- iOS red checked again: the same two CLIPPED Images at x=-21 on explore appeared in the 12-12 08:35 and 20:31 scheduled runs (all phones), the push run of 12-11 14:31 was green. The only app change between was none (no ios/ commit after b74471cd5), so it is data-driven. I read Home.swift's shelves (trending, species rows, New from visitors) and MapTab's highlights; appfit exempts anything under a horizontal scroller with children, so the Images sit outside one, or a scroller reported no children. I did not edit app code blind. For nacht-qa: run `appfit.py` on explore with the live feed and read the parent of the two Images.
+
 ## 2026-12-13 night run, fourth attempt: re-checked every lane, nothing to ship
 
 - Pulled, no claims, READY 0. The only unwritten verified trees are taiwan (1) and wexford (1), under the six-tree minimum for a pass; own research paused.
