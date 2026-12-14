@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-10T10:30Z",
+  "synced": "2026-12-14T02:50Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -33,6 +33,15 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
+      "place_slug": "braga",
+      "place_name": "Braga",
+      "public": true,
+      "since": "2026-10-28",
+      "display_name": "Miguel Portugal",
+      "profile_public": true
+    },
+    {
+      "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
       "place_slug": "vales",
       "place_name": "Vales",
       "public": true,
@@ -44,15 +53,6 @@
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
       "place_slug": "guimaraes",
       "place_name": "Guimaraes",
-      "public": true,
-      "since": "2026-10-28",
-      "display_name": "Miguel Portugal",
-      "profile_public": true
-    },
-    {
-      "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "braga",
-      "place_name": "Braga",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -329,12 +329,12 @@
       "profile_public": true
     },
     {
-      "user_id": "240eaf08-99c3-4433-a7da-b2744ccd45ac",
-      "place_slug": "bergamo",
-      "place_name": "Bergamo",
+      "user_id": "3893fe0b-e122-4eda-b8b5-7f58dbfe3075",
+      "place_slug": "mexico-city",
+      "place_name": "Mexico City",
       "public": true,
       "since": "2026-11-23",
-      "display_name": "Nunzio F.",
+      "display_name": "Manuel G.",
       "profile_public": true
     },
     {
@@ -345,12 +345,12 @@
       "since": "2026-11-23"
     },
     {
-      "user_id": "3893fe0b-e122-4eda-b8b5-7f58dbfe3075",
-      "place_slug": "mexico-city",
-      "place_name": "Mexico City",
+      "user_id": "240eaf08-99c3-4433-a7da-b2744ccd45ac",
+      "place_slug": "bergamo",
+      "place_name": "Bergamo",
       "public": true,
       "since": "2026-11-23",
-      "display_name": "Manuel G.",
+      "display_name": "Nunzio F.",
       "profile_public": true
     },
     {
@@ -673,6 +673,15 @@
       "public": true,
       "since": "2026-12-09",
       "display_name": "Tree Hunter Rob McBride",
+      "profile_public": true
+    },
+    {
+      "user_id": "a09c8c11-8233-469f-8e22-17cfde57797d",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "public": true,
+      "since": "2026-12-14",
+      "display_name": "Amy B.",
       "profile_public": true
     },
     {
@@ -4396,6 +4405,13 @@
       "place_name": "Llangernyw",
       "date": "2026-12-09",
       "note": "catch-up 2026-11-22: badge given without the mail"
+    },
+    {
+      "row": 2528,
+      "user_id": "p_3d179648f52a09618fc8b912",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "date": "2026-12-14"
     }
   ],
   "told": {
@@ -6232,6 +6248,24 @@
         "brm_001"
       ],
       "since": "2026-12-13",
+      "mailed": []
+    },
+    "perth": {
+      "trees": [
+        "per_001",
+        "per_002",
+        "per_003",
+        "per_004",
+        "per_005",
+        "per_006",
+        "per_007",
+        "per_008",
+        "per_009",
+        "per_010",
+        "per_011",
+        "per_012"
+      ],
+      "since": "2026-12-14",
       "mailed": []
     }
   },
