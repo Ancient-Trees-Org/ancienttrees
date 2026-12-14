@@ -647,7 +647,22 @@
       "location_precision": "confirmed",
       "notes": "UNNAMED, ONE SOURCE ONLY: the owner's own photograph and phone GPS fix (31.5962204,130.5495004), approved for publication by Hidde 2026-10-02. Searched: Kagoshima city 保存樹 register (hozonju-02, 38 trees): no entry in 新照院町 (only a kuroganemochi in Terukuni Park for Shiroyama); several web searches on Shiroyama car park camphor found nothing naming it; Shiroyama is a national natural monument and historic site (1931) per kagoshima-kankou.com but that does not name this tree. No age, girth or height from any source; none estimated. Species camphor judged from the photograph (leaf, bark, form), not from a source. Pin is the owner's phone fix, honestly approximate (phone accuracy, tree beside the road); the photo shows the trunk base next to the small building so the viewing spot is right. ALIVE: owner photo 2026-10-02, full green crown. Whether the car park land is public: it is a car park, free per Kagoshima city park page for the Shiroyama park car park (城山公園駐車場, 城山町22-33, 37 spaces, free) but I did not confirm this is that exact car park. Page should ask the reader for girth and name. Ask: is a plaque at the base.",
       "how_to_recognise": "You can recognise it by the main limb, which leans out from a raised concrete bed beside a small building and arches right across the road over the parked cars. It stands at the car park's edge, not on the forest path.",
-      "verify_notes": " Published 2026-10-02 on Hidde's own call on the review page (overruling the run's lead verdict of 2026-09-25); his photograph fronts the page uncredited, his GPS fix at the trunk is the pin. No source names the tree; the page asks."
+      "verify_notes": " Published 2026-10-02 on Hidde's own call on the review page (overruling the run's lead verdict of 2026-09-25); his photograph fronts the page uncredited, his GPS fix at the trunk is the pin. No source names the tree; the page asks.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kag_016-the-leaning-camphor-of-the-shiroyama-car-park-59520f7e.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 5,
+          "source": "contributor",
+          "contributor_user_id": "p_00db817d4e9817e906b6bce7",
+          "sighting_id": "59520f7e-fd21-4b21-b4c9-6fabf05696f5",
+          "note": "Photographed by a reader and sent through the app (2026-05-15); a viewing pass approved it on 2026-12-14: A view straight up into the crown: the massive main limb snakes out level across the frame under power lines, thick with epiphytic ferns, daylight and colour. This tree, from 3 m of our pin; a view up the limb, so it goes in the gallery behind the lead that shows the whole tree over the car park. Species seen: massive fissured dark limb, evergreen crown of small glossy leaves behind the epiphytes: camphor. Fits the description: the main limb arching out level across the road, power lines running under it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }

@@ -4651,6 +4651,30 @@
      "mailed": "2026-12-14"
     }
    ]
+  },
+  "p_00db817d4e9817e906b6bce7": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "59520f7e-fd21-4b21-b4c9-6fabf05696f5",
+     "tree_id": "kag_016",
+     "tree_name": "The Leaning Camphor of the Shiroyama Car Park",
+     "city": "Kagoshima",
+     "city_slug": "kagoshima",
+     "display_name": null,
+     "live": "2026-12-14"
+    },
+    {
+     "sighting_id": "44bab1d0-7df8-4ddc-9d2a-59ae5657e9e0",
+     "tree_id": "yak_004",
+     "tree_name": "The Nakama Banyan Gate",
+     "city": "Yakushima",
+     "city_slug": "yakushima",
+     "display_name": null,
+     "live": "2026-12-14"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

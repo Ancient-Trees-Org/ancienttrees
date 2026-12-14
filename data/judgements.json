@@ -286,6 +286,50 @@
    "agreed": null
   },
   {
+   "id": "sight:59520f7e-fd21-4b21-b4c9-6fabf05696f5",
+   "seen": "2026-12-14",
+   "kind": "photo of a tree we map",
+   "tree": "The Leaning Camphor of the Shiroyama Car Park",
+   "city": "Kagoshima",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/59520f7e-fd21-4b21-b4c9-6fabf05696f5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 3,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery: a view up the camphor's main limb arching level over the road under power lines, 3 m from our pin; the lead keeps the whole tree over the car park.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:44bab1d0-7df8-4ddc-9d2a-59ae5657e9e0",
+   "seen": "2026-12-14",
+   "kind": "photo of a tree we map",
+   "tree": "The Nakama Banyan Gate",
+   "city": "Yakushima",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": "out/sightings/44bab1d0-7df8-4ddc-9d2a-59ae5657e9e0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery: a wider view of the banyan gate from the road with its gajumaru board at its foot (body text too small to read); the lead shows the arch itself better.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

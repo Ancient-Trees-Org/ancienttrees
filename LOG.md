@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: two reader photographs into the galleries in Kagoshima and Yakushima
+
+- A reader sent two app photographs of trees we map, and both are now in the gallery behind the lead. The Leaning Camphor of the Shiroyama Car Park (kag_016) gets a view up its main limb as it arches level over the road under the power lines, taken 3 m from our pin. The Nakama Banyan Gate (yak_004) gets a wider view from the road that shows its stone board headed ガジュマル (gajumaru). The board's body text is too small to read in this frame. Each existing lead shows its tree better, so neither lead changed. Species and description both matched; both trees are evergreens, so no season was recorded.
+- Nothing else waited: no copyright notices, open reports, note checks, edits, tips, feedback or readers' words; no titles to translate. The 33 `lead` rows with no hold are still the owner's own photographs (`mine`). qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: an Android bug from a reader filed
 
 - Feedback 2557 (app profile, Android): a reader is glad the app is on Android, but tapping a tree sometimes shows nothing until they leave the app and come back, and it seems to freeze regularly. Filed as open app bug ESC-2026-12-14-android-tapping-a-tree-sometimes-shows-n, with the line the reader gets once it is fixed, and the feedback closed `bug`. This is rung-2 work until a test catches it.

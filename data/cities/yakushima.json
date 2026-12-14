@@ -244,7 +244,22 @@
         "contributor_user_id": "p_3187c89ebb9a049f017c6aa5",
         "sighting_id": "b894c217-92b1-4bdd-9353-6e36ef8f210f",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: a great banyan whose pale aerial roots form an arch over a narrow village lane, a tiled roof and a small concrete building seen through it, wet tarmac, overcast daylight, colour (the frame without a person in it). Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/yak_004-the-nakama-banyan-gate-44bab1d0.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 5,
+          "source": "contributor",
+          "contributor_user_id": "p_00db817d4e9817e906b6bce7",
+          "sighting_id": "44bab1d0-7df8-4ddc-9d2a-59ae5657e9e0",
+          "note": "Photographed by a reader and sent through the app (2026-05-12); a viewing pass approved it on 2026-12-14: A wider view of the banyan from the road: the pale woven aerial-root trunk at left with the lane passing under its crown, a stone board headed ガジュマル (gajumaru) and a marker post at its foot, the river railing at right, overcast daylight. The board's body text is too small to read in this frame. The lead shows the gate itself better, so this goes in the gallery. Species seen: pale grey trunks built of fused aerial roots, small dense evergreen leaves: Ficus microcarpa. Fits the description: the lane running through under the roots and crown, the board naming the gajumaru at its foot.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }
