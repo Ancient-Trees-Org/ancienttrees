@@ -139,6 +139,28 @@
    "agreed": null
   },
   {
+   "id": "sight:70406240-14ac-474f-a647-2f8a28c8b521",
+   "seen": "2026-12-14",
+   "kind": "photo of a tree we map",
+   "tree": "The Caucasian Wingnut of Allegade",
+   "city": "Copenhagen",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/70406240-14ac-474f-a647-2f8a28c8b521.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery of cop_030: this wingnut's furrowed, hollowed trunk, yellowing pinnate leaves and hanging nut chains, seen from below; the lead shows more of the tree, so it stays lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

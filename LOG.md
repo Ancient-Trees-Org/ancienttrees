@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a reader's photograph joins the Allegade wingnut in Copenhagen
+
+- **Live (gallery):** copenhagen/cop_030, The Caucasian Wingnut of Allegade. A reader's app photograph from 4 December, looking up the trunk: deep furrows, a hollow, yellowing pinnate leaves and the hanging nut chains. Species and description match. It went into the gallery (`strip`), because Hans Erik Lund's lead photo shows more of the tree. Month 12 from the photo itself; season_seen `turning`. sightings_publish could not read coordinates for the pin catch-up (HTTPError). That is harmless here, since the pin is a confirmed register pin.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits to readers' trees, unjudged tips or open feedback. The 33 old waiting rows in _sightings.json are all our own account's test sightings from September and October, left as earlier runs left them.
+- qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: a big street fig in Bedford, Perth
 
 - **Live:** perth/per_013, The Park Street Fig. A reader sent it through the app; it is the same reader who sent the two Morley tuarts. The photograph shows a huge, dense dome of a crown on a street verge in Bedford, rising above the houses. Their photo has GPS, so the pin is confirmed. The street name comes from OpenStreetMap. They called it a Moreton Bay fig, but the leaves look small for one, so the page says "Fig (Ficus sp.)" and asks readers which fig it is. Their 5 m girth is in the story as theirs. Photo month 12 (from the photo itself); no season_seen, since it is an evergreen. No further photographs to sheet. The congratulation mail goes after the deploy (tell-readers).
