@@ -123,72 +123,79 @@
   {
    "day": "2026-12-13",
    "country": "GB",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 235,
    "app_normal": 5,
    "web": 17,
-   "web_normal": 1
+   "web_normal": 1,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "AU",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 30,
    "app_normal": 3,
    "web": 2,
-   "web_normal": 0
+   "web_normal": 0,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "US",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 27,
    "app_normal": 7,
    "web": 2,
-   "web_normal": 1
+   "web_normal": 1,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "NL",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 24,
    "app_normal": 2,
    "web": 2,
-   "web_normal": 0
+   "web_normal": 0,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "DE",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 20,
    "app_normal": 1,
    "web": 1,
-   "web_normal": 0
+   "web_normal": 0,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "ES",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 20,
    "app_normal": 1,
    "web": 1,
-   "web_normal": 1
+   "web_normal": 1,
+   "source_found": "2026-12-14"
   },
   {
    "day": "2026-12-13",
    "country": "CA",
-   "source": null,
+   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
    "source_url": null,
    "app": 17,
    "app_normal": 1,
    "web": 1,
-   "web_normal": 0
+   "web_normal": 0,
+   "source_found": "2026-12-14"
   }
  ],
  "alerts": [
