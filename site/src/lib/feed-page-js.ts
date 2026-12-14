@@ -295,8 +295,13 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     paint();
   }
   function status() {
-    // The feed ended inside the range: the row goes at the best point seen.
-    if (done && view === 'grid' && !stripped && seen.length && wantStrip()) cutAt(bestCut());
+    // A page laid out inside the range: the row goes at the best point seen
+    // so far (2026-12-14, "doet het heel vaak niet"). Waiting for six full
+    // rows meant 4 columns needed 24 photographs, the first page carries 24
+    // rows of which only the checked ones show (about 20), so the row waited
+    // for page two, which loads only on scrolling, and then went in above
+    // the reader, out of sight.
+    if (view === 'grid' && !stripped && seen.length && wantStrip()) cutAt(bestCut());
     var empty = done && !shown.length;
     note.hidden = !empty;
     if (empty) {

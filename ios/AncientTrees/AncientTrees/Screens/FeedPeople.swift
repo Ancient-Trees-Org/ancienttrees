@@ -171,9 +171,16 @@ struct FeedPeopleRow: View {
     static func warm(me: String, following: Set<String>, profiles: Profiles, token: String?) async {
         if ahead[me] != nil { return }
         if DemoPeople.on { ahead[me] = DemoPeople.suggestions; return }
-        guard let rows = await profiles.morePhotographers(skip: Array(following), n: 12, token: token) else { return }
-        ahead[me] = SuggestedPeople.more(rows, after: [], me: me, blocked: { _ in false })
+        // SKIP STAYS EMPTY (2026-12-14, "doet het heel vaak niet"): the server
+        // leaves out whom you follow itself, and since 2026-12-08 it answers
+        // nothing once `skip` holds 30 (the anti-scrape cap for Find people's
+        // pages), so sending the follow list emptied the row for anybody who
+        // follows 30 people. `skip` is only for rows already on screen.
+        guard let rows = await profiles.morePhotographers(skip: [], n: 12, token: token) else { return }
+        let fresh = SuggestedPeople.more(rows, after: [], me: me, blocked: { _ in false })
             .filter { !following.contains($0.profile.user_id.lowercased()) }
+        // An empty answer is not kept, so the next opening asks again.
+        if !fresh.isEmpty { ahead[me] = fresh }
     }
 
     private func load() async {

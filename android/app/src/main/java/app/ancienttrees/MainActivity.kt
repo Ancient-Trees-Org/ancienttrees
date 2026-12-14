@@ -1439,6 +1439,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                     },
                                     // People you may know (FeedPeople.swift): Find people's own
                                     // suggestions, the most active public photographers, nobody you follow.
+                                    // Skip stays empty (2026-12-14): the server leaves out whom you follow
+                                    // itself and answers nothing once skip holds 30 (FeedPeople.swift warm).
                                     suggestions = { following ->
                                         val me = account.session?.userId
                                         if (me == null) emptyList()
@@ -1446,7 +1448,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                             it.profile to (if (it.ambassador) context.getString(R.string.people_ambassador_of, it.place)
                                                 else context.getString(R.string.people_photographed_n, it.count ?: 0, it.place))
                                         }
-                                        else profiles.morePhotographers(following.toList(), 12, account.fresh()?.accessToken).orEmpty()
+                                        else profiles.morePhotographers(emptyList(), 12,account.fresh()?.accessToken).orEmpty()
                                             .filter { it.userId != me && it.displayName.isNotEmpty() && it.userId.lowercase() !in following }
                                             .map { app.ancienttrees.account.Profiles.Profile(it.userId, it.displayName, it.avatarUrl) to
                                                 (if (it.trees == 1) context.getString(R.string.people_photographed_any_1)

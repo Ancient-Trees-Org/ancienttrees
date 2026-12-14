@@ -4742,6 +4742,28 @@ def check_one_save_button():
     return problems
 
 
+def check_people_you_may_know_never_skips_the_follow_list():
+    """People you may know in the Feed asks suggested_more() with an empty
+    `skip`. The server leaves out whom you follow itself, and since 2026-12-08
+    it answers nothing once `skip` holds 30 (the cap on Find people's pages),
+    so the apps sending the follow list as `skip` emptied the row for anybody
+    following 30 people (2026-12-14, Hidde: "doet het heel vaak niet").
+    The web feed must not wait for six full rows before placing it either.
+
+    Removing this needs Hidde."""
+    problems = []
+    ios = ROOT / "ios" / "AncientTrees" / "AncientTrees" / "Screens" / "FeedPeople.swift"
+    if ios.exists() and re.search(r"morePhotographers\(skip:\s*(Array\()?following", ios.read_text()):
+        problems.append("FeedPeople.swift sends the follow list as suggested_more's skip; send []")
+    droid = ROOT / "android" / "app" / "src" / "main" / "java" / "app" / "ancienttrees" / "MainActivity.kt"
+    if droid.exists() and re.search(r"morePhotographers\(following", droid.read_text()):
+        problems.append("MainActivity.kt sends the follow list as suggested_more's skip; send emptyList()")
+    web = ROOT / "site" / "src" / "lib" / "feed-page-js.ts"
+    if web.exists() and "if (done && view === 'grid' && !stripped" in web.read_text():
+        problems.append("feed-page-js.ts places People you may know only once the feed is done again")
+    return problems
+
+
 def check_every_reader_photo_has_an_owner():
     """Every photograph a reader sent carries the name of the person who took
     it, on the website and in the apps, through readerPhotoId() in
@@ -6177,6 +6199,7 @@ def main():
         check_a_map_is_only_built_when_it_can_be,
         check_one_tree_card_on_every_map,
         check_one_save_button,
+        check_people_you_may_know_never_skips_the_follow_list,
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
         check_every_reader_photo_has_an_owner,
