@@ -38,7 +38,7 @@ final class SignInRuleTests: XCTestCase {
 
     @MainActor
     func testAppleFailingNamesItsKind() {
-        let a = Account()
+        let a = Account(restoring: nil)
         a.appleFailed()
         XCTAssertEqual(a.problemKind, "apple_failed")
         XCTAssertNotNil(a.problem)
