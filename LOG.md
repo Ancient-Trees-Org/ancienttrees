@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: an Android bug from a reader filed
+
+- Feedback 2557 (app profile, Android): a reader is glad the app is on Android, but tapping a tree sometimes shows nothing until they leave the app and come back, and it seems to freeze regularly. Filed as open app bug ESC-2026-12-14-android-tapping-a-tree-sometimes-shows-n, with the line the reader gets once it is fixed, and the feedback closed `bug`. This is rung-2 work until a test catches it.
+- Nothing else waited: no copyright notices, queued photographs, open reports, note checks, edits, tips, readers' words or titles. The 33 `lead` rows with no hold in _sightings.json are still the owner's own test photographs (`mine`), so I left them alone.
+
 ## 2026-12-14 reader judge: one Plus idea filed, nothing else waiting
 
 - Nothing waited from readers: no copyright notices, queued photographs, open reports, note checks, edits to their own trees or new tips. The 33 leads in _sightings.json at `lead` without a hold are all `mine` (the owner's own test photographs, which are never published or credited), so I left them as they were.

@@ -787,6 +787,12 @@
    "status": "handled",
    "what": "Play review against the sign-in wall; Hidde 2026-12-14: left as it is, no reply"
   },
+  "2557": {
+   "bug": "ESC-2026-12-14-android-tapping-a-tree-sometimes-shows-n",
+   "date": "2026-12-14",
+   "status": "bug",
+   "what": "Android tap on a tree showed nothing until the app was reopened, plus freezes; filed as an open app bug"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
