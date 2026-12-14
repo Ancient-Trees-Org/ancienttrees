@@ -11433,8 +11433,10 @@
    "pin_checked": "2026-12-13"
   },
   "10dea691-432d-4aff-a748-0eb2ab9ca6e9": {
-   "outcome": "lead",
-   "date": "2026-12-14"
+   "outcome": "published",
+   "date": "2026-12-14",
+   "tree_id": "mdv_001",
+   "city_slug": "meadville"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

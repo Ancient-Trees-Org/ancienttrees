@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-14 reader judge: the Bentley Sycamore at Allegheny College is live
+
+- A reader sent the **Bentley Sycamore** from the app. It is an American sycamore beside Bentley Hall at Allegheny College in Meadville, Pennsylvania, and it is live as meadville/mdv_001 with their May photograph leading. The photo's GPS is at the tree, so the pin is confirmed. Meadville is a new one-tree place: its intro, questions and FAQ are written, and it is listed under Pennsylvania in data/us-states.json. The college's own history page dates the planting to 1822 and calls the founder Timothy Alden planting it a legend; the page says the same. The 125 ft height comes from a northwestern Pennsylvania heritage archive. I could only read it in a search summary, so the story gives it as theirs and height_m stays empty. The reader's note reads as copied from that archive, so it is not quoted. I added nwpaheritage.org to the fetch blocklist because it hangs.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback, no further photographs, no readers' words.
+
 ## 2026-12-13 night run, fourth attempt: same state, nothing dispatched
 
 - No claims standing. Only READY lead was the reader's Conjoux lime, now live via the judge. Pending verified files are stale or duplicate ids. Own research paused. Nothing shippable.

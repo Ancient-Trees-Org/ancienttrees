@@ -1,0 +1,80 @@
+{
+  "city": "Meadville",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Meadville is a small city in northwestern Pennsylvania, home since 1815 to Allegheny College. Beside the college's first building, Bentley Hall, stands a tall American sycamore planted in 1822, which campus legend says the founder Timothy Alden set there himself, after an old belief that a tree at a building's southwest corner brings good fortune. A reader sent us its photograph.",
+  "meta_description": "The Bentley Sycamore at Allegheny College in Meadville, Pennsylvania, an American sycamore planted in 1822 by Bentley Hall: its story and where it stands.",
+  "question_meta": "The oldest known tree on the Allegheny College campus in Meadville is the Bentley Sycamore, an American sycamore planted in 1822 beside Bentley Hall.",
+  "question_answer": "The Bentley Sycamore stands at the corner of Bentley Hall on the Allegheny College campus, North Main Street, Meadville. The campus paths are open and it is free to see.",
+  "question_context": "The tree is an American sycamore, Platanus occidentalis, planted in 1822, two years after work began on Bentley Hall, the first building of Allegheny College. The college's own history tells the legend that its founder, Timothy Alden, planted it himself, following an old belief that a tree set at a building's southwest corner brings prosperity to the people inside. That makes it a little over two hundred years old, and a reader who photographed it gives it 200. A northwestern Pennsylvania heritage archive puts its height at about 125 feet and says its health has long been linked to the college's fortunes. Like all old sycamores it is easy to pick out: the lower trunk is dark and scaly, and higher up the bark peels away to leave the limbs chalk white. It stands beside a flagstone path near the hall's white-columned portico. Late spring, when the new leaves are still thin, shows the white limbs best, and in winter they stand bare against the sky.",
+  "faq": [
+    {
+      "q": "Can I visit the Bentley Sycamore?",
+      "a": "Yes. It stands beside Bentley Hall on the open Allegheny College campus in Meadville, free to see from the paths."
+    },
+    {
+      "q": "How old is the Bentley Sycamore?",
+      "a": "It was planted in 1822, so it is a little over 200 years old. Campus legend says the college's founder, Timothy Alden, planted it."
+    },
+    {
+      "q": "Why was a sycamore planted beside Bentley Hall?",
+      "a": "The college's history tells of an old belief that a tree set at a building's southwest corner brings prosperity to the people inside."
+    }
+  ],
+  "hero_tree_id": "mdv_001",
+  "oldest_tree_id": "mdv_001",
+  "trees": [
+    {
+      "id": "mdv_001",
+      "name": "The Bentley Sycamore",
+      "species": "American Sycamore (Platanus occidentalis)",
+      "age_estimate": "about 200 years (planted in 1822, by college tradition); 200 by a reader's estimate",
+      "age_min": 200,
+      "age_max": 205,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside Bentley Hall, Allegheny College, 520 North Main Street, Meadville, Pennsylvania",
+        "latitude": 41.6486083333333,
+        "longitude": -80.1472944444445,
+        "neighbourhood": "Allegheny College"
+      },
+      "story": "Allegheny College was founded in Meadville in 1815, and work on its first building, Bentley Hall, began in 1820. In 1822 a sycamore was planted by the building's southwest corner, and campus legend says the college's founder, Timothy Alden, planted it himself. Two centuries on, it is still there.\n\nThe reason for the spot, the college's own history says, was an old belief that a tree set at a building's southwest corner brings prosperity to the people inside. A northwestern Pennsylvania heritage archive says the tree's health has long been linked to the college's own fortunes, and puts its height at about 125 feet.\n\nA reader sent us this photograph from the flagstone path that runs past the hall's white columns, taken in May. It shows the tree the way American sycamores grow old, with a straight, dark, scaly lower trunk, and above it bark that peels away to leave the limbs chalk white, so the upper tree seems lit from inside against the blue sky. The fresh leaves of late spring are still thin enough to see every branch through them.\n\nThe reader gives it 200 years, which the planting date bears out.\n\nStand on the path by the portico and follow the white limbs up from the dark trunk into the crown.",
+      "how_to_recognise": "At the corner of Bentley Hall, the red-brick building with the tall white-columned portico: a single tall sycamore beside the flagstone path, its lower trunk dark and scaly, its upper limbs peeled chalk white.",
+      "access": "Free. On the open Allegheny College campus, beside the paths around Bentley Hall.",
+      "verified_sources": [
+        "https://allegheny.edu/about/history/ (Allegheny College, history: legend has it that Timothy Alden planted the great sycamore in front of Bentley Hall in 1822, after the belief that a tree at a building's southwest corner brings prosperity)",
+        "https://nwpaheritage.org/items/show/1 (Bentley Sycamore: planted 1822 near the southwest corner of Bentley Hall, about 125 feet tall; read in a search summary, the host hangs on fetch)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-14 through the app (10dea691-432d-4aff-a748-0eb2ab9ca6e9): the tree beside Bentley Hall, alive and in leaf"
+      ],
+      "found_by_reader": {
+        "sighting_id": "10dea691-432d-4aff-a748-0eb2ab9ca6e9",
+        "date": "2026-12-14"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "10dea691-432d-4aff-a748-0eb2ab9ca6e9",
+        "moved_m": 0,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-14 reader judge: sent by a reader through the app (10dea691-432d-4aff-a748-0eb2ab9ca6e9), named 'American Sycamore', species 'American Sycamore', age '200', location from the photograph. Photograph viewed: the whole tree from the flagstone path beside the white columns of Bentley Hall: a straight dark scaly lower trunk, chalk-white peeling limbs above it, a thin crown of fresh spring leaves against a blue sky, daylight, colour. The reader's note is a passage on the tree's history that reads as copied from a published page (the heritage archive's wording), so it is not quoted as theirs; its facts were checked against the college's own history page (1822, the southwest-corner belief, the Alden legend). The Alden planting is stated as legend, as the college states it. Height 125 ft from the heritage archive's search summary only, kept in the story as theirs and out of height_m. Bentley Hall stands at the photograph's location. No plaque visible in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mdv_001-bentley-sycamore.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_98a1bbc026bb77821e996080",
+        "sighting_id": "10dea691-432d-4aff-a748-0eb2ab9ca6e9",
+        "taken_month": 5,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "fresh_leaf",
+        "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved on 2026-12-14: the whole tree from the flagstone path beside the white columns of Bentley Hall: a straight dark scaly lower trunk, chalk-white peeling limbs above it, a thin crown of fresh spring leaves against a blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

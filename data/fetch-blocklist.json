@@ -2,6 +2,12 @@
  "note": "Hosts that cost a run its window, with what they actually do. Written because this knowledge existed in data/research/ two days before a pass died on it twice: a research file nobody reads at the moment it matters is not a record, it is a souvenir. Every brief must carry this list, and scripts/passcheck.py prints it.",
  "rule": "Every fetch gets a hard timeout: curl -m 20, or timeout= on urllib. A host that hangs once goes on this list with the date. A hang is far worse than a refusal, because a refusal fails in a second and a hang burns the whole window.",
  "hosts": {
+  "nwpaheritage.org": {
+   "behaviour": "WebFetch gets no data for 30 s and curl -m 20 times out (exit 28) on the item pages; hangs.",
+   "seen": "2026-12-14",
+   "cost": "50 seconds",
+   "workaround": "Search summaries only; the college's own history page holds the same facts."
+  },
   "quotidianocostiera.it": {
    "behaviour": "Article pages return leaked PHP source instead of the article; treat the host as compromised.",
    "seen": "2026-11-02",

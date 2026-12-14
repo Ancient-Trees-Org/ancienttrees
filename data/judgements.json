@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "American Sycamore",
+   "city": null,
+   "species": "American Sycamore",
+   "photo": "p_98a1bbc026bb77821e996080/10DEA691-432D-4AFF-A748-0EB2AB9CA6E9.jpg",
+   "reader_note": "Allegheny College has maintained a strong connection with the natural world from its beginnings in 1815. When Reverend Timothy Alden established his institution in Meadville, Pennsylvania, he wanted to tame the wilderness of northwestern Pennsylvania and cultivate the barren frontier. It comes as no surprise that in 1822, two years after construction began on Bentley Hall, a sycamore tree was planted near the building’s southwest corner. According to classical legend, a sycamore tree will bring ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about American Sycamore"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall American sycamore beside Bentley Hall, white peeling limbs over a dark trunk, photo GPS at the tree; planted 1822 per the college's history. Live as meadville/mdv_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",
