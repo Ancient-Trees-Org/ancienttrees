@@ -1952,10 +1952,11 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/TreeRise.kt",
    "summary": "Android build 13: swiping a tapped pin's card up pushed the tree page in from the right instead of rising it out of the card in the same sheet (a tester, mail 2026-12-12)",
    "first_seen": "2026-12-14",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
    "test": "android CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt (finger held halfway: the page rides it straight up, then pull down and system back return the card)",
-   "reader_line": "Swiping a tree's card up on the map now lifts its page straight up out of the card, and pulling it down puts the card back"
+   "reader_line": "Swiping a tree's card up on the map now lifts its page straight up out of the card, and pulling it down puts the card back",
+   "fixed_in": "a103cf982"
   }
  ]
 }
