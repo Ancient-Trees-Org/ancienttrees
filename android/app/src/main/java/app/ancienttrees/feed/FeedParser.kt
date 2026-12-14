@@ -118,7 +118,10 @@ object FeedParser {
         return (0 until a.length()).mapNotNull { i ->
             val o = a.optJSONObject(i) ?: return@mapNotNull null
             val c = o.text("c") ?: return@mapNotNull null
-            SpeciesNameRow(c, o.text("l").orEmpty(), o.strings("a"), o.flag("m"), o.flag("g"))
+            val shown = o.optJSONObject("s")?.let { s ->
+                s.keys().asSequence().mapNotNull { k -> s.optString(k).takeIf { it.isNotBlank() }?.let { k to it } }.toMap()
+            }.orEmpty()
+            SpeciesNameRow(c, o.text("l").orEmpty(), o.strings("a"), o.flag("m"), o.flag("g"), shown)
         }
     }
 

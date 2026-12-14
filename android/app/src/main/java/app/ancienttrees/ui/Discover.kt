@@ -107,6 +107,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.AmbassadorAsk
 import app.ancienttrees.account.NewFromVisitors
 import app.ancienttrees.account.Trending
@@ -1147,7 +1148,7 @@ private fun SpeciesPill(sp: SpeciesCard, onClick: () -> Unit) {
         Box(Modifier.size(34.dp).clip(CircleShape).background(brand.surfaceMuted)) {
             sp.photo?.photo?.card?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
         }
-        Text(sp.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink, maxLines = 1)
+        Text(SpeciesShown.name(sp.name), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink, maxLines = 1)
         Text("${sp.count}", fontSize = 13.sp, color = brand.inkSoft, style = TextStyle(fontFeatureSettings = "tnum"))
     }
 }
@@ -1472,7 +1473,7 @@ private fun SpeciesIndexRow(name: String, count: Int, onClick: () -> Unit) {
             .padding(horizontal = 16.dp),
     ) {
         SpeciesMark(name, brand.moss, Modifier.size(30.dp))
-        Text(name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink, maxLines = 1, modifier = Modifier.weight(1f))
+        Text(SpeciesShown.name(name), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink, maxLines = 1, modifier = Modifier.weight(1f))
         Text("$count", fontSize = 15.sp, color = brand.inkSoft)
     }
 }

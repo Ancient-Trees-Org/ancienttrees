@@ -58,9 +58,10 @@ class ContentTranslation(private val context: Context) {
     }
 
     suspend fun prepare(wanted: List<String>) {
-        texts = wanted.filter { it.isNotBlank() }.distinct()
-        if (state != State.Off || texts.isEmpty()) return
+        if (state != State.Off) return
         val target = target() ?: return
+        texts = wanted.filter { it.isNotBlank() }.distinct().filterNot { alreadyIn(target, it) }
+        if (texts.isEmpty()) return
         if (fake) {
             translated = texts.associateWith { it }
             state = State.Done
@@ -94,6 +95,27 @@ class ContentTranslation(private val context: Context) {
             state = State.Offer
         } finally {
             translator.close()
+        }
+    }
+
+    /**
+     * Words already in the reader's language are left as written. The translator is told every
+     * text is English, and a Dutch reader's own tree ("De Poortwachters", a note in Dutch) came
+     * out of an English-to-Dutch pass mangled (2026-12-14, a Dutch Play review: "De vertalingen
+     * kunnen beter"). The iPhone's ContentTranslation.alreadyIn, with ML Kit's language
+     * identifier, on the phone. A recogniser that fails leaves the text to the translator.
+     */
+    private suspend fun alreadyIn(target: String, text: String): Boolean {
+        if (fake) return false
+        val id = com.google.mlkit.nl.languageid.LanguageIdentification.getClient(
+            com.google.mlkit.nl.languageid.LanguageIdentificationOptions.Builder().setConfidenceThreshold(0.5f).build()
+        )
+        return try {
+            id.identifyLanguage(text).await() == target
+        } catch (e: Exception) {
+            false
+        } finally {
+            id.close()
         }
     }
 

@@ -57,6 +57,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.Collector
 import app.ancienttrees.account.MyTrees
 import app.ancienttrees.account.OwnSighting
@@ -239,7 +240,7 @@ fun EditTree(
                     FormField(name, { name = it }, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("edit-tree-name"),
                         placeholder = stringResource(R.string.et_name_prompt))
                     FormField(
-                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else species.substringBefore("(").trim(),
+                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else SpeciesShown.name(species.substringBefore("(").trim()),
                         {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("edit-tree-species"),
                         trailingIcon = Sym.ChevronRight, onClick = { choosingSpecies = true },
                     )
@@ -500,7 +501,7 @@ fun SuggestEdit(
                     FormField(name, { name = it }, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("suggest-name"),
                         placeholder = stringResource(R.string.et_ours_name_prompt))
                     FormField(
-                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else species.substringBefore("(").trim(),
+                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else SpeciesShown.name(species.substringBefore("(").trim()),
                         {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("suggest-species"),
                         trailingIcon = Sym.ChevronRight, onClick = { if (catalogue != null) choosingSpecies = true },
                     )

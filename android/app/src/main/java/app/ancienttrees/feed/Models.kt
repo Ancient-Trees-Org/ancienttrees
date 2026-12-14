@@ -270,6 +270,11 @@ data class Catalogue(
     /** species.json `names`: every row, mapped or not (Kit/SpeciesSearch.swift speciesDirectory). */
     val directory: List<SpeciesNameRow> = emptyList(),
 ) {
+    init {
+        // A catalogue without the species dictionary (a copy, a test) keeps the names it had.
+        if (directory.isNotEmpty()) SpeciesShown.load(directory)
+    }
+
     // The iPhone's indexes (Kit/Catalogue.swift), built once per catalogue.
     val byId: Map<String, Tree> by lazy { trees.associateBy { it.id } }
     val byCity: Map<String, List<Tree>> by lazy { trees.groupBy { it.citySlug } }
@@ -356,6 +361,8 @@ data class SpeciesNameRow(
     val m: Boolean? = null,
     /** true: a genus, offered as "Oak (Quercus sp.)". */
     val g: Boolean? = null,
+    /** The one name a screen in that language prints instead of [c], language code to name (SpeciesShown). */
+    val s: Map<String, String> = emptyMap(),
 ) {
     val isMapped: Boolean get() = m != false && g != true
     val isGenus: Boolean get() = g == true

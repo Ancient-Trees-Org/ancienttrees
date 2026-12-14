@@ -28,7 +28,7 @@ struct TreePlaceHeader: View {
 
     /// Species and age, the card's own line.
     private var meta: String {
-        var parts = [tree.commonName]
+        var parts = [tree.shownCommonName]
         if let short = tree.ageShort, !short.isEmpty {
             parts.append(short)
         } else if let lo = tree.ageMin, lo > 0 {

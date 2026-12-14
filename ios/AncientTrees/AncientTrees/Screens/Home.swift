@@ -892,7 +892,7 @@ struct HomeView: View {
                         if let url = sp.photo?.photo?.card { TreePhoto(url: url) { Brand.surfaceMuted } }
                     }
                     .clipShape(.circle)
-                Text(sp.name)
+                Text(SpeciesShown.name(sp.name))
                     .font(.brand(14, .bold, relativeTo: .subheadline))
                     .foregroundStyle(Brand.ink).lineLimit(1)
                 Text("\(sp.count)")

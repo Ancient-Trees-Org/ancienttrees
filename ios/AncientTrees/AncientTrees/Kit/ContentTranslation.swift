@@ -22,6 +22,7 @@
 // the text stays as written and the line shows, so the sweep can see it.
 
 import Foundation
+import NaturalLanguage
 import Observation
 import Translation
 
@@ -65,8 +66,30 @@ final class ContentTranslation {
         return t
     }
 
+    /// Words already in the reader's language are left as written. The
+    /// translator is told every text is English, and a Dutch reader's own tree
+    /// ("De Poortwachters", a note in Dutch) came out of an English-to-Dutch
+    /// pass mangled (2026-12-14, a Dutch Play review: "De vertalingen kunnen
+    /// beter"). Apple's own recogniser, on the phone, nothing sent.
+    static func alreadyIn(_ target: Locale.Language, _ text: String) -> Bool {
+        guard let code = target.languageCode?.identifier else { return false }
+        let r = NLLanguageRecognizer()
+        r.processString(text)
+        let p = r.languageHypotheses(withMaximum: 3)
+        return (p[NLLanguage(rawValue: code)] ?? 0) >= 0.5
+    }
+
+    static func wanted(_ texts: [String]) -> [String] {
+        let target = Self.target
+        return texts.filter { text in
+            guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return false }
+            guard let target else { return true }
+            return !alreadyIn(target, text)
+        }
+    }
+
     func prepare(_ texts: [String]) async {
-        let wanted = texts.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+        let wanted = Self.wanted(texts)
         guard state == .off, !wanted.isEmpty, let target = Self.target else { return }
         if Self.fake {
             for t in wanted { translated[t] = t }
@@ -96,7 +119,7 @@ final class ContentTranslation {
     }
 
     func run(_ session: TranslationSession, _ texts: [String]) async {
-        let wanted = Array(Set(texts.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }))
+        let wanted = Array(Set(Self.wanted(texts)))
         guard !wanted.isEmpty else { state = .off; return }
         let requests = wanted.enumerated().map {
             TranslationSession.Request(sourceText: $0.element, clientIdentifier: String($0.offset))

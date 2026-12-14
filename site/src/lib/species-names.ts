@@ -14,13 +14,17 @@ import { DATA } from "./data-dir";
 
 /** One row: our common name, the Latin, every other name flattened.
  * `m: false` is a species we have met in a lead and not mapped yet; `g` a
- * genus, which a chooser offers as "Oak (Quercus sp.)". */
+ * genus, which a chooser offers as "Oak (Quercus sp.)". `s` is the one name a
+ * phone in that language PRINTS instead of `c` (language code -> name; Hidde,
+ * 2026-12-14, a Dutch Play review: "zomereik" found the tree and the row said
+ * "Pedunculate Oak"). What is stored stays `c` (hard rule 9). */
 export interface SpeciesNameRow {
   c: string;
   l: string;
   a: string[];
   m?: false;
   g?: true;
+  s?: Record<string, string>;
 }
 
 interface Entry {
@@ -29,6 +33,7 @@ interface Entry {
   mapped?: boolean;
   genus?: boolean;
   names?: Record<string, string[]>;
+  shown?: Record<string, string>;
 }
 
 let cached: SpeciesNameRow[] | null = null;
@@ -41,7 +46,8 @@ export function speciesNameRows(): SpeciesNameRow[] {
   const row = (e: Entry): SpeciesNameRow => {
     const seen = new Set<string>();
     const a: string[] = [];
-    for (const list of Object.values(e.names ?? {})) {
+    // A printed name always finds its species too.
+    for (const list of [...Object.values(e.names ?? {}), Object.values(e.shown ?? {})]) {
       for (const n of list) {
         const k = n.toLowerCase();
         if (!seen.has(k)) { seen.add(k); a.push(n); }
@@ -51,6 +57,7 @@ export function speciesNameRows(): SpeciesNameRow[] {
       c: e.common, l: e.latin, a,
       ...(e.mapped === false ? { m: false as const } : {}),
       ...(e.genus ? { g: true as const } : {}),
+      ...(e.shown && Object.keys(e.shown).length ? { s: e.shown } : {}),
     };
   };
   cached = [...(data.species ?? []), ...(data.genera ?? [])].map(row);

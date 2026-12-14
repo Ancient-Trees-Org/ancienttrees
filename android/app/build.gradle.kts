@@ -161,6 +161,10 @@ dependencies {
     // Tree stories in the app's language, translated on the phone (ui/ContentTranslation.kt;
     // Hidde, 2026-12-04: "Ja, bouw het"). Google's own on-device translator, the platform's standard.
     implementation("com.google.mlkit:translate:17.0.3")
+    // Which language a text is already in, so a Dutch reader's own Dutch words are not run through an
+    // English-to-Dutch pass (2026-12-14, a Dutch Play review). Google's own, on the phone, about 1 MB;
+    // the iPhone has Apple's NLLanguageRecognizer built in.
+    implementation("com.google.mlkit:language-id:17.0.6")
     // GOOGLE SIGN-IN WITH THE PHONE'S OWN ACCOUNT CHOOSER (account/GoogleOneTap.kt;
     // Hidde, 2026-12-13, "lets do it their way then"): Android's Credential
     // Manager, the platform's standard, as AllTrails and Airbnb sign in. The web

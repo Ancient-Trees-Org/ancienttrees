@@ -56,6 +56,8 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
 import app.ancienttrees.account.Problem
 import app.ancienttrees.account.SignIn
@@ -148,7 +150,7 @@ fun AccountSheet(
                                 Column(Modifier.weight(1f)) {
                                     Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, maxLines = 1,
                                         overflow = TextOverflow.Ellipsis)
-                                    Text("${t.commonName} \u00B7 ${t.city}", style = MaterialTheme.typography.bodySmall,
+                                    Text("${t.shownCommonName} \u00B7 ${t.city}", style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,
                                         overflow = TextOverflow.Ellipsis)
                                 }

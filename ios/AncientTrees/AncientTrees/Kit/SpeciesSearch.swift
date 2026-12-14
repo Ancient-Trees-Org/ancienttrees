@@ -32,6 +32,9 @@ public struct SpeciesNameRow: Codable, Hashable, Sendable {
     public let m: Bool?
     /// true: a genus, offered as "Oak (Quercus sp.)".
     public let g: Bool?
+    /// The one name a screen in that language prints instead of `c`
+    /// (language code to name). See SpeciesShown.
+    public var s: [String: String]? = nil
 
     public var isMapped: Bool { m != false && g != true }
     public var isGenus: Bool { g == true }
@@ -41,6 +44,63 @@ public struct SpeciesNameRow: Codable, Hashable, Sendable {
     public var species: String {
         isGenus ? "\(c) (\(l) sp.)" : "\(c) (\(l))"
     }
+}
+
+/// The name a screen prints for one of our species, in the app's language.
+///
+/// Hidde, 2026-12-14, after a Dutch Play review ("De vertalingen kunnen
+/// beter"): the story arrived in Dutch, but the species above it said
+/// "Pedunculate Oak", and the chooser found "zomereik" and then printed the
+/// English. Google Maps and AllTrails print a place's kind in the reader's
+/// language; so do we, from `s` on /api/species.json (scripts/species_names.py:
+/// our own translations first, then the Wikipedia title in that language).
+///
+/// DISPLAY ONLY. Every key, group, filter and saved value stays our English
+/// common name, so a species keeps one name (hard rule 9) and a Dutch phone
+/// and an English one file the same tree the same way. A species without a
+/// name in the language prints the English, as before.
+public enum SpeciesShown {
+    // Behind a lock: a catalogue is built off the main thread while screens
+    // read, and a dictionary swapped under a reader is a crash.
+    private static let lock = NSLock()
+    nonisolated(unsafe) private static var stored: [String: String] = [:]
+    private static var names: [String: String] {
+        get { lock.lock(); defer { lock.unlock() }; return stored }
+        set { lock.lock(); stored = newValue; lock.unlock() }
+    }
+
+    /// The app's own language, the one its screens are in.
+    static var language: String {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        return String(code.prefix(2))
+    }
+
+    /// Called once per catalogue. A species row wins over a genus of the
+    /// same English name (Castanea is also "Sweet Chestnut").
+    static func load(_ rows: [SpeciesNameRow], language: String = SpeciesShown.language) {
+        var out: [String: String] = [:]
+        if language != "en" {
+            for r in rows where r.isGenus { if let n = r.s?[language] { out[r.c] = n } }
+            for r in rows where !r.isGenus { if let n = r.s?[language] { out[r.c] = n } }
+        }
+        names = out
+    }
+
+    /// Our English common name in, the printed name out.
+    public static func name(_ common: String) -> String { names[common] ?? common }
+
+    /// "Pedunculate Oak (Quercus robur)" in, "Zomereik (Quercus robur)" out.
+    public static func species(_ value: String) -> String {
+        guard let open = value.firstIndex(of: "(") else { return name(value) }
+        let common = value[..<open].trimmingCharacters(in: .whitespaces)
+        return name(common) + " " + value[open...]
+    }
+}
+
+extension Tree {
+    /// The species as a screen prints it (SpeciesShown). Never a key: group,
+    /// filter and save by `commonName`.
+    public var shownCommonName: String { SpeciesShown.name(commonName) }
 }
 
 /// Why a species answered a query, best first.
@@ -120,6 +180,10 @@ public enum SpeciesSearch {
     public static func hit(common: String, latin: String?, other: [String], _ q: String) -> SpeciesHit? {
         guard !q.isEmpty else { return .name }
         if startsAWord(common, q) { return .name }
+        // The name the row prints is a name hit too: "zomereik" on a Dutch
+        // phone answers to Zomereik, with no "via" line repeating it.
+        let shown = SpeciesShown.name(common)
+        if shown != common, startsAWord(shown, q) { return .name }
         if let latin, startsAWord(latin, q) { return .latin }
         if let n = other.first(where: { startsAWord($0, q) }) { return .other(n) }
         if nearlyStartsAWord(common, q) { return .nearly }

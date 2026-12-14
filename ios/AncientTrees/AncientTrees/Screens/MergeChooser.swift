@@ -46,7 +46,7 @@ struct MergeChooser: View {
                         Button { confirming = t } label: {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(t.name).foregroundStyle(Brand.ink)
-                                Text(CollectSheet.candidateLabel(species: t.commonName,
+                                Text(CollectSheet.candidateLabel(species: t.shownCommonName,
                                                                  metres: metres(t)))
                                     .font(.footnote).foregroundStyle(Brand.inkSoft)
                             }

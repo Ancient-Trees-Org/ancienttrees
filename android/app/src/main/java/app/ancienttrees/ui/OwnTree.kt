@@ -84,6 +84,8 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import androidx.core.content.FileProvider
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Collector
 import app.ancienttrees.account.MyTrees
 import app.ancienttrees.account.OwnSighting
@@ -526,7 +528,7 @@ private fun OwnFacts(s: OwnSighting, onEdit: (EditableField) -> Unit, onSpecies:
                             AddValue(addSpecies, null)
                         } else {
                             Text(
-                                tree.commonName,
+                                tree.shownCommonName,
                                 fontFamily = BrandFace,
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 19.sp,

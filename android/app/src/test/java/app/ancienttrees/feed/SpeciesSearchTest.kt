@@ -43,6 +43,32 @@ class SpeciesSearchTest {
         assertTrue("56 rankings over 9,000 names took $ms ms", ms < 1500)
     }
 
+    // A Dutch Play review, 2026-12-14 ("De vertalingen kunnen beter"): "zomereik" found the
+    // tree and the row printed "Pedunculate Oak". On a Dutch phone the row prints Zomereik,
+    // answers as a name (no "via" line repeating it), and the value kept stays English.
+    @Test fun aDutchPhonePrintsAndFindsTheDutchName() {
+        val rows = listOf(
+            SpeciesNameRow("Pedunculate Oak", "Quercus robur", listOf("Zomereik"), s = mapOf("nl" to "Zomereik", "de" to "Stieleiche")),
+            SpeciesNameRow("Sweet Chestnut", "Castanea", g = true, s = mapOf("nl" to "Kastanje")),
+            SpeciesNameRow("Sweet Chestnut", "Castanea sativa", s = mapOf("nl" to "Tamme kastanje")),
+        )
+        try {
+            SpeciesShown.load(rows, "nl")
+            assertEquals("Zomereik", SpeciesShown.name("Pedunculate Oak"))
+            assertEquals("Tamme kastanje", SpeciesShown.name("Sweet Chestnut"))
+            assertEquals("London Plane", SpeciesShown.name("London Plane"))
+            assertEquals("Zomereik (Quercus robur)", SpeciesShown.species("Pedunculate Oak (Quercus robur)"))
+            val hit = SpeciesSearch.hit("Pedunculate Oak", "Quercus robur", listOf("Zomereik"), SpeciesSearch.fold("zomer"))
+            assertEquals(SpeciesHit.Name, hit)
+            val ranked = rankSpecies(listOf("Pedunculate Oak", "Sessile Oak"), "zomer", { null }, { emptyList() }, { 1 })
+            assertEquals(listOf("Pedunculate Oak"), ranked.map { it.first })
+            SpeciesShown.load(rows, "en")
+            assertEquals("Pedunculate Oak", SpeciesShown.name("Pedunculate Oak"))
+        } finally {
+            SpeciesShown.load(emptyList(), "en")
+        }
+    }
+
     @Test fun aRememberedFoldIsTheSameFold() {
         assertEquals(SpeciesSearch.fold("Liškiava"), SpeciesSearch.fold("Liškiava"))
         assertEquals("zurich", SpeciesSearch.fold("Zürich"))

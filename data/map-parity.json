@@ -614,6 +614,15 @@
    "ios": "TreeMap.swift regionWillChangeWith: a gesture sets lastMove = nil",
    "android": "TreeMapView.kt OnCameraMoveStarted REASON_API_GESTURE: holder.lastMove = null",
    "status": "done"
+  },
+  {
+   "what": "The map's species chip, its tree cards and search rows print the species in the app's language (Zomereik on a Dutch phone), from `s` on /api/species.json; filters and keys stay our English name",
+   "since": "2026-12-14",
+   "web": "English pages print our English name; the translated city and tree pages already carry their own species names from the overlay, so there is no app language to follow",
+   "ios": "SpeciesShown.name() in Kit/SpeciesSearch.swift, used by MapTab's species chip, TreeCard, TreeRow and MapSearch",
+   "android": "SpeciesShown.name() in feed/SpeciesSearch.kt, used by MapTab's species chip and card meta, TreeRows and MapSearch",
+   "status": "one-sided",
+   "why": "A phone has one app language and prints in it; a web page has its language in its URL, and the pages in other languages already print their overlay's species names, so the website has nothing to follow"
   }
  ]
 }

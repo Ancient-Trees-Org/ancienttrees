@@ -78,6 +78,10 @@ object SpeciesSearch {
     fun hit(common: String, latin: String?, other: List<String>, q: String): SpeciesHit? {
         if (q.isEmpty()) return SpeciesHit.Name
         if (startsAWord(common, q)) return SpeciesHit.Name
+        // The name the row prints is a name hit too: "zomereik" on a Dutch phone
+        // answers to Zomereik, with no "via" line repeating it.
+        val shown = SpeciesShown.name(common)
+        if (shown != common && startsAWord(shown, q)) return SpeciesHit.Name
         if (latin != null && startsAWord(latin, q)) return SpeciesHit.Latin
         other.firstOrNull { startsAWord(it, q) }?.let { return SpeciesHit.Other(it) }
         if (nearlyStartsAWord(common, q)) return SpeciesHit.Nearly
@@ -86,6 +90,43 @@ object SpeciesSearch {
         return null
     }
 }
+
+/**
+ * The name a screen prints for one of our species, in the app's language: the
+ * iPhone's SpeciesShown (Kit/SpeciesSearch.swift), where the reasoning lives.
+ * Hidde, 2026-12-14, a Dutch Play review: the story came in Dutch, the species
+ * above it said "Pedunculate Oak", and the chooser found "zomereik" and printed
+ * the English. DISPLAY ONLY: every key, group, filter and saved value stays our
+ * English common name (hard rule 9). No name in the language prints the English.
+ */
+object SpeciesShown {
+    @Volatile private var names: Map<String, String> = emptyMap()
+
+    /** The app's own language (its screens follow the phone, or the per-app Language setting). */
+    val language: String get() = java.util.Locale.getDefault().language
+
+    /** Called once per catalogue. A species row wins over a genus of the same English name (Castanea is also "Sweet Chestnut"). */
+    fun load(rows: List<SpeciesNameRow>, language: String = this.language) {
+        if (language == "en") { names = emptyMap(); return }
+        val out = HashMap<String, String>()
+        for (r in rows) if (r.isGenus) r.s[language]?.let { out[r.c] = it }
+        for (r in rows) if (!r.isGenus) r.s[language]?.let { out[r.c] = it }
+        names = out
+    }
+
+    /** Our English common name in, the printed name out. */
+    fun name(common: String): String = names[common] ?: common
+
+    /** "Pedunculate Oak (Quercus robur)" in, "Zomereik (Quercus robur)" out. */
+    fun species(value: String): String {
+        val open = value.indexOf('(')
+        if (open < 0) return name(value)
+        return name(value.substring(0, open).trim()) + " " + value.substring(open)
+    }
+}
+
+/** The species as a screen prints it (SpeciesShown). Never a key: group, filter and save by commonName. */
+val Tree.shownCommonName: String get() = SpeciesShown.name(commonName)
 
 /**
  * The species among [commons] a query finds, best kind of hit first, then the one

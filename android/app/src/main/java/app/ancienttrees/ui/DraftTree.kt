@@ -93,6 +93,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.Collector
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.CollectRules
@@ -657,7 +658,7 @@ private fun Facts(age: String, girth: Int?, species: String, onAge: () -> Unit, 
             FactColumn(stringResource(R.string.cf_girth), girth?.let { metres(it) }, Modifier.weight(1f), onGirth)
         }
         HorizontalDivider(color = brand.hairline, modifier = Modifier.padding(vertical = 10.dp))
-        FactColumn(stringResource(R.string.cf_species), species.substringBefore("(").trim().ifEmpty { null }, Modifier.fillMaxWidth(), onSpecies)
+        FactColumn(stringResource(R.string.cf_species), SpeciesShown.name(species.substringBefore("(").trim()).ifEmpty { null }, Modifier.fillMaxWidth(), onSpecies)
     }
 }
 

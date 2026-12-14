@@ -136,6 +136,7 @@ def gather():
             leads.setdefault(b, common)
 
     local = {}  # latin binomial (folded) -> lang -> set of names
+    exact = {}  # the full Latin as written (folded) -> lang -> {name: count}
     for lang in LANGS:
         for f in glob.glob(str(ROOT / "data" / "i18n" / lang / "*.json")):
             try:
@@ -149,7 +150,40 @@ def gather():
                 b = binomial(latin) if latin else None
                 if name and b:
                     local.setdefault(fold(b), {}).setdefault(lang, set()).add(name)
-    return mapped, leads, local
+                if name and latin:
+                    c = exact.setdefault(fold(latin), {}).setdefault(lang, {})
+                    c[name] = c.get(name, 0) + 1
+    return mapped, leads, local, exact
+
+
+def shown_names(common, latin, exact, wp, genus=False):
+    """The one name a phone in another language prints for this species, per
+    language (Hidde, 2026-12-14, a Dutch Play review: the search found
+    "zomereik" and then printed "Pedunculate Oak"). One per species and
+    language, so hard rule 9 holds in every language. In order of trust: the
+    name our own translations give this exact Latin most often (a cultivar
+    keeps its own: Treurbeuk, never Beuk), then the title of the taxon's
+    Wikipedia article in that language, for a plain species or a genus only.
+    No name means the phone prints our English one."""
+    words = latin.split()
+    if len(words) == 2 and words[1].lower() in ("sp.", "sp", "spp.", "spp"):
+        genus, latin = True, words[0]  # "Oak (Quercus sp.)" is the genus answer
+    key = fold(latin + " sp.") if genus else fold(latin)
+    b = latin if genus else binomial(latin)
+    plain = genus or (b is not None and fold(b) == fold(latin))
+    out = {}
+    for lang in LANGS:
+        counts = (exact.get(key) or {}).get(lang) or {}
+        name = None
+        if counts:
+            name = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        elif plain and wp:
+            w = (wp.get(b) or {}).get(lang)
+            if w and keep(w.strip(), "", b):
+                name = w.strip()
+        if name and fold(name) != fold(common):
+            out[lang] = name[:1].upper() + name[1:]
+    return out
 
 
 def sparql(names):
@@ -257,7 +291,7 @@ def entry(common, latin, wd, local, mapped, genus=False, wp=None):
 
 
 def build(refresh=False):
-    mapped, leads, local = gather()
+    mapped, leads, local, exact = gather()
     previous = {}
     if CACHE.exists() and not refresh:
         previous = json.load(open(CACHE, encoding="utf-8"))
@@ -319,11 +353,17 @@ def build(refresh=False):
             common = common[:1].upper() + common[1:]
         gen.append(entry(common, g, cache, local, True, genus=True, wp=wp))
 
+    for e in species + gen:
+        shown = shown_names(e["common"], e["latin"], exact, wp, genus=e.get("genus", False))
+        if shown:
+            e["shown"] = shown
+
     out = {
         "_note": ("Every name a reader might type for a kind of tree. Written by "
                   "scripts/species_names.py; read by site/src/pages/api/species.json.ts "
                   "(the app's feed) and search-index.json.ts (the website). The common "
-                  "name we print stays the city file's; the rest only answers a search."),
+                  "name we print stays the city file's; `shown` is the one name a phone in "
+                  "that language prints instead, and the rest only answers a search."),
         "_licence": "Names from our own translations, Wikidata (CC0) and the titles of Wikipedia articles.",
         "species": species,
         "genera": gen,

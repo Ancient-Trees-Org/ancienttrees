@@ -101,7 +101,7 @@ struct IndexView: View {
                 HStack(spacing: 12) {
                     SpeciesMark(species: sp.name, color: Brand.moss)
                         .frame(width: 30, height: 30)
-                    Text(sp.name)
+                    Text(SpeciesShown.name(sp.name))
                         .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
                         .lineLimit(1)
                     Spacer(minLength: 8)

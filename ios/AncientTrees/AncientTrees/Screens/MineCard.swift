@@ -53,7 +53,7 @@ struct MineCard: View {
                             .background(Brand.moss.opacity(0.15), in: .capsule)
                     }
                 }
-                Text(sighting.species ?? sighting.date.formatted(date: .abbreviated, time: .omitted))
+                Text(sighting.species.map(SpeciesShown.species) ?? sighting.date.formatted(date: .abbreviated, time: .omitted))
                 .font(.caption).foregroundStyle(Brand.inkSoft)
             }
             .padding(.horizontal, 14).padding(.vertical, 12)

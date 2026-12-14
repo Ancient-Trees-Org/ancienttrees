@@ -87,6 +87,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
 import app.ancienttrees.account.Collector
 import app.ancienttrees.account.MyTrees
@@ -1089,11 +1091,11 @@ private fun OwnRow(s: OwnSighting, here: Here, mine: MyTrees, modifier: Modifier
 /** "Lime · 325 m south": the direction turns a distance into an instruction. */
 @Composable
 private fun candidateLabel(t: Tree, here: Here, located: Boolean, compass: Array<String>): String {
-    if (!located) return t.commonName
+    if (!located) return t.shownCommonName
     val metres = (Geo.km(here.lat, here.lng, t.lat, t.lng) * 1000).toInt()
     val d = CollectRules.compass(here.lat, here.lng, t.lat, t.lng)
     val dir = if (d >= 0) " " + compass[d] else ""
-    return "${t.commonName} · ${CollectRules.distance(metres, Units.now)}$dir"
+    return "${t.shownCommonName} · ${CollectRules.distance(metres, Units.now)}$dir"
 }
 
 @Composable
@@ -1195,7 +1197,7 @@ private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boole
     Spacer(Modifier.height(16.dp))
     SheetTitleText(stringResource(if (newFind) R.string.cf_you_found else R.string.cf_photo_added, t.name))
     val age = CollectRules.ageNeedsOld(t.age)?.let { needs -> if (needs) stringResource(R.string.cf_age_old, t.age!!.trim()) else t.age!!.trim() }
-    SheetMessageText(listOfNotNull(t.commonName.ifEmpty { null }, age).joinToString(", "))
+    SheetMessageText(listOfNotNull(t.shownCommonName.ifEmpty { null }, age).joinToString(", "))
     if (pinReported) SheetFootnoteText(stringResource(R.string.cf_pin_thanks))
 
     val vote = if (voted) "up" else host.votes.vote(t.id)

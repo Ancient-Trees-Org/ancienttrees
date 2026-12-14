@@ -19,7 +19,8 @@ struct SpeciesRowName: View {
     var body: some View {
         let sci = latin ?? catalogue.scientificName(of: name)
         VStack(alignment: .leading, spacing: 2) {
-            Text(name).foregroundStyle(Brand.ink)
+            // In the app's language (SpeciesShown); the pick still stores `name`.
+            Text(SpeciesShown.name(name)).foregroundStyle(Brand.ink)
             if hit.via != nil || sci != nil {
                 sub(via: hit.via, sci: sci)
                     .font(.footnote)

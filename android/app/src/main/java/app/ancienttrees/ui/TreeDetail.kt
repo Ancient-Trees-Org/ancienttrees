@@ -106,6 +106,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
 import app.ancienttrees.account.MyVotes
 import app.ancienttrees.account.Submission
@@ -269,7 +271,13 @@ fun TreeDetail(
     // phone (ContentTranslation.kt; Hidde, 2026-12-04).
     val ctx = androidx.compose.ui.platform.LocalContext.current
     val translation = remember(tree.id) { ContentTranslation(ctx) }
-    LaunchedEffect(tree.id) { translation.prepare(listOf(tree.story, tree.howToRecognise, tree.access, tree.transport)) }
+    // The title and the age as the page shows it go with the story (Hidde, 2026-12-14: "bv de titels
+    // vertalen niet"; TreeDetail.swift translatedTexts). The species is not machine-translated: it
+    // prints our own name in the app's language (SpeciesShown).
+    LaunchedEffect(tree.id) {
+        val age = tree.age?.let { Tree.firstAgeClause(it).ifEmpty { it } }.orEmpty()
+        translation.prepare(listOf(tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport))
+    }
     androidx.compose.runtime.CompositionLocalProvider(LocalTranslation provides translation) {
     PlainText { TreeDetailInner(tree = tree, account = account, signedIn = signedIn, fix = fix, hearted = hearted, collected = collected, votes = votes, counts = counts, actions = actions, openPhotoAtStart = openPhotoAtStart, openCollectAtStart = openCollectAtStart) }
     }
@@ -985,7 +993,7 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
     val brand = Brand.colors
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(
-            tree.name,
+            translated(tree.name),
             fontFamily = BrandFace,
             fontWeight = FontWeight.Bold,
             fontSize = 30.sp,
@@ -1142,7 +1150,7 @@ private fun Columns(tree: Tree, actions: TreePageActions) {
             }
             val shortAge = tree.age?.let { raw ->
                 val first = Tree.firstAgeClause(raw).ifEmpty { raw }
-                if (first.length > 24) stringResource(R.string.age_see_story) else first
+                if (first.length > 24) stringResource(R.string.age_see_story) else translated(first)
             } ?: stringResource(R.string.age_not_recorded)
             FactColumn(
                 stringResource(if (ageNumber != null) R.string.years_old else R.string.age),
@@ -1169,7 +1177,7 @@ private fun Columns(tree: Tree, actions: TreePageActions) {
 @Composable
 private fun SpeciesColumn(tree: Tree, actions: TreePageActions) {
     val brand = Brand.colors
-    val label = stringResource(R.string.species_see_all, tree.commonName)
+    val label = stringResource(R.string.species_see_all, tree.shownCommonName)
     Box(
         Modifier
             .fillMaxWidth()
@@ -1185,7 +1193,7 @@ private fun SpeciesColumn(tree: Tree, actions: TreePageActions) {
             // side bearing than SF's: at 0 the visible gap is the iPhone's 8 (review row).
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    tree.commonName,
+                    tree.shownCommonName,
                     fontFamily = BrandFace,
                     fontWeight = FontWeight.Bold,
                     fontSize = 19.sp,

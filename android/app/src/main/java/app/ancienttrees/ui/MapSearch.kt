@@ -48,6 +48,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import android.content.res.Resources
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import androidx.compose.ui.platform.testTag
 import app.ancienttrees.account.RecentSearches
 import kotlinx.coroutines.CoroutineScope
@@ -410,7 +412,7 @@ fun MapSearch(
                 val near = nearby
                 if (near.isNotEmpty()) {
                     item { Head(stringResource(R.string.feed_near)) }
-                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 item { Head(stringResource(R.string.search_places_worth)) }
                 for (c in index.cities.take(6)) {
@@ -484,7 +486,7 @@ fun MapSearch(
                 }
                 if (showTrees && r.trees.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_trees)) }
-                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.commonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 // Below everything of ours, as Spotify puts people under the music.
                 if (whoRows.isNotEmpty()) {
@@ -702,7 +704,7 @@ private fun recentRows(res: Resources, c: Catalogue, idx: SearchIndex, rows: Lis
             val n = treesLabel(res, c.treesOfSpecies(e.ref).size)
             RecentRow(e, e.ref, if (sci != null) "$sci · $n" else n, SearchHit.Species(e.ref))
         } else null
-        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.commonName} · ${it.city}", SearchHit.OneTree(it)) }
+        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.shownCommonName} · ${it.city}", SearchHit.OneTree(it)) }
         "place" -> {
             val p = e.ref.split(",").mapNotNull { it.toDoubleOrNull() }
             // The account keeps the English words; the row speaks the phone's language.

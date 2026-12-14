@@ -1269,7 +1269,7 @@ struct CollectSheet: View {
     private func compareState(_ t: Tree) -> some View {
         VStack(spacing: 0) {
             sheetTitle(t.name)
-            sheetMessage(Self.candidateLabel(species: t.commonName,
+            sheetMessage(Self.candidateLabel(species: t.shownCommonName,
                                              metres: (at != nil || location.known)
                                                  ? Int(Geo.km(at ?? origin, (t.lat, t.lng)) * 1000)
                                                  : nil,
@@ -1392,7 +1392,7 @@ struct CollectSheet: View {
                 // the shutter's fix does too. They are invented only when both
                 // are missing and `origin` has fallen back to Dam square, and
                 // then the species alone is the honest label.
-                Text(Self.candidateLabel(species: t.commonName,
+                Text(Self.candidateLabel(species: t.shownCommonName,
                                          metres: (at != nil || location.known)
                                              ? Int(Geo.km(at ?? origin, (t.lat, t.lng)) * 1000)
                                              : nil,
@@ -1587,7 +1587,7 @@ struct CollectSheet: View {
     }
 
     private func subtitle(_ t: Tree) -> String {
-        return [t.commonName, Self.agePhrase(t.age)].compactMap { $0 }
+        return [t.shownCommonName, Self.agePhrase(t.age)].compactMap { $0 }
             .joined(separator: ", ")
     }
 

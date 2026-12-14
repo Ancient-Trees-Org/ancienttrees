@@ -160,7 +160,7 @@ struct TreeCard: View {
             VStack(spacing: 8) {
                 SpeciesMark(species: tree.species, color: .white.opacity(0.9))
                     .frame(width: 66, height: 66)
-                Text(tree.commonName).font(.subheadline.weight(.semibold))
+                Text(tree.shownCommonName).font(.subheadline.weight(.semibold))
                     .foregroundStyle(.white)
                 Text("No photograph yet").font(.caption2)
                     .foregroundStyle(.white.opacity(0.75))
@@ -190,7 +190,7 @@ struct TreeCard: View {
 
     private var meta: some View {
         HStack(spacing: 6) {
-            Text(tree.commonName)
+            Text(tree.shownCommonName)
             if let age = tree.age { dot; Text(shortAge(age)) }
             // The crosshair that stood here is gone (Hidde, 2026-09-04: "soms
             // zie je een target icoon of locatie icoon op een boom kaart, ik

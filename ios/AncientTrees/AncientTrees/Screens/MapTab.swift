@@ -1550,13 +1550,13 @@ struct MapTab: View {
                         pickingSpecies = true
                     }
                 } label: {
-                    FilterChipLabel(label: filters.species ?? String(localized: "Species", comment: "map filter chip: choose a species"),
+                    FilterChipLabel(label: filters.species.map(SpeciesShown.name) ?? String(localized: "Species", comment: "map filter chip: choose a species"),
                                     icon: "leaf", on: filters.species != nil)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(filters.species == nil
                                     ? String(localized: "Filter by species")
-                                    : String(localized: "Species: \(filters.species!). Tap to clear"))
+                                    : String(localized: "Species: \(SpeciesShown.name(filters.species!)). Tap to clear"))
 
                 // LAST in the row, on Hidde's own word for the website's
                 // copy of it (2026-09-12: "zet free to visit maar als

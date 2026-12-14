@@ -38,7 +38,7 @@ struct SpeciesView: View {
                     SpeciesMark(species: commonName, color: Brand.moss)
                         .frame(width: 44, height: 44)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(commonName).font(.brand(20, .heavy, relativeTo: .title3))
+                        Text(SpeciesShown.name(commonName)).font(.brand(20, .heavy, relativeTo: .title3))
                             .foregroundStyle(Brand.ink)
                         // The scientific name under the common one, in
                         // italics: iNaturalist's taxon page, and the
@@ -88,7 +88,7 @@ struct SpeciesView: View {
             .padding(.top, 6)
         }
         .brandGround()
-        .navigationTitle(commonName)
+        .navigationTitle(SpeciesShown.name(commonName))
         .navigationBarTitleDisplayMode(.inline)
     }
 }

@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: the app speaks the reader's language beyond the story (Hidde, "Ja, bouw het")
+
+- **What changed in the product (next iOS and Android build).** On a phone in Dutch, German, Spanish, Italian, French, Portuguese or Japanese the species prints in that language everywhere it shows: tree page, cards, rows, map chip, search, Discover, the species page and the chooser for naming your own tree. Typing "zomereik" now finds a row that says Zomereik, where it used to say "Pedunculate Oak" with the Dutch name small underneath, so it looked as if Dutch names found nothing (Hidde found it while adding a tree; ESC row with tests on both phones). The tree's title and its age now go through the phone's translator with the story. Text already in the reader's language (a Dutch reader's own tree or note) is no longer run through an English-to-Dutch pass that mangled it: Apple's NLLanguageRecognizer on iPhone, ML Kit language-id on Android (new, Google's own, about 1 MB).
+- **Where the names come from.** `shown` per language in data/species-names.json (scripts/species_names.py): the name our own translations give that exact Latin most often (a cultivar keeps its own: Treurbeuk), else the Wikipedia article title in that language for a plain species or genus. 3,931 of 5,478 trees get a Dutch name. The feed carries it as `s` on /api/species.json; every key, group, filter and saved value stays our English name (hard rule 9).
+- **Why.** A four-star Dutch Play review (feedback 2533): "De vertalingen kunnen beter". The stories were already translated on the phone since 12-04; the English around them was what read as a bad translation.
+- **Not done:** titles on cards and lists stay as written (one translator pass per card is not how the phone's translators are meant to be used); photos in the Netherlands stay at 67 of 571 trees (11%, against 32% overall), a separate job.
+
 ## 2026-12-14 reader judge: a Newlands Corner yew waits for its photograph
 
 - tip:2537 (app collect, 10:26): a GPS fix at a tree on the Newlands Corner downs, Surrey (the app's "Cranleigh" is a guess about 10 km off), the reader's words about the old yews there, but no photograph on the row and no sighting on the server. Filed as a lead in data/leads/newlands-corner.json, as with Dunsfold (tip 1371); it goes live under the closed list once the photograph arrives. No mail.

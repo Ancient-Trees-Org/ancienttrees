@@ -740,7 +740,7 @@ struct TreeDetail: View {
                 let drawn = ShareCard.render(
                     photo: sightings.image(m),
                     name: tree.name,
-                    species: tree.species.isEmpty ? nil : tree.commonName,
+                    species: tree.species.isEmpty ? nil : tree.shownCommonName,
                     date: m.date)
                 shareImage = drawn
             }
@@ -1264,7 +1264,7 @@ struct TreeDetail: View {
             // "I'M NOT SURE WHICH" (Hidde, 2026-12-01; Android's DraftTree): no
             // name to give, so the title says what this is and the shortlist
             // stands where the place line would.
-            Text(isUnsure ? String(localized: "Not sure which") : tree.name)
+            Text(isUnsure ? String(localized: "Not sure which") : translation.shown(tree.name))
                 .font(.brand(30, .bold, relativeTo: .largeTitle))
                 .foregroundStyle(Brand.ink)
             if isUnsure { unsureCard } else { summaryLine }
@@ -1507,7 +1507,8 @@ struct TreeDetail: View {
     private var shortAge: String {
         guard let raw = tree.age else { return mine != nil ? String(localized: "Add", comment: "button: add the missing value") : String(localized: "not recorded", comment: "age field when nothing is known") }
         let first = Tree.firstAgeClause(of: raw)
-        return first.isEmpty ? raw : (first.count > 24 ? String(localized: "see the story") : first)
+        return first.isEmpty ? translation.shown(raw)
+            : (first.count > 24 ? String(localized: "see the story") : translation.shown(first))
     }
 
     /// One sheet for every blank, because four sheets that differ by a
@@ -1696,7 +1697,7 @@ struct TreeDetail: View {
     /// tap target, padded to 44 points, which left a band of empty card under
     /// it. Label plus name is already about 44, so the target needs no padding.
     private var speciesName: Text {
-        let common = Text(tree.commonName)
+        let common = Text(tree.shownCommonName)
             .font(.brand(19, .bold, relativeTo: .headline))
             .foregroundColor(Brand.moss)
         guard let latin = tree.scientificName, !latin.isEmpty else { return common }
@@ -1744,7 +1745,7 @@ struct TreeDetail: View {
         .accessibilityIdentifier("tree-species-fact")
         .accessibilityLabel(mine != nil && tree.species.isEmpty
                             ? String(localized: "Add the species")
-                            : String(localized: "\(tree.commonName), see every one of them"))
+                            : String(localized: "\(tree.shownCommonName), see every one of them"))
     }
 
     /// "Add", never "Add it": Apple's writing guidance drops unnecessary words
@@ -2120,9 +2121,17 @@ struct TreeDetail: View {
         }
     }
 
-    /// What a page translates: the story and the lines under Getting there.
+    /// What a page translates: the title, the age as the page shows it, the
+    /// story and the lines under Getting there (Hidde, 2026-12-14: "bv de
+    /// titels vertalen niet"; Airbnb translates a listing's title with its
+    /// description). The species is not machine-translated: it prints our own
+    /// name for it in the app's language (SpeciesShown).
     private var translatedTexts: [String] {
-        [tree.story, tree.howToRecognise, tree.access, tree.transport]
+        let age = tree.age.map { raw in
+            let first = Tree.firstAgeClause(of: raw)
+            return first.isEmpty ? raw : first
+        } ?? ""
+        return [tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport]
     }
 
     /// The line Google Maps draws under a translated review: who translated

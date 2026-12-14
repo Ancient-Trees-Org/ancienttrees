@@ -1095,6 +1095,12 @@
   "fr": "Brachychiton populneus",
   "pt": "Brachychiton populneus"
  },
+ "Brachychiton rupestris": {
+  "es": "Brachychiton rupestris",
+  "fr": "Brachychiton rupestris",
+  "pt": "Árvore-garrafa-de-queensland",
+  "ja": "カエデゴウシュウアオギリ"
+ },
  "Brahea": {
   "nl": "Brahea",
   "de": "Brahea",
@@ -2905,6 +2911,12 @@
   "es": "Eucalyptus robusta",
   "pt": "Eucalyptus robusta"
  },
+ "Eucalyptus rudis": {
+  "nl": "Eucalyptus rudis",
+  "de": "Eucalyptus rudis",
+  "es": "Eucalyptus rudis",
+  "fr": "Eucalyptus rudis"
+ },
  "Eucalyptus saligna": {
   "de": "Eucalyptus saligna",
   "es": "Eucalyptus saligna",
@@ -3144,6 +3156,11 @@
   "es": "Ficus virens",
   "it": "Ficus virens",
   "fr": "Ficus virens"
+ },
+ "Ficus watkinsiana": {
+  "es": "Ficus watkinsiana",
+  "it": "Ficus watkinsiana",
+  "fr": "Ficus watkinsiana"
  },
  "Firmiana": {
   "nl": "Firmiana",
@@ -3396,6 +3413,9 @@
   "fr": "Heritiera",
   "pt": "Heritiera",
   "ja": "サキシマスオウノキ属"
+ },
+ "Heritiera actinophylla": {
+  "es": "Argyrodendron actinophyllum"
  },
  "Heritiera elata": {},
  "Hesperocyparis": {
@@ -6395,6 +6415,15 @@
   "fr": "Salix amygdaloides"
  },
  "Salix babylonica": {},
+ "Salix caprea": {
+  "nl": "Boswilg",
+  "de": "Sal-Weide",
+  "es": "Salix caprea",
+  "it": "Salix caprea",
+  "fr": "Saule marsault",
+  "pt": "Salix caprea",
+  "ja": "バッコヤナギ"
+ },
  "Salix caroliniana": {
   "es": "Salix caroliniana",
   "fr": "Salix caroliniana"
@@ -7131,6 +7160,19 @@
   "fr": "Tipuana",
   "pt": "Tipuana"
  },
+ "Toona": {
+  "nl": "Toona",
+  "de": "Toona",
+  "es": "Toona",
+  "it": "Toona",
+  "fr": "Toona",
+  "pt": "Toona"
+ },
+ "Toona ciliata": {
+  "es": "Toona ciliata",
+  "it": "Toona ciliata",
+  "fr": "Toona ciliata"
+ },
  "Torreya": {
   "nl": "Torreya",
   "de": "Nusseiben",
@@ -7422,6 +7464,15 @@
   "pt": "Washingtonia robusta",
   "ja": "ワシントンヤシモドキ"
  },
+ "Waterhousea": {
+  "nl": "Syzygium",
+  "de": "Syzygium",
+  "es": "Syzygium",
+  "it": "Syzygium",
+  "fr": "Syzygium",
+  "pt": "Syzygium"
+ },
+ "Waterhousea floribunda": {},
  "Wisteria": {
   "nl": "Blauweregen",
   "de": "Blauregen",

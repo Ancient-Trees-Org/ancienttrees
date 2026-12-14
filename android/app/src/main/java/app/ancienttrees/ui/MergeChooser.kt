@@ -29,6 +29,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.CollectRules
 import app.ancienttrees.feed.Geo
@@ -86,7 +88,7 @@ fun MergeChooser(
                     Column(Modifier.weight(1f)) {
                         Text(t.name, fontSize = 17.sp, color = brand.ink)
                         Spacer(Modifier.padding(top = 2.dp))
-                        Text("${t.commonName} · ${CollectRules.distance(metres, Units.now)}", fontSize = 13.sp, color = brand.inkSoft)
+                        Text("${t.shownCommonName} · ${CollectRules.distance(metres, Units.now)}", fontSize = 13.sp, color = brand.inkSoft)
                     }
                     Spacer(Modifier.width(4.dp))
                 }

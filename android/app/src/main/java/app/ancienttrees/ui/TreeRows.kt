@@ -48,6 +48,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.res.stringResource
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.map.SpeciesIcons
 import app.ancienttrees.map.SpeciesPath
@@ -108,7 +110,7 @@ fun TreeMetaLine(tree: Tree, @Suppress("UNUSED_PARAMETER") size: Int = 13, modif
     // One line to a screen reader, as before: "Silky Oak · 100 years".
     Row(modifier.semantics(mergeDescendants = true) { }, horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(
-            tree.commonName,
+            tree.shownCommonName,
             fontSize = 13.sp,
             color = brand.inkSoft,
             maxLines = 1,
@@ -378,7 +380,7 @@ fun TreeCard(
                 // VStack(spacing: 8): the mark, the name and the note all 8 apart (TreeCard.swift noPhoto).
                 Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     SpeciesMark(tree.species, Color.White.copy(alpha = 0.9f), Modifier.size(66.dp))
-                    Text(tree.commonName, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Color.White)
+                    Text(tree.shownCommonName, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Color.White)
                     Text(stringResource(R.string.no_photo_yet), fontSize = 11.sp, color = Color.White.copy(alpha = 0.75f))
                 }
             }

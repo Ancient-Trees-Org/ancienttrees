@@ -1933,6 +1933,17 @@
    "found_by": "hidde",
    "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt theMenuStaysOnAFirstTabSwitch",
    "fixed_in": "439651b30"
+  },
+  {
+   "id": "ESC-2026-12-14-adding-a-tree-the-species-search-found-a",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/SpeciesPage.kt",
+   "summary": "Adding a tree: the species search found a Dutch name (zomereik) but every row printed the English species, so it looked as if Dutch names found nothing; the tree page printed the species, title and age in English too",
+   "first_seen": "2026-12-14",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "android SpeciesSearchTest.aDutchPhonePrintsAndFindsTheDutchName; ios SpeciesSearchTests.testADutchPhonePrintsAndFindsTheDutchName"
   }
  ]
 }

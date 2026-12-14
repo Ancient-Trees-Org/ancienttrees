@@ -42,6 +42,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.text.withStyle
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Here
@@ -76,7 +78,7 @@ fun SpeciesRowName(catalogue: Catalogue, name: String, hit: SpeciesHit = Species
     val sci = latin ?: catalogue.scientificName(name)
     val via = (hit as? SpeciesHit.Other)?.via
     Column(modifier, verticalArrangement = Arrangement.spacedBy(2.dp)) {
-        Text(name, fontSize = 17.sp, color = brand.ink)
+        Text(SpeciesShown.name(name), fontSize = 17.sp, color = brand.ink)
         if (via != null || sci != null) {
             Text(
                 buildAnnotatedString {
@@ -113,7 +115,7 @@ fun SpeciesScreen(
     val sci = catalogue.scientificName(commonName)
     val intro = catalogue.intro(commonName)
     Column(Modifier.fillMaxSize().background(brand.ground).testTag("species-page")) {
-        PushedBar(commonName, onBack)
+        PushedBar(SpeciesShown.name(commonName), onBack)
         LazyColumn(
             verticalArrangement = Arrangement.spacedBy(14.dp),
             contentPadding = PaddingValues(top = 6.dp),
@@ -127,7 +129,7 @@ fun SpeciesScreen(
                 ) {
                     SpeciesMark(commonName, brand.moss, Modifier.size(44.dp))
                     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text(commonName, fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = brand.ink)
+                        Text(SpeciesShown.name(commonName), fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = brand.ink)
                         // The scientific name under the common one, in italics: iNaturalist's taxon page.
                         if (sci != null) {
                             Text(scientificName(sci), fontSize = 15.sp, color = brand.inkSoft, modifier = Modifier.testTag("species-scientific"))

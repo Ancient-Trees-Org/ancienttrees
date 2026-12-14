@@ -56,6 +56,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import app.ancienttrees.R
+import app.ancienttrees.feed.SpeciesShown
+import app.ancienttrees.feed.shownCommonName
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.animation.core.tween
@@ -921,7 +923,7 @@ private fun droppedCoords(h: Here) = String.format(java.util.Locale.ROOT, "%.5f,
 @Composable
 internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit) {
     val brand = Brand.colors
-    val meta = listOfNotNull(tree.commonName.ifEmpty { null }, tree.ageShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
+    val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.ageShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -1029,7 +1031,7 @@ private fun FilterRow(
         // The iPhone's chip glyphs are .caption2.weight(.semibold) (FilterChip.swift).
         FilterChip(stringResource(R.string.want_to_visit), Sym.BookmarkSemibold, filters.favouritesOnly, onFavourites)
         FilterChip(stringResource(R.string.mt_collected), Sym.VerifiedSemibold, filters.collectedOnly, onCollected)
-        FilterChip(filters.species ?: stringResource(R.string.species), Sym.LeafSemibold, filters.species != null, onSpecies)
+        FilterChip(filters.species?.let(SpeciesShown::name) ?: stringResource(R.string.species), Sym.LeafSemibold, filters.species != null, onSpecies)
         FilterChip(stringResource(R.string.map_free_to_visit), Sym.TicketSemibold, filters.freeOnly, onFree)
     }
 }

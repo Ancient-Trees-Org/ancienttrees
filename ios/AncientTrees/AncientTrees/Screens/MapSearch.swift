@@ -331,7 +331,7 @@ struct MapSearch: View {
         if !near.isEmpty {
             head("Near you")
             ForEach(near) { t in
-                row(t.name, "\(t.commonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.name, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
             }
         }
         head("Places worth a trip")
@@ -383,13 +383,13 @@ struct MapSearch: View {
         if showSpecies && !r.species.isEmpty {
             if lane == .top { head("Species") }
             ForEach(r.species, id: \.self) { s in
-                row(s, speciesSub(s), "leaf") { pick(.species(s)) }
+                row(SpeciesShown.name(s), speciesSub(s), "leaf") { pick(.species(s)) }
             }
         }
         if showTrees && !r.trees.isEmpty {
             if lane == .top { head("Trees") }
             ForEach(r.trees) { t in
-                row(t.name, "\(t.commonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.name, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
                     .accessibilityIdentifier("search-result-tree")
             }
         }
@@ -625,10 +625,10 @@ struct MapSearch: View {
                 return RecentRow(entry: e, name: c.name, sub: Text(countrySub(c)), hit: .country(c.name))
             case "species":
                 guard allSpecies.contains(e.ref) else { return nil }
-                return RecentRow(entry: e, name: e.ref, sub: speciesSub(e.ref), hit: .species(e.ref))
+                return RecentRow(entry: e, name: SpeciesShown.name(e.ref), sub: speciesSub(e.ref), hit: .species(e.ref))
             case "tree":
                 guard let t = catalogue.tree(e.ref) else { return nil }
-                return RecentRow(entry: e, name: t.name, sub: Text("\(t.commonName) · \(t.city)"), hit: .tree(t))
+                return RecentRow(entry: e, name: t.name, sub: Text("\(t.shownCommonName) · \(t.city)"), hit: .tree(t))
             case "place":
                 let p = e.ref.split(separator: ",").compactMap { Double($0) }
                 guard p.count == 2 else { return nil }

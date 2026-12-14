@@ -274,7 +274,7 @@ struct EditTree: View {
                 Button { choosingSpecies = true } label: {
                     field("Species") {
                         HStack {
-                            Text(species.isEmpty ? String(localized: "Not sure yet") : Tree.commonName(of: species))
+                            Text(species.isEmpty ? String(localized: "Not sure yet") : SpeciesShown.name(Tree.commonName(of: species)))
                                 .foregroundStyle(species.isEmpty ? Brand.inkSoft : Brand.ink)
                             Spacer()
                             Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
@@ -460,7 +460,7 @@ struct SuggestEdit: View {
                             Button { choosingSpecies = true } label: {
                                 editField("Species") {
                                     HStack {
-                                        Text(species.isEmpty ? String(localized: "Not sure yet") : Tree.commonName(of: species))
+                                        Text(species.isEmpty ? String(localized: "Not sure yet") : SpeciesShown.name(Tree.commonName(of: species)))
                                             .foregroundStyle(species.isEmpty ? Brand.inkSoft : Brand.ink)
                                         Spacer()
                                         Image(systemName: "chevron.right").font(.footnote.weight(.semibold))

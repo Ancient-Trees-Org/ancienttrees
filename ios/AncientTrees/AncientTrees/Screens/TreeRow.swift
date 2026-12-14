@@ -25,7 +25,7 @@ struct TreeMetaLine: View {
     let tree: Tree
     var body: some View {
         HStack(spacing: 5) {
-            Text(tree.commonName)
+            Text(tree.shownCommonName)
             if let age = cardAge(tree) {
                 Text("·").foregroundStyle(.tertiary)
                 Text(age)

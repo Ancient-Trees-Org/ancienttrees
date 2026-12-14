@@ -79,6 +79,29 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(Array(hits.prefix(2)), ["Pedunculate Oak", "Aleppo Oak"])
     }
 
+    // A Dutch Play review, 2026-12-14 ("De vertalingen kunnen beter"): "zomereik"
+    // found the tree and the row printed "Pedunculate Oak". On a Dutch phone the
+    // row prints Zomereik and answers as a name; the value kept stays English.
+    func testADutchPhonePrintsAndFindsTheDutchName() throws {
+        let json = #"""
+        [{"c":"Pedunculate Oak","l":"Quercus robur","a":["Zomereik"],"s":{"nl":"Zomereik","de":"Stieleiche"}},
+         {"c":"Sweet Chestnut","l":"Castanea","g":true,"s":{"nl":"Kastanje"}},
+         {"c":"Sweet Chestnut","l":"Castanea sativa","s":{"nl":"Tamme kastanje"}},
+         {"c":"London Plane","l":"Platanus x hispanica"}]
+        """#
+        let rows = try JSONDecoder().decode([SpeciesNameRow].self, from: Data(json.utf8))
+        defer { SpeciesShown.load([], language: "en") }
+        SpeciesShown.load(rows, language: "nl")
+        XCTAssertEqual(SpeciesShown.name("Pedunculate Oak"), "Zomereik")
+        XCTAssertEqual(SpeciesShown.name("Sweet Chestnut"), "Tamme kastanje")
+        XCTAssertEqual(SpeciesShown.name("London Plane"), "London Plane")
+        XCTAssertEqual(SpeciesShown.species("Pedunculate Oak (Quercus robur)"), "Zomereik (Quercus robur)")
+        XCTAssertEqual(SpeciesSearch.hit(common: "Pedunculate Oak", latin: "Quercus robur",
+                                         other: ["Zomereik"], SpeciesSearch.fold("zomer")), .name)
+        SpeciesShown.load(rows, language: "en")
+        XCTAssertEqual(SpeciesShown.name("Pedunculate Oak"), "Pedunculate Oak")
+    }
+
     func testAnOldFeedWithoutNamesStillDecodes() {
         let json = #"{"version":"v","count":0,"species":[]}"#
         let feed = try! JSONDecoder().decode(SpeciesFeed.self, from: Data(json.utf8))
