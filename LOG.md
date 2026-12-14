@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-14 night run (sixth attempt): nothing left on the ladder
+
+- No claims, 0 READY leads (the 390 "awaiting a writer" are stale or duplicate-flagged research files; only taiwan and wexford hold one unwritten tree each, both flagged within 50 m of a live tree). reader_words 0, enrich nothing, recognise --stuck 0, health rung 2 clear (orange: two new web error types, a JSON parse on a Response, below the red threshold). Dispatched nothing; own research is paused.
+
 ## 2026-12-14 night run (fifth attempt): rebase conflicts cleared, iOS schedule failure diagnosed
 
 - Pulled with three rebase conflicts (reader judge's Meadville rows, LOG.md); kept upstream's published state, nothing lost. No claims, no READY leads, own research paused: nothing to dispatch.
