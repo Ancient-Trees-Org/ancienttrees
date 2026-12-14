@@ -1956,7 +1956,7 @@
    "found_by": "reader",
    "test": "android CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt (finger held halfway: the page rides it straight up, then pull down and system back return the card)",
    "reader_line": "Swiping a tree's card up on the map now lifts its page straight up out of the card, and pulling it down puts the card back",
-   "fixed_in": "a103cf982"
+   "fixed_in": "09be96429"
   }
  ]
 }
