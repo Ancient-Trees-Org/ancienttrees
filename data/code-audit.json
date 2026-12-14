@@ -1957,6 +1957,16 @@
    "test": "android CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt (finger held halfway: the page rides it straight up, then pull down and system back return the card)",
    "reader_line": "Swiping a tree's card up on the map now lifts its page straight up out of the card, and pulling it down puts the card back",
    "fixed_in": "09be96429"
+  },
+  {
+   "id": "ESC-2026-12-14-a-reader-s-added-tree-vanishes-from-thei",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/MyTrees.kt",
+   "summary": "A reader's added tree vanishes from their own map and list between the judge publishing it (sighting gets tree_id, status published) and the app's feed carrying that tree: yoursOnly drops any sighting with a tree_id, iOS and Android. Amy, Perth, 2026-12-14: published 03:42 UTC, deploy done 04:10, she wrote 04:11 'it seems to have disappeared'. Fix: keep the sighting in yoursOnly while its tree_id is not in the loaded feed (Kit/Sightings.swift, account/MyTrees.kt).",
+   "first_seen": "2026-12-14",
+   "status": "open",
+   "found_by": "reader"
   }
  ]
 }
