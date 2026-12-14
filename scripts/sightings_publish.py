@@ -598,7 +598,8 @@ def catch_up_pins(done, today):
         lat, lon, taken = rec.get("lat"), rec.get("lon"), rec.get("taken_at")
         if lat is None and sid in fetched:
             lat, lon, taken = fetched[sid]
-            rec["lat"], rec["lon"], rec["taken_at"] = lat, lon, taken
+            # The file is public: the day at most, never the clock time (qa).
+            rec["lat"], rec["lon"], rec["taken_at"] = lat, lon, (taken or "")[:10] or None
         if lat is None:
             continue  # no coordinate known yet; try again next run
         line = pin_from_reader(slug, rec["tree_id"], lat, lon, sid, taken, today)
