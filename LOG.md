@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-14 reader judge: a four-star Play review filed
+
+- A Dutch reader left a four-star review on Google Play (feedback 2533). They like discovering old trees and their history near home and elsewhere in the Netherlands. They say the translations could be better and hope more photographs are added. No string is named, so there is no bug row. Most likely they mean the stories, which reach the app in English only (PRODUCT_TODO.md translation item 3). It is filed under "Ideas from readers" and closed `handled`. A reply, if any, is Hidde's to type in Play Console.
+- Nothing else waited: no copyright notices, queue photographs, readers' trees, reports, note checks, readers' edits, tips, further photographs, mailed photos or readers' words, and nothing is late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's (`mine`) and the Nara rows retired in September. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: the Major Oak is live, on the reader's yes
 
 - The reader whose Major Oak photograph we held yesterday replied by mail (feedback 2532): they took it themselves, and they live nearby. That yes puts it live: **The Major Oak** is now edwinstowe/edw_001, with their photograph of the bare crown on its props leading. The page says plainly that the tree is dead. The RSPB declared it dead in June 2026 and is keeping it standing; this ships under the standing-dead-tree rule (the Ochi chestnut). The sources are the RSPB's Sherwood page (it says "declared biologically dead in June 2026"), Wikipedia (10 m girth in 1999, Major Rooke 1790, props since 1908) and the European Tree of the Year 2015 entry. Its published GPS is the pin, so the pin is confirmed. The reader's 800 years is on the page as theirs. Edwinstowe is a new one-tree place with its intro, questions and three FAQ. The feedback is closed `handled`.

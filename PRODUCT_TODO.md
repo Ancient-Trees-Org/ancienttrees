@@ -55,6 +55,7 @@ Weekly analysis retries Tue/Wed; Canada map (phone slide-north awaiting deploy);
 - Choosing the app's language (feedback 1813, 2026-11-28, an Italian reader on Android): DONE 2026-12-04, both apps in eight languages, following the phone, with the system's per-app Language setting. Next, on his word: a "Translate" button on tree stories (on-device translation, original one tap away, the Google Maps way).
 - More trees in readers' own towns: old, tagged trees they know are not on the map (Plus answer 32, 2026-12-04, anonymous so no town named). Adding a tree is already in both apps and on the web; if more answers say this, the Add a tree entry may be too hard to find.
 - A tree trail view: a group of trees, or one named trail, shown on the map on its own, apart from all other trees (Play beta feedback 2334, 2026-12-09, Android). Close to the walk verb and the parked paid walks (DECISIONS.md 2026-08-18); collections already group trees on the web.
+- Better translations, and more photographs over time (Play review 2533, 2026-12-14, four stars, a Dutch reader on Android). Most likely the stories, which reach the app in English only (TRANSLATION item 3 below, and the "Translate" button idea above); no string named, so no bug row.
 
 ### Open for Hidde, no rush
 - My trees vs Seen: AllTrails keeps Lists (want to go) and Completed (been) apart, because they are two intents, plan and trophy. Check the current app (the 09-18 fix split My trees and Favourites) before proposing anything.
