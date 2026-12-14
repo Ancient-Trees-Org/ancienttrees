@@ -613,3 +613,7 @@ My reply told her to wait until the map had jumped to her, then move it: a fix r
 ## 2026-12-11: read what they published before asking them (Waste Magazine, El Abuelo)
 
 Waste added a chestnut, El Abuelo, to their article on our trees. My reply asked "Do you know exactly where it stands?". Hidde: **"weet je zeker dat je hier niks vraagt wat in het artikel staat?"** Their own linked report gave the coordinates to the second. Before any question to a writer, press or a site, read what they published on it, linked pages included; ask only what it does not answer (here: may we use their photo).
+
+## 2026-12-14: "I completely understand" only answers what the mail names (Julie, Cobham)
+
+Julie declined the ambassador ask because she moves next year. The draft said "I completely understand about the move". Hidde: **"we dont understand the move wtf is that"**. His "I completely understand" form answers a no or a busy, said back to that no; tacked onto news of their life it reads as nonsense. A move, a holiday, a new job: wish them well ("Good luck with the move!") and leave it.
