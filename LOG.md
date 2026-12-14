@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-14 reader judge: the Major Oak is live, on the reader's yes
+
+- The reader whose Major Oak photograph we held yesterday replied by mail (feedback 2532): they took it themselves, and they live nearby. That yes puts it live: **The Major Oak** is now edwinstowe/edw_001, with their photograph of the bare crown on its props leading. The page says plainly that the tree is dead. The RSPB declared it dead in June 2026 and is keeping it standing; this ships under the standing-dead-tree rule (the Ochi chestnut). The sources are the RSPB's Sherwood page (it says "declared biologically dead in June 2026"), Wikipedia (10 m girth in 1999, Major Rooke 1790, props since 1908) and the European Tree of the Year 2015 entry. Its published GPS is the pin, so the pin is confirmed. The reader's 800 years is on the page as theirs. Edwinstowe is a new one-tree place with its intro, questions and three FAQ. The feedback is closed `handled`.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, readers' edits, tips or further photographs. The 33 `lead` rows in _sightings.json are still our own account's (`mine`), with no photographs on this runner. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: the Perth ambassador's reply, a draft for Hidde
 
 - Only one thing was waiting: a mail reply from Perth's new ambassador (feedback 2530). She is the reader who sent the Grand Old Gum of Toodyay. She thanked us for the "Looking after Perth" mail and said the tree she added "seems to have disappeared". It hadn't: it went live minutes after she wrote, and https://ancienttrees.app/toodyay/grand-old-gum-of-toodyay answers 200 now. This is not a bug. Her mail has her own words, so it is closed `needs_hidde`. **For Hidde: suggested answer in drafts/reply-reader-2530-2026-12-14.md** (mailcheck clean): it gives her the tree's link and asks what she thinks of the Perth list. reader_words marked it done because there is nothing in it to quote.

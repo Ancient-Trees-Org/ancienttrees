@@ -1,0 +1,77 @@
+{
+  "city": "Edwinstowe",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Edwinstowe is a village in Nottinghamshire on the edge of Sherwood Forest, and a short walk from its high street brings you to the Major Oak, the forest's most famous tree. The RSPB, which runs the forest, announced in June 2026 that the oak had died, and it has been left standing as a monument, its great crown still held up on poles and cables. A reader who lives nearby sent us its photograph.",
+  "meta_description": "The Major Oak in Sherwood Forest near Edwinstowe: an oak of 800 to 1,200 years, dead since June 2026 and left standing on its props.",
+  "hero_tree_id": "edw_001",
+  "oldest_tree_id": "edw_001",
+  "trees": [
+    {
+      "id": "edw_001",
+      "name": "The Major Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "800 to 1,200 years by the usual estimates; 800 by a reader's estimate. Dead since 2026, left standing",
+      "age_min": 800,
+      "age_max": 1200,
+      "age_basis": "source",
+      "location": {
+        "address": "Sherwood Forest, off Swinecote Road, near Edwinstowe, Nottinghamshire",
+        "latitude": 53.2047,
+        "longitude": -1.069989,
+        "neighbourhood": "Sherwood Forest"
+      },
+      "story": "For centuries people have come into Sherwood Forest to stand in front of this oak, and in June 2026 the RSPB, which looks after the forest, announced that it had died. It had failed to come into leaf after a run of hot, dry summers. It has not been cut down. It stands where it always has, as a monument, and a reader who lives nearby sent us this photograph of it.\n\nEven dead it is an astonishing thing. The trunk is short and immensely broad, about ten metres round when it was measured in 1999, and from it a crown of grey, twisting limbs spreads out further than seems possible, each long arm held up on a green pole or hung from a cable. Chains first went in in 1908; the scaffolding came in the 1970s, and a fence went round its roots in 1974 because the feet of visitors were packing the soil hard.\n\nMajor Hayman Rooke described it in 1790 and thought it could not be much less than a thousand years old; it carries his name. Estimates now run from 800 to 1,200 years, and the reader puts it at 800. Local legend makes it Robin Hood's hiding place.\n\nWalk all the way round the fence. The props and the shape of the crown change at every step.",
+      "how_to_recognise": "In a fenced clearing in the forest: one enormous squat trunk under a vast crown of bare grey limbs, held up all round by green poles and cables.",
+      "access": "Free to walk in; the RSPB charges for its car park on Swinecote Road. The tree is dead and fenced off, and is seen from the path round the fence.",
+      "verified_sources": [
+        "https://www.rspb.org.uk/days-out/reserves/sherwood-forest (RSPB, which manages the forest: Sherwood's most famous tree, estimated at 1,000 to 1,200 years, declared biologically dead in June 2026 and kept standing as a natural monument)",
+        "https://en.wikipedia.org/wiki/Major_Oak (Quercus robur near Edwinstowe; girth 10 m and canopy 28 m in 1999; named after Major Hayman Rooke, 1790; chains 1908, scaffolding 1970s, fence 1974; death announced by the RSPB in June 2026, to remain standing)",
+        "https://www.treeoftheyear.org/previous-years/2015/Velky-dub (European Tree of the Year 2015, sixth place; published GPS N 53°12'16.92'', W 1°4'11.96'')"
+      ],
+      "found_by_reader": {
+        "sighting_id": "59ff3fdc-ac5c-45e0-b94a-4707d7cca558",
+        "date": "2026-12-13"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published GPS",
+        "source": "https://www.treeoftheyear.org/previous-years/2015/Velky-dub",
+        "date": "2026-12-14",
+        "note": "The GPS the European Tree of the Year contest published for the tree. The reader placed their pin by hand about 190 m north; the tree is unmistakable in their photograph."
+      },
+      "verify_notes": "2026-12-13/14 reader judge: sent by a reader through the app (sighting 59ff3fdc-ac5c-45e0-b94a-4707d7cca558) as 'A tree I found', species 'English Oak', age '800', girth 1000 cm, pin placed by hand. Photograph viewed: the whole Major Oak from the grass, its huge squat trunk under a wide crown of bare twisting limbs held up by green props and cables, birch woodland behind, blue sky, daylight, colour. Held 2026-12-13 as doubt_photo (720x960, no camera data); the reader replied by mail on 2026-12-14 (feedback 2532) that they took the picture themselves and live close by, so it went live. The tree is dead (RSPB, June 2026) and kept standing: shipped under the standing dead tree exception (Hidde, 2026-11-17, the Ochi chestnut), the page says so plainly. The reader's 10 m girth matches the 1999 measurement (Wikipedia); girth_cm left empty, the figure stays in the story.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/edw_001-the-major-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 720,
+        "height": 960,
+        "source": "contributor",
+        "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+        "sighting_id": "59ff3fdc-ac5c-45e0-b94a-4707d7cca558",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-13); held for their word that they took it, given by mail on 2026-12-14; viewed and approved: the whole Major Oak from the grass, its huge squat trunk under a wide crown of bare twisting limbs held up by green props and cables, birch woodland behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The oldest tree near Edwinstowe is the Major Oak in Sherwood Forest, thought to be 800 to 1,200 years old and dead since June 2026.",
+  "question_answer": "The Major Oak in Sherwood Forest, a pedunculate oak thought to be between 800 and 1,200 years old. The RSPB announced in June 2026 that it had died; it is kept standing.",
+  "question_context": "The Major Oak stands in a fenced clearing in Sherwood Forest, a short walk from the visitor area on Swinecote Road at Edwinstowe. It is a pedunculate oak, Quercus robur, and in 1999 its trunk measured about ten metres round, with a crown spreading some 28 metres. Major Hayman Rooke described it in 1790 and guessed it could not be much less than a thousand years old; the tree took his name, and estimates now run from 800 to 1,200 years. Local legend makes it Robin Hood's hiding place. Its limbs have been supported since chains went in in 1908 and scaffolding in the 1970s, and a fence has kept feet off its roots since 1974. After several hot, dry summers it failed to come into leaf in 2026, and in June the RSPB, which manages the forest, said it had died. The tree is not being felled: it remains standing as a monument and as habitat for wildlife, and visitors still walk out to see it.",
+  "faq": [
+    {
+      "q": "Where is the Major Oak?",
+      "a": "In Sherwood Forest near Edwinstowe, Nottinghamshire, a short walk along the forest paths from the visitor area and car park on Swinecote Road."
+    },
+    {
+      "q": "Is the Major Oak still alive?",
+      "a": "No. The RSPB, which manages Sherwood Forest, announced in June 2026 that it had died after failing to come into leaf. It is being kept standing as a monument."
+    },
+    {
+      "q": "How old is the Major Oak?",
+      "a": "Nobody knows exactly. Estimates run from 800 to 1,200 years; Major Hayman Rooke thought it close to a thousand years old when he described it in 1790."
+    }
+  ]
+}

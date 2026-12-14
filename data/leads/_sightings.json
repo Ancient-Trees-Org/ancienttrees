@@ -19857,11 +19857,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "Photograph viewed 2026-12-13: the Major Oak in Sherwood Forest, unmistakable, its huge squat trunk under a wide crown of bare twisting limbs held up by green props and cables, grass in front, birch woodland behind, blue sky, daylight, colour, no text over it. The RSPB declared the tree dead on 18 June 2026 and keeps it standing as a monument (geographical.co.uk, Express & Star, ABC; our ToTY lead notes the same), so it can go live as a standing dead tree that is still worth the walk (Hidde, 2026-11-17, the Ochi chestnut), with a page that says plainly it is dead. The photograph is held on doubt_photo: 720x960 with no camera data or GPS, the size a social-media save comes out at, while this reader's other photographs arrive at 1600 px from their phone, and the pin was placed by hand. Standard doubt_photo mail sent (submission 2516). Their yes puts it live the same run, on the published GPS 53.2047,-1.069989 (treeoftheyear.org).",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-13 and again 2026-12-14: the Major Oak in Sherwood Forest, its huge squat trunk under a wide crown of bare twisting limbs held up by green props and cables, daylight, colour, no text over it. Held 2026-12-13 as doubt_photo; the reader replied by mail on 2026-12-14 (feedback 2532) that they took it themselves, so it is live as edwinstowe/edw_001 on the tree's published GPS, a standing dead tree (RSPB, June 2026) whose page says plainly that it is dead.",
    "seen": "2026-12-13",
-   "hold": "doubt_photo",
-   "judged": "2026-12-13"
+   "judged": "2026-12-14",
+   "published_as": "edwinstowe/edw_001"
   },
   {
    "sighting_id": "38e8ac42-e8da-4134-9067-3a95057c6c30",
