@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: why the night stalled, and the GitHub half fixed
+
+- **Mac night shift did not run**: the MacBook slept on battery with the lid shut from 22:00 to 09:30 (pmset log). Pers, qa and bewaker woke to "can't reach the API server". No software keeps a shut lid awake; it needs the charger and an open lid (or an external screen).
+- **Data digest failed four times overnight**: privacycheck read a shallow CI clone's grafted edge commit as a privacy page change and refused every push. Fixed in scripts/gitshallow.py (privacycheck and lastmod skip it). data-digest.yml and routes.yml now name a QA refusal as a red annotation and stop, instead of calling it a push race five times. Today's digest (12-13) landed.
+- Still red, separately: iOS "Does it line up on iOS 18" (explore, 2 findings) and Android ButtonWalk (Discover tree-card taps, a Compose runtime error). Rung-2 work for the next run.
+
 ## 2026-12-14 reader judge: a four-star Play review filed
 
 - A Dutch reader left a four-star review on Google Play (feedback 2533). They like discovering old trees and their history near home and elsewhere in the Netherlands. They say the translations could be better and hope more photographs are added. No string is named, so there is no bug row. Most likely they mean the stories, which reach the app in English only (PRODUCT_TODO.md translation item 3). It is filed under "Ideas from readers" and closed `handled`. A reply, if any, is Hidde's to type in Play Console.
