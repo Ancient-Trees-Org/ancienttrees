@@ -23,7 +23,9 @@ export function treeTitles(id: string, name: string): Record<string, string> | n
   if (!r || r.en !== name) return null;
   const out: Record<string, string> = {};
   for (const [lang, title] of Object.entries(r)) {
-    if (lang !== "en" && title && title !== name) out[lang] = title;
+    // A title the same in every language (a tree's own name, "Old Albert") is sent too:
+    // it tells the app the name is settled, so the phone's translator leaves it alone.
+    if (lang !== "en" && title) out[lang] = title;
   }
   return Object.keys(out).length ? out : null;
 }

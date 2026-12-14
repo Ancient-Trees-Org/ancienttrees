@@ -135,6 +135,11 @@ val Tree.shownName: String get() = shownName(SpeciesShown.language)
 fun Tree.shownName(language: String): String =
     if (language == "en") name else titles[language]?.takeIf { it.isNotBlank() } ?: name
 
+/** True when we hold this tree's title in the phone's language, even one equal to the English
+ *  (a tree's own name, "Old Albert"): then the phone's translator leaves the title alone. */
+val Tree.hasShownTitle: Boolean
+    get() = SpeciesShown.language != "en" && !titles[SpeciesShown.language].isNullOrBlank()
+
 /**
  * The species among [commons] a query finds, best kind of hit first, then the one
  * with the most trees, then their own order. "oak" put Adriatic and Aleppo Oak
