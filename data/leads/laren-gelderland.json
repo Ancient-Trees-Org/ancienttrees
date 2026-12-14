@@ -31,5 +31,54 @@
       "verify_note": "Already published as lar_001 ('The Dikke Boom of Verwolde') in data/cities/laren-gelderland.json, matched by coordinate/name while auditing this file after check_country_batch_leads_against_all_cities() surfaced it (2026-09-27)."
     }
   ],
-  "blocked": []
+  "blocked": [
+    {
+      "id": "lar_001",
+      "name": "The Dikke Boom of Verwolde",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 400 to 500 years",
+      "age_min": 400,
+      "age_max": 500,
+      "girth_cm": 780,
+      "location": {
+        "address": "Landgoed Verwolde, Jonker Emile Laan 5, 7245 TL Laren (Gelderland)",
+        "latitude": 52.199070818616,
+        "longitude": 6.3977436559161,
+        "neighbourhood": "Landgoed Verwolde, Laren, Gelderland (Lochem municipality)"
+      },
+      "story": "In 1767 a miller offered the van der Borch family 275 guilders for the right to cut two millstone axles from this oak's trunk. They refused, and the tree they saved is now widely reported as the largest solitary pedunculate oak in the Netherlands.\n\nEstimates put its age between 400 and 500 years, consistent with the estate's own planting records, and its girth at close to eight metres, though no source gives an exact figure, so this page records it as an approximate 780 centimetres rather than a precise one. It was named Tree of Gelderland in 2018, and the estate itself calls it the Jewel of Verwolde.\n\nIt has needed help along the way. Decades of fertiliser draining in from an adjacent maize field damaged roots on its southern side, and a 2005 restoration programme, groundwater monitoring, compost and mycorrhiza treatment, lime dressing, addressed the dieback. That is a record of active care rather than a tree in current trouble.\n\nThe estate built a dedicated hardened path to it, the Dikke Boompad, signposted in yellow and black and built to be reachable for visitors with mobility limitations, because enough people wanted to see the country's biggest oak that a proper route made more sense than a walk through the grass.",
+      "verified_sources": [
+        "https://landgoedverwolde.nl/dikke-boom/",
+        "https://achterhoek.nl/Dikke-Boom-Verwolde",
+        "https://www.bomenstichting.nl/nieuwsarchief/dikke-boom-van-verwolde.html",
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680863&outFields=*&f=json"
+      ],
+      "access": "Free. Stands on the grounds of Landgoed Verwolde, a private estate whose walking paths are open to the public; the Dikke Boompad, a dedicated hardened path signposted in yellow and black, was built specifically to reach the tree, including for visitors with mobility limitations. No ticket, fee or opening hours found.",
+      "transport": "Rural estate near Laren, Gelderland, municipality of Lochem; reached via the estate's own walking trails, not by public transport.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "how_to_recognise": "The huge low, spreading oak at the end of the Dikke Boompad, unmistakably the biggest tree on the estate.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "best_time": {
+        "months": [
+          9,
+          10
+        ],
+        "label": "September to October: acorns drop, and a good mast year buries the ground in them",
+        "kind": "fruit"
+      },
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1680863",
+        "url": null
+      },
+      "height_m": 23,
+      "removed": "2026-12-14",
+      "removed_reason": "Fell in the night of 12 to 13 December 2026 (reader report 1000205; Achterhoek Nieuws, Omroep Gelderland, Het Landelijk Nieuws). A fallen trunk, never shipped."
+    }
+  ]
 }

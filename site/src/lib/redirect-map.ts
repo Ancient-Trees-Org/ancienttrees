@@ -61,6 +61,10 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
   // live: the reader who sent it reported it is no longer there (report
   // 1000198). Rome is the nearest place with a page, 37 km north-west.
   ["velletri", "rome"],
+  // 2026-12-14: the Dikke Boom of Verwolde, the only tree, fell in the night
+  // of 12 to 13 December (reader report 1000205, regional news). Deventer is
+  // the nearest place with a page, 17 km north-west.
+  ["laren-gelderland", "deventer"],
 ];
 
 // A tree that gets renamed keeps its old URL resolving.
@@ -216,6 +220,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-14, scripts/retire.py: Fell in the night of 12 to 13 December 2026 (reader report 1000205; Achterhoek Nieuws, Omr
+  ["laren-gelderland", "dikke-boom-of-verwolde"],
   // 2026-12-12, scripts/retire.py: the reader who sent this tree (sighting 5448d534) reported the same day, report 1000198, t
   ["velletri", "twisted-olive-of-velletri"],
   // 2026-12-07, scripts/retire.py: a reader's photograph at the tree shows a large cut stump (sighting 309768e5, 2026-12-06);

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: the Dikke Boom of Verwolde has fallen, off the map
+
+- **Removed:** laren-gelderland/lar_001, The Dikke Boom of Verwolde. A reader reported this morning (report 1000205, in Dutch) that it fell last night. Regional news confirms it: the oak on the Verwolde estate fell in the night of 12 to 13 December, and the owner says its roots could no longer carry it (Achterhoek Nieuws, Omroep Gelderland, Het Landelijk Nieuws). A fallen trunk never ships, so it was retired the same run and is now a blocked lead. It was the only tree in Laren, so the place file is gone and /laren-gelderland redirects to Deventer (17 km, 12 trees), as was done for Velletri on 12-12. The tree's URL follows the same route.
+- Report closed `holds` with no mail, since it carries the reader's own words. For Hidde: a suggested reply in Dutch is in drafts/reply-reader-1000205-2026-12-14.md.
+- Nothing else was waiting: no photographs, leads, note checks, reader edits, tips or feedback without a verdict.
+
 ## 2026-12-14 session: Edit tree on your own live tree, iOS and Android
 
 - **Product**: a tree you added keeps Edit tree in the menu of its public page once it is live, where everybody else sees Suggest an edit; the website already did this. From the Android tester's mail of 12 Dec ("ik kan mijn boom niet editen"), Hidde: "punt 3 doe het". Commit f4a26c1f9, tests EditTreeTests + android OwnRowTest. Reaches people with the next iOS and Android builds.
