@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: Edit tree on your own live tree, iOS and Android
+
+- **Product**: a tree you added keeps Edit tree in the menu of its public page once it is live, where everybody else sees Suggest an edit; the website already did this. From the Android tester's mail of 12 Dec ("ik kan mijn boom niet editen"), Hidde: "punt 3 doe het". Commit f4a26c1f9, tests EditTreeTests + android OwnRowTest. Reaches people with the next iOS and Android builds.
+- Backlog: "dogs allowed" parked in PRODUCT_TODO.md. Point 7 of her mail (Android card opens a page from the right) is in its own session for a plan and mockup.
+
 ## 2026-12-14 reader judge: a reader's photograph joins the Allegade wingnut in Copenhagen
 
 - **Live (gallery):** copenhagen/cop_030, The Caucasian Wingnut of Allegade. A reader's app photograph from 4 December, looking up the trunk: deep furrows, a hollow, yellowing pinnate leaves and the hanging nut chains. Species and description match. It went into the gallery (`strip`), because Hans Erik Lund's lead photo shows more of the tree. Month 12 from the photo itself; season_seen `turning`. sightings_publish could not read coordinates for the pin catch-up (HTTPError). That is harmless here, since the pin is a confirmed register pin.
