@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: a zoomed photo no longer drifts off into black (iPhone and Android)
+
+Hidde found it on iOS: zoomed in on a photo full screen, it could be dragged in every direction until only black was left. Now as in Apple Photos: the photo moves only until its own edge meets the screen's, past that it stretches a little and springs back; zooming out pulls it back in. Android had the same fault and has the same fix; the website has no zoom of its own (the browser's pinch), so it was not hit. Tests on both (PhotoPanBoundsTests, PhotoPanBoundsTest). For Hidde: next build carries the fix for the drifting photo (iOS and Android).
+
 ## 2026-12-14 reader judge: a Kingley Vale yew photo in the gallery, a duplicate fig photo left off, one question for Hidde
 
 - **On the site**: a reader's photograph of the Ancient Yews of Kingley Vale (kingley-vale/kgv_001), the huge fluted trunk with a walker's hand on a limb, went into the gallery behind the lead; marked as a posed photo, so it never leads and stays off the Feed.

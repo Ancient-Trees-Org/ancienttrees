@@ -1975,9 +1975,10 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/PhotoViewer.swift",
    "summary": "A magnified photo in the full-screen viewer pans without limit until only black is left (Android the same)",
    "first_seen": "2026-12-14",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "AncientTreesTests/PhotoPanBoundsTests + android PhotoPanBoundsTest"
+   "test": "AncientTreesTests/PhotoPanBoundsTests + android PhotoPanBoundsTest",
+   "fixed_in": "d60198dc0"
   }
  ]
 }
