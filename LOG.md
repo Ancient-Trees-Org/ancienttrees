@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 window attempt: nothing to ship, nothing claimed
+
+- No claims standing, 0 READY leads, own research paused. The red iOS run (49230841618, 06:55) is the CLIPPED Image check on explore that f402f2137 fixes; a fresh ios.yml run on main (49252451303) is queued as the proof. Not touched further. Open: Web errors ORANGE (a json SyntaxError on 2 pages), the morning package (ochtendpakket, qa, pers) never ran.
+
 ## 2026-12-14 session: Apple's sheet with the wall on the iPhone, sign-in steps measured, the iOS 18 layout check fixed
 
 - **What changed in the product (next iOS build)**: the sign-in wall raises Apple's own sign-in sheet by itself, once per start of the app, as Android build 15 raises Google's. PostHog showed why: build 51 got 34 of 44 iPhones through the wall (77%), Android 15 with Google's sheet 91%, builds 13 and 14 without it 81 and 84%. Google has no account sheet on the iPhone (its sign-in is a web page behind a system alert), so the iPhone's one tap is Apple's. Apple's sample raises its sheet only for existing accounts; for new people this is our step past it, behind a switch: `"apple_sheet": false` in data/app-switches.json turns it off without a release (site/src/lib/switches.ts sends it in /api/version.json). On a phone with no Apple Account the automatic sheet shows Apple's own "Sign in to your Apple Account" alert with Close and Settings (seen on the simulator); build 51 had 2 such phones in 44.
