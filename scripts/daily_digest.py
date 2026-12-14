@@ -2412,7 +2412,10 @@ def feedback_kind(why, page=None):
         return "Pin moved"
     if low.startswith("collected with a photograph"):
         return "Collected far from our pin"
-    if low.startswith("could not tell which tree") or low.startswith("not clear which tree"):
+    # The report chip sends it as "report: could not tell which tree", which
+    # fell under Report on a tree (2026-12-14, two of the week's four).
+    chip = low[len("report:"):].strip() if low.startswith("report:") else low
+    if chip.startswith("could not tell which tree") or chip.startswith("not clear which tree"):
         return "Could not tell which tree"
     if low.startswith("report:") or low.startswith("report detail:"):
         return "Report on a tree"
@@ -2432,11 +2435,15 @@ def day_by_day_section(today):
     own, so one that fails costs a column, never the table."""
     days = [(today - datetime.timedelta(days=i)).isoformat() for i in range(7, 0, -1)]
     cols = collections.OrderedDict((k, None) for k in (
-        "Visitors", "New accounts", "Saves", "Android waitlist", "App downloads",
-        "App deletions", "App phones", "Trees opened in the app", "Trees collected",
-        "Trees sent") + FEEDBACK_KINDS + ("Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
+        # iPhone and Android side by side; the Android waitlist row gave way
+        # to Android downloads once the app was out (Hidde, 2026-12-14:
+        # "android signup list can be replaced with android downloads").
+        "Visitors", "New accounts", "Saves", "iPhone downloads", "Android downloads",
+        "iPhone deletions", "App phones", "Trees opened in the app", "Trees collected",
+        "Trees sent") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
+        "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
         "Android photos", "Tree notes", "Photo likes",
-        "App Store reviews"))
+        "App Store reviews", "Play Store reviews"))
     totals = {}  # a row whose week is not the sum of its days
     pending = {}  # row -> days the source has not reported yet: "–", never 0
     feedback = []  # the Feedback row's submissions, split by kind under the table
@@ -2464,9 +2471,6 @@ def day_by_day_section(today):
                               _supa_rows("/rest/v1/saves?select=user_id,created_at&created_at=gte.%s"
                                          "&order=created_at" % since, key)
                               if not is_ours(r.get("user_id"))],
-            "Android waitlist": lambda: [(r.get("created_at"), 1) for r in
-                                         _supa_rows("/rest/v1/waitlist?select=created_at"
-                                                    "&created_at=gte.%s&order=created_at" % since, key)],
             "Tree notes": lambda: [(r.get("created_at"), 1) for r in
                                    _supa_rows("/rest/v1/tree_notes?select=user_id,created_at"
                                               "&created_at=gte.%s&order=created_at" % since, key)
@@ -2538,11 +2542,11 @@ def day_by_day_section(today):
                 print("day_by_day downloads (try %d): %s" % (attempt + 1, str(e)[:100]))
                 time.sleep(5 * (attempt + 1))
         if not note:
-            fill("App downloads", ((d, v.get("first-time download", 0))
+            fill("iPhone downloads", ((d, v.get("first-time download", 0))
                                    for d, v in asc_downloads.split_by_type(rows).items()))
             through = asc_downloads.COVERED_THROUGH
             if through:
-                pending["App downloads"] = {d for d in days if d > through}
+                pending["iPhone downloads"] = {d for d in days if d > through}
     except Exception as e:
         print("day_by_day downloads: %s" % str(e)[:100])
     # Deletions (Hidde, 2026-11-16: "heb ik ook een uninstall metric?"). Apple
@@ -2551,8 +2555,8 @@ def day_by_day_section(today):
     try:
         import asc_downloads
         gone = asc_downloads.daily_deletions(days=9)
-        fill("App deletions", gone.items())
-        pending["App deletions"] = {d for d in days if d not in gone}
+        fill("iPhone deletions", gone.items())
+        pending["iPhone deletions"] = {d for d in days if d not in gone}
     except BaseException as e:  # asc_auth raises SystemExit without its keys
         print("day_by_day deletions: %s" % str(e)[:100])
     # Written App Store reviews, a count only: DATA.md is public, the words
@@ -2583,6 +2587,20 @@ def day_by_day_section(today):
                 fill("App phones", ((r[0], int(r[1])) for r in rows))
                 fill("Trees opened in the app", ((r[0], int(r[2])) for r in rows))
                 fill("Trees collected", ((r[0], int(r[3])) for r in rows))
+                # Android downloads: the day a phone first opened the new
+                # Android app (build 6+), the headline's new_android() per
+                # day. Play's own install count is behind Play Console, which
+                # we do not script (one door to Google).
+                first = _posthog("""
+                    SELECT toDate(first), count() FROM (
+                      SELECT distinct_id, min(timestamp) AS first FROM events
+                      WHERE properties.os LIKE 'Android%%'
+                            AND toString(properties.build_number) NOT IN ('', '1', '2', '3', '4', '5') %s
+                      GROUP BY distinct_id)
+                    WHERE first >= toDateTime('%s 00:00:00')
+                    GROUP BY 1""" % (("AND " + ours) if ours else "", days[0]),
+                    ph_key, project)
+                fill("Android downloads", ((r[0], int(r[1])) for r in first))
                 # A phone that came on four days is one phone, not four.
                 week = _posthog("""
                     SELECT count(DISTINCT distinct_id) FROM events
@@ -2609,8 +2627,8 @@ def day_by_day_section(today):
     if any(pending.values()):
         out.append("- – means the source has not reported that day yet (Apple's downloads "
                    "arrive a day or two late), not zero.")
-    if cols.get("App deletions") is not None:
-        out.append("- App deletions count only phones that share analytics with developers, "
+    if cols.get("iPhone deletions") is not None:
+        out.append("- iPhone deletions count only phones that share analytics with developers, "
                    "and Apple leaves out days too small to show: read it against the "
                    "installs of the same day, not as a total.")
     return "\n".join(out)

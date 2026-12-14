@@ -833,7 +833,9 @@ def check_mail_never_counts_as_feedback():
                             ("This oak is a beech", "/london/x", "Correction on a tree"),
                             ("This oak is a beech", "app:suggest-edit", "Correction on a tree"),
                             # Hidde, 2026-12-14: a Play review is never a correction.
-                            ("New review ★★★★★", "play-console", "Play Store reviews")):
+                            ("New review ★★★★★", "play-console", "Play Store reviews"),
+                            ("report: could not tell which tree report detail: x", "app", "Could not tell which tree"),
+                            ("report: wrong location", "app", "Report on a tree")):
         got = ns["feedback_kind"](why, page)
         if got != want:
             out.append(f"daily_digest.feedback_kind({why!r}, {page!r}) is {got!r}, want {want!r}: "
