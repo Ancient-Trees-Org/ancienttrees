@@ -79,11 +79,21 @@ def _date_problems():
         if not m:
             return ["the privacy page has no 'Last updated: D Month YYYY' line"]
         shown = datetime.datetime.strptime(m.group(1), "%d %B %Y").date()
-        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", PAGE], cwd=ROOT,
+        r = subprocess.run(["git", "log", "-1", "--format=%H %cs", "--", PAGE], cwd=ROOT,
                            capture_output=True, text=True, timeout=20)
-        last = r.stdout.strip()
-        if not last:
+        parts = r.stdout.split()
+        if len(parts) != 2:
             return []
+        sha, last = parts
+        # In a shallow clone (CI, fetch-depth 300) the oldest fetched commit is
+        # grafted and looks as if it added every file: it says nothing about
+        # when the page last changed (2026-12-14, the digest refused for days).
+        g = subprocess.run(["git", "rev-parse", "--git-path", "shallow"], cwd=ROOT,
+                           capture_output=True, text=True, timeout=20)
+        shallow = os.path.join(ROOT, g.stdout.strip())
+        if g.stdout.strip() and os.path.exists(shallow):
+            if sha in open(shallow, encoding="utf-8").read().split():
+                return []
         if datetime.date.fromisoformat(last) > shown:
             return ["the privacy page changed on %s but says 'Last updated: %s': move the date" % (last, m.group(1))]
     except (OSError, ValueError, subprocess.SubprocessError):
