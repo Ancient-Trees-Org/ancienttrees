@@ -120,6 +120,10 @@ Supabase mailed that the project is running out of its Disk IO budget (balance 6
 - Report closed `holds` with no mail, since it carries the reader's own words. For Hidde: a suggested reply in Dutch is in drafts/reply-reader-1000205-2026-12-14.md.
 - Nothing else was waiting: no photographs, leads, note checks, reader edits, tips or feedback without a verdict.
 
+## 2026-12-14 session: Google sign-in says "Ancient Trees", no longer the Supabase address
+
+- **Product**: Google's sign-in page said "continue to caimvxiyrtifilimlkqw.supabase.co" (Android tester's screenshot, 12 Dec), because the consent screen's branding was never verified. Uploaded our tree icon as its logo (120 px, from site/public/icon-512.png), verified and published the branding in Google Cloud (project ancient-trees-515618, Google Auth Platform, Branding) on Hidde's "doe jij het gewoon". Checked live: "Doorgaan naar Ancient Trees" with the logo and our privacy and terms links. iPhone, website and Android's fallback page, no build needed.
+
 ## 2026-12-14 session: Edit tree on your own live tree, iOS and Android
 
 - **Product**: a tree you added keeps Edit tree in the menu of its public page once it is live, where everybody else sees Suggest an edit; the website already did this. From the Android tester's mail of 12 Dec ("ik kan mijn boom niet editen"), Hidde: "punt 3 doe het". Commit f4a26c1f9, tests EditTreeTests + android OwnRowTest. Reaches people with the next iOS and Android builds.
