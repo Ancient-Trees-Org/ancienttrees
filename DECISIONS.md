@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-14: Cloudflare blocks training crawlers by name, never by category
+
+Found after Search Console's 403 mails: Cloudflare's "AI training: Block" category also caught Googlebot, Bingbot and Applebot (they feed Gemini, Copilot and Apple Intelligence as well as search), so from 12-10 to 12-14 Google could not crawl the site at all. The 12-10 decision (DECISIONS.md, "Cloudflare in front of the site") meant search to stay open; the setting broke it. Now: the Training category is "Disallow" (robots.txt only), and the training crawlers are blocked one by one in AI Crawl Control > Security (GPTBot, ClaudeBot, CCBot, Bytespider, Amazonbot, PetalBot, Meta-ExternalAgent, FacebookBot, Google-CloudVertexBot, TikTok Spider, Novellum, ProRataInc, Timpibot). A search engine's crawler is never on that list. Any later Cloudflare change is checked with Search Console's URL Inspection (`out/tmp/gsc_403.py` pattern) or the security events filtered on AS15169 the same day. **Look again when**: Cloudflare adds a crawler to its list (new ones start unblocked).
+
 ## 2026-12-11: own research opens in Canada, app first; the BC BigTree Registry as a finding aid
 
 Hidde, after Australia opened the same day: "ja open canada" (in a separate session). Canada had 318 new phones in 30 days, 8 per million people against Australia's 32, and 71 trees with 11 photographs, 27 of them in Ottawa, almost nothing in Vancouver, Toronto or British Columbia's old forests, nothing in Calgary or Halifax. He wants trees there before a new press round. So `RESEARCH_OPEN_COUNTRIES` in findable.py gains Canada, app first like Australia: its new trees are in the app at once, with no release list, and they do not count against the web pace. **Look again when**: Canadian trees pass about 250, or the new phones fall back to a trickle.
