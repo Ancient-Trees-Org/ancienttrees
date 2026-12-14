@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: Florence ginkgos held until the reader says the photos are theirs
+
+- **Held**: a reader's new tree in Florence, ginkgos in full autumn gold in a small piazza beside the Augusto Conti bust (lead 89ac2a68). It is special enough to go live, but all three photographs are phone screenshots (black bars top and bottom, no camera data), so the hold is `doubt_photo`. The standard mail asking whether they took them goes out at the next knock (submission 2551); their yes puts it up the same run.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, open feedback or unquoted reader words.
+
 ## 2026-12-14 session: a zoomed photo no longer drifts off into black (iPhone and Android)
 
 Hidde found it on iOS: zoomed in on a photo full screen, it could be dragged in every direction until only black was left. Now as in Apple Photos: the photo moves only until its own edge meets the screen's, past that it stretches a little and springs back; zooming out pulls it back in. Android had the same fault and has the same fix; the website has no zoom of its own (the browser's pinch), so it was not hit. Tests on both (PhotoPanBoundsTests, PhotoPanBoundsTest). For Hidde: next build carries the fix for the drifting photo (iOS and Android).

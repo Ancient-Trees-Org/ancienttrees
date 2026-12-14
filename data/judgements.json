@@ -230,6 +230,34 @@
    "agreed": null
   },
   {
+   "id": "lead:89ac2a68-4ed9-4903-ab68-403f1e3fbb0a",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "Ginkgo a Florence",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_2da619342c3d550f66e295a2/89AC2A68-4ED9-4903-AB68-403F1E3FBB0A.jpg",
+   "reader_note": "Very small piazza, surrounded by 5 beautiful ginkgos",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: the three photographs are phone screenshots (letterbox bars, no camera data), so the maker is unknown; a gold ginkgo by the Augusto Conti bust in a small Florence piazza, special enough, goes live on their yes. Standard mail queued.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",
