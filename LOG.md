@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a Florence magnolia held until the reader says the photos are theirs
+
+- **Held**: a second new tree from the same Florence reader, a big multi-stemmed saucer magnolia in full pink bloom on a grass verge at a crossroads with a stone gate tower behind it (lead cdddb1a4, the reader's own estimate about 70 years). Special enough to go live, but its three photographs are the same phone screenshots as their ginkgos (black bars top and bottom, no camera data, a December date on a March bloom), so the hold is `doubt_photo`. The standard mail asking whether they took them is queued (submission 2553); it may wait behind the one-week rest after the ginkgo mail. Their yes to either puts both up.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, open feedback or unquoted reader words.
+
 ## 2026-12-14 reader judge: Florence ginkgos held until the reader says the photos are theirs
 
 - **Held**: a reader's new tree in Florence, ginkgos in full autumn gold in a small piazza beside the Augusto Conti bust (lead 89ac2a68). It is special enough to go live, but all three photographs are phone screenshots (black bars top and bottom, no camera data), so the hold is `doubt_photo`. The standard mail asking whether they took them goes out at the next knock (submission 2551); their yes puts it up the same run.

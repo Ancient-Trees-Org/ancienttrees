@@ -20111,6 +20111,45 @@
    "seen": "2026-12-14",
    "hold": "doubt_photo",
    "judged": "2026-12-14"
+  },
+  {
+   "sighting_id": "cdddb1a4-5b52-4a77-8b61-102476f149f7",
+   "user_id": "p_2da619342c3d550f66e295a2",
+   "mine": false,
+   "name": "Livia's tree",
+   "unsure_among": null,
+   "species": "Magnolia × soulangeana",
+   "age": "70 circa",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 43.7705638246138,
+   "longitude": 11.2713046370123,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2da619342c3d550f66e295a2/CDDDB1A4-5B52-4A77-8B61-102476F149F7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/cdddb1a4-5b52-4a77-8b61-102476f149f7-extra-1.jpg",
+    "out/sightings/cdddb1a4-5b52-4a77-8b61-102476f149f7-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": 1002,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "doubt_photo: all three photographs are phone screenshots (738x1600, black letterbox bars top and bottom, no camera data), the same shape as this reader's Florence ginkgos held earlier today, so we cannot tell who took them. They show a big multi-stemmed saucer magnolia in full pink bloom on a grass verge at a Florence crossroads, a stone gate tower behind it: somewhat special, it goes live on their yes. The December month is the screenshot's, not the bloom's (March). Pin placed by hand. Standard doubt_photo mail queued (submission 2553).",
+   "seen": "2026-12-14",
+   "hold": "doubt_photo",
+   "judged": "2026-12-14"
   }
  ]
 }

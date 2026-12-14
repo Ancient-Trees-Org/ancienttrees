@@ -258,6 +258,34 @@
    "agreed": null
   },
   {
+   "id": "lead:cdddb1a4-5b52-4a77-8b61-102476f149f7",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "Livia's tree",
+   "city": null,
+   "species": "Magnolia × soulangeana",
+   "photo": "p_2da619342c3d550f66e295a2/CDDDB1A4-5B52-4A77-8B61-102476F149F7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Magnolia × soulangeana"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: three phone screenshots (738x1600, letterbox bars, no camera data) of a big saucer magnolia in full bloom on a Florence crossroads verge; somewhat special, live on the reader's yes, standard mail queued",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",
