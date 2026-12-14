@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-14 night run (seventh attempt): nothing left on the ladder
+
+- Pulled clean, no claims, 0 READY leads, prepare.py names only the two flagged single trees (Wexford street pollard lime: register band only, approximate pin, not worth a story without invention; Taiwan 1). reader_words 0, recognise --stuck 0, health rung 2 clear. Dispatched nothing; own research is paused.
+
 ## 2026-12-14 night run (sixth attempt): nothing left on the ladder
 
 - No claims, 0 READY leads (the 390 "awaiting a writer" are stale or duplicate-flagged research files; only taiwan and wexford hold one unwritten tree each, both flagged within 50 m of a live tree). reader_words 0, enrich nothing, recognise --stuck 0, health rung 2 clear (orange: two new web error types, a JSON parse on a Response, below the red threshold). Dispatched nothing; own research is paused.
