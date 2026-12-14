@@ -37,13 +37,19 @@ export const AVATAR_CROP_JS = `
       dlg.className = 'avatar-crop';
       dlg.setAttribute('aria-label', 'Move and Scale');
       dlg.style.cssText = 'position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000;overflow:hidden;touch-action:none;user-select:none';
-      dlg.innerHTML =
-        '<img alt="" draggable="false" style="position:absolute;left:50%;top:50%;max-width:none;pointer-events:none">' +
-        '<div class="avatar-crop-ring" style="position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 200vmax rgba(0,0,0,.55);pointer-events:none"></div>' +
-        '<p style="position:absolute;top:16px;left:0;right:0;margin:0;text-align:center;color:#fff;font:600 17px/1.3 system-ui,sans-serif">Move and Scale</p>' +
-        '<div style="position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:space-between;padding:0 12px">' +
-          '<button type="button" class="avatar-crop-cancel" style="min-height:44px;padding:0 12px;background:none;border:0;color:#fff;font:17px system-ui,sans-serif;cursor:pointer">Cancel</button>' +
-          '<button type="button" class="avatar-crop-choose" style="min-height:44px;padding:0 12px;background:none;border:0;color:#fff;font:600 17px system-ui,sans-serif;cursor:pointer">Choose</button>' +
+      var css = '.avatar-crop img{position:absolute;left:50%;top:50%;max-width:none;pointer-events:none}' +
+        '.avatar-crop-ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 200vmax rgba(0,0,0,.55);pointer-events:none}' +
+        '.avatar-crop-h{position:absolute;top:16px;left:0;right:0;margin:0;text-align:center;color:#fff;font:600 17px/1.3 system-ui,sans-serif}' +
+        '.avatar-crop-foot{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:space-between;padding:0 12px}' +
+        '.avatar-crop-foot button{min-height:44px;padding:0 12px;background:none;border:0;color:#fff;font:17px system-ui,sans-serif;cursor:pointer}' +
+        '.avatar-crop-foot .avatar-crop-choose{font-weight:600}';
+      dlg.innerHTML = '<style>' + css + '</style>' +
+        '<img alt="" draggable="false">' +
+        '<div class="avatar-crop-ring"></div>' +
+        '<p class="avatar-crop-h">Move and Scale</p>' +
+        '<div class="avatar-crop-foot">' +
+          '<button type="button" class="avatar-crop-cancel">Cancel</button>' +
+          '<button type="button" class="avatar-crop-choose">Choose</button>' +
         '</div>';
       document.body.appendChild(dlg);
       var pic = dlg.querySelector('img'), ring = dlg.querySelector('.avatar-crop-ring');
