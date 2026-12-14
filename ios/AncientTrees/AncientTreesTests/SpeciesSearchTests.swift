@@ -108,6 +108,15 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertNil(feed.names)
     }
 
+    // A Dutch list read "Hollandse iep · 120 years" (2026-12-14).
+    func testTheCardAgeSpeaksThePhonesLanguage() {
+        XCTAssertEqual(Tree.ageInLanguage("120 years", "nl"), "120 jaar")
+        XCTAssertEqual(Tree.ageInLanguage("~130 years", "de"), "~130 Jahre")
+        XCTAssertEqual(Tree.ageInLanguage("1,000 years", "ja"), "1,000年")
+        XCTAssertEqual(Tree.ageInLanguage("120 years", "en"), "120 years")
+        XCTAssertEqual(Tree.ageInLanguage("planted 1880", "nl"), "planted 1880")
+    }
+
     // Our titles are descriptions, so a Dutch phone reads its own (Hidde, 2026-12-14).
     func testADutchPhonePrintsOurDutchTitle() throws {
         let json = """

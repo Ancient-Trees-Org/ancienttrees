@@ -74,6 +74,15 @@ class SpeciesSearchTest {
         assertEquals("zurich", SpeciesSearch.fold("Zürich"))
     }
 
+    // A Dutch list read "Hollandse iep · 120 years" (2026-12-14).
+    @Test fun theCardAgeSpeaksThePhonesLanguage() {
+        assertEquals("120 jaar", ageInLanguage("120 years", "nl"))
+        assertEquals("~130 Jahre", ageInLanguage("~130 years", "de"))
+        assertEquals("1,000年", ageInLanguage("1,000 years", "ja"))
+        assertEquals("120 years", ageInLanguage("120 years", "en"))
+        assertEquals("planted 1880", ageInLanguage("planted 1880", "nl"))
+    }
+
     // Our titles are descriptions, so a Dutch phone reads its own (Hidde, 2026-12-14).
     @Test fun aDutchPhonePrintsOurDutchTitle() {
         val t = Tree(

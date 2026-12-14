@@ -11,7 +11,7 @@ import SwiftUI
 /// The short age a card can carry, or nil: a number, never a sentence and
 /// never an empty string, so the meta line never ends in a lone dot.
 func cardAge(_ tree: Tree) -> String? {
-    if let s = tree.ageShort?.trimmingCharacters(in: .whitespaces), !s.isEmpty,
+    if let s = tree.shownAgeShort?.trimmingCharacters(in: .whitespaces), !s.isEmpty,
        s.rangeOfCharacter(from: .decimalDigits) != nil { return s }
     if let lo = tree.ageMin, lo > 0 {
         if let hi = tree.ageMax, hi > lo { return String(localized: "\(lo)-\(hi) years") }

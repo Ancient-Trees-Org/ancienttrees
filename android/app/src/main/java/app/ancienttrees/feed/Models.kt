@@ -128,11 +128,11 @@ data class Tree(
     val cardAge: String?
         get() {
             val s = ageShort?.trim()
-            if (!s.isNullOrEmpty() && s.any { it.isDigit() }) return s
+            if (!s.isNullOrEmpty() && s.any { it.isDigit() }) return ageInLanguage(s, SpeciesShown.language)
             val lo = ageMin ?: return null
             if (lo <= 0) return null
             val hi = ageMax
-            return if (hi != null && hi > lo) "$lo-$hi years" else "$lo years"
+            return ageInLanguage(if (hi != null && hi > lo) "$lo-$hi years" else "$lo years", SpeciesShown.language)
         }
 
     /** Only when there is something to meet: the same test as the website's and the iPhone's. */

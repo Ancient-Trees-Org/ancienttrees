@@ -59,6 +59,7 @@ import app.ancienttrees.R
 import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
+import app.ancienttrees.feed.shownAgeShort
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.animation.core.tween
@@ -932,7 +933,7 @@ private fun droppedCoords(h: Here) = String.format(java.util.Locale.ROOT, "%.5f,
 @Composable
 internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit) {
     val brand = Brand.colors
-    val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.ageShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
+    val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),

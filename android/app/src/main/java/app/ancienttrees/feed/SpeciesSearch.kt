@@ -135,6 +135,25 @@ val Tree.shownName: String get() = shownName(SpeciesShown.language)
 fun Tree.shownName(language: String): String =
     if (language == "en") name else titles[language]?.takeIf { it.isNotBlank() } ?: name
 
+/** The card's age in the app's language: the feed's age_short is English ("120 years"), and a
+ *  Dutch list read "Hollandse iep · 120 years" (2026-12-14). The website's words (i18n.ts ageYears). */
+val Tree.shownAgeShort: String? get() = ageInLanguage(ageShort, SpeciesShown.language)
+
+fun ageInLanguage(short: String?, language: String): String? {
+    if (short == null || language == "en" || !short.endsWith(" years")) return short
+    val n = short.removeSuffix(" years")
+    return when (language) {
+        "es" -> "$n años"
+        "it" -> "$n anni"
+        "nl" -> "$n jaar"
+        "de" -> "$n Jahre"
+        "pt" -> "$n anos"
+        "fr" -> "$n ans"
+        "ja" -> "${n}年"
+        else -> short
+    }
+}
+
 /** True when we hold this tree's title in the phone's language, even one equal to the English
  *  (a tree's own name, "Old Albert"): then the phone's translator leaves the title alone. */
 val Tree.hasShownTitle: Boolean

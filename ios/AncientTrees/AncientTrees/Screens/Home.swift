@@ -194,7 +194,7 @@ struct HomeView: View {
         // claiming 200 to 800 years does not outrank one dated at 900.
         if let t = catalogue.trees.filter({ $0.photo != nil && ($0.ageMin ?? 0) > 0 })
             .max(by: { ($0.ageMin ?? 0) < ($1.ageMin ?? 0) }) {
-            s.records.append((t.ageShort.map { String(localized: "Oldest · \($0)") } ?? String(localized: "Oldest", comment: "tile: the oldest trees"), t, .index(.oldest)))
+            s.records.append((t.shownAgeShort.map { String(localized: "Oldest · \($0)") } ?? String(localized: "Oldest", comment: "tile: the oldest trees"), t, .index(.oldest)))
         }
         func first(_ slug: String) -> (TreeCollection, Tree)? {
             guard let c = catalogue.collections.first(where: { $0.slug == slug }),

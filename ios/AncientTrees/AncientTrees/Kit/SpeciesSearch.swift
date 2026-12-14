@@ -110,6 +110,26 @@ extension Tree {
         guard language != "en", let t = titles?[language], !t.isEmpty else { return name }
         return t
     }
+
+    /// The card's age in the app's language: the feed's age_short is English
+    /// ("120 years"), and a Dutch list read "Hollandse iep · 120 years"
+    /// (2026-12-14). The words are the website's own (i18n.ts ageYears).
+    public var shownAgeShort: String? { Tree.ageInLanguage(ageShort, SpeciesShown.language) }
+
+    public static func ageInLanguage(_ short: String?, _ language: String) -> String? {
+        guard let s = short, language != "en", s.hasSuffix(" years") else { return short }
+        let n = String(s.dropLast(6))
+        switch language {
+        case "es": return "\(n) años"
+        case "it": return "\(n) anni"
+        case "nl": return "\(n) jaar"
+        case "de": return "\(n) Jahre"
+        case "pt": return "\(n) anos"
+        case "fr": return "\(n) ans"
+        case "ja": return "\(n)年"
+        default: return s
+        }
+    }
 }
 
 /// Why a species answered a query, best first.

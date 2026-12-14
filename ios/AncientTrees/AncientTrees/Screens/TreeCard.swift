@@ -224,7 +224,7 @@ struct TreeCard: View {
     private func shortAge(_ s: String) -> String {
         // The website's answer first (age_short in the feed, 2026-10-04): the
         // rule below is the fallback for a feed that predates the field.
-        if let short = tree.ageShort, !short.isEmpty { return short }
+        if let short = tree.shownAgeShort, !short.isEmpty { return short }
         if let lo = tree.ageMin, lo > 0 {
             if let hi = tree.ageMax, hi > lo { return String(localized: "\(lo)-\(hi) years") }
             return String(localized: "\(lo) years")

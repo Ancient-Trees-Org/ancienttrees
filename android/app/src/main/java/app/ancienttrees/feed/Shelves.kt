@@ -100,7 +100,7 @@ data class Shelves(
             // THE RECORDS: oldest by the LOW end of the range, the thickest and the tallest.
             val records = ArrayList<Record>()
             c.trees.filter { it.photo != null && (it.ageMin ?: 0) > 0 }.maxByOrNull { it.ageMin ?: 0 }?.let { t ->
-                records.add(Record(Record.Kind.OLDEST, t.ageShort, t, null))
+                records.add(Record(Record.Kind.OLDEST, t.shownAgeShort, t, null))
             }
             fun first(slug: String): ListCard? {
                 val col = c.collections.firstOrNull { it.slug == slug } ?: return null
