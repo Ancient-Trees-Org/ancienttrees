@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: a heart on every feed post
+
+- Live on main (6ad073870): every checked feed post carries a heart now, also trees and photos sent through the website's form (`tip-<n>`) or by mail (`tree:<id>`); 51 of 1085 posts had none. iOS and Android with the next build, the web with the next deploy. Tests: FeedPostsTests (iOS) and FeedPostsTest (Android) pass. Bug ESC-2026-12-14-feed-posts-sent-through-the-website-s-fo, fixed.
+- For Hidde: paste supabase/heart-every-post.sql into https://supabase.com/dashboard/project/caimvxiyrtifilimlkqw/sql/new so Activity tells the sender of such a post about a heart. Until then the heart works and counts, but the sender does not hear about it.
+
 ## 2026-12-14 session: every tree's title in the app's seven languages (Hidde, "Ja, vertaal ze")
 
 - data/tree-titles.json now holds nl/de/fr/es/it/pt/ja titles for all 5,479 trees ("De eik van Baarn" on a Dutch phone, not "The Oak of Baarn"). Cities, streets and parks stay as written; country names and the Acropolis take the language's own form. The feed carries them from the next deploy; the app code shipped in 7d3325fa5.

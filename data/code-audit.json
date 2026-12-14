@@ -2011,9 +2011,10 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/FeedPosts.swift",
    "summary": "Feed: posts sent through the website's form or by mail (key tip-<n> or tree:<id>) had no heart; 51 of 1085 posts, on iOS, Android and the web",
    "first_seen": "2026-12-14",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "FeedPostsTests.testAnOlderAnswerWithoutTheColumnCountsAsChecked (iOS), FeedPostsTest.anOlderAnswerWithoutTheColumnIsChecked (Android): a tree:<id> post carries a heart"
+   "test": "FeedPostsTests.testAnOlderAnswerWithoutTheColumnCountsAsChecked (iOS), FeedPostsTest.anOlderAnswerWithoutTheColumnIsChecked (Android): a tree:<id> post carries a heart",
+   "fixed_in": "6ad073870"
   }
  ]
 }
