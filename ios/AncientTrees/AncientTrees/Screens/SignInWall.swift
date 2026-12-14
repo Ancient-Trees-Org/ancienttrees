@@ -49,7 +49,10 @@ struct SignInWall: View {
         // back). Brings Apple and Google again.
         .overlay(alignment: .topLeading) {
             if emailShown {
-                Button { withAnimation(.snappy) { emailShown = false } } label: {
+                Button {
+                    SignInSheet.wallStep("email_back")
+                    withAnimation(.snappy) { emailShown = false }
+                } label: {
                     Image(systemName: "chevron.left")
                         .font(.system(size: 20, weight: .semibold))
                         .foregroundStyle(Brand.ink)

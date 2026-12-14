@@ -1,0 +1,46 @@
+// THE WALL'S APPLE SHEET AND THE SIGN-IN STEPS (Hidde, 2026-12-14, "Yes, build
+// it", after PostHog showed iPhone build 51 at 77% through the wall against
+// Android build 15's 91% with Google's sheet over it, and 8 of 10 stuck
+// iPhones with nothing after the wall to say why).
+import XCTest
+@testable import AncientTrees
+
+final class SignInRuleTests: XCTestCase {
+    func testTheWallOffersAppleOnceToSomebodySignedOut() {
+        XCTAssertTrue(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: true, offered: false, signedIn: false))
+    }
+
+    func testNeverTwiceInOneStart() {
+        XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: true, offered: true, signedIn: false))
+    }
+
+    func testNeverFromTheSheetASaveOrTickRaises() {
+        // The sheet asked from a heart or a tick waits for a tap, as before.
+        XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: false, switchOn: true, offered: false, signedIn: false))
+    }
+
+    func testTheServerSwitchTurnsItOff() {
+        XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: false, offered: false, signedIn: false))
+    }
+
+    func testNeverToSomebodySignedIn() {
+        XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: true, offered: false, signedIn: true))
+    }
+
+    /// The same keys Android's Measure.signInStepProps sends, so one PostHog
+    /// query reads both phones; nothing else gets through.
+    func testAStepCarriesAndroidsKeysOnly() {
+        let p = SignInSheet.stepProps("problem", ["reason": "general", "from": "wall", "method": "email",
+                                                  "problem": "code_wrong", "address": "x@y.z"])
+        XCTAssertEqual(p, ["step": "problem", "reason": "general", "from": "wall",
+                           "method": "email", "problem": "code_wrong"])
+    }
+
+    @MainActor
+    func testAppleFailingNamesItsKind() {
+        let a = Account()
+        a.appleFailed()
+        XCTAssertEqual(a.problemKind, "apple_failed")
+        XCTAssertNotNil(a.problem)
+    }
+}

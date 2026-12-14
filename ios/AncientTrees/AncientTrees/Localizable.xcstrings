@@ -5303,6 +5303,52 @@
         }
       }
     },
+    "Apple sign-in did not work on this phone. Use Google or your email instead.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anmeldung mit Apple hat auf diesem Telefon nicht geklappt. Nimm stattdessen Google oder deine E-Mail-Adresse."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El inicio con Apple no ha funcionado en este teléfono. Usa Google o tu email."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La connexion avec Apple n'a pas marché sur ce téléphone. Utilise plutôt Google ou ton e-mail."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'accesso con Apple non ha funzionato su questo telefono. Usa Google o la tua email."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このスマートフォンではAppleでサインインできませんでした。Googleかメールをお使いください。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inloggen met Apple lukte niet op deze telefoon. Gebruik Google of je e-mail."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O início de sessão com a Apple não funcionou neste telemóvel. Usa o Google ou o teu email."
+          }
+        }
+      }
+    },
     "Apple sign-in is not switched on yet. Use your email for now.": {
       "localizations": {
         "de": {

@@ -194,7 +194,28 @@ public final class Account {
     public private(set) var session: Session?
     /// Shown under the form when something failed, in plain words. Never a
     /// status code: nobody has ever been helped by "HTTP 422".
-    public private(set) var problem: String?
+    public private(set) var problem: String? {
+        didSet { if problem == nil { problemKind = nil } }
+    }
+    /// WHICH problem, as one word for the "signin_step" event (2026-12-14,
+    /// the same names Android's Problem enum sends: not_an_email,
+    /// could_not_send, code_short, code_wrong, link_used, apple_off,
+    /// google_off, plus apple_failed for Apple's own sheet). Never shown.
+    public private(set) var problemKind: String?
+
+    /// A problem in words and in one word, always together.
+    private func fail(_ kind: String, _ words: String) {
+        problem = words
+        problemKind = kind
+    }
+
+    /// Apple's own sheet answered with an error that was not a cancel, after
+    /// the person TAPPED "Continue with Apple" (2026-12-14, PostHog: build 51,
+    /// two phones got code 1000, usually no Apple Account on the phone, and
+    /// the button simply seemed to do nothing). Points at the other two ways.
+    public func appleFailed() {
+        fail("apple_failed", String(localized: "Apple sign-in did not work on this phone. Use Google or your email instead."))
+    }
 
     public var isSignedIn: Bool { session != nil }
     public var email: String? { session?.email }
@@ -407,7 +428,7 @@ public final class Account {
     public func sendCode(to address: String, mail: [String: String]? = nil) async {
         let clean = address.trimmingCharacters(in: .whitespacesAndNewlines)
         guard clean.contains("@"), clean.count > 3 else {
-            problem = String(localized: "That does not look like an email address.")
+            fail("not_an_email", String(localized: "That does not look like an email address."))
             return
         }
         state = .working
@@ -447,7 +468,7 @@ public final class Account {
         guard let (_, resp) = try? await Net.data(for: r),
               let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             state = .signedOut
-            problem = String(localized: "We could not send that just now. Try again in a minute.")
+            fail("could_not_send", String(localized: "We could not send that just now. Try again in a minute."))
             return
         }
         state = .codeSent(email: clean)
@@ -469,7 +490,7 @@ public final class Account {
     public func verify(code: String, email: String) async {
         let clean = code.filter(\.isNumber)
         guard clean.count >= Self.codeLength else {
-            problem = String(localized: "That code is \(Self.codeLength) digits.")
+            fail("code_short", String(localized: "That code is \(Self.codeLength) digits."))
             return
         }
         state = .working
@@ -478,7 +499,7 @@ public final class Account {
                              body: ["email": email, "token": clean, "type": "email"])
         guard let parsed = await Self.send(r) else {
             state = .codeSent(email: email)
-            problem = String(localized: "That code did not work. Check it, or ask for a new one.")
+            fail("code_wrong", String(localized: "That code did not work. Check it, or ask for a new one."))
             return
         }
         store(parsed)
@@ -515,7 +536,7 @@ public final class Account {
             let r = Supa.request("/auth/v1/verify", body: ["token_hash": hash, "type": type])
             guard let parsed = await Self.send(r) else {
                 state = .signedOut
-                problem = String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one.")
+                fail("link_used", String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one."))
                 return false
             }
             store(parsed)
@@ -533,7 +554,7 @@ public final class Account {
                              body: ["refresh_token": refresh])
         guard let parsed = await Self.send(r) else {
             state = .signedOut
-            problem = String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one.")
+            fail("link_used", String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one."))
             return false
         }
         store(parsed)
@@ -573,7 +594,7 @@ public final class Account {
                              body: ["provider": "apple", "id_token": idToken, "nonce": nonce])
         guard var parsed = await Self.send(r) else {
             state = .signedOut
-            problem = String(localized: "Apple sign-in is not switched on yet. Use your email for now.")
+            fail("apple_off", String(localized: "Apple sign-in is not switched on yet. Use your email for now."))
             return
         }
         if let name, !name.trimmingCharacters(in: .whitespaces).isEmpty { parsed.providerName = name }
@@ -594,8 +615,8 @@ public final class Account {
         }
         guard let access = f["access_token"], let refresh = f["refresh_token"] else {
             state = .signedOut
-            problem = f["error_description"]?.replacingOccurrences(of: "+", with: " ")
-                ?? String(localized: "Google sign-in is not switched on yet. Use your email for now.")
+            fail("google_off", f["error_description"]?.replacingOccurrences(of: "+", with: " ")
+                ?? String(localized: "Google sign-in is not switched on yet. Use your email for now."))
             return
         }
         let expires = Double(f["expires_in"] ?? "3600") ?? 3600

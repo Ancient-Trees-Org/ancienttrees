@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 
-export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent";
+export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent" | "apple_sheet";
 
 let cached: Record<string, unknown> | null = null;
 
@@ -36,5 +36,6 @@ export function switches(): Record<SwitchName, boolean> {
     android_review_question: switchOn("android_review_question"),
     signin_wall: switchOn("signin_wall"),
     mail_consent: switchOn("mail_consent"),
+    apple_sheet: switchOn("apple_sheet"),
   };
 }

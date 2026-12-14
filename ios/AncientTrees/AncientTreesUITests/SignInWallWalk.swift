@@ -64,6 +64,33 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(wall.exists, "the check-your-email step left the wall")
     }
 
+    // APPLE FAILING AFTER A TAP IS SAID (2026-12-14: on build 51 two phones got
+    // Apple's error 1000 and the button seemed to do nothing). -apple-fails makes
+    // Apple answer with that error at once, as a phone with no Apple Account does.
+    func testAppleFailingAfterATapSaysSo() {
+        let app = launch(["-no-cover", "-apple-fails"])
+        let wall = app.descendants(matching: .any)["signin-wall"].firstMatch
+        XCTAssertTrue(wall.waitForExistence(timeout: 30), "no sign-in wall signed out")
+        app.buttons["signin-apple"].tap()
+        let line = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'did not work on this phone'")).firstMatch
+        XCTAssertTrue(line.waitForExistence(timeout: 5), "Apple failed after a tap and nothing was said")
+        XCTAssertTrue(app.buttons["signin-google"].exists, "the way in the line points at is not there")
+    }
+
+    // THE WALL'S OWN SHEET FAILING STAYS QUIET: nobody tapped anything, so a phone
+    // without an Apple Account just sees the wall (-apple-sheet turns the sheet on
+    // under -wall, which otherwise keeps it off for the other walks).
+    func testTheWallsOwnSheetFailingStaysQuiet() {
+        let app = launch(["-no-cover", "-apple-sheet", "-apple-fails"])
+        let wall = app.descendants(matching: .any)["signin-wall"].firstMatch
+        XCTAssertTrue(wall.waitForExistence(timeout: 30), "no sign-in wall signed out")
+        XCTAssertTrue(app.buttons["signin-apple"].waitForExistence(timeout: 5), "no Apple button on the wall")
+        // The sheet is asked for 0.5 s after the wall appears; give it time to fail.
+        let line = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'did not work on this phone'")).firstMatch
+        XCTAssertFalse(line.waitForExistence(timeout: 3), "the wall's own Apple sheet failing showed a problem")
+        XCTAssertTrue(wall.exists, "the wall went")
+    }
+
     func testSignedInNeverSeesTheWall() {
         let app = launch(["-signed-in", "-no-cover"])
         _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)

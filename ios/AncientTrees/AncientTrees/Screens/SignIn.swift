@@ -89,6 +89,10 @@ struct SignInSheet: View {
             default: ask
             }
         }
+        // Every problem the person meets is one step too, by its kind.
+        .onChange(of: account.problemKind) { _, kind in
+            if let kind { step("problem", ["problem": kind]) }
+        }
     }
 
     var body: some View {
@@ -212,11 +216,78 @@ struct SignInSheet: View {
             let given = [cred.fullName?.givenName, cred.fullName?.familyName]
                 .compactMap { $0 }.joined(separator: " ")
             Task {
-                method = "apple"
+                // The wall's own sheet keeps its name, as Android's google_sheet.
+                if method != "apple_sheet" { method = "apple" }
+                step("came_back")
                 await account.signInWithApple(idToken: token, nonce: rawNonce, name: given)
                 await finishIfSignedIn()
             }
         }
+        apple.onFailure = { code, auto in
+            if code == ASAuthorizationError.canceled.rawValue {
+                if auto { step("closed") }
+            } else if !auto {
+                // Said on the screen only after a tap: the wall's own sheet
+                // failing on a phone without an Apple Account is not news to
+                // somebody who tapped nothing.
+                account.appleFailed()
+            }
+            if method == "apple_sheet" { method = nil }
+        }
+        offerAppleSheet()
+    }
+
+    /// In memory only, never kept: the wall raises Apple's sheet once per
+    /// start of the app, as Android raises Google's (ui/SignInWall.kt
+    /// sheetOffered). Closed, the wall is there as before.
+    private static var appleSheetOffered = false
+
+    /// APPLE'S SHEET OVER THE WALL (Hidde, 2026-12-14, "Yes, build it";
+    /// CONVENTIONS.md "Apple's sheet with the wall, on the iPhone"). The same
+    /// request as the button, so a returning person sees Apple's "continue"
+    /// and a new one Apple's sign-up, one Face ID away either way.
+    private func offerAppleSheet() {
+        guard Self.shouldOfferAppleSheet(wall: wall, switchOn: AppSwitches.shared.appleSheet,
+                                         offered: Self.appleSheetOffered,
+                                         signedIn: account.isSignedIn) else { return }
+        Self.appleSheetOffered = true
+        // A beat after the wall fades in (0.35 s), so the sheet rises over a
+        // screen that is already there.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+            guard !account.isSignedIn, !emailOpen, account.state == .signedOut else { return }
+            method = "apple_sheet"
+            step("provider_opened")
+            apple.start(auto: true, nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
+        }
+    }
+
+    /// The rule on its own, for SignInRuleTests.
+    static func shouldOfferAppleSheet(wall: Bool, switchOn: Bool, offered: Bool, signedIn: Bool) -> Bool {
+        wall && switchOn && !offered && !signedIn
+    }
+
+    /// EVERY STEP BETWEEN THE ASK AND THE YES, as Android has sent since
+    /// 2026-12-13 (account/Measure.kt signInStep; Hidde 2026-12-14, after
+    /// 8 of 10 stuck iPhones on build 51 showed nothing after the wall): one
+    /// "signin_step" event, the same step names, the ask's reason, from and
+    /// method, and for a problem its kind. Never the address, never the code.
+    private func step(_ name: String, _ extra: [String: String] = [:]) {
+        var p = ["reason": Self.kind(reason), "from": origin]
+        if let method { p["method"] = method }
+        Measure.event("signin_step", Self.stepProps(name, p.merging(extra) { _, new in new }))
+    }
+
+    /// The props of one step, the keys Android sends and nothing else.
+    static func stepProps(_ name: String, _ props: [String: String]) -> [String: String] {
+        var out = props.filter { ["reason", "from", "method", "problem"].contains($0.key) }
+        out["step"] = name
+        return out
+    }
+
+    /// For the wall's own back arrow (SignInWall.swift), which lives outside
+    /// this view.
+    static func wallStep(_ name: String) {
+        Measure.event("signin_step", stepProps(name, ["reason": kind(.general), "from": "wall", "method": "email"]))
     }
 
     // MARK: - the ask
@@ -263,6 +334,8 @@ struct SignInSheet: View {
                     guard account.state != .working else { return }
                     let typing = focus != nil
                     focus = nil
+                    method = "apple"
+                    step("provider_opened")
                     DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
                         apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
                     }
@@ -284,9 +357,13 @@ struct SignInSheet: View {
                 GoogleSignInButton {
                     guard account.state != .working else { return }
                     focus = nil
+                    method = "google"
+                    step("provider_opened")
                     Task {
-                        method = "google"
                         await account.signInWithGoogle()
+                        // Back from Google's page with an answer; a cancel
+                        // brings neither a session nor a problem.
+                        if account.isSignedIn || account.problemKind != nil { step("came_back") }
                         await finishIfSignedIn()
                     }
                 }
@@ -318,6 +395,7 @@ struct SignInSheet: View {
     private var backButton: some View {
         Button {
             focus = nil
+            step("email_back")
             withAnimation(.snappy) { emailOpen = false }
         } label: {
             Image(systemName: "arrow.left")
@@ -359,7 +437,10 @@ struct SignInSheet: View {
         // account, and held in memory for one that already exists.
         let mail = mailShown && mailYes ? MailConsent.signupData(words: MailConsent.boxWords) : nil
         MailConsent.shared.pending = mail == nil ? nil : (where: "ios-signup", words: MailConsent.boxWords)
-        Task { await account.sendCode(to: address, mail: mail) }
+        Task {
+            await account.sendCode(to: address, mail: mail)
+            if case .codeSent = account.state { step("mail_sent") }
+        }
     }
 
     /// Once an address is typed, so nobody takes it for part of Apple or
@@ -370,6 +451,8 @@ struct SignInSheet: View {
     @ViewBuilder private var emailRoute: some View {
         if !emailOpen {
             Button {
+                method = "email"
+                step("email_chosen")
                 withAnimation(.snappy) { emailOpen = true }
                 focus = .email
             } label: {
@@ -512,6 +595,7 @@ struct SignInSheet: View {
                 .background(Color(.secondarySystemBackground), in: .capsule)
                 .onChange(of: code) { _, new in
                     if new.filter(\.isNumber).count == Account.codeLength {
+                        step("code_tried")
                         Task {
                             await account.verify(code: new, email: to)
                             await finishIfSignedIn()
@@ -520,6 +604,7 @@ struct SignInSheet: View {
                 }
 
             Button {
+                step("code_tried")
                 Task { await account.verify(code: code, email: to) ; await finishIfSignedIn() }
             } label: {
                 HStack(spacing: 8) {
@@ -550,6 +635,7 @@ struct SignInSheet: View {
                 // The sheet's own secondary pill, as every other sheet's second
                 // action (BrandSheet), not a loose green footnote.
                 Button(Launch.emailCode ? "Send another code" : "Send another link") {
+                    step("mail_again")
                     Task { await account.sendCode(to: to) }
                 }
                 .buttonStyle(SheetButtonStyle(kind: .secondary))
@@ -559,6 +645,7 @@ struct SignInSheet: View {
             // Back to the field, the address still in it, as the website's
             // "Use a different address" on the same step.
             Button("Use a different address") {
+                step("different_address")
                 address = to
                 suggestionHeldFor = nil
                 emailOpen = true
@@ -764,11 +851,27 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
                          ASAuthorizationControllerPresentationContextProviding {
     nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     var onCredential: ((ASAuthorizationAppleIDCredential) -> Void)?
+    /// Apple's answer was not a credential. `code` is ASAuthorizationError's
+    /// number (1001 is a cancel); `auto` says the wall raised the sheet by
+    /// itself, so nobody tapped anything and nothing should be shown.
+    var onFailure: ((_ code: Int, _ auto: Bool) -> Void)?
     /// Held until Apple answers: a controller nobody holds can be let go
     /// before its sheet appears, which looks like a button that does nothing.
     private var controller: ASAuthorizationController?
+    /// Whether the sheet now up was raised by the wall rather than a tap.
+    private var auto = false
 
-    func start(nonce: () -> String) {
+    /// `auto`: raised by the wall at the first start, not by the button.
+    func start(auto: Bool = false, nonce: () -> String) {
+        self.auto = auto
+        // -apple-fails: Apple answers with its error 1000 at once, as on a
+        // phone with no Apple Account, for SignInWallWalk.
+        if ProcessInfo.processInfo.arguments.contains("-apple-fails") {
+            _ = nonce()
+            let code = ASAuthorizationError.unknown.rawValue
+            Task { @MainActor in self.report(code) }
+            return
+        }
         let request = ASAuthorizationAppleIDProvider().createRequest()
         // The name as well, which Apple gives ONCE, on the first
         // authorisation, and only if asked (2026-10-02).
@@ -789,16 +892,20 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
 
     nonisolated func authorizationController(controller: ASAuthorizationController,
                                              didCompleteWithError error: Error) {
-        // Counted, not shown: a cancel is the person's answer, anything else
-        // was a button that did nothing and should reach us (Measure, no
-        // personal data, the error's number only).
         let code = (error as? ASAuthorizationError)?.code.rawValue ?? -1
-        Task { @MainActor in
-            self.controller = nil
-            if code != ASAuthorizationError.canceled.rawValue {
-                Measure.event("signin_apple_error", ["code": String(code)])
-            }
+        Task { @MainActor in self.report(code) }
+    }
+
+    /// A cancel is the person's answer. Anything else is counted (Measure, no
+    /// personal data, the error's number only) and, after a TAP, also said
+    /// on the screen (2026-12-14: build 51's two code-1000 phones saw a
+    /// button that did nothing).
+    private func report(_ code: Int) {
+        controller = nil
+        if code != ASAuthorizationError.canceled.rawValue {
+            Measure.event("signin_apple_error", ["code": String(code), "auto": auto ? "yes" : "no"])
         }
+        onFailure?(code, auto)
     }
 
     nonisolated func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {
