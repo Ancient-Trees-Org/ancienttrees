@@ -18,6 +18,17 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14
+
+Monday, but the corpus audit (6) and the copy reading (6b) were not run: this review ran out of budget for them, so they are owed, not clean. Last 24 hours: reader trees (Toodyay tdy_001, Meadville Bentley Sycamore), then judge, ambassador, log and run-health data commits; no site or app source changed. Read toodyay/grand-old-gum-of-toodyay.html and meadville/bentley-sycamore.html built: no em dashes, no banned words, the Toodyay page reads the plaque. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
+- WARN miami/baobabs-of-collins-park.html "writer must not invent any": public copy narrates process.
+- WARN "every coordinate verified" still in collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html, api/trees.json (hard rule 2, pins are approximate); also in the app's collection intro, so the fix belongs in the collection data.
+- WARN bryn-coed/white-oak-of-bryn-coed.html "so it grew out instead of up": causal claim without a source.
+- NOTE key-west/strangler-figs-of-the-key-west-cemetery.html and miami.gpx, key-west.gpx matched the same grep; check whether they carry one of the three lines above.
+- NOTE APP profile-edit.png (SE): Country is pre-set to United States while Name is empty; a visitor from elsewhere may save a country they never chose. Look only.
+- NOTE APP own-tree.png (SE): the lead is a flat drawn oak, not a photograph; reads as a placeholder on a tree detail page. Look only.
+- map, people, photo-viewer, place-pin: no contradiction found.
+
 ## 2026-12-13
 
 Sunday, no Monday duties. Last 24 hours: reader trees (Devonport dvt_001, Highworth, Brook, Zeddam, Freixo do Meio, Cobham Hall), Sydney pins, Toronto tro_012, Victoria vic_010, then log, digest and run-health commits. Read devonport-tasmania/fenton-street-sequoia.html and brook-kent/hollow-black-poplar-of-brook.html built: no em dashes, no banned words, the reader's figures are stated as theirs ("Those are their figures and their history; we have found no register entry"), pins and access honest. Standing from 12-12, grepped again, still present (replacements as in the 2026-11-21 entry): miami/baobabs-of-collins-park.html "writer must not invent any" (WARN, public copy narrates process); api/browse.json and the Europe's Ancient Oaks collection "every coordinate verified" (WARN, hard rule 2); bryn-coed "so it grew out instead of up" (WARN, causal claim); nyc_146 unsourced hedge and "spread east to city parks" bridge claim (WARN).
