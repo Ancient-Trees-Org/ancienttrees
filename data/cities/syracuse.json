@@ -1,0 +1,89 @@
+{
+  "city": "Syracuse",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Syracuse, Siracusa in Italian, is a port on the south-east coast of Sicily, and its old town stands on Ortigia, a small island joined to the mainland by bridges. A short walk from the Fonte Aretusa spring, in a garden beside an old stone wall, grows a Moreton Bay fig whose hanging roots have fused into a trunk you can walk around. A reader sent us its photograph.",
+  "meta_description": "A giant Moreton Bay fig on the Passeggio Aretusa in Ortigia, Syracuse: where it grows, how to recognise it, and what a reader showed us.",
+  "hero_tree_id": "syr_001",
+  "oldest_tree_id": "syr_001",
+  "trees": [
+    {
+      "id": "syr_001",
+      "name": "The Moreton Bay Fig of the Passeggio Aretusa",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Passeggio Aretusa, Ortigia, Syracuse",
+        "latitude": 37.0580069,
+        "longitude": 15.2924661,
+        "neighbourhood": "Ortigia"
+      },
+      "story": "A reader walking through Ortigia, the island that is the old heart of Syracuse, stopped in the little garden of the Passeggio Aretusa, a short walk from the Fonte Aretusa spring, and sent us this fig.\n\nIt is a Moreton Bay fig, Ficus macrophylla, the Australian giant that the gardens of Sicily took up in the nineteenth century, and this one has done what the species does when it is left alone in a warm place. Its branches have let down roots, thin as cords at first, that reach the ground, thicken and fuse into the trunk, until the base is a cluster of grey columns you can walk around. Above them a few great limbs run out almost level, over the path and the benches, and carry a crown of glossy dark leaves that shades the whole garden. Behind it stands an old stone wall, and garden lamps on iron posts stand among the roots.\n\nWe do not know when it was planted, how wide its trunk is, or who planted it. If you know the garden's story, or have measured the tree, tell us here and we will add it as yours.\n\nWalk all the way round it: from the far side the hanging roots stand like a colonnade.",
+      "how_to_recognise": "In a small walled garden near the Fonte Aretusa: a fig whose trunk is a cluster of fused grey aerial roots, its long limbs running level over the path and benches, iron garden lamps standing among the roots.",
+      "verified_sources": [],
+      "access": "Free. In a public garden on the Passeggio Aretusa in Ortigia.",
+      "found_by_reader": {
+        "sighting_id": "709d2a35-dbba-4ff4-80a5-3825ba964fef",
+        "date": "2026-12-14"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "709d2a35-dbba-4ff4-80a5-3825ba964fef",
+        "moved_m": 0,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-14 reader judge: sent by a reader through the app (sighting 709d2a35-dbba-4ff4-80a5-3825ba964fef), device location in Ortigia, name 'A tree in Siracusa' (the app's default), no species, age or girth given; their note 'With a group of 4' is not quoted, its meaning is unclear. Photographs viewed: the whole fig from the path, a mass of aerial roots fused into the trunk under a wide spreading crown, an old stone wall, garden lamps and a bench around it, daylight, colour. The second photograph shows the same trunk from the other side, benches and a pink building beyond. Species from the photographs (big glossy elliptic leaves, aerial roots fused into pillars). OpenStreetMap places the pin on the Passeggio Aretusa, Ortigia. No register entry within 100 m (corroborate.py); the MASAF list has no row in the comune. Our leads/syracuse.json held an r/sicily tip of 2026-10-23 for big figs at the Giardino Aretusa, about 130 m north, which may be this tree or its neighbours. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/syr_001-moreton-bay-fig-of-the-passeggio-aretusa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_43a47f94358ae2463dce6b40",
+        "sighting_id": "709d2a35-dbba-4ff4-80a5-3825ba964fef",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved on 2026-12-14: the whole fig from the path, a mass of aerial roots fused into the trunk under a wide spreading crown, an old stone wall, garden lamps and a bench around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syr_001-the-moreton-bay-fig-of-the-passeggio-aretusa-709d2a35-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_43a47f94358ae2463dce6b40",
+          "sighting_id": "709d2a35-dbba-4ff4-80a5-3825ba964fef-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-14 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A giant Moreton Bay fig on the Passeggio Aretusa in Ortigia, Syracuse: where it grows, how to recognise it, and what a reader showed us.",
+  "question_answer": "The Moreton Bay Fig of the Passeggio Aretusa grows in a public garden in Ortigia, the old island town of Syracuse, a short walk from the Fonte Aretusa. Entry is free.",
+  "question_context": "Ortigia is the island at the heart of Syracuse in Sicily, and on the Passeggio Aretusa, a short walk from the Fonte Aretusa spring, a small garden holds a big Moreton Bay fig. A reader sent us its photograph. The species, Ficus macrophylla, comes from eastern Australia, and Sicilian gardens took it up in the nineteenth century. This tree shows the habit that makes the species famous: its branches let down thin roots that reach the ground, thicken and fuse into the trunk, so that the base has become a cluster of grey columns. Long limbs run almost level over the path and the benches and carry a wide crown of glossy dark leaves. An old stone wall stands behind it, and iron garden lamps stand among the roots. We do not yet know when it was planted or how big its trunk is, and we would welcome a measurement or the garden's own story from anyone who knows it. Entry to the garden is free, and the best way to see the tree is to walk all the way round it.",
+  "faq": [
+    {
+      "q": "Where is the big fig in Ortigia?",
+      "a": "On the Passeggio Aretusa in Ortigia, a short walk from the Fonte Aretusa spring, in a small garden beside an old stone wall."
+    },
+    {
+      "q": "Can I visit The Moreton Bay Fig of the Passeggio Aretusa?",
+      "a": "Yes. It grows in a public garden and entry is free."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "A Moreton Bay fig, Ficus macrophylla, an Australian fig whose hanging roots grow down and fuse into its trunk."
+    }
+  ]
+}

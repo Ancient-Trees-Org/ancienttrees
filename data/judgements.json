@@ -161,6 +161,31 @@
    "agreed": null
   },
   {
+   "id": "lead:709d2a35-dbba-4ff4-80a5-3825ba964fef",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Siracusa",
+   "city": null,
+   "species": null,
+   "photo": "p_43a47f94358ae2463dce6b40/709D2A35-DBBA-4FF4-80A5-3825BA964FEF.jpg",
+   "reader_note": "With a group of 4",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photographs viewed: a big Moreton Bay fig in Ortigia whose aerial roots have fused into a walk-around trunk, wide crown, daylight, colour; device GPS fix on the Passeggio Aretusa. Clearly special; live as syracuse/syr_001 with both photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

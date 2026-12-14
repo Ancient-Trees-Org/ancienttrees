@@ -20035,6 +20035,43 @@
    "seen": "2026-12-14",
    "judged": "2026-12-14",
    "published_as": "perth/per_013"
+  },
+  {
+   "sighting_id": "709d2a35-dbba-4ff4-80a5-3825ba964fef",
+   "user_id": "p_43a47f94358ae2463dce6b40",
+   "mine": false,
+   "name": "A tree in Siracusa",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "With a group of 4",
+   "latitude": 37.0580069,
+   "longitude": 15.2924661,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_43a47f94358ae2463dce6b40/709D2A35-DBBA-4FF4-80A5-3825BA964FEF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/709d2a35-dbba-4ff4-80a5-3825ba964fef-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-14: the whole fig from the path, a mass of aerial roots fused into the trunk under a wide spreading crown, an old stone wall, garden lamps and a bench around it, daylight, colour. Live as syracuse/syr_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-14",
+   "judged": "2026-12-14",
+   "published_as": "syracuse/syr_001"
   }
  ]
 }

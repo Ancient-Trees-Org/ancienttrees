@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a giant fig in Ortigia, Syracuse, live
+
+- **Live:** syracuse/syr_001, The Moreton Bay Fig of the Passeggio Aretusa. A reader sent it from the app with a phone location in Ortigia. Their two photographs show a big Moreton Bay fig whose hanging roots have grown into a trunk you can walk around, under a wide crown. Both photographs are on the page: the whole tree leads and the view from the other side is in the gallery. The pin is confirmed. Syracuse is a new place with one tree, so it has no place page yet. The reader's note ("With a group of 4") is not quoted because its meaning is unclear. Our r/sicily lead for big figs at the Giardino Aretusa (data/leads/syracuse.json), about 130 m north, may be this tree or one of its neighbours.
+- **Nothing else waited:** no copyright notices, no queue photographs, no reports, no note checks, no edits to readers' own trees, no tips and no new feedback. Preflight shows 0 problems, qa source checks are clean and i18ncheck is clean. The congratulation mail goes from tell-readers.yml after the deploy.
+
 ## 2026-12-14 session: every language reads like the apps people know (Hidde, "zoek alle stroef lopende dingen in alle talen en verbeter")
 
 - **What changed in the product (website at the next deploy, iOS and Android with the next build).** Every interface string in Dutch, German, French, Spanish, Italian, Portuguese and Japanese was read against the words Google Maps, Airbnb, AllTrails, komoot and the phone itself use in that language, and about 1,950 lines were rewritten: iOS 954, Android 393, web 601. One word per action on all three surfaces (Dutch: Opslaan, Sluiten, pin, never Bewaar/Wegdoen/speld), one form of address (German web said Sie while the app said du; Portuguese mixed tu and você; French mixed tu and vous), calques and stiff lines rewritten ("Lijsten met een mening", "Onze speld is ruw").
